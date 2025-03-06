@@ -38,12 +38,19 @@ The main components of Siphon are:
 ## Motivation
 The implementation based on Elastic Search addresses the critical needs of security teams who require immediate access to vulnerability data regardless of scale. By transitioning from PostgreSQL's increasingly constrained performance to Elastic Search's optimized architecture, we enable security analysts to maintain rapid search speeds even as vulnerability databases grow to millions of records. This solution empowers teams to execute complex, multi-faceted filtering that identifies the most business-critical vulnerabilities quickly, allowing for more efficient prioritization of remediation efforts and ultimately strengthening the organization's overall security posture
 
-## Alternative options
+## Framework Integration
 
-We have considered the following tools:
+The implemenation is based of the [Advanced Search Framework](https://docs.gitlab.com/development/advanced_search/) developed by the Global Search Team
 
 
+## Infrastructure Diagram
 
-### Infrastructure Diagram
+## Backfill Migration
+
+## Contnous Update
+
+## Schema Mapping
+
+## Filtering/Searching
 
 
