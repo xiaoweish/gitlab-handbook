@@ -14,7 +14,7 @@ toc_hide: true
 
 ## Summary
 
-This document describes the architecture of using Elastic Search (ES) for searching/filtering vulnerabilities used in Vulnerability Report and Security Dashboard. It describes how the data is ingested from PostgresQL table into Elastic Search Index and how to create queries to retrieve the information are implemented
+This document details how Elastic Search (ES) is leveraged to implement search and filtering capabilities for vulnerabilities within the Vulnerability Report and Security Dashboard. The document outlines the architecture for data flow from PostgreSQL tables into Elastic Search indices and provides technical specifications for constructing queries to effectively retrieve and present vulnerability information
 
 ### Project goals
 
@@ -36,8 +36,7 @@ The main components of Siphon are:
   - Rendering of data from PostgreSQL with PKs retrieved from Filtering component
 
 ## Motivation
-
-
+The implementation based on Elastic Search addresses the critical needs of security teams who require immediate access to vulnerability data regardless of scale. By transitioning from PostgreSQL's increasingly constrained performance to Elastic Search's optimized architecture, we enable security analysts to maintain rapid search speeds even as vulnerability databases grow to millions of records. This solution empowers teams to execute complex, multi-faceted filtering that identifies the most business-critical vulnerabilities quickly, allowing for more efficient prioritization of remediation efforts and ultimately strengthening the organization's overall security posture
 
 ## Alternative options
 
