@@ -47,10 +47,12 @@ The implemenation is based of the [Advanced Search Framework](https://docs.gitla
 
 ## Backfill Migration
 
-## Contnous Update
+## Continous Update
 
 ## Schema Mapping
 
 ## Filtering/Searching
+
+## Data Access
 
 
