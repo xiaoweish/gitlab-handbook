@@ -26,7 +26,7 @@ This document details how Elastic Search (ES) is leveraged to implement search a
 
 ### Main components
 
-The main components of Siphon are:
+The main components are:
 
 - **Data Ingestion** :
   - Backfill for migration to ES.
@@ -45,11 +45,31 @@ The implemenation is based of the [Advanced Search Framework](https://docs.gitla
 
 ## Infrastructure Diagram
 
-## Backfill Migration
+## Migration
+For the vulnrabilities we cannot use an existing elasticsearch index and will need to create a new index and backfill existing data
+The Elasticsearch framework uses migration steps similar to rails migration to create indeces and backfilling data
 
-## Continous Update
+Due to schema incompatibility between vulnerability requirements and existing indices, a new Elasticsearch index must be created and populated with historical data. The existing indices' structure does not align with the required data model for vulnerability representation and querying.
+The Elasticsearch framework's migration system (analogous to Rails migrations) will be utilized for:
+- Index creationn
+- Backfill procedures to migrate existing vulnerability records into the conformant schema
 
-## Schema Mapping
+### Index creation
+To create a new index for vulnerabilities we will use [Search::Elastic::MigrationCreateIndexHelper](https://docs.gitlab.com/development/search/advanced_search_migration_styleguide/#searchelasticmigrationcreateindexhelper)
+
+### Schema Mapping
+Mapping of PostgreSQL records to Elasticsearch document is obtained using [Elastic Reference](https://docs.gitlab.com/development/advanced_search/#create-a-new-elastic-reference)
+It allows of both single and bulk transaction for creating, updating and deleting documents
+
+The transformation of PostgreSQL relational records into Elasticsearch document structures is implemented via [Elastic Reference](https://docs.gitlab.com/development/advanced_search/#create-a-new-elastic-reference).
+This interface facilitates document operations through both individual and bulk transaction methods for CUD operations against the Elasticsearch index. The framework supports atomic single-document mutations as well as optimized bulk operations for higher throughput.
+
+### Backfill Migration
+The framework provides a number of [migration helpers](https://docs.gitlab.com/development/search/advanced_search_migration_styleguide/#migration-helpers) to:
+- Backfills a single or multiple fields
+- Remove fields from a document
+
+### Continous Update
 
 ## Filtering/Searching
 
