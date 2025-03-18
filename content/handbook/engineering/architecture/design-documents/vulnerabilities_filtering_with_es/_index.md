@@ -45,6 +45,10 @@ The implemenation is based of the [Advanced Search Framework](https://docs.gitla
 
 ## Infrastructure Diagram
 
+TODO: Move the diagrams from the below link to Lucid.
+
+https://gitlab.com/gitlab-org/gitlab/-/issues/514697#note_2311629764
+
 ## Migration
 For the vulnrabilities we cannot use an existing elasticsearch index and will need to create a new index and backfill existing data
 The Elasticsearch framework uses migration steps similar to rails migration to create indeces and backfilling data
@@ -73,6 +77,14 @@ The framework provides a number of [migration helpers](https://docs.gitlab.com/d
 
 ## Filtering/Searching
 
-## Data Access
+## Authorized data access
+- At the time of quering:
+  - we query with the [`by_search_level_and_membership`](https://docs.gitlab.com/development/advanced_search/#by_search_level_and_membership) filter, which includes a query condition to fetch the projects that the current_user has access.
+  - The query also includes `and` condition for the current_user `visibilty_level` [project setting](https://docs.gitlab.com/administration/settings/visibility_and_access_controls/#configure-project-visibility-defaults) and fetches the corresponding public, internal or private project vulnerabilities.
 
+## FAQ
+1. Is On-Premise supported for vulnerability management on Elastic Search.
+For the [MVC](https://gitlab.com/groups/gitlab-org/-/epics/13510#mvc), we are targetting gitlab.com. Onpremise support is post MVC scope and is tracked in this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/525484)
 
+2. Do we support Open search out of box.
+For the MVC features [OWASP 2021](https://gitlab.com/gitlab-org/gitlab/-/issues/440182) and [EPSS filtering](https://gitlab.com/gitlab-org/gitlab/-/issues/511286) we do not require any [vector embeddings](https://docs.gitlab.com/development/ai_features/embeddings/) functionality of Elastic Search. So the MVC features wil work on both ES and open search when On-Premise support is provided.
