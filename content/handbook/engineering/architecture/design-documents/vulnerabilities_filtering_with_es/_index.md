@@ -89,4 +89,4 @@ For the [MVC](https://gitlab.com/groups/gitlab-org/-/epics/13510#mvc), we are ta
 
 2. Do we support Open search out of box.
 
-For the MVC features [OWASP 2021](https://gitlab.com/gitlab-org/gitlab/-/issues/440182) and [EPSS filtering](https://gitlab.com/gitlab-org/gitlab/-/issues/511286) we do not require any [vector embeddings](https://docs.gitlab.com/development/ai_features/embeddings/) functionality of Elastic Search. So the MVC features wil work on both ES and open search when On-Premise support is provided.
+For the MVC features [OWASP 2021](https://gitlab.com/gitlab-org/gitlab/-/issues/440182) and [EPSS filtering](https://gitlab.com/gitlab-org/gitlab/-/issues/511286) we do not require any [vector embeddings](https://docs.gitlab.com/development/ai_features/embeddings/) functionality of Elastic Search. So the MVC features will work on both ES and OpenSearch when On-Premise support is provided.
