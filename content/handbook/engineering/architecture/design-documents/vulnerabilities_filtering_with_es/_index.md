@@ -85,8 +85,14 @@ The framework provides a number of [migration helpers](https://docs.gitlab.com/d
 ## FAQ
 1. Is On-Premise supported for vulnerability management on Elastic Search.
 
-For the [MVC](https://gitlab.com/groups/gitlab-org/-/epics/13510#mvc), we are targetting gitlab.com. Onpremise support is post MVC scope and is tracked in this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/525484)
+  For the [MVC](https://gitlab.com/groups/gitlab-org/-/epics/13510#mvc), we are targetting gitlab.com. Onpremise support is post MVC scope of the project and is being tracked in this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/525484).
 
 2. Do we support Open search out of box.
 
-For the MVC features [OWASP 2021](https://gitlab.com/gitlab-org/gitlab/-/issues/440182) and [EPSS filtering](https://gitlab.com/gitlab-org/gitlab/-/issues/511286) we do not require any [vector embeddings](https://docs.gitlab.com/development/ai_features/embeddings/) functionality of Elastic Search. So the MVC features will work on both ES and OpenSearch when On-Premise support is provided.
+  For the MVC features [OWASP 2021](https://gitlab.com/gitlab-org/gitlab/-/issues/440182) and [EPSS filtering](https://gitlab.com/gitlab-org/gitlab/-/issues/511286) we do not require any [vector embeddings](https://docs.gitlab.com/development/ai_features/embeddings/) functionality of Elastic Search. So the MVC features will work on both ES and OpenSearch when On-Premise support is provided.
+
+## Post MVC Scope
+- Feature enabling for On-Premise instances . https://gitlab.com/gitlab-org/gitlab/-/issues/525484
+- Support count usecases from ES. https://gitlab.com/gitlab-org/gitlab/-/issues/480378
+- Reduce ES sync delay. https://gitlab.com/gitlab-org/gitlab/-/issues/515543#note_2342251240
+- Sync to ES without GitLab Rails application. Ideas like using PG triggers and a seperate change table with its own sync service, external replication infra to capture change data or Siphone for ES. https://gitlab.com/gitlab-org/gitlab/-/issues/525131
