@@ -105,7 +105,6 @@ Enterprise users [cannot modify their primary email address to an email with a n
 Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) is implemented, top level group owners are not able to change their enterprise users primary email address. They can request support to change the primary email of one or more enterprise user(s).
 
 1. Check the [Account Verification Matrix for eligibility](/handbook/support/workflows/account_verification#account-verification-matrix).
-1. Ask manager approval to proceed
 1. Use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
 1. If successful:
 
