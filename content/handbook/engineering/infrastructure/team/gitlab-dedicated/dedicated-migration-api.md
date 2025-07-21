@@ -62,6 +62,7 @@ Initial project kickoff and setup activities.
 - [ ] [Validate User Provisioning](https://gitlab.com)
 
 ##### Pilot Migrations
+
 - [ ] [Generate List Data and Wave Template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/generate_listing_data_from_source_template.md)
 - [ ] [Select Pilot Groups and Projects](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/select_pilot_migration_projects_template.md)
 - [ ] [Migrate Pilot Projects and Validate](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/execute_pilot_migration_wave_template.md)
