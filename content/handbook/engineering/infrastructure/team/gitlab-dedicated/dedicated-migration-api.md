@@ -58,15 +58,22 @@ Initial project kickoff and setup activities.
 
 - [ ] [Provision API Tokens](https://gitlab.com)
 - [ ] [Provision Migration VM](https://gitlab.com)
-- [ ] [Select Pilot Groups and Projects](https://gitlab.com)
+- [ ] [Configure SAML/SCIM](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/configure_saml_scim_and_provision_users_template.md)
 - [ ] [Validate User Provisioning](https://gitlab.com)
-- [ ] [Migrate Pilot Projects and Validate](https://gitlab.com)
-- [ ] [Verify User Mappings](https://gitlab.com)
+
+##### Pilot Migrations
+- [ ] [Generate List Data and Wave Template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/generate_listing_data_from_source_template.md)
+- [ ] [Select Pilot Groups and Projects](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/select_pilot_migration_projects_template.md)
+- [ ] [Migrate Pilot Projects and Validate](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/execute_pilot_migration_wave_template.md)
+- [ ] [Verify User Mappings](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/validate_user_mapping_template.md)
+- [ ] [Update Post-Wave Developer Experience](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/validate_and_update_post_wave_developer_experience_template.md)
+- [ ] [Update Networking Template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/validate_and_update_networking_template.md)
+- [ ] [Update Instance Performance Template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/validate_and_update_instance_performance_template.md)
 
 ##### Wave Planning
 
-- [ ] [Generate Wave Planning File](https://gitlab.com)
-- [ ] [Plan Waves and Wave Cadence](https://gitlab.com)
+- [ ] [Generate List Data and Wave Template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/pilot_migrations/generate_listing_data_from_source_template.md)
+- [ ] [Plan Waves and Wave Cadence](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/migration_waves/receive_wave_list_from_customer_template.md)
 - [ ] [Finalize Pre/Post Developer Experience Plan](https://gitlab.com)
 - [ ] [Finalize Wave Communications Template](https://gitlab.com)
 
@@ -74,8 +81,9 @@ Initial project kickoff and setup activities.
 
 ##### Execute Wave
 
-- [ ] [Send Pre-Wave Communication](https://gitlab.com)
+- [ ] [(T-Minus 1 Week) Lock Migration Wave](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/migration_waves/lock_wave_template.md)
+- [ ] [Send Pre-Wave Communications](https://gitlab.com)
 - [ ] [Start Wave Thread](https://gitlab.com)
-- [ ] [Execute Wave](https://gitlab.com)
+- [ ] [Execute Wave](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/migration_waves/execute_wave_template.md)
 - [ ] [Send Post-Wave Communication](https://gitlab.com)
-- [ ] [Execution Developer Pre/Post and Confirm](https://gitlab.com)
+- [ ] [Execution Developer Pre/Post and Confirm](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations/-/blob/main/.gitlab/issue_templates/congregate/migration_waves/execute_and_update_post_wave_developer_experience_template.md)
