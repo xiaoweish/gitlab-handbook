@@ -67,7 +67,7 @@ Organization-scoped features operate entirely within a single Organization's bou
 - **Implementation**: Each Organization has its own integration configuration with complete isolation
 - **Migration path**: Convert instance-wide settings to Organization-wide defaults
 
-**Example: System Hooks**
+#### Example: System Hooks
 
 - **Previous state**: System-wide hooks sent notifications for changes across the entire instance
 - **New state**: Organization-scoped hooks send notifications only for changes within that Organization
@@ -122,6 +122,8 @@ Federated public resources provide access to truly public resources that benefit
 
 #### Example: CI Catalog (Hybrid Model)
 
+Each GitLab instance (on-premise, Dedicated, GitLab.com) can use private and publicly available components.
+
 - **Local private components**: Organizations can publish and use private CI components within their Organization
 - **Federated public components**: Organizations can access public components through dedicated endpoints (e.g., ci-catalog.gitlab.com)
 - **Availability protection**: Dedicated endpoints protect GitLab.com availability by isolating public resource traffic
@@ -131,9 +133,9 @@ Federated public resources provide access to truly public resources that benefit
 - **Technology flexibility**: Dedicated service can use any suitable technology stack based on requirements
 - **Performance evolution**: Can evolve from proxy endpoints to fully dedicated services for better performance
 
-**Implementation approach:** Local components remain private within Organization boundaries, while public components are accessible across all Organizations and on-premise installations.
-
 #### Example: Hosted Runners (Federated Service)
+
+Each GitLab instance (on-premise, Dedicated, GitLab.com) can hosted runner infrastructure as GitLab.com through efficient resource allocation via global queue management.
 
 - **Global queue service**: Dedicated service manages CI job queues outside of GitLab.com infrastructure
 - **Instance independence**: Any GitLab instance (Dedicated, on-premise, or Cell) can submit jobs to the global queue
@@ -142,8 +144,6 @@ Federated public resources provide access to truly public resources that benefit
 - **Federated access**: On-premise installations can access the same hosted runner infrastructure as GitLab.com
 - **Technology flexibility**: Dedicated service can use appropriate queuing, orchestration, and runner management technologies
 - **Scalability**: Global queue allows for efficient resource allocation across all GitLab instances
-
-**Implementation approach:** On-premise installations can access the same hosted runner infrastructure as GitLab.com through efficient resource allocation via global queue management.
 
 ### Pattern 3: Platform Settings
 
@@ -191,6 +191,8 @@ Platform settings manage operational or infrastructure settings that apply acros
 
 #### Example: Blocked Registration Domains (Non-overridable)
 
+Each GitLab instance (on-premise, Dedicated, GitLab.com) has their own platform-wide blocked domains managed by their instance administrators.
+
 - **Purpose**: List of email domains that are blocked from registering new accounts
 - **Scope**: Must be consistent across all Organizations for security and compliance
 - **Control**: Cannot be overridden by individual Organizations
@@ -198,9 +200,9 @@ Platform settings manage operational or infrastructure settings that apply acros
 - **On-premise**: On-premise installations would have their own platform-wide blocked domains list managed by their instance administrators
 - **Why non-overridable**: Security and compliance requirements apply to the entire instance
 
-**Implementation approach:** Each GitLab instance (on-premise, Dedicated, GitLab.com) has their own platform-wide blocked domains managed by their instance administrators.
-
 #### Example: Default CI/CD Job Timeout (Overridable)
+
+Each GitLab instance has their own defaults with Organization override capability, balancing operational needs with infrastructure protection.
 
 - **Purpose**: Default timeout for CI/CD jobs across the instance
 - **Scope**: Instance-wide default with Organization-level customization
@@ -208,8 +210,6 @@ Platform settings manage operational or infrastructure settings that apply acros
 - **Management**: Instance administrators set the global default, Organization Owners can customize
 - **On-premise**: On-premise installations would have their own defaults with Organization overrides
 - **Why overridable**: Different Organizations have different operational needs while maintaining infrastructure protection
-
-**Implementation approach:** Each GitLab instance has their own defaults with Organization override capability, balancing operational needs with infrastructure protection.
 
 ## Feature Design Decision Framework
 
