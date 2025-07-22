@@ -186,6 +186,28 @@ The Infrastructure Security team is our first team going through it in our pilot
 - [Other types of requests](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-other-request)
   - Use this request for everything else.
 
+##### Service Level Objectives
+
+The Infrastructure Security team maintains the following SLOs (Service Level Objectives) for security review requests:
+
+- Review requests are triaged every Tuesday during our weekly intake session
+- Requests submitted after Tuesday will be addressed in the following week's intake session
+- A minimum of two weeks from the triage date is required for standard review completion.
+  - Depending on the complexity, more time may be needed and this will be communicated early on to the requestor as soon as known.
+
+#### [PILOT] Vulnerability Management Requests
+
+We are currently piloting our new engagement model with Vulnerability Management.
+
+- [FedRAMP Deviation Requests](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-security-dedicated-compliance/poam-deviation-requests/-/issues/new)
+  - Use this request if you need to submit a [FedRAMP Deviation Request](https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/poam-deviation-request-procedure/). A team member will assess and response to you directly within the issue.
+- [non-FedRAMP Vulnerability Exception Requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=exception):
+  - Use this request if you need to submit a [non-FedRAMP SLA Exception request](https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/sla-exceptions/). A team member will assess and response to you directly within the issue.
+- [Vulnerability Management Capability Requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=feature_request)
+  - Use this request if you want to request a new capability in the Vulnerability Management automation that will help you work with vulnerability more efficiently. A team member will review your request and respond in the issue to continue the collaboration.
+- [Other types of requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=default)
+  - Use this request for everything else. We welcome feedback. A team member will review and respond in the issue.
+
 #### Sub-groups and projects
 
 Many teams follow a convention of having a GitLab group `team-name-team` with a primary project used for issue tracking underneath `team-name` or similar.
