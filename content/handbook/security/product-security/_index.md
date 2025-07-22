@@ -19,7 +19,11 @@ Our comprehensive, [multi-year product security mission](https://internal.gitlab
 
 ### How to engage with Product Security teams
 
-We are currently piloting a new engagement model with our [Infrastructure Security](./infrastructure-security/) and [Vulnerability Management](./vulnerability-management/) teams. To learn more about it, consult our specific page related to our [Unified Ingestion Funnel](unified-ingestion-funnel.md) project.
+We are currently piloting a new engagement model with our [Infrastructure Security](./infrastructure-security/) and [Vulnerability Management](./vulnerability-management/) teams.
+
+If you want to engage with our Infrastructure Security team, consult [this section](/handbook/security/_index.md#pilot---engaging-with-product-security-infrastructure-security-team) of the Security handbook page, or [this section](/handbook/security/_index.md#pilot---engaging-with-vulnerability-management-team) for our Vulnerability Management team
+
+To learn more about it, consult our specific page related to our [Unified Ingestion Funnel](unified-ingestion-funnel.md) project.
 
 ### Product Security Risk Register
 
