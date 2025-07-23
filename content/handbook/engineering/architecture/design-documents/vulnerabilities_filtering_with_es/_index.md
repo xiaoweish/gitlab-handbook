@@ -5,8 +5,8 @@ creation-date: "2025-03-06"
 authors: [ "@schmil.monderer", "@bala.kumar" ]
 coach: [ "@theoretick" ]
 approvers: [  ]
-owning-stage: "~sec::security infrastructure"
-participating-stages: []
+owning-stage: ~"group::security infrastructure"
+participating-stages: [~"group::global search"]
 toc_hide: true
 ---
 
@@ -14,7 +14,7 @@ toc_hide: true
 
 ## Summary
 
-This document details how Elastic Search (ES) is leveraged to implement search and filtering capabilities for vulnerabilities within the Vulnerability Report and Security Dashboard. The document outlines the architecture for data flow from PostgreSQL tables into Elastic Search indices and provides technical specifications for constructing queries to effectively retrieve and present vulnerability information
+This document details how Elastic Search (ES) is leveraged to implement search and filtering capabilities for vulnerabilities within the Vulnerability Report and Security Dashboard. The document outlines the architecture for data flow from PostgreSQL tables into Elastic Search indices and provides technical specifications for constructing queries to effectively retrieve and present vulnerability information.
 
 ### Project goals
 
@@ -29,29 +29,77 @@ This document details how Elastic Search (ES) is leveraged to implement search a
 The main components are:
 
 - **Data Ingestion** :
-  - Backfill for migration to ES.
-  - Continuous Updates
+  - Data Backfills for migration to ES.
+  - Continuous Updates sync to ES.
 - **Querying**
-  - Filtering with ES to retrieve PKs
-  - Rendering of data from PostgreSQL with PKs retrieved from Filtering component
+  - Filtering with fields on ES to retrieve PKs.
+  - Rendering of data from PostgreSQL with PKs retrieved from Filtering component.
 
 ## Motivation
-The implementation based on Elastic Search addresses the critical needs of security teams who require immediate access to vulnerability data regardless of scale. By transitioning from PostgreSQL's increasingly constrained performance to Elastic Search's optimized architecture, we enable security analysts to maintain rapid search speeds even as vulnerability databases grow to millions of records. This solution empowers teams to execute complex, multi-faceted filtering that identifies the most business-critical vulnerabilities quickly, allowing for more efficient prioritization of remediation efforts and ultimately strengthening the organization's overall security posture
+The implementation based on Elastic Search addresses the critical needs of security teams who require filtering capabilities on scale. By transitioning from PostgreSQL's increasingly constrained performance to Elastic Search's optimized architecture, we enable security analysts to maintain rapid search speeds even as vulnerability databases grow to millions of records. This solution empowers teams to execute complex, multi-faceted filtering that identifies the most business-critical vulnerabilities quickly, allowing for more efficient prioritization of remediation efforts and ultimately strengthening the organization's overall security posture
 
 ## Framework Integration
 
-The implemenation is based of the [Advanced Search Framework](https://docs.gitlab.com/development/advanced_search/) developed by the Global Search Team
+The implemenation is based of the [Advanced Search Framework](https://docs.gitlab.com/development/advanced_search/) developed by ~"group::global search".
 
 
 ## Infrastructure Diagram
 
-TODO: Move the diagrams from the below link to Lucid.
+```mermaid
+flowchart TD
+    A["📥 Data Ingestion"] --> B["💾 ES Backfill migration"] & C["🔄 Continuous Updates"]
+    B --> D["⬆️ Ingest existing Data into ES"]
+    C --> E["⚡ Model Callback CUD Changes"] & F["💾 Bulk Updates without ActiveRecord"]
+    E --> G["⬆️ Update ES with CUD Changes"]
+    F --> H["⬆️ Perform Bulk Updates in ES"]
+    I["🔍 Querying"] --> J["🔍 Filtering/Searching Operations"]
+    J --> K["📋 Fetch Vulnerability IDs from ES"]
+    K --> L["🎯 Presentation Logic from PG with the fetched IDs"]
+```
 
-https://gitlab.com/gitlab-org/gitlab/-/issues/514697#note_2311629764
+
+```mermaid
+graph TB
+    subgraph "GitLab Application"
+        A[Security Scanner] --> B[Security Report Artifact]
+        B --> C[Security Report Ingestion]
+        C --> P[BulkESOperationService]
+        M["AR callbacks (Vulnerabilities::Read, Vulnerability)"]
+        N[Elasticsearch migrations]
+        O[Manual bookkeeping on CUD]
+
+        I[GraphQL API] --> J[VulnerabilitiesResolver]
+        J --> K[VulnerabilityElasticSearchFinder]
+        K --> L[VulnerabilityQueryBuilder]
+        L --> M1["Search::Elastic::VulnerabilityFilters"]
+        M1 --> M2["Search::Elastic::Relation (Handles GraphQL pagination and executes query)"]
+
+        M4["::Search::Elastic::ResponseMapper (Returns PG records from PKs of ES records)"]
+
+        F["Gitlab::Elastic::BulkIndexer - Sidekiq cron 1m"]
+    end
+
+    subgraph "Redis Layer"
+        R[Redis ZSet - Refs Queue]
+    end
+
+    subgraph "Elasticsearch Integration"
+        G[Elasticsearch Cluster]
+    end
+
+    M --> R
+    N --> R
+    P --> R
+    O --> R
+    R --> F
+    F --> G
+    M2 --> G
+    G --> M4
+```
 
 ## Migration
-For the vulnrabilities we cannot use an existing elasticsearch index and will need to create a new index and backfill existing data
-The Elasticsearch framework uses migration steps similar to rails migration to create indeces and backfilling data
+For the vulnrabilities we cannot use an existing elasticsearch index and will need to create a new index and backfill existing data.
+The Elasticsearch framework uses [migration framework](https://docs.gitlab.com/development/search/advanced_search_migration_styleguide) similar to rails migration to create indices and backfilling data.
 
 Due to schema incompatibility between vulnerability requirements and existing indices, a new Elasticsearch index must be created and populated with historical data. The existing indices' structure does not align with the required data model for vulnerability representation and querying.
 The Elasticsearch framework's migration system (analogous to Rails migrations) will be utilized for:
