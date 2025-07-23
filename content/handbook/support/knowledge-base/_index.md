@@ -93,7 +93,7 @@ Follow the [training to create a knowledge article](https://docs.google.com/docu
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
-## How to create a knowledge article if you are not in ZenDesk 
+**How to create a knowledge article if you are not in ZenDesk**
 
 Anyone can create a knowledge article- even if you are not in ZenDesk! 
 
