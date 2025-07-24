@@ -42,19 +42,6 @@ Custom Models is dedicated to supporting GitLab feature developers to easily dev
 
 
 
-Steps
-Understand the current status of your Duo features on Self-Hosted
-Understand currently supported models and platforms on Self-Hosted
-Develop an AI feature
-Implementing an AI feature using Prompt Registry
-Create a validation dataset
-Add dataset to Evaluation Runner
-Missing evaluations 
-Adding an evaluation to CEF and Langsmith
-Adding an evaluation to Evaluation runner
-Running and understanding evaluations 
-Develop AI Features for Duo Self-Hosted
-Duo Feature Beta and GA Requirements
 
 
 ### Team Members
