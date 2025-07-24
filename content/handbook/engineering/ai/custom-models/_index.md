@@ -13,6 +13,50 @@ The AI-powered:Custom Models team focuses on GitLab's suite of Custom Model feat
 
 The features we work with are listed on the [Features by Group Page](/handbook/product/categories/features/#custom-models).
 
+### GitLab Duo Self-Hosted
+
+Custom Models is dedicated to supporting GitLab feature developers to easily develop and test their Duo features for Duo Self-Hosted. Custom Models has created and augmented AI Framework’s Model Validation processes with Self-Hosted specific development features within Evaluation Runner. The goal of this work is to enable painless development, maintenance, and validation of Self-Hosted version of GitLab Duo features.  
+
+#### Developing GitLab Duo Self-Hosted Features
+### Prerequisites Checklist
+- [ ] Access to AWS Bedrock development environment (via access request template)
+- [ ] GDK environment configured for Self-Hosted mode
+- [ ] AI Gateway local setup completed
+- [ ] Understanding of supported model families and their capabilities
+- [ ] Familiarity with Prompt Registry structure and versioning
+- [ ] Access to Evaluation Runner and LangSmith
+
+### Getting Started
+- Understand the current status of your Duo features on Self-Hosted
+- Understand currently supported models and platforms on Self-Hosted
+- Develop an AI feature
+- Implementing an AI feature using Prompt Registry
+- Create a validation dataset
+- Add dataset to Evaluation Runner
+- Missing evaluations 
+- Adding an evaluation to CEF and Langsmith
+- Adding an evaluation to Evaluation runner
+- Running and understanding evaluations 
+- Develop AI Features for Duo Self-Hosted
+- Duo Feature Beta and GA Requirements
+
+
+
+Steps
+Understand the current status of your Duo features on Self-Hosted
+Understand currently supported models and platforms on Self-Hosted
+Develop an AI feature
+Implementing an AI feature using Prompt Registry
+Create a validation dataset
+Add dataset to Evaluation Runner
+Missing evaluations 
+Adding an evaluation to CEF and Langsmith
+Adding an evaluation to Evaluation runner
+Running and understanding evaluations 
+Develop AI Features for Duo Self-Hosted
+Duo Feature Beta and GA Requirements
+
+
 ### Team Members
 
 **Engineering Manager & Engineers**
