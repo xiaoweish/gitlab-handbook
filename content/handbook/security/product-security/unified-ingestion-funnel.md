@@ -53,10 +53,10 @@ Your input is crucial for refining this process before broader rollout. You can 
 
 Pilot requests follow our standardized workflow using scoped labels:
 
-1. **`::new`** - Initial submission and intake
-1. **`::planned`** - Triaged and scheduled for upcoming milestones
-1. **`::ongoing`** - Active work in progress
-1. **`::completed`** - Work finished and closed
+1. **`ProdSecWorkflow::new`** - Initial submission and intake
+1. **`ProdSecWorkflow::planned`** - Triaged and scheduled for upcoming milestones
+1. **`ProdSecWorkflow::ongoing`** - Active work in progress
+1. **`ProdSecWorkflow::completed`** - Work finished and closed
 
 This labeling system is being tested to provide clear visibility and enable automated workflow management.
 
