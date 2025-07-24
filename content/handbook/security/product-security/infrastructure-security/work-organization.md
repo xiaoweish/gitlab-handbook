@@ -21,15 +21,15 @@ We could also think about having epics (or instead labels) to group maintenance 
 1. Due Date: required for all planned work
 1. Health Status: required for all ongoing work
 
-    Issues should transition to `Needs Attention` and `At Risk` based on our confidence at making the due date.
+    Epics should transition to `Needs Attention` and `At Risk` based on our confidence at making the due date.
 
-    Issues move to `Needs Attention` when there's a lowered confidence of meeting the due date due to moderate delays or complications.
+    Epics move to `Needs Attention` when there's a lowered confidence of meeting the due date due to moderate delays or complications.
     An example for this could be that work we expected to take 5 days is only 20% complete after 3 days.
 
-    Issues move to `At Risk` when confidence in making the due date is very low due to critical blockers or severe underestimation of complexity.
+    Epics move to `At Risk` when confidence in making the due date is very low due to critical blockers or severe underestimation of complexity.
     An example for this could be that an MR is blocked for an extended amount of time with necessary follow-up work being estimated to take more time than the due date allows.
 
-    In both cases we should add an explanation to the issue that explains the reasoning behind the `Health Status`.
+    In both cases we should add an explanation to the epic that explains the reasoning behind the `Health Status`.
 
 ### Labels
 
@@ -42,12 +42,15 @@ mindmap
       [🚨 interrupt]
       [🔗 dependency]
       [📚 learning]
+      [🚨 ProductionReadinessReview]
+      [🚨 SecurityReview]
+      [🚨 OtherReview]
     (📊 Work Status)
-      [📝 backlog]
+      [📝 new]
       [📅 planned]
       [⚡ ongoing]
       [🚫 blocked]
-      [✅ closed]
+      [✅ completed]
 ```
 
 #### Work Type
@@ -57,31 +60,33 @@ mindmap
 1. InfraSecWork::interrupt (Ad-hoc work that is not plannable)
 1. InfraSecWork::dependency (Dependencies on stakeholders outside InfraSec)
 1. InfraSecWork::learning (Internal team development)
+1. InfraSecWork::ProductionReadinessReview
+1. InfraSecWork::SecurityReview
+1. InfraSecWork::OtherReview
 
 #### Work Status
 
-1. InfraSecStatus::backlog
-1. InfraSecStatus::planned # Refined and ready to be picked up
-1. InfraSecStatus::ongoing
-1. InfraSecStatus::blocked # Waiting on unexpected dependencies
-1. (Closed is covered through closing the issue - all other work status labels should be removed then)
+1. ProdSecWorkflow::new
+1. ProdSecWorkflow::planned # Refined and ready to be picked up
+1. ProdSecWorkflow::ongoing
+1. ProdSecWorkflow::blocked # Waiting on unexpected dependencies
+1. ProdSecWorkflow::completed
 
 ### Work Status Flow Chart
 
 ```mermaid
 flowchart TD
-    Start([New Issue Created]) --> A[InfraSecStatus::backlog]
+    Start([New Issue Created]) --> A[ProdSecWorkflow::new]
     A -->|Individual Refinement| B{Is issue refined with required metadata <br/>and ready?}
-    B -->|Yes| C[InfraSecStatus::planned]
+    B -->|Yes| C[ProdSecWorkflow::planned]
     B -->|No| A
-    C -->|Assignee picks up work| D[InfraSecStatus::ongoing]
+    C -->|Assignee picks up work| D[ProdSecWorkflow::ongoing]
     D --> E{Is there a blocker?}
-    E -->|Yes| F[InfraSecStatus::blocked]
+    E -->|Yes| F[Set the status to `Blocked`]
     E -->|No| G{Is work complete?}
     F -->|Blocker resolved| D
     G -->|No| D
-    G -->|Yes| H[Close Issue]
-    H --> I([Remove all work status labels])
+    G -->|Yes| H[ProdSecWorkflow::completed // Close Issue]
 
 
     style Start fill:#e1f5fe,stroke:#01579b,stroke-width:2px
@@ -128,7 +133,7 @@ about: New security initiative or feature
 ## Alignment to Business Goals
 <!-- How this project supports organizational security objectives -->
 
-/label ~"InfraSecWork::project" ~"InfraSecStatus::backlog" ~"Infrastructure Security Team" ~“Department::Product Security”
+/label ~"InfraSecWork::project" ~"ProdSecWorkflow::new" ~"Infrastructure Security Team" ~“Department::Product Security” ~“Division::Security”
 ```
 
 #### Maintenance
@@ -142,7 +147,7 @@ name: Maintenance
 about: Day to day operational tasks of the team
 ---
 /set_parent <epic>
-/label ~"InfraSecWork::maintenance" ~"InfraSecStatus::backlog" ~"Infrastructure Security Team" ~“Department::Product Security”
+/label ~"InfraSecWork::maintenance" ~"ProdSecWorkflow::new" ~"Infrastructure Security Team" ~“Department::Product Security” ~“Division::Security”
 ```
 
 #### Interrupt
@@ -163,7 +168,7 @@ about: Urgent non-planned work
 <!-- Why this requires immediate attention and explanation of business impact if it wouldn't be done immediately -->
 /due <date>
 
-/label ~"InfraSecWork::interrupt" ~"InfraSecStatus::ongoing" ~"Infrastructure Security Team" ~“Department::Product Security”
+/label ~"InfraSecWork::interrupt" ~"ProdSecWorkflow::new" ~"Infrastructure Security Team" ~“Department::Product Security” ~“Division::Security”
 ```
 
 #### Dependency
@@ -179,7 +184,7 @@ about: Dependency on a stakeholder outside of InfraSec
 <!-- and / or -->
 /relate <issue>
 
-/label ~"InfraSecWork::dependency" ~"InfraSecStatus::backlog"  ~"Infrastructure Security Team" ~“Department::Product Security”
+/label ~"InfraSecWork::dependency" ~"ProdSecWorkflow::new" ~"Infrastructure Security Team" ~“Department::Product Security” ~“Division::Security”
 ```
 
 #### Learning
@@ -191,7 +196,7 @@ Since this is just for transparency reasons there are no hard requirements on co
 name: Learning
 about: Internal learning that is done on the team
 ---
-/label ~"InfraSecWork::learning" ~"InfraSecStatus::backlog" ~"Infrastructure Security Team" ~“Department::Product Security”
+/label ~"InfraSecWork::learning" ~"ProdSecWorkflow::new" ~"Infrastructure Security Team" ~“Department::Product Security” ~“Division::Security”
 ```
 
 ### Dashboard
