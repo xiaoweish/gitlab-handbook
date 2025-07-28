@@ -46,7 +46,7 @@ The Senior Developer Advocate is a [grade 7](/handbook/total-rewards/compensatio
 
 - Teach our audiences about modern software delivery methods and how it can be valuable to them, introducing them to new concepts that can help them achieve their goals
 - Showcase the capabilities of GitLab for the use cases that our audiences care about
-- Produce impactful technical content such as demos, videos, workshops, tutorials, technical white papers, conference presentations, and webinars that aligns and with supports company strategy and goals
+- Produce impactful technical content such as demos, videos, workshops, tutorials, technical white papers, conference presentations, and webinars that aligns with, and supports company strategy and goals
 - Represent GitLab at customer and analyst engagements such as conferences, executive meetings, and at community and customer meetups
 - Provide technical guidance and own demonstrations for analyst report submissions and briefings
 - Be a leader within Developer Relations and in the wider community
