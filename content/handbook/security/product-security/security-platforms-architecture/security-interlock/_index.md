@@ -13,7 +13,7 @@ While GitLab has always emphasized dogfooding and cross-functional collaboration
 
 ## Out of Scope
 
-Will not cover Q&A testing as part of our Security Interlock workstreams, it's outside of Product Security's department responsibilities. 
+The Security interlock Initiative will not cover Q&A testing as part of our workstreams, it's outside of Product Security's department responsibilities.
 
 ## Security Interlock Workstreams
 
