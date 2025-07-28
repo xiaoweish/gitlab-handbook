@@ -11,6 +11,10 @@ Beyond simply testing existing features, Security, Engineering, and Product acti
 
 While GitLab has always emphasized dogfooding and cross-functional collaboration, we're increasing our focus and formalizing these efforts in FY26.
 
+## Out of Scope
+
+Will not cover Q&A testing as part of our Security Interlock workstreams, it's outside of Product Security's department responsibilities. 
+
 ## Security Interlock Workstreams
 
 In FY26, we are executing on our Security Interlock vision by launching three distinct, parallel workstreams.
