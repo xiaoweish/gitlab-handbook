@@ -51,7 +51,7 @@ F. In the event of an inconsistency between these API Terms and those of an agre
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.9. Not to use the GitLab APIs for the bulk collection or scraping of information; and
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.10. To provide a separate end user license agreement (the "**EULA**") for your Integration that will govern your end users' use of the Integration. You acknowledge and agree that your Integration's EULA is solely between you and your end users, and we will not be responsible nor have any liability under any EULA. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.10. To provide a separate end user license agreement ("**EULA**") for your Integration that will govern your end users' use of the Integration. You acknowledge and agree that your Integration's EULA is solely between you and your end users, and we will not be responsible nor have any liability under any EULA. 
 
 1.4. We reserve the right to terminate your access to the GitLab APIs at any time and at our discretion, if you are, or are suspected of being, in violation of these API Terms.
 
