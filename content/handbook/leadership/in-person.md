@@ -66,7 +66,7 @@ Spending time during a team meeting to set norms for your `onsite` will begin to
 
 GitLab is committed to minimizing our environmental impact. When planning team onsites, you have an opportunity to contribute directly to this commitment by incorporating sustainability considerations into your planning process, while creating meaningful experiences for your team. 
 
-The following guidelines will help you integrate environmental responsibility into your onsite planning:
+The following ideas will help you integrate environmental responsibility into your onsite planning:
 
 1. **Transportation:** Create a shared channel or spreadsheet for coordinating ride-shares to/from the airport.
 1. **Walkability:** Choose locations where team members can walk between the hotel, activities, and restaurants. This reduces transportation needs and encourages team interaction.
