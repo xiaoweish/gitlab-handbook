@@ -3,7 +3,7 @@ title: Step-Driven GitLab Runner Architecture with Pluggable gRPC Executors
 status: proposed
 creation-date: "2025-01-30"
 authors: [ "@josephburnett" ]
-coaches: [ "@josephburnett" ]
+coaches: [ ]
 dris: [ "@josephburnett" ]
 owning-stage: "~devops::verify"
 participating-stages: []
