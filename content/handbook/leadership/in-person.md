@@ -62,6 +62,18 @@ Spending time during a team meeting to set norms for your `onsite` will begin to
 1. **Assign prework:** Depending on the goals you've set and the activities you've planned, assign prework to help your team prepare. This might be a video, article, or activity to complete prior to meeting in person.
 1. **Clarify expectations around attendance:** Make it clear that remote participation will be offered, but in person attendance is preferred whenever possible.
 
+### Integrate sustainability
+
+GitLab is committed to minimizing our environmental impact. When planning team onsites, you have an opportunity to contribute directly to this commitment by incorporating sustainability considerations into your planning process, while creating meaningful experiences for your team. 
+
+The following ideas will help you integrate environmental responsibility into your onsite planning:
+
+1. **Transportation:** Create a shared channel or spreadsheet for coordinating ride-shares to/from the airport.
+1. **Walkability:** Choose locations where team members can walk between the hotel, activities, and restaurants. This reduces transportation needs and encourages team interaction.
+1. **Hotels:** Select accommodations with sustainability commitments, such as LEED certification or green building standards, renewable energy programs, water conservation and waste reduction programs, and local sourcing policies.
+1. **Carbon Footprint Analysis:** Use this prompt with Claude to compare destination options:
+"I'm planning a team onsite for [NUMBER] people traveling from [DEPARTURE CITIES, COUNTRIES, OR STATES] to [POTENTIAL DESTINATIONS]. Please estimate total CO2 emissions for round-trip flights to each destination and rank them from lowest to highest carbon impact."
+
 ## Activity Planning
 
 The all-remote structure at GitLab is efficient and collaborative. It works really well for problem solving, independent work, and all forms of collaboration - not to mention things like getting up to date on GitLab to-dos and Slack messages.
@@ -81,6 +93,7 @@ Make the most of `onsites` with intentional time to get to know one another.
      - Temperature Check: ask folks to share how they are feeling to start the day on a color or number scale. Give space to elaborate if comfortable.
 1. **Incorproate flexible social time:** Plan team lunch or dinner, exercise classes, group walks, cooking classes, or tours to explore the city where you're meeting. Be mindful of mobility limitations and your team members' individual needs.
 1. **Balance team building with independent time:** We all need space to recharge. Avoid booking each day solid with activities. Ensure there is time for folks to return to their hotel room or spend time alone to feel ready for each day's activities.
+1. **Give back to the community:** Turn your team onsite into an opportunity to strengthen bonds while supporting local communities by volunteering through the [GiveLab program](/handbook/legal/esg/#givelab). Corporate volunteering has been proven to boost engagement and help team members develop new skills, all while living our CREDIT values. Whether it's participating in a neighborhood cleanup, supporting a local food bank or animal shelter, or teaching coding workshops to local students, these activities create meaningful impact. Check out our [GiveLab Team Volunteer Guide](https://docs.google.com/presentation/d/1YAhDFOxI1rYdGKC4U0dJwteaTOj6Y2be8JizoQhirdQ/edit?usp=sharing) for a walkthrough of available options, including custom offerings, then open a [Volunteer Event Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?description_template=volunteer_support) to get started.
 
 ### Consider Utilizing Design Thinking Exercises
 
