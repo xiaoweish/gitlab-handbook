@@ -27,7 +27,7 @@ Your input is crucial for refining this process before broader rollout. You can 
 
 #### 1. Direct Issue Creation (Active Pilot Phase)
 
-- Issues created in the [Product Security Requests repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests) (Internal)
+- Issues created in the [Product Security Requests repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests) (Internal)
 - Pilot team templates available for testing
 - Automated labeling and routing being validated
 
@@ -86,7 +86,10 @@ This labeling system is being tested to provide clear visibility and enable auto
 
 ### Current Pilot Teams
 
+- [Application Security](application-security/)
+- [Data Security](data-security/)
 - [Infrastructure Security](infrastructure-security/)
+- [SPA-Security Research](security-platforms-architecture/security-research/)
 - [Vulnerability Management](vulnerability-management/)
 
 ### For Engineering Teams Working with Pilot Teams
