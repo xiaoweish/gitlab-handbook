@@ -221,35 +221,6 @@ The Marketing Campaign Manager, Public Sector is responsible for strategizing, e
 - Proven ability to build and maintain strong relationships internal and external of GitLab
 - Experience of working within a branded/co-branded framework
 
-### User Lifecycle Marketing
-
-The lifecycle marketing manager is responsible for strategizing, executing, and optimizing a data-driven user lifecycle communications strategy. This role works closely with the Product Growth and Data team, among others, to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. The lifecycle marketing manager will focus on user paths to revenue, including engaging free .com users, trial users, and paid users of GitLab.
-
-#### Additional Responsibilities
-
-- Understand and map out our user (both prospect and customer) lifecycle journey including touchpoints across all platforms of communication
-- In collaboration across marketing, develop a communication plan to leverage upcoming opportunities to engage with GitLab (including Commit, webcasts, workshops, etc.)
-- Create, monitor, and improve complex automated campaign journeys and triggers with static and dynamic content to drive conversion, engagement and retention
-- Creatively explore and test new segments; understand where customers come from, their motivations, their previous patterns, and how we can continue to engage them
-- Regularly monitor, communicate, and action on performance of overall email marketing programs across marketing
-- Use KPIs to lead to business decisions but avoid them becoming the singular focus of the team (for example: open rates)
-- Establish a strong working relationship with cross-functional stakeholders across the organization, such as customer communication, marketing operations, sales, product, and the rest of the marketing group.
-- Act as the data steward for customer data, monitoring accuracy and quality of customer, user, and prospect information on an ongoing basis
-- 'Speak' (live and breathe) email and help the team learn how to incorporate best practices into all planning, decisions and execution – from creative to segmentation to deliverability
-- Act as email marketing SME (subject matter expert) owning email design templates and brand guidelines in collaboration with Brand team
-- Recommend marketing automation segmentation (Marketo), targeting, and personalization tactics for use across marketing campaigns in collaboration with marketing operations
-- Work with marketing operations to improve Marketo database efficiency, database hygiene, field values, field completeness, normalization processes, and overall database health to enable user lifecycle programs
-
-#### Additional Requirements
-
-- Extends that of the Marketing Campaign Manager requirements
-- 3-4+ years of experience and proven track record in developing email marketing campaigns
-- Strong prioritization skills when managing urgent and high-visibility projects and campaigns
-- Expertise with marketing automation software required
-- Experience with user-focused and/or customer-focused campaigns preferred
-- Ability to collaborate with marketing operations and data analytics to drive required data from core databases to marketing automation and email clients appropriately
-- Experience scoping system requirements for marketing ops and sales systems preferred
-
 ## Performance Indicators - Marketing Campaigns
 
 - [Outbound MQLs](/handbook/marketing/demand-generation/campaigns/#demand-generation-key-metrics)
