@@ -55,7 +55,8 @@ Please note: Invitation and follow-up emails will not be sent on Thursdays, due 
 
 * `@aklatzkin`: Global, Public Sector, Localized emails, Corporate Events
 * `@alee`: AMER, Customer emails
-* `@cbaun`: EMEA, APAC, Newsletters
+* `@cbaun`: EMEA, Newsletters
+* `@jolee23`APAC, Product emails
 
 **Add the issue to the Asana email calendar:** By default, issues will add the label for ~"email-calendar", you will need to add the label for your audience as well:
 
@@ -87,24 +88,6 @@ Below are the information from the issue template that will need to be filled ou
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 Go to [this page](/handbook/marketing/marketing-operations/email-management/#types-of-email) to read more about email management and the different types of emails.
-
-### Approvals and notifications for email requests
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-Marketing related ad-hoc emails are sent at the discretion of the Campaigns team.
-
-Terms of Service or Privacy Policy updates that impact all users must be announced on the company meeting, in the `#whats-happening-at-gitlab` and `#community-advocates` Slack channels, and approved according to the table below prior to submitting the Email Request.
-
-Support and Security emails sent to a small subset of users should be announced in `#community-advocates` and `#support_escalations` Slack channels, and mentioned in `#whats-happening-at-gitlab` if relevant.
-
-The approval table below applies to non-Marketing emails.
-
-|  **Users to be contacted** | **Approval by** |
-| --- | --- |
-|  < 1,000 | reply-to owner |
-|  1,001-4,999 | PR, reply-to owner, community advocate |
-|  5,000-499,999 | PR, reply-to owner, community advocate, director+ in originating department |
-|  500,000+ | PR, reply-to owner, community advocate, director+ in originating department, e-group member |
 
 ## Ad-hoc (one-time) emails
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -156,9 +139,6 @@ To assist in building email target lists, MktgOps has developed a series of Mark
 
 ## QA process
 <!-- DO NOT CHANGE THIS ANCHOR -->
-**FY23-Q4**: Lifecycle Marketing will be running a Q4 trial of reviewing **all** emails prior to send to ensure compliance with email best practices. Team members are responsible fo reviewing and optimizing their own emails, following the latest [email best practices from lifecycle marketing](/handbook/marketing/lifecycle-marketing/email-best-practices). Lifecycle will be partnering will email stakeholders to improve email performance and drive the best results for our campaigns, as well as maintain brand consistency across all email touchpoints.
-
-**FY24-Q1**: In Q1 of FY24, we will share out how we will continue to scale the email review process.
 
 Email workflow:
 First step in requesting an email from lifecycle begins by creating an issue using the appropriate [issue template](/handbook/marketing/lifecycle-marketing/#request-issue-templates) in GitLab.
@@ -178,9 +158,10 @@ First step in requesting an email from lifecycle begins by creating an issue usi
 * Step 3: Build the program and email in Marketo by referring to our [email marketing best practices](https://docs.google.com/presentation/d/1j6F-3ZOFtFM9Tjz1srzbqLjSA56sK7lR2LPdKSl57Vo/edit?usp=sharing) and segment the email accordingly.
 * Step 4: Include a link to the Marketo program while submitting an [Email issue request](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email).
 * Step 5: Send a sample for lifecycle to QA
-  * Global/EMEA/Localized/PubSec/Corporate/Nurture = reviewed by [Allie](mailto:aklatzkin@gitlab.com)
+  * Global/Localized/PubSec/Corporate/Nurture = reviewed by [Allie](mailto:aklatzkin@gitlab.com)
   * Customers/AMER = reviewed by [Alison](mailto:alee@gitlab.com)
-  * EMEA/APAC/Newsletters = reviewed by [Christian](mailto:cbaun@gitlab.com)
+  * EMEA/Newsletters = reviewed by [Christian](mailto:cbaun@gitlab.com)
+  * APAC = reviewed by [Joyce](mailto:jolee@gitlab.com)
 * Step 6: Lifecycle will make revisions and send the email back to the campaign manager.
 * Step 7: Lifecycle will schedule the email to send at requested time slot
 
@@ -381,7 +362,6 @@ A day or two before the issue due date, create the newsletter draft. It's easies
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 1. When the edit view has closed, click on the main newsletter item in the left-hand column.
-1. If there are over 250,000 recipients due to be sent, you must request Marketing Operations to temporarily lift the [Campaign Limits](/handbook/marketing/marketing-operations/marketo/#campaign-limits), otherwise the email will not send.
 1. In the `Schedule` box, enter the send date and select `Recipient time zone` if the option is available.
 1. Make sure `Head start` is checked too.
 1. In the `Approval` box, click on `Approve program`.
@@ -403,41 +383,6 @@ For the following, you can update 1 issue then drag it down (at least for email 
 7. Make any adjustments to audience, email names
 8. Upload issue to the campaigns project using the import button. https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/uploads/c644b04f8460d6f1007e731093ff16fc/Screen_Shot_2022-08-11_at_2.10.56_PM.png
 9. Check to make sure your issues uploaded correctly and are in the right epic!
-
-## Adding "add to calendar" links in our emails without using 3rd party tools
-<!-- DO NOT CHANGE THIS ANCHOR -->
-Example:
-
-[Add to google calendar](https://gitlab.com/) | [Add to other calendar](https://gitlab.com/)
-
-**Note:** gmail inboxes a majority of our sends, according to litmus analytics pixel data. Outlook makes up 3-15% of our recipients. This is exactly what Limus did:
-
-It's virtually impossible to support all the calendar applications available. To help us understand what calendar tools to focus on, we took a look at our Email Analytics data. The most popular email clients our subscribers use are Apple Mail, Gmail, and Outlook. Using this data, we focused our efforts on creating a "add to calendar" button that would be compatible with iCalendar, Google's calendar, and Outlook's calendar.
-[Learn More Here](https://www.litmus.com/blog/how-to-create-an-add-to-calendar-link-for-your-emails)
-
-### Steps to manually creating "add to calendar" links in our emails
-<!-- DO NOT CHANGE THIS ANCHOR -->
-* Create google calendar link for your events
-  * Use this tool to generate your event information: [https://kalinka.tardate.com/](https://kalinka.tardate.com/)
-  * You would have to copy and paste the information for the event from marketo to the tool above, this takes about 2 minutes
-    * Location should be formatted as follows to show up as an address in the google calendar invite:
-
-      **747 Howard St, San Francisco, CA 94103, USA**
-    * Make sure time zone is correct
-
-  * Create link [Example Here](https://www.google.com/calendar/event?action=TEMPLATE&dates=20200406T150000Z%2F20200409T030000Z&text=Google%20Next%202020&location=747%20Howard%20St%2C%20San%20Francisco%2C%20CA%2094103%2C%20USA&details=https%3A%2F%2Fcloud.withgoogle.com%2Fnext%2Fsf%2F) and paste into correct template in Marketo as follows:
-
-    ```html
-    <a href="https://www.google.com/calendar/event?action=TEMPLATE&dates=20200206T035000Z%2F20200206T065000Z&text=Nouts%20test%20event&location=5107%20Oakbrook%20Drive%2C%20Durham%2C%20NC&details=nout's%20test%20event%20">Add to Google calendar</a>
-    ```
-
-* Create ICS file for all other calendars (mostly Outlook and Apple)
-  * Marketo can create an ICS file
-  * Add "Calendar File" Token to local tokens section
-  * Paste all necessary information (same as above)
-  * Add token to the email as follows:
-
-      `<a href="link goes here">Add to other calendar</a>`
 
 ### Additional option for "add to calendar": APIs
 <!-- DO NOT CHANGE THIS ANCHOR -->
