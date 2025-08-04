@@ -221,12 +221,6 @@ The Marketing Campaign Manager, Public Sector is responsible for strategizing, e
 - Proven ability to build and maintain strong relationships internal and external of GitLab
 - Experience of working within a branded/co-branded framework
 
-## Performance Indicators - Marketing Campaigns
-
-- [Outbound MQLs](/handbook/marketing/demand-generation/campaigns/#demand-generation-key-metrics)
-- [Cost per MQL](/handbook/marketing/demand-generation/campaigns/#demand-generation-key-metrics)
-- [Closed-Won Attribution/Spend](/handbook/marketing/demand-generation/campaigns/#demand-generation-key-metrics)
-
 ### Additional Performance Indicators - User Lifecycle
 
 - Free .com user / trial  > paid conversion
