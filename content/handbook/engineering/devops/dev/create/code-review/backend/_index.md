@@ -49,12 +49,6 @@ You can find our dashboards here:
 
 - [Centralized Engineering Metrics](https://10az.online.tableau.com/#/site/gitlab/views/TopEngineeringMetrics_16989570521080/TopEngineeringMetricsDashboard)
 
-## Team OKRs
-
-[Objectives and Key Results (OKRs)](/handbook/company/okrs/) help align our team towards what really matters. These happen quarterly, align up through the stage. We check in on the status of our progress routinely throughout the quarter, at least on a monthly basis, to determine whether we are on track or need to pivot in order to accomplish or change these goals.
-
-[For a list of current and past OKRs for our team, use this link.](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=title_asc&state=opened&label_name%5B%5D=group%3A%3Acode%20review&first_page_size=20)
-
 ## How We Work
 
 See the [work section](/handbook/engineering/devops/dev/create/code-review/#work) of the main Code Review page.
@@ -67,11 +61,7 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
-### Meeting Schedule
-
-[Team members](/handbook/engineering/devops/dev/create/code-review/backend/#group-members) meet monthly and are encouraged to join in order to interact with peers, solve technical challenges, and discuss freely with each other. You can check for the next meeting on the [Code Review Group calendar](https://calendar.google.com/calendar/embed?src=c_bt3jpkj6afr7321vpg9ra1191s%40group.calendar.google.com&ctz=America%2FChicago).
-
-#### Follow-up issues
+### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
 
@@ -82,13 +72,13 @@ You should generally take on follow-up work that is part of our [definition of d
 
 If there are many follow-up issues, consider creating an epic.
 
-#### Backend and Frontend issues
+### Backend and Frontend issues
 
 Many issues require work on both the backend and frontend, but the weight of that work may not be the same. Since an issue can only have a single weight set on it, we use scoped labels instead when this is the case: `~backend-weight::<number>` and `~frontend-weight::<number>`.
 
 ### What to work on
 
-The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Upcoming)
+The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Started)
 for the current iteration cycle, which
 lists all of the Deliverable and Stretch issues scheduled for this cycle.
 
@@ -98,7 +88,7 @@ with input from the team and other stakeholders.
 The iteration cycle start on the Monday before the 3rd Thursday of the month,
 and is identified by the GitLab version set to be released.
 
-There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming),
+There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started),
 which shows the same Deliverable
 and Stretch issues, now grouped by assignee, with the left-most list listing
 issues not currently assigned to any backend engineer.
@@ -113,7 +103,7 @@ These top priority issues are assigned to engineers on or ahead of the start of 
 milestone, and it is their responsibility
 to make a best effort to get them done during that cycle, and to inform their
 engineering manager if anything is standing in the way of their success.
-You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming).
+You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started).
 
 Many things can happen during a month that can result in a deliverable
 not actually being completed by the end of a cycle, and while this usually
@@ -153,7 +143,7 @@ case of technical debt, bugs related to work someone did recently, or issues
 someone started on before but hasn't had a chance to finish yet.
 
 If no Stretch issues are assigned to you yet, you can find new ones to pick up
-by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Upcoming)
+by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Started)
 
 If anything is blocking you from getting started on an issue immediately,
 like unanswered questions or unclear requirements, you can skip it and consider
@@ -205,14 +195,10 @@ We also have a dashboard specifically for monitoring AI features: [Create: Code 
 #### Issue identification process
 
 1. Every week we check the kibana and grafana dashboards as per the calendar invite
-2. If we identfiy an endpoint or worker that meets our severity criteria we create an issue (if not created already) and label it based on our severity and priority criteria
+2. If we identify an endpoint or worker that meets our severity criteria we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
    - If an issue is already created, check whether the severity/priority needs to be updated
 3. This issue should contain as much information on why it is the severity/priority as logs are often held for only 7 days
 4. Using a [specific performance issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/2621072) we can keep track of our current issues and they will be prioritized accordingly during planning
-
-#### Priority and Severity
-
-More details can be found in the handbook for [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority)
 
 #### Calendar Invites
 
