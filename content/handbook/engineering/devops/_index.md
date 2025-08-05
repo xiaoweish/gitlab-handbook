@@ -129,6 +129,42 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
 
 ### People Processes
 
+#### Promotion Process
+
+##### Goals of Promotion Documents 
+
+- The format and guidelines are [as listed in this Google Doc template](https://docs.google.com/document/d/1nDkYGK2yhe8pD-lnMGmEF-Cf0IlGgVOznjXMq9FxGiQ/edit)
+- **Results** is our most important value to cover in promotion docs, especially at Staff+ levels. This should be short (making it succinct can be easier to understand), but descriptive enough to show the impact these results have had.
+- **Impact** should also be highlighted (quantifiable where possible), with examples such as:
+  - customer-facing impact (CMAU, ARR growth, retention, adoption, etc)
+  - improvements in efficiency, team process or other team metrics
+- Examples demonstrating leadership, ownership and accountability (going *above and beyond* for your current role):
+  - Your role on a project or initiative ("how did you successfully help deliver X?", "what role did you play in this Working Group?") -- *It should not read a checklist of accomplishments*.
+  - MR Review efforts (your role as a maintainer for your team or for the rest of the department in your domain)
+  - collaboration with your team's stable counterparts
+  - Mentoring/coaching others on your team or outside your team (e.g. participation in mentorship programs, coaching in MRs as a reviewer/maintainer)
+  - leadership and influence your team's technical direction or contributions to more strategic discussions
+    - For Staff+ engineers: this could mean authoring or contributing to architectural design documents or leading technical discussions with your team or driving cross-stage collaboration
+  - Involvement in recruiting efforts (e.g. as an interviewer and/or reviewer of the technical assessment)
+
+##### How Promotion Documents are Created and Reviewed
+
+1. Team Member and Engineering Manager work together to create promotion document.
+1. The EM/SEM requests 2 reviews in Core DevOps to review the document: an EM and another SEM/Director from another stage
+1. Stage leader (SEM/Director) adds Team Member to list of Core DevOps planned promotions.  If the team member cannot be added, the Stage leader will provide feedback to Manager as to why.
+1. SEM/Director presents promotion doc at the promotion calibration meeting for Core DevOps.  If the promotion is not approved, the Stage leader will provide feedback to the EM as to why.
+
+#### Promotion Mentor for Staff+ Roles
+
+Team members who aspire to advance within our organization are advised to identify a [mentor](/handbook/people-group/learning-and-development/mentor/) in the targeted role, and reach out to them about a mentorship. Involving a mentor in the peer promotion review process is beneficial, as it ensures:
+
+1. The feedback is informed by comprehensive understanding and relevance to the individual's development.
+1. The feedback, being familiar and constructive, will not catch the mentee off guard and will provide clear directions for improvement from peers they'd work with directly.
+
+Individuals pursuing promotion, possibly in consultation with their managers, should maintain regular communication with their mentor to evaluate progress and explore further opportunities for growth. This initiative also aims to cultivate leadership qualities among our senior Staff+ engineers.
+
+
+#### Links / References
 1. [Promotions](/handbook/people-group/promotions-transfers)
    - [Calibration preparation](/handbook/people-group/promotions-transfers/#calibration)
 1. [Talent Assessments](/handbook/people-group/talent-assessment/)
