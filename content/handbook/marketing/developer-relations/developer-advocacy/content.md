@@ -77,7 +77,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [Duo Agent Platform - MCP](https://gitlab.navattic.com/mcp) |  Duo Agent Platform | 2025-08-05 | @iganbaruch |
-| [GitLab Premium and Ultimate with Duo](https://gitlab.navattic.com/gitlab-premium-with-duo) |  GitLab Duo | 2025-05-18 | @iganbaruch |
+| [GitLab Premium and Ultimate with Duo](https://gitlab.navattic.com/gitlab-premium-with-duo) |  Duo Agent Platform | 2025-05-18 | @iganbaruch |
 | [GitLab Duo with Amazon Q](https://gitlab.navattic.com/duo-with-q) |  Duo Agent Platform | 2025-04-23 | @iganbaruch |
 | [GitLab Duo Agent Platform](https://gitlab.navattic.com/duo-agent-platform) |  Duo Agent Platform | 2025-07-01 | @iganbaruch |
 | [GitLab Duo Self-Hosted](https://gitlab.navattic.com/gitlab-duo-self-hosted) |  Duo Agent Platform | 2025-02-13 | @iganbaruch |
