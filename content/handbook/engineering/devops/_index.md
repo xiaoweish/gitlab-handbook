@@ -84,12 +84,13 @@ Development team members should also constantly suggest and investigate how to i
 *** Import
 ** Ops
 *** Deploy
+**** Environments
 *** Package
 *** Verify:Runner
-*** Verify:CI Platform
-*** Verify:Pipelines
+*** Verify - Pipeline Teams
 **** Pipeline Authoring
 **** Pipeline Execution
+**** CI Platform
 ** Plan
 *** Product Planning
 *** Project Management
