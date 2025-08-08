@@ -104,6 +104,54 @@ Sometimes CSMs receive feedback on a support ticket from a customer via email. T
 
 As described at that link, support already collects feedback via an automatic email survey and a mid-ticket feedback link. It can be helpful to remind customers about these options from time to time. You'll still see the feedback when reviewing a customer's support tickets prior to cadence calls.
 
+## Adding context to support tickets for managed customers
+
+As CS team members, providing context on support tickets for customers we manage significantly improves the support experience and reinforces our unified team approach. When the Support team has relevant background information, they can respond more effectively and customers feel they're working with one cohesive GitLab team.
+
+### When to add context
+
+Add context notes when you notice:
+
+- A new support ticket has been created by one of your managed customers
+- An existing ticket has been updated by your customer with additional information
+
+### What context to include
+
+The following types of context are particularly valuable to the Support team:
+
+**Recent customer success interactions**
+
+- If the customer recently had a conversation with their CSM or SA before creating the ticket
+- Whether the customer has already attempted solutions discussed with the CS team
+
+**Active projects and initiatives**
+
+- If the customer is currently working with our Professional Services team on migrations, upgrades, or implementations
+- Any ongoing development work or technical projects they're involved in with GitLab teams
+
+**Customer sentiment and relationship health**
+
+- The customer's current mood and sentiment toward GitLab
+- Any recent relationship developments (positive or negative) that might influence their support experience
+- Context about their overall satisfaction level or any concerns they've expressed
+
+### How to add context
+
+When adding context to support tickets, keep notes:
+
+- **Concise but informative** - A few sentences are usually sufficient
+- **Professional and objective** - Focus on facts rather than subjective interpretations
+- **Relevant to the issue** - Include information that might help resolve the technical problem or improve the customer interaction
+
+### Example context notes
+
+- "Customer just completed a call with their CSM yesterday regarding expansion plans. Currently in a positive state about GitLab adoption."
+- "Customer is mid-migration with PS team (started 2 weeks ago). May be experiencing related issues during transition period."
+- "Customer attempted similar troubleshooting with SA last week. See previous conversation in Salesforce for context."
+- "Customer expressed frustration about recent performance issues during last check-in call. Handle with extra care."
+
+By providing this context, we help ensure our customers receive informed, personalized support while reinforcing GitLab's commitment to delivering a seamless, unified customer experience.
+
 ## Support Contact Management Projects
 
 CSM guidance on [contact management projects](https://support.gitlab.com/hc/en-us/articles/14142703050396-Contact-Management-Projects).
