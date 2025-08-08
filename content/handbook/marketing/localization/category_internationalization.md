@@ -28,7 +28,7 @@ Now, our sophisticated [crowdin-translation-sync](https://gitlab.com/gitlab-org/
 - Issue management and resolution in Crowdin ('issue' means translator's questions and reported mistranslations)
 - Wider community engagement
 - Glossary managemenet on Crowdin
-- Crowdin automation enhancements and maintenance 
+- Crowdin automation enhancements and maintenance
 - Faster translation updates
 - Impprove translation quality
 - [Upgrade to Crowdin Enterprise](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/258) in the long term

@@ -8,7 +8,7 @@ Teams can engage Signals Engineering by heading over to the #signals-engineering
 
 ## Our Vision
 
-Ensuring cybersecurity incidents never go undetected by building and maintaining a best in class signal development and detection engineering program. 
+Ensuring cybersecurity incidents never go undetected by building and maintaining a best in class signal development and detection engineering program.
 
 ## Our Mission Statement
 
@@ -20,7 +20,7 @@ Build and Mature A Best In Class Detection Engineering Program
 Reducing Time to Detection
 
 - Improving detection context and quality
-- Reducing the time to detect through comprehensive detection coverage 
+- Reducing the time to detect through comprehensive detection coverage
 
 Improving Security Observability
 

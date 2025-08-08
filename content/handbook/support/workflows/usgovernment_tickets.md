@@ -175,7 +175,7 @@ Requests for Help live "In-Boundary" on [CompSecGov](https://compsecgov.gitlab-d
 
 In any GitLab Dedicated ticket, an important thing to try to determine is whether it's a GitLab application problem or an infrastructure issue. Infrastructure-issue RFHs follow the CompSecGov procedure and Application-issue RFHs will follow the [typical procedure](/handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team)
 
-To open an RFH on CompSecGov, go to the `Incident Management` group, and open a new issue using the RFH issue template. 
+To open an RFH on CompSecGov, go to the `Incident Management` group, and open a new issue using the RFH issue template.
 
 #### Handling Emergencies
 
@@ -189,6 +189,6 @@ The [GitLab Dedicated US PubSec On-call runbook](https://gitlab.com/gitlab-com/g
 
 ### Troubleshooting
 
-The FedRAMP Okta instance will lock accounts out after 90 days of inactivity.  To unlock your account, you need an [Access Request](https://compsecgov.gitlab-dedicated.us/corporate-security/access-management/-/issues) opened on CompSecGov, where you've been locked out. 
+The FedRAMP Okta instance will lock accounts out after 90 days of inactivity.  To unlock your account, you need an [Access Request](https://compsecgov.gitlab-dedicated.us/corporate-security/access-management/-/issues) opened on CompSecGov, where you've been locked out.
 
 Ask for help with this process from any of: #g_dedicated-us-pubsec, Wade, Ian, or Nick.

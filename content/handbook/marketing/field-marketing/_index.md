@@ -117,15 +117,15 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 [This feedback epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4736)/spreadsheet is only open to GitLab team members. FMMs and managers to keep details in this spreadsheet regarding both positive and negative experiences with various event vendors for team reference.
 
-## How Regional Marketing utilizes Claude 
+## How Regional Marketing utilizes Claude
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Field Marketing integrates Claude into our day-to-day business processes. 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Field Marketing integrates Claude into our day-to-day business processes.
 
 - Venue searches ([example here](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
 - Lead list cleaning ([Asana project here](https://app.asana.com/1/306855239930259/project/1209517412144204/overview/1209517533381809))
-- Using Claude to evaluate [Tableau](/handbook/enterprise-data/platform/tableau/) reporting for better visibility into ROI and to provide new ideas for strategically implementing company initiatives into our regional event tactics 
-  - Claude can also be utilized to create a Markdown file of Tableau's data ([see example here](https://claude.ai/share/9f71d4b8-2f9b-496e-8de0-80915021304d)) to then be transferred to Google sheets for easier filtering and analysing 
-- Content creation for event asset copy, as well as general spelling and grammar checks 
+- Using Claude to evaluate [Tableau](/handbook/enterprise-data/platform/tableau/) reporting for better visibility into ROI and to provide new ideas for strategically implementing company initiatives into our regional event tactics
+  - Claude can also be utilized to create a Markdown file of Tableau's data ([see example here](https://claude.ai/share/9f71d4b8-2f9b-496e-8de0-80915021304d)) to then be transferred to Google sheets for easier filtering and analysing
+- Content creation for event asset copy, as well as general spelling and grammar checks
 - Use Claude to analyze meeting and offsite notes (such as the request for Claude to analyze territory review notes [here](https://claude.ai/share/70a93c4c-06d5-4b6f-9c6e-200844c747b4))
 - Utilize Claude for account research, such as the example the SA team created [here](https://docs.google.com/presentation/d/1xVzH7SLn6WigEkjoY1i94CkPk6bjyC1Am120Ve9SfB8/edit?slide=id.g358e5761807_0_1359#slide=id.g358e5761807_0_1359)
 - Use Claude to pull specific information for executive roundtables to provide a structured summary based on company information and attendees (see below examples)
@@ -262,7 +262,7 @@ The global Field Marketing team is working with the Marketing Operations team to
 
 ### Asana Marketing Calendar
 
-Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details. 
+Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details.
 
 ### Asana tips and best practices
 
@@ -311,9 +311,9 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 - Please add any appropriate sub-region or country tags to your project. NOTE: The main region categories (AMER, APAC, EMEA, PubSec) will be automatically associated. Many tags are already created in Asana, please utilize these tags and do not edit any existing tags.
   - If you need a new tag created, please request your tag in this [Tag Request Form](https://form.asana.com/?k=iROsm3N8LW4Wb8HY0PFxeQ&d=306855239930259).
 
-### Closing out Asana Projects 
+### Closing out Asana Projects
 
-- Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`. 
+- Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`.
 
 ## Rescheduling or Canceling Events
 
@@ -909,7 +909,7 @@ The below epic is for tracking venues we would like to utilize for future events
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
 | AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Amy Moy | `@amoy1`  | | 
+| AMER - Northeast and Southeast| Amy Moy | `@amoy1`  | |
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
 | AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
@@ -1017,7 +1017,7 @@ You will note in Allocadia in the details panel if you need a customer speaker. 
 
 ### Asks into BDR org
 
-After the quarterly FMM plans have been added to the [marketing calendar](/handbook/marketing/#i-classfas-fa-calendar-check-fa-fw-color-orange-font-awesomei-marketing-calendar), the regional Manager of FMM will set up an alignment meeting with the Regional Manager of BDR and Director, Sales Dev Operations. The regional FMMs as well as the regional managers should also be invited to this meeting. During this meeting, the team will review asks into the BDR org. 
+After the quarterly FMM plans have been added to the [marketing calendar](/handbook/marketing/#i-classfas-fa-calendar-check-fa-fw-color-orange-font-awesomei-marketing-calendar), the regional Manager of FMM will set up an alignment meeting with the Regional Manager of BDR and Director, Sales Dev Operations. The regional FMMs as well as the regional managers should also be invited to this meeting. During this meeting, the team will review asks into the BDR org.
 
 You will note in Allocadia in the details panel if you need BDR support. [Video walk through](https://youtu.be/VYwBXmpJrDg) (you must be logged into GitLab Unfiltered to view.)
 

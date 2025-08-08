@@ -44,9 +44,9 @@ flowchart TD
 1. Using the language of your choice, select a `Blog - Post` Collection.
 1. Fill in the fields under `Content`. Most fields are required unless otherwise noted. (You may also fill out the `SEO` fields - if you leave them blank, they will populate automatically with the Title and Description from the `Content` section.The last section, `Config`, can optionally be used to change the slug, and set the blog post to be Featured on the blog landing page.)
 1. Click `Save` in the upper right corner.
-1. Check the latest [Merge Requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) in the about.gitlab.com repository. A new merge request titled "Create Blog - Post {title}" will have automatically been created. 
+1. Check the latest [Merge Requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) in the about.gitlab.com repository. A new merge request titled "Create Blog - Post {title}" will have automatically been created.
 1. Within that MR, you will be able to view the review app of your blog post, and tag `@Sgittlen` for approval and merge.
-1. Deleting a non-published post in Decap will end up **closing the MR**. If you are looking for that content, it will remain in the GitLab UI. 
+1. Deleting a non-published post in Decap will end up **closing the MR**. If you are looking for that content, it will remain in the GitLab UI.
 
 Video Tutorials can be found at the following [playlist](https://www.youtube.com/watch?v=91Ul69LrSb4&list=PL05JrBw4t0KoIEZXWugERwHAsR2cEalKl). For assistance, please reach out to `#digital-experience-team` or `#blog` in slack.
 
@@ -126,7 +126,7 @@ Video Tutorials can be found at the following [playlist](https://www.youtube.com
     - Click the `Create MR` button that appears in the bottom corner
 1. Wait for the pipeline to run to view your review app
 
-For a video walkthrough, click [here](https://youtu.be/dN1XZjZmJP0). 
+For a video walkthrough, click [here](https://youtu.be/dN1XZjZmJP0).
 
 ## Events
 
@@ -148,19 +148,19 @@ To add an event to [about.gitlab.com/events/](https://about.gitlab.com/events/),
    - Region - Select the appropriate region for event
    - Industry - (optional) Select an industry, if relevant.
    - Event URL - Add registration URL
-1. Once you are happy with the content, click `Save` at the top of the screen. 
-1. This will automatically create a Merge Request with your changes, which you can use to view the Review App and make any changes. 
+1. Once you are happy with the content, click `Save` at the top of the screen.
+1. This will automatically create a Merge Request with your changes, which you can use to view the Review App and make any changes.
    - To find your merge request, check [this list of open merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) for the MR titled `Create Event - {{ Your Event Name }}`
-1. Review, approve, and merge your MR to see it live on the website. 
+1. Review, approve, and merge your MR to see it live on the website.
 
 Video Tutorial [available here](https://youtu.be/j3z-smLIZbE)
 
 #### Web IDE
 
 1. Open the Web IDE for [about.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
-1. Create a new `.yml` file in [/content/shared/en-us/events/landing/cards](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content/shared/en-us/events/landing/cards?ref_type=heads) and title it the name event (with no spaces). 
+1. Create a new `.yml` file in [/content/shared/en-us/events/landing/cards](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content/shared/en-us/events/landing/cards?ref_type=heads) and title it the name event (with no spaces).
    - Ex: `connect-sydney-2025.yml`
-1. Fill in the following fields, maintaining the same format for the date: 
+1. Fill in the following fields, maintaining the same format for the date:
 
     ```plaintext
 

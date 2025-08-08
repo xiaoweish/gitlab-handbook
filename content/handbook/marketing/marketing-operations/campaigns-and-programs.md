@@ -146,7 +146,7 @@ Any type of inbound request that requires follow up.
 
 #### Live Event
 
-This event type functions similarly to `Owned Event` with the caveat it is only used with the in-person event platform, Accelevents. It will include more statuses as Accelevents grows its product. This is an event that we have created, own registration and arrange speaker/venue (example: GitLab Commit or Meetups). Also considered in this grouping would be 3rd party auxiliary events that are added on to a conference sponsorship (i.e a happy hour or VIP dinner at a conference). 
+This event type functions similarly to `Owned Event` with the caveat it is only used with the in-person event platform, Accelevents. It will include more statuses as Accelevents grows its product. This is an event that we have created, own registration and arrange speaker/venue (example: GitLab Commit or Meetups). Also considered in this grouping would be 3rd party auxiliary events that are added on to a conference sponsorship (i.e a happy hour or VIP dinner at a conference).
 
 **Bizible:** This is tracked as an _online_ and as an _offline_ channel because we manage the registration process through our website. Whenever someone registers, a TP will be created based on that online activity while another  TP is added based on the campaign sync rules, for the campaign members with success statuses.
 
@@ -391,7 +391,7 @@ SFDC campaigns have a general set of required fields. This section describes the
   - Update `Region` and `Sub-region`, if these are local or targeted to a specific region
   - For all SFDC campaign types run by Corporate Events or Field Marketing, please check the `High Priority` check box on the campaign level.
     - Details on our [pilot](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/6905) we ran with the business development team which led us to add this!
-   
+
     **OR:**
 
     - There were GitLab Dollars spent on the campaign (Field, Digital, Corporate, Community etc.) - can be left blank in the cases when we have campaigns that do not utilize budget; - **NOTE:** By updating the budget holder, we do **NOT** run the risk of double counting touchpoints, however, do keep in mind that since the field is not always filled out, it shouldn't be used for measuring each team's performance.
@@ -412,7 +412,7 @@ Using an integration from Allocadia > Marketo > SFDC, the information you've pro
 
 ### Parent/Child Campaigns Setup
 
-For some tactics, there are mutiple campaigns that occur as a part of a single initiative. Some examples of these could be a conference with speaking session or ancillary event, content syndication, or hybrid events (where in-person and virtual leads will be tracked separately). When this happens, a `parent` campaign should be created in SFDC and have each `child` campaign represent the individual tactics. 
+For some tactics, there are mutiple campaigns that occur as a part of a single initiative. Some examples of these could be a conference with speaking session or ancillary event, content syndication, or hybrid events (where in-person and virtual leads will be tracked separately). When this happens, a `parent` campaign should be created in SFDC and have each `child` campaign represent the individual tactics.
 
 Two important aspects that need to be avoided when it comes when creating/editing parent campaigns are the following:
 
@@ -423,7 +423,7 @@ Two important aspects that need to be avoided when it comes when creating/editin
 
 #### Create a Parent SFDC Campaign
 
-- Create your first child campaign using the [below instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-marketo-programs-and-salesforce-campaigns) 
+- Create your first child campaign using the [below instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-marketo-programs-and-salesforce-campaigns)
 - When finished, go to the top right of the campaign and click `Clone`
 - Edit the campaign name to include _PARENT at the end (example: 20250409_GoogleCloudNext_PARENT)
 - Confirm the `Active` box is checked
@@ -445,7 +445,7 @@ If you are an Allocadia user and you are using our Allocadia > Marketo > SFDC sy
 
 **AWS Summit London - PARENT (No Allocadia ID)**
 
-- AWS Summit Conference/Booth - Individual Line Item ID 
+- AWS Summit Conference/Booth - Individual Line Item ID
 - AWS Summit Speaking Session - Individual Line Item ID
 - AWS Summit Executive Meetings - Individual Line Item ID
 
@@ -527,11 +527,11 @@ For campaign setup, utilize the Marketo templates available in [Hybrid](/handboo
 Example using Executive Roundtable: `YYYYMMDD_HyperscalerPartner_ExecutiveRoundtable_Topic_Region_EventType`
 
 - When you manage a Hyperscaler Campaign without Funds:
-  - Add the Hyperscaler Partner name after the date: `YYYYMMDD_AWS_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date: `YYYYMMDD_AWS_ExecutiveRoundtable_Topic_Region_EventType`.
 - When you manage a Hyperscaler Campaign with MDF from the Hyperscaler Partner:
-  - Add the Hyperscaler Partner name after the date, and "MDF": `YYYYMMDD_AWS _MDF_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date, and "MDF": `YYYYMMDD_AWS _MDF_ExecutiveRoundtable_Topic_Region_EventType`.
 - When you manage a Hyperscaler Campaign with Credits from the Hyperscaler Partner:
-  - Add the Hyperscaler Partner name after the date and "CR" for Credits: `YYYYMMDD_GCP _CR_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date and "CR" for Credits: `YYYYMMDD_GCP _CR_ExecutiveRoundtable_Topic_Region_EventType`.
 
 Special Instructions for Content Syndication Teams: Update the Asset Name in the Marketo token of the Content Syndication Folder to include the Hyperscaler Name
 
@@ -889,7 +889,7 @@ Use these instructions if you are NOT working through Integrate DAP. For the ins
   - IMPORTANT: When you do your list upload, you must use the exact same wording in the `Last Event Notes` field so the automation will trigger. For example, you can say `Downloaded Guide to Software Supply Chain Security` in the Last Events Notes field. In Marketo, you can use `software supply chain` in the choice and the correct Description will trigger. Do not use the same string of words in your choices. You can see an example of the Interesting Moments set-up in the flow of [program](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC21549C3ZN19). Disregard the rest of the processing as our process has changed.
 - `01 Manual upload processing` - this will be activated by MOps if it is required. It will only be used on a manual upload and is not necessary if you use the self-service upload process.
   - When the leads are loaded to the campaign, the leads will immediately have an interesting moment, +15 score, and initial source, person source and person status update as needed.
-- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program. 
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
   - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
   - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
@@ -934,7 +934,7 @@ Interesting Moments for content syndication are global. This means that you only
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
 - Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive).
   - **Finding the Content Code**:
-    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787).
     - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
   - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
   - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
@@ -952,7 +952,7 @@ Interesting Moments for content syndication are global. This means that you only
 ### Step 3: Update Marketo tokens
 
 - Tokens for the asset name and type are handled at the folder level (DAP Content Syndication). The tokens for the SFDC campaigns are handled at the program level (for example: ContentSynd_AMER_Integrate).
-- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value. 
+- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value.
 - To add a new asset, click on the [DAP Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF26194C3) folder. Click "My Tokens".
 - Click and drag the word `Text` into the token area.
 - Under Token Name, name the token `Assetx-Title`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Title`.
@@ -962,10 +962,10 @@ Interesting Moments for content syndication are global. This means that you only
 - Under Token Name, name the token `Assetx-Type`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Type`.
 - Under Value, enter the asset type. The options are `Whitepaper`, `eBook`, `Report`, `Video`, `General`, or `Infographic`
 - Click Save.
-- After you add your asset name and type to the main content syndication folder, click on the program you created for this region/vendor. 
+- After you add your asset name and type to the main content syndication folder, click on the program you created for this region/vendor.
 - Complete the `{{campaign owner email}}`, `{{region}}`, and `{{vendor}}` tokens.
 - In order to complete the `{{my.Assetx-sfdc_campaign}}`, the campaigns must be created in SFDC first and the campaign in SFDC must be marked as `Active`. This token will validate the campaign exists in SFDC in order to populate. Pay close attention to the asset number you are populating. The tokens are not in order.
-- Add the SFDC campaign for each asset you are using for this Region/Vendor pair. 
+- Add the SFDC campaign for each asset you are using for this Region/Vendor pair.
 
 ### Step 4: Modify & Activate Marketo smart campaigns
 
@@ -973,7 +973,7 @@ It is critical that any reference to asset number in Marketo automation (not tok
 
 - If your asset qualifies for an Action Stream, click on the [Check for Action Stream asset (content synd)](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58170A1ZN19) campaign. If your asset does not qualify for an Action Stream, skip this step.
   - **Smart list**: Filter 1 - Add the Asset number (follow the existing format shown in the filter)
-  - **Flow**: Add the Asset number to the relevant Choice. You will see the Action Stream listed in "New Value" 
+  - **Flow**: Add the Asset number to the relevant Choice. You will see the Action Stream listed in "New Value"
 - `01 Processing`
   - **Smart list**: No changes. Confirm that all references to the Marketo program match your program name.
   - **Flow** (confirm that program references match the Marketo program name):
@@ -1045,7 +1045,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
 - Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive)
   - **Finding the Content Code**:
-    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787).
     - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
   - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
   - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
@@ -1057,7 +1057,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 ### Step 4: Add new Marketo tokens
 
 - Tokens for the asset name and type are handled at the folder level (DAP Content Syndication). The tokens for the SFDC campaigns are handled at the program level (for example: ContentSynd_AMER_Integrate).
-- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value. 
+- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value.
 - To add a new asset, click on the [DAP Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF26194C3) folder. Click "My Tokens".
 - Click and drag the word `Text` into the token area.
 - Under Token Name, name the token `Assetx-Title`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Title`.
@@ -1077,7 +1077,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 
 It is critical that any reference to asset number in the Marketo automation below uses the format `Asset [number] -` ("asset number space -"). For example `Asset 1 -` and `Asset 12 -`. This allows the automation to select the proper asset since we are using "contains" to trigger the automation. Without the `(space) -` after the asset number, both Asset 12 and Asset 1 will be recorded as Asset 1.
 
-- `Interesting Moments` - These are global, but you must add new assets to the `Flow`. Click the global [Interesting Moments - Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58353C3ZN19) executable campaign. 
+- `Interesting Moments` - These are global, but you must add new assets to the `Flow`. Click the global [Interesting Moments - Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58353C3ZN19) executable campaign.
   - Click `Add Choice`.
   - To add the new choice, change it to `Content Syndication Asset contains Asset x -`, `Type: Milestone, Description: Downloaded {{my.Assetx-Type}}-{{my.Assetx-Title}} from 3rd party site: {{my.vendor}}`. Replace the x in the token with the asset number.
   - Move the new asset number to the bottom of the list (to keep the numbers in order).  
@@ -1128,7 +1128,7 @@ The 7 webhook feedback automations we send to Integrate are:
 
 ### Closed Loop Status Resets
 
-- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info. 
+- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info.
 
 ## Steps to Setup Surveys in Marketo and SFDC
 
@@ -1172,7 +1172,7 @@ Note that Direct Mail campaigns require the use of Qualified, Marketo and Brilli
 ### Step 1: Create the Marketo program and Salesforce campaign
 
 - Clone the [#TEMPLATE - FY00_Q0_Brilliant Gifts Direct Mail TEMPLATE](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG24060A1) into the appropriate folder and rename the program. If the intention is to run in ONE region, clone once. If the intention is to run in multiple regions, clone a "parent" program and enough programs for all regions (e.g. AMER, APJ, EMEA) and place in their own folder. Keep the naming convention similar for the regional/child programs but add a region tag at the end of the program name (e.g. `FY00_Q0_Campaign_AMER`). For the parent program, add `_Parent` to the end of the program name to prevent redundant Touchpoints on the SFDC campaign
-- If one program was cloned, sync it to SFDC. If there were multiple programs created, sync them ALL of them to SFDC. 
+- If one program was cloned, sync it to SFDC. If there were multiple programs created, sync them ALL of them to SFDC.
   - DO NOT anchor the regional SFDC campaigns under the parent campaign. The parent campaign is there to sync with Qualified, but once the campaign is _fully_ completed all members of the parent can be removed from the campaign and parent linked to the child campaigns. The parent cannot contain members while having child campaigns
 
 ### Step 2: Set up the Marketo programs
@@ -1182,9 +1182,9 @@ Note that Direct Mail campaigns require the use of Qualified, Marketo and Brilli
 - If the campaign is to take place in a single region and there is only one program, review `01 Processing - Single region campaign` and make sure all fields being updated in the flow steps are up to date with the proper program name
 - If the campaign is taking place in multiple regions, on the `parent` program activate all the regional processing smart campaigns for the involved regions, e.g. `00 Processing - Parent - AMER` and `00 Processing - Parent - EMEA` if there are programs for EMEA and AMER. On each of the regional child programs, activate the `00 Processiong - Child` smart campaign
   - The parent program processes inputs from Qualified, calls the webhook to Brilliant to send the gift redemption email (only if the program status is `Meeting Attended`) and it also relays program status updates to the regional child programs
-- Within the processing smart campaigns, be sure to change the program the smart campaign references to the correct regional child program in the first `if` flow step. If the smart campaign is named `AMER`, the flow step should call to the `AMER` program. 
+- Within the processing smart campaigns, be sure to change the program the smart campaign references to the correct regional child program in the first `if` flow step. If the smart campaign is named `AMER`, the flow step should call to the `AMER` program.
 - Note that this template has been set up for use with multiple regions, so if there are extraneous parts of logic it is okay to remove those pieces to avoid logic errors
-- Activate `03 Change to No Show` on the single or parent program to register `no show` activities * Feature is experimental at the moment 
+- Activate `03 Change to No Show` on the single or parent program to register `no show` activities * Feature is experimental at the moment
 
 ### Step 3: Target lists and loading nominated leads
 
@@ -1195,15 +1195,15 @@ The program template contains multiple target list assets, both static and smart
 - If there are multiple regional programs, proceed with using smart campaign `Load static lists and child programs from target list` to load the target lists into the appropriate regional static list and the regional child programs
   - Leads loaded into the program(s) should have `Nominated` status once loaded
 
-### Step 4: Emailing target list 
+### Step 4: Emailing target list
 
-While the smart campaign `02 Send Sales Nominated Invite` exists in the template, it's possible other methods of outreach will be used. `02a Sales Nominated Invite Sent` exists as a method of changing the program status on leads already emailed. Plug in the correct email asset that was sent to change the program status using this smart campaign - or request a report and MktgOps will assist with processing the report 
+While the smart campaign `02 Send Sales Nominated Invite` exists in the template, it's possible other methods of outreach will be used. `02a Sales Nominated Invite Sent` exists as a method of changing the program status on leads already emailed. Plug in the correct email asset that was sent to change the program status using this smart campaign - or request a report and MktgOps will assist with processing the report
 
 ### Step 5: Brilliant Set Up
 
 This step will require communication to the Brilliant support team and can take up to over a month to fulfill. Reach out to the Brilliant tech owner, who will email (with the requester CC'd) our Brilliant contact. From there, the Brilliant team will ask a series of questions to the requester regarding the intended campaign and discuss set up. A few items that will be decided upon:
 
-- Do we require a new Preferred Gift campaign? 
+- Do we require a new Preferred Gift campaign?
 - Is the Brilliant storefront established and adequate for this campaign's needs?
 - What backend assets in Brilliant need to be updated? e.g., branded gift redemption emails
 
@@ -1222,7 +1222,7 @@ This next step will require the help of the Qualified tech owner. Supply them wi
 
 ### Step 7: Campaign completion
 
-At the end of the campaign, request the Qualified logic be taken down. Updates to Brilliant storefronts and preferred campaigns TBD. For multi-region campaigns, leads can be removed from the parent SFDC campaign/Marketo program. As long the leads have been removed from the parent campaign, the regional campaigns can be added as child campaigns to the parent campaign in SFDC 
+At the end of the campaign, request the Qualified logic be taken down. Updates to Brilliant storefronts and preferred campaigns TBD. For multi-region campaigns, leads can be removed from the parent SFDC campaign/Marketo program. As long the leads have been removed from the parent campaign, the regional campaigns can be added as child campaigns to the parent campaign in SFDC
 
 ## Steps to Setup LinkedIn Lead Gen Form
 

@@ -5,11 +5,11 @@ description: "This page outlines the job families for both TPM ICs and Leaders"
 
 ## TPM Role Overview
 
-More information on the R&D PMO can be found on our team page. 
+More information on the R&D PMO can be found on our team page.
 
 ### Key Competencies
 
-Technical Program Managers at GitLab work across a variety of different focus areas and business objectives. Their day-to-day responsibilities may vary, but there is an underlying set of core competencies that we expect all TPMs to meet. Beyond that, each TPM will have relevant domain expertise which can be technical, security, product, or marketing related. As TPMs move up the TPM job ladder, so should their ability to independently navigate these areas. 
+Technical Program Managers at GitLab work across a variety of different focus areas and business objectives. Their day-to-day responsibilities may vary, but there is an underlying set of core competencies that we expect all TPMs to meet. Beyond that, each TPM will have relevant domain expertise which can be technical, security, product, or marketing related. As TPMs move up the TPM job ladder, so should their ability to independently navigate these areas.
 
 #### Program Management Fundamentals
 
@@ -84,7 +84,7 @@ Each level requires progressively greater judgment, accountability, and ability 
 - Accountable for overall program outcomes
 - Manages complex stakeholder relationships
 
-#### Scaled Independence 
+#### Scaled Independence
 
 - Oversees multiple programs or portfolios; makes decisions on these programs with a company-wide impact
 - Sets organizational standards and frameworks
@@ -138,8 +138,8 @@ Growth could also include lateral moves into related technical leadership roles 
 ### Responsibilities
 
 - Drive complex, cross-functional programs driven by the Product, Security and Engineering orgs, that lead to GitLab reaching its primary business objectives.
-- Follow Program Management best practices to deliver outstanding program outcomes. Manage programs with an emphasis on communication, planning, dependencies, and risk management. 
-- Collaborate on key initiatives with stakeholders across the company and at all levels; build trust and successful partnerships with stakeholders. 
+- Follow Program Management best practices to deliver outstanding program outcomes. Manage programs with an emphasis on communication, planning, dependencies, and risk management.
+- Collaborate on key initiatives with stakeholders across the company and at all levels; build trust and successful partnerships with stakeholders.
 - Utilize technical, domain, and business acumen in working with large, cross-functional distributed teams.
 - Facilitate cross-functional communication and collaboration between stakeholders, technical teams, and management using various asynchronous and synchronous techniques.
 - Participate in the refining and optimization of division-wide processes, working to improve the overall efficiency and execution of the Product and Engineering orgs.
@@ -150,7 +150,7 @@ Growth could also include lateral moves into related technical leadership roles 
 - Experience managing execution of complex programs that span multiple teams / departments. Able to collaborate with technical and non-technical stakeholders alike to deliver business outcomes.
 - Experience managing technical programs and customer-facing features.
 - Experience driving cross-functional initiatives according to planned timelines, while navigating complex risks and dependencies.
-- Proven track record of successful collaboration with internal and external stakeholders, at all levels of the business. 
+- Proven track record of successful collaboration with internal and external stakeholders, at all levels of the business.
 - Prioritize effectively and multitask across programs efficiently.
 - Strong communication, presentation, and documentation skills.
 - Experience in Agile development methodologies.
@@ -273,7 +273,7 @@ The role is a grade 8.
 
 #### Manager, Technical Program Management Responsibilities
 
-- Responsible for managing, directly or indirectly, GitLab team members performing in the role of Technical Program Manager. 
+- Responsible for managing, directly or indirectly, GitLab team members performing in the role of Technical Program Manager.
 - Additionally, responsible for staffing requirements for the TPM organization. Partner with PLT and ELT groups to proactively plan and identify programs that will need TPM support.
 - Lead and mentor a team of Technical Program Managers, including providing regular feedback to foster their growth and ensure their success
 - Support team members in their development and maintain an understanding of their roles and responsibilities as well as holding team members accountable for delivering results for customers

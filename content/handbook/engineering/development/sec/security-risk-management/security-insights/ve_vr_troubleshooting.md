@@ -26,7 +26,7 @@ Also check: [VR troubleshooting guide](https://docs.gitlab.com/ee/user/applicati
 
 ### CWE Support
 
-#### Vulnerability Explaination 
+#### Vulnerability Explaination
 
 Vulnerability Explaination is enabled for all SAST vulnerabilities.
 

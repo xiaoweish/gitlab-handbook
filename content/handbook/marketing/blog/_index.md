@@ -260,7 +260,7 @@ You can include as many tags as you like, separated by commas. Please only inclu
 
 ### Adding code blocks
 
-[Instructions for adding code blocks](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-using-the-web-ide). 
+[Instructions for adding code blocks](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-using-the-web-ide).
 
 #### Mermaid charts
 

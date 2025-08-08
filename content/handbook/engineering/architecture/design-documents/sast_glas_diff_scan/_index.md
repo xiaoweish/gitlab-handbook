@@ -111,7 +111,7 @@ As part of the MVC implementation, fixed vulnerabilities will **not** be shown i
 
 *Rationale:*
 
-- Diff-based scans cannot reliably detect all fixed vulnerabilities. 
+- Diff-based scans cannot reliably detect all fixed vulnerabilities.
 - See background and reasoning [here](#fixed-vulnerabilities-in-diff-scanning)
 
 #### 2. Maintain Security Approval Functionality
@@ -150,7 +150,7 @@ We initially considered allowing users with diff-based scanning configured to tr
 
 ### Report schema changes
 
-1. Update the [security report schemas](https://gitlab.com/gitlab-org/security-products/security-report-schemas/-/blob/941f497a3824d4393eb8a7efced497f738895ab4/src/sast-report-format.json) to support a new optional `partial_scan_mode` enum field with the value `differential` for GLAS diff-based scans. 
+1. Update the [security report schemas](https://gitlab.com/gitlab-org/security-products/security-report-schemas/-/blob/941f497a3824d4393eb8a7efced497f738895ab4/src/sast-report-format.json) to support a new optional `partial_scan_mode` enum field with the value `differential` for GLAS diff-based scans.
 
     - Since not all analyzers support partial scan modes, this field should be optional. Reports that don't include it can be assumed to have a null value.
     - When [incremental scanning](https://gitlab.com/groups/gitlab-org/-/epics/15545) is introduced, a new enum value of `incremental` can be added.
@@ -188,7 +188,7 @@ Update the `Security Reports` endpoint:
 
 #### MR Security Widget
 
-1. Update [WidgetSecurityReports](https://gitlab.com/gitlab-org/gitlab/-/blob/7cd9395aae0b89c6a0b916c1f8fc2d1f389824a7/ee/app/assets/javascripts/vue_merge_request_widget/widgets/security_reports/mr_widget_security_reports.vue) to call the new graphql query and replace the existing `enabled_reports` data. Also include the new partial scan mode data. 
+1. Update [WidgetSecurityReports](https://gitlab.com/gitlab-org/gitlab/-/blob/7cd9395aae0b89c6a0b916c1f8fc2d1f389824a7/ee/app/assets/javascripts/vue_merge_request_widget/widgets/security_reports/mr_widget_security_reports.vue) to call the new graphql query and replace the existing `enabled_reports` data. Also include the new partial scan mode data.
 
 1. Reference [design issue](https://gitlab.com/gitlab-org/gitlab/-/issues/536041) and implement new UI.
 

@@ -28,7 +28,7 @@ Employment law governs the relationship between employers and employees. At GitL
 ![GitLab collaboration illustration](/images/all-remote/gitlab-collaboration-illustration.jpg)
 {style="max-width: 50%;"}
 
-To work with the Legal Employment team, reach out early in your process, provide complete information about your needs and any time constraints you have. Being specific about what you're requesting and any deadlines you face will enable the Legal Employment team to best triage requests and support you. 
+To work with the Legal Employment team, reach out early in your process, provide complete information about your needs and any time constraints you have. Being specific about what you're requesting and any deadlines you face will enable the Legal Employment team to best triage requests and support you.
 
 ### Connect
 

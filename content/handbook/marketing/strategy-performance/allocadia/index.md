@@ -331,7 +331,7 @@ If you have tried to create from the subcategory and you're still not able to cr
    - `Campaign Owner` = `Select CMM`
    - `Operational Program Owner` = `Select Operational Campaign Owner`
 3. Create a Line Item with a naming convention: `MDF 000  Partner Name  Details Related to Spend`
-   
+
    Note, `MDF 000` is a placeholder that will automatically be updated once the MDF Request has been selected in the Salesforce campaign.
 4. In the details panel under Line Item, scroll to actions and select `Create/Edit MDF Issue` to create a Channel Marketing issue.
 5. In the Channel Marketing issue, update the campaign details, user journey, joint messaging and all sections.

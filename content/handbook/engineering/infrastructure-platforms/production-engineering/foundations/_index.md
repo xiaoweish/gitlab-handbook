@@ -171,7 +171,7 @@ Different people are responsible for adding the `Foundations Build` label to iss
 - External requests - the Engineering manager or person on the [interrupt rotation](#interrupt-rotation) will add `Foundations Build` to issues that need attention. These will also include the `unblocks others` label to make it clear to people on the interrupt rotation which issues are external requests. The person on interrupt rotation can also actively triage incoming issues, adding the `Foundations Build` label when new issues are opened.
 - KTLO - These issues will generally be added according to a general combination of due date/priority/severity/weight. Any team member should feel empowered to add KTLO issues to the board when they fit the criteria (prioritization makes sense based on the due date/priority/severity/weight).
 
-Each team member is expected to have one KTLO issue ongoing at a time, treated as the next priority behind project work. Monthly we review which issues are a priority, based on what we need to do and what we want to improve. These issues will have the `Foundations Next` label to make them easily identifiable. 
+Each team member is expected to have one KTLO issue ongoing at a time, treated as the next priority behind project work. Monthly we review which issues are a priority, based on what we need to do and what we want to improve. These issues will have the `Foundations Next` label to make them easily identifiable.
 
 We trust everyone to be a [Manager of One](../../../../leadership/_index.md#managers-of-one) - owning not just their own work, but the team's work - taking responsibility to define their own workflow that provides the right balance of work for them to be most impactful to the team.
 

@@ -37,4 +37,4 @@ Bug bash bonus prize:
 
 Results:
 
-- No material change in the number of participants or bugs resolved. 
+- No material change in the number of participants or bugs resolved.

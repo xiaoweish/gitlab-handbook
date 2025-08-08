@@ -5,7 +5,7 @@ description: "Process for a Conference Sweepstakes (w/wo a Survey)"
 
 ## Overview
 
-This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a GitLab booth at a non-GitLab sponsored conference. 
+This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a GitLab booth at a non-GitLab sponsored conference.
 
 This process uses an automated workflow to generate rules. This is accomplished through a Google Form and not through a GitLab issue. Provided that the request satisfies the [eligibility requirements](#eligibility-requirements-for-proceeding-under-this-process), the requestor will receive a set of abbreviated rules almost immediately (minutes to an hour). If the request does not satisfy the pre-determined requirements, use of the [Promotional Games Legal Template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=promotional_games_legal_template) will be required.
 
@@ -29,11 +29,11 @@ This process uses an automated workflow to generate rules. This is accomplished 
 1. The total aggregate value of all prizes must be less than $1,000 USD.
 1. **Eligible countries for inclusion:**
    1. Austria
-   1. Canada (excluding Quebec) 
-   1. Ireland 
-   1. Japan 
-   1. Switzerland 
-   1. United Kingdom 
+   1. Canada (excluding Quebec)
+   1. Ireland
+   1. Japan
+   1. Switzerland
+   1. United Kingdom
    1. United States
    1. France and Germany can be included provided the rules and all promotional materials are translated into French and German. Legal does not provide translation services.
    1. Denmark can be included provided the value of each individual prize is less than $30 USD.
@@ -42,12 +42,12 @@ This process uses an automated workflow to generate rules. This is accomplished 
       1. The total aggregate value of all prizes is less than $500 USD;
       1. Advertisements include the full Abbreviated Rules.
    1. Australia can be included provided:
-      1. Total aggregate value of all prizes is less than $1,000 USD; 
-      1. Winners are notified within 2 days of the drawing; 
+      1. Total aggregate value of all prizes is less than $1,000 USD;
+      1. Winners are notified within 2 days of the drawing;
       1. Records are kept of entries and winners for 12 months after the promotion ends;  
-      1. Any prizes shown in advertisements are the actual prizes awarded; 
-      1. Prizes are not substituted. 
-1. Prohibited Countries: 
+      1. Any prizes shown in advertisements are the actual prizes awarded;
+      1. Prizes are not substituted.
+1. Prohibited Countries:
    1. Not allowed due to gambling laws:
       1. South Korea
       1. Indonesia
@@ -100,7 +100,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
              Zip/Postal Code:
 ```
 
-1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference. 
+1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference.
 1. No changes are permitted to the sweepstakes, the abbreviated rules, or the plan for advertising after the time period to enter has begun. The reason for this is that the countries designated as eligible under this process were selected in part on the basis that sweepstakes are allowed, and for some countries, under specific conditions. If you wish to advertise to additional persons or a broader audience to raise interest in the survey using the sweepstakes as an incentive, then you should not use this process and instead use the [regular channel of seeking legal approval for a promotional game](/handbook/legal/marketing-collaboration/#promotional-games).
 
 ## Administrative Responsibilities
@@ -118,7 +118,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Standard Promotional Rules and Abbreviated Rules
 
 - There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
-- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
+- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc).
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 

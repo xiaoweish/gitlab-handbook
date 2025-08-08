@@ -8,7 +8,7 @@ Check out [our issue board](https://gitlab.com/groups/gitlab-com/-/boards/921459
 
 ### Objectives
 
-1. **Strategic Planning and Financials:** Build, execute, and iterate on a best-in-class strategic plan, including management of LACA’s budget from planning through forecasting and reporting. 
+1. **Strategic Planning and Financials:** Build, execute, and iterate on a best-in-class strategic plan, including management of LACA’s budget from planning through forecasting and reporting.
 2. **Legal Operations:** Optimize LACA operations through tools, processes, and operational capabilities. Drive enhancements to the [LACA tech stack](https://docs.google.com/spreadsheets/d/1nLtWVx6mebR7_y2Qv_CcScbVW-ryLVzvcFVgGk2yeRs/edit?gid=686289913#gid=686289913).  
 3. **Program and Project Management:** Define and drive initiatives spanning across LACA and GitLab. Examples include: vendor management, [billing and accruals](/handbook/legal/legalops/#legal-billing-process), [designated insiders and pre-clearance process](/handbook/legal/publiccompanyresources/#designated-insiders), tool administration, and team member engagement activities.
 

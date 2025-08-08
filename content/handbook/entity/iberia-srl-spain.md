@@ -112,7 +112,7 @@ For Spain based team members, GitLab provides 100% paid membership of medical in
 
 You can view the [2025 plan premiums here](https://docs.google.com/document/d/1AwXbyOa070joyqXs-PnQXxRqj4kNbnnmyIHgiS0AVi4/edit?tab=t.0)
 
-Further information can also be found in the [2025 AXA VIP Summary](https://drive.google.com/file/d/1IG5GWUL19Vg5f_lbHlxWoAkGmKRzYd-a/view?usp=sharing) 
+Further information can also be found in the [2025 AXA VIP Summary](https://drive.google.com/file/d/1IG5GWUL19Vg5f_lbHlxWoAkGmKRzYd-a/view?usp=sharing)
 
 You can also view the [VIP User Guide](https://drive.google.com/file/d/102bUKV0_zsJ8voRWmvcdpWQDr91gY1_k/view?usp=sharing) for more detials on accessing your plan amd [AXA Website and User Guide](https://docs.google.com/presentation/d/1osjT9rNwOIesauTviEXnh6-d8IkyqBDZ/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)
 
@@ -126,7 +126,7 @@ Please note that Group Medical plan premiums are tax exempt up to €500 per yea
 <details markdown="1">
 <summary>Medical Plan Enrollment and Opting Out</summary>
 
-Team Members will be automatically enrolled upon hire. 
+Team Members will be automatically enrolled upon hire.
 The Total Rewards team will share your enrollment details with our brokers at WTW within the first week of their start date. Team Members can expect their AXA welcome package via email within 3 weeks of their start date.
 
 New Hires can add Family members by filling out the Survey Link included in their onboarding document.

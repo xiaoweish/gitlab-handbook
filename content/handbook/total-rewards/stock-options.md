@@ -203,7 +203,7 @@ Equity 101: What You Need to Know About Your GitLab Restricted Stock Units (RSUs
 - Finding tax information
 - Disbursing cash from and depositing cash to your brokerage account
 - Buying and selling securities in your brokerage account
-- Questions on the portal 
+- Questions on the portal
 
 ### Option Expiration
 

@@ -60,13 +60,13 @@ The following people are members of the [Test Governance group](test-governance)
 
 ## Project Management
 
-All work is tracked in epics and issues. We follow the [The Infrastructure Platforms Project Management processes](/handbook/engineering/infrastructure/platforms/project-management/) 
+All work is tracked in epics and issues. We follow the [The Infrastructure Platforms Project Management processes](/handbook/engineering/infrastructure/platforms/project-management/)
 
-Every project should have a DRI assigned. We aim to have more than one person working on each project to allow for knowledge sharing. 
+Every project should have a DRI assigned. We aim to have more than one person working on each project to allow for knowledge sharing.
 
 ## Developer Experience Demos
 
-The DevEx section has internal sync demo calls scheduled for every other week. The goal of the demo calls is to build connections and share knowledge across the entire DevEx grup. 
+The DevEx section has internal sync demo calls scheduled for every other week. The goal of the demo calls is to build connections and share knowledge across the entire DevEx grup.
 
 People who want to demo something should add their name to the demo agenda sheet. Demos do not need to be polished or prepared in advance.
 

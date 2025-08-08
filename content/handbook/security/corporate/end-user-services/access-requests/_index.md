@@ -3,7 +3,7 @@ title: Access Requests (ARs)
 controlled_document: true
 ---
 
-Access Requests are owned by the IT team, while onboarding, offboarding and internal transition requests are owned by the People Operations Team. 
+Access Requests are owned by the IT team, while onboarding, offboarding and internal transition requests are owned by the People Operations Team.
 
 If you have any access requests related questions, please reach out to #it_help or the tool provisioner in Slack.
 
@@ -14,7 +14,7 @@ If you have any access requests related questions, please reach out to #it_help 
 - [Baseline Entitlements](https://internal.gitlab.com/handbook/security/corporate/end-user-services/access-request/baseline-entitlements/)
 - [Temporary service providers access requests and onboarding](https://internal.gitlab.com/handbook/security/corporate/end-user-services/access-request/temporary-service-providers/)
 
-## Get Started 
+## Get Started
 
 All open and closed ARs can be found in the [access-requests project](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/), and you can create a new issue [here](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new).
 
@@ -27,7 +27,7 @@ While there are a large number of templates available, they typically fall into 
 
 ### Individual or Bulk Access Request
 
-[Individual or Bulk Access Requests](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request) should be used if none of the other templates match what you are looking for. 
+[Individual or Bulk Access Requests](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request) should be used if none of the other templates match what you are looking for.
 
 You can use this template to request access for individuals or multiple people, as long as all the people are requesting access to the same systems. Create multiple issues if multiple people require access to different systems.
 
@@ -62,12 +62,12 @@ You can use [this template](https://gitlab.com/gitlab-com/team-member-epics/acce
 
 ### Baseline Entitlements
 
-These issues help us assign the appropriate access to new-hires. These are created automatically for many roles and don't typically require additional approvals. However, if the automation does not create the issue, it is the responsibility of the new-hire's manager to manually create the issue. 
+These issues help us assign the appropriate access to new-hires. These are created automatically for many roles and don't typically require additional approvals. However, if the automation does not create the issue, it is the responsibility of the new-hire's manager to manually create the issue.
 
 A list of baseline issue templates can be found [here](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/tree/master/.gitlab/issue_templates/role_baseline_access_request_tasks) and can be freely customized.
 
 For additional support when creating Baseline Entitlement Requests, please reach out via #it_help in Slack.
- 
+
 ## Working on Access Requests
 
 ### Department Access Request Boards

@@ -121,20 +121,20 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
 
 The review is private streamed to the GitLab Unfiltered channel because the review covers confidential issues. All recordings are made available in the [Platforms Grand Review YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqDXSHdlUvPWHOj_Hw8JdQ1)
 
-##### Team Demos 
+##### Team Demos
 
-Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. Demos provide a forum for all team members to share their experience, knowledge, and different perspectives with each other. 
+Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. Demos provide a forum for all team members to share their experience, knowledge, and different perspectives with each other.
 
-Demo calls tend to be most successful when people talk about what they were working on without aiming for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions. 
+Demo calls tend to be most successful when people talk about what they were working on without aiming for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions.
 
-Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work. 
+Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work.
 If nobody has added anything to the agenda when the demo call starts, team members are encouraged to do an impromptu demo of whatever they're working on, have on their mind, etc.
 
 When scheduling a new demo call we encourge people to add it to the Infrastructure Platforms calendar (gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com)
-) for visibility. 
+) for visibility.
 
 > [!note]
-> Additionally team members are encouraged to share demos in the [#demo-club](https://gitlab.enterprise.slack.com/archives/C099AB7H3M4) slack channel to enable knowledge sharing beyond infrastructure. 
+> Additionally team members are encouraged to share demos in the [#demo-club](https://gitlab.enterprise.slack.com/archives/C099AB7H3M4) slack channel to enable knowledge sharing beyond infrastructure.
 
 ##### Infrastructure Platforms Leads Demo
 

@@ -83,7 +83,7 @@ We propose to [package a search service as an optional component](https://gitlab
      - Upgrades
      - Backup and restore
      - Geo disaster recovery
-   
+
 3. **Improved configuration automation**:
    - [Automate index configuration](https://gitlab.com/gitlab-org/gitlab/-/issues/549311) for GitLab with sensible defaults
    - [Automate index maintenance tasks](https://gitlab.com/groups/gitlab-org/-/epics/15888)

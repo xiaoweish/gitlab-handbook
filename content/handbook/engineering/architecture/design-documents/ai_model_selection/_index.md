@@ -165,7 +165,7 @@ erDiagram
 - We need to be able to hierarchically look up the list of models across
   the namespace hierarchy.
 
-##### **3. Incident management** 
+##### **3. Incident management**
 
 - When the default model is selected or when model selection is disabled, an incident management mechanism is being put in place. The mechanism that will be implemented in AI Gateway will re-route the call to another model when the default model can't respond. Related [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/478067).
 

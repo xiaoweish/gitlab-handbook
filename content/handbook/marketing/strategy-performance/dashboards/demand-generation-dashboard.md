@@ -60,7 +60,7 @@ Touchpoints represent individual marketing interactions or engagements with pros
 
 ### Linear MQLs
 
-Linear MQLs use a fractional attribution model that distributes credit for an MQL across all touchpoints that occurred before the person became an MQL. 
+Linear MQLs use a fractional attribution model that distributes credit for an MQL across all touchpoints that occurred before the person became an MQL.
 
 **How it works:**
 

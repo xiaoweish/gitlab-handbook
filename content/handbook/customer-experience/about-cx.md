@@ -13,10 +13,10 @@ Customer Experience (CX) encompasses the entire customer journey, from initial a
 
 ## **What Customer Experience (CX) is not**
 
-* **Just customer service:** Customer service is one component of the overall customer experience   
+* **Just customer service:** Customer service is one component of the overall customer experience
 * **Limited to UX:** UX is an important *element* of the customer experience, but it is not the totality of the experience.  
 * **A one-time fix:** CX is not a one-time project but rather an ongoing strategic approach  
-* **A department-specific initiative:** CX requires a cross-functional approach, with all departments working together to create a consistent and positive experience. 
+* **A department-specific initiative:** CX requires a cross-functional approach, with all departments working together to create a consistent and positive experience.
 
 ## **Goals of Customer Experience (CX)**
 
@@ -32,7 +32,7 @@ Customer Experience (CX) encompasses the entire customer journey, from initial a
 
 **Voice of Customer (VoC) Programs**. Systematic collection and analysis of customer feedback through surveys, interviews, social media monitoring, and other channels.
 
-**Customer Personas**. Detailed, research-based profiles of typical customer segments that help teams understand and empathize with different user needs and behaviors to drive more personalized experiences. 
+**Customer Personas**. Detailed, research-based profiles of typical customer segments that help teams understand and empathize with different user needs and behaviors to drive more personalized experiences.
 
 **Experience Design Frameworks**. Structured approaches for designing new experiences or improving existing ones based on customer insights.
 

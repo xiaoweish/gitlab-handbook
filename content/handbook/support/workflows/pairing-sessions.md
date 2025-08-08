@@ -55,7 +55,7 @@ To begin participating in pairing sessions:
 
 - **Join Senior/Staff help sessions**: Open sessions where you can get guidance and assistance - check the [GitLab Support calendar](../_index.md#google-calendar) for times
   - Look for calendar events with "Senior Help", "Office Hours", or "Help Session" in the title
-   
+
 - **Find Support Engineers to pair with**:
   - Use the [Skills by Subject](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) page to identify subject matter experts
   - Ask in [`#support_team-chat`](https://gitlab.enterprise.slack.com/archives/CCBJYEWAW) to see if anyone would like to pair with you

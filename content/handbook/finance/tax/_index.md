@@ -35,7 +35,7 @@ If your business is not registered for indirect taxes (due to size thresholds or
 
 ### Samples of Indirect Tax ID Formats by Country
 
-**Important Disclaimer:** The formats listed below are samples of commonly used indirect tax ID formats and are provided solely as a reference to assist customers. GitLab does not guarantee the accuracy or completeness of this information and assumes no responsibility to update or revise this information. 
+**Important Disclaimer:** The formats listed below are samples of commonly used indirect tax ID formats and are provided solely as a reference to assist customers. GitLab does not guarantee the accuracy or completeness of this information and assumes no responsibility to update or revise this information.
 
 **Europe:**
 

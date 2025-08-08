@@ -138,7 +138,7 @@ Beyond creating merge requests, you can provide valuable feedback through review
 1. Open the merge request and click the "Changes" tab
 2. Click on any line you want to comment on (look for the comment icon)
 3. Write your comment and click "Start a review"
-4. Add more comments by clicking "Add to review" 
+4. Add more comments by clicking "Add to review"
 5. To resolve discussions, check "Resolve thread" when replying
 6. Click "Submit review" to publish all comments
 

@@ -28,7 +28,7 @@ Passcode: 6yz?njYI
 
 There are a few extra steps to embed any views using a yml file, because you do not add the shortcodes right into the handbook page where the actual view shows up. Here is the process.
 
-1. Use the normal URL of the view in Tableau. Make sure that you get the URL by navigating to the specific view you want to embed and clicking "share" and copying that URL - the URL from the top of the page in the normal URL bar may not work. 
+1. Use the normal URL of the view in Tableau. Make sure that you get the URL by navigating to the specific view you want to embed and clicking "share" and copying that URL - the URL from the top of the page in the normal URL bar may not work.
 
 2. You will need to make the data source an "extract" instead of "live" connection for the process to work correctly.
 
