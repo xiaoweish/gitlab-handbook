@@ -379,7 +379,7 @@ If you choose to add Annual Payments to a quote, please keep in mind the followi
 The payment capture link functionality is a tool by which Opportunity Owners can send a **credit card** capture link to customers for First Order deals. This ensures a successful payment for new subscriptions, while at the same storing their credit card information for future transactions. Before going into the step by step guide on how to use this tool, please see an outline of the tool below:
 
 - **Deal Type**: The payment capture link tool is only available for First Orders / new subscription deals. This tool is not available for Partner deals. As of April 4th 2024, the the payment capture link flow is **required** for all [SMB $19 Promo](https://about.gitlab.com/pricing/smb-promo/) deals.
-- **Quote Type**: The tool can only be used when **Credit Card** is selected as the payment method when creating **New Subscription** quotes in Quote Studio. 
+- **Quote Type**: The tool can only be used when **Credit Card** is selected as the payment method when creating **New Subscription** quotes in Quote Studio.
 - **Approvals**: Quote has to be submitted for approval & approved or approval not required before payment link can be sent to the customer.
 - **Distribution Method**: The Opportunity Owner sends the link through a **Send Payment Link** button in SFDC, which triggers an email out to the customer with a payment capture link.
 - **Link Expiration**: The payment capture link expires after 72 hours, after which you will need to send another link if the recipient has not entered their details yet. You will be notified on SFDC if this occurs.
@@ -397,7 +397,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 1. Select **Send Payment Link**.
 1. This will send a payment link email with the subject **Set Up Your Secure Automated Credit Card Payments** to the customer. Please see the above linked video for a customer POV.
 1. Once the customer has successfully entered the payment details in the capture link, the quote will be updated confirmation of the capture in the fields **Payment Method Captured** and **Payment Method Capture Date**. If the customer does not enter the enter their details within 72 hours, the link is expired and you will be notifed. You will have to send another link.
-1. The Opportunity cannot be closed until the payment details have been captured. 
+1. The Opportunity cannot be closed until the payment details have been captured.
 
 **FAQ:**
 
@@ -407,7 +407,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 1. **When should I explain to the customer how the payment capture link works?** We advise that you inform the customer ahead of time on how the payment capture link works and that they will not recieve a license until they provide the payment information.
 1. **At what point in the deal should I send the payment capture link?** Assuming you are also sending an order form, please consider the timing of sharing the order form alongside the payment capture link such that it is a smooth process for the customer.
 1. **Do customers using this tool get an invoice? How does it get paid?** All customers using this tool will receive an invoice within 24 hours of the opportunity status being updated to closed won. As the customer is on auto-pay, the payment will typically happen on midnight of the date the invoice is due via the captured credit card.
-1. **Can the payment terms for customers using this tool be Net 30?** Although we highly recommend Due Upon Receipt, it can be Net 30 if the customer is pushing for it. 
+1. **Can the payment terms for customers using this tool be Net 30?** Although we highly recommend Due Upon Receipt, it can be Net 30 if the customer is pushing for it.
 
 ### Quote Creation: Step by Step Guide by Quote Type
 

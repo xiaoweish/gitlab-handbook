@@ -11,7 +11,7 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 
 | Name | Role |
 |---   | -----|
-|Muhamed Huseinbašić|  Senior Site Reliability Engineer | 
+|Muhamed Huseinbašić|  Senior Site Reliability Engineer |
 |Dave Dittman|         Site Reliability Engineer        |
 |Sophia Langer|        Project Manager |
 |Eddie Yoffe|          Program Manager |
@@ -20,7 +20,7 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 |Saurav Issar|         Senior Technical Architect |
 |Petar Prokić|         Senior Engineer|
 |Jessykah Bird |       Engineer |
-|Jordan Ng |           Engineer |          
+|Jordan Ng |           Engineer |
 |Alex Rosencrans|      Engineer |
 |Scott Murray|         Engineer |
 |Douglas Alexandre|    Staff Engineer|
@@ -36,8 +36,8 @@ Successfully manage incoming migrations through FY26Q2 and FY26Q3 and establish 
 - [GitLab group](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group)
 - [GitLab project](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/dedicated-migrations-group/dedicated-migrations)
 - [Migrating Customers to Dedicated internal documentation](https://internal.gitlab.com/handbook/engineering/dedicated/migrating-customers-to-dedicated/)
-- [Cutover Cancellation Impact](https://drive.google.com/drive/folders/12GInLFxnT5BPbPJh1JsemUE089-Ctj0e) 
-    
+- [Cutover Cancellation Impact](https://drive.google.com/drive/folders/12GInLFxnT5BPbPJh1JsemUE089-Ctj0e)
+
 ## Process
 
 See: [Dedicated Migration Team Process](migration-team-process/)

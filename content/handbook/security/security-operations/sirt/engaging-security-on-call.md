@@ -53,7 +53,7 @@ For small requests like an indication if something is a security issue, question
 
 - @sirt-oncall
 
-This tags the current on call engineer. 
+This tags the current on call engineer.
 
 If the security incident prevents you from accessing Slack:
 

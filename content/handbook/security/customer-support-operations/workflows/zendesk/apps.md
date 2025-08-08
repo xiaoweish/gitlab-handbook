@@ -60,6 +60,6 @@ This will produce the zipfile `application.zip` in the `data` folder of your loc
 
 ## Exception deployment
 
-Some changes, such as bug fixes, warrant an immediate deployment. 
+Some changes, such as bug fixes, warrant an immediate deployment.
 
 To perform an exception deployment for an app, navigate to the app project in question, go to the scheduled pipelines page, and click the play button. This will trigger a sync job for the app.

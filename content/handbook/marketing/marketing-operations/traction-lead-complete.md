@@ -104,16 +104,16 @@ Open a [Marketing Operations issue](https://gitlab.com/gitlab-com/marketing/mark
 
 ### How to reassign a lead step by step
 
-1. Update [Admin] Company Address Country. You will need to update the [Admin] Company Address Source field before the country field will save. 
+1. Update [Admin] Company Address Country. You will need to update the [Admin] Company Address Source field before the country field will save.
 2. Check the box for Re-run Traction Complete. Save the lead.
-3. Refresh - the lead should now be reassigned. 
+3. Refresh - the lead should now be reassigned.
 
 Notes:
 
-- The lead will be assigned based on round robins for that region. 
-- This will only work for MQL reassignment- it will not work for HP leads. 
-- This will not work if the lead is matched to an account where there is a BDR assigned ( in APJ) and marked as Actively Working (EMEA & AMER). 
-- Remember that the '[Admin] Company Address Country' also affects account and opportunity routing so don’t update the country unless you are sure of where it is. 
+- The lead will be assigned based on round robins for that region.
+- This will only work for MQL reassignment- it will not work for HP leads.
+- This will not work if the lead is matched to an account where there is a BDR assigned ( in APJ) and marked as Actively Working (EMEA & AMER).
+- Remember that the '[Admin] Company Address Country' also affects account and opportunity routing so don’t update the country unless you are sure of where it is.
 
 ## Traction Lead Flow Update Process
 

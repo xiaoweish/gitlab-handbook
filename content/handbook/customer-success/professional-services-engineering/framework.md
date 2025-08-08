@@ -64,8 +64,8 @@ The process in which Technical Architects, Engagement Managers, and Practice Man
   - High-level delivery document template for PS with delivery artifacts for Customer
   - Links out to tooling used to assist with the delivery of this engagement
   - PM methodology and delivery guides
-- **Review and Approval**: Practice team reviews and merges delivery kit. Afterwards, a combination of Practice and Delivery team members become designated CODEOWNERS to incentivize high quality contributions and assist in the review triage process. 
-- **Retro and Contributions**: Post-engagement, the delivery and practice team conduct a retro on the engagement to analyze improvements in tooling, delivery kits, collateral, estimation, and processes that can be made. 
+- **Review and Approval**: Practice team reviews and merges delivery kit. Afterwards, a combination of Practice and Delivery team members become designated CODEOWNERS to incentivize high quality contributions and assist in the review triage process.
+- **Retro and Contributions**: Post-engagement, the delivery and practice team conduct a retro on the engagement to analyze improvements in tooling, delivery kits, collateral, estimation, and processes that can be made.
 
 ### Documentation and Updates
 

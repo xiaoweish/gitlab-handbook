@@ -9,11 +9,11 @@ In the last lab, you introduced the SAST and Secret Detection scanners into your
 
 ## Task A. Vulnerability Triage Process
 
-1. Navigate to your Security Labs project. 
+1. Navigate to your Security Labs project.
 
 1. In the left sidebar, select **Secure > Vulnerability Report**. To start your triage process, it is recommended to sort your vulnerabilities by severity, focusing on vulnerabilities that have not yet been triaged. This is the default setting.
 
-1. In the security report, select **Severity** to change the sort order. Ensure that the arrow is pointing down so that severity is sorted from highest to lowest. 
+1. In the security report, select **Severity** to change the sort order. Ensure that the arrow is pointing down so that severity is sorted from highest to lowest.
 
 1. Select the severity vulnerability **GitLab Personal Access Token**. It should be at the top or close to the top.
 
@@ -39,7 +39,7 @@ In the last lab, you introduced the SAST and Secret Detection scanners into your
 
 1. Review the issue and select **Create issue**.
 
-At this point, we've created two issues to address as security issues in our application. Let's review the process for fixing these vulnerabilities. 
+At this point, we've created two issues to address as security issues in our application. Let's review the process for fixing these vulnerabilities.
 
 ## Task B. Fixing Vulnerabilities
 
@@ -73,7 +73,7 @@ At this point, we've created two issues to address as security issues in our app
 
 1. Wait for the pipeline in the merge request to complete, and refresh the page. Click on **View all pipeline findings**.
 
-1. Review the findings. You should no longer see the **GitLab Personal Token** issue in the security list. 
+1. Review the findings. You should no longer see the **GitLab Personal Token** issue in the security list.
 
 1. Return to the MR, and select **Merge** to merge the security updates.
 

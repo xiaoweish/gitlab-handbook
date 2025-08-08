@@ -26,7 +26,7 @@ graph TD
 - Backports are delivered according to the [Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html) and backport exceptions out of that policy are delivered on a best-effort basis and not guaranteed
 - Release Managers have the final say on backports that are not covered by the maintenance policy
 - Release Managers will schedule releases containing backports in a way that means customers are not given excessive amounts of upgrades
-- Backport MR authors are responsible for ensuring sufficient test coverages in every fix. If a test scenario cannot be automated within the same MR, the author is responsible for performing manual verification once the fix is merged and deployed to respective Release environments. Use the [Test Governance RFH](/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/#request-for-help-process) process if you need help designing tests. 
+- Backport MR authors are responsible for ensuring sufficient test coverages in every fix. If a test scenario cannot be automated within the same MR, the author is responsible for performing manual verification once the fix is merged and deployed to respective Release environments. Use the [Test Governance RFH](/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/#request-for-help-process) process if you need help designing tests.
 
 ### Backport Process Overview
 

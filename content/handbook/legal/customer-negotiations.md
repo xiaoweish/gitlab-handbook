@@ -35,7 +35,7 @@ The information contained on this page is organized into two distinct categories
 
 **Different situations require different approaches. In the vast majority of cases regarding revenue-related requests, the proper way to engage the Legal team is through Salesforce (SFDC) by creating a legal case per the process below.**
 
-1. To create a Legal Case, select the "Request Support" button in the drop down menu at the upper right corner of the customer Opportunity in SFDC and then select "Legal" from the next drop down menu. **If an opportunity does not exist, please open a $0 opportunity and follow the steps set out in this section.** 
+1. To create a Legal Case, select the "Request Support" button in the drop down menu at the upper right corner of the customer Opportunity in SFDC and then select "Legal" from the next drop down menu. **If an opportunity does not exist, please open a $0 opportunity and follow the steps set out in this section.**
 2. Once the Legal Case is correctly created, the request is logged in a queue where the appropriate Legal team member will assign themselves to the case and communicate with the requestor as applicable.
 3. Step-by-step directions on opening a Legal Case:
     - Select "Request Support" located at the top of your Opportunity in SFDC.
@@ -44,8 +44,8 @@ The information contained on this page is organized into two distinct categories
     - Once properly submitted, a new Legal Case will be added to the Legal team's queue and the appropriate team member will assign the Legal acse to themselves to assist you.
     - You will also receive an automated message via email as well as in the Chatter section of your newly created Legal Case, which will, depending on the Legal Request type, outline what documents and/or information the legal team needs to assist you. Alternatively, you may be pointed to resources that might answer your query directly. Please review this message and make sure that all necessary information is provided, and documents are attached.
     - The Legal Case will be reviewed, answered and the requestor will be @ mentioned.
-    - Once the request is addressed, the Legal Case will be closed by the legal team member.    
-4. If you experience any issues opening a Legal Case, please reach out to #legal in Slack for assistance. 
+    - Once the request is addressed, the Legal Case will be closed by the legal team member.
+4. If you experience any issues opening a Legal Case, please reach out to #legal in Slack for assistance.
 5. Do not tag @Legal in SFDC as the entire team gets unnecessarily notified.
 6. All agreements or documents for a customer's particular opportunity should be attached in the same Legal Case: e.g. a customer returns redlines to both the Subscription Agreement and their order form, both should be uploaded to the same Legal Case.
 
@@ -54,7 +54,7 @@ The information contained on this page is organized into two distinct categories
 ### How do I get an Agreement Signed
 
 1. No one in the Sales organization is authorized to sign any agreements. Only certain individuals may execute on behalf of GitLab, see Authorization Matrix [here](https://internal.gitlab.com/handbook/company/authorization-matrix/) (as updated from time to time). If you have any questions, please reach out to the Legal team member who has been assisting with the applicable request.
-1. All agreements require a Legal approval stamp in order to be signed. This stamp is placed on the agreement by a Legal team member when an executable version is reached. 
+1. All agreements require a Legal approval stamp in order to be signed. This stamp is placed on the agreement by a Legal team member when an executable version is reached.
 
     **NOTE - the Legal Stamp is not a signature**
 
@@ -81,8 +81,8 @@ a valid and authorized partner. Once confirmed Ecosystem Operations, Legal will 
 
 ### Export Review in SFDC
 
-1. Only Legal can clear the accounts that are flagged by the export compliance tool, please do not tag any other groups for assistance with these requests. 
-2. For more information and instructions, plesase see the [Trade Compliance Handbook page](https://internal.gitlab.com/handbook/sales/sales-operations/#trade-compliance-navex-risk-rate). 
+1. Only Legal can clear the accounts that are flagged by the export compliance tool, please do not tag any other groups for assistance with these requests.
+2. For more information and instructions, plesase see the [Trade Compliance Handbook page](https://internal.gitlab.com/handbook/sales/sales-operations/#trade-compliance-navex-risk-rate).
 
 ### RFP Process
 
@@ -133,7 +133,7 @@ Occasionally GitLab will receive a notice from a customer or partner outlining e
     - Sales/Ecosystems uploads documentation to SFDC.
     - Legal will review the provided documentation, and if necessary, draft an Amendment to document the name change.
     - Legal will provide to Sales/Ecosystems for Customer’s/partner’s review and execution.
-    - Sales/Ecosystems Ops updates the applicable information in SFDC. 
+    - Sales/Ecosystems Ops updates the applicable information in SFDC.
     - Legal, upon confirming Sales/Ecosystems Op’s work is complete, closes the legal case.
 
 4. For **change of control**, Legal confirms transaction category (acquisition, divestiture, asset sale, merger, insolvency).
@@ -141,7 +141,7 @@ Occasionally GitLab will receive a notice from a customer or partner outlining e
     - Legal will review customer/partner documentation and existing agreements.
     - Legal will draft the appropriate transfer document and will provide to Sales to send to Customer/partner.
     - Customer/partner provides signed consent documentation to Sales/Ecosystems.
-    - Sales/Ecosystems Ops updates the applicable information in SFDC. 
+    - Sales/Ecosystems Ops updates the applicable information in SFDC.
     - Legal, upon confirming Sales/Ecosystems Op’s work is complete, closes the legal case.
 
 ### Legal Commercial Coverage Model
@@ -179,9 +179,9 @@ Order Form Process for Sales:
 
 All customers that desire free access to GitLab Software should be directed to initiate a [free trial](https://gitlab.com/-/trials/new) for access to the GitLab Software, which is subject to and governed by GitLab's Subscription Agreement.  A free trial is typically used by a customer for internal evaluation, and, as applicable, may also support a more involved [proof of value](/handbook/solutions-architects/tools-and-resources/pov/) guided by GitLab.
 
-If a customer declines the trial process and is adamant to have a separate Evaluation Agreement, the sales team member or solutions architect should: 
+If a customer declines the trial process and is adamant to have a separate Evaluation Agreement, the sales team member or solutions architect should:
 
-- Open a Legal Request to request an Evaluation Agreement with Request Form. 
+- Open a Legal Request to request an Evaluation Agreement with Request Form.
 - The Legal Request should (i) include a request for approval from the Area Sales Manager or higher; and (ii) set forth applicable details to complete the Request Form, such as customer contact information, length of evaluation, number of users, etc.
 
 Upon obtaining the necessary approvals, the applicable Legal team member will then provide the Request Form, setting forth the details of the evaluation for execution by the customer and GitLab. The Request Form and free access to the GitLab Software will be subject to the terms of the Evaluation Agreement which is attached to the Request Form.

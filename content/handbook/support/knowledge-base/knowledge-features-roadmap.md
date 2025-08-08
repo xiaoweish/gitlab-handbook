@@ -3,11 +3,11 @@ title: Knowledge Base Features and Roadmap
 description: This section provides the features requested or being worked on, along with our Knowledge Roadmap 
 ---
 
-We have features and requests that are being addressed and considered as part of our knowledge article process. These features are collected from feedback from you all, areas we need to see growth in, as well as enhancements that will help knowledge flow. 
+We have features and requests that are being addressed and considered as part of our knowledge article process. These features are collected from feedback from you all, areas we need to see growth in, as well as enhancements that will help knowledge flow.
 
 ### This table provides an overview of what we are working on **IN PROGRESS**
 
-| Feature                                                                | Status          | Notes    |                                                                                   
+| Feature                                                                | Status          | Notes    |
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
 |Local Repository using Markdown. Sync Repository                        | Investigating   | [Feature Request 364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
 |Add Internal comments to articles. Currently dont have a way to add.    | Investigating   | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
@@ -25,7 +25,7 @@ We have features and requests that are being addressed and considered as part of
 |Knowledge Articles addded as a source to DuoChat                        | Investigationg  | aligned with DUOChat team looking at eval data sets                                              |
 |Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrationg | TBD                                                                                              |
 
-**Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
+**Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0)
 
 ### This table provides an overview of what has been **COMPLETED**
 

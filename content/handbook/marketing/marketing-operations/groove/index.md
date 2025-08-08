@@ -283,7 +283,7 @@ Due to global phone number regulations, at this time, we can only purchase a loc
 - Austraila
 - Japan (Coming soon)
 
-We are also investigating countries where we can purchase toll free numbers we can outbound prospect with. More to come soon. 
+We are also investigating countries where we can purchase toll free numbers we can outbound prospect with. More to come soon.
 
 ### SDRS
 

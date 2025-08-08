@@ -7,66 +7,66 @@ _This guide is primarily for existing GitLab Services and Reseller Partners. Pro
 
 ## Introduction
 
- This handbook serves as a companion to the program definitions, guidelines, and key information found in the [GitLab Channel Program](/handbook/resellers/channel-program-guide/) and Incentive Guides. It contains step-by-step processes for the most commonly used GitLab partner program elements, including: 
+ This handbook serves as a companion to the program definitions, guidelines, and key information found in the [GitLab Channel Program](/handbook/resellers/channel-program-guide/) and Incentive Guides. It contains step-by-step processes for the most commonly used GitLab partner program elements, including:
 
 - Partner portal registration and access
-- Deal registrations 
-- Transacting GitLab products (quotes, orders, etc.) 
+- Deal registrations
+- Transacting GitLab products (quotes, orders, etc.)
 - Service registrations
 - Not for Resale (NFR) licenses
-- Partner marketing resources 
+- Partner marketing resources
 
  ---
 
-### Partner Portal Registration 
+### Partner Portal Registration
 
-#### First-Time Setup 
+#### First-Time Setup
 
 Professionals from authorized GitLab channel partner organizations can register for portal access in a few simple steps:
- 
-1. Visit the [GitLab Partner Portal](https://partners.gitlab.com/)
-2. Select "Register" in the top right corner 
-3. Confirm your organization affiliation 
-4. Click "Next" and complete your information 
-5. Submit the form to receive login credentials 
 
-**Need help?** Contact partnersupport@gitlab.com with any questions or issues. 
+1. Visit the [GitLab Partner Portal](https://partners.gitlab.com/)
+2. Select "Register" in the top right corner
+3. Confirm your organization affiliation
+4. Click "Next" and complete your information
+5. Submit the form to receive login credentials
+
+**Need help?** Contact partnersupport@gitlab.com with any questions or issues.
 
 #### Portal Resources
 
 Once logged in, partners can access valuable resources including:
 
 - Partner registration and account management
-- Deal registration and opportunity management 
-- Training accreditation and learning modules 
-- Sales, services, program, and marketing resources 
-- GitLab news, communications, and program announcements 
+- Deal registration and opportunity management
+- Training accreditation and learning modules
+- Sales, services, program, and marketing resources
+- GitLab news, communications, and program announcements
 
-For detailed navigation instructions, visit the [Partner Portal Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/hugkbmggdhtg/_view). 
+For detailed navigation instructions, visit the [Partner Portal Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/hugkbmggdhtg/_view).
 
 #### Partner Locator Profile
 
-Once registered as a partner, partners should update their profile on the Partner Locator. This tool is used by GitLab prospects, customers, and field teams to find partners in specific regions and territories. The Partner Locator also captures leads from customers seeking partner information and routes them accordingly. 
+Once registered as a partner, partners should update their profile on the Partner Locator. This tool is used by GitLab prospects, customers, and field teams to find partners in specific regions and territories. The Partner Locator also captures leads from customers seeking partner information and routes them accordingly.
 
-Partners should provide detailed information about their capabilities, alliances, locations, and success stories. For profile update instructions, visit the [Partner Locator Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/s59lwfbsrlx9/_view). 
-
----
-
-### Training and Certifications 
-
-GitLab training programs are available through the [GitLab Partner Portal](https://partners.gitlab.com/) by visiting GitLab University. Partners will find accreditation courses and testing required to meet GitLab program requirements for sales, pre-sales, technical, and professional services training. 
-
-Visit the [Channel Partner Training and Certifications](/handbook/resellers/training/) handbook page for additional information, including different accreditation requirements for Open Partner and Select Partner tracks. 
+Partners should provide detailed information about their capabilities, alliances, locations, and success stories. For profile update instructions, visit the [Partner Locator Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/s59lwfbsrlx9/_view).
 
 ---
 
-### Deal Registration Program Overview 
+### Training and Certifications
 
-To promote partner growth and profitability, manage channel conflict, and provide a systematic approach to pursuing sales opportunities, GitLab has formalized deal registration procedures. Partners in the GitLab Partner Program must register individual sales opportunities (not customer accounts or combined opportunities). 
+GitLab training programs are available through the [GitLab Partner Portal](https://partners.gitlab.com/) by visiting GitLab University. Partners will find accreditation courses and testing required to meet GitLab program requirements for sales, pre-sales, technical, and professional services training.
+
+Visit the [Channel Partner Training and Certifications](/handbook/resellers/training/) handbook page for additional information, including different accreditation requirements for Open Partner and Select Partner tracks.
+
+---
+
+### Deal Registration Program Overview
+
+To promote partner growth and profitability, manage channel conflict, and provide a systematic approach to pursuing sales opportunities, GitLab has formalized deal registration procedures. Partners in the GitLab Partner Program must register individual sales opportunities (not customer accounts or combined opportunities).
 
 #### Definitions and Qualifications
 
-The Deal Registration definitions, eligibility, qualifications, and margin incentives can be found in the [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view). 
+The Deal Registration definitions, eligibility, qualifications, and margin incentives can be found in the [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view).
 
 #### Key Guidelines
 
@@ -74,21 +74,21 @@ The Deal Registration definitions, eligibility, qualifications, and margin incen
 - **Exclusivity**: Only one partner can earn deal registration margin per opportunity
 - **Eligibility**: New or existing customer opportunities, new opportunities with existing customers, and add-on sales to renewals can qualify
 - **Expiration**: Approved deal registrations have a standard 90-day expiration from approval date
-- **Requirements**: Only authorized partners with signed GitLab Partner Program Agreements can register deals. At least one partner employee must complete GitLab Foundations for Partners training 
+- **Requirements**: Only authorized partners with signed GitLab Partner Program Agreements can register deals. At least one partner employee must complete GitLab Foundations for Partners training
 
-#### Submitting a Deal Registration 
+#### Submitting a Deal Registration
 
 #### Deal Registration Instructions
 
 1. Go to the [GitLab Partner Portal](https://partners.gitlab.com/) and select "Deals"
-2. Choose "Add a Registration" 
-3. Select "GitLab" from the vendor list 
+2. Choose "Add a Registration"
+3. Select "GitLab" from the vendor list
 4. Choose your program type:
    1. **Deal Registration**: For standard licensing sales (Referral, Resale, or MSP)
    2. **Service Attached Registration**: For services delivery rebate program participation
 5. Complete all required information thoroughly
-6. Select "Submit the deal" 
-7. Proceed through the review and approval process 
+6. Select "Submit the deal"
+7. Proceed through the review and approval process
 
 #### Licensing Registration Requirements
 
@@ -99,9 +99,9 @@ Upon submission, a GitLab Account Executive will:
 - Work with you to verify it's a qualified sales opportunity
 - Schedule a customer meeting to confirm:
   - Complete and correct information
-  - Qualified sales opportunity exists 
-  - Customer hasn't selected an alternate GitLab reseller 
-  - Partner is eligible to win the business 
+  - Qualified sales opportunity exists
+  - Customer hasn't selected an alternate GitLab reseller
+  - Partner is eligible to win the business
 
 ---
 
@@ -111,9 +111,9 @@ Upon submission, a GitLab Account Executive will:
 
 Service attached registrations are for professional or advisory services that partners deliver for GitLab customers. These registrations may qualify for quarterly rebates and help meet Professional Services Partner program compliance requirements.
 
-The partner does not have to be the GitLab license seller of record and only one service attach registration qualifies per opportunity.  Each SOW can only be applied to one Service Attached Registration (i.e., one SOW cannot be used for multiple registrations). However, exceptions may be considered on a case-by-case basis for multi-phase projects that drive an add-on or upsell opportunity. An overview of the Service Attach program and available incentives are available in the [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view). 
+The partner does not have to be the GitLab license seller of record and only one service attach registration qualifies per opportunity.  Each SOW can only be applied to one Service Attached Registration (i.e., one SOW cannot be used for multiple registrations). However, exceptions may be considered on a case-by-case basis for multi-phase projects that drive an add-on or upsell opportunity. An overview of the Service Attach program and available incentives are available in the [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view).
 
-#### Qualification Categories 
+#### Qualification Categories
 
 **Approved - Qualifies for Rebate and PSP**
 
@@ -125,13 +125,13 @@ Requirements:
 - Be signed and submitted within 6 months after opportunity closure
 - Be dated (i.e., customer signature) within 6 months of submission
 - Services scope includes: Implementation, Integration, Optimization, Migration, Managed/hosted services, Security/Compliance, Adoption, Assessment, Transformation, Application Development, DevSecOps AI, Support, and/or Success Services
-- Out of Scope: Education/Training, Subcontracted services, Free-of-charge services, Managed/hosted services (with software sold to / owned by the partner) 
+- Out of Scope: Education/Training, Subcontracted services, Free-of-charge services, Managed/hosted services (with software sold to / owned by the partner)
 
 **Accepted - Qualifies for PSP**
 
 - Paid service engagement with a SOW signed and submitted within 12 months of registration submission and closed-won Net ARR opportunity
-- Free of charge, partner-led services that show proof of execution, such as assessments 
-- Closed-won managed/hosted service deal registrations (with software sold to / owned by the partner) 
+- Free of charge, partner-led services that show proof of execution, such as assessments
+- Closed-won managed/hosted service deal registrations (with software sold to / owned by the partner)
 
 **Unqualified - No Rebate or PSP Compliance**
 
@@ -143,7 +143,7 @@ Requirements:
 
 ---
 
-### Transacting GitLab 
+### Transacting GitLab
 
 #### Direct Transactions (Select Partners)
 
@@ -161,7 +161,7 @@ Select Partners and partners in areas without active distributors purchase direc
 - Don't e-sign quotes until ready to be invoiced
 - End user contact information (email, shipping address, postal code) is required
 
-#### Distribution Partners 
+#### Distribution Partners
 
 Open Partners must purchase through distribution partners in territories with active distributors:
 
@@ -188,9 +188,9 @@ For technical support needs or subscription changes, partners should submit supp
 To submit support tickets:
 
 1. Navigate to Common Requests in the Partner Portal
-2. Review the Technical Support for Customers content on the “Technical Readiness” page 
+2. Review the Technical Support for Customers content on the “Technical Readiness” page
 3. Select the relevant support ticket
-4. Follow all listed instructions for prompt response 
+4. Follow all listed instructions for prompt response
 
 #### End User License Agreement (EULA)
 
@@ -209,7 +209,7 @@ All orders require an executed [EULA](/handbook/legal/subscription-agreement/) f
 - Different partners can earn incumbency only through formal written customer communications
 - Partners must meet compliance requirements (good credit standing, customer engagement, proactive renewal pursuit)
 
-#### Tender Offers (Multiple Bids) 
+#### Tender Offers (Multiple Bids)
 
 - All bidding partners qualify for Partner Base discount
 - Early partners with approved Partner Sourced Deal Registration can receive sourced program margin
@@ -246,7 +246,7 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 **[AWS DevOps Competency Partners**](https://aws.amazon.com/devops/partner-solutions/?blog-posts-cards.sort-by=item.additionalFields.createdDate&blog-posts-cards.sort-order=desc&partner-case-studies-cards.sort-by=item.additionalFields.sortDate&partner-case-studies-cards.sort-order=desc&ams%23interactive-card-vertical%23pattern-data--1779552283.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-536548140.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-1402826068.filter=%257B%2522filters%2522%253A%255B%255D%257D):
 
-- Up to 25 GitLab Duo with Amazon Q users 
+- Up to 25 GitLab Duo with Amazon Q users
 
 #### Eligibility Requirements
 
@@ -257,7 +257,7 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 - Internal employee training
 - Integration testing with related DevOps products
-- Partner-led product demonstrations to prospects 
+- Partner-led product demonstrations to prospects
 
 #### Prohibited Uses
 
@@ -283,7 +283,7 @@ GitLab offers comprehensive partner marketing programs and sales tools to help g
 
 #### GitLab Landing Page Requirements
 
-Channel Partners are expected to have a GitLab landing page on their organization's website. 
+Channel Partners are expected to have a GitLab landing page on their organization's website.
 
 **Page Elements**:
 
@@ -322,4 +322,4 @@ GitLab communicates with partners through multiple channels:
 For assistance, contact:
 
 - Your GitLab Ecosystem Sales Manager
-- PartnerSupport@GitLab.com 
+- PartnerSupport@GitLab.com

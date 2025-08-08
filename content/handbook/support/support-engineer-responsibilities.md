@@ -281,7 +281,7 @@ Be sure to highlight notable incidents in your 1:1 notes doc.
 1. Ask and answer questions in Slack. (We don't have a way to easily make this visible, but feel free to share things you're proud of with your manager in your 1:1 notes doc.)
 1. If you have volunteered to be a [Support Stable Counterpart](/handbook/support/#support-stable-counterpart), collaborate with the group(s) you are assigned to and share knowledge with the Support Team.
 1. There are many other ways you can collaborate. Make a note of your collaborations in your 1:1 notes doc.
-1. Aim for 2-5 pairing sessions per week. 
+1. Aim for 2-5 pairing sessions per week.
 
 ## Create and update issues for bugs and feature requests (Weekly)
 
@@ -405,7 +405,7 @@ We'd like to make your contributions in this area more visible. Suggestions on h
 
 Ticket reviews for **Senior and Staff** Support Engineers involve adding relevant and quality internal comments on tickets they don't own. This is different from full ticket reviews (which are a manager tool). The goal is to:
 
-- Help other engineers by providing additional technical context   
+- Help other engineers by providing additional technical context
 - Share relevant knowledge and experience
 - Add value to ticket resolution without taking over ownership
 - Foster collaboration and knowledge sharing across the team

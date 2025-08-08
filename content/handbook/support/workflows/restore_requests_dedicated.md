@@ -13,8 +13,8 @@ Use this workflow when a customer requests that we restore projects or groups th
 
 1. Work with the customer to explore the self-serve options for recovering this data. Specifically:
    1. Have the customer [view project pending deletion](https://docs.gitlab.com/user/project/working_with_projects/#view-projects-pending-deletion). If [delayed project deletion](https://docs.gitlab.com/user/project/working_with_projects/#delayed-project-deletion) is enabled, they may be able to **Restore** the deleted project(s).
-   1. Have the customer check whether having one of their team members [`git push` a local clone](https://docs.gitlab.com/topics/git/project/) would suffice, clarifying that project issues, merge requests, settings etc. won't be recovered. 
-1. If the customer can not self-serve the recovery, inform them that we will not be able to assist further with the request 
+   1. Have the customer check whether having one of their team members [`git push` a local clone](https://docs.gitlab.com/topics/git/project/) would suffice, clarifying that project issues, merge requests, settings etc. won't be recovered.
+1. If the customer can not self-serve the recovery, inform them that we will not be able to assist further with the request
 
 If you are unsure how to communicate this news to the customer, ask in [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V) or reach out to the customer's CSM for guidance.
 

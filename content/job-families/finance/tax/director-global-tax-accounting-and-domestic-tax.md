@@ -2,9 +2,9 @@
 title: "Director, Global Tax Accounting and Domestic Tax"
 ---
 
-## Director, Global Tax Accounting and Domestic Tax 
+## Director, Global Tax Accounting and Domestic Tax
 
-The Director, Global Tax Accounting and Domestic Tax reports to the VP Tax. 
+The Director, Global Tax Accounting and Domestic Tax reports to the VP Tax.
 
 ## Director, Global Tax Accounting and Domestic Tax Job Grade
 

@@ -9,7 +9,7 @@ Welcome to the Customer Experience team page.
 
 ## **About Customer Experience (CX)**
 
-Customer Experience (CX) is a field that encompasses the entire end-to-end customer journey, from initial awareness, evaluation and purchase to post-sales adoption and expansion, focusing on creating positive, seamless, and meaningful interactions to build loyalty and customer satisfaction. 
+Customer Experience (CX) is a field that encompasses the entire end-to-end customer journey, from initial awareness, evaluation and purchase to post-sales adoption and expansion, focusing on creating positive, seamless, and meaningful interactions to build loyalty and customer satisfaction.
 
 ## **Goals of Customer Experience (CX)**
 
@@ -25,7 +25,7 @@ Read more about [Customer Experience (CX) as a discipline](/handbook/customer-ex
 
 To create exceptional value through deep customer understanding, enabling GitLab and our customers to achieve mutual success through meaningful engagement, actionable insights, and continuous innovation.
 
-## **Our Vision** 
+## **Our Vision**
 
 We create meaningful connections with customers, transforming every interaction into an opportunity to build trust. By anticipating needs and delivering personalized experiences, we make customers feel valued and supported, turning them into passionate advocates who drive our shared success. (Powered by Claude)
 

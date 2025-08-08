@@ -2,7 +2,7 @@
 title: "Career Development in the Infrastructure Platforms Department"
 ---
 
-Engineers within the Infrastructure Platforms department 
+Engineers within the Infrastructure Platforms department
 
 ## Career growth within Infrastructure Platforms
 

@@ -19,7 +19,7 @@ Leaders in the security department at GitLab are customer focused. While they ar
 
 ## Responsibilities
 
-- Drive quarterly Security and Company priorities 
+- Drive quarterly Security and Company priorities
 - Own a Sub-department of the GitLab Security Department
 - Drive technical and process improvements
 - Recruits, manage, motivate and develop high performing teams

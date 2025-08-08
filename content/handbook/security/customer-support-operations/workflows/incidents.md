@@ -18,7 +18,7 @@ After the issue has been created, you need to publish an incident via incident.i
 1. Click on the status page you want to make an incident on
 1. Click `Publish incident` at the top-right
 1. Fill out a meaningful `Name`
-1. Set the `Status` of the incident 
+1. Set the `Status` of the incident
    - Investigating: Report an incident
      - This is normally what you would use as the starting point
    - Identified: Problem has been determined and a fix is being made

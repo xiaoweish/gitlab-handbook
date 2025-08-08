@@ -15,7 +15,7 @@ Examples:
 - 20250409_GCP_GoogleCloudNext_Booth
 - 20241114_AWS_devops.com_ModernizingFinServe_emea_amer
 
-If there are Hyperscaler Funds involved, ensure you include the type of Funds are applied to the Campaign after the Hyperscaler Name. 
+If there are Hyperscaler Funds involved, ensure you include the type of Funds are applied to the Campaign after the Hyperscaler Name.
 
 - MDF: Market Development Funds for 50% coverage
 - CR: Credits for 100% coverage
@@ -37,7 +37,7 @@ When setting up these campaigns in Salesforce, you need to take two critical act
    1. Amazon Web Services
    2. Google Cloud (Partner)
 
-3. Select the Fund Type under `Will there be Hyperscaler Funding?` 
+3. Select the Fund Type under `Will there be Hyperscaler Funding?`
 
    1. MDF
    2. Credits
@@ -139,7 +139,7 @@ The Campaign Owner will be responsible for opening the Allocadia activity under 
 
 1. Create subcategory and line item
 
-    1. Different accounting approaches apply based on the hyperscaler. AWS campaigns show both the positive contribution and the matching negative amount, while GCP campaigns show the full reimbursable amount. 
+    1. Different accounting approaches apply based on the hyperscaler. AWS campaigns show both the positive contribution and the matching negative amount, while GCP campaigns show the full reimbursable amount.
 
 2. Details panel
 
@@ -175,7 +175,7 @@ The Campaign Owner will be responsible for opening the Allocadia activity under 
        1. Existing Salesforce Campaign
        2. Campaign Link
        3. Have you selected an existing Campaign above or will you be creating a new one?
-       4. Campaign Name to be Created (Mkto/SFDC) 
+       4. Campaign Name to be Created (Mkto/SFDC)
        5. Campaign Owner
        6. Budget Holder = hyper
        7. Campaign Type
@@ -196,7 +196,7 @@ The Campaign Owner will be responsible for opening the Allocadia activity under 
 
 #### GitLab Issue
 
-The GitLab Hyperscaler Funded Campaign issue will be used as an intermediate step prior to syncing to Asana. 
+The GitLab Hyperscaler Funded Campaign issue will be used as an intermediate step prior to syncing to Asana.
 
 1. Campaign Owner will be responsible for entering the details include region and activity quarter labels to GitLab Hyperscaler Funds issue.
 2. Program Manager will request for invoice from AR using the finance issue, including PO and payment terms. MDF - [Example](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6464)
@@ -223,7 +223,7 @@ To accommodate the Regional Marketing process in Asana, we have integrated the s
    3. Enter the amount of the total contract cost
    4. In the Allocadia ID, specify the Line Item ID (positive value) of the Hyperscaler Fund Allocadia activity in the Zip request
    5. Add Francine as a follower to the Zip request
-   6. Update the link to Zip request in the Asana Project Overview 
+   6. Update the link to Zip request in the Asana Project Overview
 
 ##### Post-Event
 

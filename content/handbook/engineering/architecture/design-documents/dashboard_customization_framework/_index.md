@@ -126,7 +126,7 @@ When not editing, dashboard-level filters should look and behave the same as on 
 
 When editing, the framework should hide dashboard-level filters by default to reduce visual clutter.
 
-### Customization persistence 
+### Customization persistence
 
 The framework does not define how dashboard configurations should persist and consumers are responsible for implementing this feature.
 Persistence is planned as an upcoming framework feature as part of the dashboard foundations roadmap [epic](https://gitlab.com/groups/gitlab-org/-/epics/18072).

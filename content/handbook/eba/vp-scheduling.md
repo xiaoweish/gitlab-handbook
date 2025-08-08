@@ -86,4 +86,4 @@ When scheduling for VPs or Directors at GitLab, please check the scheduling pref
 
 - Please reach out to Liki Simonot (EBA) to schedule or reschedule any meetings for Tim Zallmann, Marin Jankovski, or Maw Wildpaner
 - Please reach out to Vange Ingan (EBA) to schedule or reschedule any meetings for Audrey Van Belleghem
-- Please reach out to Kyra Wright (EBA) to schedule or reschedule any meetings for Michelle Gill, or Johnny Scarborough Jr. 
+- Please reach out to Kyra Wright (EBA) to schedule or reschedule any meetings for Michelle Gill, or Johnny Scarborough Jr.

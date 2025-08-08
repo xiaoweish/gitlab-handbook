@@ -136,12 +136,12 @@ Within the Epic, create the following issues:
 
     - Step-by-step instructions to set up the POC environment, if applicable.
 
-3. **Feedback:** Document both internal feedback from GitLab team members and, when applicable, external user feedback. 
+3. **Feedback:** Document both internal feedback from GitLab team members and, when applicable, external user feedback.
 
-4. **Documentation (Optional):** A detailed breakdown of the innovation's internals, including diagrams, code snippets, and technical explanations. 
-    - This can serve as a "how it was made" guide. 
+4. **Documentation (Optional):** A detailed breakdown of the innovation's internals, including diagrams, code snippets, and technical explanations.
+    - This can serve as a "how it was made" guide.
     - Since POCs are typically small and often involve stubbed parts, be sure to outline implementation dependencies.
-    - If possible, explain how your POC can be extended. 
+    - If possible, explain how your POC can be extended.
 
 5. **Monitoring (Optional):** This issue should help users understand how your innovation is performing. You can use this issue to provide metrics and monitoring details for the innovation, such as links to dashboards or performance metrics. If monitoring data is confidential or sensitive, ensure the issue is handled accordingly.
 
@@ -179,7 +179,7 @@ Once you have gathered initial feedback and validated the potential of your inno
 
 2. **Share Your Innovation!**
 
-    - Post your innovation summary in the \#innovation channel to share it with the larger organization and begin cross-team conversations. Share it with any other relevant channel as well. 
+    - Post your innovation summary in the \#innovation channel to share it with the larger organization and begin cross-team conversations. Share it with any other relevant channel as well.
 
     - Tag anyone relevant in your Epic's issue description.
 
@@ -192,7 +192,7 @@ Once you have gathered initial feedback and validated the potential of your inno
     - In line with GitLab's [Public by Default](../values/_index.md#public-by-default) value, work with the corresponding Product and UX team to make your innovation public as soon as possible once you've validated its potential. If your innovation contains potentially patentable information, work with your manager and the Legal Team to see if it meets [patent requirements](../legal/patent-program.md#conditions-of-participation).
 
     - Ensure the transition aligns with GitLab's Company Strategy and [Values](../values/), and collaborate with Product and UX when publicly communicating the innovation.
-    
+
 ## Completing the Innovation process
 
 Once the work on your innovation is done, it is important to close out the associated issues and epics and come to a decision on the path forward. This ensures that the GitLab issue tracker remains clean and easy to navigate.

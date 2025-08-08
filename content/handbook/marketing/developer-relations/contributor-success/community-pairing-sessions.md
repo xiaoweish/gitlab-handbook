@@ -12,8 +12,8 @@ description: Information and guidelines about community pairing sessions
 The community pairing sessions are community-driven sessions, usually 1 hour long,
 that anyone from the GitLab community (team members and not) can attend. We cover:
 
-- How to contribute to GitLab   
-- [GitLab Development Kit](https://gitlab.com/gitlab-community/gitlab-org/gitlab-development-kit#installation) (GDK) set up   
+- How to contribute to GitLab
+- [GitLab Development Kit](https://gitlab.com/gitlab-community/gitlab-org/gitlab-development-kit#installation) (GDK) set up
 - Live coding including but not limited to
   - the [GitLab](https://gitlab.com/gitlab-community/gitlab) project
   - a satellite/related project
@@ -30,7 +30,7 @@ to express their thoughts (in accordance to the [GitLab Code of Conduct](https:/
 
 ## When do they happen?
 
-We typically have two weekly pairing sessions. 
+We typically have two weekly pairing sessions.
 
 |Day | Local time | UTC Time |
 | --------- | ----------------- | ----------- |

@@ -674,7 +674,7 @@ _The deal registration form is not a quoting tool and will not have all the info
 
 ### Service Attached Registration
 
-GitLab incentivizes Select partners and Designated Professional Services Partners (PSP) that sell their own professional services into a customer environment. The partner must submit service opportunities via a Service Attached Registration on the [Partner Portal](https://partners.gitlab.com/English). Service Attached qualifications do not require license purchases through a services partner. Customers can obtain licenses directly from GitLab, through a services partner, or from other partners. 
+GitLab incentivizes Select partners and Designated Professional Services Partners (PSP) that sell their own professional services into a customer environment. The partner must submit service opportunities via a Service Attached Registration on the [Partner Portal](https://partners.gitlab.com/English). Service Attached qualifications do not require license purchases through a services partner. Customers can obtain licenses directly from GitLab, through a services partner, or from other partners.
 
 Refer to the [program guidelines](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) for Service Attached Registration approval requirements. Select partners and PSPs with approved Service Attached Registrations qualify for quarterly back-end rebates. GitLab sellers qualify for partners services compensation upon approval of Service Attached Registration from a Designated Professional Services Partner (PSP). Refer to the [GitLab Sales Commissions Internal Handbook](https://internal.gitlab.com/handbook/sales/sales-commission/) for further details.
 
@@ -703,7 +703,7 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
     - **`Pending Opportunity Closure`**: The partner's SOW (i) has been submitted and (ii) meets [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work), but the related software opportunity is not yet closed-won
     - **`Approved`**: (i) The SOW has been submitted and approved, (ii) the opportunity has been closed-won, and (iii) all other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) have been met
     - **`Accepted`**: Qualifies for PSP, but not for rebate. Paid service engagement with a SOW signed and submitted within 12 months of registration submission and closed-won Net ARR opportunity.
-    - **`Unqualified`**: The registration and/or SOW do not qualify for Service Attached program as defined by the [GitLab Partner Program](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) 
+    - **`Unqualified`**: The registration and/or SOW do not qualify for Service Attached program as defined by the [GitLab Partner Program](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work)
     - **`Closed`**: If the opportunity has moved to Closed-Lost or if the partner or ESM communicates the partner did not win the services business
 
 2. Ecosystem Operations adds the `Service Attach Approval Date` when the registration is moved to `Approved`. `Service Reg Approval Date` will be set when both requirements below are fulfilled:
@@ -715,7 +715,7 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
 
 - [Service Attached Enablement Deck](https://docs.google.com/presentation/d/1YoUHfwDjbF3RIP1egevv7RR_51nak71C016eqHs-jzU/edit?slide=id.g307c5f4f022_0_0#slide=id.g307c5f4f022_0_0)
 - [Service Attached Enablement Recording](https://gitlab.zoom.us/rec/share/1kFNfk2cmtcKRy5okjAGPakmOHlUuYactEUvhnZ8L1SZp3X0ezHUkLf_RaMuvRw0.5PJTjKkjq414Bjyv)
-- [Frequently Asked Questions](https://docs.google.com/document/d/1QwQnN4tjGKV9H3ntnHcC_kucSgP_zVXKPueb8kgzT3Y/edit?tab=t.0) 
+- [Frequently Asked Questions](https://docs.google.com/document/d/1QwQnN4tjGKV9H3ntnHcC_kucSgP_zVXKPueb8kgzT3Y/edit?tab=t.0)
 
 ### Additional Information
 

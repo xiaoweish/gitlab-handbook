@@ -179,7 +179,7 @@ There are several examples where data is not fully replicated in Snowflake. This
 
 As a result, we need to perform full refreshes of certain tables periodically. Especially with SaaS tools like Fivetran and Stitch, there are limited possibilities to schedule regular full refreshes (e.g., once per month) for specific tables. The basic solution is manually triggering a full refresh, which varies in difficulty depending on the connector. When manual refreshes need to happen frequently or in an automated way, we should consider alternative approaches.
 
-Alternative Loading Methods: 
+Alternative Loading Methods:
 
 - Bypass Stitch or Fivetran's limitations by using Snowflake share (if it doesn't have the same limitations).
 - Custom Pipeline: Build a custom data pipeline that allows for scheduled full refreshes.

@@ -7,7 +7,7 @@ description: "Learn about Patents and GitLab's Patent Program"
 
 Patent protection for inventions offers several benefits:
 
-- For **customers**, it signals that they're partnering with an innovative company, that is committed to solving complex technical problems. 
+- For **customers**, it signals that they're partnering with an innovative company, that is committed to solving complex technical problems.
 - For **individual team members**, appearing as a named inventor on a published patent is a significant achievement and provides tangible evidence of team members' creative contributions to GitLab and emphasizes GitLab's [focus on results for customers](/handbook/values/#results).
 - For **GitLab**, building a portfolio of patents helps increase our profile as innovators in the DevOps space. Furthermore,
 

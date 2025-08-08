@@ -21,7 +21,7 @@ In certain instances, the People Operations team may not be able to assist with 
 
 ## TaNewKi Welcome Call
 
-The People Operations team hosts a **pre-onboarding call** known as the Ta-New-Ki call (a play on the abstract Tanuki i.e. Japanese raccoon dog you will find in our logo). The purpose of this call, which is hosted in Zoom, is to give soon to onboard team members the chance to meet / socialise and to provide an opportunity to ask any lingering questions **ahead** of their start date. Internally we refer to this as an AMA (Ask Me Anything) call. 
+The People Operations team hosts a **pre-onboarding call** known as the Ta-New-Ki call (a play on the abstract Tanuki i.e. Japanese raccoon dog you will find in our logo). The purpose of this call, which is hosted in Zoom, is to give soon to onboard team members the chance to meet / socialise and to provide an opportunity to ask any lingering questions **ahead** of their start date. Internally we refer to this as an AMA (Ask Me Anything) call.
 
 Hiring managers and current team members (such as onboarding buddies), are more than welcome to join the call.
 

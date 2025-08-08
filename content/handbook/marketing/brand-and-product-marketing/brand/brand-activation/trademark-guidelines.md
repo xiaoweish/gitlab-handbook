@@ -14,7 +14,7 @@ Use of the Logos is not permitted under these Guidelines, except for the limited
 
 1.1. You can use the GitLab Name to truthfully and accurately refer to, or identify, GitLab and its products and services, including in the following instances:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1.1. To indicate if your product, service, or solution integrates, or is interoperable or compatible, with GitLab, e.g. `This product is an issue downloader for GitLab`, provided that doing so does not create a likelihood of confusion as to the origin of such product, service, or solution. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1.1. To indicate if your product, service, or solution integrates, or is interoperable or compatible, with GitLab, e.g. `This product is an issue downloader for GitLab`, provided that doing so does not create a likelihood of confusion as to the origin of such product, service, or solution.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1.2. In the name of a plugin or extension that is interoperable or compatible with GitLab, provided that:
 

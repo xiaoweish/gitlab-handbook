@@ -155,7 +155,7 @@ Managers should send the results within 48 hours of the feedback cycle closing s
 - - How can I be a better manager for you?
 - - What are you hoping to achieve at GitLab this coming year?
 
-- **Follow Up**. 
+- **Follow Up**.
 - - Did you discuss pathways to career progress, or specific points of attention for improving performance? Make sure you add them to the top of the 1:1 doc so as to remind yourselves to follow up every so often.
 - - Managers are encouraged to share their key learnings with their teams. Making yourself open and vulnerable can help the rest of the team understand that it is ok to get hard feedback and we can grow from it. It also enlists the team is helping you grow.
 - - Consider asking each team member to share the top 2-3 Themes from their feedback, what they plan to do now, and how the team can help.

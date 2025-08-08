@@ -14,7 +14,7 @@ toc_hide: true
 
 ## Summary
 
-The Cloud Connector team is now disbanded. These pages are kept for now to give historical context. 
+The Cloud Connector team is now disbanded. These pages are kept for now to give historical context.
 
 This design doc covers architectural decisions and proposed changes aligned with the team's technical vision.
 Refer to the [official architecture documentation](https://docs.gitlab.com/ee/development/cloud_connector/architecture.html)

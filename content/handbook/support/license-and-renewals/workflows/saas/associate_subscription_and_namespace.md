@@ -39,7 +39,7 @@ When you Force Associate a subscription, Compute Minute usage is not reset.  For
 
 While associating the subscription with a namespace if there are any errors(example: errors like: `unable to associate the subscription as the destination namespace is already associated with a subscription`), we can unlink the subscription associated with that namespace.
 
-[Clear subscription in the CustomersDot Support Amdin Tools](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#clear-subscription) is used to clear the subscription associated with that namespace. 
+[Clear subscription in the CustomersDot Support Amdin Tools](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#clear-subscription) is used to clear the subscription associated with that namespace.
 
 ## Customer self-serve: associating the subscription and namespace
 

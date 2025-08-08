@@ -59,7 +59,7 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 - Transparency log: Use Sigstore Rekor transparency log.
 - Signing Methods:
   - In-pipeline signing with OIDC-based short-lived credentials in a GitLab Runner job.
-  - Out-of-pipeline signing with GitLab's Trusted Control Plane (GitLab Rails). 
+  - Out-of-pipeline signing with GitLab's Trusted Control Plane (GitLab Rails).
 
 ## Design Details
 

@@ -4,7 +4,7 @@ title: "Flaky tests"
 
 ## Introduction
 
-A flaky test is an unreliable test that occasionally fails but passes eventually if you retry it enough times. Flaky tests can be a result of brittle tests, unstable test infrastructure, or an unstable application. We should try to identify the cause and remove the instability to improve quality and build trust in test results. 
+A flaky test is an unreliable test that occasionally fails but passes eventually if you retry it enough times. Flaky tests can be a result of brittle tests, unstable test infrastructure, or an unstable application. We should try to identify the cause and remove the instability to improve quality and build trust in test results.
 
 ### Manual flow to detect flaky tests
 
@@ -23,7 +23,7 @@ graph LR
 
 - Flaky tests undermine test results, leading to engineers disregarding test failures as flaky.
 - Manual retries to try to get flaky tests to pass, and the effort needed to investigate flaky tests as failures are a significant waste of time.
-- Managing flaky tests by quickly fixing the cause or removing the test from the test suite allows test time and costs to be used where they add value. 
+- Managing flaky tests by quickly fixing the cause or removing the test from the test suite allows test time and costs to be used where they add value.
 
 ## Flaky tests management process
 

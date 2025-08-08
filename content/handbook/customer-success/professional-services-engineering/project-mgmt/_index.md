@@ -20,7 +20,7 @@ description: "The GitLab PMO & Delivery team accelerates Customer time to value 
 
 Given the close collaboration between the PS Project Management and PS Operations [team functions](/handbook/customer-success/professional-services-engineering/#team-functions), please refer to the [PS Operations Wiki](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ps-leadership-team/ps-operations/-/wikis/home) for more details on processes related to scheduling, reporting, billing, partner processes, and more.
 
-### Iteration 0 
+### Iteration 0
 
 [Iteration 0](/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/iteration-0/) includes the initial planning between the GitLab & Customer Project Teams. Proper Iteration 0 preparedness allows us to address risk and expectation early.
 
@@ -70,7 +70,7 @@ We follow the [PSDM (Professional Services Delivery Methodology)](../professiona
 
 ### Reporting Project Health & Forecasting
 
-**PMO/Ops Reporting Schedule** 
+**PMO/Ops Reporting Schedule**
 
 - The [PS reporting schedule](https://docs.google.com/document/d/1fK9HOISuISd1NLuAU2Jc3miQVe6YUACl6y-IFqshiSU/edit?tab=t.0) & month end timelines are pinned to the ps_pmo Slack channel for weekly update requirements
 - The purpose of this schedule is to reference and understand the relationship between PMO updates to Projects (health, forecasts, timecards) and PS Operations (reports, resource scheduling). Goal is to ensure Project and Program Managers are updating Project forecast in a consistent and symbiotic way to support both our PS Ops teams, as well as communicate our PS Project Portfolio review across the GitLab organization.
@@ -108,7 +108,7 @@ Forecast allocations impact PS revenue forecast and team members availability, u
 **Weekly Forecast Call Prep**
 
 1. Updated by 8am EST Tuesday
-2. Run "Remaining Funds to Forecast" report 
+2. Run "Remaining Funds to Forecast" report
    - Select project status
    - Sort by project lead/PM
 3. Validate start/kickoff/end dates are populated in for all of your project tasks

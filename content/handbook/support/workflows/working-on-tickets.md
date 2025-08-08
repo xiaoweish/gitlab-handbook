@@ -40,7 +40,7 @@ Employ the following workflows for:
 - For handover tickets prioritize open tickets first then pending tickets.
 - Ensure tickets rehomed from other regions get assigned within the same day.
 - Ensure customers' choice of preferred region is honored or questioned within 8 business hours of ticket creation.
-- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen 
+- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen
   with the goal of targeting 100% FRT SLA achievement during your coverage hours, with a stretch goal of greater than 70% of tickets replied to within half of the FRT SLA clock.
 - The customer contact region should only be considered at the end of the assignee's day, at which point the assignee decides, based on customer input, if the ticket should be handed over or retained.
 
@@ -48,7 +48,7 @@ Employ the following workflows for:
 
 - Assign tickets to yourself using the "Take It" button and update status to `Open` or `Pending`.
 - Please note that the SLA clock continues to run until you've sent a public response to the user.
-- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage. 
+- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage.
 - Manually CC yourself on the ticket so that if it gets reassigned, you can still track it.
 - Hand over tickets to other regions within 2 hours of each region's start of day.
 

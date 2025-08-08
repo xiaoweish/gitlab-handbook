@@ -14,7 +14,7 @@ This document does simplify some concepts (intentionally or unintentionally), so
 
 > Note:
 The protobuf and database structures used in this document are only for presenting the behavior
-and does not represent the final data structures used. 
+and does not represent the final data structures used.
 
 ## Essential Concepts
 
@@ -88,7 +88,7 @@ Leases are time-bounded through the reconciliation process:
 - **Frequency**: Every minute
 - **Operation**: Reconciles leases that exist in Topology Service and in Rails (or vice versa)
 - **Strategy**: Rails-driven cleanup with idempotent Topology Service operations
-- **Process**: 
+- **Process**:
   - List outstanding leases from Topology Service with cursor-based pagination
   - Separate stale and active leases based on creation time and staleness threshold
   - Commit active leases that exist locally, rollback stale leases
@@ -99,7 +99,7 @@ Leases are time-bounded through the reconciliation process:
 - **Frequency**: A few times a day. The cron job execution should be best randomizes between cells to avoid creating spiky workload. This might mean limiting concurrency globally via Topology Service.
 - **Operation**: Validates the consistency of claims between Rails and Topology Service
 - **Strategy**: Rails-driven validation process
-- **Process**: 
+- **Process**:
   - Iterate information stored on Topology Service
   - Compare with information stored in Rails DB
   - Process all claims defined in Rails codebase
@@ -215,7 +215,7 @@ BeginUpdate() → Single transaction → Database constraints + lease exclusivit
 5. **Lease Exclusivity**: Only objects not being leased (`lease_id IS NULL`) are open for new operations
 6. **Atomic Success/Failure**: If any operation fails, entire transaction automatically rolls back
 
-**Ownership Rule**: 
+**Ownership Rule**:
 
 - **Only unlocked objects** (where `lease_id IS NULL`) can be claimed
 - **Owned by Cell** only claims that belong to the cell can be modified

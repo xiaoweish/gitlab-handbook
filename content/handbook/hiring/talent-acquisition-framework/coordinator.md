@@ -137,19 +137,19 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 
 ## How to schedule interviews via ModernLoop
 
-- Go to 'My Tasks' using the task bar on the left 
+- Go to 'My Tasks' using the task bar on the left
 - In the 'Action required' bucket, click on the candidate who has the label 'ready to Schedule'
 - A side window will open, scroll down and click the 'Schedule now' button.  The page will open to the candidate's availability.  On the right press 'Next: Setup Interviews' button.
 - Check the information for the required interview to schedule (time, interviewer, scorecard etc), then click 'Next: Find Schedules'
-- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card. 
-- To select a schedule option click on 'use schedule'on the top right corner of the option card. 
+- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card.
+- To select a schedule option click on 'use schedule'on the top right corner of the option card.
 - The location will be automatically selected as Zoom and a zoom room selected. Please check with the CES team to understand which Zoom room to use. Each CES member is assigned a particular zoom room to use when scheduling to avoid overbooking a room.
 - The calenders section when scheduling in ModernLoop refer to the internal calendars that will populate once an interview is scheduled. The are 'Candidate Interview Calendar' for candidate events and 'Interview calendar' for Internal events. These calendars should auto-populate in this section.
-- Select the Email to candidate template from dropdown list. 
+- Select the Email to candidate template from dropdown list.
 - If the interview requires a brief, you can include this by selecting 'Add attachment'
-- For the interviewer invite, select the correct template from the dropdown list 
-- Review all details and then press 'Confirm and send' 
-- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'. 
+- For the interviewer invite, select the correct template from the dropdown list
+- Review all details and then press 'Confirm and send'
+- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'.
 
 ## How to schedule internal interviews
 
@@ -157,45 +157,45 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 - If it is missing, add the "internal candidate" tag to the ModernLoop task yourself for tracking purposes.
 - Unlike with external candidates, recruiters do not request availability from internal candidates via email. Instead, they create a scheduling task for CES to arrange interviews directly, without waiting for candidate-submitted availability.
 - The recruiters will inform the candidate that CES will be making use of their GitLab calendar to schedule the interview.
-- CES should proceed directly to scheduling the calls without waiting for candidate availability submission. 
-- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem. 
+- CES should proceed directly to scheduling the calls without waiting for candidate availability submission.
+- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem.
 - Once a suitable time slot has been identified, schedule the interview and send the internal candidate confirmation in ModernLoop.
 
 ## How to add or replace an interviewer for a scheduled interview
 
 - If you wish to replace or add an extra interviewer to a scheduled interview, in 'My tasks' go to scheduled, click on the scheduled interview.  
 - When the side page opens with the interview details, click on the 3 dots on the interview tile and select 'Edit Interview'.  
-- To add an interviewer select 'add interviewer' and type in the name of the new interviewer. 
-- To remove an interviewer select the three dots next to their name and select remove interviewer. 
+- To add an interviewer select 'add interviewer' and type in the name of the new interviewer.
+- To remove an interviewer select the three dots next to their name and select remove interviewer.
 
 ## How to set up Interviewer Modules (Interviewer pools & training plans)
 
 A module in ModernLoop is an interviewer pool, which also allows for trainees to move through shadows/reverse shadows.  
 
-To set up a module take the following steps: 
+To set up a module take the following steps:
 
-- Go to Modules on the task bar on the left 
+- Go to Modules on the task bar on the left
 - Click on 'New Module'
-- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create 
-- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module. 
+- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create
+- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module.
 - To add the trainees click on 'Add interviewers' in the top right corner.  Type in the names of the trainee interviewers and then select 'Trainee'
 
-To delete a Module, click into the Module, then go to settings and delete module. 
+To delete a Module, click into the Module, then go to settings and delete module.
 
-To assign a module to an interview plan: 
+To assign a module to an interview plan:
 
-- Go to jobs and select the job which you want to use the interviewer module for. 
+- Go to jobs and select the job which you want to use the interviewer module for.
 - Select the stage tab and select the interview stage required.  
 - The interview plan will pull up the interviews in this stage from Greenhouse.  Click on 'Add Interviewer' and then in the box type the name of the module you want to use.  
 
 ## How to schedule a technical interview
 
 - If the technical interview requires a interviewer module, check in the job interview plan that the correct interviewer module is selected.  
-- Continue to schedule the interview using the same steps as for a 1:1 interview. 
-- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet. 
-- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers. 
-- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow. 
-- Select finish and send. 
+- Continue to schedule the interview using the same steps as for a 1:1 interview.
+- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet.
+- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers.
+- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow.
+- Select finish and send.
 
 ## How to update Organization wide settings
 
@@ -781,7 +781,7 @@ The People Operation Specialist are in charge of [contract renewals](/handbook/p
 
 ## Process for GitLab Team Members in Australia or New Zealand
 
-GitLab has an entity in this location. All team members in this location are employees. 
+GitLab has an entity in this location. All team members in this location are employees.
 Always ensure the start date is on a Monday, unless Monday is a holiday or the non-Monday date is legally required.
 
 ## Process for GitLab Team Members in Ireland, the UK or Singapore
@@ -826,7 +826,7 @@ Once this information has been received, please go onto GH and follow the steps 
 
 ## Creating an Israel offer
 
-When you receive a request to make an offer in Israel, please take the following steps. 
+When you receive a request to make an offer in Israel, please take the following steps.
 
 1. In Greenhouse, click on Job setup, then hiring team, then add Sarah Rogers & Darren Burr to the job granting them the Job Admin: FPA and Legal permissions, then save.
 1. The start dates for Israel team members can be a Sunday, given that their work week is Sunday through Thursday. Please let the People Operations Team know that the start date would be a Sunday.
