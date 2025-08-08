@@ -138,6 +138,7 @@ The following types of context are particularly valuable to the Support team:
 **Relevant Architecture/Environment Details**
 - Any relevant details about the customer's specific setup, such as a highly customized CI/CD pipeline or a non-standard deployments.
 
+
 ### How to add context
 
 When adding context to support tickets, keep notes:
