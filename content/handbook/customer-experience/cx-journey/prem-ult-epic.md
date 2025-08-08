@@ -7,11 +7,11 @@ description: "Epic for understanding how our largest customers expand into Ultim
 
 ## **Purpose**
 
-Create the foundational customer journey to describe our customer *experience* with the GitLab teams expanding into Ultimate from awareness, through purchase and onboarding, to adoption and renewal for this tier of customer. 
+Create the foundational customer journey to describe our customer *experience* with the GitLab teams expanding into Ultimate from awareness, through purchase and onboarding, to adoption and renewal for this tier of customer.
 
 While there are many micro journeys that were created by teams that describe a moment in the journey or a product interface user experience, the holistic pre- through post-sales journey currently does not exist.
 
-Essential to this research is not only understanding what the journey looks like for customers where Ultimate is the right fit, but also understanding where Ultimate tier is not a fit and why. 
+Essential to this research is not only understanding what the journey looks like for customers where Ultimate is the right fit, but also understanding where Ultimate tier is not a fit and why.
 
 ## **Core Team**
 
@@ -30,7 +30,7 @@ Essential to this research is not only understanding what the journey looks like
 
 ## **Scope of Work**
 
-* Customers who have considered, bought, and/or down-tiered from Ultimate tier   
+* Customers who have considered, bought, and/or down-tiered from Ultimate tier
 * Mapping the customer journey (current state, future state)  
 * Mapping of current metrics and data systems, dashboards  
 * Contextual interviews of 15-20 customers  

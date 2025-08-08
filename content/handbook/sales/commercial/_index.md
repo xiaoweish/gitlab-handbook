@@ -673,7 +673,7 @@ The New Logo Team is a specialized sales team within GitLab’s High Velocity Sa
 After the first transaction is closed by the New Logo team, the New Logo AEs are responsible to kickstart the handover process. Below are the responsibilities of the New Logo team and the Mid-Market Key Account Named team.
 
 **When to Pass an Account Mid-Market or Enterprise**
-New Logo AEs will own an account until an account becomes a paid customer. Once this happens, the account will graduate into their respective segment (SMB, MM, or ENT). 
+New Logo AEs will own an account until an account becomes a paid customer. Once this happens, the account will graduate into their respective segment (SMB, MM, or ENT).
 
 ### Handover Process
 

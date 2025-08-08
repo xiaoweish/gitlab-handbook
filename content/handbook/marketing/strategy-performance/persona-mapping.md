@@ -31,7 +31,7 @@ Below are the 14 persona categories with their share of total touchpoints and de
 - **Info Security Management**: Information security leaders who also have management responsibilities, combining security expertise with team leadership roles.
 - **Info Security**: Information security professionals focused on cybersecurity, including security officers, analysts, and engineers without direct management responsibilities.
 
-### Management & Strategy 
+### Management & Strategy
 
 - **Upper Management**: Mid to senior level managers including directors, VPs, heads of departments, and team leads who oversee teams and budgets but aren't C level.
 - **Program Management - Management**: Senior program managers, product managers, and consultants who lead strategic initiatives and manage other PMs.

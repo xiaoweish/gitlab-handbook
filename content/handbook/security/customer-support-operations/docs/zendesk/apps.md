@@ -390,7 +390,7 @@ For each custom prompt, you configure:
 
 - Title: this is shown in the prompt dropdown list
 - Button: the text shown on the action button
-- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content. 
+- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content.
 
 When you run a prompt, the application will send the ticket content (excluding file attachments) to Duo Chat and show its reply.
 
@@ -547,7 +547,7 @@ For each custom prompt, you configure:
 
 - Title: this is shown in the prompt dropdown list
 - Button: the text shown on the action button
-- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content. 
+- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content.
 
 When you run a prompt, the application will send the ticket content (excluding file attachments) to Duo Chat and show its reply.
 

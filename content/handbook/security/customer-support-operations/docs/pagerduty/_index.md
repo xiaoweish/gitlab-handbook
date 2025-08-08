@@ -47,7 +47,7 @@ We currently utilize the following escalation policies:
 - [Customer Support Operations](https://gitlab.pagerduty.com/escalation_policies/PKNCI0R)
   - Immediately after an incident is triggered
   - Notify the following users or schedules
-    - [Customer Support Operations](https://gitlab.pagerduty.com/schedules#PXYIFEP) 
+    - [Customer Support Operations](https://gitlab.pagerduty.com/schedules#PXYIFEP)
     - escalates after 10 minutes
   - Notify the following users or schedules
     - Jason Colyer
@@ -80,7 +80,7 @@ We currently utilize the following services:
     - Event Management
       - Not used
     - Remediate
-      - Documentation link: No documentation link listed for this service 
+      - Documentation link: No documentation link listed for this service
       - Custom Incident Actions: No custom incident actions on this service
   - Service Dependencies
     - None

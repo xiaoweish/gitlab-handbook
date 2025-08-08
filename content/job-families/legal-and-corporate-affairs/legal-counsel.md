@@ -90,7 +90,7 @@ The Senior Legal Counsel is a [Grade 7](/handbook/total-rewards/compensation/com
 - Previous experience in a remote work environment would be an added advantage
 - Ability to use GitLab
 
-## Senior Legal Counsel, Litigation 
+## Senior Legal Counsel, Litigation
 
 ### Senior Legal Counsel, Litigation Job Grade
 

@@ -9,33 +9,33 @@ security review along with the type of review that needs to be conducted."
 > [!WARNING]
 > This process is currently being tested by the AppSec team and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
 
-This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with 
-the right security partners based on your feature's needs, risk profile, and 
-[Go-to-market tier](https://gitlab.com/groups/gitlab-org/gitlab-rd-planning/-/wikis/R&D-Interlock-Process#labels-guide). 
-Designed to maintain your development velocity while ensuring appropriate security coverage, the framework begins with a simple 
-team routing process that connects you directly with the most relevant security experts—whether that's [Secure Design and Development](./application-security/appsec-operations/sdd-services/) or 
-[Infrastructure Security](./infrastructure-security/) with additional specialized support from [Security Platforms and Architecture (SPA)](./security-platforms-architecture/) and [Data Security teams](./data-security/) for features 
+This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with
+the right security partners based on your feature's needs, risk profile, and
+[Go-to-market tier](https://gitlab.com/groups/gitlab-org/gitlab-rd-planning/-/wikis/R&D-Interlock-Process#labels-guide).
+Designed to maintain your development velocity while ensuring appropriate security coverage, the framework begins with a simple
+team routing process that connects you directly with the most relevant security experts—whether that's [Secure Design and Development](./application-security/appsec-operations/sdd-services/) or
+[Infrastructure Security](./infrastructure-security/) with additional specialized support from [Security Platforms and Architecture (SPA)](./security-platforms-architecture/) and [Data Security teams](./data-security/) for features
 with High or Critical risk scores. This focused approach ensures you receive timely, targeted security guidance without unnecessary process overhead.
 
-The security review framework is designed to work in tandem with the [Product Development Flow](../../product-development/how-we-work/product-development-flow). 
-The ideal trigger point for a security review of a feature is during the Design phase 
-([Validation phase 3: Design](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design) indicated in 
-issue by `workflow::design` label). 
-The [key-participants](../../product-development/how-we-work/product-development-flow/#key-participants) involved in Design phase are encouraged 
-to engage with the security review framework to determine whether the feature requires a security review. 
+The security review framework is designed to work in tandem with the [Product Development Flow](../../product-development/how-we-work/product-development-flow).
+The ideal trigger point for a security review of a feature is during the Design phase
+([Validation phase 3: Design](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design) indicated in
+issue by `workflow::design` label).
+The [key-participants](../../product-development/how-we-work/product-development-flow/#key-participants) involved in Design phase are encouraged
+to engage with the security review framework to determine whether the feature requires a security review.
 
 ### Example use-cases
 
 1. As a Product Designer, you want to make sure the design of the new feature has taken into consideration all the security best practices.
-2. As a Developer creating a potential design for implementing the new feature, you like to confirm whether it will lead to loss of 
+2. As a Developer creating a potential design for implementing the new feature, you like to confirm whether it will lead to loss of
 confidentiality and integrity of the customer data or have a negative impact on the availability of GitLab instance.
-3. As an Engineering manager reviewing the new design of a feature, you suspect a design choice might result in a security issue and would like to 
+3. As an Engineering manager reviewing the new design of a feature, you suspect a design choice might result in a security issue and would like to
 verify it with the security team.
-4. As an Product Manager, working on the a 
-[GTM Tier-0](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) feature, 
-you want to make sure the feature does not introduce any security risks to customers.   
+4. As an Product Manager, working on the a
+[GTM Tier-0](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) feature,
+you want to make sure the feature does not introduce any security risks to customers.
 
-How the security review framework fits into a product teams' workflows is visualized in the following 
+How the security review framework fits into a product teams' workflows is visualized in the following
 section.
 
 ## Overall Process flow
@@ -78,7 +78,7 @@ flowchart TD
 
 ## 1: Security Team Routing
 
-The first step is to determine which security team(s) should be engaged for the security review of the feature. This routing happens before the 
+The first step is to determine which security team(s) should be engaged for the security review of the feature. This routing happens before the
 detailed risk assessment to ensure teams only answer questions relevant to their domain.
 
 ### Initial Triage Questions
@@ -179,11 +179,11 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 1: Tier 2
 * 0: Tier 3
 
-**Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied 
-with the feature launch. Definitions can be found in 
+**Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied
+with the feature launch. Definitions can be found in
 [this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).
 
-**Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2/3"` and `~"bug::vulnerability"` labels can be used to search in 
+**Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2/3"` and `~"bug::vulnerability"` labels can be used to search in
 project's issue tracker to identify this.
 
 #### Infrastructure Security Risk Dimensions
@@ -224,8 +224,8 @@ project's issue tracker to identify this.
 * 1: Tier 2
 * 0: Tier 3
 
-**Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be 
-accompanied with the feature launch. Definitions can be found in 
+**Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be
+accompanied with the feature launch. Definitions can be found in
 [this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20).
 
 ### Risk Score Calculation
@@ -246,7 +246,7 @@ Each team categorizes risk based on their domain-specific score:
 * Score ≥ 15: Critical Risk
 * Score 12-14: High Risk
 * Score 8-11: Medium Risk
-* Score < 8: Low Risk 
+* Score < 8: Low Risk
 
 Security review process for each risk level is detailed in [Secure Design and Development Review Process](#secure-design-and-development-review-process) section.
 
@@ -255,7 +255,7 @@ Security review process for each risk level is detailed in [Secure Design and De
 * Score ≥ 15: Critical Risk
 * Score 12-14: High Risk
 * Score 8-11: Medium Risk
-* Score < 8: Low Risk 
+* Score < 8: Low Risk
 
 Security review process for each risk level is detailed in [Infrastructure Security Review Process](#infrastructure-security-review-process) section.
 
@@ -303,7 +303,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **SPA Security Review DRI:** SPA team. _This review is will be conducted on a best effort basis since the team has resource constraints._
 
 > [!WARNING]
-> The steps listed in the SDX Design review, SDX Code review, SDX Verify are subject to change based on the out come of https://gitlab.com/groups/gitlab-com/gl-security/product-security/appsec/-/epics/75. 
+> The steps listed in the SDX Design review, SDX Code review, SDX Verify are subject to change based on the out come of https://gitlab.com/groups/gitlab-com/gl-security/product-security/appsec/-/epics/75.
 
 #### Critical Risk Review
 
@@ -317,7 +317,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
 * **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
   * **DRI:** [SPA](/handbook/security/product-security/security-platforms-architecture/)
-  * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
+  * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided.
 * **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
   * **DRI:** [Data Security](/handbook/security/product-security/data-security/)
   * **Deliverable:** Data access controls, data infrastructure, data lifecycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
@@ -341,7 +341,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
   * **Deliverable:** SD&D will run Dynamic Analysis using [DAST tools](https://docs.gitlab.com/user/application_security/dast/)
 * **Penetration Testing**
   * **DRI:** SD&D
-  * **Deliverable:** SD&D will run a pen-testing and share identified issues. 
+  * **Deliverable:** SD&D will run a pen-testing and share identified issues.
 * **Check discovered issues**
   * **DRI:** SD&D
   * **Deliverable:** Check whether critical vulnerabilities identified in other reviews are remediated.
@@ -358,7 +358,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
 * **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
   * **DRI:** SPA
-  * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
+  * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided.
 * **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
   * **DRI:** Data Security
   * **Deliverable:** Data access controls, data infrastructure, data life cycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
@@ -375,24 +375,24 @@ When feature are flagged for SPA or Data Security review it will be indicated by
   * **DRI:** SD&D
   * **Deliverable:** SD&D will run Software composition analysis using [Dependency scanning](https://docs.gitlab.com/user/application_security/dependency_scanning/), [Container Scanning](https://docs.gitlab.com/user/application_security/container_scanning/) tools and [SAST](https://docs.gitlab.com/user/application_security/sast/) tools.
 
-##### SDX Verify Final Security review   
+##### SDX Verify Final Security review
 
 * **Dynamic Analysis**
   * **DRI:** SD&D
   * **Deliverable:** SD&D will run Dynamic Analysis using [DAST tools](https://docs.gitlab.com/user/application_security/dast/)
 * **Penetration Testing**
   * **DRI:** SD&D
-  * **Deliverable:** SD&D will run a pen-testing and share identified issues. 
+  * **Deliverable:** SD&D will run a pen-testing and share identified issues.
 * **Check discovered issues**
   * **DRI:** SD&D
   * **Deliverable:** Check whether critical vulnerabilities identified in other reviews are remediated.
 
 #### Medium Risk Review
 
-##### Security checklist completion 
+##### Security checklist completion
 
 * **DRI:** Product Team
-* **Deliverable:** 
+* **Deliverable:**
   * Check whether [Security Standards](/handbook/security/standards/) are met.
   * Check if [Secure Coding Guidelines](https://docs.gitlab.com/development/secure_coding_guidelines/) is followed.
 
@@ -444,7 +444,7 @@ The SLO will start from the date on which the planned milestone starts.
 
 ### Infrastructure Security Review Process
 
-Note: _The list of reviews mentioned in this section are examples and not comprehensive nor do they always apply._ 
+Note: _The list of reviews mentioned in this section are examples and not comprehensive nor do they always apply._
 
 * InfraSec Reviews DRI: InfraSec Team
 * Data Security Review DRI: Data Security team. _This review is will be conducted on a best effort basis since the team has resource constraints._
@@ -490,23 +490,23 @@ The Security Review Framework (SRF) is in a dry-run phase and has not been rolle
 
 ### Security Review Phase 1: Initial Triage
 
-1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label 
-`SecurityReview::Requested` to a feature issue or epic (`~"type::feature"`). 
-1. ProdSec automation will then add the initial triage questionnaire 
+1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label
+`SecurityReview::Requested` to a feature issue or epic (`~"type::feature"`).
+1. ProdSec automation will then add the initial triage questionnaire
 to this feature issue, ping the review initiator for completion, and add the label `initial-triage:pending-answers`. The [initial triage questionnaire](#initial-triage-questions)
-is a set of Yes/No questions to determine whether this feature needs a review from Secure Design and Development (SD&D, SPA) or InfraSec. 
+is a set of Yes/No questions to determine whether this feature needs a review from Secure Design and Development (SD&D, SPA) or InfraSec.
 1. Once the phase 1 questionnaire is completed, the review initiator removes the `initial-triage:pending-answers` label.
 
 ### Security Review Phase 2: Determine Risk Score
 
-1. The ProdSec automation will then run the Team Routing Logic to decide which teams need to perform the security review of the feature and add their 
-corresponding Risk Dimensions questionnaire to the feature issue. Review initiator is pinged  for completing the questions and the label 
+1. The ProdSec automation will then run the Team Routing Logic to decide which teams need to perform the security review of the feature and add their
+corresponding Risk Dimensions questionnaire to the feature issue. Review initiator is pinged  for completing the questions and the label
 `risk-dimension:pending-answers` is added to the issue as well.
-1. When the questionnaire is completed, the review initiator removes the `risk-dimension:pending-answers` label. 
-1. The ProdSec automation will then calculate the Risk Score, which determines the review type and recommended timeline. A Security Review request issue is then opened by ProdSec 
+1. When the questionnaire is completed, the review initiator removes the `risk-dimension:pending-answers` label.
+1. The ProdSec automation will then calculate the Risk Score, which determines the review type and recommended timeline. A Security Review request issue is then opened by ProdSec
 automation in the ProdSec ingestion queue.
 
-The Security Review request issue in the ProdSec ingestion queue will contain the following details and the ProdSec ingestion triage process can 
+The Security Review request issue in the ProdSec ingestion queue will contain the following details and the ProdSec ingestion triage process can
 redirect the request to the team members.
 
 1. Initial triage questionnaire and its answers

@@ -7,7 +7,7 @@ description: "This Hands-On Guide walks you through the process of enabling and 
 
 ## Task A. Create a Project
 
-For this section of the course, we will use a template with prepopulated code to allow us to test out our security scanners. 
+For this section of the course, we will use a template with prepopulated code to allow us to test out our security scanners.
 
 1. Select the **New project** button.
 
@@ -92,9 +92,9 @@ For this section of the course, we will use a template with prepopulated code to
 
 > One of the main goals of security scanning is to prevent insecure code from making it into a repository. You can use the merge request vulnerability report to see all of the vulnerabilities that were detected in a single merge request. Note that this report will only show vulnerabilities that are newly introduced in the current merge request. If a vulnerability already exists in the repository, it will not show here, but will show in the project level vulnerability report.
 
-1. After the pipeline completes, refresh the merge request screen. 
+1. After the pipeline completes, refresh the merge request screen.
 
-1. You should now see a message stating **Security Scanning detected 15 new potential vulnerabilities**. 
+1. You should now see a message stating **Security Scanning detected 15 new potential vulnerabilities**.
 
 1. Select **View all pipeline findings**.
 
@@ -210,7 +210,7 @@ The Secret Detection job belongs to the **test** stage by default. Since your `.
 
 1. Select one of the **Improper neutralization of special elements used in an SQL command ('SQL Injection')** vulnerability. You will see two tabs here, **Details** and **Code flow**. The **Details** tab shows general details about the vulnerability. The **Code flow** tab is a special feature provided by the advanced SAST scanner. This shows how your vulnerability is reached in your code.
 
-1. Review these different results. In the next lab, we will discuss how to triage and resolve these vulnerabilities. 
+1. Review these different results. In the next lab, we will discuss how to triage and resolve these vulnerabilities.
 
 ## Lab Guide Complete
 

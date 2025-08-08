@@ -21,7 +21,7 @@ When it comes to model training, inference, and deployment, there are trade-offs
   - Log, view, and retrieve experiments in your preferred experiment tracker
   - Upload and download model artifacts from your model registry
   - Automatically report model metrics and performance in the merge request for review by others.
-  - Notebooks automatically run when modified 
+  - Notebooks automatically run when modified
     - Manual overrides: In the commit message, use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
     - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
   - Allow training and inference CI pipelines to run at set dates and times using [Scheduled pipelines](https://docs.gitlab.com/ee/ci/pipelines/schedules.html)
@@ -56,7 +56,7 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 - **inference_config.yaml**: Configuration for inference notebook
 - **notebooks/training_example.ipynb**: training notebook used for this example
 - **notebooks/inference_example.ipynb**: inference code notebook used for this example
-- **xgb_model.json**: The saved model from training that will be used for inference 
+- **xgb_model.json**: The saved model from training that will be used for inference
 
 ### CI/CD Pipeline Stages
 
@@ -140,10 +140,10 @@ Let's take a detailed look at the repository (**Code -> Repository**):
    - **Project Access Token**: Create a project access token (**Settings -> Access Tokens**) named `REPO_TOKEN` with `Developer` role and scopes: `api, read_api, read_repository, write_repository`.
    - **Experiment Tracker** (optional but recommended): Set up `MLFLOW_TRACKING_URI` and `MLFLOW_TRACKING_TOKEN` CI/CD variables following the [MLflow Client Compatibility Instructions](https://docs.gitlab.com/ee/user/project/ml/experiment_tracking/mlflow_client.html).
    - ***Note:*** De-select the "Protect Variable" flag to enable experiment tracking on unprotected branches. Tick "Mask variable" to prevent the value from showing in the logs. ![Create CI Variables](/images/enterprise-data/platform/ci-for-ds-pipelines/create_ci_variables.png)
-   
+
 3. **Training Your Model**:
    - Create a new branch
-   - Modify your training notebook (e.g., `notebooks/training_example.ipynb`) 
+   - Modify your training notebook (e.g., `notebooks/training_example.ipynb`)
    - Commit your changes - **the pipeline runs automatically!**
    - Create a merge request to see the training pipeline execute
      - Click on “Pipelines” and you should see the training pipeline running. Click into the any of the jobs to see more information.
@@ -165,11 +165,11 @@ Let's take a detailed look at the repository (**Code -> Repository**):
    - **build-container**: Same smart container building as training pipeline
    - **detect-notebooks**: Identifies inference notebooks to run
 2. **Execute**
-   - **execute-notebook**: ***(Merge Requests Only)*** Runs inference notebooks 
+   - **execute-notebook**: ***(Merge Requests Only)*** Runs inference notebooks
    - **execute-scheduled**: **((Scheduled Pipelines Only)*** Runs inference notebooks
 3. **Notify** (Optional)
    - **publish-metrics-comment**: ***(Merge Requests Only)*** Writes model performance metrics as a comment on the merge request
-   - **write-to-wiki**: ***(Merge Requests Only)*** Writes model performance metrics and job details to the project wiki 
+   - **write-to-wiki**: ***(Merge Requests Only)*** Writes model performance metrics and job details to the project wiki
 4. **Deploy** (Optional)
    - **auto-release**: Automatically triggers deployment when production tags are created
 5. **Test** (optional)
@@ -181,7 +181,7 @@ The inference setup is nearly identical to training, with a few key differences:
 
 - **notebooks/inference_example.ipynb**: Contains the inference logic
 - **inference_config.yaml**: Configuration specific to inference, including model file paths and field mappings
-- **xgb_model.json**: The saved model from training that will be used for inference 
+- **xgb_model.json**: The saved model from training that will be used for inference
 - **Scheduled execution**: Production inference notebooks can be scheduled to run automatically
 
 ### Inference and Deployment Step-by-Step Instructions

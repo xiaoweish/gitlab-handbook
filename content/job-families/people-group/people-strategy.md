@@ -5,7 +5,7 @@ title: "People Strategy Program Management"
 
 ## People Strategy Program Management
 
-### Principal Program Manager, People Strategy 
+### Principal Program Manager, People Strategy
 
 The Principal Program Manager, People Strategy reports into the Senior Director, People Strategy and Engagement.
 
@@ -31,7 +31,7 @@ The Principal Program Manager, People Strategy is [grade 9](/handbook/total-rewa
 - Experience working with People Business Partners and senior leaders in a business facing role to solve compensation challenges
 - Experience leading presentations to senior leaders teams and company-wide audiences
 - Tested ability to drive programs to completion amidst ambiguity and dynamic environment factors
-- Ability to leverage AI tools to drive efficiency in their work 
+- Ability to leverage AI tools to drive efficiency in their work
 - A shared interest in our values, and working in accordance with those values
 - Ability to use GitLab
 - Excellent verbal and written communication skills

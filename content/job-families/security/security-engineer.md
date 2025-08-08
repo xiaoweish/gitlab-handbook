@@ -416,7 +416,7 @@ Nice to have
 - Expertise in emerging technology, like AI
 - Understanding of security certifications, frameworks, and standards, like FedRAMP, ISO 27001, SOC 2, PCI-DSS, etc.
 
-### Product Security Risk & Metrics 
+### Product Security Risk & Metrics
 
 A Product Security Risk & Metrics Engineer combines specialized focus on product security risk and metrics engineering. This position develops specialized Key Risk Indicators (KRIs), designs data collection systems, and creates visualizations that demonstrate security posture improvements, measure Product Security teams' strategic and operational effectiveness, and drive data-informed security decisions. This engineer also manages the Product Security Risk Register and drives cross-functional alignment among Security, Engineering, and Product stakeholders to ensure buy-in and commitment to risk reduction initiatives.
 
@@ -439,10 +439,10 @@ Requirements:
 
 - 5+ years of experience in product security, DevSecOps, security risk management, data analytics, or related technical roles
 - Demonstrated understanding of secure development practices and product security risks
-- Proven experience developing and implementing security metrics, KRIs, and risk dashboards that drive organizational outcomes 
+- Proven experience developing and implementing security metrics, KRIs, and risk dashboards that drive organizational outcomes
 - Proven ability to translate complex security concepts into actionable data and visualizations
 - Proficiency with data visualization and analysis tools (e.g., Tableau, Power BI, or similar)
-- Proficiency in designing workflows and scalable labeling systems in development ticketing systems like GitLab, Jira, Asana, etc. 
+- Proficiency in designing workflows and scalable labeling systems in development ticketing systems like GitLab, Jira, Asana, etc.
 - Strong analytical skills with ability to collect, organize, and derive insights from complex data sets
 - Proven ability to manage cross-functional stakeholders, drive consensus, and navigate competing priorities
 - Excellent written and verbal communication skills with the ability to present complex data in accessible formats

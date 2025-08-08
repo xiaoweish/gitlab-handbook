@@ -39,8 +39,8 @@ We have a Google group `browser-extensions@gitlab.com` where all members of this
 
 To request access to the Chrome Web Store publisher account:
 
-1. Using your GitLab Google account, [register a developer account](https://developer.chrome.com/docs/webstore/register) and pay a $5 USD registration fee. 
-   - ⚠️ **Do not complete the [trader verification](https://developer.chrome.com/docs/webstore/program-policies/trader-disclosure) form** during the registration process if prompted. 
+1. Using your GitLab Google account, [register a developer account](https://developer.chrome.com/docs/webstore/register) and pay a $5 USD registration fee.
+   - ⚠️ **Do not complete the [trader verification](https://developer.chrome.com/docs/webstore/program-policies/trader-disclosure) form** during the registration process if prompted.
 1. Contact Anton Smith (`@anton` in Slack) and request access to the shared "GitLab Inc" publisher account.
 
 Do note that an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) is not required.

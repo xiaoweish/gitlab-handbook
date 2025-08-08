@@ -102,7 +102,7 @@ Always aim for high test coverage! When in doubt, test your code thoroughly!
 
 Whenever you need to use version numbers, you should strive to use semantic versioning, which is in the format of `MAJOR.MINOR.PATCH`. When increasing the version number, you should use the following to determine which number to increase:
 
-- Increase the `MAJOR` if you do a sizable refactor 
+- Increase the `MAJOR` if you do a sizable refactor
 - Increase the `MINOR` if you add or remove functionality
 - Increase the `PATCH` if you are making small changes (wording changes, bug fixes, etc.)
 
@@ -127,7 +127,7 @@ If you are working with something only allowed two numeric values (such as `1.01
 
 Thus, when increasing the version number, you should use the following to determine which number to increase:
 
-- Increase the `xx` if you do a sizable refactor 
+- Increase the `xx` if you do a sizable refactor
 - Increase the `yy` if you add or remove functionality, or if you are making small changes (wording changes, bug fixes, etc.)
 
 To help you, here are some examples:

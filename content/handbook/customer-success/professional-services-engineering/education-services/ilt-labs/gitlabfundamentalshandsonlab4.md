@@ -23,7 +23,7 @@ In the last lab, you created a new branch called **test-commit**. In this sectio
 
 1. Check the box **Mark as draft**. This will mark the Merge Request as a draft, and prevent it from being merged until the Draft status is removed.
 
-1. In **Description**, enter any description you would like. 
+1. In **Description**, enter any description you would like.
 
 1. In **Assignees**, select **Assign to me**.
 
@@ -47,7 +47,7 @@ Return to the **Overview** tab. In this tab, there are a few important details t
 
 1. In the right sidebar, you will see details about your merge request. The merge request is currently assigned to you, meaning you are the one currently working on the merge request contents.
 
-* The **Reviewers** section shows any reviewers that have been assigned to a merge request. Currently this is empty, since approval is optional. 
+* The **Reviewers** section shows any reviewers that have been assigned to a merge request. Currently this is empty, since approval is optional.
 
 * **Labels** allows you to add organizational labels to a merge request to keep track of it in context of other related work.
 
@@ -55,7 +55,7 @@ Return to the **Overview** tab. In this tab, there are a few important details t
 
 * **Time Tracking** lets you track time against a merge request.
 
-* **Participants** shows everyone who has commented or committed for a merge request. 
+* **Participants** shows everyone who has commented or committed for a merge request.
 
 In the center of the screen, you will see a message stating **Merge blocked**. In this section, you can see any issues preventing your code from being merged into main. Anything from failed pipelines to security scan results can block a merge request, depending on your configuration. Currently, the reason to request is blocked is stated below: "Merge request must not be a draft". Let's fix this issue.
 
@@ -63,7 +63,7 @@ In the center of the screen, you will see a message stating **Merge blocked**. I
 
 1. Select **Merge**.
 
-1. Once the merge completes, in the left sidebar, select **Code > Repository**. 
+1. Once the merge completes, in the left sidebar, select **Code > Repository**.
 
 You will now see your new file in the **main** branch of your code repository.
 

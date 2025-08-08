@@ -441,7 +441,7 @@ To apply for Adoption Leave:
 New right to neonatal care leave and pay beginning April 6, 2025.
 
 **Neonatal Care Leave (NCL)** will apply to parents of babies who are admitted into neonatal care up to 28 days old and who have a continuous stay in hospital of 7 full days or longer. These measures will allow eligible parents to take up to 12 weeks of leave (and, if eligible, pay) on top of any other leave they may be entitled to, including maternity and paternity leave. The leave must be taken within 68 weeks of your baby's birth. Neonatal Care Leave is a day-one right.
- 
+
 There are two tiers of Neonatal Care Leave:
 **Tier 1:** Available when the child is in neo-natal care, and the first week after their release. The leave must be taken in 7 continuous day blocks. Overlap with a pre-booked parental leave, the SNCL can be paused to allow the other parental leave to be taken. Team members must provide notice to their employer as soon as reasonably practicable.
 
@@ -450,7 +450,7 @@ There are two tiers of Neonatal Care Leave:
 **Neonatal Care Pay (NCP)** is available to eligible employed parents who will be able to claim up to 12 weeks of NCP.
 To be eligible, team members must:
 
-- Have at least 26 weeks of continuous service with their employer and, 
+- Have at least 26 weeks of continuous service with their employer and,
 - Meet the minimum earnings threshold  (Your average gross weekly earnings must be at least equal to the lower earnings limit, for April 2024-25, this is £123 per week.)
 
 Eligible team members will receive the lower of:

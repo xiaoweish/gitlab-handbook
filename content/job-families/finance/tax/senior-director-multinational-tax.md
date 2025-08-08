@@ -4,7 +4,7 @@ title: "Senior Director of Multinational Tax"
 
 ## Senior Director of Multinational Tax
 
-The Senior Director of Multinational Tax reports to the VP Tax. 
+The Senior Director of Multinational Tax reports to the VP Tax.
 
 ## The Senior Director of Multinational Tax Job Grade
 

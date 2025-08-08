@@ -50,7 +50,7 @@ Participation in Elevate Prep requires:
 1. Active interest in developing leadership skills
 1. Ability to commit to all four sessions
 
-During our Open enrollment sessions, team members must meet with their managers to confirm support in joining the next ElevatePrep cohort. This helps ensure participants have the support needed to fully engage in the program. Managers and People Business Partners can also nominate participants to join an ElevatePrep cohort.   
+During our Open enrollment sessions, team members must meet with their managers to confirm support in joining the next ElevatePrep cohort. This helps ensure participants have the support needed to fully engage in the program. Managers and People Business Partners can also nominate participants to join an ElevatePrep cohort.
 
 ## Making up missed sessions
 
@@ -81,7 +81,7 @@ Program scheduling is based on organizational needs and demand. Details about up
 
 ### How do I express interest in participating?
 
-ElevatePrep is an Open Enrollment program, meaning anyone can sign up for future cohorts, however your participation requires Manager support. We recommend speaking with your manager about your interest in the program. Once you receive their support, you can then register via the registration form. 
+ElevatePrep is an Open Enrollment program, meaning anyone can sign up for future cohorts, however your participation requires Manager support. We recommend speaking with your manager about your interest in the program. Once you receive their support, you can then register via the registration form.
 
 ### What if I miss a session?
 

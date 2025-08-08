@@ -10,7 +10,7 @@ The OCTO is led by the CTO Chief-of-staff and is composed of the CTO org partner
 
 ## Engineering All-Hands
 
-The Engineering All-Hands meeting takes place approximately twice per quarter (except when we align with the shared Product & Engineering All-Hands). The meetings are scheduled mid and end of each quarter, with time slots that accommodate both EMEA/AMER and APAC/AMER-friendly time zones. Twice per year, we schedule an alternative EMEA/APAC and AMER-friendly time slots to better support global team participation. 
+The Engineering All-Hands meeting takes place approximately twice per quarter (except when we align with the shared Product & Engineering All-Hands). The meetings are scheduled mid and end of each quarter, with time slots that accommodate both EMEA/AMER and APAC/AMER-friendly time zones. Twice per year, we schedule an alternative EMEA/APAC and AMER-friendly time slots to better support global team participation.
 
 The purpose is to share org updates, stay connected, and receive feedback.
 

@@ -158,7 +158,7 @@ Screenshots will be provided for all deployments - both metadata and non-metadat
 
 ### Destructive Changes to Salesforce Fields Configration
 
-Destructive field changes, as in removal of fields, require being raised via a Systems Issue. 
+Destructive field changes, as in removal of fields, require being raised via a Systems Issue.
 
 - The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
 - The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.

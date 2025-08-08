@@ -2,7 +2,7 @@
 title: "Multinational Senior Tax Manager"
 ---
 
-## Multinational Senior Tax Manager 
+## Multinational Senior Tax Manager
 
 The Multinational Tax Senior Manager reports to the Sr. Director, Multinational Tax.
 

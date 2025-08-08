@@ -9,7 +9,7 @@ description: "Beefree email builder"
 
 Beefree is primarily used by the Lifecycle Marketing team. We have limited seats, but we do assign to team members that need to build specialized emails.
 
-To request access, complete a request in Lumos. If your access is approved, you will receive an email inviting you to our Beefree organization. 
+To request access, complete a request in Lumos. If your access is approved, you will receive an email inviting you to our Beefree organization.
 
 To login: Click on the Beefree tile in Okta, then select the "SSO" option on the login screen.
 

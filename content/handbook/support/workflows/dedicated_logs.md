@@ -133,7 +133,7 @@ Gitaly related fields:
 - `grpc.request.repoPath:`  Project hash id path.
 - `grpc.request.repoStorage:` Which Gitaly storage houses the repo
 - `grpc.method:` The name of the gRPC method
-- `grpc.request.fullMethod:` The fully qualified name gRPC method, includes the service and method name 
+- `grpc.request.fullMethod:` The fully qualified name gRPC method, includes the service and method name
 
 SAML related fields:
 
@@ -189,10 +189,10 @@ To find all logs where the HTTP response status code is in the [4xx client error
 
 It can be useful to temporarily disable a filter to change the view of logs.
 
-To temporarily disable a filter, click the text of the filter to get a menu of options, and select `Temporarily disable.` 
+To temporarily disable a filter, click the text of the filter to get a menu of options, and select `Temporarily disable.`
 ![Filter menu showing Temporarily disable option](/images/support/workflows/assets/dedicated_logs_temp_disable_filter.png "Temporarily diasble")
 
-To re-enable a filter, click the text of the filter and select `Re-enable.` 
+To re-enable a filter, click the text of the filter and select `Re-enable.`
 ![Filter menu showing Re-enable option](/images/support/workflows/assets/dedicated_logs_re-enable_filter.png "Re-enable")
 
 ### Examples

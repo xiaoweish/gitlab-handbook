@@ -2,7 +2,7 @@
 title: "Indirect Tax Senior Manager"
 ---
 
-## Indirect Tax Senior Manager 
+## Indirect Tax Senior Manager
 
 The Indirect Tax Senior Manager reports to the Sr. Director, Multinational Tax.
 

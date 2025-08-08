@@ -91,9 +91,9 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 1. Select your most recent pipeline. You should now see a job titled `dependency-scanning`. Once this pipeline completes, you will be able to view the results of the security scan:
 
-1. In the left sidebar, select **Secure > Vulnerability report**. 
+1. In the left sidebar, select **Secure > Vulnerability report**.
 
-1. In the **Vulnerability report**, filter for the Dependency Scanning tool by clicking on the search bar, clicking **Report Type** and then clicking **Dependency Scanning**. 
+1. In the **Vulnerability report**, filter for the Dependency Scanning tool by clicking on the search bar, clicking **Report Type** and then clicking **Dependency Scanning**.
 
 1. Click on each vulnerability to review the findings. In the results, you will see various vulnerabilities in our version of the requests library. Let's fix these issues in our `requirements.txt` file.
 
@@ -110,7 +110,7 @@ Now that you have dependencies added to your project, you want to ensure that th
     ...
     ```
 
-1. Commit these changes and verify that the vulnerability is no longer detected. 
+1. Commit these changes and verify that the vulnerability is no longer detected.
 
 1. In addition to scanning for vulnerabilities, dependency scanning also provides a list of dependencies for your project. To view this, in the left sidebar, select **Secure > Dependency list**.
 
@@ -120,7 +120,7 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 To add infrastructure as code scanning to your project:
 
-1. Open your `.gitlab-ci.yml` file. 
+1. Open your `.gitlab-ci.yml` file.
 
 1. Select **Edit > Edit in pipeline editor**.
 

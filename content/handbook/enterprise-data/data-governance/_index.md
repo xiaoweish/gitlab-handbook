@@ -3,7 +3,7 @@ title: "Data Governance"
 description: "GitLab's Data Governance and Quality Team "
 ---
 
-## Team Identity 
+## Team Identity
 
 The **vision** of the data governance program is to build a robust data governance and data quality program that ensures our organization leverages data as a strategic asset with the highest standards of integrity, reliability, and secure accessibility which are enabled through robust policies, advanced technologies and a culture of collaboration.
 
@@ -45,7 +45,7 @@ The **mission** of the data governance program is to build data governance and d
 ## Working With Us
 
 - #data-governance-quality
-- #data-team 
+- #data-team
 
 ## How We Work
 

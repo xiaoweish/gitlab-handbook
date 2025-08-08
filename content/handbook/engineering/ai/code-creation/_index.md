@@ -8,7 +8,7 @@ description: The Code Creation Group is responsible for all product categories t
 Features/capabilities Code Creation owns today:
 
 - Code suggestions: completion + generation
-- Code-related slash commands: `/explain`, `/refactor`, `/tests`, `/fix` 
+- Code-related slash commands: `/explain`, `/refactor`, `/tests`, `/fix`
 - Repository X-Ray
 - Code suggestions context (e.g. open tabs) - partnered with [Editor Extensions Group](/handbook/engineering/ai/editor-extensions/)
 
@@ -16,7 +16,7 @@ Code Creation is also responsible for evaluations for each of these features whi
 
 - Creating datasets in LangSmith and registering them in the [Datasets repository](https://gitlab.com/gitlab-org/modelops/ai-model-validation-and-research/ai-evaluation/datasets/-/blob/main/doc/guidelines/register_dataset.md#registration-process)
 - Creating evaluators in [Centralized Evaluation Framework](https://gitlab.com/gitlab-org/modelops/ai-model-validation-and-research/ai-evaluation/prompt-library)
-- Running evaluations 
+- Running evaluations
 
 ## About Code Suggestions
 

@@ -184,14 +184,14 @@ Items to keep in mind when updating our All Jobs page:
 
 #### Removing a page in Contentful
 
-Due to the way pages are generated, there are a few steps that need to be preformed in a certain order to unpublish a page. This should be done by a Digital Experience engineer. 
+Due to the way pages are generated, there are a few steps that need to be preformed in a certain order to unpublish a page. This should be done by a Digital Experience engineer.
 
-1. In Contentful: Remove any text in the `description` field 
+1. In Contentful: Remove any text in the `description` field
    - Don't forget to remove all locales' descriptions, too
    - It's ok that this is a required field - you don't need to publish your changes, just leave them in their `changed` state
 1. Turn off the webhook in Contentful
    - Note: Since making your changes in the step above, `draft` content will break for other people, so try to do this in one go.
-1. Open an MR in buyer experience with your changes 
+1. Open an MR in buyer experience with your changes
    - Delete the file/references to your page
    - *Use Preview API in your MR!*
 1. Once that build passes in your MR:

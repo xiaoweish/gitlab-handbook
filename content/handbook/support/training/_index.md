@@ -151,7 +151,7 @@ The table below shows the expected progression for Ticket Assignment over the fi
 | 5 | 3-5 SM/SaaS/Dedicated OR 15-20 SaaS Account | 5-6 SM/SaaS/Dedicated | Start shadow shift |
 | 6 | 3-5 SM/SaaS/Dedicated OR 15-20 SaaS Account | 5-6 SM/SaaS/Dedicated | Continue shadow shifts and target readiness for CEOC duty around months 7–8, in alignment with your manager. If additional time is needed to ensure confidence and capability in providing CEOC-level support, a later start can be agreed upon.  |
 
-In addition please complete all required onboarding modules by month 3 and participate in 4-5 pairing sessions per week to accelerate your learning and knowledge sharing. 
+In addition please complete all required onboarding modules by month 3 and participate in 4-5 pairing sessions per week to accelerate your learning and knowledge sharing.
 
 ---
 

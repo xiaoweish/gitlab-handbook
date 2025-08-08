@@ -76,7 +76,7 @@ include:
 
 1. Ensure that your **Branch** is set to `initial-code`. Select **Commit changes**.
 
-1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**. 
+1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**.
 
 1. Select the most recent pipeline.
 

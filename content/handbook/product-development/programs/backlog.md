@@ -7,16 +7,16 @@ description: "Policy for triaging backlog issues in GitLab projects"
 Last Updated: 2025-07-21
 {{< /note >}}
 
-GitLab has a strong history of collaborating with our community through community contributions, and we continue to advocate that everyone can contribute to GitLab. These community contributions have helped strengthen the GitLab platform over the years, and as GitLab has grown, we have seen a corresponding growth in community participation via GitLab issues. 
+GitLab has a strong history of collaborating with our community through community contributions, and we continue to advocate that everyone can contribute to GitLab. These community contributions have helped strengthen the GitLab platform over the years, and as GitLab has grown, we have seen a corresponding growth in community participation via GitLab issues.
 
-In light of this growing issue backlog, GitLab has launched the Healthy Backlog Initiative to refine our approach to managing contributed issues. The specific objectives of this initiative are to ensure: 
+In light of this growing issue backlog, GitLab has launched the Healthy Backlog Initiative to refine our approach to managing contributed issues. The specific objectives of this initiative are to ensure:
 
 - Issues with ongoing community engagement, recent activity, or a clear strategic alignment will remain open.
 - Issues that are no longer relevant, lack community interest, or no longer fit our current product direction will be closed.
 
 This focus will lead to increased innovation, better expectation setting, and faster development and delivery cycles of community-contributed capabilities. In support of this, our Product and Engineering teams will continue to conduct weekly assessments of the issues in the backlog to ensure we prioritize issues that align with our product strategy and roadmap.
 
-**_Note:_** If the community believes a closed issue does align with GitLab’s product strategy and roadmap, or community members are actively contributing to the request, the recommendation is to comment on the issue with updated context and details. GitLab is committed to reviewing these updated issues as part of our regular assessment efforts. 
+**_Note:_** If the community believes a closed issue does align with GitLab’s product strategy and roadmap, or community members are actively contributing to the request, the recommendation is to comment on the issue with updated context and details. GitLab is committed to reviewing these updated issues as part of our regular assessment efforts.
 
 ### How does this change benefit the community?
 
@@ -36,7 +36,7 @@ The [single source of truth (SSOT)](/handbook/values/#single-source-of-truth) fo
 
 ### Looking forward
 
-GitLab's Healthy Backlog Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. 
+GitLab's Healthy Backlog Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform.
 
 Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. The Healthy Backlog Initiative is one of the ways we collaborate with our community and customers to develop features and improvements that matter most and have the greatest impact on our user base.
 
@@ -62,7 +62,7 @@ To share feedback on this project, please add your comments on the following [pu
    - Your feedback continues to help inform our long-term planning and enables GitLab Team Members to understand the wider community's needs.
 1. **How will cleaning up old product issues help improve GitLab for the community?**
    - GitLab Team Members have issues in the backlog that haven't been addressed in years, but haven't been closed. By clearing the backlog, GitLab Team Members aim to:
-     - Gain a better understanding of what is most important to our community of users 
+     - Gain a better understanding of what is most important to our community of users
      - Focus GitLab Team Member resources on the highest value contributions
      - Reduce triage time so new feedback gets faster attention from GitLab Team Members
      - Create more opportunities for community contributions on active issues that align with GitLab's product strategy

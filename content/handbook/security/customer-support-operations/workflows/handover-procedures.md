@@ -54,6 +54,6 @@ The following format is suggested:
 ### After Handover
 
 1. Transition Period
-   
+
    - Outgoing team remains available after handover for any questions
    - Ensure incoming team acknowledges receipt of all critical information by looking for an emoji reaction

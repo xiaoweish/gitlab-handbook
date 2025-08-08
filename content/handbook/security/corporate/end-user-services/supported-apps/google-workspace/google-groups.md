@@ -43,7 +43,7 @@ Group owners have full control over the group. They can freely add and remove me
 <div class="w3-panel w3-yellow">
   <h3>Important!</h3>
   <p>We generally do not assign owner access to avoid groups getting accidentally deleted without approval.</p>
-</div> 
+</div>
 
 #### Group Managers
 
@@ -141,10 +141,10 @@ You have the following options for adding new members
 - Anyone in the organization can ask
   - Any requests requires group manager approval
 - Anyone in the organization can join
-  - No approval required 
+  - No approval required
   - This should only be used for public mailing lists
 - Only invited users
-  - This is our default option 
+  - This is our default option
   - New members need to be explicitly invited into the group
 
 ## Additional Support

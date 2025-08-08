@@ -99,11 +99,11 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 
 This section lists shorter versions of product tours with fewer steps (typically under 15 steps), useful for demo booths at events and when you need to show a quick demonstration.
 
-| Title | Area | Last updated | DRI | # of Steps | 
+| Title | Area | Last updated | DRI | # of Steps |
 |-------|------|--------------|-----|------------|
 | [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short) |  DevSecOps Platform | 2024-09-22 | @iganbaruch | 13 |
 | [Compliance Frameworks](https://gitlab.navattic.com/compliance-short) |  DevSecOps Platform | 2025-01-27 | @iganbaruch | 9 |
-| [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short) | GitLab Duo | 2024-02-24 | @iganbaruch | 5 | 
+| [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short) | GitLab Duo | 2024-02-24 | @iganbaruch | 5 |
 
 #### Internal Product tours
 
@@ -120,7 +120,7 @@ While the [product tours](#product-tours) provide guided walkthroughs with navig
 
 Please search for the "[product name] tour - navigation guide" (ex: Advanced SAST tour - navigation guide) in Google Drive to find the step by step instructions to navigate through these tours.
 
-### Videos 
+### Videos
 
 #### YouTube playlists
 
@@ -140,7 +140,7 @@ GitLab Unfiltered YouTube channel:
 
 #### Upload Videos to GitLab Unfiltered channel
 
-Starting from July 2025, team members are encouraged to upload videos to `GitLab Unfiltered` using [GitLab Vidoe Scanner](https://internal.gitlab.com/handbook/security/product_security/token-leaks/video_scanner/), which is an internal service to help team members mitigate token leak risks in videos published to the GitLab Unfiltered Channel. 
+Starting from July 2025, team members are encouraged to upload videos to `GitLab Unfiltered` using [GitLab Vidoe Scanner](https://internal.gitlab.com/handbook/security/product_security/token-leaks/video_scanner/), which is an internal service to help team members mitigate token leak risks in videos published to the GitLab Unfiltered Channel.
 
 #### Vimeo folder
 
@@ -191,34 +191,34 @@ Source code, demo projects, workshops, tutorials, research, etc. are documented 
 For your screen recording:
 
 1. We recommend Quicktime or OBS.
-1. Set window size to an aspect ratio of 16x9. Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings. 
+1. Set window size to an aspect ratio of 16x9. Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
 1. If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
 1. If you're connected to a 4K monitor, it may be easier to capture from your laptop.
-1. Be overly generous with zoom in your IDE so that our viewers can clearly see what is happening on screen. Zoom (`cmd` + `+`) once or twice more than you think you need to. 
+1. Be overly generous with zoom in your IDE so that our viewers can clearly see what is happening on screen. Zoom (`cmd` + `+`) once or twice more than you think you need to.
 1. You can simplify view by hiding unnecessary icons that are nested in top and bottom bars or using Zen mode, `cmd`+`k`+`z`
 1. Additional guidance can be found in the internal handbook: [dev environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments)
 
-#### Recording with OBS 
+#### Recording with OBS
 
-In many cases, OBS will allow greater control and flexibility for screen recordings. 
+In many cases, OBS will allow greater control and flexibility for screen recordings.
 
-Here are some tips to keep in mind: 
+Here are some tips to keep in mind:
 
-- Scene - a scene is a collection of sources that you will record simultaneously. 
-- Sources - sources can be audio, screen recordings, webcams, etc. 
-  - To add a source, click the `+` icon. These are the three most common sources you will use: 
-    - macOS Screen Capture: screen recordings 
+- Scene - a scene is a collection of sources that you will record simultaneously.
+- Sources - sources can be audio, screen recordings, webcams, etc.
+  - To add a source, click the `+` icon. These are the three most common sources you will use:
+    - macOS Screen Capture: screen recordings
     - Audio Input Capture: optional, when direct voice recording is needed
     - Video Capture Input: optional with speaker/webcam in the recording
-  - To record your Macbook screen, use `macOS Screen Capture`, give the source a name, and right-click to edit the Source properties. 
-  - Properties - these are elements of the Source you can modify. You can choose between different screens (laptop vs monitor) as well as whether to capture the whole screen, a window, or a specific application. 
-- Preferences - preferences control how your Scene gets recorded. We recommend the following preferences: 
+  - To record your Macbook screen, use `macOS Screen Capture`, give the source a name, and right-click to edit the Source properties.
+  - Properties - these are elements of the Source you can modify. You can choose between different screens (laptop vs monitor) as well as whether to capture the whole screen, a window, or a specific application.
+- Preferences - preferences control how your Scene gets recorded. We recommend the following preferences:
   - OBS > Preferences > Video
     - Base (Canvas) Resolution 1920x1080, Aspect ratio 16:9
     - Output (Scaled) Resolution 1920x1080, Aspect ratio 16:9
   - OBS > Preferences > Output > Dropdown: Advanced.
-    - OBS > Preferences > Advanced: Enable "Recording > Automatically remux to mp4" (this is important for Adobe Premiere Pro which cannot import mkv containers) 
-- Search for `obs-setup.mp4` for a video tutorial showing how to setup OBS 
+    - OBS > Preferences > Advanced: Enable "Recording > Automatically remux to mp4" (this is important for Adobe Premiere Pro which cannot import mkv containers)
+- Search for `obs-setup.mp4` for a video tutorial showing how to setup OBS
 
 ### Product Tours
 

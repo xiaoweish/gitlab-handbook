@@ -76,7 +76,7 @@ It may be helpful to see how other naming projects at GitLab have come to life. 
   - [Brainstorm doc](https://docs.google.com/document/d/1vto7xPOHwvQjIb166nyoa5qTp10zgioCugF52kW4OpY/edit?usp=sharing)
   - [Recommendation](https://docs.google.com/document/d/1zCmxSZiLWwFXJ7mtMICyFCqRY13qNyoIEzXyKEq6aE4/edit?usp=sharing)
 
-### Naming tips and tricks 
+### Naming tips and tricks
 
 As you’re brainstorming and creating a naming recommendation, consider these tips and strategies:
 

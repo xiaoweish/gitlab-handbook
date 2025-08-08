@@ -239,7 +239,7 @@ The SMB Renewals Team will soft launch on May 5th, 2025. Every SMB Renewal oppor
 
 **Overview**
 
-The New Logo Team is a specialized sales team within GitLab's High Velocity Sales & New Logo organization focused on closing first-order deals in MM & ENT accounts. 
+The New Logo Team is a specialized sales team within GitLab's High Velocity Sales & New Logo organization focused on closing first-order deals in MM & ENT accounts.
 
 **Team Structure**
 
@@ -279,7 +279,7 @@ We use a tiered approach to focus efforts efficiently:
 
 #### New Logo AE Time Allocation
 
-Recommended Time Split: 
+Recommended Time Split:
 
 - **40% Prospecting**: Account strategy & planning and direct outreach
 - **30% Deal Advancement**: Moving opportunities through pipeline
