@@ -135,10 +135,15 @@ The following types of context are particularly valuable to the Support team:
 - Any recent relationship developments (positive or negative) that might influence their support experience
 - Context about their overall satisfaction level or any concerns they've expressed
 
+**Relevant Architecture/Environment Details**
+- Any relevant details about the customer's specific setup, such as a highly customized CI/CD pipeline or a non-standard deployments.
+
+
 ### How to add context
 
 When adding context to support tickets, keep notes:
 
+- **As an internal note** - This ensures context is visible to the GitLab team but not the customer
 - **Concise but informative** - A few sentences are usually sufficient
 - **Professional and objective** - Focus on facts rather than subjective interpretations
 - **Relevant to the issue** - Include information that might help resolve the technical problem or improve the customer interaction
