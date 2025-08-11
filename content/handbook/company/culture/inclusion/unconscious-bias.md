@@ -1,75 +1,85 @@
 ---
-title: "Unconscious bias"
-description: "Learn more about unconscious bias and how to recognize it."
+title: " Recognizing Bias in Decision-Making"
+description: " guide to understanding how bias can show up in performance, promotion, and feedback at GitLab—and how to navigate it fairly."
+permalink: /handbook/company/culture/inclusion/recognizing-bias/
+page-type: handbook
 ---
 
-## What is unconscious bias?
+## Recognizing Bias at GitLab
 
-Unconscious biases are stereotypes about certain groups of people that individuals form outside their own conscious awareness. Nearly all our thoughts and actions are influenced, at least in part, by unconscious impulses. There's no reason bias should be out of scope.
-Categorizing people based on social and other characteristics is a powerful  survival mechanism, as it helps to distinguish friends from foes and make quick "life or death" decisions based on "inner feeling". At the same time this is a fertile ground for growing stereotypes, prejudice, discrimination.
+Unconscious biases are automatic assumptions—formed outside our awareness—that influence how we perceive, interact with, and evaluate others. Everyone has them. They are not a sign of personal failure; they’re a byproduct of how our brains filter vast amounts of information quickly.
 
-Biases help the brain create shortcuts for the decision-making process and detect threats. Our unconscious biases are based on our own experiences and they help us detect patterns and find in-groups, a basic survival mechanism below our conscious radar. If unconscious bias goes unchecked, it can lead to fixed general views of how people should act or behave, and/or negative out-spoken attitude towards a person or group.
+While bias can help us make rapid decisions, it can also lead to unintended inequity—especially in moments like hiring, performance reviews, or promotion discussions.
 
-Everyone has unconscious biases, the goal is to bring them to our consciousness and navigate them, in order to provide a more inclusive and empathetic work environment.
+---
 
-## How do I recognize it?
+### 🌍 Why It Matters at GitLab
 
-- **Gain self-awareness and be present** Pay attention to your body language and tone. Instead of reacting, set up a response. Monitor your self-talk.
-- **Exhibit tolerance and patience; avoid assumptions** Choose to listen, pause, and consider first. Offer the benefit of the doubt. Don't jump to conclusions. Ask questions.
-- **Make thoughtful impressions and decisions** Challenge your own default views. Take all options into consideration. Use informed decisions, not just your "gut".
-- **Seek feedback and choose to use it** Don't avoid the conversation, seek it out. Ask for the feedback you need, not want. Achieve by understanding, not defending.
-- **Remain open-minded and continue learning** Hold yourself and others accountable. Revisit, reflect, and review your day. Diversify your circles.
+GitLab is a global, remote-first company with team members across geographies, cultures, time zones, and identities. In this environment:
 
-### Unconscious Biases to look out for (in ourselves and in others)
+- Visibility varies widely
+- Communication styles differ
+- Cultural norms are not universal
 
-- **[Affinity Bias](https://web.archive.org/web/20201025085556/https://www.futurelearn.com/courses/diversity-inclusion-awareness/0/steps/39958)**: Biased towards people "who make me comfortable"; Biased against people "who make me uncomfortable".
-- **[Affective Heuristic Bias](https://en.wikipedia.org/wiki/Affect_heuristic)**: Immediate emotional judgement influenced by superficial traits such as race, gender, age, or names.
-- **Ageism Bias**: The tendency to have adverse feelings/perception about another person based on age.
-- **Authority Bias**: The tendency to attribute greater knowledge to persons in positions of authority than they may actually possess.
-- **[Confirmation Bias](https://www.verywellmind.com/what-is-a-confirmation-bias-2795024#targetText=A%20confirmation%20bias%20is%20a,creative%20than%20right%2Dhanded%20people.)**: People look for ideas or findings that confirm their existing belief.
-- **Conformity Bias**: Tendency to take cues for proper behavior based on the actions of others. **Example:** studies show that people are more likely to donate to charity if they know/see others donating.
-- **[Contrast Effect](https://effectiviology.com/contrast-effect/)**: A cognitive bias that distorts our perception of something when we compare it to something else, by enhancing the differences between them. For example, your performance evaluation of a team member is affected by the evaluation that you wrote for a different team member just before.
-- **Gender**: The tendency to prefer one gender over another gender.
-- **Height**: Tendency to judge a person who is significantly shorter or taller than what is "deemed as socially accepted" human height.
-- **[Halo Effect](https://en.wikipedia.org/wiki/Halo_effect)**: Form of bias which favors one aspect that makes a person seem more attractive or desirable. **Example:**  If we think someone is good looking we might also think that they are intelligible and charismatic.
-- **[Horn Effect](https://en.wikipedia.org/wiki/Horn_effect)**: Opposite of **Halo Effect**. Form of bias that causes one's perception of another to be overly influenced by one or more negative traits. **Example:**  Someone who has failed the project is always like that and incapable of improving.
-- **[Name Bias](https://metro.co.uk/2019/09/17/unconscious-name-bias-damaging-10757825/)**: Form of bias which favors a person based on their name and the perceived origin of their name.
+We must *actively recognize and navigate* bias to uphold our values of transparency, inclusion, and collaboration—especially when assessing performance, assigning stretch opportunities, or recommending promotions.
 
-### Can I test it?
+---
 
-Unconscious bias is far more prevalent than conscious prejudice and often incompatible with one's conscious values. Therefore it would be good to have an instrument to detect and fight it.
-The tool that achieved most popularity both in scientific circles and public is the [implicit-association test (IAT)](https://implicit.harvard.edu/implicit/), which is a collaborative research effort between researchers at Harvard University, the University of Virginia, and University of Washington. It is meant to reveal the strength of one's mental association between certain groups of people and certain traits. It is used to investigate biases in racial groups, gender, sexuality, age, and religion, as well as assessing self-esteem.
+### 🔍 Biases to Watch For in Performance & Promotion
 
-IAT can jump start our thinking about hidden biases:
+| **Bias**           | **What It Is**                                                                 | **Example** |
+|--------------------|----------------------------------------------------------------------------------|-------------|
+| **Recency Bias**   | Overemphasizing recent performance or incidents                                 | During a promotion review, most praise for *Alina* centers on a successful product launch two weeks ago. *Jordan*, who contributed consistently all year, is overlooked because their work wasn’t recent or high-profile. |
+| **Horns Effect**   | A single early misstep colors the entire evaluation                              | *Taylor* missed a deliverable in their second month. Since then, they’ve improved documentation and delivered reliably—but are still labeled “not dependable.” Others with similar early errors aren’t held to the same standard. |
+| **Proximity Bias** | Favoring those more visible or geographically close                              | *Sasha* attends real-time syncs with their manager and receives frequent praise. *Deji*, who works async in a different region, contributes just as much—but gets fewer shout-outs and less visibility during reviews. |
+| **Affinity Bias**  | Favoring people similar in background or style                                   | A reviewer strongly supports *Alex*, saying “we collaborate well.” Meanwhile, *Samira*—who communicates differently but leads across cultures—is called “solid, but not a strong fit for the next level.” |
+| **Halo Effect**    | Letting one strength overshadow other concerns                                   | *Linh* led a big launch recently, earning strong praise. But earlier collaboration gaps go unmentioned. *Mateo*, who showed inclusive leadership all year, is overlooked without a visibility “spike.” |
 
-- Where do they come from?
-- How do they influence our actions?
-- What can we do about them?
+---
 
-## Tips on Recognizing and Avoiding Bias
+### 🛠️ How to Interrupt Bias
 
-1. Understand we all have biases
-1. Determine what your biases are
-1. When you see it block it
-1. Maintain your awareness
-1. Be ok with having an opinion different from the group
-1. Be wary of first impressions
-1. Do research on stereotypes
-1. When working globally understand that your perceptions of bias may simply be the result of a lack of understanding of cultural differences
-1. When making critical business decisions, invite others who can broaden your perspective to help ensure there are no hidden biases in the decision
+Bias can’t be removed—but it can be managed.
 
-## Strategies for Managing Unconscious Bias in Practice
+- **Slow down** decision-making for performance and promotion reviews
+- Review full-cycle evidence, not just recent activity
+- Ask: *“Would I make the same judgment if this person had a different background or style?”*
+- Include feedback from cross-functional and async collaborators
+- Use rubrics and artifacts (1:1 notes, design docs, MR comments) to supplement visibility gaps
 
-The [SPACE2 Model of Inclusion](https://drive.google.com/file/d/1TZ_bkpjtUjzZGipjEfjgPhtMXBKjd194/view) - Six evidence based techniques for managing bias in oneself and others:
+> 💡 Tip: Promotion reviewers should apply the same rigor we use in code review—checking for bugs, bias, and missed opportunities.
 
-- Slowing Down
-- Perspective Taking
-- Asking Yourself
-- Cultural Intelligence
-- Exemplars
-- Expand
+---
 
-## Practical ways to reduce or avoid the impact of bias
+### ✋ More Examples of Bias Types
 
-- As an application reviewer or interviewer, if you find yourself biased positively or negatively, excuse yourself and ask someone else to review or interview that applicant. Being positively or negatively biased towards one candidate is unfair to all candidates.
-- Data driven decision making. Rely on pre-defined measurable data points to reduce unconscious bias influences
+Other common biases include:
+
+- **Confirmation Bias** – Seeking only evidence that confirms a belief
+- **Authority Bias** – Giving undue weight to someone in power
+- **Name Bias** – Making assumptions based on perceived origin of a name
+- **Gender, Age, or Height Bias** – Associating leadership or competence with physical or demographic traits
+- **Cultural Assumption Bias** – Mistaking differences in style for lack of engagement
+
+See additional definitions in the [Bias Glossary](#) _(Link to full list if needed)_
+
+---
+
+### 🧪 Want to Test Your Bias?
+
+The [Implicit Association Test (IAT)](https://implicit.harvard.edu/implicit/) is a free research-based tool that can help you explore unconscious associations around race, gender, age, and more.
+
+> Using these tools doesn’t make you biased. It makes you **aware**—and awareness is the first step toward equitable decisions.
+
+---
+
+### 📚 Related Resources
+
+- [DIB Examples in Promotion Packets](#) _(Link to page or section you've created)_
+- [The SPACE2 Model of Inclusion](#)
+- [GitLab Performance Review Guide](#)
+- [Bias in Interviewing](#)
+
+---
+
+
