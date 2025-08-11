@@ -33,9 +33,7 @@ Process to be added below.
 
 | DRI | Role |
 | --- | --- |
-| [Mek Stittri](/handbook/company/team/#meks) | Engineering DRI |
-| [Kevin Chu](/handbook/company/team/#kevinchu) | Product DRI |
-| [Lin Jen-Shin](/handbook/company/team/#godfat) | Engineering Facilitator |
+| [Jerome Ng](/[handbook/company/team/#mjeromezng](https://gitlab.com/jeromezng)) | Engineering DRI |
 
 ### JiHu engineering contact
 
