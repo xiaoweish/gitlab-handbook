@@ -1,8 +1,10 @@
 ---
 title: " Recognizing Bias in Decision-Making"
-description: " guide to understanding how bias can show up in performance, promotion, and feedback at GitLab—and how to navigate it fairly."
+description: "A guide to understanding how bias can show up in performance, promotion, and feedback at GitLab—and how to navigate it fairly."
 permalink: /handbook/company/culture/inclusion/recognizing-bias/
 page-type: handbook
+redirect_from:
+  - /handbook/company/culture/inclusion/unconscious-bias/
 ---
 
 ## Recognizing Bias at GitLab
