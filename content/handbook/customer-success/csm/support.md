@@ -127,7 +127,7 @@ The following types of context are particularly valuable to the Support team:
 **Active projects and initiatives**
 
 - If the customer is currently working with our Professional Services team on migrations, upgrades, or implementations
-- Any ongoing development work or technical projects they're involved in with GitLab teams
+- Any ongoing development work or technical projects they're involved in with GitLab teams? Sharing the link to related issues or epics will be greatly appreciated by support engineering.  
 
 **Customer sentiment and relationship health**
 
