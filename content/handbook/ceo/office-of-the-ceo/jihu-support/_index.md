@@ -33,7 +33,7 @@ Process to be added below.
 
 | DRI | Role |
 | --- | --- |
-| [Jerome Ng](/[handbook/company/team/#mjeromezng](https://gitlab.com/jeromezng)) | Engineering DRI |
+| [Jerome Ng](https://gitlab.com/jeromezng) | Engineering DRI |
 
 ### JiHu engineering contact
 
