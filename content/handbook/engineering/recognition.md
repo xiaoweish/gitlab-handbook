@@ -4,7 +4,7 @@ title: Recognition in Engineering
 
 ## Engineering Quarterly Achievers
 
-Quarterly, CTO Leadership will recognize Engineering team members who have excelled in a given quarter. Winners are selected from nominations submitted by their peers. Winners are announced at the Engingeering All Hands. Recognition includes:
+Quarterly, CTO Leadership will recognize Engineering team members who have excelled in a given quarter. Winners are selected from nominations submitted by their peers. Winners are announced at the Engineering All Hands. Recognition includes:
 
 - an invitation to the [Engineering Quarterly Achievers Chat](#engineering-quarterly-achievers-chat)
 - participation in the [Engineering Quarterly Achiever's Recognition Dinner](#engineering-quarterly-achievers-recognition-dinner) - an expensed meal for yourself, friends and family to celebrate your work. 
