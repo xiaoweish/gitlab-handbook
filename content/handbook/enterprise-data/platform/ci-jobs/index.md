@@ -63,7 +63,6 @@ Run this if you only need a clone of the raw `sheetload` schema in order to test
 
 Run this if you need a clone of any other raw schema in order to test changes or additions. Specify which raw schema to clone with the `SCHEMA_NAME` variable. If the raw clone already exists, this will do nothing.
 
-
 **NB Due to the size of the DB created by running, only run this when you absolutely have to run through complete platform tests. Likely only applicable for infrastructure upgrades.**
 
 #### `force_clone_both`
