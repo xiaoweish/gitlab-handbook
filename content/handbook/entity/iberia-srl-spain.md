@@ -7,6 +7,7 @@ description: "Entity Information for GitLab Iberia s.r.l. Spain Team Members"
 Per the stated [Roles & Responsibilities](/handbook/entity/iberia-srl-spain/#roles--responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
 {{% /panel %}}
 
+
 Bienvenido! This Handbook is for team members employed by GitLab Iberia s.r.l and includes (we hope!), all the information you might want or need. If there's anything we don't have here, that you think should be included, please feel free to make a suggestion.
 
 ### Scope
@@ -29,7 +30,7 @@ Contract copies are lodged with the Spanish Labour Inspectorate by the payroll p
 
 ### Applicable Collective Bargaining Agreement (the "CBA")
 
-The XVIII Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública [the XVIII state collective agreement for consulting companies, information technologies and market and public opinion studies] applies at GitLab and the July 2023 version can be found [here](https://www.boe.es/boe/dias/2023/07/26/pdfs/BOE-A-2023-17238.pdf).
+The XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública [the XIX state collective agreement for consulting companies, information technologies and market and public opinion studies] applies at GitLab and the July 2025 version can be found [here](https://www.boe.es/boe/dias/2025/04/16/pdfs/BOE-A-2025-7766.pdf).
 
 ### Professional Groups under the Applicable CBA
 
