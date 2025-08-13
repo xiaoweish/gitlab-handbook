@@ -49,31 +49,55 @@ Ordered alphabetically to avoid the perception that any TMRG or TMAG is more imp
 
 ## Executive Sponsorship
 
-An Executive Sponsor can be any leader at GitLab who is at VP level or above. The role of an executive sponsor is to support the development of the TMRG, provide advocacy at the leadership level, connect the TMRG to GitLab's mission & goals and provide mentorship to TMRG leaders.
+An Executive Sponsor can be any leader at GitLab who is an E-Group, Functional Leader or Vice President. The role of an executive sponsor is to support the development of the TMRG or TMAG, provide advocacy at the leadership level, connect the TMRG to GitLab's mission & goals and provide mentorship to TMRG leaders.
 
 **Requirements:**
 
-- An executive sponsor does not have to be a member of the underrepresented group but has the capacity to be an ally to the group
-- Be able to offer a time commitment to the TMRG both sync and async
-- Have the capacity to learn more about the underrepresented group if they are unfamiliar with the needs of the group
-- Have taken the [psychological safety course](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/courses/psychological-safety-understanding-empowerment-and-self-reflection)
+- An executive sponsor does not have to be a member of the community but must have the capacity to be an ally to the group
+- Be able to offer a 1-2 hour per quarter time commitment to the TMRG or TMAG - sync and/or async as agreed upon
+- Have the capacity to learn more about the community if they are unfamiliar with the needs of the group
+- Minimum 12-month commitment with annual renewal recommitment 
+- Establish communication rhythm with quarterly meetings scheduled (recommended)
+- Complete 90 day check in with the DIB team for feedback and adjustment (can be fulfilled via Chief of Staff/EBA)
+
+**Diversity Inclusion & Belonging Team Support:**
+
+- Guidance around executive communication in #company-fyi in support of Cultural competency guidance 
+- Quarterly strategy consultations with Executive Sponsor Chief of Staff and/or EBA 
+- Event planning and logistics coordination (pending in person events)
+- Data analysis and impact reporting (Division + latest TMRG/AG lead & Member/Ally survey data)
+- Training around community engagement with team members, if applicable
 
 **Accountabilities and Commitments:**
 
-- Provide TMRG leads with key business insights (eg.,Company OKRs) and ensure leads understand the company's strategic vision
-- Allocate time to TMRG leaders (bi-monthly or as agreed upon with TMRG leads) to understand TMRG needs and resources
-- Advocate for the TMRG with DIB team and E-Group to gain leadership buy-in
-- Provide leadership guidance to TMRG leads when goals are misaligned to company or DIB goals
-- Provide TMRG updates to E-Group once/quarter with the assistance of DIB Team
-- Minimum one year commitment
-- If you are no longer able to maintain these Accountabilities and Commitments you should let the DIB team know as soon as possible.
+- Champion TMRG/TMAG initiatives/success/challenges within E-Group/Functional leaders
+- Provide strategic guidance on annual planning and priority setting
+- Remove organizational barriers that impede TMRG/TMAG impact
+- Provide strategic guidance on career development to the community & allys
+- Provide visibility opportunities for TMRG/TMAG initiatives & Leads
+
+**Engagement and Visibility**
+
+Co-create and Action an Engagement Plan with the TMRG/TMAG
+Participate in quarterly sync meetings with TMRG/TMAG leadership
+Share TMRG/TMAG initiatives/successes/challenges in executive communications
+Provide visibility to lead with E-Group/Functional leaders
+
+**Be Authentic and Open
+
+- Genuine interest in the community and its mission
+- Personal connection to diversity, inclusion, and belonging initiatives
+- Willingness to learn and acknowledge areas for growth
+- Provide feedback to leads in support of TMRG/AG communities betterment
+- Expect feedback from the TMRG/TMAG leads and community around exec sponsor role
+
 
 **Choosing an Executive Sponsor:**
 
-- Any E-Group member with the capacity to be an executive sponsor for a TMRG will be the first to be allocated as an executive sponsor. E-Group members should only be an executive sponsor to one TMRG but this is not a hard and fast rule.
-- If an E-Group Member is not available for executive sponsorship, TMRG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMRG must be approved by the E-Group in the E-Group weekly meeting.
-- Alternatively, the TMRG can ask the DIB Team to identify a suitable Executive Sponsor. Upon which the DIB Team will ask the E-Group (Via the E-Group Weekly Meeting) for recommendations from their Direct Reports who are at VP level who could be suitable executive sponsors.
-- The Chief of Staff to the CEO or the Chief People Officer will ensure that this is added to the agenda of the E-Group Weekly Meeting when the situation occurs.
+- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor. 
+- If an E-Group or Functional Leader is not available for executive sponsorship, TMRG/TMAG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMRG must be approved by the E-Group in the E-Group weekly meeting.
+- Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor. 
+- The Chief of Staff and/or Executive Business Administrator will assist in .
 
 ### The Importance of Executive Sponsorship
 
@@ -81,26 +105,19 @@ An Executive Sponsor can be any leader at GitLab who is at VP level or above. Th
 
 Being a diverse business has been shown to greatly benefit a business on multiple fronts, with Talent, Investors and Customers all wanting to see clear and meaningful impact. Here are some interesting insights from a number of reports:
 
-The [McKinsey latest report Diversity Wins](https://www.mckinsey.com/featured-insights/diversity-and-inclusion/diversity-wins-how-inclusion-matters) provided some amazing insights into how diversity can enhance business performance had some interesting and exciting statistics:
+The [McKinsey latest report Diversity matters even more:The case for holistic impact](https://www.mckinsey.com/featured-insights/diversity-and-inclusion/diversity-matters-even-more-the-case-for-holistic-impact) provided some amazing insights into how diversity can enhance business performance had some interesting and exciting statistics:
 
-- Top quartile on gender diversity meant a 25% likelihood of financial outperformance than the bottom quartile
-- Top quartile on ethnic diversity meant a 36% likelihood of financial outperformance than the bottom quartile
+- Top quartile on gender diversity meant a 39% likelihood of financial outperformance than the bottom quartile
+- Top quartile on ethnic diversity meant a 39% likelihood of financial outperformance than the bottom quartile
+- In 2023, 8 new countries were incorporated in gender analyses and 2 new countries for ethnicity analyses
 
-The [Deloitte 2021 Global Human Capital Trends: Special report](https://www2.deloitte.com/us/en/insights/focus/human-capital-trends.html)  also provided some great insights into how Diversity, Inclusion & Belonging is perceived by team members & outside talent.
-
-- Organizations embracing a diverse and inclusive culture have a 22% lower turnover rate and a 22% increase in employee productivity
-- 93% of respondents agreed that belonging drives organizational performance
-- 55% of respondents felt that leadership only addressed racial injustice by writing or speaking about it, not by taking action
-
-In the [2021 Edelman Trust research](https://www.edelman.com/sites/g/files/aatuss191/files/2021-03/2021%20Edelman%20Trust%20Barometer.pdf) it shows that it may be very important to customers and investors to know where an organization stands on societal issues. 86% percent of global respondents expect CEOs to publicly speak out about societal challenges, which of course can extend to the wider E-Group.
-
-[2021 Axios-Harris Poll 100](https://www.axios.com/2021/05/13/the-2021-axios-harris-poll-100-reputation-rankings), which ranks US organizations for their reputation in the marketplace, noted that organizations "with a clear point of view and that deliver not only great products but also an impact on society" ranked at the top of the list.
+[2025 Axios-Harris Poll 100](https://www.axios.com/2025/05/20/axios-harris-poll-company-reputation-ranking), which ranks US organizations for their reputation in the marketplace, noted that organizations "with a clear point of view and that deliver not only great products but also an impact on society" ranked at the top of the list.
 
 **This shows that the impact on being an awesome Executive Sponsor can and will drive business outcomes!**
 
 #### Being an effective Executive Sponsor
 
-In the [A 2021 Great Place to Work survey](https://www.greatplacetowork.com/resources/blog/new-research-shows-leaders-are-missing-the-promise-and-problems-of-employee-resource-groups) they measured data around Executive Sponsorship and showed:
+In the [A 2024 Great Place to Work survey](https://www.greatplacetowork.com/resources/blog/new-research-shows-leaders-are-missing-the-promise-and-problems-of-employee-resource-groups) they measured data around Executive Sponsorship and showed:
 
 - 100% of Executive Sponsors say company leadership encourages participation across ERGs. Only 52% of ERG leaders think that's true.
 - 78% of Executive Sponsors believe involvement in ERGs support career advancement, but only 40% of ERG leaders agree.
@@ -112,29 +129,11 @@ We want to ensure our Executive Sponsors are the exception to this data.
 - That as leaders of the business you are setting the standard for participation for the wider team.
 - That TMRG leaders feel valued and that they are at the height of belonging at GitLab.
 
-**Tips and Advice on being a great Executive Sponsor**
-
-- Be an excellent listener to TMRG leads and members
-- Don't just acknowledge concerns, work to understand concerns
-- Listen first, understand next and act/help later
-- Advocate for the TMRGs needs at throughout GitLab
-- Share the TMRGs concerns with other executives
-- Work to advocate for the TMRGs mission to wider audiences
-- Actively evangelize new policies, programs and celebrations
-- Challenge the TMRG Leads to think creatively & big
-  - TMRGs should start small and build momentum but when the time is right get the TMRG to think creatively and bigger.
-  - Provide a sounding board and access to support to allow this to occur.
-- Become a mentor to TMRG Leads - this is a great opportunity to build our leaders of the future
-- Ensure that the TMRG are aligning to DIB and Business Goals
-- Provide key insights into GitLab
-- Provide Feedback on Mission, Strategy and Goals
-- Above all, create a Psychologically Safe space for leaders
-
 ## Benefits of TMRGs and TMAGs
 
 In general, TMRGs are an excellent support system and key to providing awareness, respect, and building diversity, inclusion and belonging within the workplace. These groups are a proven way to increase cultural competency, retention of team members, provide marketplace insights to the business, attract diverse talent, and more.  The endorsement of TMRGs gives team members the opportunity to identify common interests, and decide how they can be shared with others.
 
-### GitLab Benefits of TMRGs
+### GitLab Benefits of TMRG and TMAGs
 
 - Grow GitLab's business and the company from DIB branding as it's top value which will appeal to customers and attract new team members.
 - Support GitLab values and business goals, including the Company's commitment to foster an inclusive work environment.
