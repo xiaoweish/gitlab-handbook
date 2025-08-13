@@ -279,11 +279,11 @@ In the case of an occupational temporary disability, the team member subsidy is 
 
 ### Paid Maternity leave
 
-team members in Spain are eligible for up to 16 weeks of Maternity leave. This rises to 18 weeks for twins and 20 weeks in the case of triplets. For children with disabilities there is an additional two weeks.
+Team members in Spain are eligible for up to 19 weeks of Maternity leave. This rises to 20 weeks for twins and 21 weeks in the case of triplets. For children with disabilities there is an additional two weeks.
 
-Four out of the 16 weeks may be taken prior to the birth of the child.  At least six uninterrupted weeks must be taken immediately following the birth. Also, if you have to take time off whilst pregnant for medical reasons, you are still entitled to the 16 weeks maternity leave after your child is born.
+Four out of the 19 weeks may be taken prior to the birth of the child.  At least six uninterrupted weeks must be taken immediately following the birth. Also, if you have to take time off whilst pregnant for medical reasons, you are still entitled to the 19 weeks maternity leave after your child is born.
 
-It is also possible to use the 16 weeks in combination with a part-time working timetable or even add holiday time that you are due in order to extend your leave.
+It is also possible to use the 19 weeks in combination with a part-time working timetable or even add holiday time that you are due in order to extend your leave.
 
 For mothers of premature babies or where a baby has to remain in hospital for more than seven days following the birth, standard maternity leave can be extended for up to 13 weeks.
 
