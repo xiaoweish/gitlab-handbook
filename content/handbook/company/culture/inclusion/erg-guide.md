@@ -91,7 +91,6 @@ Provide visibility to lead with E-Group/Functional leaders
 - Provide feedback to leads in support of TMRG/AG communities betterment
 - Expect feedback from the TMRG/TMAG leads and community around exec sponsor role
 
-
 **Choosing an Executive Sponsor:**
 
 - Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor. 
