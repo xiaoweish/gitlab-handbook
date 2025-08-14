@@ -29,7 +29,7 @@ Contract copies are lodged with the Spanish Labour Inspectorate by the payroll p
 
 ### Applicable Collective Bargaining Agreement (the "CBA")
 
-The XVIII Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública [the XVIII state collective agreement for consulting companies, information technologies and market and public opinion studies] applies at GitLab and the July 2023 version can be found [here](https://www.boe.es/boe/dias/2023/07/26/pdfs/BOE-A-2023-17238.pdf).
+The XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública [the XIX state collective agreement for consulting companies, information technologies and market and public opinion studies] applies at GitLab and the July 2025 version can be found [here](https://www.boe.es/boe/dias/2025/04/16/pdfs/BOE-A-2025-7766.pdf).
 
 ### Professional Groups under the Applicable CBA
 
@@ -278,11 +278,11 @@ In the case of an occupational temporary disability, the team member subsidy is 
 
 ### Paid Maternity leave
 
-team members in Spain are eligible for up to 16 weeks of Maternity leave. This rises to 18 weeks for twins and 20 weeks in the case of triplets. For children with disabilities there is an additional two weeks.
+Team members in Spain are eligible for up to 19 weeks of Maternity leave. This rises to 20 weeks for twins and 21 weeks in the case of triplets. For children with disabilities there is an additional two weeks.
 
-Four out of the 16 weeks may be taken prior to the birth of the child.  At least six uninterrupted weeks must be taken immediately following the birth. Also, if you have to take time off whilst pregnant for medical reasons, you are still entitled to the 16 weeks maternity leave after your child is born.
+Four out of the 19 weeks may be taken prior to the birth of the child.  At least six uninterrupted weeks must be taken immediately following the birth. Also, if you have to take time off whilst pregnant for medical reasons, you are still entitled to the 19 weeks maternity leave after your child is born.
 
-It is also possible to use the 16 weeks in combination with a part-time working timetable or even add holiday time that you are due in order to extend your leave.
+It is also possible to use the 19 weeks in combination with a part-time working timetable or even add holiday time that you are due in order to extend your leave.
 
 For mothers of premature babies or where a baby has to remain in hospital for more than seven days following the birth, standard maternity leave can be extended for up to 13 weeks.
 
