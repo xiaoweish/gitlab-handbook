@@ -332,72 +332,129 @@ Key issues include:
   
   ##### Proposed solution
   - With establishing health and performance KPIs for each feature gate, we'd be able to gather insights for health and performance for their respective product feature across platforms and environments (e.g. not just their backend service or infrastructure).
-  ### Monitoring Dimensions
-  - Each feature gate would have a dashboard providing the following:
-    - **Global Feature Gate Status**
-      - Real-time overall health indicator
-      - Color-coded status (Green/Yellow/Red)
-      - Tracks operational state across environments
-    - **Performance Metrics**
-      - Response Latency Tracking
-      - Average response times
-      - P95 latency
-      - Error Rate Monitoring
-        - Total error count
-        - Error percentage
-      - Resource utilization
-      - Feature gate availability
-    - **Environment Comparison**
-      - Side-by-side performance comparison
-      - Metrics for:
-        - Staging
-        - Production
-        - Canary environments
-    - Rollout distribution and stage
-    - Business impact (e.g. metrics from Enhance feature analytics section)
-    - Detailed error breakdown
-
-  ### Alerting Configuration
-  - Alerting on anomalous behavior after feature gate state changes
-  - Multiple severity levels
-  - Notification channels
-  - Predefined alert rules
-    - High error rate alerts
-    - Performance degradation warnings
-    - Unexpected rollout changes
-
   - Feature gates APIs would offer a way to integrate with existing monitoring tools (e.g. Kibana, Grafana, Sentry) with tested feature gate state included in events, logs and alerts.
-  - Automated correlation of error rates with feature gates state changes to quickly identify problematic features (e.g. send flag, environment, and project updates to Grafana as annotations to add context to graphs).
-  - Performance impact tracking per feature gate state to measure how feature gates affect system response times and resource utilization.
-  - Example:
-  ![alt text](<feature gate - dashboard.png>)
+  - Each feature gate would have a dashboard providing the following:
+    - Automated correlation of error rates with feature gates state changes to quickly identify problematic features (e.g. send flag, environment, and project updates to Grafana as annotations to add context to graphs).
+    - Performance impact tracking per feature gate state to measure how feature gates affect system response times and resource utilization.
+    ###### Monitoring Dimensions
+    
+      - Global Feature Gate Status
+        - Real-time overall health indicator
+        - Color-coded status (Green/Yellow/Red)
+        - Tracks operational state across environments
+      - Performance Metrics
+        - Response Latency Tracking
+        - Average response times
+        - P95 latency
+        - Error Rate Monitoring
+          - Total error count
+          - Error percentage
+        - Resource utilization
+        - Feature gate availability
+      - Environment Comparison
+        - Side-by-side performance comparison
+        - Metrics for:
+          - Staging
+          - Production
+          - Canary environments
+      - Rollout distribution and stage
+      - Business impact (e.g. metrics from Enhance feature analytics section)
+      - Detailed error breakdown
 
+    ###### Alerting Configuration
+    - Alerting on anomalous behavior after feature gate state changes
+    - Multiple severity levels
+    - Notification channels
+    - Predefined alert rules
+      - High error rate alerts
+      - Performance degradation warnings
+      - Unexpected rollout changes
+
+  - Example:
+    ![alt text](<feature gate - dashboard.png>)
+  - A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
+    - Newly instroduced gates in certain time frame.
+    - Soon to expire gates in certain time frame.
+    - Gates that transitioned from one stage to another in the release.
+    - Gates that changed states.
+    - Gates that changed percentage roll-out.
+    - Gates that have recently changed owners.
+   
 
 ### Operational
 
 #### Automated feature gate lifecycle management
   ##### Context
   - lifecycle operations are carried out via chatops.
-  - Guidelines on feature flag creation & cleanup.
-  - We track feature rollout in rollout issues.
+  - Guidelines on feature flag creation & cleanup are entailed in handbook.
+  - Feature rollouts are tracked in rollout issues.
+
   ##### Gap/Challenge
   - Manual cleanup of obselete flags.
-  - No clear escalation path for overdued flags.
-  - Rollout issues are all over the place.
+  - No monitoring over flag lifespan.
+  - No clear escalation path for stale flags.
+  - Rollout issues are manually raised and all over the place.
+
   ##### Proposed solution
   ###### Gate Creation and configuration
 
-  - Gate creation can take place via UI or API (e.g. Danger bot suggests gate creation for new features with Pre-filled metadata from MR context).
-  - Besides gate meta info, dependency to other gates is also captured during creation which is later shown in gate details page in the depdendency graph.
-  - Feature gates are disabled by default upon creation.
-  - Rollout issues are created automatically upon pre-checks completion (i.e. non/funtional testing, linting, interlock approval, ...).
+  - Feature gate creation would take place via UI or API (e.g. Danger bot could suggest gate creation for new features with Pre-filled metadata from MR context).
+  - For creation, the followng meta data would be required for gate: Name, description, owner (e.g. group or stage), expiry date.
+  - Dependency to other gates would be also captured during creation which would be later shown in gate details page in the depdendency graph.
+  - Feature gates would be disabled by default upon creation.
+  - Rollout issues would be replaced by alerts and dashboards covered in “Improved monitoring over feature quality and performance”.
+    
 
   ###### Gate Cleanup
 
-  - Automated checks for stale gates take place on a monthly basis (e.g with every release).
-  - Removing feature gates after full rollout and certain stability period (e.g. 2 releases).
-  - A clean up issue and Mr removing code references are automatically created, once approved and merged by owning group/team, gate is deleted from the system.
-  - Archiving feature gate history for analysis.
+  - Automated checks for stale gates would take place on a monthly basis (e.g with every release).
+  - A clean up MR removing code references would be automatically created, tagging owning group memebers for review. Once MR gets approved and merged by owning group/team, the gate would be deleted from the system.
+  - Clean up MRs Have an action span of 2 weeks for owning feature group to review and merge. If this criteria is not met, the MR will be escalated to leadership of stage -> Department -> VP of enginnering.
+  - Extensions can be granted upon approvals from Department leadership on a case by case basis, just to count for change in prioties or incidents that might stall the groups from completing the actions on time.
+  
+  ###### Gate Governonace
+  - Operational Level (Day-to-Day Management)
+
+    | Activity | Feature Owner | Product Teams | Feature Gate Admin | SRE/Infra/RM | Security | Feature Gate Tooling |
+    |----------|---------------|---------------|-------------------|-----------|----------|---------|
+    | **Gate Creation** | **R** | **A** | C | I | I | I |
+    | **Gate Configuration** | **R** | **A** | C | I | C | I |
+    | **Environment Rollouts** | **R** | **A** | C | C | I | C |
+    | **Production Toggles** | C | **A** | I | **R** | C | **R** |
+    | **Gate State Changes** | **R** | **A** | C | C | I | **R** |
+    | **Gate Cleanup** | **R** | **A** | C | I | I | I |
+    | **Cross-Environment Sync** | C | C | **R** | C | I | C |
+    | **Emergency Rollbacks** | C | C | I | **R** | C | **R** |
+
+  - Legend
+    - **R** = Responsible (does the work)
+    - **A** = Accountable (ensures it gets done)
+    - **C** = Consulted (provides input)
+    - **I** = Informed (kept in the loop)
+
+  - Operational Workflows
+
+    - Standard Gate Lifecycle
+      1. **Creation**: Feature Owner creates via Feature Gate platform
+      2. **Review**: Product Team approves based on risk assessment
+      3. **Deployment**: Automated deployment through CI/CD
+      4. **Activation**: commands for environment-specific rollouts
+      5. **Monitoring**: Automated alerts for gate state changes
+      6. **Cleanup**: Scheduled cleanup with Product Team confirmation
+
+    - Emergency Procedures
+      1. **Incident Detection**: SRE/Infra/RM identifies gate-related issues
+      2. **Immediate Response**: emergency rollback commands
+      3. **Escalation**: Product Team notified for business impact assessment
+      4. **Resolution**: Coordinated fix with Feature Owner and Developer Tooling
+
+    - Compliance & Auditing
+      - **Change Tracking**: All gate operations logged with user attribution
+      - **Approval Workflows**: Risk-based approval requirements
+      - **Retention Policies**: Audit logs retained per compliance requirements
+
+    - Ownership review
+      - In case feature groups change function or get dissolved, feature gates in posession should be handed over to a new owner. If none is available or known, groups can still continue to own the gates on interim basis, else gates would get assigned to stage.
 
 #### Feature gates state changes auditing and visibility
 
@@ -420,7 +477,7 @@ Key issues include:
   
   - A comprehensive dashboard would be provided showing the status of all gates across environments and platforms. The dashboard should cover the needs of Developers, SRE, and Product Managers.
 
-  - The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance in relation to feature gate state change” requirement, showing the impact of each feature gate state change on our systems.
+  - The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance” requirement, showing the impact of each feature gate state change on our systems.
 
 ##### Dependencies
   - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
@@ -459,11 +516,9 @@ Key issues include:
 
 #### Support of Cell-architecture
   
-  ##### Context
-  - Flag changes are executed using Ring Console
-  
   ##### Gap/Challenge
-  - Flag changes can't be executed via chatops
+  - Flag changes can't be executed via chatops, ring console is used insteak.
+  - Flag changes can't be cascaded to all cells all at once.
   
   ##### Proposed solution
   ![alt text](image.png)
