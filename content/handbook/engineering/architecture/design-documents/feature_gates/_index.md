@@ -14,9 +14,9 @@ toc_hide: true
 
 # Executive Summary
 
-Feature gates propose a unified system to manage feature releases across all GitLab environments: GitLab.com, Dedicated, and self-managed instances. This standardizes our current approach where 700+ feature flags are managed through ChatOps, bringing consistent lifecycle governance, observability, and rollout control.
+Feature flags is a common Devops practice that we've been relying on in GitLab to iteratively rollout our features in a reliable fashion across our products, except GitLab Dedicated.
 
-This blueprint introduces feature gates, a broader concept of feature rollout and access control across different Gitlab environments and offerings.
+This blueprint introduces feature gates, a broader framework of feature rollout and access control across different Gitlab environments and offerings.
 
 # Context
 
@@ -37,9 +37,10 @@ Key issues include:
 
 - Slowed disaster recovery
 - Lack of governonace over feature rollout
-- Lack of insights over feature flag performance impact
+- Lack of insights over flagged feature health and performance
 - Lack of centralized tracking for feature flag state
 - Poor visibility into flag states across environments
+- Operational overhead of feature flag workflow
 
 
 # Objectives
@@ -132,8 +133,48 @@ Key issues include:
   ##### Proposed solution
   - Feature Gates would extend our [Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support), introducing a new mandatory development stage called **Discovery**.
 
-  - The following schema explains the Feature Gates workflow:
-  ![alt text](image-1.png)
+  - The following chart explains the Feature Gates workflow:
+  ```mermaid
+  flowchart TD
+    Start([Start: New Feature]) --> Discovery[Discovery]
+    
+    Discovery --> Decision{Feature<br/>Complexity?}
+    
+    Decision -->|Complex| Experiments[Experiments]
+    Decision -->|Simple| Public[Public Availability]
+    
+    Experiments --> Beta[Beta]
+    Beta --> Public
+    
+    Public --> End([End: Released])
+    
+    %% Styling
+    style Start fill:#f9f,stroke:#333,stroke-width:2px
+    style Discovery fill:#663399,color:#fff,stroke:#333,stroke-width:2px
+    style Experiments fill:#7d3f98,color:#fff,stroke:#333,stroke-width:2px
+    style Beta fill:#8b4f9f,color:#fff,stroke:#333,stroke-width:2px
+    style Public fill:#9966cc,color:#fff,stroke:#333,stroke-width:2px
+    style End fill:#9f9,stroke:#333,stroke-width:2px
+    style Decision fill:#ffd700,stroke:#333,stroke-width:2px
+    
+    %% Notes
+    Discovery -.-> DiscNote[1.New stage introduced by Feature Gates workflow.<br/>2.Every feature begins here.<br/>3.Only available within predefined workflows for a safe rollout mechanism.]
+    
+    Experiments -.-> ExpNote[1.More gradual rollout.<br/>2.Opt-in mechanism.<br/>3.Preview of upcoming functionality is the core of development stages support policy.]
+    
+    Beta -.-> BetaNote[1.Wider testing phase with expanded user access.<br/>2.Final testing before release.]
+    
+    Public -.-> PubNote[1.Feature gate removed from codebase OR defaulted to ON.<br/>2.Available to all users.]
+    
+    Decision -.-> DecNote[Simple features can jump directly to Public Availability.]
+    
+    %% Style notes
+    style DiscNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+    style ExpNote fill:#e6f3ff,stroke:#4169e1,stroke-width:1px,stroke-dasharray: 5 5
+    style BetaNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+    style PubNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+    style DecNote fill:#ffebcd,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+  ```
   - This workflow provides a consistent, unified experience for delivering preview functionality to all of our platforms:
     ###### SaaS/GitLab.com
 
@@ -151,7 +192,7 @@ Key issues include:
   
   - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
 
-    ![alt text](image-2.png)
+    ![alt text](<Feature Preview.png>)
   - Practical examples:
     ###### Scenario 1: A new feature without any preview stage
 
@@ -199,8 +240,7 @@ Key issues include:
 
   ##### Proposed solution
   - Pre-approved and integrated feature development workflows are key to efficient and reliable feature rollouts. They are to guide feature groups from development to a complete feature release.
-  - Feature Gates would extend our [Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support), introducing a new mandatory development stage called **Discovery**.
-  ![alt text](image-1.png)
+  - With the introduction of the new mandatory **Discovery** stage to the[Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support), all features will undergo a set of standardised automated checks enabling us from controlling the rollout in the different stages before they make it into production.
 
   - Example workflow:
     | Phase                         | Rollout Activity                                   |
@@ -301,6 +341,41 @@ Key issues include:
   - Feature gates would offer Client-side and Server-side SDKs for majorly supported programming languages (e.g. Go, Python, Ruby, Rust, Vue).
   - Interactions with the backend APIs happen via Client-side and Server-side SDKs where gate evaluations take place locally.
 
+  ``` mermaid
+  ---
+  title: Multi environment
+  ---
+  graph BT
+    subgraph FF_INF["Infra"]
+    FF["Feature Gates"]
+    end
+
+    subgraph PRD["Production infrastructure"]
+    subgraph PRD_CELL["Legacy Cell"]
+      PRD_RAILS["Rails"]
+      PRD_WORKHORSE["Workhorse"]
+      PRD_GITALY["Gitaly"]
+    end
+    end
+
+    subgraph STG["Staging infrastructure"]
+    subgraph STG_CELL["Legacy Cell"]
+      STG_RAILS["Rails"]
+      STG_WORKHORSE["Workhorse"]
+      STG_GITALY["Gitaly"]
+    end
+    end
+
+
+    PRD_RAILS ---|poll| FF
+    PRD_WORKHORSE ---|poll| FF
+    PRD_GITALY ---|poll| FF
+
+    STG_RAILS ---|poll| FF
+    STG_WORKHORSE ---|poll| FF
+    STG_GITALY ---|poll| FF
+  ```
+
 #### Ease of testing on different environments
   
   ##### Gap/Challenge
@@ -369,9 +444,10 @@ Key issues include:
       - High error rate alerts
       - Performance degradation warnings
       - Unexpected rollout changes
-
+  
   - Example:
-    ![alt text](<feature gate - dashboard.png>)
+    ![alt text](<Feature gates - Dashboard.png>)
+  
   - A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
     - Newly instroduced gates in certain time frame.
     - Soon to expire gates in certain time frame.
@@ -521,7 +597,87 @@ Key issues include:
   - Flag changes can't be cascaded to all cells all at once.
   
   ##### Proposed solution
-  ![alt text](image.png)
+  ``` mermaid
+  ---
+  title: Cell setup
+  ---
+  graph BT
+      subgraph FF_INF["Infra"]
+      FF["Feature Gates"]
+      end
+
+      subgraph PRD["Production infrastructure"]
+
+        subgraph R3["Ring 3"]
+          subgraph C6["Cell Y"]
+          C6_RAILS["Rails"]
+          C6_WORKHORSE["..."]
+          end
+          
+
+        subgraph R2["Ring 2"]
+
+        subgraph R1["Ring 1"]
+          subgraph R0["Ring 0"]
+            subgraph C1["QA cell"]
+              C1_RAILS["Rails"]
+              C1_WORKHORSE["..."]
+            end
+
+            subgraph C2["Canary"]
+              C2_RAILS["Rails"]
+              C2_WORKHORSE["..."]
+            end
+          end
+
+          subgraph C3["Main stage"]
+            C3_RAILS["Rails"]
+            C3_WORKHORSE["..."]
+          end
+        end
+
+        subgraph C4["Cell X"]
+          C4_RAILS["Rails"]
+          C4_WORKHORSE["..."]
+        end
+      end
+      end
+      end
+
+      C1_RAILS ---|poll| FF
+      C1_WORKHORSE ---|poll| FF
+      C2_RAILS ---|poll| FF
+      C2_WORKHORSE ---|poll| FF
+      C3_RAILS ---|poll| FF
+      C3_WORKHORSE ---|poll| FF
+      C4_RAILS ---|poll| FF
+      C4_WORKHORSE ---|poll| FF
+      C6_RAILS ---|poll| FF
+
+  style R0 fill:#eee
+  style C1 fill:#eee
+  style C2 fill:#eee
+  style C1_RAILS fill:#eee
+  style C1_WORKHORSE fill:#eee
+  style C2_RAILS fill:#eee
+  style C2_WORKHORSE fill:#eee
+
+
+  style R1 fill:#fee
+  style C3 fill:#fee
+  style C3_RAILS fill:#fee
+  style C3_WORKHORSE fill:#fee
+
+  style R2 fill:#efe
+  style C4 fill:#efe
+  style C4_RAILS fill:#efe
+  style C4_WORKHORSE fill:#efe
+
+  style R3 fill:#eef
+  style C6 fill:#eef
+  style C6_RAILS fill:#eef
+  style C6_WORKHORSE fill:#eef
+  ```
 
   - In the Cells project we introduced the concept of [Rings](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) to partition our infrastructure into isolated segments that will receive changes (deployment and configurations). This is how we defined a ring.
 
