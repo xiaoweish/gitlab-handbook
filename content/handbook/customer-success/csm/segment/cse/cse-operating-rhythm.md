@@ -40,18 +40,22 @@ The upcoming month's hands-on labs are added to an issue in the [Customer Succes
 
 > As a Lab DRI, you are responsible for submitting a Lab Request for an environment. This should be submitted ideally at least one week before the date of delivery. For assistance/questions please reach out on the `#demo-architect-partners` Slack channel.
 
-1. Navigate and login to the [Demo Architect Portal](https://cloud.gitlabdap.com/).
-1. Select **Content/Lab Request** from the dropdown list.
-1. For Salesforce Account Link, enter [https://gitlab.my.salesforce.com/Account/](https://gitlab.my.salesforce.com/Account/)
-1. For Opportunity type, select **CSE Led Lab**.
-1. Fill in the rest of the form to the best of your knowledge.
+1. Navigate and login as GitLab Team Member to the [Learn Labs Portal](https://cloud.gitlabdap.com/).
+1. Select **Content/Lab Request**.
+1. Choose **Customer Workshop/Lab** as the Request Type in the drop down list.
+1. Provide the required information and follow the steps below:
+    1. Specify the Start time of the Lab and the end date of the environment access (usually it's 2 days from Lab completion)
+    1. For Salesforce Account Link, enter [https://gitlab.my.salesforce.com/Account/](https://gitlab.my.salesforce.com/Account/)
+    1. For Opportunity type, select **CSE Led Lab**.
+    1. For Topic select `S-AI` for the AI Lab, `S-CI` for the base CI workshop (First four exercises) and `C-ADVCI` for the CSE Advanced CI Lab
+    1. Fill in the rest of the form to the best of your knowledge.
 1. Click `Submit Request`.
 
-This will result in an Issue being created on the [Demo Architect - Workshop Management Board](https://gitlab.com/gitlab-com/customer-success/demo-engineering/workshop-library/demo-engineering-workshop-issues/-/boards/7697518?label_name[]=DA%20Workshop%20Request) which will be picked up by the Demo Architecture team.
+This will result in an Issue being created on the [Demo Architect - Workshop Management Board](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/coe/demo-architecture/demo-architecture-workshop-issues/-/boards/9245485?label_name[]=Demo%20Funnel%3A%3Acse-lab) which will be picked up by the Demo Architecture team.
 
-A pair of invitation codes, one for production and one for testing will be generated and shared in a comment on the issue. The Demo Architecture team will assign DRIs ownership of the session (Top level group) and verify invitation codes and associated runners are operational.
+A pair of invitation codes, one for production and one for testing will be generated and shared on the issue.
 
-Lab attendees will redeem the invitation code when joining the lab to secure access and provision their subgroup to use for the hands-on exercises, [accessed through gitlabdemo.com](https://gitlabdemo.com/login).  Each slide deck has detailed instructions for the attendees that the host will guide them through to create the subgroup and access it.
+Lab attendees will redeem the invitation code when joining the lab to secure access and provision their subgroup to use for the hands-on exercises, accessed through [Learn Labs Portal](https://cloud.gitlabdap.com/).  Each slide deck has detailed instructions for the attendees that the host will guide them through to create the subgroup and access it.
 
 ##### Lab Preparation
 
