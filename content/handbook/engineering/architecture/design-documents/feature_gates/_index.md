@@ -176,18 +176,105 @@ Key issues include:
     style DecNote fill:#ffebcd,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
   ```
   - This workflow provides a consistent, unified experience for delivering preview functionality to all of our platforms:
-    ###### SaaS/GitLab.com
 
-    1. All stages are supported.
-    2. Users can opt-in for Experimental and Beta features, but they can be disabled globally in case issues arise by teams.
-    3. Gate is removed after 100 % rollout and pre-defined stability period to accomodate for adoption period.
+    ###### Multi-tenant SaaS
 
-    ###### Dedicated and Self-managed
+    - All stages are supported on multi-tenant SaaS.
+    
+    - Workflow:
+      > GitLab Controls Instance Features → Group Owners Enable → Project Maintainers Configure → Users Opt-in
+      - GitLab controls which features are available via a **4-tier enablement model**:
+        - Tier 1 - Platform Level (Admin Panel):
+          - New section: "Admin Area > Settings > Feature Availability" with subsections for:
+            - Experimental Features (disabled by default)
+            - Beta Features (disabled by default)
+            - Stable/GA Features (existing production features)
+          - Example:
+            ```
+            Admin Area > Settings > General
+            ├── Feature Availability (NEW)
+            │   ├──[ ] Experimental (NEW)
+            |       ├── [ ] Feature A (Beta)
+            │       └── [ ] Feature B (Beta)
+            │   ├── [ ] Beta (NEW)
+            │   └── [ ] Generarally Available
+            └── Monitoring
+                └── Feature Health Dashboard (NEW)
+            ```
+        - Tier 2 - Group Level:
+          - Group owners can enable specific features for their projects, example:       
+          ```
+          Group > Settings > General > Advanced Features (NEW)
+          ├── Beta Features Program
+          │   ├── [ ] Enable beta features for this group
+          │   └── Select specific beta features:
+          │       ├── [ ] Feature A (Beta)
+          │       └── [ ] Feature B (Beta)
+          └── Experimental Features Program
+              ├── [ ] Enable experimental features (Ultimate only)
+              ├── Warning: Experimental features may change or be removed
+              └── Select specific experimental features:
+                  └── [ ] Feature C (experimental)
+          ```
+        - Tier 3 - User Level:
+          - Users can opt-in to specific features in their preferences, example: 
+            ```
+            User > Preferences > Feature Preferences
+            ├── Beta Features (if enabled by group/project)
+            │   ├── [ ] New merge request UI (Beta)
+            │   └── [ ] Advanced code search (Beta)
+            └── Experimental Features (if enabled)
+                └── [ ] AI code suggestions (Experimental)
+            ```
+        - Tier 4 - Project Level:
+          - Project owners can enable specific features for their projects, example:       
+            ```
+            Project > Settings > General > Feature Programs
+            ├── Inherit from group: [Group Name] ✓
+            └── Override settings:
+                ├── [ ] Disable beta features for this project
+                └── [ ] Disable experimental features
+            ```      
+    
+    - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
 
-    1. All stages are supported expect Discovery.
-    2. Customers can opt-in for Experimental and Beta features via admin panel, but also admins can disable them in case issues arise.
-    3. Gate is removed after 100 % rollout and pre-defined stability period to accomodate for adoption period.
+    ###### Self-managed
 
+    - All stages are supported with expection to Discovery on Self-managed.
+
+    - Workflow:
+      > Admin Panel → Feature Gates Section → Enable Feature Categories → Group Settings /User Settings/Project Settings
+      - Same enablement model as with multi-tenant SaaS with the difference that Self-managed customers would control everything directly through their GitLab instance's admin panel.
+      - Users can opt-in for Experimental and/or Beta features, but they can be disabled by admins in case issues arise or incase of exceeding defined SLAs.
+
+   ###### GitLab Dedicated
+
+    - All stages are supported except Discovery .
+
+    - Workflow:
+      > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Group Settings /User Settings/Project Settings
+      
+      - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
+        
+        - Tier 1 - Instance Level (via Switchboard):
+            - GitLab Dedicated operators would enable feature availability categories in Switchboard. 
+            - New section: "Admin Area > Settings > Feature Availability" with the following options:
+                - Production features only (default)
+                - Production + Beta features (New)
+                - Production + Beta + Experimental features (New)
+            - This acts as a "master switch" for what appears in the GitLab admin panel
+
+        - Tier 2 - Feature Level (via GitLab Admin Panel):
+          - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
+          - Instance admins could then selectively enable specific features.
+          - Features would be clearly marked with badges: Experimental, Beta, or GA.
+
+        - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
+
+      - Customers can opt-in for Experimental and/or Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
+
+  - Feature gates will be removed after 100 % rollout and pre-defined stability period to accomodate for adoption period per platform.
+  
   - It’s up to the development team to define what is the correct actor for each feature, it could be a user, a project, a group, an organization, or the whole instance. This will enable us to develop a set of cascading controls where from the instance admin, down to the single user, a given feature preview could be enabled or not.
   
   - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
@@ -207,7 +294,7 @@ Key issues include:
 
     - In this workflow the feature gate acts as a simple control to enable a feature.
 
-    ###### Scenario 2: A new feature with Experiment and Beta
+    ###### Scenario 2: A new feature with Experiment and Beta - SaaS
 
     - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
 
@@ -217,12 +304,22 @@ Key issues include:
       1. In the first rollout the gate will be OFF.
       2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
       3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
-      4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experiment stage.
-      5. When the feature is set to Experiment, it will show up in the feature preview panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
+      4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experimental stage.
+      5. When the feature is set to Experimental, it will show up in the feature preview panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
       6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
       7. As the team keeps working on the feature and the feedback it will move to Beta and later to Public Availability.
 
-    - In this workflow the feature gate is always in place until we reach the Public Availability, this will allow us to have an override control to fully disable a feature in case of necessity, for self-managed & Dedicated the same function will be provided by the admin feature preview panel.
+    ###### Scenario 2: A new feature with Experiment and Beta - Dedicated
+
+      1. In the first rollout the gate will be OFF.
+      2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
+      3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+      4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experimental/Beta stage.
+      5. Operator enables feature category in Switchboard.
+      6. Configuration deploys to tenant (immediate or maintenance window).
+      7. Customer's GitLab admin sees new features in Admin Panel.
+      8. Admin selectively enables desired features.
+      9. Features become available to end users with appropriate non-GA warnings.
 
   ##### Dependencies
   - Admin panel: Feature configuration UI.
@@ -762,7 +859,7 @@ The following are proposed success metrics to measure the effectiveness of the f
 
 ## Conclusion
 
-With mature capabilities, a well-defined governance and lifecycle management framework, and scalable infrastructure, the feature gates solution is poised to support our business through 2026 and beyond. Ongoing updates and maintenance will ensure the system remains aligned with technological advancements and evolving business requirements.
+With a mature observability setup, well-defined governance and lifecycle management framework, and scalable infrastructure, the feature gates solution is poised to support our business through 2026 and beyond. Ongoing updates and maintenance will ensure the system remains aligned with technological advancements and evolving business requirements.
 
 ## References
 - [Feature Flags Survey results](https://docs.google.com/document/d/1eQuUTiiM8PzFs--NDgOacOa6m9Sqwh5A9sHvWsTMfnI/edit?tab=t.0#heading=h.7fhqmltt32dl)
