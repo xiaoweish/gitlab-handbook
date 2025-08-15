@@ -12,24 +12,24 @@ toc_hide: true
 
 {{< engineering/design-document-header >}}
 
-# Executive Summary
+## Executive Summary
 
 Feature flags is a common Devops practice that we've been relying on in GitLab to iteratively rollout our features in a reliable fashion across our products, except GitLab Dedicated.
 
 This blueprint introduces feature gates, a broader framework of feature rollout and access control across different Gitlab environments and offerings.
 
-# Context
+## Context
 
-## Scope
+### Scope
 
 This document outlines the conceptual design, objectives, and requirements for the feature gates framework within GitLab.
 
-## Non-Scope
+### Non-Scope
 
 - Implementation details, deployment architecture, and SDK APIs will be addressed in follow-up technical documents.
 - Existing feature flags in the codebase will not be migrated to the new Feature Gates solution, they will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
 
-# Problem Statement
+## Problem Statement
 
 GitLab currently operates across a variety of environments (e.g., GPRD, GSTG, CNY variants, OPS, Dedicated instances), with over 700 feature flags in use. The current feature flag solution creates pain points in lifecycle management, feature observability, and rollout control.
 
@@ -43,7 +43,7 @@ Key issues include:
 - Operational overhead of feature flag workflow
 
 
-# Objectives
+## Objectives
 
 - **Ensure environment-specific control and isolation** of feature releases, supporting the unique operational needs of GitLab SaaS, Dedicated, and self-managed platforms.
 
@@ -56,7 +56,7 @@ Key issues include:
 - **Enhance development and release governance** by providing a clear audit trail, ownership structure, and lifecycle automation from gate creation to cleanup.
 
 
-# Requirements
+## Requirements
 
 - **Business**
   - Support GitLab's feature rollout model to all GitLab offerings. 
@@ -77,7 +77,7 @@ Key issues include:
 - **Scalability**
   - Support of Cell-architecture.
 
-# Proposal
+## Proposal
 
 - Feature gates is a strategic decision-making framework around feature rollout and access control.
 - Feature gates encompass the surrounding logic, rules, and processes that govern feature access while using feature flags as means for execution.
