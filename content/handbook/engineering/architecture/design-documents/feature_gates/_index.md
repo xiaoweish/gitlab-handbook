@@ -192,7 +192,7 @@ Key issues include:
   
   - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
 
-    ![alt text](<Feature Preview.png>)
+    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
   - Practical examples:
     ###### Scenario 1: A new feature without any preview stage
 
@@ -446,7 +446,7 @@ Key issues include:
       - Unexpected rollout changes
   
   - Example:
-    ![alt text](<Feature gates - Dashboard.png>)
+    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
   
   - A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
     - Newly instroduced gates in certain time frame.
