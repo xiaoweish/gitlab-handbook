@@ -177,7 +177,7 @@ Key issues include:
   ```
   - This workflow provides a consistent, unified experience for delivering preview functionality to all of our platforms:
 
-    ###### Multi-tenant SaaS
+    ###### GitLab Multi-tenant SaaS
 
     - All stages are supported on multi-tenant SaaS.
     
@@ -238,7 +238,7 @@ Key issues include:
     
     - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
 
-    ###### Self-managed
+    ###### GitLab Self-managed
 
     - All stages are supported with expection to Discovery on Self-managed.
 
@@ -247,31 +247,31 @@ Key issues include:
       - Same enablement model as with multi-tenant SaaS with the difference that Self-managed customers would control everything directly through their GitLab instance's admin panel.
       - Users can opt-in for Experimental and/or Beta features, but they can be disabled by admins in case issues arise or incase of exceeding defined SLAs.
 
-   ###### GitLab Dedicated
+    ###### GitLab Dedicated
 
-    - All stages are supported except Discovery .
+      - All stages are supported except Discovery .
 
-    - Workflow:
-      > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Group Settings /User Settings/Project Settings
-      
-      - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
+      - Workflow:
+        > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Group Settings /User Settings/Project Settings
         
-        - Tier 1 - Instance Level (via Switchboard):
-            - GitLab Dedicated operators would enable feature availability categories in Switchboard. 
-            - New section: "Admin Area > Settings > Feature Availability" with the following options:
-                - Production features only (default)
-                - Production + Beta features (New)
-                - Production + Beta + Experimental features (New)
-            - This acts as a "master switch" for what appears in the GitLab admin panel
+        - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
+          
+          - Tier 1 - Instance Level (via Switchboard):
+              - GitLab Dedicated operators would enable feature availability categories in Switchboard. 
+              - New section: "Admin Area > Settings > Feature Availability" with the following options:
+                  - Production features only (default)
+                  - Production + Beta features (New)
+                  - Production + Beta + Experimental features (New)
+              - This acts as a "master switch" for what appears in the GitLab admin panel
 
-        - Tier 2 - Feature Level (via GitLab Admin Panel):
-          - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
-          - Instance admins could then selectively enable specific features.
-          - Features would be clearly marked with badges: Experimental, Beta, or GA.
+          - Tier 2 - Feature Level (via GitLab Admin Panel):
+            - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
+            - Instance admins could then selectively enable specific features.
+            - Features would be clearly marked with badges: Experimental, Beta, or GA.
 
-        - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
+          - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
 
-      - Customers can opt-in for Experimental and/or Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
+        - Customers can opt-in for Experimental and/or Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
 
   - Feature gates will be removed after 100 % rollout and pre-defined stability period to accomodate for adoption period per platform.
   
