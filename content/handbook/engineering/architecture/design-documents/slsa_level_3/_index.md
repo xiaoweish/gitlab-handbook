@@ -59,7 +59,7 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 - Transparency log: Use Sigstore Rekor transparency log.
 - Signing Methods:
   - In-pipeline signing with OIDC-based short-lived credentials in a GitLab Runner job.
-  - Out-of-pipeline signing with GitLab's Trusted Control Plane (GitLab Rails). 
+  - Out-of-pipeline signing with GitLab's Trusted Control Plane (GitLab Rails).
 
 ## Design Details
 
@@ -75,7 +75,7 @@ The sequence diagrams below show the interactions that take place during both th
 #### Signing Workflow
 
 ```mermaid
-sequenceDiagram 
+sequenceDiagram
   box LightGrey Build Environment
     participant Runner
   end
@@ -109,7 +109,7 @@ sequenceDiagram
 #### Verification Workflow
 
 ```mermaid
-sequenceDiagram 
+sequenceDiagram
   box LightPink Verification<br> Environment
     participant Verification System
   end
@@ -532,3 +532,4 @@ verify_provenance:
 - [002: Provenance Generation Location](decisions/002_provenance_generation_location.md) - Generate SLSA provenance statements in the GitLab Rails backend.
 - ~~[003: Attestation Generation & Signing Location](decisions/003_attest_sign_location.md) - Generate and sign SLSA attestation in glgo.~~
 - [004: Change location of attestation generation to Sidekiq](decisions/004_attestation_in_sidekiq.md) - Bundle cosign with GitLab Rails, perform attestation in GitLab Rails backend.
+- [005: Perform SHA-256 calculation in PublishProvenanceService](decisions/005_perform_sha256_in_service.md) - Perform calculation of the SHA-256 hash of artifacts within PublishProvenanceService.
