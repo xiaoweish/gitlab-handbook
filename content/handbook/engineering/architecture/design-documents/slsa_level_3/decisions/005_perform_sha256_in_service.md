@@ -30,7 +30,7 @@ issue. Initially, the pipeline security team decided to perform the calculation
 of the SHA-256 of the artifacts within the Workhorse endpoint that generates the
 [artifact metadata file](https://docs.gitlab.com/ci/jobs/job_artifacts/#view-all-job-artifacts-in-a-project).
 The reasoning for this was that by calculating the hash at this stage, we could
-avoid re-downloading the file.
+avoid downloading the file.
 
 While discussing options for the appropriate location within Workhorse to make
 the required changes, team members provided feedback that the mechanism we were
@@ -61,8 +61,10 @@ and the metadata generation will be decoupled from it.
   generation.
 * The endpoint which handles the upload of artifacts does *not* deal with files,
   but rather streams the upload directly into object storage. This makes it
-  particularly difficult to perform the SHA-256 calculation of files within the
-  zip due to the intrincacies of the [zip file format](https://en.wikipedia.org/wiki/ZIP_(file_format))
+  [particularly difficult](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2684581152)
+  to perform the SHA-256 calculation of files within the zip due to the
+  intrincacies of the [zip file
+  format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
 
 ### 2. Perform the hashing within the runner
 
@@ -73,8 +75,9 @@ and the metadata generation will be decoupled from it.
 
 **Cons:**
 
-* Runners contain untrusted code and therefore this is not a suitable
-  location to perform the hashing from a secuity perspective.
+* From a security perspective, runners execute untrusted code. This means they
+  are not a suitable location to perform security sensitive operations such as
+  file hashing.
 * Runners are not part of the [trusted control plane](https://slsa.dev/spec/v1.0/verifying-systems#control-plane). We would
   need to confirm that performing the SHA-256 calculation outside of the control
   plane would be acceptable for SLSA level 3.
@@ -98,39 +101,39 @@ for this implementation.
   pipeline security developers have expertise.
 * The solution is relatively simple.
 * Mechanisms for retrieving and reading artifacts [already exist](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/artifact_file_reader.rb)
-  within the GitLab Rails codebase.
+  within the GitLab Rails codebase, and can be used as an example.
 * [Secure coding guidelines for dealing with zip files](https://docs.gitlab.com/development/secure_coding_guidelines/#working-with-archive-files)
   are easily implemented within GitLab Rails.
 
 **Cons:**
 
-* Requires a download of the artifact file, which can be large.
+* Requires a download of the artifact file.
 * Requires temporary storage for the artifact file as well as the artifact
   itself.
 
 ## Decision
 
-The pipeline security team decided to chose `PublishProvenanceService` as the
+The pipeline security team decided to choose `PublishProvenanceService` as the
 location where to calculate the SHA-256 of artifacts. This was done mainly
-because of the limitations to implementing this within Workhorse as described
-above.
+because of the limitations that prevented us from implementing this within
+Workhorse as described above.
 
 ## Consequences
 
 ### Positive
 
-* We are not required to create several relatively complicated MRs to
+* We are not required to create several relatively complicated merge requests to
   change `gitlab-runner` and Workhorse.
-* We can stay within GitLab Rails for these changes.
 * Implementation time is likely to be significantly reduced, provided we are
-  able to mitigate any concerns around bandwidth and temporary storage space.
+  able to easily mitigate any concerns around bandwidth and temporary storage
+  space.
 
 ### Negative
 
 * We will need to retrieve the artifact file and save it in temporary
   storage in order to read it. The impacts of this are mitigated by limiting the
   maximum file size, as well as pre-allocating the file to ensure sufficient
-  storage is available, as discussed [in the related issue](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2689129685).
+  [storage is available](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2689129685).
 * If the SHA-256 is required multiple times, it will need to be persisted or
   cached. At the moment we only require the hash one time in order to create the
   provenance statement so this is not a concern.
