@@ -10,7 +10,7 @@ The pipeline security group is working towards providing users with [SLSA Level 
 
 As a high-level summary, [as stated in the design document](/handbook/engineering/architecture/design-documents/slsa_level_3/),
 a provenance statement is a JSON document that correlates the SHA-256 of an
-artifact with the build information. A worker then performs a [digital signature](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/004_attestation_in_sidekiq/),
+artifact with the build information. A worker then performs a [digital signature](/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/004_attestation_in_sidekiq/),
 which is called a provenance attestation. This SHA-256 is the sole mechanism through which the artifacts, also called the subjects, are identified. See the [subject documentation](https://github.com/in-toto/attestation/blob/7aefca35a0f74a6e0cb397a8c4a76558f54de571/spec/v1/statement.md) for more information.
 
 At GitLab, job artifacts are stored within a zip file in object storage. Performing the SHA-256
@@ -86,7 +86,7 @@ and the metadata generation will be decoupled from it.
   trivial as there are several intermediary steps between upload and metadata
   generation.
 
-### 3. Performing the signing within the PublishProvenanceService service.
+### 3. Performing the signing within the PublishProvenanceService service
 
 This service is called by the `PublishProvenanceWorker` sidekiq worker. There is
 a [proof of concept](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/201393) available
@@ -100,8 +100,7 @@ for this implementation.
 * The solution is relatively simple compared to the Workhorse solution.
 * Mechanisms for retrieving and reading artifacts file already exist within the
   GitLab Rails codebase.
-* [Secure coding guidelines for dealing with zip
-  files](https://docs.gitlab.com/development/secure_coding_guidelines/#working-with-archive-files)
+* [Secure coding guidelines for dealing with zip files](https://docs.gitlab.com/development/secure_coding_guidelines/#working-with-archive-files)
   are easily implemented in this space.
 
 **Cons:**
