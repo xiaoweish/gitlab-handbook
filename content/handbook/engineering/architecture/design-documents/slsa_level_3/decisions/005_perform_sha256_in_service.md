@@ -26,7 +26,7 @@ performs an attestation of the artifacts bundle, this has a number of
 disadvantages:
 
 * The "artifacts bundle" is a mechanism that GitLab uses internally that has no meaning to our users. For example, they generally do not distribute this bundle to their users, but rather distribute the artifacts themselves.
-* We do not currently store a correlation between the SHA-256 of the artifacts with an artifacts bundle, which means it'd be impossible to achieve the [desired architecture](/handbook/engineering/architecture/design-documents/slsa_level_3/). Particularly requirements such as "The API is queried with the SHA-256 of the artifact and returns the Sigstore bundle if found".
+* We do not currently store a correlation between the SHA-256 of the artifacts with an artifacts bundle, which means it would be impossible to achieve the [desired architecture](/handbook/engineering/architecture/design-documents/slsa_level_3/). Particularly requirements such as "The API is queried with the SHA-256 of the artifact and returns the Sigstore bundle if found".
 
 ## Technical background
 
