@@ -114,6 +114,7 @@ for this implementation.
 
 **Pros:**
 
+- The `cosign attest-blob` command has a mandatory `<BLOB>` parameter which in our case would be the job artifact. Since we are retrieving the job artifact to perform the hashing, we can reuse the file. If we were to do the hashing in Workhorse, we would still need to download the blob for purposes of attestation.
 - Any latency introduced would not impact Workhorse artifact generation.
 - The code required to implement this can be written in Ruby, where most
   pipeline security developers have expertise.
