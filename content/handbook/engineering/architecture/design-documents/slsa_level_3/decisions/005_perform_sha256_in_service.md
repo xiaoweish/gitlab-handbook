@@ -25,8 +25,8 @@ information with the hash of a specific artifact. While, our [current implementa
 performs an attestation of the artifacts bundle, this has a number of
 disadvantages:
 
-* The "artifacts bundle" is a mechanism that GitLab uses internally that has no meaning to our users. For example, they generally do not distribute this bundle to their users, but rather distribute the artifacts themselves.
-* We do not currently store a correlation between the SHA-256 of the artifacts with an artifacts bundle, which means it would be impossible to achieve the [desired architecture](/handbook/engineering/architecture/design-documents/slsa_level_3/). Particularly requirements such as "The API is queried with the SHA-256 of the artifact and returns the Sigstore bundle if found".
+- The "artifacts bundle" is a mechanism that GitLab uses internally that has no meaning to our users. For example, they generally do not distribute this bundle to their users, but rather distribute the artifacts themselves.
+- We do not currently store a correlation between the SHA-256 of the artifacts with an artifacts bundle, which means it would be impossible to achieve the [desired architecture](/handbook/engineering/architecture/design-documents/slsa_level_3/). Particularly requirements such as "The API is queried with the SHA-256 of the artifact and returns the Sigstore bundle if found".
 
 ## Technical background
 
@@ -62,47 +62,47 @@ and the metadata generation will be decoupled from it.
 
 **Pros:**
 
-* Workhorse is specifically designed for computationally expensive tasks such as
+- Workhorse is specifically designed for computationally expensive tasks such as
   this one.
-* Go is faster than Ruby for tasks that are computationally expensive.
+- Go is faster than Ruby for tasks that are computationally expensive.
 
 **Cons:**
 
-* As highlighted above, there are significants concerns with causing additional
+- As highlighted above, there are significants concerns with causing additional
   latency on this endpoint.
-* Substantial changes to this endpoint are planned. Customers have asked for the
+- Substantial changes to this endpoint are planned. Customers have asked for the
   ability for runners to upload artifacts in multipart uploads, and the change
   we are proposing would [not be compatible](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2684581152)
   with this.
-* Any changes within this critical code path will need to be carefully reviewed
+- Any changes within this critical code path will need to be carefully reviewed
   to avoid introducing any performance bottlenecks or issues with artifact
   generation.
-* The endpoint which handles the upload of artifacts does *not* deal with files,
+- The endpoint which handles the upload of artifacts does *not* deal with files,
   but rather streams the upload directly into object storage. This makes it
   [particularly difficult](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2684581152)
   to perform the SHA-256 calculation of files within the zip due to the
   intrincacies of the [zip file format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
-* Workhorse nodes have [insufficient temporary storage](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2686321918) available for this procedure.
+- Workhorse nodes have [insufficient temporary storage](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2686321918) available for this procedure.
 
 ### 2. Perform the hashing within the runner
 
 **Pros:**
 
-* Trivially easy to perform hashing of the files, as we have access to them
+- Trivially easy to perform hashing of the files, as we have access to them
   prior to compression.
 
 **Cons:**
 
-* From a security perspective, runners execute untrusted code. This means they
+- From a security perspective, runners execute untrusted code. This means they
   are not a suitable location to perform security sensitive operations such as
   file hashing.
-* Runners are not part of the [trusted control plane](https://slsa.dev/spec/v1.0/verifying-systems#control-plane). We would
+- Runners are not part of the [trusted control plane](https://slsa.dev/spec/v1.0/verifying-systems#control-plane). We would
   need to confirm that performing the SHA-256 calculation outside of the control
   plane would be acceptable for SLSA level 3.
-* There are data integrity concerns during transmition to object storage, where
+- There are data integrity concerns during transmition to object storage, where
   data corruption could alter the file and this is something we would need to
   prevent.
-* We would need to transmit these hashes alongside the zip file, which is not
+- We would need to transmit these hashes alongside the zip file, which is not
   trivial as there are several intermediary steps between upload and metadata
   generation.
 
@@ -114,19 +114,19 @@ for this implementation.
 
 **Pros:**
 
-* Any latency introduced would not impact Workhorse artifact generation.
-* The code required to implement this can be written in Ruby, where most
+- Any latency introduced would not impact Workhorse artifact generation.
+- The code required to implement this can be written in Ruby, where most
   pipeline security developers have expertise.
-* The solution is relatively simple.
-* Mechanisms for retrieving and reading artifacts [already exist](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/artifact_file_reader.rb)
+- The solution is relatively simple.
+- Mechanisms for retrieving and reading artifacts [already exist](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/artifact_file_reader.rb)
   within the GitLab Rails codebase, and can be used as an example.
-* [Secure coding guidelines for dealing with zip files](https://docs.gitlab.com/development/secure_coding_guidelines/#working-with-archive-files)
+- [Secure coding guidelines for dealing with zip files](https://docs.gitlab.com/development/secure_coding_guidelines/#working-with-archive-files)
   are easily implemented within GitLab Rails.
 
 **Cons:**
 
-* Requires a download of the artifact file.
-* Requires temporary storage for the artifact file as well as the artifact
+- Requires a download of the artifact file.
+- Requires temporary storage for the artifact file as well as the artifact
   itself.
 
 ## Decision
@@ -140,23 +140,23 @@ Workhorse as described above.
 
 ### Positive
 
-* We are not required to create several relatively complicated merge requests to
+- We are not required to create several relatively complicated merge requests to
   change `gitlab-runner` and Workhorse.
-* Implementation time is likely to be significantly reduced, provided we are
+- Implementation time is likely to be significantly reduced, provided we are
   able to easily mitigate any concerns around bandwidth and temporary storage
   space.
 
 ### Negative
 
-* We will need to retrieve the artifact file and save it in temporary
+- We will need to retrieve the artifact file and save it in temporary
   storage in order to read it. The impacts of this are mitigated by limiting the
   maximum file size, as well as pre-allocating the file to ensure sufficient
   [storage is available](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2689129685).
-* If the SHA-256 is required multiple times, it will need to be persisted or
+- If the SHA-256 is required multiple times, it will need to be persisted or
   cached. At the moment we only require the hash one time in order to create the
   provenance statement so this is not a concern.
-* Does not address issues such as [Hash artifacts before uploading](https://gitlab.com/gitlab-org/gitlab-runner/-/issues/2473).
+- Does not address issues such as [Hash artifacts before uploading](https://gitlab.com/gitlab-org/gitlab-runner/-/issues/2473).
 
 ## Related Links
 
-* [Calculate sha256 digest of artifact on PublishProvenanceService](https://gitlab.com/gitlab-org/gitlab/-/issues/559267)
+- [Calculate sha256 digest of artifact on PublishProvenanceService](https://gitlab.com/gitlab-org/gitlab/-/issues/559267)
