@@ -81,8 +81,7 @@ and the metadata generation will be decoupled from it.
   but rather streams the upload directly into object storage. This makes it
   [particularly difficult](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2684581152)
   to perform the SHA-256 calculation of files within the zip due to the
-  intrincacies of the [zip file
-  format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
+  intrincacies of the [zip file format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
 * Workhorse nodes have [insufficient temporary storage](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2686321918) available for this procedure.
 
 ### 2. Perform the hashing within the runner
@@ -156,8 +155,7 @@ Workhorse as described above.
 * If the SHA-256 is required multiple times, it will need to be persisted or
   cached. At the moment we only require the hash one time in order to create the
   provenance statement so this is not a concern.
-* Does not address issues such as [Hash artifacts before
-  uploading](https://gitlab.com/gitlab-org/gitlab-runner/-/issues/2473).
+* Does not address issues such as [Hash artifacts before uploading](https://gitlab.com/gitlab-org/gitlab-runner/-/issues/2473).
 
 ## Related Links
 
