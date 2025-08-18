@@ -35,4 +35,6 @@ GitLab Professional Education Services manages the certification process for all
 
 \* Surveys from students employed by the trainer's organization will not be included in the calculation of this rating.
 
+\* This page is for individual trainers, and is separate from our [Certified Training Partner (CTP) award](/handbook/customer-success/professional-services-engineering/gitlab-ceritified-training-partner-award.md). 
+
 ++ Proof of professional trainer credentials can be one of the following: a resume with at least 1 year of professional training experience, certification/diploma from an external professional educator organization, and/or certified trainer certification from another IT vendor education services organization.
