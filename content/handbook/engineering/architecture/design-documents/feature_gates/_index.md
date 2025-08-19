@@ -14,9 +14,9 @@ toc_hide: true
 
 ## Executive Summary
 
-Feature flags is a common Devops practice that we've been relying on in GitLab to iteratively rollout our features in a reliable fashion across our products, except GitLab Dedicated.
+Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution—which doesn't extend to GitLab Dedicated—has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
 
-This blueprint introduces feature gates, a broader framework of feature rollout and access control across different Gitlab environments and offerings.
+This blueprint introduces feature gates, a broader solution that would transform feature management from a tactical development utility into a strategic business enabler.
 
 ## Context
 
@@ -30,18 +30,41 @@ This document outlines the conceptual design, objectives, and requirements for t
 - Existing feature flags in the codebase will not be migrated to the new Feature Gates solution, they will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
 
 ## Problem Statement
+GitLab's rapid growth has resulted in a portfolio of three major products with extensive feature sets, deployed across diverse environments including GPRD, GSTG, CNY variants, OPS, and Dedicated instances. While our feature flag implementation has enabled continuous integration and deployment, supporting over 700 active flags, it has not scaled with our business needs and technical evolution.
 
-GitLab currently operates across a variety of environments (e.g., GPRD, GSTG, CNY variants, OPS, Dedicated instances), with over 700 feature flags in use. The current feature flag solution creates pain points in lifecycle management, feature observability, and rollout control.
+### The Current State Challenge
+Our feature flag solution, originally designed for a simpler product architecture and rollout strategy, now creates critical bottlenecks that impede our ability to deliver value efficiently and safely to customers.
 
-Key issues include:
+#### Critical Business Impacts
 
-- Slowed disaster recovery
-- Lack of governonace over feature rollout
-- Lack of insights over flagged feature health and performance
-- Lack of centralized tracking for feature flag state
-- Poor visibility into flag states across environments
-- Operational overhead of feature flag workflow
+1. **Market Reach Limitations**
 
+- GitLab Dedicated customers cannot access feature flags, excluding an entire product line from our progressive delivery capabilities.
+- Inability to provide consistent experiences across all deployment models.
+
+2. **Blind Product Development**
+
+- Lack of visibility into feature performance metrics (user engagement, conversion rates, adoption).
+- Product decisions made without data on feature impact or customer value.
+- No connection between feature releases and business outcomes.
+
+3. **Operational Inefficiency**
+
+- Manual processes consume significant engineering time across 700+ flags.
+- Lack of automated lifecycle management leads to technical debt accumulation.
+- Abandoned features persist without clear ownership or escalation paths.
+
+4. **Elevated Risk Profile**
+
+- No access controls: any authorized user can modify production features.
+- Incident response hampered by inability to correlate feature states with system health.
+- Missing audit trails for compliance and security requirements.
+
+5. **Technical Constraints**
+
+- Ruby-only implementation prevents adoption by Go, Python, and JavaScript services.
+- Tight coupling with monolithic architecture limits scalability to non-monolithic products and services.
+- No unified observability across the feature lifecycle.
 
 ## Objectives
 
@@ -51,9 +74,9 @@ Key issues include:
 
 - **Enable progressive, data-driven rollouts** through built-in strategies like percentage-based gating, staged enablement, and environment-specific configurations.
 
-- **Elevate observability and product insight** by integrating gate state into metrics, logs, and alerts, enabling correlation between feature exposure and system behavior.
+- **Elevate observability and product insight** by integrating feature state into metrics, logs, and alerts, enabling correlation between feature exposure and system behavior.
 
-- **Enhance development and release governance** by providing a clear audit trail, ownership structure, and lifecycle automation from gate creation to cleanup.
+- **Enhance development and release governance** by providing a clear audit trail, ownership structure, and lifecycle automation from creation to cleanup.
 
 
 ## Requirements
