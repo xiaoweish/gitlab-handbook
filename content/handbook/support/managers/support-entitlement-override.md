@@ -15,7 +15,7 @@ Managing organization entitlement overrides is a critical process that allows Su
 
 Before implementing any entitlement override, managers must:
 
-1. Verify the customer's current subscription level in Salesforce
+1. Verify the customer's current subscription level in Zendesk
 2. Confirm the business justification for the override through one of these channels:
    - Direct customer escalation with business impact
    - Request from Sales or Customer Success teams
@@ -25,10 +25,12 @@ Before implementing any entitlement override, managers must:
 #### Getting Proper Authorization
 
 **For temporary overrides (≤30 days):**
+
 - Support Manager approval is sufficient
 - Document the business justification in the related support ticket
 
 **For extended overrides (>30 days):**
+
 - Requires or Director approval
 - Must include Sales/CS team acknowledgment
 
@@ -42,7 +44,7 @@ Before implementing any entitlement override, managers must:
 
 #### Step 2: Create the Override Entry
 
-1. Fork or create a new branch in the organization-entitlement-overrides project
+1. Fork or create a new branch in the [organization-entitlement-overrides project](https://gitlab.com/gitlab-com/support/zendesk-global/organization-entitlement-overrides)
 2. Edit the `overrides.yaml` file
 3. Add a new array item with the required format:
 
@@ -53,6 +55,8 @@ Before implementing any entitlement override, managers must:
 ```
 
 **Important:** Remember that overrides are explicit - if you add `sub_ss_enterprise`, you must also add `sub_ss_ase` if both are needed.
+
+**Note:** Syncronization to the corresponing Zendesk organization shoul take about 2 hours, if no update is made pelase reach out to support operations.
 
 #### Step 3: Documentation and Review
 
