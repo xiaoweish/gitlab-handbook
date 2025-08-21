@@ -79,13 +79,11 @@ flowchart LR
     click Switchboard "/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard/"
 
     SD --> B[Build]
-    click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
-    SD --> Framework
-    click Framework "/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/"
-    SD --> R[Release]
+    click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/"
+    SD --> Operate
+    click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
+    SD --> R[Release and Deploy]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> D[Deploy]
-    click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
 
 
     TS --> DA[Data Access]
