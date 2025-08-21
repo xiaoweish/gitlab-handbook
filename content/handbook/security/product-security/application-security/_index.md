@@ -5,7 +5,7 @@ description: Application Security & Response home page
 <!-- markdownlint-disable MD052 -->
 Last updated: May 27, 2025
 
-## Application Security Mission
+## Application Security & Response Mission
 
 **The Product Application Security & Response subdepartment works with GitLab engineers and product teams to anticipate and prevent the introduction of vulnerabilities during design and development, ensuring delivery of high quality software GitLab customers can trust. We also identify, assess, and respond to security vulnerabilities discovered in GitLab products and services that are reported through [Coordinated Vulnerability Disclosure practices](https://about.gitlab.com/security/disclosure/).**
 
