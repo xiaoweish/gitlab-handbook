@@ -11,7 +11,7 @@ Last updated: May 27, 2025
 
 ## Value Proposition
 
-The Application Security subdepartment provides operational application of DevSecOps engineering and methodology, as well as data insights and security consultation that enables GitLab engineers to easily deliver high quality secure products and services to customers, while maintaining feature capabilities and velocity to market.
+The Application Security & Response subdepartment provides operational application of DevSecOps engineering and methodology, as well as data insights and security consultation that enables GitLab engineers to easily deliver high quality secure products and services to customers, while maintaining feature capabilities and velocity to market.
 
 ## Scope & Responsibilities
 
