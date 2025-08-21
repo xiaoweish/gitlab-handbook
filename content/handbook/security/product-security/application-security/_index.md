@@ -63,7 +63,7 @@ The [Product Security Incident Response Team's](appsec-operations/psirt-services
 - [Customer Escalations regarding security scanner findings](../application-security/responding-customers-scan-review-requests.md)
 - [Security Compliance](../../../security/security-assurance/)
 
-## Appliction Security Organization
+## Appliction Security Team Organization
 
 Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
 
