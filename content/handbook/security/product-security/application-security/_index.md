@@ -65,7 +65,7 @@ The [Product Security Incident Response Team's](appsec-operations/psirt-services
 
 ## Appliction Security Team Organization
 
-Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
+Learn more how the AppSec team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
 
 ## Contacting us
 
