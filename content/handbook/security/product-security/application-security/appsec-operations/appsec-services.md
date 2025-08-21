@@ -1,13 +1,13 @@
 ---
-title: "Secure Design & Development Team Services Overview"
-description: Secure Design & Development Team Services Overview
+title: "Application Security Team Services Overview"
+description: Application Security Team Services Overview
 ---
 <!-- markdownlint-disable MD052 -->
 Last updated: May 27, 2025
 
-## Secure Design & Development Team Services Overview
+## Application Security Team Services Overview
 
-The Secure Design & Development Team works with GitLab engineers and product teams to *anticipate and prevent* the introduction of vulnerabilities during design and development.
+The Application Security Team works with GitLab engineers and product teams to *anticipate and prevent* the introduction of vulnerabilities during design and development.
 
 Our responsibility includes four of the five Secure Developer Experience (SDX) pillars. SDX is a developer UX centered approach to traditional DevSecOps practices.
 
@@ -38,7 +38,7 @@ As part of our [dogfooding effort](/handbook/product/product-processes/dogfoodin
 
 Projects without the expected configurations can be found in the [inventory violations list](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) (internal link).
 
-## How to Contact the Secure Design & Development Team
+## How to Contact the Application Security Team
 
 - Find your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mention `@gitlab-com/gl-security/product-security/appsec` on GitLab

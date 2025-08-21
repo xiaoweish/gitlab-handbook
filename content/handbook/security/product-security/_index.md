@@ -58,7 +58,7 @@ All issues, epics, and merge requests within the Product Security Department mus
 
 Each team uses a standardized naming convention :
 
-- **Application Security**: ~"Application Security Team"
+- **Application Security & Respponse**: ~"Application Security & Response Team"
 - **Infrastructure Security**: ~"Infrastructure Security Team" 
 - **Data Security**: ~"Data Security Team"
 - **Vulnerability Management**: ~"Vulnerability Management Team"
