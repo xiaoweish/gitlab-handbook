@@ -464,6 +464,23 @@ The CMOC rotation has some specific procedures for handover that substantiate wh
 
 It's necessary to inform the ingress CMOC of any relevant activity that ocurred during your shift or if there are incidents that are still ongoing. To perform a handover create an issue in the [CMOC Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/issues) issue tracker using the [Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/-/issues/new?description_template=Default) template. Do this even if nothing happened during your shift, signaling that everything is fine is also useful information.
 
+### What to Include in Your Handover
+
+A comprehensive handover should include:
+
+* **Ongoing matters**: Relevant details about ongoing matters that require CMOC action, involvement, or awareness
+* **Shift activity**: Relevant details about what occurred during your shift (even if no progress was made on that specific situation)
+* **Action items**: Relevant and actionable details about what is needed from the incoming CMOC
+
+### Determining Handover Relevance
+
+When preparing your handover, evaluate each item to determine if it should be passed to the next shift:
+
+* **Still requires CMOC attention**: Include items that need ongoing monitoring, follow-up, or action from the incoming CMOC
+* **Recently resolved**: Include recently resolved items that the incoming CMOC should be aware of in case they resurface or for context
+* **Historical context only**: Consider omitting items that are fully resolved with no expected follow-up, unless they provide important context for other ongoing matters
+* **Escalation potential**: Include items that may not currently require action but could escalate and need CMOC involvement
+
 If handover occurs during an active incident where the quick summary you'd provide in the issue is insufficient to properly prepare the ingress CMOC of the situation, you are encouraged to start a Zoom call in [#support_gitlab-com](https://gitlab.slack.com/archives/C4XFU81LG) and invite the ingress CMOC to it so that they can be caught up synchronously. You can use the following slash command to expedite setting the meeting up.
 
 ```plain
