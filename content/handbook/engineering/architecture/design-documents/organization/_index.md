@@ -69,6 +69,12 @@ organization and into their own private Organization.
 - Organization owners will have admin style privileges within their Organization, such as the ability to delete user accounts. More details [below](#roles-and-permissions).
 - These changes will occur on all GitLab platforms including GitLab.com, Self Managed, and Dedicated.
 
+## Feature Design
+
+It is essential to ensure that all newly introduced features are compatible with Cells architecture.
+The [Cells and Organizations: Feature Design Handbook](../cells/feature_design.md) provides some of the guidelines
+that make it possible to evaluate the compliance with Cells.
+
 ## Organization Isolation
 
 All Organization data and functionality in GitLab will be isolated.
