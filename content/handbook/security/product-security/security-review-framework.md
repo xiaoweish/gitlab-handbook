@@ -177,7 +177,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 3: Tier 0
 * 2: Tier 1
 * 1: Tier 2
-* 0: Tier 3
+* 0: Tier 3 (Default)
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied 
 with the feature launch. Definitions can be found in 
@@ -222,7 +222,7 @@ project's issue tracker to identify this.
 * 3: Tier 0
 * 2: Tier 1
 * 1: Tier 2
-* 0: Tier 3
+* 0: Tier 3 (Default)
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be 
 accompanied with the feature launch. Definitions can be found in 
