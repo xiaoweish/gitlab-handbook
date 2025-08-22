@@ -25,7 +25,7 @@ Discussion related to the following topics is out of scope of this ADR:
 
 ## Consequences
 
-[Protocells] will co-exist with the legacy Cell during the initial roll-out, so we will continue to use the auto-deploy deployment pipeline to orchestrate deployments. This pipeline is essentially identical to what was suggested in the [original deployments blueprint], barring some minor changes.
+[Protocells] will co-exist with the legacy Cell during the initial roll-out, so we will continue to use the auto-deploy deployment pipeline to orchestrate deployments. This pipeline is essentially identical to what was suggested in the [[Co-existence of the legacy infrastructure and Cells] section of the [original deployments blueprint], barring some minor changes.
 
 ``` mermaid
 flowchart LR
