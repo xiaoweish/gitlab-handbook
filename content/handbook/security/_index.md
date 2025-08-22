@@ -230,7 +230,6 @@ The Infrastructure Security team maintains the following SLOs (Service Level Obj
 
 ##### [PILOT] - Engaging with Vulnerability Management team
 
-
 - [FedRAMP Deviation Requests](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-security-dedicated-compliance/poam-deviation-requests/-/issues/new)
   - Use this request if you need to submit a [FedRAMP Deviation Request](/handbook/security/security-assurance/security-compliance/poam-deviation-request-procedure/). A team member will assess and response to you directly within the issue.
 - [non-FedRAMP Vulnerability Exception Requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=exception):
