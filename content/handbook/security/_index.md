@@ -194,6 +194,15 @@ Click on your desired request and it will automatically open the right issue.
 - [General AppSec Question](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-other-request)
   - Use this request for general AppSec questions that do not fall under any of the review types mentioned above.
 
+**Service Level Objectives**
+
+The Application Security team maintains the following SLOs (Service Level Objectives) for `point in time MR security review requests`:
+
+- Requests received at least 10 calendar days before the next milestone starts: We’ll provide our review within the next milestone
+- Requests received later than 10 days before the next milestone starts: Our review will typically be provided in milestone+2
+
+This advance notice helps us allocate capacity to provide you with the most thorough and valuable feedback. For critical features, consider engaging with us at the begining of the new feature design (or change) for the best collaborative results.
+
 ##### PILOT - Engaging with the Infrastructure Security team
 
 - [Production Readiness Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-production-readiness):
