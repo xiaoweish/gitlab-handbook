@@ -211,7 +211,8 @@ The Infrastructure Security team maintains the following SLOs (Service Level Obj
 - Requests submitted after Tuesday will be addressed in the following week's intake session
 - A minimum of two weeks from the triage date is required for standard review completion.
   - Depending on the complexity, more time may be needed and this will be communicated early on to the requestor as soon as known.
-#### [PILOT] - Engaging with Vulnerability Management team
+
+##### [PILOT] - Engaging with Vulnerability Management team
 
 
 - [FedRAMP Deviation Requests](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-security-dedicated-compliance/poam-deviation-requests/-/issues/new)
