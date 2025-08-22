@@ -221,12 +221,12 @@ The Infrastructure Security team maintains the following SLOs (Service Level Obj
 - A minimum of two weeks from the triage date is required for standard review completion.
   - Depending on the complexity, more time may be needed and this will be communicated early on to the requestor as soon as known.
 
-### [PILOT] Engingaging with SPA - Security Research team
+##### [PILOT] Engingaging with SPA - Security Research team
 
 - [Technical Security Validation](https://gitlab.com/gitlab-com/gl-security/security-assurance/technical-security-validation/-/issues/new?description_template=TSV%20Intake%20Template)
-  - Use this request if you need to [validate the design and operating effectiveness of third party system-related controls managed by GitLab](https://handbook.gitlab.com/handbook/security/security-assurance/technical-security-validation/#tsv-workflow).
+  - Use this request if you need to [validate the design and operating effectiveness of third party system-related controls managed by GitLab](handbook/security/security-assurance/technical-security-validation/#tsv-workflow).
 - [Code Review Session](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=code-review-session)
-   - Use this request if you would like Security Research to host a [code review session](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/security-research/#code-review-sessions) to go through vulnerability identification in an educational way for both sides.
+   - Use this request if you would like Security Research to host a [code review session](handbook/security/product-security/security-platforms-architecture/security-research/#code-review-sessions) to go through vulnerability identification in an educational way for both sides.
 
 ##### [PILOT] - Engaging with Vulnerability Management team
 
