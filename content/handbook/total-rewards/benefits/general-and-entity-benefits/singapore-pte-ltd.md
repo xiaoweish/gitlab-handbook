@@ -3,160 +3,217 @@ title: "GitLab Singapore Pte Ltd"
 description: "Discover GitLab's benefits for team members in Singapore"
 ---
 
-The Total Rewards team hosted a [Singapore Benefits Webinar](https://drive.google.com/file/d/1dA0aM-wdgaIRDJTCpDmGd-IWMaf3skaq/view?usp=sharing) on 31-07-2024 with WTW to go over the benefit plans below.
+## We've Got You Covered
 
-## Medical
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
-Effective 2024-08-01 GitLab Singapore Team Members will be enrolled in Medical Insurance Benefits via HSBC Insurance.
+## Health & Wellbeing
 
-Coverage will inlcude:
+### Medical Insurance
 
-- Group Hospital and Surgical
-- Group Major Medical
-- Group Maternity
-- Group Outpatient General Practitioner
-- Group Outpatient Specialist
-- Group Dental
+GitLab Singapore team members are enrolled in comprehensive medical insurance benefits through HSBC Insurance.
 
-Please see an overview of coverage on the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) on Slide 15 - 38
-See Slide 51 for details on Claims procedures.
+<details markdown="1">
+<summary>Coverage & Key Features</summary> 
 
-Please see the list of [IHP Panel Clinics](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
+- **Hospital and Surgical** - Coverage for inpatient procedures and hospital stays
+- **Major Medical** - Protection for significant medical expenses
+- **Maternity** - Support for growing families
+- **Outpatient General Practitioner** - Everyday medical care when you need it
+- **Outpatient Specialist** - Access to specialized medical expertise
+- **Dental** - Coverage for oral health needs
 
-### Team Members undergoing Specialist visits
+</details>
 
-1. Confirm if your provider is under the [IHP Panel Clinics](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
-2. If your specialist is under the IHP Panel:, contact IHP at  +64 6715 9422,  before your appointment. IHP will inform the clinic in advance of your visit for a smooth cashless arrangement.
-3. If your specialist is not under the IHP Panel:, please obtain a specialist memo indicating the purpose of the visit and medical diagnosis. Submit the memo along with your claim on the IHP portal.
+<details markdown="1">
+<summary>How to Access Specialist Care</summary>
 
-### IHP Portal Access
+**Step 1**: Check if your specialist is in the [IHP Panel Clinics Directory](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
 
-Login to the IHP Portal to
+**Step 2**:
+- **If your specialist is in the panel**: Contact IHP at +64 6715 9422 before your appointment for cashless arrangement
+- **If your specialist is not in the panel**: Obtain a specialist memo with diagnosis and submit with your claim through the IHP portal
 
-- Submit your claims and view your claims history
-- Teleconsultation
-- Find a panel provider location
-- Request of Letter of Gaurantee
-- View Entitlement Table
-- Connect to the Hotline
-- I-Health Palace - Market Place
-- Online Resources.
+</details>
 
-**How to register**
+<details markdown="1">
+<summary>IHP Portal - Your benefits hub</summary> 
 
-See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for instructions on enrolling in to the portal and mobile guide.
+Access the IHP Portal to:
+- Submit and track claims
+- Schedule teleconsultations
+- Find panel providers near you
+- Request Letters of Guarantee - see slide 49 of the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view)
+- View your benefit entitlements
+- Access the member hotline
+- Shop the I-Health Palace marketplace
+- Find helpful resources
 
-### Letter of Guarantee (LOG)
+**Getting Started**: See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for registration instructions and mobile app setup.
 
-Please see slide 49 of teh [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for instructions on requesting a Letter of Gaurantee.
+</details>
 
-### Willis Towers Watson Claims Assistance
+<details markdown="1">
+<summary>How to Report a Claim</summary>
 
-[Willis Towers Watson](https://www.wtwco.com/en-sg/solutions/health-and-benefits) (WTW) is the broker for GitLab's group benefit plans and can assist members with any benefit questions or claims issues.
+- **Claims Procedure**: see slide 51 of the [Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing)
+- Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to help with any questions or claims issues. Contact: claims.sg@wtwco.com
 
-For any claims issues or benefits queries, please reach out to the WTW team at `claims.sg@willistowerswatson.com` .
+</details>
 
-### Enrollment
+<details markdown="1">
+<summary>How to Enroll</summary> 
 
-New Team Members will be prompted to fill out a Singapore Benefits Onboarding Form during onboarding.
-Once completed, the Total Rewards team will receive the form and will work with our broker,  Willis Towers Watson, to enroll team members into the group plans.
-Team Members will receive underwriting forms from WTW within the first month from their hire date.
+- **New Team Members**: You'll receive a Singapore Benefits Onboarding Form during your first week. Once completed, our Total Rewards team works with Willis Towers Watson to enroll you in all group plans. Expect underwriting forms from WTW within your first month.
+- **Life Changes**: Email total-rewards@gitlab.com with updates. When adding dependents, include: Dependent's full name, Date of birth, NRIC number, Gender Nationality.
 
-Team Members who experience a qualified status change can update their information by sending an email to the Total Rewards Team at total-rewards@gitlab.com
+</details>
 
-When adding a new dependent to the plan, please include the following information in your request to Global Upside:
+<details markdown="1">
+<summary>Resources</summary> 
 
-- Dependent Name
-- Dependent Date of Birth
-- NRIC Number
-- Gender
-- Nationality
+- [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 51)
+- [IHP Panel Clinics Directory](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
+- [Benefits Webinar Recording](https://drive.google.com/file/d/16DAmm9C8slL3xrYwgyOL1I-ofPeQ_zRY/view?usp=sharing) (Aug 13, 2025)
 
-## Annual Health Screening
+</details>
 
-GitLab offers all Singapore Team Members an annual Health Screening through Fullerton Health.
+### Annual Health Screening
 
-Team Members can book an Executive Health Screening (Premium Scan) at one of Fullerton Health’s locations throughout Singapore. The cost of the screening will be invoiced directly to GitLab. The benefit renews in the Calendar Year.
+GitLab provides all Singapore team members with an annual Executive Health Screening (Premium Scan) through Fullerton Health. This comprehensive screening helps you stay on top of your health with preventive care.
 
-Team Members can upgrade their scan or add Optional Tests and Screenings at their own cost. For additional details on the locations, what is included in the screenings, as well as information on how to book your appointment, please see the [Fullerton Health Guide](https://drive.google.com/file/d/1C35dLvk92DftxpguoDKOP-u3QnfUdL-L/view?usp=sharing).
+<details markdown="1">
+<summary>What's Included</summary>
 
-You can sign up for the benefit and book an appointment via the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login). Click on “Sign Up”, fill out your information, and search for “GITLAB SINGAPORE PTE LTD” under the Company drop down.
+- Executive Health Screening at any Fullerton Health location in Singapore
+- Direct billing to GitLab (not CPF payable)
+- Option to add tests or upgrade at your own cost
+- Benefit renews each calendar year
 
-Note: Since GitLab pays for the benefit directly, this benefit is not considered CPF payable
+</details>
 
-Contact Details for Fullerton Health: Email ehs@fullertonhealth.com +65 6333 3636 (Option 3)
+<details markdown="1">
+<summary>How to Book Your Screening</summary> 
 
-### Administration of Health Screening
+- Visit the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login)
+- Click "Sign Up" and complete your information
+- Search for "GITLAB SINGAPORE PTE LTD" in the company dropdown
+- Review the [Fullerton Health Guide](https://drive.google.com/file/d/1C35dLvk92DftxpguoDKOP-u3QnfUdL-L/view?usp=sharing) for locations and screening details
 
-Fullerton Health will send the invoice directly to total-rewards@gitlab.com team for payment. The Total Rewards team will review and forward to Accounts Payable to process the invoice. These invoices will come through on an ad-hoc basis. As with all discretionary benefit offerings, GitLab may modify or remove this benefit at its discretion.
+</details>
 
-## Pension
+<details markdown="1">
+<summary>Contact Information</summary> 
+Contact Fullerton Health at ehs@fullertonhealth.com or +65 6333 3636 (Option 3)
 
-GitLab does not plan to offer a supplementary private pension benefit at this time as Singapore has their Pension system called as [Central Provident Fund](https://www.cpf.gov.sg/members)
+</details>
 
-## Life Insurance
+## Financial Security
 
-GitLab offers company paid Group Term Life through HSBC Insurance. Coverage is sum insured $500,000 SGD per member.
+### Life Insurance
 
-**Underwriting**:  Members are automatically coverd up to the Free Cover Limit of $150,000 SGD. In order to recieve the full coverage of $500,000 SGD, team members must complete medical underwriting requirements.
+GitLab provides company-paid Group Term Life Insurance through HSBC Insurance with coverage of SGD 500,000 per team member.
 
-For more details on the coverage of the Life Insurance plan, please refer to slides 39-44 of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing)
+- **Automatic coverage**: SGD 150,000 (no medical questions required)
+- **Full coverage**: SGD 500,000 (requires completing medical underwriting)
+- See slides 37-42 of the [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) for complete details
 
-## Group Personal Accident Insurance
+### Personal Accident Insurance
 
-As of 1 Aug 2022, the Group Personal Accident plans will be covered by [Zurich](https://www.zurich.com/). Coverage is sum insured $500,000 SGD per member. Under the Zurich Personal Accident coverage, team members will also recieve extended benefits including ambulance cost coverage, emergency travel expenses, trauma counseling, and more.
+Through Zurich Insurance, team members receive **SGD 500,000** in personal accident coverage plus valuable extended benefits.
 
-For more information on the Group Personal Accident insurance plan, please refer to slides 46-49, of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) and the [Group Personal Accident Insurance Policy](https://drive.google.com/file/d/1LHYCWa0Q_8_giWC7-B-_H1okVNbo-qA8/view?usp=sharing).
+Additional Protection includes:
 
-## GitLab Singapore Pte Ltd Parental Leave
+- Ambulance cost coverage
+- Emergency travel expenses
+- Trauma counseling support
+- See slides 44-47 of the [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) for complete details
+- Full policy details: [Group Personal Accident Insurance Policy](https://drive.google.com/file/d/1LHYCWa0Q_8_giWC7-B-_H1okVNbo-qA8/view?usp=sharing)
 
-### Statutory Leave Entitlements
+### Retirement Planning
 
-#### Maternity Leave
+Singapore's Central Provident Fund (CPF) provides comprehensive retirement security. While GitLab doesn't offer supplementary private pension benefits, the CPF system ensures your long-term financial wellbeing. Learn more at [cpf.gov.sg](http://cpf.gov.sg).
 
-Team members who have been continuously employed by GitLab for at least 3 months immediately before the birth of their child may be entitled to either 16 weeks of government-paid maternity leave in accordance with the Child Development Co-Savings Act or 12 weeks of maternity leave in accordance with the Employment Act. Eligibility can be determined by visiting the [Ministry of Manpower](https://www.mom.gov.sg/employment-practices/leave/maternity-leave/eligibility-and-entitlement) website.
+## Growing Family Leaves
 
-**Government-paid maternity leave entitlement**
+GitLab Singapore combines statutory leave with our global parental leave policy to provide comprehensive support for growing families.
 
-- For 1st and 2nd births, team members are entitled to 8 weeks paid by their employer and 8 weeks paid by the government.
-- The first 8 weeks of leave must be taken in one continuous block. The following 8 weeks may be broken up into different periods; however, it must end no later than 12 months from the child's date of birth.
-- For [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) team members, this leave runs concurrently with GitLab Parental Leave. Team members must initiate their leave by selecting `Parental Leave` in Workday at least 30 days before leave starts.
+### Maternity Leave
 
-**Applying for government paid maternity leave**
+Team members employed for at least 3 months before birth may be eligible for the maternity leaves listed below.
 
-- Team members must submit a [GPML Declaration](https://file.go.gov.sg/gpml1form.pdf) to [the Absence Management team](mailto:leaves@gitlab.com) as soon as possible.
-- GitLab will continue to pay the team member's salary during their leave and [submit a claim for reimbursement](https://web.archive.org/web/20210918095026/https://www.profamilyleave.gov.sg/Pages/GPML.aspx#What%20should%20I%20do%20as%20an%20employer?).
-- For 1st and 2nd births, GitLab will apply for reimbursement for the 9th - 16th weeks of leave. For 3rd and subsequent births, GitLab will apply for reimbursement for the full 16 weeks.
+<details markdown="1">
+<summary>Government-Paid Maternity Leave (16 weeks)</summary> 
 
-**Maternity Leave entitlements under the Employment Act**
+- **1st and 2nd births**: 8 weeks employer-paid + 8 weeks government-paid
+- **3rd+ births**: 16 weeks government-paid
+- First 8 weeks must be continuous; remaining weeks flexible within 12 months of birth
+- Eligible team members receive concurrent [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
-- Eligible team members may be entitled to 12 weeks of maternity leave. This entitlement includes 8 weeks of leave paid by their employer and 4 weeks of unpaid leave.
+</details>
 
-**To initiate leave:**
+<details markdown="1">
+<summary>Employment Act Maternity Leave (12 weeks)</summary>
 
-- Team members must submit their leave request through Workday by choosing the `Parental Leave` option.
-- For [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) team members, this leave runs concurrently with GitLab Parental Leave. If eligible, team members would receive up to 16 weeks of paid maternity leave.
+- 8 weeks paid + 4 weeks unpaid
+- With [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), eligible team members receive up to 16 weeks paid
 
-#### Paternity Leave
+</details>
 
-Team members who have been continuously employed by GitLab for at least 3 months immediately before their child's due date may be entitled to 4 weeks of government-paid paternity leave. Please visit the [Ministry of Manpower website](https://www.mom.gov.sg/employment-practices/leave/paternity-leave) for more information on eligibility.
+<details markdown="1">
+<summary>How to Apply</summary>
 
-- For [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) team members, this leave runs concurrently with GitLab Parental Leave. If eligible, team members would receive up to 16 weeks of paid paternity leave.
+1. Submit "Parental Leave" request in Workday at least 30 days before leave
+2. Send [GPML Declaration Form](https://file.go.gov.sg/gpml1form.pdf) to leaves@gitlab.com
+3. GitLab handles government reimbursement claims
 
-**Applying for Government-Paid Paternity Leave**
+</details>
 
-- Team members must submit their leave request through Workday by choosing the `Parental Leave` option.
-- Team members must submit a [GPPL Declaration](https://file.go.gov.sg/gpfd1.pdf) to the Absence Management team at `leaves@gitlab.com` as soon as possible.
-- GitLab will continue to pay the team member's salary during their leave and [submit a claim for reimbursement](https://www.profamilyleave.msf.gov.sg/schemes/maternity-leave).
+### Paternity Leave
 
-#### **Annual Leave**
+Team members employed for at least 3 months before due date may receive:
 
-- Team members in Singapore are entitled to Fourteen (14) days of annual leave per year which accrues on a pro rata basis throughout the year. This leave runs concurrently with GitLab PTO. Team members should initiate leave by entering their time off into Workday by selecting the `Paid Time Off` option under the `Time Offs` dropdown menu.
-- Team members must coordinate with their team prior to taking time off to ensure business continuity. The Company may in its absolute discretion rescind its approval for any leave applied for where the exigencies of work so require.
-- Unused annual leave may not be carried forward from any year to a succeeding year except with the prior approval of the Company.
-- Unless the Company approves or requires otherwise, annual leave may not be used to offset any notice periods related to a team member's resignation or termination.
+- 4 weeks government-paid paternity leave
+- Up to 16 weeks total when combined with [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+ for eligible team members
 
-#### **Other Leave**
+<details markdown="1">
+<summary>How to Apply</summary>
 
-- Team members in Singapore are entitled to such outpatient sick leave and hospitalization leave as provided in the Employment Act.
-- Your entitlement (if any) to maternity leave and benefits, adoption leave, childcare leave, extended childcare leave, unpaid infant care leave, shared parental leave and paternity leave shall be as provided in the Child Development Co-Savings Act and the Employment Act.
+1. Submit "Parental Leave" request in Workday
+2. Send [GPPL Declaration Form](https://file.go.gov.sg/gpfd1.pdf) to leaves@gitlab.com
+
+Learn more about eligibility at the [Ministry of Manpower website](https://www.mom.gov.sg/employment-practices/leave/paternity-leave). 
+
+</details>
+
+## Time off Policies
+
+### Annual Leave
+
+- 14 days per year, accruing monthly
+- Runs concurrently with GitLab PTO
+- Enter time off in Workday using "Paid Time Off" option
+- Coordinate with your team to ensure coverage
+- Unused leave requires approval to carry forward
+
+### Other Leave Entitlements
+
+As provided under Singapore law (Child Development Co-Savings Act and the Employment Act):
+
+- Outpatient sick leave
+- Hospitalization leave
+- Adoption leave
+- Childcare and extended childcare leave
+- Unpaid infant care leave
+- Shared parental leave
+
+## Questions?
+
+For any questions, reach out to our support teams:
+
+- **Benefits Questions**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+- **Claims Support**: claims.sg@wtwco.com  (Willis Towers Watson)
+- **Medical Claims**: IHP Portal or +64 6715 9422
+- **Health Screening**: ehs@fullertonhealth.com  or +65 6333 3636 (Option 3)
