@@ -85,7 +85,7 @@ GitLab does not currently offer supplemental pension benefits, as the National P
 
 ## Growing Family Leaves
 
-GitLab Korea provides **comprehensive parental leave benefits** that go beyond statutory requirements, ensuring you have the time and financial security to focus on your family during these important moments. The information below outlines the statutory entitlement for each leave, team members may be eligible for [GitLab Parental Leave policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) in addition to their statutory coverage.
+GitLab Korea provides **comprehensive parental leave benefits** that go beyond statutory requirements, ensuring you have the time and financial security to focus on your family during these important moments. The information below outlines the statutory entitlement for each leave, team members may be eligible for [GitLab Parental Leave policy](./handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) in addition to their statutory coverage.
 
 ### Maternity Leave
 
