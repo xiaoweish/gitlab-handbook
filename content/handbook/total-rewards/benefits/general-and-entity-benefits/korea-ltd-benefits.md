@@ -2,7 +2,9 @@
 title: "GitLab Korea Limited Benefits"
 description: "Discover GitLab's benefits for team members in Korea"
 ---
+
 ## We've Got You Covered
+
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
@@ -20,6 +22,7 @@ All Korea team members receive comprehensive group insurance coverage through Me
 - **Team Members**: Automatic enrollment upon start date
 - **Dependents**: Legal spouses and dependent children - for medical coverage only.
 - **Coverage Start**: First day of employment
+
 </details>
 
 <details markdown="1">
@@ -29,6 +32,7 @@ All Korea team members receive comprehensive group insurance coverage through Me
 - **Risk Coverage**: Protection for accidental death, accidental disability, and disease death - for team members only.
 - **Specialized Treatments Covered**: Manipulation therapy, ESWT (Extracorporeal Shock Wave Therapy), Prolotherapy, injections, and MRI/MRA scans
 - **Zero Premium Cost**: GitLab pays 100% of all premiums
+
 </details>
 
 <details markdown="1">
@@ -39,6 +43,7 @@ All Korea team members receive comprehensive group insurance coverage through Me
 3. Coverage begins from your start date
 4. Review the [Coverage Summary](https://drive.google.com/file/d/1mOLJPi4PBUitFSV5F_Yf3JMpTAHCSUTW/view?usp=sharing) for complete benefit details
 5. Use the [Claim Guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing) for filing claims
+
 </details>
 
 <details markdown="1">
@@ -50,6 +55,7 @@ All Korea team members receive comprehensive group insurance coverage through Me
 - **Opt-out Option**: Contact total-rewards@gitlab.com if you wish to decline coverage
 - **Korea WTW Launch Webinar**: Watch here
 - **WTW Presentation Deck**: Access here
+
 </details>
 
 <details markdown="1">
@@ -57,8 +63,8 @@ All Korea team members receive comprehensive group insurance coverage through Me
  
 - **Questions**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 - **Life Event Enrollment**: Complete the [enrollment form](https://docs.google.com/forms/d/e/1FAIpQLSfNcDxqaNJlp372cPepq5Dm6L5KIvDeOFeF4-EgmzTvDu7x8w/viewform)
-</details>
 
+</details>
 
 ## Retirement Planning
 
@@ -90,6 +96,7 @@ Comprehensive maternity leave for all team members giving birth.
 
 - All team members giving birth
 - Includes coverage for miscarriage or stillbirth with scaled leave periods
+
 </details>
 
 <details markdown="1">
@@ -100,6 +107,7 @@ Comprehensive maternity leave for all team members giving birth.
 - **Flexible Timing**: Start date negotiable, but 45 days (60 for multiples) must follow delivery
 - **Miscarriage/Stillbirth Support**: 5-90 days based on pregnancy duration
 - **100% Pay Protection**: GitLab supplements insurance payments to ensure full salary continuation
+
 </details>
 
 <details markdown="1">
@@ -108,6 +116,7 @@ Comprehensive maternity leave for all team members giving birth.
 1. Submit leave request in Workday under "Parental Leave" category
 2. Provide at least 30 days advance notice when possible
 3. Coordinate start date with your manager
+
 </details>
 
 ### Paternity Leave
@@ -120,6 +129,7 @@ Comprehensive maternity leave for all team members giving birth.
 - **Statutory Entitlment**: 10 calendar days to Use within 90 days of birth
 - **Flexible Usage**: Take consecutively or split into two periods
 - **100% Paid**: Full salary continuation through GitLab
+
 </details>
 
 ### Extended Parental Leave (Child Care Leave)
@@ -132,6 +142,7 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 - Minimum one year of GitLab employment
 - Child must be under six years old
 - Parents cannot take leave simultaneously
+
 </details>
 
 <details markdown="1">
@@ -140,6 +151,7 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 - **Duration**: Up to one year per parent
 - **Insurance Support**: 40% salary from Employment Insurance Fund
 - **GitLab Supplement**: Additional support to reach 100% pay for up to 16 weeks (if eligible under GitLab policy)
+
 </details>
 
 <details markdown="1">
@@ -148,6 +160,7 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 - **Advance Notice**: 30 days required for all parental leave types
 - **Documentation**: Medical certificates required for maternity leave
 - **Coordination**: Work with Total Rewards team for insurance claims
+
 </details>
 
 ## Questions?
