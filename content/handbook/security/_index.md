@@ -196,9 +196,6 @@ Click on your desired request and it will automatically open the right issue.
 
 ##### PILOT - Engaging with the Infrastructure Security team
 
-We are currently piloting our new engagement model across the Product Security department, if you want to learn more about it, consult the dedicated handbook [page here](product-security/unified-ingestion-funnel.md).
-
-The Infrastructure Security team is our first team going through it in our pilot phase. If you want to engage with then, click on the right request and it will automatically open the right issue:
 
 - [Production Readiness Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-production-readiness):
   - Use this request if you need an InfraSec Review on a service before it goes into production. :warning: Our engagement should happen much earlier than that. This is only for final validation before a production release.
