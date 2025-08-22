@@ -173,7 +173,28 @@ This email address is only accessible to GitLab team members and can be reached 
 
 Additionally if a GitLab team member experiences a personal emergency the People Group also provides an [emergency contact email](/handbook/people-group/#in-case-of-emergency).
 
-#### PILOT - Engaging with Product Security Infrastructure Security team
+#### Piloting Product Security new engagement model
+
+We are currently piloting our new engagement model across the Product Security department, if you want to learn more about it, consult the dedicated handbook [page here](product-security/unified-ingestion-funnel.md).
+
+Click on your desired request and it will automatically open the right issue.
+
+##### PILOT - Engaging with the Application Security team
+
+- [Application Security Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-security-review)
+  - Use this request if you need to perform an AppSec review to validate the feature implementation from a security point of view. If you need comprehensive security validation of a feature, choose Application Security Review. If you just need a quick security check before merging, choose Point in time MR Security Review. This review falls under the [SDX Code Review](handbook/security/product-security/application-security/#scope--responsibilities) service that AppSec offers.
+- [Point in time MR Security Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-pit-mr-review)
+  - Use this request if your code change wasn't part of a feature being reviewed by us, but you would like to have a security code review to validate the code changes from security point of view before it is merged.
+- [Threat model assessment](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/issues/new?description_template=Threat%20Model)
+  - Use this request if you need to perform a Threat Model assessment of your feature. This review will be particularly useful when done during the feature design phase or before the implementation starts. This review falls under the [SDX Design Review](/handbook/security/product-security/application-security/#scope--responsibilities) service that AppSec offers.
+- [AppSec Field Security Requests](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-fieldsecurity-request)
+  - Use this request if you're from the Field Security team and you received AppSec related questions from a customer.
+     - If you're receiving those questions but you're not part of [Field Security team](handbook/security/security-assurance/field-security/), please reach out to them first.
+     - Container scanner and dependency scanner related questions should be directed to the [Vulnerability Management](handbook/security/product-security/vulnerability-management/) team.
+- [General AppSec Question](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-other-request)
+  - Use this request for general AppSec questions that do not fall under any of the review types mentioned above.
+
+##### PILOT - Engaging with the Infrastructure Security team
 
 We are currently piloting our new engagement model across the Product Security department, if you want to learn more about it, consult the dedicated handbook [page here](product-security/unified-ingestion-funnel.md).
 
