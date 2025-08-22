@@ -6,7 +6,7 @@ toc_hide: true
 
 ## Context
 
-The definition of rings and responsibility for ownership over deployments to them has changed since the discussion in [Application Deployment with a Cellular Architecture]. This ADR is an attempt to clarify the rings that will exist for [Protocells], which rings will house the cells containing the first few cohorts of users, and the ownership boundary for auto-deploy to Protocells.[^1]
+The definition of rings and responsibility for ownership over deployments to them has changed since the discussion in [Application Deployment with a Cellular Architecture](../infrastructure/deployments/#ring-deployment). This ADR is an attempt to clarify the rings that will exist for [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616), which rings will house the cells containing the first few cohorts of users, and the ownership boundary for auto-deploy to Protocells.[^1]
 
 ## Decision
 
@@ -15,7 +15,7 @@ The definition of rings and responsibility for ownership over deployments to the
 1. Changes will be deployed to Ring 0 in parallel with `gstg-cny`
 1. Changes will be deployed to Ring 1 in parallel with `gprd`
 1. Successful QA in Ring 0 will be a new prerequisite for packages to proceed to the main stage (`gstg` and `gprd`) of the Legacy cell
-1. Release managers will be responsible for ensuring the continuous deployment of changes in the GitLab and other related codebases ([Auto-deploy process]). This includes changes to the tenant model fields `prerelease_version` and `gitlab_custom_helm_chart.version`
+1. Release managers will be responsible for ensuring the continuous deployment of changes in the GitLab and other related codebases ([Auto-deploy process](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md)). This includes changes to the tenant model fields `prerelease_version` and `gitlab_custom_helm_chart.version`
 
 Discussion related to the following topics is out of scope of this ADR:
 
@@ -25,7 +25,7 @@ Discussion related to the following topics is out of scope of this ADR:
 
 ## Consequences
 
-[Protocells] will co-exist with the legacy Cell during the initial roll-out, so we will continue to use the auto-deploy deployment pipeline to orchestrate deployments. This pipeline is essentially identical to what was suggested in the [[Co-existence of the legacy infrastructure and Cells] section of the [original deployments blueprint], barring some minor changes.
+[Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) will co-exist with the legacy Cell during the initial roll-out, so we will continue to use the auto-deploy deployment pipeline to orchestrate deployments. This pipeline is essentially identical to what was suggested in the [Co-existence of the legacy infrastructure and Cells](../infrastructure/deployments/#co-existence-of-the-legacy-infrastructure-and-cells) section of the [original deployments blueprint](../infrastructure/deployments/#ring-deployment), barring some minor changes.
 
 ``` mermaid
 flowchart LR
@@ -63,11 +63,5 @@ flowchart LR
     end
 
 ```
-
-[Application Deployment with a Cellular Architecture]: https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/#ring-deployment
-[original deployments blueprint]: https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/#ring-deployment
-[Auto-deploy process]: https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md
-[Protocells]: https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616
-[Co-existence of the legacy infrastructure and Cells]: https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/#co-existence-of-the-legacy-infrastructure-and-cells
 
 [^1]: This ADR is a result of the discussion that we had at https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1619#note_2660377621 and https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/21384#note_2663367292.
