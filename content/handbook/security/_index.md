@@ -203,7 +203,7 @@ Click on your desired request and it will automatically open the right issue.
 - [Other types of requests](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-other-request)
   - Use this request for everything else.
 
-##### Service Level Objectives
+**Service Level Objectives**
 
 The Infrastructure Security team maintains the following SLOs (Service Level Objectives) for security review requests:
 
