@@ -2,95 +2,156 @@
 title: "GitLab Korea Limited Benefits"
 description: "Discover GitLab's benefits for team members in Korea"
 ---
+## We've Got You Covered
+**Clear benefits, real support**
 
-## Group Insurance Plan - Medical & Risk Benefits
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all Korea team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
-Effective 2025-07-01, all team members in Korea are eligible to enroll into the Group Insurance plan, including Medical and Risk coverages via Meritz. GitLab covers 100% of the premiums for the team members and their dependents for both coverages.
+## Health & Wellbeing
 
-**Coverage eligibility**
+### Group Insurance Plan - Medical & Risk Benefits
 
-- Team Members are covered by both medical and risk coverages. The risk coverage includes Accidental Death, Accidental Disability and Disease Death.
-- Dependents are eligible for medical reimbursements, including hospitalization, outpatient visits and three specific treatments (Manipulation, ESWT (Extracorporeal Shock Wave Therapy), and Prolotherapy, Injections and MRI/MRA scans). Eligible dependents are legal spouses and dependent children.
+All Korea team members receive comprehensive group insurance coverage through Meritz. GitLab covers 100% of premiums for you and your eligible dependents—no cost to you for this valuable protection.
 
-Please review the [Coverage Summary](https://drive.google.com/file/d/1mOLJPi4PBUitFSV5F_Yf3JMpTAHCSUTW/view?usp=sharing) for detailed information about the medical and risk coverages.
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-See the following resources:
-
-- [Meritz Claims Guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing)
-- [Korea WTW Launch Webinar](https://drive.google.com/file/d/1-aTALYufjFpDjufnf1yZuJRFx2G7jXzq/view?usp=sharing)
-- [WTW Presentation Deck](https://drive.google.com/file/d/1r7CFoowINib_ebABEpO99uVQZzClFR7T/view?usp=sharing) 
-
+- **Team Members**: Automatic enrollment upon start date
+- **Dependents**: Legal spouses and dependent children - for medical coverage only.
+- **Coverage Start**: First day of employment
 </details>
 
 <details markdown="1">
+<summary>Coverage & Key Features</summary>
 
-<summary>Benefits Taxability</summary>
-
-Please note that team members are subject to tax on the employer-paid premiums for both Medical and Risk coverages. Any premiums will be reported as benefit in kind and subject to withholding tax.
-
+- **Medical Coverage**: Comprehensive reimbursement for hospitalization, outpatient visits, and specialized treatments
+- **Risk Coverage**: Protection for accidental death, accidental disability, and disease death - for team members only.
+- **Specialized Treatments Covered**: Manipulation therapy, ESWT (Extracorporeal Shock Wave Therapy), Prolotherapy, injections, and MRI/MRA scans
+- **Zero Premium Cost**: GitLab pays 100% of all premiums
 </details>
 
 <details markdown="1">
+<summary>How to Enroll & Claim</summary>
 
-<summary>Group Insurance Plan Enrollment and Opting Out</summary>
-
-Team Members who wish to join the plans will be prompted to enroll in their new hire onboarding issue.  The Total Rewards team will share your enrollment details with our brokers at WTW within the first week of their start date. Please refer to the [claim guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing) for detailed information on how to make a claim.
-
-If you would like to opt-out from the plan, please reach out to *total-rewards@gitlab.com*. 
-
+1. New team members receive enrollment prompts in their onboarding issue
+2. Total Rewards team shares your information with the local broker within your first week
+3. Coverage begins from your start date
+4. Review the [Coverage Summary](https://drive.google.com/file/d/1mOLJPi4PBUitFSV5F_Yf3JMpTAHCSUTW/view?usp=sharing) for complete benefit details
+5. Use the [Claim Guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing) for filing claims
 </details>
 
 <details markdown="1">
+<summary>Important Details & Benefits Taxability</summary>
 
-<summary>Life Event Enrollment</summary>
-
-Other than during enrollment, Team Members can add dependents during certain life events such as birth or marriage, with an effective date of the life event. Please fill out the [enrollment form](https://docs.google.com/forms/d/e/1FAIpQLSfNcDxqaNJlp372cPepq5Dm6L5KIvDeOFeF4-EgmzTvDu7x8w/viewform) to add a dependent to your medical coverage. The updated Benefit in Kind amount will be reported on a monthly basis and team members will continue to be taxed on the value of the benefit.
-
+- **Enrollment Period**: During first week of employment
+- **Life Event Changes**: Add dependents within 30 days of qualifying events (birth, marriage)
+- **Tax Implications**: Employer-paid premiums are reported as taxable benefit-in-kind
+- **Opt-out Option**: Contact total-rewards@gitlab.com if you wish to decline coverage
+- **Korea WTW Launch Webinar**: Watch here
+- **WTW Presentation Deck**: Access here
 </details>
 
 <details markdown="1">
+<summary>Contact Information</summary>
+ 
+- **Questions**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+- **Life Event Enrollment**: Complete the [enrollment form](https://docs.google.com/forms/d/e/1FAIpQLSfNcDxqaNJlp372cPepq5Dm6L5KIvDeOFeF4-EgmzTvDu7x8w/viewform)
+</details>
 
-<summary>Offboarding GitLab</summary>
 
-Your benefits will cease on the date of the termination.
+## Retirement Planning
+
+### National Pension Scheme
+
+All GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program, providing foundational retirement security.
+
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
+
+- Mandatory enrollment for all team members
+- Contributions shared between employer and employee
+- Portable benefits that follow you throughout your career
+
+GitLab does not currently offer supplemental pension benefits, as the National Pension Scheme provides comprehensive retirement coverage for all team members.
 
 </details>
 
-## Pension
+## Growing Family Leaves
 
-GitLab does not plan to offer pension benefit at this time as team members registered to the Korea's Social Security Program are also registered with the [National Pension Scheme](https://www.nps.or.kr/jsppage/english/research/research_01.jsp).
+GitLab Korea provides **comprehensive parental leave benefits** that go beyond statutory requirements, ensuring you have the time and financial security to focus on your family during these important moments. The information below outlines the statutory entitlement for each leave, team members may be eligible for [GitLab Parental Leave policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) in addition to their statutory coverage.
 
-## GitLab Korea LTD Parental Leave
+### Maternity Leave
 
-### Statutory Leave Entitlement
+Comprehensive maternity leave for all team members giving birth.
 
-**Maternity Leave:** Team member can take up to 90 days (120 days in case of multiple births). The start date can be agreed by the employer and team member, however 45 (60 in the case of multiple births) calendar days of leave must be taken immediately after the date of delivery.
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-Maternity leave should be granted even in the case of miscarriage or stillbirth as follows:
+- All team members giving birth
+- Includes coverage for miscarriage or stillbirth with scaled leave periods
+</details>
 
-- within 11 weeks into pregnancy: Five days of leave from the date of miscarriage or stillbirth
-- 12-15 weeks into pregnancy: 10 days' leave from the miscarriage or stillbirth date
-- 16-21 weeks into pregnancy: 30 days' leave from the miscarriage or stillbirth date
-- 22-27 weeks into pregnancy: 60 days' leave from the miscarriage or stillbirth date
-- 28+ weeks into pregnancy: 90 days' leave from the miscarriage or stillbirth date
+<details markdown="1">
+<summary>Leave Entitlement</summary>
 
-**Paternity Leave:** Team members can take 10 days of Paternity Leave after the delivery date. The Paternity Leave can be used within 90 days after the delivery date and this leave can be used separately, split into a maximum of two periods.
+- **Standard Leave**: 90 calendar days total
+- **Multiple Births**: Extended to 120 calendar days
+- **Flexible Timing**: Start date negotiable, but 45 days (60 for multiples) must follow delivery
+- **Miscarriage/Stillbirth Support**: 5-90 days based on pregnancy duration
+- **100% Pay Protection**: GitLab supplements insurance payments to ensure full salary continuation
+</details>
 
-**Parental Leave (Child Care Leave):** Parents who have worked for an employer for more than one year may be eligible for parental leave.
+<details markdown="1">
+<summary>How to Access</summary>
 
-- Such leave applies to parents whose children are under six years old
-- Each parent is eligible for up to one year of leave
-- Parents cannot take leave at the same time
-- The parent is entitled to 40% of his/her monthly income from Employment Insurance Fund
+1. Submit leave request in Workday under "Parental Leave" category
+2. Provide at least 30 days advance notice when possible
+3. Coordinate start date with your manager
+</details>
 
-### Maternity Leave Payment
+### Paternity Leave
 
-The first 60 days (75 days in case of multiple births) are calculated based on the regular wage by the employer and the remaining 30 days are covered by the Employment Insurance Fund. If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab will supplement insurance payments to ensure you receive 100% pay for up to 16 weeks of your Parental Leave.
+10 days of paid leave for new fathers to bond with their child and support their partner. If you are eligible, you will receive 100% paid Parental Leave from GitLab up to 16 weeks. 
 
-### Paternity Leave Payment
+<details markdown="1">
+<summary>Leave Entitlement</summary>
 
-If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), you will receive 100% paid Parental Leave from GitLab for up to 16 weeks.
+- **Statutory Entitlment**: 10 calendar days to Use within 90 days of birth
+- **Flexible Usage**: Take consecutively or split into two periods
+- **100% Paid**: Full salary continuation through GitLab
+</details>
 
-### Applying for Parental Leave in Korea
+### Extended Parental Leave (Child Care Leave)
 
-To initiate your parental leave, submit your time off by selecting the `Parental Leave` category in Workday at least 30 days before your leave starts. Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+Up to one year of additional leave for ongoing childcare needs, available to both parents.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+- Minimum one year of GitLab employment
+- Child must be under six years old
+- Parents cannot take leave simultaneously
+</details>
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- **Duration**: Up to one year per parent
+- **Insurance Support**: 40% salary from Employment Insurance Fund
+- **GitLab Supplement**: Additional support to reach 100% pay for up to 16 weeks (if eligible under GitLab policy)
+</details>
+
+<details markdown="1">
+<summary>Important Dates/Details</summary>
+
+- **Advance Notice**: 30 days required for all parental leave types
+- **Documentation**: Medical certificates required for maternity leave
+- **Coordination**: Work with Total Rewards team for insurance claims
+</details>
+
+## Questions?
+
+For any questions, reach out to our support teams:
+- **Benefits**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+- **Leave of absence**: leaves@gitlab.com
