@@ -105,6 +105,93 @@ Our feature flag solution, originally designed for a simpler product architectur
 - Feature Gates is a comprehensive platform for managing feature rollouts across all GitLab products and deployment models. It transforms how we deliver features by providing centralized control, automated workflows, and data-driven decision making.
 
 ### System Overview
+
+#### High-level Architecture
+```mermaid
+graph TB
+    subgraph "Feature Gates System"
+        subgraph "Feature Gates Control Plane"
+            direction TB
+            API[API Gateway]
+            Core[Core Services<br/>• Configuration<br/>• State Management<br/>• Rollout Engine]
+            Store[(Data Store<br/>• Feature States<br/>• Audit Logs<br/>• Metrics)]
+            
+            API --> Core
+            Core <--> Store
+        end
+        
+        subgraph "Observability"
+            Monitor[Monitoring<br/>• Dashboards<br/>• Alerts<br/>• Analytics]
+            Store --> Monitor
+        end
+        
+        subgraph "SDKs & Evaluation"
+            SDK[Language SDKs<br/>Ruby • Go • JS • Python<br/><br/>✓ Local evaluation<br/>✓ Caching<br/>✓ Fallbacks]
+        end
+        
+        subgraph "Management Interfaces"
+            direction LR
+            Admin[Admin Panel]
+            Dev[Dev Tools]
+            User[User Settings]
+        end
+    end
+    
+    subgraph "GitLab Platforms"
+        direction LR
+        SaaS[SaaS<br/>Multi-tenant]
+        Dedicated[Dedicated<br/>Single-tenant]
+        SelfManaged[Self-Managed<br/>On-premise]
+    end
+    
+    subgraph "External Integrations"
+        direction LR
+        CICD[CI/CD]
+        Incident[Incident.io]
+        Tools[Grafana<br/>Kibana<br/>Slack]
+    end
+    
+    %% Connections inside system
+    SDK <-->|Poll & Cache| API
+    Admin --> API
+    Dev --> API
+    User --> API
+    
+    %% Connections from outside to system
+    SaaS --> SDK
+    Dedicated --> SDK
+    SelfManaged --> SDK
+    
+    CICD --> API
+    Incident <--> API
+    Monitor --> Tools
+    
+    %% Feature Flow Annotation
+    Note1[Feature Flow:<br/>1. Create via API/UI<br/>2. Configure rollout<br/>3. SDKs poll changes<br/>4. Local evaluation<br/>5. Monitor & adjust]
+    
+    %% Styling
+    classDef system fill:#E3F2FD,stroke:#1976D2,stroke-width:3px
+    classDef control fill:#2196F3,color:#fff,stroke:#1565C0,stroke-width:2px
+    classDef platform fill:#9C27B0,color:#fff,stroke:#6A1B9A,stroke-width:2px
+    classDef sdk fill:#4CAF50,color:#fff,stroke:#2E7D32,stroke-width:2px
+    classDef ui fill:#FF5722,color:#fff,stroke:#D84315,stroke-width:2px
+    classDef external fill:#FF9800,color:#fff,stroke:#E65100,stroke-width:2px
+    classDef obs fill:#00BCD4,color:#fff,stroke:#00838F,stroke-width:2px
+    classDef note fill:#FFF9C4,stroke:#F57F17,stroke-width:1px,stroke-dasharray: 5 5
+    
+    class Feature_Gates_System system
+    class API,Core,Store control
+    class SaaS,Dedicated,SelfManaged platform
+    class SDK sdk
+    class Admin,Dev,User ui
+    class CICD,Incident,Tools external
+    class Monitor obs
+    class Note1 note
+    
+    %% Positioning hint
+    Note1 -.-> SDK
+```
+### Core Components
 The Feature Gates system consists of:
 
 - **Centralized Control Platform**
