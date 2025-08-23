@@ -37,34 +37,34 @@ Our feature flag solution, originally designed for a simpler product architectur
 
 #### Critical Business Impacts
 
-1. **Market Reach Limitations**
+- **Market Reach Limitations**
 
-- GitLab Dedicated customers cannot access feature flags, excluding an entire product line from our progressive delivery capabilities.
-- Inability to provide consistent experiences across all deployment models.
+  - GitLab Dedicated customers cannot access feature flags, excluding an entire product line from our progressive delivery capabilities.
+  - Inability to provide consistent experiences across all deployment models.
 
-2. **Blind Product Development**
+- **Blind Product Development**
 
-- Lack of visibility into feature performance metrics (user engagement, conversion rates, adoption).
-- Product decisions made without data on feature impact or customer value.
-- No connection between feature releases and business outcomes.
+  - Lack of visibility into feature performance metrics (user engagement, conversion rates, adoption).
+  - Product decisions made without data on feature impact or customer value.
+  - No connection between feature releases and business outcomes.
 
-3. **Operational Inefficiency**
+- **Operational Inefficiency**
 
-- Manual processes consume significant engineering time across 700+ flags.
-- Lack of automated lifecycle management leads to technical debt accumulation.
-- Abandoned features persist without clear ownership or escalation paths.
+  - Manual processes consume significant engineering time across 700+ flags.
+  - Lack of automated lifecycle management leads to technical debt accumulation.
+  - Abandoned features persist without clear ownership or escalation paths.
 
-4. **Elevated Risk Profile**
+- **Elevated Risk Profile**
 
-- No access controls: any authorized user can modify production features.
-- Incident response hampered by inability to correlate feature states with system health.
-- Missing audit trails for compliance and security requirements.
+  - No access controls: any authorized user can modify production features.
+  - Incident response hampered by inability to correlate feature states with system health.
+  - Missing audit trails for compliance and security requirements.
 
-5. **Technical Constraints**
+- **Technical Constraints**
 
-- Ruby-only implementation prevents adoption by Go, Python, and JavaScript services.
-- Tight coupling with monolithic architecture limits scalability to non-monolithic products and services.
-- No unified observability across the feature lifecycle.
+  - Ruby-only implementation prevents adoption by Go, Python, and JavaScript services.
+  - Tight coupling with monolithic architecture limits scalability to non-monolithic products and services.
+  - No unified observability across the feature lifecycle.
 
 ## Objectives
 
@@ -102,7 +102,39 @@ Our feature flag solution, originally designed for a simpler product architectur
 
 ## Proposal
 
-- Feature gates is a strategic decision-making framework around feature rollout and access control.
+- Feature Gates is a comprehensive platform for managing feature rollouts across all GitLab products and deployment models. It transforms how we deliver features by providing centralized control, automated workflows, and data-driven decision making.
+
+### System Overview
+The Feature Gates system consists of:
+
+- **Centralized Control Platform**
+  - Single source of truth for all feature states.
+  - Independent service outside the Rails monolith.
+  - Manages rollout strategies and access controls.
+
+- **Multi-Platform SDKs**
+  - Support for Ruby, Go, Python, JavaScript, and Rust.
+  - Local evaluation for performance.
+  - Built-in resilience with caching and fallbacks
+
+
+- **Hierarchical Access Control**
+  - Instance → Organization → Group → Project → User
+  - Role-based permissions.
+  - Platform-specific controls (SaaS, Dedicated, Self-managed).
+
+- **Automated Rollout Pipeline**
+  - Discovery → Experimental → Beta → General Availability.
+  - Progressive rollouts with automated health checks.
+  - Instant rollback capabilities.
+
+- **Integrated Observability**
+  - Real-time dashboards for feature health.
+  - Business metrics (adoption, engagement, conversion).
+  - Automated incident correlation.
+
+### Feature Gates vs. Feature Flags
+
 - Feature gates encompass the surrounding logic, rules, and processes that govern feature access while using feature flags as means for execution.
 - In other words, Feature flags are toggles for switching features on or off, and often used to control feature availability for different users or groups without requiring a new deployment, mean while Feature gates are a specialized application of feature flags, often used for access control of features based on some rules/conditions, e.g. user segments, geographic locations, or specific environments. 
 
@@ -128,17 +160,11 @@ Our feature flag solution, originally designed for a simpler product architectur
   | **Example Unit**        | “Show this button?” / “Enable tracking?”           | “Enable the new ‘AI Assistant’ experience for US market”      |
   | **Design Philosophy**   | Developer-centric, tactical                        | Product-aligned, strategic                                    |
 
-- Through defining feature gate for every product feature, teams would be capable of doing the following:
-  - **Control over Features:**
-  Feature gates allow developers to conditionally enable or disable features based on various criteria, such as user segments, geographic locations, or specific environments.
-  - **Decoupling Deployment and Release:**
-  Feature gates decouple the process of deploying code from releasing features, allowing teams to deploy new code with features disabled and then enable them when ready.
-  - **Controlled Rollouts:**
-  Feature gates enable gradual rollouts of new features, starting with a small percentage of users and then increasing the percentage as confidence in the feature grows.
-  - **A/B/n Testing:**
-  Feature gates facilitate A/B/n testing, allowing different user groups to experience different versions of a feature to compare their performance.
-  - **Emergency Control:**
-  Feature gates can be toggled on or off, without needing a new code release. 
+- Through defining feature gate for every product feature, teams would be able to:
+  - **Ship features safely** - Control exactly who sees what.
+  - **Learn from data** - Measure real impact before full rollout.
+  - **Respond instantly** - Disable problematic features in seconds.
+  - **Scale confidently** - Same system works for 10 or 10 million users.
  
 ## Requirements Correlation
 
@@ -712,8 +738,18 @@ Our feature flag solution, originally designed for a simpler product architectur
 
 #### Support of Cell-architecture
   
+  ##### Context
+  - In the Cells project the concept of [Rings](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) has been introduced to partition our infrastructure into isolated segments that will receive changes (e.g, deployment and configurations). This is how a ring is defined.
+  - Rings serve as the basis of the mental model of how we group the Cells we provision and the existing infrastructure. Inside of a ring, there is X number of Cells, subsequent rings consist of more cells gradually covering the entire fleet.
+  - Rollout in Cells:
+    - Cells proposes that **feature changes cascade outwards from inner rings to outer rings in discrete stages**. For example If a change has reached ring 5, it would have already reached ring 4, 3, 2, and 1.
+    - **Any type of rollout will start from ring 0 and move to subsequent rings if the change is successful, if it fails we can stop the rollout and we don’t affect all of our customers**. With this type of progressive rollout, we’ll get the following benefits:
+      - Changes have a smaller blast radius, not affecting all customers at once.
+      - Clear boundaries on how to roll out a change.
+      - Removes the need of having different environments like [Staging](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/#staging), all Cells will be production.
+      - The more confident we are with a change the wider the audience.
+
   ##### Gap/Challenge
-  - Flag changes can't be executed via chatops, ring console is used insteak.
   - Flag changes can't be cascaded to all cells all at once.
   
   ##### Proposed solution
@@ -799,30 +835,20 @@ Our feature flag solution, originally designed for a simpler product architectur
   style C6_WORKHORSE fill:#eef
   ```
 
-  - In the Cells project we introduced the concept of [Rings](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) to partition our infrastructure into isolated segments that will receive changes (deployment and configurations). This is how we defined a ring.
-
-  - Rings serve as the basis of the mental model of how we group the Cells we provision and the existing infrastructure. Inside of a ring, there is X number of Cells, subsequent rings consist of more cells gradually covering the entire fleet. [...] **Changes cascade outwards from inner rings to outer rings in discrete stages**. For example If a change has reached ring 5, it will have reached ring 4, 3, 2, and 1.
-
-  - **Any type of rollout will start from ring 0 and move to subsequent rings if the change is successful, if it fails we can stop the rollout and we don’t affect all of our customers**. With this type of progressive rollout, we’ll get the following benefits:
-    - Changes have a smaller blast radius, not affecting all customers at once.
-    - Clear boundaries on how to roll out a change.
-    - Removes the need of having different environments like [Staging](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/#staging), all Cells will be production.
-    - The more confident we are with a change the wider the audience.
-
-  - This was conceived before the idea of Feature Gates, but these two streams of work greatly improve each other, building a powerful synergy.
+  - The aforementioned rollout strategy was conceived before the idea of Feature Gates, but these two greatly improve each other, building a powerful synergy.
 
   - In Cells, an Organization belongs to a specific Cell, because of that it belongs to a specific ring and all of its users share a risk-acceptance factor.
   
-  - The approach we took in Cells is to mitigate risk by a strong infrastructure (and code) isolation. By pausing code changes on a predefined ring that we call the perimeter, we effectively protect certain users from the newest changes (more details on the [application deployment blueprint](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)).
+  - The approach taken in Cells is to mitigate risk by a strong infrastructure (and code) isolation. By pausing code changes on a predefined ring called the **perimeter**, we effectively protect certain users from the newest changes (more details on the [application deployment blueprint](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)).
 
-  - During the CTO Tech Summit we introduced the idea of [ProtoCells](https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/50), a lightweight approach (a stop-gap solution) where we start decomposing our monolithic deployment into smaller instances sharing some layers of infrastructure but allowing a strong code deployment isolation. This will allow us to split the existing userbase into rings without waiting for the completion of Cells 2.0 and the migration tools.
+  - We recently announced [ProtoCells](https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/50), a lightweight approach (a stop-gap solution) where our monolithic deployment is decomposed into smaller instances sharing some layers of infrastructure, but allowing a strong code deployment isolation. This allows us to split the existing userbase into rings without waiting for the completion of Cells 2.0 and the migration tools.
 
-  - Feature Gates adds an extra step to this where we could keep the same concepts of rings, binding our users to those, and implement automatic rollout strategies that enable features ring by ring. We will have feature release isolation and the same familiar concept, the ring, shared between Product, Development, and Infrastructure.
+  - Feature Gates would elevate this, shifting the concept of rings left, dynamically binding our users to rings, and implementing automatic rollout strategies that enable features ring by ring. We would have feature release isolation and the same familiar concept, the ring, shared between Product, Development, and Infrastructure.
 
 
-    | Project     | Isolation level                         |
-    | ----------- | --------------------------------------- |
-    | Cells                               | AInfrastructure |
+    | Project                             | Isolation level |
+    | ----------------------------------- | --------------- |
+    | Cells                               | Infrastructure  |
     | ProtoCells (temporary solution)     | Code deployment |
     | Feature Gates                       | Feature release | 
 
