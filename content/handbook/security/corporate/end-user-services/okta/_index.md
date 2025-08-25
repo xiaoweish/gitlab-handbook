@@ -47,6 +47,7 @@ GitLab requires all team members to use either Biometrics or YubiKey as your [Ok
 
 **Using [WebAuthn](https://www.okta.com/sites/default/files/pdf/How_WebAuthn_Works_0.pdf) authentication is required for all team members.**
 
+1. If you have received a Yubikey after 2025-08-04, your Yubikey should already be pre-enrolled to your Okta account, with your PIN emailed to you when it was processed. If you need to re-enroll it for any reason, you can follow the steps below.
 1. While logged in to Okta from the device you wish to add, access the [Settings](https://gitlab.okta.com/enduser/settings) page.
 1. In the 'Security Methods' section of the page, choose `Set up` or `Set up another` next to `Security Key or Biometric`.
 1. You will then be presented with a password verification and passkey verification prompt.
