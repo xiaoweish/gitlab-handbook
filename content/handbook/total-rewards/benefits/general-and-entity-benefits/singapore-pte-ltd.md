@@ -192,7 +192,7 @@ Learn more about eligibility at the [Ministry of Manpower website](https://www.m
 
 ### Annual Leave
 
-- 14 days per year, accruing monthly
+- Holiday allowance accrues based on tenure, as per the [statutory requirements](https://handbook.gitlab.com/handbook/people-group/paid-time-off/#gitlab-pte-ltd-singapore) 
 - Runs concurrently with GitLab PTO
 - Enter time off in Workday using "Paid Time Off" option
 - Coordinate with your team to ensure coverage
