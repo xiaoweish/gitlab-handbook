@@ -3,60 +3,63 @@ title: "GitLab LTD (UK) Benefits"
 description: "GitLab LTD (UK) benefits specific to UK based team members."
 ---
 
-Can't find what you're looking for? Try the main [People Operations page](/handbook/people-group/).
+## We've Got You Covered
 
-For any queries related to UK benefits, please reach out to [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) for further assistance.
+**Clear Benefits, real support**
 
-## Medical Insurance
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
-For UK-based team members, GitLab provides 100% paid membership of medical insurance with AXA PPP. This private medical insurance level is named Business Health Select with core cover. Family members can be added to the insurance and GitLab will pay 66% of the cost to include them.
-Please note: team members enrolled will still be responsible for the BIK ("Benefits in-Kind") taxes on their healthcare coverage. If you have questions on your BIK taxes, please reach out via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382).
-Further information can also be found in the [AXA PPP Brochure](https://drive.google.com/file/d/130IiyCm1qoCUYunqgGvwQGu7btvu0e0R/view?usp=sharing).
+## Health & Wellbeing
 
-AXA hosted a webinar for GitLab Team Members on 2025-03-19. Team Members can watch the recording [here](https://drive.google.com/file/d/1UMZJoDxEfKQ96KYfTpn3GYxpKeWb7Luj/view?usp=sharing)
+### AXA PPP Medical Insurance
 
-### Enrollment
+GitLab provides private medical insurance through AXA PPP to support your health and wellbeing. We cover 100% of your membership costs, and you can add family members with GitLab covering 66% of their costs.
 
-Please let the Total Rewards team know if you would like to join the scheme via email to `total-rewards@gitlab.com` and `Lisa.Holland@wtwco.com`  Include the following details:
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
- 1. Full name
- 1. Date of Birth
- 1. Current address
- 1. Employee ID
- 1. Dependent Details if you'd like to add them to the plan (Full Name, DOB, and address).
+- All UK-based team members
+- Coverage begins from your start date
+- No medical underwriting required—pre-existing conditions are covered. Current team members enrolled and new joiners to the AXA plan will have cover for treatment of pre-existing medical issues they may have had before joining, without being a member for two years or being required to have 12 consecutive months of "trouble-free" from when the condition began (pre-existing moratorium terms no longer apply).
 
-Team members who join the plan prior to the 24th of the month will have the BIK and deductions reported in full for that month, team members who join after the 24th of the will see deductions and BIK reporting begin the following month.
+</details>
 
-If you wish to add/remove dependents after you have joined the AXA plan, please reach out to `total-rewards@gitlab.com` and `Lisa.Holland@wtwco.com` confirming your dependent details (Full Name, DOB, and address).
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
 
-Please note that it can take 7 - 10 working days to receive a reply and confirmation from AXA PPP.
+- Full outpatient cover with £0 excess (you pay nothing)
+- Mental health support included
+- Virtual GP appointments through DR@Hand
+- Dental coverage: £400 per year (80% reimbursement)
+- Optical coverage: £200 per year (80% reimbursement) plus £25 for annual eye tests
+- [View the AXA PPP Brochure](https://drive.google.com/file/d/130IiyCm1qoCUYunqgGvwQGu7btvu0e0R/view?usp=sharing)
+- [Watch the 2025 AXA Webinar Recording](https://drive.google.com/file/d/1UMZJoDxEfKQ96KYfTpn3GYxpKeWb7Luj/view?usp=sharing)
 
-### Coverage Details
+</details>
 
-The current coverage includes:
+<details markdown="1">
+<summary>How to Enroll/Access</summary>
 
-- Full outpatient cover
-- £0 Excess (meaning that employees are fully covered)
-- Extra covers (all included)
-  - Therapies cover option
-  - Mental Health cover option
-  - Extra Care option includes hospital at home, cash benefit, oral surgery, chiropody
-  - Extra Cancer care option
-  - Dental £400 (80%)
-  - Optical £200 (80%)
-  - £25 a year for eye test
-- Virtual GP appointments – [DR@Hand](https://drive.google.com/file/d/1YzkeG0qMLPLi6TEY6mQXqV8xooMQb4_Z/view?usp=sharing)
+Email total-rewards@gitlab.com and Lisa.Holland@wtwco.com with:
+- Your full name, date of birth, and current address
+- Employee ID
+- Family member details if adding dependents (name, DOB, address)
 
-**Please note: the AXA plan underwriting is based on a MHD (Medical History Disregarded) basis, meaning that pre-existing medical conditions that existed prior to the date on which the individual joined the AXA scheme will be covered for treatment** (subject to the rules and benefits of the AXA policy, please review your AXA membership package sent by AXA for further reference).
+Please allow 7-10 working days for confirmation from AXA PPP. Coverage begins on the 1st of the month following enrollment (if enrolled by the 24th). 
 
-\* Current team members enrolled and new joiners to the AXA plan will have cover for treatment of pre-existing medical issues they may have had before joining, without being a member for two years or being required to have 12 consecutive months of "trouble-free" from when the condition began (pre-existing moratorium terms no longer apply).
+</details>
 
-For additional details regarding coverage please review the [AXA Coverage Summary](https://drive.google.com/file/d/1TMk8xTt6yfzm-wI1X_wMyYfJF3GAgb4k/view?usp=sharing).
-For claims assistance, please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382). While we are unable to take over the claims process on behalf of the team member, our broker can assist in reaching out to AXA to escalate.
+<details markdown="1">
+<summary>Important Dates & Benefit Taxability</summary>
 
-Please also note that this is a taxable benefit. Team members enrolled will still be responsible for the BIK ("Benefits in-Kind") taxes on their healthcare coverage.
+- **Enrollment deadline**: 24th of each month for coverage starting the following month
+- This is a **taxable benefit**—you'll pay Benefits in Kind (BIK) tax on the coverage value
 
-### Medical Premiums and Benefit In Kind Reporting
+</details>
+
+<details markdown="1">
+<summary>Medical Premiums and Benefit In Kind Reporting</summary> 
 
 Please see the Annual 2025 Rates effective 2025-03-01:
 
@@ -78,235 +81,293 @@ Please see the Monthly 2025 Rates effective 2025-03-01:
 
 The Team Member cost will be deducted from their paycheck on a monthly basis. The Benefit in Kind amount will be reported on a monthly basis and team members will be taxed on the value of the benefit. An audit and reconciliation of Benefit in Kind reporting and Deductions will occur annually around February.
 
+</details>
+
+<details markdown="1">
+<summary>Contact Information</summary> 
+
+- Total Rewards: total-rewards@gitlab.com 
+- Willis Towers Watson: Lisa.Holland@wtwco.com 
+- [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) for claims support
+
+</details>
+
 ### Vision
 
-As GitLab team members work (DSE) display screens equipment on a regular basis, GitLab will reimburse team members for a full eye examination and vision test up to 30 GBP.
+**Support for your eye health while working with display screens.**
 
-If the test shows that the team member needs corrective lenses exclusively for DSE work, GitLab will reimburse towards the cost of a basic pair of frames and lenses (i.e. not designer lenses) up to 120 GBP.
+As you work with display screens regularly, GitLab reimburses:
+- Up to £30 for eye examinations
+- Up to £120 for corrective lenses specifically required for display screen work (with optician's prescription confirming screen-only use)
 
-The team member needs to provide documentation (a prescription) from the optician that confirms if the lenses are specifically required for reading a display screen only (this is normally a very small proportion of users) and not required for general day to day use.
+**How to Access**
 
-If you are enrolled in the AXA Medical plan, please submit any eligible claims through the plan first, any out of pocket cost not covered by the plan can be reimbursed up to the max amount in accordance to the Vision policy.
+- Submit receipts and prescription through Navan to Total Rewards.
+- If enrolled in AXA, submit claims there first—any remaining costs can be reimbursed.
 
-Please submit your receipts via Navan and prescription to Total Rewards.
+### Employee Assistance & Wellbeing Support
 
-## Life Insurance
+**Resources available when you need them.**
 
-Life Insurance provides peace of mind for you and your loved ones with a tax-free lump sum payout in the event of your untimely death, helping to relieve financial concern during a time of grief. GitLab offers Life Insurance via Unum to all team members between age 16 and State Pension Age.
+Through our life insurance benefit with Unum, you have access to Employee Assistance and Wellbeing resources. 
 
-Team Members are automatically enrolled in to the pension benefit of **4x basic annual salary** up to the Free Cover Limit. Team Members with a base salary of £375,000 or higher will need to apply for a medical assessment to receive cover over the Free Cover Limit. Please reach out to Total Rewards if you are eligible and wish to apply for the additional cover. Please see the [Life Insurance Policy User Guide](https://drive.google.com/file/d/1D7QXKKvVtafQFbBFD4mPuKqbi1mqBsLh/view?usp=sharing)
+<details markdown="1">
+<summary>Employee Assistance Program (EAP)</summary>
 
-To designate a beneficiary for this benefit, please complete the [Expression of Wishes Form](https://docs.google.com/forms/d/e/1FAIpQLSdWOCht3imjJpcUhgyWuYmVMMlyf0COShqOal9xs74V_g-BqQ/viewform?usp=preview). The completed version will be sent to you via email, please ensure to sign and date it. Once fully completed, please [upload](https://docs.google.com/document/d/1lb7KCF3FAfaXggl6CM1actpZ_yJWjizgamSeMLl_vN0/edit?tab=t.0) the form to your Workday profile `Document Category: Benefit Documents and Forms`.
+- Confidential support for personal and work challenges
+- Access the [EAP guide](https://drive.google.com/file/d/1OEXPZxNOq0alVB1fWmF_dso642_F-Yub/view?usp=sharing)
 
-Unum Life Insurance policyholders have access to a range of support services including Cancer Assist — in-the-moment, personalised guidance from cancer experts Reframe. For more information see [Unum’s Life Wellbeing Checklist](https://drive.google.com/file/d/1TGOquhebJ8A37aBNkaiPch0r8-s7sMp_/view?usp=sharing)
+</details>
 
-See additional details on the [Life Insurance Policy](https://drive.google.com/file/d/1wS3XP7C9N64iistpsYPUiD709nTkutvt/view?usp=sharing).
+<details markdown="1">
+<summary>Help@Hand App</summary>
 
-### Employee Assistance Program (EAP)
+- Remote GP consultations
+- Physiotherapy support
+- Mental health resources
+- Medical second opinions
+- Life, money, and wellbeing guidance
+- New team members receive enrollment email in first week of month following hire
+- [Learn more about Help@Hand](https://drive.google.com/file/d/1Xh7o57jBac-BfHTdWuUMh7yKi5gXdIIr/view?usp=sharing)
 
-As part of the life insurance benefit, Unum also offers an Employee Assistance Program for those based in the United Kingdom. For information on how to use the EAP, please see the following [document in the google drive](https://drive.google.com/file/d/1OEXPZxNOq0alVB1fWmF_dso642_F-Yub/view?usp=sharing).
+</details>
 
-### Help @ Hand
+## Financial Security
 
-As part of the life insurance benefit, Unum also offers [Help@hand](https://drive.google.com/file/d/1Xh7o57jBac-BfHTdWuUMh7yKi5gXdIIr/view?usp=sharing) providing you and your family with fast, direct access to medical experts through one easy-to-use app, including:
+### Life Insurance
 
-- Remote GPs
-- Physiotherapy
-- Mental Health Support
-- Medical Second Opinions
-- Life, money, and well-being support
+Provides a tax-free lump sum payment to your loved ones, offering peace of mind during difficult times.
 
-New Team Members should expect an enrollment email from Help@Hand the first week of the month following their hire date.
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-## Income Protection
+- All team members aged 16 to State Pension Age
+- Automatic enrollment upon hire
 
-Income Protection provides financial support if you're unable to work due to illness or injury for a specified length of time, and aims to help you, your family and others who depend on the money you earn. GitLab's policy with Unum will help us to ensure you receive a percentage of your income if you can't work because of illness or injury. It also includes direct access to expert Vocational Rehabilitation Consultants who can support you while you're off and ease your return to work. See more details on the [Income Protection Policy](https://drive.google.com/file/d/1G-3vu-zO38OGAZNcZS9mc-DwCm9laOaC/view?usp=sharing). Please see the [Income Protection User Guide](https://drive.google.com/file/d/1GGLFrzJRUCD7OM41O4F7kNyCqkuBHsyt/view?usp=sharing)
+</details>
 
-All team members (between age 16 and State Pension Age) are automatically enrolled in Income Protection of **66% of base salary up to the Free Cover Limit payable after you've been absent for 13 weeks** effective as of the date of hire. Employees with a base salary of £226,000 or higher will need to apply for a medical assessment to receive cover over the Free Cover Limit. Please reach out to Total Rewards if you are eligible and wish to apply for the additional cover.
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
 
-Group Income Protection (GIP) from Unum provides a unique combination of expert wellbeing, absence management and in-house vocational rehabilitation services. Please see [GIP Wellbeing](https://drive.google.com/file/d/1OQrgdm-q57-lHiowX6tdww8SbF_sx9gV/view?usp=sharing). Checklist detailing Unum’s holistic suite of support services.
+- 4x your annual base salary coverage (up to £375,000 automatically)
+- Tax-free benefit payment
+- Includes Cancer Assist support through Reframe
+- View the [Life Insurance Policy Guide](https://drive.google.com/file/d/1D7QXKKvVtafQFbBFD4mPuKqbi1mqBsLh/view?usp=sharing)
 
-Please reach out to Total Rewards for information on how to use your Income Protection benefit with Unum. Payments are made exactly like your salary, and tax and National Insurance contributions are deducted in the usual way. If you are absent due to illness or injury on the day your cover or an increase in cover is due to begin, you may not be eligible until you return to active work in your usual role.
+</details>
 
-## Pension Introduction
+<details markdown="1">
+<summary>How to Access</summary>
 
-GitLab provides and contributes into an Auto-Enrollment personal pension scheme with [Scottish Widows](https://www.scottishwidows.co.uk/retirement/retirement-explained/basics/auto-enrolment/)
+- Automatically enrolled—no action needed
+- Designate beneficiaries using the [Expression of Wishes Form](https://docs.google.com/forms/d/e/1FAIpQLSdWOCht3imjJpcUhgyWuYmVMMlyf0COShqOal9xs74V_g-BqQ/viewform?usp=preview)
+- Upload completed form to Workday under "Benefit Documents and Forms"
 
-Willis Towers Watson act as employee benefit advisers to the GitLab GPPP and although cannot provide you with financial advice are available to explain the details of the GitLab GPPP and answer any questions you may have.
+</details>
 
-Willis Towers Watson
+<details markdown="1">
+<summary>Medical Underwriting</summary>
 
-3 Temple Quay, Temple Back East, Bristol, BS1 6DZ
-Nick Allen, Associate Director
-Direct Line: 07920 213595
-E-mail: nick.allen@wtwco.com
+- Salaries above £375,000 require medical assessment for additional coverage
+- Contact total-rewards@gitlab.com if you need coverage above the automatic limit
 
-Please refer to the [Company Pension Plan FAQ](https://drive.google.com/file/d/1BEADGm7sUbroEkxzGvB-DBIhMIbbLG46/view?usp=sharing) for additional information on the plan. Please note that all eligible team members will be auto-enrolled in the scheme. Please also watch the [2025 UK Pension Webinar](https://drive.google.com/file/d/1ZUXJLK3v_m96yUUOpsNkX2Skh7ScdKuI/view?usp=sharing) and review the [presentation](https://drive.google.com/file/d/1qXAIOTTMavV0pxbj6Hxm0y2k39MoJ6Rz/view?usp=sharing)  for an overview of UK Pension System.
+</details>
 
-### Salary Sacrifice
 
-Team Members who have signed a UK Employment contract after 13 December 2022 will be automatically enrolled in to Company Pension Scheme via Salary Exchange. Please note that if you signed your contract prior to 13 December 2022 will have to request to opt in to the Salary Sacrifice Scheme. You can do so by submitting a [HelpLab Ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=a3e7bb0d474c069067429ee0026d4328). The Total Rewards team will review the request to approve, and send it to the Non-US Payroll team to process. As part of this Salary Exchange offering GitLab will be passing on their employer NI saving to you as an employee in the form of an increased pension contribution. You can find more information in the following [document](https://drive.google.com/file/d/1L-YfEulL4SlJ22dVRrMqi9Yq82ircl-f/view?usp=sharing) detailing the benefits and potential disadvantages of changing to a Salary Exchange arrangement.
+### Income Protection
+
+Provides 66% of your base salary if you cannot work due to illness or injury, plus vocational rehabilitation support.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+- All team members aged 16 to State Pension Age
+- Automatic enrollment upon hire
+
+</details>
+
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
+
+- 66% of base salary after 13 weeks absence
+- Vocational rehabilitation consultants to support your return to work
+- Holistic wellbeing and absence management services
+- View the [Income Protection Guide](https://drive.google.com/file/d/1GGLFrzJRUCD7OM41O4F7kNyCqkuBHsyt/view?usp=sharing)
+
+</details>
+
+<details markdown="1">
+<summary>How to Access</summary>
+
+- Contact total-rewards@gitlab.com if you need to use this benefit
+- Payments made like regular salary with standard tax deductions
+
+</details>
+
+<details markdown="1">
+<summary>Medical Underwriting</summary>
+
+- Coverage up to £226,000 salary automatically
+- Higher salaries require medical assessment for additional coverage
+
+</details>
+
+
+### Pension Scheme
+
+GitLab provides a Group Personal Pension Plan with Scottish Widows, helping you build financial security for retirement.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+Automatic enrollment if you:
+- Earn over £10,000 annually
+- Are aged 22 or over
+- Are under State Pension Age
+
+If an employee does not meet these criteria then they will be considered an Entitled Worker (earn less than £6,240 p.a) or a Non-Eligible Jobholder (earn between £6,240 and £10,000 p.a).
+
+Entitled workers must be offered the opportunity to join the pension scheme. They can make contributions to the pension scheme if they choose. However, there is no requirement for GitLab to make a contribution.
+
+Non-Eligible jobholders must be offered the opportunity to opt in to an automatic enrollment scheme.
+
+</details>
+
+<details markdown="1">
+<summary> Coverage & Key Features</summary>
+
+- GitLab contributes 4% of your basic salary
+- You contribute 5% of your basic salary (minimum)
+- Annual Management Charge: 0.54%
+- Tax relief on your contributions (20-45% depending on tax band)
+- Over 50 fund options available
+- Salary sacrifice option available (saving on National Insurance)
+- Watch the [2025 UK Pension Webinar](https://drive.google.com/file/d/1ZUXJLK3v_m96yUUOpsNkX2Skh7ScdKuI/view) and review the [presentation](https://drive.google.com/file/d/1qXAIOTTMavV0pxbj6Hxm0y2k39MoJ6Rz/view) for an overview of the UK Pension System
+- View the [Company Pension Plan FAQ](https://drive.google.com/file/d/1BEADGm7sUbroEkxzGvB-DBIhMIbbLG46/view?usp=sharing)
+
+</details>
+
+<details markdown="1">
+<summary>How to Enroll/Access</summary>
+
+- Automatic enrollment—you'll receive a welcome pack within 14 days after payroll processing
+- Access your account at Scottish Widows [Portal](https://www.scottishwidows.co.uk/personal)
+- Increase contributions via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352)
+
+The following process is followed by GitLab People Operations to enroll the team member under the pension scheme during onboarding:
+1. During onboarding, the Payroll Team informs Papaya Payroll of a new hire that joined the company in the UK.
+2. Once Papaya payroll has this information, the employee will be set up on the payroll and added to the pension file for Scottish Widows in preparation to be uploaded.
+3. The pension file is sent to Scottish Widows around the end of 6th of each month and will include any joiners/changes/leavers from the previous month’s payroll run. For example everyone who has been included on the pension file in October (the cut off is 15th October) Scottish Widows will be notified around 6th November
+4. Any team member who joins after 20th or has not been included on the pension file will be picked up in the following month’s file.
+5. Scottish Widows receive the pension file around 6th of each month and will process all joiners/changes/leavers accordingly.
+6. New joiners should expect to receive their welcome pack in the mail within 14 working days after Scottish Widows receives the pension file.
+7. When a team member joins the scheme they will be sent a welcome pack in the post stating that they are now a scheme member, it will also have their login details. Team members can login to access their own personal fund and can make adjustments as they see fit.
+8. If the team member hasn’t received their Scottish Widows package in the mail within their first 2 months of their joining date, they can log on to their Scottish Widows [Portal](https://www.scottishwidows.co.uk/personal). Select “Register Now’, and fill out your details (no need to fill out the Policy Number, as you can use your National Insurance Number instead). Please do not try to log in via the portal before Papaya has uploaded your information in accordance to the schedule above, as you will be denied access.
+
+</details>
+
+<details markdown="1">
+<summary>Salary Sacrifice</summary>
+
+Save on National Insurance contributions while building your pension. Team members hired after 13 December 2022 are automatically enrolled. Earlier hires can opt in via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=a3e7bb0d474c069067429ee0026d4328).
 
 **Salary Sacrifice FAQ**
 
-- Can we change the amount during the period we're contracted for salary exchange?
+- Can we change the amount during the period we’re contracted for salary exchange? 
   - Yes it is possible to change the amount/increase your employee percent
-- What happens if our 'actual' salary changes during the period?
-  - Your employee contribution is a percent of basic pay so if your basic pay increase the pension contribution will too.
+
+- What happens if our ‘actual’ salary changes during the period?
+  - Your employee contribution is a percent of basic pay so if your basic pay increases the pension contribution will too.
+
 - What happens if we receive a discretionary bonus?
   - Your definition of pensionable pay is basic salary the percent will not automatically be applied to the bonus. Should you wish to contribute part of you bonus to your pension pot you can do that.
 - Is it possible to start from any month?
   - Yes it is; it would be processed on the next available payroll.
-- How do I opt in or out or make changes to my salary sacrifice amount?
-  - Team Members who have signed a UK Employment contract after 13 December 2022 will be automatically enrolled in to Company Pension Scheme via Salary Exchange. Please note that if you signed your contract prior to 13 December 2022 will have to request to opt in to the Salary Sacrifice Scheme. You can do so by submitting a [HelpLab Ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=a3e7bb0d474c069067429ee0026d4328). The Total Rewards team will review the request to approve, and send it to the Non-US Payroll team to process.
-
-### Auto-Enrollment
-
-Auto-enrollment is a scheme brought in by the Government as they want everyone to save more for their retirement. Employees will receive a letter from GitLab informing them when they have been auto enrolled in the scheme. As this is now law, employees will be auto enrolled into the GitLab UK Group Personal Pension Scheme from January 1, 2018 or as soon as they join the company if:
-
-- Earnings are over £10,000 a year
-- Employees are aged 22 or over; and
-- Are under the state pension age
-
-If an employee does not meet these criteria then they will be considered an **Entitled Worker** (earn less than £6,240 p.a) or a **Non-Eligible Jobholder** (earn between £6,240 and £10,000 p.a).
-
-- **Entitled workers** must be offered the opportunity to join the pension scheme. They can make contributions to the pension scheme if they choose. However, there is no requirement for GitLab to make a contribution
-- **Non-Eligible jobholders** must be offered the opportunity to opt in to an automatic enrollment scheme.
 
 </details>
 
 <details markdown="1">
+<summary>Pension Contribution Percentages</summary>
 
-<summary>Scottish Widows Group Personal Pension Scheme & Enrollment</summary>
-
-The following process is followed by GitLab People Operations to join the Scheme during onboarding:
-
-- During onboarding, the People Connect Team informs Papaya Payroll of a new hire that joined the company in the UK.
-- Once Papaya payroll has this information, the employee will be set up on the payroll and added to the pension file for Scottish Widows in preparation to be uploaded.
-- The pension file is sent to Scottish Widows around the end of 6th of each month and will include any joiners/changes/leavers from the previous month's payroll run. For example everyone who has been included on the pension file in October (the cut off is 15th October) Scottish Widows will be notified around 6th November
-- Any employee who joins after 20th or has not been included on the pension file will be picked up in the following month's file.
-- Scottish Widows receive the pension file around 6th of each month and will process all joiners/changes/leavers accordingly.
-- New joiners should expect to receive their welcome pack in the mail within 14 working days after Scottish Widows receives the pension file.
-
-When an employee joins the scheme they will be sent a welcome pack in the post stating that they are now a scheme member, it will also have their login details. Employees can login to access their own personal fund and can make adjustments as they see fit.
-
-If the team member hasn't received their Scottish Widows package in the mail within their first 2 months of their joining date, they can log on to their
-[Scottish Widows Portal](https://www.scottishwidows.co.uk/personal). Select "Register Now', and fill out your details (no need to fill out the Policy Number, as you can use your National Insurance Number instead). Please do not try to log in via the portal before Papaya has uploaded your information in accordance to the schedule above, as you will be denied access.
-
-</details>
-
-Some other key points of the scheme are as follows:
-
-- The default fund is the Scottish Widows Pension Investment Approach - Balanced.
-- There are over 50 funds and 9 lifestyle profile options
-- This is a personal pension which means it can be taken with the employee if they leave GitLab
-- Employees will receive tax relief on their contributions, between 20% and 45% depending on their current income tax band
-- Each individual plan has an Annual Management Charges (AMC) of 0.60% per annum.
-- There are no charges on contributions or transfers into the plan
-- There are no charges on transfers out of the plan
-- Scottish Widows has a workplace pension webpage with lots of documentation about the scheme. Find the URL in [this document.](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing)
-
-### Pension Contribution Percentages
-
-The certification level that has been chosen is **basic salary** only and will not include commission, bonuses or any over time payments. The contributions will be paid monthly and will be shown on the pay-slips.
+The certification level that has been chosen is basic salary only and will not include commission, bonuses or any over time payments. The contributions will be paid monthly and will be shown on the pay-slips.
 
 - From April 6, 2019 to a minimum of:
-  - Employee: 5% of basic salary
-  - GitLab:   4% of basic salary
+  - Team Member: 5% of basic salary
+  - GitLab: 4% of basic salary
 
 - As your contribution is a percentage of your pay, the amounts will automatically increase or decrease in accordance with your basic pay. These contributions will be taken from your pay and will include tax relief.
-- You may increase the contribution percentage you pay by contacting Non US Payroll team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352). Please note the company contribution will remain fixed as above. The standard Annual Allowance for the 2025/2026 year is £60,000 p.a.  The Annual Allowance includes all contributions, both employer and employee payable to the pension plan in the tax year. You may carry forward unused Annual Allowance for up to three tax years. Your Annual Allowance will be reduced if your Adjusted Income exceeds £260,000 or if you 'flexibly access' pension
-benefits from a Defined Contribution pension arrangement. Please see the [Annual Allowance Fact Sheet](https://drive.google.com/file/d/1MMA-0wfzUsO70pBsweDAHK-FVc-P_iR1/view?usp=sharing).
-- These percentages are gross percentages using the [relief at source](https://www.gov.uk/workplace-pensions/managing-your-pension) method. As basic rate tax relief is then added by the pension provider, the amount on your payslip will typically be the net amount, which is 80% of the employee's contribution.
 
-These contribution percentages are in line with [The Pension Regulator's Auto-enrollment legislation](https://www.thepensionsregulator.gov.uk/en/document-library/automatic-enrolment-detailed-guidance).
-Should the government's minimum contribution standards change further GitLab will contact you to advise the new levels to comply with legislation.
+- You may increase the contribution percentage you pay by contacting the Non US Payroll team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352). Please note the company contribution will remain fixed as above. The standard Annual Allowance for the 2025/2026 year is £60,000 p.a. The Annual Allowance includes all contributions, both employer and employee payable to the pension plan in the tax year. You may carry forward unused Annual Allowance for up to three tax years. Your Annual Allowance will be reduced if your Adjusted Income exceeds £260,000 or if you ‘flexibly access’ pension benefits from a Defined Contribution pension arrangement. Please see the [Annual Allowance Fact Sheet](https://drive.google.com/file/d/1MMA-0wfzUsO70pBsweDAHK-FVc-P_iR1/view?usp=sharing).
+
+- These percentages are gross percentages using the [relief at source](https://www.gov.uk/workplace-pensions/managing-your-pension) method. As basic rate tax relief is then added by the pension provider, the amount on your payslip will typically be the net amount, which is 80% of the employee’s contribution.
+
+These contribution percentages are in line with [The Pension Regulator’s Auto-enrollment legislation](https://www.thepensionsregulator.gov.uk/en/document-library/automatic-enrolment-detailed-guidance). Should the government’s minimum contribution standards change further GitLab will contact you to advise the new levels to comply with legislation.
 
 </details>
 
 <details markdown="1">
-
 <summary>Opting Out</summary>
 
 If you decide to opt out of the scheme you can do this within one month of the enrollment date by following the instructions in the information from Scottish Widows. The Opt Out deadlines are:
-
 - You have four weeks from when the Scottish Widows welcome letter is dated.
-- **If you do opt out by this date**, any contributions that have already been taken from your pay will be returned to you and you'll be treated as if you had never joined the pension scheme.
-- **If you don't opt out by this date**, you can stop contributing at any time, in accordance with the pension scheme rules. If you do this, both your contributions and GitLab's, up to that point, will remain invested in your pension pot until you take your benefits.
-- You can opt-out by completing the Scottish Widows [Opt-out form for Group Pension Scheme](https://drive.google.com/file/d/1FDCXW2qa3pniHIbkJ4vSkK-C_KGmLiNa/view?usp=sharing). The form must be completed, then returned to Total Rewards at total-rewards@gitlab.com
-- The pension provider will also be able to tell you when the one month opt-out period started, if you aren't sure.
-- An opt-out from the pension scheme normally lasts for **three years**. If you've opted out, or stopped contributions to the scheme, GitLab is required to automatically enroll you into the scheme at a later date (normally every three years).
+- If you do opt out by this date, any contributions that have already been taken from your pay will be returned to you and you’ll be treated as if you had never joined the pension scheme.
+- If you don’t opt out by this date, you can stop contributing at any time, in accordance with the pension scheme rules. If you do this, both your contributions and GitLab’s, up to that point, will remain invested in your pension pot until you take your benefits.
+- You can opt-out by completing the [Scottish Widows Opt-out form](https://drive.google.com/file/d/1FDCXW2qa3pniHIbkJ4vSkK-C_KGmLiNa/view?usp=sharing) for Group Pension Scheme. The form must be completed, then returned to Total Rewards at total-rewards@gitlab.com
+- The pension provider will also be able to tell you when the one month opt-out period started, if you aren’t sure.
+- An opt-out from the pension scheme normally lasts for three years. If you’ve opted out, or stopped contributions to the scheme, GitLab is required to automatically enroll you into the scheme at a later date (normally every three years).
+</details>
+
+<details markdown="1">
+<summary>Re-joining</summary>
+
+If you decide to re-join the scheme you can do so by submitting a HelpLab [ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=a3e7bb0d474c069067429ee0026d4328). You will be asked to write a letter or send an email from your personal email address. The letter will need to include the phrase I confirm I personally submitted this notice to join a workplace pension scheme. You can only re-join once in any 12 month period.
 
 </details>
 
 <details markdown="1">
+<summary>Changing the Pension Scheme Investment Approach</summary>
 
-<summary>Re-joining</summary>
+There’s a workplace pension webpage linked from this [document](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) that contains information about all the options available.
 
-If you decide to re-join the scheme you can do so by submitting a [HelpLab Ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=a3e7bb0d474c069067429ee0026d4328). You will be asked to write a letter or send an email from your personal email address. The letter will need to include the phrase `I confirm I personally submitted this notice to join a workplace pension scheme`. You can only re-join once in any 12 month period.
-
-</details>
-
-### Contacts
-
-You can find all the information on the pension scheme including FAQS, understanding your pension, Investment Choices and Tools and Calculators at:
-
-Scottish Widows:
-
-- [www.scottishwidows.co.uk/gppae](https://www.scottishwidows.co.uk/gppae)
-- (t) 0345 755 6557
-
-You can also reach out to Willis Towers Watson to explain the details of the GitLab GPPP and answer any questions you may have.
-
-3 Temple Quay, Temple Back East, Bristol, BS1 6DZ
-Nick Allen, Associate Director
-Direct Line: 07920 213595
-E-mail: nick.allen@wtwco.com
-
-### Reports
-
-Each month payroll will provide reports to People Operations that need to be kept for compliance. These will be filed in the Auto-Enrollment Pension folder on the Google Drive, accessible only to the People Operations team.
-
-### Changing the Pension Scheme Investment Approach
-
-There's a workplace pension webpage linked from this [pdf](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) that contains information about all the options available.
-
-When your policy is first set up, it'll be set to:
-
-- 'Pension Investment Approach' (PIA)
+When your policy is first set up, it’ll be set to:
+- ‘Pension Investment Approach’ (PIA)
 - A lifestyle switching approach for managing your investments as you approach retirement.
-- A default investment fund (such as 'Scottish Widows Pension Portfolio Two Pension')
+- A default investment fund (such as ‘Scottish Widows Pension Portfolio Two Pension’)
 
 The [policy website](https://personal.secure.scottishwidows.co.uk/) will tell you:
+Although you are currently invested in a Pension Investment Approach you also have other options such as investing in our range of individual funds or changing to a Premier Pension Investment Approach.
 
-> Although you are currently invested in a Pension Investment Approach you also have other options such as investing in our range of individual funds or changing to a Premier Pension Investment Approach.
+Read about all these investment options, and the funds available, on the [workplace pension webpage](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
 
-Read about all these investment options, and the funds available, on the [workplace pension webpage.](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing)
+Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
 
-Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](#contacts).
+**Selecting funds online**
+This is an advanced feature that carries significant risk. For team-members comfortable with this, it’s not obvious how to enable it.
 
-#### Selecting funds online
-
-This is an advanced feature that carries significant risk. For team-members comfortable with this, it's not obvious how to enable it.
-
-To access 'investing in our range of individual funds' online you need to call Scottish Widows, and ask:
-
+To access ‘investing in our range of individual funds’ online you need to call Scottish Widows, and ask:
 - To come out of the lifestyle approach.
-- To come out of 'Pension Investment Approach' (PIA)
+- To come out of ‘Pension Investment Approach’ (PIA)
 - For online access to the range of funds.
 
-The change may take a couple of days to come into effect, and they'll write and confirm the change.
+The change may take a couple of days to come into effect, and they’ll write and confirm the change.
 
-Having enabled online fund management, you can search for and select the funds on the [policy website.](https://personal.secure.scottishwidows.co.uk/)
-
-The [workplace pension page](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) also has a link to a fund list, plus a PDF which explains:
-
+Having enabled online fund management, you can search for and select the funds on the [policy website](https://personal.secure.scottishwidows.co.uk/). The [workplace pension page](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) also has a link to a fund list, plus a PDF which explains:
 - The different groups of funds Scottish Widows offers.
 - A summary of each fund.
+- A fund fact sheet is provided for each fund with usual information such as previous performance.
 
-A fund fact sheet is provided for each fund with usual information such as previous performance.
+Management charges vary by fund and are not on the fact sheets: use the charges sheet tool on the [workplace pension page](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
+</details> 
 
-Management charges vary by fund and are not on the fact sheets: use the charges sheet tool on the [workplace pension page.](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
+<details markdown="1">
+<summary>Contact Information</summary>
+
+- Scottish Widows: 0345 755 6557 | www.scottishwidows.co.uk/gppae
+- Willis Towers Watson - Rachel Haggarty: 07385 558317 | rachel.haggarty@wtw.com 
+
+Willis Towers Watson act as employee benefit advisers to the GitLab GPPP and although cannot provide you with financial advice are available to explain the details of the GitLab GPPP and answer any questions you may have.
+</details> 
+
 
 ## Bike to Work/Tax Saver Commuter Scheme
 
