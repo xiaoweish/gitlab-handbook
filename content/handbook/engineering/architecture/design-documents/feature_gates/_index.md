@@ -67,7 +67,6 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 Empower GitLab teams and customers to have safe, controlled and data-driven feature releases across all GitLab product portfolios.
 
-
 ## Requirements
 
 - **Business**
@@ -96,7 +95,6 @@ Feature Gates is a comprehensive platform for managing feature rollouts across a
 ### System Overview
 
 #### High-level Architecture
-
 
 ```mermaid
 graph TB
@@ -182,7 +180,6 @@ graph TB
     %% Positioning hint
     Note1 -.-> SDK
 ```
-
 
 ### Core Components
 
