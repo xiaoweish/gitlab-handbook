@@ -2,7 +2,7 @@
 title: "Feature Gates - A framework for feature rollout and access control"
 status: proposed
 creation-date: "2025-06-25"
-authors: [ "@mgamea", "@nao.hashizume", "nolith", "@splattael" ]
+authors: [ "@mgamea", "@nao.hashizume", "@nolith", "@splattael" ]
 coach: "@rymai"
 owning-stage: "~devops::developer experience"
 participating-stages: []
@@ -396,7 +396,7 @@ By elevating feature management from tactical flags to strategic gates, organiza
 
     ###### GitLab Self-managed
 
-  - All stages are supported with expection to Discovery on Self-managed.
+  - All stages are supported with the exception of Discovery on Self-managed.
 
   - Workflow:
       > Admin Panel → Feature Gates Section → Enable Feature Categories → Group Settings /User Settings/Project Settings
@@ -549,7 +549,7 @@ By elevating feature management from tactical flags to strategic gates, organiza
   
 ##### Gap/Challenge
 
-- Lack of insights on users behavior and interaction with features leading to challenges on making some business desicions related to user journeys, onboarding, feature exposure, etc.
+- Lack of insights on users' behavior and interaction with features, leading to challenges in making some business decisions related to user journeys, onboarding, feature exposure, etc.
   
 ##### Proposed solution
 
