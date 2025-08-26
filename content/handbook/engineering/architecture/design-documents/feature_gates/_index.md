@@ -210,39 +210,56 @@ The Feature Gates system consists of:
   - Business metrics (adoption, engagement, conversion).
   - Automated incident correlation.
 
-### Feature Gates vs. Feature Flags
 
-- Feature gates encompass the surrounding logic, rules, and processes that govern feature access while using feature flags as means for execution.
-- In other words, Feature flags are toggles for switching features on or off, and often used to control feature availability for different users or groups without requiring a new deployment, mean while Feature gates are a specialized application of feature flags, often used for access control of features based on some rules/conditions, e.g. user segments, geographic locations, or specific environments. 
+### Feature Gates vs. Feature Flags: Key Distinctions
 
-- Example of using Feature gates and flags: 
-  - GitLab's Duo Code Suggestions (hypothetical feature):
+Feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
 
-    | Use Case                              | Tool Used        |   Description                                                                                                                                                                                                                                                                                                                         |
-    | ------------------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | **1. Backend service integration**    | Feature **Flag** | Toggles access to inference engine logic. Developers may use `if Feature.enabled?(:ai_backend_inference)` in the Ruby code.                                                                                                                       |
-    | **2. New UI button visibility**       | Feature **Flag** | Controls whether the “AI Suggestion” button appears in the Web IDE for certain users.                                                                                                                                                           |
-    | **3. Full rollout control**           | Feature **Gate** | A **coarse-grained gate** like `ai_code_suggestions` governs whether the entire feature is considered active across environments (dev, staging, production) and scopes rollouts to users/groups.                                                                       |
-    | **4. Monitoring & incident response** | Feature **Gate** | The gate integrates with Grafana and Slack for kill switch activation, visibility in logs, and alerting if the feature causes regressions.                                                                                                                      |
+#### Core Differences
 
-- Overview to draw more clarity:
+**Feature Flags** are tactical, code-level toggles that control specific functionality imeplementaion or behavior:
+- Fine-grained control over individual components
+- Developer-focused implementation details
+- Minimal governance and lifecycle management
+- Example: "Should this button be visible?" or "Enable new API endpoint?"
 
-  | Aspect                  | **Feature Flag**                                   | **Feature Gate**                                              |
-  | ----------------------- | -------------------------------------------------- | ------------------------------------------------------------- |
-  | **Granularity**         | Fine-grained: tied to specific logic or components | Coarse-grained: tied to a whole product feature or experience |
-  | **Purpose**             | Toggle implementation detail or behavior           | Manage lifecycle of an entire feature end-to-end              |
-  | **Usage Scope**         | Scattered in code (e.g., conditionals, APIs)       | Centralized, defined at feature level with global awareness   |
-  | **Governance**          | Minimal: often temporary and unmanaged             | Enforced: includes ownership, TTL, cleanup automation         |
-  | **Lifecycle Awareness** | Ad hoc: rarely cleaned up                          | Designed with rollout, monitoring, and retirement in mind     |
-  | **Observability**       | Rarely integrated into metrics/logs                | Hooks into observability and incident tooling                 |
-  | **Example Unit**        | “Show this button?” / “Enable tracking?”           | “Enable the new ‘AI Assistant’ experience for US market”      |
-  | **Design Philosophy**   | Developer-centric, tactical                        | Product-aligned, strategic                                    |
+**Feature Gates** are strategic, product-level controls that manage entire features:
+- Coarse-grained control over complete user experiences and access
+- Business-aligned with full lifecycle management
+- Comprehensive governance, ownership, and automation
+- Example: "Launch AI Assistant for US Enterprise customers"
 
-- Through defining feature gate for every product feature, teams would be able to:
-  - **Ship features safely** - Control exactly who sees what.
-  - **Learn from data** - Measure real impact before full rollout.
-  - **Respond instantly** - Disable problematic features in seconds.
-  - **Scale confidently** - Same system works for 10 or 10 million users.
+#### Practical Example: AI Code Suggestions
+
+Consider how both tools work together for an AI Code Suggestions feature:
+
+| Component                 | Tool         | Purpose                                                                                                              |
+|---------------------------|--------------|----------------------------------------------------------------------------------------------------------------------|
+| Backend API toggle        | Feature Flag | e.g. `ai_backend_inference` - Toggles access to inference engine logic                                               |
+| UI element visibility     | Feature Flag | e.g. `ai_ui_inference` - Shows/hides suggestion button                                                                                                                                                            |
+| Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
+| Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
+
+
+#### Key Distinctions at a Glance
+
+| Aspect          | Feature Flag            | Feature Gate                       |
+|-----------------|-------------------------|------------------------------------|
+| **Scope**       | Implementation detail   | Complete product feature           |
+| **Management**  | Ad hoc, often orphaned  | Automated lifecycle with ownership |
+| **Integration** | Limited observability   | Full metrics and incident response |
+| **Philosophy**  | Tactical enablement     | Strategic product delivery         |
+
+#### Business Value
+
+Feature Gates enable teams to:
+- **Control releases precisely** - Target specific segments and environments
+- **Make data-driven decisions** - Measure actual user impact before full rollout
+- **Respond instantly** - Disable problematic features without redeployment
+- **Scale confidently** - Consistent management from 10 to 10 million users
+
+By elevating feature management from tactical flags to strategic gates, organizations gain the visibility and control needed for modern product delivery at scale.
+
  
 ## Requirements Correlation
 
@@ -418,7 +435,7 @@ The Feature Gates system consists of:
   
 - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
 
-    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
+    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
 - Practical examples:
 
   ###### Scenario 1: A new feature without any preview stage
@@ -698,7 +715,7 @@ The Feature Gates system consists of:
     - Unexpected rollout changes
   
 - Example:
-    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
+    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
   
 - A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
   - Newly instroduced gates in certain time frame.
