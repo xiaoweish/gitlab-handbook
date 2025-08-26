@@ -40,3 +40,25 @@ Details about key events and programs are communicated via Slack channels like #
 | Talent Assessment | ----- | ----- | ----- |
 | Compliance Training | ----- | Global Data Privacy, CCPA, and Security | ----- |
 | Observances and Awareness | Asian American and Pacific Islander Heritage Month; Mental Health Awareness Month | LGBTQ+ Pride Month | ----- |
+
+## FY26 Q3
+
+| Event Type | August | September | October |
+| ----- | ----- | ----- | ----- |
+| All-Company Events | Q3 Begins | Assembly all-company meeting | Q3 Ends |
+| Growth & Development | ----- | ---- | ----- |
+| ESG | ----- | ----- | ----- |
+| Talent Assessment | ----- | ----- | ----- |
+| Compliance Training | ----- | Anti-Counterfeit | Global Anticorruption, Government Contracting: Gifts, Gratuities, and Bribery |
+| Observances and Awareness | ---- | ----- |
+
+## FY26 Q4
+
+| Event Type | November | December | January |
+| ----- | ----- | ----- | ----- |
+| All-Company Events | Q4 Begins | Assembly all-company meeting | Q4 Ends |
+| Growth & Development | ----- | ---- | ----- |
+| ESG | ----- | ----- | ----- |
+| Talent Assessment | ----- | ----- | ----- |
+| Compliance Training | GitLab Federal - Technology Control Plan | ---- | ---- |
+| Observances and Awareness | ---- | ----- |
