@@ -50,7 +50,7 @@ Details about key events and programs are communicated via Slack channels like #
 | ESG | ----- | ----- | ----- |
 | Talent Assessment | ----- | ----- | ----- |
 | Compliance Training | ----- | Anti-Counterfeit | Global Anticorruption, Government Contracting: Gifts, Gratuities, and Bribery |
-| Observances and Awareness | ---- | ----- |
+| Observances and Awareness | ---- | ----- | ----- |
 
 ## FY26 Q4
 
@@ -61,4 +61,4 @@ Details about key events and programs are communicated via Slack channels like #
 | ESG | ----- | ----- | ----- |
 | Talent Assessment | ----- | ----- | ----- |
 | Compliance Training | GitLab Federal - Technology Control Plan | ---- | ---- |
-| Observances and Awareness | ---- | ----- |
+| Observances and Awareness | ---- | ----- | ----- |
