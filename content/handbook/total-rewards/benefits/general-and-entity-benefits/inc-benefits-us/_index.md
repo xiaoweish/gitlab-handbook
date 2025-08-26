@@ -1061,7 +1061,7 @@ Family plans for multiple pets
 Coverage for pre-existing conditions when switching providers
 Please view the MetLife Pet Insurance Details and Enrollment Instructions
 {{% /card %}}
-{{% cardpane %}}
+{{% /cardpane %}}
 
 {{% cardpane %}}
 {{% card header="**Educational Support**" %}}
@@ -1082,7 +1082,7 @@ Support: cs@perkspot.com or 866-606-6057
 ADP LifeMart: Additional discount platform through ADP
 Access: Log into ADP Workforce Now → MYSELF tab → Benefits → Employee Discounts - Life Mart
 {{% /card %}}
-{{% cardpane %}}
+{{% /cardpane %}}
 
 {{% cardpane %}}
 {{% card header="**Commuter Benefits**" %}}
@@ -1095,5 +1095,5 @@ Claims Periods
 Active employees: 180 days after plan year
 Terminated employees: 90 days after termination
 {{% /card %}}
-{{% cardpane %}}
+{{% /cardpane %}}
 
