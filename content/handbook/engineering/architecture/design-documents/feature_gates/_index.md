@@ -34,34 +34,15 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ### The Current State Analysis
 
-- **Market Reach Limitations**
+- **Market Limitations**: GitLab Dedicated customers lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
 
-  - GitLab Dedicated customers cannot access feature flags, excluding an entire product line from our progressive delivery capabilities.
-  - Inability to provide consistent experiences across all deployment models.
+- **Product Blindness**: limited visibility into feature performance, user engagement, or business impact—leaving product decisions to guesswork rather than data.
 
-- **Blind Product Development**
+- **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
 
-  - Lack of visibility into feature performance metrics (user engagement, conversion rates, adoption).
-  - Product decisions made without data on feature impact or customer value.
-  - No connection between feature releases and business outcomes.
+- **Security Gaps**: No access controls allow any authorized user to modify production, while missing audit trails and incident correlation create compliance risks.
 
-- **Operational Inefficiency**
-
-  - Manual processes consume significant engineering time across 700+ flags.
-  - Lack of automated lifecycle management leads to technical debt accumulation.
-  - Abandoned features persist without clear ownership or escalation paths.
-
-- **Elevated Risk Profile**
-
-  - No access controls: any authorized user can modify production features.
-  - Incident response hampered by inability to correlate feature states with system health.
-  - Missing audit trails for compliance and security requirements.
-
-- **Technical Constraints**
-
-  - Ruby-only implementation prevents adoption by Go, Python, and JavaScript services.
-  - Tight coupling with monolithic architecture limits scalability to non-monolithic products and services.
-  - No unified observability across the feature lifecycle.
+- **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 
 ## Objectives
 
@@ -259,17 +240,11 @@ Feature Gates enable teams to:
 - **Respond instantly** - Disable problematic features without redeployment
 - **Scale confidently** - Consistent management from 10 to 10 million users
 
-By elevating feature management from tactical flags to strategic gates, organizations gain the visibility and control needed for modern product delivery at scale.
-
 ## Requirements Correlation
 
 ### Business
 
 #### Support GitLab's feature rollout model to all GitLab offerings
-  
-##### Context
-
-- [Feature flags are not used in GitLab Dedicated](https://docs.gitlab.com/development/enabling_features_on_dedicated/#feature-flags)
   
 ##### Gap/Challenge
 
@@ -888,87 +863,42 @@ By elevating feature management from tactical flags to strategic gates, organiza
 ##### Proposed solution
 
   ``` mermaid
-  ---
-  title: Cell setup
-  ---
-  graph BT
-      subgraph FF_INF["Infra"]
-      FF["Feature Gates"]
-      end
-
-      subgraph PRD["Production infrastructure"]
-
-        subgraph R3["Ring 3"]
-          subgraph C6["Cell Y"]
-          C6_RAILS["Rails"]
-          C6_WORKHORSE["..."]
-          end
-          
-
-        subgraph R2["Ring 2"]
-
-        subgraph R1["Ring 1"]
-          subgraph R0["Ring 0"]
-            subgraph C1["QA cell"]
-              C1_RAILS["Rails"]
-              C1_WORKHORSE["..."]
-            end
-
-            subgraph C2["Canary"]
-              C2_RAILS["Rails"]
-              C2_WORKHORSE["..."]
-            end
-          end
-
-          subgraph C3["Main stage"]
-            C3_RAILS["Rails"]
-            C3_WORKHORSE["..."]
-          end
+  graph TB
+    subgraph "Central Infrastructure"
+        CentralServer["🏢 Central Feature Gates Server<br/>- Main configuration<br/>- Serves all clusters and environments"]
+    end
+    
+    subgraph "us-east1 (Regional Cluster) - DETAILED VIEW"
+        RegionalCache["🗄️ Local Gates Cache<br/>- Redis or Memory<br/>- Polls central"]
+        
+        subgraph "Workloads"
+            RegionalGitaly1["🖥️ Gitaly node 1<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalGitaly2["🖥️ Gitaly node 2<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalPod1["📦 Pod 1<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalPod2["📦 Pod 2<br/>- In-process cache<br/>- Polls local cache"]
+            MoreWorkloads["⋮<br/>More VMs & Pods<br/>⋮"]
         end
-
-        subgraph C4["Cell X"]
-          C4_RAILS["Rails"]
-          C4_WORKHORSE["..."]
-        end
-      end
-      end
-      end
-
-      C1_RAILS ---|poll| FF
-      C1_WORKHORSE ---|poll| FF
-      C2_RAILS ---|poll| FF
-      C2_WORKHORSE ---|poll| FF
-      C3_RAILS ---|poll| FF
-      C3_WORKHORSE ---|poll| FF
-      C4_RAILS ---|poll| FF
-      C4_WORKHORSE ---|poll| FF
-      C6_RAILS ---|poll| FF
-
-  style R0 fill:#eee
-  style C1 fill:#eee
-  style C2 fill:#eee
-  style C1_RAILS fill:#eee
-  style C1_WORKHORSE fill:#eee
-  style C2_RAILS fill:#eee
-  style C2_WORKHORSE fill:#eee
-
-
-  style R1 fill:#fee
-  style C3 fill:#fee
-  style C3_RAILS fill:#fee
-  style C3_WORKHORSE fill:#fee
-
-  style R2 fill:#efe
-  style C4 fill:#efe
-  style C4_RAILS fill:#efe
-  style C4_WORKHORSE fill:#efe
-
-  style R3 fill:#eef
-  style C6 fill:#eef
-  style C6_RAILS fill:#eef
-  style C6_WORKHORSE fill:#eef
+    end
+    
+    subgraph "Identical Clusters"
+        ZonalClusterB["🔄 us-east1-b (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+        ZonalClusterC["🔄 us-east1-c (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+        ZonalClusterD["🔄 us-east1-d (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+    end
+    
+    %% Local cache to clients 
+    RegionalCache -.-|Poll| RegionalGitaly1
+    RegionalCache -.-|Poll| RegionalGitaly2
+    RegionalCache -.-|Poll| RegionalPod1
+    RegionalCache -.-|Poll| RegionalPod2
+    RegionalCache -.-|Poll| MoreWorkloads
+    
+    %% Central server to local caches
+    CentralServer -.-|Poll| RegionalCache
+    CentralServer -.-|Poll| ZonalClusterB
+    CentralServer -.-|Poll| ZonalClusterC
+    CentralServer -.-|Poll| ZonalClusterD
   ```
-
 - The aforementioned rollout strategy was conceived before the idea of Feature Gates, but these two greatly improve each other, building a powerful synergy.
 
 - In Cells, an Organization belongs to a specific Cell, because of that it belongs to a specific ring and all of its users share a risk-acceptance factor.
