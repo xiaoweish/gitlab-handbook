@@ -21,12 +21,12 @@ This blueprint introduces feature gates, a broader solution that would transform
 
 ### Scope
 
-This document outlines the conceptual design, objectives, and requirements for the feature gates framework within GitLab.
+This document defines the conceptual design, objectives, and requirements for the feature gates framework at GitLab.
 
 ### Non-Scope
 
 - Implementation details, deployment architecture, and SDK APIs will be addressed in follow-up technical documents.
-- Existing feature flags in the codebase will not be migrated to the new Feature Gates solution, they will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
+- Existing feature flags in the codebase will not be migrated to the new Feature Gates solution. They will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
 
 ## Motivation
 
@@ -91,11 +91,12 @@ Empower GitLab teams and customers to have safe, controlled and data-driven feat
 
 ## Proposal
 
-- Feature Gates is a comprehensive platform for managing feature rollouts across all GitLab products and deployment models. It transforms how we deliver features by providing centralized control, automated workflows, and data-driven decision making.
+Feature Gates is a comprehensive platform for managing feature rollouts across all GitLab products and deployment models. It transforms how we deliver features by providing centralized control, automated workflows, and data-driven decision making.
 
 ### System Overview
 
 #### High-level Architecture
+
 
 ```mermaid
 graph TB
@@ -103,7 +104,7 @@ graph TB
         subgraph "Feature Gates Control Plane"
             direction TB
             API[API Gateway]
-            Core[Core Services<br/>• Configuration<br/>• State Management<br/>• Rollout Engine]
+            Core[Core Services<br/>• Configuration<br/>• State Management<br/>• Rollout Engine<br/>• Lifecycle Management]
             Store[(Data Store<br/>• Feature States<br/>• Audit Logs<br/>• Metrics)]
             
             API --> Core
@@ -116,7 +117,7 @@ graph TB
         end
         
         subgraph "SDKs & Evaluation"
-            SDK[Language SDKs<br/>Ruby • Go • JS • Python<br/><br/>✓ Local evaluation<br/>✓ Caching<br/>✓ Fallbacks]
+            SDK[Language SDKs<br/>Ruby • Go • JS • Python<br/><br/>✓ Local evaluation<br/>✓ Caching<br/>✓ Fallbacks<br/>✓ Offline mode]
         end
         
         subgraph "Management Interfaces"
@@ -181,6 +182,7 @@ graph TB
     %% Positioning hint
     Note1 -.-> SDK
 ```
+
 
 ### Core Components
 
