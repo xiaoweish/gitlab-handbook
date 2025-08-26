@@ -1043,7 +1043,7 @@ Information regarding GitLab's Parental Leave policy and how to apply, can be fo
 
 To learn more about State-specific leave laws, please visit the [Leave of Absence - US](/handbook/people-policies/leave-of-absence/us) handbook page.
 
-# Additional Benefits & Resources
+## Additional Benefits & Resources
 
 {{% cardpane %}}
 {{% card header="**Legal Protection**" %}}
