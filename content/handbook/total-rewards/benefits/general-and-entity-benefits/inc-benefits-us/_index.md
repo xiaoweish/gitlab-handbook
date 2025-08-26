@@ -1046,14 +1046,14 @@ To learn more about State-specific leave laws, please visit the [Leave of Absenc
 # Additional Benefits & Resources
 
 {{% cardpane %}}
-{{% card header="**Legal Protection*" %}}
+{{% card header="**Legal Protection**" %}}
 ARAG Legal Insurance with two plan options:
 UltimateAdvisor: $18.25/month for comprehensive legal coverage
 UltimateAdvisor Plus: $20.90/month with enhanced services and family support
 Network attorney fees 100% paid for most covered matters
 {{% /card %}}
 
-{{% card header="**Pet Insurance*" %}}
+{{% card header="**Pet Insurance**" %}}
 MetLife Pet Insurance with flexible plans:
 No breed exclusions
 Family plans for multiple pets
@@ -1064,7 +1064,7 @@ Please view the MetLife Pet Insurance Details and Enrollment Instructions
 {{% cardpane %}}
 
 {{% cardpane %}}
-{{% card header="**Educational Support*" %}}
+{{% card header="**Educational Support**" %}}
 529 Savings Plans: Tax-advantaged education savings through ScholarShare 529 - call 800-544-5248 to enroll
 ScholarShare Flyer Guide
 529 Information
@@ -1074,7 +1074,7 @@ GitLab SoFi Benefits
 Exclusive 0.25% rate discount on loan refinancing
 {{% /card %}}
 
-{{% card header="**Team Member Discounts*" %}}
+{{% card header="**Team Member Discounts**" %}}
 PerkSpot Platform: Discounts on 10,000+ brands across 25+ categories
 Access: gitlab.perkspot.com - Access Code Information
 PerkSpot Information
@@ -1085,7 +1085,7 @@ Access: Log into ADP Workforce Now → MYSELF tab → Benefits → Employee Disc
 {{% cardpane %}}
 
 {{% cardpane %}}
-{{% card header="**Commuter Benefits*" %}}
+{{% card header="**Commuter Benefits**" %}}
 Tax-advantaged transportation benefits through WEX (Discovery Benefits):
 Up to $325/month for parking
 Up to $325/month for transit
