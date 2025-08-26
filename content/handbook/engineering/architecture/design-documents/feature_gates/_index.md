@@ -210,20 +210,21 @@ The Feature Gates system consists of:
   - Business metrics (adoption, engagement, conversion).
   - Automated incident correlation.
 
-
 ### Feature Gates vs. Feature Flags: Key Distinctions
 
 Feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
 
 #### Core Differences
 
-**Feature Flags** are tactical, code-level toggles that control specific functionality imeplementaion or behavior:
+**Feature Flags** are tactical, code-level toggles that control specific functionality implementation or behavior:
+
 - Fine-grained control over individual components
 - Developer-focused implementation details
 - Minimal governance and lifecycle management
 - Example: "Should this button be visible?" or "Enable new API endpoint?"
 
 **Feature Gates** are strategic, product-level controls that manage entire features:
+
 - Coarse-grained control over complete user experiences and access
 - Business-aligned with full lifecycle management
 - Comprehensive governance, ownership, and automation
@@ -240,7 +241,6 @@ Consider how both tools work together for an AI Code Suggestions feature:
 | Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
 | Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
 
-
 #### Key Distinctions at a Glance
 
 | Aspect          | Feature Flag            | Feature Gate                       |
@@ -253,6 +253,7 @@ Consider how both tools work together for an AI Code Suggestions feature:
 #### Business Value
 
 Feature Gates enable teams to:
+
 - **Control releases precisely** - Target specific segments and environments
 - **Make data-driven decisions** - Measure actual user impact before full rollout
 - **Respond instantly** - Disable problematic features without redeployment
@@ -260,7 +261,6 @@ Feature Gates enable teams to:
 
 By elevating feature management from tactical flags to strategic gates, organizations gain the visibility and control needed for modern product delivery at scale.
 
- 
 ## Requirements Correlation
 
 ### Business
@@ -435,7 +435,7 @@ By elevating feature management from tactical flags to strategic gates, organiza
   
 - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
 
-    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
+    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
 - Practical examples:
 
   ###### Scenario 1: A new feature without any preview stage
@@ -715,7 +715,7 @@ By elevating feature management from tactical flags to strategic gates, organiza
     - Unexpected rollout changes
   
 - Example:
-    ![alt text](/static/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
+    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
   
 - A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
   - Newly instroduced gates in certain time frame.
