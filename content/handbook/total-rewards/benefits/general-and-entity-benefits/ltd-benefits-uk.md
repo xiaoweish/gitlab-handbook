@@ -371,75 +371,206 @@ Willis Towers Watson act as employee benefit advisers to the GitLab GPPP and alt
 
 ## Bike to Work/Tax Saver Commuter Scheme
 
-GitLab uses TravelHub to assist with the administration of the bike to work/tax saver commuter scheme. The GitLab specific online portal can be found at [GitLab Travel Hub](https://gitlab.biketowork.co.uk/). Team members will need to register and account to enter the GitLab specific online portal.
+Purchase a bike and accessories tax-efficiently through salary sacrifice.
 
-See the [Bike To Work Flyer](https://drive.google.com/file/d/1vLmVX18ptsKj-AFpAK24-eOaNj7fxlfs/view?usp=sharing) and the [Bike To Work Employee site](https://www.biketowork.co.uk/employees-information) for more details
+<details markdown="1">
+<summary>Key Features</summary>
 
-The Bike to Work limit is £3000 for the total cost of the bicycle and accessories. The scheme may be availed once in 4 consecutive tax years.
+- Up to £3,000 for bike and accessories
+- Tax and National Insurance savings
+- Available once every 4 tax years
+- Access via [GitLab Travel Hub](https://gitlab.biketowork.co.uk/)
 
-### Bike Applications
+</details>
 
-Once your account is created, select a Bike to Work UK partner shop.
-Pick the new bike and accessories if required.
-Upload the quote received from the bike ship to the TravelHub portal to have the order approved.
-The Total Rewards team will receive an email with the request to login, review, and approve the application (credentials can be found in 1password). Please note that all payments should be made to TravelHub directly and not to the supplier chosen by staff. TravelHub will pay the supplier once the employee has received their Bike or Ticket.
-Total Rewards will notify payroll to reduce the team member's gross salary by the cost of the bike using a Salary Sacrifice Agreement.
+<details markdown="1">
+<summary>How to Access</summary>
 
-## GitLab LTD United Kingdom Leave Policy
+1. Register at GitLab Travel Hub
+2. Select a partner shop and get a quote
+3. Upload quote for approval
+4. Total Rewards reviews and approves
+5. Salary reduction arranged through payroll
+</details>
+
+
+## Growing Family leaves
+
+Supporting you through life's biggest moments. GitLab offers comprehensive parental leave benefits combining UK statutory entitlements with our [enhanced global policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+
+### Maternity Leave
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- Up to 52 weeks leave available
+- First 39 weeks paid (combining statutory and GitLab benefits)
+- 90% of average earnings for first 6 weeks, then statutory rate or 90% (whichever is lower)
+- GitLab's enhanced policy provides up to 16 weeks at 100% salary
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+- Submit leave request in Workday (Parental Leave category) 30+ days before start
+- Send MATB1 certificate to leaves@gitlab.com at least 21 days before leave
+- Risk assessment completed within 1-3 days
+
+</details>
+
+### Paternity Leave
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- 2 weeks paternity leave OR up to 50 weeks shared parental leave
+- Statutory pay available for eligible team members
+- GitLab's enhanced policy provides up to 16 weeks at 100% salary
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+- Submit leave request in Workday (Parental Leave Category) 30+ days before start
+- Send completed SPP or SPL form to leaves@gitlab.com 
+
+</details>
+
+
+### Adoption Leave
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- Up to 52 weeks leave available
+- Same payment structure as maternity leave
+- Available from matching date or child's arrival
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+- Submit leave request in Workday (Parental Leave Category) 28+ days before start
+- Provide proof of the adoption or surrogacy to leaves@gitlab.com 
+- If you’re adopting from overseas with a partner, then you must also sign form SC6 and submit it to leaves@gitlab.com 
+
+</details>
+
+### Neonatal Care Leave (New from April 2025)
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- Up to 12 weeks additional leave if baby requires neonatal care
+- Available when baby admitted to hospital for 7+ days within first 28 days
+- Paid at statutory rate with GitLab topping up to 100% salary
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+- Tier 1: Notify leaves@gitlab.com as soon as reasonably practicable.
+- Tier 2: Notify leaves@gitlab.com between 15-28+ days. 
+
+</details>
+
+### Other Protected leaves
+
+Support for all of life's responsibilities. 
+
+<details markdown="1">
+<summary>Carer's Leave</summary>
+
+1 week unpaid leave annually to care for dependents
+
+</details>
+
+<details markdown="1">
+<summary>Parental Bereavement Leave</summary>
+
+2 weeks for loss of a child under 18
+
+</details>
+
+<details markdown="1">
+<summary>Jury Service</summary>
+
+Time off for civic duty
+
+</details>
+
+<details markdown="1">
+<summary>Magistrate/Justice of the Peace Duty</summary>
+
+Leave for required court appearances
+
+</details>
+
+<details markdown="1">
+<summary>Public Duties</summary>
+
+Reasonable time off for various public service roles
+
+</details>
+
+**How to Access**: Select appropriate leave type in Workday or contact leaves@gitlab.com.
+
+## Time Off Policies
+
+### Annual Leave
+
+Time to recharge and refresh.
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](handbook/people-group/paid-time-off/#gitlab-ltd-uk) 
+- Accrues from start date
+- Pro-rated for part-time team members
+
+</details>
+
+<details markdown="1">
+<summary>How to Report</summary>
+
+- Select "Paid Time Off" in Workday for vacation days
+
+</details>
 
 ### Sick Leave
 
-Team members are entitled to Statutory Sick Pay ("SSP")for up to 28 weeks, to be paid by GitLab. SSP is paid when a team member is sick for at least 4 days in a row (including non-working days); however, team members are not entitled to SSP for the first three "waiting" days.
+Support when you're unwell.
 
-- A team member who is out sick for at least four days, but no more than 7 days will need to complete a [Company Self-Certification Form](https://docs.google.com/document/d/1Cy-xUgWwNKroUEEJ0ut80HGVA0d3RJV5mQO-amLjoCs/edit?usp=sharing) and return it to leaves@gitlab.com.
-- Team members who will be out sick for more than 7 days must provide a [fit note](https://www.gov.uk/taking-sick-leave) and notify the Absence Management team at `leaves@gitlab.com` as soon as possible.
-- Team members who have received SSP in the last 8 weeks who need additional sick pay will be paid for waiting days, including the initial 3-day period of the second leave.
-- Sick Leave runs concurrently with GitLab PTO. Team members must designate any time off for illness as `Out Sick` in Workday to ensure that annual sick leave entitlement is properly tracked.  GitLab PTO is inclusive of any entitlement in respect of statutory sick pay.
+<details markdown="1">
+<summary>Leave Entitlement</summary>
 
-### Statutory Vacation Leave
+- Statutory Sick Pay for up to 28 weeks
+- First 3 days unpaid ("waiting days")
+- Runs concurrently with [GitLab PTO](handbook/people-group/paid-time-off/#sick-time---taking-and-reporting)
 
-Team members are entitled to at least 28 vacation days which consist of 20 days of standard annual leave plus 8 public holidays. These days will accrue from the team member's start date.
+</details>
 
-- Entitlement to vacation leave is pro rata for any part-time team members based on hours worked.
-- It is important for UK team members to utilize time off for public holidays as the total amount of annual leave is accrued here inclusive of public holidays.
-- Team members must designate any vacation time taken as `Paid Time Off` in Workday to ensure that vacation entitlement is properly tracked.
-- Under normal circumstances, there is no carryover for unused vacation days, with exceptions where a team member cannot take annual leave due to sickness or maternity leave.
+<details markdown="1">
+<summary>How to Report</summary>
 
-### Parental Leave
+- 4-7 days absence: Complete [self-certification form](https://docs.google.com/document/d/1Cy-xUgWwNKroUEEJ0ut80HGVA0d3RJV5mQO-amLjoCs/edit?usp=sharing)
+- 7+ days absence: Provide fit note to leaves@gitlab.com
+- Select "Out Sick" in Workday
 
-This section details the statutory maternity, paternity, parental, and adoption leave as offered by the UK Government. For more information, please review the government's [webpage](https://www.gov.uk/browse/childcare-parenting).
+</details>
 
-**Note:** GitLab offers up to 16 weeks of paid [general parental leave benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) where, if eligible, statutory pay is supplemented up to 100% regular salary.
+## Employer's Liability Insurance
 
-**Statutory Maternity Leave:** Team members can take up to 52 weeks of Maternity Leave.
+View [Certificate](https://drive.google.com/file/d/1RCbwcUClPUxmkJALT9Ojk_TdTyCWOHgs/view?usp=sharing).
 
-- The earliest that the Maternity Leave can start is 11 weeks before the expected week of childbirth.
-  - If the baby is early, maternity leave will start the day after childbirth
-  - Maternity leave will begin automatically if the team member is off work for a pregnancy-related illness in the 4 weeks before the expected week of childbirth.
-- Team members are not required to take the full 52 weeks of maternity leave, but **must** take at least 2 weeks of leave after the baby is born.  Team members should give at least eight weeks' notice if they would like to change their return to work date.
+## Questions?
 
-**Statutory Paternity Leave:** Team members can take up to 2 weeks of Paternity Leave or up to 50 weeks of [Shared Parental Leave](https://www.gov.uk/shared-parental-leave-and-pay).  Paternity Leave *cannot* be taken after Shared Parental Leave.
-
-- Eligibility:
-You must be taking time off to look after the child and be one of the following:
-
-  - the father
-  - the husband or partner of the mother (or adopter) - this includes same-sex partners
-  - the child's adopter
-  - the intended parent (if you're having a baby through a surrogacy arrangement)
-
-`*` There are extra conditions you need to meet to qualify for leave and pay.
-
-**Statutory Adoption Leave:** Team members can take up to 52 weeks of Adoption Leave.
-
-- Leave can start:
-  - up to 14 days before the expected placement date
-  - when a team member has been matched with a child by a UK adoption agency
-  - when the child arrives in the UK or within 28 days of this date (for overseas adoptions)
-  - the day the child is born or the day after (for parents in surrogacy arrangements).
-- Only one person in a couple can take adoption leave.  The other parent may be entitled to take paternity leave.
-- Team members must notify the Absence Management team at `leaves@gitlab.com` within 28 days if the date of placement (or UK arrival date for overseas adoptions) changes.
-- Team members should give at least 8 weeks' notice if they would like to change their return to work date.
+For any questions about your benefits, reach out to our support teams:
+- Benefits: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+- Leave of absence: leaves@gitlab.com
 
 #### Maternity Leave Payment
 
