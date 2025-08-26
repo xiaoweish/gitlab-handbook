@@ -28,15 +28,11 @@ This document outlines the conceptual design, objectives, and requirements for t
 - Implementation details, deployment architecture, and SDK APIs will be addressed in follow-up technical documents.
 - Existing feature flags in the codebase will not be migrated to the new Feature Gates solution, they will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
 
-## Problem Statement
+## Motivation
 
-GitLab's rapid growth has resulted in a portfolio of three major products with extensive feature sets, deployed across diverse environments including GPRD, GSTG, CNY variants, OPS, and Dedicated instances. While our feature flag implementation has enabled continuous integration and deployment, supporting over 700 active flags, it has not scaled with our business needs and technical evolution.
+GitLab's rapid growth has resulted in a portfolio of three major products deployed across diverse environments, supported by a feature flag solution managing over 700 active flags. Originally designed for a simpler architecture, this solution has not scaled with our business needs and technical evolution, limiting our competitive advantage in modern feature management and impeding our ability to deliver value efficiently and safely.
 
 ### The Current State Challenge
-
-Our feature flag solution, originally designed for a simpler product architecture and rollout strategy, now creates critical bottlenecks that impede our ability to deliver value efficiently and safely to customers.
-
-#### Critical Business Impacts
 
 - **Market Reach Limitations**
 
@@ -69,15 +65,8 @@ Our feature flag solution, originally designed for a simpler product architectur
 
 ## Objectives
 
-- **Ensure environment-specific control and isolation** of feature releases, supporting the unique operational needs of GitLab SaaS, Dedicated, and self-managed platforms.
+Empower GitLab teams and customers to have safe, controlled and data-driven feature releases across all GitLab product portfolios.
 
-- **Improve incident response and resiliency** by allowing features to be disabled without triggering redeployments or rollbacks.
-
-- **Enable progressive, data-driven rollouts** through built-in strategies like percentage-based gating, staged enablement, and environment-specific configurations.
-
-- **Elevate observability and product insight** by integrating feature state into metrics, logs, and alerts, enabling correlation between feature exposure and system behavior.
-
-- **Enhance development and release governance** by providing a clear audit trail, ownership structure, and lifecycle automation from creation to cleanup.
 
 ## Requirements
 
@@ -986,64 +975,64 @@ The following are proposed success metrics to measure the effectiveness of the f
 
 ### Quantitative Metrics (Data-Driven)
 
-1. **Deployment Frequency**
+- **Deployment Frequency**
 
-- **What it shows:** How often new features are deployed behind gates.
-- **Success Indicator:** Higher frequency indicates increased agility.
+  - **What it shows:** How often new features are deployed behind gates.
+  - **Success Indicator:** Higher frequency indicates increased agility.
 
-1. **Time to Rollout / Time to Market**
+- **Time to Rollout / Time to Market**
 
-- **What it shows:** Time between development and feature exposure to users.
-- **Success Indicator:** Shorter times show increased speed and flexibility.
+  - **What it shows:** Time between development and feature exposure to users.
+  - **Success Indicator:** Shorter times show increased speed and flexibility.
 
-1. **Rollback Frequency / Mean Time to Revert**
+- **Rollback Frequency / Mean Time to Revert**
 
-- **What it shows:** How often and how quickly a flagged feature is turned off due to issues.
-- **Success Indicator:** Quick, low-effort rollbacks show effectiveness of flag-based mitigations.
+  - **What it shows:** How often and how quickly a flagged feature is turned off due to issues.
+  - **Success Indicator:** Quick, low-effort rollbacks show effectiveness of flag-based mitigations.
 
-1. **Percentage of Controlled Rollouts**
+- **Percentage of Controlled Rollouts**
 
-- **What it shows:** % of deployments using gradual or canary rollouts via gates.
-- **Success Indicator:** Higher usage suggests good risk management and confidence in controlled exposure.
+  - **What it shows:** % of deployments using gradual or canary rollouts via gates.
+  - **Success Indicator:** Higher usage suggests good risk management and confidence in controlled exposure.
 
-1. **Flag Lifecycle Duration**
+- **Flag Lifecycle Duration**
 
-- **What it shows:** How long feature gates remain active.
-- **Success Indicator**: Shorter lifespans indicate cleaner code and disciplined flag cleanup.
+  - **What it shows:** How long feature gates remain active.
+  - **Success Indicator**: Shorter lifespans indicate cleaner code and disciplined flag cleanup.
 
-1. **System Performance Impact**
+- **System Performance Impact**
 
-- **What it shows:** CPU, memory, or latency overhead introduced by feature flag checks.
-- **Success Indicator**: Minimal impact on performance.
+  - **What it shows:** CPU, memory, or latency overhead introduced by feature flag checks.
+  - **Success Indicator**: Minimal impact on performance.
 
-1. **Error Rate/Incident Rate Post Rollout**
+- **Error Rate/Incident Rate Post Rollout**
 
-- **What it shows:** Errors or incidents after enabling features via gates.
-- **Success Indicator**: Fewer issues imply gates are improving quality and safety.
+  - **What it shows:** Errors or incidents after enabling features via gates.
+  - **Success Indicator**: Fewer issues imply gates are improving quality and safety.
 
 ### Qualitative Metrics (Feedback-Based)
 
-1. **Developer Experience**
+- **Developer Experience**
 
-- **What it shows:** Ease of using, managing, and removing feature gates.
-- **Measurement:** Surveys, interviews, or internal feedback loops.
-- **Success Indicator:** Developers feel empowered and not burdened by gates.
+  - **What it shows:** Ease of using, managing, and removing feature gates.
+  - **Measurement:** Surveys, interviews, or internal feedback loops.
+  - **Success Indicator:** Developers feel empowered and not burdened by gates.
 
-1. **Product Team Autonomy**
+- **Product Team Autonomy**
 
-- **What it shows:** Ability for non-engineers (e.g., PMs, marketers) to control feature exposure.
-- **Success Indicator:** Positive feedback from cross-functional teams using gates independently.
+  - **What it shows:** Ability for non-engineers (e.g., PMs, marketers) to control feature exposure.
+  - **Success Indicator:** Positive feedback from cross-functional teams using gates independently.
 
-1. **Customer Satisfaction**
+- **Customer Satisfaction**
 
-- **What it shows:** User response to gradually introduced features.
-- **Measurement:** NPS scores, feedback, support tickets.
-- **Success Indicator:** Higher satisfaction and lower disruption reports.
+  - **What it shows:** User response to gradually introduced features.
+  - **Measurement:** NPS scores, feedback, support tickets.
+  - **Success Indicator:** Higher satisfaction and lower disruption reports.
 
-1. **Bonus: Governance Metrics**
+- **Bonus: Governance Metrics**
 
-- Reduced number of stale/unused gates.
-- Reduced frequency of flag reviews/cleanups.
+  - Reduced number of stale/unused gates.
+  - Reduced frequency of flag reviews/cleanups.
 
 ## Conclusion
 
