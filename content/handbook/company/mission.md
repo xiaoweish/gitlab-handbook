@@ -89,7 +89,7 @@ Our mission guides our path, and [our values](/handbook/values/) are the princip
 
 ## Customer acceptance
 
-We firmly adhere to laws including trade compliance laws -- see the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d), in countries where we do business, and welcome everyone abiding by those legal restrictions to be customers of GitLab. In some circumstances, we may opt to not work with particular organizations, on a case-by-case basis. Some reasons we may choose not to work with certain entities include, but are not limited to:
+We firmly adhere to laws including trade compliance laws -- see the [GitLab Code of Business Conduct and Ethics](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf), in countries where we do business, and welcome everyone abiding by those legal restrictions to be customers of GitLab. In some circumstances, we may opt to not work with particular organizations, on a case-by-case basis. Some reasons we may choose not to work with certain entities include, but are not limited to:
 
 1. Engaging in illegal, unlawful behavior.
 1. Making derogatory statements or threats toward anyone in our community.
