@@ -1042,3 +1042,58 @@ Information regarding GitLab's Parental Leave policy and how to apply, can be fo
 ## State-Specific Allowed Leaves
 
 To learn more about State-specific leave laws, please visit the [Leave of Absence - US](/handbook/people-policies/leave-of-absence/us) handbook page.
+
+# Additional Benefits & Resources
+
+{{% cardpane %}}
+{{% card header="**Legal Protection*" %}}
+ARAG Legal Insurance with two plan options:
+UltimateAdvisor: $18.25/month for comprehensive legal coverage
+UltimateAdvisor Plus: $20.90/month with enhanced services and family support
+Network attorney fees 100% paid for most covered matters
+{{% /card %}}
+
+{{% card header="**Pet Insurance*" %}}
+MetLife Pet Insurance with flexible plans:
+No breed exclusions
+Family plans for multiple pets
+24/7 telehealth services
+Coverage for pre-existing conditions when switching providers
+Please view the MetLife Pet Insurance Details and Enrollment Instructions
+{{% /card %}}
+{{% cardpane %}}
+
+{{% cardpane %}}
+{{% card header="**Educational Support*" %}}
+529 Savings Plans: Tax-advantaged education savings through ScholarShare 529 - call 800-544-5248 to enroll
+ScholarShare Flyer Guide
+529 Information
+Additional Resources: Monthly webinars | Schedule consultation with 529 specialist
+Student Loan Support: Guidance and refinancing discounts through SoFi partnership
+GitLab SoFi Benefits
+Exclusive 0.25% rate discount on loan refinancing
+{{% /card %}}
+
+{{% card header="**Team Member Discounts*" %}}
+PerkSpot Platform: Discounts on 10,000+ brands across 25+ categories
+Access: gitlab.perkspot.com - Access Code Information
+PerkSpot Information
+Support: cs@perkspot.com or 866-606-6057
+ADP LifeMart: Additional discount platform through ADP
+Access: Log into ADP Workforce Now → MYSELF tab → Benefits → Employee Discounts - Life Mart
+{{% /card %}}
+{{% cardpane %}}
+
+{{% cardpane %}}
+{{% card header="**Commuter Benefits*" %}}
+Tax-advantaged transportation benefits through WEX (Discovery Benefits):
+Up to $325/month for parking
+Up to $325/month for transit
+Funds roll over month to month
+Mid-year Changes: Available through Qualifying Life Event process
+Claims Periods
+Active employees: 180 days after plan year
+Terminated employees: 90 days after termination
+{{% /card %}}
+{{% cardpane %}}
+
