@@ -32,7 +32,7 @@ This document outlines the conceptual design, objectives, and requirements for t
 
 GitLab's rapid growth has resulted in a portfolio of three major products deployed across diverse environments, supported by a feature flag solution managing over 700 active flags. Originally designed for a simpler architecture, this solution has not scaled with our business needs and technical evolution, limiting our competitive advantage in modern feature management and impeding our ability to deliver value efficiently and safely.
 
-### The Current State Challenge
+### The Current State Analysis
 
 - **Market Reach Limitations**
 
@@ -995,7 +995,7 @@ The following are proposed success metrics to measure the effectiveness of the f
   - **What it shows:** % of deployments using gradual or canary rollouts via gates.
   - **Success Indicator:** Higher usage suggests good risk management and confidence in controlled exposure.
 
-- **Flag Lifecycle Duration**
+- **Gate Lifecycle Duration**
 
   - **What it shows:** How long feature gates remain active.
   - **Success Indicator**: Shorter lifespans indicate cleaner code and disciplined flag cleanup.
