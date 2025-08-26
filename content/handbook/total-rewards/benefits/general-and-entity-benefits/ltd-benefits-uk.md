@@ -403,9 +403,10 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
+- Team members must have continuous employment with GitLab for at least 26 weeks leading up to the "qualifying week" (15th week before the expected week of childbirth)
 - Up to 52 weeks leave available
 - First 39 weeks paid (combining statutory and GitLab benefits)
-- 90% of average earnings for first 6 weeks, then statutory rate or 90% (whichever is lower)
+- 90% of average earnings for first 6 weeks (before tax), then statutory rate (£172.48/week) or 90% (whichever is lower) of the team member's average weekly earnings (whichever is lower) for the next 33 weeks. This also applies to the leave amounts provided for Parental Leave and Adoption Leave. 
 - GitLab's enhanced policy provides up to 16 weeks at 100% salary
 
 </details>
@@ -414,8 +415,10 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <summary>How to Apply</summary>
 
 - Submit leave request in Workday (Parental Leave category) 30+ days before start
-- Send MATB1 certificate to leaves@gitlab.com at least 21 days before leave
-- Risk assessment completed within 1-3 days
+- Send [MATB1 Certificate](https://www.gov.uk/government/publications/maternity-certificate-mat-b1-guidance-for-health-professionals/ee03eb40-34b3-4930-8715-9cab858421ef) to leaves@gitlab.com at least 21 days before leave
+- The Absence Management team will then complete a [Risk Assessment Form](https://docs.google.com/document/d/1qHdbaeFSnqdwkQDTEurHD5QMbLPLuZGBQO_CBnRkpiE/edit) within 1-3 days of receiving notification of your leave. The purpose of the assessment is to make the team member aware of any hazards or "risks" to her in the workplace/home office to reduce potential injury to her or her baby.
+- The Absence Management team will notify payroll and email Vistra a copy of the MATB1, start date of leave, and outline what pay the team member is eligible for (statutory, supplemental, etc). Payroll will then automatically calculate the SMP due each pay period based on this information. The recovery of 90% will be outlined on the monthly payroll spreadsheet so that the finance team has indication of the amounts being offset each month.
+- Payroll will continue to be the same while on parental leave but Vistra will file for reimbursement of any statutory funds once the proper paperwork has been sent. If you do not qualify for Statutory Maternity Pay, you may qualify for [Maternity Allowance](https://www.gov.uk/maternity-allowance).
 
 </details>
 
@@ -424,8 +427,9 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- 2 weeks paternity leave OR up to 50 weeks shared parental leave
-- Statutory pay available for eligible team members
+- Team members can receive Statutory Paternity Pay for up to 2 weeks or up to 37 weeks if taking Shared Parental Leave
+- Team members must have been continuously employed with GitLab for at least 26 weeks leading up to the "qualifying week" (15th week before the baby is due or the matching week if adopting)
+- Eligible team members are entitled to £172.48 or 90% of the team member's average weekly earnings (whichever is lower) for up to 2 weeks OR up to 37 weeks if taking Shared Parental Leave
 - GitLab's enhanced policy provides up to 16 weeks at 100% salary
 
 </details>
@@ -434,10 +438,10 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <summary>How to Apply</summary>
 
 - Submit leave request in Workday (Parental Leave Category) 30+ days before start
-- Send completed SPP or SPL form to leaves@gitlab.com 
+- Send completed [SPP Form](https://www.tax.service.gov.uk/print-and-post/form/PersonalTax_iForms/1.0/SC3/sc3.xdp) or one of the [SPL Forms](https://www.acas.org.uk/shared-parental-leave-form-templates) to leaves@gitlab.com
+- The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc). 
 
 </details>
-
 
 ### Adoption Leave
 
@@ -445,8 +449,10 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <summary>Leave Entitlement</summary>
 
 - Up to 52 weeks leave available
-- Same payment structure as maternity leave
-- Available from matching date or child's arrival
+- Team members can receive statutory adoption pay for up to 39 weeks
+- Team members must have had continuous employment with GitLab for at least 26 weeks leading up to the week they were matched with the child.
+- Eligible team members are entitled to 90% of your average weekly earnings (before tax) for the first 6 weeks, £172.48 or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks
+
 </details>
 
 <details markdown="1">
@@ -454,7 +460,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 
 - Submit leave request in Workday (Parental Leave Category) 28+ days before start
 - Provide proof of the adoption or surrogacy to leaves@gitlab.com 
-- If you’re adopting from overseas with a partner, then you must also sign form SC6 and submit it to leaves@gitlab.com 
+- The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc)
 
 </details>
 
@@ -464,16 +470,38 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <summary>Leave Entitlement</summary>
 
 - Up to 12 weeks additional leave if baby requires neonatal care
+- Team members must have at least 26 weeks of continuous service with their employer and,
+- Meet the minimum earnings threshold  (Your average gross weekly earnings must be at least equal to the lower earnings limit, for April 2024-25, this is £123 per week.)
 - Available when baby admitted to hospital for 7+ days within first 28 days
-- Paid at statutory rate with GitLab topping up to 100% salary
+- Paid at statutory rate (Standard rate of £187.18/week or 90% of average weekly earnings, whichever is lower) with GitLab topping up to 100% salary
 
 </details>
 
 <details markdown="1">
 <summary>How to Apply</summary>
 
-- Tier 1: Notify leaves@gitlab.com as soon as reasonably practicable.
-- Tier 2: Notify leaves@gitlab.com between 15-28+ days. 
+- Tier 1: Notify leaves@gitlab.com as soon as reasonably practicable.Available when the child is in neo-natal care, and the first week after their release. The leave must be taken in 7 continuous day blocks. Overlap with a pre-booked parental leave, the SNCL can be paused to allow the other parental leave to be taken.
+- Tier 2: Notify leaves@gitlab.com between 15-28+ days. Available from the second week following their release, up to 68 weeks following the child’s birth. Taken as a single block, as this leave is taken when the child is out of neo-natal care and can be planned. Team members wanting to take one week SNCL&P will need to give two weeks and one days' notice in advance.
+
+</details>
+
+### Unpaid Parental Leave
+
+Team members who have been employed with GitLab for more than one year are eligible for up to 18 weeks of unpaid leave to look after their child's welfare.
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- The entitlement is per child up to the age of 18, regardless of the person's employer.
+- The balance of unpaid parental leave carries over to each employer. For example, if someone has taken 10 weeks of unpaid parental leave with their previous employer, they would be entitled to 8 weeks of leave with their new employer.
+- Each parent can take up to 4 weeks each year per child, unless otherwise agreed with their employer.
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+Contact leaves@gitlab.com. 
 
 </details>
 
@@ -484,39 +512,46 @@ Support for all of life's responsibilities.
 <details markdown="1">
 <summary>Carer's Leave</summary>
 
-1 week unpaid leave annually to care for dependents
+1 week unpaid leave annually to provide or arrange care for a dependent with a long-term care need.
 
 </details>
 
 <details markdown="1">
 <summary>Parental Bereavement Leave</summary>
 
-2 weeks for loss of a child under 18
+2 weeks for loss of a child under 18 or if the team member has a stillbirth after 24 weeks of pregnancy.
 
 </details>
 
 <details markdown="1">
 <summary>Jury Service</summary>
 
-Time off for civic duty
+Time off for civic duty. Jury Service usually lasts up to 10 days, but can last longer. 
 
 </details>
 
 <details markdown="1">
 <summary>Magistrate/Justice of the Peace Duty</summary>
 
-Leave for required court appearances
+Leave for required court appearances. Magistrates will need to be in court for at least 13 days or 26 half-days per year.
 
 </details>
 
 <details markdown="1">
 <summary>Public Duties</summary>
 
-Reasonable time off for various public service roles
+Reasonable time off for various public service roles - team members are entitled to a reasonable amount of time off if they are a local councillor, a school governor, a member of any statutory tribunal, a member of the managing or governing body of an educational establishment, a member of a health authority, a member of a school council or board in Scotland, a member of the Environment Agency or the Scottish Environment Protection agency, a member of the prison independent monitoring boards (England or Wales) or a member of the prison visiting committees (Scotland), a member of Scottish Water or a Water Customer Consultation Panel, or a trade union member. The amount of time should be agreed upon between the team member and the manager beforehand based on how long the duties might take, the amount of time the team member has already taken off for public duties, and how the time off will affect the business.
 
 </details>
 
-**How to Access**: Select appropriate leave type in Workday or contact leaves@gitlab.com.
+<details markdown="1">
+<summary>Justice of the Peace (Scotland)</summary>
+
+Any team member who is a Justice of the Peace is entitled to leave to carry out their duties.
+
+</details>
+
+**How to Access**: Select appropriate leave type in Workday. If none applies, contact leaves@gitlab.com.
 
 ## Time Off Policies
 
