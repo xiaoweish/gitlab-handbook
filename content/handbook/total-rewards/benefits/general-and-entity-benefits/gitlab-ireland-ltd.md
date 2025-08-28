@@ -253,6 +253,7 @@ Comprehensive support for growing families.
 
 - 100% salary for up to 16 weeks (includes state benefit top-up)  
 - State Adoptive Benefit: €262/week (subject to PRSI)  
+
 </details>  
 
 <details markdown="1">

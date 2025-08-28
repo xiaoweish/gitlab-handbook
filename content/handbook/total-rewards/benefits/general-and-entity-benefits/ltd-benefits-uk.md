@@ -319,6 +319,7 @@ If you decide to opt out of the scheme you can do this within one month of the e
 - You can opt-out by completing the [Scottish Widows Opt-out form](https://drive.google.com/file/d/1FDCXW2qa3pniHIbkJ4vSkK-C_KGmLiNa/view?usp=sharing) for Group Pension Scheme. The form must be completed, then returned to Total Rewards at total-rewards@gitlab.com
 - The pension provider will also be able to tell you when the one month opt-out period started, if you aren’t sure.
 - An opt-out from the pension scheme normally lasts for three years. If you’ve opted out, or stopped contributions to the scheme, GitLab is required to automatically enroll you into the scheme at a later date (normally every three years).
+
 </details>
 
 <details markdown="1">
