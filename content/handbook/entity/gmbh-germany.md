@@ -377,7 +377,9 @@ The [Infection Protection Act](https://www.gesetze-im-internet.de/ifsg/index.htm
 
 ## Pay slip provider
 
-[Cloudpay](https://self-service.cloudpay.net/) is the current pay slip provider. It is recommended to regularly download the pay slip pdf documents (German / English) and store them in a safe place. The provider also allows to access important tax documents:
+Starting in 2025, [PapayaGlobal](https://gitlab.papayaglobal.com/) is our current pay slip provider. Previously, pay slips were provided through [Cloudpay](https://self-service.cloudpay.net/).
+
+It is recommended to regularly download the pay slip pdf documents (German / English) and store them in a safe place. Through the provider’s platform, you can also access important tax documents:
 
 - Meldebescheinigung zur Sozialversicherung (this is an important document to keep because in this is proof that you paid into the pension funds).
 - Ausdruck der elektronischen Lohnsteuerbescheinigung (yearly tax certificate)
