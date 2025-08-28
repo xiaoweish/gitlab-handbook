@@ -46,6 +46,38 @@ How to set up a new branch and create a MR from VS Code
 1. Your table will not get dropped automatically (except perhaps if it is inactive), but it will not refresh unless you build changes.
 1. Good Snowflake hygiene for using your personal schema includes dropping your workspace tables.
 
+### Dropping Tables in Your Workspace Schema
+
+You can use this set of commands to identify and drop tables in your personal schema. Copy and paste this entire code block - it helps to keep this on a saved worksheet. Then, select this entire code block and run them all at the same time (not one by one)
+
+```SQL
+
+--- Clean Schema ---
+
+SET username = CURRENT_USER();
+SET prep_db = (SELECT $username || '_PREP');
+SET prod_db = (SELECT $username || '_PROD');
+SET prep_information_schema = (SELECT $username || '_PREP.INFORMATION_SCHEMA.SCHEMATA');
+SET prod_information_schema = (SELECT $username || '_PROD.INFORMATION_SCHEMA.SCHEMATA');
+USE ROLE identifier($username);
+USE WAREHOUSE dev_xs;
+
+SELECT
+  'DROP SCHEMA ' || $prep_db || '.' || schema_name || ';' AS drop_command
+FROM identifier($prep_information_schema)
+WHERE schema_name NOT IN ('PUBLIC','INFORMATION_SCHEMA')
+UNION ALL
+SELECT
+  'DROP SCHEMA ' || $prod_db || '.' || schema_name || ';' AS drop_command
+FROM identifier($prod_information_schema)
+WHERE schema_name NOT IN ('PUBLIC','INFORMATION_SCHEMA')
+;
+
+
+```
+
+You will get an output with 1 or more rows of data that looks something like `DROP SCHEMA JDOE_PREP.PREPARATION;`. Copy the full output and paste this into your worksheet, highlight it, and run all of them. You now have a fresh and clean personal schema to build tables back into.
+
 
 ## Workspace, or Common?
 
