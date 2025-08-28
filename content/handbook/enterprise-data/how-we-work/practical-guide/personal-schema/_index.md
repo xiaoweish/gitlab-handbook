@@ -1,7 +1,29 @@
 ---
 title: "Using Your Personal Schema For Tableau Development"
-description: "This handbook page ."
+description: "This handbook page describes how the personal schema can use to simplify the creation of report tables for Tableau."
 ---
 
-## Why
+## Why Use the Personal Schema Instead of GitLab UI in the MR?
 
+The How We Work Guide already has great documentation on how to create and work on MRs from the GitLab UI, and you can do all of this without needing to run any terminal commands! If you can build and test MR databases, what can your personal schema be useful for? Additionally- why shouldn't you just keep your Tableau workbooks pointed to custom SQL which you have complete control over?
+
+Installing DBT and VS Code, learning new workflows using dbt, and working from a report-table-first (not custom SQL) perspective may seem excessive, and thus far has been largely overlooked by analysts at GitLab. However, in this section of the guide we will explain why using your personal schema for report table development may be the fastest and easiest way once you know how to do it.
+
+### What Is A Personal Schema
+
+Your personal schema is just a personal version of the PROD database that you can query in Tableau and Snowflake. Only you have access to it, and you can use it as a sandbox of sorts where you can freely create, drop, and refresh tables. Your personal schema uses your username, so in the example of the name Jane Doe your username might be `JDOE`. Jane Doe's personal schema can be found at `JDOE_PROD`. The table `prod.restricted_safe_common_mart_sales.mart_crm_opportunity`, when built into Jane's schema, would be found at `JDOE_PROD.restricted_safe_common_mart_sales.mart_crm_opportunity`.
+
+When you are testing new report tables, you have three options:
+
+1. Test everything in SQL/ Tableau custom SQL, and just copy it all into a MR when everything settles and you are ready to create a report table (if ever!). This option does not let you test your report table itself, so you are limited to ensuring you copy and paste the exact same SQL into the MR.
+
+2. Use the MR database to build the report table in Snowflake and connect to it in Tableau as outlined in [this section](https://handbook.gitlab.com/handbook/enterprise-data/how-we-work/practical-guide/top-ci-jobs/) of the guide via building changes. This is a great option for when you want to create / update your tables in your data source, and then see how those changes appear within worksheets and dashboards. If you are already using a report table in your data source and just want to update it, using the MR database helps you avoid the friction of switching between report tables and custom SQL, which can be very time consuming.
+
+There are two main drawbacks to this method. 1- it can take a while to build your changes when you are using the standard CI/CD pipelines. 2- When your MR gets merged, if your workbook is still pointed to your MR database it will break your workbook and you may not ever be able to access the data source again. This is because when Tableau tries to initialize your data source and it looks for a database that does not exist it creates a large error. The practical implication of this is that while you can test changes to your tables / the creation of new tables in Tableau, you cannot save any of that work to keep going once the MR is merged and the table becomes widely available in Snowflake. Option #3 will solve both of these pain points.
+
+3. Use your personal schema to develop report tables. These tables will not be dropped when the MR gets merged, so you can wait until the table is available in Snowflake and then switch your workbook over to the new table at your leisure.
+
+This approach is the most flexible and efficent - you can build your changes more quickly when you run tables locally, especaially if you are making changes to multiple tables in your MR but only working on one table at a time. For the Tableau developer who has only used custom SQL before it is especially appealing to be able to update Snowflake tables and see the downstream effects on report tables that rely on that upstream table. 
+
+
+Workspace https://handbook.gitlab.com/handbook/enterprise-data/platform/edw/#workspace 
