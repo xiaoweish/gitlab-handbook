@@ -42,7 +42,7 @@ We aim to create issues in the same project as where the future merge request wi
 
 We emphasize creating the issue in the right project to avoid having to close and move issues later in the development process. If the location of the future merge request cannot be determined, we will create the issue in our catch-all [growth team-tasks project](https://gitlab.com/gitlab-org/growth/team-tasks/issues).
 
-We use [issue templates](../experimentation/#experiment-issue-templates) for common tasks.
+We use [issue templates](experimentation/#experiment-issue-templates) for common tasks.
 
 #### Iteration
 
