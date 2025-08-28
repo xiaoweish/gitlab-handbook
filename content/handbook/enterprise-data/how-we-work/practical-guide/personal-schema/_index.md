@@ -3,6 +3,10 @@ title: "Using Your Personal Schema For Tableau Development"
 description: "This handbook page describes how the personal schema can use to simplify the creation of report tables for Tableau."
 ---
 
+## Getting Started
+
+If you would like to skip the explaination of what a personal schema is and why is is beneficial, you can skip down to [setup](/handbook/enterprise-data/how-we-work/practical-guide/personal-schema/setup).
+
 ## What Is A Personal Schema
 
 Your personal schema is just a personal version of the PROD database that you can query in Tableau and Snowflake. Only you have access to it, and you can use it as a sandbox of sorts where you can freely create, drop, and refresh tables. Your personal schema uses your username, so in the example of the name Jane Doe your username might be `JDOE`. Jane Doe's personal schema can be found at `JDOE_PROD`. The table `prod.restricted_safe_common_mart_sales.mart_crm_opportunity`, when built into Jane's schema, would be found at `JDOE_PROD.restricted_safe_common_mart_sales.mart_crm_opportunity`.
@@ -24,6 +28,24 @@ There are two main drawbacks to this method. 1- it can take a while to build you
 3. Use your personal schema to develop report tables. These tables will not be dropped when the MR gets merged, so you can wait until the table is available in Snowflake and then switch your workbook over to the new table at your leisure.
 
 This approach is the most flexible and efficent - you can build your changes more quickly when you run tables locally, especaially if you are making changes to multiple tables in your MR but only working on one table at a time. For the Tableau developer who has only used custom SQL before it is especially appealing to be able to update Snowflake tables and see the downstream effects on report tables that rely on that upstream table. 
+
+## Setup
+
+Setting up DBT and VS Code
+
+## Development
+
+Development covers creating a new branch and creating a MR for your changes, getting into the correct virtual environment within your terminal to run dbt commands, how to build changes to your MR, how to test your changes, and how to commit your changes.
+
+### Creating a New Branch and MR
+
+How to set up a new branch and create a MR from VS Code
+
+## Things to Know About Snowflake and Personal Schemas
+
+1. Your table will not get dropped automatically (except perhaps if it is inactive), but it will not refresh unless you build changes.
+1. Good Snowflake hygiene for using your personal schema includes dropping your workspace tables.
+
 
 ## Workspace, or Common?
 
