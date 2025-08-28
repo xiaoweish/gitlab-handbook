@@ -425,7 +425,7 @@ Access tax savings on bicycles and public transport through TravelHub.
 
 - Bike scheme: Once every 4 years  
 - Travel tickets: 4% fee (annual) or €10 (monthly)  
-- [TravelHub FAQs](https://drive.google.com/file/d/1NpfuZN0GUbenPVH3hsVuTSwu4NhmgPWk/view?usp=sharing)  
+- [TravelHub FAQs](https://support.hubex.ie/hc/en-ie/articles/360044040031)  
 </details>  
 
 ## Questions?  
