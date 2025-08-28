@@ -8,7 +8,7 @@ description: "Discover GitLab's benefits for team members in Korea"
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Korea team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
+In addition to the local benefits listed below, all Korea team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -166,5 +166,6 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 ## Questions?
 
 For any questions, reach out to our support teams:
+
 - **Benefits**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 - **Leave of absence**: leaves@gitlab.com
