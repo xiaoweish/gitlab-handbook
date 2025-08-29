@@ -1,26 +1,29 @@
 ---
-title: "Engineering Management - Infrastructure"
+title: "Engineering Management - Infrastructure Platforms"
 ---
 
 ## Manager, Infrastructure
 
-The Manager, Infrastructure has a primary focus on hiring and building a world-class team, and putting them in the optimal position to succeed.
+The Manager, Infrastructure Platforms has a primary focus on hiring and building a world-class team, and putting them in the optimal position to succeed.
 They need to be familiar with GitLab's underlying technologies and processes to be able to support their teams growth, as well as be the final conclusive vote in cases where the team is blocked on a path forward. They must also efficiently coordinate across departments to accomplish collaborative goals. More on [Leadership at GitLab in our handbook](/handbook/leadership/#management-group).
 
 ### Job Grade
 
-The Manager, Infrastructure is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Infrastructure Platforms is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
 ### Responsibilities
 
 - Hire an incredible team that lives our [values](/handbook/values/)
-- Maintain an environment where Team Members can thrive and the team produces [Results](/handbook/values/#results)
+- Help your engineers grow their skills and experience
+- Maintain an environment where Team Members can thrive and the team produces [Results for Customers](/handbook/values/#results)
 - Hold regular 1:1's with team members
 - Manage agile projects
 - Work across sections within engineering
-- Improve the quality, security and performance of the product
-- Work on small changes outside of the critical path
-- Participate in either the [Release Manager rotation](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager#responsibilities) **OR** the [Incident Management on-call rotation](/handbook/engineering/infrastructure/incident-management/#incident-manager-responsibilities) to help ensure that the availability goals for GitLab.com are met.
+- Improve the quality, security, performance and availability of the product
+- Provide guidance and coaching to team members on technical contributions, product architecture, and other areas.
+- Maintain empathy for the team by keeping awareness of engineering processes and practices. Examples might be: evaluating individual workflow during one on ones, conducting code reviews, or working on non-critical path bugs and/or features.
+- Foster technical decision making on the team, but make final decisions when necessary
+- Participate in either the [Release Manager rotation](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager#responsibilities) **OR** the [Incident Management on-call rotation](/handbook/engineering/infrastructure/incident-management/#incident-manager-responsibilities) to help ensure that the availability goals for GitLab platforms are met.
 
 ### Requirements
 
@@ -43,7 +46,7 @@ The Manager, Infrastructure is a [grade 8](/handbook/total-rewards/compensation/
 
 ### Performance Indicators
 
-The Manager, Infrastructure contributes to the success of Infrastructure Performance Indicators.
+The Manager, Infrastructure contributes to the success of Infrastructure Platforms Performance Indicators.
 
 ## Specialties
 
@@ -122,6 +125,14 @@ In addition to the same requirements, responsibilities, and performance indicato
 - Effective third-party vendor communication and coordination skills along with experience driving initiatives among multiple providers.
 
 This role collaborates most frequently with the SREs on their team as well as peer Engineering Managers in Infrastructure. Stable Counterparts for this Cloud Efficiency Engineering role include Finance Planning & Analysis, Product Managers, Development Engineering Managers, and the entire Cloud Service Provider team.
+
+### Manager, Engineering (Developer Experience)
+
+The Engineering Manager, Developer Experience leads 1 - 2 Developer Experience teams focused on building tools and processes to enable GitLab's developer experience. Developer Experience teams are responsible for providing development tools and testing capabilties to enable GitLab engineers to deliver high-quality changes to customers. The manager of these teams will prioritize and balance individual requests against wider-strategic projects to enable the team to deliver the most impact for GitLab and our customers. 
+
+Managers within Developer Experience should build and maintain connections across Engineering and wider to stay connected to painpoints and opportunities for Developer Experience. 
+
+We always strive to gather and use data to drive decisions and deomnstarte the impact of our work. 
 
 ### Senior Engineering Manager, Infrastructure (Platform)
 
