@@ -3,18 +3,19 @@ title: Marketing Cookies
 description: "Learn more about how Digital Experience uses browser cookies."
 ---
 
-The Digital Experience team use the `gitlab_user` and `gitlab_tier` cookies as a tool to customize content on the `about.gitlab.com` domain. These cookies are set when a user logs into GitLab.com. Both of these cookies expires with the session, or after 2 weeks (whichever comes first).
+The Digital Experience team use the `gitlab_tier` cookie as a tool to customize content on the `about.gitlab.com` domain. These cookies are set when a user logs into GitLab.com. Both of these cookies expires with the session, or after 2 weeks (whichever comes first).
 
-* The `gitlab_user` cookie determines if a user has an active sesssion within the GitLab product. If they do, this cookie will be present.
-* The `gitlab_tier` cookie contains information for which unique tiers a user belongs to (Free, Premium, and/or Ultimate). This is the only user data that is being passed. **No other user data is passed**.  
+* The `gitlab_tier` cookie contains information for which unique tiers a user belongs to (Free, Premium, and/or Ultimate). This is the only user data that is being passed. **No other user data is passed**.
   * `false`: for authenticated users product tried to find the existence of a tier, but it didn't find anything (could be for many reasons, browser blocking, privacy settings, etc)
   * `not set`: for unauthenticated users no cookie is set, and so no attempt to check was even started.
+  * Tiers are tied to namespaces and not users. Namespaces to user relationships are many to one, which mean that you will see unique namespace values such as `free&premium`.
 
-This implementation is on the [GitLab product project](https://gitlab.com/gitlab-org/gitlab) for the Enterprise Edition of the product. Thus, it will exist in the `gitlab.com` domain, and it will propagate down to all project subdomains, including about.gitlab.com. The cookies do not work in review apps for other projects such as within Buyer Experience or Blog, so keep that in mind when developing for personalization in the Digital Experience team. If you want to verify that features are being rolled out appropriately, reach out to Matketing Analytics to see if the breakdown looks correct from their end.  
+This implementation is on the [GitLab product project](https://gitlab.com/gitlab-org/gitlab) for the Enterprise Edition of the product. Thus, it will exist in the `gitlab.com` domain, and it will propagate down to all project subdomains, including about.gitlab.com. The cookies do not work in review apps for other projects such as within Buyer Experience or Blog, so keep that in mind when developing for personalization in the Digital Experience team. If you want to verify that features are being rolled out appropriately, reach out to Matketing Analytics to see if the breakdown looks correct from their end.
 
 For more information, read the [docs on that](https://docs.gitlab.com/ee/user/profile/#cookies-used-for-sign-in).
 
 Note that this cookie can sometimes not show up for GitLab team members. This does not affect production. Make sure to check with Marketing analytics to see the user breakdown between authenticated and non-authenticated users.
+
 
 ## Related MRs
 
@@ -49,7 +50,7 @@ mounted() {
   const signedInCookieName = 'gitlab_user';
   this.knownSignIn = getCookieValue(signedInCookieName) ? true : false;
 },
-// ... 
+// ...
 })
 ```
 
