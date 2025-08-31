@@ -498,14 +498,14 @@ Feature Gates enable teams to:
     - Using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout can be gaurded to:
       - be automatically reverted (e.g. reduce % or disable).
       - Trigger incident.io flows with gate state and logs attached.
-- Alerts could be enriched via including gate metadata to help identify whether the respective feature is the root cause:
-    Example: “Error spike detected in environment Production — correlated with gate ai_code_suggestions recently toggled ON.”.
+- Alerts could include gate metadata to help identify whether a specific feature is the root cause. For example:
+    "Error spike detected in production — correlated with gate `ai_code_suggestions` recently toggled on."
 
-- Feature Gates would offer caching and default values to fall back to incase of inavailability or large latency.
+- Feature Gates would offer caching and default values to fall back to in case of unavailability or high latency.
 
 ##### Dependencies
 
-- Supporting controls (e.g. Observability, Metrics & usage instrumentation).
+- Supporting controls (e.g. observability, metrics, and usage instrumentation).
 - Integration APIs with incident management solutions.
 
 #### Enhance feature analytics
@@ -542,42 +542,40 @@ Feature Gates enable teams to:
 
 ### Technical
 
-#### Support satelite apps development(e.g. non-monolith apps)
+#### Support satellite app development (e.g. non-monolith apps)
 
 ##### Proposed solution
 
-- Feature gates would be self-contained and operate in an independent infrastructure (e.g. outside the Rails monolith), necessary to avoid incidents similar to [INC-851](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/19806).
-- Feature gates would offer Client-side and Server-side SDKs for majorly supported programming languages (e.g. Go, Python, Ruby, Rust, Vue).
-- Interactions with the backend APIs happen via Client-side and Server-side SDKs where gate evaluations take place locally.
+- Feature gates would offer client-side and server-side SDKs for the major supported programming languages (e.g. Go, Python, Ruby, Rust, Vue).
+- Interactions with backend APIs would happen through client-side and server-side SDKs, with gate evaluations taking place locally.
 
 #### Ease of testing on different environments
   
 ##### Proposed solution
 
-- Testing within **Development Environments**:
-  - Local testing would be applicable in two ways:
-    - Offline: using SDKs to create some mocks (i.e. configuration files) to test different states without interacting with the system. (e.g. unit tests)
-    - Online: using SDKs to validate changes against the system based on different gate states. (e.g. integration & end-to-end tests).
-  - The following gate combinations should be covered when testing:
-    - Gates and their settings as they are in the current production state.
-    - Gates and their settings as they will be in the upcoming production state. Multiple combinations can exist, one for each feature.
-    - Gate fallback values. This is the variation the code will use if it can’t connect to the system, or there is some other error evaluating the gate.
-    - Any state considered particularly important or problematic, especially if the state has previously caused errors.
-  
-- Testing on **CI**:
-  - Gate states changes are scoped per environment, enabling verifying changes on test environments in isolation.
-  - SDKs would enable developer to configure ephemeral sandbox test enviroments for their tests where state changes for gates in question are scoped to allowing parallel execution of tests testing the same feature in isolation.
-- Test reports would include gate state and environement info to correlate failures more easily to gates and their configurations.
+**Testing in Development:** Feature gates can be tested locally in two ways: offline using mock configuration files for unit tests, and online by validating changes against the actual system for integration tests.
+
+We need to test these gate scenarios:
+- Current production settings
+- Upcoming production settings
+- Fallback values (what happens if the system can't connect)
+- Any problematic states that caused issues before
+
+**CI Testing:** Gate changes are scoped per environment, so we can test changes in isolation. Developers can set up temporary test environments where gate changes only affect their specific tests, allowing multiple tests to run in parallel without interfering with each other.
+
+**Test reporting:** Test reports would include gate state and environment info to help connect failures to specific gate configurations.
 
 #### Improved monitoring over feature quality and performance
 
 ##### Proposed solution
 
-- With establishing health and performance KPIs for each feature gate, we'd be able to gather insights for health and performance for their respective product feature across platforms and environments (e.g. not just their backend service or infrastructure).
-- Feature gates APIs would offer a way to integrate with existing monitoring tools (e.g. Kibana, Grafana, Sentry) with tested feature gate state included in events, logs and alerts.
-- Each feature gate would have a dashboard providing the following:
-  - Automated correlation of error rates with feature gates state changes to quickly identify problematic features (e.g. send flag, environment, and project updates to Grafana as annotations to add context to graphs).
-  - Performance impact tracking per feature gate state to measure how feature gates affect system response times and resource utilization.
+##### Proposed solution
+
+**Health and performance tracking:** We'd set up KPIs for each feature gate to track how features perform across different platforms and environments, not just backend services.
+
+**Monitoring integration:** Feature gates would integrate with our existing monitoring tools like Kibana, Grafana, and Sentry. Feature gate state would be included in events, logs, and alerts so we can see what was happening when problems occur.
+
+**Feature gate dashboards:** Each gate would have a dashboard that automatically connects error spikes to feature gate state changes. This makes it easier to spot which features are causing problems. We'd also track how different gate states affect system performance and resource usage.
 
 ###### Monitoring Dimensions
   
@@ -617,13 +615,10 @@ Feature Gates enable teams to:
 - Example:
     ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
   
-- A comprehensive dashboard showing an overview of the feature gates across the platforms and environments in certain time frame (e.g. release, weekly, etc):
-  - Newly instroduced gates in certain time frame.
-  - Soon to expire gates in certain time frame.
-  - Gates that transitioned from one stage to another in the release.
-  - Gates that changed states.
-  - Gates that changed percentage roll-out.
-  - Gates that have recently changed owners.
+A dashboard would show an overview of feature gates across platforms and environments for specific time periods (like weekly or per release). This would track:
+- Newly introduced gates and gates set to expire soon.
+- Gates that moved between stages or changed state.
+- Rollout percentage changes and ownership changes.
    
 ### Operational
 
@@ -633,18 +628,27 @@ Feature Gates enable teams to:
 
 ###### Gate Creation and configuration
 
-- Feature gate creation would take place via UI or API (e.g. Danger bot could suggest gate creation for new features with Pre-filled metadata from MR context).
-- For creation, the followng meta data would be required for gate: Name, description, owner (e.g. group or stage), expiry date.
-- Dependency to other gates would be also captured during creation which would be later shown in gate details page in the depdendency graph.
-- Feature gates would be disabled by default upon creation.
-- Rollout issues would be replaced by alerts and dashboards covered in “Improved monitoring over feature quality and performance”.
+You can create feature gates through the UI or API. Danger bot could suggest creating gates for new features and automatically fill in details from the merge request.
+
+Requirements:
+
+- Name, description, owner (group or stage), and expiry date
+- Dependencies between gates (shown later in dependency graph)
+- New gates start disabled by default
+
+Instead of current rollout issue tracking, we'd use the "Improved monitoring over feature quality and performance".
     
 ###### Gate Cleanup
 
-- Automated checks for stale gates would take place on a monthly basis (e.g with every release).
-- A clean up MR removing code references would be automatically created, tagging owning group memebers for review. Once MR gets approved and merged by owning group/team, the gate would be deleted from the system.
-- Clean up MRs Have an action span of 2 weeks for owning feature group to review and merge. If this criteria is not met, the MR will be escalated to leadership of stage -> Department -> VP of enginnering.
-- Extensions can be granted upon approvals from Department leadership on a case by case basis, just to count for change in prioties or incidents that might stall the groups from completing the actions on time.
+We'd check for old gates every month and automatically create cleanup MRs that remove code references and tag the owning team.
+
+Process:
+
+- Teams have 2 weeks to review and merge cleanup MRs
+- Escalation: leadership of the stage → department → VP of Engineering
+- Department leadership can approve extensions for priority changes or incidents
+
+Once approved and merged, the gate gets deleted from the system.
   
 ###### Gate Governonace
 
@@ -713,26 +717,22 @@ Feature Gates enable teams to:
 
 - The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance” requirement, showing the impact of each feature gate state change on our systems.
 
-##### Dependencies
-
-- Supporting controls (e.g. Observability, Metrics & usage instrumentation).
-- Integration APIs with Slack.
 
 #### Governonace over feature gate state changes (esp. production)
 
 ##### Proposed solution
 
-- Feature gates would embrace a role-based access control.
-- Roles define who can do what on which gates in which environments.
-- Example of roles and access level per environment:
+Feature gates would use role-based permissions to control who can do what in which environments.
+
+Example of roles and access level for environment:
 
     | Role                    | Permissions                                                 |
     | ----------------------- | ----------------------------------------------------------- |
-    | **Developer**           | Create & edit gates in *dev/staging*                        |
-    | **QA / SAT**            | Enable/disable gates in *QA*, view production status        |
-    | **Release Manager**     | Toggle gates in *production*, manage rollout %              |
-    | **Admin / Security**    | Manage roles, audit logs, gate ownership                    |
-    | **Observer**            | Read-only access to gate state & metrics                    |
+    | **Developer**           | Create and edit gates in *dev/staging*                      |
+    | **SET**                 | Toggle gates in *QA* and view production status             |
+    | **Release Manager**     | Toggle gates in *production* and manage rollout percentages |
+    | **Admin / Security**    | Manage roles, audit logs, and gate ownership                |
+    | **Observer**            | Read-only access to gate status and metrics                 |
 
     | Environment | Restrictions                          |
     | ----------- | ------------------------------------- |
@@ -759,7 +759,7 @@ Feature Gates enable teams to:
 
 ##### Gap/Challenge
 
-- Flag changes can't be cascaded to all cells all at once.
+Current feature flags turn on or off for the whole system, but Cells needs changes to roll out ring by ring. Our flags don't support this because they're all-or-nothing, which doesn't work with how Cells deploys things gradually.
   
 ##### Proposed solution
 
@@ -800,11 +800,10 @@ Feature Gates enable teams to:
     CentralServer -.-|Poll| ZonalClusterC
     CentralServer -.-|Poll| ZonalClusterD
   ```
-- The aforementioned rollout strategy was conceived before the idea of Feature Gates, but these two greatly improve each other, building a powerful synergy.
 
-- In Cells, an Organization belongs to a specific Cell, because of that it belongs to a specific ring and all of its users share a risk-acceptance factor.
+- In Cells, an Organization belongs to a specific Cell, which means it also belongs to a specific ring, and all of its users share a risk-acceptance factor.
   
-- The approach taken in Cells is to mitigate risk by a strong infrastructure (and code) isolation. By pausing code changes on a predefined ring called the **perimeter**, we effectively protect certain users from the newest changes (more details on the [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)).
+- The approach in Cells is to mitigate risk through strong infrastructure and code isolation. By pausing code changes on a predefined ring called the **perimeter**, we can protect certain users from the newest changes (more details on the [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)).
 
 - We recently announced [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616), a lightweight approach (a stop-gap solution) where we focus on offloading Database load through focusing on the large set of users instead of large customers that use a large set of our features, starting with inactive users all the way to users using application. The more features Cells support, the larger/more customers we can migrate. This allows us to split the existing userbase into rings and migrate them faster without waiting for the completion of Cells 1.5 and the migration tools.
 
@@ -818,44 +817,25 @@ Feature Gates enable teams to:
 
 ## Success Metrics
 
-The following are proposed success metrics to measure the effectiveness of the feature gates solution:
+The following are proposed success metrics to measure how effective the feature gates solution is:
 
 ### Quantitative Metrics (Data-Driven)
 
-- **Deployment Frequency**
+Deployment and rollout metrics:
 
-  - **What it shows:** How often new features are deployed behind gates.
-  - **Success Indicator:** Higher frequency indicates increased agility.
+- **Deployment frequency:** how often we deploy features behind gates (higher shows more agility)
+- **Time to market:** how quickly features go from development to users (shorter is better)
+- Controlled rollout usage: percentage of deployments using gradual rollouts (higher shows better risk management)
 
-- **Time to Rollout / Time to Market**
+Risk and recovery metrics:
 
-  - **What it shows:** Time between development and feature exposure to users.
-  - **Success Indicator:** Shorter times show increased speed and flexibility.
+- **Rollback speed:** how quickly we can turn off problematic features (faster is better)
+- **Error rates:** incidents after enabling features via gates (fewer shows better quality)
 
-- **Rollback Frequency / Mean Time to Revert**
+System efficiency:
 
-  - **What it shows:** How often and how quickly a flagged feature is turned off due to issues.
-  - **Success Indicator:** Quick, low-effort rollbacks show effectiveness of flag-based mitigations.
-
-- **Percentage of Controlled Rollouts**
-
-  - **What it shows:** % of deployments using gradual or canary rollouts via gates.
-  - **Success Indicator:** Higher usage suggests good risk management and confidence in controlled exposure.
-
-- **Gate Lifecycle Duration**
-
-  - **What it shows:** How long feature gates remain active.
-  - **Success Indicator**: Shorter lifespans indicate cleaner code and disciplined flag cleanup.
-
-- **System Performance Impact**
-
-  - **What it shows:** CPU, memory, or latency overhead introduced by feature flag checks.
-  - **Success Indicator**: Minimal impact on performance.
-
-- **Error Rate/Incident Rate Post Rollout**
-
-  - **What it shows:** Errors or incidents after enabling features via gates.
-  - **Success Indicator**: Fewer issues imply gates are improving quality and safety.
+- **Gate lifecycle**: how long gates stay active (shorter shows cleaner code)
+- **Performance impact:** overhead from flag checks (minimal is better)
 
 ### Qualitative Metrics (Feedback-Based)
 
@@ -883,7 +863,7 @@ The following are proposed success metrics to measure the effectiveness of the f
 
 ## Conclusion
 
-With a mature observability setup, well-defined governance and lifecycle management framework, and scalable infrastructure, the feature gates solution is poised to support our business through 2026 and beyond. Ongoing updates and maintenance will ensure the system remains aligned with technological advancements and evolving business requirements.
+With proper observability, clear governance, and scalable infrastructure in place, feature gates will address our current challenges and support our growth through 2026 and beyond. We'll continue updating the system to keep pace with new technology and changing business needs.
 
 ## References
 
