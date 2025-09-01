@@ -25,9 +25,7 @@ query is being directed to the correct group.
 
 ## Team Members
 
-The following people are permanent members of the group:
-
-{{< engineering/stable-counterparts role="Create:Import" >}}
+{{< team-by-manager-role role="Manager, Software Engineering(.*)Create:Import" team=".*(Frontend|Backend) Engineer.*Create:Import" >}}
 
 ## Metrics
 
