@@ -85,6 +85,14 @@ The Team Member cost will be deducted from their paycheck on a monthly basis. Th
 </details>
 
 <details markdown="1">
+<summary>AXA Health Mobile App</summary> 
+
+- Review the [guide](https://drive.google.com/file/d/198FteY47hHvokSztLZlNAc3bCONpx9Lf/view?usp=sharing) on how to set-up your AXA Health Account via the app
+- GitLab Access Code: **A333345**
+
+</details>
+
+<details markdown="1">
 <summary>Contact Information</summary> 
 
 - Total Rewards: total-rewards@gitlab.com 
