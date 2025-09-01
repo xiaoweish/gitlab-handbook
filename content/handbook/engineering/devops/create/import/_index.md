@@ -23,9 +23,7 @@ For more urgent items, feel free to use the Slack Channel (internal): [#g_import
 
 ## Team Members
 
-The following people are permanent members of the group:
-
-{{< engineering/stable-counterparts role="Create:Import" >}}
+{{< team-by-manager-role role="Manager, Software Engineering(.*)Create:Import" team=".*(Frontend|Backend) Engineer.*Create:Import" >}}
 
 ## Metrics
 
