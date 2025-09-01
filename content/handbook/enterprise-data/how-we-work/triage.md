@@ -68,7 +68,7 @@ Beginning on `2025-01-02` Analytics Engineering will move to a weekly triage sch
 
 All triage team members, regardless of their team, share the following responsibilities:
 
-1. Triagers should review Slack messages in #data 
+1. Triagers should review Slack messages in #data
 1. Triagers should respond in Slack threads by linking to relevant handbook pages, dashboards, or pointing team members to others who may have deeper expertise on the topic
 1. If a request requires more than five minutes of investigation from a Data Program team member, triagers should direct the requestor to the channel description. The description includes links to the various Data Program projects where an issue can be created
 1. Triagers should support team members who are new to the issue labeling process by reviewing issues with the `clean-up::review` label and offering guidance on proper labels to use
@@ -81,7 +81,7 @@ Having dedicated triagers on the team helps address the bystander affect. The sc
 
 #### Triage responsibilities by team
 
-Data triagers are the first responders to requests and problems for the Data Program. 
+Data triagers are the first responders to requests and problems for the Data Program.
 
 **Functional Analysts Responsibilities**
 
@@ -109,9 +109,9 @@ The Data Platform triager is responsible for resolving problems with our data pl
 
 **Analytics Engineering Responsibilities**
 
-The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization. 
+The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization.
 
-They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed. 
+They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed.
 
 **BI / Tableau Team Responsibilities**
 
@@ -144,14 +144,14 @@ The Central Data Team triager will create [an issue in the Data Team project](ht
 
 Every issue that comes in during a Data Platform Team member's triage week must be resolved as follows:
 
-1. All issues are assigned to triager as starting point. 
+1. All issues are assigned to triager as starting point.
 1. All issues are processed through the combined `triage & validation` stage, where the triager determines both the clarity of the problem statement and whether the work warrants development, then moved to `waiting for prioritization` - following the defined [workflow (criteria)](/handbook/enterprise-data/how-we-work/#workflow-summary). If the triager cannot prepare it adequately:
    - Assign to a team member with domain expertise, OR
    - Assign to Director Data Platform if appropriate expertise is unknown
-1. If an issue is **1-2** [issue points](/handbook/enterprise-data/how-we-work/#issue-pointing) they will fully implement the solution. This means moving through all workflow stages up until `workflow::6 - review`) 
-1. If an issue is **3 or more** issue points, the issue will be labelled as `workflow::4 - waiting for prioritization`. 
+1. If an issue is **1-2** [issue points](/handbook/enterprise-data/how-we-work/#issue-pointing) they will fully implement the solution. This means moving through all workflow stages up until `workflow::6 - review`)
+1. If an issue is **3 or more** issue points, the issue will be labelled as `workflow::4 - waiting for prioritization`.
    - If an issue is not urgent. Triager unassigns themselves and issue has been placed in the backlog.  
-   - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform. 
+   - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform.
 
 ```mermaid
 flowchart TD
@@ -225,7 +225,7 @@ Depending on the nature and impact of the [incident](/handbook/enterprise-data/h
 
 The Data Team uses the [GitLab Triage gem](https://gitlab.com/gitlab-org/gitlab-triage) to automate issue management and keep the analytics project organized. The triage policy for the analytics repo is defined in the [.triage-policies.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/.triage-policies.yml?ref_type=heads) file.
 
-### Label Enforcement 
+### Label Enforcement
 
 Triagers use labels to identify and prioritize work within their domain. If you're unsure which labels to apply to an issue, just add the `clean-up::review` label and the team will help with proper labeling. This automation ensures that every issue includes the required scoped labels: `team`, `work category`, `champion`, and `workflow`. Labels like `Documentation`, `Iteration Planning`, and `Discussion` are excluded from this requirement.
 

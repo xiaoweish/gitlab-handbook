@@ -15,7 +15,7 @@ An epic is created at a group level and defines larger sets of work on a project
 
 1. Navigate to your **QA** group.
 
-1. In the left sidebar, select **Plan > Epics**. 
+1. In the left sidebar, select **Plan > Epics**.
 
 1. Select **New epic**.
 
@@ -23,7 +23,7 @@ An epic is created at a group level and defines larger sets of work on a project
 
 1. Enter any description you like and select **Create epic**.
 
-1. Select `My first epic`. 
+1. Select `My first epic`.
 
 In this view, you will see details on your epic. Similar to issues, epics can contain child items and linked items, as well as activity related to the epic. In the right sidebar, there is metadata for the epic, including labs, health status, parent, and time tracking.
 
@@ -33,11 +33,11 @@ A milestone represents a set of work being completed over a fixed time period. A
 
 1. Navigate to your `QA` group.
 
-1. In the left sidebar, select **Plan > Milestones**. 
+1. In the left sidebar, select **Plan > Milestones**.
 
 1. Select **New milestone**.
 
-1. In the title, enter `My first milestone`. 
+1. In the title, enter `My first milestone`.
 
 1. Enter any **Start Date** and **Due Date** you would like.
 
@@ -47,7 +47,7 @@ Next, we need to assign issues to the milestone.
 
 1. In the left sidebar, select **Plan > Issues**.
 
-1. Select `First issue`. 
+1. Select `First issue`.
 
 1. In the right sidebar, select **Edit** next to **Milestone**.
 
@@ -69,7 +69,7 @@ To help with viewing issues and epics in a singular place, you can utilize issue
 
 1. We are going to create a new list to store our issues that are associated with us. Click the **New List** button on the right.
 
-1. Select **Assignee**, then select your username. 
+1. Select **Assignee**, then select your username.
 
 1. Select **Add to board**.
 

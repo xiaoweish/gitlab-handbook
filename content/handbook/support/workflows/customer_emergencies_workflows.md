@@ -470,8 +470,8 @@ Customer Support provides 24/7 coverage for customers subscribed to GitLab’s A
 
 ### Weekend Coverage
 
-Commencing August, shift engineers will start working on Saturday in all region and provide coverage. 
-`@CEOC`, managed by our existing on-call rotation schedule, will temporarily be responsible for weekend coverage for these tickets on days when the shift engineer is either not onboarded yet or on PTO. Current coverage by region: 
+Commencing August, shift engineers will start working on Saturday in all region and provide coverage.
+`@CEOC`, managed by our existing on-call rotation schedule, will temporarily be responsible for weekend coverage for these tickets on days when the shift engineer is either not onboarded yet or on PTO. Current coverage by region:
 
 |      | Saturday | Sunday  |
 | ---- | -------- | ------- |
@@ -479,7 +479,7 @@ Commencing August, shift engineers will start working on Saturday in all region 
 | EMEA | :white_check_mark: Shift  | :white_check_mark: Shift |
 | AMER | :white_check_mark: Shift  | CEOC    |
 
-This means we have coverage in all regions for Saturdays but not for Sundays. 
+This means we have coverage in all regions for Saturdays but not for Sundays.
 This is Phase 2 of a 3-Phase approach detailed further in [STM#6743 24/7 Shift role and it's implementation](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6743).
 
 ### PagerDuty Alerts
@@ -775,9 +775,9 @@ From 2025-05-01 PagerDuty Alerts for High Priority tickets received from custome
 
 We as a company want to treat High Priority tickets, especially from customers with a Success Tier, with urgency and action.
 
-1. When you start your shift take over any emergencies or High priority tickets from the leaving CEOC that needs attention. 
-1. When you get paged on a High priority ticket work with the customer on Solving the pieces that are causing the ticket to be a high priority, by working towards reducing the ticket's priority. 
-1. There is no need to Unassign tickets over the weekend. Ticket that needs ongoing attention should be handed over to the incoming CEOC by using the [PD alert](/handbook/support/on-call/#engaging-the-next-on-call-support-engineer) and tickets in safe state should stay assigned to the CEOC leaving shift. 
+1. When you start your shift take over any emergencies or High priority tickets from the leaving CEOC that needs attention.
+1. When you get paged on a High priority ticket work with the customer on Solving the pieces that are causing the ticket to be a high priority, by working towards reducing the ticket's priority.
+1. There is no need to Unassign tickets over the weekend. Ticket that needs ongoing attention should be handed over to the incoming CEOC by using the [PD alert](/handbook/support/on-call/#engaging-the-next-on-call-support-engineer) and tickets in safe state should stay assigned to the CEOC leaving shift.
 
 ##### Customers with an Assigned Support Engineer (ASE)
 
@@ -793,7 +793,7 @@ This will:
 
 CEOC will need to respond to such tickets, even though it may have been assigned to the ASE. You can view all Unsolved, High Priority tickets for Success Tier customers in the Report: *All Success Tier Customers' Unsolved Severity 2/High Tickets* on the [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE) Zendesk Explore dashboard.
 
-Once the customer ticket has been de-ecalated and is no longer a Severity 2/High Priority issue, [reset the ticket priority](/handbook/support/workflows/setting_ticket_priority/#resetting-ticket-priority), and let the customer know we will continue working with them during standard operating hours. 
+Once the customer ticket has been de-ecalated and is no longer a Severity 2/High Priority issue, [reset the ticket priority](/handbook/support/workflows/setting_ticket_priority/#resetting-ticket-priority), and let the customer know we will continue working with them during standard operating hours.
 
 The Support Manager On-Call is always available to support you. Follow [these steps](/handbook/support/on-call/#engaging-the-on-call-manager) to engage the [Support Manager On-call](/handbook/support/workflows/support_manager-on-call) for assistance.
 

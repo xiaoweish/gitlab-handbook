@@ -43,7 +43,7 @@ All submissions, accepted talks, feedback and other result tracking happens in t
 
 All issues with the `CFP` label appear on the dedicated [CFP Issue board](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/2415569?&label_name[]=CFP).
 
-## Tips for CFP submissions 
+## Tips for CFP submissions
 
 Writing good conference proposals is both an art and a science. The science is the details of the technical content. The art is presenting it in a way that appeals to the audience - the conference committee.
 

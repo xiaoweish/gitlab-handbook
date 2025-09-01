@@ -19,7 +19,7 @@ Also, we act as a support group. Whether it's async in Slack or live during a me
 
 - [Dominique Top](/handbook/company/team/#gitlab_dlectronique)
 - [Chris Williams](/handbook/company/team/#chris_williams)
-- [Jess Perry](https://gitlab.com/jess_perry) 
+- [Jess Perry](https://gitlab.com/jess_perry)
 
 ## Executive Sponsor
 

@@ -28,7 +28,7 @@ Before sharing materials for review, or publishing or using materials you've cre
 - All content is appropriate for a professional setting and neither offensive nor misleading.
 - Where [necessary](/handbook/legal/publicity-waiver-release), signed Publicity Waiver and Release agreements are in place with named individuals, and individuals appearing in audio or visual content.
 - All required external approvals have been obtained prior to using an external party's materials (e.g., Gartner, Forrester, etc.).
-- If the material references upcoming products, features or functionality, the appropriate disclaimer is included. 
+- If the material references upcoming products, features or functionality, the appropriate disclaimer is included.
 
 ## Examples - is Legal Review Necessary?
 

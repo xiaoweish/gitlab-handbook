@@ -118,7 +118,7 @@ Let's create a component to use in our GitLab project.
 
 1. Select **Edit > Edit in Pipeline Editor**.
 
-1. At the top of your file, below the image, add in the custom component we created earlier. 
+1. At the top of your file, below the image, add in the custom component we created earlier.
 
       The top of the `.gitlab-ci.yml` file should look like this:
 

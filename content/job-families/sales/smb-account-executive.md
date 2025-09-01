@@ -167,7 +167,7 @@ This is a high-impact role for someone who is competitive, self-starter and hung
 - Market knowledge: Maintain a foundational understanding of technologies related to GitLab’s market focus
 - Training & Certifications: Acquire industry standard certifications to build up credibility as a technical expert
 
-### Requirements 
+### Requirements
 
 - You share our values, and work in accordance with those values
 - A self-starter with a proven track record of resilience, motivation and results
@@ -185,11 +185,11 @@ This is a high-impact role for someone who is competitive, self-starter and hung
 
 ## New Logo Sales Manager
 
-### Job Grade 
+### Job Grade
 
 The New Logo Sales Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-### Responsibilities 
+### Responsibilities
 
 The New Logo Sales Manager role is a new role in our GTM organization, which will be critical in building GitLab’s customer-base and continued long-term growth. The New Logo Manager will develop the blueprint to land small deals in large accounts, build our outbound sales motion playbook, craft our new customer acquisition strategy and lead a team of highly motivated and capable New Logo Account Executives.
 

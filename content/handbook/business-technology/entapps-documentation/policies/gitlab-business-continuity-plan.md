@@ -32,7 +32,7 @@ In case of an all-remote company like GitLab, it is sufficient to have simple co
 
 ### What triggers the Business Continuity Plan
 
-The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations. 
+The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations.
 
 Upon activation SIRT will ping the #BCP_Events channel for triage.
 

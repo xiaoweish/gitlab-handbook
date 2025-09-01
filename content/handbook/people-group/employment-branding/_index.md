@@ -8,9 +8,9 @@ twitter_image: '/images/tweets/all-remote.jpg'
 
 At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world. Our platform doesn’t just bring people together—it unites teams and organizations, breaking down barriers and redefining what’s possible in software development.
 
-As GitLab grows, our Talent Brand team ensures our external reputation as an employer aligns with our internal culture giving candidates a transparent view into what it’s like to be a part of our team. 
+As GitLab grows, our Talent Brand team ensures our external reputation as an employer aligns with our internal culture giving candidates a transparent view into what it’s like to be a part of our team.
 
-We partner across the organization to define our employer value proposition, build strong talent pipelines, and support Talent Acquisition in attracting values-aligned candidates. 
+We partner across the organization to define our employer value proposition, build strong talent pipelines, and support Talent Acquisition in attracting values-aligned candidates.
 
 Through strategic branding and storytelling, we position GitLab as the place to grow, innovate, and co-create the future.
 

@@ -162,7 +162,7 @@ Grafana provides you with useful tools for log collection and analysis. Let's se
 
     > This configuration adds three log files to Grafana: Nginx, Workhorse, and rails.
 
-1. After adding this data, save the file. Restart `promtail` using `sudo systemctl restart promtail`. Validate that your service is running with `sudo systemctl status promtail`. 
+1. After adding this data, save the file. Restart `promtail` using `sudo systemctl restart promtail`. Validate that your service is running with `sudo systemctl status promtail`.
 
 1. In any text editor, open the file `/etc/loki/config.yml`. Comment out or remove the last three lines related to `querier:`. Your final file will look like this:
 
@@ -223,9 +223,9 @@ Grafana provides you with useful tools for log collection and analysis. Let's se
     #    enable_multi_variant_queries: true
     ```
 
-1. Save the file. Restart `loki` using `sudo systemctl restart loki`. Validate that your service is running with `sudo systemctl status loki`. 
+1. Save the file. Restart `loki` using `sudo systemctl restart loki`. Validate that your service is running with `sudo systemctl status loki`.
 
-1. We also need our logs to be readable by promtail and loki. To do this, we will modify the permissions using the command: `chmod -R 755 /var/log/gitlab`. 
+1. We also need our logs to be readable by promtail and loki. To do this, we will modify the permissions using the command: `chmod -R 755 /var/log/gitlab`.
 
 1. With this complete, navigate to Grafana at `http://your-gitlab-ip:3000/login`.
 

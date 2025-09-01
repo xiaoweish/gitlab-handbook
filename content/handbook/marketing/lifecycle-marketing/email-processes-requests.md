@@ -252,7 +252,7 @@ As the email builder, you are responsible for making sure the email is formatted
 * After viewing in `Preview`, if the text in the header appears to be too large, resize it to be smaller so the line breaks make sense and the text isn't overbearing.
 * Send a sample to yourself. **Click all links** in the email and confirm they go where you expect them to. The links in your emails should have Marketo tracking codes, so when you get to the URL in your browser, confirm that the complete URL with utms is accurate. If the links drive to `about.gitlab.com` pages, it is recommended that you fill out the form and make sure the response is captured in Marketo.
 * On the sample you sent to yourself, confirm all tokenized sections filled in properly. Check the formatting and images on the email.
-* Make sure to check the email copy and links on your mobile phone as well. 
+* Make sure to check the email copy and links on your mobile phone as well.
 * After your QA is complete, send a sample to the business owner for review.
 
 ### Email QA Checklist - Business owner
@@ -274,7 +274,7 @@ As the requestor/business owner, you are responsible for QA on content, spelling
   * Read the email for spelling mistakes and grammar. Confirm the content is accurate.
   * Review locations, agendas, or any other details included in the email.
   * Click on all links in the email. You must click on the links because the links are coded for Marketo tracking and will not show the URL until after you click on them. Confirm that all links go where you expect. You should also confirm that the utms (particularly the utm campaign value) is accurate.
-  * Make sure to check the email copy and links on your mobile phone as well. 
+  * Make sure to check the email copy and links on your mobile phone as well.
 * If you requested dynamic content or if your email is localized, you may receive multiple versions of the email. Repeat the checks above for each version, confirming that the dynamic content is showing up as you expect.
 * For localized emails, confirm that the email footer is displaying in the requested language. This snippet displays based on the language preference of the user, with the default being English if they do not have a language on file.
 

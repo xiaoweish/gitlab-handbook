@@ -54,7 +54,7 @@ We focus on two categories of earnings references:
 
 ### **Customer Logo & Name Usage — Referenceable Customers**
 
-In addition to earnings calls, the Customer Advocacy team manages all approved customer references. 
+In addition to earnings calls, the Customer Advocacy team manages all approved customer references.
 
 Customer reference types vary, and include all approved customer names, logos and pieces of customer evidence that can be leveraged in varied formats publicly in market. These may appear as long-form stories like case studies, blogs, and videos, short proof points like earnings mentions, quotes, and ROI metrics, or simple name and logo placements on GTM materials.
 

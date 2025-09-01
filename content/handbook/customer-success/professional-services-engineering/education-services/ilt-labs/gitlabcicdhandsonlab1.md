@@ -192,7 +192,7 @@ You will write all of your pipeline jobs in the `.gitlab-ci.yml file`. To start,
 
 When we explored the way jobs run, you saw that each job runs on its own runner. In some cases, you will want to share data between jobs to avoid duplication of work. To do this, you can use an artifact. An artifact saves a result from a job and stores it in GitLab for use by other jobs.
 
-Without artifacts, we need to build our application twice. 
+Without artifacts, we need to build our application twice.
 
 1. Create a new stage called `run` and a job called `run go`.
 

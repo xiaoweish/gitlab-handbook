@@ -64,7 +64,7 @@ Apply the macro `General::Waiting on RFH`
 
 #### Bug or feature request tickets
 
-Tickets waiting on bug/feature request resolution      
+Tickets waiting on bug/feature request resolution
 
 #### Links to bugs or feature requests
 
@@ -80,11 +80,11 @@ Tickets waiting on a request for help
 
 ### Can I bulk update all tickets associated with the same MR or issue?
 
-Yes, A parent problem ticket is created for each issue or merge request to 
-group all related support tickets that are dependent on the same bug 
+Yes, A parent problem ticket is created for each issue or merge request to
+group all related support tickets that are dependent on the same bug
 or feature request.
 
-When the parent problem ticket is updated, all linked tickets 
+When the parent problem ticket is updated, all linked tickets
 (i.e., those awaiting resolution of the same issue or MR) will also be updated.
 
 To ensure this process works as intended, follow these steps:

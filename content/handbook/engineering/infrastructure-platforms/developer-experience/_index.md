@@ -83,10 +83,10 @@ All work is tracked in epics and issues. We follow the [The Infrastructure Platf
 
 Every project starts with an epic. Follow the [Infrastructure Platforms epic guide](/handbook/engineering/infrastructure/platforms/project-management/#epics)
 
-- Every project should have a DRI assigned. The DRI is responsible for making decisions, maintainign the epic and issues, and providing the weekly epic status update. 
-- We aim to have more than one person working on each project to allow for knowledge sharing. On prorjects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work. 
+- Every project should have a DRI assigned. The DRI is responsible for making decisions, maintainign the epic and issues, and providing the weekly epic status update.
+- We aim to have more than one person working on each project to allow for knowledge sharing. On prorjects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work.
 
-### Completing a project 
+### Completing a project
 
 After the planned work is completed, follow the [Infrastructure Platforms guide to finishing a project](/handbook/engineering/infrastructure/platforms/project-management/#when-a-project-is-finished)
 

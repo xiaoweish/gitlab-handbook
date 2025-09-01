@@ -128,7 +128,7 @@ In those cases, the DRIs may want to engage the [Internal Communications functio
 1. When discussing concepts, be careful not to lean too much into hypotheticals. There is a tipping point in which it decreases value and no longer becomes constructive at helping everyone come into a unified decision.
 1. Consult our [tips for better writing](/handbook/company/culture/all-remote/effective-communication/#tips-for-better-writing).
 
-### Internal Communication Channel Guidance 
+### Internal Communication Channel Guidance
 
 | What/When|The GitLab Handbook | The Loop | Slack | Email/Newsletters | Meetings |
 | ---------- | ---------- | ----------- | ----------- | -----------| -----------|

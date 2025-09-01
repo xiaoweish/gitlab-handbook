@@ -7,7 +7,7 @@ description: "This Hands-On Guide walks you through managing code repositories i
 
 ## Objectives
 
-In this lab, we will explore how we can create repositories to organize code, as well as configure the repositories to meet various use cases. 
+In this lab, we will explore how we can create repositories to organize code, as well as configure the repositories to meet various use cases.
 
 ## Task A. Configuring your project
 
@@ -19,7 +19,7 @@ In the left sidebar, you will see a few new options available when you are in yo
 
 1. Review the different settings available in general. Here you can toggle your project visibility, features enabled, as well as advanced options like moving and deleting projects.
 
-1. In the left sidebar, under **Settings**, select **Repository**. This section contains configurations for your project code repository. 
+1. In the left sidebar, under **Settings**, select **Repository**. This section contains configurations for your project code repository.
 
 In most settings, you will want to toggle a few settings for your repository. First, you will want to ensure your project has a consistent default branch. This branch will be the branch that merge requests are made against in your project. For this main branch, you will want to ensure it is protected and not able to be pushed directly to. Let's look at how to configure these options.
 
@@ -29,7 +29,7 @@ In most settings, you will want to toggle a few settings for your repository. Fi
 
 1. Next, select **Branch rules**.
 
-1. Beside the `main` rules, select **View details**. 
+1. Beside the `main` rules, select **View details**.
 
 1. Explore the settings available here. You will see that by default, `Allow force push` is disabled for the main branch. You will also see that users with a `Maintainer` role can push and merge to `main`. Ideally, we want to prevent anyone from pushing into `main` directly.
 
@@ -49,7 +49,7 @@ With this setting changed, now no one can directly push to `main`. Let's test th
 
 1. Enter any text into the file contents.
 
-1. Select **Commit changes**. 
+1. Select **Commit changes**.
 
 1. In the **New branch** section, notice that there is a note stating "You don't have permission to commit to `main`". This is a direct result of our branch rules. To accommodate the change, this window has automatically created a new branch for us to use.
 
