@@ -136,7 +136,7 @@ We transparently prioritize our Roadmap in this [epic](https://gitlab.com/groups
 
 ### Project Management
 
-Most projects that we work on are represented by [Epics](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/) that contain multiple Issues. Simple tasks can be worked on in [Issues](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) without a parent epic. 
+Most projects that we work on are represented by [Epics](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/) that contain multiple Issues. Simple tasks can be worked on in [Issues](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) without a parent epic.
 
 ### Project Sizing
 
@@ -167,7 +167,7 @@ We use `theme::` labels to group the type of work and its benefit. Labels includ
 
 The first 5 `theme` labels cover the primary pillars covered by Well-Architected Frameworks. You can read more about this topic [here](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1350).
 
-We also use the `workflow-infra::` labels to show where in the work cycle a particular Epic or Issue is. 
+We also use the `workflow-infra::` labels to show where in the work cycle a particular Epic or Issue is.
 
 In addition, all issues require either a Service label or the team-tasks, discussion, or capacity planning labels.
 
@@ -203,7 +203,7 @@ When posting updates, consider providing enough context (e.g. through links) so 
 
 ### Team Happiness
 
-Each Thursday a reminder is sent in our Slack channel asking team members to score their happiness for the week using [this form](https://forms.gle/xsToh7RzGBas2rkp8). Team members can view the results in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JMYG9HCRMj6ZBMrqsRy2TCs3LwIBL3Hz44WtlbDTpQk/) (note there is also a visualization in the 'Graph' sheet). 
+Each Thursday a reminder is sent in our Slack channel asking team members to score their happiness for the week using [this form](https://forms.gle/xsToh7RzGBas2rkp8). Team members can view the results in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JMYG9HCRMj6ZBMrqsRy2TCs3LwIBL3Hz44WtlbDTpQk/) (note there is also a visualization in the 'Graph' sheet).
 
 ### Cost Management
 

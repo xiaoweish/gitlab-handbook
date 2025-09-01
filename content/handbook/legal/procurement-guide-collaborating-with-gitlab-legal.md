@@ -20,7 +20,7 @@ GitLab Legal will review any and all purchases made to ensure adequate legal ter
 - Professional Services Agreements;
 - Sponsorship Agreements;
 - Event Contract;
-- Hotel Contracts; and 
+- Hotel Contracts; and
 - Subcontracting Agreements (staff augmentation or providing services/resources to GitLab and/or GitLab customers)*.
 
 *Note: Additional policies regarding some purchases may apply. Please ensure that you work with the GitLab Procurement Team to ensure that your purchase is in compliance with policies and process. For more information, please visit [The Procurement Handbook Page](/handbook/finance/procurement/).
@@ -57,7 +57,7 @@ Use of competitors' services: [Guidelines](https://internal.gitlab.com/handbook/
 ## Negotiating Terms
 
 - For any purchases made by GitLab, there must be executed terms and conditions in place before a purchase can be made or before services can be provided.
-- Making a purchase and/or receiving services without executed terms and conditions in place is prohibited by GitLab procurement policies and could expose GitLab to substantial and unintended risk. 
+- Making a purchase and/or receiving services without executed terms and conditions in place is prohibited by GitLab procurement policies and could expose GitLab to substantial and unintended risk.
 - In the event a vendor is providing services which include accessing, processing or controlling GitLab data, the GitLab Legal team may require the vendor to provide the list of sub-processors relevant to the services provided to GitLab. In addition, based on the data made available to the vendor, a DPA may be required, which will be engaged by the Privacy team.
 - For more information regarding purchase requests, GitLab Templates and our negotiation thresholds, please visit the [Procurement Handbook Page](/handbook/finance/procurement/).
 
@@ -65,7 +65,7 @@ Use of competitors' services: [Guidelines](https://internal.gitlab.com/handbook/
 
 - Detailed instructions on how to start the procurement process can be found on the [Procurement Handbook Page](/handbook/finance/procurement/).
 - When a request has been properly submitted there are a number of different approvals that are required before it is ready for legal review.
-- Once a request has been approved by the various procurement stakeholders, it will be assigned to a Legal Procurement team member (This member’s name will be attached to the ‘Legal review’' node, and this member will assist with the r review and approval for that specific request.  When submitting a request in Zip, please keep in mind the following: 
+- Once a request has been approved by the various procurement stakeholders, it will be assigned to a Legal Procurement team member (This member’s name will be attached to the ‘Legal review’' node, and this member will assist with the r review and approval for that specific request.  When submitting a request in Zip, please keep in mind the following:
     1. The request will sit under the status “Ready to Start” within the legal review node once it has been approved by the various procurement stakeholders, as applicable;
     1. A Legal Team Member will be assigned to the request, and change the status to "In Progress".
     1. GitLab Procurement Legal monitors the queue throughout the day and the request will automatically be assigned and prioritized by on submission time and urgency. Please avoid tagging individuals or posting in slack that an agreement is “Ready to Start” as the queue is continuously monitored.
@@ -74,12 +74,12 @@ Use of competitors' services: [Guidelines](https://internal.gitlab.com/handbook/
     1. When the status is set to “In Progress” by the Legal Procurement team member, the requester will know the request is under active review.
     1. Redlines (amended review applied by the Legal Procurement team member) to the documents attached to the request (if applicable) will be attached and saved under the original version of the document(s) provided by the Legal Procurement team member in the Request.
     1. Legal Procurement team members will notify the requestor through a tag and comment within the ZIP when (i) a review is completed or (ii) redlines are ready to be sent by the team member who created the request to the potential contracting party.
-    1. It is the responsibility of the team member who created the request to establish communications and relevant documents with the Legal Procurement team member and the potential contracting party. 
+    1. It is the responsibility of the team member who created the request to establish communications and relevant documents with the Legal Procurement team member and the potential contracting party.
     1. Once agreeable terms are achieved, the Legal Procurement team member will attach a clean PDF version (named “Executable” to start) with the GitLab Legal stamp of approval.
-    1. Once the ‘Legal review’ node is approved, the Legal Procurement team have no further actions and the request will continue through other approvals. 
+    1. Once the ‘Legal review’ node is approved, the Legal Procurement team have no further actions and the request will continue through other approvals.
 
 - Contact the Legal Procurement team member by tagging them directly in the GitLab Procurement Tool, the Legal Procurement Team member must be directly tagged in order to receive a notification on the request.
-- Please avoid tagging the Legal Procurement team member in Slack unless an urgent matter arises, the team work on many high volume requests at any one time, and the GitLab Procurement Tool should be used as the single source of truth. 
+- Please avoid tagging the Legal Procurement team member in Slack unless an urgent matter arises, the team work on many high volume requests at any one time, and the GitLab Procurement Tool should be used as the single source of truth.
 
 ## Requesting a Certificate of Insurance
 

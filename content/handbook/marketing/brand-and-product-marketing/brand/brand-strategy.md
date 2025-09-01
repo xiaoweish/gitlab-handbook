@@ -53,7 +53,7 @@ Please reach out in the #brand Slack channel if you have questions.
 
 ### Naming process
 
-Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process. 
+Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process.
 
 ### Vendor reference requests
 
@@ -75,13 +75,13 @@ Before starting the approval process, please ensure that the vendor meets this c
 1. The GitLab team must have used the product, service, or technology for **at least 12 months** prior to the reference request.
 1. The product, service, or technology must have met or exceeded your expectations. We prefer that this satisfaction is documented via a recent QBR.
 1. GitLab must have an official vendor relationship with the product, service, or technology.
-1. The appropriate e-group member (from the department using the vendor) will review most reference requests. The only type of request that does not require e-group approval is the use of the GitLab logo on a vendor’s website. 
+1. The appropriate e-group member (from the department using the vendor) will review most reference requests. The only type of request that does not require e-group approval is the use of the GitLab logo on a vendor’s website.
 1. If the request involves the GitLab logo or brand use, please ensure the vendor follows these guidelines:
     - [Trademark Guidelines](/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/)
     - [Brand Guidelines](https://design.gitlab.com/brand-introduction)
 1. We will consider social media posts or promotions if we've done a case study or blog post with the vendor. All social posts must be reviewed and approved via this process.
 
-#### Stakeholder reviewers 
+#### Stakeholder reviewers
 
 The following teams will review the request as part of this process:
 

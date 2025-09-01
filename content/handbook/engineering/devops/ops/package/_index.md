@@ -84,7 +84,7 @@ When triaging issues, apply appropriate backlog labels based on commitment level
 
 - Assign to appropriate epics
 - Apply priority labels (`priority::1` through `priority::4`) to all epics
-- Close issues for unsupported formats (Go repository, RPM) 
+- Close issues for unsupported formats (Go repository, RPM)
 - Move low-demand format requests to `backlog::no-commitment` (Rust, Dart, Swift, etc.)
 
 ##### Maintenance Issues (`type::maintenance`)

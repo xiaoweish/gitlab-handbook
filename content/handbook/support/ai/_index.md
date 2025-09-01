@@ -265,7 +265,7 @@ These examples show that GitLab Support has deeply integrated AI into their dail
 **Issue Summary:** [Brief description of the customer's problem]
 **GitLab Version:** [Customer's GitLab version]
 **Environment:** [Self-managed/SaaS, OS, Omnibus/Charts etc.]
-**Error Messages/Logs:** 
+**Error Messages/Logs:**
 [Paste relevant error messages or log excerpts here]
 
 **Steps to Reproduce:**

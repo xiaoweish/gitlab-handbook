@@ -129,7 +129,7 @@ For high priority tickets, tend towards a handing over to someone else:
 
 1. Change your workflow in advance of your absence:
    1. A week in advance: Start thinking about whether you may need to hand off tickets, and pair with others to get them up to speed.
-   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply. 
+   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply.
    1. Work to resolve and close as many of your assigned tickets as possible.
    1. Contribute more to first responses and other people's tickets - internal comments, pairing
       sessions - to make up for not taking new tickets of your own.
@@ -242,7 +242,7 @@ If you unassigned some of your tickets before going on PTO, take the time to go 
 
 ### Before PTO is taken
 
-The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects. 
+The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects.
 
 1. List Key Responsibilities: The manager will prepare a comprehensive list of all tasks that require attention during their absence.
 1. Determine Priority: The manager will assess which tasks are time-sensitive and which can be delayed. They will prioritize duties based on urgency, impact, and team dependency.
@@ -261,7 +261,7 @@ Documenting the Process: The manager will create an issue to outline
 
 ### Communicate
 
-The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities. 
+The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities.
 
 ### After PTO
 

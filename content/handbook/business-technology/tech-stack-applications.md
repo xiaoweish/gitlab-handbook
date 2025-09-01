@@ -20,12 +20,12 @@ We will be transitioning the tech_stack from current YML File to HelpLab, effect
 - Here is an early preview of the **[tech_stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
 - We will be publishing IT Request form to add/manage Software Entitlements in HelpLab
 - We will also publish a Self-Service API Integration instructions
-- Invitations to Office Hour / AMA Sessions 
+- Invitations to Office Hour / AMA Sessions
 
 **Roadmap**
 
 - Field name standardization
-- Generalized field requirements 
+- Generalized field requirements
 - Access Control of fields adhering to the Principle of Least privilege
 
 ## Definition and Access

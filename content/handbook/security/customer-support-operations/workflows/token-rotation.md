@@ -141,7 +141,7 @@ Due to being unable to edit the value of masked sections in webhooks, we have to
 
 Adding an OAuth integration requires Owner access to Zendesk.
 
-After an access request is approved: 
+After an access request is approved:
 
 1. Remove the Okta login requirement for the integration user
 2. Log in as the integration user

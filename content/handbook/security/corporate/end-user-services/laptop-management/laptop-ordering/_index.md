@@ -83,7 +83,7 @@ Most laptop orders will fall under the standard ordering processes. However, we 
 
 ### Laptops Out of Spec
 
-If a requested laptop is outside the standard specifications listed [here](/handbook/security/corporate/end-user-services/laptop-management/#laptop-specs), approval will be required from the team member's manager as well as the Device Logistics Team before IT will purchase the laptop. Once your manager has approved, please tag `@gitlab-com/gl-security/corp/logistics` for logistics approval. 
+If a requested laptop is outside the standard specifications listed [here](/handbook/security/corporate/end-user-services/laptop-management/#laptop-specs), approval will be required from the team member's manager as well as the Device Logistics Team before IT will purchase the laptop. Once your manager has approved, please tag `@gitlab-com/gl-security/corp/logistics` for logistics approval.
 
 ### Self procurement
 

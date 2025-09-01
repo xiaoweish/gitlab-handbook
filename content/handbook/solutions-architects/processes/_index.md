@@ -37,7 +37,7 @@ We have a [standard meeting notes document](https://docs.google.com/document/d/1
 
 A Customer Success Plan is a customer-facing and mutually agreed roadmap for achieving value through GitLab adoption. This is an outcome of collaboration between GitLab Solution Architecture and the customer with the primary objective of ensuring customers are successful.  The process is designed to support shifting from product scoped conversations (focusing on specific features or functions and limited to a specific subset of DevSecOps stages) towards solution (addressing specific pain points) or strategic (shaping business outcomes through holistic organizational process innovation and transformation tied to top strategic initiatives ) scopes. This Success Plan starts in the [pre-sales process](/handbook/solutions-architects/sa-practices/customer-success-plan/) and is intended to carry through to the post-sales [Success Plan](/handbook/customer-success/csm/success-plans/).
 
-Note: While the Customer Success organization also has a [Customer Success Plan](/handbook/customer-success/csm/success-plans/) for post-sales, with the intent of it being used as a customer facing document, so that updates can be made on post-sales initiatives and milestones, the Solutions Architect's [Customer Success Plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/), intends to provide all the necessary context, and to capture the Customer's Voice, requirements and outcomes, in collaboration with the Customer during pre-sales, to ensure a smooth transition to Customer Success. 
+Note: While the Customer Success organization also has a [Customer Success Plan](/handbook/customer-success/csm/success-plans/) for post-sales, with the intent of it being used as a customer facing document, so that updates can be made on post-sales initiatives and milestones, the Solutions Architect's [Customer Success Plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/), intends to provide all the necessary context, and to capture the Customer's Voice, requirements and outcomes, in collaboration with the Customer during pre-sales, to ensure a smooth transition to Customer Success.
 
 Customer Success Planning core goal is to identify and state:
 
@@ -120,7 +120,7 @@ Enterprise Solutions Architects typically support sales teams made up of Sales D
 
 ### Account Planning
 
-Account planning helps the SAE and the SA elevate opportunity-driven conversations into value-based conversations that focus on the customer's value drivers. It is a critical step in strategically supporting the customer at the account level, and facilitates more efficient opportunity planning. 
+Account planning helps the SAE and the SA elevate opportunity-driven conversations into value-based conversations that focus on the customer's value drivers. It is a critical step in strategically supporting the customer at the account level, and facilitates more efficient opportunity planning.
 
 ### Quarterly Exchange
 

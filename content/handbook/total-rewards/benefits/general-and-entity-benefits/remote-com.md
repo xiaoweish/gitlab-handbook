@@ -245,8 +245,8 @@ To the top of that amount, 24,26% taxes should be added.
 
 #### Voluntary Pension Contributions
 
-Team Members have the option to enroll in additional voluntary contributions (AVC) starting 1 November 2025. This benefit is funded by voluntary contributions through salary exchange. 
-Team Members who participate in this program will benefit from a tax reduction and increase in overall savings. 
+Team Members have the option to enroll in additional voluntary contributions (AVC) starting 1 November 2025. This benefit is funded by voluntary contributions through salary exchange.
+Team Members who participate in this program will benefit from a tax reduction and increase in overall savings.
 
 ### Life Insurance
 

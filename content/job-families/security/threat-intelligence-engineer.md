@@ -91,7 +91,7 @@ The Staff Threat Intelligence Engineer is a [grade 8](/handbook/total-rewards/co
 - Includes [Senior-level requirements](#senior-threat-intelligence-engineer-requirements)
 - Recognized expertise in one or more threat intelligence domains such as malware analysis, OSINT, attribution or intelligence analysis
 - Expertise developing innovative, high impact automation, preferably with Python
-- Experience promoting knowledge transfer and standards development within a high-performing analytical team 
+- Experience promoting knowledge transfer and standards development within a high-performing analytical team
 - Outstanding written and verbal communication skills with the ability to effectively influence technical and non-technical stakeholders and resolve conflicts
 - Experience establishing and tracking security program KPIs and developing data-driven visualizations to demonstrate value and guide strategic decisions
 

@@ -24,7 +24,7 @@ _Note: [Brilliant](https://www.brilliantmade.com/) is our approved vendor for al
 
 ### How to order swag  
 
-Purchasing or sending swag on behalf of GitLab? Follow the steps below. 
+Purchasing or sending swag on behalf of GitLab? Follow the steps below.
 
 **NOTE: If you're part of the CRO organization, please visit [this handbook page](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/cro-swag) to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
 

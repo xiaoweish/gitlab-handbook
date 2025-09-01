@@ -125,7 +125,7 @@ the triage process:
     impacts GitLab operations.
   - `~dependency update` if issue is related to updating to newer versions of the dependencies GitLab requires.
   - `~featureflag::` scoped labels if issue is for a functionality behind a feature flag
-- Some issues should be assigned `~keep confidential`. These issues include: 
+- Some issues should be assigned `~keep confidential`. These issues include:
   - Issues that contain customer specific data, such as private repository contents, should be assigned `~keep confidential`. If possible avoid this by linking resources only available to GitLab team member, for example, the originating ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
   - Issues that contain information or relate to another wider initiative that fixes a larger problem but cannot be disclosed yet  
 

@@ -32,7 +32,7 @@ These core elements form the foundation for the rest of the success plan and the
 
 ### Initiatives
 
-Once an objective has been fully defined, one or more initiatives are created as action plans to achieve the objective. These focus on the "how" to meet the customer outcomes, and enable a division of responsibility for different aspects of the plan. 
+Once an objective has been fully defined, one or more initiatives are created as action plans to achieve the objective. These focus on the "how" to meet the customer outcomes, and enable a division of responsibility for different aspects of the plan.
 
 ### Verifiable Outcomes
 
@@ -87,7 +87,7 @@ Verifiable outcomes progress through a four-stage process, represented by scoped
 2. ~Verifiable Outcome::**Accepted**
    - The customer is aligned on baseline measures, success criteria, and timeline
 
-3. ~Verifiable Outcome::**Delivered** 
+3. ~Verifiable Outcome::**Delivered**
    - Execute on the planned initiatives
    - Track progress against established metrics
 
@@ -112,7 +112,7 @@ When developing verifiable outcomes:
 
 - **Strategize with your account team**
 
-- **Talk to your stakeholders** 
+- **Talk to your stakeholders**
 
 ### Examples of Effective and Ineffective Verifiable Outcomes
 

@@ -69,7 +69,7 @@ Color coding (such as red/yellow/green status indicators) creates barriers for p
 
 - **Text labels**: "Complete", "In Progress", "Not Started" instead of green/yellow/red dots
 - **Shapes with meaning**: ✓ (checkmark) for complete, ⟳ (circular arrow) for in progress, ○ (empty circle) for not started
-- **Icons and symbols**: 
+- **Icons and symbols**:
   - ✅ for approved/complete
   - ⚡ for urgent/attention needed  
   - ⏸️ for paused/blocked

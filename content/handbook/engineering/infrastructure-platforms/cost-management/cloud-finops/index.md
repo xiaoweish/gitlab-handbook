@@ -9,7 +9,7 @@ The Google Cloud Platform (GCP) billing Profit & Loss (P&L) allocation pipeline 
 
 The pipeline consists of the following key steps:
 
-1. Combine GCP billing line items with credits to caclulate the final charges (`fct_gcp_billing_line_item`) 
+1. Combine GCP billing line items with credits to caclulate the final charges (`fct_gcp_billing_line_item`)
 2. Calculate usage percentages by P&L categories and GitLab plan and apply these to known free/paid/internal costs per input from FP&A and FinOps (`prep_gcp_billing_attribute_ratio_daily`, `prep_repo_storage_ratio_daily`, `prep_container_registry_ratio_daily`, `prep_ci_build_artifact_ratio_daily`, `prep_ci_runner_ratio_daily`, `prep_haproxy_ratio_daily`, `prep_pubsub_ratio_daily`)
 3. Apply the combined P&L mappings to the raw GCP data, finding the best match for each line item (`mart_gcp_billing_line_item`)
 4. Apply the lookback mappings to the raw GCP data (`rpt_gcp_billing_lookback`)
@@ -36,7 +36,7 @@ These metric definitions are owned by FinOps and FP&A and come from various sour
 |`prep_ci_build_artifact_ratio_daily`    |GitLab Project Statistics|    % Build artifacts usage per plan/P&L Category per day |
 |`prep_repo_storage_ratio_daily` |  GitLab Project Statistics|   % Repo storage usage per plan/P&L Category per day |
 |`prep_container_registry_ratio_daily`    | GitLab Project Statistics|    % Container registry usage per plan/P&L Category per day |
-|`prep_ci_runner_ratio_daily`   | GitLab CI Runner Activity |    % CI consumption in ci.minutes per runner type per plan/P&L Category per day | 
+|`prep_ci_runner_ratio_daily`   | GitLab CI Runner Activity |    % CI consumption in ci.minutes per runner type per plan/P&L Category per day |
 |`prep_gcp_billing_attribute_ratio_daily`|  Sheetload  | GCP projects by parent folder, Specific GCP project costs, GCP resources by infrastructure label mapped to P&L categories |
 |`prep_haproxy_ratio_daily` |    Prometheus, Sheetload |    Network usage per backend in gigabyte per day |
 |`prep_pubsub_ratio_daily`|   Manual  |    PubSub usage per day |
@@ -53,7 +53,7 @@ Next, in `mart_gcp_billing_line_item`, we attribute each GCP line item to the me
 - Runner label
 - GCP Project ID
 
-Once the best match is selected, the line is split across the P&L categories and GitLab plans. The usage amount and net cost fields are adjusted based on the percent of metric usage calculated in `Step 2`. 
+Once the best match is selected, the line is split across the P&L categories and GitLab plans. The usage amount and net cost fields are adjusted based on the percent of metric usage calculated in `Step 2`.
 
 ### Step 4: Calculate Lookback
 
