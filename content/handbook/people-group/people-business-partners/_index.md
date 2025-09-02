@@ -24,7 +24,7 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 | Contact | Division or Departments |
 |-------------------|-------------|
 | Carolyn Bednarz  | CPO (People Group), CLO (Legal and Corporate Affairs) |
-| Devin Miller | CIO (Information Security), CFO (Finance) | 
+| Devin Miller | CIO (Information Security), CFO (Finance) |
 | Danielle Weiskopf  | CTO (Customer Support, Infrastructure, Quality) |
 | Jess Durbin       | Engineering - Core Development, Expansion |
 | Giuliana Lucchesi | CPMO (Product & Marketing), CISO (Security) |

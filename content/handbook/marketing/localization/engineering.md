@@ -7,7 +7,7 @@ Technical overview of GitLab's localization infrastructure and engineering proce
 
 ## Iteration Process
 
-We start our iteration on a Tuesday. We release throughout the iteration. Iterations are 2 weeks long. 
+We start our iteration on a Tuesday. We release throughout the iteration. Iterations are 2 weeks long.
 
 See our [Localization engineering iterations here](https://gitlab.com/groups/gitlab-com/localization/-/cadences/).
 
@@ -31,7 +31,7 @@ The Localization team uses the following scope labels to categorize documentatio
 | [Documentation engineering work required for launch](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/?sort=created_date&state=opened&label_name%5B%5D=L10n-docs-engineering%3A%3Alaunch-required&first_page_size=100)| `~"l10n-docs-engineering::launch-required"` |
 | [Documentation engineering work post launch](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/?sort=relative_position&state=opened&label_name%5B%5D=L10n-docs-engineering%3A%3Apost-launch&first_page_size=100)| `~"l10n-docs-engineering::post-launch"`  |
 
-#### Iteration Board #9140637 
+#### Iteration Board #9140637
 
 Board: https://gitlab.com/groups/gitlab-com/localization/-/boards/9140637
 
@@ -52,8 +52,8 @@ https://docs.gitlab.com/ja-jp/
 
 Translated content for https://docs.gitlab.com is pulled from separate `/doc-locale/` directories in the following repositories:
 
-* [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/) 
-* [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/) 
+* [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/)
+* [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/)
 * [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)  
 * Runner  
 * [Charts](https://gitlab.com/gitlab-org/charts/gitlab/-/tree/master/doc-locale/)
@@ -71,7 +71,7 @@ Each project within these environments maintains the following branch structure:
 1. **main** Used exclusively for pulling upstream changes into our fork. Do not contribute to this branch.
 2. **main-translation** Used for delivering translations from our Translation Management System (TMS). Do not contribute to this branch.
 
-### Translation Preview 
+### Translation Preview
 
 Our [production fork](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs) of the [docs-gitlab-com](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project includes a dedicated branch for internationalization development:
 

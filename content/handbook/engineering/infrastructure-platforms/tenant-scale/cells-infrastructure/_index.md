@@ -38,7 +38,7 @@ Having two issue boards is not ideal and is a result of our recent reorganizatio
 
 The following are the `workflow::*` and `workflow-infra::*` labels that we use and how they map to each other.
 
-| `gitlab-org` issues | `gitlab-com/gl-infra` issues | 
+| `gitlab-org` issues | `gitlab-com/gl-infra` issues |
 | ---------- | ------------------  |
 | ~"workflow::refinement" | ~"workflow-infra::Triage" |
 | ~"workflow::ready for development" | ~"workflow-infra::Ready" |

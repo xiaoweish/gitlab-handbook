@@ -10,7 +10,7 @@ Any GitLab team-member can triage issues. Keeping the number of un-triaged issue
 ## Partial Triage
 
 There is not enough capacity to manually triage issues without a group label at present.
-We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml) to have the type and group labels applied. 
+We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml) to have the type and group labels applied.
 
 ### Partial Triage checklist
 
@@ -68,10 +68,10 @@ If you need help estimating severity, reach out in the `#s_developer_experience`
 
 Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure/incident-management/) for details on incident severity.
 
-[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type. 
+[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type.
 
 For bugs, the presence of bug category labels `~"bug::availability"`, `~"bug::performance"`, `~"bug::vulnerability"`, and `~UX` denotes to use the severity definition in that category. When a `~"type::bug"` correspond to multiple categories, the severity to apply should be the higher, for example, if an issue has a `~"severity::2"` for `~"bug::availability"` and a `~"severity::1"` for `~"bug::performance"` then the severity assigned to the issue should be `~"severity::1"`.
-For maintenance issues, the presence of [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) denotes that severity definition must be specified. 
+For maintenance issues, the presence of [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) denotes that severity definition must be specified.
 
 Once you've determined a severity for an issue add a note that explains in summary why you selected the severity you did. This will help future team members understand your rationale so they will know how to proceed with acting upon the issue.
 

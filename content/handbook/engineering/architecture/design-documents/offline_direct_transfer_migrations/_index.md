@@ -28,7 +28,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them. 
+This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them.
 
 Currently, direct transfer requires a network connection between the source and destination GitLab instances throughout the migration process. This change would allow GitLab data to be exported on an isolated GitLab instance and manually moved and imported into a destination instance, regardless of the network policies on either end. This change also maintains the functionality and efficiency of direct transfer migrations for those who can take advantage of it.
 
@@ -198,7 +198,7 @@ Assume offline transfer is released in version `n`, and no breaking changes to o
 Once data has been exported from the source instance, the user will be able to input the credentials of the object storage instance that contains their exported data.
 
 - Object storage providers must be one that's currently supported in [GitLab's configuration](https://docs.gitlab.com/administration/object_storage/) because GitLab already has the gems necessary to interface with those. In future iterations, additional [`Fog`](https://fog.github.io/) providers may be added if needed.
-- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves. 
+- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves.
 - When the user begins an offline import on the destination, they query a new API endpoint to begin an offline export with the following params:
 
   ```ruby
@@ -297,7 +297,7 @@ In order to support offline exports from the UI, we will need to build models to
 
 ## Iterations
 
-1. Define metadata structure and file structure. 
+1. Define metadata structure and file structure.
 1. Convert data that is currently downloaded from source to destination via API calls to file exports so they will be supported by offline transfer
 1. Create a document describing how to fetch all files for the process above so that export files can be consistently fetched during development. This document allows engineers and users to manually build and export data as needed, and also serves as a template for how Congregate should perform offline exports.
 1. Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.

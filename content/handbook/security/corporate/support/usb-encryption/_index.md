@@ -47,7 +47,7 @@ How to encrypt your USB mass storage device in either macOS or Linux.
    - Optionally, enter a password hint (recommended)
 
    - Click "Choose"
-   
+
    > **IMPORTANT**: Store this password securely. If you forget it, you cannot recover the data on the drive.
 
 6. Wait for the process to complete, then click "Done".

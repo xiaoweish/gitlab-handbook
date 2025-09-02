@@ -5,7 +5,7 @@ description: "Feature Readiness group within Developer Experience sub-department
 
 ## Mission
 
-To build and maintain a framework to ensure the readiness and consistent high quality of features being developed, maintained and delivered by GitLab. 
+To build and maintain a framework to ensure the readiness and consistent high quality of features being developed, maintained and delivered by GitLab.
 
 ## Vision
 
@@ -18,7 +18,7 @@ To enable GitLab's development teams to follow the same readiness criteria for e
   - Simplify operation of test tools and frameworks used for e2e testing
 - Improved flow state
   - Define feature readiness policies that can be adopted to use by all development teams
-  - Enable self-servicing capabilities of testing tools and test failure triage 
+  - Enable self-servicing capabilities of testing tools and test failure triage
 
 Engineers in this team support Feature Readiness projects.
 

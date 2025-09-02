@@ -199,7 +199,7 @@ The traffic-capture service account will receive the roles
 
 - roles/pubsub.subscriber on the traffic-capture pubsub subscription and the traffic-capture pubsub topic
 - roles/pubsub.viewer on the traffic-capture pubsub topic
-- roles/dataflow.worker for the entire project. Unfortunately this necessary role [can only be assigned on an entire project](https://cloud.google.com/dataflow/docs/concepts/access-control#:~:text=Dataflow%20Worker-,(roles/dataflow.worker),-Provides%20the%20permissions). Luckily, traffic-capture is the only functionality which uses Dataflow in gitlab-production. 
+- roles/dataflow.worker for the entire project. Unfortunately this necessary role [can only be assigned on an entire project](https://cloud.google.com/dataflow/docs/concepts/access-control#:~:text=Dataflow%20Worker-,(roles/dataflow.worker),-Provides%20the%20permissions). Luckily, traffic-capture is the only functionality which uses Dataflow in gitlab-production.
 
 ## Alternative Solutions
 

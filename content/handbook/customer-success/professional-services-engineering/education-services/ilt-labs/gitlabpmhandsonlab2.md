@@ -65,7 +65,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
     - **Color**: Customize the display color of the epic when used in roadmap timeline bars. Look at the **GitLab.org** group's Roadmap in Task A for an example.
 
-    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task. 
+    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task.
 
 ## Task C: Create a child epic
 

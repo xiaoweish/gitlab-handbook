@@ -128,11 +128,11 @@ ZenGuard is a Zendesk application deployed on Global Zendesk only. The app provi
 The app provides warnings and blocks certain actions:
 
 - **Due date issues**: Setting due dates in the past, or too far in the future
-- **External collaborator risks**: Adding end-users as collaborators/CC 
+- **External collaborator risks**: Adding end-users as collaborators/CC
 - **Status change without response**: Setting a ticket to pending with only an internal note
 - **On-hold timer reset**: Sending a public reply on an on-hold ticket that will not reset the SLA timer
-- **Missing public reply**: Setting ticket to on-hold without a public reply 
-- **Form change closure**: Changing ticket form which will cause automatic closure 
+- **Missing public reply**: Setting ticket to on-hold without a public reply
+- **Form change closure**: Changing ticket form which will cause automatic closure
 
 ### How ZenGuard works
 
@@ -156,7 +156,7 @@ Note that critical safety checks (like setting pending without any response) can
 #### How to refresh ZenGuard
 
 1. Click in to the ZenGuard app using either the icon on your apps list (right side of Zendesk), or if you can't see it, click the + to pin a new app and select ZenGuard.
-2. Click the reload button in the title of the app. 
+2. Click the reload button in the title of the app.
 
 ![Browser plug-in](/images/support/workflows/assets/zenguard-reload.png)
 

@@ -49,9 +49,9 @@ Not all Fulfillment features are available at the time for all types of customer
 
 | Base plan | Add on | Deployment and license type | Duration | Restrictions | Extensions | provisioning workflow |
 | ---------- | -------- | --------------- | -------- | ------------ | ---------- | --------- |
-| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA | 
+| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate (excluding Duo Core)| None | SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote | User fills the form and marketo issues the legacy license that is generated from CDot |
-| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license | 
+| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license |
 | Premium | Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
@@ -63,7 +63,7 @@ Not all Fulfillment features are available at the time for all types of customer
 
 **Eligibility criteria for Self serve trials:**
 
-- Self-serve trials are restricted to one trial per customer 
+- Self-serve trials are restricted to one trial per customer
 - For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
 - Duration varies between 30 or 60 days with limited seat count during the trial period
 - Dedicated customers can self-serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self-managed customers (we don't restrict dedicated commercial customers)
@@ -88,7 +88,7 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Premium with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers | 
+| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo with Amazon Q | SM (online cloud license) | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
 | Ultimate with Duo with Amazon Q | Dedicated | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
 | Ultimate (including Duo Core) | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |

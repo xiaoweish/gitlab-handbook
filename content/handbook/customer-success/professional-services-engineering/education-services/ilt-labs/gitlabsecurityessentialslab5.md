@@ -7,7 +7,7 @@ description: "This Hands-On Guide walks you through the process of using contain
 
 ## Objectives
 
-Many projects are deployed as web applications with API components. To be able to scan these components, you can utilize the DAST and API security scanners. 
+Many projects are deployed as web applications with API components. To be able to scan these components, you can utilize the DAST and API security scanners.
 
 In this lab, you will learn how to implement both scanners for your projects.
 
@@ -94,9 +94,9 @@ To test out DAST scans, we are going to set up an instance of a vulnerability we
 
     > Note: This job can take up to 15 minutes to complete.
 
-1. After this completes, in the left sidebar, select **Secure > Vulnerability report**. 
+1. After this completes, in the left sidebar, select **Secure > Vulnerability report**.
 
-1. Review the results found by the DAST scanner. 
+1. Review the results found by the DAST scanner.
 
 ## Task B. Setting up API Scanners
 
@@ -112,9 +112,9 @@ API scanners allow you to scan your application API endpoints for potential vuln
 
 1. Select **Use template** next to the **Security Essentials Labs** template.
 
-1. For **Project name**, input `API Scanner Demo`. 
+1. For **Project name**, input `API Scanner Demo`.
 
-1. Select **Create project**. 
+1. Select **Create project**.
 
 1. Take some time here to review the `postman_collection.json` file. This file contains the definitions required to run API scanning against the application in this project. After reviewing the file and structure, you can proceed with enabling API scanning.
 

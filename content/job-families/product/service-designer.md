@@ -28,7 +28,7 @@ At GitLab, Service Design is a discipline within User Experience Research (UXR).
 
 ### Service Designer (Intermediate)
 
-The Service Designer reports to a UX Research Manager. 
+The Service Designer reports to a UX Research Manager.
 
 #### Intermediate Job Grade
 
@@ -56,7 +56,7 @@ The Service Designer is a [grade 6]({{% ref "compensation-calculator#gitlab-job-
 
 ### Senior Service Designer
 
-The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above. 
+The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above.
 
 #### Senior Job Grade
 
@@ -90,7 +90,7 @@ The Senior Service Designer is a [grade 7]({{% ref "compensation-calculator#gitl
 
 ### Staff Service Designer
 
-The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above. 
+The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above.
 
 #### Staff Job Grade
 
@@ -132,7 +132,7 @@ Qualified candidates will be invited to schedule a 30 minute [screening call](/h
 
 ### Step 2: Portfolio Review and interview
 
-After a successful screening call, we'll ask for your portfolio to review. If your portfolio demonstrates the skills we're looking for, you'll have a 90-minute interview with the hiring manager and a UX researcher from the team. 
+After a successful screening call, we'll ask for your portfolio to review. If your portfolio demonstrates the skills we're looking for, you'll have a 90-minute interview with the hiring manager and a UX researcher from the team.
 
 During the interview, you’ll be asked several situational questions to help us learn how you have responded or would respond in certain scenarios. You should be prepared to discuss your service design process, details about how you collaborate with cross-functional teams, and how you approach your role.
 

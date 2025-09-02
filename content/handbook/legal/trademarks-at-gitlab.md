@@ -21,7 +21,7 @@ If considering a new trademark, review the following:
 - [The naming process at GitLab](/handbook/marketing/brand-and-product-marketing/brand/naming/#the-naming-process)
 - [Product and feature naming guidelines](/handbook/product/product-principles/#product-and-feature-naming-guidelines)
 
-After reviewing the above guidelines, reach out to the Brand Team in [#brand](https://app.slack.com/client/E03N1RJJX7C/C0119M5HUER), with your proposed mark, whether it's a logo or wordmark. If Brand approves use of the proposed logo or wordmark, they will reach out to Legal to discuss next steps. 
+After reviewing the above guidelines, reach out to the Brand Team in [#brand](https://app.slack.com/client/E03N1RJJX7C/C0119M5HUER), with your proposed mark, whether it's a logo or wordmark. If Brand approves use of the proposed logo or wordmark, they will reach out to Legal to discuss next steps.
 
 ## Use of GitLab trademarks by third-parties on marketing materials
 

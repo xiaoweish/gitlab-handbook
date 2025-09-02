@@ -32,7 +32,7 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
       * Vets handoff information for readability and completeness
       * Will ultimately own the feature long-term with the RPM
       * Provides input during development
-      * Takes over engineering ownership after handoff 
+      * Takes over engineering ownership after handoff
     * **RPM** = Receiving Product/ Project Manager (Within the Product division)
       * May be the same as the PI
       * Will ultimately own the feature long-term with the RT

@@ -106,4 +106,4 @@ server {
   - There is still an initial migration overhead when migrating the existing code-base
   - We need to decide how to handle reviewer/maintainership when merging two repositories as there is no 100% overlap and Duo Workflow uses different technologies than AI Gateway (LangGraph/gRPC)
 
-Despite these downsides, Option 2 strikes the best balance between maintainability, complexity, and near-term development effort. 
+Despite these downsides, Option 2 strikes the best balance between maintainability, complexity, and near-term development effort.

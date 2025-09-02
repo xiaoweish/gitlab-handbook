@@ -7,7 +7,7 @@ title: Recognition in Engineering
 Quarterly, CTO Leadership will recognize Engineering team members who have excelled in a given quarter. Winners are selected from nominations submitted by their peers. Winners are announced at the Engingeering All Hands. Recognition includes:
 
 - an invitation to the [Engineering Quarterly Achievers Chat](#engineering-quarterly-achievers-chat)
-- participation in the [Engineering Quarterly Achiever's Recognition Dinner](#engineering-quarterly-achievers-recognition-dinner) - an expensed meal for yourself, friends and family to celebrate your work. 
+- participation in the [Engineering Quarterly Achiever's Recognition Dinner](#engineering-quarterly-achievers-recognition-dinner) - an expensed meal for yourself, friends and family to celebrate your work.
 
 ### Engineering Quarterly Achiever's Chat
 
@@ -28,7 +28,7 @@ Key features of this call include:
 
 As part of this initiative, Engineering Quarterly Achievers are able to expense a meal up to $250.00 USD
 
-The meal must occur and be expensed before the last day of the quarter following the announcement of their win. Each winner will be messaged individually by the program DRI Liki Simonot to let them know what is the last day of the quarter for expensing. 
+The meal must occur and be expensed before the last day of the quarter following the announcement of their win. Each winner will be messaged individually by the program DRI Liki Simonot to let them know what is the last day of the quarter for expensing.
 Winners may submit their receipt for reimbursement via Navan.
 
 Expensing Instructions:
@@ -36,14 +36,14 @@ Expensing Instructions:
 1. In Navan, click Add Transaction Select Upload receipt (or select Type in details)
 2. Under Expense Type field, please select "Team events & meals"
 3. Under Classification, please select "FY26 Team Building"
-4. Under Description field, please include this link: https://handbook.gitlab.com/handbook/engineering/recognition/#engineering-quarterly-achievers-recognition-dinner 
-5. Click Submit (or Save & close if you need to come back to add more information). 
+4. Under Description field, please include this link: https://handbook.gitlab.com/handbook/engineering/recognition/#engineering-quarterly-achievers-recognition-dinner
+5. Click Submit (or Save & close if you need to come back to add more information).
 
 The $250.00 USD is reimbursable for a meal only, other items do not qualify.
 
 ### Engineering Quarterly Achievers Nominations
 
-Team members can nominate a peer for an award using [this submission form](https://forms.gle/CEBWJwgSNhp9PDi68) at any time. 
+Team members can nominate a peer for an award using [this submission form](https://forms.gle/CEBWJwgSNhp9PDi68) at any time.
 You may nominate as many people as you wish, provided the meet the selection criteria:
 
 1. The team member operates within GitLab and in their particular area of achievement in concordance with [GitLab Values](/handbook/values/)
@@ -53,7 +53,7 @@ Add all relevant information to the text of your nomination – adding a link as
 
 ### Winners Announcement
 
-Winners will be announced at the Engineering All Hands. The program DRI Liki Simonot will also reach out individually to each winner, providing details on the winners chat, and guidelines on when / how to expense their dinner. If a team member is on leave during this process, they can communicate with Liki on joining a future winners chat, and when to expense their meal. 
+Winners will be announced at the Engineering All Hands. The program DRI Liki Simonot will also reach out individually to each winner, providing details on the winners chat, and guidelines on when / how to expense their dinner. If a team member is on leave during this process, they can communicate with Liki on joining a future winners chat, and when to expense their meal.
 
 ### Categories
 
@@ -66,7 +66,7 @@ In total, 15 team members from across the Engineering organization will be recog
 1. **Software Efficiency Award** - awarded to individuals who implement an abstraction, pattern, or library that makes future development efforts much more efficient
 1. **Proactive Avoidance Award** - awarded to individuals who raise concerns about things *before* they become disastrous incidents
 1. **Security Improvement Award** - awarded to individuals who implement security features or defense in depth pattern to provide a more secure DevSecOps environment for everyone
-1. **Hiring Efficiency Award** - awarded to individuals who made a significant contribution to hiring efforts. This award is determined by interview data that is pulled by the recruiting team. If you would like to share your hiring observations for a nominee, you can send them to Jack Connors who will include your observations in the decision making process. 
+1. **Hiring Efficiency Award** - awarded to individuals who made a significant contribution to hiring efforts. This award is determined by interview data that is pulled by the recruiting team. If you would like to share your hiring observations for a nominee, you can send them to Jack Connors who will include your observations in the decision making process.
 
 #### Engineering Excellence
 
@@ -87,7 +87,7 @@ Categories are reevaluated by CTO leadership and changed as necessary.
 
 ## Engineering Quarterly Achievers Past Winners
 
-These are the past award winners. The quarter indicated covers work completed that quarter. 
+These are the past award winners. The quarter indicated covers work completed that quarter.
 
 ### FY26-Q1
 
@@ -235,7 +235,7 @@ This process is followed by a delegate of the CTO Leads team
 
 1. Engineering Quarterly Achievers selected within the first week of the new quarter by CTO leadership
 1. Engineering Quarterly Achievers announced and recognized in the Engineering All-Hands
-1. Program DRI reaches out to all winners to share details of the winners chat and dinner. 
+1. Program DRI reaches out to all winners to share details of the winners chat and dinner.
 1. Engineering Quarterly Achievers Chat held within the quarter of announcement
 1. CTO and 2 E-Group Members congratulate and inquire about key learnings from achievers on call
 

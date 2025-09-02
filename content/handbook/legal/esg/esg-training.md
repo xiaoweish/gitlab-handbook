@@ -66,17 +66,17 @@ Sustainability matters to GitLab because Sustainability matters to our stakehold
 ### GitLab's ESG Materiality Assessment
 
 - GitLab completed its first double materiality assessment in January 2023. The assessment considered the perspectives of all of GitLab's stakeholders including team members, senior leadership, customers, community members, board members, investors. The assessment involved speaking with GitLab's stakeholders to understand the key topics they believe have the biggest impact on the success of the business and where GitLab has the biggest impact on the environment, society and people. We also considered ESG regulation, our peers, competitors and nonprofit organizations.The materiality assessment was the first step in developing the company's first ESG strategy.
-- In Q1 of 2025, GitLab underwent a refresh of the double materiality assessment to uncover any changes in stakeholder perception on the key topics GitLab focuses on and to align with the requirements of new EU regulation. 
+- In Q1 of 2025, GitLab underwent a refresh of the double materiality assessment to uncover any changes in stakeholder perception on the key topics GitLab focuses on and to align with the requirements of new EU regulation.
 - As part of the assessment, GitLab uncovered 9 material topics, most of which aligned with GitLab’s original assessment. The complete assessment and data will be published in GitLab’s FY25 Sustainability Report.
 
 ### GitLab's  Key Topics
 
-- Climate Action 
-- Social Impact 
-- Team Member Health, Safety and Well Being 
-- Responsible Product Development 
+- Climate Action
+- Social Impact
+- Team Member Health, Safety and Well Being
+- Responsible Product Development
 - Talent, Engagement and Culture
-- Diversity, Inclusion and Belonging 
+- Diversity, Inclusion and Belonging
 - Business Ethics
 - Public Policy
 - Information Security and Data Privacy

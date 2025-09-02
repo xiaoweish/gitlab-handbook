@@ -107,7 +107,7 @@ These can then be discussed with the [Account Team](/handbook/customer-success/a
 
 #### Customer Health Update Format
 
-The Health Update description should follow the format below. When logging the activity in Gainsight, this format can be auto-imported by clicking the "Apply Template" button on the Health Update activity. 
+The Health Update description should follow the format below. When logging the activity in Gainsight, this format can be auto-imported by clicking the "Apply Template" button on the Health Update activity.
 
 1. What's at risk today? - 1-2 sentences describing the specific churn risk and key metrics/data points.
 1. What's the mitigation plan for risk? - 1-2 sentences outlining the key actions being taken to address the risk.

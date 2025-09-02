@@ -33,7 +33,7 @@ You can use [this AR template](https://gitlab.com/gitlab-com/team-member-epics/a
 1. Configure the start and end date for the message
 1. Write your out-of-office reply message. Please be sure to include contact details for whoever is taking over your responsibilities while your are away.
 
-## Using Aliases 
+## Using Aliases
 
 1. Request an alias to be added to your account by creating a [Gmail support AR](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Google_Gmail_Request)
 1. Once granted, go to your [Gmail Accounts Settings page](https://mail.google.com/mail/u/0/#settings/accounts)

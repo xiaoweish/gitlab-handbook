@@ -30,7 +30,7 @@ We're happy to help you achieve your goals with Data. As a central shared servic
 The Data Team strives to spend the majority of its time developing and operating the Enterprise Data Platform and related systems, keeping fresh data flowing through the system, regularly expanding the breadth of data available for analysis, and delivering high-impact strategic projects. We categorize our work using the framework outlined below.
 
 | Work Category | Description| Prioritization Method |
-| --- | --- | --- | 
+| --- | --- | --- |
 | Production Maintenance | Activities required to maintain efficient and reliable data services, including triage, bug fixes, and patching to meet established [Service Level Objectives](/handbook/enterprise-data/platform/#data-sources). | Based on severity and impact |
 | Data Team OKRs | The Data Team identifies strategic-level OKRs in collaboration with partner teams each quarter. | Prioritized through the Data Steering Committee and committed to during our [quarterly planning process](/handbook/enterprise-data/how-we-work/planning/) |
 | Business Operations | Data work and business engagement that is requested on an ad-hoc basis throughout the quarter. Includes foundational work to mature the Enterprise Data Ecosystem. | Prioritized on an ongoing basis and committed to during our [iteration planning process](/handbook/enterprise-data/how-we-work/planning/#twice-weekly-iteration-planning). |
@@ -53,7 +53,7 @@ Here's the process to follow to create a new Data issue:
 
 ### Backlog Management and Prioritization
 
-The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development. 
+The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development.
 
 #### Backlog Definition
 
@@ -132,7 +132,7 @@ Prioritization flexibility works well for business operations initiatives. When 
 
 This approach ensures that stakeholders always have visibility into what's happening and why, even when priorities shift, while recognizing the different coordination requirements for different types of work.
 
-Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors. 
+Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors.
 
 - Individual team member experience and capacity
 - Complexity and type of work
@@ -273,7 +273,7 @@ Our process will have three key components:
 #### 1. Async written updates about the status of the Key Result and Business Operations
 
 Monthly updates, captured in the Key Result or Business Operations issues and epics (this part we are already doing and will not change):
- 
+
 - Status of project work
 - Challenges and proposed solutions
 
@@ -281,14 +281,14 @@ Monthly updates, captured in the Key Result or Business Operations issues and ep
 
 **For Key Result and Business Operations DRIs**
 Each DRI (and team) will record a brief, maximum 5-minute, video update covering:
- 
+
 - Intro/context about the business problem that we addressing in the Key Result or Business Operations
 - Status update
 - Challenges and proposed solutions
 - Business stakeholder feedback and engagement
 - New opportunities identified
 
-Within your KR and Business Operations teams, please develop a plan for these monthly updates. As the DRI, you're accountable for aligning on this approach with your project team. 
+Within your KR and Business Operations teams, please develop a plan for these monthly updates. As the DRI, you're accountable for aligning on this approach with your project team.
 
 **Recording Guidelines:**
   

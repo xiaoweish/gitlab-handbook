@@ -23,7 +23,7 @@ Jifflenow is not required for all events where there is meeting space. At this t
 
 1. There is at least one dedicated meeting space. Meeting at the booth does not meet this requirement, unless there is a separate enclosed meeting space in the booth.
 2. There will be one or more C-level executive taking meetings at the event.
-3. If there are no C-level exectives attending, there must be at least two other VP-level executives. However, if requirement 4 can be met, two Director+ executives can be set-up to take meetings. 
+3. If there are no C-level exectives attending, there must be at least two other VP-level executives. However, if requirement 4 can be met, two Director+ executives can be set-up to take meetings.
 4. A member of the EBA team must manage the executive schedules for this event and approve meetings in Jifflenow. Alternatively, another designated meeting manager can approve meetings in Jifflenow, but this will also require the meeting manager to manage the executive's schedule in the system and coordinate meeting times with them.
 
 ### Requesting an event in Jifflenow
@@ -49,10 +49,10 @@ We have put together a comprehensive [training slide deck](https://docs.google.c
 
 - [EBA and Meeting Manager Training](https://drive.google.com/file/d/1MlgZaD-Z41DSaVfAAql4uR5gIIz4velv/view?usp=drive_link)
 - [Meeting Requestor Training - for Sales and Field](https://drive.google.com/file/d/1JXDmdWs2391CW4h7C3Q2rX8I4NNJPYZv/view?usp=sharing)
-- [Dashboards and Reporting](https://drive.google.com/file/d/1SWb7RiWQ7dZeWXkPu4wBf-mVfB0fm3z7/view?usp=sharing) 
+- [Dashboards and Reporting](https://drive.google.com/file/d/1SWb7RiWQ7dZeWXkPu4wBf-mVfB0fm3z7/view?usp=sharing)
 - [Processing Inbound Requests](https://drive.google.com/file/d/1yGMK4qmw25-9oPeaHByXOnGYkiXbxRsz/view?usp=sharing)
 - [Updating availability (for executive attendees)](https://drive.google.com/file/d/19YqsLddRDBYwhrVn2wNH-xHFOiyvAebL/view?usp=sharing)
-- [Managing On-Site Meetings](https://drive.google.com/file/d/1dLb_xCytBSYj4pj41TREDl_M-knT2VqE/view?usp=sharing) 
+- [Managing On-Site Meetings](https://drive.google.com/file/d/1dLb_xCytBSYj4pj41TREDl_M-knT2VqE/view?usp=sharing)
 - [Mobile App for meeting managers](https://support.cvent.com/s/communityarticle/Using-the-Jifflenow-Mobile-App-for-Meeting-Managers)
 - [Mobile App for attendees](https://support.cvent.com/s/communityarticle/Using-the-Jifflenow-Mobile-App-for-Attendees)
 
@@ -81,7 +81,7 @@ For major events, it is common for other companies to utilize JiffleNow as well,
 
 How onsite meeting bookings are handled will be determined event-by-event. It is recommended that the DRI have a meeting with all meeting managers (regardless of if they will be onsite or not) to determine how they would like to manage onsite meetings. For example, for some events, the EBA team would prefer to continue to manage the meeting requests that occur onsite and the onsite team should contact the appropriate EBA for booking.
 
-Regardless of how the team decides to book new meetings onsite, external attendees must be checked in to meetings they attend. 
+Regardless of how the team decides to book new meetings onsite, external attendees must be checked in to meetings they attend.
 
 To check-in an attendee:
 
@@ -90,7 +90,7 @@ To check-in an attendee:
 
 This will automatically check in the meeting as well. It is important to check-in the individual attendees so their record in Salesforce is updated properly. The process described above is the same for booth demo check-ins.
 
-When booking a new meeting onsite, you will select the attendees and time following the regular booking process. Meeting managers can use "Quick Submit" to bypass the standard booking form. As a meeting manager, you have the ability to add/remove attendees, or change the duration of the meeting. Detailed instructions will be available in the training videos above or the internal handbook. 
+When booking a new meeting onsite, you will select the attendees and time following the regular booking process. Meeting managers can use "Quick Submit" to bypass the standard booking form. As a meeting manager, you have the ability to add/remove attendees, or change the duration of the meeting. Detailed instructions will be available in the training videos above or the internal handbook.
 
 ## Mobile App
 

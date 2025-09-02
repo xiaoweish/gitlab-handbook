@@ -38,7 +38,7 @@ possible for everyone to take their desired days off. As you look to plan your
 time off, please:
 
 - ensure you know the [company wide paid time off guidelines](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
-- check the calendar and coordinate with the team to ensure we have sufficient cover for days with low availability. 
+- check the calendar and coordinate with the team to ensure we have sufficient cover for days with low availability.
 - schedule your time off as far in advance as you can
 - don't lock yourself into nonrefundable travel itineraries before you've taken steps such as the above to be sure you can get the planned days off
 - if possible, plan your time off to avoid disruptions

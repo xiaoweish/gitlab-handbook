@@ -47,7 +47,7 @@ The Solutions Architecture promotion process augments the [People Group Promotio
 
 1. For Staff and Principal level promotions, the promotion justification document must be completed 2 quarters prior to promotion date and submitted to the VP of SA for review.
 1. For Staff and Principal level promotions, the promotion candidate's manager will consult with the SA leadership team, typically during a weekly team meeting. This is to ensure continuous calibration for Staff and above-level roles that have lower representation amongst the SA organization.  This must occur 2 quarters before the expected promotion quarter.  For example, for a Q4 promotion, the calibration should occur in Q2.
-1. In consideration of promotion and budget contraints, Staff and Principal level promotions will be limited to a predetermined number of candidates per quarter. 
+1. In consideration of promotion and budget contraints, Staff and Principal level promotions will be limited to a predetermined number of candidates per quarter.
 
 ##### Staff Reccomendations and Presentation
 

@@ -78,7 +78,7 @@ For both of these, please contact your manager and request that:
 
 1. They file a request using the
    [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/)
-   and select the following options: 
+   and select the following options:
    1. The `What is this request concerning?` option should be
       `Modifications to a Zendesk Global Organization`
    1. The `What kind of modification are you looking to make?` should be

@@ -72,7 +72,7 @@ Before scheduling with an E-Group member, please be sure to reach out to their p
 
 ## Scheduling for Ian Steward, Chief Revenue Officer
 
-- To schedule CRO/Sales-related meetings, please coordinate with Missy Keasler, Staff EBA. 
+- To schedule CRO/Sales-related meetings, please coordinate with Missy Keasler, Staff EBA.
 - Priority will be given to customer & E-Group meetings.
 - Flexible for early/late calls to support EMEA & APAC, but please check with Missy Keasler first.
 - Prefers "appropriate length" conversations, so short meetings are okay on the calendar (e.g. if a topic only needs 10 mins, book 10 mins instead of 30, etc.).
