@@ -5,7 +5,7 @@ description: "The Team Member Relations team at GitLab ensures that team members
 
 ## Team Member Relations
 
-## Team Member Relations Philosophy
+**Team Member Relations Philosophy**
 
 GitLab expects everyone to treat others with fairness, respect, and transparency. We encourage mutual responsibility for constructive work relationships, communication, information sharing, problem solving, and resolving differences through safe, neutral processes. We encourage direct and honest communication between all team members, regardless of title or level, and per our values, we do not pull rank. This enhances understanding, avoids misunderstandings, and helps resolve concerns.
 
