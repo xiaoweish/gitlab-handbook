@@ -18,7 +18,7 @@ Regardless of the team, our Program Management key competencies are consistent t
 | Growth mindset | Drive continuous improvement through retrospectives and optimization |
 | Change management | Facilitate pivots and timeline adjustments effectively |
 | Stakeholder management | Keep teams aligned and accountable for executing deliverables |
-| Strategic planning | EEnsures work aligns with the division’s and organization’s overall goals |
+| Strategic planning | Ensures work aligns with the division's and organization's overall goals |
 | Program methodologies | Document processes, manage project plans and mitigate risks |
 
 *Note: Company-wide competencies can be referenced [here](/handbook/people-group/competencies/) and company-wide job frameworks can be referenced [here](https://docs.google.com/spreadsheets/d/1FX4NBwF099uMBm7mGBtf1orIJZuHEjtiEa3jSbg9jJs/edit#gid=819074618). The competencies outlined above are intended to complement these existing artifacts, not replace them.*
