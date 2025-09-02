@@ -52,3 +52,4 @@ As managers, it is considered one of your primary responsibilities to understand
 2. If there is an issue to raise regarding someone's communication or conduct, team members should raise their concern with the manager of the individual involved or, if preferred, email Team Member Relations (`teammemberrelations@gitlab.com`) directly.
 3. Managers can email Team Member Relations (`teammemberrelations@gitlab.com`) to express concerns with a team member's communication if they believe intervention is needed.
    - If a team member is in violation of the effective & responsible communication guidelines, the Team Member Relations team will reach out to the manager and disciplinary action could be taken.
+   
