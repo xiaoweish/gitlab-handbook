@@ -1,6 +1,10 @@
+---
+title: "AI Demo"
+description: "Q&A tool grounded on the GitLab handbook"
+---
+
 # AI Demo
 
-You can try the AI-powered Q&A tool here:  
+This page embeds the AI-powered Q&A tool.
 
-<iframe src="https://aidemo-ej8x.onrender.com" width="100%" height="600px" style="border:1px solid #ccc;">
-</iframe>
+<iframe src="https://aidemo-ej8x.onrender.com" width="100%" height="600" style="border:none;"></iframe>
