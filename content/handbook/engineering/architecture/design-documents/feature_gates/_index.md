@@ -51,23 +51,23 @@ Empower GitLab teams and customers to have safe, controlled and data-driven feat
 ## Requirements
 
 - **Business**
-  - Support GitLab's feature rollout model to all GitLab offerings. 
+  - Support automated release workflows.
   - Stabilize product releases and reduce incident rate.
-  - Support automated feature rollouts.
   - Enhance feature analytics.
 
 - **Technical**
-  - Support satelite apps development(e.g. non-monolith apps).
-  - Ease of testing on different environments.
-  - Improved monitoring over feature quality and performance in relation to feature gate state change.
+  - Support satelite apps development (e.g. non-monolith apps).
+  - Simplify feature testing on different environments.
+  - Improve monitoring over feature quality and performance in relation to feature gate state change.
 
 - **Operational**
-  - Automated feature flag lifecycle management.
+  - Automate feature flag lifecycle management.
   - Feature flag state changes auditing and visibility.
-  - Role-based access control to flag state changes (esp. production).
+  - Support Role-based access control to flag state changes (esp. production).
 
 - **Scalability**
-  - Support of Cell-architecture.
+  - Support Cell-architecture.
+  - Extend GitLab's feature rollout model to GitLab Dedicated. 
 
 ## Proposal
 
@@ -473,15 +473,14 @@ Feature Gates enable teams to:
 
 - Example workflow:
 
-    | Development Phase             | Rollout Activity                                                                  |
-    | ----------------------------- | --------------------------------------------------------------------------------- |
-    | Discovery                     | Segment 1 : Only development team + Subset of GitLab employees                    |
-    | Experimental                  | Segment 2 : GitLab employees + Users opted-in for experimental features           |
-    | Beta                          | Segment 3 : Segemnt 2 + Users opted-in for Beta features                          |
-    | Limited availability          | Segment 4 : Segemnt 3 + % userbase (gradual)                                      | 
-    | General availability          | Segment 5 : 100% userbase                                                         | 
+  | Development Phase             | Rollout Activity                                                                  |
+  | ----------------------------- | --------------------------------------------------------------------------------- |
+  | Discovery                     | Segment 1 : Only development team + Subset of GitLab employees                    |
+  | Experimental                  | Segment 2 : GitLab employees + Users opted-in for experimental features           |
+  | Beta                          | Segment 3 : Segemnt 2 + Users opted-in for Beta features                          |
+  | Limited availability          | Segment 4 : Segemnt 3 + % userbase (gradual)                                      | 
+  | General availability          | Segment 5 : 100% userbase                                                         | 
 
- 
 ##### Dependencies
 
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
@@ -556,6 +555,7 @@ Feature Gates enable teams to:
 **Testing in Development:** Feature gates can be tested locally in two ways: offline using mock configuration files for unit tests, and online by validating changes against the actual system for integration tests.
 
 We need to test these gate scenarios:
+
 - Current production settings
 - Upcoming production settings
 - Fallback values (what happens if the system can't connect)
@@ -616,6 +616,7 @@ We need to test these gate scenarios:
     ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
   
 A dashboard would show an overview of feature gates across platforms and environments for specific time periods (like weekly or per release). This would track:
+
 - Newly introduced gates and gates set to expire soon.
 - Gates that moved between stages or changed state.
 - Rollout percentage changes and ownership changes.
@@ -717,29 +718,27 @@ Once approved and merged, the gate gets deleted from the system.
 
 - The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance” requirement, showing the impact of each feature gate state change on our systems.
 
-
 #### Governonace over feature gate state changes (esp. production)
 
 ##### Proposed solution
 
-Feature gates would use role-based permissions to control who can do what in which environments.
+- Feature gates would use role-based permissions to control who can do what in which environments.
 
-Example of roles and access level for environment:
-
-    | Role                    | Permissions                                                 |
-    | ----------------------- | ----------------------------------------------------------- |
-    | **Developer**           | Create and edit gates in *dev/staging*                      |
-    | **SET**                 | Toggle gates in *QA* and view production status             |
-    | **Release Manager**     | Toggle gates in *production* and manage rollout percentages |
-    | **Admin / Security**    | Manage roles, audit logs, and gate ownership                |
-    | **Observer**            | Read-only access to gate status and metrics                 |
-
-    | Environment | Restrictions                          |
-    | ----------- | ------------------------------------- |
-    | Dev         | All devs can create & toggle          |
-    | Staging     | QA, Product, Devs with limited rights |
-    | Production  | Only release managers & SREs          |
-    | Cell (X/Y)  | Role-based per cell, if multi-tenant  |
+- Example of roles and access level for environment:
+  | Role                    | Permissions                                                 |
+  | ----------------------- | ----------------------------------------------------------- |
+  | **Developer**           | Create and edit gates in *dev/staging*                      |
+  | **SET**                 | Toggle gates in *QA* and view production status             |
+  | **Release Manager**     | Toggle gates in *production* and manage rollout percentages |
+  | **Admin / Security**    | Manage roles, audit logs, and gate ownership                |
+  | **Observer**            | Read-only access to gate status and metrics                 |
+  
+  | Environment | Restrictions                          |
+  | ----------- | ------------------------------------- |
+  | Dev         | All devs can create & toggle          |
+  | Staging     | QA, Product, Devs with limited rights |
+  | Production  | Only release managers & SREs          |
+  | Cell (X/Y)  | Role-based per cell, if multi-tenant  |
 
 ### Scalability
 
@@ -821,45 +820,31 @@ The following are proposed success metrics to measure how effective the feature 
 
 ### Quantitative Metrics (Data-Driven)
 
-Deployment and rollout metrics:
+- **Deployment and rollout metrics**:
 
-- **Deployment frequency:** how often we deploy features behind gates (higher shows more agility)
-- **Time to market:** how quickly features go from development to users (shorter is better)
-- Controlled rollout usage: percentage of deployments using gradual rollouts (higher shows better risk management)
+  - **Deployment frequency**: how often we deploy features behind gates (higher shows more agility).
+  - **Time to market**: how quickly features go from development to users (shorter is better).
+  - **Controlled rollout usage**: percentage of deployments using gradual rollouts (higher shows better risk management).
 
-Risk and recovery metrics:
+- **Risk and recovery metrics**:
 
-- **Rollback speed:** how quickly we can turn off problematic features (faster is better)
-- **Error rates:** incidents after enabling features via gates (fewer shows better quality)
+  - **Rollback speed**: how quickly we can turn off problematic features (faster is better).
+  - **Error rates**: incidents after enabling features via gates (fewer shows better quality).
 
-System efficiency:
+- **System efficiency**:
 
-- **Gate lifecycle**: how long gates stay active (shorter shows cleaner code)
-- **Performance impact:** overhead from flag checks (minimal is better)
+  - **Gate lifecycle**: how long gates stay active (shorter shows cleaner code).
+  - **Performance impact**: overhead from gate checks (minimal is better).
+
+  - **Governance metrics**: number of stale/unused gates.
 
 ### Qualitative Metrics (Feedback-Based)
 
-- **Developer Experience**
+- **Developer Experience**: surveys and feedback on ease of use, e.g. developers should feel enabled, not burdened.
 
-  - **What it shows:** Ease of using, managing, and removing feature gates.
-  - **Measurement:** Surveys, interviews, or internal feedback loops.
-  - **Success Indicator:** Developers feel empowered and not burdened by gates.
+- **Product Team Autonomy**: non-technical teams can manage features independently, e.g. PMs should be able leverage feature gates without engineering help.
 
-- **Product Team Autonomy**
-
-  - **What it shows:** Ability for non-engineers (e.g., PMs, marketers) to control feature exposure.
-  - **Success Indicator:** Positive feedback from cross-functional teams using gates independently.
-
-- **Customer Satisfaction**
-
-  - **What it shows:** User response to gradually introduced features.
-  - **Measurement:** NPS scores, feedback, support tickets.
-  - **Success Indicator:** Higher satisfaction and lower disruption reports.
-
-- **Bonus: Governance Metrics**
-
-  - Reduced number of stale/unused gates.
-  - Reduced frequency of flag reviews/cleanups.
+- **Customer Satisfaction**: tacks NPS, feedback, and support tickets, e.g. smooth rollouts would result in fewer disruption complaints.
 
 ## Conclusion
 
