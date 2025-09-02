@@ -23,7 +23,7 @@ We have built this philosophy to focus on these 4 pillars in line with our value
 
 ## Team Member Relations Function
 
-[Team Member Relations](/handbook/people-group/#team-member-relations-specialist) assists team members and their leaders with resolving work related issues. The Team Member Relations team (TMR) respects the privacy of all team members and treats discussions with the fullest degree of confidentiality possible. We have incorporated our [Values](/handbook/people-group/#team-member-relations-specialist) and the [Code of Business Conduct and Ethics](/handbook/legal/gitlab-code-of-business-conduct-and-ethics/) into our team member relations practices and philosophy. We believe that by communicating with each other directly and transparently, we can continue to resolve any difficulties that may arise and continue to make GitLab a great place to work.
+Team Member Relations assists team members and their leaders with resolving work related issues. The Team Member Relations team (TMR) respects the privacy of all team members and treats discussions with the fullest degree of confidentiality possible. We have incorporated our [Values](/handbook/values/) and the [Code of Business Conduct and Ethics](/handbook/legal/gitlab-code-of-business-conduct-and-ethics/) into our team member relations practices and philosophy. We believe that by communicating with each other directly and transparently, we can continue to resolve any difficulties that may arise and continue to make GitLab a great place to work.
 
 **For Team Members**
 
