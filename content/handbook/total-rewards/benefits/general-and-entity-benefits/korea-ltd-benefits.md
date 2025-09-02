@@ -163,6 +163,16 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 
 </details>
 
+## Time Off Policies
+
+### Statutory Vacation
+
+- Team members with 0-1 year of service are entitled to 1 day/month or 12 days/year.
+- Team members with 1-3 years of service are entitled to 1.25 days/month or 15 days/year.
+- Team members with 3+ years of service are entitled to one additional day for every two years continuously worked up to 25 days/year.
+- Accrual balances reset January 1st of every year.
+
+
 ## Questions?
 
 For any questions, reach out to our support teams:
