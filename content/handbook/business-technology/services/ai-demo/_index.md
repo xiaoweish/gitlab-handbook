@@ -23,12 +23,12 @@ Try asking a question below:
       return;
     }
     
-    // Use simple placeholder that CI/CD will replace
+    // This placeholder MUST match what's in your CI/CD
     const API_KEY = "ANTHROPIC_API_KEY_PLACEHOLDER";
     
-    // Check if replacement happened - Fixed the length check!
+    // Check if replacement happened
     if (API_KEY === "ANTHROPIC_API_KEY_PLACEHOLDER" || !API_KEY) {
-      answerDiv.innerHTML = `API key not configured properly`;
+      answerDiv.innerHTML = "API key not configured properly";
       return;
     }
     
@@ -51,15 +51,8 @@ Try asking a question below:
 
       if (!response.ok) {
         const errorText = await response.text();
-        console.error("API Error:", errorText);
-        
-        if (response.status === 401) {
-          answerDiv.innerHTML = "Invalid API key";
-        } else if (response.status === 429) {
-          answerDiv.innerHTML = "Rate limit exceeded. Please try again later.";
-        } else {
-          answerDiv.innerHTML = `API Error: ${response.status}`;
-        }
+        console.error("API Error:", response.status, errorText);
+        answerDiv.innerHTML = `API Error: ${response.status}`;
         return;
       }
 
@@ -71,23 +64,24 @@ Try asking a question below:
           ${data.content[0].text.replace(/\n/g, '<br>')}
         </div>`;
       } else {
-        answerDiv.innerHTML = "Unexpected response format from API";
-        console.error("Unexpected response:", data);
+        answerDiv.innerHTML = "Unexpected response format";
       }
 
     } catch (error) {
-      console.error("Network Error:", error);
-      answerDiv.innerHTML = `Network Error: ${error.message}<br>
-        <small>Check your internet connection and try again</small>`;
+      console.error("Error:", error);
+      answerDiv.innerHTML = "Error: " + error.message;
     }
   }
 
   // Allow Enter key to submit
   document.addEventListener('DOMContentLoaded', function() {
-    document.getElementById('query').addEventListener('keypress', function(e) {
-      if (e.key === 'Enter') {
-        askClaude();
-      }
-    });
+    const queryInput = document.getElementById('query');
+    if (queryInput) {
+      queryInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+          askClaude();
+        }
+      });
+    }
   });
 </script>
