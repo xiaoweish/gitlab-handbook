@@ -65,8 +65,8 @@ stateDiagram-v2
     Scheduling: scheduling
     Refinement: refinement
     ReadyForDev: ready for development
-    InDev: in dev
-    InReview: in review
+    Development: development
+    Review: review
     Verification: verification
     Complete: complete
     Blocked: blocked
@@ -78,15 +78,15 @@ stateDiagram-v2
     PlanningBreakdown --> ReadyForDev: Has type label & weight. Prioritization requires milestone, and Deliverable label.
     Scheduling --> ReadyForDev: Milestone assigned
     Refinement --> ReadyForDev
-    ReadyForDev --> InDev
-    InDev --> InReview: MRs ready for review
-    InReview --> Verification: MRs merged
+    ReadyForDev --> Development
+    Development --> Review: MRs ready for review
+    Review --> Verification: MRs merged
     Verification --> Complete: Verified in staging/prod
 
-    InDev --> Blocked: Blocked by dependency/question
-    Blocked --> InDev: Block resolved
+    Development --> Blocked: Blocked by dependency/question
+    Blocked --> Development: Block resolved
 
-    InReview --> Security: Waiting for monthly security release
+    Review --> Security: Waiting for monthly security release
     Security --> Verification: MRs merged and released in security update
 
     Complete --> [*]
@@ -277,8 +277,8 @@ During this phase, it's important to keep Application Security Engineers informe
 
 | Labels | Usage |
 |--------|-------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::in dev` | Applied after work (including documentation) has begun on the issue. An MR is typically linked to the issue at this point. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::in review` | Applied to indicate that all MRs required to close an issue are in review. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::development` | Applied after work (including documentation) has begun on the issue. An MR is typically linked to the issue at this point. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::review` | Applied to indicate that all MRs required to close an issue are in review. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::blocked` | Applied if at any time during development the issue is blocked. For example: technical issue, open question to PM or PD, cross-group dependency. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::verification` | After the MRs in the issue have been merged, this label is applied signaling the issue needs to be verified in staging or production. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::awaiting security release` | Applied after the security issue has passed verification, this label signals that it is ready but awaiting the next [monthly security release](https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/security-releases-development).|
@@ -289,7 +289,7 @@ The develop and test phase is where we build the features, address bugs or techn
 
 This phase begins after work has been broken down, and [prioritized](/handbook/product/product-processes/) in Phase 1. Work is completed in priority order as set at the beginning of the milestone. The DRI will assign an issue to an engineer who is responsible for building the feature or addressing a bug or maintenance issue. An engineer can also self-serve and pick up the next priority order issue from the `workflow::ready for development` queue on their team's board. That engineer will update its `workflow::` label to indicate where it's position in the [development process](/handbook/engineering/workflow/#basics).
 
-When an issue is in `workflow::in review`, the Application Security Engineer would help validate the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
+When an issue is in `workflow::review`, the Application Security Engineer would help validate the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
 
 Documentation for the work will be developed by the engineer and the Technical Writer (see [Documentation with code as a workflow](https://docs.gitlab.com/development/documentation/workflow/#documentation-with-code-as-a-workflow)). The Technical Writer should review the documentation as part of the development process. Items discovered during a documentation review should not block issues moving into the next phase. This may drive the creation of follow-on improvement MRs for the documentation, after release.
 

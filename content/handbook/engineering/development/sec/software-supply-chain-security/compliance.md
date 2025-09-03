@@ -148,7 +148,7 @@ We plan in monthly cycles in accordance with our [Product Development Timeline](
 - With a list now determined, Milestones and label `workflow::ready for development` can be added to this work, ready for the Milestone to start.
 - Engineering Manager will comment and add label to the assigned issues with clear expectations for the Milestone using one of four scoped label types:
   - `goal::planning` - full implementation plan created and if needed reviewed and approved
-  - `goal::development` - development has begun and either has in dev or in review workflow
+  - `goal::development` - development has begun and either has development or review workflow
   - `goal::complete` - development complete and issue verified
   - `goal::stretch` - added as a stretch goal, no expectation to start
 - We try to plan 1-2 Milestones ahead, we include a max of 2 planning issues (`workflow::planning breakdown` and `workflow::solution validation`) per person at the start of a Milestone, this is a rule of thumb.

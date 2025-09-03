@@ -82,8 +82,8 @@ An issue is ready to be taken by an assignee when it has all of the following:
 2. **workflow::design** ✏️: During this phase, issues undergo design refinement. After design considerations are integrated, the "ready for development" label is applied.
 3. **workflow::refinement** 🧪: Issues in this stage are undergoing engineering refinement to ensure the proposed solution meets all requirements. Once refined, the "ready for development" label is applied.
 4. **workflow::ready for development** 🎯: Issues that are prioritized and assigned to a specific milestone are moved to this list, and the "ready for development" label is applied.
-5. **workflow::in dev** 👩‍💻: When a developer begins work on an issue, they should move it to this list and apply the "in dev" label.
-6. **workflow::in review** 👀: After development is complete, the issue moves to this list, and the "in review" label is applied.
+5. **workflow::development** 👩‍💻: When a developer begins work on an issue, they should move it to this list and apply the "in dev" label.
+6. **workflow::review** 👀: After development is complete, the issue moves to this list, and the "review" label is applied.
 7. **workflow::verification** ✅: Following a successful code and UX review, the issue should be moved to this list and the "verification" label should be applied.
 8. **workflow::complete** 🎉: Once the issue is verified and confirmed to be working properly, it should be moved to this list, the "complete" label should be applied, and the issue should be closed.
 
@@ -95,8 +95,8 @@ An issue is ready to be taken by an assignee when it has all of the following:
 2. **Workflow Design ✍️**: (DRI: Designer) Move issues into this lane for **design refinement**, focusing on user experience and interface design.
 3. **Workflow Refinement 🔧**: (DRI: Engineering Lead) Conduct **technical refinement** to ensure feasibility and adherence to standards.
 4. **Workflow Ready for Development 🎯**: (DRI: PM/EM) Transition fully refined and specced issues here, ready for developers to start coding.
-5. **Workflow in Development 💻**: (DRI: Assigned Developer) Implement and build the specified features and functionalities.
-6. **Workflow in Review 🔍**: (DRI: QA/Reviewer) Perform thorough reviews and testing, including code reviews and usability testing.
+5. **Workflow Development 💻**: (DRI: Assigned Developer) Implement and build the specified features and functionalities.
+6. **Workflow Review 🔍**: (DRI: QA/Reviewer) Perform thorough reviews and testing, including code reviews and usability testing.
 
 ### 📝 Issue Guidelines
 
