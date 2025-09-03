@@ -19,19 +19,19 @@ Try asking a question below:
     const answerDiv = document.getElementById("answer");
     answerDiv.innerHTML = "⏳ Thinking...";
 
+    const apiKey = process.env.ANTHROPIC_API_KEY;
+    if (!apiKey) {
+      throw new Error("ANTHROPIC_API_KEY environment variable is not set");
+    }
+
     try {
       const res = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "x-api-key": "sk-ant-REPLACE_WITH_YOUR_KEY"
+          "x-api-key": apiKey
         },
-        body: JSON.stringify({
-          model: "claude-3-5-sonnet-20240620",
-          max_tokens: 300,
-          messages: [{ role: "user", content: query }]
-        })
-      });
+        // ... rest of your code
 
       const data = await res.json();
       answerDiv.innerHTML = "<b>💡 Answer:</b><br>" + data.content[0].text;
