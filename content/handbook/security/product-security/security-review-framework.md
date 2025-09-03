@@ -129,7 +129,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 | Architecture Impact | Degree of changes to the system architecture | 1-4 |
 | Implementation Complexity | Technical complexity of the implementation | 2-3 |
 | Launch Tier Impact | [Launch tier](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) indicates what kind of announcements will be accompanied with the feature launch | 0-3 |
-| Past Security Issues | Whether this feature was involved in past security issues | 0-5 |
+| Past Security Issues | Whether this feature was involved in past security issues | 2-3 |
 
 ### Infrastructure Security Risk Dimensions
 
@@ -184,7 +184,12 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 with the feature launch. Definitions can be found in 
 [this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).
 
-**Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2/3"` and `~"bug::vulnerability"` labels can be used to search in 
+#### Past Security Issues (2-3)
+
+* 3: Atleast 1 Critical severity issue was reported in the history of the feature
+* 2: Atleast 1 High severity issue was reported in the history of the feature
+
+**Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2"` and `~"bug::vulnerability"` labels can be used to search in 
 project's issue tracker to identify this.
 
 #### Infrastructure Security Risk Dimensions
