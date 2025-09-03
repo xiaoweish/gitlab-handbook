@@ -124,7 +124,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 
 | Dimension | Description | Score Range |
 | ----- | ----- | ----- |
-| Data Processing Impact | Level of sensitive data access or processing | 1-4 |
+| Data Processing Impact | Level of sensitive data access or processing | 1-5 |
 | Feature Exposure | How widely accessible the feature is | 1-5 |
 | Architecture Impact | Degree of changes to the system architecture | 1-4 |
 | Implementation Complexity | Technical complexity of the implementation | 2-3 |
