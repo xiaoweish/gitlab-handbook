@@ -4,10 +4,10 @@ description: "GitLab Security Review Framework helps to prioritize features for 
 security review along with the type of review that needs to be conducted."
 ---
 
-## Security Review Framework
-
 > [!WARNING]
 > This process is currently being tested by the AppSec team and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
+
+## Security Review Framework
 
 This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with 
 the right security partners based on your feature's needs, risk profile, and 
@@ -269,7 +269,7 @@ Priority of a Security review is determined by taking into account [roadmap prio
 | ------ | ------ | ------ |--|--|
 | (Roadmap priority) <br> P1     |  Review-Priority:1      |    Review-Priority:2    |Review-Priority:3 | Self-Service|
 |    P2   |  Review-Priority:2      |   Review-Priority:3     |Review-Priority:4 | Self-Service|
-|     P3   |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
+|    P3 (Default)  |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
 
 ### SPA and Data Security team engagement criteria
 
@@ -319,7 +319,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
   * **DRI:** [SPA](/handbook/security/product-security/security-platforms-architecture/)
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
-* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
+* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
   * **DRI:** [Data Security](/handbook/security/product-security/data-security/)
   * **Deliverable:** Data access controls, data infrastructure, data lifecycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
 
@@ -360,7 +360,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
   * **DRI:** SPA
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
-* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
+* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
   * **DRI:** Data Security
   * **Deliverable:** Data access controls, data infrastructure, data life cycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
 
