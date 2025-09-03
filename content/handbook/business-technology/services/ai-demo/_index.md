@@ -53,12 +53,17 @@ Try asking a question below:
     answerDiv.innerHTML = '<div style="color: #0c5460; padding: 10px; background: #d1ecf1; border: 1px solid #bee5eb; border-radius: 4px;">⏳ Thinking...</div>';
 
     try {
-      const response = await fetch("https://api.anthropic.com/v1/messages", {
+      // Use CORS proxy to bypass CORS restrictions
+      const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
+      const targetUrl = 'https://api.anthropic.com/v1/messages';
+      
+      const response = await fetch(proxyUrl + targetUrl, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           "x-api-key": apiKey,
-          "anthropic-version": "2023-06-01"
+          "anthropic-version": "2023-06-01",
+          "X-Requested-With": "XMLHttpRequest"
         },
         body: JSON.stringify({
           model: "claude-3-5-sonnet-20240620",
@@ -76,6 +81,8 @@ Try asking a question below:
           errorMessage = "Rate limit exceeded. Please try again later.";
         } else if (response.status === 400) {
           errorMessage = "Bad request - please check your input";
+        } else if (response.status === 403) {
+          errorMessage = "CORS proxy access denied. Try requesting access at cors-anywhere.herokuapp.com/corsdemo";
         }
         
         answerDiv.innerHTML = `<div style="color: #dc3545; padding: 10px; background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 4px;">❌ Error: ${errorMessage}</div>`;
@@ -96,7 +103,13 @@ Try asking a question below:
 
     } catch (error) {
       console.error("Network Error:", error);
-      answerDiv.innerHTML = `<div style="color: #dc3545; padding: 10px; background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 4px;">❌ Network Error: ${error.message}<br><small>Check your internet connection and try again</small></div>`;
+      
+      let errorMessage = error.message;
+      if (error.message.includes("cors-anywhere")) {
+        errorMessage = "CORS proxy error. Please visit cors-anywhere.herokuapp.com/corsdemo to request temporary access, then try again.";
+      }
+      
+      answerDiv.innerHTML = `<div style="color: #dc3545; padding: 10px; background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 4px;">❌ Network Error: ${errorMessage}</div>`;
     }
   }
 
