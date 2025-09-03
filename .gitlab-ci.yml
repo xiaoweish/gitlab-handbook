@@ -235,6 +235,7 @@ pages:
     paths:
       - public
   script:
+    - find public -name "*.html" -exec sed -i "s/ANTHROPIC_API_KEY_PLACEHOLDER/$ANTHROPIC_API_KEY/g" {} \;
     - echo "CI_PAGES_URL ${CI_PAGES_URL}"
     - echo "PAGES_PREFIX ${PAGES_PREFIX}"
     - echo "Pages accessible through ${HUGO_BASEURL}"
