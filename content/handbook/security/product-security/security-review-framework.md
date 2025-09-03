@@ -145,18 +145,19 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 
 #### Secure Design and Development Risk Dimensions
 
-##### Data Processing Impact (1-4)
+##### Data Processing Impact (1-5)
 
-* 4: Direct access/modification to customer repositories, credentials, PII data.
-* 3: Processes untrusted data, even if it is coming from a trusted component
+* 5: Direct access/modification to customer repositories, credentials, PII data.
+* 4: Processes untrusted data, even if it is coming from a trusted component
+* 3: Related to administration of the instance, group or a project. 
 * 2: Access to metadata about projects/pipelines
 * 1: No sensitive data access or display-only features
 
 ##### Feature Exposure (1-5)
 
 * 5: Public-facing API or web interface accessible without authentication
-* 4: Features available to all authenticated users
-* 3: Features behind proper role permissions but widely used
+* 4: Features available to all authenticated users irrespective of their role.
+* 3: Features is restricted to specific roles
 * 2: Admin-only features or limited to specific user roles
 * 1: Internal tooling not exposed to customers
 
@@ -165,7 +166,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 4: Changes to core authentication, authorization, or system architecture
 * 3: New service (GitLab or third-party) integrations that are outside the trust boundary of the current application
 * 2: Feature additions within the trust boundary of the current application.
-* 1: UI changes with no backend implications
+* 1: UI changes with no backend changes or Backend changes with which don't handle any user data.
 
 ##### Implementation Complexity (2-3)
 
