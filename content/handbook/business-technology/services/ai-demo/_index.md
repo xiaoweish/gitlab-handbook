@@ -14,29 +14,49 @@ Try asking a question below:
 </div>
 
 <script>
+  // This would be replaced during GitLab Pages build
+  const API_KEY = "${ANTHROPIC_API_KEY}";
+  
   async function askClaude() {
     const query = document.getElementById("query").value;
     const answerDiv = document.getElementById("answer");
-    answerDiv.innerHTML = "⏳ Thinking...";
-
-    const apiKey = process.env.ANTHROPIC_API_KEY;
-    if (!apiKey) {
-      throw new Error("ANTHROPIC_API_KEY environment variable is not set");
+    
+    if (!query.trim()) {
+      answerDiv.innerHTML = "❌ Please enter a question";
+      return;
     }
+    
+    if (!API_KEY || API_KEY === "${ANTHROPIC_API_KEY}") {
+      answerDiv.innerHTML = "❌ API key not configured";
+      return;
+    }
+    
+    answerDiv.innerHTML = "⏳ Thinking...";
 
     try {
       const res = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "x-api-key": apiKey
+          "x-api-key": API_KEY,
+          "anthropic-version": "2023-06-01"
         },
-        // ... rest of your code
+        body: JSON.stringify({
+          model: "claude-3-5-sonnet-20240620",
+          max_tokens: 300,
+          messages: [{ role: "user", content: query }]
+        })
+      });
+
+      if (!res.ok) {
+        throw new Error(`API request failed: ${res.status}`);
+      }
 
       const data = await res.json();
       answerDiv.innerHTML = "<b>💡 Answer:</b><br>" + data.content[0].text;
     } catch (err) {
-      answerDiv.innerHTML = "❌ Error: " + err;
+      console.error("Error:", err);
+      answerDiv.innerHTML = "❌ Error: " + err.message;
     }
   }
 </script>
