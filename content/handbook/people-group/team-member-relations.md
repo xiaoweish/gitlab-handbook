@@ -1,6 +1,7 @@
 ---
 title: "Team Member Relations at GitLab"
 description: "The Team Member Relations team at GitLab ensures that team members feel safe and have a point of contact for all confidential discussions."
+date: 2025-09-03
 ---
 
 ## Team Member Relations
