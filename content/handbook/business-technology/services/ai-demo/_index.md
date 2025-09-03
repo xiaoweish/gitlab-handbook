@@ -14,24 +14,32 @@ Try asking a question below:
 </div>
 
 <script>
-  // This would be replaced during GitLab Pages build
-  const API_KEY = "${ANTHROPIC_API_KEY}";
-  
   async function askClaude() {
     const query = document.getElementById("query").value;
     const answerDiv = document.getElementById("answer");
     
     if (!query.trim()) {
-      answerDiv.innerHTML = "❌ Please enter a question";
+      answerDiv.innerHTML = "Please enter a question";
       return;
     }
     
-    if (!API_KEY || API_KEY === "${ANTHROPIC_API_KEY}") {
-      answerDiv.innerHTML = "❌ API key not configured";
+    // Try multiple possible values the environment variable might have
+    let API_KEY = "${ANTHROPIC_API_KEY}";
+    
+    // Debug: Show what we got
+    console.log("Raw API_KEY:", API_KEY);
+    console.log("API_KEY length:", API_KEY.length);
+    
+    // Check if replacement happened
+    if (API_KEY === "${ANTHROPIC_API_KEY}" || !API_KEY || API_KEY.length < 10) {
+      answerDiv.innerHTML = `API key not configured properly<br>
+        Current value: "${API_KEY}"<br>
+        Length: ${API_KEY.length}<br>
+        <small>Check GitLab CI/CD logs and environment variables</small>`;
       return;
     }
     
-    answerDiv.innerHTML = "⏳ Thinking...";
+    answerDiv.innerHTML = "Thinking...";
 
     try {
       const res = await fetch("https://api.anthropic.com/v1/messages", {
@@ -48,15 +56,18 @@ Try asking a question below:
         })
       });
 
+      console.log("Response status:", res.status);
+
       if (!res.ok) {
-        throw new Error(`API request failed: ${res.status}`);
+        const errorText = await res.text();
+        throw new Error(`API request failed: ${res.status} - ${errorText}`);
       }
 
       const data = await res.json();
       answerDiv.innerHTML = "<b>💡 Answer:</b><br>" + data.content[0].text;
     } catch (err) {
       console.error("Error:", err);
-      answerDiv.innerHTML = "❌ Error: " + err.message;
+      answerDiv.innerHTML = "Error: " + err.message;
     }
   }
 </script>
