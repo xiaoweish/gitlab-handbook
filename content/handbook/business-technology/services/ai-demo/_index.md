@@ -26,11 +26,9 @@ Try asking a question below:
     // Use simple placeholder that CI/CD will replace
     const API_KEY = "ANTHROPIC_API_KEY_PLACEHOLDER";
     
-    // Check if replacement happened
-    if (API_KEY === "ANTHROPIC_API_KEY_PLACEHOLDER" || !API_KEY || API_KEY.length < 20) {
-      answerDiv.innerHTML = `API key not configured properly<br>
-        <small>Current value: "${API_KEY}"</small><br>
-        <small>Please check GitLab CI/CD environment variables</small>`;
+    // Check if replacement happened - Fixed the length check!
+    if (API_KEY === "ANTHROPIC_API_KEY_PLACEHOLDER" || !API_KEY) {
+      answerDiv.innerHTML = `API key not configured properly`;
       return;
     }
     
