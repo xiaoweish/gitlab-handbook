@@ -166,7 +166,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 4: Changes to core authentication, authorization, or system architecture
 * 3: New service (GitLab or third-party) integrations that are outside the trust boundary of the current application
 * 2: Feature additions within the trust boundary of the current application.
-* 1: UI changes with no backend implications or Backend changes with with no user implications.
+* 1: UI changes with no backend implications or Backend changes with no user implications.
 
 ##### Implementation Complexity (2-3)
 
