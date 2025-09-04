@@ -1,7 +1,7 @@
 
 ---
 title: "Duo Automated Milestone Retrospective"
-description: "Process for transforming generic GitLab follow-up issues into well-structured, actionable work items using Duo Agent."
+description: "Process for generating structured, concise milestone retrospectives directly from planning issues using Duo Agent."
 ---
 
 # Automated Milestone Retrospective

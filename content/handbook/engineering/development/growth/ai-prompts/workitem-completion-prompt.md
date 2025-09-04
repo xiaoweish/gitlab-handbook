@@ -1,6 +1,6 @@
 ---
-title: "Duo Automated Workitem Completion Tracker"
-description: "Process for transforming generic GitLab follow-up issues into well-structured, actionable work items using Duo Agent."
+title: "Duo Automated Issue Completion Tracker"
+description: "Process for using Duo Agent to track progress of issues and epics by analyzing linked merge requests, highlighting completed criteria, in-progress items, and current blockers."
 ---
 
 # Issue / Epic Completion Tracker
