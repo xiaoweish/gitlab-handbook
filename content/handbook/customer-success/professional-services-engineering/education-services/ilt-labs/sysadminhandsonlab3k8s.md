@@ -112,7 +112,7 @@ At this point, the backup is now stored in your object storage. Take note of the
 1. To start the restore process, locate the name of your `toolbox` pod.
 
     ```bash
-    kubectl get pods lapp=toolbox
+    kubectl get pods -lapp=toolbox
     ```
 
 1. Scale your Kubernetes pod replicas down to 0
