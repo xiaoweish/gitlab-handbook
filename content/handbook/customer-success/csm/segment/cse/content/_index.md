@@ -1,5 +1,5 @@
 ---
-title: "CSE Content"
+title: "CSE Content (Deprecated as of 13 August 2025)"
 description: "Learn about the Customer Success Engineering content team, catalog, creation and contribution workflows."
 ---
 
