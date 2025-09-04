@@ -3,11 +3,12 @@ title: "GitLab Follow-up Issue Enhancement with Duo Agent"
 description: "Process for transforming generic GitLab follow-up issues into well-structured, actionable work items using Duo Agent."
 ---
 
-## Overview
 
-This document outlines our process for improving GitLab follow-up issues using Duo Agent to transform generic, context-poor issues into well-structured, actionable work items.
+## GitLab Follow-up Issue Enhancement with Duo Agent
 
-## The Problem
+Process for improving GitLab follow-up issues using Duo Agent to transform generic, context-poor issues into well-structured, actionable work items.
+
+### The Problem
 
 When creating follow-up issues from merge request discussions, GitLab generates issues with:
 
@@ -18,7 +19,7 @@ When creating follow-up issues from merge request discussions, GitLab generates 
 
 This may lead to technical debt accumulation through unaddressed, poorly-defined issues. Additionally, it makes it very difficult for engineers other than the original author to pick up these issues due to the lack of context.
 
-## The Solution
+### The Solution
 
 We use Duo Agent with a standardized prompt to enhance these issues by:
 
@@ -28,13 +29,13 @@ We use Duo Agent with a standardized prompt to enhance these issues by:
 - Defining clear acceptance criteria
 - Linking related dependencies and files
 
-## Process
+### Process
 
-### Step 1: Identify Follow-up Issues
+#### Step 1: Identify Follow-up Issues
 
 Look for issues with titles starting with "Follow-up from" or containing only brief comments from MR discussions.
 
-### Step 2: Apply the Enhancement Prompt
+#### Step 2: Apply the Enhancement Prompt
 
 Use the Duo Agent prompt below to analyze and enhance the issue:
 
@@ -163,7 +164,7 @@ Present your enhanced issue in standard GitLab markdown format with:
 Now, please analyze the provided follow-up issue and update the issue description with enhanced version based on these guidelines.
 ````
 
-### Step 3: Review and Refine
+#### Step 3: Review and Refine
 
 Review the enhanced issue for:
 
@@ -172,9 +173,9 @@ Review the enhanced issue for:
 - Appropriate priority and labels
 - Clear implementation path
 
-## Before and After Examples
+### Before and After Examples
 
-### Before Enhancement
+#### Before Enhancement
 
 _[Screenshot placeholder - Original follow-up issue]_
 
@@ -186,7 +187,7 @@ _[Screenshot placeholder - Original follow-up issue]_
 - No implementation guidance
 - No acceptance criteria
 
-### After Enhancement
+#### After Enhancement
 
 _[Screenshot placeholder - Enhanced follow-up issue]_
 
@@ -198,7 +199,7 @@ _[Screenshot placeholder - Enhanced follow-up issue]_
 - Implementation suggestions based on code analysis
 - Linked dependencies and affected files
 
-## Team Benefits
+### Team Benefits
 
 Enhanced follow-up issues provide significant improvements for the entire team:
 
@@ -208,22 +209,22 @@ Enhanced follow-up issues provide significant improvements for the entire team:
 - **Knowledge Preservation**: Context and implementation guidance prevent information loss over time
 - **Time Savings**: Less back-and-forth discussion needed during implementation
 
-## Usage Guidelines
+### Usage Guidelines
 
-### When to Use
+#### When to Use
 
 - All follow-up issues created from MR discussions
 - Existing vague issues that need clarification
 - Issues marked as "needs more information"
 - Technical debt items requiring better definition
 
-### When Not to Use
+#### When Not to Use
 
 - Issues that are already well-defined
 - Simple bug reports with clear reproduction steps
 - Issues with comprehensive requirements already provided
 
-### Guidelines
+#### Guidelines
 
 - Focus on actionability over documentation when enhancing issues
 - Include code snippets only when they add clarity
@@ -231,11 +232,11 @@ Enhanced follow-up issues provide significant improvements for the entire team:
 - Review enhanced issues for technical accuracy and testable acceptance criteria
 - Add appropriate labels and assignees after enhancement
 
-## Success Criteria
+### Success Criteria
 
 We measure success through improved issue resolution times, higher completion rates for follow-up issues, and reduced need for clarification during implementation. Enhanced issues should be clear enough for any team member to pick up and complete efficiently.
 
-## Feedback and Iteration
+### Feedback and Iteration
 
 This process should evolve based on team feedback and results. Regular review sessions should address:
 
@@ -244,7 +245,102 @@ This process should evolve based on team feedback and results. Regular review se
 - Quality improvements and suggestions
 - Tool limitations and workarounds
 
----
+# Automated Milestone Retrospective
 
-**Last Updated**: [28/08/2025]
-**Process Owner**: [Kamil Niechajewicz]
+Manual retrospectives take 2-3 hours per milestone. Need to read through planning issues, comments, identify blockers, and synthesize insights.
+
+## The Prompt
+
+```
+Scan the milestone planning issue and generate a short retrospective in 3 sections:
+
+1. ✅ What Went Well
+- List 3-4 positive highlights (e.g., shipped items, experiments completed, smooth collaboration)
+
+2. ⚠️ What Slowed Us Down
+- List 3-4 concrete frictions (e.g., cross-team dependencies, delayed reviews, rebase churn)
+
+3. 🎯 Next Time
+- Suggest 2-3 specific improvements tied to the frictions above. Avoid generic advice.
+
+Keep it concise, milestone-specific, and ready to inject as a comment.
+```
+
+## How to Use
+
+1. Open milestone planning issue
+2. Paste prompt into GitLab Duo chat
+3. Review generated retrospective
+4. Post to issue or meeting notes
+
+## Impact
+
+Improves future planning by identifying specific blockers like resource shifts and cross-team dependencies with concrete solutions. Ensures consistent team learning with standardized retrospectives that teams actually complete regularly.
+
+
+# Issue / Epic Completion Tracker
+
+For bigger issues where multiple MRs are needed to implement the scope it might sometimes be hard to
+- Track the progress across MRs against the acceptance criteria of the issue
+- Get a quick status overview without manually checking each MR
+- Identify current blockers across MRs
+
+## Solution
+Duo could be could identify which acceptance criteria of an issue are currently fulfilled, based on the linked MRs. It could also give info about current blockers of the linked ongoing MRs.
+A similar prompt could also be used on epics to get a snapshot of how far all issues in the epic are and whether there are blockers.
+
+## Prompt
+Analyze this issue and its linked MRs to provide a completion status report.
+Output format:
+```
+## Completion Status
+✅ [Completed acceptance criteria]
+🚧 [In progress acceptance criteria with MR links]
+❌ [Not started acceptance criteria]
+
+## Current Blockers
+[Blockers from linked MRs that need attention]
+
+## Next Steps
+[What needs to happen to move forward]
+```
+
+# Edge Case discovery
+
+Sometimes we discover implementation questions and edge cases only during development, causing:
+
+- Mid-development blockers requiring PM/designer input
+- Development delays while waiting for clarification
+- Potential rework when requirements change after implementation begins
+
+## Potential solution
+Even though that can probably not be prevented completely, Duo could probably help by analyzing the issue description in the epic context to proactively identify:
+- Edge cases not covered in requirements
+- Implementation questions to ask PM/design before coding
+- Cross-feature dependencies that might be affected
+- Missing acceptance criteria
+
+## Prompt
+```
+Analyze this issue in the context of its epic and identify
+- Implementation questions to ask PM/design before coding
+- Edge cases not covered in requirements
+- Cross-feature dependencies that might be affected
+- Missing acceptance criteria
+
+Output format:
+## Critical Questions for PM/Design
+[Questions that could block implementation]
+
+## Edge Cases to Consider
+[Scenarios not covered in requirements]
+
+## Cross-Feature Dependencies
+[Other features that might be affected]
+
+## Missing acceptance criteria
+[Technical questions about approach or constraints]
+
+Focus on questions that would typically only surface during coding. Be concise and actionable.
+```
+
