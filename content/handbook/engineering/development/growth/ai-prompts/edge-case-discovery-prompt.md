@@ -3,17 +3,13 @@ title: "Duo Automated Edge Case Discovery"
 description: "Process for using Duo Agent to analyze issues and surface hidden edge cases, outliers, and bottlenecks for faster resolution."
 ---
 
-Edge Case discovery
-===================
-
 Sometimes we discover implementation questions and edge cases only during development, causing:
 
 - Mid-development blockers requiring PM/designer input
 - Development delays while waiting for clarification
 - Potential rework when requirements change after implementation begins
 
-Potential solution
-------------------
+## Potential solution
 
 Even though that can probably not be prevented completely, Duo could probably help by analyzing the issue description in the epic context to proactively identify:
 
@@ -22,8 +18,7 @@ Even though that can probably not be prevented completely, Duo could probably he
 - Cross-feature dependencies that might be affected
 - Missing acceptance criteria
 
-Prompt
-------
+## Prompt
 
 ```text
 Analyze this issue in the context of its epic and identify
