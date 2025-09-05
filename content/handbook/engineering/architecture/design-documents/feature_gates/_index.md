@@ -164,32 +164,25 @@ graph TB
 
 ### Core Components
 
-The Feature Gates system consists of:
+#### Control Platform
 
-- **Centralized Control Platform**
-  - Single source of truth for all feature states.
-  - Independent service outside the Rails monolith.
-  - Manages rollout strategies and access controls.
+The control platform is a separate service that lives outside the Rails monolith. It manages all feature configurations and rollout strategies in one place. We need this separation so the feature gates system stays up even when GitLab goes down.
 
-- **Multi-Platform SDKs**
-  - Support for Ruby, Go, Python, JavaScript, and Rust.
-  - Local evaluation for performance.
-  - Built-in resilience with caching and fallbacks
+#### SDKs
 
-- **Hierarchical Access Control**
-  - Instance → Organization → Group → Project → User
-  - Role-based permissions.
-  - Platform-specific controls (SaaS, Dedicated, Self-managed).
+SDKs run inside our applications to check if features are enabled or disabled. We provide SDKs for Ruby, Go, Python, JavaScript, and Rust. The SDKs maintain a local cache and sync with the control platform in the background. If the control platform goes down, they keep working with their cached configuration.
 
-- **Automated Rollout Pipeline**
-  - Discovery → Experimental → Beta → General Availability.
-  - Progressive rollouts with automated health checks.
-  - Instant rollback capabilities.
+#### Access Control
 
-- **Integrated Observability**
-  - Real-time dashboards for feature health.
-  - Business metrics (adoption, engagement, conversion).
-  - Automated incident correlation.
+We use GitLab's existing hierarchy: Instance → Organization → Group → Project → User. When a feature is enabled at a higher level, it flows down to everything below it. This can be overridden at any level, so a feature enabled instance-wide could be disabled for specific projects that aren't ready yet.
+
+#### Rollout Pipeline
+
+Features progress through Discovery, Experimental, Beta, and General Availability stages. Each stage has specific rules about visibility and monitoring thresholds. We support percentage rollouts and user or group targeting. If problems are detected during rollout, the system automatically rolls back the feature.
+
+#### Observability
+
+The system tracks feature health, error rates, adoption rates, and user engagement through real-time dashboards. Everything integrates with our existing stack: Grafana for metrics, Kibana for logs, Incident.io for emergency controls. The system automatically correlates incidents with feature changes, so we can immediately spot and disable problematic features.
 
 ### Feature Gates vs. Feature Flags: Key Distinctions
 
@@ -569,8 +562,6 @@ We need to test these gate scenarios:
 
 ##### Proposed solution
 
-##### Proposed solution
-
 **Health and performance tracking:** We'd set up KPIs for each feature gate to track how features perform across different platforms and environments, not just backend services.
 
 **Monitoring integration:** Feature gates would integrate with our existing monitoring tools like Kibana, Grafana, and Sentry. Feature gate state would be included in events, logs, and alerts so we can see what was happening when problems occur.
@@ -687,7 +678,7 @@ Once approved and merged, the gate gets deleted from the system.
       1. **Incident Detection**: SRE/Infra/RM identifies gate-related issues
       2. **Immediate Response**: emergency rollback commands
       3. **Escalation**: Product Team notified for business impact assessment
-      4. **Resolution**: Coordinated fix with Feature Owner and Developer Tooling
+      4. **Resolution**: Coordinated fix with Feature Owner and Development Tooling
 
   - Compliance & Auditing
     - **Change Tracking**: All gate operations logged with user attribution
@@ -725,6 +716,7 @@ Once approved and merged, the gate gets deleted from the system.
 - Feature gates would use role-based permissions to control who can do what in which environments.
 
 - Example of roles and access level for environment:
+  
   | Role                    | Permissions                                                 |
   | ----------------------- | ----------------------------------------------------------- |
   | **Developer**           | Create and edit gates in *dev/staging*                      |
