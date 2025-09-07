@@ -594,23 +594,21 @@ Follow the steps below to process a Partner Sourced Deal Registration for an MSP
    - _inaccurate and/or incomplete_, return the registration to request more information from the partner. Select "Returned" in the `PM Approval Status` field, add your information request for the partner in the `PM Comments` field, then click the `Save` button to complete the return process.
     ![16-Returned_Reg](/images/sales/field-operations/channel-operations/16-Returned_Reg.png)
 1. Discuss the opportunity with the GitLab Sales Rep and ASM and decide to either approve or reject the registration.
-1. Click `Link/Create Opportunity`.
+1. Click `Linked Opportunity` field.
     ![14-Link_Create_Opp_Button](/images/sales/field-operations/channel-operations/14-Link_Create_Opp_Button.png)
-1. On the "Link/Create Opportunity" page, search for the opportunity in the provided list and/or perform a "Global Search."
-   - **If the opportunity already exists** and you plan to:
-     - _**Approve**_ the registration, click `Link & Make Primary` next to the opportunity name. You will then be brought back to the deal registration record.
-     - _**Reject**_ the registration, click `Link` next to the opportunity name. You will then be brought back to the deal registration record.
-   - **If there is no matching opportunity**, click `Create New`, then choose "Standard" as the Opportunity Record Type. Click "Save" on the opportunity and you will be brought back to the "Link/Create Opportunity" page. Click `Link & Make Primary` and you will be brought back to the deal registration record.
-
+1. On the `Linked Opportunity` field, search for the opportunity in the provided list.
+   - **If the opportunity already exists**, link it in the field.
+   - **If there is no matching opportunity**, click `New Opportunity`, then choose "Standard" as the Opportunity Record Type. Click "Save" on the opportunity and you will be brought back to the deal registration record.
     ![15-Link_Create_Opp_Screen](/images/sales/field-operations/channel-operations/15-Link_Create_Opp_Screen.png)
-1. Navigate to the Partner Manager Approvals section of the registration record. If you are going to:
+1. Navigate to the Ecosystem Sales Manager Approvals section of the registration record. If you are going to:
 
-   - _**Approve**_, select "Approved" in the `PM Approval Status` field, then click `Save` to complete your approval.
-   - _**Reject**_, select "Denied" in the `PM Approval Status` field, select a reason in the `PM Denial Reason` field, then click `Save` to complete your rejection.
+   - **Approve**, select "Approve" in the `DR Approval` section, then click `Next` to complete your approval.
+   - **Return**, select "Return" in the `DR Approval` section, then add comments to be sent the Partner, then click 'Next' to complete your approval.
+   - **Reject**, select "Deny" in the `DR Approval` section, write a reason in the `Reject / Denied Comments` field, then click `Next` to complete your rejection.
      ![17-Approve_Deny_Partner_Manager](/images/sales/field-operations/channel-operations/17-Approve_Deny_Partner_Manager.png)
 
-1. Change the `Account Name` field on the opportunity to the partner account. This should **not** be the MSP End User (i.e., customer) account.
-1. If you created a new opportunity during this process (see step 6 above), update `Opportunity Owner` on the opportunity to the Sales Rep who owns the MSP End User (i.e., customer) account using the `Change Opportunity Owner` button.
+1. If you created a new opportunity during this process (see step 6 above), update `GitLab Sales Rep` to the Sales Rep who owns the customer account in the `GitLab Sales Rep` field on the opportunity.
+
    ![19-Change_Opp_Owner_Button](/images/sales/field-operations/channel-operations/19-Change_Opp_Owner_Button.png)
 1. Connect the GitLab Sales Rep to the MSP Partner Rep so they can discuss and align on opportunity and quote details.
 1. Provide [Deal Desk MSP quoting](/handbook/sales/field-operations/sales-operations/deal-desk/#msp-quotes) and [Internal Partner Program discounting](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) links to the GitLab Sales Rep so they have the process details necessary to manage the opportunity and create a quote.
@@ -619,9 +617,9 @@ Follow the steps below to process a Partner Sourced Deal Registration for an MSP
 
 1. You will receive an approval request email when a registration has entered your queue for review and approval. Click the link in your email or [Deal Registration View](https://gitlab.my.salesforce.com/a9W?fcf=00B8X00000AmOeS) to open the registration record in SFDC.
 2. Confirm alignment with the Ecosystem Sales Manager and GitLab Sales Rep prior to providing final approval or rejection on the registration.
-3. Click `Approve/Deny/Return Registration`.
+3. Navigate to the `DR Approval` section at the top of the registration.
     ![18_1-Approve_Reject_Return_Button](/images/sales/field-operations/channel-operations/18_1-Approve_Reject_Return_Button.png)
-4. Select the Approve, Deny, or Return option. Add any message for the partner in the `Comments sent to Partner` field if applicable. Select `Save` to complete the process.
+4. Select the Approve, Deny, or Return option. Add any message for the partner in the `Comments` field if applicable. Select `Next` to complete the process.
     ![18_2-ASM_Approval](/images/sales/field-operations/channel-operations/18_2-ASM_Approval.png)
 
 _The deal registration form is not a quoting tool and will not have all the information needed to create a quote. The GitLab Sales Rep must connect with the partner to request any necessary information prior to creating a quote._
@@ -635,38 +633,36 @@ Follow the steps below to process a Partner Sourced Deal Registration for a Refe
 #### Ecosystem Sales Manager for first review and action
 
 1. Ecosystem Operations Team:
-
-   - has first action to review and update the registration when `DR-Status` = `Submitted`. **Important to note**, the registration is _not ready_ for Ecosystem Sales Manager review while in `DR-Status` = `Submitted`.
-   - will update `DR-Status` to `Pending Sales Review` once their work is complete and the registration is ready for Ecosystem Sales Manager review (refer to [How it Works](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-how-it-works) for details). `DR-Status` being updated to `Pending Sales Review` sends a notification to the Ecosystem Sales Manager to review and action the registration.
+   - has first action to review and update the registration when `Status` = `New`. **Important to note**, the registration is _not ready_ for Ecosystem Sales Manager review while in `Status` = `New`.
+   - will update `Status` to `Pending Approval` once their work is complete and the registration is ready for Ecosystem Sales Manager review (refer to [How it Works](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-how-it-works) for details). `DR-Status` being updated to `Pending Approval` sends a notification to the Ecosystem Sales Manager to review and action the registration.
 
 1. Click the link in either your email or [Deal Registration View](https://gitlab.my.salesforce.com/a9W?fcf=00B4M000004toX7) to open the registration record in Salesforce.
-1. Confirm the `Deal Registration Type` is "Referral" and that the partner provided sufficient detail to proceed with the registration. If registration details are:
+1. Confirm the `Type` is "Referral" and that the partner provided sufficient detail to proceed with the registration. If registration details are:
    - _accurate and complete_, proceed to the next step.
-   - _inaccurate and/or incomplete_, return the registration to request more information from the partner. Select "Returned" in the `PM Approval Status` field, add your information request for the partner in the `PM Comments` field, then click the `Save` button to complete the return process.
+   - _inaccurate and/or incomplete_, return the registration to request more information from the partner. Select "Returned" in the `Status` field, ~~add your information request for the partner in the `Return Comments` section, then click the `Next` button~~ to complete the return process.
     ![16-Returned_Reg](/images/sales/field-operations/channel-operations/16-Returned_Reg.png)
 1. Discuss the opportunity with the GitLab Sales Rep and ASM and decide to either approve or reject the registration.
-1. Click `Link/Create Opportunity`.
+1. Click `Linked Opportunity` field.
     ![14-Link_Create_Opp_Button](/images/sales/field-operations/channel-operations/14-Link_Create_Opp_Button.png)
-1. On the "Link/Create Opportunity" page, search for the opportunity in the provided list and/or perform a "Global Search."
-   - **If the opportunity already exists** and you plan to:
-     - _**Approve**_ the registration, click `Link & Make Primary` next to the opportunity name. You will then be brought back to the deal registration record.
-     - _**Reject**_ the registration, click `Link` next to the opportunity name. You will then be brought back to the deal registration record.
-   - **If there is no matching opportunity**, click `Create New`, then choose "Standard" as the Opportunity Record Type. Click "Save" on the opportunity and you will be brought back to the "Link/Create Opportunity" page. Click `Link & Make Primary` and you will be brought back to the deal registration record.
+1. On the `Linked Opportunity` field, search for the opportunity in the provided list.
+   - **If the opportunity already exists**, link it in the field.
+   - **If there is no matching opportunity**, click `New Opportunity`, then choose "Standard" as the Opportunity Record Type. Click "Save" on the opportunity and you will be brought back to the deal registration record.
     ![15-Link_Create_Opp_Screen](/images/sales/field-operations/channel-operations/15-Link_Create_Opp_Screen.png)
-1. Navigate to the Partner Manager Approvals section of the registration record. If you are going to:
-   - _**Approve**_, select "Approved" in the `PM Approval Status` field, then click `Save` to complete your approval.
-   - _**Reject**_, select "Denied" in the `PM Approval Status` field, select a reason in the `PM Denial Reason` field, then click `Save` to complete your rejection.
-    ![17-Approve_Deny_Partner_Manager](/images/sales/field-operations/channel-operations/17-Approve_Deny_Partner_Manager.png)
-1. If you created a new opportunity during this process (see step 6 above), update `Opportunity Owner` to the Sales Rep who owns the customer account using the `Change Opportunity Owner` button on the opportunity.
-    ![19-Change_Opp_Owner_Button](/images/sales/field-operations/channel-operations/19-Change_Opp_Owner_Button.png)
+1. Navigate to the Ecosystem Sales Manager Approvals section of the registration record. If you are going to:
+   - **Approve**, select "Approve" in the `DR Approval` section, then click `Next` to complete your approval.
+   - **Return**, select "Return" in the `DR Approval` section, then add comments to be sent the Partner, then click 'Next' to complete your approval.
+   - **Reject**, select "Deny" in the `DR Approval` section, write a reason in the `Reject / Denied Comments` field, then click `Next` to complete your rejection.
+     ![17-Approve_Deny_Partner_Manager](/images/sales/field-operations/channel-operations/17-Approve_Deny_Partner_Manager.png)
+1. If you created a new opportunity during this process (see step 6 above), update `GitLab Sales Rep` to the Sales Rep who owns the customer account in the `GitLab Sales Rep` field on the opportunity.
+   ![19-Change_Opp_Owner_Button](/images/sales/field-operations/channel-operations/19-Change_Opp_Owner_Button.png)
 
 #### Area Sales Manager (ASM) for final review and action (if approved by Ecosystem Sales Manager)
 
 1. You will receive an approval request email when a registration has entered your queue for review and approval. Click the link in your email or [Deal Registration View](https://gitlab.my.salesforce.com/a9W?fcf=00B8X00000AmOeS) to open the registration record in SFDC.
 2. Confirm alignment with the Ecosystem Sales Manager and GitLab Sales Rep prior to providing final approval or rejection on the registration.
-3. Click `Approve/Deny/Return Registration`.
+3. Navigate to the `DR Approval` section at the top of the registration.
     ![18_1-Approve_Reject_Return_Button](/images/sales/field-operations/channel-operations/18_1-Approve_Reject_Return_Button.png)
-4. Select the Approve, Deny, or Return option. Add any message for the partner in the `Comments sent to Partner` field if applicable. Select `Save` to complete the process.
+4. Select the Approve, Deny, or Return option. Add any message for the partner in the `Comments` field if applicable. Select `Next` to complete the process.
     ![18_2-ASM_Approval](/images/sales/field-operations/channel-operations/18_2-ASM_Approval.png)
 
 _The deal registration form is not a quoting tool and will not have all the information needed to create a quote. The GitLab Sales Rep must connect with the partner to request any necessary information prior to creating a quote._
@@ -681,13 +677,13 @@ Review the steps below to understand how a Service Attached Registration for an 
 
 #### Ecosystem Operations for First Review and Action
 
-Ecosystem Operations has first action to review and update the registration when `DR-Status` = `Submitted`:
+Ecosystem Operations has first action to review and update the registration when `Status` = `New`:
 
-1. Link the Customer account
+1. Link the Customer Account
 2. Link the associated software opportunity
 3. Verify that the linked opportunity has no _approved_ Service Attached Registration, as additional registrations will be denied
-4. Set `DR - Status` and `Service Attach Status` to `Pending`
-5. Add Registration Name (REGxxxxx) to `Service Attach Registration` on the liked opportunity
+4. Set `Status` to `Pending Approval`
+5. Add Registration Name to `Service Attach Registration` on the liked opportunity
 6. Add `Service Attach Partner` to the linked opportunity
 
 #### Partner Submits Executed Statement of Work
@@ -698,14 +694,14 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
 
 1. Ecosystem Operations reviews the partner SOW and moves the registration to one of the following statuses:
 
-    - **`Pending`**: Additional information or documentation is needed. Ecosystem Operations will leave the registration in `Pending` status and work with the partner to obtain required documentation.
-    - **`Pending Opportunity Closure`**: The partner's SOW (i) has been submitted and (ii) meets [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work), but the related software opportunity is not yet closed-won
-    - **`Approved`**: (i) The SOW has been submitted and approved, (ii) the opportunity has been closed-won, and (iii) all other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) have been met
+    - **`Pending Approval`**: Additional information or documentation is needed. Ecosystem Operations will leave the registration in `Pending Approval` status and work with the partner to obtain required documentation.
+    - **`Approved - Open`**: The partner's SOW (i) has been submitted and (ii) meets [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work), but the related software opportunity is not yet closed-won
+    - **`Approved - Closed-Won`**: (i) The SOW has been submitted and approved, (ii) the opportunity has been closed-won, and (iii) all other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) have been met
     - **`Accepted`**: Qualifies for PSP, but not for rebate. Paid service engagement with a SOW signed and submitted within 12 months of registration submission and closed-won Net ARR opportunity.
     - **`Unqualified`**: The registration and/or SOW do not qualify for Service Attached program as defined by the [GitLab Partner Program](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) 
-    - **`Closed`**: If the opportunity has moved to Closed-Lost or if the partner or ESM communicates the partner did not win the services business
+    - **`Approved - Closed Lost`**: If the opportunity has moved to Closed-Lost or if the partner or ESM communicates the partner did not win the services business
 
-2. Ecosystem Operations adds the `Service Attach Approval Date` when the registration is moved to `Approved`. `Service Reg Approval Date` will be set when both requirements below are fulfilled:
+2. Ecosystem Operations adds the `Service Attach Approval Date` when the registration is moved to any `Approved` status. `Service Reg Approval Date` will be set when both requirements below are fulfilled:
     - Receipt of valid executed SOW
     - Opportunity Closed Won status
     - All other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) are met
