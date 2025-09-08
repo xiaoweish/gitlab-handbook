@@ -451,18 +451,18 @@ The partner submits a Partner Sourced Deal Registration and the following occurs
 
 The Ecosystem Operations team reviews the registration after it is submitted by the partner (`Status` = "New"). If there is:
 
-- _an existing customer account in SFDC_, they will link the account and contact to the registration, assign the appropriate Ecosystem Sales Manager, then submit the registration for Ecosystem Sales Manager approval.
-- _no existing customer account in SFDC_, they will create the account, link the account and contact to the registration, then hold for SFDC to assign the account territory and owner in an overnight update. Ecosystem Operations will assign the appropriate Ecosystem Sales Manager to the registration after customer account assignments are completed by system, then submit the registration for Ecosystem Sales Manager approval.
+- _an existing customer account in SFDC_, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](url).
+- _no existing customer account in SFDC_, they will create the account, link the account and contact to the registration, then hold for SFDC to assign the account territory and owner in an overnight update. Once the sales team is assigned, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](url).
 
-The Ecosystem Sales Manager on the registration is automatically assigned as the `Account Owner` of the Partner Account in SFDC. Ecosystem Operations will reassign the registration to the correct Ecosystem Sales Manager as part of their review in cases where adjustment is required to align the appropriate Ecosystem Sales Manager based on customer account territory or ownership. The Ecosystem Operations team has a 2 hour SLA to action registrations within their working hours, Monday through Friday.
+ The Ecosystem Operations team has a 2 hour SLA to action existing customer registrations and a 24 hour SLA to action new customer registrations within their working hours, Monday through Friday.
 
 **GitLab Ecosystem Sales Manager**
 
-The Ecosystem Sales Manager receives an email notification to review the Partner Sourced Deal Registration once the Ecosystem Operations Team has actioned the registration and submitted it for approval (`Status` = "Pending Approval"). Ecosystem Sales Managers can also view registrations in their list view within the SFDC Registration tab. The Ecosystem Sales Manager is responsible for reviewing the registration and communicating with the applicable GitLab Sales Rep and ASM during this process. The Ecosystem Sales Manager must either approve, reject, or return the registration for additional information after completing their review. If they approve, it will automatically be sent to the appropriate ASM for final review.
+The Ecosystem Sales Manager of the linked customer account receives an email notification to inform them that a regisration has been approved, denied, returned for more information, or if it is in their queue for approval. It is ready for their approval when the registration's `Status` = Pending Approval. Ecosystem Sales Managers can also view registrations in their list view within the SFDC Registration tab. The Ecosystem Sales Manager is responsible for reviewing the registration and communicating with the applicable GitLab Sales Rep and ASM during this process. The Ecosystem Sales Manager must either approve, reject, or return the registration for additional information after completing their review. If they approve, it will automatically be sent to the appropriate ASM for final review.
 
 **GitLab Area Sales Manager (ASM)**
 
-The GitLab ASM for the opportunity is responsible for final review of any Partner Sourced Deal Registration approved by a Ecosystem Sales Manager, and must either approve, reject, or return the registration for additional information. The ASM receives an email notification to review the registration only if/when the Ecosystem Sales Manager approves (`Status` = "Pending Approval"). ASMs can also view registrations in their list view within the SFDC Registration tab.
+The GitLab ASM for the opportunity is responsible for final review of any Partner Sourced Deal Registration approved by an Ecosystem Sales Manager, and must either approve, reject, or return the registration for additional information. The ASM receives an email notification to review the registration only if/when the Ecosystem Sales Manager approves (`Status` = "Pending Approval"). ASMs can also view registrations in their list view within the SFDC Registration tab.
 
 **Alliance and GSI Partners**
 
@@ -482,25 +482,26 @@ _Note: Partner Sourced Deal Registration incentives do not apply to Alliance Par
   - To receive a quote with a Partner Sourced discount, the partner must submit a Partner Sourced Deal Registration for the opportunity which must be approved by GitLab.
   - Only one partner can earn a Partner Sourced discount per opportunity. Partners will generally receive the Co-Sell discount rate if they do not have an approved Partner Sourced Deal Registration.
 - **Approval Criteria**
-  - Partner Sourced Deal Registration approval is based on who sourced that particular opportunity. If the partner brought us the deal, then the registration should be approved. For clarity, it is not about first touch with the customer, but the actual creation/conversion of an opportunity.
-  - The GitLab Ecosystem Sales Manager should communicate and align with the GitLab Sales Rep and ASM prior to approving or rejecting the Deal Registration.
-  - The GitLab ASM should communicate and align with the GitLab Ecosystem Sales Manager and Sales Rep prior to approving or rejecting the Deal Registration.
+  - **If an opportunity does not yet exist** 
+    - Ecosystem Ops creates the opportunity and approves the deal registration
+  - **If an opportunity exists in stages 0 through 2** 
+    - Ecosystem Ops links the opportunity and routes it to the ESM for approval
+    - If the ESM approves, the registration routes to the ASM for final approval
+  - **If an opportunity exists in stages 3 through 6**
+    - Ecosystem Ops reviews the Sales Last Activity Date field
+    - If Sales Activity is present, Ecosystem Ops denies the registration
+    - If the opportunity has aged > 180 days since the last activity, Ecosystem Ops approves the registration 
+    - If the opportunity is a renewal with sourced growth, Ecosystem Ops routes it to the ESM for approval 
+    - If the ESM approves, the registration routes to the ASM for approval
 - **GitLab SLAs**
   - The SLA for GitLab to communicate with partners on a Partner Sourced Deal Registration is two business days. There must be contact with the registering partner within two business days, whether it be initial outreach to discuss the registration, a request for more information, approval, or rejection.
   - The GitLab ASM has one business day to either approve or reject the Registration, which begins when the Registration hits their queue for approval. The ASM _must_ communicate with the GitLab Ecosystem Sales Manager if their approval is anticipated to push beyond the one business day SLA.
-- _Identify and Notify Backup Approvers_
-
-  - GitLab Ecosystem Sales Managers and ASMs should _always_ identify a backup approver prior to being out of office. This ensures approval requests can be actioned in your absence, and is crucial to meeting our SLAs (see **GitLab SLAs** above).
-  - Ecosystem Sales Managers
-
-    - Communicate that you will be out of office to your backup approver. Ecosystem Operations will raise Deal Registrations for their review in your absence. Ensure your backup approver is prepared to action these requests while you are out.
-    - If you find an ASM is out of office while communicating with the Sales Rep and ASM during your approval process (see **Approval Criteria** above), align with their backup approver. If you approve the Deal Registration, chatter the backup approver to request their final approval on the record, as aligned to your discussion.
-
-  - ASMs - Communicate that you will be out of office to your backup approver. Ecosystem Sales Managers will raise Deal Registrations for their review in your absence. Ensure your backup approver is prepared to action these requests while you are out.
-
+  - In the event a registration has not been actioned within 10 days, the registration will be approved.
+- **Identify and Notify Backup Approvers**
+  - GitLab Ecosystem Sales Managers and ASMs should _always_ identify and notify their backup approver prior to being out of office using the [delegate approval process](/handbook/sales/field-operations/order-processing/#reassign-quote-approvals) in SFDC to approve registrations on their behalf. This ensures approval requests can be actioned in your absence, and is crucial to meeting our SLAs (see **GitLab SLAs** above).
 - **Standard Term and Extension**
   - Approved deal registrations have a standard 90-day expiration from the date of original approval.
-  - Deal Registration extensions beyond the initial 90-day approval are at the sole discretion of GitLab. To grant a standard 30-day extension, the GitLab Partner has to request the extension on the Deal Registration form in the Partner Portal. The Ecosystem Sales Manager can click the `Extension Approval Status` field on the Registration and choose Approved, Denied, or Pending. For non-standard extensions beyond 30 days, please chatter `@Partner Operations` on the registration record and provide the new date that the registration should expire.
+  - Deal Registration extensions beyond the initial 90-day approval are at the sole discretion of GitLab. To grant a standard 30-day extension, the GitLab Partner has to request the extension on the Deal Registration form in the Partner Portal. The Ecosystem Sales Manager can click the `Extension Approval Status` field on the Registration and choose Approved, Denied, or Pending. For non-standard extensions beyond 30 days, please open a case with Ecosystem Ops using the `Request Support` button on the registration record and provide the new date that the registration should expire.
 - **GitLab and Partner Collaboration in the Sales Process**
   - _Resale and MSP opportunities_ - GitLab collaborates with the partner holding the approved Partner Sourced Deal Registration and is available to support the partner throughout the entire sales process.
   - _Referral opportunities_ - The partner refers GitLab to the appropriate customer contact(s) which results in a qualified opportunity for GitLab. GitLab generally then leads the sales process to completion.
@@ -512,19 +513,11 @@ _Note: Partner Sourced Deal Registration incentives do not apply to Alliance Par
 
 - Deal Registration details will never override any information that the sales team forecasts on the Opportunity.
 - The Deal Registration ID can be used to track all Deal Registrations in the system.
-- Deal Registrations are individual Registration records under the Registration object in SFDC. Deal Registrations are not Lead records on the Lead object.
+- Deal Registrations are individual Deal Registration records under the Deal Registration object in SFDC. Deal Registrations are not Lead records on the Lead object.
 
 ### Partner Sourced Deal Registration: Reporting & Tools
 
-- Deal Registration Views by Role
-  - [Ecosystem Sales Manager](https://gitlab.my.salesforce.com/a9W?fcf=00B4M000004toX7)
-  - [Sales Rep](https://gitlab.my.salesforce.com/a9W?fcf=00B4M000004tokk)
-  - [ASM](https://gitlab.my.salesforce.com/a9W?fcf=00B8X00000AmOeS)
-- [ASM Deal Registration Guide](https://docs.google.com/document/d/1HpN7Hh2HJL8H2Cds9xBzqqk_ZrxGbhbWvvh-IRITVB8/edit?usp=sharing)
-- [Deal Registration Object Overview](https://docs.google.com/document/d/109fyrxrE5AELqRJp_L1zwWALQS92XW2hZpQQjXCtfYY/edit?usp=sharing)
-- [Adding the Registration Object to your Salesforce Navigation Bar](https://docs.google.com/document/d/1XtQIKLC5y5i1so-woJyZoShJqwT2hunulqw3FP92y98/edit?usp=sharing)
-- [How to View All of your Deal Registrations in SFDC](https://docs.google.com/document/d/16RF5HiHfGvYg2x7AsVpJzr_yUbBveIE0S255KKJhIe0/edit?usp=sharing)
-- [Partner Facing Deal Registration instructions](/handbook/resellers/channel-working-with-gitlab/#deal-registration-instructions)
+Rebate reports and list views are in the process of being rebuilt after the Sept 8th launch of the new registration platform. There may be disruptions to deal registration reporting in the meantime.
 
 ### Partner Sourced Deal Registration: Resale Opportunities
 
@@ -539,7 +532,7 @@ Follow the steps below to process a Partner Sourced Deal Registration for a resa
    - has first action to review and update the registration when `Status` = `New`. **Important to note**, the registration is _not ready_ for Ecosystem Sales Manager review while in `Status` = `New`.
    - will initiate the approval process and update `Status` to `Pending Approval` once their work is complete and the registration is ready for Ecosystem Sales Manager review (refer to [How it Works](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-how-it-works) for details). `Status` being updated to `Pending Approval` sends a notification to the Ecosystem Sales Manager to review and action the registration.
 
-1. Click the link in either your email or [Deal Registration View](https://gitlab.my.salesforce.com/a9W?fcf=00B4M000004toX7) to open the registration record in Salesforce.
+1. Click the link in either your email or [Deal Registration View](https://gitlab.lightning.force.com/lightning/o/Deal_Registration__c/list?filterName=My_DRs_ESM) to open the registration record in Salesforce.
 1. Confirm the `Type` is "Resale" and that the partner provided sufficient detail to proceed with the registration. If registration details are:
    - _accurate and complete_, proceed to the next step.
    - _inaccurate and/or incomplete_, return the registration to request more information from the partner. Select "Returned" in the `Status` field, add your information request for the partner in the `Return Comments` section, then click the `Next` button to complete the return process.
