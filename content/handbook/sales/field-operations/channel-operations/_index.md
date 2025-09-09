@@ -451,8 +451,8 @@ The partner submits a Partner Sourced Deal Registration and the following occurs
 
 The Ecosystem Operations team reviews the registration after it is submitted by the partner (`Status` = "New"). If there is:
 
-- _an existing customer account in SFDC_, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](/handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement).
-- _no existing customer account in SFDC_, they will create the account, link the account and contact to the registration, then hold for SFDC to assign the account territory and owner in an overnight update. Once the sales team is assigned, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](/handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement).
+- _an existing customer account in SFDC_, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement).
+- _no existing customer account in SFDC_, they will create the account, link the account and contact to the registration, then hold for SFDC to assign the account territory and owner in an overnight update. Once the sales team is assigned, they will link the account and contact to the registration, and either approve, deny, or route the registration for approval according to the [Partner Sourced Deal Registration Rules of Engagement](/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement).
 
  The Ecosystem Operations team has a 2 hour SLA to action existing customer registrations and a 24 hour SLA to action new customer registrations within their working hours, Monday through Friday.
 
@@ -531,7 +531,7 @@ Ecosystem Operations Team has first action to review and update the registration
 
 1. Link an existing customer account or create a new customer account
 2. Link an existing opportunity or create a new opportunity
-3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
 
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
@@ -578,7 +578,7 @@ Ecosystem Operations Team has first action to review and update the registration
 3. Change the `Account Name` field on the opportunity to the partner account. This should not be the MSP End User (i.e., customer) account.
 4. Add the customer account to the `MSP End User` field and update the `MSP Order Type`
 5. If a new opportunity was created during this process, update `Opportunity Owner` on the opportunity to the Sales Rep who owns the `MSP End User` (i.e., customer) account using the `Change Opportunity Owner` button.
-6. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+6. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
 
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
@@ -622,7 +622,7 @@ Ecosystem Operations Team has first action to review and update the registration
 
 1. Link an existing customer account or create a new customer account
 2. Link an existing opportunity or create a new opportunity
-3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
 
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
