@@ -532,6 +532,7 @@ Ecosystem Operations Team has first action to review and update the registration
 1. Link an existing customer account or create a new customer account
 2. Link an existing opportunity or create a new opportunity
 3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
 #### Ecosystem Sales Manager for review and action
@@ -578,6 +579,7 @@ Ecosystem Operations Team has first action to review and update the registration
 4. Add the customer account to the `MSP End User` field and update the `MSP Order Type`
 5. If a new opportunity was created during this process, update `Opportunity Owner` on the opportunity to the Sales Rep who owns the `MSP End User` (i.e., customer) account using the `Change Opportunity Owner` button.
 6. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
 #### Ecosystem Sales Manager for review and action
@@ -621,6 +623,7 @@ Ecosystem Operations Team has first action to review and update the registration
 1. Link an existing customer account or create a new customer account
 2. Link an existing opportunity or create a new opportunity
 3. Submit the registration through the approval flow. Registrations will be approved, denied, returned for more information, or routed for ESM and ASM approvals as detailed in the [Rules of Engagement](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#partner-sourced-deal-registration-rules-of-engagement)
+
 - Registrations that route for ESM and ASM approval will send an email to the approvers requesting their review and decision as shown in the steps below. 
 
 #### Ecosystem Sales Manager for review and action
