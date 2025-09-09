@@ -4,7 +4,7 @@ status: ongoing
 creation-date: "2025-06-17"
 authors: [ "@hacks4oats" ]
 coaches: [ "@mbenayoun" ]
-dris: [ "@connorgilbert", "@nilieskou" ]
+dris: [ "@joelpatterson", "@nilieskou" ]
 owning-stage: "~devops::application security testing"
 participating-stages: [ ~"devops::application security testing" ]
 toc_hide: true
@@ -78,6 +78,7 @@ evaluating this library as an option.
 - Security recommendations require running a dependency proxy for private
   registries
 - Only allows indirect dependency updates for projects that have a lock file
+- Open source licensing may be changed
 
 Despite some drawbacks, dependabot-core provides substantial benefits, and
 allows us to deliver a solution that works for a wide percentage of our users.
@@ -93,7 +94,8 @@ At a high level, the system will interact with the following components.
   [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/)
   vulnerabilities. When a scan completes, it will forward vulnerable components
   for further analysis. Any vulnerable components that can be updated will be
-  queued to do so.
+  queued to do so, unless this results in a violation of the max open merge request
+  limit.
 - **UpdateDependencyService**: This new service will be responsible for creating
   a new pipeline that will **only** run the dependency update job. Apart from
   turning the capability on, no further user configuration will be required.
@@ -107,26 +109,10 @@ At a high level, the system will interact with the following components.
 - **RebaseMergeRequestService**: This service is responsible for rebasing any
   open dependency update merge requests in the case of a conflict.
 
-**Project based system**
-
 ```mermaid
 sequenceDiagram
-    IngestCvsSliceService->>UpdateDependencyService: triggers
+    IngestCvsSliceService->>UpdateDependencyService: triggers until max open merge requests limit is reached
     UpdateDependencyService->>Pipeline: creates pipeline with dependabot-core job
-    Pipeline->>dependabot-core: runs
-    dependabot-core->>Project: updates dependency files and commits update to new branch
-    dependabot-core->>Pipeline: completes
-    Pipeline->>CreateMergeRequestService: completes and triggers
-    CreateMergeRequestService->>Project: opens merge request
-```
-
-**Alternative fork-based system**
-
-```mermaid
-sequenceDiagram
-    IngestCvsSliceService->>UpdateDependencyService: triggers
-    UpdateDependencyService->>Project Fork: creates
-    UpdateDependencyService->>Pipeline: creates pipeline in fork with dependabot-core job
     Pipeline->>dependabot-core: runs
     dependabot-core->>Project: updates dependency files and commits update to new branch
     dependabot-core->>Pipeline: completes
@@ -168,11 +154,8 @@ before they can be removed.
 
 To that effect, it's proposed that the `DependencyManagement` module is used for
 all related code. This name is descriptive, easy to find, and provides a clear
-boundary on what it should handle. The `UpdateDependencyService` and `CreateMergeRequestService` will both
-reside in this module, and have the following references.
-
-- `DependencyManagement::UpdateDependencyService`
-- `DependencyManagement::CreateMergeRequestService`
+boundary on what it should handle. The `UpdateDependencyService` will reside in
+this module, and have the reference `DependencyManagement::UpdateDependencyService`.
 
 ### Image maintenance
 
@@ -185,13 +168,55 @@ to achieve this, both of which utilize containers.
 
 The clear choice between the two is to create and maintain multiple images. We
 have tried the monolithic image approach in other projects, and have found this
-approach to have too many drawbacks. For one, monolithic images tend to be
+approach to have too many drawbacks[^6]. For one, monolithic images tend to be
 enormous in size. This means that they take substantially longer to build,
 compress, and upload to the container registry. In addition to that, the blast
 area of bugs in monolithic images are much higher. Instead of causing a single
 damage to a single ecosystem, a monolithic image risks causing damage to all of
 the ecosystems it contains. For these reasons, we will be going with a
 multi-image approach, where each ecosystem will have its own container image.
+
+### Configuration
+
+Every team has its own workflow preferences, so some configuration
+will be needed to make automatic dependency updates work as efficiently as
+possible for each team. Of importance, customers should be able to configure the
+following.
+
+1. Merge request creation limits should be configurable to ensure that teams do
+   not get overwhelmed.
+1. Advisory severity thresholds should be changeable so that teams can
+   prioritize vulnerabilities, and reduce merge request review noise.
+1. Update strategies should be available, so that teams can choose the types of
+   updates to perform. Some teams may prefer updating to the latest breaking
+   changes, while others may prioritize minor and patch updates that favor
+   stability.
+
+### Merge request creation
+
+Merge requests will be created when the CI/CD workload completes.
+To do this, we'll create a worker called
+`DependencyManagement::UpsertMergeRequestWorker`.
+that subscribes to the `Ci::PipelineFinishedEvent`. Upon completion, this worker
+will then create a new merge request via the
+[`MergeRequests::CreateService`](https://gitlab.com/gitlab-org/gitlab/blob/31aba2cdfa13e215b19ab41be973204c04ba4afe/app/services/merge_requests/create_from_issue_service.rb#L4)
+to have the dependency update reviewed.
+
+#### Rate limiting
+
+We'll need to have a way to buffer the creation of these dependency updates, so
+that they don't overload developers working on a project. To do this we'll need
+a data store that queues the pending updates. There are two options for queue
+data storage, both of which will use Sidekiq workers.
+
+1. Postgres
+1. Redis
+
+Postgres allows us to query this data via ActiveRecord, but requires a **database migration**,
+and thoughtful consideration to ensure that we don't cause performance degradation
+for other queries. Alternatively, we can use Redis to enqueue the
+dependency updates. The latter provides with a lot of niceties like job
+deduplication, and a simplified concurrency control.
 
 ### Dependency management insights
 
@@ -287,3 +312,6 @@ some advantages.
 
 [^5]:
     For example, Python and PyEnv are required to run `dependabot-core/python`.
+[^6]:
+    The deprecated CodeClimate solution was partially removed because of the
+    [monolithic image](https://gitlab.com/groups/gitlab-org/-/epics/8790#note_2113977621).
