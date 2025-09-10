@@ -126,7 +126,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 | ----- | ----- | ----- |
 | Data Processing Impact | Level of sensitive data access or processing | 1-5 |
 | Feature Exposure | How widely accessible the feature is | 1-5 |
-| Architecture Impact | Degree of changes to the system architecture | 1-4 |
+| Architecture Impact | Degree of changes to the system architecture | 1-5 |
 | Implementation Complexity | Technical complexity of the implementation | 2-3 |
 | Launch Tier Impact | [Launch tier](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) indicates what kind of announcements will be accompanied with the feature launch | 0-3 |
 | Past Security Issues | Whether this feature was involved in past security issues | 2-3 |
@@ -161,7 +161,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 2: Admin-only features or limited to specific user roles
 * 1: Internal tooling not exposed to customers
 
-##### Architecture Impact (1-4)
+##### Architecture Impact (1-5)
 
 * 5: Changes to core authentication, authorization, or system architecture
 * 4: New service (GitLab or third-party) integrations that are outside the trust boundary of the current application
@@ -322,7 +322,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **Feature Design Review**
   * **DRI:** SD&D
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
-* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
+* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-5) >= 4_)
   * **DRI:** [SPA](/handbook/security/product-security/security-platforms-architecture/)
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
 * **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
@@ -363,7 +363,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **Change focused Design Review**
   * **DRI:** SD&D
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
-* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
+* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-5) >= 4_)
   * **DRI:** SPA
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
 * **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
