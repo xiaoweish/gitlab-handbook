@@ -3,7 +3,7 @@ title: "Browser Performance Testing"
 description: "GitLab's browser performance testing capabilities using multiple sitespeed.io implementations for comprehensive frontend performance measurement"
 ---
 
-GitLab provides comprehensive browser performance testing capabilities through three complementary sitespeed.io implementations, each designed for different use cases and maintained by the [Performance Enablement team](../infrastructure-platforms/developer-experience/performance-enablement/_index.md).
+GitLab team members have access to browser performance testing capabilities through three complementary sitespeed.io implementations, each designed for different use cases, and maintained by the [Performance Enablement team](../infrastructure-platforms/developer-experience/performance-enablement/_index.md).
 
 ## Overview
 
