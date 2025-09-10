@@ -109,6 +109,5 @@ In these instances, another person may own the final decision, but this doesn't 
 ## Further reading
 
 1. [How well does Apple's DRI model work in practice](https://www.forbes.com/sites/quora/2012/10/02/how-well-does-apples-directly-responsible-individual-dri-model-work-in-practice/#4d83402d194c)
-1. [Matthew Mamet, DRI](https://medium.com/@mmamet/directly-responsible-individuals-f5009f465da4)
 1. [Communicating effectively and responsibly through text](/handbook/company/culture/all-remote/effective-communication/)
 1. [GitLab Handbook, Guidance on Feedback](/handbook/people-group/guidance-on-feedback/)
