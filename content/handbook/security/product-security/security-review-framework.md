@@ -268,14 +268,13 @@ Security review process for each risk level is detailed in [Infrastructure Secur
 
 ### Security Review Priority
 
-Priority of a Security review is determined by taking into account [roadmap priority](https://gitlab.com/groups/gitlab-org/gitlab-rd-planning/-/wikis/R&D-Interlock-Process/#labels-guide) of the feature (`Interlock Priority::P1`,
-`Interlock Priority::P2`, `Interlock Priority::P3`) and the feature [risk score](#risk-categorization)
+Priority of a Security review is determined by taking into account [Interlock priority](https://handbook.gitlab.com/handbook/product-development/how-we-work/r-and-d-interlock/#labels-guide) of the feature (P1/E1, P2/E2, P3/E3) and the feature [risk score](#risk-categorization)
 
-|#| (Risk score) <br>Critical | High | Medium | Low |
+|Interlock priority| (Risk score) <br>Critical | High | Medium | Low |
 | ------ | ------ | ------ |--|--|
-| (Roadmap priority) <br> P1     |  Review-Priority:1      |    Review-Priority:2    |Review-Priority:3 | Self-Service|
-|    P2   |  Review-Priority:2      |   Review-Priority:3     |Review-Priority:4 | Self-Service|
-|    P3 (Default)  |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
+|P1/E1   |  Review-Priority:1      |    Review-Priority:2    |Review-Priority:3 | Self-Service|
+|P2/E2   |  Review-Priority:2      |   Review-Priority:3     |Review-Priority:4 | Self-Service|
+|P3/E3 (Default)  |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
 
 ### SPA and Data Security team engagement criteria
 
