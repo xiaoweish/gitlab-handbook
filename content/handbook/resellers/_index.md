@@ -376,10 +376,10 @@ Track your progress with these key performance indicators:
 
 ### Related Handbook Pages
 
-- [Channel Program Guide](https://handbook.gitlab.com/handbook/resellers/channel-program-guide/)
-- [Partner Training](https://handbook.gitlab.com/handbook/resellers/training/)
-- [Partner Enablement](https://handbook.gitlab.com/handbook/resellers/partner-enablement/)
-- [Developing Your Practice](https://handbook.gitlab.com/handbook/resellers/services/)
+- [Channel Program Guide](/handbook/resellers/channel-program-guide/)
+- [Partner Training](/handbook/resellers/training/)
+- [Partner Enablement](/handbook/resellers/partner-enablement/)
+- [Developing Your Practice](/handbook/resellers/services/)
 
 ### External Resources
 
