@@ -394,10 +394,10 @@ We continuously improve our partner program based on your feedback:
 
 - **Suggestions**: partnersupport@gitlab.com
 - **Program Feedback**: Quarterly partner surveys
-- **Handbook Updates**: Submit merge requests via GitLab
+- **Handbook Updates**: Submit merge requests through GitLab
 
 ---
 
-*Last Updated: September 2025*  
-*Handbook Maintainer: Channel Partner Team*  
+*Last Updated: September 2025*
+*Handbook Maintainer: Channel Partner Team*
 *Questions? Contact partnersupport@gitlab.com*
