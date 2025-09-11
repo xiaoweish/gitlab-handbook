@@ -279,7 +279,7 @@ Protect your opportunities and maximize margins:
 #### Training & Certification
 
 - [GitLab University](https://university.gitlab.com/)
-- [Partner Training Guide](https://handbook.gitlab.com/handbook/resellers/training/)
+- [Partner Training Guide](/handbook/resellers/training/)
 - [Certification Paths](https://university.gitlab.com/pages/certifications)
 
 #### Sales & Marketing Tools
