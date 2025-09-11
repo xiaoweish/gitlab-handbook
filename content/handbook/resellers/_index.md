@@ -19,7 +19,7 @@ Welcome to the GitLab Channel Partner Program! We're excited to partner with you
 
 ## Program Overview
 
-GitLab's Channel Partner Program enables solution providers, integrators, resellers, distributors, and MSPs to maximize the value customers derive from adopting GitLab as their one DevSecOps platform. With an estimated $40 billion addressable market, early adoption presents significant growth opportunities for our partners.
+GitLab's Channel Partner Program enables solution providers, integrators, resellers, distributors, and Managed Service Providers to maximize the value customers derive from adopting GitLab as their one DevSecOps platform. With an estimated $40 billion addressable market, early adoption presents significant growth opportunities for our partners.
 
 ### Why Partner with GitLab?
 
@@ -224,7 +224,7 @@ Our role-based certification paths ensure your team develops the right skills:
 
 Protect your opportunities and maximize margins:
 
-1. Submit via [Partner Portal](https://partners.gitlab.com/)
+1. Submit through [The GitLab Partner Portal](https://partners.gitlab.com/)
 2. Include customer details and opportunity size
 3. Receive approval within 2 business days
 4. Collaborate with GitLab sales team
@@ -255,7 +255,7 @@ Protect your opportunities and maximize margins:
 #### Co-Marketing Programs
 
 - **Instant Marketing Campaigns**: Pre-built campaigns in 6 languages
-- **Partner Microsites**: SEO-optimized co-branded sites
+- **Partner Microsite**: SEO-optimized co-branded sites
 - **Marketing Development Funds**: Available for Select partners
 - **Content Library**: Access through Partner Portal
 
