@@ -75,14 +75,19 @@ External LLM agents that would want to interact with GitLab resources.
 ```mermaid
 sequenceDiagram
   participant External
-  participant GitLab API
-
-  External->>GitLab API: /api/v4/mcp_server<br>OAuth token
-  alt Listing tools
-    External->>GitLab API: { "method": "tools/list" }
-  else Calling tools
-    External->>GitLab API: { "method": "tools/call, "params": ... }
+  box GitLab API
+    participant Route
+    participant API
+    participant Tool
   end
+
+  External->>Route: /api/v4/mcp_server<br>{ "method": "tools/call, "params": ... }<br>OAuth token
+  alt API tools
+    Route->>API: /get_issue
+  else Custom tools
+    Route->>Tool: /custom
+  end
+  Route-->>External: response
 ```
 
 </details>
@@ -96,20 +101,23 @@ Tools are defined in DAP and interacts with GitLab API.
 ```mermaid
 sequenceDiagram
   participant Client
-  participant GitLab
-  participant DAP
+  box DAP
+    participant Workflow
+    participant Tool
+  end
   participant GitLab API
 
-  Note over Client, GitLabAPI: Authentication Setup Phase
-  Client->>+GitLab: request credentials<br>(Personal OAuth)
-  GitLab-->>-Client: OAuth token<br>with ai_workflows scope
+  Note over Client, GitLab API: Authentication Setup Phase
+  Client->>+GitLab API: request credentials<br>(Personal OAuth)
+  GitLab API-->>-Client: OAuth token<br>with ai_workflows scope
 
-  Note over Client, GitLabAPI: API Request Phase
-  Client->>+DAP: tool call
-  DAP->>GitLab API: /api/v4/<br>OAuth token
-  GitLab API->>GitLab API: validate token
-  GitLab API-->>DAP: response
-  DAP-->>-Client: response
+  Note over Client, GitLab API: API Request Phase
+  Client->>+Workflow: initialize
+  Workflow->>+Tool: tool call
+  Tool->>+GitLab API: /api/v4/<br>OAuth token
+  GitLab API-->>-Tool: response
+  Tool-->>-Workflow: response
+  Workflow-->>-Client: response
 ```
 
 </details>
@@ -162,7 +170,6 @@ curl -X POST https://gitlab.com/api/v4/mcp_server \
 ##### Calling tools
 
 ```bash
-# Customer usage via MCP server
 curl -X POST https://gitlab.com/api/v4/mcp_server \
   -H "Authorization: Bearer $TOKEN" \
   -d '{
@@ -236,7 +243,7 @@ curl -X POST https://gitlab.com/api/v4/mcp_server \
 
 **Focus**: Establish declarative framework and standardization.
 
-- Extend existing declarative framework based on Igor's work (MR !201838).
+- Extend existing declarative framework based on Igor's work ([MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/201838)).
 - Migrate 5-10 high-priority tools using the new framework.
 - Collect usage metrics and performance data.
 
