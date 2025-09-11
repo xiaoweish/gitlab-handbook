@@ -6,12 +6,12 @@ Learn how to use [Claude.ai](https://claude.ai/) to infuse AI into your workflow
 
 ## Access
 
-Open [claude.ai](https://claude.ai/) and use your team member email address for SSO login. You can also use the Claude tile in [Okta](/handbook/security/corporate/end-user-services/okta/). Review the [usage guidelines and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-guidelines-and-faqs) (internal).
+Open [claude.ai](https://claude.ai/) and use your team member email address for SSO login. You can also use the Claude tile in [Okta](/handbook/security/corporate/end-user-services/okta/). Review the [usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs) (internal).
 
 ## Resources
 
 1. [AI at GitLab initiative](https://internal.gitlab.com/handbook/company/ai-at-gitlab/) (internal)
-   - Review the [AI At GitLab usage guidelines and FAQ](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-guidelines-and-faqs)
+   - Review the [AI At GitLab usage guidelines and FAQ](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs)
 1. [Claude.ai support articles collection](https://support.anthropic.com/en/collections/4078531-claude-ai)
 1. [How up-to-date is Claude's training data?](https://support.anthropic.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data)
 1. Join the [`#ai-at-gitlab` Slack channel](https://gitlab.enterprise.slack.com/archives/C085M5071LG)
@@ -41,6 +41,8 @@ To help prevent hitting rate limits while using Claude, we recommend following t
 - Set the response mode to Concise to shorten Claudes response length.
 - Before re-prompting, try editing your previous prompt to include your new ask.
 - Be specific in your prompt, 3.7 likes to try and build out more than you ask, clarify to only make the changes requested in a more iterative approach.
+- Break large documents into sections rather than uploading everything at once.
+- Use conversation search to reference previous discussions instead of re-uploading content.
 
 > [!note]
 > At the time of this writing, _Claude 3.5 Sonnet_, has higher rate limits, so if this does the job and you need long conversations, this may be a viable choice until rate limits on _Claude 3.7 Sonnet_ are increased, although will be missing out on improvements made in the 3.7 version of the model.
@@ -48,6 +50,9 @@ To help prevent hitting rate limits while using Claude, we recommend following t
 ## Example Prompt Library
 
 Below is a collection of useful prompts organized by division, with example use cases for each prompt to help team members leverage AI assistants effectively.
+
+> **Getting Started:**
+> Copy these prompts and customize them with your specific context for best results.
 
 ### Sales Division
 
@@ -60,6 +65,8 @@ Analyze how a company's features address key challenges in the [MARKET SEGMENT] 
 3. Customer support benefits
 4. Integration capabilities
 5. ROI potential
+
+Include specific metrics and data points where possible.
 ```
 
 **Example Use Case:** When preparing for a sales call with a prospect in the financial services sector.
@@ -74,6 +81,8 @@ Include:
 - A clear value proposition
 - Soft call-to-action for a demo
 Keep the tone professional but conversational and limit to 200 words.
+
+Style: [Professional/Casual/Technical] based on the prospect's role.
 ```
 
 **Example Use Case:** Creating tailored outreach emails to development team leads at healthcare companies who are using fragmented tools and could benefit from a single application approach.
@@ -170,18 +179,37 @@ Code:
 
 **Example Use Case:** Product managers and developers collaborating to better understand the implementation of a complex feature by visualizing code execution paths and dependencies before planning refactoring work.
 
+#### Code Review Assistant
+
+```markdown
+Review this code for:
+1. Best practices and coding standards
+2. Potential bugs or security vulnerabilities
+3. Performance optimizations
+4. Readability and maintainability improvements
+5. Test coverage suggestions
+
+Provide specific line-by-line feedback where applicable.
+
+Code:
+[PASTE CODE HERE]
+```
+
+**Example Use Case:** Developers can get detailed step-by-step assistance when implementing a new feature or bugfix.
+
 ### AI Workflow Prompts
 
 #### Data Set Analysis
 
 ```markdown
 Analyze the attached data file and provide:
-1. Summary of key content
-2. Important patterns or trends
-3. Insights grouped by priority
-4. Recommendations based on findings
+1. Summary of key content and data structure
+2. Important patterns or trends with statistical significance
+3. Insights grouped by priority (High/Medium/Low impact)
+4. Recommendations based on findings with confidence levels
+5. Data quality assessment
 
-For [TYPE] data, focus on [SPECIFIC METRICS].
+For [TYPE] data, focus on [SPECIFIC METRICS]. Create charts or graphs where helpful.
 ```
 
 **Example Use Case:** Analyzing customer usage data to identify adoption patterns of features, highlighting which user segments are most actively engaged with specific tools.
@@ -200,3 +228,6 @@ Original code:
 ```
 
 **Example Use Case:** Modernizing legacy automation scripts to current best practices, improving maintainability while preserving essential functionality that teams depend on.
+
+> **Note**
+> [Claude's knowledge cutoff](https://www.anthropic.com/transparency).
