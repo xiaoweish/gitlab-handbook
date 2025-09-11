@@ -129,7 +129,6 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 | Architecture Impact | Degree of changes to the system architecture | 1-5 |
 | Implementation Complexity | Technical complexity of the implementation | 2-3 |
 | Launch Tier Impact | [Launch tier](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) indicates what kind of announcements will be accompanied with the feature launch | 0-3 |
-| Past Security Issues | Whether this feature was involved in past security issues | 2-3 |
 
 ### Infrastructure Security Risk Dimensions
 
@@ -184,8 +183,6 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied 
 with the feature launch. Definitions can be found in 
 [this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).
-
-project's issue tracker to identify this.
 
 #### Infrastructure Security Risk Dimensions
 
@@ -262,7 +259,7 @@ Security review process for each risk level is detailed in [Infrastructure Secur
 
 ### Security Review Priority
 
-Priority of a Security review is determined by taking into account [Interlock priority](https://handbook.gitlab.com/handbook/product-development/how-we-work/r-and-d-interlock/#labels-guide) of the feature (P1/E1, P2/E2, P3/E3) and the feature [risk score](#risk-categorization)
+Priority of a Security review is determined by taking into account [Interlock priority](../../product-development/how-we-work/r-and-d-interlock/#labels-guide) of the feature (P1/E1, P2/E2, P3/E3) and the feature [risk score](#risk-categorization)
 
 |Interlock priority| (Risk score) <br>Critical | High | Medium | Low |
 | ------ | ------ | ------ |--|--|
