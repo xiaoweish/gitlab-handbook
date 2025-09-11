@@ -1,5 +1,6 @@
 ---
-title: "ADR 003: Centralize Unit Primitives configuration"
+title: "Cloud Connector ADR PROV-001: Centralize Unit Primitives configuration"
+owning-stage: "~devops::fulfillment"
 toc_hide: true
 ---
 
