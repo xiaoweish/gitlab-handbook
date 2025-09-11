@@ -370,7 +370,7 @@ Track your progress with these key performance indicators:
 - Pipeline development: Per business plan
 - Deal closure rate: 20%+ target
 - Customer satisfaction: 4.5+ rating
-- Service attach rate: 30%+ for PSPs
+- Service attach rate: 30%+ for Professional Services Partners
 
 ## Additional Resources
 
