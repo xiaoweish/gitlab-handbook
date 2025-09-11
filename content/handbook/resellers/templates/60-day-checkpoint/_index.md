@@ -1,15 +1,16 @@
 # GitLab Partner 60-Day Checkpoint Review Template
 
-**Partner Company:** _____________________  
-**Review Date:** _____________________  
-**Partner Manager:** _____________________  
-**Attendees:** _____________________
+**Partner Company:** ____________________  
+**Review Date:** ____________________  
+**Partner Manager:** ____________________  
+**Attendees:** ____________________
 
 ---
 
 ## Executive Summary
 
 ### Overall Progress Status
+
 - [ ] **Exceeding Expectations** - Ready to accelerate to Select tier consideration
 - [ ] **On Track** - Meeting activation milestones
 - [ ] **Needs Attention** - Gaps in execution or enablement
@@ -18,6 +19,7 @@
 ### 60-Day Score: ___/150 points
 
 ### Phase 2 Graduation Criteria
+
 - [ ] First deal registered
 - [ ] Technical demo delivered
 - [ ] Marketing campaign launched
@@ -28,6 +30,7 @@
 ## 30-Day Foundation Review (20 points possible)
 
 ### Previous Checkpoint Status
+
 | Metric | 30-Day Score | Current Status | Points | Notes |
 |--------|--------------|----------------|--------|-------|
 | Foundation training completed | ___/35 | ☐ Maintained | /5 | |
@@ -42,12 +45,14 @@
 ## Weeks 5-6: Technical Enablement (40 points possible)
 
 ### Advanced Certifications (15 points)
+
 | Certification | Team Member | Status | Points | Completion Date |
 |--------------|-------------|--------|--------|-----------------|
 | GitLab Technical Pre-Sales Accreditation | _________ | ☐ Complete | /8 | |
 | GitLab Security Specialist Certification | _________ | ☐ Complete | /7 | |
 
 ### Technical Capabilities (15 points)
+
 | Capability | Demonstrated | Points | Evidence/Notes |
 |------------|--------------|--------|----------------|
 | GitLab instance configured | ☐ Yes | /3 | |
@@ -57,6 +62,7 @@
 | Migration path documented | ☐ Yes | /3 | |
 
 ### Hands-On Activities (10 points)
+
 | Activity | Completed | Quality Score | Points | Customer/Details |
 |----------|-----------|---------------|--------|------------------|
 | Technical demo delivered | ☐ Yes | ___/5 | /4 | |
@@ -70,14 +76,16 @@
 ## Weeks 7-8: Market Development (45 points possible)
 
 ### Deal Registration Activity (20 points)
+
 | Metric | Actual | Target | Points | Details |
 |--------|--------|--------|--------|---------|
 | Opportunities registered | ___ | 1+ | /8 | |
-| Total pipeline value | $____ | $300K | /6 | |
+| Total pipeline value | $___ | $300K | /6 | |
 | Qualified opportunities | ___ | 1 | /4 | |
 | Partner sourced leads | ___ | 3 | /2 | |
 
 ### Customer Engagement (15 points)
+
 | Activity | Count | Target | Points | Customer Names |
 |----------|-------|--------|--------|----------------|
 | Customer meetings held | ___ | 5 | /5 | |
@@ -85,6 +93,7 @@
 | POC/Trial initiated | ___ | 1 | /5 | |
 
 ### Marketing Execution (10 points)
+
 | Initiative | Status | Points | Metrics/Results |
 |------------|--------|--------|-----------------|
 | Co-branded materials created | ☐ Complete | /3 | |
@@ -99,6 +108,7 @@
 ## Sales & Presales Readiness (25 points possible)
 
 ### Sales Team Performance (15 points)
+
 | Competency | Assessment | Points | Improvement Plan |
 |------------|------------|--------|------------------|
 | Discovery skills | ___/10 | /5 | |
@@ -107,6 +117,7 @@
 | Competitive positioning | ___/10 | /2 | |
 
 ### Presales Capabilities (10 points)
+
 | Skill Area | Proficiency | Points | Certification Status |
 |------------|-------------|--------|---------------------|
 | Architecture design | ☐ Basic ☐ Intermediate ☐ Advanced | /3 | |
@@ -121,6 +132,7 @@
 ## Partner Practice Development (20 points possible)
 
 ### Service Offerings (10 points)
+
 | Service | Defined | Priced | Marketed | Points | Notes |
 |---------|---------|--------|----------|--------|-------|
 | Implementation | ☐ | ☐ | ☐ | /3 | |
@@ -129,6 +141,7 @@
 | Support | ☐ | ☐ | ☐ | /2 | |
 
 ### Resource Development (10 points)
+
 | Resource | Current | Target | Points | Gap/Action |
 |----------|---------|--------|--------|------------|
 | Certified sales staff | ___ | 2 | /3 | |
@@ -143,6 +156,7 @@
 ## Success Metrics Dashboard
 
 ### Activity Metrics (Days 31-60)
+
 | KPI | Actual | Target | Status | Trend |
 |-----|--------|--------|--------|-------|
 | Deal registrations | ___ | 1+ | ☐ Met | ↑ ↓ → |
@@ -151,18 +165,20 @@
 | Training hours | ___ | 20+ | ☐ Met | ↑ ↓ → |
 
 ### Business Metrics (Cumulative)
+
 | KPI | Actual | Target | Status | Trend |
 |-----|--------|--------|--------|-------|
-| Pipeline value | $____ | $300K | ☐ Met | ↑ ↓ → |
+| Pipeline value | $___ | $300K | ☐ Met | ↑ ↓ → |
 | Opportunities | ___ | 3+ | ☐ Met | ↑ ↓ → |
 | Win rate | ___% | N/A | — | ↑ ↓ → |
-| Average deal size | $____ | $50K | ☐ Met | ↑ ↓ → |
+| Average deal size | $___ | $50K | ☐ Met | ↑ ↓ → |
 
 ---
 
 ## Competitive Analysis
 
 ### Competitive Wins/Losses
+
 | Competitor | Opportunities | Wins | Losses | Win Rate | Key Differentiators |
 |------------|---------------|------|--------|----------|---------------------|
 | GitHub | ___ | ___ | ___ | ___% | |
@@ -175,6 +191,7 @@
 ## Risk Assessment & Mitigation
 
 ### Current Risks
+
 | Risk Area | Level | Change from Day 30 | Mitigation Actions | Owner |
 |-----------|-------|-------------------|-------------------|-------|
 | Technical capability | ☐ Low ☐ Medium ☐ High | ↑ ↓ → | | |
@@ -188,17 +205,20 @@
 ## Action Items for Days 61-90
 
 ### Must Complete Before 90-Day Review
+
 1. Close first GitLab deal
-2. _____________________
-3. _____________________
-4. _____________________
+2. [Action item]
+3. [Action item]
+4. [Action item]
 
 ### Growth Initiatives
-1. _____________________
-2. _____________________
-3. _____________________
+
+1. [Initiative]
+2. [Initiative]
+3. [Initiative]
 
 ### Specialization Planning
+
 - [ ] Migration Specialist path
 - [ ] Security & Compliance path
 - [ ] DevOps Transformation path
@@ -208,45 +228,53 @@
 ## Partner Feedback
 
 ### Successes to Celebrate
-- 
-- 
-- 
+
+- [Success item]
+- [Success item]
+- [Success item]
 
 ### Challenges Requiring Support
-- 
-- 
-- 
+
+- [Challenge item]
+- [Challenge item]
+- [Challenge item]
 
 ### Resource Requests
-- 
-- 
-- 
+
+- [Resource request]
+- [Resource request]
+- [Resource request]
 
 ### Program Improvement Suggestions
-- 
-- 
-- 
+
+- [Suggestion]
+- [Suggestion]
+- [Suggestion]
 
 ---
 
 ## GitLab Partner Manager Assessment
 
 ### Performance Highlights
-- 
-- 
-- 
+
+- [Highlight]
+- [Highlight]
+- [Highlight]
 
 ### Areas for Improvement
-- 
-- 
-- 
+
+- [Improvement area]
+- [Improvement area]
+- [Improvement area]
 
 ### Recommendations for Phase 3
-- 
-- 
-- 
+
+- [Recommendation]
+- [Recommendation]
+- [Recommendation]
 
 ### Tier Progression Assessment
+
 - [ ] Ready for Select tier consideration
 - [ ] Continue building in Open tier
 - [ ] Additional support required
@@ -256,51 +284,62 @@
 ## Financial Review
 
 ### Investment & Return
+
 | Category | Investment | Return | ROI | Notes |
 |----------|------------|--------|-----|-------|
-| Training & Certification | $____ | $____ | ___% | |
-| Marketing | $____ | $____ | ___% | |
-| Technical Resources | $____ | $____ | ___% | |
-| Sales Resources | $____ | $____ | ___% | |
-| **Total** | **$____** | **$____** | **___%** | |
+| Training & Certification | $___ | $___ | ___% | |
+| Marketing | $___ | $___ | ___% | |
+| Technical Resources | $___ | $___ | ___% | |
+| Sales Resources | $___ | $___ | ___% | |
+| **Total** | **$___** | **$___** | **___%** | |
 
 ---
 
 ## Signatures
 
 **Partner Representative**  
-Name: _____________________  
-Title: _____________________  
-Signature: _____________________  
-Date: _____________________
+Name: ____________________  
+Title: ____________________  
+Signature: ____________________  
+Date: ____________________
 
 **GitLab Partner Manager**  
-Name: _____________________  
-Title: _____________________  
-Signature: _____________________  
-Date: _____________________
+Name: ____________________  
+Title: ____________________  
+Signature: ____________________  
+Date: ____________________
 
 ---
 
 ## Appendix A: Success Stories
 
 ### Customer Win #1
-**Customer:** _____________________  
-**Use Case:** _____________________  
-**Value Delivered:** _____________________  
-**Lessons Learned:** _____________________
+
+**Customer:** ____________________  
+**Use Case:** ____________________  
+**Value Delivered:** ____________________  
+**Lessons Learned:** ____________________
 
 ### Customer Win #2
-**Customer:** _____________________  
-**Use Case:** _____________________  
-**Value Delivered:** _____________________  
-**Lessons Learned:** _____________________
+
+**Customer:** ____________________  
+**Use Case:** ____________________  
+**Value Delivered:** ____________________  
+**Reference Available:** ☐ Yes ☐ No
+
+### Success Story #3
+
+**Customer:** ____________________  
+**Use Case:** ____________________  
+**Value Delivered:** ____________________  
+**Reference Available:** ☐ Yes ☐ No
 
 ---
 
 ## Appendix B: Resource Library
 
 ### Training Completed
+
 | Course | Completion Date | Team Members | Certification |
 |--------|-----------------|--------------|---------------|
 | | | | |
@@ -308,6 +347,7 @@ Date: _____________________
 | | | | |
 
 ### Marketing Assets Created
+
 | Asset Type | Title | Launch Date | Performance |
 |------------|-------|-------------|-------------|
 | | | | |
@@ -319,6 +359,7 @@ Date: _____________________
 ## Scoring Guide
 
 ### Overall Performance Rating
+
 - **135-150 points**: Exceptional - Ready for program advancement
 - **115-134 points**: Exceeding expectations - Strong activation
 - **90-114 points**: Meeting expectations - On track
@@ -326,6 +367,7 @@ Date: _____________________
 - **Below 75 points**: At risk - Immediate intervention required
 
 ### Phase 3 Readiness Indicators
+
 - [ ] Minimum score of 90 points achieved
 - [ ] At least 1 deal registered
 - [ ] Technical demo capability demonstrated
@@ -337,11 +379,13 @@ Date: _____________________
 ## Next Steps
 
 ### Immediate Actions (Next 7 Days)
-1. _____________________
-2. _____________________
-3. _____________________
+
+1. [Action item]
+2. [Action item]
+3. [Action item]
 
 ### 90-Day Checkpoint Preparation
+
 - [ ] Schedule QBR with stakeholders
 - [ ] Prepare customer success stories
 - [ ] Document specialization choice
@@ -349,7 +393,8 @@ Date: _____________________
 - [ ] Update business plan
 
 ### Resources for Phase 3
-- [90-Day QBR Template](/handbook/resellers/qbr-template/)
+
+- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
 - [Specialization Paths Guide](/handbook/resellers/services/)
 - [Advanced Training Catalog](https://university.gitlab.com/)
 - [Partner Success Stories Library](https://partners.gitlab.com/)
