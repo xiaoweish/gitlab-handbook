@@ -3,23 +3,23 @@ title: "AI Prompts"
 description: "This page describes the Ai Prompt Templates for the AI Transformation: Phase 1 "
 ---
 
-# AI Transformation: Phase 1
+## AI Transformation: Phase 1
 
-## Staging environment Health Check
+### Staging environment Health Check
 
-### Use case and problem statement
+#### Use case and problem statement
 
 Test Governance participates in Pipeline DRI duty. It means that the DRI for the whole week on a daily basis is looking into failing pipelines on various environments and tries to identify issues found by automated tests. One of the common patterns for test failures is environment health. It takes a lot of time to conclude environment’s health issues. AI can help with that. The next level would be to create an AI-Agent that can analyse logs early and stop running pipeline saving machine time.
 
-### How to measure
+#### How to measure
 
 Tricky, but possible. Currently DRI spends on average 70% time reviewing pipelines. If it drops by 20% - it would be a success.
 
-### Adoption plan
+#### Adoption plan
 
 Use template for a few months first by Pipeline DRIs and once it’s proven to give consistent results - create agent.
 
-### Prompt Template
+#### Prompt Template
 
 Analyze the staging environment health by examining:
 
@@ -103,21 +103,21 @@ Provide the list of Immediate Actions:
 * Estimated Recovery Time: [Time to full recovery]
 * Risk Level: [Risk of production impact]
 
-## Help to identify gaps in feature’s test coverage
+### Help to identify gaps in feature’s test coverage
 
-### Use case and problem statement
+#### Use case and problem statement
 
 There is a clear gap of test coverage (functional and non-functional). We can see it by reviewing customer bug reports and production incidents. Performing manual analysis can take months given the amount of GitLab’s features.
 
-### How to measure
+#### How to measure
 
 Measure the amount of production incidents, critical issues and bugs reported by customers before the change and after the change.
 
-### Adoption plan
+#### Adoption plan
 
 Given that making a full analysis is a one-time activity, it can be made iterative by embedding template usage during user-story refinement.
 
-### Prompt template
+#### Prompt template
 
 **Feature Context**
 
@@ -335,21 +335,21 @@ Coverage Metrics Goals
 * Automation Ratio: [Percentage of automated vs manual tests]
 * Test Execution Time: [Target for CI/CD pipeline]
 
-## Help identifying correlation between feature flags and failing tests
+### Help identifying correlation between feature flags and failing tests
 
-### Use case and problem statement
+#### Use case and problem statement
 
 Another common pattern when analysing failing tests is finding correlation between E2E test failure and Feature flags.
 
-### How to measure
+#### How to measure
 
 Tricky, but possible. Currently DRI spends on average 70% time reviewing pipelines. If it drops by 20% - it would be a success.
 
-### Adoption plan
+#### Adoption plan
 
 Perhaps another AI-Agent candidate.
 
-### Prompt template
+#### Prompt template
 
 **Context**
 
@@ -418,17 +418,17 @@ Flag A → Test B: [brief explanation]
 * Run tests with flags disabled
 * Verify test environment flag configuration
 
-## Anomaly detection in application logs to troubleshoot MR tests failures
+### Anomaly detection in application logs to troubleshoot MR tests failures
 
-### Use case and problem statement
+#### Use case and problem statement
 
 See title. It takes hours to manually detect anomalies. This feature will help a lot with that.
 
-### How to measure
+#### How to measure
 
 Tricky, but possible. Measure the time spent before this is introduced and after.
 
-### Adoption plan
+#### Adoption plan
 
 This can be embedded in the MR as a comment to review detected anomalies.
 
