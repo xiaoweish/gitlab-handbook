@@ -230,4 +230,4 @@ Original code:
 **Example Use Case:** Modernizing legacy automation scripts to current best practices, improving maintainability while preserving essential functionality that teams depend on.
 
 > **Note**
-> [Claude's knowledge cutoff](https://www.anthropic.com/transparency).
+> [Review Claude's knowledge cutoff date](https://www.anthropic.com/transparency).
