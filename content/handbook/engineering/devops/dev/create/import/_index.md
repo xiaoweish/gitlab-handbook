@@ -213,11 +213,43 @@ Some considerations:
 - Keep the conversation on the original issues.
 - During this process, the issue description and [labels](#issue-labels) should be updated as
 more information is gathered.
-- Does the issue need a feature flag?
 - For efficiency, engineers can also skip the refinement of some issues
-depending on the feedback that we already have.
+depending on the feedback that we already have, provided the issue still meets our definition of ready.
 - Where the fix is clear and easy, we can assign the issue to
 ourselves, give it a weight of 1 and push the fix.
+- If an issue affects multiple importers, consider an epic, multiple linked issues or an MR for each importer.
+
+An issue is more likely to be scheduled for development if it meets our definition of ready.
+
+**Issue readiness**
+
+- What we're doing and why. This should contain enough context for someone unfamiliar with the issue to pick it up.
+- Links to relevant issues, blockers, UI designs, etc.
+- A clear list of functional requirements/acceptance criteria for the change. This is useful for both implementation and
+testing.
+- Non-functional requirements:
+  - License level this feature applies to
+  - Whether a [feature flag](https://docs.gitlab.com/development/feature_flags/) is needed
+  - [Instrumentation](https://docs.gitlab.com/development/internal_analytics/) requirements
+  - Documentation changes
+  - Performance requirements
+  - Testing requirements
+- The issue description has been updated to reflect any decisions made in the comments.
+
+**Bug readiness**
+
+Bugs do not need to be perfectly understood before we work on them. The effort to fully understand a bug is often
+most of the effort of fixing it. Consequently, proposed solutions in bug issues may be considered **suggestions** made
+on an imperfect understanding of the defect.
+
+Try to include the at least:
+
+- Steps to reproduce
+- Current behavior
+- Expected correct behavior
+
+Optionally, consider using the
+[`Bug` template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Bug.md?ref_type=heads).
 
 #### Step 3: Finalizing Refinement
 

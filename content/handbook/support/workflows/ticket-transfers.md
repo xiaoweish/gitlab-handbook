@@ -55,10 +55,15 @@ these guidelines:
 1. Explain that you're providing initial assistance to ensure a timely response
 1. Proceed with all appropriate initial steps to begin addressing the customer's
    issue
+   - **Please review your initial response before sending it, and ask yourself
+       if it is what you would want to see if you were receiving the rehome.**
 1. Inform the customer that before the end of your workday you will transfer
    their ticket to their preferred region for continued support **unless they
    request that you keep it**
-1. If it's the end of your work day and the customer hasn't confirmed the region, proceed to the next section
+1. If it's the end of your work day and the customer has **not** requested that
+   you keep the ticket, proceed to the next section to initiate a rehome.
+1. Otherwise, follow the instructions for
+   [Keeping an out-of-region ticket](#keeping-an-out-of-region-ticket)
 
 ### Initiating a ticket rehome
 
@@ -67,12 +72,27 @@ and submit the update before proceeding.
 
 To initiate a ticket rehome, use the `Support::Rehome::Initiate Rehome` macro. This macro:
 
-1. Removes ticket assignment
 1. Applies the `rehome_initiated` tag
 1. Applies an internal comment indicating the rehome regions
 
-If the ticket is waiting on a customer reply, set the ticket status to **Pending**. If the ticket is waiting on a reply
-from a support engineer, set the ticket status to **Open**. Submit the ticket to initiate the rehome.
+If the ticket is waiting on a customer reply:
+
+1. set the ticket status to **Pending**
+1. the ticket will remain assigned to you until the customer responds, at which
+   point:
+   1. Zendesk will set the ticket status to **Open**
+   1. a trigger will run to remove ticket assignment so the ticket will become
+      visible in the global view
+1. submit the ticket to initiate the rehome
+
+Otherwise, if the ticket is waiting on an update from a support engineer:
+
+1. set the ticket status to **Open**
+1. in the `Assignee` field, select the option to assign the ticket to your
+   region's group; for example, select the option **Assign to Support AMER**
+   - this is the way in Zendesk that an agent can cause ticket assignment to
+     be removed
+1. submit the ticket to initiate the rehome
 
 ### Receiving a ticket rehome
 
@@ -86,6 +106,7 @@ region]`, you should follow these steps to receive that rehome:
 1. Use the `Support::Rehome::Complete Rehome` macro, which:
    1. Assigns the ticket to you
    1. Applies the `rehome_received` tag
+   1. Removes the `rehome_initiated` tag
    1. Creates a public response with some initial text for your use
 1. Edit the initial text to use your name where the placeholder is
 1. Proceed with all appropriate initial steps to begin addressing the customer's
@@ -94,9 +115,9 @@ region]`, you should follow these steps to receive that rehome:
 
 ### Keeping an out-of-region ticket
 
-If a customer responds to your initial update on the ticket with an explicit
-request that you keep the ticket rather than transferring it to their preferred
-region, you should follow these steps:
+**Only** if a customer responds to your initial update on the ticket with an
+explicit request that you keep it rather than transfer it to their preferred
+region, should you follow these steps:
 
 1. Use the `Support::Rehome::Do Not Rehome` macro, which creates a public
    comment with some initial text for you to use

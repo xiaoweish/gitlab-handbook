@@ -32,7 +32,9 @@ You can populate the Product Category field in two ways:
 
 1. **Manual selection**: If you clearly know which category applies to the ticket, select the appropriate options directly from the multi-select field. More than one category can apply to a single ticket.
 
-2. **ZenDuo assistance**: Use the "Product Category" ZenDuo prompt to help identify the most relevant categories based on the ticket content.
+2. **ZenDuo assistance**: Use the "Product Category" [ZenDuo prompt](#using-the-zenduo-product-category-prompt) to help identify the most relevant categories based on the ticket content.
+
+3. **Engineering Directory tool assistance**: If you know the feature/s the ticket is related to, you can use the [Engineering Directory](https://gitlab-com.gitlab.io/support/toolbox/engineering-directory/) to identify which category that feature belongs to.
 
 ## Using the ZenDuo "Product Category" prompt
 

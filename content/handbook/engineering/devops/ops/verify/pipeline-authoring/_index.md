@@ -283,6 +283,10 @@ The Engineering DRI works with the Product Designer throughout the `workflow:in 
 
 If we find that solutions are consistently not matching the agreed upon design, we will hold a retrospective with the DRI, designer, and product manager to discuss where the gaps in communication are so that we can improve. It may be necessary to begin requiring a UX approval for merge requests on certain issues to help the Engineering DRI meet the requirements.
 
+#### Duo Agentic Chat Prompts
+
+See [Duo Prompts](/handbook/engineering/devops/ops/verify/pipeline-authoring/duo-prompts/).
+
 ### Technical Debt
 
 - We track our team's technical debt using the following the [Technical Debt Prioritization board](https://gitlab.com/gitlab-org/gitlab/-/boards/7735063?label_name[]=group%3A%3Apipeline%20authoring&label_name[]=type%3A%3Amaintenance), where we track issues with upcoming candidate labels and compare against current milestone.

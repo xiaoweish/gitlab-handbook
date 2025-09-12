@@ -121,7 +121,7 @@ For more tips, see the [communication handbook page](/handbook/communication/#pr
 
 ## Hosting
 
-Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create a tracking issue for their hosting date. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates).
+Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create tracking issues for each session. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates). The current host creates the issue for the next host.
 
 ### Recording the sessions
 
@@ -150,6 +150,9 @@ Otherwise:
 - You can pick a better thumbnail and edit other settings after uploading by going to the [Uploads page](https://studio.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/videos/upload) and selecting your video.
 - [More about using YouTube](/handbook/marketing/marketing-operations/youtube/).
 
-### Updating the schedule
+### Updating the schedule and preparing for next sessions
 
-After the sessions are over, update the [UX Forum schedule](https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md).
+After the sessions are over, update the [UX Forum schedule](https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md). 
+
+- Remove the session that just completed
+- Create the [issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) for the next scheduled session.

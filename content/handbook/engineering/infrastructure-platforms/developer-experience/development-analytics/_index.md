@@ -20,7 +20,7 @@ Our mission is to enhance developer efficiency by delivering actionable insights
 
 ## Vision
 
-We envision a future where GitLab’s development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
+We envision a future where GitLab's development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
 
 - Establish GitLab as the industry benchmark for measurable developer productivity
 - Improve cycle time to industry-leading standards through tooling and practices
@@ -66,6 +66,65 @@ flowchart LR
 ## Roadmap
 
 As part of our commitment to aligning with GitLab's company goals, our team conducts a thorough review of company-level Roadmap and [Objectives and Key Results (OKRs)](/handbook/company/okrs/) at the beginning of each quarter. This process ensures that our efforts are strategically focused on delivering high-impact results that contribute to the broader organizational objectives. View the [Development Analytics Roadmap for FY26](https://gitlab.com/groups/gitlab-org/-/epics/16026) for detailed insights and upcoming priorities
+
+## Custom Tooling and Dogfooding
+
+GitLab [dogfoods](/handbook/values/#dogfooding) extensively. The Development Analytics team builds custom tooling to address GitLab functionality gaps, creating a valuable feedback loop between internal needs and product development.
+
+### The Custom Data ↔ Custom Tooling Loop
+
+Over the years, we've built custom tooling for missing GitLab features (triage-ops, test health management, CI observability, in-job metrics). This custom tooling generates **custom data** that's not part of GitLab's production database.
+
+**By integrating custom tooling as product features, we achieve:**
+
+- Features that benefit customers (if it helps us as customer zero, it likely helps others)
+- Custom data becomes product data, available by default in visualizations
+- Reduced technical debt from maintaining custom solutions
+- Every improvement benefits both customers and internal teams
+
+### Current Custom Tooling
+
+#### CI/CD Pipeline Observability
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **CI Alerts** | Real-time alerting for pipeline failures and performance issues | [ci-alerts](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | High - Could become native pipeline alerting |
+| **CI/CD Pipelines Observability** | Pipeline visualizer, failure categorization, CI log scraping for custom metrics, and comprehensive analytics requiring tests as first-class citizens and runner improvements | [Epic #22](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22), [Pipeline Visualizer](https://pipeline-visualizer-gitlab-org-quality-engineeri-bcf92e4999c4df.gitlab.io/), [Failure Categories](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/doc/failure_categories.md) | Active | High - Requires runner epic and native test concept in product |
+| **Snowflake Observability** | Custom dashboards and analytics for GitLab.com operations and performance | [snowflake-dashboard-sql](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql) | Active | High - Could be integrated directly in product |
+
+#### Triage and Issue Management Automation
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **Triage Ops (Reactive)** | Real-time automated issue and MR triage using custom policies and reactive engine | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Advanced real-time triage automation |
+| **Triage Ops (Scheduled)** | Scheduled triage operations including weekly team reports and batch processing | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Could benefit many customers (for example, weekly team reports) |
+
+#### Review and Code Quality Tools
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **GitLab Roulette** | Intelligent reviewer assignment system that considers domain expertise, availability, and workload | [gitlab-roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) | Active | High - Core developer workflow improvement |
+| **GitLab Danger Files** | Standardized CI-based code review automation and policy enforcement | [gitlab-dangerfiles](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles) | Active | High - Demonstrates advanced merge request automation |
+| **Renovate Bot** | Automated dependency management across GitLab projects | [renovate-gitlab-bot](https://gitlab.com/gitlab-org/frontend/renovate-gitlab-bot) | Active | High - Multiple teams built similar solutions, clear product need |
+
+#### Test Health and Quality Management
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **Flaky Tests Management** | RSpec report parsing from job artifacts, automated test behavior analysis, GitLab issue creation for test health tracking, and data pipeline to GCS/Snowflake | [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | High - Native test results concept missing from product |
+| **Slow Tests Management** | RSpec profiling and analysis with custom frontend/backend for test performance insights | [RSpec profiling stats](https://gitlab-org.gitlab.io/rspec_profiling_stats/), [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | Medium - Built but limited team adoption/reaction |
+
+#### Incident and Process Management
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **Main Branch Broken Process** | Automated identification, incident management, response, and revert MR handling | [broken main branch workflow](/handbook/engineering/workflow/#broken-master) | Active | High - Critical workflow for maintaining stable main branches |
+
+#### Data and Analytics Infrastructure
+
+| Tool | Purpose | Repository | Status | Product Potential |
+|------|---------|------------|--------|-------------------|
+| **Data Pipelines** | Custom data processing pipelines feeding Snowflake dashboards and analytics | [test_tooling project](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling), various GCS buckets, [internal events](https://docs.gitlab.com/development/internal_analytics/internal_event_instrumentation/), [Snowflake SQL queries](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql), [alerting](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | Medium - Could be integrated directly in product |
 
 ## Dashboards
 
@@ -135,14 +194,14 @@ We use [an internal rotation](https://gitlab.com/gitlab-org/quality/analytics/in
 
 - Team does not automatically watch every new issue created in each group-owned repository—use the group labels or escalate in Slack to ensure visibility.
 - We highly promote self-served Merge Requests. If one already identified a fix or improvement, we request opening an MR for faster turnaround. The `~group::development analytics` maintainers will review and merge as appropriate.
-- Feature work and bug fixes follow the team’s current priorities.
+- Feature work and bug fixes follow the team's current priorities.
 - Find the version management rituals for `~group::development analytics` owned repositories:
 
 | Repository                             | Release Process                                                                                 |
 |----------------------------------------|-------------------------------------------------------------------------------------------------|
 | **gitlab-roulette**                    | Version updates are not scheduled on a set cadence. A release can be cut whenever a version-update MR is submitted. |
 | **gitlab-dangerfiles**                 | Same as above—no regular cadence; release triggered by a version-update MR.                     |
-| **triage-ops**                         | A new release is initiated after merging a new commit into `master`.                            |
+| **triage-ops**                         | A new release is initiated after merging a new commit into the default branch.                            |
 | **engineering-productivity-infrastructure** | Dependency update MRs are generated by Renovate bot.                                            |
 
 ### Automated Label Migration
@@ -157,7 +216,7 @@ Our team requires flexible and responsive data infrastructure to support **rapid
 
 | Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
 |-------------|-----------------|------------------|-----------|-------------------|-------------------|
-| **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 12+ hours for GitLab.com data** | ❌ 12+ hours for GitLab.com data** | ✅ < 5 minutes |
+| **Data Latency** | < 30 minutes | Real-time incident detection, main branch broken monitoring | ❌ 12+ hours for GitLab.com data** | ❌ 12+ hours for GitLab.com data** | ✅ < 5 minutes |
 | **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
 | **Email/Slack Alerts** | Native integration | Automated incident response and monitoring | ❌ Not available (requires Tableau) | ❌ Not available | ✅ Native support |
 | **Flexible Data Sources** | Self-service addition | Quick iteration from idea to experiment | ❌ Data team required | ✅ MR review only | ✅ Self-service |

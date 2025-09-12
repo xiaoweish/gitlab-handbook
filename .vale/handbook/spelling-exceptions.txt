@@ -5,6 +5,7 @@ ACLs
 actuals
 Adafruit
 adjacencies
+ADRs
 AEs
 Airbnb
 Airtable
@@ -578,6 +579,7 @@ idmapper
 Iglu
 IGPs
 IIFEs
+IJWTs
 Immer
 iMovie
 impactful
@@ -1339,6 +1341,7 @@ Ubuntu
 Udemy
 UIDs
 UIs
+UJWTs
 unapplied
 unapprove
 unapproved

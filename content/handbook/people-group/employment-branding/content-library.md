@@ -44,6 +44,7 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 <details><summary>2025</summary>
 
+- [Best Workplaces in Technology, Large, Fortune, 2025](https://www.greatplacetowork.com/best-workplaces/technology/2025?mkt_tok=NTIwLUFPTy05ODIAAAGc2A0jAuYcVMT7S0eSQFGmV2QovNef0zfWT7ulCiXZoN37OCTJqSvO0xvVlJuuz3bgw-eOP1FQLoASJB5NiJWQEbv2TJ5gBHlF0VVsMRQuEhm-U-0)
 - [Best Remote Places to Work, Builtin, 2025](https://builtin.com/awards/remote/2025/best-large-places-to-work)
 - [Great Place to Work Certified, 2025-2026](https://www.greatplacetowork.com/certified-company/7013799)
 - [Best Workplaces in the Bay Area, Fortune, 2025](https://www.greatplacetowork.com/best-workplaces/bay-area/2025)

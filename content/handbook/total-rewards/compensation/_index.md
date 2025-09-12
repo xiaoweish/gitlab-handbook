@@ -21,13 +21,13 @@ This change will:
 ### Current Status
 
 * **Compensation calculator:** Retired as of May 30, 2025
-* **New framework launch:** Market-aligned compensation ranges will be implemented by August 30, 2025
+* **New framework launch:** Market-aligned compensation ranges will be implemented by ~~August 30, 2025~~ (Revised Date Pending)
 * **Impact to pay:** No current team member's cash compensation or granted equity will be reduced as part of this project.
 
 ### Getting Compensation Information
 
 * **Your current range:** Available in your Workday profile under the compensation tab if your range was previously available in the Compensation Calculator
-  * Commission-eligible Sales roles not previously in the calculator will be visible in Workday in August
+  * Commission-eligible Sales roles not previously in the calculator will be visible in Workday in ~~August~~ (Revised Date Pending)
 * **Career development ranges:** Request a consultation through HelpLab
 * **Questions:** Contact HelpLab
 

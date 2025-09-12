@@ -1083,7 +1083,7 @@ Just as our partners register opportunities with GitLab, Ecosystem Sales Manager
 
 #### Amazon Web Services
 
-AWS registrations can be received and submitted directly through your SFDC opportunity using the Labra Referrals and Labra Leads tools. Instructions can be found in this [Labra Process Guide](https://docs.google.com/document/d/1wdru-IPPj-lKnq4n25XQGPH3d06Z1xClxXnNdHE7LwU/edit#heading=h.rfec1j50uxik).
+AWS registrations can be received, submitted, and managed directly through your SFDC opportunity using the Tackle Cosell integration. Instructions can be found in the [Tackle Co-Sell | How To Guide](https://docs.google.com/document/d/1LFU0jQHbC0nPxxycYI7MGLvwirsj7o-weGQVXruS9T4/edit?tab=t.0) .
 
 #### Google Cloud
 

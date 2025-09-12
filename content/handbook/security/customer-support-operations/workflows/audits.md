@@ -22,13 +22,6 @@ On the 1st day of each quarter, issues will be generated via our [System Audits]
 
 ## What is checked for each audit
 
-- Calendly
-  - Number of people with Owner role is 1
-  - All members of Customer Support Operations are admins
-  - No one outside of Customer Support Operations are admins
-  - All Support team members have accounts
-  - The calendly URL in the support-team.yaml is correct for each person
-  - No one outside of Support team members have accounts
 - GitLab
   - Memberships for gitlab-support-readiness/all-readiness
   - Memberships for gitlab-support-readiness/all-developers

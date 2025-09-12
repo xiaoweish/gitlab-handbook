@@ -270,6 +270,14 @@ class WorkItems::Statuses::Custom::Status {
   category
   description
 }
+class WorkItems::Statuses::Custom::Mapping {
+  namespace_id: Sharding key
+  old_status_id
+  new_status_id
+  work_item_type_id
+  valid_from
+  valid_until
+}
 class WorkItems::Statuses::Custom::Lifecycle {
   namespace_id: Sharding key
   name
@@ -313,6 +321,8 @@ WorkItems::Statuses::Custom::Status -- WorkItems::Statuses::Custom::LifecycleSta
 WorkItems::Statuses::Custom::LifecycleStatus -- WorkItems::Statuses::Custom::Lifecycle
 WorkItems::Statuses::Custom::Lifecycle -- WorkItems::TypeCustomLifecycle
 WorkItems::TypeCustomLifecycle -- WorkItems::Type
+WorkItems::Statuses::Custom::Mapping -- WorkItems::Type
+WorkItems::Statuses::Custom::Mapping -- WorkItems::Statuses::Custom::Status
 
 WorkItems::Statuses::SystemDefined::Status -- WorkItems::Statuses::SystemDefined::Lifecycle
 WorkItems::Statuses::SystemDefined::Lifecycle -- WorkItems::Type
@@ -450,13 +460,8 @@ We need to migrate statuses of work items in the following cases:
 1. [A user creates statuses from labels or scoped labels](https://gitlab.com/gitlab-org/gitlab/-/issues/463083)
 1. A status will be deleted and its assigned work items need to be migrated to a new status
 
-We'll persist a mapping from one status to another in the database and run a job in the background
-that updates the status association.
-
-Optionally we'll also consider the mapping in list queries and include the old and new status during the migration.
-
-We acknowledge that there might be a short time where status data is inconsistent in list views during migration.
-This is especially true for namespaces with a large number of work items.
+We use the [status mapping system](#status-mapping-system-for-data-migrations) to handle these migrations through runtime resolution,
+providing immediate user feedback while maintaining data integrity.
 
 For iteration 2, we will avoid doing any status migrations by:
 
@@ -464,7 +469,7 @@ For iteration 2, we will avoid doing any status migrations by:
 1. Only allowing a single lifecycle and not allowing users to change the work item types it applies to
 1. Only allowing deletion of statuses that are not in use
 
-#### Status mappings and default fallbacks
+#### Converting system defined lifecycles and statuses to custom ones
 
 When a system-defined lifecycle is transitioned into a custom one, we create the custom statuses and store the
 system-defined status that it was converted from. This is stored in the `work_item_custom_statuses.converted_from_system_defined_status_identifier` column.
@@ -478,6 +483,71 @@ Additionally, there are cases where work items will not have a `CurrentStatus` r
 
 The `WorkItem.with_status` and `WorkItem.not_in_statuses` scopes can be used for filtering work items based on status including handling the mappings and
 fallback statuses.
+
+#### Status mapping system for data migrations
+
+When performing status-related data migrations (assigning a work item type to a lifecycle, status deletions),
+we use a status mapping system that provides immediate user feedback while maintaining data integrity.
+This system operates through runtime resolution as a permanent layer for immediate user feedback, with future
+data migrations planned to optimize performance by cleaning up mismatched current statuses.
+
+##### Mapping table structure
+
+The `work_item_custom_status_mappings` table stores mappings between old and new statuses:
+
+```sql
+CREATE TABLE work_item_custom_status_mappings (
+  id bigint PRIMARY KEY,
+  namespace_id bigint NOT NULL,
+  old_status_id bigint NOT NULL,
+  new_status_id bigint NOT NULL,
+  work_item_type_id bigint NOT NULL,
+  valid_from timestamp with time zone,
+  valid_until timestamp with time zone,
+  created_at timestamp NOT NULL,
+  updated_at timestamp NOT NULL
+);
+```
+
+Key design decisions:
+
+- Scoped to namespace level for efficient caching
+- Work item type specific for granular control
+- Time-based validity ranges (`valid_from`/`valid_until`) for temporal mapping support
+- Only handles custom-to-custom mappings
+
+##### Runtime status resolution
+
+The enhanced `CurrentStatus#status` method resolves mappings at runtime:
+
+1. **Custom status resolution**: Checks for active mappings before returning the custom status
+2. **System-defined status resolution**: Handles legacy mappings from system-defined to custom statuses
+3. **Time-aware resolution**: Respects `valid_from` and `valid_until` constraints
+
+##### Efficient caching strategy
+
+Request-scoped caching at the namespace level provides:
+
+- Single database query per namespace per request
+- O(1) hash lookups for subsequent status resolutions
+- Automatic cleanup after request completion
+
+##### Enhanced filtering
+
+The `StatusFilter` includes mapped statuses in search results:
+
+- Searching for "In Progress" finds work items with both "In Progress" and statuses mapped to it
+- Backward compatibility maintained for existing filters
+- Time-based filtering support for historical accuracy
+
+##### Chain prevention
+
+Automatic chain prevention when creating mappings ensures mapping integrity:
+
+```text
+Before: A → B, then adding B → C
+After:  A → C, B → C (no chains)
+```
 
 ### Namespaces downgrade to free tier
 
@@ -656,6 +726,8 @@ can still be updated, but not deleted.
 1. We won't add support for epics and epic boards in the MVC2 release.
 1. We won't add label to status migration wizard in the MVC2 release.
 1. [We won't add status to global search and elastic search support for work item list filtering](https://gitlab.com/groups/gitlab-org/-/epics/17575#note_2712401620) as part of the MVC2 release.
+1. [Runtime mapping resolution as a permanent addition](https://gitlab.com/gitlab-org/gitlab/-/issues/556439) for immediate user feedback during status migrations, with future data migrations planned to optimize performance by cleaning up mismatched current statuses.
+1. [Status mapping system with time-based validity](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/204229) using `valid_from` and `valid_until` columns to support temporal mapping scenarios and historical accuracy in filtering.
 
 ## Resources
 
@@ -665,6 +737,8 @@ can still be updated, but not deleted.
 1. Designs for [status migration wizard](https://gitlab.com/gitlab-org/gitlab/-/issues/463083)
 1. [Initial spike work for first iteration](https://gitlab.com/gitlab-org/gitlab/-/issues/477863)
 1. [Proof of concept (POC) for system-defined and custom statuses](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/178180)
+1. [Proof of concept (POC) for status management API](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/188316)
+1. [Proof of concept (POC) for status mapping for efficient data migration](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/199448)
 
 ## Team
 

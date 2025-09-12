@@ -67,7 +67,7 @@ The following people are members of the [Feature Readiness group](feature-readin
 
 The following people are members of the [Performance Enablement group](performance-enablement):
 
-{{< team-by-manager-slug manager="ndenisenko" team="Performance Enablement(.*)" >}}
+{{< team-by-manager-slug manager="mkomor1" team="Performance Enablement(.*)" >}}
 
 #### Test Governance
 

@@ -1,7 +1,11 @@
 ---
-title: "Cloud Connector ADR 001: Load balancer as single entry point"
+title: "Cloud Connector ADR AUTH-001: Load balancer as single entry point"
 toc_hide: true
 ---
+
+## Ownership
+
+`cloud.gitlab.com` endpoint is owned by the [Runway Team](../../../../../infrastructure/team/runway/_index.md).
 
 ## Context
 

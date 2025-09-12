@@ -86,13 +86,21 @@ The SLA for executive meetings is at least 120 in advance of the conference star
 
 This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling the executive meetings during the event (in a separate meeting room). The Marketing Operations team will set up the main conference Marketo program and SFDC campaign for the Corporate Events team. The FMC will set up the executive meetings Marketo program and SFDC campaign. The FMC will then nest the Marketo program in the folder that was created by Marketing Ops, and add the SFDC campaign as a child campaign to the parent campaign created by Marketing Ops. Executive meetings do not have their own campaign type and they are categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the FMC will make sure the conference campaign type is indicated in Allocadia and the FMM will utilize the conference progression statuses for the lead list. The overall conference is owned by the Corporate Events team, but Regional Marketing owns the executive meetings.
 
+##### Setup
+
+Once the program tracking task is completed in Asana for the main conference by the Marketing Ops team, that will trigger a task to be assigned to the AMER Regional Marketing Director to begin the executive meeting planning process utilizing [this Executive Meetings Asana template](https://app.asana.com/0/project-templates/1210812724499350/list). 
+
 #### Executive meetings at conferences run by Regional Marketing
 
-This occurs when the Regional Marketing team sponsors a large conference and obtains a separate meeting room to run executive meetings. The Regional Marketing FMC will set up the Marketo program and SFDC campaign for both the conference and the executive meetings.  Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. Both the conference and executive meetings will be owned by Regional Marketing.
+This occurs when the Regional Marketing team sponsors a large conference and obtains a separate meeting room to run executive meetings. The FMC will set up the Marketo program and SFDC campaign for both the conference and the executive meetings.  Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. Both the conference and executive meetings will be owned by Regional Marketing.
+
+##### Setup 
+
+The Regional Marketing Manager will follow the general [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip) for the main conference. The [Regional Marketing Asana Events template](https://app.asana.com/0/project-templates/1208622308556886/list) that is utilized during that process, includes a section for creating the [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list). That template will be utilized for planning the executive meetings.
 
 #### JiffleNow
 
-The Regional Marketing team utilizes a meeting scheduling tool called [JiffleNow](/handbook/marketing/marketing-operations/jifflenow/). The parameters that must be met to utilize this tool for executive meeting scheduling are listed [here](/handbook/marketing/marketing-operations/jifflenow/#when-to-use-jifflenow).
+The Regional Marketing team sometimes utilizes a meeting scheduling tool called [JiffleNow](/handbook/marketing/marketing-operations/jifflenow/). The parameters that must be met to utilize this tool for executive meeting scheduling are listed [here](/handbook/marketing/marketing-operations/jifflenow/#when-to-use-jifflenow). The [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list) provides two options - one section for meetings planned *with* JiffleNow and one section for meetings planned *without* JiffleNow.
 
 ## Other Tactics
 

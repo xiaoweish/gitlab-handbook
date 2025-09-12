@@ -132,7 +132,7 @@ Hi **{WINNER}** :wave:
 
 Congrats on being selected as GitLab's **{X.Y}** Notable Contributor!
 
-We are working on a write-up for you that will be included in the **{X.Y}** release post. For reference you can check out our past [Notable Contributor list](https://about.gitlab.com/community/mvp/) and here are a few notable examples:
+We are working on a write-up for you that will be included in the **{X.Y}** release post. For reference you can check out our past [Notable Contributor list](https://contributors.gitlab.com/docs/notable-contributors) and here are a few notable examples:
 - https://about.gitlab.com/releases/2025/04/17/gitlab-17-11-released/#notable-contributor
 - https://about.gitlab.com/releases/2024/04/18/gitlab-16-11-released/#notable-contributor
 - https://about.gitlab.com/releases/2024/03/21/gitlab-16-10-released/#notable-contributor

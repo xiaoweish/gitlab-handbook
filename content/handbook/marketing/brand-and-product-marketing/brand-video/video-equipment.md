@@ -38,7 +38,8 @@ Audio
 
 - [RØDE PodMic](https://rode.com/en-us/microphones/usb/podmic-usb?variant_sku=PODMICUSB) – USB With XLR and USB
 - [Shure MV7](https://www.bhphotovideo.com/c/product/1808586-REG/shure_mv7_k_podcast_microphone.html/?ap=y&ap=y&smp=y&smp=y&store=420&lsft=BI%3A6879&gad_source=1&gclid=Cj0KCQjwna6_BhCbARIsALId2Z2GbJqeJSuCcznNYuyfVwK3vgoHfn8TGiw0V6np-poefemoVrjlpH8aAtIjEALw_wcB) – A hybrid USB/XLR mic with rich, podcast-quality audio.
-- Arm / Mic Stand – [RODE PSA1+ Arm](https://a.co/d/bdY7EA6)
+- Arm Mic Stand – [RODE PSA1+ Arm](https://a.co/d/bdY7EA6)
+- Desk Mic Stand - [Elgato Wave Desk Stand](https://www.amazon.com/dp/B0DGQLRP4C?ref=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&ref_=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&social_share=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4)
 
 Lighting
 
@@ -74,9 +75,14 @@ USB & XLR-compatible microphone options
 - [RØDE PodMic USB With XLR and USB](https://rode.com/en-us/microphones/usb/podmic-usb?variant_sku=PODMICUSBW) – A rugged dynamic mic built for broadcast-quality audio with both XLR and USB output, offering flexibility for beginner and pro podcasters alike.
 - [Shure MV](https://www.shure.com/en-US/products/microphones/mv7?variant=MV7%252B-W&utm_source=google&utm_medium=cpc&utm_campaign=64-ao-cc-us-en-sl-jul24-conv-mco-brand&utm_term=mv7-prosp&utm_content=&vdr=sl&sfid=ao-cc&gad_source=1&gclid=Cj0KCQjw782_BhDjARIsABTv_JBkBdTu-_1x9gGrfjDyLdC9Ed29qwdXtJbM9eHghCL5Dd9L-cLkeDoaAgxTEALw_wcB) – A hybrid USB/XLR mic with rich, podcast-quality audio.
 
-### Lighting 
+Accessories
 
-Lighting plays an important role in making webinar and streaming content look polished and professional. We prefer using LED panel lights positioned slightly offset rather than ring lights, as ring lights can shine directly into the viewer's face and create an unnatural glare in the eyes. Using LED panels at an angle helps create a more natural, flattering look without harsh reflections. You can learn more about [color temperature](https://giggster.com/guide/color-temperature-chart/) to help with lighting adjustment. 
+- Arm Mic Stand – [RODE PSA1+ Arm](https://a.co/d/bdY7EA6)
+- Desk Mic Stand - [Elgato Wave Desk Stand](https://www.amazon.com/dp/B0DGQLRP4C?ref=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&ref_=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&social_share=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4)
+
+### Lighting
+
+Lighting plays an important role in making webinar and streaming content look polished and professional. We prefer using LED panel lights positioned slightly offset rather than ring lights, as ring lights can shine directly into the viewer's face and create an unnatural glare in the eyes. Using LED panels at an angle helps create a more natural, flattering look without harsh reflections. You can learn more about [color temperature](https://giggster.com/guide/color-temperature-chart/) to help with lighting adjustment.
 
 - [Elgato Key Light Mini](https://www.elgato.com/us/en/p/key-light-mini) – A compact, powerful LED panel light with adjustable brightness and color temperature, designed for portable and professional lighting on the go.
 - [Elgato Key Light Air](https://www.amazon.com/Elgato-Key-Light-Air-Android/dp/B09N7XFBP1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.DxFutmKpfW36VernoVoGa6h2JRPUilem4J5DLIaJ6ZsWOGexdKqsgNvH-FXArbEamxCOWVDhvd7-iPciFhs1kAYtpCFMuDZPOeUkhgAVb6hAljHlt8uCNW_PZloBq-fPzQUYTNhyVdzUJe0ZfwnOtNTlU0e0jTUR3sVuP4Xk9LY5nilZTvfGNiwRsSm7Jd3KK2cU4XZALpc9eBZrzy6BCiZ__epzhcE6IHHdlDgRnU8.tXdEnq-TA1z-amx4aKlvrcy15EZwXhb1jWJWRYibbNs&dib_tag=se&hvadid=693863551877&hvdev=c&hvexpln=67&hvlocphy=9199171&hvnetw=g&hvocijid=16169500741756146465--&hvqmt=e&hvrand=16169500741756146465&hvtargid=kwd-1042427997096&hydadcr=8353_13469669&keywords=elgato+air+key+light&mcid=7f7e08e962063f34ab8a15a4237b756e&qid=1744054253&sr=8-1) – A streamlined, Wi-Fi-controlled LED panel that delivers soft, even lighting with adjustable settings—ideal for desktop setups and streaming.

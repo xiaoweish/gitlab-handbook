@@ -95,7 +95,7 @@ First, let’s make some small adjustments to our code so that it runs as a web 
         stage: deploy
         environment:
             name: prod
-            url: "https://$ip:80"
+            url: "http://$ip:80"
         before_script:
             - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
             - eval $(ssh-agent -s)
@@ -132,7 +132,7 @@ We now have an SSH connection working between the GitLab runner and our target s
         image: ubuntu:latest
         environment:
             name: prod
-            url: "https://$ip:80"
+            url: "http://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)
@@ -167,7 +167,7 @@ We now have an SSH connection working between the GitLab runner and our target s
             image: ubuntu:latest
             environment:
                 name: prod
-                url: "https://$ip:80"
+                url: "http://$ip:80"
             before_script:
                 - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
                 - eval $(ssh-agent -s)
@@ -207,7 +207,7 @@ We now have an SSH connection working between the GitLab runner and our target s
         image: ubuntu:latest
         environment:
             name: prod
-            url: "https://$ip:80"
+            url: "http://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)

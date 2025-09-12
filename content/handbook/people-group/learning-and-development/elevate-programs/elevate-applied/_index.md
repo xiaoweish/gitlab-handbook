@@ -50,7 +50,7 @@ These courses complement the core principles you learned in Elevate—from effec
 
 ### Featured Masterclass Content
 
-- [Crafting Your Professinal Presence](https://www.masterclass.com/sessions/classes/crafting-your-professional-presence)
+- [Crafting Your Professional Presence](https://www.masterclass.com/sessions/classes/crafting-your-professional-presence)
 - [Critical Leadership Training](https://www.masterclass.com/classes/critical-leadership-training-with-navy-seal-officer-jocko-willink)
 - [Strategic Decision Making](https://www.masterclass.com/sessions/classes/strategic-decision-making)
 - [Leading with Purpose](https://www.masterclass.com/classes/indra-nooyi-teaches-leading-with-purpose)

@@ -110,7 +110,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
         stage: deploy
         environment:
           name: prod
-          url: "https://$ip:80"
+          url: "http://$ip:80"
         script: 
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)
@@ -183,7 +183,7 @@ Now that the job has been fixed, it is important to clean up the job so that the
         stage: deploy
         environment:
           name: prod
-          url: "https://$ip:80"
+          url: "http://$ip:80"
         before_script:
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)
