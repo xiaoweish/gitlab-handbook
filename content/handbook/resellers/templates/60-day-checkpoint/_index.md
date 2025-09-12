@@ -394,7 +394,7 @@ Date: ____________________
 
 ### Resources for Phase 3
 
-- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
+- [90-Day QBR Template](/handbook/resellers/templates/qbr-template/)
 - [Specialization Paths Guide](/handbook/resellers/services/)
 - [Advanced Training Catalog](https://university.gitlab.com/)
 - [Partner Success Stories Library](https://partners.gitlab.com/)
