@@ -1,3 +1,5 @@
+# AI Transformation: Phase 1
+
 ### Staging environment Health Check
 
 #### Use case and problem statement
@@ -5,84 +7,87 @@
 Test Governance participates in Pipeline DRI duty. It means that the DRI for the whole week on a daily basis is looking into failing pipelines on various environments and tries to identify issues found by automated tests. One of the common patterns for test failures is environment health. It takes a lot of time to conclude environment’s health issues. AI can help with that. The next level would be to create an AI-Agent that can analyse logs early and stop running pipeline saving machine time.
 
 #### How to measure
+
 Tricky, but possible. Currently DRI spends on average 70% time reviewing pipelines. If it drops by 20% - it would be a success.
 
 #### Adoption plan
+
 Use template for a few months first by Pipeline DRIs and once it’s proven to give consistent results - create agent.
 
 #### Prompt Template
+
 Analyze the staging environment health by examining:
 
 1. System Resources
-- CPU utilization patterns
-- Memory usage and potential leaks
-- Disk space availability
-- Network throughput and latency
+* CPU utilization patterns
+* Memory usage and potential leaks
+* Disk space availability
+* Network throughput and latency
 
 2. Application Health
-- Service availability and response times
-- Error rates and types
-- Database connection pools and query performance
-- Cache hit rates and memory usage
-- Queue lengths and processing times
+* Service availability and response times
+* Error rates and types
+* Database connection pools and query performance
+* Cache hit rates and memory usage
+* Queue lengths and processing times
 
 3. Infrastructure Health
-- Load balancer status and distribution
-- Container/pod health (if applicable)
-- SSL certificate validity
-- DNS resolution issues
-- External service dependencies
+* Load balancer status and distribution
+* Container/pod health (if applicable)
+* SSL certificate validity
+* DNS resolution issues
+* External service dependencies
 
 4. Data Integrity
-- Database consistency checks
-- Data synchronization with production (if applicable)
-- Backup and recovery status
-- Migration script completion
+* Database consistency checks
+* Data synchronization with production (if applicable)
+* Backup and recovery status
+* Migration script completion
 
 5. Configuration Issues
-- Environment variable misconfigurations
-- Feature flags and toggles
-- Security settings and permissions
-- Third-party service integrations
+* Environment variable misconfigurations
+* Feature flags and toggles
+* Security settings and permissions
+* Third-party service integrations
 
 **Diagnostic Steps**
 
 Provide a systematic approach to:
-- Immediate Assessment: Quick checks to identify critical issues
-- Deep Dive Analysis: Comprehensive investigation of root causes
-- Impact Evaluation: Assessment of downstream effects
-- Remediation Plan: Step-by-step recovery actions
-- Prevention Measures: Recommendations to avoid recurrence
+* Immediate Assessment: Quick checks to identify critical issues
+* Deep Dive Analysis: Comprehensive investigation of root causes
+* Impact Evaluation: Assessment of downstream effects
+* Remediation Plan: Step-by-step recovery actions
+* Prevention Measures: Recommendations to avoid recurrence
 
 **Monitoring and Alerting**
 
 Evaluate current monitoring setup:
-- Are health checks properly configured?
-- Are alerts firing appropriately?
-- Are dashboards showing accurate metrics?
-- What monitoring gaps exist?
+* Are health checks properly configured?
+* Are alerts firing appropriately?
+* Are dashboards showing accurate metrics?
+* What monitoring gaps exist?
 
 **Recovery Priorities**
 
 Prioritize fixes based on:
-- Critical Path: What needs immediate attention?
-- Dependencies: What order should fixes be applied?
-- Risk Assessment: What are the safest approaches?
-- Rollback Plan: What's the quickest way to restore service?
+* Critical Path: What needs immediate attention?
+* Dependencies: What order should fixes be applied?
+* Risk Assessment: What are the safest approaches?
+* Rollback Plan: What's the quickest way to restore service?
 
 **Output Requirements**
 
 Provide the list of Immediate Actions:
-- Action item 1
-- Action item 2
-- Action item 3
+* Action item 1
+* Action item 2
+* Action item 3
 
 **Health Status Report**
 
-- Overall Health: [Healthy/Degraded/Unhealthy/Critical]
-- Root Cause: [Primary cause of issues]
-- Estimated Recovery Time: [Time to full recovery]
-- Risk Level: [Risk of production impact]
+* Overall Health: [Healthy/Degraded/Unhealthy/Critical]
+* Root Cause: [Primary cause of issues]
+* Estimated Recovery Time: [Time to full recovery]
+* Risk Level: [Risk of production impact]
 
 
 ### Help to identify gaps in feature’s test coverage
@@ -314,21 +319,20 @@ Perhaps another AI-Agent candidate.
 #### Prompt template
 
 **Context**
-
 * Environment: [staging/production/dev]
 * Time Period: [when failures started - e.g., "last 24 hours" or "since Monday"]
 * Test Suite: [unit/integration/e2e/all]
 
 Current Situation
 Failing Tests:
-```
+```none
 [Paste test names or failure summary - e.g.:
 - test_user_login: FAILED
 - test_checkout_flow: FAILED
 - test_payment_processing: FAILED]
  ```
   Recent Feature Flag Changes:
-```
+```none
   [List any feature flags modified recently - e.g.:
 - new_checkout_flow: enabled 2 days ago
 - payment_v2: toggled on/off yesterday
@@ -399,17 +403,11 @@ This can be embedded in the MR as a comment to review detected anomalies.
 
 **Log Data**
 Application Logs:
-```
-[Paste relevant log snippets from the timeframe when tests started failing]
-```
+`[Paste relevant log snippets from the timeframe when tests started failing]`
 Test Execution Logs:
-```
-[Paste test runner output, error messages, stack traces]
-```
+`[Paste test runner output, error messages, stack traces]`
 System/Infrastructure Logs (if available):
-```
-[Database logs, container logs, network logs, etc.]
-```
+`[Database logs, container logs, network logs, etc.]`
 
 **Anomaly Detection Request**
 Analyze the logs to identify anomalies that correlate with the MR test failures:
