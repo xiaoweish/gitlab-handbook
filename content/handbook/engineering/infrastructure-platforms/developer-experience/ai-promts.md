@@ -1,3 +1,8 @@
+---
+title: "Ai Prompts"
+description: "This page describes the Ai Prompt Templates for the AI Transformation: Phase 1 "
+---
+
 # AI Transformation: Phase 1
 
 ## Staging environment Health Check
