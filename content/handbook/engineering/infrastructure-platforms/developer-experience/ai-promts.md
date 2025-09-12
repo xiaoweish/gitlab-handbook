@@ -98,7 +98,6 @@ Provide the list of Immediate Actions:
 * Estimated Recovery Time: [Time to full recovery]
 * Risk Level: [Risk of production impact]
 
-
 ## Help to identify gaps in feature’s test coverage
 
 ### Use case and problem statement
@@ -362,6 +361,7 @@ Failing Tests:
 - test_checkout_flow: FAILED
 - test_payment_processing: FAILED]
  ```
+
   Recent Feature Flag Changes:
 
 ```none
