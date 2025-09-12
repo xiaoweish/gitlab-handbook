@@ -87,7 +87,7 @@ When a product team initiates a [feature](#security-review-phase-1-initial-triag
 
 #### Secure Design and Development Triggers
 
-* Does this feature handle customer repositories, credentials, PII data? (Y/N)
+* Does this feature change/introduce projects/groups related features or handles credentials/PII data? (Y/N)
 * Does this feature add or modify any core mechanisms related to authentication, authorization or cryptography? (Y/N)
 * Does this feature interact with third-party services? (Y/N)
 * Does this feature add a [new service component](https://docs.gitlab.com/development/adding_service_component/)? (Y/N)
@@ -420,7 +420,10 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 
 ### Review SLO
 
-These are initial estimates and are subjected to change as we adopt the framework.
+These are initial estimates and are subjected to change as we adopt the framework. The Security Review Priority(#security-review-priority) will be used to prioritise the review requests. Feature with higher the risk 
+level(#risk-categorization) will take longer to be reviewed since the complexity and review depth increases with increasing risk 
+level.
+
 
 Note: _Low risk level is not mentioned here since Product team is the DRI for those reviews._
 
@@ -437,7 +440,7 @@ Review requests received at least 10 calendar days before the next milestone sta
 
 Requests received later than 10 days before the next milestone starts will be scoped for milestone+2.
 
-The SLO will start from the date on which the planned milestone starts.
+The SLO will start from the date on which the review is started. 
 
 ### Infrastructure Security Review Process
 
