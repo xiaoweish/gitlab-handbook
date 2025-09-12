@@ -1,5 +1,5 @@
 ---
-title: "Ai Prompts"
+title: "AI Prompts"
 description: "This page describes the Ai Prompt Templates for the AI Transformation: Phase 1 "
 ---
 
