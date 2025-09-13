@@ -72,15 +72,69 @@ Empower GitLab teams to have safe, controlled and data-driven feature releases a
 
 ## Proposal
 
-Feature Gates is envisioned as a framework for feature management that provides a set of tools and processes to enable scalable feature rollout and access control, reducing risk and impact on users.
+**Feature Gates** is envisioned as a framework for feature management that provides a set of tools and processes to enable safe feature rollout at scale and controlled access, supporting the following capabilities:
 
-### Core Components
+- **Feature Gate Management:** Create, update, and delete feature gates.
+- **Targeting:** Target specific users, groups, or environments for feature rollout.
+- **Gradual Rollout:** Roll out features gradually, based on predefined rules.
+- **Rollback:** Safe guard feature rollout if issues arise.
+- **Monitoring and Analytics:** Monitor feature performance, iteraction and adoption and analyze data.
+- **A/B/n Tests:** Run experiements with different variates.
+- **Role-based Access:** Grant users the right to perform certain actions based on their role.
+- **Auditing:** logs on who changed what when and why. 
 
-The Feature Gates framework would consist of the following:
+### Key Concepts
+
+Featue gates is an overarching conept, in which a gate can be perceived as the following:
+ > Feature Gate = Feature Flags + Rollout Strategy + Telemetry
+
+Therefore, feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
+
+#### Core Differences
+
+**Feature Flags** are tactical, code-level toggles that control specific functionality implementation or behavior:
+
+- Fine-grained control over individual components
+- Developer-focused implementation details
+- Minimal governance and lifecycle management
+- Example: "Should this button be visible?" or "Enable new API endpoint?"
+
+**Feature Gates** are strategic, product-level controls that manage entire features:
+
+- Coarse-grained control over complete user experiences and access
+- Business-aligned with full lifecycle management
+- Comprehensive governance, ownership, and automation
+- Example: "Launch AI Assistant for US Enterprise customers"
+
+#### Practical Example: AI Code Suggestions
+
+Consider how both tools work together for an AI Code Suggestions feature:
+
+| Component                 | Tool         | Purpose                                                                                                              |
+|---------------------------|--------------|----------------------------------------------------------------------------------------------------------------------|
+| Backend API toggle        | Feature Flag | e.g. `ai_backend_inference` - Toggles access to inference engine logic                                               |
+| UI element visibility     | Feature Flag | e.g. `ai_ui_inference` - Shows/hides suggestion button                                                                                                                                                            |
+| Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
+| Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
+
+#### Key Distinctions at a Glance
+
+| Aspect          | Feature Flag            | Feature Gate                       |
+|-----------------|-------------------------|------------------------------------|
+| **Scope**       | Implementation detail   | Complete product feature           |
+| **Management**  | Ad hoc, often orphaned  | Automated lifecycle with ownership |
+| **Integration** | Limited observability   | Full metrics and incident response |
+| **Philosophy**  | Tactical enablement     | Strategic product delivery         |
+
+### Overview
+
+#### Core Components
+
+The system representing the Feature Gates framework would consist of the following:
 
 - **Control Plane**
 
-  A service that would manage all gate definitions, rollout strategies and access rules in one place. It would be separate from the Rails monolith, this is key to the framework's resilience and scalability.
+  A centralized service that would manage all gate definitions, rollout strategies and access rules. It would be separate from the Rails monolith, this is key to the framework's resilience and scalability.
 
 - **SDKs**
 
@@ -88,19 +142,23 @@ The Feature Gates framework would consist of the following:
 
 - **APIs**
 
-  These are RESTful APIs that are designated for:
-  - Feature gate and rollout management, e.g. Gate CRUD operations.
+  RESTful APIs that serve as the core of the system covering different aspects such as:
+  - Feature gate and rollout management, e.g. Gate CRUD operations, rollout and rollback policies.
+  - A/B/n Tests management
+  - User and access management
   - External integrations with other systems, e.g. Slack, CI/CD pipelines, Grafana, etc.
-
+  
 - **Management UI**
   
-  UI for feature gates admin panel, user management and access control, e.g. user role and access policies.
+  Web interface offering capabilities for managing feature gates, releases, experiments, users and access control as well as an admin panel to manage the system.
 
 - **Monitoring and Analytics**
 
-  Real-time dashboards showing the telemetry collected via SDKs on feature gate performance and health such as error rates, adoption rates, and user engagement.
+  Real-time dashboards showing the telemetry collected via SDKs on feature gates health and performance as well as impact of state changes on such areas. Additionally, how a feature is performing in terms of adoption rates, user engagement and conversion rate.
 
-### High-level Architecture
+##### High-level Architecture
+
+The following diagram shows a simplified overview of how these components would co-exist:
 
 ```mermaid
 graph TB
@@ -187,12 +245,11 @@ graph TB
     Note1 -.-> SDK
 ```
 
-### Core Capabilities
-
-The Feature Gates framework would offer the following:
+#### Processes
 
 - **Feature Development Workflow**
 
+  - Feature Gates would be **mandatory** for every product feature.
   - Feature Gates would extend our [Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support), introducing a new mandatory development stage called **Discovery**.
 
   - The following chart explains the Feature Gates workflow:
@@ -247,55 +304,7 @@ The Feature Gates framework would offer the following:
 
   - **Automated Rollout** release pipelines would leverage Feature Gates APIs to move features between different rollout phases without manual intervention after fulfiling necessary checks(e.g. end-to-end tests, latency, error rate, ...) or any additional metrics and threshold defined by respective feature groups to guide the automation for approving or rolling back a feature gate, e.g. teams could instrument a set of counters in the new feature code as well as in the error paths and instruct the feature gates backend to keep track of those metrics in evaluating feature adoption and rollback.
 
-- **Access Control**
-
-  We use GitLab's existing hierarchy: Instance → Organization → Group → Project → User. When a feature is enabled at a higher level, it flows down to everything below it. This can be overridden at any level, so a feature enabled instance-wide could be disabled for specific projects that aren't ready yet.
-
-- **Observability**
-  
-  The system tracks feature health, error rates, adoption rates, and user engagement through real-time dashboards. Everything integrates with our existing stack: Grafana for metrics, Kibana for logs, Incident.io for emergency controls. The system automatically correlates incidents with feature changes, so we can immediately spot and disable problematic features.
-
-### Feature Gates vs. Feature Flags: Key Distinctions
-
-Feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
-
-#### Core Differences
-
-**Feature Flags** are tactical, code-level toggles that control specific functionality implementation or behavior:
-
-- Fine-grained control over individual components
-- Developer-focused implementation details
-- Minimal governance and lifecycle management
-- Example: "Should this button be visible?" or "Enable new API endpoint?"
-
-**Feature Gates** are strategic, product-level controls that manage entire features:
-
-- Coarse-grained control over complete user experiences and access
-- Business-aligned with full lifecycle management
-- Comprehensive governance, ownership, and automation
-- Example: "Launch AI Assistant for US Enterprise customers"
-
-#### Practical Example: AI Code Suggestions
-
-Consider how both tools work together for an AI Code Suggestions feature:
-
-| Component                 | Tool         | Purpose                                                                                                              |
-|---------------------------|--------------|----------------------------------------------------------------------------------------------------------------------|
-| Backend API toggle        | Feature Flag | e.g. `ai_backend_inference` - Toggles access to inference engine logic                                               |
-| UI element visibility     | Feature Flag | e.g. `ai_ui_inference` - Shows/hides suggestion button                                                                                                                                                            |
-| Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
-| Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
-
-#### Key Distinctions at a Glance
-
-| Aspect          | Feature Flag            | Feature Gate                       |
-|-----------------|-------------------------|------------------------------------|
-| **Scope**       | Implementation detail   | Complete product feature           |
-| **Management**  | Ad hoc, often orphaned  | Automated lifecycle with ownership |
-| **Integration** | Limited observability   | Full metrics and incident response |
-| **Philosophy**  | Tactical enablement     | Strategic product delivery         |
-
-#### Business Value
+### Business Value
 
 Feature Gates would enable teams to:
 
@@ -329,7 +338,6 @@ Feature Gates would enable teams to:
 
 #### Stabilize product releases and reduce incident rate
 
-- Feature Gates would be **mandatory** for every product feature.
 - Feature Gates would support 2 modes of incident mitigation:
   - Manual: 
     - Through API integration with incident management solutions such as incident.io offering the Engineer On-Call (EOC) the ability to quickly reduce % or disable features gates that are contributing to the respective ongoing incident.
@@ -337,7 +345,7 @@ Feature Gates would enable teams to:
     - Using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout can be gaurded to:
       - be automatically reverted (e.g. reduce % or disable).
       - Trigger incident.io flows with gate state and logs attached.
-- Alerts could include gate metadata to help identify whether a specific feature is the root cause. For example:
+- Alerts would include gate metadata to help identify whether a specific feature is the root cause. For example:
     "Error spike detected in production — correlated with gate `ai_code_suggestions` recently toggled on."
 
 ##### Dependencies
@@ -347,7 +355,7 @@ Feature Gates would enable teams to:
 
 #### Enhance product feature analytics
   
-- Feature gates would support capabilities like  user segmentation and A/B/N experiments. When combined together, they'd enable us to carefully control access to feature and accordingly guide users better through the product and create a more focused, user-friendly experience that leads to **higher engagement** and **increased conversions**. 
+- Feature gates' capabilities like  user targeting and A/B/N experiments would enable us to carefully control access to feature and accordingly guide users better through the product, creating a more focused, user-friendly experience that leads to **higher engagement** and **increased conversions**. 
 
 - Here's a breakdown of how feature gates influence these key metrics:
   - **Impact on User Engagement**:
@@ -381,82 +389,82 @@ Feature Gates would enable teams to:
 
 #### Ease of testing on different environments
   
-**Testing in Development:** Feature gates can be tested locally in two ways: offline using mock configuration files for unit tests, and online by validating changes against the actual system for integration tests.
+- **Testing in Development:** Feature gates would be tested in several ways, helping shifting testing left in the SDLC:
 
-We need to test these gate scenarios:
+- **Local Testing:** In two ways **offline** using mock configuration files like for unit tests, and **online** by validating changes against the actual system like for integration tests.
 
-- Current production settings
-- Upcoming production settings
-- Fallback values (what happens if the system can't connect)
-- Any problematic states that caused issues before
+  These gate scenarios would need to be tested:
 
-**CI Testing:** Gate changes are scoped per environment, so we can test changes in isolation. Developers can set up temporary test environments where gate changes only affect their specific tests, allowing multiple tests to run in parallel without interfering with each other.
+  - Current production settings
+  - Upcoming production settings
+  - Fallback values (what happens if the system can't connect)
+  - Any problematic states that caused issues before
 
-**Test reporting:** Test reports would include gate state and environment info to help connect failures to specific gate configurations.
+- **CI Testing:** Gate changes are scoped per environment, so we can test changes in isolation. Developers can set up temporary test environments where gate changes only affect their specific tests, allowing multiple tests to run in parallel without interfering with each other.
+
+- **Test reporting:** Test reports would include gate state and environment info to help connect failures to specific gate configurations.
 
 #### Improved monitoring over feature quality and performance
 
-**Health and performance tracking:** We'd set up KPIs for each feature gate to track how features perform across different platforms and environments, not just backend services.
+- **Health and performance tracking:** With feature gates, we would have and a comprehensive understanding of how features perform across different platforms and environments end to end, not just backend services.
 
-**Monitoring integration:** Feature gates would integrate with our existing monitoring tools like Kibana, Grafana, and Sentry. Feature gate state would be included in events, logs, and alerts so we can see what was happening when problems occur.
+- **Monitoring integration:** Feature gates would integrate with our existing monitoring tools like Kibana, Grafana, and Sentry. Feature gate state would be included in events, logs, and alerts so we can see what was happening when problems occur.
 
-**Feature gate dashboards:** Each gate would have a dashboard that automatically connects error spikes to feature gate state changes. This makes it easier to spot which features are causing problems. We'd also track how different gate states affect system performance and resource usage.
-
-##### Monitoring Dimensions
+- **Feature gate dashboards:** 
+  - Each gate would have a dashboard that automatically connects error spikes to feature gate state changes. This would make it easier to spot which features are causing problems. We'd also track how different gate states affect system performance and resource usage.
   
-- Global Feature Gate Status
-  - Real-time overall health indicator
-  - Color-coded status (Green/Yellow/Red)
-  - Tracks operational state across environments
-- Performance Metrics
-  - Response Latency Tracking
-  - Average response times
-  - P95 latency
-  - Error Rate Monitoring
-    - Total error count
-    - Error percentage
-  - Resource utilization
-  - Feature gate availability
-- Environment Comparison
-  - Side-by-side performance comparison
-  - Metrics for:
-    - Staging
-    - Production
-    - Canary environments
-- Rollout distribution and stage
-- Business impact (e.g. metrics from Enhance feature analytics section)
-- Detailed error breakdown
+  - A dashboard would show an overview of feature gates across platforms and environments for specific time periods (like weekly or per release). This would track:
 
-##### Alerting Configuration
-
-- Alerting on anomalous behavior after feature gate state changes
-- Multiple severity levels
-- Notification channels
-- Predefined alert rules
-  - High error rate alerts
-  - Performance degradation warnings
-  - Unexpected rollout changes
+    - Newly introduced gates and gates set to expire soon.
+    - Gates that moved between stages or changed state.
+    - Rollout percentage changes and ownership changes.
     
 - Example:
     ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
-  
-A dashboard would show an overview of feature gates across platforms and environments for specific time periods (like weekly or per release). This would track:
 
-- Newly introduced gates and gates set to expire soon.
-- Gates that moved between stages or changed state.
-- Rollout percentage changes and ownership changes.
+- **Monitoring Dimensions**:
+  - Global Feature Gate Status
+    - Real-time overall health indicator
+    - Color-coded status (Green/Yellow/Red)
+    - Tracks operational state across environments
+  - Performance Metrics
+    - Response Latency Tracking
+    - Average response times
+    - P95 latency
+    - Error Rate Monitoring
+      - Total error count
+      - Error percentage
+    - Resource utilization
+    - Feature gate availability
+  - Environment Comparison
+    - Side-by-side performance comparison
+    - Metrics for:
+      - Staging
+      - Production
+      - Canary environments
+  - Rollout distribution and stage
+  - Business impact (e.g. metrics from Enhance feature analytics section)
+  - Detailed error breakdown
+
+- **Alerting Configuration**:
+
+  - Alerting on anomalous behavior after feature gate state changes
+  - Multiple severity levels
+  - Notification channels
+  - Predefined alert rules
+    - High error rate alerts
+    - Performance degradation warnings
+    - Unexpected rollout changes
    
 ### Operational
 
 #### Automate feature gate lifecycle management
 
-##### Gate Creation and configuration
+##### Gate Creation and Configuration
 
-You can create feature gates through the UI or API. Danger bot could suggest creating gates for new features and automatically fill in details from the merge request.
+Since Feature gates can be created through the UI or API, a Danger bot could suggest creating gates for new features and automatically fill in details from the merge request inferring the following info:
 
-Requirements:
-
-- Name, description, owner (group or stage), and expiry date
+- Name, description, owner (group or stage), and expiry date (default to 1 release)
 - Dependencies between gates (shown later in dependency graph)
 - New gates start disabled by default
 
@@ -464,9 +472,9 @@ Instead of current rollout issue tracking, we'd use the "Improved monitoring ove
     
 ##### Gate Cleanup
 
-We'd check for old gates every month and automatically create cleanup MRs that remove code references and tag the owning team.
+Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired, removing code references and tag the owning group.
 
-Process:
+###### Process:
 
 - Teams have 2 weeks to review and merge cleanup MRs
 - Escalation: leadership of the stage → department → VP of Engineering
@@ -516,16 +524,6 @@ In case feature groups change function or get dissolved, feature gates in posess
       4. **Resolution**: Coordinated fix with Feature developer, EM and Release Manager
 
 #### Support Feature gates state changes auditing and visibility
-
-- Feature Gates would act as the SSoT for statuses of feature gates and flags offering auditing logs on who changed what when and why.
-- Example of information logged: 
-
-    | Event             | Tracked Info                                                           |
-    | ----------------- | -----------------------------------------------------------------------|
-    | Gate toggled      | Who toggled, when, where, value before/after, url to MR/issue/incident |
-    | Rule changed      | Who changed, What(e.g., % rollout from 5→10), url to MR/issue/incident |
-    | Role modified     | Who updated access or ownership, url to issue                          |
-    | Production access | Gate with approvals, track usage                                       |
   
 - Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. slack):
   e.g. @group-ai: Gate ai_code_suggestions enabled to 25% in canary.
