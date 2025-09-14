@@ -86,7 +86,7 @@ Empower GitLab teams to have safe, controlled and data-driven feature releases a
 ### Key Concepts
 
 Featue gates is an overarching conept, in which a gate can be perceived as the following:
- > Feature Gate = Feature Flags + Rollout Strategy + Telemetry
+ > Feature Gate = Feature Flags + Development Workflows + Telemetry
 
 Therefore, feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
 
@@ -126,11 +126,11 @@ Consider how both tools work together for an AI Code Suggestions feature:
 | **Integration** | Limited observability   | Full metrics and incident response |
 | **Philosophy**  | Tactical enablement     | Strategic product delivery         |
 
-### Overview
+### Framework Overview
 
 #### Core Components
 
-The system representing the Feature Gates framework would consist of the following:
+The system representing the feature gates framework would consist of the following:
 
 - **Control Plane**
 
@@ -302,8 +302,6 @@ graph TB
 
   - **Guarded Rollouts**: using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout is gaurded to be automatically reverted (e.g. reduce % or disable) in case these thresolds are exceeded.
 
-  - **Automated Rollout** release pipelines would leverage Feature Gates APIs to move features between different rollout phases without manual intervention after fulfiling necessary checks(e.g. end-to-end tests, latency, error rate, ...) or any additional metrics and threshold defined by respective feature groups to guide the automation for approving or rolling back a feature gate, e.g. teams could instrument a set of counters in the new feature code as well as in the error paths and instruct the feature gates backend to keep track of those metrics in evaluating feature adoption and rollback.
-
 ### Business Value
 
 Feature Gates would enable teams to:
@@ -318,17 +316,7 @@ Feature Gates would enable teams to:
 ### Support automated release workflows
 
 - Pre-approved and integrated feature development workflows are key to efficient and reliable feature rollouts. They are to guide feature groups from development to a complete feature release.
-- With the introduction of the new mandatory **Discovery** stage to the [Feature development workflow](https://docs.gitlab.com/policy/development_stages_support), all features will undergo a set of standardised automated checks enabling us from controlling the rollout in the different stages before they make it into production.
-
-- Example workflow:
-
-  | Development Phase             | Rollout Activity                                                                  |
-  | ----------------------------- | --------------------------------------------------------------------------------- |
-  | Discovery                     | Segment 1 : Only development team + Subset of GitLab employees                    |
-  | Experimental                  | Segment 2 : GitLab employees + Users opted-in for experimental features           |
-  | Beta                          | Segment 3 : Segemnt 2 + Users opted-in for Beta features                          |
-  | Limited availability          | Segment 4 : Segemnt 3 + % userbase (gradual)                                      | 
-  | General availability          | Segment 5 : 100% userbase                                                         | 
+- With the introduction of the new mandatory **Discovery** stage to the [Feature development workflow](https://docs.gitlab.com/policy/development_stages_support), all features will undergo a set of standardised automated checks (e.g. end-to-end tests, latency, error rate, ...) or any additional metrics and thresholds defined by respective feature groups to guide the automation for a feature rollout workflow to move forward or rolling back. This would enable us from controlling the rollout in the different stages before they make it into production.
 
 #### Dependencies
 
@@ -441,7 +429,7 @@ Instead of current rollout issue tracking, we'd use the "Improved monitoring ove
 
 Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired, removing code references and tag the owning group.
 
-###### Process:
+##### Process
 
 - Teams have 2 weeks to review and merge cleanup MRs
 - Escalation: leadership of the stage → department → VP of Engineering
