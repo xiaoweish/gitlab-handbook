@@ -68,7 +68,7 @@ Empower GitLab teams to have safe, controlled and data-driven feature releases a
 
 - **Scalability**
   - Support Cell-architecture.
-  - Extend GitLab's feature rollout model to GitLab Dedicated. 
+  - Extend GitLab's feature rollout model to all GitLab offerings. 
 
 ## Proposal
 
@@ -315,9 +315,7 @@ Feature Gates would enable teams to:
 
 ## Requirements Correlation
 
-### Business
-
-#### Support automated release workflows
+### Support automated release workflows
 
 - Pre-approved and integrated feature development workflows are key to efficient and reliable feature rollouts. They are to guide feature groups from development to a complete feature release.
 - With the introduction of the new mandatory **Discovery** stage to the [Feature development workflow](https://docs.gitlab.com/policy/development_stages_support), all features will undergo a set of standardised automated checks enabling us from controlling the rollout in the different stages before they make it into production.
@@ -332,11 +330,11 @@ Feature Gates would enable teams to:
   | Limited availability          | Segment 4 : Segemnt 3 + % userbase (gradual)                                      | 
   | General availability          | Segment 5 : 100% userbase                                                         | 
 
-##### Dependencies
+#### Dependencies
 
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
 
-#### Stabilize product releases and reduce incident rate
+### Stabilize product releases and reduce incident rate
 
 - Feature Gates would support 2 modes of incident mitigation:
   - Manual: 
@@ -348,46 +346,69 @@ Feature Gates would enable teams to:
 - Alerts would include gate metadata to help identify whether a specific feature is the root cause. For example:
     "Error spike detected in production — correlated with gate `ai_code_suggestions` recently toggled on."
 
-##### Dependencies
+#### Dependencies
 
 - Supporting controls (e.g. observability, metrics, and usage instrumentation).
 - Integration APIs with incident management solutions.
 
-#### Enhance product feature analytics
+### Enhance product feature analytics
   
-- Feature gates' capabilities like  user targeting and A/B/N experiments would enable us to carefully control access to feature and accordingly guide users better through the product, creating a more focused, user-friendly experience that leads to **higher engagement** and **increased conversions**. 
+Our goal is simple: create experiences that feel personal and valuable, not overwhelming or generic. With user targeting and A/B/N experiments, feature gates let us control who sees what features and when, creating experiences that boost engagement and conversions.
 
-- Here's a breakdown of how feature gates influence these key metrics:
-  - **Impact on User Engagement**:
-    - **Improved Onboarding**: Feature gates can be used to introduce users to core functionalities gradually, preventing overwhelm and increasing the likelihood of them adopting new features.
-    - **Targeted Feature Exposure**: By selectively exposing features to specific user segments, we can ensure that users encounter the most relevant functionality, leading to higher engagement with those features.
-    - **Reduced Feature Clutter**: Feature gates can help minimize feature overload by hiding less frequently used features, allowing users to focus on the most valuable aspects of the product and improving overall engagement.
-    - **Increased Feature Adoption**: Strategic use of feature gates can lead to higher adoption rates as users are guided towards using features that align with their needs and skill levels. 
-  - **Impact on Conversion Rates**:
-    - **Optimized User Journey**: Feature gates can be used to guide users through a conversion-focused journey, ensuring they encounter key conversion points at the right time and in the right context.
-    - **Reduced Friction**: By streamlining the user experience and minimizing distractions, feature gates can reduce friction in the conversion funnel, leading to higher conversion rates.
-    - **Increased Value Perception**: By strategically showcasing features that are most relevant to users who are likely to convert, we can increase the perceived value of the product and encourage them to take the desired action. 
+#### Engagement Impact
 
-- **Measuring the Impact**:
-  - For each feature gate the following metrics would be measured:
-    - Feature Adoption Rate:
-      - Track the percentage of users who start using a new feature after it's been launched. 
-    - User retention rate:
-      - Measure the percentage of users who return to the feature over a specific period (e.g. 1st week of rollout). 
-    - Engagement Metrics:
-      - Track metrics like Daily Active Users (DAU),  Weekly Active Users (WAU), Monthly Active Users (MAU), session duration, and feature-specific interactions to understand user engagement levels:
-        - Discovery time: tracks time between feature rollout and first action.
-        - Onboarding Completion Rate: Assesses the onboarding process to improve initial interaction.
-    - Conversion Rates:
-      - Monitor conversion rates for specific feature and overall conversion rates to understand how feature gates influence the desired actions. 
-      - Conversion Funnel Drop-Off Rate:
-        - Tracks the steps users take before converting to highlight drop-offs.
-    - Churn Rate:
-      - Track the percentage of users who stop using the feature, which can be an indicator of engagement and satisfaction. 
+- **Gradual onboarding:** We don't overwhelm new users with everything at once.
+- **Targeted exposure:** Users see features that actually matter to them.
+- **Strategic guidance:** We naturally lead users toward features they'll love and use.
 
-### Technical
+#### Conversion Impact
 
-#### Ease of testing on different environments
+- **Optimized journeys:** Users encounter value at the perfect moments.
+- **Increased value perception:** They discover features that solve their specific problems.
+
+#### How We'll Measure Success
+
+- **Adoption**: % of users trying new features
+- **Retention**: Do they come back? (weekly/monthly rates)
+- **Engagement**: DAU/WAU/MAU, session duration, discovery time, onboarding completion
+- **Conversion**: Feature-specific and overall rates, funnel drop-offs
+- **Churn**: Where and why we're losing users
+
+### Improved monitoring over feature quality and performance
+
+**What We're Tracking:** Feature gates would provide end-to-end visibility across platforms and environments, allowing us to see how features perform overall, not in fragments (e.g. backend services or infra alone).
+
+**Tool Integration:** Gates would be integrated with Kibana, Grafana, and Sentry, embedding gate state in events, logs, and alerts. When something breaks, we'll know exactly which feature was active.
+
+**Gate Monitoring:** For each gate introduced in the system, dashboards and alerts would be automatically created based on pre-defined templates ensuring that all gates are closely monitored.
+
+- **Dashboards:**
+
+  Teams can configure add more metrics and adjust exisitng ones as they see best. The following key metrics would be proposed by default:
+
+  - **Health Status**: Real-time operational state (Green = good, Red = investigate)
+  - **Performance**: Response latency (avg/P95), error rates, resource usage
+  - **Environment Comparison**: Side-by-side metrics for staging, production, canary
+  - **Business Impact**: Feature analytics and user adoption
+  - **Error Analysis**: Detailed breakdown to see what broke
+
+  Additonally, a release overview dashboard showing the following over the course of the release for live and upcoming releases:
+
+  - New and expiring gates
+  - Feature stage transitions and gate state changes  
+  - Rollout progression and ownership updates
+
+- **Smart Alerting:**
+
+  Teams can configure where to receive their alerts and whether to adjust the thresholds as they see best:
+  - Anomaly detection after gate state changes.
+  - Multi-severity notifications (not everything is on fire).
+  - Configurable rules for error rates, performance degradation, and unexpected rollout changes.
+
+Example:
+![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
+
+### Ease of testing on different environments
   
 - **Testing in Development:** Feature gates would be tested in several ways, helping shifting testing left in the SDLC:
 
@@ -404,63 +425,9 @@ Feature Gates would enable teams to:
 
 - **Test reporting:** Test reports would include gate state and environment info to help connect failures to specific gate configurations.
 
-#### Improved monitoring over feature quality and performance
+### Automate feature gate lifecycle management
 
-- **Health and performance tracking:** With feature gates, we would have and a comprehensive understanding of how features perform across different platforms and environments end to end, not just backend services.
-
-- **Monitoring integration:** Feature gates would integrate with our existing monitoring tools like Kibana, Grafana, and Sentry. Feature gate state would be included in events, logs, and alerts so we can see what was happening when problems occur.
-
-- **Feature gate dashboards:** 
-  - Each gate would have a dashboard that automatically connects error spikes to feature gate state changes. This would make it easier to spot which features are causing problems. We'd also track how different gate states affect system performance and resource usage.
-  
-  - A dashboard would show an overview of feature gates across platforms and environments for specific time periods (like weekly or per release). This would track:
-
-    - Newly introduced gates and gates set to expire soon.
-    - Gates that moved between stages or changed state.
-    - Rollout percentage changes and ownership changes.
-    
-- Example:
-    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
-
-- **Monitoring Dimensions**:
-  - Global Feature Gate Status
-    - Real-time overall health indicator
-    - Color-coded status (Green/Yellow/Red)
-    - Tracks operational state across environments
-  - Performance Metrics
-    - Response Latency Tracking
-    - Average response times
-    - P95 latency
-    - Error Rate Monitoring
-      - Total error count
-      - Error percentage
-    - Resource utilization
-    - Feature gate availability
-  - Environment Comparison
-    - Side-by-side performance comparison
-    - Metrics for:
-      - Staging
-      - Production
-      - Canary environments
-  - Rollout distribution and stage
-  - Business impact (e.g. metrics from Enhance feature analytics section)
-  - Detailed error breakdown
-
-- **Alerting Configuration**:
-
-  - Alerting on anomalous behavior after feature gate state changes
-  - Multiple severity levels
-  - Notification channels
-  - Predefined alert rules
-    - High error rate alerts
-    - Performance degradation warnings
-    - Unexpected rollout changes
-   
-### Operational
-
-#### Automate feature gate lifecycle management
-
-##### Gate Creation and Configuration
+#### Gate Creation and Configuration
 
 Since Feature gates can be created through the UI or API, a Danger bot could suggest creating gates for new features and automatically fill in details from the merge request inferring the following info:
 
@@ -470,7 +437,7 @@ Since Feature gates can be created through the UI or API, a Danger bot could sug
 
 Instead of current rollout issue tracking, we'd use the "Improved monitoring over feature quality and performance".
     
-##### Gate Cleanup
+#### Gate Cleanup
 
 Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired, removing code references and tag the owning group.
 
@@ -486,7 +453,7 @@ Once approved and merged, the gate gets deleted from the system.
 
 In case feature groups change function or get dissolved, feature gates in posession should be handed over to a new owner. If none is available or known, groups can still continue to own the gates on interim basis, else gates would get assigned to the respective stage.
 
-#### Support governonace over feature gate state changes
+### Support governonace over feature gate state changes
 
 - Using feature gates' role-based permissions, we'd be able to govern who can do what in which environments.
 
@@ -523,7 +490,7 @@ In case feature groups change function or get dissolved, feature gates in posess
       3. **Escalation**: Product Manager notified for business impact assessment
       4. **Resolution**: Coordinated fix with Feature developer, EM and Release Manager
 
-#### Support Feature gates state changes auditing and visibility
+### Support Feature gates state changes auditing and visibility
   
 - Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. slack):
   e.g. @group-ai: Gate ai_code_suggestions enabled to 25% in canary.
@@ -532,11 +499,9 @@ In case feature groups change function or get dissolved, feature gates in posess
 
 - The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance” requirement, showing the impact of each feature gate state change on our systems.
 
-### Scalability
-
-#### Support of Cell-architecture
+### Support of Cell-architecture
   
-##### Context
+#### Context
 
 - In the Cells project the concept of [Rings](/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) has been introduced to partition our infrastructure into isolated segments that will receive changes (e.g, deployment and configurations). This is how a ring is defined.
 - Rings serve as the basis of the mental model of how we group the Cells we provision and the existing infrastructure. Inside of a ring, there is X number of Cells, subsequent rings consist of more cells gradually covering the entire fleet.
@@ -548,11 +513,11 @@ In case feature groups change function or get dissolved, feature gates in posess
     - Removes the need of having different environments like [Staging](/handbook/engineering/architecture/design-documents/cells/infrastructure/#staging), all Cells will be production.
     - The more confident we are with a change the wider the audience.
 
-##### Gap/Challenge
+#### Gap/Challenge
 
 Current feature flags turn on or off for the whole system, but Cells needs changes to roll out ring by ring. Our flags don't support this because they're all-or-nothing, which doesn't work with how Cells deploys things gradually.
   
-##### Proposed solution
+#### Proposed solution
 
   ``` mermaid
   graph TB
@@ -606,11 +571,11 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
     | ProtoCells (temporary solution)     | Code deployment |
     | Feature Gates                       | Feature release | 
 
-#### Extend GitLab's feature rollout model to all GitLab offerings
+### Extend GitLab's feature rollout model to all GitLab offerings
    
 - The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality to all of our platforms:
 
-  ##### GitLab Multi-tenant SaaS
+  #### GitLab Multi-tenant SaaS
 
   - All stages would be supported on multi-tenant SaaS.
     
@@ -678,7 +643,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
     
   - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
 
-  ##### GitLab Self-managed
+  #### GitLab Self-managed
 
   - All stages would be supported except **Discovery**.
 
@@ -687,7 +652,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
     - Same enablement model as with multi-tenant SaaS with the difference that Self-managed customers would control everything directly through their GitLab instance's admin panel.
     - Users can opt-in for Experimental and/or Beta features, but they can be disabled by admins in case issues arise or incase of exceeding defined SLAs.
 
-  ##### GitLab Dedicated
+  #### GitLab Dedicated
 
   - All stages would be supported except **Discovery** and **Experimental**.
 
@@ -722,7 +687,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
     ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
 - **Practical examples:**
 
-  ##### Scenario 1: A new feature without any preview stage
+  #### Scenario 1: A new feature without any preview stage
 
   - If we have a feature that will not require a preview stage (Experiment or Beta) it will begin in the Discovery stage with an assigned feature gate.
 
@@ -735,7 +700,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
 
   - In this workflow the feature gate acts as a simple control to enable a feature.
 
-  ##### Scenario 2: A new feature with Experiment and Beta - SaaS
+  #### Scenario 2: A new feature with Experiment and Beta - SaaS
 
   - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
 
@@ -750,7 +715,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
       6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
       7. As the team keeps working on the feature and the feedback it will move to Beta and later to Public Availability.
 
-  ##### Scenario 3: A new feature with Beta - Dedicated
+  #### Scenario 3: A new feature with Beta - Dedicated
 
     1. In the first rollout the gate will be OFF.
     2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
@@ -762,7 +727,7 @@ Current feature flags turn on or off for the whole system, but Cells needs chang
     8. Admin selectively enables desired features.
     9. Features become available to end users with appropriate non-GA warnings.
 
-##### Dependencies
+#### Dependencies
 
 - Admin panel: Feature configuration UI.
 - Organisation, Project and User settings: Feature configuration.
