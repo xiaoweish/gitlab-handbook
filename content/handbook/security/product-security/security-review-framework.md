@@ -424,7 +424,6 @@ These are initial estimates and are subjected to change as we adopt the framewor
 level(#risk-categorization) will take longer to be reviewed since the complexity and review depth increases with increasing risk 
 level.
 
-
 Note: _Low risk level is not mentioned here since Product team is the DRI for those reviews._
 
 |Review Type | Critical Risk Level| High Risk Level|Medium Risk level|
