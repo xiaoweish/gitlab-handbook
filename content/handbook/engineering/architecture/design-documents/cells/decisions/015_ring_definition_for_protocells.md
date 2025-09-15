@@ -64,14 +64,14 @@ flowchart TD
         R0[Ring 0 - QA Cell] --> R0Deploy[Deploy to Ring 0] -->|Deploy success| R0QA[QA in Ring 0]
 
         R1[Ring 1 - User Cells] --> R1Deploy[Deploy to Ring 1]
-        VersionDrift[Record version drift] --> Threshold{Has version drift exceeded a threshold?} --> AlertRMs[Alert RMs about Ring 1 to gprd version drift] --> RMDecision[RM may pause deployments to legacy cell]
+        VersionDrift[Record version drift] --> Threshold{Has version drift<br>exceeded a threshold?} --> AlertRMs[Alert RMs about Ring 1 to gprd version drift] --> RMDecision[RM may pause deployments to legacy cell]
 
         R0Deploy -->|Deploy failure| SadPath
         R0QA -->|QA success| HappyPath
         R0QA -->|QA failure| SadPath
     end
 
-    Delay --> CellsPromotionDecision{Has this package been deployed to Ring 0?} --> |Yes| R1
+    Delay --> CellsPromotionDecision{Has this package<br>been deployed to Ring 0?} --> |Yes| R1
     CellsPromotionDecision -->|No| VersionDrift[Record version drift]
 
     R1Deploy -->|Deployment success| HappyPath --> CellsSuccess[Complete - Cells]
