@@ -71,9 +71,9 @@ flowchart TD
         R0QA -->|QA failure| SadPath
     end
 
-    Delay --> CellsPromotionDecision{Has this package<br>been deployed to Ring 0?} --> |Yes| R1
     CellsPromotionDecision -->|No| VersionDrift[Record version drift]
 
+    Delay --> CellsPromotionDecision{Has this package<br>been deployed to Ring 0?} --> |Yes| R1
     R1Deploy -->|Deployment success| HappyPath --> CellsSuccess[Complete - Cells]
 ```
 
