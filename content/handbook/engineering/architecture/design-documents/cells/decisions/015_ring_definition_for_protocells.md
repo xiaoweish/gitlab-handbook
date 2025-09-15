@@ -30,41 +30,51 @@ Discussion related to the following topics is out of scope of this ADR:
 
 [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) will co-exist with the legacy Cell during the initial roll-out and for the foreseeable future. So, we will continue to use the auto-deploy deployment pipeline to orchestrate deployments.
 
+### Deployment Pipeline Schematic
+
+The proposed pipeline below, which incorporates the decisions made in the previous section, is essentially identical to what was suggested in the [Co-existence of the legacy infrastructure and Cells](../infrastructure/deployments/#co-existence-of-the-legacy-infrastructure-and-cells) section of the [original deployments blueprint](../infrastructure/deployments/#ring-deployment), barring some minor changes.
+
 ``` mermaid
-flowchart LR
-    subgraph Protocells
-        subgraph R0[Ring 0]
-            QA["QA Cell<br>
-            Used only for running the QA job"]
-        end
-        R0 --- R1
-        subgraph R1[Ring 1]
-            C1["Cell 1<br>
-            Contains user data"]
-            C2["Cell 2<br>
-            Contains user data"]
-        end
-    end
-    subgraph Auto Deploy Pipeline
-        Timer["Auto Deploy Schedule"]
-        Timer --> Pipeline
-        subgraph Pipeline
-            Build["Build package<br>
-            wait:cng and wait:omnibus"]
-            Build --> gstg-cny
-            Build --> R0 --> R0Completion["Deployment complete to Ring 0"] --> R0QACompletion["QA success in Ring 0"]
-            R0QACompletion --> AwaitingPromotion
-            gstg-cny --> gprd-cny --> AwaitingPromotion["Awaiting promotion<br/>
-            Release manager will manually promote the package to gstg"]
-            AwaitingPromotion -->|Release manager promotes the package| ManualPromotion
-            ManualPromotion --> gstg
-            ManualPromotion --> Delay["Delay - 30 minutes"]
-            Delay --> gprd
-            Delay --> R1 --> R1Completion["Deployment complete to Ring 1"] --> Success
-            gprd --> Success
-        end
+flowchart TD
+    Timer[Auto Deploy Schedule] --> Build[Build package]
+
+    Build --> Legacy
+    Build --> R0
+
+    subgraph Legacy[Legacy Deployments]
+        gstg-cny --> gprd-cny
+        gprd-cny --> AwaitingPromotion[Awaiting promotion]
+        AwaitingPromotion --> ManualPromotion[RM promotes package]
+        ManualPromotion --> gstg
+        ManualPromotion --> Delay[30min delay]
+        Delay --> gprd
     end
 
+    gprd --> LegacySuccess[Complete - Legacy Cell]
+
+    subgraph HappyPath[Deploy and QA success]
+        RecordSuccess[Record package as deployed to ring]
+    end
+
+    subgraph SadPath[Deploy or QA failure]
+        RMInvestigation[RMs investigate the reason for failure]
+    end
+
+    subgraph Protocells[Protocell Deployments]
+        R0[Ring 0 - QA Cell] --> R0Deploy[Deploy to Ring 0] -->|Deploy success| R0QA[QA in Ring 0]
+
+        R1[Ring 1 - User Cells] --> R1Deploy[Deploy to Ring 1]
+        VersionDrift[Record version drift] --> Threshold{Has version drift exceeded a threshold?} --> AlertRMs[Alert RMs about Ring 1 to gprd version drift] --> RMDecision[RM may pause deployments to legacy cell]
+
+        R0Deploy -->|Deploy failure| SadPath
+        R0QA -->|QA success| HappyPath
+        R0QA -->|QA failure| SadPath
+    end
+
+    Delay --> CellsPromotionDecision{Has this package been deployed to Ring 0?} --> |Yes| R1
+    CellsPromotionDecision -->|No| VersionDrift[Record version drift]
+
+    R1Deploy -->|Deployment success| HappyPath --> CellsSuccess[Complete - Cells]
 ```
 
 ### Version Drift Between `gprd` and Ring 1
