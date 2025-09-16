@@ -20,7 +20,6 @@ We have features and requests that are being addressed and considered as part of
 |Knowledge Articles addded as a source to DuoChat                        | In process      | aligned with Dasha - November Timeframe                                                          |
 |Ticket Deflection Page Updates - Doc First/KB First changes             | Investigating   | TBD                                                                                              |
 
-
 ### This table provides an overview of what has been **COMPLETED**
 
 | Feature                                                                | Status                     |
