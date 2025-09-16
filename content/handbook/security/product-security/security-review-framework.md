@@ -519,3 +519,70 @@ redirect the request to the team members.
 ### Security Review Phase 3: Conduct Security Review
 
 Based on the risk score the ProdSec conducts Critical, High or Medium level Security review.
+
+## 5. Metrics
+
+Following are the list of the metrics that are planned to be tracked for SRF.
+
+### Process Efficiency Metrics
+
+#### Review Cycle Time
+
+1. Time from SecurityReview::Requested label addition to security review completion
+1. Time spent in each state label
+1. Comparison of state times by risk level (Critical/High/Medium/Low)
+
+#### Automation Effectiveness
+
+1. Percentage of reviews that complete Phase 1 and Phase 2 without manual intervention
+
+#### Resource Allocation
+
+1. Number of reviews across risk levels (Critical/High/Medium/Low)
+1. Percentage of reviews requiring SPA, Data Security team engagement or infrasec
+1. Queue depth and wait times for each team
+
+#### SLO Compliance
+
+1. Percentage of reviews completed within defined SLOs (10 days for Critical, 5 days for High, etc.)
+1. Average actual completion times vs. SLO targets
+1. Aging in the ProdSec ingestion queue
+
+### Quality Metrics
+
+#### Framework Accuracy
+
+##### Risk categorisation accuracy
+
+1. Number of review requests escalated to a higher risk level (e.g., a high-risk review that was subsequently upgraded to critical risk during the review process)
+1. Number of review requests downgraded during review (e.g., critical risk features reclassified as high risk after detailed analysis)
+1. Number of review requests where severity of security issues exceeded the initial feature risk assessment
+1. Risk prediction accuracy rate = (Total review - (1+2+3) / Total reviews) × 100
+
+##### Security Team Routing Accuracy
+
+1. Number of reviews that triggered AppSec review but didn't require an AppSec review
+1. Number of reviews that triggered InfraSec reviews but didn't require an InfraSec review
+1. Security Team Routing Accuracy rate = (Total reviews - (1+2) / Total reviews) × 100
+
+#### Coverage and Adoption
+
+1. Percentage of features that completed security reviews before GA.
+1. Adoption rate across different product teams and groups
+1. Self-service completion rates for Medium and Low risk features
+
+### Developer Experience Metrics
+
+1. Developer satisfaction with the new framework vs. previous process
+1. Completion rates for Phase 1 and Phase 2 questionnaires
+1. Number of Support requests and questions about framework usage
+
+### Business Impact Metrics
+
+#### Risk Management
+
+1. Number and severity of security issues identified during reviews.
+1. Number of of security issues identified in different risk levels.
+1. Number and severity of security issues identified outside of SRF triggered reviews.
+1. Bounty saved = Security issues identified during reviews * bounty amount
+1. Reduction in post-release security incidents for reviewed features
