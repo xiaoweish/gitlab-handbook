@@ -9,25 +9,23 @@ We have features and requests that are being addressed and considered as part of
 
 | Feature                                                                | Status          | Notes    |                                                                                   
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
-|Local Repository using Markdown. Sync Repository                        | FUTURE.         | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
+|Local Repository using Markdown. Sync Repository                        | FUTURE          | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
 |Add Internal comments to articles. Currently dont have a way to add.    | Investigating   | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
 |Update Search Fitlers /streamline. Default to Knowledge articles.       | Investigating   | To be built out                                                                                  |
 |Article suggestions in articles (aligned with comments. Need process)   | Investigating   | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
 |Article Review process for relevancy. Ensures articles are up to date   | Champions       | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
-|Add Knowledge Base training to the Support Training                     | Investigating   | TBD                                                                                              |
 |Draft article created automatically using AI/Resolved ticket            | Invesitgating   | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Diana Logan and David Tuan.                                                   |
 |Additional layout changes for second layer of knowledge articles.       | In Progresss    | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
-|Knowledge Articles addded as a source to DuoChat                        | In process.     | aligned with Dasha - November Timeframe                                                          |
-|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrationg | TBD                                                                                              |
+|Knowledge Articles addded as a source to DuoChat                        | In process      | aligned with Dasha - November Timeframe                                                          |
+|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigating   | TBD                                                                                              |
 
-**Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
 
 ### This table provides an overview of what has been **COMPLETED**
 
 | Feature                                                                | Status                     |
 |:---------------------------------------------------------------------- | :--------------------------|
-|Creating knowledge articles in ZenDesk interface                        | Phase 1 Completed May 2025 |
+|Creating knowledge articles in ZenDesk interface                        | Completed May 2025         |
 |Knowledge Roadmap Outlined & Shared                                     | Completed May 2025         |
 |Technical Reviewers (Knowledge Champions) added with help from managers | Completed May 2025         |
 |Support Engineer, Knowledge worker Testing (Sandbox)                    | Completed May 2025         |
@@ -42,9 +40,10 @@ We have features and requests that are being addressed and considered as part of
 |US Government knowledge articles.                                       | Completed August 2025      |
 |Add Knowledge base link to Community Resources                          | Completed August 2025      |
 |Level Up Training to be built around knowledge creation/Review/Etc.     | Completed August 2025      |
-|Add Published articles to Slack. Provides notification of published     | WILL NOT MOVE FORWARD.     |
+|Add Published articles to Slack. Provides notification of published     | WILL NOT MOVE FORWARD      |
+|Add Knowledge Base training to the Support Training                     | Completed September 2025   |
 
-Interested in the Knowledge Management Roadmap?
+**Interested in the Knowledge Management Roadmap?**
 
 - [Knowledge Roadmap slides](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g351e0dd3be2_1_0#slide=id.g351e0dd3be2_1_0)
 
