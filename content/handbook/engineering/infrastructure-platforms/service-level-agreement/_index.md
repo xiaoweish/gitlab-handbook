@@ -30,7 +30,7 @@ A **"Downtime Minute"** occurs when either:
 
 (b) The Service was unavailable as determined by GitLab's internal and external monitoring systems.
 
-**"Error Rate"** means the percentage of Customer's [Valid Customer Requests](#valid-request-definition)
+**"Error Ratio"** means the percentage of Customer's [Valid Customer Requests](#valid-request-definition)
 to [Covered Experiences](#covered-experiences) that result in server errors
 (defined as HTTP `5xx` status codes or connection timeouts exceeding 30 seconds) during a 1-minute period.
 
