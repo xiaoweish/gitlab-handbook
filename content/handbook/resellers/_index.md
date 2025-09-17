@@ -387,7 +387,7 @@ Track your progress with these key performance indicators:
 
 - [30-Day Checkpoint Template](/handbook/resellers/templates/30-day-checkpoint/)
 - [60-Day Checkpoint Template](/handbook/resellers/templates/60-day-checkpoint/)
-- [90-Day QBR Template](/handbook/resellers/templates/qbr-template/)
+- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
 
 ### External Resources
 
