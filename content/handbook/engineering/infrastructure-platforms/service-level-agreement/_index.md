@@ -83,7 +83,6 @@ The following minutes are excluded from being counted as Downtime Minutes:
 1. Issues caused by Customer's use of the Service in violation of the Terms of Service
 1. Issues caused by equipment, software, or services not provided or controlled by GitLab
 1. Features or services explicitly labeled as Alpha, Beta, or Preview
-1. Customer-initiated actions that cause service disruption
 
 ### Calculating Monthly Uptime Percentage
 
