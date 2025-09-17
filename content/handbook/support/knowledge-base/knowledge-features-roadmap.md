@@ -10,7 +10,7 @@ We have features and requests that are being addressed and considered as part of
 | Feature                                                                | Status          | Notes    |                                                                                   
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
 |Local Repository using Markdown. Sync Repository                        | FUTURE          | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
-|Add Internal comments to articles. Currently dont have a way to add.    | Investigating   | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
+|Add Internal comments to articles. Investigating Feedback Mechanism     | ACTIVE.         | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
 |Update Search Fitlers /streamline. Default to Knowledge articles.       | Investigating   | To be built out                                                                                  |
 |Article suggestions in articles (aligned with comments. Need process)   | Investigating   | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
 |Article Review process for relevancy. Ensures articles are up to date   | Champions       | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
