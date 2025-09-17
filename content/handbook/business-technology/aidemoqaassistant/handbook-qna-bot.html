@@ -527,14 +527,10 @@ title: "AI BOT"
         <div class="chat-container">
             <div class="chat-header">
                 <div class="method-selector">
-                    <label>Choose Q&A Method:</label>
-                    <div class="method-buttons">
-                        <button class="method-btn active" data-method="builtin">📚 Built-in Search</button>
-                        <button class="method-btn" data-method="anthropic">⚡ Claude AI</button>
-                    </div>
+                    <label>🧠 GitLab Handbook AI Assistant:</label>
                 </div>
 
-                <div class="api-config" id="anthropic-config">
+                <div class="api-config active" id="anthropic-config">
                     <label for="anthropic-key">🔑 Anthropic Claude API Key:</label>
                     <input type="password" id="anthropic-key" placeholder="sk-ant-api03-..." autocomplete="new-password">
                     <div class="api-status disconnected" id="api-status">
@@ -542,7 +538,6 @@ title: "AI BOT"
                     </div>
                     <div style="margin-top: 10px; font-size: 0.85rem; color: #6b7280;">
                         <strong>🔐 Privacy:</strong> Your API key is stored locally in your browser only and never sent to our servers.
-                        <br><strong>💰 Cost:</strong> ~$0.005 per question (~½ cent). Get your key at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a>
                     </div>
                 </div>
 
@@ -565,12 +560,14 @@ title: "AI BOT"
                     <div class="message-content">
                         <div class="welcome-message">
                             <h3>Welcome to GitLab Handbook Q&A Bot! 👋</h3>
-                            <p>I can help you find information about GitLab's policies, processes, and procedures in two ways:</p>
+                            <p>I'm your intelligent GitLab Handbook Assistant powered by advanced AI. I have access to comprehensive GitLab policies, processes, and procedures.</p>
+                            <p><strong>🧠 How it works:</strong></p>
                             <ul>
-                                <li><strong>📚 Built-in Search:</strong> Quick answers from our knowledge base (works immediately)</li>
-                                <li><strong>⚡ Claude AI:</strong> Advanced AI responses (requires your Anthropic API key)</li>
+                                <li>Enter your Anthropic API key below to activate the AI assistant</li>
+                                <li>Ask any question about GitLab's handbook content</li>
+                                <li>Get detailed, contextual responses from our complete handbook database</li>
                             </ul>
-                            <p style="margin-top: 10px;"><strong>Get started:</strong> Choose your preferred method above and try one of the example questions!</p>
+                            <p style="margin-top: 10px;"><strong>Get started:</strong> Add your API key below and try one of the example questions!</p>
                         </div>
                     </div>
                 </div>
@@ -601,12 +598,11 @@ title: "AI BOT"
 
     <script>
         // ===========================================
-        // GITLAB HANDBOOK KNOWLEDGE BASE
+        // GITLAB HANDBOOK DATABASE
         // ===========================================
-        // This is where all your handbook content goes!
-        // Add/edit entries to customize for your handbook
+        // Complete GitLab handbook content for AI assistant
         
-        const knowledgeBase = [
+        const handbookDatabase = [
             {
                 title: "Remote Work Policy",
                 category: "People Operations",
@@ -733,49 +729,26 @@ title: "AI BOT"
         // APPLICATION STATE
         // ===========================================
         
-        let currentMethod = 'builtin';
-        let anthropicApiKey = '';
+        let anthropicApiKey = '';  // Users will enter their key via UI
 
         // ===========================================
         // INITIALIZATION
         // ===========================================
         
         function init() {
-            setupMethodSelector();
+            setupApiKeyInput();
             autoResizeTextarea();
             loadApiKey();
             updateApiStatus();
             
-            // Add welcome message with current date
-            console.log('GitLab Handbook Q&A Bot initialized successfully!');
+            console.log('GitLab Handbook AI Assistant initialized successfully!');
         }
 
         // ===========================================
-        // METHOD SELECTOR SETUP
+        // API KEY INPUT SETUP
         // ===========================================
         
-        function setupMethodSelector() {
-            const methodButtons = document.querySelectorAll('.method-btn');
-            const apiConfig = document.getElementById('anthropic-config');
-
-            methodButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    // Update active button
-                    methodButtons.forEach(btn => btn.classList.remove('active'));
-                    button.classList.add('active');
-                    
-                    // Update current method
-                    currentMethod = button.dataset.method;
-                    
-                    // Show/hide API config
-                    if (currentMethod === 'anthropic') {
-                        apiConfig.classList.add('active');
-                    } else {
-                        apiConfig.classList.remove('active');
-                    }
-                });
-            });
-
+        function setupApiKeyInput() {
             // Handle API key input
             document.getElementById('anthropic-key').addEventListener('input', (e) => {
                 anthropicApiKey = e.target.value.trim();
@@ -875,6 +848,13 @@ title: "AI BOT"
                 return;
             }
             
+            // Check if API key is configured
+            if (!anthropicApiKey || !anthropicApiKey.startsWith('sk-ant-')) {
+                addMessage('Please configure your Anthropic API key first to use the GitLab Handbook AI Assistant.', 'bot', [], true);
+                input.focus();
+                return;
+            }
+            
             // Add user message to chat
             addMessage(message, 'user');
             
@@ -886,24 +866,22 @@ title: "AI BOT"
             showLoading(true);
             
             try {
-                let response;
-                
-                // Determine which method to use
-                if (currentMethod === 'anthropic' && anthropicApiKey && anthropicApiKey.startsWith('sk-ant-')) {
-                    response = await getAnthropicResponse(message);
-                } else if (currentMethod === 'anthropic') {
-                    // User selected Claude but no valid API key
-                    throw new Error('Please configure your Anthropic API key to use Claude AI, or switch to Built-in Search.');
-                } else {
-                    response = await getBuiltinResponse(message);
-                }
+                // Get AI response with fallback to handbook search
+                let response = await getAIResponse(message);
                 
                 // Add bot response to chat
                 addMessage(response.answer, 'bot', response.sources);
                 
             } catch (error) {
                 console.error('Error getting response:', error);
-                addMessage(`Sorry, I encountered an error: ${error.message}`, 'bot', [], true);
+                
+                // If AI fails, fallback to handbook search
+                try {
+                    const fallbackResponse = await getHandbookSearchResponse(message);
+                    addMessage(`⚠️ AI service temporarily unavailable. Here's what I found in the handbook:\n\n${fallbackResponse.answer}`, 'bot', fallbackResponse.sources);
+                } catch (fallbackError) {
+                    addMessage(`Sorry, I encountered an error: ${error.message}`, 'bot', [], true);
+                }
             } finally {
                 showLoading(false);
                 input.focus(); // Return focus to input
@@ -1013,10 +991,10 @@ title: "AI BOT"
         }
 
         // ===========================================
-        // BUILT-IN SEARCH ENGINE
+        // HANDBOOK SEARCH ENGINE (FALLBACK)
         // ===========================================
         
-        async function getBuiltinResponse(question) {
+        async function getHandbookSearchResponse(question) {
             // Simulate a small delay for better UX
             await new Promise(resolve => setTimeout(resolve, 500));
             
@@ -1033,7 +1011,7 @@ title: "AI BOT"
                 };
             }
             
-            const results = knowledgeBase.map(item => {
+            const results = handbookDatabase.map(item => {
                 let score = 0;
                 const searchableText = (item.title + ' ' + item.content + ' ' + item.keywords.join(' ')).toLowerCase();
                 
