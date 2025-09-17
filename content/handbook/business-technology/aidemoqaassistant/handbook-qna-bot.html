@@ -538,19 +538,23 @@ title: "AI BOT"
                     </div>
                     <div style="margin-top: 10px; font-size: 0.85rem; color: #6b7280;">
                         <strong>🔐 Privacy:</strong> Your API key is stored locally in your browser only and never sent to our servers.
+                        <br><strong>💰 Cost:</strong> ~$0.005 per question (~½ cent). Get your key at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a>
                     </div>
                 </div>
 
                 <div class="example-questions">
-                    <h4>💡 Try these example questions:</h4>
+                    <h4>💡 Try these interactive example questions:</h4>
                     <span class="example-btn" onclick="askExample('What is GitLab\'s remote work policy?')">🏠 Remote work policy</span>
                     <span class="example-btn" onclick="askExample('How do I submit a merge request?')">🔀 Merge requests</span>
                     <span class="example-btn" onclick="askExample('What are GitLab values?')">💎 GitLab values</span>
-                    <span class="example-btn" onclick="askExample('How does performance review work?')">📊 Performance reviews</span>
+                    <span class="example-btn" onclick="askExample('Tell me about performance reviews')">📊 Performance reviews</span>
                     <span class="example-btn" onclick="askExample('What is the security policy?')">🔐 Security policy</span>
-                    <span class="example-btn" onclick="askExample('Tell me about GitLab\'s compensation philosophy')">💰 Compensation</span>
-                    <span class="example-btn" onclick="askExample('How does onboarding work at GitLab?')">🎯 Onboarding process</span>
-                    <span class="example-btn" onclick="askExample('What is handbook-first culture?')">📖 Handbook-first</span>
+                    <span class="example-btn" onclick="askExample('How does compensation work at GitLab?')">💰 Compensation</span>
+                    <span class="example-btn" onclick="askExample('What about onboarding process?')">🎯 Onboarding</span>
+                    <span class="example-btn" onclick="askExample('Tell me more about the testing standards')">🧪 Testing standards</span>
+                    <div style="margin-top: 12px; font-size: 0.8rem; color: #6b7280;">
+                        <strong>💬 Conversation Tips:</strong> Ask follow-up questions like "Can you explain more?", "What about...", "How does this apply to...", or "Give me an example"
+                    </div>
                 </div>
             </div>
 
@@ -560,14 +564,16 @@ title: "AI BOT"
                     <div class="message-content">
                         <div class="welcome-message">
                             <h3>Welcome to GitLab Handbook Q&A Bot! 👋</h3>
-                            <p>I'm your intelligent GitLab Handbook Assistant powered by advanced AI. I have access to comprehensive GitLab policies, processes, and procedures.</p>
-                            <p><strong>🧠 How it works:</strong></p>
+                            <p>I'm your intelligent GitLab Handbook Assistant powered by advanced AI. I dynamically load the complete GitLab handbook from your Google Sheets database for comprehensive coverage.</p>
+                            <p><strong>🧠 Interactive Capabilities:</strong></p>
                             <ul>
-                                <li>Enter your Anthropic API key below to activate the AI assistant</li>
+                                <li><strong>Full handbook access:</strong> Loaded from your Google Sheets with all pages</li>
                                 <li>Ask any question about GitLab's handbook content</li>
-                                <li>Get detailed, contextual responses from our complete handbook database</li>
+                                <li><strong>Follow-up questions:</strong> "Can you explain more?", "What about X?", "How does this work in practice?"</li>
+                                <li><strong>Contextual responses:</strong> I remember our conversation and build on previous answers</li>
+                                <li>Each question costs approximately $0.005 (half a cent)</li>
                             </ul>
-                            <p style="margin-top: 10px;"><strong>Get started:</strong> Add your API key below and try one of the example questions!</p>
+                            <p style="margin-top: 10px;"><strong>Get started:</strong> The handbook will load automatically. Add your API key below, then start asking questions!</p>
                         </div>
                     </div>
                 </div>
@@ -583,10 +589,25 @@ title: "AI BOT"
             </div>
 
             <div class="chat-input">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <div id="conversation-indicator" style="font-size: 0.8rem; color: #6b7280; display: none;">
+                        💬 <span id="conversation-count">0</span> messages in conversation
+                    </div>
+                    <button onclick="clearConversation()" id="clear-btn" style="
+                        display: none;
+                        padding: 4px 8px;
+                        background: #f3f4f6;
+                        border: 1px solid #d1d5db;
+                        border-radius: 6px;
+                        cursor: pointer;
+                        font-size: 0.75rem;
+                        color: #6b7280;
+                    ">Clear Chat</button>
+                </div>
                 <div class="input-group">
                     <textarea 
                         id="user-input" 
-                        placeholder="Ask about GitLab handbook topics..." 
+                        placeholder="Ask about GitLab handbook topics, or continue the conversation..." 
                         rows="1"
                         onkeypress="handleKeyPress(event)"
                     ></textarea>
@@ -602,7 +623,231 @@ title: "AI BOT"
         // ===========================================
         // Complete GitLab handbook content for AI assistant
         
-        const handbookDatabase = [
+        // ===========================================
+        // COMPREHENSIVE GITLAB HANDBOOK DATABASE
+        // ===========================================
+        // This will be loaded from Google Sheets CSV
+        
+        let handbookDatabase = [];
+        let isHandbookLoaded = false;
+
+        // Google Sheets CSV URL - REPLACE WITH YOUR SHEET URL
+        const GOOGLE_SHEETS_CSV_URL = 'https://docs.google.com/spreadsheets/d/1FmwLe0V0N1RZlTYTyAIYeSzl16-a3mT7-hn1XwVmhlg/edit?usp=sharing';
+        
+        // Fallback database in case Google Sheets fails to load
+        const fallbackHandbookDatabase = [
+            // CULTURE & VALUES
+            {
+                title: "Remote Work Policy",
+                category: "Culture",
+                content: "GitLab is an all-remote company where team members work from anywhere in the world and collaborate asynchronously. We believe remote work offers flexibility, access to global talent, and better work-life balance. All team members must have reliable internet, a dedicated workspace, and be available during core collaboration hours with their teams. We use GitLab issues, Slack, and video calls for communication. Remote work requires strong self-discipline, excellent written communication skills, and proactive collaboration. We provide $1500 home office setup budget and co-working space stipend.",
+                keywords: ["remote", "work", "policy", "distributed", "async", "asynchronous", "location", "home", "workspace", "internet", "collaboration", "global", "flexibility", "stipend", "budget"]
+            },
+            {
+                title: "GitLab Values - CREDIT",
+                category: "Culture",
+                content: "GitLab's values are Collaboration, Results, Efficiency, Diversity & Inclusion, Iteration, and Transparency (CREDIT). Collaboration means working together across functions and helping others succeed without ego. Results focus on outcomes over activity and measuring what matters most to business success. Efficiency means doing more with less, being respectful of others' time, and automating repetitive tasks. Diversity & Inclusion ensures everyone can contribute regardless of background, promoting psychological safety and belonging. Iteration promotes small improvements, rapid feedback cycles, and failing fast to learn quickly. Transparency builds trust through openness in decision-making, sharing information publicly when possible, and documenting everything.",
+                keywords: ["values", "CREDIT", "collaboration", "results", "efficiency", "diversity", "inclusion", "iteration", "transparency", "culture", "outcomes", "teamwork", "ego", "belonging", "psychological", "safety"]
+            },
+            {
+                title: "Handbook-First Culture",
+                category: "Culture",
+                content: "We document everything in the handbook first - if it's not in the handbook, it doesn't exist as official company policy. This ensures transparency, helps with onboarding new team members, and enables autonomous decision-making at all levels. Before making decisions, always check the handbook first. If information doesn't exist, add it after the decision is made. Keep the handbook up-to-date, accurate, and easily accessible. The handbook is our single source of truth for processes, policies, and procedures. Everyone can contribute to improving the handbook through merge requests. We prefer documentation over verbal communication for important decisions.",
+                keywords: ["handbook", "documentation", "first", "transparency", "onboarding", "decisions", "process", "policy", "update", "accessible", "truth", "contribute", "verbal", "written", "merge", "request"]
+            },
+            {
+                title: "Communication Guidelines",
+                category: "Culture",
+                content: "Default to asynchronous communication to accommodate our global team across time zones. Use public channels whenever possible for transparency and knowledge sharing. Be respectful of colleagues' time zones and response expectations - no expectation to respond outside working hours. Document important decisions in issues, MRs, or handbook pages for future reference. Prefer written communication for complex topics to ensure clarity and create searchable records. Use video calls for brainstorming, relationship building, and sensitive discussions. Always assume positive intent in all communications and provide context for your messages. Use @here and @channel sparingly in Slack.",
+                keywords: ["communication", "async", "asynchronous", "channels", "timezone", "time", "zone", "documentation", "writing", "slack", "video", "calls", "transparency", "global", "respect", "intent", "context"]
+            },
+            {
+                title: "Feedback Culture",
+                category: "Culture",
+                content: "We embrace radical candor - caring personally while challenging directly. Give feedback frequently and in the moment rather than waiting for formal reviews. Focus on behavior and impact, not personality. Use the SBI model: Situation, Behavior, Impact. Receive feedback with gratitude and assume positive intent. Document feedback in 1:1 notes and development plans. Everyone is encouraged to give upward feedback to managers. We have Skip Level meetings to ensure feedback flows up the organization. 360-degree feedback is part of our performance review process.",
+                keywords: ["feedback", "radical", "candor", "caring", "challenging", "SBI", "situation", "behavior", "impact", "gratitude", "positive", "intent", "1:1", "development", "upward", "skip", "level", "360", "performance"]
+            },
+
+            // PEOPLE OPERATIONS
+            {
+                title: "Performance Reviews",
+                category: "People Operations",
+                content: "Performance reviews occur annually in February with quarterly check-ins throughout the year. The process includes comprehensive self-assessment, manager evaluation, and 360-degree feedback from peers and stakeholders. Reviews focus on results against OKRs, demonstration of GitLab values, skill development, career growth, and impact on team/company goals. Performance directly influences promotion decisions, compensation adjustments, and development planning. We use a calibration process to ensure fairness across teams. Continuous feedback throughout the year is encouraged through regular 1:1s and project retrospectives. Poor performance triggers improvement plans with clear objectives, timelines, and support resources.",
+                keywords: ["performance", "review", "evaluation", "feedback", "career", "development", "annual", "quarterly", "assessment", "360", "OKRs", "promotion", "compensation", "growth", "improvement", "calibration", "1:1"]
+            },
+            {
+                title: "Compensation Philosophy",
+                category: "People Operations",
+                content: "GitLab uses location-based compensation with transparent salary calculators available to all team members. Our pay is competitive within local markets while maintaining internal equity and fairness. Compensation packages include base salary, equity participation, and comprehensive benefits. We conduct regular market analysis and adjust compensation to remain competitive. Promotion and merit increases are tied directly to performance, impact, and market data. All compensation decisions are documented and explainable. We believe in paying fairly for the value delivered regardless of negotiation skills. Our transparent approach eliminates pay gaps and bias in compensation decisions. Stock options vest over 4 years with 1-year cliff.",
+                keywords: ["compensation", "salary", "pay", "location", "transparent", "equity", "market", "calculator", "benefits", "promotion", "merit", "fair", "analysis", "competitive", "stock", "options", "vest", "cliff"]
+            },
+            {
+                title: "Time Off Policy",
+                category: "People Operations",
+                content: "GitLab offers unlimited PTO (Paid Time Off) with a recommended minimum of 25 days per year to ensure proper rest and work-life balance. Team members are strongly encouraged to take time off regularly to prevent burnout and maintain peak performance. Coordinate with your manager and team when planning extended time off (2+ weeks). Use PTO by Deel system to track and request all time off. Arrange proper coverage for critical responsibilities and document handover procedures. Time off includes vacation, sick leave, mental health days, family time, and bereavement leave. Managers should model healthy time-off behaviors and never discourage team members from taking needed rest. We also observe local holidays based on team member location.",
+                keywords: ["time", "off", "PTO", "vacation", "unlimited", "leave", "rest", "recharge", "work-life", "balance", "deel", "burnout", "coverage", "sick", "mental", "health", "bereavement", "holidays", "local"]
+            },
+            {
+                title: "Onboarding Process",
+                category: "People Operations",
+                content: "New team members complete a structured 90-day onboarding program designed to set them up for success. Week 1 focuses on account setup, security training, GitLab product familiarization, and meeting immediate team members. Month 1 includes role-specific training, team introductions, shadowing experienced colleagues, and initial project assignments. Months 2-3 focus on contributing meaningfully to projects, building relationships across teams, and developing expertise in your domain. Every new hire is assigned an onboarding buddy and has regular check-ins with their manager (daily week 1, weekly month 1, bi-weekly months 2-3). We measure onboarding success through feedback surveys and time-to-productivity metrics. The goal is for new hires to feel confident, connected, and capable of making immediate impact.",
+                keywords: ["onboarding", "new", "hire", "training", "90", "days", "buddy", "manager", "program", "setup", "role-specific", "success", "productivity", "relationships", "shadowing", "check-ins", "feedback", "surveys"]
+            },
+            {
+                title: "Code of Conduct",
+                category: "People Operations",
+                content: "GitLab is committed to providing a harassment-free, inclusive workplace for everyone. We do not tolerate harassment, discrimination, or inappropriate behavior based on race, gender, religion, age, disability, sexual orientation, gender identity, national origin, or any other protected characteristic. All team members must treat colleagues with respect, professionalism, and dignity. Microaggressions, exclusionary behavior, and unconscious bias have no place at GitLab. We promote psychological safety and belonging for all. Report violations to People Operations, your manager, or use our anonymous reporting system (EthicsPoint). Violations result in corrective action up to and including termination. We investigate all reports thoroughly and take appropriate action. Retaliation against reporters is strictly prohibited.",
+                keywords: ["conduct", "harassment", "discrimination", "behavior", "respect", "inclusive", "appropriate", "reporting", "violation", "dignity", "bias", "belonging", "safety", "microaggressions", "exclusionary", "retaliation", "investigation", "protected"]
+            },
+
+            // ENGINEERING & DEVELOPMENT
+            {
+                title: "Merge Request Process",
+                category: "Engineering",
+                content: "To submit a merge request: 1) Create a feature branch from main with descriptive name including issue number, 2) Make atomic commits with clear, conventional commit messages, 3) Push branch to GitLab and create MR with detailed description linking to relevant issues, 4) Add appropriate labels, milestone, and assignees based on MR template, 5) Request reviews from relevant domain experts and maintainers, 6) Address all feedback promptly and update code accordingly, 7) Ensure CI pipeline passes all tests, security scans, and quality checks, 8) Obtain required approvals (usually 1-2 reviewers depending on change scope), 9) Merge when approved and all requirements met using 'Merge when pipeline succeeds'. Always write comprehensive tests, update documentation, and follow coding standards. Keep MRs focused, small, and reviewable (under 500 lines when possible).",
+                keywords: ["merge", "request", "MR", "code", "review", "branch", "git", "development", "pull", "request", "CI", "tests", "pipeline", "commits", "feedback", "atomic", "conventional", "labels", "milestone", "maintainers", "security"]
+            },
+            {
+                title: "GitLab Flow",
+                category: "Engineering",
+                content: "GitLab Flow is our branching strategy that combines feature-driven development with release management best practices. Create feature branches from main for all new work using descriptive names (feature/issue-123-add-user-auth). All changes go through merge requests for code review and CI validation. The main branch is always deployable and represents the latest stable code. Use environment-specific branches (staging, production) only when needed for complex deployments or hotfixes. Continuous integration runs automatically on all branches with comprehensive test suites. Deploy from main branch to production environments using our CD pipelines. Keep commits atomic and well-documented. Rebase feature branches to maintain clean commit history. Use conventional commits for better changelog generation.",
+                keywords: ["gitlab", "flow", "branching", "strategy", "feature", "branch", "deploy", "production", "main", "CI/CD", "staging", "merge", "atomic", "rebase", "history", "conventional", "commits", "changelog", "hotfix"]
+            },
+            {
+                title: "Code Review Guidelines",
+                category: "Engineering",
+                content: "Code reviews are mandatory for all changes to production code. Focus on logic, architecture, security, performance, and maintainability rather than style (use automated tools for formatting). Be constructive and educational in feedback - explain the 'why' behind suggestions. Review for potential security vulnerabilities, performance impacts, and edge cases. Check that tests adequately cover new functionality and edge cases. Ensure documentation is updated for user-facing changes. Review within 24 hours for small changes, 48 hours for larger ones. Use 'Suggest changes' feature for specific improvements. Ask questions to understand context when unclear. Authors should respond to all feedback and explain decisions when not implementing suggestions. Use conventional comments: 'nit:', 'suggestion:', 'question:', 'blocking:' to indicate priority level.",
+                keywords: ["code", "review", "mandatory", "logic", "architecture", "security", "performance", "maintainability", "constructive", "educational", "feedback", "vulnerabilities", "tests", "documentation", "suggest", "changes", "conventional", "comments", "blocking"]
+            },
+            {
+                title: "Testing Standards",
+                category: "Engineering",
+                content: "We maintain high test coverage (minimum 80%) across all codebases with comprehensive unit, integration, and end-to-end tests. Write tests before or alongside feature development (TDD/BDD approach). Unit tests should be fast, isolated, and test single functionality units. Integration tests verify component interactions and API contracts. E2E tests validate complete user workflows in staging environments. Use data factories and fixtures for consistent test data. Mock external services and APIs in tests. Run tests locally before submitting MRs. All tests must pass in CI before merging. Performance tests are required for critical paths. Security tests check for common vulnerabilities. Flaky tests must be fixed immediately. Maintain test documentation and examples for complex testing scenarios.",
+                keywords: ["testing", "standards", "coverage", "80", "unit", "integration", "end-to-end", "e2e", "TDD", "BDD", "isolated", "factories", "fixtures", "mock", "external", "services", "performance", "security", "flaky", "documentation"]
+            },
+            {
+                title: "Security Development Practices",
+                category: "Engineering",
+                content: "Security is built into every stage of development. Follow OWASP guidelines and secure coding standards. Conduct security reviews for all features handling sensitive data. Use automated security scanning in CI pipelines (SAST, DAST, dependency scanning). Never commit secrets, API keys, or sensitive data to repositories - use environment variables and secret management tools. Implement proper authentication and authorization for all endpoints. Validate and sanitize all user inputs. Use HTTPS/TLS for all communications. Log security events for monitoring and incident response. Participate in regular security training and threat modeling sessions. Report security vulnerabilities through our responsible disclosure process. Follow principle of least privilege for access controls.",
+                keywords: ["security", "development", "practices", "OWASP", "secure", "coding", "standards", "SAST", "DAST", "dependency", "scanning", "secrets", "API", "keys", "authentication", "authorization", "validation", "sanitize", "HTTPS", "TLS", "logging", "monitoring", "training", "threat", "modeling", "disclosure", "privilege"]
+            },
+            {
+                title: "Documentation Standards",
+                category: "Engineering",
+                content: "All code, processes, and architectural decisions must be thoroughly documented. Write documentation as you build, not as an afterthought. Include clear code comments explaining complex logic and business rules. Maintain comprehensive README files for all repositories with setup instructions, usage examples, and contribution guidelines. Create API documentation with examples, error codes, and rate limits. Write Architectural Decision Records (ADRs) for significant technical decisions including context, options considered, and rationale. Keep documentation up-to-date with code changes - treat docs as code. Use consistent formatting, proper grammar, and include diagrams when helpful. Documentation should be discoverable, searchable, and version-controlled alongside code. Write for your future self and new team members.",
+                keywords: ["documentation", "standards", "code", "comments", "readme", "API", "examples", "ADR", "architectural", "decision", "records", "up-to-date", "formatting", "grammar", "diagrams", "discoverable", "searchable", "version-controlled", "future", "self"]
+            },
+            {
+                title: "CI/CD Pipeline Standards",
+                category: "Engineering",
+                content: "Our CI/CD pipelines enforce quality gates and automate deployment processes. Every commit triggers automated builds, tests, security scans, and code quality checks. Pipelines must include: linting, unit tests, integration tests, security scans (SAST/DAST), performance tests for critical paths, and dependency vulnerability scanning. Use pipeline stages: build, test, security, deploy to staging, automated testing in staging, deploy to production (with approval gates). Implement blue-green or canary deployments for zero-downtime releases. Store artifacts in secure registries with proper versioning. Use Infrastructure as Code (IaC) for consistent environments. Monitor pipeline performance and optimize for fast feedback (target < 10 minutes for basic pipeline). Failed pipelines block deployments. Maintain pipeline documentation and runbooks.",
+                keywords: ["CI/CD", "pipeline", "standards", "automated", "builds", "tests", "security", "scans", "quality", "gates", "linting", "SAST", "DAST", "performance", "dependency", "vulnerability", "stages", "blue-green", "canary", "deployment", "zero-downtime", "artifacts", "registries", "versioning", "IaC", "infrastructure", "code", "monitoring", "feedback", "runbooks"]
+            },
+
+            // SECURITY & COMPLIANCE
+            {
+                title: "Security Policy",
+                category: "Security",
+                content: "Security is everyone's responsibility at GitLab. All team members must use 1Password for password management, enable 2FA on all accounts, report security issues immediately through proper channels, and follow principle of least privilege for access. Never share credentials, always use company VPN for sensitive operations, keep all software updated with latest security patches, and be vigilant against phishing attempts. Security training is mandatory for all employees with annual refresher courses. Report any suspected security incidents to security@gitlab.com within 1 hour. Violations result in immediate access revocation and potential termination. Regular security audits and penetration testing ensure our systems remain secure. Use company-provided devices with endpoint protection and encryption.",
+                keywords: ["security", "policy", "responsibility", "1Password", "password", "2FA", "two-factor", "authentication", "vulnerability", "access", "VPN", "phishing", "credentials", "breach", "audit", "penetration", "testing", "training", "mandatory", "annual", "incidents", "revocation", "termination", "endpoint", "encryption"]
+            },
+            {
+                title: "Data Privacy Policy",
+                category: "Security",
+                content: "Protect all customer and company data with the highest level of security and privacy controls. Use encryption for data at rest and in transit (AES-256, TLS 1.3+). Implement strict access controls based on principle of least privilege and role-based permissions with regular access reviews. Conduct regular security audits and vulnerability assessments. Comply with GDPR, CCPA, SOX, and other relevant privacy regulations worldwide. Report any data incidents or breaches to the security team immediately (within 1 hour). Maintain detailed audit logs of all data access and processing activities. Provide clear privacy notices and obtain proper consent for data collection. Never share personal data with unauthorized parties or use it for unintended purposes. Data retention policies must be followed strictly with automated deletion when required. Customer data is never used for training AI models without explicit consent.",
+                keywords: ["data", "privacy", "encryption", "AES-256", "TLS", "access", "controls", "audits", "GDPR", "CCPA", "SOX", "regulations", "incidents", "breach", "logs", "audit", "consent", "retention", "unauthorized", "deletion", "customer", "data", "AI", "models", "explicit"]
+            },
+            {
+                title: "Incident Response Process",
+                category: "Security",
+                content: "When security incidents occur, follow our structured incident response process. Immediate actions: contain the threat, assess scope of impact, notify security team and relevant stakeholders, document all actions taken. Investigation phase: preserve evidence, analyze root cause, determine data/systems affected, coordinate with external parties if needed. Recovery phase: eliminate threat, restore systems from clean backups, implement additional safeguards, monitor for recurring issues. Post-incident: conduct thorough post-mortem, update security controls, communicate lessons learned, update incident response procedures. We maintain 24/7 security monitoring and have partnerships with external security firms for major incidents. All incidents are tracked in our security incident management system with full audit trails.",
+                keywords: ["incident", "response", "process", "security", "immediate", "contain", "threat", "assess", "scope", "impact", "notify", "stakeholders", "document", "investigation", "preserve", "evidence", "root", "cause", "recovery", "eliminate", "restore", "backups", "safeguards", "monitor", "post-mortem", "lessons", "learned", "24/7", "monitoring", "partnerships", "external", "audit", "trails"]
+            },
+
+            // SALES & MARKETING
+            {
+                title: "Sales Process",
+                category: "Sales",
+                content: "Our sales process follows a structured approach: Lead qualification using BANT criteria (Budget, Authority, Need, Timeline), discovery calls to understand customer pain points and requirements, technical demos customized to customer use cases, proposal creation with pricing and timeline, negotiation and contract finalization, handoff to customer success for onboarding. Use MEDDIC methodology for complex deals: Metrics (quantify value), Economic Buyer (identify decision maker), Decision Criteria (understand evaluation process), Decision Process (map buyer journey), Identify Pain (understand problems), Champion (find internal advocate). All sales activities are tracked in Salesforce with detailed notes and next steps. We provide 30-day free trials and POC environments for evaluation. Sales cycle typically 3-6 months for enterprise deals.",
+                keywords: ["sales", "process", "BANT", "budget", "authority", "need", "timeline", "discovery", "calls", "pain", "points", "requirements", "demos", "proposal", "pricing", "negotiation", "contract", "customer", "success", "onboarding", "MEDDIC", "methodology", "metrics", "economic", "buyer", "decision", "criteria", "champion", "salesforce", "trials", "POC", "evaluation", "enterprise"]
+            },
+            {
+                title: "Customer Success Approach",
+                category: "Sales",
+                content: "Focus relentlessly on customer outcomes and value realization, not just product features and capabilities. Build deep relationships through regular check-ins (weekly for new customers, monthly for established), proactive communication, and understanding of customer business objectives and success metrics. Use data and usage analytics to identify expansion opportunities, feature adoption gaps, and potential churn risks. Provide proactive support and guidance to help customers achieve their goals using GitLab effectively. Collaborate closely with product, engineering, and support teams to address customer feedback and feature requests. Measure success through customer satisfaction scores (NPS > 50), Net Promoter Score (NPS), retention rates (> 95%), and expansion revenue (> 120% net revenue retention). Always put customer success ahead of short-term sales metrics. Conduct quarterly business reviews with key accounts.",
+                keywords: ["customer", "success", "outcomes", "value", "realization", "features", "relationships", "check-ins", "weekly", "monthly", "proactive", "communication", "business", "objectives", "metrics", "analytics", "expansion", "adoption", "churn", "risks", "support", "guidance", "collaboration", "product", "engineering", "feedback", "satisfaction", "NPS", "retention", "quarterly", "business", "reviews"]
+            },
+            {
+                title: "Marketing Content Guidelines",
+                category: "Marketing",
+                content: "All marketing content must align with GitLab's brand voice - authentic, helpful, and technical without being intimidating or condescending. Use inclusive language that welcomes all developers regardless of background, experience level, or technology choices. Focus on customer benefits and real-world use cases rather than just product features and technical specifications. Maintain consistency across all channels including website, social media, email campaigns, webinars, and events. Include diverse perspectives and avoid assumptions about audience demographics, company size, or technical expertise. Support claims with data, customer testimonials, case studies, and third-party validation when possible. Content should educate and provide genuine value, not just promote GitLab. Follow legal guidelines for claims, competitor comparisons, and privacy compliance. All content requires review and approval before publication through our content approval workflow.",
+                keywords: ["marketing", "content", "brand", "voice", "authentic", "helpful", "technical", "intimidating", "inclusive", "language", "developers", "background", "experience", "benefits", "use", "cases", "features", "consistency", "channels", "website", "social", "media", "email", "webinars", "events", "diverse", "perspectives", "demographics", "data", "testimonials", "case", "studies", "validation", "educate", "value", "legal", "guidelines", "competitor", "comparisons", "privacy", "approval", "workflow"]
+            },
+
+            // FINANCE & LEGAL
+            {
+                title: "Expense Policy",
+                category: "Finance",
+                content: "Use Expensify for all business expense reporting and reimbursement with detailed receipts and categorization. Business expenses must be reasonable, necessary, and directly related to your work at GitLab with clear business justification. Always obtain and attach digital receipts for every expense (photo or PDF). Expenses over $1000 require pre-approval from your manager through the approval workflow. Common reimbursable expenses include: business travel (flights, hotels, ground transportation), meals during business travel (reasonable limits apply), office supplies for home office setup, professional development (conferences, training, books), client entertainment (with business purpose), internet and phone bills (partial reimbursement for remote work). Personal expenses are never reimburseable. Submit expenses monthly for timely processing and cash flow management. Expense fraud or misrepresentation results in immediate termination. Follow local tax laws and company guidelines for all business spending. Managers must approve team expenses promptly.",
+                keywords: ["expense", "policy", "expensify", "receipt", "business", "reimbursement", "approval", "1000", "reporting", "travel", "meals", "office", "supplies", "professional", "development", "client", "entertainment", "internet", "phone", "personal", "fraud", "misrepresentation", "termination", "tax", "laws", "guidelines", "spending", "managers", "monthly", "cash", "flow"]
+            },
+            {
+                title: "Procurement Process",
+                category: "Finance",
+                content: "All purchases above $1000 require approval through our procurement process. For software purchases, check if we already have similar tools or can negotiate volume discounts. Evaluate vendors based on security standards, data privacy compliance, integration capabilities, and total cost of ownership. Legal review required for all contracts above $25,000 or with non-standard terms. Security review required for all software that will access company or customer data. Preferred vendors have pre-negotiated terms and expedited approval processes. Use Coupa for purchase requests, approvals, and vendor management. Budget owners must approve purchases against their department budgets. Finance team tracks spending against budgets and provides monthly reports. Emergency purchases (outages, security incidents) can be expedited with post-approval documentation.",
+                keywords: ["procurement", "process", "purchases", "1000", "approval", "software", "similar", "tools", "volume", "discounts", "vendors", "security", "standards", "data", "privacy", "compliance", "integration", "total", "cost", "ownership", "legal", "review", "25000", "non-standard", "terms", "customer", "data", "preferred", "vendors", "pre-negotiated", "expedited", "coupa", "requests", "vendor", "management", "budget", "owners", "finance", "team", "monthly", "reports", "emergency", "outages", "incidents", "post-approval"]
+            },
+
+            // PRODUCT & DESIGN
+            {
+                title: "Product Development Process",
+                category: "Product",
+                content: "Our product development follows a customer-centric approach with continuous discovery and delivery. Start with customer problems and jobs-to-be-done, not solutions. Conduct user research through interviews, surveys, usage analytics, and market analysis. Create detailed product requirements documents (PRDs) with success metrics and acceptance criteria. Follow design thinking process: empathize, define, ideate, prototype, test. Use data-driven decision making with A/B testing for significant changes. Prioritize features using RICE framework (Reach, Impact, Confidence, Effort). Maintain product roadmaps with quarterly planning cycles and monthly reviews. Cross-functional collaboration between Product, Engineering, Design, and UX teams is essential. Gather feedback from beta customers and internal dogfooding. Measure success through user adoption, retention, satisfaction, and business metrics.",
+                keywords: ["product", "development", "process", "customer-centric", "continuous", "discovery", "delivery", "problems", "jobs-to-be-done", "user", "research", "interviews", "surveys", "analytics", "market", "analysis", "PRD", "requirements", "success", "metrics", "acceptance", "criteria", "design", "thinking", "empathize", "define", "ideate", "prototype", "test", "data-driven", "A/B", "testing", "RICE", "framework", "reach", "impact", "confidence", "effort", "roadmaps", "quarterly", "planning", "monthly", "reviews", "cross-functional", "collaboration", "engineering", "design", "UX", "beta", "customers", "dogfooding", "adoption", "retention", "satisfaction", "business"]
+            },
+            {
+                title: "Design System Guidelines",
+                category: "Product",
+                content: "Our design system ensures consistency across all GitLab interfaces and touchpoints. Use Pajamas design system components, patterns, and guidelines for all UI development. Follow accessibility standards (WCAG 2.1 AA) with proper color contrast, keyboard navigation, screen reader support, and alternative text for images. Maintain design tokens for colors, typography, spacing, and motion to ensure consistency. Conduct usability testing before major UI changes with real users and diverse accessibility needs. Use GitLab's brand colors, typography (Inter font family), and visual hierarchy consistently. Design for mobile-first with responsive layouts that work across devices. Follow progressive disclosure principles to avoid overwhelming users. Document design decisions and maintain a component library with usage guidelines. Collaborate closely with frontend engineers during implementation to ensure designs are feasible and performant.",
+                keywords: ["design", "system", "guidelines", "consistency", "interfaces", "touchpoints", "Pajamas", "components", "patterns", "accessibility", "WCAG", "2.1", "AA", "color", "contrast", "keyboard", "navigation", "screen", "reader", "alternative", "text", "images", "design", "tokens", "colors", "typography", "spacing", "motion", "usability", "testing", "users", "diverse", "brand", "Inter", "font", "visual", "hierarchy", "mobile-first", "responsive", "layouts", "devices", "progressive", "disclosure", "overwhelming", "component", "library", "usage", "frontend", "engineers", "implementation", "feasible", "performant"]
+            },
+
+            // SUPPORT & OPERATIONS
+            {
+                title: "Customer Support Standards",
+                category: "Support",
+                content: "Provide exceptional customer support through multiple channels: email, chat, phone, and community forums. Response time SLAs: Premium customers (2 hours), Standard customers (8 hours), Community (48 hours). First response should acknowledge the issue and set expectations for resolution timeline. Escalate P0/P1 issues immediately to on-call engineering teams. Use structured troubleshooting methodology: gather information, reproduce issue, identify root cause, implement solution, verify fix, document resolution. Maintain knowledge base with common issues and solutions for both customers and support team. Track customer satisfaction scores and continuously improve based on feedback. Collaborate with Product and Engineering teams to identify and fix systemic issues. Provide technical training to support team on new features and common customer use cases. Follow up on resolved issues to ensure customer satisfaction and prevent recurrence.",
+                keywords: ["customer", "support", "standards", "exceptional", "channels", "email", "chat", "phone", "community", "forums", "response", "time", "SLAs", "premium", "2", "hours", "standard", "8", "hours", "48", "hours", "acknowledge", "expectations", "resolution", "timeline", "escalate", "P0", "P1", "on-call", "engineering", "structured", "troubleshooting", "methodology", "gather", "information", "reproduce", "root", "cause", "implement", "solution", "verify", "fix", "document", "knowledge", "base", "common", "issues", "solutions", "satisfaction", "scores", "feedback", "collaboration", "product", "systemic", "technical", "training", "features", "use", "cases", "follow", "up", "resolved", "recurrence"]
+            },
+            {
+                title: "Infrastructure Management",
+                category: "Operations",
+                content: "Maintain highly available, scalable infrastructure using cloud-native technologies and best practices. Use Infrastructure as Code (Terraform, Ansible) for all infrastructure provisioning and configuration management. Implement comprehensive monitoring with Prometheus, Grafana, and alerting for all critical systems and business metrics. Maintain 99.95% uptime SLA with automated failover and disaster recovery procedures. Use containerization (Docker, Kubernetes) for consistent deployment environments. Implement blue-green and canary deployment strategies for zero-downtime releases. Conduct regular security audits and vulnerability assessments of infrastructure. Use configuration management to ensure consistent environments across development, staging, and production. Implement proper backup strategies with regular restore testing. Monitor costs and optimize resource usage continuously. Maintain detailed runbooks and incident response procedures for all critical systems.",
+                keywords: ["infrastructure", "management", "highly", "available", "scalable", "cloud-native", "technologies", "best", "practices", "infrastructure", "code", "Terraform", "Ansible", "provisioning", "configuration", "management", "comprehensive", "monitoring", "Prometheus", "Grafana", "alerting", "critical", "systems", "business", "metrics", "99.95", "uptime", "SLA", "automated", "failover", "disaster", "recovery", "procedures", "containerization", "Docker", "Kubernetes", "consistent", "deployment", "environments", "blue-green", "canary", "zero-downtime", "releases", "security", "audits", "vulnerability", "assessments", "configuration", "development", "staging", "production", "backup", "strategies", "restore", "testing", "costs", "optimize", "resource", "usage", "runbooks", "incident", "response"]
+            },
+
+            // LEGAL & COMPLIANCE
+            {
+                title: "Intellectual Property Policy",
+                category: "Legal",
+                content: "All work created by GitLab team members during employment belongs to GitLab, including code, documentation, designs, and inventions related to GitLab's business. Respect intellectual property rights of others - never copy copyrighted code, use proprietary algorithms without permission, or violate software licenses. Use only approved open-source licenses that are compatible with GitLab's business model and legal requirements. All third-party integrations and dependencies must be reviewed for license compatibility. Report any potential IP conflicts or violations to the legal team immediately. When contributing to open-source projects, ensure contributions align with GitLab's interests and don't reveal proprietary information. Maintain detailed records of original work and inventions. All patents and trademarks are managed by the legal team. Personal projects must not compete with GitLab or use GitLab resources.",
+                keywords: ["intellectual", "property", "policy", "work", "created", "team", "members", "employment", "belongs", "GitLab", "code", "documentation", "designs", "inventions", "business", "respect", "rights", "others", "copyrighted", "proprietary", "algorithms", "permission", "violate", "software", "licenses", "approved", "open-source", "compatible", "legal", "requirements", "third-party", "integrations", "dependencies", "reviewed", "compatibility", "conflicts", "violations", "legal", "team", "contributing", "projects", "contributions", "align", "interests", "reveal", "information", "records", "original", "patents", "trademarks", "managed", "personal", "compete", "resources"]
+            },
+
+            // ADDITIONAL COMPREHENSIVE SECTIONS
+            {
+                title: "Diversity, Equity & Inclusion",
+                category: "Culture",
+                content: "GitLab is committed to fostering a diverse, equitable, and inclusive workplace where everyone can thrive regardless of background, identity, or experience. Our DE&I efforts focus on representation, belonging, and equity across all levels of the organization. We track diversity metrics and set measurable goals for improvement. Unconscious bias training is mandatory for all team members, with additional training for managers and interviewers. Our inclusive hiring practices include diverse interview panels, structured interviews to reduce bias, and partnerships with organizations that support underrepresented groups in tech. Employee Resource Groups (ERGs) provide community, professional development, and input on company policies. We regularly assess pay equity and address any identified gaps. All team members are expected to contribute to an inclusive culture through their actions and decisions.",
+                keywords: ["diversity", "equity", "inclusion", "DE&I", "diverse", "equitable", "inclusive", "workplace", "thrive", "background", "identity", "experience", "representation", "belonging", "equity", "levels", "organization", "track", "metrics", "measurable", "goals", "improvement", "unconscious", "bias", "training", "mandatory", "team", "members", "managers", "interviewers", "inclusive", "hiring", "practices", "interview", "panels", "structured", "interviews", "reduce", "bias", "partnerships", "organizations", "underrepresented", "groups", "tech", "Employee", "Resource", "Groups", "ERGs", "community", "professional", "development", "input", "company", "policies", "assess", "pay", "equity", "identified", "gaps", "contribute", "culture", "actions", "decisions"]
+            },
+            {
+                title: "Learning and Development",
+                category: "People Operations",
+                content: "GitLab invests in continuous learning and development for all team members. Each person has an annual learning budget of $1500 for conferences, courses, certifications, books, and other professional development activities. We encourage Internal mobility and provide career development paths within GitLab. Managers work with team members on Individual Development Plans (IDPs) that align personal growth with business needs. We offer mentorship programs, both formal and informal, to support career growth. Technical skills development is supported through engineering learning hours, internal tech talks, and access to learning platforms like Pluralsight and Udemy. Leadership development programs are available for aspiring and current managers. We support conference attendance and speaking opportunities to share knowledge with the broader community. Regular feedback and coaching sessions help identify development opportunities.",
+                keywords: ["learning", "development", "continuous", "team", "members", "annual", "budget", "1500", "conferences", "courses", "certifications", "books", "professional", "activities", "internal", "mobility", "career", "paths", "managers", "Individual", "Development", "Plans", "IDPs", "personal", "growth", "business", "needs", "mentorship", "programs", "formal", "informal", "support", "technical", "skills", "engineering", "hours", "tech", "talks", "access", "platforms", "Pluralsight", "Udemy", "leadership", "aspiring", "current", "conference", "attendance", "speaking", "opportunities", "share", "knowledge", "broader", "community", "regular", "feedback", "coaching", "sessions", "identify", "opportunities"]
+            }
+        ];
             {
                 title: "Remote Work Policy",
                 category: "People Operations",
@@ -730,6 +975,8 @@ title: "AI BOT"
         // ===========================================
         
         let anthropicApiKey = '';  // Users will enter their key via UI
+        let conversationHistory = [];  // Track conversation for context
+        let lastSources = [];  // Remember last sources for follow-up questions
 
         // ===========================================
         // INITIALIZATION
@@ -741,7 +988,162 @@ title: "AI BOT"
             loadApiKey();
             updateApiStatus();
             
+            // Load handbook data from Google Sheets
+            loadHandbookFromGoogleSheets();
+            
             console.log('GitLab Handbook AI Assistant initialized successfully!');
+        }
+
+        // ===========================================
+        // GOOGLE SHEETS DATA LOADING
+        // ===========================================
+        
+        async function loadHandbookFromGoogleSheets() {
+            try {
+                showLoadingMessage('📥 Loading handbook data from Google Sheets...');
+                
+                const response = await fetch(GOOGLE_SHEETS_CSV_URL);
+                if (!response.ok) {
+                    throw new Error(`Failed to fetch: ${response.status}`);
+                }
+                
+                const csvText = await response.text();
+                const parsedData = parseCSVToHandbook(csvText);
+                
+                if (parsedData && parsedData.length > 0) {
+                    handbookDatabase = parsedData;
+                    isHandbookLoaded = true;
+                    showLoadingMessage(`✅ Loaded ${parsedData.length} handbook pages successfully!`);
+                    console.log('Handbook database loaded from Google Sheets:', parsedData.length, 'entries');
+                } else {
+                    throw new Error('No data found in CSV');
+                }
+                
+            } catch (error) {
+                console.warn('Failed to load from Google Sheets:', error);
+                handbookDatabase = fallbackHandbookDatabase;
+                isHandbookLoaded = true;
+                showLoadingMessage('⚠️ Using fallback database. Please check your Google Sheets URL.');
+            }
+        }
+        
+        function parseCSVToHandbook(csvText) {
+            const lines = csvText.split('\n');
+            if (lines.length < 2) return [];
+            
+            const headers = lines[0].split(',').map(h => h.trim().replace(/"/g, ''));
+            const contentIndex = headers.findIndex(h => h.toLowerCase().includes('content'));
+            const pathIndex = headers.findIndex(h => h.toLowerCase().includes('path'));
+            
+            if (contentIndex === -1 || pathIndex === -1) {
+                console.error('CSV must have "content" and "path" columns');
+                return [];
+            }
+            
+            const handbookData = [];
+            
+            for (let i = 1; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (!line) continue;
+                
+                // Simple CSV parsing (handles basic cases)
+                const columns = parseCSVLine(line);
+                if (columns.length <= Math.max(contentIndex, pathIndex)) continue;
+                
+                const content = columns[contentIndex]?.replace(/"/g, '').trim();
+                const path = columns[pathIndex]?.replace(/"/g, '').trim();
+                
+                if (content && content.length > 50 && path) {
+                    // Extract title from path
+                    const title = path.split('/').pop().replace(/[-_]/g, ' ').replace(/\.md$/, '');
+                    
+                    // Determine category from path
+                    const pathParts = path.split('/');
+                    const category = pathParts.length > 1 ? 
+                        pathParts[pathParts.length - 2].replace(/[-_]/g, ' ') : 'General';
+                    
+                    // Generate keywords from title and content
+                    const keywords = generateKeywords(title, content);
+                    
+                    handbookData.push({
+                        title: capitalizeWords(title),
+                        category: capitalizeWords(category),
+                        content: content.substring(0, 2000), // Limit content length
+                        keywords: keywords,
+                        path: path
+                    });
+                }
+            }
+            
+            return handbookData;
+        }
+        
+        function parseCSVLine(line) {
+            const result = [];
+            let current = '';
+            let inQuotes = false;
+            
+            for (let i = 0; i < line.length; i++) {
+                const char = line[i];
+                
+                if (char === '"') {
+                    inQuotes = !inQuotes;
+                } else if (char === ',' && !inQuotes) {
+                    result.push(current);
+                    current = '';
+                } else {
+                    current += char;
+                }
+            }
+            result.push(current);
+            
+            return result;
+        }
+        
+        function generateKeywords(title, content) {
+            const stopWords = new Set(['the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 'for', 'of', 'with', 'by', 'is', 'are', 'was', 'were', 'be', 'been', 'have', 'has', 'had', 'do', 'does', 'did', 'will', 'would', 'could', 'should', 'may', 'might', 'must', 'can', 'this', 'that', 'these', 'those']);
+            
+            const words = (title + ' ' + content)
+                .toLowerCase()
+                .replace(/[^\w\s]/g, ' ')
+                .split(/\s+/)
+                .filter(word => word.length > 2 && !stopWords.has(word))
+                .slice(0, 20); // Limit keywords
+            
+            return [...new Set(words)]; // Remove duplicates
+        }
+        
+        function capitalizeWords(str) {
+            return str.replace(/\b\w/g, l => l.toUpperCase());
+        }
+        
+        function showLoadingMessage(message) {
+            // Show loading message in the chat temporarily
+            const messagesContainer = document.getElementById('chat-messages');
+            const existingLoading = messagesContainer.querySelector('.loading-message');
+            
+            if (existingLoading) {
+                existingLoading.remove();
+            }
+            
+            const loadingDiv = document.createElement('div');
+            loadingDiv.className = 'message bot loading-message';
+            loadingDiv.innerHTML = `
+                <div class="message-avatar">📚</div>
+                <div class="message-content" style="background: #f0f9ff; border: 1px solid #0ea5e9;">
+                    <p>${message}</p>
+                </div>
+            `;
+            
+            messagesContainer.insertBefore(loadingDiv, messagesContainer.lastElementChild);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            
+            // Remove loading message after 3 seconds
+            setTimeout(() => {
+                if (loadingDiv.parentNode) {
+                    loadingDiv.remove();
+                }
+            }, 3000);
         }
 
         // ===========================================
@@ -848,6 +1250,13 @@ title: "AI BOT"
                 return;
             }
             
+            // Check if handbook is loaded
+            if (!isHandbookLoaded) {
+                addMessage('📥 Please wait while I load the handbook database...', 'bot', [], true);
+                input.focus();
+                return;
+            }
+            
             // Check if API key is configured
             if (!anthropicApiKey || !anthropicApiKey.startsWith('sk-ant-')) {
                 addMessage('Please configure your Anthropic API key first to use the GitLab Handbook AI Assistant.', 'bot', [], true);
@@ -855,8 +1264,10 @@ title: "AI BOT"
                 return;
             }
             
-            // Add user message to chat
+            // Add user message to chat and conversation history
             addMessage(message, 'user');
+            conversationHistory.push({ role: 'user', content: message });
+            updateConversationIndicator();
             
             // Clear input
             input.value = '';
@@ -866,19 +1277,31 @@ title: "AI BOT"
             showLoading(true);
             
             try {
-                // Get AI response with fallback to handbook search
-                let response = await getAIResponse(message);
+                // Get AI response with full conversation context
+                let response = await getAIResponse(message, conversationHistory);
                 
-                // Add bot response to chat
+                // Add bot response to chat and conversation history
                 addMessage(response.answer, 'bot', response.sources);
+                conversationHistory.push({ role: 'assistant', content: response.answer });
+                lastSources = response.sources;
+                updateConversationIndicator();
+                
+                // Keep conversation history manageable (last 10 exchanges)
+                if (conversationHistory.length > 20) {
+                    conversationHistory = conversationHistory.slice(-20);
+                    updateConversationIndicator();
+                }
                 
             } catch (error) {
                 console.error('Error getting response:', error);
                 
-                // If AI fails, fallback to handbook search
+                // If AI fails, fallback to handbook search with context
                 try {
                     const fallbackResponse = await getHandbookSearchResponse(message);
-                    addMessage(`⚠️ AI service temporarily unavailable. Here's what I found in the handbook:\n\n${fallbackResponse.answer}`, 'bot', fallbackResponse.sources);
+                    const fallbackMessage = `⚠️ AI service temporarily unavailable. Here's what I found in the handbook:\n\n${fallbackResponse.answer}`;
+                    addMessage(fallbackMessage, 'bot', fallbackResponse.sources);
+                    conversationHistory.push({ role: 'assistant', content: fallbackMessage });
+                    updateConversationIndicator();
                 } catch (fallbackError) {
                     addMessage(`Sorry, I encountered an error: ${error.message}`, 'bot', [], true);
                 }
@@ -888,6 +1311,45 @@ title: "AI BOT"
             }
         }
 
+        // ===========================================
+        // CONVERSATION MANAGEMENT
+        // ===========================================
+        
+        function clearConversation() {
+            if (confirm('Clear the conversation history? This will start a fresh conversation.')) {
+                conversationHistory = [];
+                lastSources = [];
+                updateConversationIndicator();
+                
+                // Clear chat messages except welcome
+                const messagesContainer = document.getElementById('chat-messages');
+                const welcomeMessage = messagesContainer.querySelector('.message.bot');
+                messagesContainer.innerHTML = '';
+                if (welcomeMessage) {
+                    messagesContainer.appendChild(welcomeMessage);
+                }
+                
+                addMessage('Conversation cleared! How can I help you with the GitLab handbook?', 'bot');
+            }
+        }
+        
+        function updateConversationIndicator() {
+            const indicator = document.getElementById('conversation-indicator');
+            const clearBtn = document.getElementById('clear-btn');
+            const countElement = document.getElementById('conversation-count');
+            
+            const messageCount = conversationHistory.length;
+            
+            if (messageCount > 0) {
+                indicator.style.display = 'block';
+                clearBtn.style.display = 'block';
+                countElement.textContent = messageCount;
+            } else {
+                indicator.style.display = 'none';
+                clearBtn.style.display = 'none';
+            }
+        }
+        
         // ===========================================
         // EXAMPLE QUESTIONS
         // ===========================================
