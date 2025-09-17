@@ -19,7 +19,7 @@ Welcome to the GitLab Channel Partner Program! We're excited to partner with you
 
 ## Program Overview
 
-GitLab's Channel Partner Program enables solution providers, integrators, resellers, distributors, and MSPs to maximize the value customers derive from adopting GitLab as their one DevSecOps platform. With an estimated $40 billion addressable market, early adoption presents significant growth opportunities for our partners.
+GitLab's Channel Partner Program enables solution providers, integrators, resellers, distributors, and managed service providers to maximize the value customers derive from adopting GitLab as their one DevSecOps platform. With an estimated $40 billion addressable market, early adoption presents significant growth opportunities for our partners.
 
 ### Why Partner with GitLab?
 
@@ -107,7 +107,7 @@ Our structured onboarding framework ensures your success from day one. This prog
 - Business plan: Draft submitted
 - Portal engagement: 5+ logins
 
-[Download 30-Day Checkpoint Template](https://partners.gitlab.com/prm/English/s/assets)
+[Download 30-Day Checkpoint Template](/handbook/resellers/templates/30-day-checkpoint/)
 
 ### Phase 2: Days 31-60 (Activation & Enablement)
 
@@ -140,7 +140,7 @@ Our structured onboarding framework ensures your success from day one. This prog
 - Customer demos: 2+ delivered
 - Marketing assets: 2-3 created
 
-[Download 60-Day Checkpoint Template](https://partners.gitlab.com/prm/English/s/assets)
+[Download 60-Day Checkpoint Template](/handbook/resellers/templates/60-day-checkpoint/)
 
 ### Phase 3: Days 61-90 (Growth & Optimization)
 
@@ -168,7 +168,7 @@ Choose your focus area:
 - Certifications: 100% complete
 - Customer satisfaction: 4.5+ rating
 
-[Download QBR Template](https://partners.gitlab.com/prm/English/s/assets)
+[Download QBR Template](/handbook/resellers/templates/90-day-qbr/)
 
 ## Training & Certification
 
@@ -224,7 +224,7 @@ Our role-based certification paths ensure your team develops the right skills:
 
 Protect your opportunities and maximize margins:
 
-1. Submit via [Partner Portal](https://partners.gitlab.com/)
+1. Submit through [Partner Portal](https://partners.gitlab.com/)
 2. Include customer details and opportunity size
 3. Receive approval within 2 business days
 4. Collaborate with GitLab sales team
@@ -255,7 +255,7 @@ Protect your opportunities and maximize margins:
 #### Co-Marketing Programs
 
 - **Instant Marketing Campaigns**: Pre-built campaigns in 6 languages
-- **Partner Microsites**: SEO-optimized co-branded sites
+- **Partner Sites**: SEO-optimized co-branded sites
 - **Marketing Development Funds**: Available for Select partners
 - **Content Library**: Access through Partner Portal
 
@@ -307,8 +307,10 @@ Protect your opportunities and maximize margins:
 
 #### Business Planning
 
+- [30-Day Checkpoint Template](/handbook/resellers/templates/30-day-checkpoint/)
+- [60-Day Checkpoint Template](/handbook/resellers/templates/60-day-checkpoint/)
+- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
 - [Partner Business Plan Template](https://partners.gitlab.com/prm/English/s/assets)
-- [Quarterly Business Review Template](https://partners.gitlab.com/prm/English/s/assets)
 - [Territory Mapping Worksheet](https://partners.gitlab.com/prm/English/s/assets)
 
 #### Sales Enablement
@@ -404,6 +406,6 @@ We continuously improve our partner program based on your feedback:
 
 ---
 
-*Last Updated: September 2025*
-*Handbook Maintainer: Channel Partner Team*
+*Last Updated: September 2025*  
+*Handbook Maintainer: Channel Partner Team*  
 *Questions? Contact partnersupport@gitlab.com*

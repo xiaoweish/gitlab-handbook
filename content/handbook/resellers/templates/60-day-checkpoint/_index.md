@@ -1,3 +1,8 @@
+---
+title: "60-Day Checkpoint Template"
+description: "Template for conducting 60-day partner onboarding checkpoint reviews"
+---
+
 # GitLab Partner 60-Day Checkpoint Review Template
 
 **Partner Company:** ____________________  

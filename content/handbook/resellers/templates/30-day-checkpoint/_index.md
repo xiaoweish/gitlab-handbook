@@ -1,3 +1,8 @@
+---
+title: "30-Day Checkpoint Template"
+description: "Template for conducting 30-day partner onboarding checkpoint reviews"
+---
+
 # GitLab Partner 30-Day Checkpoint Review Template
 
 **Partner Company:** ____________________  
@@ -28,7 +33,7 @@
 | Partner Portal login created | ☐ Complete | /2 | |
 | Deal Registration access verified | ☐ Complete | /2 | |
 | Training platform access confirmed | ☐ Complete | /2 | |
-| NFR license requested | ☐ Complete | /2 | |
+| Not-for-Resale license requested | ☐ Complete | /2 | |
 | Slack channel joined | ☐ Complete | /2 | |
 
 ### Initial Engagement (10 points)
@@ -119,18 +124,18 @@
 
 ### Engagement Metrics
 
-| KPI | Actual | Target | Status | Points |
-|-----|--------|--------|--------|--------|
+| Key Performance Indicator | Actual | Target | Status | Points |
+|--------------------------|--------|--------|--------|--------|
 | Portal logins | ___ | 5+ | ☐ Met | /2 |
 | Training hours completed | ___ | 20 | ☐ Met | /2 |
 | Team members engaged | ___ | 3+ | ☐ Met | /2 |
 
 ### Business Metrics
 
-| KPI | Actual | Target | Status | Points |
-|-----|--------|--------|--------|--------|
+| Key Performance Indicator | Actual | Target | Status | Points |
+|--------------------------|--------|--------|--------|--------|
 | Business plan submitted | ☐ | Draft | ☐ Met | /2 |
-| Pipeline value identified | $___ | $100K | ☐ Met | /2 |
+| Pipeline value identified | $____ | $100K | ☐ Met | /2 |
 
 **Metrics Subtotal:** ___/10 points
 
