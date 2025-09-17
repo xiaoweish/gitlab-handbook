@@ -3,7 +3,7 @@ title: "30-Day Checkpoint Template"
 description: "Template for conducting 30-day partner onboarding checkpoint reviews"
 ---
 
-# GitLab Partner 30-Day Checkpoint Review Template
+## GitLab Partner 30-Day Checkpoint Review Template
 
 **Partner Company:** ____________________  
 **Review Date:** ____________________  
