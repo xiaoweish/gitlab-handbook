@@ -4,12 +4,6 @@ title: "AI BOT"
 
 <link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
 
----
-title: "AI BOT"
----
-
-<link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -990,7 +984,19 @@ Please provide helpful, accurate, and contextual answers based on the handbook c
                     }
                 ];
                 
-                const response = await fetch('https://api.anthropic.com/v1/messages', {
+                // Try multiple CORS proxy options
+                const corsProxies = [
+                    'https://api.allorigins.win/raw?url=',
+                    'https://corsproxy.io/?',
+                    'https://cors-anywhere.herokuapp.com/'
+                ];
+                
+                let response = null;
+                let lastError = null;
+                
+                // Try direct call first
+                try {
+                    response = await fetch('https://api.anthropic.com/v1/messages', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
