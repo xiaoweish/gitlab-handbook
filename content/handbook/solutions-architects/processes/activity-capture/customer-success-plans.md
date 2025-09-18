@@ -23,10 +23,10 @@ A Customer Success Plan (CSP) documents the expected value and plan to realize t
 
 A Customer Success Plan should be initiated when:
 
-1. An opportunity has completed Stage-3 Technical Evaluation with a technical win
-2. First Order opportunities for accounts with LAM over $2M in Proposal stage (Stage-4) and beyond
-3. All New or Growth Opportunities over $300k net ARR, in Proposal stage (Stage-4) and beyond
-4. All existing customers with upcoming Renewals, over $300k in ARR basis
+An opportunity has completed Stage 2 - Scoping and we have assessed there is an interest from the customer and is:
+2. A First Order with a minimum netARR of $50k
+3. All New or Growth Opportunities over $300k netARR
+4. All opportunities where the SA will engage in a [Technical Evaluation](https://lucid.app/lucidchart/38e731ce-71cb-4e87-aaa5-d58bb78e1aad/edit?invitationId=inv_fe011e72-8b5a-4f0d-8099-57a0dae2129c&page=0_0#)
 
 *Note: SA Managers have discretion for additional opportunities to be included or excluded.*
 
