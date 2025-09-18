@@ -203,13 +203,12 @@ Code:
 
 ```markdown
 Analyze the attached data file and provide:
-1. Summary of key content and data structure
-2. Important patterns or trends with statistical significance
-3. Insights grouped by priority (High/Medium/Low impact)
-4. Recommendations based on findings with confidence levels
-5. Data quality assessment
+1. Summary of key content
+2. Important patterns or trends
+3. Insights grouped by priority
+4. Recommendations based on findings
 
-For [TYPE] data, focus on [SPECIFIC METRICS]. Create charts or graphs where helpful.
+For [TYPE] data, focus on [SPECIFIC METRICS].
 ```
 
 **Example Use Case:** Analyzing customer usage data to identify adoption patterns of features, highlighting which user segments are most actively engaged with specific tools.
