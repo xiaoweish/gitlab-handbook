@@ -24,15 +24,12 @@ The following GitLab features and services are covered under this SLA ("Covered 
 
 ### Downtime Minute Definition
 
-A **"Downtime Minute"** occurs when either:
+A **"Downtime Minute"** occurs when:
 
-(a) The **Error Ratio** in a given minute exceeds **20%** with a minimum threshold of **50** [Valid Customer Requests](#valid-request-definition) during that minute; OR
-
-(b) The Service was unavailable as determined by GitLab's internal and external monitoring systems.
-
-**"Error Ratio"** means the percentage of Customer's [Valid Customer Requests](#valid-request-definition)
-to [Covered Experiences](#covered-experiences) that result in server errors
-(defined as HTTP `5xx` status codes or connection timeouts exceeding 30 seconds) during a 1-minute period.
+The Service is entirely unavailable, meaning all [Valid Customer Requests](#valid-request-definition)
+to [Covered Experiences](#covered-experiences) in a given minute result in server errors
+(defined as HTTP `5xx` status codes or connection timeouts exceeding 30 seconds)
+as determined by GitLab's internal and external monitoring systems.
 
 Downtime Minutes do not include any [Excluded Minutes](#excluded-minutes) as defined in this document.
 
