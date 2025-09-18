@@ -19,7 +19,6 @@ The following GitLab features and services are covered under this SLA ("Covered 
 1. Git Operations (push, pull, clone via HTTPS and SSH)
 1. Container Registry operations
 1. Package Registry operations
-1. Pages hosting
 1. API Requests (limited to the above Covered Experiences only)
 
 ### Downtime Minute Definition
