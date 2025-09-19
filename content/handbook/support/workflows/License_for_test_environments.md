@@ -1,7 +1,7 @@
 ---
 title: Requesting a license for a test environment
 category: Self-managed
-description: "Support Engineering workflow describing how to debug LDAP problems"
+description: "Support Engineering workflow describing how to request a new GitLab SM license"
 ---
 
 ### Requesting a license
