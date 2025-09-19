@@ -6,4 +6,4 @@ description: "Support Engineering workflow describing how to request a new GitLa
 
 ### Requesting a license
 
-You can request a license by following [these instructions](../../security/corporate/systems/gitlab/self/licenses/_index.html).
+You can request a license by following [these instructions](../../security/customer-support-operations/docs/team_member_licenses/).
