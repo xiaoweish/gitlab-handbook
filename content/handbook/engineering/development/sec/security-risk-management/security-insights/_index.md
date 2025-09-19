@@ -397,8 +397,8 @@ We hold group discussions every other week.  We alternate between a milestone ki
 
 To test different Security Insights features, use the following test projects:
 
-- [Security reports](https://gitlab.com/gitlab-examples/security/security-reports): Provides pre-generated security reports for all major scanner types (including SAST, DAST, dependency scanning, and container scanning) to populate vulnerability data and test the vulnerability report, dependency list, pipelines security tab, and security dashboard.
-- [Js Yarn](https://gitlab.com/gitlab-org/secure/tests/js-yarn): Includes some known yarn vulnerabilities for testing purposes.
-- [WebGoat](https://gitlab.com/gitlab-examples/security/mikec-webgoat): A deliberately insecure application. This project includes the GitLab CI/CD configuration.
-- [Test remediations](https://gitlab.com/gitlab-org/govern/demos/sandbox/minac/test-remediations): Provides vulnerabilities with remediations.
-- [SAST](https://gitlab.com/gitlab-com/support/test-projects/ci-examples/sast): Provides SAST vulnerabilities, including some that can be explained and resolved by AI.
+* [Security reports](https://gitlab.com/gitlab-examples/security/security-reports): Provides pre-generated security reports for all major scanner types (including SAST, DAST, dependency scanning, and container scanning) to populate vulnerability data and test the vulnerability report, dependency list, pipelines security tab, and security dashboard.
+* [Js Yarn](https://gitlab.com/gitlab-org/secure/tests/js-yarn): Includes some known yarn vulnerabilities for testing purposes.
+* [WebGoat](https://gitlab.com/gitlab-examples/security/mikec-webgoat): A deliberately insecure application. This project includes the GitLab CI/CD configuration.
+* [Test remediations](https://gitlab.com/gitlab-org/govern/demos/sandbox/minac/test-remediations): Provides vulnerabilities with remediations.
+* [SAST](https://gitlab.com/gitlab-com/support/test-projects/ci-examples/sast): Provides SAST vulnerabilities, including some that can be explained and resolved by AI.
