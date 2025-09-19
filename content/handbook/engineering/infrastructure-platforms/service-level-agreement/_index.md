@@ -25,7 +25,7 @@ The following GitLab features and services are covered under this SLA ("Covered 
 
 A **"Downtime Minute"** occurs when:
 
-The Service is entirely unavailable, meaning all [Valid Customer Requests](#valid-request-definition)
+The Service experiences degraded availability, meaning **5% or more** of [Valid Customer Requests](#valid-request-definition)
 to [Covered Experiences](#covered-experiences) in a given minute result in server errors
 (defined as HTTP `5xx` status codes or connection timeouts exceeding 30 seconds)
 as determined by GitLab's internal and external monitoring systems.
