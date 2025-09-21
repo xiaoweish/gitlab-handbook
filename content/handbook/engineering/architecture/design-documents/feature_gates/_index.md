@@ -1,0 +1,770 @@
+---
+title: "Feature Gates - A framework for feature rollout and access control"
+status: proposed
+creation-date: "2025-06-25"
+authors: [ "@mgamea", "@nao.hashizume", "@nolith", "@splattael" ]
+coach: "@rymai"
+owning-stage: "~devops::developer experience"
+participating-stages: []
+toc_hide: true
+---
+
+{{< engineering/design-document-header >}}
+
+## Executive Summary
+
+Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution—which doesn't extend to GitLab Dedicated—has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
+
+This blueprint introduces feature gates, a broader solution that would transform feature management from a tactical development utility into a strategic business enabler.
+
+## Context
+
+### Scope
+
+This document defines the conceptual design, objectives, and requirements for the feature gates framework at GitLab.
+
+### Non-Scope
+
+- Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
+- Existing feature flags in the codebase will not be migrated to the new Feature Gates solution. They will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
+
+## Motivation
+
+GitLab's rapid growth has resulted in a portfolio of three major products deployed across diverse environments, supported by a feature flag solution managing over 700 active flags. Originally designed for a simpler architecture, this solution has not scaled with our business needs and technical evolution, limiting our competitive advantage in modern feature management and impeding our ability to deliver value efficiently and safely.
+
+### The Current State Analysis
+
+- **Market Limitations**: GitLab Dedicated teams lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
+
+- **Product Blindness**: limited visibility into feature performance, user engagement, or business impact—leaving product decisions to guesswork rather than data.
+
+- **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
+
+- **Security Gaps**: No access controls allow any authorized user to modify production, while missing audit trails and incident correlation create compliance risks.
+
+- **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
+
+## Objectives
+
+Empower GitLab teams to have safe, controlled and data-driven feature releases across all GitLab product portfolios.
+
+## Requirements
+
+- **Business**
+  - Support product feature development workflow.
+  - Enable automated release workflows.
+  - Stabilize product releases and reduce incident rate.
+  - Enhance product feature analytics.
+
+- **Technical**
+  - Integrate with non-monolith apps and components.
+  - Simplify feature testing on different environments.
+  - Improve monitoring over feature quality and performance.
+
+- **Operational**
+  - Automate feature flag lifecycle management.
+  - Support Feature flag state changes auditing and visibility.
+  - Provide governonace over feature gate state changes.
+
+- **Scalability**
+  - Support Cell-architecture.
+  - Extend GitLab's feature rollout model to all GitLab offerings. 
+
+## Proposal
+
+**Feature Gates** is envisioned as a framework for feature management that provides a set of tools and processes to enable safe feature rollout at scale and controlled access, supporting the following capabilities:
+
+- **Feature Gate Management:** Create, update, and delete feature gates.
+- **Targeting:** Target specific users, groups, or environments for feature rollout.
+- **Gradual Rollout:** Roll out features gradually, based on predefined rules.
+- **Rollback:** Safe guard feature rollout if issues arise.
+- **Monitoring and Analytics:** Monitor feature performance, iteraction and adoption and analyze data.
+- **A/B/n Tests:** Run experiements with different variates.
+- **Role-based Access:** Grant users the right to perform certain actions based on their role.
+- **Auditing:** logs on who changed what when and why. 
+
+### Key Concepts
+
+Featue gates is an overarching conept, in which a gate can be perceived as the following:
+ > Feature Gate = Feature Flags + Development Workflows + Telemetry
+
+Therefore, feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
+
+#### Core Differences
+
+**Feature Flags** are tactical, code-level toggles that control specific functionality implementation or behavior:
+
+- Fine-grained control over individual components
+- Developer-focused implementation details
+- Minimal governance and lifecycle management
+- Example: "Should this button be visible?" or "Enable new API endpoint?"
+
+**Feature Gates** are strategic, product-level controls that manage entire features:
+
+- Coarse-grained control over complete user experiences and access
+- Business-aligned with full lifecycle management
+- Comprehensive governance, ownership, and automation
+- Example: "Launch AI Assistant for US Enterprise customers"
+
+#### Practical Example: AI Code Suggestions
+
+Consider how both tools work together for an AI Code Suggestions feature:
+
+| Component                 | Tool         | Purpose                                                                                                              |
+|---------------------------|--------------|----------------------------------------------------------------------------------------------------------------------|
+| Backend API toggle        | Feature Flag | e.g. `ai_backend_inference` - Toggles access to inference engine logic                                               |
+| UI element visibility     | Feature Flag | e.g. `ai_ui_inference` - Shows/hides suggestion button                                                                                                                                                            |
+| Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
+| Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
+
+#### Key Distinctions at a Glance
+
+| Aspect          | Feature Flag            | Feature Gate                       |
+|-----------------|-------------------------|------------------------------------|
+| **Scope**       | Implementation detail   | Complete product feature           |
+| **Management**  | Ad hoc, often orphaned  | Automated lifecycle with ownership |
+| **Integration** | Limited observability   | Full metrics and incident response |
+| **Philosophy**  | Tactical enablement     | Strategic product delivery         |
+
+### Framework Overview
+
+#### Core Components
+
+The system representing the feature gates framework would consist of the following:
+
+- **Control Plane**
+
+  A centralized service that would manage all gate definitions, rollout strategies and access rules. It would be separate from the Rails monolith, this is key to the framework's resilience and scalability.
+
+- **SDKs**
+
+  SDKs would run inside our applications to evalute if features are enabled or disabled. They would offer support for client-side and server-side languages, e.g. Ruby, Go, Python, JavaScript, and Rust. Additionally, they would maintain a local cache and sync with the control platform in the background ensuring the continuation of work even when the control platform goes down, thanks to the cached configurations and values.
+
+- **APIs**
+
+  RESTful APIs that serve as the core of the system covering different aspects such as:
+  - Feature gate and rollout management, e.g. Gate CRUD operations, rollout and rollback policies.
+  - A/B/n Tests management
+  - User and access management
+  - External integrations with other systems, e.g. Slack, CI/CD pipelines, Grafana, etc.
+  
+- **Management UI**
+  
+  Web interface offering capabilities for managing feature gates, releases, experiments, users and access control as well as an admin panel to manage the system.
+
+- **Monitoring and Analytics**
+
+  Real-time dashboards showing the telemetry collected via SDKs on feature gates health and performance as well as impact of state changes on such areas. Additionally, how a feature is performing in terms of adoption rates, user engagement and conversion rate.
+
+##### High-level Architecture
+
+The following diagram shows a simplified overview of how these components would co-exist:
+
+```mermaid
+graph TB
+    subgraph "Feature Gates System"
+        subgraph "Feature Gates Control Plane"
+            direction TB
+            API[API Gateway]
+            Core[Core Services<br/>• Configuration<br/>• State Management<br/>• Rollout Engine<br/>• Lifecycle Management]
+            Store[(Data Store<br/>• Feature States<br/>• Audit Logs<br/>• Metrics)]
+            
+            API --> Core
+            Core <--> Store
+        end
+        
+        subgraph "Observability"
+            Monitor[Monitoring<br/>• Dashboards<br/>• Alerts<br/>• Analytics]
+            Store --> Monitor
+        end
+        
+        subgraph "SDKs & Evaluation"
+            SDK[Language SDKs<br/>Ruby • Go • JS • Python<br/><br/>✓ Local evaluation<br/>✓ Caching<br/>✓ Fallbacks<br/>✓ Offline mode]
+        end
+        
+        subgraph "Management Interfaces"
+            direction LR
+            Admin[Admin Panel]
+            Dev[Dev Tools]
+            User[User Settings]
+        end
+    end
+    
+    subgraph "GitLab Platforms"
+        direction LR
+        SaaS[SaaS<br/>Multi-tenant]
+        Dedicated[Dedicated<br/>Single-tenant]
+        SelfManaged[Self-Managed<br/>On-premise]
+    end
+    
+    subgraph "External Integrations"
+        direction LR
+        CICD[CI/CD]
+        Incident[Incident.io]
+        Tools[Grafana<br/>Kibana<br/>Slack]
+    end
+    
+    %% Connections inside system
+    SDK <-->|Poll & Cache| API
+    Admin --> API
+    Dev --> API
+    User --> API
+    
+    %% Connections from outside to system
+    SaaS --> SDK
+    Dedicated --> SDK
+    SelfManaged --> SDK
+    
+    CICD --> API
+    Incident <--> API
+    Monitor --> Tools
+    
+    %% Feature Flow Annotation
+    Note1[Feature Flow:<br/>1. Create via API/UI<br/>2. Configure rollout<br/>3. SDKs poll changes<br/>4. Local evaluation<br/>5. Monitor & adjust]
+    
+    %% Styling
+    classDef system fill:#E3F2FD,stroke:#1976D2,stroke-width:3px
+    classDef control fill:#2196F3,color:#fff,stroke:#1565C0,stroke-width:2px
+    classDef platform fill:#9C27B0,color:#fff,stroke:#6A1B9A,stroke-width:2px
+    classDef sdk fill:#4CAF50,color:#fff,stroke:#2E7D32,stroke-width:2px
+    classDef ui fill:#FF5722,color:#fff,stroke:#D84315,stroke-width:2px
+    classDef external fill:#FF9800,color:#fff,stroke:#E65100,stroke-width:2px
+    classDef obs fill:#00BCD4,color:#fff,stroke:#00838F,stroke-width:2px
+    classDef note fill:#FFF9C4,stroke:#F57F17,stroke-width:1px,stroke-dasharray: 5 5
+    
+    class Feature_Gates_System system
+    class API,Core,Store control
+    class SaaS,Dedicated,SelfManaged platform
+    class SDK sdk
+    class Admin,Dev,User ui
+    class CICD,Incident,Tools external
+    class Monitor obs
+    class Note1 note
+    
+    %% Positioning hint
+    Note1 -.-> SDK
+```
+
+#### Processes
+
+- **Feature Development Workflow**
+
+  - Feature Gates would be **mandatory** for every product feature.
+  - Feature Gates would extend our [Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support), introducing a new mandatory development stage called **Discovery**.
+
+  - The following chart explains the Feature Gates workflow:
+
+    ```mermaid
+    flowchart TD
+      Start([Start: New Feature]) --> Discovery[Discovery]
+      
+      Discovery --> Decision{Feature<br/>Complexity?}
+      
+      Decision -->|Complex| Experiments[Experiments]
+      Decision -->|Simple| Public[Public Availability]
+      
+      Experiments --> Beta[Beta]
+      Beta --> Public
+      
+      Public --> End([End: Released])
+      
+      %% Styling
+      style Start fill:#f9f,stroke:#333,stroke-width:2px
+      style Discovery fill:#663399,color:#fff,stroke:#333,stroke-width:2px
+      style Experiments fill:#7d3f98,color:#fff,stroke:#333,stroke-width:2px
+      style Beta fill:#8b4f9f,color:#fff,stroke:#333,stroke-width:2px
+      style Public fill:#9966cc,color:#fff,stroke:#333,stroke-width:2px
+      style End fill:#9f9,stroke:#333,stroke-width:2px
+      style Decision fill:#ffd700,stroke:#333,stroke-width:2px
+      
+      %% Notes
+      Discovery -.-> DiscNote[1.New stage introduced by Feature Gates workflow.<br/>2.Every feature begins here.<br/>3.Only available within predefined workflows for a safe rollout mechanism.]
+      
+      Experiments -.-> ExpNote[1.More gradual rollout.<br/>2.Opt-in mechanism.<br/>3.Preview of upcoming functionality is the core of development stages support policy.]
+      
+      Beta -.-> BetaNote[1.Wider testing phase with expanded user access.<br/>2.Final testing before release.]
+      
+      Public -.-> PubNote[1.Feature gate removed from codebase OR defaulted to ON.<br/>2.Available to all users.]
+      
+      Decision -.-> DecNote[Simple features can jump directly to Public Availability.]
+      
+      %% Style notes
+      style DiscNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+      style ExpNote fill:#e6f3ff,stroke:#4169e1,stroke-width:1px,stroke-dasharray: 5 5
+      style BetaNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+      style PubNote fill:#f9f9f9,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+      style DecNote fill:#ffebcd,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
+    ```
+
+- **Rollout strategies**
+
+  - **Incremental/Staged Rollouts**: feature is gradually enabled for a portion of users rather than everyone at once based on some rules (e.g. subscription level, geo location, ..) defined in the system for each feature gate and accessible via API and SDKs. e.g. To start feature rollouts with users segment that don't expect high availability protecting those who demand it.
+
+  - **Guarded Rollouts**: using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout is gaurded to be automatically reverted (e.g. reduce % or disable) in case these thresolds are exceeded.
+
+### Business Value
+
+Feature Gates would enable teams to:
+
+- **Control releases precisely** - Target specific segments and environments
+- **Make data-driven decisions** - Measure actual user impact before full rollout
+- **Respond instantly** - Disable problematic features without redeployment
+- **Scale confidently** - Consistent management from 10 to 10 million users
+
+## Requirements Correlation
+
+### Support automated release workflows
+
+- Pre-approved and integrated feature development workflows are key to efficient and reliable feature rollouts. They are to guide feature groups from development to a complete feature release.
+- With the introduction of the new mandatory **Discovery** stage to the [Feature development workflow](https://docs.gitlab.com/policy/development_stages_support), all features will undergo a set of standardised automated checks (e.g. end-to-end tests, latency, error rate, ...) or any additional metrics and thresholds defined by respective feature groups to guide the automation for a feature rollout workflow to move forward or rolling back. This would enable us from controlling the rollout in the different stages before they make it into production.
+
+#### Dependencies
+
+- Supporting controls (e.g. Observability, Metrics & usage instrumentation).
+
+### Stabilize product releases and reduce incident rate
+
+- Feature Gates would support 2 modes of incident mitigation:
+  - Manual: 
+    - Through API integration with incident management solutions such as incident.io offering the Engineer On-Call (EOC) the ability to quickly reduce % or disable features gates that are contributing to the respective ongoing incident.
+  - Automated (e.g. guarded rollouts):
+    - Using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout can be gaurded to:
+      - be automatically reverted (e.g. reduce % or disable).
+      - Trigger incident.io flows with gate state and logs attached.
+- Alerts would include gate metadata to help identify whether a specific feature is the root cause. For example:
+    "Error spike detected in production — correlated with gate `ai_code_suggestions` recently toggled on."
+
+#### Dependencies
+
+- Supporting controls (e.g. observability, metrics, and usage instrumentation).
+- Integration APIs with incident management solutions.
+
+### Enhance product feature analytics
+  
+Our goal is simple: create experiences that feel personal and valuable, not overwhelming or generic. With user targeting and A/B/N experiments, feature gates let us control who sees what features and when, creating experiences that boost engagement and conversions.
+
+#### Engagement Impact
+
+- **Gradual onboarding:** We don't overwhelm new users with everything at once.
+- **Targeted exposure:** Users see features that actually matter to them.
+- **Strategic guidance:** We naturally lead users toward features they'll love and use.
+
+#### Conversion Impact
+
+- **Optimized journeys:** Users encounter value at the perfect moments.
+- **Increased value perception:** They discover features that solve their specific problems.
+
+#### How We'll Measure Success
+
+- **Adoption**: % of users trying new features
+- **Retention**: Do they come back? (weekly/monthly rates)
+- **Engagement**: DAU/WAU/MAU, session duration, discovery time, onboarding completion
+- **Conversion**: Feature-specific and overall rates, funnel drop-offs
+- **Churn**: Where and why we're losing users
+
+### Improved monitoring over feature quality and performance
+
+**What We're Tracking:** Feature gates would provide end-to-end visibility across platforms and environments, allowing us to see how features perform overall, not in fragments (e.g. backend services or infra alone).
+
+**Tool Integration:** Gates would be integrated with Kibana, Grafana, and Sentry, embedding gate state in events, logs, and alerts. When something breaks, we'll know exactly which feature was active.
+
+**Gate Monitoring:** For each gate introduced in the system, dashboards and alerts would be automatically created based on pre-defined templates ensuring that all gates are closely monitored.
+
+- **Dashboards:**
+
+  Teams can configure add more metrics and adjust exisitng ones as they see best. The following key metrics would be proposed by default:
+
+  - **Health Status**: Real-time operational state (Green = good, Red = investigate)
+  - **Performance**: Response latency (avg/P95), error rates, resource usage
+  - **Environment Comparison**: Side-by-side metrics for staging, production, canary
+  - **Business Impact**: Feature analytics and user adoption
+  - **Error Analysis**: Detailed breakdown to see what broke
+
+  Additonally, a release overview dashboard showing the following over the course of the release for live and upcoming releases:
+
+  - New and expiring gates
+  - Feature stage transitions and gate state changes  
+  - Rollout progression and ownership updates
+
+- **Smart Alerting:**
+
+  Teams can configure where to receive their alerts and whether to adjust the thresholds as they see best:
+  - Anomaly detection after gate state changes.
+  - Multi-severity notifications (not everything is on fire).
+  - Configurable rules for error rates, performance degradation, and unexpected rollout changes.
+
+Example:
+![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
+
+### Ease of testing on different environments
+  
+- **Testing in Development:** Feature gates would be tested in several ways, helping shifting testing left in the SDLC:
+
+- **Local Testing:** In two ways **offline** using mock configuration files like for unit tests, and **online** by validating changes against the actual system like for integration tests.
+
+  These gate scenarios would need to be tested:
+
+  - Current production settings
+  - Upcoming production settings
+  - Fallback values (what happens if the system can't connect)
+  - Any problematic states that caused issues before
+
+- **CI Testing:** Gate changes are scoped per environment, so we can test changes in isolation. Developers can set up temporary test environments where gate changes only affect their specific tests, allowing multiple tests to run in parallel without interfering with each other.
+
+- **Test reporting:** Test reports would include gate state and environment info to help connect failures to specific gate configurations.
+
+### Automate feature gate lifecycle management
+
+#### Gate Creation and Configuration
+
+Since Feature gates can be created through the UI or API, a Danger bot could suggest creating gates for new features and automatically fill in details from the merge request inferring the following info:
+
+- Name, description, owner (group or stage), and expiry date (default to 1 release)
+- Dependencies between gates (shown later in dependency graph)
+- New gates start disabled by default
+
+Instead of current rollout issue tracking, we'd use the "Improved monitoring over feature quality and performance".
+    
+#### Gate Cleanup
+
+Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired, removing code references and tag the owning group.
+
+##### Process
+
+- Teams have 2 weeks to review and merge cleanup MRs
+- Escalation: leadership of the stage → department → VP of Engineering
+- Department leadership can approve extensions for priority changes or incidents
+
+Once approved and merged, the gate gets deleted from the system.
+  
+###### Gate Ownership
+
+In case feature groups change function or get dissolved, feature gates in posession should be handed over to a new owner. If none is available or known, groups can still continue to own the gates on interim basis, else gates would get assigned to the respective stage.
+
+### Support governonace over feature gate state changes
+
+- Using feature gates' role-based permissions, we'd be able to govern who can do what in which environments.
+
+- Example of roles and access level for environment:
+
+  | Role                    | Permissions                                                 |
+  | ----------------------- | ----------------------------------------------------------- |
+  | **Developer**           | Create and edit gates in *dev/staging*                      |
+  | **SET**                 | Create and edit gates in *staging* and view *production* status             |
+  | **Release Manager**     | Toggle gates in *production* and manage rollout percentages |
+  | **Admin / Security**    | Manage roles, audit logs, and gate ownership                |
+  | **Observer**            | Read-only access to gate status and metrics                 |
+  
+  | Environment | Restrictions                          |
+  | ----------- | ------------------------------------- |
+  | Dev         | All devs can create & toggle          |
+  | Staging     | SET, Devs, Product with limited rights |
+  | Production  | Only release managers & SREs          |
+  | Cell (X/Y)  | Role-based per cell, if multi-tenant  |
+
+- Example of operational workflows and the different roles:
+
+  - Standard Gate Lifecycle
+      1. **Creation**: Feature developer creates via Feature Gate platform
+      2. **Review**: Product Manager approves rollout plan
+      3. **Deployment**: Automated deployment through CI/CD
+      4. **Activation**: automated rollout based on rules
+      5. **Monitoring**: Automated alerts for gate state changes
+      6. **Cleanup**: Scheduled cleanup with Product Manager and EM confirmation
+
+  - Emergency Procedures
+      1. **Incident Detection**: SRE/Infra/RM identifies gate-related issues
+      2. **Immediate Response**: emergency rollback manual or automated using rules
+      3. **Escalation**: Product Manager notified for business impact assessment
+      4. **Resolution**: Coordinated fix with Feature developer, EM and Release Manager
+
+### Support Feature gates state changes auditing and visibility
+  
+- Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. slack):
+  e.g. @group-ai: Gate ai_code_suggestions enabled to 25% in canary.
+  
+- A comprehensive dashboard would be provided showing the status of all gates across environments and platforms. This dashboard should cover the needs of Developers, SRE, and Product Managers.
+
+- The dashboard should be integrated with the information from the “Improved monitoring over feature quality and performance” requirement, showing the impact of each feature gate state change on our systems.
+
+### Support of Cell-architecture
+  
+#### Context
+
+- In the Cells project the concept of [Rings](/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) has been introduced to partition our infrastructure into isolated segments that will receive changes (e.g, deployment and configurations). This is how a ring is defined.
+- Rings serve as the basis of the mental model of how we group the Cells we provision and the existing infrastructure. Inside of a ring, there is X number of Cells, subsequent rings consist of more cells gradually covering the entire fleet.
+- Rollout in Cells:
+  - Cells proposes that **feature changes cascade outwards from inner rings to outer rings in discrete stages**. For example If a change has reached ring 5, it would have already reached ring 4, 3, 2, and 1.
+  - **Any type of rollout will start from ring 0 and move to subsequent rings if the change is successful, if it fails we can stop the rollout and we don’t affect all of our customers**. With this type of progressive rollout, we’ll get the following benefits:
+    - Changes have a smaller blast radius, not affecting all customers at once.
+    - Clear boundaries on how to roll out a change.
+    - Removes the need of having different environments like [Staging](/handbook/engineering/architecture/design-documents/cells/infrastructure/#staging), all Cells will be production.
+    - The more confident we are with a change the wider the audience.
+
+#### Gap/Challenge
+
+Current feature flags turn on or off for the whole system, but Cells needs changes to roll out ring by ring. Our flags don't support this because they're all-or-nothing, which doesn't work with how Cells deploys things gradually.
+  
+#### Proposed solution
+
+  ``` mermaid
+  graph TB
+    subgraph "Central Infrastructure"
+        CentralServer["🏢 Central Feature Gates Server<br/>- Main configuration<br/>- Serves all clusters and environments"]
+    end
+    
+    subgraph "us-east1 (Regional Cluster) - DETAILED VIEW"
+        RegionalCache["🗄️ Local Gates Cache<br/>- Redis or Memory<br/>- Polls central"]
+        
+        subgraph "Workloads"
+            RegionalGitaly1["🖥️ Gitaly node 1<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalGitaly2["🖥️ Gitaly node 2<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalPod1["📦 Pod 1<br/>- In-process cache<br/>- Polls local cache"]
+            RegionalPod2["📦 Pod 2<br/>- In-process cache<br/>- Polls local cache"]
+            MoreWorkloads["⋮<br/>More VMs & Pods<br/>⋮"]
+        end
+    end
+    
+    subgraph "Identical Clusters"
+        ZonalClusterB["🔄 us-east1-b (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+        ZonalClusterC["🔄 us-east1-c (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+        ZonalClusterD["🔄 us-east1-d (Zonal)<br/>📋 Same architecture as detailed view<br/>🗄️ Local cache + workloads"]
+    end
+    
+    %% Local cache to clients 
+    RegionalCache -.-|Poll| RegionalGitaly1
+    RegionalCache -.-|Poll| RegionalGitaly2
+    RegionalCache -.-|Poll| RegionalPod1
+    RegionalCache -.-|Poll| RegionalPod2
+    RegionalCache -.-|Poll| MoreWorkloads
+    
+    %% Central server to local caches
+    CentralServer -.-|Poll| RegionalCache
+    CentralServer -.-|Poll| ZonalClusterB
+    CentralServer -.-|Poll| ZonalClusterC
+    CentralServer -.-|Poll| ZonalClusterD
+  ```
+
+- In Cells, an Organization belongs to a specific Cell, which means it also belongs to a specific ring, and all of its users share a risk-acceptance factor.
+  
+- The approach in Cells is to mitigate risk through strong infrastructure and code isolation. By pausing code changes on a predefined ring called the **perimeter**, we can protect certain users from the newest changes (more details on the [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)).
+
+- We recently announced [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616), a lightweight approach (a stop-gap solution) where we focus on offloading Database load through focusing on the large set of users instead of large customers that use a large set of our features, starting with inactive users all the way to users using application. The more features Cells support, the larger/more customers we can migrate. This allows us to split the existing userbase into rings and migrate them faster without waiting for the completion of Cells 1.5 and the migration tools.
+
+- Feature Gates would elevate this, shifting the concept of rings left, dynamically binding our users to rings, and implementing automatic rollout strategies that enable features ring by ring. We would have feature release isolation and the same familiar concept, the ring, shared between Product, Development, and Infrastructure.
+
+    | Project                             | Isolation level |
+    | ----------------------------------- | --------------- |
+    | Cells                               | Infrastructure  |
+    | ProtoCells (temporary solution)     | Code deployment |
+    | Feature Gates                       | Feature release | 
+
+### Extend GitLab's feature rollout model to all GitLab offerings
+   
+- The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality to all of our platforms:
+
+  #### GitLab Multi-tenant SaaS
+
+  - All stages would be supported on multi-tenant SaaS.
+    
+  - Workflow:
+      > GitLab Controls Instance Features → Group Owners Enable → Project Maintainers Configure → Users Opt-in
+    - GitLab controls which features are available via a **4-tier enablement model**:
+      - **Tier 1 - Platform Level (Admin Panel):**
+        - New section: "Admin Area > Settings > Feature Availability" with subsections for:
+          - Experimental Features (disabled by default)
+          - Beta Features (disabled by default)
+          - Stable/GA Features (existing production features)
+        - Example:
+
+            ```bash
+            Admin Area > Settings > General
+            ├── Feature Availability (NEW)
+            │   ├──[ ] Experimental (NEW)
+            |       ├── [ ] Feature A (Beta)
+            │       └── [ ] Feature B (Beta)
+            │   ├── [ ] Beta (NEW)
+            │   └── [ ] Generarally Available
+            └── Monitoring
+                └── Feature Health Dashboard (NEW)
+            ```
+
+      - **Tier 2 - Group Level:**
+        - Group owners can enable specific features for their projects, example:       
+
+          ```bash
+          Group > Settings > General > Advanced Features (NEW)
+          ├── Beta Features Program
+          │   ├── [ ] Enable beta features for this group
+          │   └── Select specific beta features:
+          │       ├── [ ] Feature A (Beta)
+          │       └── [ ] Feature B (Beta)
+          └── Experimental Features Program
+              ├── [ ] Enable experimental features (Ultimate only)
+              ├── Warning: Experimental features may change or be removed
+              └── Select specific experimental features:
+                  └── [ ] Feature C (experimental)
+          ```
+
+      - **Tier 3 - User Level:**
+        - Users can opt-in to specific features in their preferences, example: 
+
+            ```bash
+            User > Preferences > Feature Preferences
+            ├── Beta Features (if enabled by group/project)
+            │   ├── [ ] New merge request UI (Beta)
+            │   └── [ ] Advanced code search (Beta)
+            └── Experimental Features (if enabled)
+                └── [ ] AI code suggestions (Experimental)
+            ```
+
+      - **Tier 4 - Project Level:**
+        - Project owners can enable specific features for their projects, example:       
+
+            ```bash
+            Project > Settings > General > Feature Programs
+            ├── Inherit from group: [Group Name] ✓
+            └── Override settings:
+                ├── [ ] Disable beta features for this project
+                └── [ ] Disable experimental features
+            ```      
+    
+  - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
+
+  #### GitLab Self-managed
+
+  - All stages would be supported except **Discovery**.
+
+  - Workflow:
+      > Admin Panel → Feature Gates Section → Enable Feature Categories → Group Settings /User Settings/Project Settings
+    - Same enablement model as with multi-tenant SaaS with the difference that Self-managed customers would control everything directly through their GitLab instance's admin panel.
+    - Users can opt-in for Experimental and/or Beta features, but they can be disabled by admins in case issues arise or incase of exceeding defined SLAs.
+
+  #### GitLab Dedicated
+
+  - All stages would be supported except **Discovery** and **Experimental**.
+
+  - Workflow:
+        > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Group Settings /User Settings/Project Settings
+        
+    - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
+          
+      - **Tier 1 - Instance Level (via Switchboard):**
+        - GitLab Dedicated operators would enable feature availability categories in Switchboard. 
+        - New section: "Admin Area > Settings > Feature Availability" with the following options:
+          - Production features only (default)
+          - Production + Beta features (New)
+          - Production + Beta + Experimental features (New)
+        - This acts as a "master switch" for what appears in the GitLab admin panel
+
+      - **Tier 2 - Feature Level (via GitLab Admin Panel):**
+        - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
+        - Instance admins could then selectively enable specific features.
+        - Features would be clearly marked with badges: Experimental, Beta, or GA.
+
+      - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
+
+    - Customers can opt-in for Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
+
+- Feature gates will be removed after 100 % rollout and pre-defined stability period to accomodate for adoption period per platform.
+  
+- It’s up to the development team to define what is the correct actor for each feature, it could be a user, a project, a group, an organization, or the whole instance. This will enable us to develop a set of cascading controls where from the instance admin, down to the single user, a given feature preview could be enabled or not.
+  
+- Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
+
+    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
+- **Practical examples:**
+
+  #### Scenario 1: A new feature without any preview stage
+
+  - If we have a feature that will not require a preview stage (Experiment or Beta) it will begin in the Discovery stage with an assigned feature gate.
+
+  - Workflow:  
+      1. In the first rollout the gate will be OFF
+      2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
+      3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+      4. The feature may or may not require adjustments, when ready they will enable a gradual rollout that will safely increase the functionality exposure to our users.
+      5. When the feature hits a full rollout and is stable for a while, it can be defaulted to ON and later gate is removed from the codebase. Effectively moving the feature to the Public Availability stage.
+
+  - In this workflow the feature gate acts as a simple control to enable a feature.
+
+  #### Scenario 2: A new feature with Experiment and Beta - SaaS
+
+  - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
+
+  - The development begins always in the Discovery stage and will only be available as a feature gate on our SaaS.
+
+  - Workflow:
+      1. In the first rollout the gate will be OFF.
+      2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
+      3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+      4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experimental stage.
+      5. When the feature is set to Experimental, it will show up in the feature preview panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
+      6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
+      7. As the team keeps working on the feature and the feedback it will move to Beta and later to Public Availability.
+
+  #### Scenario 3: A new feature with Beta - Dedicated
+
+    1. In the first rollout the gate will be OFF.
+    2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
+    3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+    4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Beta stage.
+    5. Operator enables feature category in Switchboard.
+    6. Configuration deploys to tenant (immediate or maintenance window).
+    7. Customer's GitLab admin sees new features in Admin Panel (Feature Preview).
+    8. Admin selectively enables desired features.
+    9. Features become available to end users with appropriate non-GA warnings.
+
+#### Dependencies
+
+- Admin panel: Feature configuration UI.
+- Organisation, Project and User settings: Feature configuration.
+- Operator driven Feature configuration: Dedicated Commercial & Gov.
+- Aligned rollout process with clear ownership.
+- Supporting controls (e.g. Observability, Metrics & usage instrumentation).
+- Deploying Feature Gates on self-managed and Dedicated instances without external API calls with safe defaults.
+
+## Success Metrics
+
+The following are proposed success metrics to measure how effective the feature gates solution is:
+
+### Quantitative Metrics (Data-Driven)
+
+- **Deployment and rollout metrics**:
+
+  - **Deployment frequency**: how often we deploy features behind gates (higher shows more agility).
+  - **Time to market**: how quickly features go from development to users (shorter is better).
+  - **Controlled rollout usage**: percentage of deployments using gradual rollouts (higher shows better risk management).
+
+- **Risk and recovery metrics**:
+
+  - **Rollback speed**: how quickly we can turn off problematic features (faster is better).
+  - **Error rates**: incidents after enabling features via gates (fewer shows better quality).
+
+- **System efficiency**:
+
+  - **Gate lifecycle**: how long gates stay active (shorter shows cleaner code).
+  - **Performance impact**: overhead from gate checks (minimal is better).
+
+  - **Governance metrics**: number of stale/unused gates.
+
+### Qualitative Metrics (Feedback-Based)
+
+- **Developer Experience**: surveys and feedback on ease of use, e.g. developers should feel enabled, not burdened.
+
+- **Product Team Autonomy**: non-technical teams can manage features independently, e.g. PMs should be able leverage feature gates without engineering help.
+
+- **Customer Satisfaction**: tacks NPS, feedback, and support tickets, e.g. smooth rollouts would result in fewer disruption complaints.
+
+## Conclusion
+
+With proper observability, clear governance, and scalable infrastructure in place, feature gates will address our current challenges and support our growth through 2026 and beyond. We'll continue updating the system to keep pace with new technology and changing business needs.
+
+## References
+
+- [Feature Flags Survey results](https://docs.google.com/document/d/1eQuUTiiM8PzFs--NDgOacOa6m9Sqwh5A9sHvWsTMfnI/edit?tab=t.0#heading=h.7fhqmltt32dl)
+- [Feature Gate research](https://docs.google.com/document/d/1dd2vo-drmZPrsIk5wUdRmXvIP_AdPjtjk63j4MzLX70/edit?tab=t.aku1f7yj1wwl)
+- [Feature Gates](https://docs.google.com/document/d/19DCi1pTeiNKQPGX1Q0GwZDXbTi5G22IDvB8C0P3nFhg/edit?tab=t.0#heading=h.pcd43qwybjob)
+- [Beyond Feature Gates](https://docs.google.com/document/d/1yqyXcqw21a4hYZjQvjjYm6N_wYb3zY4-UuuD0z3gl6U/edit?tab=t.0#heading=h.gouqe6g6xhle)
+- [Feature flags - product feature](https://docs.gitlab.com/operations/feature_flags/#:~:text=GitLab%20implements%20a%20single%20backend,for%20various%20languages%20and%20frameworks.)
+- [Feature flags in the development of GitLab](https://docs.gitlab.com/development/feature_flags/)
