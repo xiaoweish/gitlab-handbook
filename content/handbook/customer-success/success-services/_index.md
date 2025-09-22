@@ -126,6 +126,7 @@ Each accelerator will span a quarter, and will be mapped to the customer's mutua
 1. **Discovery Workshop** (Week 1): Document required customer outcomes and assess current state
 2. **Planning Workshop** (Week 1-2): Outline steps necessary to achieve outcomes, resulting in a backlog of issues in a GitLab collaboration project
 3. **Implementation Phase** (Weeks 2-11): Execute on the backlog with hands-on enablement, technical guidance, and progress monitoring
+    - The implementation phase can be broken down into two or more __modules__ as defined below.
 4. **Verification and Documentation** (Week 12): Measure results against initial objectives and ensure knowledge transfer is complete
 
 ![Accelerator Timeline](/images/customer-success/success-services/accelerator-timeline-graphic.png "Accelerator Timeline")
