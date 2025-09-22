@@ -25,8 +25,9 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
-| August 11th - August 26th, 2025  | AMER / EMEA | Virtual | [SQS 49 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3128) |
 | September 8th - September 26th, 2025  | AMER / EMEA | Virtual | [SQS 50 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3181) |
+| October 2nd - October 26th, 2025  | AMER / EMEA | Virtual | [SQS 51 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3210) |
+
 
 ## Past Sales Quick Start (SQS) Workshops
 
@@ -35,6 +36,7 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
+| August 11th - August 26th, 2025  | AMER / EMEA | Virtual | [SQS 49 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3128) |
 | July 7th - July 23rd, 2025  | AMER / EMEA | Virtual | [SQS 48 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3107) |
 | June 9th - June 23rd, 2025  | AMER / EMEA | Virtual | [SQS 47 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3070) |
 | May 12th - May 27th, 2025  | AMER / EMEA | Virtual | [SQS 46 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2985) |
