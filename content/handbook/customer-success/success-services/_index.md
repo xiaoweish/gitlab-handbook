@@ -121,6 +121,8 @@ Success Tiers include up to 4 __Accelerators__ for the Signature tier and 2 for 
 
 An __accelerator__ is a structured customer enablement program, delivered by a Customer Success Architect, that combines technical expertise, hands-on demonstration, and measurable outcomes to drive successful GitLab adoption within a defined timeframe (typically 12 weeks).  Unlike traditional training, accelerators focus on practical implementation of specific GitLab capabilities tailored to customer needs, with clear outcome-aligned success criteria established early in the engagement.
 
+Effective accelerators balance technical depth with sustainable knowledge transfer through well-documented workflows, modular content that can be adapted to various customer environments, and a consistent methodology that emphasizes measurable business outcomes rather than just feature adoption.  The accelerator process incorporates discovery, planning, implementation, and verification of results, with all interactions and technical recommendations thoroughly documented to ensure both immediate value and ongoing customer success.
+
 Each accelerator will span a quarter, and will be mapped to the customer's mutual success plan.  The accelerator process incorporates:
 
 1. **Discovery Workshop** (Week 1): Document required customer outcomes and assess current state
@@ -131,13 +133,16 @@ Each accelerator will span a quarter, and will be mapped to the customer's mutua
 
 ![Accelerator Timeline](/images/customer-success/success-services/accelerator-timeline-graphic.png "Accelerator Timeline")
 
-To ensure the right balance of standardization and customizability, accelerators can be built up from smaller, 4-week engagements called __modules__. Each module follows a standardized structure:
+To ensure the right balance of standardization and customizability, accelerators can be built up from smaller, 4-week engagements called __modules__.
+
+An accelerator __module__ is a focused, 3 to 4-week segment of customer enablement that delivers measurable business outcomes as part of a larger   accelerator program.  Each module follows a standardized structure:
+
 - High-level enablement and concept introduction
 - Implementation planning specific to customer environment
 - Hands-on execution with CSA guidance
 - Measurement and documentation of outcomes
 
-This modular approach allows CSAs to combine components strategically to address specific customer needs while maintaining consistency in delivery methodology and quality standards.
+Designed for reusability across diverse customer environments, these modular components can be combined strategically to address specific customer needs while maintaining consistency in delivery methodology and qualiity standards.  By breaking down 12-week accelerator programs into these more manageable and reusable units, modules create a flexible framework that balances customization with scalability.
 
 ###### Accelerator Content Modules
 
