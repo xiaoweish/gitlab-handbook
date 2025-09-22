@@ -117,13 +117,26 @@ We have CSA specific processes that go above and beyond the CSM role. It is expe
 
 ##### Accelerators
 
-Success Tiers include up to 4 Accelerators for the Signature tier and 2 for Advanced, that your [Customer Success Architect (CSA)](/handbook/customer-success/csm/segment/csa/) will deliver.
+Success Tiers include up to 4 __Accelerators__ for the Signature tier and 2 for Advanced, that your [Customer Success Architect (CSA)](/handbook/customer-success/csm/segment/csa/) will deliver.
 
-> An accelerator is a customized form of enablement that a GitLab CSA will define and deliver to a customer. These accelerators span a quarter and they're mapped to your mutual success plan.
+An __accelerator__ is a structured customer enablement program, delivered by a Customer Success Architect, that combines technical expertise, hands-on demonstration, and measurable outcomes to drive successful GitLab adoption within a defined timeframe (typically 12 weeks).  Unlike traditional training, accelerators focus on practical implementation of specific GitLab capabilities tailored to customer needs, with clear outcome-aligned success criteria established early in the engagement.
 
-An Accelerator, depending on customer requirements and defined outcomes, will pull together one or more of the below content modules.   Typically the accelerator runs over 12 weeks.  It kicks off with a discovery workshop to document required customer outcomes.  From that, we will run a planning workshop outlining with the customer the steps necessary to achieve their outcomes.   The output of the Planning Workshop is a backlog of issues logged, in a GitLab project, that includes all the necessary activities that will be managed over the following 10 weeks to achieve those outcomes and close out the Accelerator
+Each accelerator will span a quarter, and will be mapped to the customer's mutual success plan.  The accelerator process incorporates:
+
+1. **Discovery Workshop** (Week 1): Document required customer outcomes and assess current state
+2. **Planning Workshop** (Week 1-2): Outline steps necessary to achieve outcomes, resulting in a backlog of issues in a GitLab collaboration project
+3. **Implementation Phase** (Weeks 2-11): Execute on the backlog with hands-on enablement, technical guidance, and progress monitoring
+4. **Verification and Documentation** (Week 12): Measure results against initial objectives and ensure knowledge transfer is complete
 
 ![Accelerator Timeline](/images/customer-success/success-services/accelerator-timeline-graphic.png "Accelerator Timeline")
+
+To ensure the right balance of standardization and customizability, accelerators can be built up from smaller, 4-week engagements called __modules__. Each module follows a standardized structure:
+- High-level enablement and concept introduction
+- Implementation planning specific to customer environment
+- Hands-on execution with CSA guidance
+- Measurement and documentation of outcomes
+
+This modular approach allows CSAs to combine components strategically to address specific customer needs while maintaining consistency in delivery methodology and quality standards.
 
 ###### Accelerator Content Modules
 
