@@ -4,11 +4,11 @@ title: Okta Application Setup Guide
 
 ## Overview
 
-All SaaS and vendor software needs to go through the [procurement process](/handbook/finance/procurement/individual-use-software/) and added to the tech stack before we can go live in Okta.
+All SaaS and vendor software needs to go through the [procurement process](/handbook/finance/procurement/non-enterprise-software/) and added to the tech stack before we can go live in Okta.
 
 As part of that procurement process, GitLab must verify that the application can be configured with Okta SSO using SAML or SCIM and has automatable user management for creation, updates, and deactivation.
 
-- [Finance Procurement Process](/handbook/finance/procurement/individual-use-software/)
+- [Finance Procurement Process](/handbook/finance/procurement/non-enterprise-software/)
 - Open a new [new corpsec issue](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?issuable_template=corpsec_general_change) and tag `@gitlab-com/gl-security/corp/identity`. Provide any documentation from the vendor regarding SSO.
 
 ## Timeline Expectations
