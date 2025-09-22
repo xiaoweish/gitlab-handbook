@@ -51,6 +51,7 @@ This section links all different technical proposals that are being evaluated.
 - [Settings Synchronization](./proposal-admin_area_setting_sychronization_in_cells.md)
 - [Organization migration](migration.md)
 - [Routable Tokens](routable_tokens.md)
+- [Cloud Spanner Usage](cloud_spanner_data_classification.md)
 
 ## Impacted features
 
@@ -219,6 +220,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
 - [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
 - [ADR 019: AWS Primary Region for Cell Services](decisions/019_aws_primary_region_selection_for_cells.md)
+- [ADR 020: Cloud Spanner Usage for Topology Service](decisions/020_cloud_spanner_usage.md)
 
 ## Links
 
