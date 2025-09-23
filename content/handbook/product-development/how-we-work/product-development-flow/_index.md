@@ -539,6 +539,7 @@ All merge requests to this page require informing Product and Engineering Leader
 To make updates such as grammatical fixes and typos, you can have any approver review and merge.
 
 ## Footnotes
+
 [^footnote1]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming
 [^footnote2]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with.
 [^footnote3]: Preferred pairings include Safari + VoiceOver (MacOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11)
