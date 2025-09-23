@@ -494,10 +494,11 @@ to apply to their experimental and beta features:
 For the exit criteria of **AI features**, in addition to the above, see the [UX maturity requirements](/handbook/product/ai/ux-maturity/).
 
 ## Accessibility criteria
+
 Accessibllity is a top-tier concern in the product development flow. GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
 
-
 ### Tier I: experimental features
+
 All `Tier I` testing can be completed while developing a feature using the GitLab Development Kit (GDK) or Pajamas Design System. This testing is critical for ensuring features are accessible and can prevent costly delays as features move toward general availability. Features in `Tier I` must pass the following criteria:
 
 - Feature uses semantic HTML
@@ -507,6 +508,7 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 - Layout stays functional when feature is zoomed to 200% [^footnote1]
 
 ### Tier II: beta features
+
 `Tier II` testing is more involved and may include design, technical writing, and accessibility engineering. Features in `Tier II` must meet all `Tier I` accessibility criteria. Features must also pass the following:
 
 - Feature has been reviewed for color contrast
@@ -521,6 +523,7 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 - Feature has been tested with at least one preferred browser and screen reader pairing [^footnote3]
 
 ### Tier III: general availability features
+
 `Tier III` testing polishes the user experience and looks for minute regressions. It is primarily done by accessibility engineers and teammates familiar with assistive technologies. Features in `Tier III` must meet all `Tier I` and `Tier II` accessibility criteria. Features must also pass the following:
 
 - Feature has been tested with preferred browser and screen reader pairings
@@ -528,7 +531,7 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 - Feature has been tested with OS-level zooming software [^footnote5]
 - Errors, invalid states, and visual changes are announced to screen readers on time and in context
 - Users can easily correct errors or reset feature to a known-good state
-- Unique terms, labels, and instructions are [internationalized](https://handbook.gitlab.com/handbook/marketing/localization/category_internationalization/)
+- Unique terms, labels, and instructions are [internationalized](/handbook/marketing/localization/category_internationalization/)
 
 ## Contributing to this page
 
