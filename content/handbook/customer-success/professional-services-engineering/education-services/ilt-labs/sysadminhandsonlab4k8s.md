@@ -15,7 +15,7 @@ The objective of this lab is to demonstrate how to upgrade a GitLab instance.
 
 1. In the left sidebar, select **Help > Help**.
 
-1. At the top of the page, you will see your full GitLab version. For this lab, you will see `17.4.1-ee`.
+1. At the top of the page, you will see your full GitLab version. For this lab, you will see `17.3.0-ee`.
 
 ## Task B. View the available GitLab versions
 
@@ -53,7 +53,7 @@ With our target GitLab version identified, we can now run an upgrade of GitLab.
 
 1. Navigate to `https://gitlab-com.gitlab.io/support/toolbox/upgrade-path/`.
 
-1. Input your current GitLab version (`17.4.1`) and your target version (`17.5.0`).
+1. Input your current GitLab version (`17.3.0`) and your target version (`17.5.0`).
 
 1. Ensure that **Edition** is set to **Enterprise**, and Distro is set to **Ubuntu**.
 
@@ -66,7 +66,7 @@ In the upgrade path, you will see only a single step is required, which is to in
     ```bash
     helm upgrade gitlab gitlab/gitlab \
     --version 8.5.0 \
-    -f gitlab.yaml
+    -f values.yml
     ```
 
 1. Wait for the installation to complete. Once it does, navigate to your instance in your web browser.
