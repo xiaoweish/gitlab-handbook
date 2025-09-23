@@ -73,7 +73,7 @@ The following are excluded from Valid Requests:
 
 The following minutes are excluded from being counted as Downtime Minutes:
 
-1. Scheduled Maintenance windows communicated at least 48 hours in advance
+1. Scheduled Maintenance windows 
 1. Emergency maintenance necessary to address critical security or data integrity issues
 1. Force Majeure events or general Internet connectivity issues
 1. Issues caused by Customer's use of the Service in violation of the Terms of Service
