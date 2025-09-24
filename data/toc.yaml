@@ -85,8 +85,6 @@
     - name: Hiring
       url: /handbook/hiring
       links:
-        - name: Greenhouse
-          url: greenhouse
         - name: Interviewing
           url: interviewing
         - name: Jobs FAQ
@@ -94,8 +92,6 @@
     - name: Inclusion & Diversity
       url: inclusion
       links:
-        - name: Ally Resources
-          url: ally-resources
         - name: Gender and Sexual Orientation Identity Definitions and FAQ
           url: orientation-identity
         - name: Unconscious Bias
@@ -158,12 +154,19 @@
       url: /handbook/engineering/development/sec/software-supply-chain-security/
     - name: Secure Sub-department
       url: /handbook/engineering/development/sec/secure/
-  - name: Infrastructure Department
-    url: /handbook/engineering/infrastructure/
-  - name: Developer Experience
-    url: /handbook/engineering/infrastructure-platforms/developer-experience/
-  - name: Engineering Productivity
-    url: /handbook/engineering/infrastructure/engineering-productivity/
+  - name: Infrastructure Platforms Department
+    url: /handbook/engineering/infrastructure-platforms/
+    links:
+    - name: Production Engineering
+      url: /handbook/engineering/infrastructure-platforms/production-engineering/
+    - name: Developer Experience
+      url: /handbook/engineering/infrastructure-platforms/developer-experience/
+    - name: GitLab Dedicated
+      url: /handbook/engineering/infrastructure/team/gitlab-dedicated/
+    - name: GitLab Delivery
+      url: /handbook/engineering/infrastructure-platforms/gitlab-delivery/
+    - name: Tenant Scale
+      url: /handbook/engineering/infrastructure-platforms/tenant-scale/
   - name: Security Practices
     url: /handbook/security/
   - name: Open Source

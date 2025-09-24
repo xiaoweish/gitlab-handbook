@@ -243,6 +243,93 @@ PLEASE NOTE: FP&A is involved in this process and will be tracking all fund tran
 
 When submitting the Zip request, it is critical to ensure the Allocadia ID reflects a positive value, which accurately supports proper financial tracking.
 
+### Channel/Hyperscaler MDF Use Cases
+
+In the scenario, there are multiple sources of MDF for a marketing activity, where GitLab and Hyperscaler collaborate to fund and execute marketing events. GitLab provides MDF to the partner, Hyperscaler provides MDF as reimbursement to GitLab while executing the event and handling post-event lead follow-up.
+
+Due to Hyperscaler MDF program definition and GitLab's recent audit requirements, Hyperscaler MDF can only be paid directly to GitLab. All MDF transactions must maintain clear audit trails, with budget management centralized under the Hyperscaler hierarchy in Allocadia. While partners cannot receive Hyperscaler MDF directly, GitLab can pay third-party vendors if they provide proper invoices.
+
+#### Step 1: Transfer Budget to Hyperscaler Allocadia Activity
+
+1. Go to Allocadia Channel MDF
+2. Click the purple "Request Transfer" button
+3. Fill out the transfer request form
+
+#### Step 2: Allocadia Setup
+
+1. In the Hyperscaler activity plan, create event sub-category
+2. Add two line items under the sub-category:
+    1. Line Item 1: "Channel MDF" - Positive amount (e.g., +$3,000)
+    2. Line Item 2: "Hyperscaler MDF" - Negative amount (e.g., -$3,000)
+
+#### Step 3: Payment Processing
+
+Determine your payment recipient carefully. Direct payments to partners are not allowed per audit requirements, but you can pay third-party vendors with proper invoices. If using the third-party approach, obtain vendor details from your partner and onboard them if they're not already in the system.
+
+Process two separate transactions:
+
+1. Follow the standard claim process (link to handbook page section) to receive the Hyperscaler MDF payment to GitLab
+2. Pay the vendor or partner through GitLab MDF with proper invoicing documentation.
+
+#### Step 4: GitLab Issue
+
+1. When Field Marketing is managing the marketing activity, use the Hyperscaler MDF GitLab Issue and connect it to the Plan to WIP Asana Project for tracking and execution.
+2. When Channel Marketing is managing the marketing activity, use the Channel Marketing MDF GitLab issue:
+
+    1. Create an additional Allocadia activity:
+
+       1. Create a Channel Marketing MDF subcategory and line item with 0 dollar value (in addition to existing Hyperscaler setup)
+       2. This allows separate setup of channel marketing aspects while maintaining hyperscaler audit trail
+
+    2. Issue and Project Setup:
+
+       1. Create the Channel Marketing GitLab issue
+       2. Link to the MDF Asana Project for standard channel marketing workflow
+
+    3. Program and Payment Coordination:
+
+       1. Use Channel MDF line item to create Marketo program (aligns with standard channel processes)
+       2. Use Hyperscaler MDF line items for Zip payment request ( funding must flow through hyperscaler hierarchy for audit compliance)
+
+#### Third Play Involvement
+
+When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3.
+
+##### Invoice Allocadia Setup
+
+1. Invoice 1 - Channel MDF
+
+    1. Partner receives Invoice 1 for their 1/3 of total event cost
+    2. Partner follows standard MDF process for their portion (if using MDF)
+
+       1. Line Item: Channel MDF - positive ⅓ of total event cost
+
+    3. Alternative option: Partner may choose to self-fund their portion without MDF
+
+2. Invoice 2 - Hyperscaler MDF
+
+    1. GitLab receives Invoice 2 for remaining 2/3 of total event cost
+    2. Process through standard Coupa workflow with outside vendor
+    3. Follow existing Hyperscaler MDF process for the full 2/3 amount
+
+       1. Line Item 1: GitLab MDF - positive 1/3 of total event cost
+       2. Line Item 2: Hyperscaler MDF - negative 1/3 of total event cost (reimbursement)
+
+    4. Hyperscaler reimburses GitLab for 1/3 (half of the 2/3 GitLab receives)
+    5. Net result: GitLab pays 1/3, Hyperscaler effectively pays 1/3 through reimbursement
+
+Example: Total Event Cost: $9,000
+
+1. Invoice 1 to Partner: $3,000 (Partner handles via their MDF or self-funding)
+
+    1. Channel MDF allocadia entries: $3,000 (½ of Channel MDF paid by Partner)
+
+2. Invoice 2 to Hyperscaler: $6,000 (Hyperscaler reimburses GitLab: $3,000)
+
+    1. Hyperscaler MDF allocadia entries: +$3,000 (½ of Channel MDF), -$3,000 (Hyperscaler MDF)
+
+3. Final cost distribution: Partner $3,000, GitLab $3,000, Hyperscaler $3,000
+
 ### Understanding Data Flow: From Lead to Opportunity
 
 One of the most complex aspects of hyperscaler campaigns is tracking the customer journey from initial interest to closed business. This journey involves multiple handoffs:

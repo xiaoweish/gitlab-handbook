@@ -10,7 +10,7 @@ title: "SEC & Technical Accounting"
 
 The Senior SEC Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-#### Senior SEC Analyst Job Responsbilities
+#### Senior SEC Analyst Job Responsibilities
 
 - Assist with the preparation of external financial reporting and supporting schedules, including S-1, 10Q, 10K, 8K and quarterly investor slides, and other financial reporting as required.
 - Assist in earnings release process including preparation of the quarterly management reporting package and review of financial information included in the earnings release and script.
@@ -37,7 +37,7 @@ The Senior SEC Analyst is a [grade 7](/handbook/total-rewards/compensation/compe
 
 The SEC Reporting and Technical Accounting Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-#### Responsbilities
+#### Responsibilities
 
 - The technical accounting expert for complex accounting issues related to non revenue contracts: asset acquisitions, business combinations, impairments, strategic investments, contract acquisition costs, VIEs, non-gaap, etc
 - Perform thorough research and assessment to draft technical accounting memos and policies

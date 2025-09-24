@@ -20,20 +20,10 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
     ```yml
     global:
       appConfig:
-        artifacts:
-          bucket: k8-lab-backup-bucket
         backups:
-          bucket: k8-lab-backup-bucket
-        lfs:
-          bucket: k8-lab-backup-bucket
-        packages:
-          bucket: k8-lab-backup-bucket
-        terraformState:
-          bucket: k8-lab-backup-bucket
+          bucket: gitlab-k8-bucket
         tmpBucket:
-          bucket: k8-lab-backup-bucket
-        uploads:
-          bucket: k8-lab-backup-bucket
+          bucket: gitlab-k8-tmp-bucket
     ```
 
     > These configurations set the name of the remote storage bucket for each backup type.
@@ -44,13 +34,14 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
       toolbox:
         backups:
           objectStorage:
-            backend: s3
+            backend: gcs
             config:
               key: config
-              secret: my-s3cfg
+              secret: storage-config
+              gcpProject: demosys-ilt-training-cloud
     ```
 
-1. To be able to access these buckets, you need to provide credentials for an AWS service account. To do this, run the command `kubectl create secret generic my-s3cfg --from-file=config=/tmp/my-s3cfg`.
+1. To be able to access these buckets, you need to provide credentials for an AWS service account. To do this, run the command `kubectl create secret generic storage-config --from-file=config=storage.config`.
 
 1. After adding this configuration, run the command `helm upgrade --install gitlab gitlab/gitlab --timeout 100s -f values.yml`.
 

@@ -7,9 +7,9 @@ toc_hide: true
 
 ## archive
 
-- The directory or archive file that is produced by a backup creation command. It will always contain a backup metadata file, and it may or may not contain actual captured data from the application, depending on the software environment
+- The directory or archive file that is produced by a backup creation command. It will always contain a backup manifest file, and it may or may not contain actual captured data from the application, depending on the software environment
 
-## archive metadata
+## archive manifest
 
 - The record of a backup creation session stored in a JSON file inside every archive created by the `gitlab-backup-cli` command
 
@@ -19,7 +19,7 @@ toc_hide: true
 
 ## backup context
 
-- When you execute a backup creation or restoration operation, you are running a backup session. It encompasses the operation, command line arguments, and the parameters of the operation as derived from the system configuration, command line arguments, environment variable, application context data, and archive metadata.
+- When you execute a backup creation or restoration operation, you are running a backup session. It encompasses the operation, command line arguments, and the parameters of the operation as derived from the system configuration, command line arguments, environment variable, application context data, and archive manifest.
 
 ## data type
 

@@ -99,7 +99,7 @@ This guide explains Moderator permissions, expectations, and best practices.
 #### General Moderator Best Practices
 
 - Leave all interactions and replies open-ended. We want our forum users to feel like they can always come back and pick up the conversation.
-- [Consider gifting swag](/handbook/marketing/developer-relations/contributor-success/community-appreciation/) to forum users that contribute a lot or in a really exceptional way! Do this via a DM/private message.
+- Consider nominating forum users that contribute a lot or in a really exceptional way as [Notable Contributors](https://contributors.gitlab.com/docs/notable-contributors).
 
 #### Moderator Only Access
 

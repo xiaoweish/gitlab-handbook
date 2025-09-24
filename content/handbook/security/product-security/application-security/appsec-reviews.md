@@ -27,7 +27,7 @@ This means that the team owning the feature should continue with their developme
 and the expected time investment should be limited to the time necessary to answer
 questions asynchronously.
 
-Security issues found, if any, will be triaged following [the standard process](/handbook/security#issue-triage).
+Security issues found, if any, will be triaged following [the standard process](/handbook/security/product-security/application-security/runbooks/).
 Application security reviews allow us to discover vulnerabilities that exist in GitLab
 before they're discovered by a third party and, if the review is done for new features,
 we might catch the vulnerabilities even before they make it into a release. It reduces

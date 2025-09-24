@@ -16,7 +16,10 @@ A GitLab contributor room is available on [Discord](https://discord.gg/gitlab) f
 To make it clear and easy for everyone to contribute, a [triage-ops processor](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/issue_summary.rb)
 adds contributor links to issues to enable customers/community members to label, close and assign themselves.
 
-GitLab team members can suppress these links by adding the `suppress-contributor-links` label.
+Not a GitLab Team member, new here or looking to get started with contributing features, bug fixes, translations or more to GitLab?
+Start your onboarding via the [Contributor platform](https://contributors.gitlab.com/).
+
+GitLab team members can suppress the contributor links by adding the `suppress-contributor-links` label.
 
 ### Labeling issues for community contributors
 
@@ -112,6 +115,10 @@ To be completed by a GitLab team member:
 - The support form, when submitted, gives the user a link to the pipeline that "creates" the request in Zendesk. Save the link to this pipeline in an internal comment in case there are any issues that need investigating later.
 
 The Support team will respond following [this workflow](/handbook/support/license-and-renewals/workflows/self-managed/creating-wider-community-license) within 24 hours.
+
+{{% alert title="Note" color="primary" %}}
+(GitLab team members) You can find a video of this by searching Google Drive [here](https://drive.google.com/drive/u/0/search?q=Wider_EE_Developer_License_Renewal.mov)
+{{% /alert %}}
 
 #### Close
 
@@ -269,9 +276,7 @@ To generate the external community message:
 
 There will be a quarterly [Hackathon](https://about.gitlab.com/community/hackathon/) for GitLab community members to come together to work on merge requests, participate in tutorial sessions, and support each other on the [GitLab Discord](https://discord.gg/gitlab).  Agenda, logistics, materials, recordings, and other information for Hackathons will be available on the [GitLab Community Hackathon](https://about.gitlab.com/community/hackathon/) page.
 
-The event planning will be done following the [Hackathon issue template](https://gitlab.com/gitlab-org/developer-relations/gitlab-hackathon/-/issues/new?issuable_template=hackathon%20event%20plan) in the [GitLab Hackathon project](https://gitlab.com/gitlab-org/developer-relations/gitlab-hackathon).
-
-GitLab teams are encouraged to use the following [Hackathon issue template](https://gitlab.com/gitlab-org/developer-relations/gitlab-hackathon/-/issues/new?issuable_template=hackathon%20team%20plan) to plan and prepare.
+The event planning will be done following the [Hackathon issue template](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/new?description_template=hackathon).
 
 ### Virtual hackathons/hackathon-in-a-box
 
@@ -382,10 +387,6 @@ This section can be very brief or offer possible actions to resolve the issue.
 
 Every time a contributor is opening a merge request to a GitLab namespace for the first time, the label "~1st contribution" is automatically applied to the merge request.
 
-Once the merge request is reviewed and merged, the contributor can apply for the `#myfirstMRmerged` gift via a self-nomination form on the [nominations for GitLab swag page](/handbook/marketing/developer-relations/contributor-success/community-appreciation/#nomination-process).
-
-Contributor Success team members can use the [outreach email/message template](/handbook/marketing/developer-relations/contributor-success/templates/email-templates) when sending the link for the first-time contributor gift.
-
 ### Working with the Core Team
 
 More information on the [Core Team](https://about.gitlab.com/community/core-team/) is available in the [Core Team handbook page](/handbook/marketing/developer-relations/core-team/).
@@ -409,6 +410,10 @@ Bonuses can be granted after the contribution too.
 
 A bonus in this context is not a monetary grant. These bonus points can only be used to make purchases in the [contributor store](https://gitlab-contributor.brilliantmade.com/).
 
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960).
+The Contributor Success team will award the points using the [Contributor platform](https://contributors.gitlab.com),
+and add the `community-bonus-awarded` label.
+
 ### For contributors who don't own a credit card
 
 For contributors who don't own a credit card and need to be manually verified, a GitLab team member can open an [internal request](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `Other -> Other License and Renewals related issue` template. GitLab Support will follow the [Manual credit card validation process described in the handbook](/handbook/support/license-and-renewals/workflows/saas/ci_minutes/#manual-credit-card-validation-for-community-contributors) to complete the request.
@@ -423,16 +428,14 @@ The solution is to work from the [GitLab community forks](https://gitlab.com/git
 
 To be respectful to the contributor's privacy, we will only use contact data that is publicly available to reach out to them.
 
-Here are some ways to reach out to contributors to e.g. distribute Hackathon prizes or MVP swag:
+Here are some ways to reach out to contributors:
 
-- You can mention them in an issue using their GitLab user name.
+- You can mention them in an issue using their GitLab username.
 - In private through our communication platform (Discord, Slack, etc.).
-- A user might have e-mail or Twitter info on their GitLab profile. Sometimes users have the same username in other platforms (e.g. GitHub), and might have more information on their profiles there.
+- A user might have e-mail on their GitLab profile. Sometimes users have the same username in other platforms (e.g. GitHub), and might have more information on their profiles there.
 - Their e-mail address is stored in their git commits, unless they choose to use a [private commit e-mail](https://docs.gitlab.com/ee/user/profile/index#private-commit-email).
 
-If you need assistance finding a contributor's email address please see [Finding Community Member Contact Information](/handbook/marketing/developer-relations/contributor-success/community-appreciation/#finding-community-member-contact-information)
-
-Once you've found out the best way to contact them, you can choose to use a mention, e-mail or Twitter for instance.
+Once you've found out the best way to contact them, you can choose to use a mention, e-mail, or Discord.
 
 ### Contributor blog post series
 
@@ -533,7 +536,7 @@ or expressed they do not want to contribute to GitLab
 
 ### Appreciation for highlighted contributions
 
-From time to time, a wider community member will submit a particularly outstanding contribution. Other than thanking them on the MR, we might want to additionally show our appreciation by sending them some GitLab merchandise. Anyone in the GitLab team or in the wider community can follow the process to [nominate a contributor](/handbook/marketing/developer-relations/contributor-success/community-appreciation/).
+From time to time, a wider community member will submit a particularly outstanding contribution. Any GitLab team member or the wider community can follow the process to [nominate them as a Notable Contributor](https://contributors.gitlab.com/docs/notable-contributors).
 
 ### Top Annual Contributors
 

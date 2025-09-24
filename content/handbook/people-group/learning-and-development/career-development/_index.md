@@ -21,7 +21,7 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/career-development/#tracking-your-progress" class="btn btn-primary" style="margin:5px;">Goal Tracking Resources</a>
     <a href="/handbook/people-group/learning-and-development/career-development/#having-career-conversations" class="btn btn-primary" style="margin:5px;">Career Development Conversations </a>
     <a href="/handbook/company/structure/#job-frameworks" class="btn btn-primary" style="margin:5px;">Job Frameworks</a>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
   </div>
 </div>
 
@@ -41,8 +41,8 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#conferences-and-live-workshops" class="btn btn-primary" style="margin:5px;">Attend a Workshop/Conference</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#academic-study" class="btn btn-primary" style="margin:5px;">Academic Study</a>
     <a href="/job-families/expert/merge-request-coach" class="btn btn-primary" style="margin:5px;">MR Coaching</a>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/teamops" class="btn btn-primary" style="margin:5px;">TeamOps Certification</a>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/teamops" class="btn btn-primary" style="margin:5px;">TeamOps Certification</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
   </div>
 </div>
 
@@ -51,11 +51,11 @@ Navigate to career development resources located throughout the GitLab handbook:
 <div class="flex-row" markdown="0">
   <div>
     <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="margin:5px;">Elevate</a>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M Groups</a>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/mitigating-risk" class="btn btn-primary" style="margin:5px;">Mitigating Risk Course</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/mitigating-risk" class="btn btn-primary" style="margin:5px;">Mitigating Risk Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M-Team Groups</a>
-    <a href="https://levelup.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
+    <a href="https://luniversity.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
   </div>
 </div>
 
@@ -132,7 +132,7 @@ Looking for a step-by-step guide on filling out the IGP? Use the resources below
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Short Course: How to use the IGP</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Short Course: How to use the IGP</a>
     <a href="/handbook/people-group/learning-and-development/career-development/igp-guide/" class="btn btn-primary" style="margin:5px;"> Handbook: The GitLab IGP Guide </a>
     <a href="https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#" class="btn btn-primary" style="margin:5px;">Workday User Guide: Individual Growth Plans</a>
   </div>
@@ -203,11 +203,11 @@ The video below is a recording of the Live Learning that took place in August 20
 
 ### Having Career Development Conversations with your Team
 
-Team Members: Take the [Support your team with Career Conversations course in Level Up](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/support-your-team-with-career-conversations) to review the material below!
+Team Members: Take the [Support your team with Career Conversations course in Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations) to review the material below!
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="width:200px;margin:5px;">Take the Course</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="width:200px;margin:5px;">Take the Course</a>
   </div>
 </div>
 

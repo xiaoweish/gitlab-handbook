@@ -53,7 +53,7 @@ When needed for team members we create local development databases corresponding
 
 Any data built within these development databases should be considered ephemeral as they're only to be used for local development. To ensure the optimal use of dbt, as well as appropriate security and compliace, these databases should be cleaned by the owning user regularly. [This Runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/Snowflake/snowflake_dev_clean_up.md) can be used to make that process quick and easy, and it's suggested to be run at the end or beginning of each development cycle. Additionaly, in order to ensure compliance with our data retention policies and procedures we will automatically drop all tables in development environments after **80 days** without alteration. This retention period is set within the dbt project with the `dev_db_object_expiration` variable and tables are deleted each weekend.
 
-Note: Development databases are dropped as soon as the corresponding Team Member is deprovisioned access to Snowflake (i.e. in case of offboarding or [inactive usage](/handbook/enterprise-data/data-governance/data-management/#snowflake-1). There is not [backup]/handbook/enterprise-data/platform/#backups) process for development databases.
+Note: Development databases are dropped as soon as the corresponding Team Member is deprovisioned access to Snowflake (i.e. in case of offboarding or [inactive usage](/handbook/enterprise-data/data-governance/data-management/#snowflake-1). There is not [backup](/handbook/enterprise-data/platform/#backups) process for development databases.
 
 #### Configuration
 
@@ -126,13 +126,47 @@ Recommended workflow for anyone running a Mac system.
 
 - Ensure you have the `DBT_PROFILE_PATH` environment variable set. This should be set if you've used the [onboarding_script.zsh](https://gitlab.com/gitlab-data/analytics/-/blob/master/admin/onboarding_script.zsh) (recommened to use this as this latest and updated regularly), but if not, you can set it in your `.bashrc` or `.zshrc` by adding `export DBT_PROFILE_PATH="/<your_root_dir/.dbt/"` to the file or simply running the same command in your local terminal session
 - Ensure that you have updated your `.dbt/profiles.yml` with your specific user configuration
-- Ensure your SSH configuration is setup according to the [GitLab directions](https://gitlab.com/help/ssh/README). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
+- Ensure your SSH configuration is setup according to the [GitLab directions](https://docs.gitlab.com/user/ssh/). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
   - You will also need access to [this project](https://gitlab.com/gitlab-data/data-tests) to run `dbt deps` for our main project.
 - **NB**: Ensure your default browser is set to chrome. The built-in SSO login only works with chrome
 - **NB**: Ensure you are in the folder where your `/analytics` repo is located. If you installed everything properly `jump analytics` will land you where it is needed in order to run `dbt` commands successfully.
 - **NB**: Before running dbt for the first time run `make prepare-dbt`. This will ensure you have venv installed.
   - This will run a [series of commands](https://gitlab.com/gitlab-data/analytics/-/blob/master/Makefile#L111-114) including downloading and running a `poetry` install script.
   - If you get a certificate error like this `urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1124)>`, follow these [StackOverflow instructions](https://stackoverflow.com/questions/50236117/scraping-ssl-certificate-verify-failed-error-for-http-en-wikipedia-org/53310545#53310545).
+  - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To solve this, configure SSH to use GitLab's alternative SSH service on port 443.
+    
+    Steps:
+
+    Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
+
+    ```bash
+    nano ~/.ssh/config
+    ```
+
+    Add this configuration:
+
+    ```text
+    Host gitlab.com
+    Hostname altssh.gitlab.com
+    User git
+    Port 443
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_rsa
+    ```
+
+    Test connection
+
+    ```bash
+    ssh -T git@gitlab.com
+    ```
+
+    Accept the host key when prompted
+  
+    ```text
+    The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+    Are you sure you want to continue connecting (yes/no/[fingerprint])?
+    ```
+
 - To start a `dbt` container and run commands from a shell inside it, use `make run-dbt`. This command will install or update the dependencies required for running dbt.
 - To start a `dbt` container without the dependency update use `make run-dbt-no-deps`. This command assumes you already have the dbt dependencies installed. When using this command, if you make changes in any of the dependency packages (e.g. data-tests), you will need to run either `dbt deps` (from within the shell) or `make run-dbt` again for these changes to show up in your repository.
 - This will automatically import everything `dbt` needs to run, including your local `profiles.yml` and repo files
@@ -950,7 +984,7 @@ With a sample table the developer creates a table that represents a sub set of t
 Workflow steps:
 
 - Clone the target sample tables
-  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db) ensure that there is a full data table to sample from.
+  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) ensure that there is a full data table to sample from.
 - Configure the sample for each table to be created
   - Samples are configured in the `samples` macro in the `samples_yml` variable
 
@@ -1291,7 +1325,7 @@ This single snapshot table, due to its SCD Type 2 nature, captures the entire hi
 
 For more on snapshots, including examples, go to [dbt docs](https://docs.getdbt.com/docs/build/snapshots).
 
-Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots-definition).
+Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots).
 
 #### Create snapshot tables with `dbt snapshot`
 
@@ -1420,7 +1454,7 @@ For each model the queries executed are first filtered and aggregated. Only the 
 
 #### Local Storage Efficiency
 
-`\\[E_l = min\{\frac{s-S_l}s,0\}\\]`
+\\[E_l = min\{\frac{s-S_l}s,0\}\\]
 
 - Where \\(S_l\\) is the model Bytes Spilled to Local Storage
 - Where \\(E_l\\) is the model Local Storage Efficiency
@@ -1430,35 +1464,37 @@ The metric is calculated as the model bytes scanned less the model bytes spilled
 
 #### Remote Storage Efficiency
 
-`\\[E_r = min\{\frac{s-S_r}s,0\}\\]`
+\\[E_r = min\{\frac{s-S_r}s,0\}\\]
 
-- Where `\\(S_r\\)` is the model Bytes Spilled to Remote Storage
-- Where `\\(E_r\\)` is the model Remote Storage Efficiency
-- Where `\\(s\\)` is the model Bytes Scanned
+- Where \\(S_r\\) is the model Bytes Spilled to Remote Storage
+- Where \\(E_r\\) is the model Remote Storage Efficiency
+- Where \\(s\\) is the model Bytes Scanned
 
 The metric is calculated as the model bytes scanned less the model bytes spilled to remote storage divided by the model bytes scanned and limited to values between 0 and 1. This calculation allows for a number that is independent of other models but still comparable to other models.
 
 #### Partition Scan Efficiency
 
-`\\[E_p = if\ p\ >\ 1\ then\ min\{\frac{p-S_p}p,0\}\ else\ 1\\]`
+\\[E_p = if\ p\ >\ 1\ then\ min\{\frac{p-S_p}p,0\}\ else\ 1\\]
 
-- Where `\\(S_p\\)` is the model Partitions Scanned
-- Where `\\(E_p\\)` is the model Partition Scan Efficiency
-- Where `\\(p\\)` is the model Total Partitions
+- Where \\(S_p\\) is the model Partitions Scanned
+- Where \\(E_p\\) is the model Partition Scan Efficiency
+- Where \\(p\\) is the model Total Partitions
 
 If there is more than one model partition then the metric is calculated as the model total partitions less the model partitions scanned divided by the model total partitions and limited to values between zero and one, otherwise the metric value is set to one.  This calculation allows for a number that is independent of other models but still comparable to other models.  It is expected that most models will not be able to achieve a partitions scan efficiency value of one as some number of partitions will always need to be scanned, but efforts should be made to improve the metric as much as possible.
 
 #### Efficiency Score
 
-`\\[E = [(E_l * w_l) + (E_r * w_r) + (E_p * w_p)]*100\\]`
+<!-- markdownlint-disable MD037 -->
+\\[E = [(E_l * w_l) + (E_r * w_r) + (E_p * w_p)]*100\\]
+<!-- markdownlint-enable MD037 -->
 
-- Where `\\(E\\)` is the model Efficiency Score
-- Where `\\(E_p\\)` is the model Partition Scan Efficiency
-- Where `\\(E_r\\)` is the model Remote Storage Efficiency
-- Where `\\(E_l\\)` is the model Local Storage Efficiency
-- Where `\\(w_p\\)` is the model Partition Scan Efficiency weight
-- Where `\\(w_r\\)` is the model Remote Storage Efficiency weight
-- Where `\\(w_l\\)` is the model Local Storage Efficiency weight
+- Where \\(E\\) is the model Efficiency Score
+- Where \\(E_p\\) is the model Partition Scan Efficiency
+- Where \\(E_r\\) is the model Remote Storage Efficiency
+- Where \\(E_l\\) is the model Local Storage Efficiency
+- Where \\(w_p\\) is the model Partition Scan Efficiency weight
+- Where \\(w_r\\) is the model Remote Storage Efficiency weight
+- Where \\(w_l\\) is the model Local Storage Efficiency weight
 
 The compound score is calculated as the weighted average of the `Local Storage Efficiency`, `Remote Storage Efficiency`, and `Partition Scan Efficiency` metrics. The metric weights are determined arbitrarily by the needs and focus of the business.
 
@@ -1627,7 +1663,7 @@ Increasing the warehouse size will not always mean an increase in performance an
 - If refactoring has not improved the Model Efficiency, an increase to the Warehouse Size may be warranted.
 - If Model Efficiency is Good but the model is reaching the timeout limit for the warehouse then an increase to the Warehouse Size may be warranted.
 
-The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/pipelines/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
+The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
 
 ## Upgrading dbt
 

@@ -15,7 +15,7 @@ The Create:Editor Extensions Group is responsible for all aspects of the product
 
 The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Create:Editor Extensions Group:
 
-{{< group-by-slugs dashaadu amyqualls jay_mccure tvanderhelm truegreg>}}
+{{< group-by-slugs dashaadu mcorren amyqualls scawood jay_mccure sam_reiss >}}
 
 ### Product categories
 
@@ -244,4 +244,3 @@ Each extension defines an array of supported languages.
 ## Hiring
 
 Check out our [jobs page](https://about.gitlab.com/jobs/) for current openings.
- 

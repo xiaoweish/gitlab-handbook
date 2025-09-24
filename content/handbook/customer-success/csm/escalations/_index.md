@@ -11,9 +11,13 @@ View the [CSM Handbook homepage](/handbook/customer-success/csm/) for additional
 Escalations can take at least two different forms:
 
 1. Account Escalation.  This occurs when the customer expresses or a GitLab team member identifies that a customer is facing a challenging situation that may or may not relate to a specific support ticket. Anyone in GitLab can [open an account escalation](#opening-the-escalation) and [circulate it to the leadership of the appropriate group to find a DRI](#escalation-dri).
-1. Support Ticket Attention Requests (STAR).  This occurs when an open support ticket is deemed moving too slowly.
+1. Support Ticket Attention Requests (STAR).  This occurs when an open support ticket is deemed moving too slowly or needs to be raised in priority.
 
-The purpose of this handbook entry is to describe the process for __account escalations__.  Please see the [Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests/) for details on how to request a support ticket escalation. For a detailed walkthrough of the process, please login to GitLab Unfiltered and view this [video](https://youtu.be/-nDaRndgy4Y).
+The purpose of this handbook entry is to describe the process for __account escalations__.  If a support case needs attention or needs to be raised in severity, please follow the STAR process rather than using account escalations. Please see the [Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests/) for details on how to request a support ticket escalation. 
+
+Support account escalations should be focused on delays across multiple support tickets, customer satisfaction with support response in a ticket, systemic support experience concerns, or other account related issues. Please __do not__ open an account escalation to raise the priority of a Support ticket. 
+
+For a detailed walkthrough of the process, please login to GitLab Unfiltered and view this [video](https://youtu.be/-nDaRndgy4Y).
 
 ## Objective
 
@@ -137,8 +141,8 @@ This channel will remain open until the escalation is closed and should be liste
 If an [Escalation (For Non Professional Services Projects)](#escalation-for-non-professional-services-projects) has been identified, create an escalation case in Salesforce. Steps for opening the case:
 
 1. Navigate to the account page in Salesforce
-1. Navigate to the next open renewal opportunity under "Opportunities" (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
-1. In the top right corner, select the "CS Help" button
+1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
+1. In the top right corner, click on "Request Support" and then in the drop down field on "CS Help"
 1. Select the case type: Escalations (CSM/CSE Accounts)
 1. Fill out the required fields in the Escalation Case
 1. Click "Create case"

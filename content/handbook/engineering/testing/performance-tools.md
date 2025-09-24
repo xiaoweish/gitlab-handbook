@@ -50,9 +50,9 @@ flowchart LR
   click CPT "https://gitlab.com/gitlab-org/quality/component-performance-testing"
 
   %% Decision node links
-  click UI "#Testing-Page-Load-Performance"
-  click ENV "#Testing-API-or-Backend-Performance"
-  click COMPONENT "Testing-Components-in-Isolation"
+  click UI "#testing-page-load-performance"
+  click ENV "#testing-api-or-backend-performance"
+  click COMPONENT "#testing-components-in-isolation"
 
 ```
 

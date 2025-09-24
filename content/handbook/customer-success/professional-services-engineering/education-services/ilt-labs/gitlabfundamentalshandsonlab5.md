@@ -188,7 +188,9 @@ Job succeeded
 To summarize, there are a few important ideas to keep in mind when considering running jobs in your pipeline.
 
 - Jobs will generally use a Docker image to run your job scripts
+
 - Every job runs on a separate runner, within its own Docker container, so there are no concerns about jobs interfering with each other
+
 - You have full access to your Git repository and any other system resources during the execution of your jobs
 
 ## Lab Guide Complete

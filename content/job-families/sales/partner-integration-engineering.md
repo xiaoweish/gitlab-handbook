@@ -16,7 +16,7 @@ The Associate Partner Integration Engineer is a [grade 5](/handbook/total-reward
 
 #### Partner Integration Engineer Responsbilities
 
-The Associate Partner Integration Engineer has the same responsibilites and requirements as a Partner Integration Engineer, but with less experience.
+The Associate Partner Integration Engineer has the same responsibilities and requirements as a Partner Integration Engineer, but with less experience.
 
 ### Partner Integration Engineer
 

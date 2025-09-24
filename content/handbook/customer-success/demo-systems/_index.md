@@ -7,11 +7,11 @@ description: "The GitLab Demo Systems provide infrastructure for the GitLab Cust
 
 The GitLab Demo Systems provide infrastructure for the GitLab Customer Success, Marketing, Sales, and Training teams to demonstrate GitLab features, value propositions, and workflows in a variety of asynchronous and live capacities.
 
-The Demo Systems were originally architected by [Jeff Martin](https://gitlab.com/jeffersonmartin) starting in October 2019 when he was a Senior Demo Systems Engineer. Since Jeff moved to the IT team in June 2021, [Logan Stucker](https://gitlab.com/lfstucker) ([Demo Architecture](/handbook/solutions-architects/center-of-excellence/demo-architecture/)) and [Scott Cosentino](https://gitlab.com/scottcosentinogitlab) ([GitLab University](https://university.gitlab.com)) have taken over as the primary maintainers of the Demo Systems, including supporting training instructors and students with [GitLab Learn Labs](https://gitlab.com/gitlab-learn-labs).
+The Demo Systems were originally architected by [Jeff Martin](https://gitlab.com/jeffersonmartin) starting in October 2019 when he was a Senior Demo Systems Engineer. Currently [Logan Stucker](https://gitlab.com/lfstucker) & [Seraphine Young](https://gitlab.com/seraphiney) on the ([Demo Architecture](/handbook/solutions-architects/center-of-excellence/demo-architecture/)) team and [Scott Cosentino](https://gitlab.com/scottcosentinogitlab) ([GitLab University](https://university.gitlab.com)) have taken over as the primary maintainers of the Demo Systems, including supporting training instructors and students with [GitLab Learn Labs](https://gitlab.com/gitlab-learn-labs).
 
 For questions about what demo sample projects are available or peer assistance with troubleshooting your failed pipeline job, please ask in the `#demo-architect-partners` Slack channel.
 
-Please tag `@Jeff Martin` in one of the following Slack channels with any questions or requests related to infrastructure or access requests.
+Please tag `@Logan Stucker` in one of the following Slack channels with any questions or requests related to infrastructure or access requests.
 
 - `#demo-systems` is for SA, CSM, and PSE team members with questions or needing technical assistance. No longer for training/workshop related posts.
 - `#demo-architect-partners` is for workshop-related discussions.
@@ -54,6 +54,8 @@ The <code>gitlab-core.us.gitlabdemo.cloud</code> instance was deprecated on 2021
 {{% /panel %}}
 
 - `cs.gitlabdemo.cloud` - This is the primary GitLab Omnibus instance that all team members have access to for creating groups, projects, and sandbox purposes on a self-managed Omnibus instance. Please keep in mind that this is a shared environment across all team members and you should treat the Admin areas as read-only.
+- `cs-gitlabamazonq.com` - This is used for enablement and demos focused on Amazon Q
+- `gitlab-amazonq.com` - This is used as a public facing Amazon Q Instance
 - `ilt.gitlabtraining.cloud` - This is used for instructor-led training classes. You should generate credentials for this instance if you are an instructor and need admin access to be able to import sample projects and/or see the groups for all of the students in a class.
 - `spt.gitlabtraining.cloud` - This is used for self-paced training classes that are published in EdCast. You should only generate credentials for this instance if you are involved with instructional design or certification grading of self-paced student courses. If you are enrolled in a self-paced training class, you should follow the instructions for [redeeming an invitation code](#invitation-code-redemption) to generate temporary credentials that can be used for accessing the instance that has been pre-configured for the training lab guide steps.
 - `workshop.gitlabtraining.cloud` - This is used for enablement and field marketing workshops that are delivered on a routine basis. You should generate credentials for this instance if you are involved creating lab sample projects, lab guides, presenting, or supporting a workshop.
@@ -92,16 +94,16 @@ See the [Sandbox Realm](/handbook/company/infrastructure-standards/realms/sandbo
 
 ### Invitation Code Creation
 
-Invitations codes are created by the demo systems team and can be requested by following the [Workshop Preparation guide](#workshop-preparation).
+Navigate to https://cloud.gitlabdap.com/, sign in as a GitLab team member, and fill out the Content/Lab Request forms based on your needs. Please reach out in the `#demo-architect-partners` Slack channel with any questions.
 
 ### Invitation Code Redemption
 
 > **Warning for GitLab team members:** This process uses an existing GitLab.com account so please ensure this is set up before hand.
 
-1. Visit [https://gitlabdemo.com](https://gitlabdemo.com) and click the **Redeem Invitation Code** button.
-1. Type in the 8-character invitation code that was provided by your instructor or in your course materials.
-1. Press **Redeem and Create Account**.
-1. Type in your GitLab username (without the @), then click **Redeem and Create Account**.
+1. Visit [https://cloud.gitlabdap.com/](https://cloud.gitlabdap.com/) and click the **Workshop/Lab Redemption** button.
+1. Click **Sign In With GitLab**
+1. Type in the invitation code that was provided by your instructor or in your course materials.
+1. Press **Submit Code**.
 1. Click the blue **My Group** button to open a new tab with the URL of the your GitLab group living on Learn Labs.
 
 ### Workshop Preparation
@@ -116,7 +118,7 @@ Workshop preparation steps will be linked on the resulting issue after completin
 
 ### Workshop lab guide catalog
 
-All of the workshop content that are created officially can be found in the [Learn Labs Sample Projects](https://gitlab.com/gitlab-learn-labs/sample-projects) group. Often workshops don't fit a customers needs out of the box so we support creation of custom customer workshops/labs/demos through the [DA Portal](https://cloud.gitlabdap.com/)
+All of the workshop content that are created officially can be found in the Content Discovery section on the [Demo Architect Portal](https://cloud.gitlabdap.com/)
 
 ## Version Upgrades and Maintenance
 

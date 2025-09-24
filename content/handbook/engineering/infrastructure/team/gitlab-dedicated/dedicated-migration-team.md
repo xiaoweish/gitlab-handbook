@@ -16,7 +16,7 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 |Sophia Langer|        Project Manager |
 |Eddie Yoffe|          Program Manager |
 |Oliver Seldman|       Program Manager |
-|Eren Ekca|            Senior Technical Architect |
+|Eren Akca|            Senior Technical Architect |
 |Saurav Issar|         Senior Technical Architect |
 |Petar Prokić|         Senior Engineer|
 |Jessykah Bird |       Engineer |
@@ -39,3 +39,5 @@ Successfully manage incoming migrations through FY26Q2 and FY26Q3 and establish 
 - [Cutover Cancellation Impact](https://drive.google.com/drive/folders/12GInLFxnT5BPbPJh1JsemUE089-Ctj0e) 
     
 ## Process
+
+See: [Dedicated Migration Team Process](migration-team-process/)

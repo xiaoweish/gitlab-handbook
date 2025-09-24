@@ -16,7 +16,6 @@ To ensure that GitLab is proactive in supporting, retaining, and recruiting from
 ### Leads
 
 - [Alex Hanselka](https://about.gitlab.com/company/team/#ahanselka)
-- [Kyle Yetter](https://about.gitlab.com/company/team/#kyetter)
 
 ### Executive Sponsor
 

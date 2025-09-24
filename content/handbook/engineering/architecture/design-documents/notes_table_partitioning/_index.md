@@ -134,11 +134,11 @@ However, some queries like this one used to preload notes work with `id`s,
   but all proposed hash keys here are nullable, and thus cannot be part of the primary key and lose
   referential integrity. However, this drawback only exists when partitioning by
   the polymorphic association columns. `namespace_id` would soon become the sharding key
-  for the `notes` table for the Cells 1.0.
+  for the `notes` table for Cells.
 
 - `namespace_id` could be sharding keys for all the tables referencing the `notes` table
   allowing us to easily add foreign keys to the partitioned `notes` table as the work for
-  Cells 1.0 progresses.
+  Cells progresses.
 
 - Some code change is still required to update all the notes queries to include `namespace_id`.
 

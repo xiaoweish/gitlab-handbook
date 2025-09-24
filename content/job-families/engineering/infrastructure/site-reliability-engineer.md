@@ -94,7 +94,7 @@ The Associate Site Reliability Engineer is a [grade 5](/handbook/total-rewards/c
    1. Terraform basic syntax and GitLab CI/CD configuration, pipelines, jobs
    1. Cloud resources provisioning and configuration through CLI/API
    1. Kubernetes basic understanding, CLI, service re-provisioning
-   1. Provisiong and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
+   1. Provisioning and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
    1. Understanding of how to do basic queries in logs tools for general questions
    1. Operating system (Linux) configuration, package management, startup and troubleshooting
    1. Block and object storage configuration
@@ -129,7 +129,7 @@ The Site Reliability Engineer is a [grade 6](/handbook/total-rewards/compensatio
    1. Terraform basic syntax and GitLab CI/CD configuration, pipelines, jobs
    1. Cloud resources provisioning and configuration through CLI/API
    1. Kubernetes basic understanding, CLI, service re-provisioning
-   1. Provisiong and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
+   1. Provisioning and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
    1. Provision and setup logs and queries for general questions
    1. Operating system (Linux) configuration, package management, startup and troubleshooting
    1. Block and object storage configuration

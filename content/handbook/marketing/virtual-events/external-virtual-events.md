@@ -121,7 +121,7 @@ Follow [Webcast process in handbook](/handbook/marketing/virtual-events/webcasts
 * [ ] [Pathfactory track issue](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-pathfactory-track) (only open if we receive and can use recording)
 
 ## Post event tasks
-- [ ] [Ordering a swag appreciation gift](/handbook/marketing/developer-relations/contributor-success/community-appreciation/) for speakers
+- [ ] [Award swag credits](https://contributors.gitlab.com/rewards) to the [Contributor Success store](https://rewards.gitlab.com/) for speakers
 - [ ] [Request add to Resources](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-resource-page-addition)
 
 #### Opt in language applicable to all scenarios below and all geographies

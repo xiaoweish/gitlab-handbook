@@ -66,7 +66,7 @@ directly with the customer by default. If you think sharing the log entry would
 benefit the customer, please read
 [Sharing internal logs, data & graphs](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs).
 
-GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/configure_instance/#access-to-application-logs).
+GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/monitor/#request-access-to-application-logs).
 
 #### Log requests older than 7 days
 
@@ -194,6 +194,23 @@ To temporarily disable a filter, click the text of the filter to get a menu of o
 
 To re-enable a filter, click the text of the filter and select `Re-enable.` 
 ![Filter menu showing Re-enable option](/images/support/workflows/assets/dedicated_logs_re-enable_filter.png "Re-enable")
+
+#### Creating indexes for fields
+
+Sometimes an OpenSearch field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
+
+To refresh the mappings and update the indexes you can (using the Support login):
+
+1. Open the hamburger menu (top left)
+1. Click `Stack Management` (`Management` section right at the bottom)
+1. Click `Index Patterns`
+1. Click on the pattern you want to refresh
+1. Click the "refresh" (circular arrow) on the top right, between the star and trash can
+1. Click `Refresh` in the dialog
+
+The `Fields` count will go up.
+
+You can now go back to the log search page and filter on the field.
 
 ### Examples
 

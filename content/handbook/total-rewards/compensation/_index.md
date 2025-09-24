@@ -21,13 +21,13 @@ This change will:
 ### Current Status
 
 * **Compensation calculator:** Retired as of May 30, 2025
-* **New framework launch:** Market-aligned compensation ranges will be implemented by August 30, 2025
+* **New framework launch:** Market-aligned compensation ranges will be implemented by ~~August 30, 2025~~ (Revised Date Pending)
 * **Impact to pay:** No current team member's cash compensation or granted equity will be reduced as part of this project.
 
 ### Getting Compensation Information
 
 * **Your current range:** Available in your Workday profile under the compensation tab if your range was previously available in the Compensation Calculator
-  * Commission-eligible Sales roles not previously in the calculator will be visible in Workday in August
+  * Commission-eligible Sales roles not previously in the calculator will be visible in Workday in ~~August~~ (Revised Date Pending)
 * **Career development ranges:** Request a consultation through HelpLab
 * **Questions:** Contact HelpLab
 
@@ -255,7 +255,7 @@ The conversion from local currency to USD or EUR will be calculated at the time 
 
 If a team member is currently paid in a non-local currency, they may request to move back to their local currency. Once a team member has requested to move back to their local currency, this decision will be final.
 
-Please reach out to People Connect in order to understand if you are eligible to update your currency to USD or EUR and to initiate this process.
+Please reach out to People Operations via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=c4b7f789474c069067429ee0026d4362) in order to understand if you are eligible to update your currency to USD or EUR and to initiate this process.
 
 ## Hourly Employees
 
@@ -351,7 +351,7 @@ As part of our Q1 OKR, we will be working on ensuring there are materials for a 
 
 ### Compensation Fundamentals Training
 
-Please take time to complete the [Total Rewards Compensation Fundamentals Training](https://levelup.gitlab.com/courses/total-rewards-compensation-fundamentals-training) in Level Up.
+Please take time to complete the [Total Rewards Compensation Fundamentals Training](https://university.gitlab.com/courses/total-rewards-compensation-fundamentals-training) in Level Up.
 
 This training includes details such as:
 

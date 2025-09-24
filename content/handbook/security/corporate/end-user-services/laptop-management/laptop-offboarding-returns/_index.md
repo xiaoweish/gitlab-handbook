@@ -25,17 +25,17 @@ At GitLab’s discretion, we may request company issued devices be returned unde
 
 * A member has had the laptop for less than one year at the time of their offboarding
 * A member was found to be in violation of their employment terms at the time of their offboarding
-* A member is involved in cases of investigation, misconduct, termination for cause, any violation of GitLab’s Code of Business Conduct & Ethics, or other legal or security related inquiries. 
+* A member is involved in cases of investigation, misconduct, termination for cause, any violation of GitLab’s Code of Business Conduct & Ethics, or other legal or security related inquiries.
 * If the EUS team has been notified of a current hold for the offboarded team member, we will need to consult internally before proceeding.
 * Approved laptop replacements where the old laptop is less than three years old
 
-EUS will need to confirm current shipping address, phone number and user's availability to facilitate the return. GitLab will cover all costs associated with a return and can provide a return kit unless requested otherwise. You may also purchase a cardboard box with packing foam before your last day and expense it in Navan under Office supplies & consumables. IT will provide a prepaid shipping label to return the laptop. 
+EUS will need to confirm current shipping address, phone number and user's availability to facilitate the return. GitLab will cover all costs associated with a return and can provide a return kit unless requested otherwise. You may also purchase a cardboard box with packing foam before your last day and expense it in Navan under Office supplies & consumables. IT will provide a prepaid shipping label to return the laptop.
 
 > In the case of hardware returns, our vendors may reach out directly for additional information or requests.
 
 ### Laptop Buybacks
 
->The option to purchase or to keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause, any violation of [GitLab’s Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d), or other legal or security related inquiries.
+>The option to purchase or to keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause, any violation of [GitLab’s Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx), or other legal or security related inquiries.
 
 If the team member has not completed 1 calendar year at the time of offboarding or has received a laptop refresh within the past year, they have the option, at GitLab’s discretion, to purchase their laptop for current market value from GitLab. If the laptop has been used by the team member for more than one year at the time of offboarding, they can, at GitLab’s discretion, opt to keep their laptop at no cost. Subject to promptly working with the company during the offboarding process to enable the laptop to be wiped and, when required by applicable legal obligations, imaged for preservation purposes. If GitLab needs to create an image of the team member's computer for preservation purposes, that may be accomplished via sending the computer to GitLab Corporate Security via prepaid package or remotely via [Backblaze](/handbook/security/corporate/systems/backblaze/).
 

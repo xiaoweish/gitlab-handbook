@@ -18,8 +18,7 @@ Also, we act as a support group. Whether it's async in Slack or live during a me
 ## Leads
 
 - [Dominique Top](/handbook/company/team/#gitlab_dlectronique)
-- James Moverly
-- Flavia Costa
+- [Chris Williams](/handbook/company/team/#chris_williams)
 - [Jess Perry](https://gitlab.com/jess_perry) 
 
 ## Executive Sponsor

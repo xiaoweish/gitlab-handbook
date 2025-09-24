@@ -2,8 +2,6 @@
 title: "Labels project management guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ## Background
 
 [Labels](https://docs.gitlab.com/ee/user/project/labels.html) are a powerful, flexible way to categorize epics, issues, and merge requests.

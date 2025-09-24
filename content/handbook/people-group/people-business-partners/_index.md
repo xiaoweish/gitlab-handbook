@@ -23,20 +23,19 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 
 | Contact | Division or Departments |
 |-------------------|-------------|
-| Carolyn Bednarz  | People Group |
-| Carolyn Bednarz  | Legal and Corporate Affairs |
-| Carlie Russell    | Sales - Partners, CSM & Renewals,  Solutions Architecture, Professional Services|
-| Tracy Lu | Sales - APJ|
-| Giuliana Lucchesi | Finance |
-| Giuliana Lucchesi | Product |
-| Giuliana Lucchesi | CISO (E-Group) |
-| Aurelia Akpan | Security |
-| Jenny Burns       | Sales - EMEA |
+| Carolyn Bednarz  | CPO (People Group), CLO (Legal and Corporate Affairs) |
+| Devin Miller | CIO (Information Security), CFO (Finance) | 
+| Danielle Weiskopf  | CTO (Customer Support, Infrastructure, Quality) |
 | Jess Durbin       | Engineering - Core Development, Expansion |
-| TBD   |Chief of Staff to the CEO|
-| TBD  | Engineering - Customer Support, Infrastructure, Quality |
+| Giuliana Lucchesi | CPMO (Product & Marketing), CISO (Security) |
+| Liz Kerr | Security - Product Security, Security Assurance, Corporate Security, Security Operations |
+| Brandi McDonald | CRO (Sales) |
 | Lauren Tepper     | Sales - AMER, Public Sector, Global Digital, Field Operations  |
-| Brandi McDonald | Sales & Marketing |
+| Carlie Russell    | Sales - Partners, CSM & Renewals,  Solutions Architecture, Professional Services|
+| Jenny Burns       | Sales - EMEA |
+| Emma Tate       | Sales - EMEA |
+| Tracy Lu | Sales - APJ|
+| TBD   |Chief of Staff to the CEO|
 
 ## How to partner with PBPs to foster high performance in your team
 

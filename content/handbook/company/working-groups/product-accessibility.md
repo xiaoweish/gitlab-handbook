@@ -36,10 +36,11 @@ This Working Group has the following goals:
 
 | Criteria                                                                                                                      | Start Date | Completed Date | Progress | DRI             |
 | ----------------------------------------------------------------------------------------------------------------------------- | ---------- | -------------- | -------- | --------------- |
-| [Add axe-core checks to feature specs](https://gitlab.com/groups/gitlab-org/-/epics/11126)                                    | 15-08-2023 |                | 20%      | `@psjakubowska` |
+| [Add axe-core checks to crucial user journeys in feature specs](https://gitlab.com/groups/gitlab-org/-/epics/11126)           | 15-08-2023 |                | 20%      | `@psjakubowska` |
+| [Include accessibility checks in shared view components](https://gitlab.com/groups/gitlab-org/-/epics/15403)                  | 03-12-2024 |                | 70%      | `@psjakubowska` |
 | [Add axe-core checks to components specs](https://gitlab.com/groups/gitlab-org/-/epics/11127)                                 | 16-04-2024 | 23-05-2025     | 100%     | `@rchanila`     |
 | [Compile a comprehensive list of known accessibility violations](https://gitlab.com/groups/gitlab-org/-/epics/16378)          | 19-10-2024 | 03-01-2025     | 100%     | `@tauriedavis`  |
-| [Develop and implement a plan for addressing accessibility violations, including evaluation plan/process and tooling](https://gitlab.com/groups/gitlab-org/-/epics/17945) | 04-10-2024 |                | 30%       | `@psjakubowska`         |
+| [Develop and implement a plan for addressing accessibility violations, including evaluation plan/process and tooling](https://gitlab.com/groups/gitlab-org/-/epics/17945) | 04-10-2024 |                | 90%       | `@psjakubowska`         |
 | [Identify and bridge the gaps in accessibility frontend guide.](https://gitlab.com/gitlab-org/gitlab/-/issues/419777)         | 12-10-2023 | 27-02-2025     | 100%     | `@psjakubowska` |
 | [Plan for internal training](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/68) | 29-02-2024 |                | 100%     | `@jeldergl`     |
 
@@ -56,4 +57,4 @@ This Working Group has the following goals:
 | Member             | Scott de Jonge             | Senior Frontend Engineer, Manage:Foundations |
 | Member             | Rajan Mistry               | Frontend Engineer, Plan:Product Planning     |
 | Member             | Deepika Guliani            | Senior Frontend Engineer, Plan:Project Management   |
-| Member             | Mohamed Moustafa           | Fullstack Engineer, Fulfillment:Provision    |
+| Member             | Trevor Pierce              | Senior Accessibility Engineer, Foundations:Accessibility   |

@@ -268,6 +268,10 @@ When leaving feedback, it is important to provide effective details regarding wh
 
 For details on the data driven changes made to lead scoring at the beginning of FY25, refer to [this slide deck](https://docs.google.com/presentation/d/14bTq_KOyG7jHJR7vghcUVAZ_tMSOgbAN7hI8auI49eU/edit#slide=id.g1d24c3e4ddd_5_252) and [this slide deck](https://docs.google.com/presentation/d/1B8Q3Rq6O7-641rFoGOJOG6TxKHM_uAU29Ejbzqr2KMI/edit#slide=id.g1d24c3e4ddd_5_252) to review the data set findings.
 
+#### Scoring Logic Documentation
+
+All smart campaigns that **directly** affect scores have been documented and can be found in [this Google Sheet](https://docs.google.com/spreadsheets/d/1A8ip-_e7CODnZjkigwy6zHV9uT6sqzAoeornixaK8IY/edit?gid=0#gid=0). Note this is only available to internal GitLab team members.
+
 #### Auto-MQL
 
 Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is considered to be part of the `Behavior` score category. The scenarios are listed below:
@@ -286,17 +290,17 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 
 #### Behavior Scoring
 
-Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitues a `success`.
+Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. Behavior scoring is nulled after `Person Score` exceeds `300 pts`. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitutes a `success`.
 
 |**Behavior**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:--------:|:-------:|:-----:|:--------:|
 |Registered |Registered, <br> Conference > Meeting Requested|    +20    |Everytime|
-|* Program High| Executive Roundtables, <br> Owned Event, <br> Speaking Session,<br> Vendor Arranged Meetings,<br> Webcast <br>  |    +40    |Everytime|
+|* Program High| Executive Roundtables, <br> Owned Event, Live Event, <br> <br> Speaking Session,<br> Vendor Arranged Meetings,<br> Webcast <br> Live Event  |    +40    |Everytime|
 |* Program Med|Conference > Visited Booth, <br> Sponsored Webcast <br> Visited Booth, <br> Workshop / Demo   |+20    |Everytime|
 |* Program Low | Conference > Attended, <br> Paid Social  |+10| Everytime|
 |* Content - High|Analyst Reports| +35|Everytime|
 |* Content - Med|Gated Content|+15|  Everytime|
-|* Content -  Low|Content Syndication|+10| Everytime|
+|* Content -  Low|Content Syndication|+10| 1/30 days|
 |* Survey - Med|(None Defined)    |+30| Everytime|
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
@@ -313,7 +317,7 @@ Boosts to scores occur when a special action takes place above the traditional a
 |:-------------:|:-------:|:-----:|:--------:|
 |Re-MQL Score|    Status is Nurture,user takes an activity that increases behaviour score<br>MQL Counter >0    |+20    |    1/month|
 |Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
-| [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab | +20| 1/ 3 month|
+| [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab. Leads that have been pushed to Marketo via Integrate's DAP tool are excluded for 30 days from last Integrate push | +20| 1/ 3 month|
 
 <!--|PF Engagement Booster 2|Engagement Time > 4 minutes|+15|Everytime|
 |PF Engagement Booster 1|Engagement Time >  2 minutes < 4 minutes|+10|Everytime|
@@ -346,7 +350,8 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
-| **Demographic Decay** |**-**|**-**|**-**|
+
+| **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|
 |Function - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -20    |  Once|

@@ -3,7 +3,7 @@ title: "The GitLab Mentorship Program hosted by the Women TMRG"
 description: "Mentorship opportunities for women at GitLab sponspored by a partnership between the Women TMRG, GitLab Learning and Development team, and the GitLab DIB team"
 ---
 
-The GitLab Mentorship program hosted by the Women TMRG is a 5-month career development opportunity for participants to build trust across the organization, enable pathways for internal growth and development, and increase collaboration across teams. The program is hosted in collaboration with the Women's TMRG, GitLab Learning and Development team, and the GitLab DIB team.
+The GitLab Mentorship program hosted by the Women TMRG is a 5-month career development opportunity for participants to build trust across the organization, enable pathways for internal growth and development, and increase collaboration across teams. The program is hosted by the Women's TMRG.
 
 Questions, comments, and feedback can be posted in the [#women-at-gitlab-mentorship](https://app.slack.com/client/T02592416/C0219QJR1K5) slack channel.
 
@@ -44,18 +44,18 @@ Don't take our word for it - check out what mentors and mentees at GitLab have t
 
 ## Current Program Timeline
 
-Fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSf5yUA-H0RSeQSA8gj3_2mcdzZJkKLCsU-be-Ygdw5KfCSVLw/viewform?usp=sf_link) to be notified of mentorship programs happening in FY25!
+Fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSf5yUA-H0RSeQSA8gj3_2mcdzZJkKLCsU-be-Ygdw5KfCSVLw/viewform?usp=sf_link) to be notified of mentorship programs happening in FY26!
 
 | Date | Description | Related Resources |
 | ----- | ----- | ----- |
-| 2024-09-23  | Call for Mentors |  |
-| 2024-09-23 | Call for Mentees |  |
-| 2024-10-06  | Applications Close | |
-| 2024-10-30   | Pairing of mentor relationships complete and communicated to applicants | |
-| By 2024-11-04   | Pre-Program survey sent via Culture Amp | |
-| By 2024-11-14 | Mentor/Mentee pre-program coffee chats | |
+| 2025-09-22  | Call for Mentors |  |
+| 2025-09-22 | Call for Mentees |  |
+| 2025-10-10 | Applications Close | |
+| 2025-11-05 | Pairing of mentor relationships complete and communicated to applicants | |
+| By 2025-11-10 | Pre-Program survey sent via Culture Amp | |
+| By 2025-11-21 | Mentor/Mentee pre-program coffee chats | |
 | TBA  | Initial program Kickoff meeting |  |
-| Week of 2025-04-01 | End of program feedback due |  |
+| Week of 2026-05-01 | End of program feedback due |  |
 
 ## Being a Mentor
 
@@ -71,7 +71,7 @@ As a mentor, you benefit from:
 - You have availability in your schedule to meet with your mentee on a bi-weekly basis for at least 30 minute meetings for the entire length of the program
 - You plan to make every effort to attend all live trainings included in the program structure
 - You are not on a [Formal Coaching plan](/handbook/leadership/underperformance/#options-for-remediation) or PIP (Performance Improvement Plan)
-- You can complete the [DIB training certification](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/dib-training-certification) before the program begins
+- You can complete the [DIB training certification](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/dib-training-certification) before the program begins
 
 Note: Anyone at GitLab, regardless of gender identity, can apply to be a mentor in the Women at GitLab mentorship program.
 
@@ -105,11 +105,6 @@ As a mentee, you benefit from:
 - You have availability in your schedule to meet with your mentor on a bi-weekly basis for at least 30 minute meetings for the entire length of the program
 - You plan to make every effort to attend all live trainings included in the program structure
 - You are not on a [Formal Coaching plan](/handbook/leadership/underperformance/#options-for-remediation) or PIP (Performance Improvement Plan)
-
-Applications will be prioritized on many points including:
-
-- Team members on a management career track
-- Performance in current role
 
 ### Apply
 

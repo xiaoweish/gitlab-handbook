@@ -231,7 +231,7 @@ dependencies to achieve project goals
 
 - Extends that of the Senior Manager, Staff, Principal, or Director level Strategy and Operations
 - Proven ability to write high-quality, long-form or short-form content on complex topics
-- Captures the voice of the CEO in key internal and external communiations
+- Captures the voice of the CEO in key internal and external communications
 - Manages end-to-end development of content with internal teams, ensuring all production deliverables are met on-time and within scope on multiple concurrent projects
 - Strategically translates messaging into accurate, targeted, and compelling content
 - Ability to produce multiple blogs, LinkedIn posts, and Twitter blasts each week

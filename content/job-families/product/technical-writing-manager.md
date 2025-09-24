@@ -25,23 +25,19 @@ The Technical Writing Manager is a [grade 8](/handbook/total-rewards/compensatio
 
 ### Requirements
 
-- Experience in creating and managing online documentation is a hard requirement for this role.
-- Previous experience using Git is a hard requirement for this role.
+- Experience in creating and managing documentation with a docs as code workflow.
+- Previous experience using Git.
+- Experience in implementing AI tools in technical writing workflows.
 - A clear philosophy about how to successfully manage remote technical writing teams.
 - Proven experience in managing, mentoring, and training teams of Technical Writers.
 - Experience working on production-level documentation.
 - Self-motivated and robust organizational skills.
 - Substantial written and spoken communication skills.
-- Familiarity with static site generators, HTML, CSS.
 - Experience with workflows and tooling used by engineering, operations, and product teams.
-- Familiarity with continuous integration, containers, Kubernetes, and project management software a plus.
+- Familiarity with continuous integration, source code, and project management software a plus.
 - Experience engaging with a wide range of stakeholders across a company, its customers, and/or open-source communities.
 - Share our [values](/handbook/values/) and work in accordance with those values.
 - [Adhere to our view of Leadership at GitLab](/handbook/company/structure/#management-group)
-
-### Performance indicators
-
-View [UX Department Performance Indicators](/handbook/product/ux/performance-indicators/) for this position.
 
 ### Hiring Process
 

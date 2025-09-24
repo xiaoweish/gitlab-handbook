@@ -185,8 +185,13 @@ while read -r path; do
   # Check if it's a directory
   if [ -d "$path" ]; then
     # For directories, we need to check each component of the path
-    # Skip root directories like "content" or "static"
-    if [[ "$path" == "content" || "$path" == "static" ]]; then
+    # Skip root directories like "content" or "static" or `.devfile`
+    if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" ]]; then
+      continue
+    fi
+    
+    # For files located at the root directory, '.' is its path 
+    if [[ "$path" == "." ]]; then
       continue
     fi
 
@@ -235,6 +240,11 @@ EOF
 
     # Get just the filename without the path
     filename=$(basename "$path")
+
+    # Skip devfiles in the root and .devfile directory
+    if [[ "$filename" == ".devfile.yaml" || "$filename" == ".devfile.yml" || "$path" == .devfile/* ]]; then
+      continue
+    fi
 
     # Check if filename follows the convention
     if ! [[ "$filename" =~ ^[a-z0-9_-]+\.[a-z0-9]+$ ]]; then

@@ -40,13 +40,20 @@ An example DRI schedule is below. Note that AMER 2 is DRI for 30 minutes longer 
 
 ### Emergencies
 
-Emergencies can be raised by GitLab customers by submitting reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following:
+Emergencies are critical production issues reported by GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure, or a critical business process has stopped due to a problem encountered in GitLab. GitLab customers can submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following other [forms of emergencies](#other-forms-of-emergencies):
 
 - [Self-managed Emergencies](#handling-self-managed-emergencies)
 - [License Emergencies](#license-emergencies)
 - [SaaS (GitLab.com) Emergencies](#saas-emergencies)
 - [GitLab Dedicated Emergencies](#gitlab-dedicated-emergencies)
 - [Advanced or Signature Success Tier Emergencies](#supporting-247-coverage-for-customers-on-the-advanced-or-signature-success-tier----phase-1)
+
+### Incidents
+
+An Incident is an unplanned service disruption or degradation affecting GitLab.com or GitLab Dedicated infrastructure, detected and managed by GitLab's internal teams. These are platform-wide issues that impact multiple users on GitLab.com or GitLab Dedicated instance. In some cases, Emergencies reported by customers might reveal wider platform issues and trigger incidents. The DRI for incidents would be:
+
+- [Communications Manager on Call (CMOC)](/handbook/support/workflows/cmoc_workflows.md) - GitLab.com Incidents
+- [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc.md) - GitLab Dedicated Incidents
 
 ### PagerDuty
 
@@ -133,6 +140,10 @@ NOTE: 💡Solving emergency tickets will count towards your AQC
 
 - [Customer Events calendar](https://calendar.google.com/calendar/u/0/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b@group.calendar.google.com)
 
+### Engineering Directory
+
+- [Engineering Directory](https://gitlab-com.gitlab.io/support/toolbox/engineering-directory)
+
 ## Handling Self-managed Emergencies
 
 As the CEOC you will work with the customer along with other Support Engineers to coordinate the resolution of the emergency through the following stages:
@@ -180,8 +191,9 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - Feel free to open a new emergency request if the need arises.
 1. In case another emergency comes in while you are still engaged with an ongoing emergency, follow [handling multiple simultaneous emergencies](#handling-multiple-simultaneous-emergencies).
 1. If the emergency was raised due to a GitLab.com Incident, follow [customer emergencies are triggered by a GitLab incident](#customer-emergencies-are-triggered-by-a-gitlab-incident).
+1. Monitor the number of Support Engineers actively participating in the emergency response. If multiple Support Engineers join the call to assist, assess whether all are actively contributing to the resolution. As the DRI, don't hesitate to ask colleagues to step back from active participation if their input isn't currently needed - they can monitor passively and re-engage if circumstances change. Note that Support Engineers [shadowing customer emergencies](#customer-emergency-shadow-pagerduty-schedule) should continue observing as part of their learning process.
 
-**NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#section-manually-trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
+**NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
 
 ### Stage 4: Resolve
 
@@ -199,8 +211,8 @@ As the CEOC you will work with the customer along with other Support Engineers t
 ### Stage 5: Close
 
 1. After working with the customer, based on the progress you can:
-    - Close the emergency if the issue is [resolved](#when-the-customer-incident-is-resolved).
-    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-incident-is-not-resolved) if the issue is not resolved and
+    - Close the emergency if the issue is [resolved](#when-the-customer-emergency-is-resolved).
+    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-emergency-is-not-resolved) if the issue is not resolved and
       additional information or resources are needed.
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
@@ -368,9 +380,9 @@ Remember that as the DRI, you maintain ownership of the ticket until one of thes
 - You've properly handed off DRI responsibility to another engineer during your shift change
 - A new emergency ticket is created for follow-up (in which case, link the tickets and ensure the new ticket has a DRI assigned)
 
-#### When the customer incident is not resolved
+#### When the customer emergency is not resolved
 
-Situations may arise where a customer incident has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
+Situations may arise where a customer emergency has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
 
 For example:
 
@@ -383,9 +395,9 @@ When the call has ended:
 1. Tag the next on-call engineer in the emergency's Slack thread.
 1. Merge into non-emergency ticket to consolidate and link everything.
 
-#### When the customer incident is resolved
+#### When the customer emergency is resolved
 
-As soon as the customer incident is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
+As soon as the customer emergency is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
 
 - **Option 1: A related ticket already exists:**
    1. Add an internal comment linking to the (solved) emergency ticket.
@@ -413,7 +425,7 @@ Another option to consider is creating a [pairing issue](https://gitlab.com/gitl
 
 ## What to do if you don't know what to do
 
-First, remember that your primary role is incident management. You are not expected to have all the answers personally and immediately.
+First, remember that your primary role is emergency management. You are not expected to have all the answers personally and immediately.
 
 Your primary job is to coordinate the emergency response. That could mean:
 
@@ -446,9 +458,78 @@ On rare occasions, you and the manager on-call may decide it's necessary to init
 
 To trigger a developer escalation, see [this process outline](/handbook/engineering/development/processes/infra-dev-escalation/process/#process-outline).
 
+You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
+
+When initiating developer escalations ([including Gitaly EOCs](#for-gitaly-specific-emergencies)), monitor whether their continued active participation remains necessary as the situation evolves. If the issue moves away from their area of expertise, proactively ask if they can disengage from active participation while remaining available for re-engagement if needed. This helps maintain focus and reduces noise for both the customer and Support.
+
+#### For Gitaly specific emergencies
+
+If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/data-access/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
+
 ## Other forms of Emergencies
 
-### License Emergencies
+Customer Support provides 24/7 coverage for customers subscribed to GitLab’s Advanced and Signature Success Tiers. These premium tiers, which include access to a [Customer Success Architect (CSA)](/handbook/customer-success/csm/segment/csa/), require continuous support and faster response times for Severity 2 issues (labeled as High Priority tickets in Zendesk).
+
+| Success Tier | Coverage                                   |
+| ------------ | ------------------------------------------ |
+| Advanced     | - 24/7 High Priority coverage              |
+| Signature    | - 24/7 High Priority coverage<br>- 2hr SLA |
+
+### Weekend Coverage
+
+Commencing August, shift engineers will start working on Saturday in all region and provide coverage. 
+`@CEOC`, managed by our existing on-call rotation schedule, will temporarily be responsible for weekend coverage for these tickets on days when the shift engineer is either not onboarded yet or on PTO. Current coverage by region: 
+
+|      | Saturday | Sunday  |
+| ---- | -------- | ------- |
+| APAC | :white_check_mark: Shift  | CEOC    |
+| EMEA | :white_check_mark: Shift  | :white_check_mark: Shift |
+| AMER | :white_check_mark: Shift  | CEOC    |
+
+This means we have coverage in all regions for Saturdays but not for Sundays. 
+This is Phase 2 of a 3-Phase approach detailed further in [STM#6743 24/7 Shift role and it's implementation](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6743).
+
+### PagerDuty Alerts
+
+From 2025-05-01 PagerDuty Alerts for High Priority tickets received from customers with either of the two success tiers will be triggered over the weekend. The shift engineer or temporarily the [CEOC](#key-responsibilities-for-customer-emergency-on-call) will need to action this ticket within the SLA stated above, dependent on the customer's entitlements, which will be clearly stated in Zendesk.
+
+### Ticket Assignment and Handling
+
+We as a company want to treat High Priority tickets, especially from customers with a Success Tier, with urgency and action.
+
+1. When you start your shift take over any emergencies or High priority tickets from the leaving shift engineer or CEOC that needs attention.
+1. When you get paged on a High priority ticket work with the customer on Solving the pieces that are causing the ticket to be a high priority, by working towards reducing the ticket's priority.
+1. There is no need to Unassign tickets over the weekend. Ticket that needs ongoing attention should be handed over to the incoming shift engineer or CEOC by using the [PD alert](/handbook/support/on-call/#engaging-the-next-on-call-support-engineer) and tickets in safe state should stay assigned to the shift engineer or CEOC leaving shift.
+
+#### Customers with an Assigned Support Engineer (ASE)
+
+In cases where:
+
+- An [assigned support engineer](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) has opted to automatically assign their customer's tickets to themselves; and
+- The customer creates a Severity 2 ticket on a weekend.
+
+This will:
+
+1. Generate a CEOC page for the ticket; and
+1. Assign the ASE to the ticket.
+
+Shift engineer or CEOC will need to respond to such tickets, even though it may have been assigned to the ASE. You can view all Unsolved, High Priority tickets for Success Tier customers in the Report: *All Success Tier Customers' Unsolved Severity 2/High Tickets* on the [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE) Zendesk Explore dashboard.
+
+Once the customer ticket has been de-ecalated and is no longer a Severity 2/High Priority issue, [reset the ticket priority](/handbook/support/workflows/setting_ticket_priority/#resetting-ticket-priority), and let the customer know we will continue working with them during standard operating hours.
+
+The Support Manager On-Call is always available to support you. Follow [these steps](/handbook/support/on-call/#engaging-the-on-call-manager) to engage the [Support Manager On-call](/handbook/support/workflows/support_manager-on-call) for assistance.
+
+### Rollout and Monitoring
+
+Estimated timeline for Phase 2: 2-3 months, depending on ticket volume, customer adoption and our onboarding.
+
+**Zendesk Explore Dashboard:** [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE)
+
+This is being closely monitored by Manager DRIs (@erikamiklos (EMEA), @ralfaro (AMER), @kslaats (APAC)) in the Zendesk Dashboard: [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE).
+
+## License Emergencies
+
+### During the week
 
 For license emergencies during the week, reach out to [`#support_licensing-subscription`](https://gitlab.slack.com/archives/C018C623KBJ) and ask for an expert there to handle the case. Ping the current [Support Manager On-call](/handbook/support/workflows/support_manager-on-call) in your request so they can ensure it gets picked up. Once pinged, the Support Manager On-call is the DRI for ensuring the emergency gets handled.
 
@@ -460,7 +541,7 @@ In the event the customer's instance is unusable due to an expired license and y
 
 There may be times when a customer's subscription expires **over the weekend**, leaving their instance unusable until a new subscription is generated.
 
-For non-trial subscriptions, you can remind the customer that subscriptions have [a 14-day grace period](https://about.gitlab.com/pricing/licensing-faq/#what-happens-when-my-subscription-is-about-to-expire-or-has-expired). If the grace period will still be active on the next business day, kindly let the user know that their request will be handled as a standard L&R case during normal business hours. You should close the emergency ticket and ask the customer to open a [new L&R ticket](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000071293) in case one doesn't exist yet.
+For non-trial subscriptions, you can remind the customer that if their instance is running there is no need to add a license. Kindly let the user know that their request will be handled as a standard L&R case during normal business hours. You should close the emergency ticket and ask the customer to open a [new L&R ticket](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000071293) in case one doesn't exist yet.
 
 Otherwise, follow the [Self-Managed Weekend Emergencies - License Request](/handbook/support/license-and-renewals/workflows/self-managed/license_for_weekend_emergencies/) workflow.
 
@@ -661,7 +742,7 @@ If a non-24x7 eligible customer submits an emergency case outside the [working h
 
 ##### Responding to after hours emergencies
 
-Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production incident at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
+Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production emergency at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
 
 - They are not entitled to 24x7 support based on their subscription
 - Emergency support is being provided as a one off exception based on the engineer's availability and future after hours support is not guaranteed

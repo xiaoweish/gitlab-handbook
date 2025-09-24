@@ -161,7 +161,9 @@ but it also could run inefficiently in production and could have a much bigger i
 
 #### `🏗️🏭build_changes`
 
-This job is designed to work with most dbt changes without user configuration. It will clone, run, and test all new and changed models, as well as any models that are between the changed models in the lineage. It references the live databases (`PROD`, `PREP`, and `RAW`) for any tables not included in the selection, in accordance with the most recent version of the [dbt documentation](https://dbt.gitlabdata.com/).  If the job fails it should represent an issue within the code itself and should be addressed by the developer making the changes.
+This job is designed to work with most dbt changes without user configuration. It will clone, run, and test all new and changed models, as well as any models that are between the changed models in the lineage. It also identifies models that depend on changed macros and includes them in the build process, ensuring comprehensive testing of all affected components.
+
+It references the live databases (`PROD`, `PREP`, and `RAW`) for any tables not included in the selection, in accordance with the most recent version of the [dbt documentation](https://dbt.gitlabdata.com/).  If the job fails it should represent an issue within the code itself and should be addressed by the developer making the changes.
 
 Should the changes made fall outside the default selection of this job, it can be configured in the following ways:
 

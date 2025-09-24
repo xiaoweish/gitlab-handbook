@@ -41,7 +41,7 @@ Our efforts are guided by our six core [values](/handbook/values/) of Collaborat
 
 *“With GitLab’s second ESG Report, we demonstrate our values of iteration and transparency, sharing how we continue to build on our approach to addressing the issues that matter most to our stakeholders and our business. One key example is the launch of our AI Transparency Center, underscoring how we are leveraging the power of AI within a clear framework of ethics, responsibility, and accountability. As our innovation continues to break down barriers, we recognize the increasing opportunity of integrating our business and sustainability strategies to create value for our customers, our shareholders, our team members, and the broader community.”* –**Robin Schulman**, Chief Legal Officer, Head of Corporate Affairs, and Corporate Secretary
 
-GitLab’s Environmental, Social, and Governance (“ESG”) Report includes information on our key ESG focus areas, our programs and policies, achievements to date, metrics and targets that help define our ESG program, and our plans for the future. Data about GitLab’s financial performance is not included in this report and may be found in our [financial and SEC filings](https://ir.gitlab.com/financial-information/sec-filings?field_nir_sec_date_filed_value=).
+GitLab’s Environmental, Social, and Governance (“ESG”) Report includes information on our key ESG focus areas, our programs and policies, achievements to date, metrics and targets that help define our ESG program, and our plans for the future. Data about GitLab’s financial performance is not included in this report and may be found in our [financial and SEC filings](https://ir.gitlab.com/financials/sec-filings/default.aspx).
 
 Unless otherwise specified, the information included in this report was last updated on July 18, 2024. The content included covers Fiscal Year 2024 (“FY24”) (as of January 31, 2024) and we plan to update the report annually. Throughout the report, there may be mentions of Fiscal Year 2025 (“FY25”), which runs from February 1, 2024, through January 31, 2025. We would also like to note that GitLab maintains a public-facing [handbook](/handbook/), pages of which are linked throughout the report. These pages are maintained separately and may reflect a different reporting period than this report.
 
@@ -86,7 +86,7 @@ We also include in this report other topics relevant to our business and stakeho
 
 The [United Nations Sustainable Development Goals (“UN SDGs”)](https://sdgs.un.org/goals) provide a shared blueprint for peace and prosperity for people and the planet, now and into the future. Our ESG efforts currently align with five of the 17 UN SDGs, and we seek to drive progress on the goals within our operations. We will continue to revisit and deepen our alignment as we make progress on our ESG strategy.
 
-![5_SDGs](/images/esg/All_5_Icons.png)
+![5_SDGs](/images/legal/esg/all_5_icons.png)
 
 ### Social
 
@@ -238,7 +238,7 @@ When we think about DIB, it’s easy to see it only from a team member perspecti
 
 - **Digital Accessibility** – At GitLab, we build understanding, empathy, and allyship around accessibility. We do this through various methods internally, including [Inclusive Design Principles](https://design.gitlab.com/accessibility/inclusive-design-principles/), Digital Accessibility Training, webinars, and workshops, to ensure that our Product and Engineering teams are equipped with the skills necessary to make our product more accessible.
 
-- **[Inclusive Hiring](/handbook/company/culture/inclusion/talent-acquisition-initiatives/)** – GitLab strives to create an equitable application, interview, selection, and offer process for all candidates to ensure we’re building a diverse and inclusive workforce around the globe as the company continues to grow.
+- **[Inclusive Hiring](//handbook/company/culture/inclusion/)** – GitLab strives to create an equitable application, interview, selection, and offer process for all candidates to ensure we’re building a diverse and inclusive workforce around the globe as the company continues to grow.
 
 - **[DIB Working Group](/handbook/company/culture/inclusion/dib-working-groups/)** – A strategic group of impactful team members who collaborate to drive action and results in support of DIB. This includes promoting inclusive practices in areas such as name pronunciation, pronoun education, and meeting etiquette in an all-remote workplace.
 
@@ -252,7 +252,7 @@ We have committed to four key objectives in FY25:
 
 1. **Increase representation** – Extend our representation of team members from our Disabilities, Neurodivergence and LGBTQIA+  communities. We are working with several partners to help us achieve this goal including but not limited to, Unicorns in Tech, DisabilityIN, and Anita B. Org. Visit [this Handbook page](/handbook/people-group/employment-branding/#external-engagement) to learn more about how we select partners and measure success in attracting team members from these communities.
 
-1. **[Emerging Talent @ GitLab](/handbook/hiring/emerging-talent/)** – Our mission is to attract, acquire, and activate talent to unlock their potential, connecting learning agility with employment opportunities, decoupled from academic-based prerequisites. This is anchored on the belief that building a balanced workforce will enable GitLab to scale effectively and inclusively, and that building a strong foundation today will greatly impact our future growth.
+1. **[Emerging Talent @ GitLab](/handbook/hiring/)** – Our mission is to attract, acquire, and activate talent to unlock their potential, connecting learning agility with employment opportunities, decoupled from academic-based prerequisites. This is anchored on the belief that building a balanced workforce will enable GitLab to scale effectively and inclusively, and that building a strong foundation today will greatly impact our future growth.
 
 1. **Ensure inclusive leadership** – Inclusive leadership is integrated into leadership development experiences and offered as voluntary resources to promote ongoing education and awareness. These experiences span all front-line and aspiring leaders in addition to VP and E-Group populations.
 
@@ -339,7 +339,7 @@ As a fully remote company, GitLab has no Scope 1 (direct) emissions or Scope 2 e
 
 Our emissions increased in FY24 partially due to improvements in our methodology. For FY24, we estimated emissions using the Comprehensive Environmental Data Archive (CEDA), a multi-regional economic and environmental database, as it better reflects the global nature of supply chains, helping capture differences in emissions profiles that vary significantly from one country to another. We also expanded our measurement to include emissions from investments (as defined under Category 15 of the GHG Protocol).
 
-![GHG_Inventory](/images/legal/esg/FY24_GHG_Inventory.png)
+![GHG_Inventory](/images/legal/esg/fy24_ghg_inventory.png)
 
 More detailed results of our inventory are available in the [Performance Data Table](https://about.gitlab.com/documents/FY24_Performance_Data_Tables.pdf). Our third-party assurance letter of our FY24 GHG inventory is available [here](https://about.gitlab.com/documents/GitLab_FY2024_General_Verification_Opinion.pdf).
 
@@ -356,7 +356,7 @@ In January 2024, GitLab purchased and retired carbon removal credits worth 8,580
 
 GitLab is strongly committed to good corporate governance practices, which provide an important framework within which our [Board](https://ir.gitlab.com/corporate-governance/board-of-directors-grid) and [executive leadership](https://ir.gitlab.com/corporate-governance/executive-leadership-grid) can pursue our strategic objectives for the benefit of our shareholders.
 
-The Board's duty is to serve as a prudent fiduciary for shareholders and to oversee the management of the company's business. To fulfill its responsibilities and discharge its duty, the Board follows the procedures and standards set forth by GitLab’s [Corporate Governance Guidelines](https://ir.gitlab.com/static-files/f108c2c0-2426-4bf5-b1db-054498136c0b) and [other governance documents](https://ir.gitlab.com/corporate-governance/documents-charters).
+The Board's duty is to serve as a prudent fiduciary for shareholders and to oversee the management of the company's business. To fulfill its responsibilities and discharge its duty, the Board follows the procedures and standards set forth by GitLab’s [Corporate Governance Guidelines](https://ir.gitlab.com/governance/governance-documents/default.aspx) and [other governance documents](https://ir.gitlab.com/governance/governance-documents/default.aspx).
 
 Board members’ responsibilities include:
 
@@ -436,7 +436,7 @@ In FY24, we continued to enhance GitLab’s CI/CD offering with new features suc
 
 #### Business Ethics
 
-GitLab is committed to the highest standards of legal and ethical business conduct. It has long operated its business consistent with operating principles and policies that reinforce this commitment. GitLab complies with all laws and regulations that are applicable to its activities and expects all team members to adhere to our ethical standards and legal and regulatory obligations. These expectations are reflected and reinforced by our [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d?_gl=1*1ajdvmc*_ga*OTgxNjAzNjM1LjE2ODMyMDg3MTk.*_ga_ENFH3X7M5Y*MTY4NDk2MTE4MC4xMy4xLjE2ODQ5NjE3MDYuMC4wLjA.) (“Code of Conduct”) and various supporting [policies, procedures, and other resources](/handbook/legal/ethics-compliance-program/#compliance-standards-guidelines--other-resources) (collectively, “Compliance Standards”).
+GitLab is committed to the highest standards of legal and ethical business conduct. It has long operated its business consistent with operating principles and policies that reinforce this commitment. GitLab complies with all laws and regulations that are applicable to its activities and expects all team members to adhere to our ethical standards and legal and regulatory obligations. These expectations are reflected and reinforced by our [Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx?_gl=1*1ajdvmc*_ga*OTgxNjAzNjM1LjE2ODMyMDg3MTk.*_ga_ENFH3X7M5Y*MTY4NDk2MTE4MC4xMy4xLjE2ODQ5NjE3MDYuMC4wLjA.) (“Code of Conduct”) and various supporting [policies, procedures, and other resources](/handbook/legal/ethics-compliance-program/#compliance-standards-guidelines--other-resources) (collectively, “Compliance Standards”).
 
 In FY24, we centralized our compliance efforts. The [Ethics and Compliance Program](/handbook/legal/ethics-compliance-program/#ethics-and-compliance-program-charter), is designed to help GitLab team members maintain its culture of compliance and to promote ethical decision-making by:
 

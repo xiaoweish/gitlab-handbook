@@ -11,42 +11,40 @@ The FACE (functional analytics center of excellence) is a cross-functional group
 
 ## Context
 
-The [central data team](/handbook/enterprise-data/) serves as the hub for all of our ["spoke" functional analytical teams](/handbook/enterprise-data/#how-data-works-at-gitlab); however, we have an opportunity to establish spokes between the spokes. Enter: the creation of the functional analytics center of excellence (FACE).
+The [enterprise data team](/handbook/enterprise-data/) serves as the hub for all of our ["spoke" functional analytical teams](/handbook/enterprise-data/#how-data-works-at-gitlab); however, we have an opportunity to establish connectivity between the spokes. Enter: the creation of the functional analytics center of excellence (FACE).
 
 ## FACE Teams: what functional analytics teams are participating?
 
-| **Team Name**                                                                                                       | **Lead(s)**                 |
-|:--------------------------------------------------------------------------------------------------------------------|:----------------------------|
-| [Product Data Insights](/handbook/product/groups/product-analysis/)                                                 | Carolyn Braza               |
-| [Marketing Analytics](/handbook/marketing/strategy-performance/)                                                    | Jerome Ahye                 |
-| [HVS-FO](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)                                                        | Max Fleisher                |
-| [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)                                                 | Melia Vilain & Noel Figuera |
-| Customer Success Analytics                                                                                          | Michael Arntz               |
-| Digital Experience                                                                                                  | Dennis Charukulvanich       |
-| [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)                              | Adrian Perez                |
-| [Central Data Team](/handbook/enterprise-data/)                                                                     | Israel Weeks & Jong Lee     |
+All functional analytics teams are welcome to participate. We regularly see engagement from each of the following analytics teams:
+
+* [Product Data Insights](/handbook/product/groups/product-analysis/)
+* [Marketing Analytics](/handbook/marketing/strategy-performance/)
+* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)
+* [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
+* [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
+* [Enterprise Data Team](/handbook/enterprise-data/)
 
 ## Objectives of the FACE
 
-- **Efficiency**: it is not uncommon for our teams to be asked similar questions (eg how are trials converting) but it is inefficient and duplicative for each team to tackle these questions on our own.
-- **Alignment**: in cases where we are tackling similar questions, we need alignment of the assumptions and methodology we are using to answer those questions. The FACE ensures we all deliver cohesive data stories.
-- **Knowledge Share**: this forum will give us a formal venue to learn from one another as opposed waiting for organic moments of knowledge sharing.
+* **Efficiency**: it is not uncommon for our teams to be asked similar questions (for example how are trials converting) but it is inefficient and duplicative for each team to tackle these questions on our own.
+* **Alignment**: in cases where we are tackling similar questions, we need alignment of the assumptions and methodology we are using to answer those questions. The FACE ensures we all deliver cohesive data stories.
+* **Knowledge Share**: this forum will give us a formal venue to learn from one another as opposed waiting for organic moments of knowledge sharing.
 
 ## Outputs of the FACE
 
-- **Cadence**: our teams will meet at least once every month if not more. We will knowledge share, align on joint quarterly projects, and develop/prioritize joint asks we have of the central data team. We will also have fun #StaySpoke.
-- **Consolidated asks to central data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the central data team. We also partner with the central data team on data program-level evaluations and decisions (eg BI tooling).
-- **Subject Matter Expert Lookup**: we will develop a documented list of people and their associated areas of expertise. SME's will also be able to document their source of truth resources (eg snippets, dashboards, reports).
-- **Quarterly Projects**: we will propose and pick cross-functional projects for us to work on quarterly. This will make us all more efficient by assigning 1 DRI with 2 or more code reviewers.
-- **Peer Review + Assumptions Approval**: as a part of the quarterly projects, we will establish a code peer review and assumptions approval process that will ensure we will all be enthusiastic adopters of the ultimate output.
-- **Code Repo**: after a project has gone through the peer review and assumptions approval process, we will commit it to a repository that any data person can leverage in their work.
+* **Cadence**: our teams will meet at least once every month if not more. We will knowledge share, align on joint quarterly projects, and develop/prioritize joint asks we have of the enterprise data team. We will also have fun #StaySpoke.
+* **Consolidated asks to enterprise data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the enterprise data team. We also partner with the enterprise data team on data program-level evaluations and decisions (for example BI tooling).
+* **Subject Matter Expert Lookup**: we will develop a documented list of people and their associated areas of expertise. SME's will also be able to document their source of truth resources (for example snippets, dashboards, reports).
+* **Quarterly Projects**: we will propose and pick cross-functional projects for us to work on quarterly. This will make us all more efficient by assigning 1 DRI with 2 or more code reviewers.
+* **Peer Review + Assumptions Approval**: as a part of the quarterly projects, we will establish a code peer review and assumptions approval process that will ensure we will all be enthusiastic adopters of the ultimate output.
+* **Code Repo**: after a project has gone through the peer review and assumptions approval process, we will commit it to a repository that any data person can leverage in their work.
 
 ## Examples: what are the types problems the FACE tackles?
 
-- How do free and trial sign-ups convert?
-- How do we link namespaces to Salesforce accounts?
-- How do we link leads/INQ to Salesforce accounts?
-- How do we identify business emails v. junk account emails?
+* How do free and trial sign-ups convert?
+* How do we link namespaces to Salesforce accounts?
+* How do we link leads/INQ to Salesforce accounts?
+* How do we identify business emails v. junk account emails?
 
 ## Turn and Share Meetings
 
@@ -72,20 +70,22 @@ We will collect sign ups and coordinate meeting schedules & facilitators in this
 
 ### Meeting Documentation
 
-- **[Agenda](https://docs.google.com/document/d/1H1AI-rwcubZ2UYuf8JGUiMUb7gLoeDXuPQ6Kmfyc2iE/edit#heading=h.2e7gftq6eevx)**
-  - We collect notes, presentations, and Q&A during sessions.
-- **Recordings** Meeting recordings are appended to the agenda post-session.
+* **[Agenda](https://docs.google.com/document/d/1H1AI-rwcubZ2UYuf8JGUiMUb7gLoeDXuPQ6Kmfyc2iE/edit#heading=h.2e7gftq6eevx)**
+  * We collect notes, presentations, and Q&A during sessions.
+* **[Recordings](https://www.youtube.com/playlist?list=PL05JrBw4t0Krif3dRei5DBXx88gNiWdRP)**
+  * Meeting recordings are appended to the agenda post-session.
+  * To view these recordings you must be logged into the `GitLab Unfiltered` YouTube account
 
 ### Presenting SAFE Data
 
 At times, presentations will contain data that is considered [SAFE](/handbook/legal/safe-framework/#safe). If this is the case it is important to take the following into considerations:
 
-- Is everyone present able to see SAFE data? If the answer is no then it would be best to not share the visuals or create "mock data" that can be used for demonstration purposes.
-- Is this being recorded? If the demo includes SAFE data, then the parts of the demo that include SAFE data should not be recorded. Even if everyone present can view SAFE data, visualized data cannot be recorded as the recordings are shared with a wider audience. It is best to stop the recording before sharing screen with the SAFE data in view or not record at all.
+* Is everyone present able to see SAFE data? If the answer is no then it would be best to not share the visuals or create "mock data" that can be used for demonstration purposes.
+* Is this being recorded? If the demo includes SAFE data, then the parts of the demo that include SAFE data should not be recorded. Even if everyone present can view SAFE data, visualized data cannot be recorded as the recordings are shared with a wider audience. It is best to stop the recording before sharing screen with the SAFE data in view or not record at all.
 
 ## Working With Us
 
-- Slack channel: `#functional_analytics_center_of_excellence`
-- Open an issue in our [Functional Analytics Center of Excellence](https://gitlab.com/gitlab-data/functional-analytics-center-of-excellence/) project
-- Join our biweekly meetings or monthly project turn and shares: ask in our Slack channel
-- Read our [meeting notes](https://docs.google.com/document/d/1fQ8zO1t4q_YkwatAlfSleFIG5iugQhx3pOiTxqCs4kk/edit?usp=sharing) and watch meeting recordings [access required]
+* Slack channel: `#functional_analytics_center_of_excellence`
+* Open an issue in our [Functional Analytics Center of Excellence](https://gitlab.com/gitlab-data/functional-analytics-center-of-excellence/) project
+* Join our monthly project turn and shares: ask in our Slack channel or view upcoming events in the [Data Calendar](/handbook/enterprise-data/how-we-work/calendar/)
+* Read our [meeting notes](https://docs.google.com/document/d/1fQ8zO1t4q_YkwatAlfSleFIG5iugQhx3pOiTxqCs4kk/edit?usp=sharing) and watch meeting recordings [access required]

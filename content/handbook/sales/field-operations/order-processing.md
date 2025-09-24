@@ -103,10 +103,6 @@ Quotes run through an automated logic check to ensure that the selected Legal La
 
 In some instances, you will make a selection that will require additional review and approval before an order form can be sent out. This is typically for complex/non standard deals. If you make a selection that cannot be accommodated, you will see an error message. Remove the selection and move forward with the quote. If you are confused, or need assistance, open a Deal Desk support case and provide a screenshot of the error you're experiencing.
 
-#### Known Quote Template Issues
-
-**Additional Line Items Displaying on the Quote**: If you construct a quote and notice that there is an additional line item displaying on your quote, know that this is the result of a [known Zuora bug](https://web.archive.org/web/20210227012538/https://community.zuora.com/t5/Zuora-CPQ/known-Issue-Duplicate-Rate-Plan-created-for-Renewal-Quote-when/m-p/34564#!%2F%23M3294). The only current workaround in place is to recreate the quote from scratch by clicking the `New Quote` button and follow the New Quote creation flow.
-
 #### Quote Assistance
 
 If your quote requires any special, non-standard edits, or if you have questions regarding standard quotes, you are encouraged to open a Deal Desk support case via the SFDC Opportunity record for assistance.
@@ -365,7 +361,7 @@ To add our SaaS SLA Addendum to an order form, please open a Legal case after al
     1. IT'S THE LAW!
     1. Not complying could result in fines or penalties for GitLab and/or GitLab team members
     1. Non-compliance could result in the inability to sell to federal customers, lose the trust of our customers, partners and investors and result in fines or jail time for officers and offenders
-1. For more information see the [Trade Compliance](/handbook/legal/trade-compliance/) handbook page and the [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) page.
+1. For more information see the [Trade Compliance](/handbook/legal/trade-compliance/) handbook page and the [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) page.
 1. GitLab uses a third party tool called "Visual Compliance" that is connected to our GitLab SalesForce account
 1. This tool checks Account information against various databases to ensure no matches, Accounts are checked repeatedly to ensure GitLab's continued compliance
 
@@ -597,7 +593,7 @@ Is this deal competitive? (Y/N)
 Logo Rights? (Y/N)
 ```
 
-1. **CRO/Finance Deal Approval:** If you are applying discounts that require CRO and/or Finance approval per the current [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0#bookmark=kix.h86b3ktlqijh) and the deal is >= $500k Booked ARR (Net ARR + ARR Basis), you must fill out the **[CRO/CFO Deal Approval Template](https://docs.google.com/document/d/1sBDE26cGC4-BXfFjicNNn7OVYhJ8jnRRpfTLpM6O6hE/edit?tab=t.0)** and provide a link in the `Submitter Comments` quote field prior to approval submission. Please ensure Ashley Kramer and Brian Robins have permission to access your document prior to submitting the quote for approval.
+1. **CRO/Finance Deal Approval:** If you are applying discounts that require CRO and/or Finance approval per the current [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0#bookmark=kix.h86b3ktlqijh) and the deal is >= $500k Booked ARR (Net ARR + ARR Basis), you must fill out the **[CRO/CFO Deal Approval Template](https://docs.google.com/document/d/1sBDE26cGC4-BXfFjicNNn7OVYhJ8jnRRpfTLpM6O6hE/edit?tab=t.0)** and provide a link in the `Submitter Comments` quote field prior to approval submission. Please ensure the CRO and CFO have permission to access your document prior to submitting the quote for approval.
 1. Click "Submit for Approval" to initiate the approval process. The quote will be routed to the appropriate approvers based on the approval matrix. You can track the status of your approval request in the "Approval History" related list on the quote.
 1. Once all required approvals have been obtained, you will receive a notification and the quote status will change to "Approved". You can now generate the PDF and send the approved quote to the customer.
 
@@ -613,19 +609,15 @@ Under the [**GitLab Partner Program**](/handbook/resellers/#gitlab-partner-progr
 
 **Only GitLab-authorized partners who have completed one sales certification may transact a GitLab order.**
 
-**Quote Approvals:** The Quote Approval module identifies channel deals (subscription deals only) and manages the necessary approvals automatically. If the discount applied to the quote is *less* than the GitLab Partner Program discount, discount approval is required by the regional Channel Approver listed in the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#bookmark=kix.y33malxy9ex9). If the discount applied is *more* than the GitLab Partner Program discount, the added discount portion is subject to standard approvals listed in the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#bookmark=kix.7goasfb500q2). Effective FY24 Q2, only the portion of the discount that *exceeds* the GitLab Partner Program discount will be subject to approvals.
+**Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
+
+**Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
 
 **To request approval on a quote, follow the steps above: [Standard Quote Approval](/handbook/sales/field-operations/order-processing/#standard-quote-approval)**
 
 **Channel Approvers:** More information regarding regional Channel Approvers can be found [here](/handbook/sales/field-operations/channel-operations/#channel-approvals).
 
 In the event that you require escalation for an approval request, please [reach out to Deal Desk](/handbook/sales/field-operations/sales-operations/#how-to-communicate-with-us). Deal Desk will override the approvals as applicable or help seek approvals from necessary parties.
-
-The quote approval module and approval workflow outlined above **does not apply to Public Sector opportunities**. For more information on opportunity requirements for Public Sector, check out the [Public Sector Opportunity requirements](/handbook/sales/field-operations/order-processing/).
-
-### Where do I find the partner's contractual discount?
-
-The quoting system will provide visibility into the correct programmatic partner discount. On the quote object, each line will be stamped with the "Partner Programmatic Discount." This field is populated by the system, but does not provide any actual discount to the quote. In order to apply the discount to the quote, this amount should be entered into the "Discount %" field on the edit products page. To confirm that the discount is correct, go to the opportunity and look at the Partner Deal Type, and then look at the Partner Engagement. Next, reference the appropriate [Partner Program Discount Table](/handbook/sales/field-operations/channel-operations/#partner-program-discounts). The product, Engagement, and Deal Type will allow you to find the proper discount in the matrix..
 
 ### Service Attach Quote Approval
 
@@ -689,7 +681,7 @@ THEN:
 
 1. Minimum Professional Services Amount to Attach: $20,000
 
-#### Success Tiers Attach  
+#### Success Tiers Attach
 
 In FY26, we implemented a sales policy around the attachment of Success Tiers. For policy details, please read more on the dedicated Success Tiers HighSpot page [here](https://gitlab.highspot.com/items/661452f930a6998673c6d54b?lfrm=srp.0).
 

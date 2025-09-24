@@ -33,8 +33,6 @@ Currently used by **Duo Chat**:
 
 ## Ownership model for features implemented in Language Server
 
-Currently used by **Duo Workflow** and soon to be used by **Duo Chat**.
-
 | System part | Group responsible |
 | ------ | ------ |
 |    UI Component     |   Group owning the UI component     |

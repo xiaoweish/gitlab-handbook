@@ -8,7 +8,7 @@ In order to officially "graduate" from Sales Onboarding at GitLab and be awarded
 
 ### Sales, Customer Success and SDR Roles
 
-- Complete [Sales Quick Start learning path in LevelUp](https://levelup.gitlab.com/courses/sales-quick-start) prior to the SQS Workshop (at least 80% completion required before starting the SQS Workshop, though 100% is preferred). The Sales Quick Start pre-work is an 15 hour time commitment consisting of 20 action items.
+- Complete [Sales Quick Start learning path in LevelUp](https://university.gitlab.com/courses/sales-quick-start) prior to the SQS Workshop (at least 80% completion required before starting the SQS Workshop, though 100% is preferred). The Sales Quick Start pre-work is an 15 hour time commitment consisting of 20 action items.
   - 11 eLearning Courses
   - 11 Quizzes (Total of 75 multiple choice questions)
     - You must score 80% or better to pass each quiz.

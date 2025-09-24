@@ -8,7 +8,7 @@ description: The EUS Team focuses on providing internal IT support for the entir
 You can reach us via the following channels:
 
 **Email:** it-help@gitlab.com
-**Slack:** #it_help / @gitlab-help
+**Slack:** #it_help / @it-help
 
 ## Important Links
 

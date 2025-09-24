@@ -12,76 +12,162 @@ CRM Systems exists to support the GitLab field organization by providing reliabl
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> Our Team (Org Chart)
 
-- **Kiran Chinthapalli - Director, CRM Systems**
-- **Obbu Sekhar - Senior IT Enterprise Applications Engineer** GitLab handle: [sekharobbu](https://gitlab.com/sekharobbu) Slack handle: @osekhar
-- **Tai Schuller - Staff IT Enterprise Applications Engineer** GitLab handle: [tschuller](https://gitlab.com/tschuller) Slack handle: @Tai Schuller
+- **Kiran Chinthapalli - Director, CRM Systems** GitLab handle: [kchinthapalli1](https://gitlab.com/kchinthapalli1) Slack handle: @Kiran Chinthapalli
+- **Thiru Subramanian - Manager, CRM Systems** GitLab handle: [Thirusubramanian](https://gitlab.com/Thirusubramanian) Slack handle: @Thiru Subramanian
 - **Analissa "Ana" Moreno - IT Enterprise Applications Administrator** GitLab handle: [ana-moreno](https://gitlab.com/ana-moreno) Slack handle: Ana Moreno
 - **Andie Wheeler - IT Enterprise Applications Administrator** GitLab handle:[alwheel](https://gitlab.com/alwheel) Slack handle: @Andie Wheeler
 - **Brett Latham - Senior Business Systems Administrator** GitLab handle: [Dlatham](https://gitlab.com/Dlatham) Slack handle: @Brett Latham
 - **Mohamed Hussain - Business Systems Administrator** GitLab handle: [Moh.hussain](https://gitlab.com/Moh.hussain) Slack handle: @Mohamed Hussain
 - **Neha Sharma - IT Enterprise Applications Administrator** GitLab handle: [nksharma2](https://gitlab.com/nksharma2) Slack handle: @Neha Sharma
 - **Pooja Chowdary Nayidi - IT Enterprise Applications Administrator** GitLab handle: [pnayidi](https://gitlab.com/pnayidi) Slack handle: @Pooja Chowdary Nayidi
-- **Korben Carreno - Manager, CRM Systems** GitLab handle: [kcarreno](https://gitlab.com/kcarreno) Slack handle: @Korben
 - **Christian Böhme - IT Enterprise Applications Engineer** GitLab handle: [chrisboehme](https://gitlab.com/chrisboehme) Slack handle: @Christian Böhme
 - **Deepak Kumar - IT Enterprise Applications Engineer** GitLab handle: [dkumarGitlab](https://gitlab.com/dkumarGitlab) Slack handle: @Deepak Kumar
 - **Devansh Devansh - IT Enterprise Applications Engineer** GitLab handle: [DDevansh](https://gitlab.com/DDevansh) Slack handle: @Devansh
 - **Harshit Bhandari - IT Enterprise Applications Engineer** GitLab handle: [hbhandari3](https://gitlab.com/hbhandari3) Slack handle: @Harshit
+- **Shruti Pisharody - Senior IT Enterprise Applications Engineer** GitLab handle: [shrutisridharan](https://gitlab.com/shrutisridharan) Slack handle: @Shruti Sridharan
 
 ## Salesforce.com Change Management Processes and SDLC (Software Development Life Cycle)
 
-Changes to Salesforce.com come in a variety of formats but all of them will feature the following change managment controls:
+Changes to Salesforce.com come in a variety of formats but all of them will feature the following change management controls:
 
-1. All changes will start with an GitLab Issue defining the ask or problem, and capturing additional decisions and business requirements.
-1. All changes will be developed and tested in a Salesforce Sandbox environment before being deployed or replicated in production.
-1. All changes will be require Business DRI (the requestor) to sign off on the related GitLab Issue once ready and determine a deploy window.
-1. All changes will be reviewed by the Business DRI once deployed or replicated in production.
+- All changes will start with a GitLab Systems Issue defining the ask or problem, and capturing additional decisions and business requirements.
+- All changes will be developed and tested in a Salesforce Sandbox environment before being deployed or replicated in production.
+- All changes will require the Business DRI (the requestor) to sign off on the related GitLab Issue once ready and determine a deploy window.
+- All changes will be reviewed by the Business DRI once deployed or replicated in production.
 
-We have defined the following ending Label stages for the Sales Systems workflow. Please see the label name as well as SDLC expectations:
+We have defined the following ending Label stages for the CRM Systems workflow. Please see the label name as well as SDLC expectations:
 
 ### No Changes to Salesforce.com
 
-Label: `SalesSystems::Deployed - 0 - No Changes`
-Description: This issue is completed. There was no setting, configuration or code change to SFDC. No Sign-off Needed, No Change Set Used.
+| Field | Details |
+|-------|---------|
+| **Label** | `entapps-RM no-deployment-made` |
+| **Description** | This issue is completed and will be moved to Closed. No setting, configuration or code changes were made to Salesforce. No Sign-off Needed, No Change Set Used. |
+| **Sign-Offs** | Not Required |
+| **Gearset Utilized** | No |
 
-1. These issues resulted in no Setting, Configuration or Code changes to SFDC.
-1. The most common use case are question or research issues.
-1. Data changes as part of a backfill for another operations team fall into this category.
+1. These issues resulted in no Setting, Configuration or Code changes to Salesforce.
+2. The most common use cases are questions or research issues.
+3. Data changes as part of a backfill for other operations teams fall into this category.
 
-### Changes that cannot or are impractical to use a Change Sets
+### Changes that cannot be made or are impractical to complete via the Salesforce Metadata API
 
-For example: Field Level Security, Sharing Rules, Layout Changes, Picklist Value Changes, Approval Processes, Role Creation and Assignments
+This is more commonly known as Unsupported Metadata Types.
 
-Label: `SalesSystems::Deployed - 1 - Settings Change`
-Description: This issue is completed. There was a setting change. Sign-off is required, No Change Set Used.
+| Field | Details |
+|-------|---------|
+| **Label** | `entapps-RM manual-deployment` |
+| **Description** | Changes that are not supported by Salesforce's Metadata API and therefore cannot be deployed via Gearset or are technically possible, but should be handled manually for practical reasons. |
+| **Sign-Offs** | Required |
+| **Gearset Utilized** | No |
 
-1. These changes will need a special deploy window for the changes to be made by hand. Please coordinate with the Business DRI.
+#### Cannot be deployed via Metadata API
 
-### Changes that contain Salesforce.com Fields, Workflows, Validation Rules, or other non-code Configuration
+Changes that are not supported by Salesforce's Metadata API and therefore cannot be deployed via Gearset. This list is an example and may include further types.
 
-Label: `SalesSystems::Deployed - 2 - Configuration Change`
-Description: This issue is completed. There was a configuration change. Sign-off Required, Change Set screenshot required.
+| Category | Unsupported Items |
+|----------|-------------------|
+| **Object-Specific Changes** | Field Type changes<br>Field API name changes |
+| **Territory Management** | Territory Assignment Rules<br>General Territory object management |
+| **User-Specific Data** | Private list views<br>Personal reports/dashboards<br>Private email templates |
+| **Organization Settings** | Company Information, Fiscal Year settings, Multi-Currency initial setup |
 
-1. These changes will always use a Salesforce.com Changeset that will be linked to the related issue.
-1. The team member who uploards the change set shall ask a different team member to review and deploy the change. (No Self Deploys).
+#### Impractical to Deploy via Gearset
 
-### Changes that contain Salesforce.com Apex Code, Apex Triggers, or Visualforce Pages
+Changes that are technically possible, but should be handled manually for practical reasons. This list is an example and may include further types.
 
-Label: `SalesSystems::Deployed - 3 - Code Change`
-Description: This issue is completed. There was a code change. Sign-off Required, Change Set Screenshot required, Approved and attached MR required.
+| Category | Impractical Items |
+|----------|-------------------|
+| **User Management** | User record creation & updates<br>Permission set assignments<br>Profile assignments |
+| **Environment-Specific** | Integration endpoints<br>Environment-specific custom settings |
+| **Security Configs** | IP restrictions<br>Session settings<br>Login hours<br>Password policies |
+| **Operational Data** | Queue membership<br>Public group membership<br>Manual sharing assignments |
+| **Certificates & Keys** | SSO certificates<br>Security keys<br>Authentication providers |
+| **Package Additions** | Managed packages<br>Unmanaged packages |
 
-1. These changes will require the creation of a Merge Request to our SFDC source repository as instructed below.
-1. These changes will require a code review by at least 1 other Business Systems Engineer before being marked as ready to merge.
-1. These changes will always use a Salesforce.com Changeset to deploy that will be linked to the related issue.
-1. The team member who uploards the change set shall ask a different team member to review and deploy the change. (No Self Deploys).
+> **Important Notes about Unsupported Metadata Types:**
+>
+> - The metadata types that aren't supported by the Metadata API are not commonly used by Orgs, so this isn't a concern for the vast majority of users.
+> - With every release of Salesforce, Salesforce supports more and more metadata types, and in time, they hope to have everything supported.
+> - **Manual Recreation Required:** Any changes to these metadata types must be recreated by hand in each org. They can't be automatically deployed.
+
+### Changes via the Salesforce Metadata API
+
+| Field | Details |
+|-------|---------|
+| **Label** | `entapps-RM deployed-via-metadata-api` |
+| **Description** | Changes that can be made via the Salesforce Metadata API. A full list of types can be found via [Salesforce's Metadata Coverage Report](https://developer.salesforce.com/docs/metadata-coverage). |
+| **Sign-Offs** | Required |
+| **Gearset Utilized** | Yes |
+
+#### Examples of Metadata Changes
+
+This list is an example that pertains to common GitLab changes. Further types can be found via [Salesforce's Metadata Coverage Report](https://developer.salesforce.com/docs/metadata-coverage).
+
+| Category | Components |
+|----------|------------|
+| **Security & Access** | Field Level Security<br>Sharing Rules<br>Permission Sets<br>Profile adjustments<br>Roles |
+| **Data Model** | Custom Fields<br>Custom Objects<br>Record Types<br>Field Dependencies |
+| **User Interface** | Page Layouts<br>List Views<br>Custom Tabs<br>Lightning Pages<br>Apps |
+| **Data Quality** | Validation Rules<br>Duplicate Rules<br>Picklist Values<br>Field Updates |
+| **Process Automation** | Workflow Rules<br>Flows<br>Approval Processes<br>Assignment Rules |
+| **Custom Code** | Apex Classes<br>Apex Triggers<br>Visualforce Pages<br>Lightning Components |
+| **Integration** | Custom Settings<br>Custom Metadata Types<br>Remote Site Settings<br>Connected Apps |
+| **Reporting** | Report Types<br>Custom Report Types |
+| **Email & Communication** | Email Templates<br>Email Alerts<br>Letterheads |
+| **Other Metadata** | Custom Labels<br>Static Resources<br>Quick Actions<br>Global Value Sets |
+
+### Process Requirements
+
+#### Deployment Tool
+
+All changes will use Gearset. Every issue with a metadata change will include a linked Merge Request.
+
+#### Change Control
+
+Developers and Administrators will proceed through the pipeline as outlined, but will be inhibited (via permissions) from deploying to Production. Salesforce Release Management will validate and deploy all changes via Gearset. The rule of **'No Self Deploys'** will continue to be adhered to.
+
+#### Code Changes Additional Requirements
+
+Merge Requests containing Apex Code, Apex Triggers, or Visualforce Pages require approval from at least one (1) additional Salesforce Engineer to pass through to deployment.
+
+For more information, please review our CONTRIBUTING file.
+
+#### Issue Sign-offs
+
+Issue Sign-Offs require **three (3) sign-offs**:
+
+1. **Business DRI:** Business User Acceptance Testing Complete with Evidence
+2. **Business Program Owner:** Business Process Owner sign-off
+3. **Systems Owner:** Systems Owner sign-off
+
+#### Release Management Sign Off
+
+All Merge Requests created from Gearset will undergo final approval from Salesforce Release Management to ensure all Issue sign-offs have been received, CAB approval is provided and any outstanding conflicts have been resolved.
+
+> **Note:** This final Release Management step is an operational review to ensure all "checklist" items have been completed and an issue is ready for deployment.
+
+#### Post-Deployment Documentation for All Deployment Types
+
+Screenshots will be provided for all deployments - both metadata and non-metadata types.
+
+- Gearset Deployment screenshot required
+- Post-implementation review of changes within Salesforce Production with screenshot
+- Review that all issues are linked to an MR
 
 ### Destructive Changes to Salesforce Fields Configration
 
-1. These should follow our Field and Process deprecation outlined below.
+Destructive field changes, as in removal of fields, require being raised via a Systems Issue. 
+
+- The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
+- The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.
+- If the field is deemed acceptable for removal or has previously been marked `[Deprecated]` and viable for removal, it can be removed via the Gearset pipeline.
 
 ### Destructive Changes to Salesforce Code
 
-1. These changes require sign off from the Senior Director of Sales Systems.
-1. These changes will be done via a Salesforce.com Workbench as a [destructive deploy](https://www.salesforceben.com/way-to-delete-apex-classes-from-production/).
+These types of changes require sign-off from the **Senior Director of CRM Systems**. These changes will be completed via the Gearset pipeline once approved.
+
+- In this way, the integrity of our pipeline will remain sound and the code in question will be removed from all long-lived environment branches, as well as `master`.
 
 ### Milestone Compliance Check Process
 
@@ -206,10 +292,10 @@ If you do not currently have access to Production, but previously had access, it
 
 Sandboxes which are managed as part of our team's SDLC process will follow a regular refresh schedule, as detailed below.
 
-|Sandbox name|URL|Sandbox type|Standard Username|Used for|Refresh cadence|Last refresh date|Next refresh issue|Zuora Billing Sandbox|Zuora Billing Sandbox Tenant ID|Critical Connected Integrations|
+|Sandbox name|URL|Sandbox type|Standard Username|Used for|Refresh cadence|Last refresh date|Next refresh issue|Zuora Billing Sandbox|Zuora Billing Sandbox Tenant ID|Other Critical Connected Integrations|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|[Developer](https://gitlab--developer.sandbox.my.salesforce.com)|https://gitlab--developer.sandbox.my.salesforce.com|Partial|<email>.developer|Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[12/26/2024](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6403|TBD|Developer Sandbox (i.e. "Dev Sandbox")|10002574||
-|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full|<email>.test1|Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[06/10/24](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/5698)|[TBD Early 2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6663#note_2171037981)|Central Sandbox 2|10000796|CustomerDot<br>Marketo<br>Vartopia<br>RingLead<br>Traction<br>PSQuote|
+|[Developer](https://gitlab--developer.sandbox.my.salesforce.com)|https://gitlab--developer.sandbox.my.salesforce.com|Partial|<email>.developer|Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[12/26/2024](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6403)|[TBD Q2 2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/8985)|Developer Sandbox (i.e. "Dev Sandbox")|10002574|CustomerDot|
+|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full|<email>.test1|Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[05/24/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6663)|TBD Q4 2025|Central Sandbox 2|10000796|CustomerDot<br>Marketo<br>Vartopia<br>RingLead<br>PSQuote|
 |[Test2](https://gitlab--test2.sandbox.my.salesforce.com)|https://gitlab--test2.sandbox.my.salesforce.com|Full|<email>.test2|Used for UAT of Systems . Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[1/9/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/7074)|TBD|Central Sandbox 1 (i.e. "Staging Sandbox")|10000719|CustomerDot|
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> How we Operate
@@ -280,7 +366,7 @@ Business Process Owner pertaining to the team should provide signoff. The signof
 |-----------------------------|------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | Quote To Cash               | Director, Quote to Cash                                                                        | Senior Director, Sales Operations                |
 | Territory Management        | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
-| Ecosystems                  | Director, Sales Operations                                                                     | Senior Manager, Global Ecosystem Specialists     |
+| Ecosystems                  | Director, Ecosystem Operations                                                                 | Senior Manager, Global Ecosystem Specialists     |
 | Customer Success Operations | Senior Director, CS Strategy & Operations                                                      | VP, Field Operations                             |
 | Sales Operations            | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
 | Deal Desk                   | Sr. Director, Deal Desk                                                                        | Senior Director, Sales Operations                |
@@ -299,9 +385,8 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 
 | Main Approver                                         | Backup Approver                                                       |
 |-------------------------------------------------------|-----------------------------------------------------------------------|
-| Korben Carreno - Manager, CRM Systems                 | Nabitha Rao - VP, IT                                                  |
+| Thiru Subramanian - Manager, CRM Systems              | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 | Kiran Chinthapalli - Director, CRM Systems            | Raul Pavon - Director Enterprise architecture and Applications        |
-|                                                       | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 |                                                       | Monali Bhide - Manager, IT Enterprise Applications Engineering        |
 |                                                       | Pratik Gupta - Manager, IT Enterprise Applications Engineering        |
 
@@ -309,14 +394,13 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 
 Once the issue has been deployed, the issue should be tagged with one of the following deploy label following the [SDLC - Software Development Life Cycle](/handbook/sales/field-operations/sales-systems/#salesforcecom-change-management-processes-and-sdlc-software-development-life-cycle) by the sales systems team member assigned to the issue
 
-- SalesSystems::Deployed - 0 - No Changes
-- SalesSystems::Deployed - 1 - Settings Change
-- SalesSystems::Deployed - 2 - Configuration Change
-- SalesSystems::Deployed - 3 - Code Change
+- entapps-RM no-deployment-made
+- entapps-RM manual-deployment
+- entapps-RM deployed-via-metadata-api
 
 #### [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
 
-If the issue ended up in label `SalesSystems::Deployed - 2 - Configuration Change` OR `SalesSystems::Deployed - 3 - Code Change` the systems member assigned to the issue should add the screenshot of the change set
+If the issue ended up in label `entapps-RM deployed-via-metadata-api`, the systems member assigned to the issue should add the screenshot of the change set
 
 ## Milestone Review and QA
 

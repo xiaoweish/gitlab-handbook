@@ -144,7 +144,7 @@ If the issue picked up by the community does not have the ~'seeking community co
 
 For every meeting, it is expected that it contains a list of agenda items to discuss along with the meeting notes when the meeting takes place. This will make it easier for people to catch up if they are unable to attend.
 
-Please note that sync meeting schedules are flexible and can be moved to accomodate required participants. For an up-to-date schedule of all team meetings, please consult the [Group's Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_n7totcsnoi7l2j0a2n9ps08g7s@group.calendar.google.com&ctz=UTC).
+Please note that sync meeting schedules are flexible and can be moved to accommodate required participants. For an up-to-date schedule of all team meetings, please consult the [Group's Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_n7totcsnoi7l2j0a2n9ps08g7s@group.calendar.google.com&ctz=UTC).
 
 The table below briefly outlines the objectives and key details of regular team meetings:
 
@@ -158,9 +158,9 @@ The table below briefly outlines the objectives and key details of regular team 
 
 See [internal handbook page](https://internal.gitlab.com/handbook/engineering/core-development/ci/verify/pipeline-authoring)
 
-### Cross-functional prioritisation
+### Cross-functional prioritization
 
-UX, Product Manager and Engineering Manager meet weekly to discuss cross-functional prioritisation in addition to any other topics that require the quad to collaborate on.
+UX, Product Manager and Engineering Manager meet weekly to discuss cross-functional prioritization in addition to any other topics that require the quad to collaborate on.
 
 ### Design Collaboration
 
@@ -187,7 +187,7 @@ The purpose of refining an issue is to ensure the problem statement is clear eno
 ##### Checklist for Refining Issues
 
 1. Does the issue have a problem statement in the description?
-1. Does the issue have the expected behaviour described well enough for anyone to understand?
+1. Does the issue have the expected behavior described well enough for anyone to understand?
 1. Does the issue explicitly define who the stakeholders are (e.g. BE, FE, PM, UX and/or Tech Writer)?
 1. Does the issue have a proposal in the description? *If so:*
     1. Does the proposal address the problem statement?
@@ -279,9 +279,13 @@ As a part of the async update it's important to verify that the issue and relate
 
 #### Aligning on feature development
 
-The Engineering DRI works with the Product Designer throughout the `workflow:in dev` phase to uncover possible problems with the solution early enough that exhibit unexpected behaviour to what was originally agreed upon. If there are changes to be added that weren't agreed upon in the initial issue - a followup issue should be made and the Engineering DRI should work with the Product Manager to schedule that issue in a following iteration. This allows us to focus on [cleanup over signoff](/handbook/values/#cleanup-over-sign-off), iterate quickly on issues with [a low level of shame](/handbook/values/#low-level-of-shame-when-dogfooding), and still make sure we accomplish what we've agreed upon. We should be careful not to hold off on completing these followup issues so that we don't build up a significant amount of Deferred UX issues.
+The Engineering DRI works with the Product Designer throughout the `workflow:in dev` phase to uncover possible problems with the solution early enough that exhibit unexpected behavior to what was originally agreed upon. If there are changes to be added that weren't agreed upon in the initial issue - a followup issue should be made and the Engineering DRI should work with the Product Manager to schedule that issue in a following iteration. This allows us to focus on [cleanup over signoff](/handbook/values/#cleanup-over-sign-off), iterate quickly on issues with [a low level of shame](/handbook/values/#low-level-of-shame-when-dogfooding), and still make sure we accomplish what we've agreed upon. We should be careful not to hold off on completing these followup issues so that we don't build up a significant amount of Deferred UX issues.
 
 If we find that solutions are consistently not matching the agreed upon design, we will hold a retrospective with the DRI, designer, and product manager to discuss where the gaps in communication are so that we can improve. It may be necessary to begin requiring a UX approval for merge requests on certain issues to help the Engineering DRI meet the requirements.
+
+#### Duo Agentic Chat Prompts
+
+See [Duo Prompts](/handbook/engineering/devops/ops/verify/pipeline-authoring/duo-prompts/).
 
 ### Technical Debt
 
@@ -296,7 +300,7 @@ If we find that solutions are consistently not matching the agreed upon design, 
 
 ### Team Communication
 
-{{% engineering/verify-team-communication slack-channel="g_pipeline-authoring" slack-url="https://gitlab.slack.com/archives/CPCJ8CCCX', group_label: 'group::pipeline authoring', group_issues_url: 'https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=group%3A%3Apipeline+authoring&scope=all', gitlab_subgroup: 'pipeline-authoring-group" %}}
+{{% engineering/verify-team-communication slack-channel="g_pipeline-authoring" slack-url="https://gitlab.slack.com/archives/CPCJ8CCCX" group-label="group::pipeline authoring" group-issues-url="https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=group%3A%3Apipeline+authoring&scope=all" gitlab-subgroup="pipeline-authoring-group" %}}
 
 #### Shared Team Calendar
 

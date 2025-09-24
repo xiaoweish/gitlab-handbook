@@ -101,9 +101,10 @@ Partner Account
 
 Opportunities
 
+- Channel Partner Quote Request 
 - Quote to Order/Discounts
 - SQS/Opp Splits Questions
-- CPPO
+- CPPO, MCPO, or DSOR
 - Link Reg to a Closed Opportunity
 
 Labra Referral
@@ -176,17 +177,19 @@ The Invoice Owner and Invoice Owner Contact on a partner quote represent the par
 
 #### Partner Quoting Requirements
 
-When a deal is being transacted via a Partner, and a discount other than the defined Program discount is being offered, a GitLab quote is **required**. At a minimum, a [Draft Proposal](/handbook/sales/field-operations/sales-operations/deal-desk/#how-to-create-a-draft-proposal) needs to be created and provided to the Partner. Discounted quotes not in SFDC and sent to a Partner are not permitted within any GEO or Sales Segment. This includes providing product and discounted pricing quote details in an email.
+When a deal is being transacted via a Partner, a GitLab quote is **required**. At a minimum, a [draft proposal](/handbook/sales/field-operations/sales-operations/deal-desk/#how-to-create-a-draft-proposal) needs to be created and provided to the Partner and the partner must include the order form number on their Purchase Order. Quotes provided to partners that are not in SFDC are not permitted within any GEO or Sales Segment. This includes providing product and discounted pricing quote details in an email.
 
 #### Partner Quoting Responsibilities
 
-Sales Reps and/or Renewal Managers are [responsible for quoting](/handbook/sales/field-operations/order-processing/#what-quotes-can-deal-desk-assist-me-with) and [PO remittance](/handbook/sales/field-operations/order-processing/#po-remittance) on all standard GitLab direct and partner opportunities.
+- Ecosystem Specialists are responsible for quoting Open and Select Partner opportunities in APJ (including AWS CPPO or GCP MCPO).
+- Field Sales teams are responbisble for all other partner quotes including AMER, EMEA, and PubSec regions, and direct (non-CPPO/MCPO AWS and GCP, or IBM OEM transactions
+- [PO remittance](/handbook/sales/field-operations/order-processing/#po-remittance) and customer communications tasks are owned by field sales teams.
 
 #### Partner Quoting Overview and Resources
 
 Creating a partner quote is **very similar** to the process of creating a direct customer quote. There are **only a few minor differences** when quoting via partners, which are documented in the following Deal Desk handbook sections:
 
-- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#standard-partnerreseller-quotes)
+- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/)
 - [Two-Tier Distributor quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes)
 - [MSP quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#msp-quotes)
 
@@ -196,6 +199,25 @@ Refer to the [Quote Studio Highspot page](https://gitlab.highspot.com/items/63c0
 - [Quoting MSP Deals](https://gitlab.highspot.com/items/641241c62d511fd525a390e1)
 
 Refer to the [partner billing information](/handbook/sales/field-operations/channel-operations/#billing-account-and-billing-account-contact-on-partner-account-record) section of this handbook for guidance on how to create or find partner billing records in SFDC and then use them for quoting.
+
+#### Channel Partner Quote Requests
+
+Take the following steps to request a channel quote for Open or Select Partners in APJ. 
+
+##### Internal Requests
+
+1. From the SFDC Opportunity, click `Request Support` → `Ecosystem Ops` → `Quote Request`
+2. Complete the quote request form
+3. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
+
+##### Partner Requests 
+
+1. Log into the [partner portal](https://auth.partner-experience.io/p/aab84690f55fc2cde49aaca564cf555b/Account/Login?ReturnUrl=%2Fp%2Faab84690f55fc2cde49aaca564cf555b%2Fconnect%2Fauthorize%2Fcallback%3Frequest%3DeyJhbGciOiJSUzI1NiIsImtpZCI6IkVGRDFDRDAwODkwNDg3NkM3RjVDNjQxMzE5QTk2MzRGIiwidHlwIjoiSldUIn0.eyJjbGllbnRfaWQiOiJweGJmZl9xbGVtODJpand5IiwicmVkaXJlY3RfdXJpIjoiaHR0cHM6Ly9wYXJ0bmVycy5naXRsYWIuY29tL3NpZ25pbi1vaWRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJzY29wZSI6Im9wZW5pZCBwcm9maWxlIG9mZmxpbmVfYWNjZXNzIHBybTpiZmYgcHJtOmFsbF9hcGkiLCJjb2RlX2NoYWxsZW5nZSI6InlfdDQ5LUtIN1ZXM2s0d0dqY0J3RjhIbVRwUTVPci1HRFdWWEdxZndHVTgiLCJjb2RlX2NoYWxsZW5nZV9tZXRob2QiOiJTMjU2Iiwibm9uY2UiOiI2Mzg5MjQ0MDEyOTk2OTc3MDQuWlRjMllXSmtaakF0T0RRM1pDMDBNekl4TFdFeE1qY3RNbUl5TkRBME9XWTFNMlF5WmpJelltUmhOVFF0WmpCaE5pMDBPV1F4TFdFME5UQXRObU5pWVdKaVpUSmxaVEV5IiwidGlkIjoiYWFiODQ2OTBmNTVmYzJjZGU0OWFhY2E1NjRjZjU1NWIiLCJuYmYiOjE3NTY4NDMzMjksImV4cCI6MTc1Njg0MzkyOSwiaXNzIjoicHhiZmZfcWxlbTgyaWp3eSIsImF1ZCI6Imh0dHBzOi8vYXV0aC5wYXJ0bmVyLWV4cGVyaWVuY2UuaW8vcC9hYWI4NDY5MGY1NWZjMmNkZTQ5YWFjYTU2NGNmNTU1YiJ9.Of_g61v6feeFhqmMZYC65gfXzV0q9TAcLs4fcFXXwVjzKg92TMjV8zLQ1lOra5Ym5jWCnH2ApXRcMZACqmTNXDOhLdZKmiHuFMllZspbz5OUeseL1QrxXe6fAWeexoQaIKaRqNnwh19NVJdSH9l-HjZlaXzagMJjXSW_axK4sBfUd4x049YncYWUgAo8iowBKNWPNCShLvNTIXusXTSdcK3J1gpCHHozB8ePookZkng1Z4GF3DhLnN7jkU5DGsfFqZ_ENTKHJXrAnGRNfB90Z5olOLqdi9mSr5pZE3h1m7Y78OOx3gJ4D37VTeVvjA9VqHZ7yHNNx-0Io_dyTMbpeQ%26state%3DCfDJ8EYpDB9wNVVKuGMtCCmPHIg2MwhGNLgKTkRku3AHcsVOw9tuASlqdG9JQTPpzS3yLx7ntLVXMlIZVyiiRjNalqjGZrDy_k9pym6q3RiFs8N19zzX5kGAoz3tOdtYRguTG1n_G5DghKFj8YxdDnecvQ1xl-v-vYX2Zva2yX4UMeaiO6H-fWha9j7qgu88YiEM4TI5-g7penozUFrYOfvl9rPMCbS18pHdVdW8Vdmox8dkEN7Y5Zml8irJ8zGVZKaE-oOmeOc0Rl0uCo8Ne6fSH479uJSsvWGgVgRj5vcIHSJfgLZ2p3AUZ1FG9uBDQV1sbpFYgbVi_hzdcY2XE4ZQXH_TUKMSemrWBnbnbVGGoyGMPODXMsnTIwT2cSfxs0-ntwOoKYdT1gGPQySzdlIuWLRvIXTtBG35cDwSnMCSsDH63PBwf2Xu9CuXx2_9wJSaU_8G7f1yxxJQJHcz2HLww-Y%26x-client-SKU%3DID_NET8_0%26x-client-ver%3D8.0.1.0%26client_id%3Dpxbff_qlem82ijwy%26response_type%3Dcode).
+2. Click on the `Common Requests` page
+3. Complete the quote request form
+4. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
+
+Full Rules of Engagement for specific quote requst types can be found [here](https://gitlab.highspot.com/items/68b73dad5182d2d8fe342a7b?lfrm=rhp.0#1).
 
 ### Transacting Through Distribution
 
@@ -240,9 +262,9 @@ GitLab sellers can also refer to the [partner billing section](/handbook/sales/f
 
 #### Rules of Engagement for Distributor Quotes and Orders
 
-Distributors work directly with GitLab Sellers on the quoting and ordering process. GitLab Sellers can leverage the [partner quoting resources](/handbook/sales/field-operations/channel-operations/#partner-quoting-overview-and-resources), [distributor contact information](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market), and [GitLab Sales FAQ - Selling with Partners](/handbook/sales/field-operations/channel-operations/sales-faq/) to aid in the quote and order process.
+Distributors work directly with GitLab Sellers and/or Ecosysetm Specialists on the quoting and ordering process. GitLab Sellers can leverage the [partner quoting resources](/handbook/sales/field-operations/channel-operations/#partner-quoting-overview-and-resources), [distributor contact information](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market), and [GitLab Sales FAQ - Selling with Partners](/handbook/sales/field-operations/channel-operations/sales-faq/) to aid in the quote and order process.
 
-If a reseller requests a quote directly from a distributor via the aliases above, any non-PubSec distributors may contact `partnersupport@gitlab.com` to request an official quote. Partner Support will forward the request to the GitLab Sales Rep that owns the customer account/opportunity for Sales to work the opportunity with the distributor, including creating and providing the quote.
+If a reseller requests a quote directly from a distributor via the aliases above, non-PubSec distributors may submit a quote request through the partner portal or work with their account executive. Distributors may contact `partnersupport@gitlab.com` if they are unsure of who their account executive is. Partner Support will forward the request to the GitLab Sales Rep that owns the customer account/opportunity for Sales to work the opportunity with the distributor, including creating and providing the quote (if applicable).
 
 If a GitLab Sales Rep is working directly with a reseller and needs to quote that reseller via a distributor (e.g., they are an Open partner), Sales can leverage the resources linked in this section above to create the quote and send to distribution.
 
@@ -273,7 +295,7 @@ Partners and GitLab Sellers frequently ask questions on how to collaborate with 
 
 ### Section I: Partner Sourced Deal Registration
 
-- **DR - Partner**: The reseller partner that 'submitted' the Partner Sourced Deal Registration that the GitLab Sales Team subsequently 'approved' in the system
+- **DR - Partner**: The reseller partner that 'submitted' the Partner Sourced Deal Registration that the GitLab subsequently 'approved' in the system
 - **DR - Partner Deal Type**:
   - _MSP_: The partner purchases _and owns_ the license on behalf of the customer
   - _Resale_: The partner is actually transacting the deal on their paper
@@ -294,7 +316,7 @@ Partners and GitLab Sellers frequently ask questions on how to collaborate with 
 
 ### Section III: Partner Contribution Data
 
-- **Referral**: A link to the Labra/AWS registration record
+- **Referral**: A link to the AWS/ACE co-sell registration record
 - **ESM/Cloud ESM Notes**: ESMs and Cloud ESMs enter partner opportuity notes and next steps here
 - **Alliance Partner Opp ID**: ESMs and Cloud ESMs enter the cloud partner (AWS or GCP) co-sell registration ID here
 - **Platform Partner**:  Customer's platform that GitLab is being deployed
@@ -431,7 +453,7 @@ Refer to the following sections for step-by-step instructions on how to process 
 
 GitLab's Ecosystem Sales Managers, Sales Reps, and Area Sales Managers collaborate to review and action Partner Sourced Deal Registration submissions. Refer to the [Partner Sourced Deal Registration: How it Works](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-how-it-works) section for details on the review and approval process.
 
-**The SLA for GitLab to communicate with partners on a Partner Sourced Deal Registration is two business days. There must be contact with the registering partner within two business days, whether it be initial outreach to discuss the registration, a request for more information, approval, or rejection.**
+**The SLA for GitLab to communicate with partners on a Partner Sourced Deal Registration is two business days. There must be contact with the registering partner within two business days, whether it be initial outreach to discuss the registration, a request for more information, approval, or rejection.** Registrations will be auto-approved after 10 days of submission if not already actioned.
 
 There can only be one Partner Sourced Deal Registration approved for an opportunity, _as only one partner can source a deal_. As a reminder, Partner Sourced Deal Registrations are opportunity-based and partners cannot register an account.
 
@@ -794,7 +816,7 @@ The partner will be prompted to input basic company information that will auto-f
 
 - The GitLab Ecosystem Program provides partners with set discounts based on their program status and whether or not there is an active deal registration.
 - At least one partner employee must complete the GitLab Foundations for Partners training for the partner to qualify for deal registration and program discounts.
-- GitLab employees can access the [partner discount guidance here](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing)
+- GitLab employees can access the [partner discount guidance here](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1)
 - Partners can find the discount table in the Asset Library on the [GitLab Partner Portal](https://partners.gitlab.com/).
 
 ## Channel Partner Price Files
@@ -814,7 +836,7 @@ Distributor and Reseller partners can access the [Partner Portal](https://partne
 
 When sharing a Channel Price File with a partner (either a distributor or reseller), please do NOT share the Channel Price File folder or file location. To share a price file, please direct the distributor or partner to log into the Partner Portal, select Asset Library in the menu and search “Price File”. The partner will be able to access and download their most up-to-date Channel Price File via this route.
 
-Price Files for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
+Price Files and an Ecosystem Discount Calculator for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
 
 ## Price File Update Process
 
@@ -832,7 +854,7 @@ The following departments/people will be tagged for gathering this information:
 The following departments/people will be tagged for FYI/Additional Input:
 
 - **Ecosystem Operations:** Marcella Summers
-- **Partner Programs**: David Forsch
+- **Partner Programs**: Ed Cepulis
 - **Deal Desk**: Jesse Rabbits
 - **PubSec Channel**: Pilar Meija
 - **Business Technology**: Caroline Swanson
@@ -871,6 +893,25 @@ Dashboard Features:
 - The `Regional Scorecard` provides certification counts by badge, and by partner and user. You can drill down by country, quarter, and badge.
 - The `PSE Vouchers Used` tab lists partner PSE voucher codes and expiration dates
 - The `PSP Eligibility` tab provides visibility into each partners PSP and compliance status
+
+## Partner Account Mapping 
+
+Our Cloud and Resale partner reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+
+1. ESM or Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Account Name and Domain (Columns A-B) are required for the account mapping tool to render results.
+
+2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run. 
+
+3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
+
+4. Ecosystem Specialist will copy the results onto two docs:
+
+   - A standalone g-sheet doc that can be shared with the hyperscaler account rep.
+   - The master [INTERNAL ONLY] Account Mapping Results sheet. This is an internal-only view of all account mapping requests. A new tab will be created for each request with the naming convention MM/DD/YY - [Requestor].
+
+5. Ecosystem Specialists will clear the Account Mapping Template and Account Mapping sheet so they are ready for the next user.
+
+6. ESM will share the results with their account rep.
 
 ## Partner Insights
 
@@ -1025,7 +1066,7 @@ Carahsoft's DSOR (Distributor Seller of Record) Program is a partner program des
 
 For deals transacting through the Carahsoft DSOR program, the quote should reflect a normal two-tier channel transaction where the `Distributor` = "Carahsoft Technology Corporation" and `Resale Partner` = the reseller working the opportunity. For more information/instructions on quoting two-tier distribution deals, please refer to [this Deal Desk handbook section](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes).
 
-To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter Chris Novello or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
+To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter David La Tour or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
 
 ### IBM (OEM) Partner Requests & QTC Process
 
@@ -1033,8 +1074,8 @@ See [IBM (OEM) Partner Requests & QTC Process](https://docs.google.com/document/
 
 ### Channel Partner Private Offers (CPPO and MCPO)
 
-- For more information on our AWS CPPO Program, please reference the following [program guide.](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit)
-- For more information on our GCP MCPO Program, please reference the following [program guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
+- For more information on our AWS CPPO program and process, please reference the following [program guide](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit) and [process guide](https://docs.google.com/document/d/1kYGi4Nj7m0Ej_YlZwUQUasLtamJhW2vRv8-QyTTXh18/edit?tab=t.0#heading=h.wkx7iaqr4vzy).
+- For more information on our GCP MCPO program and process, please reference the following [program and process guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
 
 ### Registering Opportunities with Marketplace Providers
 
@@ -1042,7 +1083,7 @@ Just as our partners register opportunities with GitLab, Ecosystem Sales Manager
 
 #### Amazon Web Services
 
-AWS registrations can be received and submitted directly through your SFDC opportunity using the Labra Referrals and Labra Leads tools. Instructions can be found in this [Labra Process Guide](https://docs.google.com/document/d/1wdru-IPPj-lKnq4n25XQGPH3d06Z1xClxXnNdHE7LwU/edit#heading=h.rfec1j50uxik).
+AWS registrations can be received, submitted, and managed directly through your SFDC opportunity using the Tackle Cosell integration. Instructions can be found in the [Tackle Co-Sell | How To Guide](https://docs.google.com/document/d/1LFU0jQHbC0nPxxycYI7MGLvwirsj7o-weGQVXruS9T4/edit?tab=t.0) .
 
 #### Google Cloud
 

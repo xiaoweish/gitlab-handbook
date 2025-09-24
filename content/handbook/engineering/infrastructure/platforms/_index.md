@@ -26,7 +26,7 @@ Initiatives driven within the Platforms section, often spanning multiple quarter
 
 Our main method of communication is Slack.
 
-If you need assistance with a production issue or incident, please see the section on [getting assistance](/handbook/engineering/infrastructure/#getting-assistance).
+If you need assistance with a production issue or incident, please see the section on [getting assistance](/handbook/engineering/infrastructure-platforms/#getting-assistance).
 
 **Platforms**
 
@@ -66,24 +66,10 @@ If you need assistance with a production issue or incident, please see the secti
 |-----------|-----------|
 | [#s_production_engineering](https://gitlab.enterprise.slack.com/archives/C07U6SAKS4D)| General conversation for Production Engineering teams and requests coming in from other team members. |
 | [#g_production_engineering_leads](https://gitlab.enterprise.slack.com/archives/C06LDGA7Z9S)| Channel for Production Engineering leads (staff+ and management) |
-| [#g_infra_ops](https://gitlab.enterprise.slack.com/archives/C04MH2L07JS)| Team channel for Production Engineering Ops  |
-| [#g_infra_social](https://gitlab.enterprise.slack.com/archives/CQYDEJE13)| Social channel for Production Engineering |
-| [#g_foundations](https://gitlab.enterprise.slack.com/archives/C0313V3L5T6)| Team channel for Production Engineering Foundations |
-| [#g_foundations_social](https://gitlab.enterprise.slack.com/archives/C04QVEXBVL3)| Social channel for the Foundations team |
-| [#g_foundations_alerts](https://gitlab.enterprise.slack.com/archives/C04Q7RQC7FF) | Non-urgent service alerts for Foundations owned services |
-| [#g_foundations_notifications](https://gitlab.enterprise.slack.com/archives/C04RZC5TPPD) | Renovate notifications for Foundations owned projects |
-| [#infra-terraform-alerts](https://gitlab.enterprise.slack.com/archives/C06PZQCRUJH) | Terraform state drift alerts for SaaS infrastructure |
-
-**Scalability**
-
-| **Channel** | **Purpose** |
-|-----------|-----------|
-|[#g_scalability](https://gitlab.enterprise.slack.com/archives/CMMF8TKR9)| General conversation for Scalability and requests coming in from other team members. |
-|[confidential managers channel](https://gitlab.enterprise.slack.com/archives/C034V5P1725) | Used for specific communication. We default to public channels. |
-|[#g_scalability-observability](https://gitlab.enterprise.slack.com/archives/C065RLJB8HK)| Team channel for general work in Observability. |
-|[#g_scalability-practices](https://gitlab.enterprise.slack.com/archives/C04M6HVAY49)| Team channel for general work in Practices. |
-|[#scalability-social](https://gitlab.enterprise.slack.com/archives/C0108V9SQHY)| Our social channel. |
-| #scalability-id-project-name() | We use project specific channels to keep make it easier to follow specific topics. Channel names follow this format. |
+| [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)| Networking & Incident Management team channel |
+| [#g_observability](https://gitlab.enterprise.slack.com/archives/C065RLJB8HK)| Observability team channel |
+| [#g_runners_platform](https://gitlab.enterprise.slack.com/archives/C08TJEKF0JZ)| Runners Platform team channel |
+| [#g_runway](https://gitlab.enterprise.slack.com/archives/C07UED5CGR2)| Runway team channel |
 
 The SaaS Platforms group is gradually directing requests for help to the [#saas-platforms-help](https://gitlab.enterprise.slack.com/archives/C07DU5Z7V6V) Slack channel.
 This channel can be used if it is unclear which Infrastructure team the question should be directed to.
@@ -114,12 +100,27 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
   - Tenant Scale: run by the Tenant Scale Sr. EM and Group PM
   - Production Engineering: run by the Production Engineering Sr. EM and Group PM
   - Software Delivery: run by the Software Delivery Acting Sr. EM and Group PM
-  - Developer Experience: run by the Developer Experience Director and a rotation of Product Managers
+  - Developer Experience: run by the Developer Experience EM+ and a rotation of Product Managers
   - Dedicated: run by the Dedicated Sr. EM and a rotation of of Product Managers
 - Friday: Leadership Review, run by the Sr. Director of Infrastructure Platforms and the Director of Product Infrastructure Platforms. Review the group-level summaries added as threads in the [Infrastructure Platforms Top Level epic](https://gitlab.com/groups/gitlab-com/-/epics/2115), then conduct a deep dive into one specific group to ensure comprehensive project coverage.
 - Friday: Group level and the leadership level reviews are released together in #infrastructure_platforms
 
 The review is private streamed to the GitLab Unfiltered channel because the review covers confidential issues. All recordings are made available in the [Platforms Grand Review YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqDXSHdlUvPWHOj_Hw8JdQ1)
+
+##### Team Demos
+
+Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. Demos provide a forum for all team members to share their experience, knowledge, and different perspectives with each other.
+
+Demo calls tend to be most successful when people talk about what they were working on without aiming for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions.
+
+Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work.
+If nobody has added anything to the agenda when the demo call starts, team members are encouraged to do an impromptu demo of whatever they're working on, have on their mind, etc.
+
+When scheduling a new demo call we encourge people to add it to the Infrastructure Platforms calendar (gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com)
+) for visibility.
+
+> [!note]
+> Additionally team members are encouraged to share demos in the [#demo-club](https://gitlab.enterprise.slack.com/archives/C099AB7H3M4) slack channel to enable knowledge sharing beyond infrastructure.
 
 ##### Infrastructure Platforms Leads Demo
 
@@ -189,8 +190,3 @@ All team members are encouraged to schedule time for personal development. The f
 | [Delivery Group](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) | [Mission](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#mission), [Strategy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#strategy), [Team history](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#history) |
 | [Scalability Group](/handbook/engineering/infrastructure/team/scalability/) | [Mission](/handbook/engineering/infrastructure/team/scalability/#mission), [Strategy](/handbook/engineering/infrastructure/team/scalability/#strategy), [Team history](/handbook/engineering/infrastructure/team/scalability/#history) |
 | [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) | [Mission](/handbook/engineering/infrastructure/team/gitlab-dedicated/#mission) |
-
-### Learn about tools and technologies used within Platforms
-
-1. [Jsonnet tutorial](https://jsonnet.org/learning/tutorial.html)
-2. [GitLab.com running on the Kubernetes platform](/handbook/engineering/infrastructure/production/kubernetes/gitlab-com/)

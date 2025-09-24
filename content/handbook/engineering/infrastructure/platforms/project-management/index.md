@@ -27,7 +27,37 @@ This automation runs several times each day, and can be triggered by [running th
 #### Status updates on project epics
 
 Comments are automatically generated on project epics to report status.
-To enable this functionality, please ensure the epic follows [these steps](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/blob/26295198fedcde8af09bf6b6abb22ed3acd52f07/README.md#child-epics).
+To enable this functionality, please ensure the epic follows [these steps](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/blob/42365bbd7df9757f49d6dd4eb3d2625c399fac59/README.md#child-epics)
+
+Once weekly status updates are enabled for a project epic, there will be a comment with instructions on how to provide a status update.
+
+The assignee of the epic will be mentioned in a note that looks like this:
+
+```markdown
+@<user> Reply to this note to update the status of your epic for YYYY-MM-DD
+...
+```
+
+GitLab Duo Agentic Chat can help generate a starting point for the update:
+
+1. Load the epic and go to the status note where you are mentioned (after it is enabled).
+2. Click "GitLab Duo Chat" in the sidebar, and enable Agentic Mode.
+3. Use the following prompt to draft a status note update
+
+```markdown
+Please provide a terse high level summary of the last 7 days of activity using the child issues of this epic, highlighting new and issues that were closed in the last 7 days using the following format:
+
+<overview>
+
+:tada: **achievements**:
+- ...
+:issue-blocked: **blockers**:
+- ...
+:arrow_forward: **next**:
+- ...
+
+Give the status update in raw markdown (preformatted text) and do not use any markdown headings.
+```
 
 #### When a project is finished
 
@@ -102,8 +132,9 @@ The Infrastructure Platform teams uses the following set of labels:
 
 | Description | Labels |
 |-------------|--------|
-| The section label | `devops::data_access` <br/>`group::GitLab Dedicated` <br/>`devops::gitlab-delivery`<br/> `devops::developer experience` <br/>`devops::Production Engineering`<br/> `devops::tenant scale` <br/>  |
-| The team label | `group::durability` <br/> `group::gitaly` <br/> `group::git` <br/> `group::database frameworks` <br/> `group::database operations` <br/> `group::Observability` <br/> `group::runway` <br/> `group::Foundations` <br/> `group::Ops`  <br/> `group::Runners Platform`  <br/> `group::Self Managed` <br/> `group::build` <br/> `group::framework` <br/> `group::delivery-deploy` <br/> `group::delivery-release` <br/> `team::Environment Automation` <br/> `team::Switchboard` <br/> `group::US PubSec` <br/> `group::developer tooling` <br/> `group::development analytics` <br/> `group::feature readiness` <br/> `group::performance enablement` <br/> `group::test governance` <br/> `group::cells infrastructure` <br/> `group::organizations` <br/> `group::geo`|
+| The section label | `section::developer experience`<br/>`section::gitlab delivery`<br/>`section::gitlab dedicated`<br/>`section::production engineering`<br/>`section::tenant scale` |
+| The stage label | `devops::developer experience`<br/>`devops::gitlab delivery`<br/>`devops::gitLab dedicated`<br/>`devops::production engineering`<br/>`devops::data access`<br/>`devops::runtime` |
+| The group label | `group::development tooling`<br/>`group::development analytics`<br/>`group::feature readiness`<br/>`group::performance enablement`<br/>`group::test governance`<br/>`group::build`<br/>`group::release-and-deploy`<br/>`group::operate`<br/>`group::environment automation`<br/>`group::US PubSec`<br/>`group::switchboard`<br/>`group::Foundations`<br/>`group::Observability`<br/>`group::Ops`<br/>`group::Runners Platform`<br/>`group::runway`<br/>`group::database frameworks`<br/>`group::database operations`<br/>`group::durability`<br/>`group::git`<br/>`group::gitaly`<br/>`group::cells infrastructure`<br/>`group::geo`<br/>`group::organizations` |
 | Scoped `workflow-infra::*` labels | (see below) |
 | Optional Scoped `Service` labels | `Service::*` |
 

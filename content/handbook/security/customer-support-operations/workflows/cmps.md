@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/cmps"
 
 {{% pageinfo color="danger" %}}
 
-This feature has been deprecated. The information here is for historic purposes only.
+This feature is soon to be deprecated. The information will remain here for historic purposes.
 
 {{% /pageinfo %}}
 
@@ -15,19 +15,21 @@ This feature has been deprecated. The information here is for historic purposes 
 To be eligible for a contact management project, all of the following criteria must be met:
 
 - The requester must be associated to an organization
-- The organization must have an active subscription with GitLab (it cannot be expired or within the grace period)
-- The organization must have a qualifying subscription, which would be one of the following:
-  - A GitLab Premium subscription (Self-Managed or gitlab.com)
-  - A GitLab Ultimate subscription (Self-Managed or gitlab.com)
-  - A GitLab Dedicated subscription
-- The organization's valid subscription must be for at least 50 seats
-- The requester must be one of the following:
-  - The sold-to (purchasing party) of the subscription
-  - An owner on the gitlab.com namespace
+- The organization has a paid and active subscription
+- The paid subscription must be for at least 500 seats
+- The request must be initiated by the owner (sold-to) of the paid subscription
 
-If any of those criteria are not met, you should reply to the ticket with the `Support::Support-Ops::Not qualified for CMP` macro.
+If any of those criteria are not met, you should reply to the ticket with the `Customer Support Operations::Not qualified for CMP` macro.
 
-If they have met all criteria, you can proceed to the setup section below.
+If they have met all criteria, you can proceed to the approval section below.
+
+## Approval
+
+As this is a beta feature slated for deprecation in the near future, we need to make sure the customer is aware of this and still wants to proceed.
+
+To do this, you should reply to the ticket with the `Customer Support Operations::CMP intro` macro.
+
+If they have replied back confirming they still wish to proceed, you can move to the setup section below.
 
 ## Setup
 
@@ -37,7 +39,7 @@ The setup and creation of a contact management project is completely performed v
 
 {{% alert title="Note" color="danger" %}}
 
-The below information details how to manually setup a contact management project. This should only ever be used in the event of a unfixable error from the application. Consider contacting the Fullstack Engineer, Customer Support Operations before proceeding in doing this manually.
+The below information details how to manually setup a contact management project. This should only ever be used in the event of a unfixable error from the application (which cannot be fixed in a reasonable amount of time). Consider contacting the Fullstack Engineer, Customer Support Operations or filing an incident before proceeding in doing this manually.
 
 {{% /alert %}}
 

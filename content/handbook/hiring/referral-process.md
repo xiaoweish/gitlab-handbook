@@ -33,7 +33,7 @@ A Referral is **not**
 
 1. Check alignment with the role and its requirements
     - While they don’t need to meet all requirements, alignment with the majority is essential.
-2. Confirm a candidate lives in a location we can hire in by checking the [Country Hiring Status page](https://comp-calculator.gitlab.net/hiring_status/index) in the Compensation Calculator. 
+2. Confirm a candidate lives in a location we can hire in by checking the [Employment Solutions page](/handbook/people-group/employment-solutions/#team-member-types-by-country).
     - If the country is not listed or is marked as Not Open for Hiring, we unfortunately will not be able to move forward. 
 3. Please remember that GitLab does not offer any form of work or study sponsorship anywhere in the world other than support for highly skilled candidates in certain countries, where a candidate is already based in that country. We also do not offer any form of support to transfer an existing work permit. Please refer to the Visas handbook page and DM the recruiter if any clarification is needed.
 4. Inform the candidate you are referring them, and receive their approval. 

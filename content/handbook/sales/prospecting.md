@@ -13,7 +13,7 @@ All AEs are expected to have good pipeline generation coverage regardless of the
 
 **You own your pipeline.** For enterprise account executives (AEs), prospecting should be a part of your regular sales activities. This means blocking dedicated time on your calendar to plan, strategize with your team, and reach out to your top prospects every single week. After all, if you don't have a pipeline, you don't have a business. And as the CEO of your territory or area, you need to dedicate time to your future business as much as your current business to reach your target.
 
-**It takes a team effort to achieve results.** The AE owns the customer relationship, but all team members can and should participate in strategy, planning, and execution. AEs should work closely with their sales development reps (SDRs), channel account manager, and also sync with their Field Marketing team member.
+**It takes a team effort to achieve results.** The AE owns the customer relationship, but all team members can and should participate in strategy, planning, and execution. AEs should work closely with their sales development reps (SDRs), channel account manager, and also sync with their Regional Marketing team member.
 
 **Team is external, too.** Think about the technology partners that can help you scale your approach. Engage with these partners, identify the right entry point, and present GitLab jointly with the partner to your customer. Exercise the muscle of engaging early and working with partners to identify new customers.
 
@@ -58,7 +58,7 @@ Work with your Sales Development team member to:
 
 **Work with partners:** Work with your Channel Account Manager (CAM), talk to your peers, or use the [Partner Directory](https://partners.gitlab.com/English/directory/) to identify if there is a partner that supports specific accounts and can provide insight into target contacts or stakeholders.
 
-**Work with Field Marketing:** Learn what [events are currently scheduled in your region](/handbook/marketing/field-marketing/#whats-currently-scheduled-in-my-region) and view the name of your aligned field marketer.
+**Work with Regional Marketing:** Learn what events are currently scheduled in your region and view the name of your aligned Regional Marketer [here](/handbook/marketing/field-marketing/#regional-marketing-manager-support).
 
 View the below YouTube video hosted on GitLab Unfiltered to see how AEs typically work with their sales development team member to get results. Remember that to view these, you have to switch your YouTube account to the GitLab Unfiltered account first. [View instructions for this on the YouTube handbook page here.](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube)
 
@@ -135,7 +135,7 @@ Holding hurts our prospective customers because while they're sitting there, the
 
 ### Support
 
-- [Field Marketing events and support](/handbook/marketing/field-marketing/#types-of-programs-field-marketing-runs)
+- [Regional Marketing Support](/handbook/marketing/field-marketing/#regional-marketing-manager-support) and [Regional Marketing events calendar](https://app.asana.com/1/306855239930259/project/1209020056902315/calendar/1209020173960870)
 - [Compete support](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/competitive-intelligence/#account-specific-support) and [Competition Slack channel](https://gitlab.slack.com/archives/C1BBL1V3K)
 - [Executive sponsorship program](/handbook/sales/field-operations/gtm-resources/#executive-sponsorship-program)
 - [Nominate account for ABM marketing support](/handbook/marketing/account-based-marketing/)

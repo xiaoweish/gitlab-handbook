@@ -84,6 +84,8 @@ Organization affects other parts of the system.
 - [Cells](cells.md)
 - [Settings](settings.md)
 - [Users](users.md)
+- [Login](login.md)
+- [OAuth - GitLab as SP](oauth_client_auth.md )
 
 ## Level Structure
 
@@ -188,19 +190,55 @@ gantt
 
 ### Milestones
 
-Now (During FY26 Q1)
-: Work has carried over from the Cells roadmap.
+#### FY26 Q2 - Dog fooding
 
-Organization Isolation (Target FY26 Q3)
-: Complete database sharding to link tables back to an Organization where
-possible.
-: Prevent reads/writes from extending beyond Organization boundaries.
+##### Dogfooding of Organizations
 
-Organization Released (Target FY26 Q4)
-: Organization as a minimal feature is released in the application. The nature of this release is still under discussion.
+We plan to release an internal-only preview of existing Organizations features to
+all GitLab team members by means of feature flags. Team members will be able to
+use the following Organizations features:
 
-Full Parity (Target FY27 Q4 or beyond)
-: GitLab.com will provide the same feature set as Self Managed and Dedicated but on a shared platform.
+- Create an Organization (not intended for GA)
+- Toggle between Organizations using the dropdown switcher (not intended for GA)
+- Create a new Group scoped to an Organization
+- Create a new Project scoped to an Organization
+- Navigate between Organizations and preserve scope via Organization Context
+
+Team members can opt out of the experience in case of emergency.
+
+##### Organization Context and Isolation
+
+Define Organization Context for web requests to a moderate degree.
+Specifically this will apply to Routable models, GraphQL queries, and some Organization scoped routes.
+
+We will continue to perform [database table sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670)
+to link tables back to an Organization where possible.
+
+We also aim to [prevent reads from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
+Our focus will be on the primary pages for group and project creation, as well as the users dashboards.
+
+#### FY26 Q3 - Minimum fully isolated Organization
+
+The target is to have a fully isolated Organization on the Legacy Cell.
+
+To make this target feasible within a quarter the Organization will have the smallest Organization footprint possible.
+This means the Organization will have a single user, who has been through the sign up process, and never returned to their account.
+
+In order to get data off the Legacy Cell and onto the ProtoCell we must:
+
+1. Deem a top-level group as being in an isolated state.
+2. Enforce isolation on that top-level group to maintain state integrity.
+    1. Unsupported Organization actions will invalidate the isolation state.
+3. Promote that top-level group to an Organization.
+    1. Create an Organization.
+    2. Transfer the top-level group to the new Organization.
+4. Enforce isolation on that Organization.
+
+The following secondary targets will also be in place:
+
+1. Organization Management: Port selected admin pages to Organization level (e.g. users)
+2. Organization scoped paths: All necessary paths that don't define an Organization Context within the path, params, or headers will be modified to do so.
+3. Database sharding: We will continue to shard database tables.
 
 ### Work Streams
 
@@ -305,6 +343,7 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - 2023-05-15: [Organization route setup](https://gitlab.com/gitlab-org/gitlab/-/issues/409913#note_1388679761)
 - [001: Organization context resolution](decisions/001_organization_context_resolution.md)
 - [004: Organization path scope](decisions/004_path_scope.md)
+- [005: Organization login](decisions/005_organization_login.md)
 
 ## Links
 

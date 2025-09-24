@@ -180,7 +180,8 @@ should never enter sensitive data into that website.
 
 ### What to do if you suspect an email is a phishing attack
 
-If you think an email is suspicious, it may be a phishing attempt targeted at you or GitLab, or it may be a security test. Please report the email to Security by using the ***PhishArm*** button in Gmail. It is located in the right hand sidebar of your Gmail workspace. If you don't see the button, the right hand sidebar may be collapsed and you'll need to click the arrows at the bottom right hand corner of the window to expand the sidebar.
+If you think an email is suspicious, it may be a phishing attempt targeted at you or GitLab, or it may be a security test. Please report the email to Security by using the ***PhishArm*** button in Gmail - instructions & a GIF are in the section
+below.
 
 If you are on a mobile device and using the Gmail app, the PhishArm button is toward the bottom of your Gmail app, in the available add-ons section.
 
@@ -202,6 +203,8 @@ To submit an email via PhishArm to GitLab's Security Team using Gmail:
 1. Follow the instructions to report the Phish
 1. Confirm you are ready to report the Phishing email
 1. Receive a confirmation that the email has been forwarded to GitLab Security Team for further investigation.
+
+![PhishArm](/images/security/security-assurance/governance/phisharm-demo.gif)
 
 ![PhishArm](/images/security/security-assurance/governance/PhishArm-Use.png)
 

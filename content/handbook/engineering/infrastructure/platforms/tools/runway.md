@@ -19,9 +19,9 @@ Runway is maintained by the [Runway](/handbook/engineering/infrastructure/team/r
 
 - [AI-gateway](/handbook/engineering/architecture/design-documents/ai_gateway/)
 - [Duo Workflow](/handbook/engineering/architecture/design-documents/duo_workflow/)
-- [PVS Service](https://docs.gitlab.com/ee/administration/external_pipeline_validation.html)
+- [PVS Service](https://docs.gitlab.com/administration/cicd/external_pipeline_validation)
 - [Woodhouse](https://gitlab.com/gitlab-com/gl-infra/woodhouse)
-- [glgo](https://gitlab.com/gitlab-org/architecture/gitlab-gcp-integration/glgo)
+- [glgo](https://gitlab.com/gitlab-org/auth/glgo)
 - [Runway Docs](https://docs.runway.gitlab.com/)
 - [Topology Service](/handbook/engineering/architecture/design-documents/cells/topology_service/)
 - [Contributors Platform](https://gitlab.com/gitlab-org/developer-relations/contributor-success/contributors-gitlab-com)

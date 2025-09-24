@@ -45,18 +45,9 @@ The following members of other functional teams are our stable counterparts:
 
 ## Metrics and KPIs
 
-These KPIs are a subset of the [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/).
-
 You can find our dashboards here:
 
 - [Centralized Engineering Metrics](https://10az.online.tableau.com/#/site/gitlab/views/TopEngineeringMetrics_16989570521080/TopEngineeringMetricsDashboard)
-- [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/)
-
-## Team OKRs
-
-[Objectives and Key Results (OKRs)](/handbook/company/okrs/) help align our team towards what really matters. These happen quarterly, align up through the stage. We check in on the status of our progress routinely throughout the quarter, at least on a monthly basis, to determine whether we are on track or need to pivot in order to accomplish or change these goals.
-
-[For a list of current and past OKRs for our team, use this link.](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=title_asc&state=opened&label_name%5B%5D=group%3A%3Acode%20review&first_page_size=20)
 
 ## How We Work
 
@@ -70,11 +61,7 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
-### Meeting Schedule
-
-[Team members](/handbook/engineering/devops/dev/create/code-review/backend/#group-members) meet monthly and are encouraged to join in order to interact with peers, solve technical challenges, and discuss freely with each other. You can check for the next meeting on the [Code Review Group calendar](https://calendar.google.com/calendar/embed?src=c_bt3jpkj6afr7321vpg9ra1191s%40group.calendar.google.com&ctz=America%2FChicago).
-
-#### Follow-up issues
+### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
 
@@ -85,13 +72,13 @@ You should generally take on follow-up work that is part of our [definition of d
 
 If there are many follow-up issues, consider creating an epic.
 
-#### Backend and Frontend issues
+### Backend and Frontend issues
 
 Many issues require work on both the backend and frontend, but the weight of that work may not be the same. Since an issue can only have a single weight set on it, we use scoped labels instead when this is the case: `~backend-weight::<number>` and `~frontend-weight::<number>`.
 
 ### What to work on
 
-The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Upcoming)
+The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Started)
 for the current iteration cycle, which
 lists all of the Deliverable and Stretch issues scheduled for this cycle.
 
@@ -101,7 +88,7 @@ with input from the team and other stakeholders.
 The iteration cycle start on the Monday before the 3rd Thursday of the month,
 and is identified by the GitLab version set to be released.
 
-There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming),
+There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started),
 which shows the same Deliverable
 and Stretch issues, now grouped by assignee, with the left-most list listing
 issues not currently assigned to any backend engineer.
@@ -116,7 +103,7 @@ These top priority issues are assigned to engineers on or ahead of the start of 
 milestone, and it is their responsibility
 to make a best effort to get them done during that cycle, and to inform their
 engineering manager if anything is standing in the way of their success.
-You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming).
+You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started).
 
 Many things can happen during a month that can result in a deliverable
 not actually being completed by the end of a cycle, and while this usually
@@ -156,7 +143,7 @@ case of technical debt, bugs related to work someone did recently, or issues
 someone started on before but hasn't had a chance to finish yet.
 
 If no Stretch issues are assigned to you yet, you can find new ones to pick up
-by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Upcoming)
+by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Started)
 
 If anything is blocking you from getting started on an issue immediately,
 like unanswered questions or unclear requirements, you can skip it and consider
@@ -180,67 +167,53 @@ assigned to it, and consider sharing it in [#g_create_code-review](https://gitla
 
 {{% include "includes/engineering/create/deep-dives.md" %}}
 
-### Performance Monitoring
+### Monitoring availability and performance
 
 The Create:Code Review BE team is responsible for keeping some API endpoints and
-controller actions performant (e.g. below our target speed index).
+controller actions available (i.e. not emitting errors/500s) and performant (i.e. below our latency targets).
 
-There are Grafana and Kibana dashboards available that the team can check to
-ensure we are meeting these targets.
+#### Availability dashboards
 
-Here are the Kibana dashboards that give a quick overview on how they perform:
+We use the following dashboards to monitor and identify issues impacting our error budget and users of our features:
+
+- [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
+- [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
+
+#### Monitoring automation
+
+Alerts for events impacting our feature category are posted to the [#g_create_code-review_alerts](https://gitlab.enterprise.slack.com/archives/C082E78PJJK) Slack channel:
+
+- Prometheus SLO violation alerts ([configuration](https://gitlab.com/gitlab-com/runbooks/-/blob/aab93b33baa1da414f4d03454f887c78d7222463/services/teams.yml#L253-262))
+- Sentry alerts for users experiencing errors ([configuration](https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/details/9))
+
+Every Monday, the 7-day error budget for the past week is automatically posted in [#g_create_code-review](https://gitlab.enterprise.slack.com/archives/C01EMBKS5DW).
+
+Issues are created automatically for the following database problems:
+
+- [Table growth anomalies](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/?state=opened&label_name%5B%5D=anomaly&label_name%5B%5D=group%3A%3Acode_review)
+- [Table size approaching or above limits](https://gitlab.com/gitlab-org/gitlab/-/issues/?state=opened&label_name%5B%5D=database%3A%3Atable%20size&label_name%5B%5D=group%3A%3Acode%20review)
+
+#### Performance dashboards
+
+Kibana dashboards grouped by the endpoint/action and sorted by P90 (slowest first):
 
 - [Create::Code Review Controller Actions](https://log.gprd.gitlab.net/app/visualize#/edit/f21d2820-8643-11eb-966b-2361593353f9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: API Endpoints](https://log.gprd.gitlab.net/app/visualize#/edit/89f9a6f0-8644-11eb-a990-d72c312ff8e9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: Sidekiq Workers](https://log.gprd.gitlab.net/goto/b73a4a65e136eeedfa00b404a009e31f) (internal only)
 
-These tables are filtered by the endpoints and controller actions that the group
-handles and sorted by P90 (slowest first) for the last 7 days by default.
+Grafana dashboards:
 
-The [Grafana dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1)
-shows more specific details about each actions and endpoints.
-
-To see the specific details for certain actions/endpoints, it can be filtered
-by `action` and/or `controller`.
+- [general: Application SLI Violations](https://dashboards.gitlab.net/d/general-application-sli-violations/general3a-application-sli-violations?orgId=1&from=now-1h&to=now&timezone=utc&var-PROMETHEUS_DS=mimir-gitlab-gprd&var-environment=gprd&var-environment-2=gprd&var-stage=main&var-product_stage=$__all&var-stage_group=code_review&var-component=$__all): apdex and error rate per endpoint
+- [stage-groups: Code Review: Group dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1): more specific details about each actions and endpoints
 
 We also have a dashboard specifically for monitoring AI features: [Create: Code Review: AI Features](https://log.gprd.gitlab.net/app/dashboards#/view/f959393c-82c1-4b69-a4d3-2446aab9476c?_g=(refreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only). This dashboard monitors the performance of code review AI features, specifically tracking P50 (median) duration for both Sidekiq and GraphQL operations.
 
 #### Issue identification process
 
-1. Every week we check the kibana and grafana dashboards as per the calendar invite
-2. If we identfiy an endpoint or worker that meets our severity criteria we create an issue (if not created already) and label it based on our severity and priority criteria
+1. Every week we check the kibana and grafana dashboards listed above
+2. If we identify an endpoint or worker that contributes significantly to the error budget, we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
    - If an issue is already created, check whether the severity/priority needs to be updated
-3. This issue should contain as much information on why it is the severity/priority as logs are often held for only 7 days
-4. Using a [specific performance issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/2621072) we can keep track of our current issues and they will be prioritized accordingly during planning
-
-#### Priority and Severity
-
-More details can be found in the handbook for [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority)
-
-#### Calendar Invites
-
-There are calendar invites that act as a reminder for backend team members
-to check these dashboards weekly on Monday:
-
-- APAC: Check performance dashboards - set on Monday 12AM UTC
-- AMER: Check performance dashboards - set on Monday 4PM UTC
-
-All backend team members are invited to appropriate calendar invites. This
-does not necessarily mean that we only need to take a look at them at those
-specific times.
-
-If a team member sees that an action or endpoint does not meet our target,
-they should create a performance issue if there's no existing one. If there's
-an existing one, team member can either update the issue, investigate or work
-on the issue (if they have spare time).
-
-#### Responsibilities of Issue Triage
-
-- Do a weekly review of the triage board and make sure these issues are investigated by assigning them to developers or performing the investigation
-- Coordinate with Product Manager to get those issues assigned to milestones so that they can be worked on in timely manner
-- Check issues in each column in the order of severity. `~missed-SLO` -> `~approaching-SLO` -> `~severity::1` -> `~severity::2` -> `~severity::3` -> `~severity::4`
-- Ensure the severity label is accurate based on the problem investigated
-- Our aim is getting to 0 issues in `~missed-SLO` column eventually and handle issues well before they get labeled as `~missed-SLO` and `~approaching-SLO`
+3. Performance issues are surfaced during planning automatically using a dedicated GLQL view, to priorize them accordingly
 
 ## Engineering Onboarding
 
@@ -250,3 +223,4 @@ Open an issue using the [Code Review onboarding template for Backend Engineers](
 
 - [Create:Code Review BE Engineer Resources](/handbook/engineering/devops/dev/create/code-review/backend/engineers), e.g. team building and career development
 - [Create:Code Review BE Engineering Manager Responsibilities](/handbook/engineering/devops/dev/create/code-review/backend/manager), e.g. milestone planning, talent assessment, and project management
+- [Create:Code Review AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/), common prompts we use to be more efficient.

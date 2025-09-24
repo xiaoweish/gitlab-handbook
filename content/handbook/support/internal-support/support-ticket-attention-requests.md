@@ -59,7 +59,7 @@ Check that the ticket meets basic eligibility for STAR treatment:
       - A log was requested but not provided by the customer.
       - 2FA requests without all the necessary challenges completed.
       - Unanswered questions asked by Support Engineer in the ticket.
-      - [Proof of support entitlement](https://about.gitlab.com/support/managing-support-contacts/#proving-your-support-entitlement)
+      - [Proof of support entitlement](https://about.gitlab.com/support/managing-support-contacts/#proving-support-entitlement)
 
 **Note:** You cannot use the Internal Request Form without a Zendesk account. If you do not have Zendesk access, please [request a Light Agent account](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account) to obtain it.
 

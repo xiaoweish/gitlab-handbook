@@ -50,6 +50,18 @@ The [Security Team](/handbook/security) is responsible for leading and implement
 
 ## Levels of Security Engineer roles
 
+### Associate Security Engineer
+
+- Demonstrate eagerness to learn and apply fundamental security concepts
+- Triages/handles basic security issues
+- Participate in security training programs and professional development
+- Good written and verbal communication skills
+- Constantly improve product security
+
+#### Job Grade
+
+The Security Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+
 ### Intermediate Security Engineer
 
 - Leverage understanding of fundamental security concepts

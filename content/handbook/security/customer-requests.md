@@ -32,7 +32,7 @@ GitLab's Security Incident Response Team handles complex, extensive requests acc
 1. The relevant team (either GitLab Support or GitLab Security) starts working on the case, depending on the type of requests. The issue is updated with every new finding.
 1. GitLab Support or CSM provides status updates to the customer based on the updates captured in the issue on a 12-hour/business day best-effort cadence.
 1. Once the requested artefacts (i.e. log entries) are collected, GitLab Security and GitLab Legal review them.
-1. Once reviewed and approved, GitLab Support or CSM share the artefacts with the requesting customer.
+1. Once reviewed and approved, GitLab Support or CSM [share the artefacts](/handbook/support/workflows/log_requests/#sending-logs-and-other-personal-data) with the requesting customer.
 1. The team that performed the log-dive [creates an issue](https://gitlab.com/gitlab-org/gitlab/-/issues) with ~"Category:Audit Events" and ~"Enterprise Edition" labels to document the gap in [Audit Events](https://docs.gitlab.com/ee/administration/audit_event_reports.html) that forced the customer to request our assistance. This is to ensure that the missing functionality in the product is added in the future.
 
 ## Conditions and requirements
@@ -44,6 +44,8 @@ Each request for assistance should comply with the conditions outlined in this s
 The assistance outlined on this page only applies to paying GitLab.com customers on the [Premium or Ultimate](https://about.gitlab.com/pricing/) plans. It does not apply to free accounts, trial accounts, accounts on deprecated support plans, or accounts that are not subject to payment for other reasons.
 
 ### Account scope and ownership
+
+[Account ownership verification](/handbook/support/workflows/account_verification/) **must** be completed for the account.
 
 Requests for assistance can only apply to the GitLab.com account that the customer owns. GitLab will not be providing assistance or information about GitLab.com accounts that the requesting customer does not own.
 

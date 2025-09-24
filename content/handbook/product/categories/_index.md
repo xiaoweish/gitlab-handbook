@@ -160,13 +160,23 @@ Typically, product direction pages will transparently state the investment statu
 
 ## Changes
 
-The impact of changes to sections, stages and groups is felt [across the company](/handbook/company/structure/#product-groups).
+The impact of changes to sections, stages, groups, and categories is felt [across the company](/handbook/company/structure/#product-groups).
 
-All new category creation needs to be specifically approved via our Opportunity Canvas review process. This is to avoid scope creep and breadth at the expense of depth and user experience.
+For all additions, renames, and removals, use the [Group-Stage-Category-Change issue template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md) for a list of tasks, which includes:
+<!-- If updating these links, please update the template as well. -->
+1. [Workday changes](/handbook/people-group/workday-guide/#workday-guides)
+1. [GitLab Bot auto-labeling](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#auto-labelling-of-issues-and-merge-requests)
+1. [Slack channel naming](/handbook/communication/chat/#channel-categories)
+1. [Updating handbook references](/handbook/about/editing-handbook/#moving-deleting-or-renaming-a-page)
 
-Merge requests with
-changes to sections, stages and groups and significant changes to categories
-need to be created, approved, and/or merged by each of the below:
+Additionally, all new category creation needs to be specifically approved through our [Opportunity Canvas](/handbook/product/product-processes/#opportunity-canvas) review process. This is to avoid scope creep and breadth at the expense of depth and user experience.
+
+### Approvals and notifications
+
+The list of approvals and notifications is duplicated in the [Group-Stage-Category-Change MR template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md).
+**When updating this section**, ensure the template is updated as well.
+
+Merge requests with changes to sections, stages and groups and significant changes to categories need to be created, approved, and/or merged by each of the below:
 
 1. Chief Product Officer
 1. PLT Leader relevant to the affected Section(s)
@@ -174,34 +184,19 @@ need to be created, approved, and/or merged by each of the below:
 1. The Director of Engineering relevant to the affected Section(s)
 1. Director of Product Design
 
-_**Note:** Chief Product Officer approval should be requested once all other approvals have been completed. To request approval, post the MR link in the #chief-product-officer channel tagging both the Chief Product Offcer and cc'ing the EBA to the Chief Product Officer.
+_**Note:** The Chief Product Officer approval should be requested once all other approvals have been completed. To request approval, post the MR link in the #cpo channel tagging both the Chief Product Offcer and cc'ing [the EBA](/handbook/eba/#executive-business-administrator-team) to the Chief Product Officer.
 
 The following people need to be on the merge request so they stay informed:
 
 1. Chief Technology Officer
 1. Development Leader relevant to the affected Section(s)
-1. VP of Infrastructure & Quality Engineering
+1. VP of Engineering, Infrastructure Platforms
 1. VP of UX
 1. Director, Technical Writing
-1. Engineering Productivity (by @ mentioning `@gl-quality/eng-prod`)
-1. The Product Marketing Manager relevant to the stage group(s)
+1. [Technical Writing counterpart(s)](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups)
+1. The relevant Product Marketing Manager(s)
 
-After approval and prior to merging, ping the Engineering Manager for Quality Engineering  in the MR, if there are changes that:
-
-- Add a new category, group, stage or section
-- Move an existing category to a new or existing group
-- Move an existing group to a new or existing stage
-- Move an existing stage to a new or existing section
-- Rename a group, stage or section
-- Delete a group, stage or section
-
-This is to ensure that [GitLab Bot auto-labeling](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#auto-labelling-of-issues-and-merge-requests) can be updated prior to the change, which can be [disruptive if missed](https://gitlab.com/gitlab-org/quality/triage-ops/-/issues/467#note_337325686).
-
-Upon approval, tag the group Technical Writer in the merge request to ensure [documentation metadata](https://docs.gitlab.com/development/documentation/#stage-and-group-metadata) is updated after the category change is merged.
-
-Ensure that relevant slack channels are updated following our [slack channel naming convention](/handbook/communication/chat/#channel-categories), open an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) to have slack channel names updated as they can no longer be updated by creators.
-
-### Examples
+#### Examples
 
 Because it helps to be specific about what is a significant change and what should trigger the above
 approval process, below are non-exhaustive lists of examples that would and would not, respectively, require full approvals as outlined above.
@@ -218,29 +213,24 @@ Changes that require approval only from the relevant [Product Leadership Team](/
 Changes that require approval only from the relevant Product Director include:
 
 - Changing a category maturity date
-- Changes to section or group member lists
 - Changes to a category vision page
 
-### Changing group name
+Changes that require approval only from the relevant manager include:
 
-When changing the name of a group, create a merge request to change the group name in [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)
-using the [Group-Stage-Category-Change](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md) template,
-and make sure to complete all the steps in the template.
+- Changes to section, stage, or group member lists
 
-When changing the team tags, such as `be_team_tag`, ensure that each team member's individual `data/team_members/person/` YAML has the relevant `departments` entry updated. Alternatively, if the team tag is missing, add the tag under the list of `departments` as the second or lower entry. The first `departments` entry is controlled by the Workday sync and will be overwritten.
+### Team tags
 
-When deciding on the naming, ensure that each team tag is unique. For example, `sre_team_tag` should have a different value compared to `be_team_tag`. If they are the same, then all team members with the tag with be displayed, duplicating the list for BE and SRE.
+Every section, stage, and group can have one or more `team_tags` in order to display:
 
-### Changing category name
+1. the ICs who are members of each group, and
+1. certain counterparts.
 
-When changing an existing category name, there are some considerations to the order of events:
+The names of the `*_team_tag` lives in [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml), and [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml) (for stages and groups). Each team member's individual `data/team_members/person/` YAML should have the relevant `team_tags` entries.
 
-- First, create a MR to change the name in [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml) and `spec/homepage/category_spec.rb`.
-- Get sign off from all required stakeholders listed in the instructions above.
-- Merge the name change MR.
-- Tag the category's technical writer so that they can update the documentation metadata
-- Re-name the category [direction page](https://about.gitlab.com/direction/) with a new MR. Search for the old category name on the category direction page to ensure the name has been updated in all places.
-- Use the `#it-help` Slack channel to request an update to Slack channel name for the re-named category
+When deciding on the naming, ensure that each team tag is unique. For example, `sre_team_tag` should have a different value compared to `be_team_tag`. If they are the same, then all team members with the tag with be displayed, duplicating the list.
+
+Examples are shown in the [team members data README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#team-tags).
 
 ### Changing category maturity
 
@@ -251,10 +241,10 @@ Typically, category maturity moves up from planned to minimal to viable to compl
 When downgrading product maturity, we adjust our customer's current expectations about our product. This is particularly impactful to our go-to-market team members in customer success and product marketing. We need to do the following to enable alignment between all affected and interested parties:
 
 - Raise an MR for the downgrade and clearly state the reasons for change in the description (see [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/74367))
-- Inform VP, Product Management by adding them as Reviewer on the MR
-- Notify the product group counterparts in the MR; Product Marketing, Product Designer, Engineering Manager, and Technical Writer
-- Post the MR in the [#customer-success slack channel](https://gitlab.slack.com/archives/C5D346V08) prior to merging, to allow the team to assess impact and adjust
-- Post the MR in the [#product slack channel](https://gitlab.slack.com/archives/C0NFPSFA8) for awareness
+- Inform the relevant PLT member by adding them as Reviewer on the MR
+- Notify the product group counterparts in the MR: Product Marketing, Product Designer, Engineering Manager, and Technical Writer
+- Post the MR in the [`#customer-success` Slack channel](https://gitlab.slack.com/archives/C5D346V08) prior to merging, to allow the team to assess impact and adjust
+- Post the MR in the [`#product` Slack channel](https://gitlab.slack.com/archives/C0NFPSFA8) for awareness
 
 ## DevOps Stages
 
@@ -339,9 +329,9 @@ Maybe we should make our features easier to search to replace the section below.
 
 - [CI/CD Template Management and Contributions](https://docs.gitlab.com/development/cicd/templates/)
 
-### Other functionality in Monitor stage
+### Other functionality in Analytics Stage
 
-[Monitor stage](/handbook/product/categories/#monitor-stage)
+[Analytics Stage](/handbook/product/categories/#monitor-stage)
 
 ### Other functionality in Developer Experience
 

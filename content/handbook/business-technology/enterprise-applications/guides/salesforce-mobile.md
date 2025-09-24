@@ -18,7 +18,7 @@ Below you can find instructions on how to login to the Salesforce mobile app via
     * [Apple App Store](https://apps.apple.com/us/app/salesforce/id404249815)
   * Salesforce permission enabling access for Android and/or iOS access
     * Only users in the Sales organization are allowed to access Salesforce on mobile.
-    * If you are not part of the Sales organization and would like to request access, open an [Access Request](https://www.google.com/addlinkhere) and provide business justification and the team will help process the request.
+    * If you are not part of the Sales organization and would like to request access, open an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request) and provide business justification and the team will help process the request.
 
 ## Instructions
 

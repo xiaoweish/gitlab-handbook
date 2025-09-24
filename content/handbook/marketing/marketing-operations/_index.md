@@ -161,7 +161,7 @@ Systems Related Labels
 
 Business Impact Labels: What business impact or subject area is driving these changes
 
-- `MktgImpact - Partner Lead Lifecycle` - Impacts to Vartopia and Partner Lead Lifecycle. Such as the Lead Module, Campaign Module and ROI for channel events and lead tracking.
+- `MktgImpact - Partner Lead Lifecycle` - Impacts to Impartner and Partner Lead Lifecycle. Such as the Partner lead, Partner campaign and ROI for channel events and lead tracking.
 - `MktgImpact - Sales Enablement` - Marketing initiatives that will help Sales productivity and efficiency
 - `MktgImpact - Sales Dev Productivity` - Improves productivity of Sales Dev team, such as SLAs, and visibility
 - `MktgImpact - Product Launches` - Issues revolving around a prodct launch or release
@@ -233,38 +233,6 @@ Periodically Marketing Operations and other teams through the marketing org make
 
 ## <i class="far fa-handshake" id="biz-tech-icons"></i> Teams We Work Closely With
 
-### Working with Channel Partner Marketing
-
-#### Channel Partner Marketing Expectation
-
-- To open [issues](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) for any new request using the problem statement.
-- Channel Partner Team to respond to mktgops queries on the issue
-- To provide full problem statement on the issue with as much context as possible.
-- Optional - suggested solution for this issue.
-
-#### Marketing Ops Expectation
-
-- To use [labels](/handbook/marketing/marketing-operations/#labeling) to denote where the issue is
-- To use [Milestones](/handbook/marketing/marketing-operations/#milestones) to denote when the work will be done
-- To provide solution options for the problem statement with clear outline of timeline/ potential blockers.
-- To verify possibility of the suggested solution (if there is one).
-
-#### Bi-weekly Meeting
-
- New issues will be prioritized within the bi-weekly meeting where Salina can understand if/what work should be deprioritised to complete the new work.
-
-Salina to
-
-- Add [Priority label](/handbook/marketing/marketing-operations/#labeling)
-- Add [Stage Label](/handbook/marketing/marketing-operations/#labeling)
-- Add milestone to the issue of when she thinks the work will be started
-
-If no new issues- can either discuss issues or skip a week.
-
-#### Milestone MRs
-
-The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
-
 ### Working with Sales Systems for SFDC Updates
 
 The MktgOps team frequently works with the [Sales Systems team](/handbook/sales/field-operations/sales-systems/) to make changes in Salesforce.com (SFDC). See the below information regarding the process for working with Sales Systems for these changes and SLAs we adhere to.
@@ -311,6 +279,10 @@ Workato is a low-code/no-code tool used to for automations and integrations acro
 **Helpful links**
 
 - [How Integrations Team works](/handbook/business-technology/enterprise-applications/integrations/)
+
+### Milestone MRs
+
+The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
 
 ## Stakeholder Mapping
 
@@ -379,7 +351,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
 - [Traction](/handbook/marketing/marketing-operations/traction-lead-complete)
 - [ZoomInfo](/handbook/marketing/marketing-operations/zoominfo/)
-- [Vartopia - Lead Sharing Module](/handbook/marketing/marketing-operations/vartopia/)
+- [Impartner - MDF and Lead Sharing](/handbook/marketing/marketing-operations/impartner/)
 
 #### Operational Technology - Tier 2
 
@@ -415,7 +387,6 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
 - [Zendesk Community](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- [Typeform](/handbook/marketing/marketing-operations/typeform/)
 
 ### Requesting access to an existing tool
 
@@ -547,77 +518,9 @@ Marketing Ops is responsible for maintaining the email marketing database. Go to
 
 `Initial Source` is the first "known" touch attribution or when a website visitor becomes a known name in our database, once set it should never be changed or overwritten. For this reason Salesforce is set up so that you are unable to update the `Initial Source` field. If merging records, keep the `Initial Source` that is oldest (or set first). `Initial Source` in Marketo is named `Person Source`, and should only update when empty.
 
-The values listed below are the only values currently supported. If you attempt to upload or import leads or contacts into Salesforce without one of these initial sources you will encounter a validation rule error.
+[This sheet is the SSOT for Initial Source](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?usp=sharing). If you attempt to upload or import leads or contacts into Salesforce without one of these initial sources you will encounter a validation rule error.
 
-If you want to add a new Initial Source, please ask someone in Mops to [Add to this sheet](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?gid=2063842207#gid=2063842207). When a new initial source and bucket are added, they will automatically flow through to our reporting.
-
-Status in the table below means:
-
-- Active = can be selected from picklist
-- Inactive = cannot be selected from picklist, but a record may exist with this source
-
-| Source | Source Bucket | Definition and/or transition plan | Status* |
-| ------ | ------------- | --------------------------------- | ------- |
-| CE Download | core | Downloaded CE version of GitLab | Active |
-| CE Usage Ping | core | Created from CE Usage Ping data | Active |
-| CORE Check-Up | core | Created from In-App Contact us (Handraise PQL/In-App Health Check) | Active |
-| Demo | inbound | Filled out form to watch demo of GitLab | Active |
-| Education | inbound | Filled out form applying to the Educational license program | Active |
-| Email Request | inbound | Used when an email was received through an alias (_will be deprecated_) | Active |
-| Email Subscription | inbound | Subscribed to our opt-in list either in preference center or various email capture field on GitLab website | Active |
-| Gated Content - General | inbound | Download an asset that does not fit into the other Gated Content categories | Active |
-| Gated Content - eBook | inbound | Download a digital asset categorized as an eBook | Active |
-| Gated Content - Report | inbound | Download a gated report | Active |
-| Gated Content - Video | inbound | Watch a gated video asset | Active |
-| Gated Content - Whitepaper | inbound | Download a white paper | Active |
-| GitLab.com | inbound | Registered for GitLab.com account | Active |
-| Newsletter | inbound |  | Active |
-| OSS | inbound | Open Source Project records related to the OSS offer for free licensing | Active |
-| Request - Contact | inbound | Filled out contact request form on GitLab website | Active |
-| Request - Professional Services | inbound | Any type of request that comes in requesting to engage with our Professional Services team | Active |
-| Security Newsletter | inbound | Signed up for security alerts | Active |
-| Trial - Enterprise | trial | In-product or web request for self-managed Enterprise license | Active |
-| Trial - GitLab.com | trial | In-product SaaS trial request | Active |
-| Web | inbound |  | Active |
-| Qualified | inbound |  | Active |
-| Request - Community | inbound |  | Active |
-| Request - Public Sector | inbound |  | Active |
-| Other | Other |  | Active |
-| 6Sense | outbound | Acquired from the 6Sense database | Active |
-| AE Generated | outbound | Sourced by an Account Executive through networking or professional groups | Active |
-| LinkedIn | outbound |  | Active |
-| Prospecting | outbound |  | Active |
-| Prospecting - General | outbound |  | Active |
-| SDR Generated | outbound | Sourced by an SDR through networking or professional groups | Active |
-| Zoominfo | outbound | Sourced by SDR/BDR/AE/SAE/ASM | Active |
-| Cognism | outbound | Sourced by SDR/BDR | Active |
-| Conference | paid demand gen | Stopped by our booth or received through event sponsorship | Active |
-| Owned Event | paid demand gen | Events that are created, owned, run by GitLab | Active |
-| Virtual Sponsorship | paid demand gen |  | Active |
-| Purchased List | purchased list |  | Active |
-| Employee Referral | referral |  | Active |
-| Partner Qualified Lead | referral| GitLab partner sourced, previously `partner` or `Channel Qualified Lead`| Active|
-| Web Chat | inbound | Engaged with us through website chat bot | Active|
-| Word of Mouth | referral |  | Active |
-| Existing Client | referral |  | Active |
-| External Referral | referral |  | Active |
-| Webcast | virtual event | Register for any online webcast (not incl `Demo`) | Active |
-| Workshop| virtual event |   | Active|
-| Web Direct | web direct | Created when purchase is made direct through the portal (check for duplicates & merge record if found) | Active |
-| Investor | outbound | Sourced by our investors (i.e. - GV, Khosla, ICONIQ). The `Investor` value is coupled with the `Investor Name` custom field | Active |
-| GitLab DataMart|core| Created by the GitLab Marketing Database data pump. Contains leads from various internal sources|Active|
-| GitLab Subscription Portal|Signed up for customers portal account, but did not upgrade| |Active|
-| Free Registration|core| Sign up via Free User registration|Active|
-| Paid Social|inbound|Sourced from Paid Social Campaigns|Active|
-| Vendor Arranged Meetings|paid demand gen| Registered or attended a vendor arranged meeting|Active|
-| Trust Center | inbound | Requested access to the GitLab [Trust Center](/handbook/security/security-assurance/field-security/trust_center_guide/) | Active |
-| JiffleNow | outbound | Created by JiffleNow integration | Active |
-
-| Source | Source Bucket | Definition and/or transition plan | Status* |
-| ------ | ------------- | --------------------------------- | ------- |
-| Startup Application | inbound |  | Inactive |
-| Consultancy Request | inbound |  | Inactive |
-| Promotion | paid demand gen |  | Inactive |
+If you want to add a new Initial Source, please ask someone in Mops to [Add to this sheet](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?gid=2063842207#gid=2063842207). When a new initial source and bucket are added, they will automatically flow through to our reporting. A sales systems issue is also required to add to SFDC before it can be used.
 
 ## Lead and Contact Statuses
 

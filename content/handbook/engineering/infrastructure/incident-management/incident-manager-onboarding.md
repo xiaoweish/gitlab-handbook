@@ -84,18 +84,25 @@ When your on-call shift starts, you will get notification(s) that your shift is 
 You are expected to respond to announcements in the [`#incidents-dotcom` Slack channel](https://gitlab.slack.com/archives/C08FMPK1DDF). Review the [`General guidelines for production incidents`](https://gitlab.com/gitlab-com/runbooks#general-guidelines-for-production-incidents), verify the severity label on the issue, and update it if
 neccesary.
 
-When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-escalation)
+When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
 to get help with the lesser customer impact issue.
 
 ### Ending your on-call shift
 
-Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This may mean paging the next on-call incident manager (through PagerDuty or the `@incident-managers` Slack handle) and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
+Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This will mean paging the next on-call incident manager (through PagerDuty or the `@incident-managers` Slack handle) for ongoing incidents and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
+
+In the case that the next on-call incident manager is not available, consider finding an available team member that can cover that next shift. You can use the channels `#im-general`, `#staff_plus_engineers` and `#eng-managers` for this task.
+If you end your shift and the next shift starts while looking for coverage, create a pager duty override ([example](#can-i-shift-my-incident-manager-on-call-days-around) of how to create an override) to make sure that you're pinged if an incident occurs while doing this.
+If you can't find coverage for the next shift or do not have capacity to do so, use the [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) to get help with this.
+
+[Infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
+it is essential that the `Incident lead` role (on incident.io for that incident) is covered and taken over from you at the end of your shift.
 
 ### Additional resources
 
 - [Reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
 - [IMOC Checklist](https://gitlab.com/gitlab-com/runbooks/-/blob/master/incidents/general_incidents.md#imoc-checklist)
-- [IMOC Responsibilities](/handbook/engineering/infrastructure/incident-management/#responsibilities)
+- [IMOC Responsibilities](/handbook/engineering/infrastructure/incident-management/#incident-manager-on-call-imoc-responsibilities)
 - [Runbook IMOC](https://gitlab.com/gitlab-com/runbooks/-/blob/master/on-call/checklists/imoc.md)
 - [Monitoring](/handbook/engineering/monitoring/)
 
@@ -195,7 +202,7 @@ If you still have more questions, feel free to ask for guidance in the
 
 Yes, being on-call for incident management is considered `vital to position` for [expenses](/handbook/finance/expenses/) purposes.
 
-### My direct report is serving as Incident Manager. What are my responsibilites as their manager?
+### My direct report is serving as Incident Manager. What are my responsibilities as their manager?
 
 Adding Incident Manager responsibilities to a direct report's role requires cooperation with their manager. The manager should support them when they are assigned Incident Manager duties, particularly
 when shifts overlap with weekends. Please make sure Incident Managers are empowered to delegate, postpone or drop some responsibilities given these additional responsibilities.

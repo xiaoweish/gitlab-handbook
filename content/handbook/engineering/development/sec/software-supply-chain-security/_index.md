@@ -40,7 +40,7 @@ Group priorities are reviewed collaboratively with product counterparts and publ
 
 ### Authorization
 
-{{% team-by-manager-slug manager="jayswain" team="Engineer(.*)Software Supply Chain Security:Authorization" %}}
+{{% team-by-manager-slug manager="ajaythomasinc" team="Engineer(.*)Software Supply Chain Security:Authorization" %}}
 
 ### Compliance
 
@@ -48,7 +48,7 @@ Group priorities are reviewed collaboratively with product counterparts and publ
 
 ### Pipeline Security
 
-{{% member-and-role-by-gitlab "fcatteau" "ahuntsman" "ahuss7" "cipherboy-gitlab" "dbiryukov"  "iamricecake" "jmallissery" "mgandres" "srajadas" "sroque-worcel" %}}
+{{% team-by-manager-slug manager="ken.mcdonald" team="Engineer(.+)Software Supply Chain Security:Pipeline Security" %}}
 
 ## Stable Counterparts
 
@@ -130,6 +130,8 @@ If the contributor needs an EE license, we can point towards the [Contributing t
 During the planning phase of a milestone, the EM for each group will create a new issue using the template in [epic](https://gitlab.com/groups/gitlab-org/quality/quality-engineering/-/epics/70), for any major new features and tag Software Engineer in Test from Software Supply Chain Security. SETs from Test Engineering and EMs can periodically review/discuss the list of open issues, and add appropriate priority labels.
 
 The intent of [shifting left and testing at the right level](https://docs.gitlab.com/ee/development/testing_guide/testing_levels.html#how-to-test-at-the-correct-level) is that teams are responsible for testing and to have engineers doing the feature coverage reviews and adding specs or E2E test as needed. The reason for including the SET is to give oversight across the groups and provide guidance/support. If the SET has capacity then they can contribute as needed, using the priority labels, but this is not the expectation.
+
+## AI Prompts
 
 ## Links and resources
 

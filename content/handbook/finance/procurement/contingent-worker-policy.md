@@ -14,70 +14,242 @@ The purpose of the Executive Summary is to provide a high-level overview of the 
 
 Throughout this document, you will see the term “contingent workers” used. This term refers to:
 
-- Staff Augmentation Workers
-- Consultancy Services 
+- Agency/Staff Augmentation Workers
+- Vendor Managed Services 
 - Independent Contractors
+- Professional Services Partners
 
-Definitions:
+**Definitions:**
 
-- **Staff Augmentation Workers**: Consists of supplemental, non-team member staff used temporarily to fill skill gaps or to provide additional project resources. Staff Augmentation Workers are always provided by an agency. If a Staff Augmentation Worker isn't through an agency, they must qualify as an Independent Contractor. The Staff Augmentation Worker works within the GitLab organization under the general guidance of a GitLab hiring manager. GitLab maintains responsibility for work deliverables. Little or no responsibility is transferred to the vendor or their staff. Knowledge is solely contributed from the supplied worker. GitLab manages the duration of the assignment. In addition to “what” is delivered and “when”, GitLab maintains control over:
-  - “who” delivers the service
-  - “where” the service is delivered from, and
-  - “how” service is delivered.
+**Agency/Staff Augmentation Workers**: 
 
-Services may be required on a full-time or part-time basis but invariably always temporary rather than permanent. Limited details of these Staff Augmentation Worker are to be held in Workday if the contract worker requires access to Okta and core GitLab applications.
-Max duration for this worker type is 24 months. The assignment end date must be established up front as established in the Purchase Order. The same Staff Augmentation worker can not return to GitLab after ending an assignment for 3 months.  
+Definition: A staffing agency for staff augmentation is a third-party company that employs workers and assigns them to work at GitLab to supplement GitLab’s existing workforce on a temporary basis. The agency serves as the legal employer, handling all employment responsibilities, while the workers perform their duties under the direction and control of the client organization.
 
-- **Consultancy Services**: Consultancy Services are provided by a vendor that contracts with GitLab to provide professional services including expert advice within a particular knowledge domain. GitLab contracts with the third party for certain services and the contract is for the scope of work, i.e., the contract is for a product or service and not for an individual worker, for which GitLab is the customer. This arrangement is for non-core work that we trust an expert company to perform on our behalf and this arrangement is not for situations where we need supplemental labor to assist with the peaks of business. The third party has responsibility for the worker(s) and determines who will perform work and how work will be accomplished.  Vendor assumes some or all responsibility for service delivery as detailed in a Statement of Work. In addition to providing staff, Vendor may be expected to provide access to its Intellectual Property to deliver service. Vendor manages its staff (e.g. turnover). GitLab maintains responsibility for “what” is delivered and “when”, but vendor maintains control over: 
-  - “who” delivers the service (staffing)
-  - “where” the service is delivered from, and
-  - “how” the service is delivered
+**Key Characteristics:**
 
-Limited details of these Contractor Personnel are to be held in Workday only if the contract worker requires access to Okta and core GitLab applications.
-There is no limit on the length of contract, it will be the length of assignment necessary to fulfill the scope of work determined by the applicable contract and MSA. GitLab has the right to review and update the MSA as necessary. 
+**Legal employer relationship:** Agency employs the workers as employees
 
-- **Independent Contractor** (option not preferred, used by exception only): An individual(s) who works for a company that they own (sole proprietorship) providing project deliverables incorporated into a Statement of Work (SOW). The individual must work truly independently, provided the freedom of action as to the details, methods, and means of performing services. Independent contractors typically perform services for more than one company. Independent contractors may work on outcome based/milestone arrangements in which the business pays the contractor based on the deliverable achieved or they may get paid on a time and materials basis. While this contingent worker type may be used in certain circumstances, its use is by exception only. All Independent Contractors must be contracted using the Independent Contractor Service Agreement (ICSA).
+- **Client direction:** Workers take day-to-day direction from GitLab
+- **Temporary placement:** Workers are assigned to fill specific roles or projects
+- **Full employment services:** Agency handles payroll, benefits, taxes, and HR functions
+- **Scalable solution:** Allows GitLab to quickly add or reduce workforce capacity
 
-- Independent contractors (also called consultants, freelancers, self-employed workers):
-  - are used for subject matter expertise that is outcome or project based
-  - GitLab maintains responsibility for “what” is delivered, “who” delivers the service and “when”, but Independent Contractor maintains control over: 
-    - “where” the service is delivered from, and
-    - “how” the service is delivered
+**Agency Responsibilities**:
+ 
+- Recruiting and screening candidates
+- Employment compliance and legal obligations
+- Payroll processing and tax withholdings
+- Workers' compensation and unemployment insurance
+- Benefits administration (health insurance, vacation, etc.)
+- Performance management coordination with client
 
-The relationship is defined in the contract between GitLab and the independent contractor. 
+**GitLab Responsibilities**:
 
-Limited details of these Contractor Personnel are to be held in Workday if the contract worker requires access to Okta and core GitLab applications.
+- Providing work direction and supervision
+- Setting work schedules and performance expectations
+- Providing necessary equipment
+- Coordinating with agency on performance issues
+- Paying agency fees (which include worker hourly wages plus markup)
 
-Max duration for this worker is 24 months, with a 3 month break. End date must be established up front.
+**Employment Classification Risks**:
+ 
+- Medium risk - Co-employment concerns if GitLab exercises too much control over employment terms
+- Risk of joint employer liability for wage/hour, benefits, and discrimination claims
+- Agency responsible for payroll taxes,
+- If the worker ultimately is converted to a GitLab employee, the time spent serving as a contractor is often included in the worker’s employment tenure for certain statutory rights, such as FMLA.
 
-Staff Augmentation Worker, Consultancy Services, and Independent Contractor Characteristics:
+**Vendor Management**: 
 
-- **Staff Augmentation Worker**:
-  - The contractor typically works in-house on a GitLab project.
-  - The contractor may work on tasks in a manner guided by GitLab, using GitLab laptops that have been loaded with the GitLab security stack.
-  - The contractor temporarily fills a position that is part of the GitLab organization structure.
-  - The contractor is supervised in the line by a GitLab staff member or is accountable to a GitLab focal point.
-  - The contractor’s employing company should be on GitLab's list of preferred vendors for the provision of contract labor.
-  - The contractor submits time to their agency’s designated tool
-  - The employing company submits regular invoices based on days or hours worked (standard RtP process) to their agency’s designated tool.
-  - The contractor is paid by the Staffing Agency typically on a cost per hour basis as agreed to by GitLab and the Staffing Agency.
+- Manage agency relationship, not individual workers; performance managed through agency 
+- Payment Flows: GitLab pays agency, agency pays workers as W-2 employees
 
-- **Consultancy Services**:
-  - To provide the service the vendor may require access to GitLab systems or services.
-  - The persons employed by the vendor should not be selected by GitLab for the work, but by the service providing vendor.
-  - The persons employed by the vendor are not directed or supervised by GitLab staff.
-  - Whenever possible, the vendor should be an existing vendor that has already been vetted through the procurement process.
-  - Payment is made to the vendor in accordance with the agreed upon Statement of Work (payment schedule, on the basis of achieved milestones and completion of agreed deliverables or Time and Materials).
-  - Consultancy Services may include intellectual property which the vendor makes available as part of the service.
-  - Consultancy Services are typically provided under a Fixed Price or Time and Materials contract with defined deliverables. Payments to the vendor are made in line with delivery of services, either through periodic payments against service levels achieved, milestone, time and materials spent, or stage payments against deliverables achieved or an agreed billing schedule
+**What GitLab CAN Do**:
+ 
+- Direct **daily work activities** and tasks
+- Set **work schedules** and hours
+- Provide equipment
+- Give **detailed instructions** on how to perform work
+- Include in **team meetings** and collaboration as necessary, but not in any meetings where the information must follow SAFE guidelines
+- Manage **performance** directly
+- Control **work methods** and processes
+- Assign **supervisors** from GitLab staff
+- Require **time tracking** and attendance
 
-- **Independent Contractor**:
-  - Not the preferred contingent worker type, and should be used only in certain circumstances and by exception only.
-  - To provide the service the vendor may require access to GitLab systems or services.
-  - If the contract worker requires access to Okta and core GitLab applications, GitLab will provide the contingent worker with hardware.
-  - If the contingent worker is not accessing GitLab data or GitLab services, an exception may be allowed via a managed GitLab provided endpoint.
-  - Payment is made to the independent contractor based either on (1) a monthly time & hourly rate with a “Not To Exceed” total amount paid, (2) in accordance with an agreed upon payment schedule, or (3) a set total amount on the basis of achieved milestones and completion of agreed deliverables regardless of time.
-  - Independent Contractors may include intellectual property which the vendor makes available as part of the service.
+**What GitLab CANNOT Do**:
+
+- **Hire or fire** the worker directly (must go through agency)
+- Set **compensation rates** directly
+- Provide **employee benefits** (agency's responsibility)
+- Handle **disciplinary actions** without agency involvement
+- Make **employment decisions** (promotions, raises) directly
+- Control worker's other employment relationships
+- Direct **training** on employment law/HR matters
+
+**Length of Service Considerations:**
+
+Varies by jurisdiction and agency policies
+
+**Common Industry Practices:**
+
+- **12-24 months** typical maximum before conversion consideration
+- **Some agencies cap at 12 months** to avoid co-employment risks
+- **Regional laws vary** - some regions and US states have specific timeframes triggering benefits eligibility
+
+**Risk Factors with Extended Placements:**
+
+- **Co-employment liability** increases with duration
+- **Benefits obligations** may be triggered by state law
+- **Equal treatment expectations** - long-term staff aug workers may expect employee-like treatment
+- **Conversion pressure** - agencies often push for conversion to permanent placement
+
+**Best Practices**:
+
+- **Check agency policies** - Many have built-in conversion requirements
+- **Regional law compliance** - Review local country/state regulations on temporary worker rights
+- **Conversion planning** - Have clear criteria for when to convert to FTE
+- **Regular reviews** - Assess business need and classification appropriateness quarterly
+
+**Vendor Managed Services**
+
+**Definition:** Companies under Master Service Agreement (MSA) that deploy their own employees to deliver services to GitLab.
+
+**Employment Classification Risks:**
+
+- **Lowest risk** - Vendor is the employer, handles all employment obligations
+- Risk limited to ensuring the vendor has proper worker classification
+- Should verify vendor's employment practices and insurance coverage
+
+**Vendor Management:** Strategic partnership management, SOW development, deliverable oversight 
+
+**Payment Flows:** GitLab pays the vendor (typically fixed fee with payments based on mutually agreed upon deliverables or milestones), the vendor pays workers 
+
+**What GitLab CAN Do:**
+
+- Define **project requirements** and deliverables
+- Set **project timelines** and milestones
+- Approve or reject **vendor's proposed team members**
+- Request **specific skill sets** for assigned workers
+- Provide **project direction** and feedback
+- Monitor **project progress** and quality
+- Require **status reporting** from vendor
+- Set **performance standards** for deliverables
+- Request **team member replacements** through vendor
+
+**What GitLab CANNOT Do:**
+
+- **Directly supervise** individual workers daily
+- Set **individual work schedules** for individual workers
+- Provide **HR direction** to individual workers
+- Handle **performance reviews** of individual workers
+- Direct **training** unrelated to project requirements
+- Control **vendor's employment decisions**
+- Manage **payroll or benefits** for individual workers
+- Exercise **disciplinary authority** over individuals
+
+ **Independent Contractor** (option not preferred, used by exception only)
+
+**Definition:** Self-employed individuals providing services under direct contract with GitLab.
+
+**Employment Classification Risks:**
+
+- **Highest risk** - Direct misclassification exposure if the worker is deemed an employee
+- Must pass the IRS 20-factor test and behavioral/financial/relationship control tests
+- GitLab bears full responsibility for proper classification
+- Violations can result in back taxes, penalties, and benefits obligations
+
+**Vendor Management:** Direct relationship management, contract negotiation, performance oversight 
+
+**Payment Flows:** GitLab pays contractors directly, issues 1099-NEC 
+
+**What GitLab CAN Do:**
+
+- Define the **outcome/deliverable** required
+- Set **deadlines** for completion
+- Provide **project specifications** and requirements
+- Request **status updates** and progress reports
+- **Reject work** that doesn't meet agreed specifications
+- **Terminate** for non-performance per contract terms
+- Set **quality standards** for deliverables
+
+**What GitLab CANNOT Do:**
+
+- Control **how** the work gets done (methods, processes, tools)
+- Set **daily work schedules** or require specific hours
+- Mandate **where** the work is performed
+- Require use of **GitLab's equipment/software** (unless industry standard)
+- Provide **detailed step-by-step instructions**
+- Require **regular check-ins** or micromanage progress
+- Control **who else** the contractor works for
+- Direct **training** on how to perform the work
+- Include the **contractor in employee meetings/activities**
+- Provide **employee benefits** or perks
+
+**Length of Service Considerations**
+
+- **No legal cap**, but practical risk increases over time
+- **Risk Factors with Long-term Relationships:**
+  - **Economic dependence** - If the contractor becomes financially dependent on GitLab (primary income source)
+  - **Integration patterns** - Extended relationships can blur into employee-like arrangements
+  - **Government scrutiny** - Multi-year relationships draw more attention during audits
+  - **Behavioral drift** - Tendency to treat long-term contractors more like employees over time
+
+**Best Practices:**
+
+- **Project-based renewals** - Structure as discrete projects rather than ongoing retainers
+- **Regular relationship audits** - Review every 12-18 months to ensure compliance
+- **Clear project boundaries** - Each renewal should have a defined scope and deliverables
+- **Avoid automatic renewals** - Each extension should be intentionally evaluated
+
+**Professional Services Partners**
+
+**Definition:** Third-party companies providing specialized services related to GitLab implementations/projects, with flexible payment models.
+
+**Employment Classification Risks:**
+
+- **Low to Medium risk** depending on payment model
+- GitLab-paid: Similar to vendor model but may have less control over worker selection/management
+- Customer-paid: Minimal direct employment risk to GitLab, but potential liability if GitLab exercises significant control
+
+**Vendor Management:**
+
+- GitLab-paid: Full vendor management including contract terms, performance metrics
+- Customer-paid: Lighter touch - certification, enablement, relationship management
+
+**Payment Flows:**
+
+- Model A: GitLab pays partner directly under MSA/SOW
+- Model B: Customer pays partner directly, GitLab manages relationship/standards
+
+**What GitLab CAN Do:**
+
+- **For GitLab-paid partners:**
+  
+  - Set **project scope** and deliverables
+  - Define **quality standards** and requirements
+  - Provide **technical specifications**
+  - Request **progress updates**
+  - Approve **project milestones**
+  - Require **certifications or qualifications**
+- **For Customer-paid partners:**
+  - Provide **product training** and certification
+  - Set **partnership standards** and requirements
+  - Offer **technical support** and resources
+  - Monitor **customer satisfaction**
+  - Manage **partnership relationship**
+
+**What GitLab CANNOT Do:**
+
+- **For GitLab-paid partners:**
+  - **Directly manage** individual consultants daily
+  - Control **internal business operations**
+  - Set **employment terms** for partner's staff
+  - Require **exclusive relationship** (unless contracted)
+- **For Customer-paid partners:**
+  - Control **project execution** directly
+  - Direct **individual consultants**
+  - Set **billing rates** to customers
+  - Exercise **supervisory authority**
+  - Guarantee **payment** (customer's responsibility)
 
 ## 4. COUNTRY HIRING GUIDELINES
 

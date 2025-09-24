@@ -29,6 +29,7 @@ GitLab holds the following registered patents:
 
 | Patent Number | Coverage Area |
 |---------------|---------------|
+| US 12,367,281 | Automatic mitigation of corrupted or compromised compute resources |
 | US 12,298,859 | Transactional Access to Resource Repositories |
 | US 12,229,549 | Scalable code testing and benchmarking |
 | US 11,983,091 | Adaptively generated program model |
@@ -89,7 +90,7 @@ Follow the guidelines below related to the discussion of inventions, treatment o
 | Rejected patents. This includes disclosed inventions and improvements that are determined to not qualify for patent protection as communicated by LACA.  | Open source or source available as appropriate. | The rejected patent may be discussed publicly.                                                                                                             | Software can be licensed under the EE or MIT license with no additional considerations required from a patent perspective.  |
 
 If you have any questions or concerns, reach out to #legal.
-For guidance on how to review third-party patent functionality, visit the [Guidelines for reviewing third-party patents](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/productguidance/#guidelines-for-use-of-third-party-services-for-competitor-benchmarking) (accessible to GitLab team members only).
+For guidance on how to review third-party patent functionality, visit the [Guidelines for reviewing third-party patents](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-patents-guidelines) (accessible to GitLab team members only).
 
 ### Conditions of participation
 

@@ -1,5 +1,6 @@
 ---
 title: Product Leadership
+description: Information about the Product Leadership Team and being a product leader.
 ---
 
 {{% include "includes/product/product-handbook-links.md" %}}
@@ -17,22 +18,21 @@ The GitLab Product team includes team members at various levels of [Product Mana
 
 ## Product Leaders
 
-All Directors and above in the Product function are considered Product Leaders. They can be referenced using the `@gl-product-leadership` handle. This document describes important leadership concepts specific to the product management team. See also our page on [general GitLab leadership guidance](/handbook/leadership/).
+All Directors and above in the Product function are considered Product Leaders. They can be referenced using the [`@gl-product-leaders`](https://gitlab.com/groups/gl-product-leaders/-/group_members) handle. This document describes important leadership concepts specific to the product management team. See also our page on [general GitLab leadership guidance](/handbook/leadership/).
 
 ### Product Leadership Team Structure
 
 Product team members that are Director+ and report directly to the [Chief Product Officer](/job-families/product/chief-product-officer/) on a permanent basis are members of the Product Leadership Team (PLT). Team members reporting to the [Chief Product Officer](/job-families/product/chief-product-officer/) on a temporary basis and/or that are not Director+ are PLT observers. PLT observers have the opportunity to be temporarily part of the PLT meetings and activities but may not be permanent members. PLT observers may not be included in all PLT activities.
 
-This group can be referenced in GitLab.com issues using the `@gl-product-plt` handle.
+This group can be referenced in GitLab.com issues using the [`@gl-product-plt`](https://gitlab.com/groups/gl-product-plt/-/group_members) handle.
 
 ## Product Leadership ReadMe's
 
 Below you'll find the ReadMe's for our Product Division leaders who manage teams.
 
-- [David DeSanto's README](https://gitlab.com/david)
+- [Manav Khurana's README](/handbook/product/readmes/manav-readme/)
 - [Justin Farris's README](https://gitlab.com/justinfarris)
 - [Sarah Waldner's README](https://gitlab.com/sarahwaldner/README)
-- [Jackie Porter's README](https://gitlab.com/jreporter/read-me)
 
 ## Product Manager/Leader Collaboration
 

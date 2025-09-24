@@ -15,7 +15,7 @@ The diagram below shows how these processes interact with one another. Links to 
 1. [Production Change Lock (PCL)](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl)
 1. [Error budgets](/handbook/engineering/error-budgets/)
 1. [Capacity planning](/handbook/engineering/infrastructure-platforms/capacity-planning/)
-1. [Rapid actions](/handbook/product/product-processes/#rapid-action)
+1. [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/)
 1. [Working groups](/handbook/company/working-groups/)
 1. [InfraDev](/handbook/engineering/workflow/#infradev)
 1. [Cross Functional Prioritization](/handbook/product/product-processes/#prioritization)

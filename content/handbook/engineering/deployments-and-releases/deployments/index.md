@@ -115,6 +115,10 @@ Example of the Staging environment rollback pipeline:
 
 ### Deployment blockers
 
+#### Blocking deployments with an incident
+
+> **Warning:** When the `blocks deployments` flag is active, migrations (not post deployment migrations) will still continue to be executed. See [What does the `blocks deployments` flag do?](#what-does-the-blocks-deployments-flag-do) for details.
+
 Anyone can **halt or block a deployment to Production** by:
 
 1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident):
@@ -126,6 +130,19 @@ Anyone can **halt or block a deployment to Production** by:
 2. From the incident Slack channel, run the `/incident field` command to update [custom fields](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/oncall.md#on-call-alert-handling-process), then select **'Yes'** under *Block Deployments*.
 
 3. Alert the Release Managers in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
+
+##### What does the `blocks deployments` flag do?
+
+When the `blocks deployments` flag is set:
+
+- **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
+- **Migrations are not blocked**: Database migrations execute as part of canary deployments. If you would like to block migrations, please [contact Release Managers](/handbook/engineering/deployments-and-releases/#how-to-contact-a-release-manager)
+- **Main environment promotions are blocked**: Promotions to staging (gstg) and production (gprd) are prevented
+- **Post-deploy migrations are blocked**: The post-deployment migration pipeline is blocked
+
+This design ensures continuous validation of code changes and migrations while creating deploy pressure only for main environment promotions.
+
+#### Blocking deployments during change lock periods
 
 In addition, automated deployments to **any production environment** (including [canary]), are
 halted during the change lock period. Currently, the change lock period is between every **Friday 23:00 UTC and Monday 06:00 UTC** as well as during any [scheduled Production Change periods](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl).

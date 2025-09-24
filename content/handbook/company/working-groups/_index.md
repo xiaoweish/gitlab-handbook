@@ -193,7 +193,7 @@ If you are unable to attend the existing working group meeting due to time diffe
 1. [HPT in Product Division](/handbook/company/working-groups/hpt-product-division/)
 1. [Keep around references](/handbook/company/working-groups/keep-around-refs/)
 1. [Product Accessibility](/handbook/company/working-groups/product-accessibility/)
-1. [Secure Govern Database Decomposition](/handbook/company/working-groups/secure-govern-database-decomposition/)
+1. [AI Security](/handbook/company/working-groups/ai-security/)
 
 ## Past Working Groups (alphabetic order)
 
@@ -280,6 +280,7 @@ If you are unable to attend the existing working group meeting due to time diffe
 1. [Runtime Update Process](/handbook/company/working-groups/runtime-update-process/)
 1. [SaaS Free User Efficiency](https://gitlab.com/groups/gitlab-com-top-initiatives/free-saas-user-efficiency/-/epics/1)
 1. [SaaS Reliability](https://gitlab.com/groups/gitlab-com-top-initiatives/-/epics/5)
+1. [Secure Govern Database Decomposition](/handbook/company/working-groups/secure-govern-database-decomposition/)
 1. [Secure Offline Environment Working Group](/handbook/company/working-groups/secure-offline-environment/)
 1. [Self-Managed Scalability](/handbook/company/working-groups/self-managed-scalability/)
 1. [Sharding](/handbook/company/working-groups/sharding/)

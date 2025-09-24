@@ -12,7 +12,7 @@ There is a lot to learn to make you a great GitLab Customer Success Manager. It 
 
 ## Overview of Role Based Customer Success Manager (CSM) Onboarding
 
-As a CSM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a self-paced [role-based learning path](https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding) on LevelUp (our internal Learning Management System), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
+As a CSM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a self-paced [role-based learning path](https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding) on LevelUp (our internal Learning Management System), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
 
 The role-based learning path is highlighted in this [role-specific onboarding guide](https://docs.google.com/document/d/1D5hhfQsqiNlljnC5cfvSqjE3hqIYsdoLWIpgIJ3BRkg/edit). It is recommended that you make a copy of this document and check off items as you complete them.
 
@@ -182,7 +182,7 @@ Your feedback on the onboarding process is important to us and we welcome your t
 
 Since GitLab is a [handbook first](/handbook/company/culture/all-remote/handbook-first/) organization, the answer to any question you may have particularly throughout your first thirty days should be documented and readily available as this is our [Single Source of Truth (SSoT)](/handbook/values/#single-source-of-truth).
 
-If you are unable to find the information you are looking for, please be sure to reach out to your Manager; Onboarding Buddy; People Connect Team member or Enablement Program Manager for support by tagging them in the comments section of this issue. If you need to troubleshoot specific issues with tools, you can add a screenshot of the issue directly in the comment to help them diagnose the problem.
+If you are unable to find the information you are looking for, please be sure to reach out to your Manager; Onboarding Buddy; People Operations Team member or Enablement Program Manager for support by tagging them in the comments section of this issue. If you need to troubleshoot specific issues with tools, you can add a screenshot of the issue directly in the comment to help them diagnose the problem.
 
 Alternatively once you are active on [Slack](/handbook/communication/chat), which is used solely for informal communication, you will notice that you have been automatically added to a handful of useful support channels such #questions, #cs-questions, #solutions-architects, #it-help, etc.
 
@@ -226,7 +226,6 @@ New team members often struggle to find the right set of slack channels to parti
   - #company-fyi
   - #it-help
   - #ai_field_strategy
-  - #people-connect
   - #escalated_customers
   - #thanks
   - #whats-happening-at-gitlab
@@ -247,7 +246,7 @@ A great resource to learn how to engage with GitLab product is [available in the
 Collection of key handbook pages and other resources for CSMs to read and focus on when onboarding in their first 3 months
 
 - [CSM - New Team Member - Onboarding Guide](https://docs.google.com/document/d/1D5hhfQsqiNlljnC5cfvSqjE3hqIYsdoLWIpgIJ3BRkg/edit)
-- [CSM Onboarding Learning Path](https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
+- [CSM Onboarding Learning Path](https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
 - [Sales Quick Start (SQS) Handbook Page](/handbook/sales/onboarding/)
 - [Customer Success Enablement Issue Board](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/boards/4961994)
 - [CSM Onboarding Feedback Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2063)

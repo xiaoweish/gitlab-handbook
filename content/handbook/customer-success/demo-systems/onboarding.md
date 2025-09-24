@@ -89,26 +89,19 @@ At this point you should have your own group on GitLab.com SaaS as well as a GCP
 1. Click **Create project**.
 1. After waiting a few seconds for the project to be created we will then want to click **Web IDE** so that we can start setting up the GitLab agent for Kubernetes.
 1. First click new file where you can then copy in the snippet below and click **Create file**: `.gitlab/agents/primary-agent/config.yaml`
-1. Within the `config.yaml` we want to add the code below, where you edit the & values to be the correct paths to your project & group. Both of these values can be grabbed from the URL you have the Web IDE open in. If you get stuck feel free to reference [this](https://gitlab.com/gitlab-learn-labs/webinars/cluster-management/-/blob/master/.gitlab/agents/primary-agent/config.yaml) agent config.
+1. Within the `config.yaml` we want to add the code below, where you edit the & values to be the correct paths to your project & group. Both of these values can be grabbed from the URL you have the Web IDE open in. If you get stuck feel free to reference [this](https://docs.gitlab.com/user/clusters/agent/ci_cd_workflow/#restrict-project-and-group-access-to-specific-environments) agent config.
 
    ```yaml
-   gitops:
-     # Manifest projects are watched by the agent. Whenever a project changes,
-     # GitLab deploys the changes using the agent.
-     manifest_projects:
-     # Adjust the line below for your Project
-     # For Example: - id: gitlab-learn-labs/webinars/cicd-demo-project
-     - id: {path-to-your-group-and-project}
-       paths:
-       - glob: 'manifests/*.yaml'
-
-     # The CI/CD tunnel is always enabled in the project where you register and configure the Agent.
-     # This connection can be shared with other groups and projects.
-     ci_access:
-       groups:
-       # Adjust the line below for your Project
-       # For Example: - id: gitlab-learn-labs/webinars
-       - id: {path-to-your-group}
+    ci_access:
+      projects:
+      # Adjust the line below for your Project
+      # For Example: - id: gitlab-learn-labs/webinars/cicd-demo-project
+        - id: {path-to-your-group}/project-1
+        - id: {path-to-your-group}/project-2
+      groups:
+      # Adjust the line below for your Project
+      # For Example: - id: gitlab-learn-labs/webinars
+        - id: {path-to-your-group}
    ```
 
    > **Notice how the path example above does not include `https://gitlab.com` but only the path after it**
@@ -200,33 +193,19 @@ At this point you should have your own group on GitLab.com SaaS as well as a GCP
 
    ![Correct Auto DevOps Pipeline](/images/customer-success/demo-systems/ADO.png)
 
-1. It is out of scope for onboarding but you could continue to modify the agent as you add more and more projects to this group. The below example is what your manifest definition might look like if you started adding multiple projects:
+1. It is out of scope for onboarding but you could continue to modify the agent, configure [user impersonations](https://docs.gitlab.com/user/clusters/agent/ci_cd_workflow/#impersonate-the-agent) using Kubernetes API as you add more and more projects to this group. The below example is what your manifest definition might look like if you started adding multiple projects: 
 
-   ```yml
-   gitops:
-     manifest_projects:
-
-     - id: gitlab-learn-labs/gitops/2022-10-11-ultimate-gitops/jenlung/world-greetings-env-1
-       default_namespace: default
-       paths:
-         - glob: '/manifests/**/*.yaml'
-       reconcile_timeout: 3600s # 1 hour by default
-       dry_run_strategy: none # 'none' by default
-       prune: true # enabled by default
-       prune_timeout: 360s # 1 hour by default
-       prune_propagation_policy: foreground # 'foreground' by default
-       inventory_policy: must_match # 'must_match' by default
-
-     - id: gitlab-learn-labs/gitops/2022-10-11-ultimate-gitops/lai_dai/world-greetings-env-1
-       default_namespace: default
-       paths:
-         - glob: '/manifests/**/*.yaml'
-       reconcile_timeout: 3600s # 1 hour by default
-       dry_run_strategy: none # 'none' by default
-       prune: true # enabled by default
-       prune_timeout: 360s # 1 hour by default
-       prune_propagation_policy: foreground # 'foreground' by default
-       inventory_policy: must_match # 'must_match' by default
+  ```yaml
+    ci_access:
+      projects:
+      # Adjust the line below for your Project
+      # For Example: - id: gitlab-learn-labs/webinars/cicd-demo-project
+        - id: {path-to-your-group}/project-1
+        - id: {path-to-your-group}/project-2
+      groups:
+      # Adjust the line below for your Project
+      # For Example: - id: gitlab-learn-labs/webinars
+        - id: {path-to-your-group}
    ```
 
 ## Sample Demo Projects
@@ -325,7 +304,7 @@ You only need to do this if you find yourself running out of shared runner minut
 
 - Ensure that your agents `config.yaml`points at the right group or project
 
-- In your gcloud shell run `kubectl logs -f -l=app=gitlab-agent -n gitlab-agent` to see if any errors were logged
+- In your gcloud shell run `kubectl logs -f -l=app=gitlab-agent -n gitlab-agent-primary-agent` to see if any errors were logged
 
 - Check out the `#f_agent_for_kubernetes` Slack channel to see if the team has mentioned any ongoing issues
 

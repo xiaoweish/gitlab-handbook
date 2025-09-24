@@ -9,38 +9,68 @@ twitter_creator: "@gitlab"
 ## Overview
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-This page focuses on email best practices and their implementation at GitLab. You'll also find information on important metrics to consider when sending an email and our email templates with image size guidelines.
+This handbook provides comprehensive email marketing best practices for GitLab team members. It covers everything from strategy and content creation to technical requirements and performance measurement. Use this as your primary reference for creating effective email campaigns that drive engagement and conversions.
 
 ## Email marketing best practices
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 **Please see our most up to date email best practices in our guide [here](https://docs.google.com/presentation/d/1j6F-3ZOFtFM9Tjz1srzbqLjSA56sK7lR2LPdKSl57Vo/edit?usp=sharing).**
 
+### Quick refernece checklist
+<!-- DO NOT CHANGE THIS ANCHOR -->
+
+Before sending any email campaign, ensure you've:
+
+* ❏ Defined your target segment and personalization strategy
+* ❏ Crafted a compelling subject line (under 65 characters)
+* ❏ Optimized preview text (up to 90 characters)
+* ❏ Limited CTAs to 1-2 per email
+* ❏ Litmus tested for mobile devices and accessibility
+* ❏ Set up UTM tracking parameters
+* ❏ Scheduled based on recipient timezones
+
+### Legal Compliance
+<!-- DO NOT CHANGE THIS ANCHOR -->
+
+All emails must comply with global regulations:
+
+* CAN-SPAM: Include physical address, clear unsubscribe option, accurate sender information
+* GDPR: Ensure proper consent, provide data access/deletion options
+* CASL: Maintain consent records, include company information
+
 ### Subject line best practices (and preview text)
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* Use subject lines to justify sending the email and connecting to a problem that the reader might have
-* Ask yourself "why would I open this email"? - include the **value proposition**
-* Keep it short and sweet - only include that is absolutely necessary
-* Try to keep it under 65 characters
-* Front-load - put important information **first**
-* Be specific - emphasize what the reader "gets" out of reading this email
-* Test when you can!
-* Chad White, email marketing strategist and book author created the **CUE-DIVE method**:
-  * ❏ Contextual - personalized, localized, segmented, relevant, anticipated
-  * ❏ Urgent - topical, events, deadlines, newsjacking
-  * ❏ Emotional - aspirations, happiness, anxiety, duty, fear
-  * ❏ Detailed - answers the question "what is this email about?"
-  * ❏ Intriguing - questions, curiosity, mysterious, humor, puns
-  * ❏ Visual - very long or very short, unusual spelling, emoji, unusual punctuation
-  * ❏ Earned - testimonials, reviews, endorsements, media coverage
+Subject line guidelines:
+
+* Keep under 65 characters to prevent truncation
+* Front-load key information (above the fold)
+* Include clear value proposition
+* Avoid spam triggers (excessive punctuation, all caps)
+* Personalize when relevant (industry/vertical/persona)
+* A/B test variations when possible
+* **CUE-DIVE Method** for Subject Lines:
+* ❏ Contextual: Personalized, localized, segmented
+* ❏ Urgent: Topical, event-driven, deadline-focused
+* ❏ Emotional: Aspirational, problem-solving
+* ❏ Detailed: Clearly states email purpose
+* ❏ Intriguing: Questions, curiosity gaps
+* ❏ Visual: Emojis (use sparingly), unusual formatting
+* ❏ Earned: Social proof, testimonials
 * SUBJECT LINES AFFECT OTHER METRICS TOO! Subject lines affect click through rates & conversions! Poor subject lines can damage the performance of future email campaigns. Do not underestimate their importance!
-* The preview text is the first sentence displayed in an email client alongside the subject line (before opening the email), don't ignore it! Some email clients show 90 characters, so there is some flexibility with length
+
+Preview text guidelines:
+
+* Utilize full 90 characters available
+* Complement, don't repeat the subject line
+* Include a clear benefit or action
+* Avoid default text like "View in browser"
+* Preview text should end with a period or exclamation point
 
 ### Email content best practices
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* Email copy should be clear and concise. Brevity is key. Think about conversion, not sharing every detail from the LP
+* Email copy should be clear and concise. Brevity is key. Think about conversion, not sharing every detail from the landing page
 * Focus on value-first content and CTAs. Ask yourself: "what's in it for the subscriber?"
 * Avoid walls of text when possible - think facts, not fluff
 * Lead with benefits and add details where appropriate
@@ -48,9 +78,7 @@ This page focuses on email best practices and their implementation at GitLab. Yo
 * 1-2 CTAs per email is best practice (calls-to-action)
 * Take advantage of content hierarchy
 * Write for people not technology, this means you can use humor when it makes sense
-* Buttons should be no longer than 25 characters - 14 characters as a standard
-
-* Make sure that the size of your HTML file does not exceed 102kb, otherwise gmail will truncate your email and your email will be out of compliance.
+* Buttons should be no longer than 25 characters - 14 characters as a standard. Pre-approved buttons can be found in copy docs
 * If linking to the GitLab marketing site, make sure that the URL has a slash at the end of the link. Marketing site pages will not render if there are URL params and there is no trailing slash.
 
 ### Design best practices
@@ -88,13 +116,13 @@ To view current benchmarks in Marketo, go to the [Email Insights Tab](https://ab
 
 Creating high-quality content within the body of the email is essential in email marketing for several important reasons:
 
-Engagement and Audience Retention: Quality content captures the attention of your recipients and keeps them interested in what you have to say. An email with valuable and relevant content increases the likelihood that recipients will read the entire message and potentially interact with it.
+**Engagement and Audience Retention:** Quality content captures the attention of your recipients and keeps them interested in what you have to say. An email with valuable and relevant content increases the likelihood that recipients will read the entire message and potentially interact with it.
 
 **Converting Leads into Customers:** Good content can persuade your recipients to take action, such as clicking a link, registering for an event, downloading a resource, or making a purchase. Effective content can directly contribute to converting leads into customers.
 
 **Differentiation and Positioning:** High-quality content sets you apart from the competition and positions you as a leader in your industry. You can share relevant information, updates, and insights that showcase your expertise.
 
-In summary, developing good content within the body of the email is essential for attracting, retaining, and converting your recipients. A well-designed email filled with valuable content can make the difference between the success and failure of your email marketing campaigns.
+The difference between success and failure often comes down to whether your content delivers genuine value to the recipient.
 
 **Delivery Rate:**
 _GitLab benchmark: 97%_
@@ -110,27 +138,27 @@ _GitLab benchmark: 23%_
 
 Importance of Subject Lines in Email Marketing:
 
-Attracting Attention: The subject line is the first thing your recipients see when they receive an email. It should be compelling and relevant enough to immediately capture their attention and persuade them to open the email.
+**Attracting Attention:** The subject line is the first thing your recipients see when they receive an email. It should be compelling and relevant enough to immediately capture their attention and persuade them to open the email.
 
-Increasing Open Rate: A good subject line can make the difference between an email being opened or ignored. A high open rate is essential for your message to reach your audience.
+**Increasing Open Rate:** A good subject line can make the difference between an email being opened or ignored. A high open rate is essential for your message to reach your audience.
 
-Conveying Value: The subject line should clearly and concisely communicate the value or benefit that the recipient will gain by opening the email. It should answer the question: "Why should I open this email?"
+**Conveying Value:** The subject line should clearly and concisely communicate the value or benefit that the recipient will gain by opening the email. It should answer the question: "Why should I open this email?"
 
-Creating Expectation: You can use the subject line to build anticipation or intrigue, which can motivate recipients to open the email to learn more.
+**Creating Expectation:** You can use the subject line to build anticipation or intrigue, which can motivate recipients to open the email to learn more.
 
-Reflecting the Brand: Subject lines can also contribute to building your brand image. They should align with the personality and tone of your company.
+**Reflecting the Brand:** Subject lines can also contribute to building your brand image. They should align with the personality and tone of your company.
 
 Our email open rate is directly tied to our subject line and possibly our subheader. What is considered a good open rate will vary by industry, but on average, a healthy open rate may be anywhere between 15%-25%.
 
 The KPI most directly impacted by the subject line is the Open Rate. This metric measures the percentage of recipients who opened your email compared to the total emails sent. An effective subject line can significantly increase this rate, indicating that more people are interested in your content and willing to engage with your messages.
 
-For a software and web application company like GitLab, the average open rate percentage may vary, but a good benchmark is between 20% and 30%.
-
-If our open rate is low, consider testing different subject lines or preheaders to see what style works best with our customers.
+For a software and web application company like GitLab, the average open rate percentage may vary, but a good benchmark is between 20% and 30%. If our open rate is low, consider testing different subject lines or preheaders to see what style works best with our customers.
 
 How to calculate open rate: Number of emails opened / number of emails delivered
 
 Example: 200/1000 = 20% Open Rate
+
+**Important context about open rates:** Open rates are increasingly unreliable due to privacy protection features from major email providers. Many providers now pre-download images or use proxy servers, which can trigger false "opens" and inflate your metrics by 20-40% or more.
 
 **Click Rate (CTR)**
  _GitLab benchmark: 2%_

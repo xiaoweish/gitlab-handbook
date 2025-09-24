@@ -204,7 +204,7 @@ There are five departments within the Engineering Division:
 ## Other Related Pages
 
 - [CTO Leadership Team](/handbook/engineering/cto-leadership-team/)
-- [Communication](/handbook/engineering/communication/)
+- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/)
 - [Database Engineering](/handbook/engineering/development/database/)
 - [Development Principles](/handbook/engineering/development/principles/)
 - [Engineering Automation](/handbook/engineering/automation/)
@@ -245,7 +245,7 @@ There are five departments within the Engineering Division:
 
 - [Engineering Career Development](/handbook/engineering/careers/)
 - [Engineering Career Mobility Principles](/handbook/engineering/careers/#mobility-principles)
-- [Emerging Talent @ GitLab](/handbook/hiring/emerging-talent/)
+- [Emerging Talent @ GitLab](/handbook/hiring/)
 - [Engineering Management](/handbook/engineering/management/)
 
 ### Cross-Functional Prioritization

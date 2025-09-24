@@ -276,6 +276,26 @@ than the general company on-boarding issue. This is because items in team on-boa
 Off-boarding should be carried out by the Engineering Manager of the team,
 using the appropriate issue template in the same issue tracker.
 
+## Work Resources
+
+General resources available to developers are listed in the
+[Sandbox cloud page](/handbook/company/infrastructure-standards/realms/sandbox/).
+
+In the Distribution team specifically, everyone should have access to the
+following resources:
+
+- Google projects in [Google Cloud Platform](https://console.cloud.google.com/)
+  - `gitlab-build-4c16cc9e`
+  - `cloud-native`
+  - `omnibus-build-runners`
+- AWS build infrastructure
+  - Distribution group AWS sandbox account
+  - `cloud-native` EKS cluster for CI (requires a maintainer to [grant access](https://stackoverflow.com/questions/59987859/kubectl-error-you-must-be-logged-in-to-the-server-unauthorized/59991446#59991446))
+
+If you don't have access to any of these resources, create an
+[Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues) and
+assign it to your manager for approval.
+
 ## Infrastructure and maintenance
 
 As part of the team responsibilities, the team owns the maintenance of infrastructure used for day to day work.

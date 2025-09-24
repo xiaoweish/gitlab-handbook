@@ -339,6 +339,66 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
 - CTEs with confusing or notable logic should be commented in file and documented in dbt docs.
 - CTEs that are duplicated across models should be pulled out into their own models.
 
+### Aggregations
+
+- Order columns in SELECT statements with non-aggregated columns first, followed by aggregated columns:
+
+    ```sql
+    -- Preferred
+    SELECT
+        customer_id,
+        customer_name,
+        order_date,
+        product_category,
+        COUNT(*) AS order_count,
+        SUM(order_amount) AS total_amount,
+        MAX(order_date) AS latest_order_date
+    FROM orders
+    -- Either of the following
+    GROUP BY customer_id, customer_name, order_date, product_category
+    GROUP BY 1, 2, 3, 4
+    {{ dbt_utils.group_by(n=4) }}
+
+    -- vs
+
+    -- Not Preferred
+    SELECT
+        COUNT(*) AS order_count,
+        customer_id,
+        SUM(order_amount) AS total_amount,
+        customer_name,
+        MAX(order_date) AS latest_order_date,
+        order_date,
+        product_category
+    FROM orders
+    GROUP BY customer_id, customer_name, order_date, product_category
+    ```
+
+- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid** [GROUP BY ALL](https://docs.snowflake.com/en/sql-reference/constructs/group-by#label-group-by-all-columns), since it can hide important changes in aggregation logic.
+
+    ```sql
+    -- Preferred
+    SELECT
+        customer_id,
+        region,
+        SUM(revenue) AS total_revenue
+    FROM {{ ref('orders') }}
+    -- Either of the following
+    {{ dbt_utils.group_by(n=2) }}
+    GROUP BY customer_id, region
+    GROUP BY 1, 2
+
+    -- vs
+
+    -- Not Preferred
+    SELECT
+        customer_id,
+        region,
+        SUM(revenue) AS total_revenue
+    FROM {{ ref('orders') }}
+    GROUP BY ALL
+    ```
+
 ### Data Types
 
 - Use default data types and not aliases. Review the [Snowflake summary of data types](https://docs.snowflake.com/en/sql-reference/intro-summary-data-types) for more details. The defaults are:

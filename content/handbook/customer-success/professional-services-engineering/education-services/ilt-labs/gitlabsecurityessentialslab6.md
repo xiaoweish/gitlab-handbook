@@ -29,7 +29,7 @@ Compliance scans allow you to control merge requests and security scans in your 
 
 1. Under Conditions, select **Triggers**. Have the policy run for **all branches** with **No exceptions**.
 
-1. Select **Configure with a merge request**.
+1. Select **Create new project with the new policy**.
 
 1. Select **Merge** to complete your configuration.
 

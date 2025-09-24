@@ -71,6 +71,49 @@ Instrumentation is a key requirement for all features to measure impact and effe
 
 ### Issue Management
 
+#### Backlog Labeling Process
+
+When triaging issues, apply appropriate backlog labels based on commitment level:
+
+- **`backlog::prospective`**: Issues we plan to work on within the next 24 months
+- **`backlog::no-commitment`**: Issues with user interest but unlikely to be prioritized in the next 24 months
+
+#### Issue Organization by Type
+
+##### Feature Issues (`type::feature`)
+
+- Assign to appropriate epics
+- Apply priority labels (`priority::1` through `priority::4`) to all epics
+- Close issues for unsupported formats (Go repository, RPM)
+- Move low-demand format requests to `backlog::no-commitment` (Rust, Dart, Swift, etc.)
+
+##### Maintenance Issues (`type::maintenance`)
+
+- Assign to relevant maintenance epics:
+  - **Package Registry Maintenance Epic** (&19029)
+  - **Container Registry Maintenance Epic** (&19037)
+- Sub-epic categories:
+  - Security and compliance
+  - Performance optimization
+  - Infrastructure & operations
+  - Data management & cleanup
+  - Code improvements
+  - Testing & QA
+  - Documentation
+
+##### Bug Issues (`type::bug`)
+
+- Apply priority labels to ensure proper triage
+- Label with `backlog::prospective` for bugs planned for resolution
+- Close stale bugs that no longer apply to current roadmap
+
+#### Epic Management
+
+- Consolidate related epics to reduce fragmentation
+- Remove duplicate epics
+- Ensure all prospective epics have scoped priority labels
+- Regularly review epic scope and merge overlapping initiatives
+
 #### Async Issue Updates
 
 The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
@@ -142,6 +185,8 @@ We follow a structured process for releasing new package formats:
    - Feature flag removal
    - Self-managed release
    - Release communications
+
+Review the [guidelines on multi-version compatibility](https://docs.gitlab.com/development/multi_version_compatibility/) to ensure appropriate handling of changes relating to the backend and frontend.
 
 ### Alert and CI Flake Management
 

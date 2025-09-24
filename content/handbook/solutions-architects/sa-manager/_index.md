@@ -30,6 +30,7 @@ Please refer to [SA Manager Operating Rhythm Template](https://docs.google.com/s
 - [SA Activity Dashboards](https://10az.online.tableau.com/#/site/gitlab/workbooks/2924393/views) - Dynamic dashboards for exploring SA activity, account, first touch, and individual performance trends.
 - [SA Activity Dashboards (Legacy)](https://10az.online.tableau.com/#/site/gitlab/workbooks/2105107/views) - Dynamic dashboards for exploring SA activity, opportunity, and individual performance trends.
 - [Rattle boards](https://board.gorattle.com/) are also availble to view and edit salesforce data in-grid.
+- [IC Facing Opportunity Hygiene Salesforce Dashboard](https://gitlab.lightning.force.com/one/one.app#eyJjb21wb25lbnREZWYiOiJkZXNrdG9wRGFzaGJvYXJkczpkYXNoYm9hcmQiLCJhdHRyaWJ1dGVzIjp7ImRhc2hib2FyZElkIjoiMDFaUEwwMDAwMDJWWkExMkFPIiwiZGlzcGxheU1vZGUiOiJlZGl0In0sInN0YXRlIjp7fX0%3D)  Provides visibility into CSPs, POVs, active opportunities, feasibility ratings, and SA "next steps."
     
 ### Activity Review
 
@@ -40,18 +41,18 @@ As part of the regular rhythm of business, it is important to review activities 
 1. **SA Next Steps and Next Step Date**: ensure during 1-1s that SAs complete and report on SA Next Steps on an opportunity. Are we on track with our technical strategy.
 SA Managers can also add comments (e.g., recognition, pattern matching, assists, questions, and data hygience coaching) and  gain insight from SA on next steps.
 1. **SA Activity Review**: Using the [available reports and dashboards](#available-reports-and-dashboards), review [SA Activity Recordings](/handbook/solutions-architects/processes/activity-capture/activity-logging) for main opportunities. Ensure that AEs have not closed, or duplicated opportunities that SAs were recording activities against.
-
+1. **SA Feasibility Ratings**:  [Review th feasibility ratings](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL0000025nOj2AI/view?queryScope=userFolders) for the opportunities your team works on.  Drive adherence to the practice where there are no feasibilty ratings set and the SA is engaged.  Inspect the quality of the ratings and coach your team on best practices where needed.  
 1. **Primary SA assignment**: For Strategic and Enterprise accounts, review list of Most likely opportunities for the quarter in Clari or SFDC, and ensure Primary Solution Architect Fields are not blank and are accurately assigned, especially as it enters Negotiation Stage.  Once it enters Closing Stage it is too late to change the Primay SA assignment for credit.
 1. **Technical Evaluations Review**: For Strategic and Enterprise accounts, review all opportunities in Stage 3 and ensure all Technical Evaluation fields are appropriately entered by team.
 1. **POV reviews**: Review all opportunities in Stage 3 that should have a POV record in SFDC. Ensure SA created one. Ensure that a POV Collaboration Project with Success Criteria is completed and URL is in the POV record in SFDC. If there is a need to fill out a special Google Sheet or otherwise for a POV opportunities, ensure those are completed.
 1. [**Customer Success Plans**](/handbook/solutions-architects/sa-practices/customer-success-plan/): Review all opportunities in Stage 4 and over 300k to ensure that the needed elements and content that make it a Customer Success Plan are in place. Enquire of SA during 1-1 if it was reviewed with the Customer, and with the CSM (as needed), and set checkbox as appropriate in SFDC.
-1. [**Value Stream Discovery**](/handbook/solutions-architects/sa-practices/value-stream-discovery/): Determine opportunities that VSDs have been positioned or started.
+1. [**Marketing Event Issue Board**](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/marketing-support-requests/-/boards/5503764):  Review and ensure you have responded to the requests in a timely manner.
 1. **Review Gong Recordings**: Reviewing [Gong calls](https://us-81995.app.gong.io/home) regularly can allow for SA Managers to check in and give managers opportunities to provide timely feedback on technical discovery calls or demos. The additional use of [Gong scorecards](/handbook/solutions-architects/sa-manager/gong-scorecards/), with Gong AI analysis, can accelerate feedback cycles for efficiency and iterative improvement. Considering data sovereignity challenges in certain parts of the world and nations, it may not always be possible to review recorded Gong call, that is for regions such as APAC or EMEA. As a result, the SA Manager should collaborate with cross-functional teams and consider joining internal or external meetings instead. This will ensure adherence to sales plans and strategies as well as assistance in key business opportunities. Additionally, by providing leadership on initiatives and opportunities, the SA Manager can share best practises and approaches with the teams and clients.
-1. **Regular syncs with ASMs**: Meeting regularly with your ASM counterpart provides time to discuss SAE/ SA/ CSM Team health, review strategic territory deals, and review opportunity close analysis and regional data. It is recommended to use a combination of SFDC Opportunity Records, Tableau Dashboard Data, and to take notes in Google Docs. Every meeting should have an agenda.
+1. **Regular syncs with regional sales, CS, partner, and other CRO org leaders**: Meeting regularly with your Regional Sales Director (RD), CS, ecosystem sales, ESA counterparts provides time to discuss regional Team health, review strategic territory deals, and review opportunity close analysis and regional data. It is recommended to use a combination of SFDC Opportunity Records, Tableau Dashboard Data, and to take notes in Google Docs. Every meeting should have an agenda.
 
     Suggested Agenda:
 
-    - Discuss SA/SAL/AE Team health
+    - Discuss SA/CS/AE Team health
     - Review strategic territory deals
     - Review opportunity close analysis and regional data
 
@@ -60,16 +61,20 @@ SA Managers can also add comments (e.g., recognition, pattern matching, assists,
 1. **Growth and Renewal At Risk Opportunities**: Review Growth and renewals at risk for current quarter and next. Review appropriate action plans.
 2. **Review escalations**: Review all accounts in escalations. Ensure progress is being made
 3. **Go To Market Reviews**: Report on SA initiatives and Progress in GTM review meetings
+4. **Marketing events, trade shows, conference schedule review**:  Review the non customer events your team is scheduled to attend over the next month.  Find replacements (e.g., cross-functionally) or let the events teams know if your team doesn't have capacity to support the events.  Ensure customer engagement and opportunity success is not impacted due to team members participating in there events.
 
 ### Quarterly
 
 1. **SA Alignment**: Review SA Territory and/or Opportunity mapping alignments. Review Strategic Pools, for High velocity Teams
 2. [**Executive Business Reviews**](/handbook/solutions-architects/sa-manager/#executive-business-reviews)
 3. [**Quarterly Business Reviews**](/handbook/solutions-architects/sa-manager/#quarterly-business-reviews)
+4. **SA Clearances**:  For PubSec, review the team's clearances and meeting with FSO contractors.
+5. **Promotion Candidate Review**:  Review your promotion forecast and any promotion documents for your team.  Ensure you are following the [promotion process](/handbook/solutions-architects/sa-career-development/#promotion-process) for SA.
+6. **Capture Quarterly Achiever Nominations**:  Add nominations for the quarterly achievers award [here](https://docs.google.com/document/d/1U4Ezp16RF15TKgVsDOW9xz1t3WzHPYzjOKm008m1s80/edit?tab=t.0)
 
 #### Executive Business Reviews
 
-Review with CSM Managers or ASM all accounts that have not had an EBR in the last 6 months. Ensure that one is scheduled
+Review with CSM Managers or RD all accounts that have not had an EBR in the last 6 months. Ensure that one is scheduled
 
 It increases efficiencies towards the achievement of regional goals and objectives and helps to refer to upper management on potential issues and challenges. Collaboration with sales management to fully qualify and manage the delivery of solution architecture engagements during technical evaluations on key strategic client opportunities is encouraged.
 
@@ -94,7 +99,7 @@ As a SA manager, the following is a summary of the operating rhythm when managin
 ### Weekly
 
 1. [**SA One on Ones**](/handbook/solutions-architects/sa-manager/#one-on-ones):
-2. **SA Team Meetings**
+2. **SA Team Meetings**:  Ensure we include SME corner in our weekly AMER, EMEA or APJ meetings where we solicit updates from SMEs and solicit contributions from SAs who has customer feedback for that week to surface back to PMs when SMEs meet with their respective PMs
 
 #### One-on-Ones
 
@@ -113,7 +118,6 @@ As part of reviewing and supporting the team activities, SA Managers should meet
 4. **Team Quarterly Enablements** aka Quarterlies: Highly recommended as a region to conduct a team quarterly enablement to conduct [deliberate practices](/handbook/solutions-architects/sa-manager/#deliberate-practice), conduct retros, allow for SAs to demonstrate great practices with each other, and invite others such as PS, partners, PMs to speak with the SAs
 5. **Team Retros**
 6. [**Quarterly Deliberate Practice**](/handbook/solutions-architects/sa-manager/#deliberate-practice)
-7. [**Quarterly cognitive bias training**](/handbook/solutions-architects/sa-manager/#cognitive-bias-sessions)
 
 ### Semi-Annually
 
@@ -127,10 +131,6 @@ As part of reviewing and supporting the team activities, SA Managers should meet
 #### Deliberate Practice
 
 Deliberate practice allows the team to sharpen their skills and continue delivering deal-winning engagements. The SA Manager needs to support ongoing role play exercises and dry-runs for key accounts. This includes facilitating sessions, helping the team make this a priority, and ensure the team is adhering to key delivery methodologies, including MEDDPPICC and Demo2Win. Important tools include Google Slides, Role Plays, and the [picker wheel](https://pickerwheel.com/).
-
-#### Cognitive Bias Sessions
-
-It is important to plan and schedule [Cognitive Bias](/handbook/solutions-architects/sa-practices/recognizing-cognitive-bias/) Sessions for the team quarterly. Be sure to think about assigning a facilitator and role players, as needed.
 
 #### Team Assessment
 
@@ -222,8 +222,8 @@ GitLab has a dedicated #thanks Slack channel where team members are encouraged t
 
 ##### Tracking Accomplishments
 
-It may be good practice as well to keep a running log of the accomplishments of your team members (e.g. screenshots from the #thanks channel, notes from AEs, ASMs, etc...). An easy way to do this is in a dedicated section of the individual One-on-One documents you keep for each of them or the SA can collect them in their Individual Growth Plan document. Having this information in a consolidated place with assist you greatly come review time or when that team member is ready for promotion.
+It may be good practice as well to keep a running log of the accomplishments of your team members (e.g. screenshots from the #thanks channel, notes from AEs, RDs, etc...). An easy way to do this is in a dedicated section of the individual One-on-One documents you keep for each of them or the SA can collect them in their Individual Growth Plan document. Having this information in a consolidated place with assist you greatly come review time or when that team member is ready for promotion.
 
 ##### Discretionary Bonuses
 
-Recognition can also be realized in the form of [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses). This is an amazing incentive and benefit that GitLab provides for those team members that are going above and beyond. Once you as a manager receive the nomination in Slack via the Nominator app, make sure you approve or deny based on the [Approval Criteria](/handbook/total-rewards/incentives/#valid-and-invalid-criteria-for-discretionary-bonuses). You will also have an option to update the nomination text at this step. After you approved, there are two more approvals from the 2nd Level Manager and People Team. When your team member is approved for a bonus it is up to you to make the announcement in the #thanks Slack channel. Again, when doing so, please ensure you add the `@sa_leaders` Slack group as part of the message. As a regular part of your meetings with the ASMs you support, ensure that they and their teams know how to log a discretionary bonus should one be warranted.
+Recognition can also be realized in the form of [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses). This is an amazing incentive and benefit that GitLab provides for those team members that are going above and beyond. Once you as a manager receive the nomination in Slack via the Nominator app, make sure you approve or deny based on the [Approval Criteria](/handbook/total-rewards/incentives/#valid-and-invalid-criteria-for-discretionary-bonuses). You will also have an option to update the nomination text at this step. After you approved, there are two more approvals from the 2nd Level Manager and People Team. When your team member is approved for a bonus it is up to you to make the announcement in the #thanks Slack channel. Again, when doing so, please ensure you add the `@sa_leaders` Slack group as part of the message. As a regular part of your meetings with the RDs you support, ensure that they and their teams know how to log a discretionary bonus should one be warranted.

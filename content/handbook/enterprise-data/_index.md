@@ -39,7 +39,7 @@ The GitLab Data Program includes teams focused in the following areas:
 * [Marketing Web Analytics](/handbook/marketing/strategy-performance/)
 * [People Analytics Team](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
-* [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/)
+* [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/)
 * [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
 
 ### How Data Teams Work Together

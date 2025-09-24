@@ -31,6 +31,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
   - [Quote Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.ag75fqu12pf0)
   - [Billing FAQs and Useful Tips](https://gitlab.com/gitlab-com/finance/-/wikis/Billing-Team-FAQs-&-Useful-Tips)
   - [Sample Order Form](https://gitlab.my.salesforce.com/0698X00000EvCuE)
+  - [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1)
 
 ### What We Do
 
@@ -78,23 +79,51 @@ It is the responsiblity of the Sales team to plan ahead and submit requests prio
 
 #### Regional Structure
 
-As of 2022-02-01, the Deal Desk team is structured as follows:
+As of 2025-08-15, the Deal Desk team is structured as follows:
 
-**AMER Team:**
+## Global Leadership
 
-- Manager, Deal Desk (AMER)
-  - Deal Desk Analyst, Alliances (Global)
-  - Deal Desk Specialist (AMER)
-  - Deal Desk Specialist (AMER)
-  - Deal Desk Specialist (AMER)
+- **Sr Director, Deal Desk:** Carli Nodari
 
-**EMEA/APAC TEAM:**
+---
 
-- Manager, Deal Desk (EMEA/APAC)
-  - Deal Desk Analyst (APAC)
-  - Deal Desk Analyst (EMEA)
-  - Deal Desk Specialist (EMEA)
-  - Deal Desk Analyst (Alliances) (Open Req)
+## Global Process Owners (GPO)
+
+- **Manager, Deal Desk GPO:** Chris Hannigan
+- **Manager, Deal Desk GPO:** Megan Sykes
+
+---
+
+## AMER & Public Sector
+
+- **Manager, Deal Desk:** Haley Nolan
+- **Deal Desk Strategist:** Prathyusha Lakshmipuram
+- **Deal Desk Strategist:** Katheline Do
+- **Deal Desk Strategist:** Shane Winnyk
+- **Deal Desk Analyst:** Casey Jordan
+- **Deal Desk Analyst:** Sam Tang
+- **Deal Desk Specialist:** A'Jah Watts
+
+---
+
+## EMEA
+
+- **Manager, Deal Desk:** Alessandra Pianti
+- **Deal Desk Strategist:** Tomke Costello
+- **Deal Desk Strategist:** Simone Polverini
+- **Deal Desk Strategist:** Donatela Cekada
+- **Deal Desk Analyst:** Ariele Scheffel
+- **Deal Desk Analyst:** Dominik Škofić
+- **Deal Desk Analyst:** Holly Yeomans
+- **Deal Desk Specialist:** Olga Kwiatek
+
+---
+
+## APAC & Japan
+
+- **Senior Manager, Deal Desk:** Guru Kannan
+- **Deal Desk Strategist:** Kriti D'Souza
+- **Deal Desk Analyst:** Shrikant Bentur
 
 ### Communicating with the Deal Desk Team
 
@@ -130,14 +159,14 @@ In case of a specific opportunity or quote related question please Request Suppo
 
 Deal Desk process updates and announcements will be communicated via #field-fyi, #sales and #sales-support Slack channels.
 
-#### Deal Desk Office Hours
+## Deal Desk Office Hours
 
-Weekly Deal Desk Office Hours are scheduled as follows:
+**Weekly Deal Desk Office Hours are scheduled as follows:**
 
-- EMEA Office Hours: Thursday at 10:30 GMT,
-- US Office Hours: Wednesday at 12:00 PM EST.
+- **EMEA Office Hours:** Tuesday at 2:00 PM GMT
+- **AMER Office Hours:** Wednesday at 12:00 PM EST
 
-During Month End, Office Hours will take place on Monday, Wednesday, and Friday, scheduled in both AMER and EMEA time zones. Calendar invites will be sent to Sales-All Distribution group. Priority will be given to opportunities closing within the quarter.
+During the end of a Quarter, Office Hours will take place on Monday, Wednesday, and Friday, scheduled in both AMER and EMEA time zones. Calendar invites will be sent to Sales-All Distribution group. Priority will be given to opportunities closing within the quarter.
 
 Supported topics include:
 
@@ -148,7 +177,7 @@ Supported topics include:
 - Validation/segmentation of closed opportunities
 - And anything else to help drive opportunities closing within the quarter!
 
-#### Deal Desk AMA
+### Deal Desk AMA
 
 Deal Desk AMA's are an opportunity to invite someone from Deal Desk to your local team call. We can help address any questions regarding quote processes, best practices, or unique deal structures. Think of this as an opportunity for your team to learn together on general topics for quoting or opportunity management. For specific questions related to in-flight opportunities, it is best to join [Deal Desk Office Hours](/handbook/sales/field-operations/sales-operations/deal-desk/#deal-desk-office-hours).
 
@@ -171,17 +200,6 @@ The SLAs below are applicable (especially for contract resets and ramp deals) if
 | IACV/ARR Review | 6 Hours | 24 Hours |
 | Contract Reset / Co-Term | 6 Hours | 24 Hours |
 | RFP/Vendor Forms | 6 Hours | Dependent on AM |
-
-##### SLA for EoA Ramp Deal Requests
-
-The Deal Desk team will respond to EoA Ramp requests as quickly as possible. However, due to the complexity involved in building ramp deals, the SLA for an EoA Ramp Deal Order Form creation is as follows:
-
-| Subscription Term Start Date | First Response | Resolution |
-|----- | ----- | ------|
-| < 30 days in the future | 6 Hours | 1 Business Day |
-| > 30 days in the future| 6 Hours | 3 Business Days |
-
-A Deal Desk team member will respond to your case request with an estimate on when the Order Form will be complete. Please let us know if your customer requires the quote in advance due to lengthy procurement cycles or budget planning reasons - exceptions will be considered in cases of urgency, or to meet a customer's needs.
 
 ##### Escalation Path for Case Review
 
@@ -240,7 +258,7 @@ The team will review opps on a monthly basis, as time allows throughout the work
 
 ### Calculating ARR
 
-To calculate ARR, please review the [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#annual-recurring-revenue-arr-and-salesforce) handbook page.
+To calculate ARR, please review the [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/) internal handbook page.
 
 ### **Zuora Quote Configuration Guide - Standard Quotes**
 
@@ -353,7 +371,7 @@ The below guide is meant to help users determine if they should populate the Non
 
 #### Billing/Payment Schedule
 
-At GitLab, the default billing/payment schedule is full prepayment. In the case of multi-year deals, you may opt to choose Annual Payments. As noted above, you must select" Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
+At GitLab, the default billing/payment schedule is full prepayment. In the case of multi-year deals, you may opt to choose Annual Payments. As noted above, you must select "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
 
 If you choose to add Annual Payments to a quote, please keep in mind the following:
 
@@ -376,7 +394,9 @@ If you choose to add Annual Payments to a quote, please keep in mind the followi
 
 #### Term Requirements
 
-- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). For standard deals, "Initial Term" should always match the SKU that you are quoting (i.e. Premium - 2 Year = Initial Term 24 Months).
+- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) and/or watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+  - Previous State: In the previous state, you would use the "1 Year" SKU for annual payments on multi-year deals, and the multi-year SKU (i.e. SaaS - Premium - 2 Year) for prepayment on multi-year deals.
+  - New State as of 2025-08-06: Regardless of payment schedule, multi-year deals should leverage the "1 Year" SKU (i.e. SaaS - Premium - 1 Year"). Always dictate the payment schedule (i.e. prepayment vs. annual payments) using the Payment Schedule field.
 
 #### VAT ID
 
@@ -399,7 +419,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 
 1. After you have reached the **Select "Sold To" and "Bill To" contacts.**  step of the [New Subscription Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#new-subscription-quote) step by step guide, select **Credit Card** under the **Payment Method** dropdown menu.
 1. Complete the **To Add Products to your quote,** step of the [New Subscription Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#new-subscription-quote) step by step guide and add approriate discounts if needed.
-1. Once you are ready to save the quote, click **Submit** at the top of the screen.
+1. Once you are ready to save the quote, click **Save** first, then click **Submit** at the top of the screen.
 1. The Quote has to be submitted for approval & approved or `approval not required` (i.e. there is no discount or the discount is too low to require approvals as per the appropriate discount matrix) to be able to send the payment link. So, please ensure you have gotten the appropriate approvals before proceeding to the next step.
 1. Click on the dropdown menu while you are on the Quotes page next to the **Generate Signature PDF** button.
 1. Select **Send Payment Link**.
@@ -410,7 +430,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 **FAQ:**
 
 1. **Is the payment capture link a payment link?** No, this is strictly a link to capture the payment information. The actual payment happens at a later date (explained in a later question below).
-1. Could we get notifications when the customer has successfully completed the payment capture link form? We are working on this and the notification will show in SFDC once the customer successfully enters the required information.
+1. **Could we get notifications when the customer has successfully completed the payment capture link form?** You should see a notification on SFDC if you are the Opportunity Owner telling you that the payment information has been captured successfully.
 1. **What if the customer does not want to use the payment capture link?** If you are unable to get the customer to submit their credit card payment details for whatever reason, you can switch to Wire payment.
 1. **When should I explain to the customer how the payment capture link works?** We advise that you inform the customer ahead of time on how the payment capture link works and that they will not recieve a license until they provide the payment information.
 1. **At what point in the deal should I send the payment capture link?** Assuming you are also sending an order form, please consider the timing of sharing the order form alongside the payment capture link such that it is a smooth process for the customer.
@@ -461,9 +481,9 @@ C.  On this second and final page of the quoting experience, populate Quote Deta
 | Add Quarterly True Up Language | Standard Quarterly True Up language will populate in the Notes section of the Order Form |
 | Remove Signature Block         | Signature Block will be removed. Use for customers with Existing Agreements (MSA)        |
 
-- **Select "Sold To" and "Bill To" contacts.** Note that the "Sold To" contact will receive the EULA or License file via email. Note: Each contact record must have a complete address, if the address is not fully populated, you will need to update this before you can proceed with the quote.
+- **Select "Sold To" and "Bill To" contacts.** Note that the "Sold To" contact will receive the License file via email. Note: Each contact record must have a complete address, if the address is not fully populated, you will need to update this before you can proceed with the quote.
 - If you are selecting **Credit Card** under the **Payment Method** dropdown menu, please follow the [Payment Capture Link Step by Step Guide](/handbook/sales/field-operations/sales-operations/deal-desk/#payment-capture-link-step-by-step-guide) before returning to this guide.
-- For **One-Tier Reseller or MSP deals,** populate the "Invoice Owner", "Invoice Owner Contact" and "Resale Partner" fields. For **Distrbutor deals,** populate the "Invoice Owner", "Invoice Owner Contact", "Resale Partner" and "Distributor" fields. For **Direct Deals** leave "Invoice Owner", "Invoice Owner Contact," "Resale Partner," and "Distributor" fields blank.
+- For **One-Tier Reseller or MSP deals,** populate the "Invoice Owner", "Invoice Owner Contact" and "Resale Partner" fields. For **Distributor deals,** populate the "Invoice Owner", "Invoice Owner Contact", "Resale Partner" and "Distributor" fields. For **Direct Deals** leave "Invoice Owner", "Invoice Owner Contact," "Resale Partner," and "Distributor" fields blank.
   - "Invoice Owner" and "Invoice Owner Contact" should reflect the account and contact of the party being quoted by GitLab. This means we should leverage the Resale Partner's Billing Account and Billing Account Contact for One-Tier Reseller and MSP deals, and the Distributor's Billing Account and Billing Account Contact for Distributor deals.
   - Search for the Partner Account Name in the "Invoice Owner" field to select the Billing Account for the partner. If there are no results matching the partner account, this means that a Billing Account does not yet exist for the partner. Request Support to the Billing Ops team, tagging the Partner Account Owner listed on the Partner Account Record and ask for a Billing Account to be created.
   - "Invoice Owner Contact"
@@ -471,34 +491,37 @@ C.  On this second and final page of the quoting experience, populate Quote Deta
     - Ensure that the "Invoice Owner Contact" is connected to the Partner Account record and matches the contact information from the partner's Billing Account (i.e., Invoice Owner).
   - The "Resale Partner" field should be populated with the Partner Account of the Reseller or MSP transacting (please note a partner may have both a Customer and Partner Account Record, the Partner Account must be selected. Check the "Account Record Type" field on an account to identify whether it is Customer or Partner account).
   - For deals through distribution, the "Distributor" field should be populated with the Distributor Account of the Distributor transacting (for all Distributor Deals, you must also populate Resale Partner).
-- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). For standard deals, "Initial Term" should always match the SKU that you are quoting (i.e. Premium - 2 Year = Initial Term 24 Months).
+- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
 - If the customer or reseller is based in the EU, enter the "VAT ID" number. This is required to book the order.
 
 - Note: Non-standard payment terms (Net 30 = standard) should be reflected on the quote object, and will require approval per the approval matrix.
 
-D.  **To Add Products to your quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to sell. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs.
+D.  **To Add Products to your quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to sell. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
-E.  EntFor each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+E.  For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click Save first, then click Submit at the top of the screen.**
 
-- For **Channel deals**, see this [cheat sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) to confirm correct discounts to apply. Partner discounts must be added in addition to any customer discounts and required approvals must be received by submitting the quote in the system, per the quote approval matrix. If there are no customer discounts and standard partner program discounts are used, additional quote approvals will not be required. Request Support to Ecosystems team for questions.
+- For **Channel deals**, review the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=srp.0#1) to confirm the correct ecosystem discounts. These Ecosystem Open and Select partner discounts will be applied to the SKU automatically by the system once you've selected the appropriate "(Ecosystem)" SKU. Ecosystem team approval will be required to reduce the Ecosystem rate/discount - if you would like to add a customer discount, do so on the top product line, in the editable "Discount" field. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 F.  **Add Annual Payments** to a order form by:
 
-- Checking "Annual Payments" checkbox on Quote Detail Page
+- Checking "Annual Payments" checkbox on Quote Detail Page and selecting "Annual Payments" in the Payment Schedule field.
 - Updating "Initial Term" to 24, 36, 48, or 60. **If Intital Term is not updated correctly, the quote will not generate the correct Total**"
-- **All Annual Payment quotes** must use the 1 - Year Product SKU. You will see an error message if you select Annual Payments and anything other than the 1 - Year SKU.
+- **All Multi-Year quotes** must use the 1 - Year Product SKU. You will see an error message if you apply a term length greater than 12 and anything other than the 1 - Year SKU.
 
-G. SuperSonics: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription. For more information on Cloud Licensing, see: [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#supersonics-and-sales-assisted-transactions)
+G. SuperSonics: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription.
 
 H.  **Order Form Generation**
 
 - If no discounts or special terms are requested, click "Generate PDF."
 - If the deal contains discounts that require approval, please submit the quote for approval using the button on the quote. The quote must be approved before the PDF can be generated.
-  - In the case of reseller deals, please obtain the approvals based on the approval matrix.
 - **Order Form Manual Edits**
   - Please note that Sales reps may only generate PDF versions of the Order Form. If you require special wording or other manual edits, please make the request by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
+
+H.  **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
+
+- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 #### Amend Subscription Quote
 
@@ -529,17 +552,15 @@ In addition to the step-by-step quoting guides that follow this paragraph, check
 
 - The following fields must be populated to successfully create a quote:
   - Start Date (this is the first day the license will be usable)
-  - Initial Term (this is the term of the subscription in months)
-  - Renewal Term (this is the term that the subscription will renew for after the Initial Term is complete)
   - Quote Template **(Amendments must transact through the same route to market as the original order)**
   - Bill To Contact
   - Sold To Contact
 
 - The **Start Date** cannot be set before the subscription start date.
   - The **End Date** will automatically be set to co-terminate with the existing subscription.
-  - The **Initial Term** is automatically updated to reflect the initial term of the original New Business or Renewal subscription which is being amended by this quote.**Please do not override the automatically populated Initial Term on Amend Subscription quote objects**  (i.e. if you're amending the quote halfway through a 12 month term, the Initial Term should be 12, not 6.)
+  - The **Initial Term** is automatically updated to reflect the initial term of the original New Business or Renewal subscription which is being amended by this quote.
   - The **GitLab Entity** must be the same as it was on the initial deal you're amending.
-  - For **One-Tier Reseller or MSP deals,** populate the "Invoice Owner", "Invoice Owner Contact" and "Resale Partner" fields. For **Distrbutor deals,** populate the "Invoice Owner", "Invoice Owner Contact", "Resale Partner" and "Distributor" fields. For **Direct Deals** leave "Invoice Owner", "Invoice Owner Contact," "Resale Partner," and "Distributor" fields blank.
+  - For **One-Tier Reseller or MSP deals,** the system will auto-populate the "Invoice Owner", "Invoice Owner Contact" and "Resale Partner" fields. Review these fields for accuracy. For **Distrbutor deals,** the system will auto-populate the "Invoice Owner", "Invoice Owner Contact", "Resale Partner" and "Distributor" fields. Review these for accuracy. For **Direct Deals** leave "Invoice Owner", "Invoice Owner Contact," "Resale Partner," and "Distributor" fields blank.
     - "Invoice Owner" and "Invoice Owner Contact" should reflect the account and contact of the party being quoted by GitLab. This means we should leverage the Resale Partner's Billing Account and Billing Account Contact for One-Tier Reseller and MSP deals, and the Distributor's Billing Account and Billing Account Contact for Distributor deals.
     - Search for the Partner Account Name in the "Invoice Owner" field to select the Billing Account for the partner. If there are no results matching the partner account, this means that a Billing Account does not yet exist for the partner. Request Support from Billing Ops and tag the Partner Account Owner listed on the Partner Account Record and ask for a Billing Account to be created.
     - "Invoice Owner Contact"
@@ -551,13 +572,15 @@ In addition to the step-by-step quoting guides that follow this paragraph, check
   - If the customer or reseller is based in the EU, enter the "VAT ID" number. This is required to book the order.
   - If there is a **signed MSA** between the customer and GitLab, the **"MSA Effective Date" field** should be populated with the date of the MSA's signature. If "MSA Effective Date" is populated on the quote object, the Order form will automatically generate with Acceptance Language that References the existing agreement. If it **is not populated** the language will default to Standard terms.
 
-- **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name.
+- **To add or remove Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name.
 
-- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+Note: **Effective 2025-08-06, you must add a new charge to the quote to add additional users - you may no longer edit an existing (previous) charge to increase quantity. You may only add or remove charges. This process change applies regardless of pricing.** Learn more here: [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1)
+
+- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click Save first, then click Submit at the top of the screen.**
 
 - Note: If a product has been amended multiple times during a subscription period, the product will display multiple lines with each quantity of the product shown.  In this instance, **only modify one line with the new quantity**. Do not modify multiple lines.  Additional [information can be found here](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/financeops/-/wikis/Zuora-CPQ-Legacy-UI:-Limitations).
-- **To add users to the existing subscription at a different price or discount**, the new user licenses should be added as a separate product line.
-- **True-Ups:** NOTE: The true-up SKU does not add users to the license - it's simply a retroactive one time charge. If you are conducting a quarterly or semi annual true-up for a customer with our former percentage-based fee schedule, do not use the true-up SKU unless the true-up is in conjunction with their renewal and the customer will be renewing for less users. Instead, you should add users using an appropriately priced subscription product SKU. If you are quoting true-up users, search for the applicable True-Up SKU and add it to the quote. Edit the quantity and effective price. Click "Submit."
+- **To add users to the existing subscription (regardless of pricing)**, the new user licenses should be added as a separate charge/product line.
+- **True-Ups:** NOTE: The true-up SKU does not add users to the license - it's simply a retroactive one time charge. If you are conducting a quarterly or semi annual true-up for a customer with our former percentage-based fee schedule, do not use the true-up SKU unless the true-up is in conjunction with their renewal and the customer will be renewing for less users. Instead, you should add users using an appropriately priced subscription product SKU. If you are quoting true-up users, search for the applicable True-Up SKU and add it to the quote. Edit the quantity and effective price. Click "Save" then click "Submit."
 - **Order Form Generation**
   - If no discounts or special terms are requested, click "Generate PDF."
   - If the deal contains discounts that require approval, please submit the quote for approval using the button on the quote. The quote must be approved before the PDF can be generated.
@@ -582,7 +605,7 @@ Follow this process to change products mid-term. A common use case for this proc
   - The **Start Date** should be the date of the product exchange.
   - In the Product search bar, search for the **new** product type, and add the correct SKU.
   - Remove the prior existing product by clicking on the trash can icon under that Product's Name.
-  - Adjust the new product line - quantity, discount. Click "Submit."
+  - Adjust the new product line - quantity, discount. Click "Save," then click "Submit."
   - Note: On the Order Form, the product being removed will display with a negative amount reflecting the credit for that product for the remainder of the subscription term.
   - Mid-term product upgrade can only be processed via the same route to market.
 
@@ -607,7 +630,7 @@ NOTE: this wouldn't be a problem if the customer goes from 50 to 25 users but th
 
 ##### Payment Schedule for Amendment Quotes
 
-Amendment quotes on Multiyear Terms (13 or more months) will default to the same billibg schedule as the originating agreement (New Subscription Order Form or Renewal Order Form, whichever is most recent). This means:
+Amendment quotes on multi-year terms (13 or more months) will default to the same billing schedule as the originating agreement (New Subscription Order Form or Renewal Order Form, whichever is most recent). This means:
 
 If the originating agreement's billing schedule was set up for:
 
@@ -616,6 +639,10 @@ If the originating agreement's billing schedule was set up for:
 - For any custom billing schedule, please engage Deal Desk as your Order Form may need customizations.
 
 It's important to note that the term's billing schedule should not be changed mid-term. If a change in billing frequency mid-term is your intent, this should be done at renewal. Otherwise, updating billing schedule mid-term will require you to engage with Deal Desk.
+
+##### Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)
+
+Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 #### Renew Subscription Quote
 
@@ -638,7 +665,7 @@ In addition to the step-by-step quoting guides that follow this paragraph, check
 
 ##### **A. Standard Renewal**
 
-The following is intended as a step by step guide for opportunity owners or ISRs to learn how to create standard quotes for renewals in CPQ X: Quote Studio.
+The following is intended as a step-by-step guide for opportunity owners or ISRs to learn how to create standard quotes for renewals in CPQ X: Quote Studio.
 
 - Open the Renewal opportunity and click the **"New Quote"** button.
 - Select the **applicable billing account**.
@@ -656,7 +683,7 @@ The following is intended as a step by step guide for opportunity owners or ISRs
 
 - The **Start Date** cannot be edited. This will be the true renewal date.
   - The **End Date** will automatically be determined by the Renewal Term.
-  - Populate **"Renewal Term"** in months. (i.e. for a two-year renewal, enter "24")
+  - Populate **"Renewal Term"** in months. (i.e. for a two-year renewal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
 
   - For **One-Tier Reseller or MSP deals,** populate the "Invoice Owner", "Invoice Owner Contact" and "Resale Partner" fields. For **Distrbutor deals,** populate the "Invoice Owner", "Invoice Owner Contact", "Resale Partner" and "Distributor" fields. For **Direct Deals** leave "Invoice Owner", "Invoice Owner Contact," "Resale Partner," and "Distributor" fields blank.
     - "Invoice Owner" and "Invoice Owner Contact" should reflect the account and contact of the party being quoted by GitLab. This means we should leverage the Resale Partner's Billing Account and Billing Account Contact for One-Tier Reseller and MSP deals, and the Distributor's Billing Account and Billing Account Contact for Distributor deals.
@@ -670,32 +697,30 @@ The following is intended as a step by step guide for opportunity owners or ISRs
   - If there is a **signed MSA** between the customer and GitLab, the **"MSA Effective Date"** field should be populated with the date of the MSA's signature.
   - Note: Non-standard payment terms (Net 30 = standard) should be reflected on the quote object, and will require approval per the approval matrix.
 
-- **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name.
+- **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
-- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Save" then click "Submit" at the top of the screen.**
 
 - **Renewal Scenarios**
-  - For a flat renewal, simply leave the existing Product SKU (marked Original) as is.
+  - For a flat renewal, simply leave the existing Product SKU (marked Original) as is, unless you are renewing an Ecosystem quote. If you are renewing an Ecosystem quote, ensure the appropriate "(Ecosystem)" SKU is selected. You will need to remove standard SKUs, given the process change effective 2025-08-06.
   - To add additional users to the existing Product SKU, simply increase the quantity.
   - If you want to add additional users at a different Effective Price, leave the existing Product SKU untouched, and instead add a new duplicate Product SKU for the additional users at unique pricing.
   - To add a Product SKU, locate the search bar between "Subscription" and "Browse Products," and simply search for the product SKU you would like to sell. Click the circular + button to add that product to the quote.
   - To remove a Product SKU, click the trash icon associated with the Product SKU.
 
 - Note: If a product has been amended multiple times during a subscription period, the product will display multiple lines with each quantity of the product shown.  In this instance, **only modify one line with the new quantity**. Do not modify multiple lines.  Additional [information can be found here](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/financeops/-/wikis/Zuora-CPQ-Legacy-UI:-Limitations).
-  - For **Channel renewals**, please refer to this [cheat sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) to help identify what discounts and product lines to add for a renewal. Quote approvals may be triggered due to system limitations.
-    - Partner discounts must be added in addition to any customer discounts and required approvals must be received by submitting the quote in the system, per the quote approval matrix.
-    - If you have questions about Channel discounts when building a quote, Request Support from Ecosystem Operations for help.
+  - For **Channel renewals**, review the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=srp.0#1) to confirm the correct ecosystem discounts. These Ecosystem Open and Select partner discounts will be applied to the SKU automatically by the system once you've selected the appropriate "(Ecosystem)" SKU. Ecosystem team approval will be required to reduce the Ecosystem rate/discount - if you would like to add a customer discount, do so on the top product line, in the editable "Discount" field.
 
 - **True-Ups:** NOTE: The true-up SKU does not add users to the license - it's simply a retroactive one time charge that should only be used to account for overages in the prior subscription term. If you are quoting true-up users, search for the applicable True-Up SKU and add it to the quote. Edit the quantity and effective price.
   - Example: If customer A has purchased a 100 user SaaS - Premium subscription previously, and now at renewal they inform you that they overused prior to the renewal by 10 seats, you will need to add an Annual True Up SKU for SaaS - Premium for 10 users.
   - Upgrade at Renewal Example: If customer A has purchased a 100 user SaaS - Premium subscription previously, and now at renewal they are upgrading to SaaS - Ultimate, but they also inform you that they overused prior to the renewal by 10 seats, you will need to add the Annual True Up SKU for SaaS - Premium for 10 users, in addition to adding the SaaS - Ultimate SKU for the customer's license going forward. You should also remove the SaaS - Premium license SKU given that the customer is upgrading to SaaS - Ultimate.
 
 - **Add Annual Payments** to a order form by:
-  - Checking "Annual Payments" checkbox on Quote Detail Page.
+  - Selecting "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
   - Updating "Renewal Term" to 24, 36, 48, or 60. **If Renewal Term is not updated correctly, the quote will not generate the correct Total**".
-  - All Annual Payment quotes **must use the 1 Year Product SKU**. You will see an error message if you select Annual Payments and anything other than the 1 Year SKU.
+  - **All Multi-Year quotes** must use the 1 - Year Product SKU. You will see an error message if you apply a term length greater than 12 and anything other than the 1 - Year SKU.
 
-- **SuperSonics**: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription. For more information on Cloud Licensing, see: [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#supersonics-and-sales-assisted-transactions).
+- **SuperSonics**: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription.
 
 ##### **B. Renewal Using a New Subscription Quote**
 
@@ -711,7 +736,7 @@ If the customer needs to change the Quote Start Date (typically for Billing purp
     - Note: If there are multiple billing accounts or subscriptions available, and you are unable to determine which to choose, please ask via the #sales-support Slack Channel.
 
 - Fill out the necessary information on the quote per the instruction under the **New Subscription Quote** section above.
-  - **Note: The Start Date can be later than the original renewal date only if customer has lost access after the renewal grace period. Otherwise no subscription gap is allowed.**
+  - **Note: The Start Date can be later than the original renewal date only if customer has lost access to the paid product. Otherwise no subscription gap is allowed.**
 - Select a Quote Template
 - Click Next and follow the steps listed above (New Subscription Section)
 
@@ -725,31 +750,43 @@ For information on how to quote late renewals, [see here](/handbook/sales/field-
 
 Customers and partners may wish to transact an add-on opportunity ahead of their renewal (e.g., within one month of renewal date) to avoid true-ups on the renewal order. Important to note, the add-on opportunity must be closed-won in Salesforce before the renewal quote can be created. This ensures the license count and revenue metrics on the active subscription are updated to reflect the additional seats prior to quoting the renewal opportunity.
 
-#### Quoting Channel Deals
+##### Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)
 
-##### Standard Partner/Reseller Quotes
+- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in these quoting instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
-Creating a reseller-direct (i.e., one-tier reseller) quote is very similar to the process of creating a direct customer quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences are with the following fields:
+#### Quoting Ecosystem Deals
+
+##### Standard Channel Partner/Reseller Quotes
+
+When creating a reseller-direct (i.e., one-tier reseller) quote, the `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). There are a few additional requirements specific to reseller-direct quotes:
 
 - **Resale Partner** = Reseller's SFDC account
 - **Distributor** = Blank (do not populate)
 - **Quote Template** = Authorized Reseller Quote Template
 - **Invoice Owner** = Reseller's billing account
 - **Invoice Owner Contact** = Reseller's billing contact (this person will receive the invoice)
-- **Discount** - Programmatic partner discounts for the reseller must be added in addition to any customer discounts applied to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
+- **SKU Selection** - When created a quote through an Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). These Ecosystem SKUs have two separate lines: (1) the product (just like you’re used to); and (2) the Ecosystem rate discount charge. The Ecosystem rate discount charge will auto-populate based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is!
+  - Note: AWS CPPO and GCP MCPO quotes are included in this category.
+- **Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
+- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
+
+Learn more by reviewing the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1).
+
+##### Hyperscaler Cloud Partner (AWS or GCP) and OEM Partner (IBM OEM) Quotes
+
+- AWS, GCP, and OEM Partner quotes are built similarly to reseller-direct quotes in that the Resale Partner must be populated with the Hyperscaler Cloud Partner's SFDC account and the Invoice Owner/Invoice Owner Contact reflect the Hyperscaler Cloud Partner's billing account/contact. However, these deals do NOT require use of the "(Ecosystem)" SKUs, and the quote template used should be the standard template.
 
 Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
 
 ##### Distributor Quotes
 
-Creating a distributor (i.e., two-tier distribution) quote is very similar to the process of creating a direct customer and/or reseller-direct quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences are with the following fields:
+Creating a distributor (i.e., two-tier distribution) quote is very similar to the process of creating a reseller-direct quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences from reseller-direct quotes are with the following fields:
 
 - **Resale Partner** = Reseller's SFDC account
 - **Distributor** = Distributor's SFDC account
 - **Quote Template** = Distributor Quote template
 - **Invoice Owner** = Distributor's billing account
 - **Invoice Owner Contact** = Distributor's billing contact (this person will receive the invoice)
-- **Discount** - Programmatic partner discounts for distributor and reseller must be added in addition to any customer discounts applied to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
 
 Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
 
@@ -777,8 +814,9 @@ B. MSP Quote Creation Steps:
   - **Sold to and Bill to Contact** = MSP partner contacts (**Sold to** from the MSP will receive the license email)
   - **Invoice Owner** = Billing Account record of the MSP partner
   - **Invoice Owner Contact** = Billing Account Contact record (this person will receive the invoice) of the MSP partner
-  - **Discount** = Programmatic partner discounts for the MSP must be added to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
-
+- **SKU Selection** - When created an MSP quote, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). These Ecosystem SKUs have two separate lines: (1) the product (just like you’re used to); and (2) the Ecosystem rate discount charge. The Ecosystem rate discount charge will auto-populate based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is!
+- **Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
+- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
 Refer to the [MSP step-by-step quoting guide](https://gitlab.highspot.com/items/67c87823e796e70b0f97a0c6?lfrm=srp.0) for further information.
 
 More details on MSP Deal Registration can be found in the [Partner Ops handbook](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-msp-opportunities).
@@ -829,47 +867,6 @@ There are 2 types of co-terming:
 
 2. **Manual/ Separate Subscriptions:** Customer needs a separate new subscription with the same end date as their existing subscription. In order to create a new co-termed subscription, you will need to use the monthly SKU and also set the start date of the new subscription quote in line with the existing subscription (currently there is no option to create new subscription for a calendar day based prorated period but month based only). For example, if the existing subscription runs from 15 February 2022 to 15 February 2023, and they need another subscription with the same end date but as of April start date, you would create a new subscription quote with 15 April 2022 start date, set the initial term to 10 months and select the monthly product SKU instead of the standard annual one. When creating a new subscription for period < 12 months in order to co-term it with an existing, no approvals are need for a shorter subscription term as per the approval matrix. Additionally, New Business or Renewal Subscriptions with < 12 month term lengths require approval, unless the subscription is meant to co-term with another pre-existing subscription.
 
-#### Quoting Guide: Starter/Bronze End of Availability + Tier Re-naming
-
-**As of 2021-01-26, the following changes have been made to the quoting process in relation to the end of availability of Starter/Bronze:**
-
-- Starter/ Bronze SKUs will no longer be selectable for new subscription quotes.
-- Starter/ Bronze new subscription deals quoted before 2021-01-26 will be honoured and booked through and until the Quote Expiration Date, provided that they have received CRO approval.
-- Starter/ Bronze SKUs will still be selectable for amendment and renewal quotes. Existing Starter/Bronze subscriptions can be amended to add users at the current list price, or renewed for one year at the current list price, until 2022-01-26. Any discounts applied to Starter/Bronze Add-Ons or Renewals will be subject to the [standard discount approval matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#) and [Starter/Bronze EoA upgrade offer](https://docs.google.com/document/d/19T-ysFuEFWIlAv7Z9o1Q6-kVU9HKFb_nzGZ1uumpMLA/edit) .
-
-**Silver/Premium + Gold/Ultimate Legacy SKU Quoting Guide**
-
-As of 2021-01-26, the following changes have been made to the quoting process in relation to the renaming of Silver and Gold:
-
-Salesforce Guided Selling filters have been updated. Legacy SKUs have been removed where appropriate, resulting in a shorter, cleaner list of products that can be sold. Legacy SKUs from previous product deprecations have also been removed.
-
-- All legacy Premium, Silver, Gold, and Ultimate SKUs will begin the deprecation process. **New SKUs have been created in place of these legacy SKUs:**
-
-| New Rate Plan Name      | Legacy Name |
-|-------------------------|-------------|
-| SaaS - Premium          | Silver      |
-| Self-Managed - Premium  | Premium     |
-| SaaS - Ultimate         | Gold        |
-| Self Managed - Ultimate | Ultimate    |
-
-- **New Business:** New Subscription quotes can only be created using the new SKUs listed above.
-- **Add-Ons:** For existing subscriptions that contain legacy SKUs, all Amend Subscription quotes will use the existing legacy SKU, i.e.; If you upsell an existing Gold subscription, your amendment quote and Order Form will still use the legacy Gold SKU.
-- **Renewals:** For existing subscriptions that contain legacy SKUs, **all Renew Subscription quotes will require that the legacy SKU be removed from the quote, and that the new SKU be added to the quote in its place for the renewal.** When quoting a renewal, _please follow the steps below to change the SKU:_
-  - First, click **Select Products**
-  - On the **Edit Products and Charges** page, select "Add Products"
-  - Click "Select" and then click "Add Base Products"
-  - Select the new SKU. Click Next.
-  - Select the **Remove** drop down button next to the legacy SKU.
-  - On the new SKU, adjust the quantity and pricing as needed. Click "Submit."
-  - Note: On the Order Form, the legacy SKU will appear as "Removed."
-
-- **Legacy SKU Grace Period**: Any quotes/Order Forms created before 2021-01-26, on which a legacy SKU was used, will be accepted for booking. All quotes/Order Forms created on or after 2021-01-26 must follow the applicable quoting requirements for each quote type listed above.
-
-**Quote Discount Approval Module Updates**
-
-- The quote approval module has been updated to recognise the new Premium and Ultimate SKUs referenced in the table above.
-- The quote approval module has been updated to recognise the [Starter/Bronze EoA Option 2 upgrade offer](https://docs.google.com/document/d/19T-ysFuEFWIlAv7Z9o1Q6-kVU9HKFb_nzGZ1uumpMLA/edit) (one year renewal/add-on upgrade).
-
 #### SuperSonics Billing and Subscription Management Experience
 
 GitLab's Cloud Licensing experience allows for the activation and provisioning of Quarterly Subscription Reconciliation and Auto-Renewals, which apply to both SaaS and Self-Managed Subscription plans. In addition, the Cloud Licensing experience introduces Operational Data.
@@ -877,7 +874,6 @@ GitLab's Cloud Licensing experience allows for the activation and provisioning o
 To learn more about the SuperSonics Billing and Subscription Management experience and how it impacts your quote, review the following:
 
 - [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#auto-renewal-quarterly-subscription-reconciliation-and-operational-data-sales-assisted-transactions)
-- [How To Opt-Out of SuperSonics Features](/handbook/sales/field-operations/order-processing/#how-to-opt-out-of-auto-renewal-quarterly-subscription-reconciliation-and-operational-data)
 - [How to Temporarily Pause SuperSonics Features](/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data)
 - [More Resources](/handbook/sales/field-operations/order-processing/#resources)
 
@@ -890,11 +886,12 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 - Standard services are those for which a SKU exists in Zuora CPQ.
 - Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12 month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor led training offering(s).)
 - For Standard Services, a signed Order Form is sufficient to book the deal. (Note, some customers may also require issuance of a PO)
+- Effective 2025-08-06, if you are selling services through a Channel Partner, you must use the service SKU with "(Ecosystem)" in the SKU name (i.e. "GitLab CI/CD Training - Onsite (Ecosystem)").
 - More information on [Professional Services SKUs](https://about.gitlab.com/services/catalog/)
 
-##### Before submitting a Scoped/Custom Professional Services Opportunity for Closure
+##### Before submitting a Standard Services Opportunity for Closure
 
-- For [standard professional services SKUs](/handbook/customer-success/professional-services-engineering/SKUs/), only a signed order form is required.
+- For standard professional services SKUs, only a signed order form is required.
 
 ##### Creating a Professional Services Quote for Scoped/Custom Education or Services
 
@@ -977,7 +974,7 @@ On the main contract reset opportunity, Deal Desk will populate the "Opportunity
 
 All Contract Reset opportunities will be classified as a "Renewal" and will be subject to ARR Basis, which will impact overall Net ARR depending on the scenario.
 
-For more information on ARR calculation for Contract Resets, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-contract-resets).
+For more information on ARR calculation for Contract Resets, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 #### Concurrent Subscriptions
 
@@ -1004,16 +1001,15 @@ If the customer needs parallel access for 1 month only that can be managed throu
 
 In the case of multi-year deals, the Initial Term should be updated to reflect the number of months in the subscription term - 24, 36, 48, 60, etc.
 
-- For **prepaid multi-year deals**, you must select the correct multi-year SKU (i.e. for a prepaid 2 year SaaS - Premium deal, select "SaaS - Premium - 2 Year"). Prepaid multi-year deals that do not utilize the correct multi-year SKU will be rejected.
+- Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
+  - Previous State: In the previous state, you would use the "1 Year" SKU for annual payments on multi-year deals, and the multi-year SKU (i.e. SaaS - Premium - 2 Year) for prepayment on multi-year deals.
+  - New State as of 2025-08-06: Regardless of payment schedule, multi-year deals should leverage the "1 Year" SKU (i.e. SaaS - Premium - 1 Year"). Always dictate the payment schedule (i.e. prepayment vs. annual payments) using the Payment Schedule field.
+  - Why make this change:
+    - Multi-year order forms will now always show the year-by-year breakdown, even if the deal is flat and not technically ramping. No more need to contact Deal Desk to edit the order form to show annual costs!
+    - If a multi-year quote is flat and not technically ramping, you will be able to turn it into a ramping quote via later amendment with no contract reset required.
+  - You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).  
 
-- For **multi-year deals paid annually**, you must select the 1 Year SKU, and click on the Annual Payments checkbox to add the necessary payment language to the Order Form. Multi-year deals paid annually that do not utilize the correct 1 Year SKU will be rejected.
-
-  - In case the customer is looking to add additional users on a multi-year deal paid annually the subtotal on the created quote object will not be calculated correctly as it will include future unpaid years. Tag Sales Support on the related opportunity and the order form will be updated accordingly by the Deal Desk team.
-
-- Additional users can only be added on the same route to market a multi-year deal via add-on and amend subscription quote object.  To switch route to market, use an add-on opportunity with a new subscription quote object, co-termed with the existing subscription (there is no daily SKU, therefore the start date should be adjusted based on the end date; if the term is less than 12 months, use a monthly SKU).
-- Mid-term product upgrade can only be processed via the same route to market.
-
-For more information on ARR calculation for Multi-Year Deals, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#how-net-arr-is-calculated-for-standard-deals).
+For more information on ARR calculation for Multi-Year Deals, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 #### Ramp Deals
 
@@ -1021,7 +1017,7 @@ A Ramp Deal is a multi-year deal in which products can vary in price, quantity, 
 Customer pays upfront or annually, for all users planned in the ramp schedule.
 
 - In a ramp [add-on](/handbook/sales/field-operations/sales-operations/deal-desk/#amend-subscription-quote), customer adds users throughout the subscription with no set schedule and pays a pro-rata rate.
-- Ramp deals are limited to multi-year deals, with 12 month ramp periods. See [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-ramp-deals) for more information.
+- Ramp deals are limited to multi-year deals, with 12 month ramp periods. See [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/) for more information.
 
 ##### How to Create a Ramp Deal
 
@@ -1055,12 +1051,6 @@ Ramp Deals are multi-year deals in which products can incrementally vary in pric
 1. Year 1: SaaS - Premium - 1 Year | QTY: 100 | Effective Price: $200 per user per year
 2. Year 2: SaaS - Premium - 1 Year | QTY: 150 | Effective Price: $214 per user per year
 3. Year 3: SaaS - Premium - 1 Year | QTY: 200 | Effective Price: $228 per user per year
-
-###### About Ramp Deals in Zuora
-
-**Previous State**: Prior to today, ramp deals were requested and created for GitLab customers, but they were unsupported by our systems. Each ramp deal required manual creation of multiple opportunities and quotes by Deal Desk, leading to delays in booking and complicated data tracking.
-
-**Zuora CPQ**: Zuora Ramps provides out-of-the-box functionality that allows sales reps to easily configure a ramp deal themselves from within the UI. This saves time, clicks, and allows for greater utilization of ramp offerings.
 
 ###### Ramp Deal Policies
 
@@ -1106,19 +1096,20 @@ To create a ramp deal, follow the foundational steps shared in the relevant [New
   - **For ramp deals, always select the "1 Year" SKU**
 - After adding the Product SKU to the first ramp interval, click on each ramp interval to adjust the quantity and/or pricing for each ramp interval.
 - After successfully configuring the products in each ramp interval, **click through each ramp interval to ensure that it properly reflects the deal you intend to create.**
+- Because all ramp quotes must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
   - Keep in mind the policy requirements listed above. **Opportunities submitted for booking that do not meet these requirements will be rejected by the Order Management team.**
 
-To finalize the quote, click "Preview Metrics" to review the total for each ramp interval, as well as the full quote subtotal. To save and load the saved quote, click "Submit." After clicking Submit, Quote Studio will redirect you to the saved Quote.
+To finalize the quote, click "Preview Metrics" to review the total for each ramp interval, as well as the full quote subtotal. To save and load the saved quote, first click Save, then click "Submit." After clicking Submit, Quote Studio will redirect you to the saved Quote.
 
 Items to Note:
 
 - The Quote Subtotal will reflect the value of the entire multi-year deal.
 - Ramp quotes should always use the "1 Year" Product SKU.
-- Multi-year Ramp Deals are prepaid by default. For Annual Payments, select the "[Language] - Add Annual Payments" checkbox on the quote.
+- Multi-year Ramp Deals are prepaid by default. For Annual Payments, you must select "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
-For more information on ARR calculation for Ramp Deals, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-ramp-deals).
+For more information on ARR calculation for Ramp Deals, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 ### **Quotes - Miscellanous**
 
@@ -1126,7 +1117,7 @@ For more information on ARR calculation for Ramp Deals, see [ARR in Practice](/h
 
 Occasionally, changes will be made to a Custom SOW after an opportunity has been booked. These changes could include delivery (invoice) schedules or types of services delivered. The total value of the opportunity **should not change.** If the total value of an opportunity is negatively impacted, this will require an internal refund and rebooking of the order. Should there be additional revenue generated as a result of this Change Order, a new Professional Services Only opportunity is required to account for the _delta value_.
 
-#### Creating Decomission Opportunties
+#### Creating Decommission Opportunties
 
 Deal Desk will create Decommission (Refund) Opportunities for both Sales Assisted and Web Direct Orders. All refund requests should be sent to AR Team at AR@gitlab.com. Once approved AR Team will tag Sales Support (Deal Desk) to create a refund opportunity. Deal Desk will then contact Billing Ops Team who will processed the refund in Zuora.
 

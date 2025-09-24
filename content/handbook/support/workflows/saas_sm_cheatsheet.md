@@ -40,7 +40,7 @@ SaaS, or Dedicated.
 |:----:| ----- |
 |Self-managed| Check out the [reference architectures](https://docs.gitlab.com/administration/reference_architectures/) we recommend to our customers and their different variations|
 |DotCom| [The GitLab.com architecture](/handbook/engineering/infrastructure/production/architecture/#infra-current-archi-diagram) is managed by the infrastructure team and cannot be modified to meet individual customer's needs.|
-|Dedicated|[GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) is a fully isolated, single-tenant, SaaS service managed through AWS by the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated). GitLab Dedicated tenants [use](https://docs.gitlab.com/subscriptions/gitlab_dedicated/#availability-and-scalability) the GitLab [Cloud Native Hybrid reference architectures](https://docs.gitlab.com/administration/reference_architectures/#cloud-native-hybrid) with high availability enabled. See the list of [changes from the reference architectures](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/architecture/Architecture/#changes-from-reference-architectures).|
+|Dedicated|[GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) is a fully isolated, single-tenant, SaaS service managed through AWS by the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated). GitLab Dedicated tenants [use](https://docs.gitlab.com/subscriptions/gitlab_dedicated/data_residency_and_high_availability/#availability-and-scalability) the GitLab [Cloud Native Hybrid reference architectures](https://docs.gitlab.com/administration/reference_architectures/#cloud-native-hybrid) with high availability enabled. See the list of [changes from the reference architectures](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/architecture/Architecture/#changes-from-reference-architectures).|
 
 ### Auth
 
@@ -92,7 +92,7 @@ Note that [GitLab Duo add-ons](https://docs.gitlab.com/subscriptions/subscriptio
 |:----:| ----- |
 |Self-managed| Self-managed runners are [deployed](https://docs.gitlab.com/runner/install/index.html) to customer-owned infrastructure and [registered](https://docs.gitlab.com/runner/register/index.html) to the self-managed GitLab instance.|
 |DotCom| [GitLab-hosted runners](https://docs.gitlab.com/ci/runners/) are available to all projects stored on GitLab.com. Self-managed runners can also be registered to GitLab.com. |
-|Dedicated| [GitLab-hosted runners (beta)](https://docs.gitlab.com/subscriptions/gitlab_dedicated/#hosted-by-gitlab) can be provisioned for Dedicated customers. Self-managed runners can also be registered to Dedicated environments. |
+|Dedicated| [GitLab-hosted runners (beta)](https://docs.gitlab.com/subscriptions/gitlab_dedicated/#hosted-runners) can be provisioned for Dedicated customers. Self-managed runners can also be registered to Dedicated environments. |
 
 ### Rails console
 

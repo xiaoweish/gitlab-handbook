@@ -10,7 +10,7 @@ GitLab is building an open source, single application for the entire software de
 
 Right now, we're in a period of growth, we're quickly increasing the size of the [Support team](/handbook/support/), in step with the number of GitLab employees.
 
-At GitLab, we live and breathe open source principles. This means our entire [handbook](/handbook/) is online, and with a few clicks, you can find the details of [future releases](https://about.gitlab.com/direction/#future-releases), check out our [past releases](https://about.gitlab.com/releases/), and see some of the [customers you'd be supporting while working here](https://about.gitlab.com/customers/).
+At GitLab, we live and breathe open source principles. This means our entire [handbook](/handbook/) is online, and with a few clicks, you can find the details of [future releases](https://about.gitlab.com/direction/#upcoming-releases), check out our [past releases](https://about.gitlab.com/releases/), and see some of the [customers you'd be supporting while working here](https://about.gitlab.com/customers/).
 
 Support Engineering Management at GitLab isn't your typical management opportunity because of our approach to the function. Support is embedded within the Engineering department and truly operates in an environment where Support and Engineering meet. Your team will be interacting with customers daily as they encounter the difficult edge cases of running GitLab in complex environments.
 

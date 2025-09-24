@@ -19,7 +19,7 @@ for every site for which you have a login.
 
 GitLab requires all team members to use [Okta](/handbook/security/corporate/end-user-services/okta/) as a primary entry and access point for SaaS and other company applications while utilizing 1Password for password management. GitLab utilizes Okta for SAML/SSO and passwordless authentication for many applications, so the need to store passwords in a password manager will diminish over time.
 
-If you want to use 1Password for your private passwords not related to your work at GitLab, [there are a few options](#1password-for-your-private-passwords).
+If you want to use 1Password for your private passwords not related to your work at GitLab, [there are a few options](/handbook/security/corporate/systems/1password/setup/).
 
 Please note our 1Password for Business license agreement [includes the 1Password for Families feature](https://support.1password.com/link-family/), which you can share with up to 5 family members.
 
@@ -104,12 +104,12 @@ account up to one of the native apps.
 This guide will cover setting up the [macOS app](https://1password.com/downloads/mac). It's their lead platform and is
 the most up-to-date. These instructions may or may not work for the Windows
 version. If you use 1Password 6 without a 1Password.com account, make note of
-[this](#updating-1password-to-support-the-teams-feature).
+[this](/handbook/security/corporate/systems/1password/setup/).
 
 1. Download and install the 1Password [macOS app](https://1password.com/downloads/mac).
 1. Launch the app.
 1. Click "Sign in to your 1Password account" button. If there is no such button
-please follow the instructions for [updating 1Password](#updating-1password-to-support-the-teams-feature).
+please follow the instructions for [updating 1Password](/handbook/security/corporate/systems/1password/setup/).
 
 Now you'll need the **Emergency Kit** PDF that 1Password told you to save when
 you registered your **Business** account. Note: Store the Emergency Kit safely.
@@ -163,7 +163,7 @@ information in the Employee vault, it opens up the possibility that you would
 be separated from this information if you offboard. Such truly personal
 information is therefore better to store in your **Primary** vault, which is
 associated with you instead of with the GitLab Teams account, assuming that you
-added an [individual account](#1password-for-your-private-passwords).
+added an [individual account](/handbook/security/corporate/systems/1password/).
 
 People may request access to other vaults such as shared vaults that their teams/departments have created.
 

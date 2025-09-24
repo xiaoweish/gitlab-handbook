@@ -6,9 +6,11 @@ canonical_path: "/handbook/security/customer-support-operations/docs/zendesk/zd-
 
 {{% alert title="Note" color="danger" %}}
 
-This is an informational page for the Zendesk-Salesforce sync.
+This is an informational page for an older version of the Zendesk-Salesforce sync. It is being kept around for historical purposes at this time.
 
-If you are looking for information about managing it, please see [Zendesk-Salesforce sync workflow](../../workflows/zendesk/zd-sfdc-sync)
+If you are looking for information about the current sync, please see [Zendesk-Salesforce sync workflow](/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/)
+
+If you are looking for information specific to the Salesforce Case sync, that is located [on this page](#zendesk-salesforce-cases-sync) (and is still relevant).
 
 {{% /alert %}}
 

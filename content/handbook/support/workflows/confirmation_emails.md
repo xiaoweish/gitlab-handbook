@@ -50,7 +50,7 @@ The automation will send out an email to the customer letting them know whether 
 
 ### Typo Fix
 
-As of 2023-08-07, unconfirmed users are [deleted after a set number of days](https://docs.gitlab.com/user/gitlab_com/#email-confirmation) on GitLab.com.
+As of 2023-08-07, unconfirmed users are [deleted after a set number of days](https://docs.gitlab.com/user/gitlab_com/#confirmation-settings) on GitLab.com.
 
 #### Free Users
 
@@ -119,7 +119,6 @@ This is useful to check if emails have been delivered successfully from our end,
 
 1. Utilize the Mailgun SSO tile on your Okta dashboard to log in to [Mailgun](https://app.mailgun.com/app/dashboard).
 1. Click on `Send` on the left-hand side navigation bar.
-1. Click on `Sending` along the left-hand side navigation bar.
 1. Click on `Logs`.
 1. Ensure that `mg.gitlab.com` is set as the domain above the activity graph.
 1. Enter the email address to be checked into the search bar, search, and then scan the results to see if mail is being delivered to that address.
@@ -135,7 +134,6 @@ Mailgun's new search functionality allows a support engineer to use filters to n
 
 1. Utilize the Mailgun SSO tile on your Okta dashboard to log in to [Mailgun](https://app.mailgun.com/app/dashboard).
 1. Click on `Send` on the left-hand side navigation bar.
-1. Click on `Reporting`.
 1. Click on `Logs`.
 1. Choose a date range using the date range picker at the top of the `Controls` box.
 1. Click the `Filters` button to the right of the date range picker.
@@ -151,24 +149,24 @@ Support engineers can also choose to filter on **Status message**, **Status code
 This is to check the content of an email sent:
 
 1. Follow the steps from the section [Checking Mailgun logs](#checking-mailgun-logs) to locate an email in Mailgun - The email subject must be "Verify your identity".
-1. Access the log details by clicking on the dented wheel icon at the right end of the log entry.
+1. Access the log details by clicking on the ellipsis `...` icon at the right end of the log entry.
 1. In the log details, go to the third tab named "quick view" to display the full email.
-![Mailgun email body](/images/support/workflows/assets/Mailgun_email_body.png)
+![Mailgun email body](static/images/support/workflows/assets/mailgun_email_view.png)
 
 To resend an email:
 
 **Important note**: Any email resend to a **different** email address must be approved by a manager and performed after an ownership verification. *No approval or ownership verification is needed if you resend to the same email address.*
 
-1. On the dented wheel icon at the right end of the log entry, click on the "Resend message" button.
+1. On the ellipsis `...` icon at the right end of the log entry, click on the "Resend message" button.
 1. From there you can enter an email address and press "Send".
-![Mailgun resend email](/images/support/workflows/assets/Mailgun_resend_email.png)
+![Mailgun resend email](static/images/support/workflows/assets/mailgun_ellipsis_menu.png)
 
 ### Identifying Multiple Suppressions on a Single Domain
 
 Mailgun does not allow us to check for multiple suppressions on the same domain within it's `Suppressions` section, but we can use another method to find them without asking the customer for a list of email addresses that they suspect are being suppressed. To do so:
 
 1. Utilize the Mailgun SSO app on your Okta dashboard to log in to [Mailgun](https://app.mailgun.com/app/dashboard).
-1. Click on `Sending` along the left-hand side navigation bar.
+1. Click on `Send` along the left-hand side navigation bar.
 1. Click on `Logs`.
 1. Ensure that `mg.gitlab.com` is set as the domain above the activity graph.
 1. In the search bar enter the customer's domain using `*` as a wildcard for the username.

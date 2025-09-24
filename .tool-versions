@@ -1,5 +1,5 @@
-hugo extended_0.140.2
-nodejs 22.16.0
-golang 1.22.10
+hugo extended_0.149.0
+nodejs 22.19.0
+golang 1.25.0
 vale 3.11.2
 markdownlint-cli2 0.18.1

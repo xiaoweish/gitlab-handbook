@@ -34,6 +34,21 @@ Due to the potential downstream impact, you should _never_ delete a group.
 
 {{% /alert %}}
 
+## Removing an agent from a group
+
+{{% alert title="Note" color="danger" %}}
+
+This can be a very dangerous action that can have significant downstream impacts. Exercise extreme caution in doing so.
+
+{{% /alert %}}
+
+When removing an agent from a group, you need to consider their assigned tickets. If they have them assigned to the group they are being removed from, the tickets will be unassigned from them.
+
+You will make the change directly in Zendesk. Remeber to update the agent's correspoding YAML file in [gitlab-support-readiness/support-team](https://gitlab.com/gitlab-support-readiness/support-team) if they have one. If this is changing their default group, remember to make the changes accordingly in the agent syncs:
+
+- [Zendesk Global](https://gitlab.com/gitlab-support-readiness/zendesk-global/users/agents)
+- [Zendesk US Government](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/users/agents)
+
 ## Exception deployment
 
 To perform an exception deployment for groups, navigate to the groups project in question, go to the scheduled pipelines page, and click the play button. This will trigger a sync job for the groups.

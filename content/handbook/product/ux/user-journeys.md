@@ -22,6 +22,8 @@ Journey map elevation refers to the different levels of detail and scope at whic
 
 Journey map elevation levels connect and inform each other, with micro-level insights about specific interactions feeding into mid-level understanding of complete workflows, and mid-level findings informing macro-level strategic decisions.
 
+Journey maps can be accessed in this [centralized location in Figma](https://www.figma.com/files/972612628770206748/team/1517620701713485782).
+
 ### Macro level
 
 - Purpose: Strategic alignment and ecosystem understanding

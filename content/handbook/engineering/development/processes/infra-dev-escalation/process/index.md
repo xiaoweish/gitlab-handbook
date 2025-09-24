@@ -417,6 +417,8 @@ If you have questions about the process, please reach out to `#dev-oncall` in Sl
 
 ### Pagerslack statistics
 
+Search for Pagerslack in Tableau
+
 ### Notification Settings
 
 To make the First Responder process effective, the engineer on-call must configure their notifications to give them the best chance of noticing and responding to an incident.

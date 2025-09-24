@@ -14,6 +14,8 @@ We follow the same processes as listed on the [Dedicated Group](/handbook/engine
 
 {{< team-by-manager-slug "denhams" >}}
 
+{{< team-by-manager-slug "nitinduttsharma" >}}
+
 ## Working with us
 
 To engage with the Environment Automation team:

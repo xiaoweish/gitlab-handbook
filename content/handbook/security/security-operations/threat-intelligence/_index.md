@@ -106,11 +106,19 @@ Requests for Information use [this template](https://gitlab.com/gitlab-com/gl-se
 
 ## How We Measure Success
 
-We measure the success of our threat intelligence program using three key metrics: Impact, Adoption Rate, and Attribution. We track these metrics using GitLab.com issues and custom labels.
+We measure the success of our threat intelligence program using key metrics that demonstrate our value and effectiveness. We track these metrics using GitLab.com issues and custom labels.
 
-1. Impact: Measures how often our intelligence helps prevent incidents, detect attacks, and improve response times, and drive significant product improvements that keep our customers secure.
-1. Adoption Rate: Measures the extent to which our intelligence-driven recommendations are accepted and implemented.
-1. Attribution: Measures the accuracy, relevance, and source of our intelligence by tracking how often it is validated by real-life events.
+### Current Metrics
+
+- Adoption Rate: Measures the extent to which our intelligence-driven recommendations are accepted and implemented.
+- RFI Satisfaction: Measures whether RFIs provide actionable information that answers the requestor's needs.
+
+### Future Metrics
+
+As our program matures, we plan to implement additional metrics:
+
+- Impact: Will measure how often our intelligence helps prevent incidents, detect attacks, improve response times, and drive significant product improvements that keep our customers secure.
+- Attribution: Will measure the accuracy, relevance, and source of our intelligence by tracking how often it is validated by real-life events.
 
 Monitoring these metrics helps us continually refine our services, prioritize high-impact activities, and demonstrate the value of our program.
 
@@ -121,20 +129,19 @@ Monitoring these metrics helps us continually refine our services, prioritize hi
 - Detections & Alerts (`TIRec::Detection`)
 - Security Controls (`TIRec::Control`)
 - Processes and Procedures (`TIRec::Process`)
-- Threat Hunting (`TIRec::Hunting`)
-- Communications (`TIRec::Comms`)
-- Training (`TIRec::Training`)
 - Purple Team Operations (`TIRec::PurpleTeamOp`)
 
 **Recommendation Outcome Labels:**
 
-- Under review (`RecOutcome::UnderReview`)
-- Accepted and actively being worked on (`RecOutcome::InProgress`)
-- Accepted but backlogged (`RecOutcome::Backlogged`)
-- Accepted but blocked (`RecOutcome::Blocked`)
 - Fully adopted and closed (`RecOutcome::Adopted`)
 - Partially adopted and closed (`RecOutcome::PartiallyAdopted`)
 - Not adopted and closed (`RecOutcome::NotAdopted`)
+
+**RFI Satisfaction Labels:**
+
+- RFI provided actionable information (`TIRFI::Satisfied`)
+- RFI partially provided actionable information (`TIRFI::PartiallySatisfied`)
+- RFI did not provide actionable information (`TIRFI::NotSatisfied`)
 
 **Attribution Labels (source of validated intelligence):**
 

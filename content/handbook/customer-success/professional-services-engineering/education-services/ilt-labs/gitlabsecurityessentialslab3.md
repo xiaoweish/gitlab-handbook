@@ -54,21 +54,6 @@ Our initial project has been built and we want to start on the deployment proces
 
 1. Select **Commit changes**, and keep the **Commit to the current main branch** selected. Select **Commit changes**.
 
-    This project will also use Docker for deployments. To enable this, we will use the pre-existing Dockerfile.
-
-1. Navigate to your project.
-
-1. Select the **Dockerfile** file, and Select **Edit > Edit single file**.
-
-1. Remove the previous content, and add the following lines instead:
-
-    ```Dockerfile
-    FROM python:3.4-alpine
-    ADD main.py .
-    ```
-
-1. Select **Commit changes**, and keep the **Commit to the current main branch** selected. Select **Commit changes**.
-
 ## Task B. Add dependency scanning
 
 Now that you have dependencies added to your project, you want to ensure that the dependencies do not contain any security vulnerabilities. To validate this, you can add Dependency Scanning to your project.
@@ -124,11 +109,11 @@ To add infrastructure as code scanning to your project:
 
 1. Select **Edit > Edit in pipeline editor**.
 
-1. In the `include` section, add the following template:
+1. In the `include` section, add the following component:
 
     ```yml
-    - template: Jobs/SAST-IaC.gitlab-ci.yml
-    ```
+        - component: ilt.gitlabtraining.cloud/components/sast/iac-sast@main
+      ```
 
 1. Select **Commit changes**.
 

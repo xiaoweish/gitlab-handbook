@@ -54,7 +54,7 @@ You can use the [request a Developer Advocate issue template](https://gitlab.com
 
 ### CFPs
 
-CFP epics should not be created to avoid clutter on the Roadmap, instead the `CFP` label should be added to the corresponding event's epic. If no related event epic exists, create one and add the CFP issue to it.
+Call-for-Papers (CFPs) workflows are organized in the [CFP handbook](/handbook/marketing/developer-relations/developer-advocacy/cfps/).
 
 ## Labels
 
@@ -180,7 +180,7 @@ These labels are automatically assigned by the [DA-Bot](/handbook/marketing/deve
 
 #### CFP Labels
 
-These labels are used to track workflow of the CFP submissions.
+These labels are used to track workflow of the [CFP submissions](/handbook/marketing/developer-relations/developer-advocacy/cfps/).
 
 | Label | Use |
 |-------|-----|

@@ -63,7 +63,7 @@ In order to make the most of the internship, it's expected for the intern to do 
    1. Discuss with your mentor what work is involved before and after the call itself, have them share their screen as they do "admin work", and have them cc you on any communications before or after
 1. Review one category of the DevSecOps lifecycle in depth every week: Create
    1. Read through the [Product Categories](https://about.gitlab.com/stages-devops-lifecycle/create/)
-   1. Complete the [GitLab Certified Git Associate Learning Path](https://levelup.gitlab.com/learning-paths/certified-git-associate-learning-path)
+   1. Complete the [GitLab Certified Git Associate Learning Path](https://university.gitlab.com/learning-paths/certified-git-associate-learning-path)
    1. Be prepared to discuss with your mentor:
       1. How does this category provide value to a customer?
       1. Why would a customer choose GitLab over a compeititive tool?
@@ -75,7 +75,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 1. Shadow your mentor on customer calls, team calls, & account team calls
 1. Review one stage of the DevSecOps lifecycle in depth every week: Plan
    1. Read through the [Product Categories](https://about.gitlab.com/stages-devops-lifecycle/plan/)
-   1. Complete the [GitLab Certified Project Management Associate Learning Path](https://levelup.gitlab.com/learning-paths/gitlab-project-management-associate-learning-path)
+   1. Complete the [GitLab Certified Project Management Associate Learning Path](https://university.gitlab.com/learning-paths/gitlab-project-management-associate-learning-path)
    1. Be prepared to discuss with your mentor:
       1. How does this category provide value to a customer?
       1. Why would a customer choose GitLab over a compeititive tool?
@@ -87,7 +87,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 1. Shadow your mentor on customer calls, team calls, & account team calls
 1. Review one stage of the DevSecOps lifecycle in depth every week: Verify
    1. 1. Read through the [Product Categories](https://about.gitlab.com/stages-devops-lifecycle/verify/)
-   1. Begin working on the [GitLab CI Fundamentals Learning Path](https://levelup.gitlab.com/learn/learning-path/gitlab-ci-fundamentals) (modules 1-3)
+   1. Begin working on the [GitLab CI Fundamentals Learning Path](https://university.gitlab.com/learn/learning-path/gitlab-ci-fundamentals) (modules 1-3)
    1. Based on what you read about the categories, be prepared to discuss with your mentor:
       1. How does this category provide value to a customer?
       1. Why would a customer choose GitLab over a compeititive tool?
@@ -109,7 +109,7 @@ In order to make the most of the internship, it's expected for the intern to do 
    1. Draft a follow up email for the mentor to send to a customer
 1. Review one stage of the DevSecOps lifecycle in depth every week: Verify & Package
    1. Read through the [Package Product Categories](https://about.gitlab.com/stages-devops-lifecycle/package/)
-   1. Continue working on the [GitLab CI Fundamentals Learning Path](https://levelup.gitlab.com/learn/learning-path/gitlab-ci-fundamentals) (modules 4-6)
+   1. Continue working on the [GitLab CI Fundamentals Learning Path](https://university.gitlab.com/learn/learning-path/gitlab-ci-fundamentals) (modules 4-6)
    1. Be prepared to discuss with your mentor:
       1. Any modules/topics you struggled with understanding in the learning path
       1. Any questions you got wrong in the knowledge checks and what the correct answer is and why
@@ -122,7 +122,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 1. Shadow other CSMs on customer calls, team calls, & account team calls,  helping with follow ups and questions as needed
 1. Review one stage of the DevSecOps lifecycle in depth every week: Verify & Release
    1. Read through the [Release Product Categories](https://about.gitlab.com/stages-devops-lifecycle/release/)
-   1. Complete the [GitLab Certified CI/CD Associate Exam](https://levelup.gitlab.com/learn/dashboard?query=ci%2Fcd#)
+   1. Complete the [GitLab Certified CI/CD Associate Exam](https://university.gitlab.com/learn/dashboard?query=ci%2Fcd#)
    1. Be prepared to discuss with your mentor:
       1. Questions in the knowledge check that you got wrong, what the correct answer is, and why
       1. Prompts in the hands-on lab that you struggled to understand or complete, what the correct answer is, and why
@@ -137,7 +137,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 1. Shadow other CSMs on customer calls, team calls, & account team calls,  helping with follow ups and questions as needed
 1. Review one stage of the DevSecOps lifecycle in depth every week: Secure
    1. Read through the [Product Categories](https://about.gitlab.com/stages-devops-lifecycle/secure/)
-   1. Begin working on the [GitLab Certified Security Specialist Learning Path](https://levelup.gitlab.com/learning-paths/certified-security-specialist-learning-path) (lessons 1-5 in GitLab Security Essentials)
+   1. Begin working on the [GitLab Certified Security Specialist Learning Path](https://university.gitlab.com/learning-paths/certified-security-specialist-learning-path) (lessons 1-5 in GitLab Security Essentials)
    1. Be prepared to discuss with your mentor:
       1. How does this category provide value to a customer?
       1. Why would a customer choose GitLab over a compeititive tool?
@@ -155,7 +155,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 1. Shadow other CSMs on customer calls, team calls, & account team calls,  helping with follow ups and questions as needed
 1. Review one stage of the DevSecOps lifecycle in depth every week: Secure & Software Supply Chain Security
    1. Read through the [Software Supply Chain Security Product Categories](https://about.gitlab.com/stages-devops-lifecycle/govern/)
-   1. Continue working on the [GitLab Certified Security Specialist Learning Path](https://levelup.gitlab.com/learning-paths/certified-security-specialist-learning-path) (lessons 6-10 in GitLab Security Essentials)
+   1. Continue working on the [GitLab Certified Security Specialist Learning Path](https://university.gitlab.com/learning-paths/certified-security-specialist-learning-path) (lessons 6-10 in GitLab Security Essentials)
    1. Be prepared to discuss with your mentor:
       1. Any modules/topics you struggled with understanding in the learning path
       1. Any questions you got wrong in the knowledge checks and what the correct answer is and why
@@ -172,7 +172,7 @@ In order to make the most of the internship, it's expected for the intern to do 
 
 1. Shadow other CSMs on customer calls, team calls, & account team calls,  helping with follow ups and questions as needed
 1. Review one stage of the DevSecOps lifecycle in depth every week: Secure
-   1. Complete the [GitLab Certified Security Specialist Exam](https://levelup.gitlab.com/learning-paths/certified-security-specialist-learning-path)
+   1. Complete the [GitLab Certified Security Specialist Exam](https://university.gitlab.com/learning-paths/certified-security-specialist-learning-path)
    1. Be prepared to discuss with your mentor:
       1. Questions in the knowledge check that you got wrong, what the correct answer is, and why
       1. Prompts in the hands-on lab that you struggled to understand or complete, what the correct answer is, and why
@@ -218,7 +218,7 @@ In order to make the most of the internship, it's expected for the intern to do 
       1. How would you approach discussing adoption of this use case with a customer?
 1. Read about [Executive Business Reviews](/handbook/customer-success/csm/ebr/) (EBRs)
    1. Read about [managing executive relationships](/handbook/customer-success/csm/executive-relationships/)
-   1. Complete [EBR micro-course](https://levelup.gitlab.com/courses/csm-onboarding-ebrs-and-customer-conversations)
+   1. Complete [EBR micro-course](https://university.gitlab.com/courses/csm-onboarding-ebrs-and-customer-conversations)
    1. [Roleplay](/handbook/customer-success/csm/roleplays/) booking an EBR on a call with your mentor
    1. Look through Chorus if you have access or ask your mentor for recordings of successful EBRs
    1. Based on the success plan you created in week 8, build an EBR deck  using the [EBR template deck](https://docs.google.com/presentation/d/1X9N8eoEZrgUx486en8iN3ZxVtQgNYnY6bAHBKYOA6m0/edit#slide=id.g252615f021c_1_0) and present it to your mentor

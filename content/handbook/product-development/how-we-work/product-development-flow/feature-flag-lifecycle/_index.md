@@ -6,7 +6,7 @@ title: "Feature flags in development of GitLab"
 The content below covers feature flags used by GitLab to deploy its own features, which **is not** the same
 as the [feature flags offered as part of the product](https://docs.gitlab.com/ee/development/feature_flags/).
 
-This page defines the process for the feature flags lifecycle at GitLab. Technical information for GitLab developers and code contributors can be found in the [developer documentation](https://docs.gitlab.com/ee/development/feature_flags/index.html).
+This page defines the process for the feature flags lifecycle at GitLab. Technical information for GitLab developers and code contributors can be found in the [developer documentation](https://docs.gitlab.com/development/feature_flags/).
 
 ## When to use feature flags
 
@@ -14,30 +14,30 @@ The deployment of features behind feature flags is required for changes that cou
 GitLab's availability of existing functionalities. If your changes only affect the new feature you're creating, use your judgment to determine if you need one or not.
 Such changes include:
 
-1. New features in high traffic areas (e.g., a new merge request widget, a new option in issues/epics, a new CI functionality).
-1. Complex security or performance improvements that may require additional testing in production (e.g., rewriting complex queries, reusing complex finders in new ways, destructive database updates or changes to frequently used API endpoints).
-1. Invasive changes to the user interface (e.g., introducing a new navigation bar, removal of a sidebar, significant UI changes in issues or MR interface).
-1. Introducing dependencies on third-party services (e.g., adding support for importing projects).
-1. Changes to features that can cause data corruption or cause data loss (e.g., features that process repository data or user-uploaded content).
-1. Changes to permissions that will add restrictions (e.g., requiring Owner permissions instead of Developer)
+1. New features in high traffic areas (such as, a new merge request widget, a new option in issues/epics, a new CI functionality).
+1. Complex security or performance improvements that may require additional testing in production (such as, rewriting complex queries, reusing complex finders in new ways, destructive database updates or changes to frequently used API endpoints).
+1. Invasive changes to the user interface (such as, introducing a new navigation bar, removal of a sidebar, significant UI changes in issues or MR interface).
+1. Introducing dependencies on third-party services (such as, adding support for importing projects).
+1. Changes to features that can cause data corruption or cause data loss (such as, features that process repository data or user-uploaded content).
+1. Changes to permissions that will add restrictions (such as, requiring Owner permissions instead of Developer)
 
 Situations where you might consider not using a feature flag:
 
 1. Adding a new API endpoint.
-1. Introducing new features in low traffic areas (e.g., adding new export functionality in the admin area, group settings area, or project settings area).
-1. Non-invasive frontend changes (e.g., slightly changing the color of a button, or moving a UI element in a low traffic area).
+1. Introducing new features in low traffic areas (such as, adding new export functionality in the admin area, group settings area, or project settings area).
+1. Non-invasive frontend changes (such as, slightly changing the color of a button, or moving a UI element in a low traffic area).
 
 In all cases, if you're working on the changes like these, ask yourself:
 
 > Why do I need to add a feature flag? If I don't add one, what options do I have to control the impact on application reliability and user experience?
 
-For perspective on why we limit our use of feature flags please watch the video
-[Feature flags only when needed](https://www.youtube.com/watch?v=DQaGqyolOd8).
+For perspective on why we limit our use of feature flags please watch the video on using [Feature flags only when needed](https://www.youtube.com/watch?v=DQaGqyolOd8).
 
 In case you are uncertain whether feature flag is necessary, please ask about this early in your merge request review process, and reviewers will likely provide you with an answer.
 
-**NOTE**:
+{{% alert title="Note" color="warning" %}}
 [Feature flags are not supported in GitLab Dedicated](https://docs.gitlab.com/ee/development/enabling_features_on_dedicated.html#feature-flags).
+{{% /alert %}}
 
 ## The benefits of feature flags
 
@@ -135,29 +135,19 @@ are available on GitLab.com.
 For an overview about starting with feature flags in GitLab development,
 follow the [training template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/feature-flag-training.md).
 
-Before using feature flags, make sure to read the information on this page and the following development guides:
+Before using feature flags, make sure to read the following guidance:
 
-1. [Developing with feature flags](https://docs.gitlab.com/ee/development/feature_flags/): Learn about the types of
-  feature flags, their definition and validation, how to create them, frontend and
-  backend details, and other information.
-1. [Documenting features deployed behind feature flags](https://docs.gitlab.com/ee/development/documentation/feature_flags.html):
-  How to document features deployed behind feature flags according to their state, and how to update the
-  docs when their state changes.
-1. [Controlling feature flags](https://docs.gitlab.com/ee/development/feature_flags/controls.html): Learn the process for deploying
-  a new feature, enabling it on GitLab.com, communicating the change,
-  logging, and cleaning up.
+1. [Developing with feature flags](https://docs.gitlab.com/ee/development/feature_flags/): Learn about the types of feature flags, their definition and validation, how to create them, frontend and backend details, and other information.
+1. [Documenting features deployed behind feature flags](https://docs.gitlab.com/ee/development/documentation/feature_flags.html): How to document features deployed behind feature flags according to their state, and how to update the docs when their state changes.
+1. [Controlling feature flags](https://docs.gitlab.com/ee/development/feature_flags/controls.html): Learn the process for deploying a new feature, enabling it on GitLab.com, communicating the change, logging, and cleaning up.
 1. [Feature flags and the change management process](/handbook/engineering/infrastructure-platforms/change-management/#feature-flags-and-the-change-management-process): Learn whether your flag requires use of the change management process or not.
 1. [Checking on the status of your teams feature flags](#dashboard--metrics): See if your team has too many, or stale feature flags. See how your feature flags have been toggled over time.
 1. [Conducting an experiment with feature flags](https://docs.gitlab.com/ee/development/experiment_guide/): Learn how the Growth department uses experiment feature flags.
 
 For information about how the user will interact with features behind flags, see:
 
-1. [How GitLab administrators can enable and disable features behind flags](https://docs.gitlab.com/ee/administration/feature_flags.html):
-  An explanation for GitLab administrators about how they can
-  enable or disable GitLab features behind feature flags.
-1. [What "features deployed behind flags" means to the GitLab user](https://docs.gitlab.com/ee/user/feature_flags.html):
-  An explanation for GitLab users regarding how certain features
-  might not be available to them until they are enabled.
+1. [How GitLab administrators can enable and disable features behind flags](https://docs.gitlab.com/ee/administration/feature_flags.html): An explanation for GitLab administrators about how they can enable or disable GitLab features behind feature flags.
+1. [What "features deployed behind flags" means to the GitLab user](https://docs.gitlab.com/ee/user/feature_flags.html): An explanation for GitLab users regarding how certain features might not be available to them until they are enabled.
 
 ## Feature Flag Lifecycle
 

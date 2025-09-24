@@ -12,7 +12,7 @@ We are doing this to ensure we create an environment where everyone is able to t
 
 There are two ways to take the course. You can:
 
-- Watch the [videos](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection) on Level Up.
+- Watch the [videos](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection) on Level Up.
 - Read the content, which can be done on Level Up where you achieve your badge.
 
 You are free to do both of course, but the content is duplicated across the two mediums.

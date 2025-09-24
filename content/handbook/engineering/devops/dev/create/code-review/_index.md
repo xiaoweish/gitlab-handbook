@@ -32,13 +32,94 @@ The Code Review group is responsible for the following product categories:
 
 ## Work
 
+### How we work
+
 In general, we use the standard GitLab [engineering workflow](/handbook/engineering/workflow/). To get in touch with the Create:Code Review team, it's best to create an issue in the relevant project (typically [GitLab](https://gitlab.com/gitlab-org/gitlab)) and add the `~"group::code review"` label, along with any other appropriate labels (`~devops::create`, `~section::dev`). Then, feel free to ping the relevant Product Manager and/or Engineering Manager as listed above.
 
 For more urgent items, feel free to use [#g_create_code_review](https://gitlab.slack.com/archives/g_create_code-review) on Slack.
 
-Work on the [GitLab VS Code Extension](https://gitlab.com/gitlab-org/gitlab-vscode-extension) follows a simplified development process. Learn more about it by looking at [CONTRIBUTING.md](https://gitlab.com/gitlab-org/gitlab-vscode-extension/-/blob/main/CONTRIBUTING.md).
-
 [Take a look at the features we support per category here.](/handbook/product/categories/features/#code-review)
+
+### Workflow labels
+
+{{% engineering/workflow-labels "group::code review" %}}
+
+## Meetings
+
+Whenever possible, we prefer to communicate asynchronously using issues, merge requests, and Slack. However, face-to-face meetings are useful to establish personal connection and to address items that would be more efficiently discussed synchronously such as blockers.
+
+We record our meetings and upload them to the [Create Code Review Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KpxYDEB9t5231bq775u_Ia3) on GitLab Unfiltered.
+
+### Code Review Weekly
+
+This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning.
+
+The agenda for this meeting is set in advance and anyone can contribute topics. If there are no items on the agenda 30 minutes before the meeting is scheduled to start, we cancel the meeting.
+
+### Code Review UX Sync
+
+This meeting is focused on collaboration between UX and PM, though all are welcome to attend and contribute.
+
+### Async standup
+
+{{% include "includes/engineering/create-async-standup.md" %}}
+
+Our team is encouraged to post links to their deliverable issues or merge requests when they are mentioned in relation to the second question. This helps other team members to understand what others are working on, and in the case that they come across something similar in the future, they have a good reference point.
+
+### Retrospectives
+
+We have 1 regularly scheduled "Per Milestone" retrospective, and can have ad-hoc "Per Feature" retrospectives more focused at analyzing a specific case, usually looking into the Iteration approach.
+
+#### Per Milestone
+
+{{% engineering/create-retrospectives group-label="Code Review" group-slug="code-review" %}}
+
+#### Per Project
+
+If a particular issue, feature, or other sort of project turns into a particularly useful learning experience, we may hold a synchronous or asynchronous retrospective to learn from it. If you feel like something you're working on deserves a retrospective:
+
+1. [Create an issue](https://gitlab.com/gl-retrospectives/create-stage/code-review/issues) explaining why you want to have a retrospective and indicate whether this should be synchronous or asynchronous
+1. Include your EM and anyone else who should be involved (PM, counterparts, etc)
+1. Coordinate a synchronous meeting if applicable
+
+All feedback from the retrospective should ultimately end up in the issue for reference purposes.
+
+## Collaboration
+
+### Working with product
+
+Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
+
+### Collaborating with other counter parts
+
+You are encouraged to work as closely as needed with stable counterparts outside of the PM. We specifically include quality engineering and application security counterparts prior to a release kickoff and as-needed during code reviews or issue concerns.
+
+Quality engineering is included in our workflow via the [Quad Planning Process](https://gitlab.com/gitlab-com/www-gitlab-com/issues/6318).
+
+Application Security will be involved in our workflow at the same time that kickoff emails are sent to the team, so that they are able to review the upcoming milestone work, and notate any concerns or potential risks that we should be aware of.
+
+### Working with the wider GitLab community
+
+Since we support such a large feature set, our team often reviews community contributions from the wider GitLab community. You're encouraged to give each contributor our version of "[white glove treatment](https://www.merriam-webster.com/dictionary/white-glove)". Providing recognition for their donated time, giving exceedingly helpful reviews, and encouraging them in their contribution are all excellent ways to build a sense of community. If you don't have time to respond to a ping for a review or suggestion, please quickly let the person who pinged you know so they can ping someone else.
+
+### Requests for Help (RFH)
+
+The Code Review group is responsible for responding to [Requests for Help (RFH)](https://gitlab.com/gitlab-com/request-for-help) opened by the Support team.
+These requests are typically to help resolve issues customers are facing.
+
+If non-trivial Support requests reach us via Slack, kindly direct the reporter to open an RFH for our group ([template link](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-CodeReview)), for better transparency and efficency in tracking and resolving this type of work.
+
+The RFH workflow is as follows:
+
+1. Follow the common guidance on responsiveness and labelling documented in the [RFH project](https://gitlab.com/gitlab-com/request-for-help).
+1. When an RFH issue is created, the frontend and backend EMs are automatically mentioned. The EMs must triage the issue promptly. The PM may also support with triaging these. Engineers who believe they can be of help can volunteer and assign themselves proactively.
+1. To triage an issue:
+   1. Ask clarifying questions to the issue author.
+   1. Identify if there is any relevant open or closed issue in `gitlab-org/gitlab`.
+   1. Assign the RFH issue to someone on the team, based on domain expertise and/or availability.
+1. EMs regularly check the status of open RFH issues via the [RFH Lifecycle board](https://gitlab.com/gitlab-com/request-for-help/-/boards/9606231?label_name[]=Help%20group%3A%3Acode%20review) or [EM dashboard](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/wikis/EM-dashboard#open-requests-for-help).
+1. RFH issue assignees should surface blockers as soon as any arises.
+1. If an RFH uncovers a common question or a gap in documentation, consider updating relevant handbook pages or documentation to prevent similar future inquiries.
 
 ## Metrics of success
 
@@ -69,15 +150,19 @@ experience = f(perceived performance, task completion)
 | `Actual performance` (load and response times) | Primarily by the [Largest Contentful Paint (LCP) metric](https://web.dev/articles/lcp), and secondarily by [other important metrics](https://web.dev/articles/user-centric-performance-metrics#important-metrics-to-measure). | [Test instance](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/SiteSpeed/10k) (test samples: [large MR overview and changes tabs](https://staging.gitlab.com/gpt/large_projects/gitlabhq1/-/merge_requests/8785/diffs), [large MR commits tab](https://staging.gitlab.com/gpt/large_projects/gitlabhq1/-/merge_requests/4954/commits))<br>[SaaS: `gitlab-foss` large MR overview tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=_gitlab-org_gitlab-foss_merge_requests_9546&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/9546))<br>[SaaS: `gitlab-foss` large MR changes tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=_gitlab-org_gitlab-foss_-_merge_requests_9546_diffs&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/9546/diffs))<br>[SaaS: `gitlab-foss` empty MR overview tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=_gitlab-org_gitlab-foss_merge_requests_12419&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/12419))<br>[SaaS: `gitlab` large MR overview tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=SourceCode_MR_Large&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/22439))<br>[SaaS: `gitlab` small MR overview tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=SourceCode_MR_Small&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/34944))<br>[SaaS: Other project MR overview tab](https://dashboards.gitlab.net/d/000000043/sitespeed-page-summary?orgId=1&var-base=sitespeed_io&var-path=desktop&var-testname=gitlab&var-group=gitlab_com&var-page=GitLab_Merge_Detail&var-browser=chrome&var-connectivity=cable&var-function=median&var-resulturl=https:%2F%2Fs3.amazonaws.com%2Fresults.sitespeed.io&var-screenshottype=jpg) ([test sample](https://gitlab.com/postmarketOS/pmaports/-/merge_requests/1002)) |
 | `Task completion` (task times) | Estimates of user's execution time of primary tasks through the [GOMS approach](https://en.wikipedia.org/wiki/GOMS). We focus on the percentage difference of GitLab and competitors, or of current and proposed designs. | [July 2021 estimates](https://gitlab.com/gitlab-org/ux-research/-/issues/1474#results) |
 
-### Exploration and experimentation
+### Usage metrics
+
+- [Page views](https://10az.online.tableau.com/#/site/gitlab/workbooks/3464818/views)
+
+## Exploration and experimentation
 
 The Code Review group believes it's important that team members are empowered to explore and experiment with areas of the product that interest them. Sometimes, the best way to get the conversation started is [with a merge request](/handbook/communication/#start-with-a-merge-request).
 
-#### Allocate time
+### Allocate time
 
 In order to better provide opportunities for team members to pursue interest areas, engineers are encouraged to reserve about 10% of their scheduled capacity.
 
-#### Setting expectations
+### Setting expectations
 
 If you're choosing to work in these areas or explore new ideas, there's a few ground rules to make sure we're all on the same page:
 
@@ -85,7 +170,7 @@ If you're choosing to work in these areas or explore new ideas, there's a few gr
 1. Not all efforts in these areas will be merged into the product, but sharing them with product and design can help steer conversations for future work
 1. Work does **not** need to be in the code review area; engineers are encouraged to explore areas of interest
 
-#### Areas of inspiration
+### Areas of inspiration
 
 It can be hard to figure out where to get started, so here's a handy list of places you might look for inspiration:
 
@@ -96,79 +181,13 @@ It can be hard to figure out where to get started, so here's a handy list of pla
 1. [Performance](https://gitlab.com/gitlab-org/gitlab/-/boards/706619?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=performance) and [Performance Refinement](https://gitlab.com/gitlab-org/gitlab/-/boards/706619?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=performance-refinement) issues
 1. [Easy wins](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=%F0%9F%8D%8E)
 
-### Meetings
-
-Whenever possible, we prefer to communicate asynchronously using issues, merge requests, and Slack. However, face-to-face meetings are useful to establish personal connection and to address items that would be more efficiently discussed synchronously such as blockers.
-
-We record our meetings and upload them to the [Create Code Review Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KpxYDEB9t5231bq775u_Ia3) on GitLab Unfiltered.
-
-#### Code Review Weekly
-
-This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning, and discuss the [middle of milestone check-in](#middle-of-milestone-check-in).
-
-The agenda for this meeting is set in advance and anyone can contribute topics. If there are no items on the agenda 30 minutes before the meeting is scheduled to start, we cancel the meeting.
-
-#### Code Review UX Sync
-
-This meeting is focused on collaboration between UX and PM, though all are welcome to attend and contribute.
-
-#### Code Review Performance Round Table
-
-This meeting is for discussing new performance topics, project proposals, and ongoing performance work or concerns.
-
-The [catch-all issue](https://gitlab.com/gitlab-org/create-stage/-/issues/13110) includes the agenda, issue board, and goals.
-
-## Working with product
-
-Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Every 2 weeks (in the middle of a release), a [mid-milestone check-in](#middle-of-milestone-check-in) occurs, to report on the current status of ~"Deliverable"s. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
-
-### Collaborating with other counter parts
-
-You are encouraged to work as closely as needed with stable counterparts outside of the PM. We specifically include quality engineering and application security counterparts prior to a release kickoff and as-needed during code reviews or issue concerns.
-
-Quality engineering is included in our workflow via the [Quad Planning Process](https://gitlab.com/gitlab-com/www-gitlab-com/issues/6318).
-
-Application Security will be involved in our workflow at the same time that kickoff emails are sent to the team, so that they are able to review the upcoming milestone work, and notate any concerns or potential risks that we should be aware of.
-
-### Working with the wider GitLab community
-
-Since we support such a large feature set, our team often reviews community contributions from the wider GitLab community. You're encouraged to give each contributor our version of "[white glove treatment](https://www.merriam-webster.com/dictionary/white-glove)". Providing recognition for their donated time, giving exceedingly helpful reviews, and encouraging them in their contribution are all excellent ways to build a sense of community. If you don't have time to respond to a ping for a review or suggestion, please quickly let the person who pinged you know so they can ping someone else.
-
-#### Tips and Tricks
+## Tips and Tricks
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
 
-### Middle of milestone check-in
+### AI prompts
 
-{{% include "includes/engineering/midmilestone.md" %}}
-
-### Workflow labels
-
-{{% engineering/workflow-labels "group::code review" %}}
-
-### Async standup
-
-{{% include "includes/engineering/create-async-standup.md" %}}
-
-Our team is encouraged to post links to their deliverable issues or merge requests when they are mentioned in relation to the second question. This helps other team members to understand what others are working on, and in the case that they come across something similar in the future, they have a good reference point.
-
-### Retrospectives
-
-We have 1 regularly scheduled "Per Milestone" retrospective, and can have ad-hoc "Per Feature" retrospectives more focused at analyzing a specific case, usually looking into the Iteration approach.
-
-#### Per Milestone
-
-{{% engineering/create-retrospectives group-label="Code Review" group-slug="code-review" %}}
-
-#### Per Project
-
-If a particular issue, feature, or other sort of project turns into a particularly useful learning experience, we may hold a synchronous or asynchronous retrospective to learn from it. If you feel like something you're working on deserves a retrospective:
-
-1. [Create an issue](https://gitlab.com/gl-retrospectives/create-stage/code-review/issues) explaining why you want to have a retrospective and indicate whether this should be synchronous or asynchronous
-1. Include your EM and anyone else who should be involved (PM, counterparts, etc)
-1. Coordinate a synchronous meeting if applicable
-
-All feedback from the retrospective should ultimately end up in the issue for reference purposes.
+We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/) we use to be more efficient.
 
 ## Merge Request Report Widgets shared responsibility
 

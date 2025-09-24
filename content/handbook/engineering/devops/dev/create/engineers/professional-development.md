@@ -109,7 +109,7 @@ The Chief of Staff to the CEO may occasionally have a [Chief of Staff to the CEO
 
 ### Minorities in Tech Mentoring Program
 
-* This [program](/handbook/company/culture/inclusion/erg-minorities-in-tech/mentoring/) was offered last year for Underrepresented team members.
+* This [program](/handbook/company/culture/inclusion/) was offered last year for Underrepresented team members.
 
 ## Career Changes
 

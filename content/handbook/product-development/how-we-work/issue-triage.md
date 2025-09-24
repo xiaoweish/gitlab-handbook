@@ -1,6 +1,6 @@
 ---
 title: Issue Triage
-description: "Guidelines for triaging new issues opened on GitLab.com projects"
+description: "Guidelines for triaging and labelling issues on GitLab.com projects"
 ---
 
 GitLab believes in [Open Development](https://about.gitlab.com/blog/2015/12/16/improving-open-development-for-everyone/), and we encourage the community to file issues and open merge requests for our projects on [GitLab.com](https://gitlab.com/groups/gitlab-org). Their contributions are valuable, and we should handle them as effectively as possible. A central part of this is triage - the process of categorization according to type and severity.
@@ -9,8 +9,8 @@ Any GitLab team-member can triage issues. Keeping the number of un-triaged issue
 
 ## Partial Triage
 
-The [Engineering Productivity team](/handbook/engineering/infrastructure/engineering-productivity/) own the issue triage process, but there is no capacity to manually triage issues without a group label at present.
-We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml).
+There is not enough capacity to manually triage issues without a group label at present.
+We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml) to have the type and group labels applied. 
 
 ### Partial Triage checklist
 
@@ -30,6 +30,7 @@ We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/q
   - If ~"severity::1" or ~"severity::2": mention the PM/EM from the [group](#group-labels)
 - Assign a [group label](#group-labels).
   - If there is no suitable group label: assign a [stage ("devops") label](https://docs.gitlab.com/ee/development/labels/index.html#stage-labels).
+  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution within the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
 - Optionally tag relevant [domain experts](/handbook/company/structure/#expert).
 
 ## Complete Triage
@@ -38,7 +39,7 @@ An issue is considered completely triaged when all of the following criteria are
 
 - It is partially triaged.
 - It has a milestone set.
-- It has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied for `~"type::bug"` and `~"Deferred UX"`.
+- It has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied for `~"type::bug"`, `~"Deferred UX"`, and [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639).
 
 ## Type Labels
 
@@ -47,16 +48,12 @@ If you are unsure about the type, you can tag the product or engineering manager
 
 ## Group labels
 
-Assigning a [group label](https://docs.gitlab.com/ee/development/labels/index.html#group-labels) allows `gitlab-bot` to automatically assign the right stage label.
+Assigning a [group label](https://docs.gitlab.com/ee/development/labels/index.html#group-labels) allows `gitlab-bot` to automatically assign the right stage and section labels.
 The [Features by Group](/handbook/product/categories/features) listing can help find the right group.
 
 ## Priority
 
-The priority label is used to indicate the importance and guide the scheduling of the issue. Priority labels are expected to be set based on the circumstances of the market, product direction, IACV impact, number of impacted users and capacity of the team. [DRIs](/handbook/people-group/directly-responsible-individuals/) for prioritization are based on work type:
-
-- Feature - Product Manager (PM)
-- Maintenance - Engineering Manager (EM)
-- Bug - Quality Engineering Manager (QEM)
+The priority label is used to indicate the importance and guide the scheduling of the issue. Priority labels are expected to be set based on the circumstances of the market, product direction, IACV impact, number of impacted users and capacity of the team. [DRIs](/handbook/people-group/directly-responsible-individuals/) for prioritization are [based on work type](/handbook/product/product-processes/cross-functional-prioritization/#prioritization-and-dri-by-component).
 
 | Priority | Importance | Intention | DRI |
 | -------- | ---------- | --------- | --- |
@@ -71,9 +68,10 @@ If you need help estimating severity, reach out in the `#s_developer_experience`
 
 Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure/incident-management/) for details on incident severity.
 
-[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"` on users. There can be multiple categories of a `~"type::bug"`.
+[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type. 
 
-The presence of bug category labels `~"bug::availability"`, `~"bug::performance"`, `~"bug::vulnerability"`, and `~UX` denotes to use the severity definition in that category. When a `~"type::bug"` correspond to multiple categories, the severity to apply should be the higher, for example, if an issue has a `~"severity::2"` for `~"bug::availability"` and a `~"severity::1"` for `~"bug::performance"` then the severity assigned to the issue should be `~"severity::1"`.
+For bugs, the presence of bug category labels `~"bug::availability"`, `~"bug::performance"`, `~"bug::vulnerability"`, and `~UX` denotes to use the severity definition in that category. When a `~"type::bug"` correspond to multiple categories, the severity to apply should be the higher, for example, if an issue has a `~"severity::2"` for `~"bug::availability"` and a `~"severity::1"` for `~"bug::performance"` then the severity assigned to the issue should be `~"severity::1"`.
+For maintenance issues, the presence of [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) denotes that severity definition must be specified. 
 
 Once you've determined a severity for an issue add a note that explains in summary why you selected the severity you did. This will help future team members understand your rationale so they will know how to proceed with acting upon the issue.
 
@@ -90,11 +88,18 @@ Once you've determined a severity for an issue add a note that explains in summa
 | `~test` Bugs blocking end-to-end test execution                                        | See [Blocked tests section](#blocked-tests)                                                                                                            | See [Blocked tests section](#blocked-tests)                                                                                                            | See [Blocked tests section](#blocked-tests)                                                                                                                            | See [Blocked tests section](#blocked-tests)                                                                                                            | [Developer Experience stage](/handbook/engineering/infrastructure-platforms/developer-experience/)                          |
 | `~GitLab.com Resource Saturation` Capacity planning warnings                           | Mean forecast shows Hard SLO breach within 3 months.                                                                                                   |                                                                                                                                                        |                                                                                                                                                                        |                                                                                                                                                        | Scalability Engineering Manager (who will hand over to EM that owns the resource)                                           |
 
+All `~"type::bug"` issues must have one of the following:
+
+1. [`~"backlog::prospective"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) with updates every 6 months, including justification on why it is remaining open past the SLO once applicable.
+1. [`~"backlog::no-commitment"](https://gitlab.com/groups/gitlab-org/-/epics/18639)` with justification.
+1. justification on why it is being closed without remediation.
+
 ### Severity SLOs
 
 The severity label also helps us define a completion time for issues with the following labels:
 
 - `~"type::bug"`
+- `~"type::maintenance"`
 - `~"infradev"`
 
 This indicates the expected timeline & urgency which is used to measure our SLO targets.
@@ -146,7 +151,7 @@ The presence of these severity labels modifies the standard severity labels(`~"s
 
 | Severity | Availability impact | Time to mitigate (TTM)(1) | Time to resolve (TTR)(2) | Minimum priority |
 |-|-|-|-|-|
-| `~"severity::1"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
+| `~"severity::1"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/monthly-releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
 | `~"severity::2"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users, but a reasonable workaround is available.<br/><br/>Impacts between 5%-20% of users without an available workaround | Within 24 hrs | Within 7 days |  `~"priority::1"` |
 | `~"severity::3"` | Broad impact on GitLab.com and minor inconvenience to typical user's workflow. No workaround needed.<br/><br/>Impacts up to 5% of users | Within 72 hrs | Within 30 days | `~"priority::2"` |
 | `~"severity::4"` | Minimal impact on GitLab.com typical user's workflow to less than 5% of users <br/><br/>May also include incidents with no impact, but with importance to resolve to prevent future risk| Within 7 days | Within 60 days | `~"priority::3"` |
@@ -225,7 +230,7 @@ We encourage performance improvements to be broken down. Improve where we can an
 
 #### UX bugs
 
-Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularily target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
+Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularly target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
 
 #### Deferred UX
 
@@ -257,7 +262,7 @@ Severity should be assessed using the following table:
 
 | Severity | Availability impact |
 |-|-|
-| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availablity of GitLab |
+| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availability of GitLab |
 | `~"severity::2"` | Absence of this limit poses a risk to reduced availability of GitLab |
 | `~"severity::3"` | Absence of this limit has a negative impact on ability to manage cost, performance, or availability |
 | `~"severity::4"` | A limit could be applied, but it's absences does not pose availability risk |
@@ -272,7 +277,6 @@ Follow one of these links:
 
 - [GitLab](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
 - [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
-- [GitLab.com Support Tracker](https://gitlab.com/gitlab-com/support-forum/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
 
 Pick an issue, with preference given to the oldest in the list, and evaluate it with a critical eye, bearing the [issue triage practices](#issue-triage-practices) below in mind. Some questions to ask yourself:
 
@@ -318,7 +322,7 @@ The goal is to empower leadership at the group level (i.e. Product Manager and/o
 
 #### Initial triage
 
-If you are triaging one of these issues as a GitLab engineer or as a quality department manager, or if you are the author of the issue, please make your best effort to assign a group label to the issue as soon as possible after creation. You don't have to get it perfect, but just make a conscious effort to identify the group that is the best one set up for success to work on the issue.
+If you are triaging one of these issues, please make your best effort to assign a group label to the issue as soon as possible after creation. You don't have to get it perfect, but just make a conscious effort to identify the group that is the best one set up for success to work on the issue.
 
 You can ask yourself these questions when picking a group:
 

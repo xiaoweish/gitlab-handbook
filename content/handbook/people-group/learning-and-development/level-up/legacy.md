@@ -10,7 +10,7 @@ This handbook page is meant to support both learners and administrators in Level
 
 ## Contribute to Level Up
 
-At GitLab, [everyone can contribute](/handbook/company/mission/#mission). Read below about how to contribute to Level Up. If you'd like to explore the content creation options in Level Up, check out this [Demo Course](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/demo-course).
+At GitLab, [everyone can contribute](/handbook/company/mission/#mission). Read below about how to contribute to Level Up.
 
 ### Why contribute?
 
@@ -29,9 +29,7 @@ Contributing to Level Up democratizes learning and enables our team members, cus
 
 To contribute to Level Up, there are two things to do.
 
-First, please open an issue in the [lxp-contributions project](https://gitlab.com/gitlab-com/people-group/learning-development/lxp-contributions) using the `lxp_contribution` issue template and tag `Jamie Allen`. We will review your training request and advise on next steps. The Learning and Development team can assist in the creation of content, or if you'd prefer, you can go through the Learning Evangelist Training so that you can create it yourself.
-
-If you want to build the content into the platform yourself, please complete the Level Up [Learning Evangelist training](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/learning-evangelist-training). This training course uses instructional videos to teach learners the basics of content creation in Level Up, and includes some best practice to think about when designing learning content and gathering materials. Once you have completed the training, the Learning and Development team will uplift your permissions in Level Up to give you access to course authoring tools.
+First, please open an issue in the [lxp-contributions project](https://gitlab.com/gitlab-com/people-group/learning-development/lxp-contributions) using the `lxp_contribution` issue template and tag `Jamie Allen`. We will review your training request and advise on next steps.
 
 ## Support
 
@@ -195,7 +193,7 @@ Please review the **best practices** below:
 
 ### Share a course link with team members
 
-1. Add `https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=` immediately before a course link to direct users to the course page after signing in via SSO.
+1. Add `https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=` immediately before a course link to direct users to the course page after signing in via SSO.
 
 ### Publishing a course for external users
 
@@ -206,10 +204,6 @@ Before publishing a course to be visible for external users, check the content t
 1. Go to the `Design` page then `Edit Catalog Settings`. Add the `Public` tag and click `Save`
 1. Now go to the `Release` page. Click the `Release` button in the top right corner.
 1. Your content is now visible in the public catalogue.
-
-### Share a course link with users external to GitLab
-
-1. Add `https://levelup.gitlab.com/access/openid/login/?returnTo=`immediately before a course link to direct users to the course page after signing in via SSO.
 
 ## Roles
 

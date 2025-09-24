@@ -39,7 +39,7 @@ title: "Channel Partner Implementation Services"
 
 ## Deciding between GitLab Community and Enterprise Editions
 
-GitLab has [two distributions](https://about.gitlab.com/install/ce-or-ee/):
+GitLab has two distributions:
 
 - **Enterprise Edition (EE)**: built from the [official GitLab repository](https://gitlab.com/gitlab-org/gitlab). It contains the code of [all subscription tiers](https://about.gitlab.com/pricing/), including the open-source code of Free and the proprietary code of Premium and Ultimate.
 

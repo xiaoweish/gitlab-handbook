@@ -31,7 +31,7 @@ This course is ideal for aspiring or new managers, individual contributors, or a
 
 ## How to access the course
 
-You can access this course on [Level Up.](https://levelup.gitlab.com/courses/remote-foundations)
+You can access this course on [Level Up.](https://university.gitlab.com/courses/remote-foundations)
 
 ## More GitLab courses
 
@@ -41,7 +41,7 @@ You can access this course on [Level Up.](https://levelup.gitlab.com/courses/rem
 GitLab is actively building new courses and certifications for FY24 and beyond. While we're iterating:
 
 1. Enroll in GitLab's [Remote Team Management course hosted on Coursera](https://www.coursera.org/learn/remote-team-management).
-1. Enroll in GitLab's [TeamOps course](https://levelup.gitlab.com/learn/course/teamops). TeamOps is an operating model that helps teams maximize productivity, flexibility, and autonomy by managing decisions, information, and tasks more efficiently.
+1. Enroll in GitLab's [TeamOps course](https://university.gitlab.com/learn/course/teamops). TeamOps is an operating model that helps teams maximize productivity, flexibility, and autonomy by managing decisions, information, and tasks more efficiently.
 
 ## Questions
 

@@ -63,8 +63,7 @@ The Okta End-User Dashboard allows you to easily access your enterprise applicat
 
 You can click on any of the application tiles that you see on your dashboard to access those applications. For most applications, you will not need to enter a password. Okta automatically passes on access through a token based on a pre-established trust relationship and user provisioning automation.
 
-[Onboarding Guide - Collaboration Apps](/handbook/security/corporate/support/onboarding#collaboration-apps)
-[Onboarding Guide - Employment Apps](/handbook/security/corporate/support/onboarding#employment-apps)
+[Support for commonly used apps](/handbook/security/corporate/end-user-services/supported-apps/)
 
 For security reasons, Corporate Security has limited the number of applications that are available to access from your Android or iOS mobile device.
 

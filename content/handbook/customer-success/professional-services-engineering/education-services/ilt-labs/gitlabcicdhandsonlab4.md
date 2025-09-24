@@ -77,6 +77,7 @@ Let's create a component to use in our GitLab project.
       ```yaml
       stages:
         - release
+        
       release component:
         stage: release
         image: registry.gitlab.com/gitlab-org/release-cli:latest

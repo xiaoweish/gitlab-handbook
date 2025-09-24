@@ -93,7 +93,7 @@ The following (private) Grafana dashboard are important / useful for database sp
 
 ### Documentation
 
-Basically everything under <https://docs.gitlab.com/ee/development/#databases>, but the following guides in particular are important:
+Basically everything under <https://docs.gitlab.com/development/database>, but the following guides in particular are important:
 
 - [What requires downtime?](https://docs.gitlab.com/ee/update/with_downtime.html)
 - [Adding database indexes](https://docs.gitlab.com/ee/development/database/adding_database_indexes.html)

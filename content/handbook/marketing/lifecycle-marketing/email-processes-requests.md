@@ -43,16 +43,19 @@ Steps to add to the Asana calendar:
 
 **PLEASE READ IMPORTANT NOTE IN SECTION ABOVE PRIOR TO SUBMITTING**
 
-To request an email send, please [open an issue](https://gitlab.com/gitlab-com/marketing/lifecycle-marketing/-/issues/new?issuable_template=request-email) for consideration of your MVC email idea, and provide as much detail as possible (especially around the audience), and please respect if the determination is that "the juice isn't worth the squeeze" and that we may want to delay the launch until some foundational audience segmentations are established. Please review the `Email Review Protocol` section below for more detail.
+To request an email send, please [open an issue](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email) for consideration of your email idea, and provide as much detail as possible (especially around the audience), and please respect if the determination is that "the juice isn't worth the squeeze" and that we may want to delay the launch until some foundational audience segmentations are established. Please review the `Email Review Protocol` section below for more detail.
 
 **SLA:** There is a standard 5 Business Day SLA in place for new email requests. All details in the "Submitter Checklist" of the issue must be complete in order to be triaged to the appropriate Campaign Manager and/or Lifecycle Marketing Manager.
 
 Please note: Invitation and follow-up emails will not be sent on Thursdays, due to our ongoing nurture programs.
 
+**Email copy template:** Use this [copy doc](https://docs.google.com/document/d/1ZhHihX1tSoMkio2-qN-iH7lX_2WQuudVOBacd5tiHIk/edit?tab=t.0) template to write your email. The GitLab email copy doc template is a standardized format for requesting marketing emails. It ensures consistency across all email communications and provides clear specifications for the marketing team.
+
 **Assign issues to:** You must assign issues to the corresponding Lifecycle Marketing Manager for review before send.
 
-* `@aklatzkin`: Global, EMEA, Public Sector, Localized emails, Corporate Events, Newsletters
-* `@alee`: AMER, EMEA, Customer emails
+* `@aklatzkin`: Global, Public Sector, Localized emails, Corporate Events
+* `@alee`: AMER, Customer emails
+* `@cbaun`: EMEA, APAC, Newsletters
 
 **Add the issue to the Asana email calendar:** By default, issues will add the label for ~"email-calendar", you will need to add the label for your audience as well:
 
@@ -60,6 +63,7 @@ Please note: Invitation and follow-up emails will not be sent on Thursdays, due 
 * ~"AMER-emails"
 * ~"APAC-emails"
 * ~"EMEA-emails"
+* ~"customer-email"
 
 **Urgent security emails are exempt from this SLA.*
 
@@ -70,18 +74,14 @@ All links in email sends, going to about.gitlab.com will need to be appended wit
 
 Below are the information from the issue template that will need to be filled out before the Campaign Manager will create the email in the appropriate system:
 
-* **Sender Name**: Typically we use GitLab Team for most outgoing communications; for Security Alerts we use GitLab Security. Choosing a name that is consistent with the type and/or content of email being sent is important, if unsure make a note and we will make recommendation.
+* **Sender Name**: Typically we use GitLab for most outgoing communications; for Security Alerts we use GitLab Security. Choosing a name that is consistent with the type and/or content of email being sent is important, if unsure make a note and we will make recommendation.
 * **Sender Email Address**: What email address should be used? Default is info@gitlab.com
 * **Approvers**: All approvers must be listed on the email request. At least one individual who will receive the replies to the email must be listed an as approver. For example, if the email is coming from security@, someone who will receive replies to the email should be listed as one of the approvers. See approval table below.
 * **Subject Line**: 50 character max is preferred (30-40 characters for mobile devices)
 * **Email Body Copy**: Can be a text snippet within issue, clearly identified comment on issue or attach a Google Doc with copy. The copy must be approved before requesting the email.
-* **Target Date to Send Email**: at a minimum a few days notice is preferred because we need to balancing the number of emails being sent to our database so they are not perceived (or marked) as spam; however, a simple email can be turned in a few hours if absolutely necessary
+* **Target Date to Send Email**: At a minimum 5days notice is preferred because we need to balancing the number of emails being sent to our database so they are not perceived (or marked) as spam; however, a simple email can be turned in a few hours if absolutely necessary
   * Please note invitation and follow-up emails will not be sent on Thursdays due to our ongoing nurture programs
-* **Recipient List**: Emails can be sent to one of the [existing segments](/handbook/marketing/marketing-operations/marketo#geographic-dma-list ) or a recipient list can be provided as a .csv file
-  * Audience should be appropriately segmented and tokens selected for personalization (if applicable)
-  * All subscribers are selected list are opted-in to receive your message
-  * If supplying a .csv file, the file must include the following fields:  Email address, First Name (or Full Name)
-  * If personalizing the email to reference a specific project or page, that field must be included in the .csv file and clearly marked using the same terminology used in the email copy. The email copy must clearly identify {{Project}}or {{Page}}where the applicable personalization should be inserted.
+* **Recipient List**: Emails can be sent to one of our existing [existing segments](/handbook/marketing/lifecycle-marketing/email-processes-requests/#target-list-creation) or a recipient list can be uploaded as a .csv file by following the [List Import Guidelines](/handbook/marketing/marketing-operations/list-import/)
 
 ### Types of email requests
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -109,18 +109,13 @@ The approval table below applies to non-Marketing emails.
 ## Ad-hoc (one-time) emails
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-### Important note regarding audience segmentation efforts and efficiency
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-Until our foundational Marketo database segmentations (noted in the overview at the top of this handbook page) are rolled out, there are challenges in targeting audiences efficiencly. If you would like to propose an MVC email, please remember that the tactical execution may be beyond bandwidth constraints.
-
 ### Steps to set up and edit emails
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 For one-time emails (i.e. a blast to promote a program for which we do not receive leads):
 
 1. DEPENDENCY: target list issue must be complete before email can be sent (15 business day SLA to create target list)
-2. Clone [this Marketo email send template](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/EBP7320A1)
+2. Clone [this Marketo email send template](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/EBP7320A1)
     * Clone to: `A campaign folder`
     * Folder: `Ad-hoc (one time) emails`
     * Name: follow format of `YYYYMMDD_NameOfEmail` where YYYYMMDD is date of send (i.e. 20210603_DORAsurvey)
@@ -135,7 +130,6 @@ For one-time emails (i.e. a blast to promote a program for which we do not recei
 
 ### Target list creation
 <!-- DO NOT CHANGE THIS ANCHOR -->
-Target list issue templates are an interim solution while foundational work is being complete for overall [Marketo database audience stretegy for lifecycle marketing engine](https://gitlab.com/groups/gitlab-com/marketing/-/epics/2022).
 
 * **Lifecycle Stage (Lead Status):** (Raw, Inquiry, MQL, Accepted, Qualifying, Qualified)
   * **Funnel Stage:** (see [options](/handbook/marketing/marketing-operations/marketo/#segmentations))
@@ -153,12 +147,12 @@ Target list issue templates are an interim solution while foundational work is b
 <!-- DO NOT CHANGE THIS ANCHOR -->
 To assist in building email target lists, MktgOps has developed a series of Marketo smart lists that can be used to determine how active a lead is based on specific time increments. Call on these smart lists to get the most up to date active user list for your email sends. The smart lists are located in the Database section of Marketo. They are:
 
-* [01 Active List 30 days](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52980708A1)
-* [02 Active List 60 days](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52980709A1)
-* [03 Active List 90 days](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52980710A1)
-* [04 Active List 6 months days](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52979300A1)
-* [05 Active List 12 months](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52980711A1)
-* [06 Active List 18 months](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52980712A1)
+* [01 Active List 30 days](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52980708A1)
+* [02 Active List 60 days](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52980709A1)
+* [03 Active List 90 days](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52980710A1)
+* [04 Active List 6 months days](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52979300A1)
+* [05 Active List 12 months](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52980711A1)
+* [06 Active List 18 months](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53477916A1)
 
 ## QA process
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -184,14 +178,15 @@ First step in requesting an email from lifecycle begins by creating an issue usi
 * Step 3: Build the program and email in Marketo by referring to our [email marketing best practices](https://docs.google.com/presentation/d/1j6F-3ZOFtFM9Tjz1srzbqLjSA56sK7lR2LPdKSl57Vo/edit?usp=sharing) and segment the email accordingly.
 * Step 4: Include a link to the Marketo program while submitting an [Email issue request](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email).
 * Step 5: Send a sample for lifecycle to QA
-  * Global/EMEA/Localized/PubSec/Newsletters/Corporate/Intelligent Nurture = reviewed by [Allie](mailto:aklatzkin@gitlab.com)
-  * Customers/AMER/APAC = reviewed by [Alison](mailto:alee@gitlab.com)
+  * Global/EMEA/Localized/PubSec/Corporate/Nurture = reviewed by [Allie](mailto:aklatzkin@gitlab.com)
+  * Customers/AMER = reviewed by [Alison](mailto:alee@gitlab.com)
+  * EMEA/APAC/Newsletters = reviewed by [Christian](mailto:cbaun@gitlab.com)
 * Step 6: Lifecycle will make revisions and send the email back to the campaign manager.
 * Step 7: Lifecycle will schedule the email to send at requested time slot
 
 *SLAS:*
 
-1. Larger events (GitLab 17 is typically Lifecycle owned, but events of similar scale): 7 business days
+1. Larger events (GitLab 18 is typically Lifecycle owned, but events of similar scale): 7 business days
 2. Tech demos: 5 business days
 3. Email follow-ups: 2 business days
 
@@ -257,6 +252,7 @@ As the email builder, you are responsible for making sure the email is formatted
 * After viewing in `Preview`, if the text in the header appears to be too large, resize it to be smaller so the line breaks make sense and the text isn't overbearing.
 * Send a sample to yourself. **Click all links** in the email and confirm they go where you expect them to. The links in your emails should have Marketo tracking codes, so when you get to the URL in your browser, confirm that the complete URL with utms is accurate. If the links drive to `about.gitlab.com` pages, it is recommended that you fill out the form and make sure the response is captured in Marketo.
 * On the sample you sent to yourself, confirm all tokenized sections filled in properly. Check the formatting and images on the email.
+* Make sure to check the email copy and links on your mobile phone as well. 
 * After your QA is complete, send a sample to the business owner for review.
 
 ### Email QA Checklist - Business owner
@@ -278,23 +274,9 @@ As the requestor/business owner, you are responsible for QA on content, spelling
   * Read the email for spelling mistakes and grammar. Confirm the content is accurate.
   * Review locations, agendas, or any other details included in the email.
   * Click on all links in the email. You must click on the links because the links are coded for Marketo tracking and will not show the URL until after you click on them. Confirm that all links go where you expect. You should also confirm that the utms (particularly the utm campaign value) is accurate.
+  * Make sure to check the email copy and links on your mobile phone as well. 
 * If you requested dynamic content or if your email is localized, you may receive multiple versions of the email. Repeat the checks above for each version, confirming that the dynamic content is showing up as you expect.
 * For localized emails, confirm that the email footer is displaying in the requested language. This snippet displays based on the language preference of the user, with the default being English if they do not have a language on file.
-
-#### Creating a nurture email program for the Intelligent Nurture
-<!-- DO NOT CHANGE THIS ANCHOR -->
-**The following process is the technical process for creating a new email send program that is then activated in the appropriate streams/channels of the Intelligent Nurture. The project management process is integrated into the epic/issue creation for our core tactics that would be dropped into the nurture (new content, webcasts, workshops, analyst reports).
-
-1. In Marketo, [Clone this template](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/PG8466A1)
-    * Clone into `A Campaign Folder`
-    * Name the program with the following format: `Type-ShortContentName` (i.e. `ebook-scaledci` or `webcast-simlifycicd` or `wrkshp-security`)
-    * Choose the folder: `Master Email Programs (Intelligent Nurture)`
-1. Edit the email in the program
-    * DO NOT UPDATE THE EMAIL CODE or you will break the email from the template.
-    * Copy is indicated in the issue and should align to the email template.
-    * If the email copy is missing an element (i.e. the CTA button is missing, or the subheader is not supplied), please comment in the issue to remind the copywriter of the template to follow.
-1. Add the link to the new email in [this spreadsheet](https://docs.google.com/spreadsheets/d/1QRilUEUGSUlMwwsMa_G11HRmxSskHFgDeWV0STOtLh4/edit#gid=2096477155) in the column named: `Link to New Marketo Program`
-    * If the content/webcast/offer is not listed, create a new row and fill out accordingly, making sure to note the UTM parameters (which are critical to proper reporting) and the Pathfactory URL.
 
 ## Email review protocol
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -340,31 +322,9 @@ You can remove specific recurrences of scheduled sales nominated deployments. Th
 
 To cancel a send, follow [these directions](/handbook/marketing/marketing-operations/campaigns-and-programs/#canceling-an-email-send).
 
-#### Adding a nurture email program to Intelligent Nurture programs/streams
+#### Adding an A/B test Nurture Emails
 
-After you have created the Email Program (see above: [Creating a nurture email program for the Intelligent Nurture](/handbook/marketing/lifecycle-marketing/email-processes-requests/#create-nurture-email)) and tested your email (including checking UTM parameters), your email is ready to be activated in the Intelligent Nurture.
-
-Work with the Campaigns Team to indicate the appropriate streams for the offer to be included (this is based on segment/region/funnel stage).
-
-1. Navigate to the appropiate nurture program (i.e. AMER Enterprise)
-1. In the appropriate stream (i.e. MQL > SAO), click the plus icon at the top.
-1. Inn the `Type` section, select `Program`
-1. In the `Program Name` section, begin to type in the name of the corresponding email program (i.e. ebook-10stepsciso) and select the program you created for this offer
-1. In the `Smart Campaign` section, select `01 Send Controller`
-1. Now, click the gear icon for your program in the stream and either:
-   * `Activate` if it is not an upcoming event
-   * `Edit Availability` if it is an upcoming event and set the "End Date" for the date of the event. This will automatically stop the email from sending when the event has taken place.
-
-#### Alignment of Offer Types (CTAs) in Intelligent Nurture Streams
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-The following is where different offer types should align in the email nurture streams. This is based on the essence of the offers, and the maturity of the person in terms of education about GitLab (i.e. advanced workshops are **not** a fit for RAW > INQ stream as these are leads who have taken no prior action with GitLab and should be receiving top funnel content).
-
-[SEE THIS DIAGRAM FOR WHERE CONTENT IS FIT FOR THE INTELLIGENT NURTURE](https://docs.google.com/presentation/d/1j6F-3ZOFtFM9Tjz1srzbqLjSA56sK7lR2LPdKSl57Vo/edit#slide=id.g165f27d5f94_0_10)
-
-#### Adding an A/B test to Intelligent Nurture
-
-Because our intelligent nurture is setup calling to programs, we cannot use Marketo's Champion/Challenger to A/B test emails.
+Because our nurture is setup calling to programs, we cannot use Marketo's Champion/Challenger to A/B test emails.
 
 Instead, we should take the following steps:
 
@@ -376,14 +336,7 @@ Instead, we should take the following steps:
 3. Monitor results on an email report
 4. Document results on [A/B testing tracker](https://docs.google.com/spreadsheets/d/1BaGJbiYIG8187nnXXy2tvNtJyKXLV4CenCAZMYJbmeI/edit#gid=2079991889)
 
-Please see the [A/B testing section](/handbook/marketing/lifecycle-marketing/email-best-practices/#best-practices-testing) below for best practices for conducting an A/B test.
-
-#### Intelligent Nurture - Event promotion
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-In an effort to ensure audiences are not receiving duplicate emails and to streamline our own processes, we will be updating our current approach for promoting events via Intelligent Nurture and 2 email blasts. For now, all add to nurture issues that have duplicate email blasts will be cancelled. We will roll out a more comprehensive process in February.
-
-For additional context, please see the [issue here](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/3111).
+Please see the [A/B testing section](/handbook/marketing/lifecycle-marketing/email-best-practices/#ab-testing-best-practices) below for best practices for conducting an A/B test.
 
 ## Newsletter
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -494,69 +447,6 @@ It's virtually impossible to support all the calendar applications available. To
 * Use Eventable in Marketo (not sure about price)
 
   [https://www.eventable.com/info/add-to-calendar-marketo/](https://www.eventable.com/info/add-to-calendar-marketo/)
-
-## Lifecycle Campaign Development Process
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-The Lifecycle Marketing Manger is responsible for coordinating execution of Free User campaigns. They will develop an initial strategy in collaboration with Growth Product, Marketing Ops, Data, and other teams. The steps to execute have certain issue templates, which are built into the process (see epic code below).
-
-**Overall Steps:**
-
-* Team defines segment / PQL audience to target
-* Team collaborates/brainstorms approach
-* Lifecycle Marketer opens epic
-* Depending on approach decided, Lifecycle Marketer opens relevant issues (across teams)
-* Lifecycle Marketer outlines timeline
-* Lifecycle Marketer provides status updates to Free User Efficiency Project
-
-### Workback Timeline
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-The workback timeline is to be created by the Lifecycle Marketer to organize the execution of a new campaign. The workback is a starting point, to be discussed and agreed with the teams involved.
-
-[Workback Template](https://docs.google.com/spreadsheets/d/1Mrp0xNkpbfS_kvqDB-kFhhBqD-sNK86trx3qswOe6B0/edit?usp=sharing)
-
-#### Epic Code
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-***The Lifecycle Marketer will create the epic with the following structure. Issues will be created an related to this overarching epic to organize execution action items.***
-
-```markdown
-<!-- NAME THIS EPIC: Free User Campaign: [Name of Campaign] (i.e. Free User Campaign: active First Order namespaces without recent outreach from GitLab) -->
-
-### [Campaign Execution Timeline >>]() - to be created by Lifeycle Marketer <!-- Template: https://docs.google.com/spreadsheets/d/1Mrp0xNkpbfS_kvqDB-kFhhBqD-sNK86trx3qswOe6B0/edit?usp=sharing -->
-
-### :star: Background and Scope
-<!-- Provide a brief overview of the audience, campaign, and project. How did this idea arise? -->
-<!-- Example: Target leads that have indicated that they are using GitLab for company use when signing up for free user license -->
-
-### :dart: Goal
-* Primary KPI:
-* Secondary KPI:
-* Measurement Plan (to be developed with Business Analytics)
-   - For reference: [UTM Strategy Handbook](/handbook/marketing/utm-strategy)
-
-## :busts_in_silhouette: Team
-* Lifecycle Marketing: @Aklatzkin
-* Growth Product:
-* Marketing Operations:
-* Data Team:
-
-### :bar_chart: Supporting Data
-<!-- Provide any links to raw data and analysis that drove the idea for this campaign. -->
-<!-- Example: analysis of namespace <> sfdc account matchup that indicated we are missing opportunities to engage -->
-
-### :question: Open Questions
-<!-- As we kickoff this campaign, what are existing open questions that we have? What do we need to address first? -->
-<!-- Example: Are the users we are planning to target email compliant? Do some of these users already exist in SFDC? -->
-
-### :link: Links
-<!-- Add links like target lists, Marketo programs, etc. -->
-* [Add here]()
-* [Add here]()
-
-/label ~"dg-campaigns" ~"mktg-demandgen" ~"mktg-status::wip"
-```
 
 ## Action Streams
 

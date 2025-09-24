@@ -77,7 +77,7 @@ The Senior Manager, Contributor Success  is a [grade 9](/handbook/total-rewards/
 
 The Senior Manager, Contributor Success role extends the [Manager, Contributor Success](#manager-contributor-success) role.
 
-- We are not currently hiring for this role & will add more detail responsibilites when the business need arises.
+- We are not currently hiring for this role & will add more detail responsibilities when the business need arises.
 
 #### Senior Manager, Contributor Success Requirements
 

@@ -48,7 +48,7 @@ This defines the ownership and maintenance responsibilities for DuoChat integrat
 | JetBrains - Chat Webview (web page)| group: duo chat (support: editor extensions) |
 | JetBrains - Chat Business Logic| group: editor extensions |
 
-#### Responsibilites
+#### Responsibilities
 
 1. Simple Component Updates: The UI component group (group: duo chat) is responsible.
 2. Complex Feature Integrations: The UI component group (group: duo chat) drives the integration, creating stubs for extension communication with dummy data. group: editor extensions supports the integration effort into IDE plugins.

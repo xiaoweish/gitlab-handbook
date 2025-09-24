@@ -181,7 +181,7 @@ The Manager, Payroll is a grade 8.
 
 ### US Payroll
 
-#### US Payroll Responsibilites
+#### US Payroll Responsibilities
 
 - Own and process payroll and payment for all team members in US
 - Review payroll vendor invoices on a monthly basis.  Ensure that all invoices are coded properly and submitted to Accounts Payable prior to month end close

@@ -9,9 +9,11 @@ Campaigns are used to track efforts of marketing tactics - field events, webcast
 
 Marketing Ops partners with the Field Marketing and Corporate Events teams to provide Marketo program set-up and configuration, providing these teams with an internal partner to provide advise on the best technical set-up to reach their goals and streamlining more complex program requirements. Visit the [Marketo Program/Campaign Support page](/handbook/marketing/marketing-operations/campaign-operations/) for additional details.
 
+In the tables below, "Valid for List Import" indicates if this particular status can be used in a [self-service list import](/handbook/marketing/marketing-operations/automated-list-import/). In very rare cases, there are special considerations for an event that require a consultation with MOps and those are flagged in the table.
+
 ### Campaign Cost Tracking
 
-For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/#how-marketing-tracks-campaign-expenses).
+For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/marketing-team-processes/#how-marketing-tracks-campaign-expenses).
 
 ### Campaign Type & Progression Status
 
@@ -29,22 +31,22 @@ For list loads greater than 5,000 `attendees`, Mktgops will need to confer with 
 
 **Bizible:** This is tracked as an _offline_ channel, because we do not host a registration page, and receive a list of booth visitors post-event. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Waitlisted| Holding state if registration is full will be moved to Registered if space opens| |
-| Registered | Registered for event||
-| No Show | Registered but no verification of attendance, presumed no show | |
-| Meeting Requested | Meeting set to occur at conference |  |
-| Meeting No Show | Scheduled meeting at conference was cancelled or not attended |  |
-| Meeting Attended | Scheduled meeting at conference was attended | Yes |
-| Attended| Attended the event| Yes |
-| Visited Booth | Stopped by booth for any reason | Yes |
-| Follow Up Requested | Requested to be followed up with by sales post event | Yes |
-| Attended On-Demand | Watched/consumed conference materials post-event on-demand | Yes|
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Waitlisted| Holding state if registration is full will be moved to Registered if space opens| | No |
+| Registered | Registered for event|| No (ask MOps for special conditions) |
+| No Show | Registered but no verification of attendance, presumed no show | | Yes |
+| Meeting Requested | Meeting set to occur at conference |  | No (ask MOps for special conditions) |
+| Meeting No Show | Scheduled meeting at conference was cancelled or not attended |  | Yes |
+| Meeting Attended | Scheduled meeting at conference was attended | Yes | Yes |
+| Attended| Attended the event, did not engage at booth OR attended expo floor speaking session | Yes | Yes |
+| Visited Booth | Stopped by booth for any reason (most common conference status) | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with by sales post event | Yes | Yes |
+| Attended On-Demand | Watched/consumed conference materials post-event on-demand | Yes| Yes |
 
 #### Content Syndication
 
@@ -52,10 +54,10 @@ White Paper or other content offer that is hosted by a third party.
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Downloaded | Downloaded content | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Downloaded | Downloaded content | Yes | Yes |
 
 #### Direct Mail
 
@@ -99,16 +101,16 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for the event |  |
-| Cancelled | Registered, but cancelled ahead of the event | |
-| No Show | Registered, but did not attend the event |  |
-| Attended | Attended the Event | Yes |
-| Follow Up Requested | Requested follow up during the event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Registered | Registered for the event |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event | | No |
+| No Show | Registered, but did not attend the event |  | Yes |
+| Attended | Attended the Event | Yes | Yes |
+| Follow Up Requested | Requested follow up during the event | Yes | Yes |
 
 #### Gated Content
 
@@ -150,13 +152,15 @@ This event type functions similarly to `Owned Event` with the caveat it is only 
 
 **Bizible:** This is tracked as an _online_ and as an _offline_ channel because we manage the registration process through our website. Whenever someone registers, a TP will be created based on that online activity while another  TP is added based on the campaign sync rules, for the campaign members with success statuses.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for event |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended event live| Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Registered | Registered for event |  | No |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended event live | Yes | Yes |
+| Canceled| Individual canceled their registration pre-event| | No |
+| Refunded | Individual was refunded their event related payment pre-event| |  No |
 
 #### Operational
 
@@ -164,12 +168,12 @@ This is used for non-traditional list uploads in which we are looking to a) avoi
 
 **Bizible:** This is tracked as an _online_ channel because we participated in an event, where applicable.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Registered | Registered (presumably did not attend) |  |
-| Attended | Attended live event |  Yes |
-| Attended Virtually | Attended an event virtually. Attendance can be live or post-event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | MOps only |
+| Registered | Registered (presumably did not attend) |  | MOps only |
+| Attended | Attended live event |  Yes | MOps only |
+| Attended Virtually | Attended an event virtually. Attendance can be live or post-event | Yes | MOps only |
 
 #### Owned Event
 
@@ -179,21 +183,21 @@ This is an event that we have created, own registration and arrange speaker/venu
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Subscribed to Updates | Subcribed to GitLab event updates via form fill |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Declined Invitation | Event nvitation declined by recipient | |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for event |  |
-| Cancelled | Registered, but cancelled ahead of the event |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended event live| Yes |
-| Attended On-demand| Watched/consumed the presentation materials post-event on-demand| Yes |
-| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Subscribed to Updates | Subcribed to GitLab event updates via form fill |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Declined Invitation | Event nvitation declined by recipient | | No |
+| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Registered | Registered for event |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event |  | No |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended event live| Yes | Yes |
+| Attended On-demand| Watched/consumed the presentation materials post-event on-demand| Yes | Yes | 
+| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes | Yes |
 
 #### Paid Social
 
@@ -206,15 +210,15 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 
 #### Partner - MDF
 
-This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#mdf-campaigns).
+This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner---mdf).
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Sales Nominated | status for when leads have been sales nominated for the program |  |
-| Responded | Attended event or campaign |Yes|
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | Yes |
+| Sales Nominated | status for when leads have been sales nominated for the program |  | No |
+| Responded | Attended event or campaign |Yes| Yes |
 
 #### Prospecting
 
@@ -222,12 +226,12 @@ This program type is specific to non-event related list uploads, such as partner
 
 **Bizible:** This is not tracked on Bizible.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Uploaded | Status lead is normally transitioned to upon successful upload |  |
-| Do Not Use (Responded) | Not to be used. Included because Marketo requires a `success` step  | Yes  |
-| Member | Indicative of a special member status for this program type. Meaning of "special" is dependent on use case |  |
+| Member Status | Definition | Success | Valid for list uploads |
+| ------------- | ---------- | ------- | ----- |
+| No Action | default starting position for all records |  | MOps only |
+| Uploaded | Status lead is normally transitioned to upon successful upload |  | MOps only |
+| Do Not Use (Responded) | Not to be used. Included because Marketo requires a `success` step  | Yes  | No |
+| Member | Indicative of a special member status for this program type. Meaning of "special" is dependent on use case |  | MOps only |
 
 #### Speaking Session
 
@@ -235,16 +239,16 @@ This campaign type can be part of a larger Field/Conference/Owned event but we t
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Registered | Registered or indicated attendance at the session |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended speaking session event | Yes |
-| Follow Up Requested | Had conversation with speaker or requested to be followed up with by sales post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Registered | Registered or indicated attendance at the session |  | No (ask MOps for special conditions) |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended speaking session event | Yes | Yes |
+| Follow Up Requested | Had conversation with speaker or requested to be followed up with by sales post event | Yes | Yes |
 
 #### Sponsored Webcast
 
@@ -260,15 +264,15 @@ The Maketo Program membership rule creates a "Registration TP" for all program m
 
 1. **Responded Status TPs**, which are created based on the [AMM Channel/Sub-Channel Rules for Offline Touchpoints](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit?gid=92970564#gid=92970564)(Rule on row 19) for responded status campaign members only. The TP Date for these TPs is the `Member First Associated Date` in the associated SFDC Campaign. Please see below the campaign statuses for the Sponsored Webcasts campaign type:
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Nominated | Used by marketing for invitee tracking | |
-| Registered | Registered for webcast |  |
-| No Show| Registered but did not attend event |  |
-| Attended | Attended event | Yes |
-| Follow Up Requested | Requested to be followed up with from GitLab | Yes |
-| Attended On-demand | Watched/consumed the presentation materials post-event on-demand | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Nominated | Used by marketing for invitee tracking | | No |
+| Registered | Registered for webcast |  | No |
+| No Show| Registered but did not attend event |  | Yes |
+| Attended | Attended event | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with from GitLab | Yes | Yes |
+| Attended On-demand | Watched/consumed the presentation materials post-event on-demand | Yes | Yes |
 
 #### Survey
 
@@ -276,13 +280,13 @@ A survey that we or a 3rd party sends out. Tracks respondents and new leads we r
 
 **Bizible:** This is tracked as an _offline_ Bizible channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Invited | Was invited, but did not participate in survey |  |
-| Filled-out Survey | Filled out survey | Yes |
-| Follow Up Requested | Filled out survey and requested to be contacted by sales | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Invited | Was invited, but did not participate in survey |  | Yes |
+| Filled-out Survey | Filled out survey | Yes | Yes |
+| Follow Up Requested | Filled out survey and requested to be contacted by sales | Yes | Yes |
 
 #### Trial
 
@@ -303,13 +307,13 @@ Used for campaigns where a third party vendor is organizing one-to-one meetings 
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Registered | Registered for the event |  |
-| No Show | Registered, but did not attend the event |  |
-| Attended | Attended the Event | Yes |
-| Follow Up Requested | Had conversation with speaker or requested additional details to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------ |
+| No Action | default starting position for all records |  | No |
+| Registered | Registered for the event |  | No | 
+| No Show | Registered, but did not attend the event |  | Yes |
+| Attended | Attended the Event | Yes | Yes |
+| Follow Up Requested | Had conversation with speaker or requested additional details to be sent post event | Yes | Yes |
 
 #### Webcast
 
@@ -321,17 +325,17 @@ Any webcast that is hosted and held by GitLab. There are a few different groups 
 
 **Bizible:** This is tracked as an _online_ Bizible channel as well as an _offline_ channel. We own the registration process so whenever a person registers to a webcast, a TP will be created based on the Bizible snippet that lives on our landing pages, while another TP is created for campaign members with success/responded statuses.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Registered | Registered through online form |  |
-| No Show | Registered, but did not attend live webcast |  |
-| Attended | Attended the live webcast | Yes |
-| Follow Up Requested | Requested to be followed up with by sales post event | Yes |
-| Attended On-demand | Watched the recorded webcast | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Registered | Registered through online form |  | No (ask MOps for special conditions) |
+| No Show | Registered, but did not attend live webcast |  | Yes |
+| Attended | Attended the live webcast | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with by sales post event | Yes | Yes |
+| Attended On-demand | Watched the recorded webcast | Yes | Yes |
 
 #### Workshop
 
@@ -342,18 +346,18 @@ For logistical setup and more information, go [here](/handbook/marketing/field-m
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Waitlisted | Holding state if registration is full will be moved to Registered if space opens |  |
-| Registered | Registered or indicated attendance at the session |  |
-| Cancelled | Registered, but cancelled ahead of the event |  |
-| No Show | Registered, but did not attend event |  |
-| Attended | Attended workshop event | Yes |
-| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Waitlisted | Holding state if registration is full will be moved to Registered if space opens |  | No |
+| Registered | Registered or indicated attendance at the session |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event |  | No |
+| No Show | Registered, but did not attend event |  | Yes |
+| Attended | Attended workshop event | Yes | Yes |
+| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes | Yes |
 
 ## SFDC Campaign Instructions
 
@@ -889,6 +893,9 @@ Use these instructions if you are NOT working through Integrate DAP. For the ins
   - IMPORTANT: When you do your list upload, you must use the exact same wording in the `Last Event Notes` field so the automation will trigger. For example, you can say `Downloaded Guide to Software Supply Chain Security` in the Last Events Notes field. In Marketo, you can use `software supply chain` in the choice and the correct Description will trigger. Do not use the same string of words in your choices. You can see an example of the Interesting Moments set-up in the flow of [program](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC21549C3ZN19). Disregard the rest of the processing as our process has changed.
 - `01 Manual upload processing` - this will be activated by MOps if it is required. It will only be used on a manual upload and is not necessary if you use the self-service upload process.
   - When the leads are loaded to the campaign, the leads will immediately have an interesting moment, +15 score, and initial source, person source and person status update as needed.
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program. 
+  - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
+  - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
 ### Step 4a: Set-up Asset Expiration
 
@@ -929,7 +936,12 @@ Interesting Moments for content syndication are global. This means that you only
 ### Step 1: Create SFDC campaigns
 
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
-- Format: YYYY_Region_Vendor_AssetName (examples: 2024_AMER_Demand_Science_2023DevSecOpsReport:ProductivityEfficiency, 2024_EMEA_Integrate_AchieveDevSecOpswithGitLabCI/CD)
+- Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive).
+  - **Finding the Content Code**:
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
+  - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
+  - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
 - Associate this campaign to the appropriate [parent campaign](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=365937335).
 - Refer to instructions  [above](/handbook/marketing/marketing-operations/campaigns-and-programs/#updating-sfdc-fields).
 
@@ -982,6 +994,9 @@ It is critical that any reference to asset number in Marketo automation (not tok
   - Move the new asset number to the bottom of the list (to keep the numbers in order).
 - `Not added to SFDC` - This isn't a campaign to activate, but this report will help you track issues with leads being added to SFDC.
   - **Smart List**: In filter 2 - `Member of SFDC Campaign` add the specific SFDC campaigns for this program. Click on green plus sign, then start typing. A list of SFDC campaigns will come up and you can click on them to add them to the list. Click OK.
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
+  - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
+  - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
 ### Step 5: Important information for content syndication list uploads
 
@@ -995,7 +1010,7 @@ It is critical that any reference to asset number in the upload or send from the
 
 There are a few common errors we see with Content Syndication leads. You can address most of these before sending the first test by working with the vendor to confirm they have the correct values.
 
-- `Employee Bucket` (Employee count): Values [here](/handbook/marketing/marketing-operations/list-import/#required-data-and-recommended-data). These values must be written exactly as shown (using commas and correct spacing).
+- `Employee Bucket` (Employee count): Values [here](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions). These values must be written exactly as shown (using commas and correct spacing).
 - `State`: We only accept [State values](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values) for the United States, Canada, and Australia. The vendor must pass blank values for any other country, otherwise SFDC will reject the lead.
 - `Content Syndication Asset`: Required field. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
 - `Content Syndication Asset 2`: Only required for double touch campaigns. This value should be pushed as blank otherwise. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
@@ -1032,7 +1047,12 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 ### Step 2: Create SFDC campaigns
 
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
-- Format: YYYY_Region_Vendor_AssetName (examples: 2024_AMER_Demand_Science_2023DevSecOpsReport:ProductivityEfficiency, 2024_EMEA_Integrate_AchieveDevSecOpswithGitLabCI/CD)
+- Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive)
+  - **Finding the Content Code**:
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
+  - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
+  - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
 - Associate this campaign to the appropriate [parent campaign](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=365937335).
 - Refer to instructions  [above](/handbook/marketing/marketing-operations/campaigns-and-programs/#updating-sfdc-fields).
 
@@ -1106,9 +1126,13 @@ The 7 webhook feedback automations we send to Integrate are:
 
 - **Bad Data**: This should be generally thought of as being similar to a "spam" lead
 - **Bad Phone**: Fired when a SDR marks the lead's listed phone number as not usable or wrong. Inegrate can return these leads to us with the phone number corrected, while other return webhooks will cannot be returned
-- **Bounce**: The email address was deemed unreachable by Marketo. Either our emails have bounced or are being blocked. We cannot accept or use the lead because Marketo cannot determine if the email address is real
+- **Invalid**: The email address was deemed invalid by Marketo. Either our emails are being blocked, the email address doesn't exist or the domain was identified as a disposble email address. We cannot accept or use the lead because Marketo cannot determine if the email address is real
 - **Competitor**: The lead is part of a competing company and we are not interested in receiving further leads from this competitor. Use this as an error notification, meaning our lead sourcing filters that needs to be addressed
 - **Test**: When Integrate needs to send us test leads, this webhook will be triggered by those incoming leads. Please make sure the teams sending us leads via the service are aware of the needed filters to trigger the automated feedback via webook
+
+### Closed Loop Status Resets
+
+- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info. 
 
 ## Steps to Setup Surveys in Marketo and SFDC
 
@@ -1311,6 +1335,9 @@ _e.g.: 2020_Social_AutomatedSoftwareDelivery_autoSD_LinkedIn Lead Gen_
 - If your new form promotes an asset that [qualifies for an action stream](/handbook/marketing/lifecycle-marketing/email-processes-requests/#action-streams), click on the [Action Stream tagging: (LinkedIn) Check Asset](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58851A1ZN19) program. Otherwise, skip this step.
 - Smart List: Add the name of the LinkedIn Lead Gen form in filter 1.
 - Flow: Add the name of the LinkedIn Lead Gen form in filter 1.
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
+  - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
+  - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
 ### Step 5: Auto-responder email
 

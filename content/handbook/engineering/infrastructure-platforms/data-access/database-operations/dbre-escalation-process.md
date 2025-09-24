@@ -4,7 +4,7 @@ summary: This page outlines the DBO team escalation process and guidelines for d
 ---
 
 {{% alert title="Note" color="danger" %}}
-We are using [PagerDuty](https://gitlab.pagerduty.com/schedules#P1JP4AL) for escalations.
+We are using [incident.io](https://app.incident.io/gitlab/on-call/schedules/01JXJ7MN4T14008GQKWYYNT6E8) for escalations.
 {{% /alert %}}
 
 ## About This Page
@@ -13,12 +13,12 @@ This page outlines the DBO team's incident escalation policy.
 
 ## Shortcuts
 
-* [DBO PagerDuty schedule](https://gitlab.pagerduty.com/schedules#P1JP4AL)
-* Slack x PD integration: **/pd trigger `@dbo-oncall`**  (For urgent reach-outs, ALWAYS use PagerDuty)
+* [DBO incident.io schedule](https://app.incident.io/gitlab/on-call/schedules/01JXJ7MN4T14008GQKWYYNT6E8)
+* Slack integration: **/inc escalate** in incident channel  (For urgent reach-outs, ALWAYS use PagerDuty)
 * Slack handles: `@dbre` or `@dbo-oncall` (Non-urgent)
 * Slack channels: #g_database_operations
 * `group::database operations`
-* [Production Incidents](https://gitlab.com/gitlab-com/gl-infra/production/-/boards/1717012?label_name[]=incident)
+* [Production Incidents](https://app.incident.io/gitlab/incidents)
 
 ## SLO and Expectations
 
@@ -28,9 +28,9 @@ This page outlines the DBO team's incident escalation policy.
 
 * **_S1 / S2 INCIDENTS ONLY_**
 
-  * NB1: Due to limited staffing, i.e. having only one person in EMEA timezone, there will be times during the business day, within multible timezones, where there will not be anyone able to respond.  We understand the criticality of responding to S1/S2 incidents and we will make every effort to ensure there is adequete and timeliness in our responses, but given the current staffing levels, we are not at this point adhereing to a hard SLO. To do justice to this situation, it is also expected that schedules are changed on an ad-hoc bases.
+  * NB1: Due to limited staffing, i.e. having only one person in AMER timezone, there will be times during the business day, within multiple timezones, where there will not be anyone able to respond.  We understand the criticality of responding to S1/S2 incidents and we will make every effort to ensure there is adequete and timeliness in our responses, but given the current staffing levels, we are not at this point adhereing to a hard SLO. To do justice to this situation, it is also expected that schedules are changed on an ad-hoc bases.
 
-  * NB2: DBO will join incidents as a subject matter expert in a consultative capacity and there should be no expectation that the DBO engineer is solely responsible for a resolution of the escalation. There may be times where the DBO needs to escalate to other subject matter experts, such as the [Database Framework (DBF) team](../database-framework/), in order to make headway on the incident at hand.
+  * NB2: DBRE will join incidents as a subject matter expert in a consultative capacity and there should be no expectation that the DBRE is solely responsible for a resolution of the escalation. There may be times where DBRE needs to escalate to other subject matter experts, such as the [Database Framework (DBF) team](../../../data-engineering/data-frameworks/database-framework/), in order to make headway on the incident at hand.
 
 ## Escalation Process
 
@@ -48,12 +48,12 @@ This page outlines the DBO team's incident escalation policy.
 
 ### Escalation
 
-1. EOC/IM, Development or Security page the DBO on-call via [PagerDuty](https://gitlab.pagerduty.com/schedules#P1JP4AL)
-1. DBO responds by acknowledging the page and joining the incident channel and zoom
+1. EOC/IM, Development or Security page the DBO on-call via `/inc escalate`.
+1. DBO responds by acknowledging the page and joining the incident channel and zoom.
 1. DBO triages the issue and works towards a solution.
 1. If necessary, DBO reach out for further help or domain expert as needed.
 
-   * NB1: If DBO support does not respond, escalation path as defined within PagerDuty ensues.
+   * NB1: If DBO support does not respond, escalation path as defined within incident.io ensues.
 
 ## Resources
 

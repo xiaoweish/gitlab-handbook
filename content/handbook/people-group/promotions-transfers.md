@@ -24,10 +24,10 @@ Upon applying for a new role, it's recommended that team members understand the 
 
 Note: If a team member wishes to move from an Individual Contributor to a Management position, the position must be posted and follow the normal hiring process steps to ensure all interested candidates have the chance to apply. This provides an equitable and transparent process for everyone.  
 
-Internal mobility opportunities are dependent on [employee eligibility](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/#team-member-responsibilities) and available open headcount.  
+Internal mobility opportunities are dependent on [employee eligibility](/handbook/hiring) and available open headcount.  
 
 - Timelines
-  - Based on an open requisition and [internal hiring process](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/) via Greenhouse.
+  - Based on an open requisition and [internal hiring process](/handbook/hiring/) via Greenhouse.
   - All positions must be open for a minimum of 5 calendar days.
   - At least 2 interviews must be completed before moving to an offer for a candidate internal or external.  
   - If there is a change in compensation, the start date should fall on the start of a pay period aligned with the team member's country. If the team is in a commissions role, the start date should always align with the first of the month.
@@ -358,10 +358,10 @@ The steps below outline the process promotion candidates should follow to reques
 
 1. Team members aligns with manager on promotion readiness and candidacy
     - Ahead of requesting feedback, team members should have a conversation on promotion readiness with their manager. If there is alignment on readiness for the upcoming promotion cycle between both manager and team member, the team member qualifies as a "promotion candidate". Managers should ensure that the CISO direct in their leadership chain is also aware and supportive of the promotion candidacy before kicking off the process. This also creates space for early feedback.
-    - **Due date: 2024-10-31**
+    - **Due date: 2025-08-01**
 2. Team member completes their [promotion document](/handbook/people-group/promotions-transfers/#promotion-document)
     - The promotion document completion should be team member driven with manager support, review, and feedback. Ahead of requesting feedback, the promotion document should be complete, as it will serve as the baseline to provide feedback. Team members should ensure their manager has reviewed their promotion document and is aligned with the content ahead of requesting feedback.
-    - **Due date: 2024-11-08**
+    - **Due date: 2025-08-08**
 3. Team member makes a copy of feedback form template
     - This [Google Form](https://docs.google.com/forms/d/1h-_ZOQS8Hug168P76qgdO5Coj2rfPceLHZ6xjjLPWjQ/edit) provides a template for promotion feedback collection across the Security division to ensure consistency in the format and questions to facilitate more consistent and equitable [calibration process](/handbook/people-group/promotions-transfers/#calibration). This process focuses specifically on feedback related to the business results section of the promotion document to ensure feedback is consistently tied back to key deliverables that demonstrate next level performance.
     - *Each promotion candidate should make a copy of this form to use to collect feedback from their respective feedback providers.*
@@ -374,26 +374,27 @@ The steps below outline the process promotion candidates should follow to reques
         - Feedback providers should be at or above the target promotion level (I.E. if a Security Engineer is targeting a Senior Security Engineer promotion, the feedback provider's level should be Senior Security Engineer or higher). Feedback providers can be individual contributors or people managers at or above the target promotion level. The reason we require feedback providers to be at or above the target promotion level is to ensure they are able to speak to business results and collaboration in the context of next level expectations as team members who are already operating at the next level.
     - You can reference our [job grades](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) for a refresh on the people management and individual contributor corresponding job levels, [GitLab Job Frameworks](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) for an overview of key differences by level company-wide, and our [job families](/job-families/security/) as a resource for Security-specific differences in expectations by level.
     - If you need assistance meeting these requirements for selecting feedback providers, please discuss with your manager for support.
-    - **Due date: 2024-11-14**
+    - **Due date: 2025-08-15**
 5. Team member sends out feedback form copy to feedback providers
     - This references the form promotion candidates made a copy of in Step 3.
     - Team members can leverage this as a structure to include in the feedback request if helpful: *Hi [team member name], I am currently under consideration for a promotion to [next level job title]. I would really appreciate your feedback on our work together, specifically on results and our collaboration related to [name business result]. Please complete this feedback form by [insert due date]. You can read more about the feedback process [link this handbook section].*
     - For promotion candidates requesting feedback and for team members providing feedback, we recommend that you review our [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/) ahead of the process kicking off. The [S-B-I model](/handbook/people-group/guidance-on-feedback/#s-b-i-model) can be a helpful framework in ensuring feedback is structured in a clear and digestible way.
-    **Feedback will be ongoing from 2024-11-15 through 2024-11-29. If team members are prepared to send out the feedback form to stakeholders prior to 2024-11-11 they may do so. All feedback needs to be obtained by 2024-11-29.**
+    **Feedback will be ongoing from 2025-08-15 through 2025-08-29. If team members are prepared to send out the feedback form to stakeholders prior to 2025-08-15 they may do so. All feedback needs to be obtained by 2025-08-29.** <br>
+    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1) all promotion nominations must be submitted in Workday by 2025-09-01. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
 6. Team member and manager analyze feedback
     - Team member shares the feedback obtained with their manager and they discuss and analyze themes and trends
     - Team member and manager compile themes to share with CISO direct. Leverage [this template](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for theme compilation and analysis to ensure consistency. Analysis should focus on key themes and feedback provided in the Google Form.
     - CISO direct has the opportunity to review, provide feedback, and ask any clarifying questions to ensure they are able to represent the feedback in the CISO directs [calibration session](/handbook/people-group/promotions-transfers/#calibration).
-    - **Due date: 2024-12-06**
+    - **Due date: 2025-09-05**
 7. CISO direct adds feedback summary to calibration spreadsheet
     - CISO direct is responsible for adding the promotion feedback analysis compiled in Step 6 to the CISO directs promotion calibration spreadsheet to ensure visibility ahead of the calibration session. The spreadsheet is titled `Security Promotion Projections` for reference.
     - Add the complete [feedback analysis](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for each promotion candidate to column J and ensure that the CISO, CISO directs, and the Security [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) have access.
-    - **Due date: 2024-12-11**
+    - **Due date: 2025-09-12**
 8. Calibration session occurs
-    - Calibration is scheduled for the week of 2024-12-16 where CISO directs calibrate promotion candidates across the division.
+    - Calibration is scheduled for the week of 2025-09-22 where CISO directs calibrate promotion candidates across the division.
     - CISO direct is responsible for following up with the promotion candidate's manager to provide feedback and key takeaways from the calibration session.
 9. Managers communicate promotion status
-    - Promotions are effective 2025-02-01 and the communication window is 2025-01-27 to 2025-01-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1)
+    - Promotions are effective 2025-11-01 and the communication window is 2025-10-28 to 2025-10-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1)
     - Managers will communicate successful or unsuccessful promotion with team members directly. For unsuccessful promotions, clear feedback should be provided to the team member.
 
 #### Feedback Confidentiality
@@ -479,13 +480,13 @@ This section describes the approval chain after the People Business Partner subm
 
 ### For People Operations Team: Processing Promotions, Internal Transfers & Compensation Changes
 
-1. If the request is approved through Workday, the People Operations Team will create the [Job Change Letter](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter), whereas if the request is through Greenhouse the `People Operations Team will be notified via the People Operations team email` inbox that the [Job Change Letter](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter) has been created by the CES team and signed.
+1. If the request is approved through Workday, the People Operations Team will create the [Job Change Letter](/handbook/hiring), whereas if the request is through Greenhouse the `People Operations Team will be notified via the People Operations team email` inbox that the [Job Change Letter](/handbook/hiring) has been created by the CES team and signed.
 
 #### Job Change Letter
 
 1. For [GitLab entities](/handbook/people-group/employment-solutions/#gitlab-entities-and-branches) and [Independent Contractors](/handbook/people-group/employment-solutions/#team-members-hired-as-contractors-via-our-gitlab-it-bv-entity) a job change letter may be required, as per the steps mentioned below. If the team member is employed by a PEO, notify the applicable [PEO](/handbook/people-group/employment-solutions/#peo-professional-employer-organization-employer-of-record-and-not-a-gitlab-entity-or-branch) either by email or for remote.com via their dashboard. See the People Operations 1password vault for contact details.
-1. Review the [Signature requirements per country](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and process the job change letter accordingly. Please note not all entities and country locations require Job Change Letters (for example team members in the US will not receive a Job Change Letter).
-1. Make a copy of the applicable Job Change Letter template and enter all applicable information based on the Workday request and add the applicable [Signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) or [Company Signature Stamp](https://docs.google.com/document/d/1RWkI7zuFIUkW_sh1TmYii6e8zNOmz9USUoEr1wBIBpQ/edit?usp=sharing). The effective date is as follows:
+1. Review the [Signature requirements per country](/handbook/hiring) and process the job change letter accordingly. Please note not all entities and country locations require Job Change Letters (for example team members in the US will not receive a Job Change Letter).
+1. Make a copy of the applicable Job Change Letter template and enter all applicable information based on the Workday request and add the applicable [Signatory](/handbook/hiring) or [Company Signature Stamp](https://docs.google.com/document/d/1RWkI7zuFIUkW_sh1TmYii6e8zNOmz9USUoEr1wBIBpQ/edit?usp=sharing). The effective date is as follows:
     - For sales personnel with a variable change, the effective date is always the 1st of the month regardless of their entity.
     - If the team member is making a lateral move where there is no change in compensation, then the start date can be any Monday.
     - For US team members, the effective date should be either the 1st or the 16th. If the [payroll cut off date](/handbook/finance/payroll) has passed for the current pay period, the effective date should be made for the start of the next pay period. The GitLab Inc and Federal Payroll calendar should be referenced when determining the effective date.
@@ -496,6 +497,7 @@ This section describes the approval chain after the People Business Partner subm
     - For all other changes, the effective date should be the first of the current month if processed on or before the 8th of the month and the first of the next month if processed after the 8th of the month.
     - For example, if a GitLab Ltd team member has a change being processed on June 7, this would be effective June 1.
     - If the change was instead being processed on June 15, this would be effective July 1.
+1. Equity compensation should not be included in job change letters for anyone outside of the US. Please ensure that a separate letter with the RSU information is included with the job change letter. 
 1. If the team member is employed in France please share the Job Change Letter with the Legal Employment team so they can confirm the classification in the letter.
 1. If only the company stamp is required the letter should get emailed to the team member's manager to communicate the change
 1. If e-signatures are required stage the letter in DocuSign and add the following team members to sign via their GitLab email addresses:
@@ -520,7 +522,7 @@ As highlighted in the Definition section, all interim roles (regardless of the n
 
 *Once a team member successfully completes the interview process and is selected for the interim period, the following steps should be taken to ensure the team member is set up for success in their interim role.*
 
-1. *CES*: Issue a [Job Change Letter](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter) to finalize the beginning of the interim period. The Letter should include: interim job title, start date, and end date (if known). Job Change letters are important as this is the process by which Total Rewards is notified of change from Greenhouse.
+1. *CES*: Issue a [Job Change Letter](/handbook/hiring) to finalize the beginning of the interim period. The Letter should include: interim job title, start date, and end date (if known). Job Change letters are important as this is the process by which Total Rewards is notified of change from Greenhouse.
 1. *People Operations*: Update the team member's job and business titles in Workday to reflect that they have started an interim role e.g. `Senior Manager, Engineering (Interim)`. This update serves as the SSOT for tracking interim start and end dates, in addition to providing transparency pertaining to who is currently executing in an interim role. Job code and job grade will remain the same, as interim periods have no impact on compensation i.e. do not update any other fields when initiating the [Change Job Process](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit).
 1. *Current Manager*: In the instance that there are direct reports that need to be moved to an Interim Manager this change needs to be initiated by the Current Manager or where necessary the People Business Partner for the respective group in Workday by following the [Change Manager Process](https://docs.google.com/document/d/1JEobACNSMeHU4pU5DaaF7aqmv9wmSDoXx7veZ6_SM_I/edit).  The philosophy here is that if a team member has successfully gone through the interview process and has demonstrated they are ready/able for an interim period in a manager role, they have the required level of EQ and discretion to have direct reports in Workday. It is, of course, expected that should the interim period not end in promotion, the team member continue to treat confidential information confidentially.
 
@@ -590,7 +592,7 @@ Demotions are not always considered a step backwards.  It may be an opportunity 
 
 Job title specialties are used to indicate a stage, group and/or a specific focus area of the team member within their responsibilities. These specialties are not part of the job title, but are used to feed into reporting around stage, group and/or focus area investments. It is also a resource for the People Group and leaders to leverage to review organizational health metrics and ratios.
 
-**If any changes are required to a team members Job Title Speciality, the manager should create a [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=8b5d24264753b150dff2c5a4f16d43cb) case for the People Operations team with the new job title specialty information along with the effective date of the change. If a new Job Title Specialty that does not already exist needs to be created, please open an [issue](https://gitlab.com/gitlab-com/people-group/people-tools-technology/general/-/issues/new#) to get it created in Workday using the `Workday: Job Title Specialty Request` template. It is an important manager responsibility to ensure this field remains accurate in Workday.**
+**If any changes are required to a team members Job Title Speciality, the manager should create a [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=d3f03243ffe962103691fe34fc4fd9f6) case for the People Operations team with the new job title specialty information along with the effective date of the change (select `Data Correction`). If a new Job Title Specialty that does not already exist needs to be created, please open an [issue](https://gitlab.com/gitlab-com/people-group/people-tools-technology/general/-/issues/new#) to get it created in Workday using the `Workday: Job Title Specialty Request` template. It is an important manager responsibility to ensure this field remains accurate in Workday.**
 
 ### Job Title Specialty Guidance For Managers
 
@@ -674,14 +676,14 @@ Please understand the following eligibility guidelines that need to be met to be
 
 **Please note that internal applicants are required to speak with their current manager or People Business Partner prior to application submission. An official application is signaled by a team member applying to the open role or reaching out to the talent acquisition team. Informal conversations about the role do not require a team member to inform their manager. If you have concerns about communicating your interest in an internal role to your manager, please reach out to your People Business Partner.**
 
-For more information please visit our [Internal Hiring Process](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/) handbook page.
+For more information please visit our [Internal Hiring Process](/handbook/hiring/) handbook page.
 
 ### For Internal Applicants
 
 #### Different Job Family
 
 - If you are interested in transferring, simply submit an application for the new position. If you are not sure the new role is a good fit, schedule time with the hiring manager to learn more about the role and the skills needed. If after that conversation you are interested in pursuing the internal opportunity, it is recommended that you inform your current manager of your intent to apply for the role. While you do not need their permission to apply, we encourage you to be transparent with them. Most will appreciate that transparency since it's generally better than learning about your move from someone reaching out to them as a reference check. You can also use this as an opportunity to discuss the feedback that would be given to the potential new manager regarding your performance from your current and/or past managers.
-- Transfers must go through the application process for the new position by applying on the [jobs page](https://gitlab.greenhouse.io/internal_job_board). The team member may go through the entire interview process outlined on the vacancy description. Common exceptions to the standard interview process are behavioral or "values alignment" stages. The Recruiter will document the reason behind alterations to the standard interview plan in the team member's Greenhouse profile.  If you have any questions about the role or the process, please reach out to your Department or Division's [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) and/or please visit our [Internal Hiring Process](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/) handbook page. In all cases, the applicable People Business Partner should be informed via email, before a transfer is confirmed.
+- Transfers must go through the application process for the new position by applying on the [jobs page](https://gitlab.greenhouse.io/internal_job_board). The team member may go through the entire interview process outlined on the vacancy description. Common exceptions to the standard interview process are behavioral or "values alignment" stages. The Recruiter will document the reason behind alterations to the standard interview plan in the team member's Greenhouse profile.  If you have any questions about the role or the process, please reach out to your Department or Division's [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) and/or please visit our [Internal Hiring Process](/handbook/hiring/) handbook page. In all cases, the applicable People Business Partner should be informed via email, before a transfer is confirmed.
 - In the case of transfers, it is expected and required that the gaining manager will check with internal references at GitLab limited to the previous and current managers; please do not conduct internal reference checks with peers or direct reports. For questions or exceptions, please engage your recruiter and people business partner.
 - It is recommended (but not required) that the applicant, current manager, or gaining manager create a private Slack channel to help coordinate the transfer. Invite anyone who will be involved such as the relevant managers, directors, people business partners, finance business partners, and recruiters.
 - If the current manager needs to backfill the role in Engineering they should follow [this process](/handbook/engineering/hiring/#rd-new-headcount-ghpid-request-backfill--transfer-process). For other divisions they should work with their department leader, recruiter, and the Finance Business Partner to confirm that a backfill is available. When the transfer is confirmed, the current manager should work with recruiter and Finance Partner to obtain a [GHP ID](/handbook/finance/financial-planning-and-analysis/#single-source-of-truth-ssot-headcount-forecast-and-hiring-plan) for the backfill and open the role in Greenhouse.
@@ -714,7 +716,7 @@ If you are interested in another position within your department and the manager
 
 If a GitLab team member is chosen for a new role, the managers should agree on a reasonable and speedy transfer plan. Up to 4 weeks is usually a reasonable period, but good judgment should be used on completing the transfer in a way that is in the best interest of the company, impacted people, and projects.
 
-The agreed upon transfer date should be reflected in the offer letter in Greenhouse to ensure transfer date alignment between current manager, new manager, and transferring team member. This is essential to ensure that both teams are able to plan and be set up for success. It is important to note that it is typically the former team of the team member that shuffles to ensure workload of the departing team member is covered while a backfill is hired. This is to ensure a smooth and speedy transfer and a positive team member experience. When aligning on a start date, please also consider [payroll alignment](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter) when selecting a start date.
+The agreed upon transfer date should be reflected in the offer letter in Greenhouse to ensure transfer date alignment between current manager, new manager, and transferring team member. This is essential to ensure that both teams are able to plan and be set up for success. It is important to note that it is typically the former team of the team member that shuffles to ensure workload of the departing team member is covered while a backfill is hired. This is to ensure a smooth and speedy transfer and a positive team member experience. When aligning on a start date, please also consider [payroll alignment](/handbook/hiring) when selecting a start date.
 
 Delaying transfers should be avoided to ensure a good team member experience for the transferring individual, however, if due to extenuating circumstances a transfer date needs to be pushed out, both managers need to agree on a new transfer date to communicate to the team member.
 
@@ -791,7 +793,7 @@ Any other role changes where a Manager feels their team member's role may requir
 
 ## Organization Change Checklist Creation Process
 
-The [People Operations Specialist](/job-families/people-group/people-connect) in the respective rotation will open a Organization Change Checklist when an alert is received from Workday (for qualifying team members based on the criteria) and will be assigned to the migration for support.
+The [People Operations Specialist](/job-families/people-group/people-operations) in the respective rotation will open a Organization Change Checklist when an alert is received from Workday (for qualifying team members based on the criteria) and will be assigned to the migration for support.
 
 The People Operations Leads will pull a monthly report to check that any qualifying team members did get their Organization Change Checklist is opened.
 

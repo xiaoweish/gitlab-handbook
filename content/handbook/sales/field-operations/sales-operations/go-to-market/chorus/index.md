@@ -74,7 +74,7 @@ Managers can submit an issue in the [Sales Operations project](https://gitlab.co
 
 - US SAEs and AEs
 - US CSM and SAs
-- ROW SAEs, AEs, CSM, and SAs upon completion of [Chorus GDPR Training](https://levelup.gitlab.com/learn/course/chorusai-recording-compliance-training-1/chorusai/overview?client=internal-team-members)
+- ROW SAEs, AEs, CSM, and SAs upon completion of [Chorus GDPR Training](https://university.gitlab.com/learn/course/chorusai-recording-compliance-training-1/chorusai/overview?client=internal-team-members)
 
 ### Listener Access
 

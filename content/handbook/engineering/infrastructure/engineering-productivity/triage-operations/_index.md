@@ -860,6 +860,16 @@ Note:
 
 1. The `~"automation:customer-bug-missing-labels"` is automatically removed when a severity label is set on the issue.
 
+#### Post a note on new epics missing the type label
+
+When a new epic is created, post a note addressing the author to consider adding a type label.
+
+* Automation conditions:
+  * For new epics under gitlab/gitlab-org group
+  * When a `~type::*` label is not present
+* Automation actions:
+  * Post a comment asking the author to consider adding one of the labels from ~type::feature, ~type::maintenance, ~type::bug or ~type::ignore.
+
 ## Resources
 
 * [Issue Triage Policies](/handbook/product-development/how-we-work/issue-triage/).

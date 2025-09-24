@@ -197,14 +197,14 @@ To align our education and enablement with our product, each of the topics below
 - [Serverless Feature Overview](https://about.gitlab.com/topics/serverless/)
 - [Infrastructure-as-Code Feature Docs](https://docs.gitlab.com/ee/user/infrastructure/)
 
-### Monitor Stage
+### Analytics Stage
 
 ---
 
 #### Foundations Level
 
-- [Monitor Stage Overview](https://about.gitlab.com/stages-devops-lifecycle/monitor/)
-- [Monitor Stage Direction and Roadmap](https://about.gitlab.com/direction/monitor/)
+- [Analytics Stage Overview](https://about.gitlab.com/stages-devops-lifecycle/monitor/)
+- [Analytics Stage Direction and Roadmap](https://about.gitlab.com/direction/monitor/)
 
 #### Intermediate Level
 

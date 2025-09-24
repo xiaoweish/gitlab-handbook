@@ -1,6 +1,6 @@
 ---
 title: "GitLab Secrets Manager"
-status: proposed
+status: ongoing
 creation-date: "2023-08-07"
 authors: [ "@alberts-gitlab", "@iamricecake", "@cipherboy-gitlab" ]
 coach: [ "@grzesiek", "@fabiopitino" ]
@@ -86,6 +86,7 @@ This blueprint does not cover the following:
 - [ADR-008: Redesigning secrets manager without a Rails database table](decisions/008_no_database.md)
 - [ADR-009: Request Flow & Architecture Diagrams](decisions/009_request_flows.md)
 - [ADR-010: Using Rails ActiveRecord for Secret Rotation Metadata](decisions/010_secret_rotation_metadata_storage.md)
+- [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
 
 ### Superseded
 
@@ -108,11 +109,12 @@ and will consist of two core components:
 ```mermaid
 flowchart LR
 
-u([User]) --interacts with--> glab[GitLab Rails]--provisions secrets in-->o{OpenBao}
-
+u([User]) --interacts with--> glab[GitLab Rails]
+glab --provisions secrets<br/>(internal URL)--> o{OpenBao}
 glab --starts--> p[Pipeline]
 
-p --fetches secrets from--> o
+p --fetches secrets<br/>(external URL)--> lb[Load Balancer]
+lb --routes to--> o
 ```
 
 Because pipelines can be external to GitLab infrastructure, OpenBao thus
@@ -128,7 +130,7 @@ execution, until we can build multi-tenancy extensions into OpenBao.
 Technically there are two approaches to make OpenBao visible:
 
  1. Directly, making the API address listen globally to the public internet.
- 2. Via GitLab Rails proxying requests on behalf of callers.
+ 2. With GitLab Rails proxying requests on behalf of callers.
 
 In particular, with the latter, while we have the option of replacing the
 backend secret store with a different provider in the future, we incur
@@ -154,7 +156,7 @@ advanced features such as Transit for other solutions inside GitLab Rails.
 Within OpenBao, we'll use two authentication engines:
 
  1. [JWT](https://openbao.org/docs/auth/jwt/), to authenticate Rails to OpenBao
-    and created pipeline jobs to OpenBao. All of these JWTs will will be issued
+    and created pipeline jobs to OpenBao. All of these JWTs will be issued
     by GitLab Rails, using GitLab [OIDC ID Tokens](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html)
     supported by the existing [HashiCorp Vault Runner integration](https://docs.gitlab.com/ee/ci/secrets/hashicorp_vault.html).
     Claims on tokens for administrative use by Rails will have different
@@ -235,7 +237,7 @@ proj --in the context of --> g
 ```
 
 Here, an execution of a pipeline can, in the restriction of a set of branch
-or environment match patterns (e.g., `main`, `*`, or `release/*`), can get
+or environment match patterns (for example, `main`, `*`, or `release/*`), can get
 secrets from:
 
  1. A project,
@@ -292,6 +294,16 @@ the public OpenBao instance and GitLab Rails will not have access to the
 secret during provisioning and thus, risk inadvertently logging it. However,
 the privileged JWT token will still be used to safely limit changes to
 the ACL policies.
+
+### Configuration Options
+
+```yaml
+openbao:
+  url: "https://openbao.example.com:8200"         # External URL for runners
+  internal_host: "http://openbao-internal:8200"   # Internal URL for Rails (optional)
+```
+
+Fallback behavior: When internal_host is not configured, Rails will use the standard URL for all connections.
 
 ### Secret and authentication hierarchy
 
@@ -719,19 +731,20 @@ gl[GitLab Rails]
 u{{User}}
 p(Pipeline)
 ob{OpenBao}
+lb[Load Balancer]
 
+gl --CUD secret (internal URL)--> ob
+gl --manage mounts (internal URL)--> ob
+gl --manage auth roles (internal URL)--> ob
+gl --manage ACLs (internal URL)--> ob
+gl-. issue user JWT .->u-. CUD secret (internal URL) .->ob
+gl --issue pipeline JWT (external URL)--> p
 
-gl -- CUD secret (no Read) --> ob
-gl -- manage mounts --> ob
-gl -- manage auth roles --> ob
-gl -- manage ACLs --> ob
-gl-. issue user JWT .->u-. CUD secret (no Read) .->ob
-gl -- issue pipeline JWT --> p
+p --JWT auth--> lb
+p --fetch secrets--> lb
+lb --routes to--> ob
 
-p -- JWT auth --> ob
-p -- fetch secrets --> ob
-
-ob -- audit --> gl
+ob --audit--> gl
 ```
 
 Initially all operations will through GitLab Rails including CUD operations
@@ -848,11 +861,16 @@ tying into an environment-provided secrets manager like in Kubernetes.
 
 OpenBao supports audit logging through file, syslog, or socket mechanisms.
 Because OpenBao will not necessarily be co-located with GitLab Rails or
-our audit logging (into Postgres), it is suggested to either use the syslog
-backend or use a custom audit logging backend.
+our audit logging (into Postgres), it is suggested to either use both the
+file (to `/dev/stdout`) and a custom audit logging backend (to emit
+[streaming audit events](https://docs.gitlab.com/administration/compliance/audit_event_streaming/)
+that customers can consume).
 
 Note that, in the event audit logging goes down, OpenBao will not be able to
 handle any requests until this is fixed.
+
+See [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
+for more information.
 
 #### High availability
 
@@ -946,6 +964,15 @@ than a single namespace at the GitLab tenant level, each scope of secrets
 never split and are kept atomic. This approach is reflected in the above
 hierarchy.
 
+#### Dual Network Path Architecture
+
+OpenBao operates with a single service endpoint that is accessible through two distinct network routes:
+
+1. **Internal Route (Rails)**: Direct cluster communication bypassing external infrastructure
+2. **External Route (Runners)**: Internet-accessible path through load balancers and public endpoints
+
+This architecture allows the same OpenBao instance to serve both internal GitLab Rails requests efficiently while remaining accessible to external runners through proper network infrastructure.
+
 #### Required enhancements
 
 OpenBao will require enhancements to improve security prior to GA of this
@@ -1029,6 +1056,32 @@ so that the secondary site's OpenBao does not attempt to become the leader.
 
 This is proposed in [an upstream PR](https://github.com/openbao/openbao/pull/1284).
 
+### Deployment Scenarios
+
+Single Instance Deployment:
+
+```yaml
+openbao:
+  url: "https://secrets.gitlab.com"
+  # internal_host not needed - Rails and Runners use same URL
+```
+
+Kubernetes Deployment:
+
+```yaml
+openbao:
+  url: "https://secrets-manager.example.com"                     # External load balancer for runners
+  internal_host: "http://secrets-manager-internal.example.net"   # Kubernetes service for rails
+```
+
+GitLab.com Production:
+
+```yaml
+openbao:
+  url: "https://secrets.gitlab.com"                            # Public endpoint
+  internal_host: "http://secrets-manager-internal.gitlab.net"  # Internal cluster
+```
+
 ### Backup and Restore
 
 Backup and restore of this solution boils down to two aspects:
@@ -1063,7 +1116,6 @@ After a restore, restart the OpenBao service to pick up the new data.
 1. How to best implement sharing of secrets between multiple groups in GitLab.
 1. Establish our protocol and processes for incidents that may require sealing the secrets vault.
 1. How to support protected and environment specific rules for secrets.
-1. How to audit secret changes. Do we want to use [audit socket](https://openbao.org/docs/audit/socket/)?
 1. Should the secrets be revoked if a project or subgroup is moved under a different top-level group/organization?
 
 ## Alternative solutions

@@ -43,7 +43,7 @@ In other words, Auto DevOps is an alternative to writing and using your own `.gi
 
 1. In the **Branch name** field, enter `new-feature`.
 
-1. Ensure that the **Create from** branch is set to **master**.
+1. Ensure that the **Create from** branch is set to **main**.
 
 1. Click the **Create branch** button.
 
@@ -59,7 +59,7 @@ In other words, Auto DevOps is an alternative to writing and using your own `.gi
 
 1. Navigate to **Code > Repository**.
 
-1. Near the top left of the window, switch to the **new-feature** branch by selecting it in the dropdown that currently says **master**.
+1. Near the top left of the window, switch to the **new-feature** branch by selecting it in the dropdown that currently says **main**.
 
 1. In the list of repository files, click the `server.js` file.
 
@@ -153,7 +153,7 @@ After you commit these changes, a pipeline will run, and the test stage will fai
 
 1. To mark the merge request ready to merge, click the **Mark as ready** button. This removes `Draft:` from your MR's title.
 
-   > You now have an active merge request for merging the `new-feature` branch into the `master` branch. The page you are on shows the details of that merge request, including the status of the last pipeline that was run on the `new-feature` branch (you might have to refresh the page to see the pipeline status). GitLab will run a new pipeline every time you commit to the `new-feature` branch.
+   > You now have an active merge request for merging the `new-feature` branch into the `main` branch. The page you are on shows the details of that merge request, including the status of the last pipeline that was run on the `new-feature` branch (you might have to refresh the page to see the pipeline status). GitLab will run a new pipeline every time you commit to the `new-feature` branch.
 
 1. The Auto DevOps pipeline automatically executes with your merge request. This pipeline contains various stages and jobs. As the pipeline runs, you will see new sections appear inside of your MR. Once the pipeline completes, refresh the page to see the results.
 

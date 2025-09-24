@@ -299,4 +299,4 @@ All documents related to the background check process must be retained for the m
 
 ### Financial Checks
 
-Finance team members **only** will be required to participate in a federal check through Sterling, which searches for any tax-related or financial offenses. See the [Initiating a Background Check through Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#initiating-a-background-check-through-greenhouse) section for process details.
+Finance team members **only** will be required to participate in a federal check through Sterling, which searches for any tax-related or financial offenses. See the [Initiating a Background Check through Greenhouse](/handbook/hiring) section for process details.

@@ -89,6 +89,31 @@ These are the specific teams that staff the incident response roles or provide a
 | **Infrastructure Liaison** | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
 | **IM Coordinator** | Coordinates IMOC coverage and onboarding | GitLab.com | A single person dedicated to this function in the Infrastructure department |
 | **EOC Coordinator** | Maintains EOC quality of life and confidence | GitLab.com | A single person dedicated to this function in the Infrastructure department |
+| **Subject Matter Expert (SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
+
+### Response Team Tiers
+
+There are different tiers for on-call rotations.
+
+#### Tier 1
+
+The first responders to an incident. Usually paged by the system.
+
+#### Tier 2
+
+Provide subject matter expertise when required. Usually paged by a Tier 1 rotation team-member.
+
+To read more about the setup and expectations of a Tier 2 rotation, please see the related page on [tier 2 on-call](/handbook/engineering/infrastructure/incident-management/tier2-oncall) for more details.
+
+To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd like to contact.
+
+#### Best Effort Rotations
+
+Some systems use a best-effort rotation rather than an on-call system. For example, the Release Managers rotation is best effort where a pair of engineers are on duty for a week at a time.
+
+Best effort rotations do not have an SLA and lack of response will not lead to an incident. 
+
+The decision to use a best effort rotation should center around the on-call requirements rather than the size or nature of the team.
 
 ## Role-Team Mapping
 
@@ -285,12 +310,6 @@ Responsibilities of this role:
 4. Facilitate larger changes regarding incident management through coordination and priority setting with other teams inside of SaaS Platforms.
 
 The EOC Coordinator will work closely with the Ops Team on core on-call and incident management concerns, and engage other teams across the organization as needed.
-
-## Tier 2 Oncall
-
-Tier 2 on-calls are established to provide subject matter expertise when required. Additional teams may be added when appropriate.
-To initiate onboarding of a new tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding for teams](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
-To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd like to contact.
 
 ## References
 
@@ -596,16 +615,16 @@ Status can be set independent of state. The only time these must align is when a
 
 ### Incident Severity
 
-Incident severity should be assigned at the beginning of an incident to ensure proper response across the organization.  Incident severity should be determined based on the information that is available **at the time**.  Severities can and should be adjusted as more information becomes available. The severity level reflects the maximum impact the incident had and should remain in that level even after the incident was mitigated or resolved.
+Incident severity should be assigned at the beginning of an incident to ensure proper response across the organization.  Incident severity should be determined based on the information that is available **at the time**.  Severities can and should be adjusted as more information becomes available. The severity level reflects the maximum impact the incident had and should remain in that level even after the incident was mitigated or resolved. **If either the Customer Impact OR the GitLab Impact criteria is met, the Severity for that row should be assigned.**
 
 Incident Managers and Engineers On-Call can use the following table as a guide for assigning incident severity.
 
-| Severity | Description     | Example Incidents     |
-| ------------- | ------------- | -------------|
-| `~severity::1` |  &emsp;- GitLab.com is unavailable or severely degraded for the typical GitLab user<br>&emsp;- Any data loss directly impacting customers<br>&emsp;- The [guaranteed self-managed release date](/handbook/engineering/releases/#timelines) is put in jeopardy<br>&emsp;- It is a [high impact security incident](/handbook/security/security-operations/sirt/severity-matrix/#considerations-for-determining-severity)<br>&emsp;- It is an internally facing incident with full loss of metrics observability (Prometheus down)<br><br>[Incident Managers](#incident-manager-on-call-imoc-responsibilities) should be paged for all `~severity::1` incidents| Past `severity::1` [Issues](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=updated_desc&state=closed&label_name%5B%5D=severity%3A%3A1&first_page_size=100)|
-| `~severity::2` |   &emsp;- There is a recorded impact to the availability of one or more [GitLab.com Primary Service with a weight > 0](https://dashboards.gitlab.net/d/general-slas/general-slas?orgId=1&from=now-1h&to=now). This includes `api`, `container registry`, `git access`, `API` and `web`.<br>&emsp;- GitLab.com is unavailable or degraded for a small subset of users <br>&emsp;- GitLab.com is degraded but a reasonable workaround is available<br>&emsp;- A widespread styling problem (frontend degradation) that makes the platform look unreliable.<br>&emsp;- Any [moderate impact security incident](/handbook/security/security-operations/sirt/severity-matrix/#considerations-for-determining-severity)<br>&emsp;- CustomersDot is offline<br><br>[Incident Managers](#incident-manager-on-call-imoc-responsibilities) should be paged for all `~severity::2` incidents| Past `severity::2` [Incidents](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=updated_desc&state=closed&label_name%5B%5D=severity%3A%3A2&first_page_size=100)|
-| `~severity::3` |   &emsp;- Broad impact on GitLab.com and minor inconvenience to typical user's workflow <br>&emsp;- A workaround is not needed<br>&emsp;- Any [low impact security incident](/handbook/security/security-operations/sirt/severity-matrix/#considerations-for-determining-severity)<br>&emsp;- Most internally facing issues pertaining to blocked deployments (should a higher-severity incident be blocked by deployments, the severity for the blocker is still 3)<br>&emsp;- CustomersDot is in maintenance mode | Past `severity::3` [Incidents](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=updated_desc&state=closed&label_name%5B%5D=severity%3A%3A3&first_page_size=100)|
-| `~severity::4` |   &emsp;- Minimal impact on GitLab.com typical user's workflow | Past `severity::4` [Incidents](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=updated_desc&state=closed&label_name%5B%5D=severity%3A%3A4&first_page_size=100)|
+| Severity | Impact | GitLab Response | Examples |
+|--------|-------------|-------------|---------------------|
+| Severity:1 **Critical** | **Customer Impact:** <br> Very high impact on users: their customers or business outputs will be impacted <br><br> **OR** <br><br> **GitLab Impact:** <br> Probable or severe damage to the business |Immediate all-hands response | - Customer-facing service is down <br> - Confirmed data breach or exposure of red/orange data <br> - Customer data loss <br> - Low-complexity, validated exploit scenario to GitLab’s platform or supply chain. <br> - Critical RCE that is actively exploited or that is unpatched, reachable, and has no exploitability telemetry <br> - Critical vulnerability that has public exposure (press, customers, 0-day by researcher) <br> - External actor controls a highly privileged GitLab service account|
+| Severity:2 **High** | **Customer Impact:** <br> Significant impact on users: their internal operations will be disrupted <br><br> **OR** <br><br>**GitLab Impact:** <br> Possible or elevated damage to the business | Assigned resources, cross-team coordination, and regular stakeholder updates | - Customer-facing service is unavailable for some customers<br> - Core functionality is significantly impacted<br> - Privilege escalation scenarios requiring account compromise or insider-threat motive and knowledge<br>- High severity vulnerability with evidence of exploitation OR high press attention<br>- Suspected unauthorized access into sensitive GitLab systems<br>- Malware detection in GitLab's cloud infrastructure |
+| Severity:3 **Medium** | **Customer Impact:** <br> Moderate impact on users: their internal operations may be hampered <br><br> **OR** <br><br> **GitLab Impact:** <br> Unlikely or mild damage to the business | Resources are diverted to address beyond normal operating procedures | - Slight performance degradation<br>- Non-critical features not performing optimally<br>- Commodity malware detection in non-critical systems  |
+| Severity:4 **Low** | **Customer Impact:**: <br> Low impact on users: their internal operations may be altered <br><br> **OR** <br><br> **GitLab Impact:** Minimal damage to the business | Issue is resolved following standard procedures | - An inconvenience to customers, workaround available<br>- Usable performance degradation<br>- GitLab security policy violations that do not impact red/orange data  |
 
 ### Alert Severities
 

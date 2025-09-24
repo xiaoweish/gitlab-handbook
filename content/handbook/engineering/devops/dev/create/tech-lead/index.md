@@ -63,7 +63,7 @@ Tech Leads and Domain Experts share similarities and differences. The tables bel
 
 ## Responsibilities
 
-The Tech Lead responsibilites are outlined [here](/handbook/engineering/ic-leadership/tech-lead/#responsibilities-of-a-tech-lead).
+The Tech Lead responsibilities are outlined [here](/handbook/engineering/ic-leadership/tech-lead/#responsibilities-of-a-tech-lead).
 
 ## Process
 

@@ -7,7 +7,7 @@ description: "Responsible for operating our multi-tenant SaaS offering - GitLab.
 
 Production Engineering consists of:
 
-1. [Foundations](./foundations/)
+1. [Networking & Incident Management](./networking-and-incident-management/)
 1. [Observability](./observability/)
-1. [Ops](./ops/)
 1. [Runners Platform](./runners-platform/)
+1. [Runway](/handbook/engineering/infrastructure/team/runway)

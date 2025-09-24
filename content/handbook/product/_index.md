@@ -5,7 +5,7 @@ description: "Most of the content in the product handbook talks about _how_ we d
 
 ## Welcome to the Product Team Handbook
 
-- The Product Team  is led by [David DeSanto](/handbook/company/team/#david).
+- The Product Team is led by [Manav Khurana](/handbook/product/readmes/manav-readme/).
 - The Product Handbook focuses on *how* we do product at GitLab.
 - Please see [Product Direction](https://about.gitlab.com/direction/) to learn about *what* the Product Team plans to build.
 

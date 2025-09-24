@@ -27,7 +27,7 @@ description: "This page discusses the Internal Hiring Process"
 
 ## Recruiter Responsibilities
 
-- Recruiter will post a job internally following the [req creation process](/handbook/hiring/talent-acquisition-framework/req-creation/), and the [transfer, promotion guidelines](/handbook/people-group/promotions-transfers/).
+- Recruiter will post a job internally following the [req creation process](/handbook/hiring/), and the [transfer, promotion guidelines](/handbook/people-group/promotions-transfers/).
 - Recruiters will set up notifications for internal applications, to ensure they are notified when internal candidates apply to the role
 - Once the Recruiter receives an internal team members application, they will proceed with the following:
   - Review the application as you would with an external candidate and determine if they are qualified for the role. If they are not qualified, please ensure you communicate the decision via email (or slack) and provide clear feedback as to why they are not qualified, and add the hiring manager so they are looped in and can add additional feedback if appropriate.
@@ -40,7 +40,7 @@ description: "This page discusses the Internal Hiring Process"
 - If a team member is not eligible, the Recruiter will send the appropriate decline email template.
 - The recruiter will also review the team member’s current compensation (found in Workday) to ensure they are in line with the salary range and budget for the role.
 - If a team member's current compensation exceeds the budget and/or salary range for the role (due to level or different job family), the recruiter will inform the team member of a potential change to their compensation before completing any team interviews.  
-- Recruiter will then continue the process as described in the [Talent Acquisition Process Framework](/handbook/hiring/talent-acquisition-framework/req-overview/) for all candidates. Recruiter will use identified templates in Greenhouse to communicate with candidates, current managers and hiring managers throughout the internal hiring process.
+- Recruiter will then continue the process as described in the [Talent Acquisition Process Framework](/handbook/hiring/) for all candidates. Recruiter will use identified templates in Greenhouse to communicate with candidates, current managers and hiring managers throughout the internal hiring process.
 - Once it is confirmed that the internal candidate is moving to the offer stage, the Recruiter will connect the team member's current manager and potential new manager via Slack to:
   - Give formal notice that an offer is being created for the team member.
   - At the same time you should tag the relevant [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) (both the departing and receiving PBP) in a note on Greenhouse so they are notified, can track the internal move and take any necessary action.
@@ -49,8 +49,8 @@ description: "This page discusses the Internal Hiring Process"
     - Aiming for between 4-6 weeks for an official transition date to ensure the team with the backfill has lead time on filling the position
     - A one month 50/50 split between teams to ease into a full time transition. For any moves from Sales Development, please be aware the team requests a 45 day transition period from the date of a verbal offer
 - Please note the following about this process:
-  - TA will only start an official backfill once the role has been approved via the [Backfill Approval process](/handbook/hiring/talent-acquisition-framework/req-creation/#backfill-approvals)
-  - It is the [Team Member's responsibility](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/#team-member-responsibilities) to meet with their current manager to discuss the internal opportunity they’d like to pursue prior to submitting their application. Offers at the end of an internal interview process should not come as a surprise to current managers.
+  - TA will only start an official backfill once the role has been approved via the [Backfill Approval process](/handbook/hiring/)
+  - It is the [Team Member's responsibility](/handbook/hiring/) to meet with their current manager to discuss the internal opportunity they’d like to pursue prior to submitting their application. Offers at the end of an internal interview process should not come as a surprise to current managers.
   - TA will not discuss any compensation changes with the team member's current manager.
   - TA will not provide updates on interview feedback or progress to a team member's current manager. This should be discussed between managers and team members during 1:1s.
   - Should the Recruiter not have access to a team members compensation (due to moving Divisions), you should
@@ -101,12 +101,12 @@ As you are both aware, XXX has been interviewing for the XXX role and the team i
 
 - Once your team member has notified you that they have applied for an internal opportunity (this should happen at the application stage) make sure to check in with them during 1:1s to see how their interviews are progressing.
 - If your team member moves to the offer stage, the Recruiter will connect you with the hiring manager via Slack. Please follow the steps outlined by the Recruiter once you receive that confirmation. Until you receive that Slack from TA, the offer is not confirmed.
-- Once the transition date is agreed upon, the current manager is responsible for notifying their leadership and to follow the steps outlined in the [Backfill Approval process](/handbook/hiring/talent-acquisition-framework/req-creation/#backfill-approvals) handbook page
+- Once the transition date is agreed upon, the current manager is responsible for notifying their leadership and to follow the steps outlined in the [Backfill Approval process](/handbook/hiring/) handbook page
 - If the team member is not selected for the new role, the current manager should meet with the team member to discuss ongoing career development in their current role.
 
 ## Hiring Manager Responsibilities
 
-- Hiring Managers will be notified by Recruiter when an internal team member has applied and has completed the necessary eligibility checks as mentioned above, and they will follow the process outlined in the [Talent Acquisition Process Framework](/handbook/hiring/talent-acquisition-framework/) for all candidates.
+- Hiring Managers will be notified by Recruiter when an internal team member has applied and has completed the necessary eligibility checks as mentioned above, and they will follow the process outlined in the [Talent Acquisition Process Framework](/handbook/hiring/) for all candidates.
 - If a team member moves to offer, the Recruiter will connect the Hiring Manager with the team member's current manager. Please follow the steps outlined by the Recruiter in their message via Slack (details above).
 - Hiring Manager will be provided the candidates compensation expectations from the Recruiter. It is up to the Hiring Manager, in partnership with the Recruiter, to propose a compensation aligned with budget, candidate expectations, and internal pay equality.
 - If internal candidates need to be declined post interviews, it is required that the hiring manager connect with the team member via Zoom to inform them of the decision and provide constructive feedback (an outline providing feedback can be found below).

@@ -76,6 +76,8 @@ This is scheduled ad-hoc within the first 5-10 days of the milestone.
 
 ## Other related pages
 
+* [Create:Code Review AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/), common prompts we use to be more efficient.
+
 ### Issues
 
 * 2020 April: [Frontend: Iteration Retrospective (Source Code)](https://gitlab.com/gl-retrospectives/create-stage/source-code/-/issues/22)

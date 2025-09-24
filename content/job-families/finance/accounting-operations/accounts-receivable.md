@@ -131,7 +131,7 @@ The Lead Accounts Receivable Analyst is a [grade 7](/handbook/total-rewards/comp
 - Train in leadership values at GitLab
 - Acts as resource deal processing inquiries/escalations for Collections team
 - Act as 1st point of escalation on collection and AR related inquiries
-- Strong working of billing principles related to GitLab operations and translare to team members
+- Strong working of billing principles related to GitLab operations and translate to team members
 - Develop knowledge in month/quarter/year end activities for Billing and AR team
 - Build upon existing Policy and Procedures – document day-to-day processes as well as one-off situations
 - Proven ability to work effectively in GitLab projects and issues

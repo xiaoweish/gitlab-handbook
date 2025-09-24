@@ -12,7 +12,7 @@ Welcome to GitLab! We are happy to have you join as a Renewals Manager (RM). Thi
 
 **Overview of Role-Based RM Onboarding**
 
-As a RM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a [self paced role-based learning path on GitLab University](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
+As a RM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a [self paced role-based learning path on GitLab University](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
 
 Your role-based learning path is highlighted in this [role-specific onboarding guide](https://docs.google.com/document/d/1zAKuWnUUyy4oB741hX2jBL5OZM2Dk5pqA8EwEe0TYLI/edit). Please make a copy of this document and check off items as you complete them.
 
@@ -142,7 +142,7 @@ Your feedback on the onboarding process is important to us and we welcome your t
 **Resources and Links**
 
 - [RM - New Hire - Onboarding Guide](https://docs.google.com/document/d/1zAKuWnUUyy4oB741hX2jBL5OZM2Dk5pqA8EwEe0TYLI/edit)
-- [Renewals Manager (RM) Onboarding Learning Path](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
+- [Renewals Manager (RM) Onboarding Learning Path](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
 - [Sales Quick Start (SQS) Handbook Page](/handbook/sales/onboarding/)
 - [#global-renewals-managers Slack Channel](https://gitlab.enterprise.slack.com/archives/C04JT9WCGUF)
 - [RM Onboarding Feedback](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2407)

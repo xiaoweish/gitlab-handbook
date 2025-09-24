@@ -2,37 +2,60 @@
 title: Security Shadow Program
 ---
 
-From converging on real-time critical events with SIRT, exploiting vulnerabilities with the Red Team or participating in live Customer Assurance calls with the Risk and Field Security team, you will have the opportunity to work next to security staff to gain valuable insight and working knowledge of security fundamentals across multiple domains. Each program includes hands-on activities to provide an authentic security team experience.
+The Security Division Shadow Program offers Individual Contributor (IC) team members the opportunity to shadow a security department of their choice. This program is designed to provide hands-on experience with the different functional areas of security, foster cross-team collaboration, and develop a deeper understanding of our security division.
 
-The Security Shadow program is designed to provide numerous benefits including
+The Security Shadow program is designed to provide numerous benefits including:
 
-- Provide insight and transparency into the operations of various security teams
-- Educate and expand skillsets of interested team members
-- Strengthen collaboration and working relationships with participants
+- Broader security expertise
+- Enhanced cross-departmental collaboration
+- Build stronger working relationships with participants
+
+During the shadow period, the participant will:
+
+- Work directly with a dedicated mentor from their chosen department
+- Participate in hands-on activities
+- Learn about different security domains and how they interconnect
+- Build relationships with security team members across the division
+- Attend function-specific meetings and activities
 
 ## How the Security Shadow Program works
 
-Each security team may host 1 individual at a time.  Availability of each team is determined by the team manager.  After completing the enrollment form a schedule will be agreed upon between you and the applicable team manager.  The course schedule for each team ranges from 2 to 4 days and between 2 to 4 hours per day (see course catalog below).  You will then be paired with the team and provided a calendar invite with zoom link to join each day on the agreed upon time and schedule.  Learn, participate, ask questions and enjoy the experience.
+Each security department may host 1 individual at a time. Availability of each team is determined by the department leader. Once a department has confirmed ability to host a participant, the department will create a Shadow agenda and a Shadow application will be made available on LevelUp. Interested participants will select one security department to shadow. Applicants will be matched to their selected team on a first applied, first matched basis.
 
-## Course Catalog
+## Shadow Program Time Commitment and Structure
 
-Our course catalog is divided into three main areas in alignment with the three [Sub-Organizations](/handbook/security/#division-structure) within the Security Department.
+The time commitment for the Shadow program is 4-6 weeks for 2-4 hours per week. The Shadow mentor will be responsible for:
 
-- [Product Security](/handbook/security/security-shadow-sec-eng-res/)
-- [Security Operations](/handbook/security/security-operations/sirt/security-shadow-security-operations/)
-- [Security Assurance](/handbook/security/security-shadow-security-assurance/)
+- Developing a shadow agenda
+- Determining specific topics to be covered during the shadow experience
+- Selecting appropriate activities and meetings for the participant to participate in
+- Providing guidance and answering questions throughout the program
 
-## Who can join the Security Shadow Program
+While each participating department will have a customized agenda, all participants will:
 
-All GitLab team members are welcome!
+- Program Support: Spend dedicated time to shadowing one key program/project in the host department
+- Team Engagement: Attend weekly team sync meetings with host function
+- 1:1 Connections: Attend weekly check-ins with assigned mentor
+- Function Immersion: Participate in at least one critical function-specific meeting (planning, review, etc.)
+- Shadowing Sessions: Complete 2-3 dedicated shadowing sessions observing key responsibilities
 
-## Enrollment
+## Program Eligibility
 
-Ready to embark on this adventure with us?
+- Tenure: Minimum of 1 year tenure at GitLab
+- Performance Standing: Must be in good performance standing (meeting or exceeding expectations)
+- Manager Approval: Approval from the direct manager confirming capacity to participate while maintaining regular duties
+- Time Commitment: Ability to dedicate 2-4 hours per week to shadow activities over the program duration
 
-1. Talk to your manager. Make sure they approve the time you will need to dedicate to this program.
-1. Fill out the [issue template](https://gitlab.com/gitlab-com/gl-security/security-managers/security-shadow-program/-/issues/new?description_template=security-shadow-onboarding) and assign to the applicable manager(s) of the course you are interested in participating in.
-1. The manager of the applicable Security Team will reach out to schedule your start date
+## How to Enroll
+
+Cohorts will kick off on the below dates. Applications will open up via LevelUp two weeks prior to the cohort launching. Cohort launches are dependent upon department capacity to host a shadow participant.
+
+Shadow Program Launch Dates:
+
+- Q2 Cohort - In Progress
+- Q3 Cohort - Applications Open: 2025-10-05, Cohort Launches: 2025-10-19
+- Q4 Cohort - Applications Open: 2026-01-11, Cohort Launches: 2026-01-25
+- Q1 Cohort - Applications Open: 2026-04-01, Cohort Launches: 2026-04-19
 
 ## Questions
 

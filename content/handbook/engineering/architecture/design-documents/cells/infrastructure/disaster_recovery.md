@@ -1,5 +1,5 @@
 ---
-title: 'Cells 1.0 Disaster Recovery'
+title: 'Protocells Disaster Recovery'
 stage: core platform
 group: Tenant Scale
 status: proposed
@@ -20,9 +20,9 @@ toc_hide: true
 
 ## Goals
 
-Cells 1.0 is the first iteration of cells where Cells be operated independently of the Legacy Cell.
-The Cells 1.0 target is to use Geo for Disaster Recovery which is the current DR strategy for GitLab Dedicated.
-After Cells 1.0, we intend to leverage [Next Gen Scalable Backup and Restore] for restoring data from backups.
+Protocells is the first iteration of cells where Cells be operated independently of the Legacy Cell.
+The target is to use Geo for Disaster Recovery which is the current DR strategy for GitLab Dedicated.
+After Protocells, we intend to leverage [Next Gen Scalable Backup and Restore] for restoring data from backups.
 
 This document focuses only on defining the strategy for recovering Cells.
 It does not cover recovering the Global Service, Routing Service, Legacy Cell, or any other external service.
@@ -41,7 +41,7 @@ FY25 targets have not yet been validated on the Legacy Cell.
 |--------------------------------------|-----------|-----|
 | Primary Cell (current)               | 2 hours   | 1 hour |
 | Primary Cell (FY25 Target)           | <1 minute | <1 minute |
-| Cells 1.0 (without the primary cell) | _unknown_ | _unknown_ |
+| Protocells (without the primary cell) | _unknown_ | _unknown_ |
 
 **Regional Outages**:
 
@@ -49,7 +49,7 @@ FY25 targets have not yet been validated on the Legacy Cell.
 |--------------------------------------|-----------|-----|
 | Primary Cell (current)               | 96 hours  | 2 hours |
 | Primary Cell (FY25 Target)           | 48 hours  | <1 minute [^object-storage] |
-| Cells 1.0 (without the primary cell) | _unknown_ | _unknown_ |
+| Protocells (without the primary cell) | _unknown_ | _unknown_ |
 
 ## Disaster Recovery Overview
 
@@ -64,7 +64,7 @@ The outage might affect the entire zone, or a subset of infrastructure in a zone
 | Service | Zonal Disaster Recovery | Estimated RTO | Estimated RPO |
 | --- | --- | --- | --- |
 | GitLab Rails            | All services running in a cell are redundant across zones. There is no data stored for this service. | <=1 minute | not applicable |
-| Gitaly Cluster          | Gitaly Cluster consists of a single SPOF (single point of failure) node and remains so for Cells 1.0. It requires a restore from backup in the case of a zonal failure. | <=30 min | <=1 hr for snapshot restore until WAL is available for restore. [^blueprint-dr] |
+| Gitaly Cluster          | Gitaly Cluster consists of a single SPOF (single point of failure) node and remains so for Protocells. It requires a restore from backup in the case of a zonal failure. | <=30 min | <=1 hr for snapshot restore until WAL is available for restore. [^blueprint-dr] |
 | Redis Cluster           | Redis is deployed in multiple availability zones and be capable of recovering automatically from a service interruption in a single zone. | <=1 minute | <=1 minute |
 | PostgreSQL Cluster      | PostgreSQL cluster is deployed in multiple availability zones and be capable of recovering automatically from a service interruption in a single zone. A small amount of data-loss might occur on failover. | <=1 minute | <=1 minute |
 
@@ -76,7 +76,7 @@ The outage might affect the entire region, or a subset of infrastructure that af
 | Service | Regional Disaster Recovery | Estimated RTO | Estimated RPO |
 | --- | --- | --- | --- |
 | GitLab Rails            | All services running in a cell are local to a region and require a rebuild on a regional failure. There is no data stored for this service. | <=12 hours | not applicable |
-| Gitaly Cluster          | Initially, Gitaly Cluster consists of a single SPOF node and remains so for Cells 1.0. It requires a rebuild in the case of a regional failure. | _Unknown_ | <=1 hr for snapshot restore until WAL is available for restore. [^blueprint-dr] |
+| Gitaly Cluster          | Initially, Gitaly Cluster consists of a single SPOF node and remains so for Protocells. It requires a rebuild in the case of a regional failure. | _Unknown_ | <=1 hr for snapshot restore until WAL is available for restore. [^blueprint-dr] |
 | Redis Cluster           | Redis is deployed in a single region and requires a rebuild in the case of a regional failure. In flight jobs, session data and cache can not be recovered. | _Unknown_ | not applicable |
 | PostgreSQL Cluster      | The PostgreSQL cluster is deployed in a single region and requires a rebuild in the case of a regional failure. Recovery is from backups and WAL files. A small amount of data-loss might occur on failover. | _Unknown_ | <=5 minutes |
 

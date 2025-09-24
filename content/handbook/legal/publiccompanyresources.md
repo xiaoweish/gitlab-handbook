@@ -29,7 +29,7 @@ Please note that all links are GitLab-internal only.
 ## Policies & Guidelines
 
 - [Company Information](https://gitlab.com/gitlab-com/finance/wikis/company-information) - general information about each legal entity of the company
-- [Corporate Governance Guidlines](https://ir.gitlab.com/static-files/f108c2c0-2426-4bf5-b1db-054498136c0b) - guidelines to assist the Board of Directors in the exercise of its governance responsibilities and serve as framework within which the Board of Directors may conduct its business
+- [Corporate Governance Guidlines](https://ir.gitlab.com/governance/governance-documents/default.aspx) - guidelines to assist the Board of Directors in the exercise of its governance responsibilities and serve as framework within which the Board of Directors may conduct its business
 
 ## Corporate Resources
 

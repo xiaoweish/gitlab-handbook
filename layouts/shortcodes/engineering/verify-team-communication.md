@@ -2,29 +2,31 @@
 {{- $slackURL := "" }}
 {{- $groupLabel := "" }}
 {{- $groupIssuesURL := "" }}
+{{- $groupSubgroup := "" }}
 {{- if .IsNamedParams }}
     {{- with (.Get "slack-channel") }}
         {{- $slackChannel = . }}
     {{- else }}
-        <h2>Requires the group-label argument</h2>
+        <h2>Requires the slack-channel argument</h2>
     {{- end }}
     {{- with (.Get "slack-url") }}
         {{- $slackURL = . }}
     {{- else }}
-        <h2>Requires the group-slug argument</h2>
+        <h2>Requires the slack-url argument</h2>
     {{- end }}
     {{- with (.Get "group-label") }}
         {{- $groupLabel = . }}
     {{- else }}
-        <h2>Requires the group-slug argument</h2>
+        <h2>Requires the group-label argument</h2>
     {{- end }}
     {{- with (.Get "group-issues-url") }}
         {{- $groupIssuesURL = . }}
     {{- else }}
-        <h2>Requires the group-slug argument</h2>
+        <h2>Requires the group-issues-url argument</h2>
     {{- end }}
+    {{- $groupSubgroup = .Get "gitlab-subgroup" }}
 {{- else }}
-    <h2>Requires arguments for <code>group-label</code> and <code>group-slug</code></h2>
+    <h2>Requires arguments for <code>slack-channel</code>, <code>slack-url</code>, <code>group-label</code>, and <code>group-issues-url</code></h2>
 {{- end }}
 
 The team is globally distributed and separated by many timezones.  This presents some challenges in how we communicate since our work days only overlap by a couple hours.  We have decided as a team to embrace asynchronous communication because scheduling meetings is difficult to coordinate.  We meet as a team one day per week, on Wednesdays for a team meeting and our team's Engineering Managers schedule regular 1-on-1s.
@@ -51,4 +53,6 @@ The verify stage has a separate Slack channel under [`#s_verify`](https://gitlab
 
 Most spontaneous team communiation happens in issues and MRs. Our issues have a group label of [<i class="fa-brands fa-slack"></i> #{{ $groupLabel }}]({{ $groupIssuesURL }}).  You can also tag a team member with `@mention` in the issue if you have someone specific to ask.
 
-If you need to call the attention of the entire group, you can tag `@gitlab-com/<%= gitlab_subgroup %>`.
+{{- if $groupSubgroup }}
+If you need to call the attention of the entire group, you can tag `@gitlab-com/{{ $groupSubgroup }}`.
+{{- end }}

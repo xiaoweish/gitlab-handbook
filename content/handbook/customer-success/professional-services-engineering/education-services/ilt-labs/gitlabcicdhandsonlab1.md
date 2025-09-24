@@ -13,7 +13,7 @@ In this lab, you will explore the process of creating a build process for an app
 
 1. Navigate to your GitLab group.
 
-1. Select **Create new project** .
+1. Select **Create new project**.
 
 1. Select **Create blank project**.
 

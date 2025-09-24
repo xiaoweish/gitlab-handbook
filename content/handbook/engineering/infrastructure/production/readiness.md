@@ -38,6 +38,25 @@ Production Readiness should start as early as possible and is required for all [
 
 If none of the above criteria is met, it will be unlikely that a Production Readiness review is necessary.
 
+## Paved Path to Production Readiness
+
+For teams introducing new infrastructure components that cannot use [Runway](https://docs.runway.gitlab.com/),
+the [Component Ownership Model](component-ownership-model.md) provides an opinionated paved path that significantly accelerates the Production Readiness process.
+The Component Ownership Model is not an alternative to the Production Readiness process, but offers a faster smoother means to achieve Production Readiness.
+
+This streamlined approach offers several key advantages:
+
+- **Faster cycle times**: Pre-built templates, standardized CI components, and automated policy enforcement reduce manual review overhead and eliminate common delays.
+- **Clear ownership boundaries**: Teams maintain full ownership of their components from development through production operations, enabling autonomous decision-making and rapid iteration.
+- **Built-in compliance**: Policy-as-code validation and automated testing ensure components meet GitLab's infrastructure standards from day one, reducing back-and-forth during reviews.
+- **Self-service infrastructure**: Teams work independently within established guardrails, removing Infrastructure teams from the critical path while maintaining operational excellence.
+
+The Component Ownership Model is particularly valuable for components requiring Self-Managed deployment compatibility or advanced stateful Kubernetes features not yet supported by Runway.
+By following this paved path, teams can expect significantly reduced review times and smoother progression through the Production Readiness stages.
+
+Teams considering this approach should review the [Component Ownership Model documentation](component-ownership-model.md) to understand the process,
+requirements, and benefits of this accelerated path to production.
+
 ## Process
 
 The Production Readiness process is authored by the DRI of the work that is being delivered.

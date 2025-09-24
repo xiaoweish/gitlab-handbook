@@ -143,7 +143,7 @@ The DIB Team and the EBAs will ensure that each Reverse AMA has the correct team
 
 ## Reverse Ask Me Anything
 
-The Reverse AMA format was launched in Sales with our [Black](/handbook/company/culture/inclusion/#definitions) team members. We wanted to start with this with Black team members to show support and to stand in solidarity, in response to domestic events in the US, and globally. One of our core [values](/handbook/values/) is DIB (Diversity, Inclusion and Belonging), and part of embracing that value means being better [allies](/handbook/communication/ally-resources/). These can be scheduled to facilitate meaningful conversations with any underrepresented group.
+The Reverse AMA format was launched in Sales with our [Black](/handbook/company/culture/inclusion/#definitions) team members. We wanted to start with this with Black team members to show support and to stand in solidarity, in response to domestic events in the US, and globally. One of our core [values](/handbook/values/) is DIB (Diversity, Inclusion and Belonging), and part of embracing that value means being better [allies](/handbook/company/culture/inclusion/). These can be scheduled to facilitate meaningful conversations with any underrepresented group.
 
 **Benefits**
 

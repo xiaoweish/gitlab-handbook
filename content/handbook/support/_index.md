@@ -399,7 +399,7 @@ Add these calendars to your GitLab Google calendar by clicking on the "+" sign n
 
 #### Zoom name format
 
-Please use the following formats for your name in Zoom as described in [adding your title to your name in Zoom](/handbook/tools-and-tips/zoom/#adding-your-title-to-your-name). As a primarily customer facing team, these formats were chosen to help identify you by vendor and role in calls
+Please use the following formats for your name in Zoom as described in [adding your title to your name in Zoom](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-additional-config/#customize-your-zoom-profile). As a primarily customer facing team, these formats were chosen to help identify you by vendor and role in calls
 where customers are present.
 
 For the sub-department, use the smallest unit you belong to. Again, bias for customer understanding over technical correctness.

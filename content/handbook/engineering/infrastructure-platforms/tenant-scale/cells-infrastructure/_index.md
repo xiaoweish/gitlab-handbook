@@ -38,7 +38,7 @@ Having two issue boards is not ideal and is a result of our recent reorganizatio
 
 The following are the `workflow::*` and `workflow-infra::*` labels that we use and how they map to each other.
 
-| `gitlab-org` issues | `gitlab-com/gl-infra` issues | 
+| `gitlab-org` issues | `gitlab-com/gl-infra` issues |
 | ---------- | ------------------  |
 | ~"workflow::refinement" | ~"workflow-infra::Triage" |
 | ~"workflow::ready for development" | ~"workflow-infra::Ready" |
@@ -87,6 +87,103 @@ Each week the EM will review the issue boards. The intent of the review is to:
 - Check on the status of in progress, blocked, and in review issues.
 - Ensure that there are refined issues ready to be worked on. Refined issues are weighted, have sufficient context in the description, and a workflow label indicating that it is ready to be worked on.
 - Check that issues are aligned to our roadmap and status updates on relevant epics.
+
+## AI Prompts used by the team
+
+### Weekly Epic Summaries
+
+Each week we have to generate a status report of what happened during the week across in cells infrastructure for tenant scale level reporting.  The following is an AI prompt that can be used to generate this status report
+
+```markdown
+Using this markdown template write a summary for cells infrastructure this week using the most recent epic updates in cells infrastructure
+
+2025-xx-xx Update for Grand Review
+:issue-blocked: Help Needed / Blockers
+
+None this week
+
+:closed_book: To Be Closed
+
+None this week
+
+:star2: Highlights
+
+None this week
+
+```
+
+### Issue Readiness
+
+```markdown
+Evaluate this issue based on the following checklist and provide recommendations
+
+### Core Requirements
+- [ ] **Context**: Team/section identified with labels?
+- [ ] **Problem**: Clear current vs desired state?
+- [ ] **Action**: Next steps with checkboxes or clear options?
+- [ ] **Links**: Parent epic/initiative referenced?
+- [ ] **Specifics**: Exact component/table/index/config names provided where known?
+
+### Discussion Issues Must Have
+- [ ] **Questions**: Specific items needing input listed?
+- [ ] **Stakeholders**: Tagged with reason for involvement?
+- [ ] **Timeline**: Decision or action timeline indicated?
+
+### Labels Present
+- [ ] Category label (e.g., `Category:Cell`)
+- [ ] Team/group label (e.g., `group::cells infrastructure`)
+- [ ] Type label (e.g., `type::maintenance`)
+
+### Communication
+- [ ] Resources/documentation linked?
+
+## Score
+- **Ready**: 80%+ checked
+- **Needs work**: 50-79% checked
+- **Not ready**: <50% checked
+```
+
+### Issue Summary on close
+
+```markdown
+Provide a concise summary to put in issue description upon close, include reference to any threads where research, discussion or data was referenced, create a summary table where appropriate
+```
+
+### Manual Testing Plan Creation
+
+This prompt helps create testing plans for merge requests. Usually requires refinement to specify the testing approach:
+
+```markdown
+Create a manual testing plan for this merge request so I can run it myself.
+```
+
+Example refinement for specific scenarios:
+
+```markdown
+Create a manual testing plan using grpcurl for the new protofiles that are added.
+```
+
+### Code Review and Explanation
+
+During code reviews, use this prompt to understand changes:
+
+```markdown
+Why are the changes in file X needed? What are they doing?
+```
+
+Alternative prompt for more comprehensive analysis:
+
+```markdown
+explain what these changes are doing, why they are necessary, and what other possible alternatives to the current approach are.
+```
+
+### Documentation Updates
+
+During merge requests, check if documentation needs updating:
+
+```markdown
+Should I update any documentation anywhere?
+```
 
 ## Resources
 

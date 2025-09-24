@@ -6,7 +6,7 @@ The [FinOps function](../../../../../job-families/engineering/infrastructure/sit
 
 |  |  |
 |--|--|
-| GitLab Handle | @tonyganga |
+| Team | EM: @lmcandrew, SRE: @tonyganga, @irotman |
 | Issue Tracker | [FinOps Issue Tracker](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/boards/5046766) |
 | Framework Board | [FinOps Framework Activities](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/boards/5046766?group_by=epic) |
 | Slack | [#g_finops](https://gitlab.enterprise.slack.com/archives/C05KWUER6SV) |
@@ -20,6 +20,25 @@ We focus on several key activities:
 - Provide analysis on spend trends, forecasting future expenses, and helping teams plan their budgets accordingly.
 - Helping stakeholders access and interpret the cloud cost data they need for decision-making.
 
+## Our Goals
+
+- **Enable comprehensive cost visibility and accountability**
+  - Build and maintain the foundational infrastructure for accurate cost tracking (tagging, account structure, governance)
+  - Establish clear cost allocation and real-time spending visibility across teams and business units 
+  - Create dashboards and reporting that tie infrastructure cloud costs directly to business outcomes and ownership (DRI-level attribution)
+
+- **Drive proactive cost optimization and efficiency**
+  - Identify and eliminate infrastructure cloud waste through continuous monitoring of spending patterns
+  - Implement cost-saving strategies like right-sizing, reserved instances, and spot pricing
+  - Work with engineering teams to optimize resource usage without compromising performance
+  - Track and measure optimization impact
+
+- **Establish governance and enable cost-conscious culture**
+  - Implement automated controls, approval workflows, and policies to prevent cost overruns while enabling velocity
+  - Support budget planning, spending alerts, and proactive cost management
+  - Create infrastructure-as-code standards that enforce cost best practices
+  - Foster cost awareness and accountability throughout the engineering organization
+
 ## How We Work
 
 If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency. 
@@ -27,7 +46,7 @@ DMs and ad-hoc requests can lead to duplicated work or missed context and should
 
 Whenever possible, we encourage stakeholders to refer to the data available in our data warehouses (e.g., Snowflake, Google BigQuery, etc) to find the data they need. When in doubt, [check dbt](https://dbt.gitlabdata.com/#!/overview). If you still can't find what you need, reach out to us in an issue. 
 
-- **Work Requests:** All tasks and requests should be tracked via [issues in GitLab](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new). This allows for clear documentation, prioritization, and tracking of requests.
+- **Work Requests:** All tasks and requests should be tracked via [issues in GitLab](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new?description_template=issue). This allows for clear documentation, prioritization, and tracking of requests.
 - **Roadmap**: Our [roadmap](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198) is updated weekly.
 
 ## Educating Stakeholders

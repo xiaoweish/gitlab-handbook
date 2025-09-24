@@ -7,7 +7,7 @@ description: >-
 As a member of the pre-sales team, closing another successful deal for GitLab, it is important to pave the way for the CSM. A successful CSM introduction is a critical step in the customer lifecycle. An effective CSM introduction will lead to customer excitement about the product and increase the CSM's credibility as they assist the customer through onboarding, implementation, and adoption.
 
 <!-- NOTE: This course probably needs to be checked to ensure it's not conflicting with the new guidelines -->
-Please review this course on [Introducing the Customer Success Manager](https://levelup.gitlab.com/courses/introducing-the-technical-account-manager).
+Please review this course on [Introducing the Customer Success Manager](https://university.gitlab.com/courses/introducing-the-technical-account-manager).
 
 ## Engaging a CSA/M/E
 

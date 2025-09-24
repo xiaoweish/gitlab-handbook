@@ -48,7 +48,7 @@ Add on services extend the functionality of the Tier and do not represent a new 
 
 ## Libre, gratis, and free
 
-When discussing their work, open source communities typically use the words "gratis" and "libre" instead of the word "free" to describe the nature of the software they create. This is because the English word "free" is an ambiguous word that can have several meanings: "no cost" ("free as in beer"), "with few or no restrictions" ("free as in speech"), or both. Open source communities therefore prefer to use the unambiguous term "gratis" when referring to "no cost" software and the term "libre" when refer to software "with few or no restrictions." Open source software is "libre" in that anyone is "free" to inspect, modify, and redistribute it. But open source software may or may not be "gratis."
+When discussing their work, open source communities typically use the words "gratis" and "libre" instead of the word "free" to describe the nature of the software they create. This is because the English word "free" is an ambiguous word that can have several meanings: "no cost" ("free as in beer"), "with few or no restrictions" ("free as in speech"), or both. Open source communities therefore prefer to use the unambiguous term "gratis" when referring to "no cost" software and the term "libre" when refer to software "with few or no restrictions." Open source software is "libre" in that anyone is "free" to inspect, modify, and redistribute it. But open source software may or may not be "gratis".
 
 Features that are part of GitLab's Free tier refer to open source software that is both gratis and libre—[free as in speech and as in beer](https://www.howtogeek.com/31717/what-do-the-phrases-free-speech-vs.-free-beer-really-mean/). For more detail on this distinction, see [Wikipedia](https://en.wikipedia.org/wiki/Gratis_versus_libre).
 
@@ -91,7 +91,7 @@ Users can be on the EE distribution for free. Distribution doesn't imply if a us
 1. Say "customers" when you mean paid users.
 1. Say "Free users" when you mean unpaid users.
 
-❌ Incorrect:  "Let's run a marketing campaign to encourage CE users to upgrade to a paid tier."
+❌ Incorrect: "Let's run a marketing campaign to encourage CE users to upgrade to a paid tier."
 
 ✅ Correct: "Let's run a marketing campaign to encourage Free users to upgrade to a paid tier."
 
@@ -99,23 +99,25 @@ Users can be on the EE distribution for free. Distribution doesn't imply if a us
 
 GitLab has 3 tiers: Free, Premium, and Ultimate. Distribution doesn't imply which tier a user is on.
 
-1. Say the "Free" when you mean the $0 tier.
+1. Say "Free" when you mean the $0 tier.
 1. Say "Open source" when you mean features in the $0 tier.
 1. Say "Premium" or "Ultimate" to refer to those tiers.
 1. Optionally, say "GitLab Free," "GitLab Premium," or "GitLab Ultimate" when you want to refer to a pricing tier.
 1. Say "commercial tier" when you mean any paid tier.
 
-❌ Incorrect:  "Let's move this feature to CE."
+❌ Incorrect: "Let's move this feature to CE."
 
 ✅ Correct: "Let's open source this feature."
 
 ✅ Correct: "Let's move this feature from Ultimate to Free."
 
-NOTE: Talking about "open sourcing a feature" is highly preferred to saying we want to "move a feature to Free." Open source calls attention to the fact that not only is the feature available for $0 now, it's also available for open community contribution in our MIT licensed codebase. "Free" only calls attention to the $0 price without highlighting our open source community.
+{{% alert title="Note" color="primary" %}}
+Talking about "open sourcing a feature" is highly preferred to saying we want to "move a feature to Free." Open source calls attention to the fact that not only is the feature available for $0 now, it's also available for open community contribution in our MIT licensed codebase. "Free" only calls attention to the $0 price without highlighting our open source community.
+{{% /alert %}}
 
 ## GitLab trials
 
-We offer a [free trial for self-managed GitLab](https://about.gitlab.com/free-trial/#self-managed?glm_source=about.gitlab.com&glm_content=tiers) as well as a [free trial for GitLab.com Ultimate](https://gitlab.com/-/trial_registrations/new?glm_source=about.gitlab.com&glm_content=tiers).
+We offer a [free trial for self-managed GitLab](https://about.gitlab.com/free-trial/?hosted=self-managed) as well as a [free trial for GitLab.com Ultimate](https://about.gitlab.com/free-trial/?hosted=saas).
 
 ### Why offer a free trial when we already have free tiers?
 
@@ -147,7 +149,7 @@ The themes hierarchy is designed to communicate the value of GitLab **paid** fea
 1. **Value Drivers**: Themes roll into [customer value drivers](/handbook/sales/command-of-the-message/#customer-value-drivers). Value drivers describe what organizations are likely proactively looking for or needing and are top-of-mind customer topics that exist even if GitLab doesn't. Value drivers may cause buyers to re-allocate discretionary funds, and they support a value-based customer conversation. Organizations adopt and implement GitLab for the following value drivers:
 Value drivers are also highlighted within [tiers](https://about.gitlab.com/pricing/).
 1. **Themes**: Themes refer to sets of paid features. They highlight the benefits of features through grouping related paid features together, so customers can focus on a short-list of benefits rather than a long list of 80+ paid features. Themes can be found on [GitLab's pricing page](https://about.gitlab.com/pricing/). Each tier has about five themes. For example, better code reviews, compliance, or portfolio management. When clicking on a theme on the pricing page, users will find a list of paid features that relate directly to a specific theme. For example, better code reviews is a theme that encompasses the following paid features: code and productivity analytics, efficient merge request reviews, code quality reports, merge trains, and multiple approvers.
-1. **Paid Features**: Paid features are small, discrete functionalities that are not included in GitLab's free tier. [Paid features](https://about.gitlab.com/features/by-paid-tier/) have historically been grouped into tiers, but this does little to call out key feature themes that differentiate one tier from the next and help customers to make sense of the key benefits derived from a long list of paid features. Paid features should be grouped into themes.
+1. **Paid Features**: Paid features are small, discrete functionalities that are not included in GitLab's free tier. [Paid features](https://about.gitlab.com/pricing/feature-comparison/) have historically been grouped into tiers, but this does little to call out key feature themes that differentiate one tier from the next and help customers to make sense of the key benefits derived from a long list of paid features. Paid features should be grouped into themes.
 
 ### Tiers and pricing messaging
 

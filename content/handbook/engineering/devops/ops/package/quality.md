@@ -49,7 +49,7 @@ The Package group uses [GitLab QA](https://gitlab.com/gitlab-org/gitlab-qa) for 
 1. Set required environment variables:
 
    ```bash
-   export QA_DEBUG=true
+   export QA_LOG_LEVEL=debug
    export WEBDRIVER_HEADLESS=false
    ```
 

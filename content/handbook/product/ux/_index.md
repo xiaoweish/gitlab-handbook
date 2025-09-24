@@ -58,6 +58,10 @@ In the spirit of having stable counterparts, we plan headcount as follows:
   - Approximately a 1:5 ratio of Managers to direct reports for UX Research and Product Design.
   - Approximately a 1:7 ratio of Managers to direct reports for Technical Writing.
 
+### Procurement requests
+
+To request a new product/service, open an issue using the [UX procurement proposal issue template](https://gitlab.com/gitlab-com/Product/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=UX-Procurement-Request). Your manager will work with UX Leadership to identify spending needs and partner with FP&A to secure budget before following the [vendor lifecycle](/handbook/finance/procurement/#vendor-lifecycle-management).
+
 ### UX labels
 
 GitLab uses labels to categorize, prioritize, and track work. The following is a breakdown of the labels most directly related to the UX workflow. An overview of all the label types and uses can be found in the [contributing doc](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/doc/development/contributing/issue_workflow.md).
@@ -131,12 +135,6 @@ To understand the specific challenges faced by the UX Department, we hold an asy
 ### UX Forum
 
 {{% product/ux-forum %}}
-
-## UX Week in Review
-
-The [UX Week in Review](https://docs.google.com/document/d/1YCpTr_jXxIe8O8ULBDAJRC3kWD5SzVDdAHptiOYkQEM/edit?tab=t.0#heading=h.9qwiojcv4wzk) is an asynchronous document that includes important updates for everyone in the UX department. This doc is editable by anyone at GitLab and everyone can contribute.
-
-Reminders are sent out weekly in the [#ux](https://gitlab.enterprise.slack.com/archives/C03MSG8B7) Slack channel to add and read updates. UX Managers will receive a monthly reminder in the [#ux_leadership](https://gitlab.enterprise.slack.com/archives/CPQT50BFG) Slack channel to add project updates from across their team.
 
 ## UX Talent Assessment
 

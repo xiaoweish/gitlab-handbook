@@ -1,5 +1,5 @@
 ---
-title: "Work Items Custom Status"
+title: "Configurable Work Item Statuses"
 status: ongoing
 creation-date: "2025-02-25"
 authors: [ "@msaleiko" ]
@@ -34,7 +34,8 @@ management.
 
 ## Timeline & status updates
 
-1. Custom Status is the Plan Stage's highest priority in FY26Q2, and we've planned to deliver the first two iterations to General Availability by the 18.2 milestone
+1. Custom Status was the Plan Stage's highest priority in FY26Q2, and we successfully delivered the General Availability release in the `18.2` milestone.
+1. The team is currently working on the MVC2 release which is scheduled for the `18.5` milestone.
 1. Status updates can be derived from the [custom statuses epic](https://gitlab.com/groups/gitlab-org/-/epics/5099)
    and the iteration child epics.
 
@@ -207,8 +208,6 @@ For example:
 
 ```ruby
 class StaticModel
-  include ActiveModel::Model
-  include ActiveModel::Attributes
   include ActiveRecord::FixedItemsModel::Model
 
   ITEMS = [
@@ -218,7 +217,6 @@ class StaticModel
     }
   ]
 
-  attribute :id, :integer
   attribute :name, :string
 end
 ```
@@ -272,6 +270,14 @@ class WorkItems::Statuses::Custom::Status {
   category
   description
 }
+class WorkItems::Statuses::Custom::Mapping {
+  namespace_id: Sharding key
+  old_status_id
+  new_status_id
+  work_item_type_id
+  valid_from
+  valid_until
+}
 class WorkItems::Statuses::Custom::Lifecycle {
   namespace_id: Sharding key
   name
@@ -315,6 +321,8 @@ WorkItems::Statuses::Custom::Status -- WorkItems::Statuses::Custom::LifecycleSta
 WorkItems::Statuses::Custom::LifecycleStatus -- WorkItems::Statuses::Custom::Lifecycle
 WorkItems::Statuses::Custom::Lifecycle -- WorkItems::TypeCustomLifecycle
 WorkItems::TypeCustomLifecycle -- WorkItems::Type
+WorkItems::Statuses::Custom::Mapping -- WorkItems::Type
+WorkItems::Statuses::Custom::Mapping -- WorkItems::Statuses::Custom::Status
 
 WorkItems::Statuses::SystemDefined::Status -- WorkItems::Statuses::SystemDefined::Lifecycle
 WorkItems::Statuses::SystemDefined::Lifecycle -- WorkItems::Type
@@ -452,13 +460,8 @@ We need to migrate statuses of work items in the following cases:
 1. [A user creates statuses from labels or scoped labels](https://gitlab.com/gitlab-org/gitlab/-/issues/463083)
 1. A status will be deleted and its assigned work items need to be migrated to a new status
 
-We'll persist a mapping from one status to another in the database and run a job in the background
-that updates the status association.
-
-Optionally we'll also consider the mapping in list queries and include the old and new status during the migration.
-
-We acknowledge that there might be a short time where status data is inconsistent in list views during migration.
-This is especially true for namespaces with a large number of work items.
+We use the [status mapping system](#status-mapping-system-for-data-migrations) to handle these migrations through runtime resolution,
+providing immediate user feedback while maintaining data integrity.
 
 For iteration 2, we will avoid doing any status migrations by:
 
@@ -466,7 +469,7 @@ For iteration 2, we will avoid doing any status migrations by:
 1. Only allowing a single lifecycle and not allowing users to change the work item types it applies to
 1. Only allowing deletion of statuses that are not in use
 
-#### Status mappings and default fallbacks
+#### Converting system defined lifecycles and statuses to custom ones
 
 When a system-defined lifecycle is transitioned into a custom one, we create the custom statuses and store the
 system-defined status that it was converted from. This is stored in the `work_item_custom_statuses.converted_from_system_defined_status_identifier` column.
@@ -480,6 +483,71 @@ Additionally, there are cases where work items will not have a `CurrentStatus` r
 
 The `WorkItem.with_status` and `WorkItem.not_in_statuses` scopes can be used for filtering work items based on status including handling the mappings and
 fallback statuses.
+
+#### Status mapping system for data migrations
+
+When performing status-related data migrations (assigning a work item type to a lifecycle, status deletions),
+we use a status mapping system that provides immediate user feedback while maintaining data integrity.
+This system operates through runtime resolution as a permanent layer for immediate user feedback, with future
+data migrations planned to optimize performance by cleaning up mismatched current statuses.
+
+##### Mapping table structure
+
+The `work_item_custom_status_mappings` table stores mappings between old and new statuses:
+
+```sql
+CREATE TABLE work_item_custom_status_mappings (
+  id bigint PRIMARY KEY,
+  namespace_id bigint NOT NULL,
+  old_status_id bigint NOT NULL,
+  new_status_id bigint NOT NULL,
+  work_item_type_id bigint NOT NULL,
+  valid_from timestamp with time zone,
+  valid_until timestamp with time zone,
+  created_at timestamp NOT NULL,
+  updated_at timestamp NOT NULL
+);
+```
+
+Key design decisions:
+
+- Scoped to namespace level for efficient caching
+- Work item type specific for granular control
+- Time-based validity ranges (`valid_from`/`valid_until`) for temporal mapping support
+- Only handles custom-to-custom mappings
+
+##### Runtime status resolution
+
+The enhanced `CurrentStatus#status` method resolves mappings at runtime:
+
+1. **Custom status resolution**: Checks for active mappings before returning the custom status
+2. **System-defined status resolution**: Handles legacy mappings from system-defined to custom statuses
+3. **Time-aware resolution**: Respects `valid_from` and `valid_until` constraints
+
+##### Efficient caching strategy
+
+Request-scoped caching at the namespace level provides:
+
+- Single database query per namespace per request
+- O(1) hash lookups for subsequent status resolutions
+- Automatic cleanup after request completion
+
+##### Enhanced filtering
+
+The `StatusFilter` includes mapped statuses in search results:
+
+- Searching for "In Progress" finds work items with both "In Progress" and statuses mapped to it
+- Backward compatibility maintained for existing filters
+- Time-based filtering support for historical accuracy
+
+##### Chain prevention
+
+Automatic chain prevention when creating mappings ensures mapping integrity:
+
+```text
+Before: A → B, then adding B → C
+After:  A → C, B → C (no chains)
+```
 
 ### Namespaces downgrade to free tier
 
@@ -515,68 +583,78 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 
 ### Feature flags and licensed feature
 
-We'll use the feature flag `work_item_status_feature_flag` throughout the development of this feature.
-The actor needs to be the root group.
+For MVC1, we used the feature flag `work_item_status_feature_flag`, which was enabled by default in `18.2` and removed in `18.4`.
 
-For testing purposes, the feature flag is currently enabled in production for the Plan Stage testing
+For MVC2, we use the feature flag `work_item_status_mvc2`, which is currently disabled by default and planned to be enabled by default in `18.5`.
+
+The actor always needs to be the root group.
+
+For testing purposes, all feature flags are enabled in production for the Plan Stage testing
 groups called [gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-plan-stage) and
 [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
 
-We're using [this feature flag rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+We're using these rollout issues:
+
+1. `work_item_status_feature_flag` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+1. `work_item_status_mvc2` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/555531).
+
+All work that belongs to other workstreams (for example work item list feature parity) will be hidden behind the workstream specific feature flag.
+Smaller features and general improvements will be released directly.
 
 Since the feature will only be available in Premium and Ultimate tier, we consider it a licensed feature.
 The feature name is `work_item_status`.
-The name differs from the feature flag because we cannot use the same name.
+Feature flag and licensed feature names cannot be the same name.
 
 Status lists on legacy issue boards are managed under a separate licensed feature called `board_status_lists`.
 
 ### Implementation and release plan
 
-We've identified these iterations for this initiative:
+We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
 
-#### Iteration 1 (internal dogfooding)
+#### MVC1 (GA)
 
-- [Iteration 1 epic](https://gitlab.com/groups/gitlab-org/-/epics/14793)
-- Implement system-defined status and join model
-- Make the status widget visible on Tasks only
-- Implement status setting and viewing functionality
-- Implement state/status transitions
-- Add `/status` quick action
+We released MVC1 in `18.2` as ["Custom workflow statuses for issues and tasks"](https://about.gitlab.com/releases/2025/07/17/gitlab-18-2-released/#custom-workflow-statuses-for-issues-and-tasks).
+We had a short dogfooding period in our internal `gitlab-org` and `gitlab-com` top level groups.
 
-#### Iteration 2 (GA)
+1. [Iteration 1 (system-defined statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14793)
+   - Implement system-defined status and join model
+   - Make the status widget visible on Tasks only
+   - Implement status setting and viewing functionality
+   - Implement state/status transitions
+   - Add `/status` quick action
+2. [Iteration 2 (custom statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14794)
+   - Implement custom statuses
+   - Expand support to Issues
+   - Board integration (Issues only)
+   - Filter by a single status on legacy issue list views
+   - Status management (create, update, reorder, delete)
 
-- [Iteration 2 epic](https://gitlab.com/groups/gitlab-org/-/epics/14794)
-- Implement custom statuses
-- Expand support to Issues
-- Board integration (Issues only)
-- Filter by a single status on list views (if ready only work item list, else legacy list, no support for legacy epic list)
-- Status management (create, update, reorder, delete)
+#### MVC2
 
-Iteration 2 is the GA release. The `work_item_status_feature_flag` feature flag will be used for internal testing and
-then dogfooding on `gitlab-org` and `gitlab-com`.
+The target milestone for this release is `18.5`.
 
-##### Nice to have
+1. [Iteration 3 (work item list, advanced search an QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
+   - Support status on work item lists, including status badges, filtering, and bulk edit
+   - Autocomplete for `/status` quick action
+   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling.
+   - Display status in global search, milestone detail, and iteration detail pages.
 
-- Migration from labels to statuses
-
-#### Iteration 3 (fast follow)
-
-- [Iteration 3 epic](https://gitlab.com/groups/gitlab-org/-/epics/17798)
-- Expand support to epics: epic detail view, epic list view, legacy epic board view. If the new board experience becomes available,
-skip implementing the legacy epic board view and focus on the new experience instead.
-
-#### Iteration 4
-
-- [Iteration 4 epic](https://gitlab.com/groups/gitlab-org/-/epics/14795)
-- Customizable status for all work item types
-- Lifecycle management (create, update, assign work item types, delete)
-- Status available on dashboards (more complex because they can be fed by different root namespaces)
-- Calculations for milestone and iteration burndown
+2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
+   - Lifecycle management (create, update, assign work item types, delete)
+   - Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
 
 #### Future iterations
 
-- [Future iterations epic](https://gitlab.com/groups/gitlab-org/-/epics/16448)
+This is a selection of topics we identified for future iterations.
+[See the epic for all attached issues](https://gitlab.com/groups/gitlab-org/-/epics/16448).
+
+- Advanced search support for faster filtering on work item list
+- Global search filtering by status
+- Expand support to epics: epic detail view, epic list view, legacy epic board view.
+  If the new board experience becomes available, skip implementing the legacy epic board view and focus on the new experience instead.
+- Implement real data migrations for status data instead of mapping when the batched background operations framework (BBO) is finalized.
 - Customize lifecycles / statuses at any hierarchy level (group, subgroup project)
+- Calculations for milestone and iteration burndown
 
 ## Internationalization
 
@@ -591,6 +669,9 @@ The following internal events are available to track changes to statuses, either
 - `update_custom_status_in_group_settings`
 - `delete_custom_status_in_group_settings`
 - `change_work_item_status_value`
+- `create_custom_lifecycle`
+- `update_custom_lifecycle`
+- `delete_custom_lifecycle`
 
 [Here's the work item statuses dashboard](https://app.snowflake.com/ys68254/gitlab/#/custom-statuses-d8Wd9wmn7) in Snowflake.
 
@@ -642,6 +723,11 @@ view and focus on the new experience instead.
 Statuses that have already been assigned to a work item, have an associated status mapping or are set as one of the default statuses (open, closed, duplicate) in a lifecycle
 can still be updated, but not deleted.
 1. For iteration 2, we will not do any backfilling because we would need to wait for the release after a required stop to finalize the migration. Instead, we will [store the status mappings in the database](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/191822#note_2512770051) when a system-defined lifecycle is converted to a custom lifecycle. Since we also cannot backfill the `work_item_current_statuses` table, we will have fallback logic on the backend so that we return the default status based on state when the associated `CurrentStatus` record is missing.
+1. We won't add support for epics and epic boards in the MVC2 release.
+1. We won't add label to status migration wizard in the MVC2 release.
+1. [We won't add status to global search and elastic search support for work item list filtering](https://gitlab.com/groups/gitlab-org/-/epics/17575#note_2712401620) as part of the MVC2 release.
+1. [Runtime mapping resolution as a permanent addition](https://gitlab.com/gitlab-org/gitlab/-/issues/556439) for immediate user feedback during status migrations, with future data migrations planned to optimize performance by cleaning up mismatched current statuses.
+1. [Status mapping system with time-based validity](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/204229) using `valid_from` and `valid_until` columns to support temporal mapping scenarios and historical accuracy in filtering.
 
 ## Resources
 
@@ -651,6 +737,8 @@ can still be updated, but not deleted.
 1. Designs for [status migration wizard](https://gitlab.com/gitlab-org/gitlab/-/issues/463083)
 1. [Initial spike work for first iteration](https://gitlab.com/gitlab-org/gitlab/-/issues/477863)
 1. [Proof of concept (POC) for system-defined and custom statuses](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/178180)
+1. [Proof of concept (POC) for status management API](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/188316)
+1. [Proof of concept (POC) for status mapping for efficient data migration](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/199448)
 
 ## Team
 
@@ -658,11 +746,11 @@ Please mention the current team in all MRs related to this document to keep ever
 We don't expect everyone to approve changes.
 
 ```text
-@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @stefanosxan @psimyn @engwan
+@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @cngo
 ```
 
 Feel free to mention the following people to spread the word:
 
 ```text
-@johnhope @amandarueda @caitlinsteele
+@johnhope @amandarueda
 ```

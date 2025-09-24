@@ -126,7 +126,7 @@ We will base our instance configuration off [`nam3`](https://cloud.google.com/sp
 modification:
 
 - `us-east1` as primary instead of `us-east4`: Our primary region is `us-east1`
-- Additional Read-only replicas: When we will [add Legacy Cell to Cells Cluster](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1625) we will add read-only replicas to optimize client side latency.
+- Additional Read-only replicas: HTTP Router is globally distributed this means Topology service also needs to be, to improve latency for classification. This means we need additional read-only replicas.
 
 | Read-Write Regions               | Read-Only Regions                             | Witness Region | Optional Read Only Region         |
 | -------------------------------- | --------------------------------------------- | -------------- | --------------------------------- |

@@ -56,16 +56,16 @@
       <feBlend in="SourceGraphic" in2="effect2_dropShadow_3_106" result="shape"/>
     </filter>
     <linearGradient id="f" x1="512" x2="512" y1="237" y2="787" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D6C5FF"/>
-      <stop offset=".51" stop-color="#A989F5"/>
-      <stop offset="1" stop-color="#8362D1"/>
+      <stop stop-color="#d6c5ff"/>
+      <stop offset=".51" stop-color="#a989f5"/>
+      <stop offset="1" stop-color="#8362d1"/>
     </linearGradient>
     <linearGradient id="h" x1="512" x2="512" y1="303" y2="571" gradientUnits="userSpaceOnUse">
       <stop stop-color="#fff"/>
-      <stop offset="1" stop-color="#FAF9F9"/>
+      <stop offset="1" stop-color="#faf9f9"/>
     </linearGradient>
     <radialGradient id="c" cx="0" cy="0" r="1" gradientTransform="rotate(90 206 306)scale(824)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#69617E"/>
+      <stop stop-color="#69617e"/>
       <stop offset="1" stop-color="#171321"/>
     </radialGradient>
     <clipPath id="a">

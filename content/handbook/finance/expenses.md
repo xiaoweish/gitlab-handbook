@@ -75,6 +75,7 @@ Payments, gifts, favors, or entertainment for officials, employees, or represent
 - Where the Team Member has already received approval from the manager, that approval should be attached as a receipt on the claim transaction.
 - Any claim made which does not fall into the policy is not reimbursable.  If an item is out of policy and approved by your manager, then please obtain and attach your manager's approval email prior to submitting the expense. This will then be reviewed by the Expense team Admin and could need further approval from VP or higher in the Accounting Organization.
 - There will be occasions where if you have claimed an item and it needs to be reimbursed back to GitLab, you will need to follow the repayment process in Navan for submission of the funds.
+- If you have any questions regarding a rejected expense due to being out of policy, submit a request under the `Expenses -> General Expenses` tile  [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/), ensuring that you tag your Manager , and adding any other additional documentation so this can be reviewed.
 
 ### 3.2 Trip Purpose Guidance
 
@@ -342,8 +343,8 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 #### Business Cards
 
-- Business cards are ordered from Moo as per the instructions provided by the People Connect team.
-- To be ordered via Moo, attach a receipt from Moo. Refer to the [Ordering Business Cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/frequently_requested/#ordering-business-cards) handbook page.
+- Business cards are ordered from Moo as per the instructions provided by the People Operations team.
+- To be ordered via Moo, attach a receipt from Moo. Refer to the [Ordering Business Cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards) handbook page.
 - Limit is set at $150 per quarter.
 - Expenses higher than this limit require manager's approval via email. The email should be attached to the expense transaction as an additional receipt.
 
@@ -355,8 +356,8 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 - Coworking space is reimbursable for monthly space and one-off days during business travel.
 - $700.00 Limit per month.
-- The space should be located within a commutable distance of the Team Member's primary residence in their country of employment, with exception to One-off days (day passes) if the Team Member is traveling for business. This is for tax reasons.
-- Co-working spaces need to be a professionally managed space. Leasing of apartments or private properties is prohibited.
+- The space should be located within a commutable distance (+-50km) of the Team Member's primary residence in their country of employment, with exception to One-off days (day passes) if the Team Member is traveling for business. This is for tax reasons.
+- Co-working spaces must be professionally managed facilities whose primary business purpose is providing shared workspace services. Leasing of apartments, private properties, or facilities where co-working is offered as a secondary or ancillary service (such as gyms, country clubs, golf clubs, hotels, cafes, or recreational venues) is prohibited. Only dedicated co-working providers whose core business model centers on workspace rental are acceptable.
 - Coworking space is not reimbursable while on personal travel.
 - Up to 5 One-off Days in a calendar month related to co-working space do not require Manager or Finance approval.
 - If more than 5 days are booked in the month, then Manager and Finance approval (via submitting a request under the `Expenses -> General Expenses` page of [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/)) is required and needs to be obtained prior to submission of expenses.
@@ -369,7 +370,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Co-working Space
 - **GL Code NON-COGS:** 6076 - Coworking Space
 - **GL Code COGS:** 5076 - Coworking Space COGS
 {{% /panel %}}
@@ -389,12 +390,12 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 - These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.
 - As you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. This will be issued to you as a Virtual Card, and you will be able to use that card to purchase items. The Virtual Card information will be sent to you by the Accounts Payable team via your Onboarding Issue. Please refer to the  [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on using and accessing your Virtual Card.
-- Existing Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous fiscal year. This excludes laptops - please connect with the IT team if you require a replacement laptop.
+- Existing Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.
 - We want you to set up your office the way you want it. Although we don't want to put any restrictions regarding which office equipment you may purchase, we would like to outline what is covered under the term Office Equipment.
 - What's included - Essential items which you will need to ensure you are able to perform your role in GitLab should include chair, desk, monitor, Laptop (provided), headset, external mic, external keyboard and external mouse.
 - Further to this, items like additional monitors, laptop stand, external webcam, supplementary lighting, laptop bag/case, can also be considered and expensed using the Stipend/Allowance.
-- Any items outside this will fall under an exception to the policy and will be subjected to review.
-- In addition the following items are **not reimbursable**: Phones, watches, smart speakers, smart TVs/smart monitors, walking pads/treadmills and tablets.
+- Any items outside this will fall under an exception to the policy and will require approval prior to purchase via the HelpLab process - `Expenses -> Home Office Equipment` page of [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/).
+- In addition the following items are not reimbursable: Phones, watches, smart speakers, smart TVs/smart monitors, walking pads/treadmills,tablets, book shelves, shelves, Cabinets, other furniture, wifi Mesh, Routers, Extenders/Boosters.
 - Purchasing from Private Sellers (e.g. either new or used equipment) is allowed. To expense them, attach the screenshot of your transaction with the seller showing the amount agreed upon, payment method, and item details in the description field. If paid via online transfer, attach the receipt for back up.
 - If you have any doubts please connect with the Expense Team by submitting a request under the `Expenses -> Home Office Equipment` page of [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/). Please note that these purchases are still reviewed by your manager and accounting teams, and any misappropriation of these funds will be flagged.
 
@@ -409,7 +410,46 @@ The company will cover all work-related travel expenses. This includes lodging a
 - This is a yearly refresh amount. It will reset at the beginning of each calendar year (January 1 to December 31).
 - The Navan Virtual Card cannot be used for the yearly refresh. Team Members should use their own method of payment and submit their expenses in Navan.
 - Any unused funds will not roll over to the next year.
-- Team Members hired within the previous fiscal year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-02-01.
+- Team Members hired within the previous calendar year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-01-01.
+
+![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
+
+## Approved WFH Equipment List
+
+### Computer Equipment/Other
+
+- Keyboard
+- Mouse
+- Webcam
+- Monitor(s) and monitor stands
+- External microphone
+- Headphones or headset
+- Docking station or USB hubs
+- Cables and Adapters
+- Privacy Screen
+- Replacement for Laptop battery
+- Replacement for Laptop charger
+
+### Furniture
+
+- Desk or Work Table
+- Ergonomic office chair
+- Footrest
+- Laptop Stand
+
+### Lighting & Environmental
+
+- Desk Lamp or task lighting
+- Whiteboard or bulletin board
+
+### Other
+
+- Printer, scanner, or all-in-one device
+- Shredder
+- Laptop bag/case
+- Mouse Pad
+- Wrist rest
+- Power strip
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Work from home
@@ -482,7 +522,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Marketing
 - **GL Code NON-COGS:** Multiple- will be required to choose GL account
 - **GL Code COGS:** Multiple- will be required to choose GL account
 {{% /panel %}}
@@ -502,8 +542,21 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ### Office Supplies & consumables
 
-- To maintain your home office equipment, items like compressed air to clean keyboards, pens, etc may be required from time to time.
+- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
+![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
+
+## Approved Office Supplies List
+
+### Office Supplies
+
+- Printer ink, toner, and paper
+- Stapler
+- Hole punch
+- Paperclips
+- Pens and pencils
+- Notebooks
+- Document shredding fees
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Office Supplies
@@ -560,18 +613,18 @@ The company will cover all work-related travel expenses. This includes lodging a
 ### Team Building
 
 - To be used for team activities and food/beverages associated with special team events. Amount allowed is dependent on their department budget for the year.
-- Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation) and tagging the classification to "FY25 Team Building Budget"
-- In FY25, each e-group member has been allocated a budget per quarter for FY25-Q2 to FY25-Q4 for team building events.
+- Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation) and tagging the classification to "FY26 Team Building Budget"
+- In FY26, each e-group member has been allocated a budget per quarter for FY26-Q2 to FY26-Q4 for team building events.
 - Each e-group member can use their discretion when using the budget.
 - The budget should be used within the quarter the funds are allocated and unused funds cannot be moved to a different quarter.
 - This budget should cover leadership offsites, Team Members get togethers, the holiday party and other virtual fun events.
-- In Navan, the Team Member must code any related expense to GL code "Team events & meals" and Classification (under optional details) "FY25 Team Building Budget".
+- In Navan, the Team Member must code any related expense to GL code "Team events & meals" and Classification (under optional details) "FY26 Team Building Budget".
 - The expense needs to be submitted in the same month as the event or if not possible due to the timing of the event, the latest acceptable submission will be before the end of the fiscal quarter that the event took place.
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
 - **Expense Type / Navan Policy Category:** Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation)
-- **Classification:** FY25 Team Building Budget
+- **Classification:** FY26 Team Building Budget
 {{% /panel %}}
 
 ### Training/Tuition
@@ -629,9 +682,8 @@ The procedure by which reimbursable expenses are processed varies and is depende
 ### Legal entities
 
 - Team Members must submit their expenses through Navan.
-- Expenses for GitLab Inc, GitLab Federal, GitLab Ltd (UK), GitLab BV (Belgium and Netherlands), GitLab GmbH (Germany), GitLab PTY Ltd (Australia and New Zealand), GitLab GK (Japan) GitLab LTD (Ireland), GitLab Korea Limited and GitLab Singapore PTE. LTD. are reimbursed via Navan within 7 business days for the expenses within policy or after approval by the Accounts Payable team (for out of policy expenses).
+- Expenses for GitLab Inc, GitLab Federal, GitLab Ltd (UK), GitLab BV (Belgium and Netherlands), GitLab GmbH (Germany), GitLab PTY Ltd (Australia and New Zealand), GitLab GK (Japan) GitLab LTD (Ireland), GitLab Israel Ltd., GitLab Korea Limited, GitLab Canada Corp and GitLab Singapore PTE. LTD. are reimbursed via Navan within 7 business days for the expenses within policy or after approval by the Accounts Payable team (for out of policy expenses).
 - The Team Member's bank account must be set up in Navan in order for payment to complete.
-- Expenses for GitLab Canada Corp must be submitted and approved by the Accounts Payable team (for out of policy expenses) before the 1st day of each payroll period.
 - Expenses for GitLab France S.A.S and GitLab BV Finland must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 6th of each month to ensure it is included in the current month's payroll.
 - Navan will be implementing a Batched Payment system for team members who are reimbursed directly through Navan. If you submit multiple expenses during the week, Navan will batch these expenses into one single weekly payment that will be paid out on Mondays. These payments will include all approved expenses up until the Sunday evening prior, and should hit the team member’s bank accounts on Tuesday or Wednesday.
 
@@ -639,7 +691,7 @@ The procedure by which reimbursable expenses are processed varies and is depende
 
 **PEO Locations**
 
-- The list of locations under a PEO can be found [here](/handbook/people-group/employment-solutions#peo-professional-employer-organization-employer-of-record-and-not-a-gitlab-entity).
+- The list of locations under a PEO can be found [here](/handbook/people-group/employment-solutions/#peo-professional-employer-organization-employer-of-record-and-not-a-gitlab-entity-or-branch).
 - Team Members must submit their expenses through Navan.
 - All expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 6th of each month to ensure it is included in the current month's payroll.
 
@@ -695,7 +747,7 @@ Below is some more information to help you get set up with your [Navan](https://
 
 - Even as an all-remote company, GitLab recognizes that some travel is necessary. These considerations aim to reduce the environmental impact of travel:
 - Prefer virtual meetings and attendance over personal meetings, except when the event's objective is enhanced by meeting in real life.
-- For short-distance travel, consider ground travel over air travel for information on short distance travel recommendations visit these examples from the University of Bern, University of Lund.
+- For short-distance travel, consider ground travel over air travel for information on short distance travel recommendations visit these examples from the [University of Bern](https://klima.unibe.ch/abatement/environmental_tip/tip_2_travel/index_eng.html), [University of Lund](https://www.lucsus.lu.se/sites/lucsus.lu.se/files/lucsus_travel_policy.pdf).
 - Select trips with lower carbon emissions. When booking travel through Navan Tripactions you can view the total CO2 footprint for at the checkout screen.
 - If you organize an in-person meeting, aim for a location that allows as many people as possible to travel in a sustainable way.
 - Carbon offsets offered by airlines have dubious value, so aim to avoid air travel where it makes sense.

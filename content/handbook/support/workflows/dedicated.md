@@ -180,7 +180,7 @@ Customers who use the IP allowlist may request to enable the SCIM or OIDC endpoi
 
 #### SAML Request
 
-1. Ask the customer to provided the [required information](https://docs.gitlab.com/administration/dedicated/configure_instance/saml/#activate-saml-with-a-support-request) in the ticket. In this case, it's a SAML configuration block or can be a list of information provided by a customer.
+1. Ask the customer to provided the [required information](https://docs.gitlab.com/administration/dedicated/configure_instance/authentication/saml/#add-a-saml-provider-with-a-support-request) in the ticket. In this case, it's a SAML configuration block or can be a list of information provided by a customer.
 1. Open a new [SAML Config Request issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-GitLabDedicatedSAMLConfigRequest) and confirm that the `support::request-for-help` label is added.
 1. Add the customer provided information and match it with the required formatting.
 

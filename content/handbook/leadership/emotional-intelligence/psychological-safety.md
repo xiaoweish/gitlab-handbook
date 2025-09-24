@@ -84,7 +84,7 @@ If you want to learn more about how you can impact psychological safety, you can
 
 You can:
 
-- Access the [Psychological Safety Short Course here](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection).
+- Access the [Psychological Safety Short Course here](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection).
 - Read the [content of the course here](/handbook/leadership/emotional-intelligence/psychological-safety-short-course/).
 
 ## Live Learning Session

@@ -152,6 +152,8 @@ If you are an existing Premium customer on GitLab SaaS and trialing Ultimate in 
 
 All internal requests regarding licensing, subscriptions, trials, and grace period extensions should be filed using [the GitLab Support Internal Request form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Customers should not be cc'd on Internal Requests.
 
+_On 2025-08-14, GitLab removed external references to the 14 day grace period from Docs, website, and renewal banners & emails. However, the grace period still exists in our applications and systems. See more info here if needed._
+
 Once accessed the form, enter the email and choose "GitLab L&R Internal Request for Global Customers" or "GitLab L&R Internal Request for US Federal Customers" to renew and extend a trial license.
 
 Note you also need to have [Zendesk Light Agent account](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account) before you make this request.
@@ -168,7 +170,7 @@ The GitLab Duo add on can only be purchased by paid Premium and Ultimate custome
 New users can trial in GitLab.com after first requesting an Ultimate trial.
 It is not possible to trial Duo in Self Managed instances with Community Edition or Enterprise Edition without a license (Free).
 
-An Ultimate Subscription is required to trial GitLab Duo Enterprise. A Premium Subscription is required to trial GitLab Duo Pro. New or Premium customers can try Duo Enterprise for free by signing up for a GitLab Ultimate trial [here](https://gitlab.com/-/trials/new). Capabilities included in Duo Pro and Duo Enterprise are [listed here](https://about.gitlab.com/gitlab-duo/#pricing).
+An Ultimate Subscription is required to trial GitLab Duo Enterprise. A Premium Subscription is required to trial GitLab Duo Pro. New or Premium customers can try Duo Enterprise for free by signing up for a GitLab Ultimate trial [here](https://gitlab.com/-/trials/new). Capabilities included in Duo Pro and Duo Enterprise are [listed here](https://about.gitlab.com/gitlab-duo/#addons).
 
 | Subscription type | Process |
 | ----------------- | ------- |

@@ -50,6 +50,10 @@ The following members of other functional teams are our stable counterparts:
 * Identify and prepare maintenance work to improve developer experience
 * Collaborate on efforts across the Frontend department
 
+## AI prompts
+
+We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/create/source-code/ai-prompts/) we use to be more efficient.
+
 ## Projects
 
 ### Active Project Table

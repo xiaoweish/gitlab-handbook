@@ -185,7 +185,7 @@ The [epic for `~group::database`](https://gitlab.com/groups/gitlab-org/-/epics/6
 
 <!-- vale gitlab.Spelling = NO -->
 
-Identifying solutions for offending tables is driven by the [GitLab Database Team](../../../infrastructure-platforms/data-access/database-framework/_index.md) and respective stage groups.
+Identifying solutions for offending tables is driven by the [GitLab Database Team](../../../data-engineering/data-frameworks/database-framework/_index.md) and respective stage groups.
 
 | Role               | Who |
 |--------------------|-----|

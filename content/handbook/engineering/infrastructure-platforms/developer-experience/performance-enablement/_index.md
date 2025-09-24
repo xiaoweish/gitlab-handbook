@@ -36,16 +36,15 @@ Engineers in this team support Performance Enablement projects.
 
 ## Team members
 
-Engineering Manager: Kassandra Svoboda
+Engineering Manager: Marek Komor
 
 | S.No     |                    |
 |------    |-------------------------|
 | 1        | Andy Hohenner    |
 | 2        | Brittany Wilkerson     |
-| 3        | Jim Baumgardner       |
-| 4        | John McDonnell      |
-| 5        | Nivetha Prabakaran |
-| 6        | Vishal Patel  |
+| 3        | John McDonnell      |
+| 4        | Nivetha Prabakaran |
+| 5        | Vishal Patel  |
 
 ## Primary Projects
 

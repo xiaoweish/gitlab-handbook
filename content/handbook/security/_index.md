@@ -37,8 +37,6 @@ Our mission is to enable everyone to innovate and succeed on a safe, secure, and
    - Avoiding security jargon
    - Seek opportunities to help others succeed
 
-To help achieve the vision of transparently leading the world to secure outcomes, the Security Division has nominated a [Security Culture Committee](/handbook/security/security-culture/).
-
 ### Division Structure
 
 The Security Division provides essential security operational services, is directly engaged in the development and release processes, and offers consultative and advisory services to better enable the business to function while minimising risk.
@@ -188,6 +186,7 @@ Many teams follow a convention of having a GitLab group `team-name-team` with a 
 - [Product Security (@gitlab-com/gl-security/product-security)](https://gitlab.com/gitlab-com/gl-security/product-security/)
   - [Product Security Meta](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-meta) For department wide management and planning issues.
   - [@gitlab-com/gl-security/product-security/appsec](https://gitlab.com/gitlab-com/gl-security/product-security/appsec) is the primary group for @'mentioning the Application Security team.
+  - [@gitlab-com/gl-security/product-security/appsec/psirt-group](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/psirt-group) is the primary group for @'mentioning the Product Security Incident Response Team (PSIRT)
   - [@gitlab-com/gl-security/security-research](https://gitlab.com/gitlab-com/gl-security/security-research)
   - [@gitlab-com/gl-security/threatmanagement/vulnerability-management](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management)
 - [Security Operations (@gitlab-com/gl-security/security-operations)](https://gitlab.com/gitlab-com/gl-security/security-operations) Security Operations Department

@@ -32,6 +32,7 @@ The round robin runs via [gitLab Scheduled pipelines](https://docs.gitlab.com/ci
 
 Before each job runs, it performs a few actions to setup the image to perform the needed actions:
 
+- Clones the repo at [suppport-team](https://gitlab.com/gitlab-support-readiness/support-team) to `data/support-team`
 - Output the response from running the command `ruby -v`
 - Install the `bundler` gem
 - Run the `bundle` command
@@ -39,7 +40,9 @@ Before each job runs, it performs a few actions to setup the image to perform th
 
 After this, the `./bin/round_robin` script is executed.
 
-The script will then determine the currently available agents by checking the [suppport-team](https://gitlab.com/gitlab-support-readiness/support-team) information, remove any agents on PTO, and remove any agents not currently within working hours.
+Using a pre-made view, the script will get alist of tickets to round robin. If there are no tickets, the script will exit with a status code of 0.
+
+The script will then determine the currently available agents by checking the [suppport-team](https://gitlab.com/gitlab-support-readiness/support-team) information, remove any agents on PTO, and remove any agents not currently within working hours. In the event no agents are available, it will post a notification to a Slack control via a Support controlled Slack incoming webhook (and exit with a status code of 0).
 
 Using the list of currently available agents, it will then determine the current workloads of said agents (this is done by looking at assigned tickets with a status lower than solved) using the `Ticket Weight` field on the tickets it locates.
 

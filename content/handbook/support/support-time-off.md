@@ -129,7 +129,7 @@ For high priority tickets, tend towards a handing over to someone else:
 
 1. Change your workflow in advance of your absence:
    1. A week in advance: Start thinking about whether you may need to hand off tickets, and pair with others to get them up to speed.
-   1. Two to three days in advance: stop taking new tickets.
+   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply. 
    1. Work to resolve and close as many of your assigned tickets as possible.
    1. Contribute more to first responses and other people's tickets - internal comments, pairing
       sessions - to make up for not taking new tickets of your own.
@@ -268,3 +268,29 @@ The manager will inform the team and relevant stakeholders about the temporary d
 Conduct a Debriefing: The manager will meet with the team member to review the progress made, any challenges encountered, and the outcomes of decisions made in their absence.
 
 For more tips, check [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+
+## Shift Engineer Time Off
+
+### Planning Coverage for Time Off
+
+Before their time off, Shift Engineers should find coverage for their weekend shifts. The following people should be considered first for covering shifts:
+
+1. Other Shift Engineers.
+1. Support Engineers in the CEOC role leading up to the weekend.
+1. Other Support Engineers, or ask a Manager for assistance finding coverage.
+
+Coverage is only required for weekends days being taken off. All other days can follow the normal time off recommendations.
+
+### Sick Time
+
+If you are sick, [page the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) as soon as you know you will be out on a weekend.
+
+### Guidelines for Covering a Weekend Shift
+
+If you are covering for a Shift Engineer, be mindful of what tickets are allowed to have [public replies](/handbook/support/workflows/working-on-tickets/#weekend-focus-for-shift-engineers) posted during a weekend.
+
+### Holidays as a Shift Engineer
+
+If a holiday occurs on a weekend, and you'd like to take it off, follow the guidance to plan coverage for your time off.
+
+You are also welcome to work the holiday, and float the holiday time to another day of your choosing. It's recommended that you float the holiday to any day within one month before or after the holiday.

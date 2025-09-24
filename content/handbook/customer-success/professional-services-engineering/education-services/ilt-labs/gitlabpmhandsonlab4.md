@@ -45,15 +45,13 @@ Approval rules define how many approvals a merge request must receive before it 
 
 1. In your **Family Budget Calculator** project, click **Issues** in the left pane.
 
-1. Click into your **Identify tuning parameters to reduce performance bottlenecks** issue.
+1. Click into your **Third-party financial services integration** issue.
 
-1. Click the down-arrow dropdown next to the **Create merge request** button on the issue landing page.
-
-1. Ensure **Create merge request and branch** is checked.
+1. Click on the **Create merge request** button at the bottom of the description of the issue.
 
 1. In the **Branch name** field, change the text to read `update-db-docs-perf-tools`.
 
-1. Ensure that the **Source** is set to `main`.
+1. Ensure that the **Source (branch or tag)** is set to `main`.
 
 1. Click **Create merge request**.
 
@@ -63,7 +61,7 @@ Approval rules define how many approvals a merge request must receive before it 
 
 1. Remove `Closes #<issue-number>` from the **Description** field. We want to keep the original issue open for additional work.
 
-    > If a merge request has 'Closes #<issue-number>' in their description, the issue will be closed when the merge request is merged.
+    > If a merge request has `Closes #<issue-number>` in their description, the issue will be closed when the merge request is merged.
 
 1. Verify that you are assigned to the merge request by checking the Assignees section. Also note any labels inherited from the issue, and any approval rules inherited from project settings.
 

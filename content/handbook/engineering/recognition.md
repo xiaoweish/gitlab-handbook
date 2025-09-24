@@ -4,19 +4,10 @@ title: Recognition in Engineering
 
 ## Engineering Quarterly Achievers
 
-Quarterly, CTO Leadership will recognize Engineering team members who have excelled in a given quarter. Recognition includes:
+Quarterly, CTO Leadership will recognize Engineering team members who have excelled in a given quarter. Winners are selected from nominations submitted by their peers. Winners are announced at the Engingeering All Hands. Recognition includes:
 
 - an invitation to the [Engineering Quarterly Achievers Chat](#engineering-quarterly-achievers-chat)
-- participation in the [Engineering Quarterly Achiever's Recognition Dinner](#engineering-quarterly-achievers-recognition-dinner) - an expensed meal for yourself, friends and family to celebrate your work, the meal must occur before the last day of the quarter following the announcement.
-Winners each quarter have until the last day of the quarter to submit for reimbursement.
-Winners may submit their receipt for the meal for reimbursement via Navan.
-Please see the instructions below.
-
-In Navan, click Add Transaction Select Upload receipt (or select Type in details)
-Under Expense Type field, please select "Team events & meals"
-Under Classification, please select "FY25 Team Building"
-Under Description field, please include this link: https://handbook.gitlab.com/handbook/engineering/recognition/#engineering-quarterly-achievers-recognition-dinner
-Click Submit (or Save & close if you need to come back to add more information).
+- participation in the [Engineering Quarterly Achiever's Recognition Dinner](#engineering-quarterly-achievers-recognition-dinner) - an expensed meal for yourself, friends and family to celebrate your work. 
 
 ### Engineering Quarterly Achiever's Chat
 
@@ -35,13 +26,38 @@ Key features of this call include:
 
 ### Engineering Quarterly Achiever's Recognition Dinner
 
-As part of this initiative, Engineering Quarterly Achievers are able to expense a meal up to $250.00 USD within the same quarter they were selected in. For example, if a team member is selected as a Quarterly Achiever in November, they must expense their meal before the end of Q4 (the last day in January). Please submit your meal expense in Navan and in the description field link to this section of the handbook for approval.
+As part of this initiative, Engineering Quarterly Achievers are able to expense a meal up to $250.00 USD
+
+The meal must occur and be expensed before the last day of the quarter following the announcement of their win. Each winner will be messaged individually by the program DRI Liki Simonot to let them know what is the last day of the quarter for expensing. 
+Winners may submit their receipt for reimbursement via Navan.
+
+Expensing Instructions:
+
+1. In Navan, click Add Transaction Select Upload receipt (or select Type in details)
+2. Under Expense Type field, please select "Team events & meals"
+3. Under Classification, please select "FY26 Team Building"
+4. Under Description field, please include this link: https://handbook.gitlab.com/handbook/engineering/recognition/#engineering-quarterly-achievers-recognition-dinner 
+5. Click Submit (or Save & close if you need to come back to add more information). 
 
 The $250.00 USD is reimbursable for a meal only, other items do not qualify.
 
+### Engineering Quarterly Achievers Nominations
+
+Team members can nominate a peer for an award using [this submission form](https://forms.gle/CEBWJwgSNhp9PDi68) at any time. 
+You may nominate as many people as you wish, provided the meet the selection criteria:
+
+1. The team member operates within GitLab and in their particular area of achievement in concordance with [GitLab Values](/handbook/values/)
+1. The team member has not won a Quarterly Achiever award within the current fiscal year
+
+Add all relevant information to the text of your nomination – adding a link as SSOT is great, but ideally a nomination shouldn't require clicking through to anything to be understood and evaluated. Be aware that the text (but not your name!) may be shared with the nominee.
+
+### Winners Announcement
+
+Winners will be announced at the Engineering All Hands. The program DRI Liki Simonot will also reach out individually to each winner, providing details on the winners chat, and guidelines on when / how to expense their dinner. If a team member is on leave during this process, they can communicate with Liki on joining a future winners chat, and when to expense their meal. 
+
 ### Categories
 
-In total, 14 team members from across the Engineering organization will be recognized. The categories by segment for FY24-Q4 include:
+In total, 15 team members from across the Engineering organization will be recognized. The categories by segment for FY26 include:
 
 #### Engineering Efficiency
 
@@ -69,29 +85,29 @@ In total, 14 team members from across the Engineering organization will be recog
 
 Categories are reevaluated by CTO leadership and changed as necessary.
 
-### Selection Criteria
-
-Considerations include:
-
-1. The team member operates within GitLab and in their particular area of achievement in concordance with [GitLab Values](/handbook/values/)
-1. The team member has not won a Quarterly Achiever award within the current fiscal year
-
-### Engineering Quarterly Achievers Timeline
-
-1. 2 Weeks prior to quarter start, a call for nominations goes out in the Engineering Week in Review, and Slack. See [Communicating](#communicating) for the list of channels.
-1. Engineering Quarterly Achievers finalized within the first week of the new quarter by CTO leadership
-1. Engineering Quarterly Achievers announced and recognized in the first Engineering All-Hands of the quarter
-1. Engineering Quarterly Achievers Chat held within the quarter
-1. CTO and 2 E-Group Members congratulate and inquire about key learnings from achievers on call
-1. CTO and 2 E-Group Members to pull out 2-3 of the most impactful key learnings and share with the larger team in a Slack post (either `#ceo` or `#cto`) after the call
-
-#### Engineering Quarterly Achievers Nominations
-
-Prior to the start of the quarter, a call for nominations will go out. You may nominate as many people as you wish, provided they meet the [selection criteria](#selection-criteria). Add all relevant information to the text of your nomination – adding a link as SSOT is great, but ideally a nomination shouldn't require clicking through to anything to be understood and evaluated. Be aware that the text (but not your name!) may be shared with the nominee.
-
 ## Engineering Quarterly Achievers Past Winners
 
 These are the past award winners. The quarter indicated covers work completed that quarter. 
+
+### FY26-Q1
+
+| Quarter | Category | Award | Winner |
+| --- | --- | --- | --- |
+| FY26-Q1 | Efficiency | Best Design Proposal | **Not Awarded**  |
+| FY26-Q1 | Efficiency | Cost Savings | Dmitry Gruzd |
+| FY26-Q1 | Efficiency | Software Efficiency | Stanislav Lashmanov |
+| FY26-Q1  | Efficiency | Proactive Avoidance | Gregory Havenga |
+| FY26-Q1 | Efficiency | Security Improvement | Erran Carey |
+| FY26-Q1 | Efficiency | Hiring Efficiency | Tony Ganga |
+| FY26-Q1  | Excellence | Engineering Excellence | Ravi Kumar |
+| FY26-Q1 | Excellence | Excellence Under Pressure | **Not Awarded**  |
+| FY26-Q1 | Excellence | Testing Excellence | **Not Awarded**  |
+| FY26-Q1 | Excellence | Most Impactful MR or Doc Update | Terri Chu |
+| FY26-Q1 | Excellence | Everyone-can-contribute | **Not Awarded** |
+| FY26-Q1 | Customer Results | Customer Centered Individual | Donna Alexandra |
+| FY26-Q1 | Customer Results | Customer Kudos | **Not Awarded** |
+| FY26-Q1 | Customer Results | Performance and Scalability | Konst Tchernov |
+| FY26-Q1 | Customer Results | Contribution to Sales or Renewal | **Not Awarded** |
 
 ### FY25-Q4
 
@@ -213,16 +229,17 @@ These are the past award winners. The quarter indicated covers work completed th
 
 ## Engineering Quarterly Achievers Process
 
-This process is followed by a delegate of the CTO Leads team at least 2 weeks before the end of the quarter, and is completed before the first all hands of the quarter.
+This process is followed by a delegate of the CTO Leads team
 
-### Accepting Nominations
+### Engineering Quarterly Achievers Timeline
 
-1. Create a copy of the `Engineering Quarterly Achievers Nomination Form - Template` in the [`Awards [Quarterly]` folder](https://drive.google.com/drive/search?q=type:folder%20%22achievers%20quarterly%22) on Drive. If you do not have access, ask the CTO's EBA for access.
-1. Make sure to add any new categories.
-1. In the "Responses" tab, click "Link to Sheets" to collect responses in a Google Sheet rather than in the form itself.
-1. In the "Responsess" tab, toggle "Accepting responses" on, and toggle it off when nominations close.
+1. Engineering Quarterly Achievers selected within the first week of the new quarter by CTO leadership
+1. Engineering Quarterly Achievers announced and recognized in the Engineering All-Hands
+1. Program DRI reaches out to all winners to share details of the winners chat and dinner. 
+1. Engineering Quarterly Achievers Chat held within the quarter of announcement
+1. CTO and 2 E-Group Members congratulate and inquire about key learnings from achievers on call
 
-#### Communicating
+### Communicating
 
 1. Create a Field Operations - Enablement issue ([example](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2394)) to get permission to post in `#field-fyi` for the "Contribution to Sales or Renewal" Award. This should be completed at least 2 weeks prior to launching the nomination period.
    - Consider posting a pre-filled link that selects that specific award.
@@ -243,7 +260,3 @@ This process is followed by a delegate of the CTO Leads team at least 2 weeks be
 ### Announce Winners
 
 For the next All-Hands, incorporate the final slides into primary deck! After All-hands, update this page with names of winners. Wooo! You're done until next quarter.
-
-#### Inform Nominees
-
-After winners have been announced, inform everyone who was nominated to spread awareness and happiness. Nominees should be informed privately, and without mentioning who nominated them.

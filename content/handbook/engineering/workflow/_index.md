@@ -96,6 +96,8 @@ If a broken `master` is blocking your team before auto-escalation (such as creat
 1. Check discussions on the failure notification in the triage DRI's group Slack channel to see if anyone is investigating the incident you are looking at. See [Triage broken master](#triage-broken-master) for information on who the triage DRI is.
 1. If there is not a clear DRI or action to resolve, use the [dev escalation](/handbook/engineering/development/processes/infra-dev-escalation/process/) process to solicit help in the broken `master` incident.
 
+**Note:** Stable branch failures follow the same process as described here, but incidents are tracked in [gitlab-org/release/tasks](https://gitlab.com/gitlab-org/release/tasks). See [stable branches documentation](/handbook/engineering/releases/stable_branches/#broken-stable-branches) for details.
+
 #### Escalation on weekends and holidays
 
 Master broken incidents must be manually escalated to `#dev-escalation` on [weekends and holidays](/handbook/engineering/development/processes/infra-dev-escalation/process/#weekends-and-holidays-utc) if necessary. Without a manual escalation, the service level objective can extend to the next working day; that is, triage DRI is expected to triage the incident on the next working day. Regardless of when the label was applied, we always consider an incident to be in an `escalated` state as long as it has the ~"escalation::escalated" label, until the incident is resolved.
@@ -237,10 +239,7 @@ If a DRI has not acknowledged or signaled working on a fix, any developer can ta
      - To ensure efficient review of the fix, the merge request should only contain the minimum change needed to fix the failure. Additional refactor or improvement to the code should be done as a follow-up.
 1. The resolution DRI must address all failures in the pipeline. Be mindful that the initial opened issue for the incident will only announce the jobs that failed so far. But after you fix those jobs, other subsequent jobs could fail on the same pipeline that you're triaging. The triage DRI is responsible for this whole pipeline, and not only for the initial failed jobs.
 1. Apply the `Pick into auto-deploy` label (along with the needed `severity::1` and `priority::1`) to make sure deployments are unblocked.
-1. If the broken `master` incident affects any stable branches (e.g. <https://gitlab.com/gitlab-org/gitlab/-/merge_requests/25274>) or is caused by a flaky failure,
-   open new merge requests **directly against the active stable branches** and ping the current release manager in the merge requests to avoid
-   delays in releases / security releases.
-   See [How to fix a broken stable branch guide](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/how-to-fix-broken-stable-branch.md) for more details.
+1. Backport the broken `master` incident to the [maintained stable branches](https://docs.gitlab.com/policy/maintenance/#maintained-versions). See [stable branches](#stable-branches)
 1. Communicate in `#master-broken` when the fix was merged
 1. Once the incident is resolved, select the `Broadcast Master Fixed` workflow in the `#master-broken` channel, and click `Continue the broadcast` to communicate it.
 1. When `master` build was failing and the underlying problem was quarantined /
@@ -349,6 +348,17 @@ The `#master-broken-mirrors` channel is to be used to identify unique failures f
 
 We run JiHu validation pipelines in some of the merge requests, and it can be
 broken at times. When this happens, check [What to do when the validation pipeline failed](../../ceo/office-of-the-ceo/jihu-support/jihu-validation-pipelines.html#what-to-do-when-the-validation-pipeline-failed) for more details.
+
+## Stable branches
+
+To guarantee the readiness of any GitLab release, it is fundamental that failures on stable branches are addressed with priority, similar to master branch failures.
+It is the merge request author's responsibility to backport the following to the [maintained stable branches](https://docs.gitlab.com/policy/maintenance/#maintained-versions):
+
+- Backport any master broken incident that impacts the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
+- Backport flaky failure fixes, including quarantined specs.
+- Backport catch-up corrective actions that are not bugs (spec fixes, documentation changes, performance improvements, etc).
+
+Follow the [engineering runbook](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/engineers.md#backporting-a-bug-fix-in-the-gitlab-project) to backport changes to stable branches.
 
 ## Security Issues
 
@@ -553,7 +563,7 @@ All other important dates for a milestone are relative to the release date:
 - **Friday, the day the milestone ends**:
   - Issues for milestone completed, with docs, and have been merged into master.
   - Feature flags should be flipped from default off to default on after verification to be in the release. See [feature flags](/handbook/product-development/how-we-work/product-development-flow/feature-flag-lifecycle/#including-a-feature-behind-feature-flag-in-the-final-release).
-  - Merging by the milestone code cut-off (Friday) **does not guarantee** that the feature will be in the release. See [release timelines](/handbook/engineering/releases/#timelines).
+  - Merging by the milestone code cut-off (Friday) **does not guarantee** that the feature will be in the release. See [release timelines](/handbook/engineering/releases/monthly-releases#timelines).
   - Individual [release post entries](/handbook/marketing/blog/release-posts/#contribution-instructions) merged for all relevant issues.
   - By end of the day, milestone `%x.y` is expired.
 - **On or around Wednesday, the day before the release date**:
@@ -628,13 +638,24 @@ When working in GitLab (and in particular, the GitLab.org group), use group labe
 
 We definitely don't want our technical debt to grow faster than our code base. To prevent this from happening we should consider not only the impact of the technical debt but also consider the impacts spreading like a contagion. How big and how fast is this problem going to be over time? Is it likely a bad piece of code will be copy-pasted for a future feature? In the end, the amount of resources available is always less than amount of technical debt to address.
 
+As we innovate our platform, we will have situations where a strategic decision will be made to incur technical debt in order to preserve a higher feature velocity to meet market and customer demand. This accrual of technical debt presents risks due to the long-term implications for the usability, security, reliability, scalability, accessibility, and/or availability of our product and platform.
+
+Therefore technical debt may be accrued but must be:
+
+1. triaged,
+1. assigned a priority and severity, and
+1. have a plan to remediate within the assigned SLA for all instances of severities S1 and S2, and
+1. assigned a [backlog label](https://gitlab.com/groups/gitlab-org/-/epics/18639), `~"backlog::prospective"` if it is expected to be worked on in the next 18 months, `~"backlog::no-commitment"` otherwise.
+
+If it is to be deferred by more than 6 months, it should be considered for the product and engineering roadmap. Technical debt issues you wish to be closed must not affect the "*abilities" and have a justification included on why it cannot be remediated within the next 18 months (meaning, there is an action plan on the Engineering roadmap).
+
 To help with prioritization and decision-making process here, we recommend thinking about contagion as an interest rate of the technical debt. There is [a great comment](https://disq.us/p/1ros2o9) from the internet about it:
 
 > You wouldn't pay off your $50k student loan before first paying off your $5k credit card and it's because of the high interest rate. The best debt to pay off first is one that has the highest loan payment to recurring payment reduction ratio, i.e. the one that reduces your overall debt payments the most, and that is usually the loan with the highest interest rate.
 
 Technical debt is prioritized like [other technical decisions](/handbook/engineering/development/principles/#prioritizing-technical-decisions) in [product groups](/handbook/company/structure/#product-groups) by [product management](/handbook/product/product-processes/#how-we-prioritize-work).
 
-For technical debt which might span, or fall in gaps between groups they should be brought up for a [globally optimized](/handbook/values/#efficiency-for-the-right-group) prioritization in [retrospectives](/handbook/engineering/management/group-retrospectives/) or directly with the appropriate member of the [Product Leadership team](/handbook/product/product-leaders/product-leadership/). Additional avenues for addressing technical debt outside of product groups are [Rapid Action issues](/handbook/engineering/development/#rapid-action-issue) and [working groups](/handbook/company/working-groups/).
+For technical debt which might span, or fall in gaps between groups they should be brought up for a [globally optimized](/handbook/values/#efficiency-for-the-right-group) prioritization in [retrospectives](/handbook/engineering/management/group-retrospectives/) or directly with the appropriate member of the [Product Leadership team](/handbook/product/product-leaders/product-leadership/). Additional avenues for addressing technical debt outside of product groups are [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) and [working groups](/handbook/company/working-groups/).
 
 ## Deferred UX
 

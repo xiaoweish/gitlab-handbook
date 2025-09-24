@@ -36,7 +36,7 @@ It is recommended to create multiple event types for your Calendly to ensure cus
   - *Event name*: Name your event based on the length of time or specific topic/focus (Ex: New Customer: Onboarding Call)
   - *Location*: Custom (Use a Static Link from Chorus Scheduler generated from your Zoom PMI)
     - Next, add the go.chorus.ai link to your calendly event configuration Location field.
-      - *Important Note*: Anyone booking through your calendly would use the same location link when booking an event instead of an automatically generated unique meeting ID per meeting. Please make sure your Zoom Personal Meeting follows GitLab's best practices on [privacy and security](/handbook/tools-and-tips/zoom/#a-note-on-privacy-and-security).
+      - *Important Note*: Anyone booking through your calendly would use the same location link when booking an event instead of an automatically generated unique meeting ID per meeting. Please make sure your Zoom Personal Meeting follows GitLab's best practices on [privacy and security](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-security).
 
       - Make sure to select display location only after confirmation
       - ![calendly-location](/images/customer-success/csm/calendly/calendly-location-chorus-go.jpeg)

@@ -27,7 +27,7 @@ taking the entire system offline. This limitation poses significant business ris
   impossible
 3. With the expansion of GitLab's Dedicated and Cells infrastructure, the risk of key compromise increases, as does
   the operational complexity of key management across multiple instances
-4. [In Cells 1.0, all cells will use the same secrets](https://gitlab.com/groups/gitlab-org/-/epics/13166#proposal),
+4. [In Protocells, all cells will use the same secrets](https://gitlab.com/groups/gitlab-org/-/epics/13166#proposal),
   wich further increases the risk and impact of any key exfiltration.
 
 The proposed solution enables zero-downtime encryption key rotation through:

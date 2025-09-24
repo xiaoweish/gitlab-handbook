@@ -48,7 +48,7 @@ As a Product Designer, a key part of your role is to lead and facilitate idea ge
 - **Conduct problem validation research**: Collaborate with Product Managers and UX Researchers to prioritize a round of [problem validation research](/handbook/product/ux/ux-research/problem-validation-and-methods/). Engage with customers to understand their challenges, what disrupts their productivity, and what keeps them up at night.
 - **Discover unknown pain points**:
   - Use [Dovetail](/handbook/product/ux/dovetail/) to analyze data, collaborate on insights, and access our current research repository.
-  - Use [Chorus.ai](https://www.chorus.ai/) to search and listen to sales call recordings and transcriptions for insights.
+  - Use [Gong](https://www.gong.io/) to search and listen to sales call recordings and transcriptions for insights.
   - Explore [Zendesk](https://gitlab.zendesk.com/agent/) to identify existing problems, though it may require effort to parse through tickets due to non-optimial categorization for UX purposes.
 
 For access instructions to Dovetail, Zendesk and Chorus.ai, refer to the relevant guides.
@@ -71,7 +71,11 @@ Product Designers need to assess how their work impacts other parts of the produ
 
 ### Designing with AI
 
-When designing AI solutions, Product Designers need to approach the process thoughtfully to ensure that the technology enhances the user experience and meets strategic objectives. Follow this guide to support your work: [Designing with AI: A Guide for Product Designers](/handbook/product/ux/product-designer/ai-design.md)
+To **design AI solutions** thoughtfully, follow the [AI design guide](/handbook/product/ux/product-designer/ai-design.md).
+It helps you ensure that the technology enhances the user experience and meets strategic objectives.
+
+For how you should **use AI in your design work**, see [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/).
+Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper.
 
 ### Designing with modes
 
@@ -174,7 +178,7 @@ We prioritize [asynchronous](/handbook/values/#bias-towards-asynchronous-communi
 
 #### Who to include in design reviews
 
-Deteermining who to include in a design review can be challenging. Here are some guidelines:
+Determining who to include in a design review can be challenging. Here are some guidelines:
 
 - **Stage group**: Your Product Manager, Engineering Manager, Frontend Engineers, and Product Design Manager should always have opportunities to review and provide feedback. Include them in the issue for ongoing collaboration.
 - **Designers**: Engage peer designers within your Section at any phase of the design process.

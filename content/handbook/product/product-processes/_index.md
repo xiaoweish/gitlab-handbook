@@ -44,7 +44,6 @@ In November 2024 we adjusted our communicated touch points based on feedback fro
 #### Synchronous Product Org Communication Touch Points
 
 - Product All-Team Meeting: We have a quarterly synchronous meeting for the Product Org. As of Nov 2024, we are expanding on the existing content and structure to ensure key strategic updates from each PLT department head are effectively cascading through the organization regularly.
-- Product Key Review: We follow the company wide key-review format which covers key updates to the product division and is shared with cross-functional stakeholders.
 
 #### Asynchronous Product Org Communication Touch Points
 
@@ -331,7 +330,7 @@ Adapt this process as needed, and consider changing it to an asynchronous mode o
    1. The facilitator shares the preparation work with the participants, preferably in the group's planning issue (see the template after this list and an [example](https://gitlab.com/gitlab-org/create-stage/-/issues/12980#note_834155059).
    1. Participants do the preparation work (see the template after this list).
 1. During (see an [example session recording](https://youtu.be/xgeXUEzOpUY)):
-   1. The facilitator starts [recording the call](/handbook/tools-and-tips/zoom/#recording-in-zoom).
+   1. The facilitator starts [recording the call](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording).
    1. **Present**: For each participant, the facilitator [sets the timer](https://support.mural.co/en/articles/3029991-using-the-timer) for 10 minutes (adapt per the no. of participants). A participant then presents their issues, preferably using the [RICE framework](#using-the-rice-framework). Only after the participant presents all issues should other attendees ask questions. Once in a while, the facilitator announces how much time remains. When the timer goes off, repeat this for another participant.
    1. **Vote**: After all participants have presented, the facilitator [runs two voting sessions](https://support.mural.co/en/articles/2113758-run-a-voting-session): first for _importance_, and then for _feasibility_. Each participant has 5 votes (adapt per the no. of issues). The facilitator sets the timer for 2 minutes, repeating for each voting session.
    1. **Visualize**: [Review your voting session results](https://support.mural.co/en/articles/2113758-run-a-voting-session#h_7cb8e4f588) and everyone helps place the stickies on the matrix, depending on their number of votes for each criterion.
@@ -568,7 +567,7 @@ for increased prioritization of your now soft dependencies.
 
 Execution of a Global prioritization can take many forms.  This is worked with both Product and Engineering Leadership engaged.  Either party can activate a proposal in this area.  The options available and when to use them are the following:
 
-- [Rapid action](/handbook/product/product-processes/pm-procedures/#rapid-action) - use when reassignment isn't necessary, the epic can have several issues assigned to multiple teams
+- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) - use when critical situations require immediate attention from various stakeholders across the Engineering Division
 - [Borrow](/handbook/product/product-processes/pm-procedures/#borrow) - use when a temporary assignment (less than 6 months) to a team is required to help resolve an issue/epic
 - [Scope Reassignment](/handbook/product/product-processes/pm-procedures/#scope-reassignment) - use when scope that will take longer than 6 months to deliver is a high priority and the team member reporting structure does not need to change to accomplish the effort.
 - [Realignment](/handbook/people-group/promotions-transfers/#realignment-of-team-members-impacting-multiple-teams) - use when a permanent assignment to a team is required to resolve ongoing challenges. This has the highest impact to team members and should be considered if other options cannot achieve the desired goal. We strive to hire team members in the groups that will need them most.
@@ -710,7 +709,6 @@ For each milestone, the planning quads come together to scope and plan work for 
 
 - [Verify::Pipeline Execution](https://gitlab.com/gitlab-org/ci-cd/pipeline-execution/-/blob/main/.gitlab/issue_templates/milestone_planning.md)
 - [Verify::Testing](https://gitlab.com/gitlab-org/ci-cd/testing-group/-/blob/master/.gitlab/issue_templates/ReleasePlan.md)
-- [Monitor::Respond](https://gitlab.com/gitlab-org/monitor/respond/-/blob/master/.gitlab/issue_templates/planning-issue.md)
 - [Create::Code Review](https://gitlab.com/gitlab-org/create-stage/-/blob/master/.gitlab/issue_templates/code-review-planning.md)
 - [Create::Editor](https://gitlab.com/gitlab-org/create-stage/-/blob/master/.gitlab/issue_templates/editor-planning.md)
 - [Data Stores::Database](https://gitlab.com/gitlab-org/database-team/team-tasks/-/blob/master/.gitlab/issue_templates/Planning.md)
@@ -1113,7 +1111,7 @@ You can reach advocates on the `#community-advocates` Slack channel.
 You can also reach out to authors of articles related to tech your team is working on, via various publications such as [Medium](https://medium.com). A clear and brief email
 via the publication website or LinkedIn is a good way to engage.
 
-You're able to request a [LinkedIn Recruiter license](/handbook/hiring/sourcing/#linkedin-sourcing). This [Unfiltered video](https://youtu.be/rc2IX1e2sQ8) and [slide deck](https://docs.google.com/presentation/d/1LI9qXLRQSnikPiHztDQBapGrDn5Nimsf-K8g1r3j9Do/edit#slide=id.g29a70c6c35_0_68) provide an overview on how to use LinkedIn Recruiter to source participants for your study.
+You're able to request a [LinkedIn Recruiter license](/handbook/hiring). This [Unfiltered video](https://youtu.be/rc2IX1e2sQ8) and [slide deck](https://docs.google.com/presentation/d/1LI9qXLRQSnikPiHztDQBapGrDn5Nimsf-K8g1r3j9Do/edit#slide=id.g29a70c6c35_0_68) provide an overview on how to use LinkedIn Recruiter to source participants for your study.
 
 If you've tried these tactics and are still having challenges getting the customer feedback you need, connect with your manager for support and
 then consider leveraging the [UX Research team](/handbook/product/ux/ux-research/problem-validation-single-stage-group/).

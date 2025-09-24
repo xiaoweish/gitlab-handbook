@@ -10,7 +10,7 @@ description: "Editing and creating content using Decap"
 Blog posts can be found in two different locations:
 
 1. [Yaml files in the about.gitlab.com Repository](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content?ref_type=heads)
-2. [Decap CMS](https://about.gitlab.com/admin/)
+2. [Decap CMS](https://about.gitlab.com/admin/blog/)
 
 ### Creating a blog post in the about.gitlab.com repository
 
@@ -41,6 +41,7 @@ flowchart TD
 ```
 
 1. Log into Decap by visiting https://about.gitlab.com/admin/ and entering your GitLab credentials.
+1. Navigate to the Blog Dashboard via right navigation panel OR by going to https://about.gitlab.com/admin/blog/
 1. Using the language of your choice, select a `Blog - Post` Collection.
 1. Fill in the fields under `Content`. Most fields are required unless otherwise noted. (You may also fill out the `SEO` fields - if you leave them blank, they will populate automatically with the Title and Description from the `Content` section.The last section, `Config`, can optionally be used to change the slug, and set the blog post to be Featured on the blog landing page.)
 1. Click `Save` in the upper right corner.

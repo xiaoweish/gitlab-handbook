@@ -5,6 +5,14 @@ description: "Responsible for administering GitLab's equity incentive program wh
 
 ## Levels
 
+| Role                                                | Grade |
+| ----- | ----- |
+| Senior Director, Stock Administration | Level 11 |
+| Director, Stock Administrator | Level 10 |
+| Stock Administration Manager | Level 8 |
+| Senior Stock Administrator | Level 7 |
+| Stock Administrator | Level 6 |
+
 ## Stock Administrator
 
 ### Stock Administrator
@@ -37,7 +45,7 @@ The Stock Administrator is a [grade 6](/handbook/total-rewards/compensation/comp
 
 ## Senior Stock Administrator
 
-The Senior Stock Adminstrator reports to the Director, Stock Administrator.
+The Senior Stock Administrator reports to the Director, Stock Administrator.
 
 ### Senior Stock Administrator Job Grade
 
@@ -108,15 +116,15 @@ The Stock Administration Manager is a [grade 8](/handbook/total-rewards/compensa
 - Experience with Google Workspace.
 - Ability to use GitLab
 
-### Director, Stock Adminstrator
+### Director, Stock Administrator
 
-The Director, Stock Adminstrator reports to the VP, Cash Management.
+The Director, Stock Administrator reports to the VP, Accounting Operations
 
-#### Director, Stock Adminstrator Job Grade
+#### Director, Stock Administrator Job Grade
 
-The Director, Stock Adminstrator is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Stock Administrator is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-#### Director, Stock Adminstrator Responsibilites
+#### Director, Stock Administrator Responsibilities
 
 - Lead the stock administration function and manage GitLab's global equity programs, including process improvement, implementing automated solutions, and evaluating service providers with a focus on scale and team member experience..
 - Oversee the management and administration of GitLab's stock plans globally (stock options, RSUs and ESPP), including eligibility, enrollment, approvals, processing equity awards, handling vestings, exercises and settlements, tax withholdings, lock up restrictions, expirations, cancellations, repurchases, terminations and other plan-related actions
@@ -137,7 +145,7 @@ The Director, Stock Adminstrator is a [grade 10](/handbook/total-rewards/compens
 - Review 10Q and 10K Equity Note
 - Effectively build and lead team in an all-remote environment in alignment with GitLab's CREDIT values
 
-#### Director, Stock Adminstrator Requirements
+#### Director, Stock Administrator Requirements
 
 - Relevant stock administration experience or equivalent experience in a multi-national, publicly traded company
 - Experience managing processes and systems to maximize effectiveness in a SOX compliant environment
@@ -150,15 +158,15 @@ The Director, Stock Adminstrator is a [grade 10](/handbook/total-rewards/compens
 - Proficient in Google Docs
 - Certified Equity Professional (CEP) designation
 
-### Senior Director, Stock Adminstrator
+### Senior Director, Stock Administrator
 
-The Senior Director, Stock Adminstrator reports to the VP, Cash Management.
+The Senior Director, Stock Administrator reports to the VP, Accounting Operations.
 
-#### Senior Director, Stock Adminstrator Job Grade
+#### Senior Director, Stock Administrator Job Grade
 
-The Senior Director, Stock Adminstrator is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Stock Administrator is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-#### Senior Director, Stock Adminstrator Responsibilites
+#### Senior Director, Stock Administrator Responsibilities
 
 - Extends responsibilities of Director, Stock Administrator
 - Lead the stock administration function and manage GitLab's global equity programs, including process improvement, implementing automated solutions, and evaluating service providers with a focus on scale and team member experience.
@@ -180,7 +188,7 @@ The Senior Director, Stock Adminstrator is a [grade 11](/handbook/total-rewards/
 - Review 10Q and 10K Equity Note
 - Effectively build and lead team in an all-remote environment in alignment with GitLab's CREDIT values
 
-#### Senior Director, Stock Adminstrator Requirements
+#### Senior Director, Stock Administrator Requirements
 
 - Relevant stock administration experience or equivalent experience in a multi-national, publicly traded company
 - Experience managing processes and systems to maximize effectiveness in a SOX compliant environment

@@ -1,10 +1,11 @@
 module gitlab.com/gitlab-com/content-sites/handbook
 
-go 1.22.10
+go 1.25.0
 
-require github.com/google/docsy v0.10.0
+require github.com/google/docsy v0.12.0
 
 require (
+	github.com/FortAwesome/Font-Awesome v0.0.0-20241216213156-af620534bfc3 // indirect
 	github.com/google/docsy/dependencies v0.7.2 // indirect
 	gitlab.com/gitlab-com/content-sites/docsy-gitlab peoplegroup // indirect
 )

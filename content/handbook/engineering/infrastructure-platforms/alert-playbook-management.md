@@ -34,7 +34,7 @@ A playboook should use the [playbook template](https://gitlab.com/gitlab-com/run
 - When adding a new alert, the service owners adding the alert should create a playbook ***before*** the alert is added.
 - After modifying an alert or playbook, you'll need to run `make generate` in the runbooks repo. Instructions on how to prepare the runbooks repo can be found in the [contributor onboarding in the README](https://gitlab.com/gitlab-com/runbooks/-/tree/master#contributor-onboarding).
 - When creating the merge request, use the template [`alert-playbook-template`](https://gitlab.com/gitlab-com/runbooks/-/blob/master/.gitlab/merge_request_templates/alert-playbook-template.md) for the text of the merge request.
-- Reach out to the Production Engineering - Ops team in #g_infra_ops Slack channel if you need assistance.
+- Reach out to the Production Engineering team in the #s_production_engineering Slack channel if you need assistance.
 
 ## Important Links
 

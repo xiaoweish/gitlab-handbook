@@ -42,7 +42,7 @@ If ticket volume is too high:
   - a specific problem type, investigate automation or clarifying workflows to increase efficiency for these problem types.
   - a specific incident, shape macros or workflows to increase efficiency, consider assigning a specific set of engineers to focus on these types of tickets.
   - a lack of headcount, focus on hiring and shape onboarding to increase the speed at which engineers can answer certain ticket problem types.
-  - a general increase, focus on "burst mode" workflows; arrange groups of individuals to focus on first responses and setting customer expecations.
+  - a general increase, focus on "burst mode" workflows; arrange groups of individuals to focus on first responses and setting customer expectations.
 
 ---
 

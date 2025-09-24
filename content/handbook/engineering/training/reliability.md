@@ -8,7 +8,7 @@ As we have a renewed focus on reliability in engineering to reduce outages, we h
 
 We want to gather all the crucial changes, explain why we made them, discuss a summary, and link to where you can find more information.
 
-This material is available as a [learning pathway on GitLab's Level Up](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/development-reliability).
+This material is available as a [learning pathway on GitLab's Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/development-reliability).
 
 ## Introduction
 
@@ -108,7 +108,7 @@ This material is available as a [learning pathway on GitLab's Level Up](https://
 </figure>
 <!-- blank line -->
 
-[Course on backwards compatibility](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/backwards-compatibility-training)
+[Course on backwards compatibility](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/backwards-compatibility-training)
 
 ## How to use the stage group dashboards to understand how a feature category performs
 

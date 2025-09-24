@@ -37,7 +37,7 @@ Users now have:
 1. Real-time insights into content performance and buyer engagement.
 1. Customizable digital rooms for ongoing customer collaboration.
 
-This updates matures Highspot from a traditional content management to an intelligent platform that actively supports sales success. Watch the optimization launch announcement to the field in this [Field Spotlight session](https://gitlab.highspot.com/items/67ae4bccaff115de255f055b).
+This update matures Highspot from a traditional content management to an intelligent platform that actively supports sales success. Watch the optimization launch announcement to the field in this [Field Spotlight session](https://gitlab.highspot.com/items/67ae4bccaff115de255f055b).
 
 ### Communicating with the Highspot Team
 
@@ -53,9 +53,10 @@ There are two primary Slack channels to communicate with platform DRIs and other
 The Highspot team manages several issue templates within the Enablement Project for common requests:
 
 1. **Looking to add content or a new page to Highspot?** Share and align the scope of your project in [this issue request](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/new?issuable_template=field-highspot-content-request#) to get started.
-1. **Looking for access to Highspot?** Access to the tool is provisioned via SSO in Okta. To access Highspot, please navigate through the Highspot tile in your Okta dashboard. If you do not see Highspot on your dashboard, follow the typical [Access Request process](/handbook/security/corporate/end-user-services/access-requests/#individual-or-bulk-access-request) to submit your request. Tech stack provisioners to review and approve your request can be found [here](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
+1. **Looking for access to Highspot?** Access to the tool is provisioned via SSO in Okta. To access Highspot, please navigate through the Highspot tile in your Okta dashboard. If you do not see Highspot on your dashboard, you can submit an access request via [Lumos](/handbook/security/corporate/systems/lumos/ar/#create-an-access-request). Tech stack provisioners who review and approve your request can be found [here](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
    1. The following teams' access is provisioned automatically: Sales; Customer Success; Renewals; Professional Services; Global Ecosystem; Revenue Strategy, Operations & Enablement (RSOE); Sales Development; Strategy Marketing (Product Marketing, Customer Reference, Analyst Relations, Competitive Intelligence); Field Marketing; Developer Relations; Corporate Communications. 
-   1. Additional insights on [User Governance here](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#7).
+   1. For those not on automatically provisioned teams: Access is granted based on business need and expected platform usage. Requests are assessed to ensure we're allocating licenses where they'll have the most impact on revenue and enablement efforts. If you only require Highspot access for a limited amount of time, please specify it in your request. If you're looking for specific content in Highspot, you may not require whole platform access — feel free to reach out in [#highspot-help-center](https://gitlab.enterprise.slack.com/archives/C02JPV2TSQM), and we'll help you find it on Google Drive or other sources.
+   1. Additional insights on user governance are found in our [Highspot Governance Playbook](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#7).
 
 ### Highspot Trainings
 
@@ -81,7 +82,7 @@ More on Highspot user governance can be found in the [Highspot Governance Playbo
 1. **[Field User](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#6)** - Field users, or [Contributors](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#5), have the ability to view all Official content, pitch external items to prospects and customers, and view pitch performance analytics. This is the access level many GitLab GTM team members will have.
 1. **[Content Contributors](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#5) aka Spot Editors** - Content Contributors have the ability to add and manage Official content, design and build SmartPages, and create and manage lists and Spots. Content Contributors are responsible for the management of content in Highspot at least two Spots: the [Tier 3 Team Spot](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#4), and a [Tier 2 Official Spot](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#4). They can also make high-level changes to the search structure as needed. Note that all Content Contributors are required to complete the [Content Contributor Training](/handbook/sales/field-communications/gitlab-highspot/#highspot-trainings) prior to being provisioned Editor access.
 1. **[Spot Owners](https://gitlab.highspot.com/items/6760e6632323c3df9cbdc5b6?lfrm=shp-ft.0#5)** - Spot Owners are the Directly Responsible Individual (DRI) for a Spot, and oversee content governance and usage performance for the Spot and its users. Note that **all** spot owners are required to complete the [Content Contributor Training](/handbook/sales/field-communications/gitlab-highspot/#highspot-trainings) prior to being provisioned access to own a Team or Official Spot.
-   1. The key difference between Spot Owners/Co-Owners and Spot Editors is that Owners/Co-Owners can delete a Spot, and recieve Spot-wide content governance notifications while Editors cannot delete the Spot and only receieve individualized content governance notifications.
+   1. The key difference between Spot Owners/Co-Owners and Spot Editors is that Owners/Co-Owners can delete a Spot and recieve Spot-wide content governance notifications, while Editors cannot delete the Spot and only receive individualized content governance notifications.
 1. **Analyst** - Analysts have the ability to create reports within the Analytics section of Highspot and view reports in the Analytics Spot. All Field Managers and above have Analyst permissions so they can view team-level reporting.
 
 ### Official GitLab Spots
@@ -99,7 +100,7 @@ All Spots are categorized by the following: Product, Team, and Go-to-Market (GTM
 | **Solutions Architect** | Technical pre-sales; This Spot will contain all role-specific materials, enablement, and projects exclusively owned, leveraged by, and primarily viewed by the Solutions Architect and Field CTO teams. | Team | SA Enablement |
 | **Public Sector** | This Spot will contain all industry-specific materials, enablement, and projects exclusively owned and leveraged by the Public Sector team, and primarily viewed by the Public Sector team. | Team | Public Sector Product Marketing |
 | **Competitive & Marketing Intelligence** | This Spot will house Market proof points and references related to competition, customer value and third-party reports + articles | GTM | Product Marketing; Analyst Relations; Corporate Comms |
-| **Customer Stories** | This Spot will ollate all customer stories, proof points, and references to share with prospects how GitLab is delivering secure software, faster | GTM | Customer Advocacy |
+| **Customer Stories** | This Spot will collate all customer stories, proof points, and references to share with prospects how GitLab is delivering secure software, faster | GTM | Customer Advocacy |
 | **Pipeline Acceleration** | This Spot will contain all internal and external-facing content related to curated pipeline-generating initiatives, including GTM Rev Plays, evergreen plays, sprints, and industry-specific guidance. | GTM | Product Marketing; Field Enablement; RSOE |
 | **Selling Skills** | This Spot will house primarily internal-facing content that enables the Field to effectively position and sell GitLab to customers and prospects. | GTM | Product Marketing; Field Enablement; RSOE |
 | **Services** | This Spot will contain all content aimed to help Field reps position and sell GitLab Services – either Professional Services program or Education Services. | GTM | Professional Services |
@@ -137,7 +138,7 @@ At this time, the entire GitLab GTM organization, which includes the global Fiel
 
 **How do I get access to Highspot?**
 
-All members of GitLab's GTM organization have access to the tool via their Okta dashboard. For a full list of teams with Highspot access, see the Highspot Access section above. If you are on one of these teams and still do not have Highspot access via Okta, please open an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/#how-do-i-choose-which-template-to-use).
+All members of GitLab's GTM organization have access to the tool via their Okta dashboard. For a full list of teams with Highspot access, see the Highspot Access section above. If you are on one of these teams and still do not have Highspot access via Okta, please submit an access request via [Lumos](/handbook/security/corporate/systems/lumos/ar/#create-an-access-request).
 
 **Who can upload content to Highspot? If I have a recommendation for a piece of content that should be in Highspot for all to access, how do I contribute?**
 

@@ -17,20 +17,21 @@ This document is a work-in-progress and represents a very early state of the Cel
 
 Cells is a new architecture for our software as a service platform. This architecture is horizontally scalable, resilient, and provides a more consistent user experience. It may also provide additional features in the future, such as data residency control (regions) and federated features.
 
-For more information about Cells, see also:
-
-## Cells Iterations
-
-- The [Cells 1.0](iterations/cells-1.0.md) target is to deliver a solution
-  for internal customers using the SaaS GitLab.com offering, and foundational work for Cells.
-- The [Cells 1.5](iterations/cells-1.5.md) target is to deliver a migration solution
-  for existing and new enterprise customers using the SaaS GitLab.com offering, built on top of the Cells 1.0 architecture.
-- The [Cells 2.0](iterations/cells-2.0.md) target is to support a public and open source contribution
-  model in a cellular architecture.
-
 ## Goals
 
 See [Goals, Glossary and Requirements](goals.md).
+
+## Cells Iterations
+
+- (On hold) The [Cells 1.0](iterations/cells-1.0.md) target is to deliver a solution
+  for internal customers using the SaaS GitLab.com offering, and foundational work for Cells.
+- (On hold) The [Cells 1.5](iterations/cells-1.5.md) target is to deliver a migration solution
+  for existing and new enterprise customers using the SaaS GitLab.com offering, built on top of the Cells 1.0 architecture.
+- (On hold) The [Cells 2.0](iterations/cells-2.0.md) target is to support a public and open source contribution
+  model in a cellular architecture.
+- [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616)
+  replaces Cells 1.0, Cells 1.5, and Cells 2.0 with a new focus of permanently
+  reducing load on the database.
 
 ## Technical proposals
 
@@ -39,8 +40,10 @@ This section links all different technical proposals that are being evaluated.
 
 - Cells Services:
   - [HTTP Routing Service](http_routing_service.md)
+  - [Container Registry Routing Service](container_registry_routing_service.md)
   - [SSH Routing Service](ssh_routing_service.md)
   - [Topology Service](topology_service.md)
+    - [Topology Service Transactional Behavior](topology_service_transactional_behavior.md)
   - Planned: Indexing Service
 - [Mutual authentication between Cell services](mutual_authentication_between_cell_services.md)
 - [Cells: Infrastructure](./infrastructure/_index.md)
@@ -213,12 +216,16 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 014: No clusterwide syncing in Cells 1.0](decisions/014_clusterwide_syncing_in_cells_1_0.md)
 - [ADR 015: Cloud Spanner Region Configuration for Topology Service](decisions/015_spanner_multiregional.md)
 - [ADR 016: Cross Cloud Dependencies](decisions/016_cross_cloud_dependecies.md)
+- [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
+- [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
+- [ADR 019: AWS Primary Region for Cell Services](decisions/019_aws_primary_region_selection_for_cells.md)
+- [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
 
 ## Links
 
 - [Internal Pods presentation](https://docs.google.com/presentation/d/1x1uIiN8FR9fhL7pzFh9juHOVcSxEY7d2_q4uiKKGD44/edit#slide=id.ge7acbdc97a_0_155)
 - [Cells Epic](https://gitlab.com/groups/gitlab-org/-/epics/7582)
-- [Database group investigation](../../../infrastructure-platforms/data-access/database-framework/doc/root-namespace-sharding/)
+- [Database group investigation](../../../data-engineering/data-frameworks/database-framework/doc/root-namespace-sharding/)
 - [Shopify Pods architecture](https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale)
 - [Opstrace architecture](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/docs/architecture/overview.md)
 - [Adding Diagrams to this blueprint](diagrams/_index.md)

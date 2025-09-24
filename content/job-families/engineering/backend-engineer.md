@@ -337,7 +337,7 @@ and Continuous Deployment (CD) functionality in GitLab. Engineers should be will
 We, as a team, cover end-to-end integration of CI/CD in GitLab, with components being written in Rails and Go.
 We work on a scale of processing a few million of CI/CD jobs on GitLab.com monthly.
 CI/CD engineering is interlaced with a number of teams across GitLab.
-We build new features by following our [direction](https://about.gitlab.com/direction/#ci--cd).
+We build new features by following our [direction](https://about.gitlab.com/direction/).
 Currently, we focus on providing a deep integration of Kubernetes with GitLab:
 
 1. by automating application testing and deployment through Auto DevOps,
@@ -364,7 +364,7 @@ is an enterprise product feature, built to help speed up the development of dist
 read-only mirrors of a primary GitLab instance. This mirror (a Geo secondary node) reduces the time to clone or fetch
 large repositories and projects, or can be part of a Disaster Recovery solution.
 
-#### Responsibilties
+#### Responsibilities
 
 - Work with the Product Manager to carefully assess technical feasibility of feature requests
 - Deliver proof-of-concept proposals to help guide technical discussions

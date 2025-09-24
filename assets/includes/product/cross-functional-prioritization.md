@@ -1,6 +1,6 @@
 ### Overview
 
-The Cross-Functional Prioritization framework exists to give everyone a voice within the product development quad (PM, Development, Quality, and UX). By doing this, we are able to achieve and maintain an optimal balance of new features, security fixes, availability work, performance improvements, bug fixes, technical debt, etc. while providing transparency into prioritization and work status to internal and external stakeholders so they can advocate for their work items. Through this framework, team members will be able to drive conversations about what's best for their quad and ensure there is alignment within each milestone.
+The Cross-Functional Prioritization framework exists to give everyone a voice (PM, Development, and UX). By doing this, we are able to achieve and maintain an optimal balance of new features, security fixes, availability work, performance improvements, bug fixes, technical debt, etc. while providing transparency into prioritization and work status to internal and external stakeholders so they can advocate for their work items. Through this framework, team members will be able to drive conversations about what's best for their quad and ensure there is alignment within each milestone.
 
 The Cross-Functional Prioritization contains three key tenets:
 
@@ -42,23 +42,28 @@ If one of these labels clearly doesn't apply for an issue, consider using the `t
 
 A team's ratio might change over time and different teams may have different ratios. Factors that influence what ratio is appropriate for a given team include the [product category maturity](/handbook/product/categories/), the area of the product they are working in, and the evolving needs of GitLab the business. Teams should review labeling for accuracy and minimize the number of `type::undefined` items. This allows us to review the plans at the group, section, and company level with team members to ensure we appropriately prioritize based on cross-functional perspectives.
 
-For more details on these three work types, please see the section on [work type classification](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification).  The development EM is the DRI to ensure that the merge requests are accurately labeled.
+For more details on these three work types, please see the section on [work type classification](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification). The development EM is the DRI to ensure that the merge requests are accurately labeled.
 
 #### Prioritization and DRI by Component
 
-Our backlog should be prioritized on an ongoing basis. Prioritization will be done via quad planning (collaboration between product, development, quality, UX) with PM as the DRI for the milestone plan. PMs, EMs, Quality, and UX will provide the following:
+Our backlog should be prioritized on an ongoing basis. Prioritization will be done via team planning (collaboration between product, development, UX) with PM as the DRI for the milestone plan. PMs, EMs, and UX will provide the following:
 
-1. Product Manager provides prioritized `type::feature` issues
-1. Engineering Manager in development provides prioritized `type::maintenance` issues
-1. [Test Platform Managers](/handbook/engineering/infrastructure/test-platform/#milestone-planning) provide prioritized `type::bug` issues using the [bug prioritization dashboard](https://10az.online.tableau.com/t/gitlab/views/OpenBugAgeOBA/BugPrioritizationDashboard)
+1. Product Manager (PM) provides prioritized `type::feature` issues
+1. Engineering Manager (EM) in development provides prioritized `~"type::bug"` based on [bug prioritization](/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization/) and `~"type::maintenance"` issues, including [reducing technical debt](/handbook/engineering/workflow/#technical-debt)
 
 *Note: UX-related work items would be prioritized in accordance with the appropriate sub-types. UX related bugs are included in the automated process (S1/2 and so on), UX-related maintenance items will be included in the EM's prioritized list, Product (feature) UX items will have been included as part of our normal [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).*
 
 The DRIs of these three core areas will work collaboratively to ensure the overall prioritization of the backlog is in alignment with [section direction](https://about.gitlab.com/direction/#devops-stages) or any other necessary product and business needs. If a team is not assigned a Product Designer then there is no UX counterpart needed for prioritization purposes. PMs will prioritize the final plan for a given milestone.
 
+#### Features and future plans
+
+Future plans for what features we will implement must be planned for implementation within the next (rolling) 18-month period.
+
+Any feature planned for implementation within that period must be labeled with [`~"backlog::prospective"`](https://gitlab.com/groups/gitlab-org/-/epics/18639). If there are no such plans, the issue must be labeled with [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639), and a justification included. 
+
 #### Milestone planning and prioritization
 
-Quads should follow the standard milestone planning process as described in our [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#build-track). PMs will keep the overall prioritized backlog following the agreed-upon ratios and guidance from their EM, Quality and UX counterparts.
+Teams should follow the standard milestone planning process as described in our [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#build-track). PMs will keep the overall prioritized backlog following the agreed-upon ratios and guidance from their EM, and UX counterparts.
 
 #### Review and monitoring team health
 

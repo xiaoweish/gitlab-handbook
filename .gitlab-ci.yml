@@ -94,8 +94,8 @@ variables:
 
   ### TOOLING ###
   # Specify versions of tools used in pipelines
-  HUGO_VERSION: '0.140.2'
-  HUGO_IMAGE: "registry.gitlab.com/pages/hugo/hugo_extended:$HUGO_VERSION"
+  HUGO_VERSION: '0.149.0'
+  HUGO_IMAGE: "docker.io/hugomods/hugo:exts-$HUGO_VERSION"
   HUGOLINT_VERSION: '2.0.3'
   MARKDOWNLINT_VERSION: '0.18.1'
   VALE_VERSION: '3.11.2'

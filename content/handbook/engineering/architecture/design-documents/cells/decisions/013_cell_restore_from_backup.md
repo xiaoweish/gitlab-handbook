@@ -10,7 +10,7 @@ We discussed in [this epic](https://gitlab.com/groups/gitlab-org/-/epics/16339#n
 
 ## Decision
 
-It was decided that for Cells 1.0:
+It was decided that:
 
 1. We will prioritize restoring into a new Cell rather than restoring in-place in an existing Cell.
 1. When restoring a Cell, the recovered Cell will use the same Cell ID as the original Cell.

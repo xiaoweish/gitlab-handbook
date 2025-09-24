@@ -10,4 +10,4 @@ link: https://docs.gitlab.com/ee/development/code_review.html#merging-a-merge-re
 level: error
 scope: raw
 raw:
-  - '\n<<<<<<< .+\n|\n=======\n|\n>>>>>>> .+\n'
+  - '\n(?:<<<<<<< .+|=======|>>>>>>> .+)\n'

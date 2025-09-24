@@ -149,7 +149,7 @@ The Distribution DRI works on the following areas per the order of the list.
 
 1. Support incidents escalated from production.
 1. [Support customer requests](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#engaging-distribution-for-expertise-in-support)
-    * [Support help requests for Build and Self-managed](https://gitlab.com/gitlab-com/request-for-help/-/issues)
+    * [Support help requests for Build and Operate](https://gitlab.com/gitlab-com/request-for-help/-/issues)
 1. Answer or redirect questions in [#g_distribution](https://gitlab.slack.com/archives/C1FCTU4BE) Slack channel.
 1. [Perform issue triage](triage.md).
 1. Respond to `@gitlab-org/distribution` group mentions in GitLab.

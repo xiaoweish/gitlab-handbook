@@ -4,7 +4,7 @@ title: "GitLab Laptop Management"
 
 ## Introduction
 
-The EUS team oversees all laptop procurement and management. While certain aspects, such as endpoint management configurations, are supported by other parts of the CorpSec team, we generally act as the point of contact for all related issues.
+The EUS team oversees all laptop procurement and management. While certain aspects, such as endpoint management configurations, are supported by the CorpSec team, we generally act as the point of contact for all related issues.
 
 At GitLab, we use centralized laptop management for company issued devices. If you are in possession of a company issued device, the details below apply to you. However, not all endpoint management technologies GitLab deploys will be required for all devices. Some technologies may be specific to the hardware platform or operating system.
 
@@ -14,21 +14,21 @@ GitLab approves and supports the use of Linux and macOS for team member laptops.
 
 Further information on GitLab authorized operating systems, versions, and exception process is available on the [Approved Operating Systems for GitLab Team Member Endpoint Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page.
 
-The operating system choices have affected the hardware selection process.
-
 Apple hardware is the recommended choice for GitLab team members. Team members may select a Dell Linux laptop if they are familiar with Linux and are capable of self-support.
 
 ### Apple Hardware
 
-We pre-order laptops through our global vendors to ensure quick delivery and a consistent experience for all team members.
+We pre-order laptops through our global vendors to ensure on-time delivery and a consistent experience for all team members.
 
-**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver. We prioritize providing the most current hardware available for all orders.
+**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver. 
+
+> **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
 
 Our standard laptop offerings include:
 
-* MacBook Pro 14-inch - 16GB Unified memory / 512GB storage **Standard model**
-* MacBook Pro 16-inch - 36GB Unified memory / 1TB storage **Performance model**
-* MacBook Pro 14-inch - 36GB Unified memory / 1TB storage **Performance model**
+* MacBook Pro 14-inch - 24GB Unified memory / 1TB storage **Standard model**
+* MacBook Pro 16-inch - 64GB Unified memory / 1TB storage **Performance model**
+* MacBook Pro 14-inch - 64GB Unified memory / 1TB storage **Performance model**
 
 Most roles that require higher performance machines are approved for a 14" or 16" MacBook Pro performance model. Please see this [spreadsheet](https://docs.google.com/spreadsheets/d/1OuC0_iliCzASKfOhDLWO4fBmDS-uL3VGRMI6063R6tk/edit?usp=sharing) (public) to locate your department group and determine which machine you are eligible for.
 
@@ -42,7 +42,7 @@ We have standardized on the [Dell Precision 5690](https://www.dell.com/en-us/sho
 
 Dell does not currently sell laptops pre-installed with Linux in some countries; team members will need to install Linux themselves in those cases.
 
-**NOTE: The maximum price of Linux laptops is not to exceed **the price of the equivalent [16" MacBook Pro laptop](#apple-hardware)**.
+>The maximum price of Linux laptops is not to exceed **the price of the equivalent [16" MacBook Pro laptop](#apple-hardware)**.
 
 Our **only approved Linux laptop vendor is Dell**. These laptops generally come pre-loaded with Ubuntu Linux in order to save money on unused Windows licenses.
 

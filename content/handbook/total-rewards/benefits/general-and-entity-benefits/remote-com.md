@@ -243,6 +243,11 @@ An employee with an annual salary of 800 000 SEK.
 - Up to a salary of 571 500 the employee has 4,5% contribution (coming from the employer), and above 571 500 (up to 800 000) they have a 30% contribution. There is also a roof of 30% IBA, so if an employee has an annual salary over 30 IBA (2 286 000 SEK), there would be no contribution beyond that level.
 To the top of that amount, 24,26% taxes should be added.
 
+#### Voluntary Pension Contributions
+
+Team Members have the option to enroll in additional voluntary contributions (AVC) starting 1 November 2025. This benefit is funded by voluntary contributions through salary exchange. 
+Team Members who participate in this program will benefit from a tax reduction and increase in overall savings. 
+
 ### Life Insurance
 
 All Sweden-based team members will be automatically covered by group life insurance.

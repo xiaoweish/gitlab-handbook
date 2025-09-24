@@ -17,7 +17,11 @@ Proof of Value (POV), formerly known as Proof of Concept, is conducted during th
 
 ### Asking help from Support Engineering
 
-In case Support required during the pre-sales cycle (for example in case of a POV excercise or in case of potential new deal with an existing customer) Solutions Achitects should use the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to open an internal request with Support. In any other cases with existing customers, SAs are advised to ask the customers to open a support ticket themselves.
+When Support is required during the pre-sales cycle—for example, during a POV exercise or when pursuing a potential new deal with an existing customer Solutions Architects should use the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) named "Allows Solution Architects to request assistance from Support Team".
+
+For all other situations with existing customers, Solutions Architects should advise the customer to open a support ticket themselves.
+
+If a ticket later becomes a priority, the assigned Support Engineer can escalate it to the responsible backend engineering team through a [GitLab Request for Help](https://gitlab.com/gitlab-com/request-for-help/) (RFH) issue. In exceptional circumstances such as a blocker that could prevent closing business, Solutions Architects may raise an RFH issue directly. If doing so, please ensure you carefully follow the documented process in the [RFH README](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md) and, when closing the issue, apply the correct [closure label](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md#applying-the-correct-closure-labels) to align with reporting requirements.
 
 ### SaaS Trials for Existing Customers
 

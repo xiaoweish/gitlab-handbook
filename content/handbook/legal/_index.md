@@ -40,6 +40,10 @@ The [ESG](/handbook/legal/esg/) group works cross-functionally to integrate ESG 
 
 The [Privacy](/handbook/legal/privacy/) and [Product and Intellectual Property](/handbook/legal/product/) group enables fast-paced product development within applicable regulatory confines; privacy solutions so customers can confidently co-create in those products; and robust protection of Company IP.
 
+### Public Policy
+
+The [Public Policy](/handbook/legal/public-policy/) function enables GitLab to compete and innovate as freely as possible while advocating for sound governance that benefits our customers and the broader technology community.
+
 ### Risk Management and Dispute Resolution
 
 The [Risk Management and Dispute Resolution](/handbook/legal/risk-management-dispute-resolution/) group directs GitLab’s unified, transparent and ethical approach to defending company interests while resolving disputes should they arise.
@@ -72,7 +76,7 @@ The [Authorization Matrix](https://internal.gitlab.com/handbook/company/authoriz
 
 ## Non-Disclosure Agreements
 
-Follow the [non-disclosure agreement process](/handbook/legal/nda/) to learn how to send an NDA (note there’s a separate process for [non-standard NDAs](/handbook/legal/nda/#non-standard-nda-requests)).
+Follow the [non-disclosure agreement process](/handbook/legal/nda/) to send an NDA.
 
 ## NAVEX Compliance Courses
 

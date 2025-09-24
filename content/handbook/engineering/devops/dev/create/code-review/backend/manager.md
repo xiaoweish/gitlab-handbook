@@ -11,7 +11,7 @@ This page will capture some of the responsibilities and resources for the Create
 
 ### Talent Assessments
 
-Talent assessments happen [on a regular basis](/handbook/people-group/calendars/manager-calendar/).
+Talent assessments happen [on a regular basis]https://theloop.gitlab.com/home.
 
 ## Milestone Planning
 

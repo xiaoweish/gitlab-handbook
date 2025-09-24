@@ -25,8 +25,8 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
-| July 7th - July 23rd, 2025  | AMER / EMEA | Virtual | [SQS 48 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3107) |
-| August 4th - August 23rd, 2025  | AMER / EMEA | Virtual | [SQS 49 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3128) |
+| September 8th - September 26th, 2025  | AMER / EMEA | Virtual | [SQS 50 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3181) |
+| October 2nd - October 26th, 2025  | AMER / EMEA | Virtual | [SQS 51 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3210) |
 
 ## Past Sales Quick Start (SQS) Workshops
 
@@ -35,6 +35,8 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
+| August 11th - August 26th, 2025  | AMER / EMEA | Virtual | [SQS 49 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3128) |
+| July 7th - July 23rd, 2025  | AMER / EMEA | Virtual | [SQS 48 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3107) |
 | June 9th - June 23rd, 2025  | AMER / EMEA | Virtual | [SQS 47 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3070) |
 | May 12th - May 27th, 2025  | AMER / EMEA | Virtual | [SQS 46 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2985) |
 | April 2nd - April 23rd, 2025  | AMER / EMEA | Virtual | [SQS 45 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2984) |
@@ -94,13 +96,13 @@ The onboarding program includes individual role-based learning journeys for AEs,
 
 **Click on a link below to begin your role based e-learning journey.**
 
-- Enterprise, Commercial & Ecosystem Sales - [Sales (AE) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/enterprise-sales-onboarding-journey)
-- Renewals Manager: [Renewals Manager (RM) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
+- Enterprise, Commercial & Ecosystem Sales - [Sales (AE) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/enterprise-sales-onboarding-journey)
+- Renewals Manager: [Renewals Manager (RM) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
 - Solutions Architect - [Solutions Architect (SA) Onboarding Journey](https://university.gitlab.com/learn/learning-path/solutions-architect-sa-onboarding-journey)
-- Customer Success Management: [(CSM) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
-- Customer Success Management: [(CSE) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
+- Customer Success Management: [(CSM) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
+- Customer Success Management: [(CSE) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
 - Sales Development - [Inbound (SDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Inbound%20(SDR)%22%5D) or [Outbound (BDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Outbound%20(BDR)%22%5D)
-- All Other Roles - [Sales Quick Start](https://levelup.gitlab.com/learn/course/sales-quick-start)
+- All Other Roles - [Sales Quick Start](https://university.gitlab.com/learn/course/sales-quick-start)
 
 ### Role Based Journeys Coming Soon
 

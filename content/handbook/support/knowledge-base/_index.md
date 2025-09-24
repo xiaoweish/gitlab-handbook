@@ -1,14 +1,17 @@
 ---
 title: Knowledge Base
-description: GitLab Support's Knowledge Base
+description: GitLab Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
 The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
 
-[GitLab Knowledge Article Page](https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles)
+**Knowledge base articles can be found here**
 
-Benefits:
+- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
+- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
+
+**Benefits**:
 
 - Deflects ticket creation.
 - Resolves user problems faster.
@@ -34,7 +37,8 @@ Benefits:
 
 ## How Knowledge Articles differ from GitLab docs
 
-The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs
+The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs.
+See [examples and learn more here](../knowledge-base/docs-vs-kb/)
 
 ### Docs
 
@@ -42,7 +46,7 @@ Docs answer: "How does this work?"
 
 - Offers comprehensive information about Product features, architecture and Usage.
 - Provides an overview of the current version of our products.
-- Often more technical and detailed 
+- Often more technical and detailed
 - Updated less frequently (New Feature releases)
 - Primarily created for engineers, advanced users, Product details
 
@@ -82,14 +86,24 @@ Some questions to consider:
 - Is this information that may need frequent updates?
 - Is this a new issue (with or without a solution) that may cause an influx of support tickets?
 
+## What can be / should be part of a Knowledge Article?
+
+- Overview
+- Workarounds, Root Cause, Issue
+- Videos (Link to video)
+- Screenshots (Be careful to not add screenshots of Personal Identifiable information)
+- References (be careful of internal links if the article is external)
+
 ### What Training is Available for Knowledge Articles in ZenDesk?
 
 A list of available training can be found in [Knowledge Base Training Resources](../knowledge-base/knowledge-base-training).
 
 ## Implementation
 
-We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
+We use **ZenDesk** to create, modify, and  publish knowledge base articles.
 Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
+
+ **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
@@ -97,8 +111,8 @@ If you are NOT a ZenDesk User, and want to create a knowledge article, you can d
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
-3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . OR you can Create an ISSUE and Assign to {{< member-by-name "Kirsty Allen" >}} 
-4. Your Article will be created in ZenDesk and assigned to a reviewer & then Published. You will be notified of Publication. 
+3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . OR you can Create an ISSUE and Assign to {{< member-by-name "Kirsty Allen" >}}
+4. Your Article will be created in ZenDesk and assigned to a reviewer & then Published. You will be notified of Publication.
 
 **Light Agents**
 
@@ -120,65 +134,20 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
 
-Knowledge base articles can be found at:
-
-- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
-- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
-  **Please Note:** US Government articles as of May 2, 2025 are no longer updated to be consistent with the Global Support Site. No new articles will be available on the US Government page until a later date. Date TBD.
-
 ### Roles and Permissions
 
 There are three roles: Support Engineer, Knowledge Champions and Knowledge Admins.
 
-- **Support Engineers**: Create, update and use KB articles in tickets.
-- **Knowledge Champions**: Review, publish, archive and control permissions.
-- **Knowledge Admins**: Make sure everything runs smoothly.
+- **Knowledge Contributors**: Create, update and use KB articles in tickets.
+- **Technical Reviewers**: Will review an article for technical accuracy before its published.
+- **Knowledge Champions (Coaches)**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
+- **Knowledge Admins**:  Ensure processes are followed, assist with archive, restore.
 
 Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-{{< cardpane >}}
-{{% card header="**Knowledge Workers (Support Engineers, Everyone)**" %}}
+Please see the  [Knowledge Roles Permissions, and Responsibilities](/handbook/support/knowledge-base/knowledge-roles/) page for more information.
 
-| Task | Executed In |
-|------|---------|
-| Create (draft) articles | Zendesk Knowledge|
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge article in a Ticket | Zendesk Support |
-
-{{% /card %}}
-
-{{% card header="**Technical Reviewers**" %}}
-
-| Task | Executed In |
-|------|---------|
-| Review/Approve articles | Zendesk Knowledge |
-| Publish articles | Zendesk Knowledge |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles in Zendesk ticket | Zendesk Support |
-| Add / Remove Guide Permissions | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files) |
-| Archive articles | Zendesk Knowledge |
-
-{{% /card %}}
-{{% card header="**Knowledge Admins (Customer Support Operations)**" %}}
-
-| Task | Executed In |
-|------|---------|
-| Restore articles | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) |
-| Delete articles | Have Knowledge Champion archive, [Feature Request Issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) to have it permanently deleted |
-| History of articles | Zendesk Knowledge (Changelog, available to everyone)|
-| Creating permission sets | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles | Zendesk Support |
-| Create section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Update section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Delete section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-
-{{% /card %}}
-{{< /cardpane >}}
-
-### Contributors (Knowledge Workers)
+### Knowledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
@@ -189,11 +158,9 @@ There will be Support Engineers and Support Managers trained as technical review
 
 [Available Technical Reviewers (by region and subject)](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0)
 
-Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html)
+Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
 
-Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
-
-#### Technical Reviewer Responsibilities
+**Technical Reviewer Responsibilities**
 
 Technical Reviewers are expected to:
 
@@ -203,6 +170,18 @@ Technical Reviewers are expected to:
 - Understands the material and requirements for the article being published.
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
+
+### Knowledge Champion
+
+A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
+
+**Knowledge Champions will**:
+
+- Help Mentor Junior Support team members around knowledge
+- Find areas where we have opportunities for knowledge, gaps, risks.
+- Assist with the knowledge Review Process
+- Assist with Technical Reviews when needed
+- Attend Once a Month Team KM meeting (to discuss issues/information)
 
 ### Getting Help
 
@@ -214,3 +193,28 @@ For any issues with permissions, please use the knowledge dedicated Slack channe
 
 - **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
 - Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](../../security/standards/data-classification-standard.md#red).
+
+### Linking knowledge and other Content to Support Tickets
+
+**Are you Linking Content to a Support Ticket?**
+
+Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
+
+**How can YOU help?**
+We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
+:spiral_note_pad: Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
+
+**When to Link:**
+
+- When an article, document or issue is used to Solve the problem
+- It Benefits the customer
+- It helped in your research for the support ticket
+- Provides knowledge for you and the customer
+
+**When NOT to Link:**
+
+- The article doesn't cover anything with the support ticket (doesn't help)
+- The article wasn't really used to help support the issue
+- Is being used to just to close (doesn't match the issue of the ticket)
+
+Link content when there's real value in the connection. The goal is to build intelligence around support tickets (What documentation helps, Where gaps exist, what could have been deflected).

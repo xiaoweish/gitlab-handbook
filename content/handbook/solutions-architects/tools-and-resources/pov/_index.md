@@ -418,5 +418,5 @@ These projects are demonstrative of specific stages.  They are generally built 
 
 #### Proof of Value Enablement
 
-- [PoV Overview Course](https://levelup.gitlab.com/courses/gitlab-proof-of-value-overview)
-- [Executing an Exceptional PoV Course](https://levelup.gitlab.com/courses/delivering-an-exceptional-proof-of-value)
+- [PoV Overview Course](https://university.gitlab.com/courses/gitlab-proof-of-value-overview)
+- [Executing an Exceptional PoV Course](https://university.gitlab.com/courses/delivering-an-exceptional-proof-of-value)

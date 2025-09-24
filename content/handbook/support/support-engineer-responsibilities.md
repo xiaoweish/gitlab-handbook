@@ -49,12 +49,11 @@ This responsibility can be broken down into five key components:
 1. [Help others to maintain progress on their tickets](#5-help-others-to-maintain-progress-on-their-tickets)
 
 As you read through the components, keep in mind that the focus of an
-Intermediate Support Engineer differs from that of a Senior
-Support Engineer:
+Associate and Intermediate Support Engineer differs from that of a Senior or Staff Support Engineer:
 
-- Intermediate: Focus is on managing and solving their assigned tickets
-- Senior: Although managing and solving their own assigned tickets remains
-  important, focus is on helping Intermediate Support Engineers to solve their
+- Associate and Intermediate: Focus is on managing and solving their assigned tickets
+- Senior and Staff: Although managing and solving their own assigned tickets remains
+  important, focus is on helping Associate and Intermediate Support Engineers to solve their
   assigned tickets both by assisting directly on tickets (pairing, internal
   notes, etc.) and by delivering training (mentoring, classes, videos, etc.).
 
@@ -169,6 +168,10 @@ such as:
 1. Live troubleshooting and discussion are
    the best way to make progress toward resolution
 
+**What does success look like?**
+
+Aim for 2-8 customer pairings/calls monthly
+
 See the [Customer Calls page](/handbook/support/workflows/customer_calls)
 for our recommended practices and workflows for arranging, conducting and
 managing calls.
@@ -218,7 +221,7 @@ shows the current values.
 
 ## Prioritizing work
 
-Each Intermediate and Senior Support Engineer should generally be prioritizing their daily work according to the following list. Interviews, training, special assignments and other time-bound commitments are examples of good temporary exceptions to these priorities.
+Each Support Engineer should generally be prioritizing their daily work according to the following list. Interviews, training, special assignments and other time-bound commitments are examples of good temporary exceptions to these priorities.
 
 You should think of this list as a tool for helping you to make decisions. When there are multiple things to be done, these priorities should guide you toward deciding which of them to do first.
 
@@ -254,7 +257,7 @@ The following on-call rotations are staffed by Support Engineers:
 1. [Self-managed customer emergency on-call](/handbook/support/on-call/)
 1. [GitLab.com Communications Manager on Call (CMOC)](/handbook/support/workflows/cmoc_workflows)
 
-All Support Engineers participate in one of these rotations - not both, unless you absolutely love being on-call!
+Intermediate, Senior and Staff Support Engineers participate in one of these rotations - not both, unless you absolutely love being on-call!
 
 **New Team Members:** your Support Engineer Onboarding Issue shows the readiness criteria for joining rotations.
 
@@ -264,7 +267,7 @@ All Support Engineers participate in one of these rotations - not both, unless y
 1. Responding to alerts within the required time before the alert is escalated
 1. Successfully carrying out the on-call communication processes for .com incidents or self-managed emergencies
 
-See the handbook for more details on [Expectations for on-call](/handbook/support/on-call/#expectations-for-on-call).
+See the handbook for more details on [Expectations for on-call](/handbook/support/on-call/#expectations-for-support-on-call).
 
 Be sure to highlight notable incidents in your 1:1 notes doc.
 
@@ -278,11 +281,7 @@ Be sure to highlight notable incidents in your 1:1 notes doc.
 1. Ask and answer questions in Slack. (We don't have a way to easily make this visible, but feel free to share things you're proud of with your manager in your 1:1 notes doc.)
 1. If you have volunteered to be a [Support Stable Counterpart](/handbook/support/#support-stable-counterpart), collaborate with the group(s) you are assigned to and share knowledge with the Support Team.
 1. There are many other ways you can collaborate. Make a note of your collaborations in your 1:1 notes doc.
-
-| Level        | How it might look |
-| ------------ | ----------------- |
-| Intermediate | Aim for two pairing sessions per week |
-| Senior       | [Aim for one pairing or help session per day](/handbook/support/engineering/mentorship) |
+1. Aim for 2-5 pairing sessions per week. 
 
 ## Create and update issues for bugs and feature requests (Weekly)
 
@@ -292,16 +291,20 @@ Reducing future customer problems is an important part of being a Support Engine
 
 1. Create bug issues and feature requests whenever needed. You can see how you're doing using the 'GitLab issues' [activity link](/handbook/support/managers/support-1-1s#2-activity-links) in your 1:1 notes. Here's an [example link](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&author_username=dblessing). The format is `https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&author_username=YOUR_USERNAME`  (replace `YOUR_USERNAME`)
 
+1. Comment on bug issues and feature requests on behalf of customers to help with prioritisation and impact.
+
 1. GitLab doesn't currently have [a way to find all the comments you've made on Issues](https://gitlab.com/gitlab-org/gitlab/-/issues/28268). Until this feature is available, it's hard to make your contributions to product Issues visible. Instead, be sure that your Zendesk tickets have links to the Issues that you create or update. You can also highlight contributions in your 1:1 notes doc.
 
-| Level        | How it might look |
-| ------------ | ----------------- |
-| Intermediate | Create issues with description completed and appropriate labels |
-| Senior       | Additionally drive fix/enhancement when appropriate based on expertise and customer interactions |
+| Level        | How it might look | Metrics |
+| ------------ | ----------------- | ----------------- |
+| Associate    | Collaborate with other support engineers and s with description completed and appropriate labels | 1-2 per month |
+| Intermediate | Create issues with description completed and appropriate labels | 1-4 per month |
+| Senior       | Additionally drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
+| Staff       | Review [Request for Help issues](/handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team) and drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
 
-## Improve documentation and publicly share knowledge (Weekly)
+## Improve documentation, knowledge base and publicly share knowledge (Weekly)
 
-You are encouraged to [update documentation](/handbook/support/workflows/improving-documentation) regularly. This helps prevent ticket creation by improving the information available for customers to use in solving problems without contacting us.
+You are encouraged to [update documentation](/handbook/support/workflows/improving-documentation) and [create/update knowledge base articles regularly](/handbook/support/knowledge-base/#why-you-should-create-a-knowledge-article). This helps prevent ticket creation by improving the information available for customers to use in solving problems without contacting us.
 
 [Creating blog posts](/handbook/marketing/blog/) and other publicly available knowledge that is accessible by search engines is valuable to help prevent ticket creation.
 
@@ -309,8 +312,17 @@ We [summarize Support team contributions](https://gitlab.com/gitlab-com/support/
 
 **What does success look like?**
 
-1. Aim for at least two documentation updates every month. You can see how you're doing using the 'Docs updates' [activity link](/handbook/support/managers/support-1-1s#2-activity-links) in your 1:1 notes. Here's an [example link](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=dblessing&label_name[]=documentation). The format is `https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=YOUR_USERNAME&label_name[]=documentation` (replace `YOUR_USERNAME`)
-1. If you publish information in other public places (*e.g.* a blog post), make a note in your 1:1 notes doc.
+| Level        |  Metric             |
+|--------------|---------------------|
+| Associate    | 1-3 per month       |
+| Intermediate | 2-4 per month       |
+| Senior       | 2-5 per month       |
+| Staff        | 2 or more per month |
+
+- You can see how you're doing with documentation updates using the 'Docs updates' [activity link](/handbook/support/managers/support-1-1s#2-activity-links) in your 1:1 notes. Here's an [example link](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=dblessing&label_name[]=documentation). The format is `https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=YOUR_USERNAME&label_name[]=documentation` (replace `YOUR_USERNAME`)
+- For details on seeing how you're doing with knowledge base article updates, check out the [knowledge base reporting and metrics](/handbook/support/knowledge-base/reporting-and-metrics/) handbook page.
+
+If you publish information in other public places (*e.g.* a blog post), make a note in your 1:1 notes doc.
 
 ## Fix GitLab bugs and create features (Occasionally)
 
@@ -388,3 +400,33 @@ There's no goal for this area. When you've completed the training module:
 1. Complete technical interviews when scheduled with you (after discussion with manager)
 
 We'd like to make your contributions in this area more visible. Suggestions on how to do this are welcomed.
+
+## Ticket Reviews
+
+Ticket reviews for **Senior and Staff** Support Engineers involve adding relevant and quality internal comments on tickets they don't own. This is different from full ticket reviews (which are a manager tool). The goal is to:
+
+- Help other engineers by providing additional technical context   
+- Share relevant knowledge and experience
+- Add value to ticket resolution without taking over ownership
+- Foster collaboration and knowledge sharing across the team
+
+Reviews should focus on being constructive and helpful rather than corrective. The metric is tracked under "internal comments on not owned tickets" in our dashboards.
+
+**What does success look like?**
+
+| Level        |  Metric      |
+|--------------|--------------|
+| Associate    | N/A          |
+| Intermediate | N/A          |
+| Senior       | 4-5 per week |
+| Staff        | 4-5 per week |
+
+## Office Hours
+
+Senior engineers are expected to participate in a rotation to ensure we have coverage for office hours/help sessions across all regions. The goal is to have at least one office hour session available per day per region. This can include:
+
+- Standard office hours for technical discussion
+- Help sessions where multiple senior engineers may be present
+- Scheduled knowledge-sharing sessions
+
+Staff engineers will focus on strategic subject-based office hours as agreed upon by leadership rather than regular rotational sessions.

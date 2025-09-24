@@ -33,14 +33,15 @@ A Technical Win is achieved when the customer's key technical stakeholders (e.g.
 - **Ignoring technical concerns:** It means proactively addressing and resolving them.
 - **Simply executing an activity or activities defined by GitLab** It's a  process of building trust and customer-validation throughout the consideration phases of the customer journey.  Specifically, Scoping and Evaluation.
 
-### Possible Indications of a Technical Win
+### How to Know When You Have a Technical Win
 
-The following are common indicators that a technical win may have been achieved.  It's possible to have some of these indicators and not yet the technical win.  These indicators to not replace the formal definition of a technical win, above.
+Stick to the definition above. The most effective way to validate a technical win is to ask the customer direcly.  For example:
 
-- **Verbal or written confirmation from technical leads:** Examples: "This looks like it will solve our problem," or "We're confident GitLab can handle X."
-- **Active engagement in solution design:** Technical teams eagerly participate in discussions on implementation, architecture, and migration.
-- **Reduced number/intensity of technical objections:** Concerns shift from "if" to "how."
-- **Customer technical team becomes an internal advocate:** They start defending GitLab's position internally.
-- **Successful completion of POV/Evaluation criteria:** If a POV is executed, its technical objectives are met and validated by the customer.
-- **Clear next technical steps defined and agreed upon:** Moving to integration planning, phased rollout discussions, PS scoping.
-- **Positive feedback to the Account Executive:** The technical team communicates their confidence to their sales counterpart.
+- Can you confirm that our solution provides the required capabilities needed to achieve your goals?
+- Is GitLab your preferred solution?
+- Are there any outstanding objections or technical concerns that would prevent you from adopting the solution?
+- Do you have confidence in GitLab as a partner to help you achieve your goals?
+
+It's ok when we can't get an official technical win.  We still can win the opporutnity.  Understanding technical win status will help us to improve how we help our customers pre and post sale.
+
+As a best practice, capture the relevant technical win information to track our progress.  [Here is a template](https://docs.google.com/document/d/1GBASg9Rtqc1tnD_HnIlRg1iAZmKpLpXbZcOHEDtxszU/edit?tab=t.0#heading=h.pxr7kgprpf5v) you can use to do so.

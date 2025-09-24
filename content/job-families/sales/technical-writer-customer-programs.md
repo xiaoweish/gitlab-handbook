@@ -42,10 +42,10 @@ The Senior Technical Writer, Customer Programs is a [grade 7](/handbook/total-re
 - Ability to use GitLab and willing to work with Git and GitLab whenever possible
 - You share our values, and work in accordance with those values
 - Experience with workflows and tooling used by engineering, operations, product teams
-- Experience with HTML/CSS, static site generators, and managing docs as code, prefered
-- Using or documenting software development tools, prefered
-- Linux command line, Git, and/or programming languages, prefered
-- Software development methodologies like agile and DevOps, prefered
+- Experience with HTML/CSS, static site generators, and managing docs as code, preferred
+- Using or documenting software development tools, preferred
+- Linux command line, Git, and/or programming languages, preferred
+- Software development methodologies like agile and DevOps, preferred
 
 ## Performance Indicators
 

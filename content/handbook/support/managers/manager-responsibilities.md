@@ -29,6 +29,7 @@ Our primary responsibility in the Support Leadership team is to ensure high qual
 | Help support engineers to resolve tickets accurately and efficiently | Understand GitLab [Support Service Levels](https://about.gitlab.com/support/#gitlab-support-service-levels) and [KPIs](/handbook/support/#how-we-measure-our-performance) |
 |  | Know how we use Zendesk, [Slack](#working-in-slack), and GitLab for ticket management |
 |  | Serve as [Support Manager On-Call](/handbook/support/on-call/) for Customer Emergencies and Escalations |
+|  | Use [Support Logic Tool](/handbook/support/tools/supportlogic/) to improve customer support experiences by leveraging AI to analyze customer interactions and predict ecalations |
 |  | Monitor and [respond to feedback](/handbook/support/workflows/how-to-respond-to-feedback) your Support Engineers receive |
 |  | Know how to use Zendesk Explore to monitor KPIs |
 |  | Work with GitLab Sales, Pricing, Product, and other teams when company initiatives change Support requirements |

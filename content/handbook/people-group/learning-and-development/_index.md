@@ -1,5 +1,5 @@
 ---
-title: Learning & Development
+title: Talent Development
 ---
 
 ## Overview
@@ -22,15 +22,6 @@ title: Learning & Development
 - Providing resources to improve career mobility
 - Developing learning journeys for teams throughout the organization
 
-### Objectives
-
-*Performance indicators*
-
-1. Reduce voluntary attrition by 5% each year by measuring [exit survey data](/handbook/people-group/offboarding#exit-survey) related to career development
-1. Secure a 5% increase in the Growth & Development category of the [annual engagement survey](/handbook/people-group/engagement)
-1. Increased access to career mobility: internal transfers, [promotions](/handbook/people-group/promotions-transfers/), job shadows, intern for learning, and professional development
-1. Clear evidence of best in class remote learning & development (i.e. [Brandon Hall Awards](https://excellenceawards.brandonhall.com/), Industry Speaking Events, Thought Leadership articles, etc.)
-
 ### Principles
 
 1. **Meaningful and relevant content.** We deliver learning solutions that help you reach your professional goals.
@@ -42,10 +33,11 @@ title: Learning & Development
 
 We are a small team, but we've got a big role to play at GitLab!
 
-- [Learning and Development Director](/job-families/people-group/learning-development#learning--development-manager): [Tre Ely]({{/handbook/company/team/#tely2}})
+- Learning and Development Director: Tre Ely
 - [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): [Jamie Allen](/handbook/company/team/#jallen16)
 - [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): Lauren Cairns
 - [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): MQ Gillespie
+- Senior Manager, Talent Management: Sylvia Mahlebjian
 
 ## Team Member Resources
 
@@ -76,20 +68,10 @@ The Learning & Development team has a number of resources to help team members l
   </div>
 </div>
 
-### Partnerships at GitLab
-
-Multiple teams across the company contribute to learning and development of our team members. Below is a list of some teams we partner with and how we collaborate.
-
-1. Education Services: Share customer & product training with team members on Level Up
-1. Talent Brand: Telling career growth stories
-1. People Operations: Measuring impact of learning and development on team member engagement
-1. Select Department Subject Matter Experts: Legal, Compliance, and other specific courses
-
 ## Contact Us
 
 1. Slack: `#learninganddevelopment`
 1. Email Us: `learning@gitlab.com`
-1. [Request support/Collaborate on new learning content](/handbook/people-group/learning-and-development/work-with-us/)
 
 ### Work With Us
 
@@ -103,6 +85,10 @@ The [work with us](/handbook/people-group/learning-and-development/work-with-us/
 
 ## How we work
 
+### GitLab Product Training
+
+For in depth GitLab product training, check out the [Get Started with GitLab](https://university.gitlab.com/pages/getting-started) resources on GitLab University, and take a look at the various certifications available, which are freely accessibly for GitLab Team Members. The Talent Development team do not create learning content for product training. If you have any queries or requests for product training, please get in touch with the digital success team in the #digital-success Slack channel
+
 ### Tools
 
 The L&D team frequently uses the following tools for creating and communicating learning opportunities at GitLab.
@@ -115,7 +101,13 @@ The L&D team frequently uses the following tools for creating and communicating 
 | [Articulate/Rise 360](https://www.articulate.com/) | Course Authoring |
 | [Genial.ly](https://app.genial.ly/dashboard) | Create Interactive Images |
 
+#### Rise 360
+
+Rise 360 is an excellent tool for creating engaging, interactive elearning content that integrates seamlessly with our new LevelUp learning system. While LevelUp offers many great features, its interactive content authoring options can be somewhat limited, making Rise 360 a valuable complement for developing more dynamic and visually appealing courses. We maintain a small number of Rise 360 licenses that can be easily redistributed to team members based on project needs. If you're interested in creating a Rise course and would like access to our licenses, please reach out in #learninganddevelopment where our team can support your course development needs and help you get started.RetryClaude can make mistakes. Please double-check responses.
+
 ## Developing Learning Content
+
+If you're looking to develop your own e-learning content, there are a number of things to think about in order to maximize it's effectiveness. 
 
 ### Learning Content Accessibility Guidelines
 
@@ -127,7 +119,7 @@ We ask that team members who create both internal and external learning content:
 - Apply these guidelines when creating learning content for internal and external use, when applicable
 - Revisit existing learning content you have created, to consider whether any updates are appropriate
 
-### Top Five Training Content Development Principles
+### Training Content Development Principles
 
 1. **Know Your Audience** - Analyze and assess the course audience. Ensure that all audience needs are accounted for at every level in the organization you are delivering the training too.
 1. **Define Learning Objectives** - Highlight the learner outcome. Consider developing two to three broad overall statements of what the audience will achieve.
@@ -162,17 +154,6 @@ Add learning objectives to the beginning of the content to state a clear trainin
 - Team members will be able to apply the GROW coaching model framework to coaching sessions with members of their team
 - After learning about the high-performance team-building model, team members will be able to determine the steps needed to reach high performance.
 
-### Learning Components - Definitions
-
-| Term | Definition | Duration |
-| ------ | ------ | ------ |
-| Training | The action of teaching a team member a particular skill or behavior | Varies |
-| Bite-sized learning | A short course to learn a skill. Bite-sized can be a compontent of training or a separate learning element (i.e. a video, a PDF cheat-sheet, an infographic) | Max 15 minutes, 5 to 10 minute average |
-| Self-paced course | Learner has the control over the amount of material they want to consume and the duration of time needed to learn the new information. | Pre-defined by the designer (i.e. hours, days, etc.) |
-| Curriculum | A series of learning paths that comprise a course of study on a skill-based topic | Varies |
-| Certification | A certification indicates that an individual community member has acquired the knowledge, skills, and abilities required to perform a specific skill or job. Certifications include an examination process. | Varies |
-| Learning Path | A chosen route taken by a learner through a range of learning activities to build knowledge progressively | Varies |
-
 ### Learning Delivery Methods - Definitions
 
 | Term | Definition | Duration |
@@ -185,3 +166,15 @@ Add learning objectives to the beginning of the content to state a clear trainin
 | Workshop | Hands-on or virtual demos, problem solving, tutorials where team members engage in discussion and activity on a particular subject | Varies |
 
 Please let us know how you would prefer to learn by [filling out this form](https://forms.gle/Hafkqygy6LfJxWFw6)!
+
+### Leveraging Content Partner Resources
+
+GitLab provides access to premium content from leading industry partners to support diverse learning objectives across all teams. 
+
+Through Masterclass, team members can access world-class instruction from renowned experts across business, leadership, creative, and technical disciplines. 
+
+For technical teams, Google Cloud Skills Boost offers hands-on labs and courses to build cloud computing expertise and earn Google Cloud certifications. 
+
+O'Reilly provides an extensive library of technical books, videos, and interactive learning resources covering programming, data science, cybersecurity, and emerging technologies.
+
+Additionally, LevelUp houses an extensive, searchable library of content from various providers, making it easy to find relevant courses, tutorials, and resources tailored to specific skills and professional development goals. When planning your learning path, explore these curated content options first—they're already vetted, high-quality, and immediately accessible to support your growth objectives.

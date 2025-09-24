@@ -2,7 +2,68 @@
 title: "Open Source Growth Strategy"
 ---
 
-## Strategy
+## Dual Flywheels
+
+GitLab has two flywheel strategies that reinforce each other: our open core flywheel and our development flywheel.
+A flywheel strategy is [defined as](https://medium.com/evergreen-business-weekly/flywheel-effect-why-positive-feedback-loops-are-a-meta-competitive-advantage-6d0ed55b67c5) one that has positive feedback loops that build momentum, increasing the payoff of incremental effort.
+You can visualize how the flywheels work in congruence via the diagram below.
+
+In the open core flywheel, more features drive more users which in turn drive more revenue and more contributions which lead to more users.
+
+The driving force behind the flywheel is that by using a DevSecOps platform to replace multiple point solutions, GitLab customers can achieve cost saving and efficiency gain. Therefore, when GitLab develops more features to improve the product maturity, it becomes easier to replace point solutions and GitLab will attract more users.
+
+```mermaid
+graph BT;
+  id1(More Users)-->id2(More Revenue);
+  id2(More Revenue)-->id3(More Features);
+  id3(More Features)-.->id1(MoreUsers);
+  id1(More Users)-.->id4(More Contributions);
+  id3(More Features)-->id1(More Users);
+  id4(More Contributions)-.->id3(More Features);
+```
+
+### KPIs and Responsible departments
+
+| Part of flywheel | Key Performance Indicator (KPI) | Department |
+|-----------------|---------------------------------|------------|
+| More Users | Stage Monthly Active Users | Product |
+| More Contributions | Unique Wider Community & Customer Contributors per month | Developer Relations and Engineering |
+| More Features | Merge Requests per release per engineer in product development | Engineering and Product |
+| More Revenue | IACV vs. plan | Sales and Marketing |
+
+### Flywheel with two turbos
+
+GitLab is a [complete platform](https://about.gitlab.com/platform/), with [contributions from the wider community](https://about.gitlab.com/community/contribute/).
+
+Compared to other platforms, GitLab leverages unique turbos that boost the company:
+
+1. [Advantages of a single application](/handbook/product/categories/gitlab-the-product/single-application/), leading to more [Stages per Organization](https://internal.gitlab.com/handbook/company/performance-indicators/product/#stages-per-organization-spo)
+1. [Open Source stewardship](/handbook/company/stewardship/), leading to [Wider community & customer contributions](https://about.gitlab.com/community/contribute/)
+
+In the development spend flywheel, we capture the relationship between merge requests (MRs), changes in ARR from one period to the next (Delta ARR), hyper growth R&D spend and the resulting impact on MRs. We see that more MRs merged, that check all our acceptance criteria, increase stage maturity which drives more monthly active users and stages per user which in turn drives more seats and more revenue which funds R&D spend and leads to more high quality MRs.
+
+```mermaid
+graph TB
+  id2(R&D Wider MR Rate) --> id1
+  id1(Wider community contributions Turbo) --> id3
+  style id1 color:#ffffff, fill:#9B51E0
+  id3(Stage maturity increase) --> id4
+  id3 --> id9
+  id4(MAU increase) --> id5
+  id5(More Licensed users) --> id6
+  id6(Net ARR) --> id12
+  id12(ARR) --> id8
+  id7(R&D spend ratio) --> id8
+  id8(R&D investment) --> id11
+  id11(Development Department Narrow MR Rate) --> id2
+  id9(SpO increase Turbo)--> id5
+  style id9 color:#ffffff, fill:#9B51E0
+  id9 --> id10
+  id10(Higher Revenue per licensed user) --> id6
+  id6 --> id7
+```
+
+## Key Areas
 
 We will be executing in 5 key areas in support of the company's broader dual-flywheels strategy to attain more contributions. The 5 key areas together are the building blocks of our contributor & contribution 10x acceleration strategy.
 
@@ -73,8 +134,7 @@ Provide an outstanding, highly efficient and fast contributor experience, from o
 #### Improve contribution tooling
 
 * **Why:** Provide fast and efficient contributor experience via our tooling. Our contributor tooling needs to be optimized for contributor productivity
-* **Epic:** <https://gitlab.com/groups/gitlab-com/quality/-/epics/2>
-* **DRI:** [Developer Tooling team](/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling/)
+* **DRI:** [Development Tooling team](/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/)
 
 ### Increase Contribution Value
 

@@ -64,7 +64,7 @@ The Audit Principal, IT and Security is a [grade 9]({{% ref "compensation-calcul
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-* Qualified candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/talent-acquisition-framework/req-overview/#screening) with one of our Global Recruiters.
+* Qualified candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring) with one of our Global Recruiters.
 * Next, candidates will be invited to schedule a first interview with our VP, Internal Audit.
 
 Additional details about our process can be found on our [hiring page](/handbook/hiring).

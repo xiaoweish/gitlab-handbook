@@ -169,13 +169,14 @@ For all other blocked or banned reasons, proceed to [step 2](#step-2-evaluate) f
 
 Evaluate the answers to the challenge questions that the user has provided using the [Account Verification](/handbook/support/workflows/account_verification/#step-2-checking-challenge-answers) workflow with a data classification of `RED` along with the [Risk Factor](https://internal.gitlab.com/handbook/support/#risk-factors-for-account-ownership-verification) (GitLab internal) for data and privacy requests to confirm if the verification passes or fails.
 
-- If the verification passes, proceed to [**Step 3:** Create Meta Issue](#step-3-create-meta-issue).
+- **If verification passes**:
+  - Request a peer review of your verification decision in Slack (`#support_gitlab-com`). Once peer-reviewed:
+    - If the account is **active**, proceed to [**Step 3:** Create Meta Issue](#step-3-create-meta-issue).
+    - If the account is **blocked/banned**, proceed to [**Step 2.5:** Verification Passed - Unblock User](#step-25-verification-passed---unblock-user).
 
-- If the verification passes, but the account is blocked/banned, proceed to [**Step 2.5:** Verification Passed - Unblock User](#step-25-verification-passed---unblock-user).
-
-- If the verification fails and the user **is not** the sole owner of the groups and projects in their account, proceed to [Verification Failed](#verification-failed).
-
-- If the verification fails and the user **is** the sole owner of the groups and projects on their account, proceed to [Verification Failed (Sole Owner Exception)](#verification-failed---sole-owner-exception).
+- **If verification fails**:
+  - If the user is **not** the sole owner of the groups and projects in their account, proceed to [Verification Failed](#verification-failed).
+  - If the user **is** the sole owner of the groups and projects on their account, proceed to [Verification Failed (Sole Owner Exception)](#verification-failed---sole-owner-exception).
 
 ###### Account already deleted
 
@@ -500,6 +501,15 @@ While processing a request, certain scenarios may arise that necessitate the esc
 1. Create a new related issue using the [Privacy Escalation Meta Issue](https://gitlab.com/gitlab-com/gdpr-request/-/blob/master/.gitlab/issue_templates/Privacy%20Escalation%20Meta%20Issue.md) template.
 
 If you're ever unsure if a particular scenario requires escalating, reach out to the Privacy team via the `#privacy-team_help` Slack channel.
+
+## Forum User Deletion
+
+A user can additionally request that their GitLab forum account be deleted if the request comes from the Personal Data Request form. We can only delete users from the GitLab forum and have no control over the Discourse platform. To delete a forum user:
+
+1. Ask the user for their user profile link, their forum username, and email address. The email address they are submitting from must match that of the username and they must have responded at least once.
+1. Tag one of the [forum admins](https://forum.gitlab.com/about) in an internal comment on the issue and ask them to delete the user and relevant posts.
+1. Comment back that the user has been removed.
+1. Apply the label `~deletion request::complied` to the issue.
 
 ## References
 

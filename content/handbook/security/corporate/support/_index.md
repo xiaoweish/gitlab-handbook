@@ -25,7 +25,7 @@ If you can't find what you're looking for, please ask in `#it_help`.
 #### Current State
 
 - [Team Directory](/handbook/security/corporate/#team-directory)
-- **👀 New Team Members:** [Security Onboarding 101 Guide](/handbook/security/corporate/support/onboarding)
+- **👀 New Team Members:** [IT Onboarding 101 Guide](/handbook/security/corporate/end-user-services/onboarding101/)
 - **👀 Existing Team Members:** [Corporate Security Systems Documentation, Access Requests, and Self Service Guides](/handbook/security/corporate/systems)
 - **👷 Administration Docs:** (Internal) [Systems Handbook (Configuration and Runbooks)](https://handbook.gitlab.systems)
 - 👷 [Engineering](/handbook/security/corporate/engineering)
@@ -49,8 +49,8 @@ If you can't find what you're looking for, please ask in `#it_help`.
     - [Laptops](/handbook/security/corporate/end-user-services/laptop-management)
       - **New Laptops**
         - 👀 [Onboarding Hardware Ordering Guide](/handbook/security/corporate/end-user-services/laptop-management/laptop-ordering/)
-        - 👀 [Onboarding Software Setup Guide](/handbook/security/corporate/support/onboarding)
-        - 👀 [Apple macOS Setup Guide](/handbook/security/corporate/systems/macos/guides/setup)
+        - 👀 [Onboarding Laptop Setup Guide](/handbook/security/corporate/end-user-services/onboarding101/)
+        - 👀 [Apple macOS Setup Guide](/handbook/security/corporate/systems/macos/setup/)
         - [Linux Setup Guide](/handbook/security/corporate/systems/linux)
       - **Laptop Replacement and Repairs**
         - [Refresh/Replace Guide](/handbook/security/corporate/end-user-services/laptop-management/laptop-ordering/#laptop-refreshes)

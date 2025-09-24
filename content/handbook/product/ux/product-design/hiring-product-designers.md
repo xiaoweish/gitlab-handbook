@@ -57,7 +57,7 @@ Everyone who interviews a candidate must complete a scorecard and is required to
 
 #### Interview scorecards
 
-- [Talent Acquisition Process: Hiring team to complete feedback in Greenhouse](/handbook/hiring/talent-acquisition-framework/hiring-manager/#step-6hm-hiring-team-to-complete-feedback-in-greenhouse)
+- [Talent Acquisition Process: Hiring team to complete feedback in Greenhouse](/handbook/hiring)
 
 ##### Tips for completing interview scorecards
 
@@ -71,7 +71,7 @@ Everyone who interviews a candidate must complete a scorecard and is required to
 
 #### Reference scorecards
 
-- [Talent Acquisition Process: Complete references](/handbook/hiring/talent-acquisition-framework/hiring-manager/#step-7hm-complete-references)
+- [Talent Acquisition Process: Complete references](/handbook/hiring)
 
 #### Justification scorecards
 

@@ -44,7 +44,7 @@ The Associate Accountant is a [grade 5](/handbook/total-rewards/compensation/com
 #### Associate General Ledger Accountant Responsibilities
 
 - Assist with accurate and timely month end close by preparing various journal entries and account reconciliations for cash, prepaids, accruals, inter-company, fixed assets payroll, and other various accounts.
-- Assit with proper accounting policies and principles are followed in accordance with GAAP
+- Assist with proper accounting policies and principles are followed in accordance with GAAP
 - Posting and processing journal entries to ensure all business transactions are recorded
 - Assist with compliance of Sarbanes-Oxley Section 404 key controls in the financial areas of responsibility, as applicable.
 - Assist with reviewing of cash, expenses, payroll records etc. as assigned
@@ -56,7 +56,7 @@ The Associate Accountant is a [grade 5](/handbook/total-rewards/compensation/com
 #### Associate General Ledger Accountant Requirements
 
 - 1-3 years public accounting experience
-- Preferrably have or be working towards a CPA
+- Preferably have or be working towards a CPA
 - Proficient with Microsoft Office suite and/or Google Docs and Sheets
 - Experience working with international subsidiaries, including statutory reporting requirements, strongly preferred
 - Flexible to meet changing priorities and the ability to prioritize workload to achieve on time accurate results
@@ -196,12 +196,12 @@ The Manager, Accounting is a [grade 8](/handbook/total-rewards/compensation/comp
 - Extends the Manager, Accounting responsibilities
 - Responsible for and drive a timely and accurate month end close by approving various journal entries and account reconciliations the financial statements and sign off on the accuracy of the Statement of Income and Statement of Balance Sheet and Statement of Cash Flows.
 - Approve the flux analysis for month end that summarizes and tells the "story" of the activity.
-- Reviews GL teams work on the Controlles Reprt
+- Reviews GL teams work on the Controllers Report
 - Drive the Standard Operating Procedure (SOP) manual for accounting policy and regulations, and roll out reconciliation procedures to establish best practices.
 - Mentor and provide career advise to the areas responsible for.
 - Subject matter expert on all phases of the close process which includes accruals, close and reconciliation process, that will entail payroll, general ledger and accounts payable areas.
 - Be the Business partner from the accounting to the organizations outside the finance/accounting arena. (Marketing, G&A, R&D, Sales, COS areas).
-- Responsible for compliance with Sarbanes-Oxley Section 404 key controls in the financial areas of responsibility, as applicable, and work with IA to own key controls as neccessary
+- Responsible for compliance with Sarbanes-Oxley Section 404 key controls in the financial areas of responsibility, as applicable, and work with IA to own key controls as necessary
 - Responsible for business process improvements and drive the design processes, procedures, and reporting enhancements to improve financial and operational processes.
 - Drive the design and implementation of new policies and procedures related to audit requirements and business activities.
 - Play a key part in the company's financial management which includes all areas of the financial close and actual financial statements

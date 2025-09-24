@@ -23,7 +23,7 @@ There are a few important outcomes we expect to see as remote work becomes even 
 ![GitLab values illustration](/images/all-remote/gitlab-values-tanukis.jpg)
 {style="max-width: 50%;"}
 
-Being able to [recruit](/handbook/hiring/talent-acquisition-framework/) and [hire](hiring/) from most countries in the world is a distinct competitive advantage for GitLab. We will judge our impact and legacy on the world by how we influence the proliferation of all-remote companies.
+Being able to [recruit](/handbook/hiring/) and [hire](hiring/) from most countries in the world is a distinct competitive advantage for GitLab. We will judge our impact and legacy on the world by how we influence the proliferation of all-remote companies.
 
 We are hopeful that our hiring advantage will diminish over time. This will signal that all-remote is shifting toward being commonplace, with prospective employees having a broader selection of companies who offer such a structure.
 

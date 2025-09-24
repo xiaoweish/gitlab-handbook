@@ -8,24 +8,18 @@
 {{- $fullstackManager := slice }}
 {{- $pmTeam := slice }}
 {{- $pdTeam := slice }}
-{{- $spdTeam := slice }}
 {{- $uxrTeam := slice }}
 {{- $uxTeam := slice }}
-{{- $focusTeam := slice }}
 {{- $supportTeam := slice }}
 {{- $pmmTeam := slice }}
 {{- $qualityTeam := slice }}
-{{- $cmTeam := slice }}
 {{- $twTeam := slice }}
 {{- $csTeam := slice }}
-{{- $testTeam := slice }}
 {{- $arTeam := slice }}
 {{- $sreTeam := slice }}
 {{- $setTeam := slice }}
 {{- $remTeam := slice }}
-{{- $sponserTeam := slice }}
 {{- $legalTeam := slice }}
-{{- $sponsorTeam := slice }}
 {{- $appsecEngineer := slice }}
 {{- $infrasecEngineer := slice }}
 
@@ -94,13 +88,7 @@
 {{- end }}
 {{- end }}
 
-{{- with $section_data.spd }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $spdTeam =  append $spdTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
+
 
 {{- with $section_data.uxr }}
 {{- range (slice | append .) }}
@@ -126,18 +114,10 @@
 {{- end }}
 {{- end }}
 
-{{- with $section_data.quality }}
+{{- with $section_data.qm }}
 {{- range (slice | append .) }}
 {{- with . }}
 {{- $qualityTeam =  append $qualityTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
-
-{{- with $section_data.cm }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $cmTeam =  append $cmTeam ($team_data.Get . | default slice) }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -155,26 +135,21 @@
 {{- with $section_data.tech_writer }}
 {{- range (slice | append .) }}
 {{- with . }}
-{{- $twTeam =  append $twTeam ($team_data.Get . | default slice) }}
+{{- if hasPrefix . "#" }}
+{{- $twTeam = $twTeam | append (dict "name" . "slack_channel" true) }}
+{{- else }}
+{{- $teamMember := $team_data.Get . }}
+{{- if $teamMember }}
+{{- $twTeam = $twTeam | append $teamMember }}
+{{- end }}
+{{- end }}
 {{- end }}
 {{- end }}
 {{- end }}
 
-{{- with $section_data.cs }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $csTeam =  append $csTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
 
-{{- with $section_data.ar }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $arTeam =  append $arTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
+
+
 
 {{- with $section_data.rem }}
 {{- range (slice | append .) }}
@@ -192,22 +167,10 @@
 {{- end }}
 {{- end }}
 
-{{- with $section_data.product_sponsor }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $sponserTeam =  append $sponserTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
 
 
-{{- with $section_data.legal }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $legalTeam =  append $legalTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
+
+
 
 {{- with $section_data.sets }}
 {{- range (slice | append .) }}
@@ -217,13 +180,7 @@
 {{- end }}
 {{- end }}
 
-{{- with $section_data.tests }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $testTeam =  append $testTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
+
 
 {{- with $section_data.pm_team_tag }}
 {{- $pmTeam = append $pmTeam ($team_data.Get . | default slice) }}
@@ -246,11 +203,12 @@
 {{- with $section_data.support_team_tag }}
 {{- $supportTeam = append $supportTeam ($team_data.Get . | default slice) }}
 {{- end }}
-{{- with $section_data.quality_team_tag }}
-{{- $qualityTeam = append $qualityTeam ($team_data.Get . | default slice) }}
+{{- with $section_data.sm }}
+{{- range (slice | append .) }}
+{{- with . }}
+{{- $supportTeam = append $supportTeam ($team_data.Get . | default slice) }}
 {{- end }}
-{{- with $section_data.cm_team_tag }}
-{{- $cmTeam = append $cmTeam ($team_data.Get . | default slice) }}
+{{- end }}
 {{- end }}
 {{- with $section_data.tw_team_tag }}
 {{- $twTeam = append $twTeam ($team_data.Get . | default slice) }}
@@ -368,12 +326,7 @@
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
-{{- with $testTeam }}
-<tr>
-    <th>Test Platform</th>
-    <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
-</tr>
-{{- end }}
+
 {{- with $pdTeam  }}
 <tr>
     <th>Product Design</th>
@@ -382,14 +335,7 @@
     </td>
 </tr>
 {{- end }}
-{{- with $spdTeam  }}
-<tr>
-    <th>Staff Product Designer</th>
-    <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
-    </td>
-</tr>
-{{- end }}
+
 {{- with $uxrTeam  }}
 <tr>
     <th>UX Research</th>
@@ -430,19 +376,17 @@
     </td>
 </tr>
 {{- end }}
-{{- with $cmTeam  }}
-<tr>
-    <th>Content Marketing</th>
-    <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
-    </td>
-</tr>
-{{- end }}
 {{- with $twTeam  }}
 <tr>
     <th>Technical Writing</th>
     <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
+        {{- range . -}}
+            {{- if .slack_channel -}}
+                <a href="https://gitlab.slack.com/channels/{{ strings.TrimPrefix "#" .name }}"><i class="fa-brands fa-slack"></i> {{ .name }}</a>&nbsp;
+            {{- else -}}
+                {{ partial "member/with-team-link" . -}}&nbsp;
+            {{- end -}}
+        {{- end -}}
     </td>
 </tr>
 {{- end }}
@@ -486,14 +430,7 @@
     </td>
 </tr>
 {{- end }}
-{{- with $sponsorTeam  }}
-<tr>
-    <th>Product Sponsor</th>
-    <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
-    </td>
-</tr>
-{{- end }}
+
 {{- with $legalTeam  }}
 <tr>
     <th>Legal & Corporate Affairs</th>

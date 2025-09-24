@@ -15,7 +15,7 @@ In this task, we are going to generate a basic 'hello world' program in Go using
 
 1. Navigate to your GitLab Duo Principles project.
 
-1. Select **Edit > Web IDE**.
+1. Select **Code > Web IDE**.
 
     > **Note:** In this lab we are using the Web IDE, but you can also use Duo Chat and other Duo tools in your local IDE. [See available extensions](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/supported_extensions.html#supported-editor-extensions).
 
@@ -101,7 +101,7 @@ The last step of this lab is to create a `.gitlab-ci.yml` file to build our Go a
    >
    > Again, feel free to highlight the YAML and use `/explain` in GitLab Duo chat to explain the CI pipeline!
 
-1. In the **Commit message**, type any appropriate message.
+1. Select **Commit changes**. In the **Commit message**, type any appropriate message.
 
 1. Ensure the **Target Branch** field is set to main.
 

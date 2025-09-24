@@ -295,6 +295,7 @@ Exceptions to the PO Policy are:
 1. Charitable Contributions (Donations)
 1. Interview Candidate Reimbursement
 1. Confidential outside counsel legal fees
+1. Confidential Recruiting Engagements
 1. Statutory Tax fees
 1. PEO Providers
 1. AR/Customer Refunds

@@ -344,7 +344,7 @@ As a Product Marketing Manager, Market Insights, you will bring your market know
 
 ### Exec Engagement (Channel)
 
-#### Responsibilites
+#### Responsibilities
 
 - Work with our marketing, operations and sales teams to build the foundation for a world class global partner marketing program that will drive customer acquisition and revenue growth for GitLab.
 - develop programs focused on engagement programs that target our partner Executive team including but not limited to: Partner Summit, Executive Roundtables, Partner Awards and much, much more.  These programs will scale to support our growing partner and channel ecosystems.

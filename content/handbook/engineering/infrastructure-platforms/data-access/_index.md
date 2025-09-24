@@ -72,15 +72,6 @@ Below is a non-exhaustive list of considerations from the perspective of new fea
 The following people are permanent members of teams that belong to the Data
 Access Sub-department:
 
-### Database Framework
-
-The [Database Framework](/handbook/engineering/infrastructure-platforms/data-access/database-framework/)
-team develops solutions for scalability, application performance, data growth and
-developer enablement especially where it concerns interactions with the
-database.
-
-{{< team-by-manager-slug manager="alexives" >}}
-
 ### Database Operations
 
 The [Database Operations](/handbook/engineering/infrastructure-platforms/data-access/database-operations/)

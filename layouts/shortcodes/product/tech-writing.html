@@ -22,7 +22,7 @@
                 {{- with .tech_writer -}}
                     {{- range (slice | append .) -}}
                         {{- if hasPrefix . "#" -}}
-                            <img src="/images/slack-mark.png" style="padding:4px" alt="Slack Logo" class="avatar" height="40" width="40"> {{ . }}
+                            <a href="https://gitlab.slack.com/channels/{{ strings.TrimPrefix "#" . }}"><img src="/images/slack-mark.png" style="padding:4px" alt="Slack Logo" class="avatar" height="40" width="40"> {{ . }}</a>
                         {{- else -}}
                             <div class="mb-2">
                             {{- with (index (where site.Data.public.team "name" "eq" .) 0) }}

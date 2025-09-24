@@ -21,6 +21,4 @@ Laptops must be wiped with [Jamf](/handbook/security/corporate/systems/jamf) for
 | EMEA   | Laurie McClafferty | [Schedule a wipe](https://calendar.app.google/EjUYz5g67Ud8dVCz9) |
 | AMER   | Alex Krusiec       | [Schedule a wipe](https://calendar.app.google/xsTHAQWxHmT3tpr86) |
 | AMER   | Jeff Ford          | [Schedule a wipe](https://calendar.app.google/Qc1wwN94q6RqEyGL9) |
-| AMER   | Jenny Wong         | [Schedule a wipe](https://calendar.app.google/HJoCYkbf4XnApqSU6) |
-| AMER   | Madison Spry       | [Schedule a wipe](https://calendar.app.google/jZFyqNk5S6dFXq1r9) |
 | AMER   | Mic Rohr           | [Schedule a wipe](https://calendar.app.google/QrBCkxhvAxkhA36M8) |

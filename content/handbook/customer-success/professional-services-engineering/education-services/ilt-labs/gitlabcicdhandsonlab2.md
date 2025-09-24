@@ -1,19 +1,19 @@
 ---
 title: "GitLab CI/CD - Hands-On Lab: Rules and Merging Changes"
-description: "This Hands-On Guide demonstrates how to configure rules and merge request pipelines"
+description: "This Hands-On Guide demonstrates how to configure rules and Merge Request pipelines"
 ---
 
 > Estimated time to complete: 15 minutes
 
 ## Objectives
 
-- Overview of branch, merge request, and merged results pipelines
+- Overview of branch, Merge Request, and merged results pipelines
 - Enabling MR pipelines
-- Configuring conditional merge request pipelines
+- Configuring conditional Merge Request pipelines
 - Differentiate between workflows and pipeline rules
 - Viewing a merged results pipeline
 
-With our build process complete, we can now start making changes to our code. Most changes will take place in a merge request. When changes are made to code in a merge request, it is ideal to run a pipeline against the merge request. This will ensure that all code changes are production ready, making it easier to merge changes into production. Let’s take a look at a few ways to set up and configure a pipeline.
+With our build process complete, we can now start making changes to our code. Most changes will take place in a Merge Request. When changes are made to code in a Merge Request, it is ideal to run a pipeline against the Merge Request. This will ensure that all code changes are production ready, making it easier to merge changes into production. Let’s take a look at a few ways to set up and configure a pipeline.
 
 ## Task A. Workflow Rules
 
@@ -119,11 +119,11 @@ Let’s introduce a new job that adds a release based on the current project cod
 
 ## Task B. Merge Request Pipelines
 
-Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit, however, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a merge request pipeline.
+Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit, however, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a Merge Request pipeline.
 
-A merge request pipeline will run every time you make a change to a branch in a merge request. By controlling the flow for merge requests, we can prevent releases from running until they are fully merged.
+A Merge Request pipeline will run every time you make a change to a branch in a Merge Request. By controlling the flow for Merge Requests, we can prevent releases from running until they are fully merged.
 
-To define a job that runs in a merge request, we will add a rules definition to the job. The rule we add will check the `CI_PIPELINE_SOURCE` to see if it is merge_request_event.
+To define a job that runs in a Merge Request, we will add a rules definition to the job. The rule we add will check the `CI_PIPELINE_SOURCE` to see if it is merge_request_event.
 
 1. Open your `.gitlab-ci.yml` file in the pipeline editor.
 
@@ -157,9 +157,9 @@ To define a job that runs in a merge request, we will add a rules definition to 
         - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
     ```
 
-    > Now, the build and run jobs will only run when the pipeline is part of a merge request.
+    > Now, the build and run jobs will only run when the pipeline is part of a Merge Request.
 
-1. Next, we can prevent the release job from running in merge requests by negating the rule. Below the `release job` script, add the following rule:
+1. Next, we can prevent the release job from running in Merge Requests by negating the rule. Below the `release job` script, add the following rule:
 
     ```yml
       rules:
@@ -187,7 +187,7 @@ To define a job that runs in a merge request, we will add a rules definition to 
 
 1. When you commit this to main, select **Build > Pipelines** to view your running jobs. You will notice that only the release job runs, because the commit was run on `main`.
 
-      Let's get the other jobs to run by creating a merge request.
+      Let's get the other jobs to run by creating a Merge Request.
 
 1. Navigate to **Code > Branches**.
 
@@ -195,17 +195,17 @@ To define a job that runs in a merge request, we will add a rules definition to 
 
 1. Enter any branch name and select **Create Branch**.
 
-1. Select **Code > Merge requests**
+1. Select **Code > Merge requests**.
 
-1. Select **New merge request**.
+1. Select **New Merge Request**.
 
 1. Select the branch you created as the source branch.
 
 1. Select **Compare branches and continue**.
 
-1. Leave all options as default and select **Create merge request**.
+1. Leave all options as default and select **Create Merge Request**.
 
-      To trigger the merge request pipeline, you need to make some change to the code.
+      To trigger the Merge Request pipeline, you need to make some change to the code.
 
 1. Select **Code > Open in Web IDE**.
 
@@ -213,15 +213,15 @@ To define a job that runs in a merge request, we will add a rules definition to 
 
 1. Once complete, select **Source Control > Commit and push**.
 
-1. Select **Go to MR** to return to your merge request.
+1. Select **Go to MR** to return to your Merge Request.
 
-1. Navigate to **Build > Pipelines**.  You will see a new pipeline with the merge request label.
+1. Navigate to **Build > Pipelines**.  You will see a new pipeline with the Merge Request label.
 
 1. Select it to see its progress. You will see two jobs run, the build and run jobs specified in our `.gitlab-ci.yml file`.
 
-1. Navigate back to the merge request by selecting **Code > Merge Requests**.
+1. Navigate back to the Merge Request by selecting **Code > Merge Requests**.
 
-1. Select your merge request. Notice that there is now a section stating Merge request pipeline. This section will show the progress of the merge request pipeline.
+1. Select your Merge Request. Notice that there is now a section stating Merge Request pipeline. This section will show the progress of the Merge Request pipeline.
 
 ## Lab Guide Complete
 

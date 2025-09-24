@@ -298,4 +298,17 @@ Check the Status column for details on why the import may have failed.
 | POP is received and approved           | Approve the MDF Review step in Zip for Coupa Req to be created<br>If there was a contract involved this step has already happened so you’ll open the coupa req and tag Renz Santos and ask him to process the PO  | Check "Zip Approved"                                    |
 | Coupa req is created                   | Check on the status until the PO has been created                                                                                                                                                                 | Update Coupa Req #                                      |
 | PO is created                          | Email Partner the steps to have them upload their invoice                                                                                                                                                         | Check `PO Created` and `Informed Partner about invoice` |
-| 24 hours after the invoice is uploaded | Approve the invoice. You’ll do this by going to your Coupa inbox and clicking on the line time. It will take you to a new screen and double check the amount is correct and click Approve button (it’s in green)  | Check "Invoice Approved Coupa"                          |
+| 24 hours after the invoice is uploaded | Approve the invoice. You’ll do this by going to your Coupa inbox and clicking on the line time. It will take you to a new screen and double check the amount is correct and click Approve button (it’s in green)  | Check "Invoice Approved Coupa"                         |
+
+## Troubleshooting MDF Page Access
+
+If a partner encounters a 404 error when trying to access the MDF page, this indicates insufficient permissions. To resolve this issue, verify the following requirements are met:
+Account Level:
+
+- Partner Status must be set to "Authorized" (contact the ESM if this needs to be changed, as partner status should not be modified directly)
+
+User Level:
+
+- Administrative Privileges must include "MDF Administrator" access
+
+Both conditions must be satisfied for successful MDF page access. If the 404 error persists after confirming these settings, escalate to the #MktgOps slack channel for further investigation.

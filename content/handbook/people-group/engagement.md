@@ -123,6 +123,7 @@ Our Engagement Survey for FY'26 is scheduled to run from 2025-06-16 to 2025-06-2
 - Week of 14th July : High-level summary release (company-wide) and followed by handbook updates
 - Week of 14th July: Division-level results summary shared by division leaders
 - Week of 1st August - Finalize company wide action plans
+- 2025-08-31: Divisional action plans complete and communicated
 
 *Only leaders with 5 or more respondents will receive a report in CultreAmp
 

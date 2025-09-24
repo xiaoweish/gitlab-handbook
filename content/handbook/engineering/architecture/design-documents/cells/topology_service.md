@@ -938,37 +938,70 @@ However looking at the [performance documentation](https://cloud.google.com/span
 We must stay in our [Disaster Recovery targets](../disaster_recovery/#dr-implementation-targets) for the Topology Service.
 Ideally, we need smaller windows for recovery because this service is in the critical path.
 
-The service is stateless, which should be much easier to deploy to multiple regions using [runway](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1206).
-The state is stored in Cloud Spanner, the state consists of database sequences, projects, username, and anything we need to keep global uniqueness in the application.
-This data is critical, and if we loose this data we won't be able to route requests accordingly or keep global uniqueness to have the ability to move data between cells in the future.
-For this reason we are going to set up [Multi-Regional read-write deployment](#multi-regional) for Cloud Spanner so even if a region goes down, we can still read-write to the state.
+The service is stateless, and is deployed to multiple regions using runway
+The state is stored in Cloud Spanner, configured as [multi-regional](./decisions/015_spanner_multiregional/). This provides automatic failover with RTO and RPO of less than 1 minute for regional outages and offers 99.999% availability.
 
-Cloud Spanner provides 3 ways of recovery:
+### Backup Strategy
 
-1. [Backups](https://cloud.google.com/spanner/docs/backup): A backup of a database _inside_ of the instance. You can copy the backup to another instance but this requires an instance [of the same size of storage](https://cloud.google.com/spanner/docs/backup/copy-backup#prereqs) which can 2x the costs.
-   One concern with using backups is if the instance gets deleted by mistake (even with [deletion protection](https://cloud.google.com/spanner/docs/prevent-database-deletion))
-1. [Import/Export](https://cloud.google.com/spanner/docs/import-export-overview): Export the database as a [medium priority](https://cloud.google.com/spanner/docs/cpu-utilization#task-priority) task inside of Google Cloud Storage.
-1. [Point-in-time recovery](https://cloud.google.com/spanner/docs/pitr): Version [retention period](https://cloud.google.com/spanner/docs/use-pitr#set-period) up to 7 days, this can help with recovery of a [portion of the database](https://cloud.google.com/spanner/docs/use-pitr#recover-portion) or create a backup/restore from a specific time to [recover the full database](https://cloud.google.com/spanner/docs/use-pitr#recover-entire).
-   Increasing the retention period does have [performance implications](https://cloud.google.com/spanner/docs/pitr#performance)
+#### Cloud Spanner Databases
 
-As you can see all these options only handle the data side, not the storage/compute side, this is because storage/compute is managed for us.
-This means our Disaster Recovery plan should only account for potential logical application errors where it deletes/logically corrupts the data.
+| Area                | Details                                                                                                           |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Backup frequency    | Daily incremental backups with 90-day retention                                                                   |
+| Storage             | Resides in the same instance as their source database and are replicated in the same geographic locations         |
+| Encryption          | Backup data is encrypted in transit and at rest                                                                   |
+| Retention           | 90 days for incremental backups, 36 hours for Point-in-Time Recovery (PITR)                                       |
+| Loss prevention     | Multi-region configuration with automatic failover and geographic redundancy                                      |
+| Location/redundancy | [Multi-region redundancy](./decisions/015_spanner_multiregional/) across 5 total regions (2xWriter)               |
+| Monitoring          | [WIP](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/471)                 |
+| Restore validation  | [WIP](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/483)                 |
 
-These require testing, and validation but to have all the protection we can have:
+### Point-in-Time Recovery (PITR)
 
-1. Import/Export: Daily
-1. Backups: Hourly
-1. Point-in-time recovery: Retention period of 2 days.
+- **Retention period**: 36 hours - [chosen to balance performance and recoverability](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301)
+- **Use case**: Logical corruption and failed migrations discovered within the retention window
+- **Benefits**: Precise recovery to any point in time with microsecond granularity
+- **Performance impact**: [Testing shows no significant performance degradation](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474#note_2720927646) at expected load levels
 
-On top of those backups we'll also make sure:
+### Incremental Backups
 
-1. We have [database deletion protection](https://cloud.google.com/spanner/docs/prevent-database-deletion#enable) on.
-1. Make sure the application user doesn't have `spanner.database.drop` IAM.
-1. The Import/Export bucket will have [bucket lock](https://cloud.google.com/storage/docs/bucket-lock) configured to prevent deletion.
+- **Schedule**: Every 24 hours
+- **Retention**: 90 days
+- **Use case**: Storage-efficient protection against logical corruption discovered after PITR window expires
+- **Benefits**: Lower storage costs and faster backup times compared to full backups. Backups are stored in all zones that contain either a read-write or read-only replica.
 
-Citations:
+### Additional Protection Measures
+
+We implement several layers of protection beyond backups:
+
+1. [**Database deletion protection**](https://cloud.google.com/spanner/docs/prevent-database-deletion#enable) is enabled to prevent accidental database removal. [Configuration example](https://gitlab.com/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/5e027f859173ae0f769164f4bd6d33fed09863a3/terraform/prod/main.tf#L27)
+2. **Multi-regional configuration** provides automatic failover for regional outages
+3. **Application-level protections** [spanner.databaseUser is used as it has no access to drop a database or modify backups](https://cloud.google.com/spanner/docs/iam#spanner.databaseUser)
+
+## Recovery Scenarios
+
+| Scenario | Recovery Method | RTO | RPO |
+|----------|----------------|-----|-----|
+| Logical corruption (< 36 hours) | PITR | Minutes | Seconds |
+| Regional outage | Multi-region failover | < 1 minute | < 1 minute |
+| Logical corruption (> 36 hours) | Incremental backup | ~1.5 hours including re-deployment | 24 hours |
+| Multi-region disaster | Multi-region failover | < 1 minute | < 1 minute |
+| Complete multi-region failure | Backup restoration | ~1.5 hours including re-deployment | 24 hours |
+
+## Storage Considerations
+
+Cloud Spanner uses Multi-Version Concurrency Control (MVCC), storing all versions of data within the retention period. This design:
+
+- Enables lock-free read operations
+- Increases storage costs proportionally to update frequency
+- Requires garbage collection of expired versions
+- May impact performance with very high update rates
+
+## Citations
 
 1. Google (n.d.). _Choose between backup and restore or import and export._ Google Cloud. Retrieved April 2, 2024, from <https://cloud.google.com/spanner/docs/backup/choose-backup-import>
+2. Google (n.d.). _Disaster recovery overview._ Google Cloud. <https://cloud.google.com/spanner/docs/backup/disaster-recovery-overview>
+3. Google (n.d.). _Point-in-time recovery overview._ Google Cloud. <https://cloud.google.com/spanner/docs/pitr>
 
 ## FAQ
 

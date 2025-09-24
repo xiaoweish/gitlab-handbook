@@ -13,7 +13,7 @@ This page documents frequently asked questions from our GitLab Sellers on how to
 When should my partner submit a Deal Registration? What opportunities are they able to register?
 </summary>
 
-GitLab has a [Partner Sourced Deal Registration](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration) (DR) program for Resale, MSP, and Referral opportunities. The partner should submit a Partner Sourced DR for an opportunity where they are **bringing net-new business to GitLab**, which can apply to opportunities for new logo, co-term add-on/upsell, or add-on/upsell as part of a renewal. Note, we can only approve one Partner Sourced DR for an opportunity, as only one partner can source a deal. Partners should not submit a Partner Sourced DR if they did not source the opportunity, and will generally receive Co-Sell discounts for these deals. Please refer to GitLab's [Internal Incentive Guide](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) for more information on partner program discounts.
+GitLab has a [Partner Sourced Deal Registration](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration) (DR) program for Resale, MSP, and Referral opportunities. The partner should submit a Partner Sourced DR for an opportunity where they are **bringing net-new business to GitLab**, which can apply to opportunities for new logo, co-term add-on/upsell, or add-on/upsell as part of a renewal. Note, we can only approve one Partner Sourced DR for an opportunity, as only one partner can source a deal. Partners should not submit a Partner Sourced DR if they did not source the opportunity, and will generally receive Co-Sell discounts for these deals. Please refer to GitLab's [Internal Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1) for more information on partner program discounts.
 
 GitLab also has a [Service Attach DR](/handbook/sales/field-operations/channel-operations/#service-attach-opportunities) program which applies to opportunities where partners are selling their own professional services into a customer environment at the time of a GitLab product sale.
 
@@ -96,7 +96,7 @@ SQS on the opportunity will be "Partner Generated" if (i) there is an approved P
 Where can I find information on GitLab's partner discounts, incentives, and rebate programs?
 </summary>
 
-Please refer to the [Internal Incentive Guide](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) which contains information on our partner discounts, incentives, rebate programs and more.
+Please refer to the [Internal Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1) which contains information on our partner discounts, incentives, rebate programs and more.
 
 </details>
 
@@ -105,7 +105,7 @@ Please refer to the [Internal Incentive Guide](https://docs.google.com/document/
 How do we discount our products and/or services for partners (Distributor, Reseller, MSP)?
 </summary>
 
-Please refer to the [Internal Incentive Guide](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) to obtain partner program discounts for our products and services.
+Please refer to the [Internal Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1) to obtain partner program discounts for our products and services.
 
 </details>
 
@@ -121,7 +121,7 @@ If the opportunity is for new or add-on/upsell business:
 
 If the opportunity is a flat renewal, refer to the [Partner Operations handbook](/handbook/sales/field-operations/channel-operations/#incumbency-renewals) for rules on partner incumbency.
 
-Refer to the [Internal Incentive Guide](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit#heading=h.9e3o7yaxw8mu) for information regarding our partner program discounts for your quote.
+Refer to the [Internal Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1) for information regarding our partner program discounts for your quote.
 
 </details>
 
@@ -287,7 +287,7 @@ Yes, for the customer's overall license count to be accurate during the renewal,
 
 <details>
 <summary markdown="span">
-The partner is concerned their customer may not be able to renew their instance before their grace period expires and they lose access. Can a temp license extension be granted to have additional time to process the renewal?
+The partner is concerned their customer may not be able to renew their instance before they lose access. Can a temp license extension be granted to have additional time to process the renewal?
 </summary>
 
 Yes, you can [submit an internal support ticket](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to request a temp license to prevent the customer from losing access while the renewal is processed.

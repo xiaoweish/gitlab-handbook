@@ -75,7 +75,7 @@ Evaluation Design is the most complex part of the PoV.
 | [Data Catalog](/handbook/enterprise-data/data-governance/data-catalog/) | Catalog of dashboards, data sets, and analytics projects |
 | [Data for Product Managers](/handbook/enterprise-data/organization/programs/data-for-product-managers/) | Information to help Product Managers |
 | [Data for Product Analysis](/handbook/product/groups/product-analysis/) | Information to help Product Analysts |
-| [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/) | Information covering the Analytics Instrumentation team |
+| [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) | Information covering the Analytics Instrumentation team |
 | [Data for Marketing Analysts](/handbook/marketing/strategy-performance/) | Information to help Marketing Analysts |
 | [Data for Sales Analysts](/handbook/sales/field-operations/sales-strategy/) | Information to help Sales Analysts |
 | [Data Triage](/handbook/enterprise-data/how-we-work/triage/) | Daily process to ensure the data platform remains available for analytics. |

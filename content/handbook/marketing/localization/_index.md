@@ -7,9 +7,9 @@ description: Learn more about the Localization team's vision and processes.
 
 Localization team collaborates with the Marketing, Sales, Product and Engineering [divisions](/handbook/company/structure/#organizational-structure), as well as external partners (vendors) and the wider community of translators, to enable GitLab's global  reach and user experience across key pillars: Marketing (about.gitlab.com), Editorial (blogs), Product, Documentation, and Enablement (support, customer success, etc.).
 
-The key initiatives around strategic localization of content and materials include increasing our non-English blog publishing cadence and performance, enabling localization of docs.gitlab.com, launching our comprehensive terminology management system, deploying cutting-edge Generative AI and machine translation solutions, and expanding into customer-facing programs including Support content localization and training & certification materials. 
+The team's key initiatives include increasing our non-English blog publishing cadence and performance, localizing the marketing website pages, enabling the localization of docs.gitlab.com, launching the terminology management system, deploying cutting-edge Generative AI and machine translation solutions, expanding into customer-facing programs such as localization of Support content and training & certification materials, and supporting all of the above by the localization technology platform and tooling.
 
-Our ability to support regional teams with localized product documentation, marketing content, and customer success materials directly impacts GitLab's ability to grow in international markets. 
+Our ability to support regional teams with localized product documentation, marketing content, and customer success materials directly impacts GitLab's ability to grow in global markets.
 
 ## Meet our team
 
@@ -23,19 +23,20 @@ Our ability to support regional teams with localized product documentation, mark
 - [Lauren Barker](https://gitlab.com/laurenbarker), Staff Fullstack Engineer
 - [Noriko Akiyama](https://gitlab.com/nakiyama-ext), Localization Specialist, Japanese*
 - [Emi Kimura](https://gitlab.com/emikimura-ext), English-Japanese Linguist*
+- [Mika Pehkonen](https://gitlab.com/mpehkonen), Senior Technical Program Manager
 
 *temporary service provider
 
-## Localization technology management
+## Localization Technology Management
 
-The Localization team is managing the rich technology stack consisting of several purpose-built custom internal tooling and solutions, as well as commercial Language Technology Platforms (LTPs) for managing the localizaton of GitLab product UI, marketing website and content:
+The Localization team is managing the diverse technology stack consisting of several purpose-built solutions, as well as commercial Language Technology Platforms (LTPs) for managing the localization of GitLab product UI, marketing website and GitLab product documentation:
 
 - The [Localization Request Management system](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) and its suite of integrations and microservices, aka Argo
 - The [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/) aka [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)
-- Argo integrations and automations between LTPs (language technology platforms), such as [TranslationOS](https://gitlab.com/groups/gitlab-com/localization/-/epics/92) and [Phrase TMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/95), and GitLab projects and systems, such as [Contentful](https://gitlab.com/groups/gitlab-com/localization/-/epics/27), [Decap CMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/83), [Marketo](https://gitlab.com/groups/gitlab-com/localization/-/epics/57) and others
+- Argo integrations and automations between LTPs (language technology platforms), such as [TranslationOS](https://gitlab.com/groups/gitlab-com/localization/-/epics/92) and [Phrase TMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/95), and GitLab projects and systems, such as [Decap CMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/83)
 - Purpose-built custom AI-powered solutions for machine translation and localization-adjacent tasks for GitLab product documentation. See project [Tech Docs AI-powered translation](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation)
-- Purpose-built custom solutions for context-enhanced localization of GitLab product UI, using [Crowdin](/handbook/business-technology/tech-stack/#crowdincom). See project [GitLab String Search](https://gitlab.com/gitlab-com/localization/gitlab-string-search), epic [Implement and launch the string search context-enhancement solution as Pages website](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/342), and project [Crowdin Automation](https://gitlab.com/gitlab-com/localization/crowdin-automation)
-- [Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent), i.e. a purpose-built microservice / component of the Argo ecosystenm for specialized localization-frelated tasks, such as file pre- / post-processing, etc.
+- Purpose-built custom solutions for context-enhanced localization of GitLab product UI, using [Crowdin](/handbook/business-technology/tech-stack/#crowdincom). See project [GitLab String Search](https://gitlab.com/gitlab-com/localization/gitlab-string-search), epic [Implement and launch the string search context-enhancement solution as Pages website](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/342), project [Crowdin Automation](https://gitlab.com/gitlab-com/localization/crowdin-automation), and project [crowdin-translation-sync](https://gitlab.com/gitlab-org/frontend/crowdin-translation-sync)
+- [Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent), a purpose-built service as a  component of the Argo ecosystem for specialized localization-related tasks, such as file pre- / post-processing, etc.
 - Terminology management system - [Kalcium Quickterm](https://gitlab.com/groups/gitlab-com/localization/-/epics/51)
 
 ## Localization Program Management
@@ -123,11 +124,13 @@ We are managing the internal review process by working with language leads and c
 
 Our internal reviewers are volunteer GitLab employees. We completely appreciate that this task is on top of your day job and will continue to respect that. Both translation and reviews are conducted in Translated tooling; processes for review are currently a work in progress.
 
+## Localization of GitLab product documentation site (docs.gitlab.com)
+
+We are working on localizing GitLab product documentation. To learn more, see the [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization) and follow the [Localization of GitLab Product Documentation epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/14).
+
 ## Marketing Localization
 
-Our website is now available in 6 languages. The translated content of our website pages is stored across our Contentful CMS, the [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/tree/main/content) project, and the [about-gitlab-com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content) project.
-
-You can go to the [Digital Experience's Localization Best Practices team Handbook page](/handbook/marketing/digital-experience/engineering/localization/) for further technical details on localizing content.
+Our website is now available in 6 languages. The translated content of our website pages is stored across the [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/tree/main/content) projec, and the [about-gitlab-com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content) project. For further technical details on localizing marketing content, go to the [Digital Experience's Localization best practices team Handbook page](/handbook/marketing/digital-experience/engineering/localization/)
 
 ### List of localized websites
 
@@ -148,7 +151,7 @@ GitLab's blog is available in Japanese, French and German, with a dedicated cont
 | ------ | ------------ | ------ |
 | JA | https://about.gitlab.com/ja-jp/blog/ | [Megumi Uchikawa](https://gitlab.com/muchikawa) |
 | FR | https://about.gitlab.com/fr-fr/blog/ | [Maud Leuenberger](https://gitlab.com/maud-L) |
-| DE | https://about.gitlab.com/de-de/blog/ | [Hendrik Breuer](https://gitlab.com/hbreuer-ext) and [Cecile Solkan](https://gitlab.com/csolkan-ext) |
+| DE | https://about.gitlab.com/de-de/blog/ | [Hendrik Breuer](https://gitlab.com/hbreuer-ext) |
 
 ### Translating content for campaigns
 
@@ -193,7 +196,3 @@ The canonical version of our site will the United States English version on `abo
 It's important to note we need to declare the default page from our repository as the canonical version to avoid penalties across Google properties.
 
 Aleyda Solis maintains a great [tool to build `hreflang` tags](https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/) we can use for reference as well.
-
-## docs.gitlab.com Localization
-
-We are working on localizing GitLab product documentation. To learn more, head to our [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization).

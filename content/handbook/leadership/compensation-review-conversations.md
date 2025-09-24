@@ -13,9 +13,7 @@ For more information for managers on the FY25 Annual Compensation Review Cycle, 
 Please make sure to review and understand the following content with regards to Compensation at GitLab:
 
 - [GitLab's Guide to Total Rewards](/handbook/total-rewards/)
-- [LevelUp Training: GitLab Total Rewards Compensation Fundamentals](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/courses/total-rewards-compensation-fundamentals-training)
 - [Compensation Calculator](https://comp-calculator.gitlab.net/users/sign_in)
-- [Annual Compensation Review Cycle](/handbook/total-rewards/compensation/compensation-review-cycle/#determining-cash-compensation-increases)
 - [Equity Refresh Program](/handbook/total-rewards/stock-options/)
 - [Talent Assessment at GitLab](/handbook/people-group/talent-assessment/)
 
@@ -25,7 +23,8 @@ For FY25, Total Rewards will be providing [Total Compensation Statements](/handb
 
 ### Compensation Communication Recommendations
 
-- **Communicate the increase face-to-face over [Zoom](/handbook/communication/#zoom).** As a manager, this is an opportunity for you to have a conversation with your team member about their compensation, increase and/or equity refresh grant (if applicable). Having the conversation over Zoom allows for you to have a dialogue with your team member (versus just sharing the number) and allows you to pick up other information like tone and non-verbal cues which can tell you more about how someone is feeling.
+- **Communicate the increase face-to-face over Zoom. As a manager, this is an opportunity for you to have a conversation with your team member about their compensation, increase and/or equity refresh grant (if applicable). Having the conversation over Zoom allows for you to have a dialogue with your team member (versus just sharing the number) and allows you to pick up other information like tone and non-verbal cues which can tell you more about how someone is feeling.
+
 - **Prepare for the call ahead of time.** As a manager, you should have awareness of the following facts about GitLab's compensation principles (please review the handbook's [Global Compensation](/handbook/total-rewards/compensation/) page), any recent changes to the compensation calculator/band and personal details about your team member in Workday:
   - Hire date
   - Current compensation (including base salary, variable pay (where applicable), equity etc.)
@@ -37,7 +36,7 @@ For FY25, Total Rewards will be providing [Total Compensation Statements](/handb
   - Benchmark changes
   - % and # increase: This number can be found on the Total Compensation Statement
 - Communicate the change at the beginning of the meeting. You want to give the team member time to ask questions and discuss their compensation change. Avoid trying to rush to communicate at the end of a [1:1 meeting](/handbook/leadership/1-1/).
-- Try to clearly explain the reasoning behind the compensation change. As Compensation differentials are related to performance, the preparation done for the [Talent Assessment conversation](/handbook/people-group/talent-assessment/#best-practices-for-communicating-performancegrowth-factors) could also be useful in explaining the "why". It is also recommended to review the Annual Compensation review page for [all considerations that go into compensation reviews.](/handbook/total-rewards/compensation/compensation-review-cycle/)
+- Try to clearly explain the reasoning behind the compensation change. As Compensation differentials are related to performance, the preparation done for the Talent Assessment conversation could also be useful in explaining the "why". It is also recommended to review the Annual Compensation review page for [all considerations that go into compensation reviews.](/handbook/total-rewards/compensation/compensation-review-cycle/)
 - Protect the confidentiality of other team members by avoiding saying things like "everyone else received less than you" or "you were the only team member to get a discretionary increase."
 - Avoid blaming others (For example: "I would have given you more but management didn't approve.")
 - Avoid making future promises (For example: "In the next review, I will get you a large adjustment.")
@@ -72,7 +71,7 @@ This section provides and overview of potential compensation conversation scenar
     - A team member needs to improve performance. For questions on specific situations, please work with your People Business Partner.
     Equity Refresh Sample Scripts:
         - **A team member was eligible, *and was performing at expectations*, but is not receiving refresh grant**
-        Not all team members were able to receive refresh grants, despite eligibility, as it is in the program setup/market alignment that we allocate only to a certain portion of our population. Aligned with our [expected distribution](/handbook/people-group/talent-assessment/#expected-distribution-company-wide/), typically organizations have ~25% of team members "exceeding", 60-65% "performing", and 10-15% "developing". Core performers make up the most significant population in organizations, meaning that difficult decisions needed to be made in this group in terms of who was granted a refresh and who was not.
+        Not all team members were able to receive refresh grants, despite eligibility, as it is in the program setup/market alignment that we allocate only to a certain portion of our population. Aligned with our expected distribution, typically organizations have ~25% of team members "exceeding", 60-65% "performing", and 10-15% "developing". Core performers make up the most significant population in organizations, meaning that difficult decisions needed to be made in this group in terms of who was granted a refresh and who was not.
 
         These were the factors considered that contributed to the decision to not allocate an additional refresh for you this year:
 

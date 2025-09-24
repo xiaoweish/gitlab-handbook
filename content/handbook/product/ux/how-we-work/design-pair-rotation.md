@@ -26,24 +26,76 @@ Collaborating on key activities offers a unique opportunity to broaden your know
 
 ### Schedule
 
-This is the rotation schedule for [FY26 Q1 and Q2](/handbook/finance/#fiscal-year) (from 2025-02-01 until 2025-07-31).
+This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-year) (from 2025-08-01 until 2026-01-31).
 
 <!-- TIP: To update the table below, create the schedule in a temporary spreadsheet, and then copy/paste the rows into an online markdown generator (https://www.google.com/search?q=copy-table-in-excel-and-paste-as-a-markdown-table) -->
 
+<!-- TIP: If using AI, here is a skeletal prompt you can fill out and put into your AI of choice.
+
+Note: You can get the markdown version of the tables of old pairings here: https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/?sort=updated_desc&state=merged&search=design%20pair&first_page_size=20. Since sometimes the original list gets updated, look for the latest MR that updates the pairings from 6 months ago and 1 year ago. Open the MR, go to the diff view, click the kabab menu and select "View file @ [Hash]".
+
+AI PROMPT
+
+I'd like some help creating a table of design pairings. This is a pairing of two designers to be "design buddies" for 6 months.
+I have a list of people to pair and then some changes to the list of people and finally some constraints to apply to the new pairings.
+I'd like the output to be a table in pastable markdown format that meets those changes and constraints.
+Note: If there is an odd number of pairings, create one group of 3 (putting two people in one column), but still match the constraints
+
+Here is the current pairing:
+
 | Designer          | Design Pair            |
 |-------------------|------------------------|
-| Bonnie Tsang      | Annabel Gray           |
-| Julia Miocene     | Nick Brandt            |
-| Lina Fowler       | Emily Bauman           |
-| Dan Mizzi-Harris  | Torian Parker          |
-| Nick Leonard      | Jesse Hoek             |
-| Amelia Bauerly    | Austin Regnery         |
-| Camellia Yang     | Jeremy Elder           |
-| Becka Lippert     | Pedro Moreira da Silva |
-| Alex Fracazo      | Sunjung Park           |
-| Chad Lavimoniere  | Michael Le             |
-| Taylor Vanderhelm | Mark Unthank           |
-| Graham Bachelder  | Timothy Noah           |
-| Jesse Young       | Ilonah Pelaez, Veethika Mishra |
-| Alyssa Trinh      | Sascha Eggenberger     |
-| Libor Vanc        | Michael Fangman        |
+| Name              | Name                   |
+| Name              | Name                   |
+
+Here is the previous pairing (before current)
+
+| Designer          | Design Pair            |
+|-------------------|------------------------|
+| Name              | Name                   |
+| Name              | Name                   |
+
+Note: The current pairing table should be used to get the names of the designers to include the pairings, then apply the changes noted below, then apply the pairing contraints after that to create the final pairing table.
+
+Changes to designers being paired:
+
+Designers to add into pairings
+* Name
+* Name
+
+Designers to remove from all pairings
+* Name
+* Name
+
+Pairing constraints:
+
+Pairs to guarantee
+* Name and Name
+* Name and Name
+
+Pairs to avoid
+* Anyone paired in the current pairing rotation
+* Anyone paired in the previous pairing rotation
+* Name and Name
+
+-->
+
+| Designer          | Design Pair                |
+|-------------------|----------------------------|
+| Alyssa Trinh      | Sascha Eggenberger         |
+| Jason Hung        | Pedro Moreira da Silva     |
+| Erhan D'Silva     | Austin Regnery             |
+| Julia Miocene     | Alex Fracazo, Bonnie Tsang |
+| Sayo Bittencourt  | Chad Lavimoniere           |
+| Becka Lippert     | Libor Vanc                 |
+| Nick Leonard      | Sam Reiss                  |
+| Annabel Gray      | Andrew Bacon               |
+| Taylor Vanderhelm | Michael Moyers             |
+| Emily Bauman      | Andrew Cummins             |
+| Torian Parker     | Timothy Noah               |
+| Jesse Hoek        | Katie Macoy                |
+| Jeremy Elder      | Lina Fowler                |
+| Veethika Mishra   | Michael Le                 |
+| Mark Unthank      | Divya Alagarsamy           |
+| Jesse Young       | Michael Fangman            |
+| Ilonah Pelaez     | Dan Mizzi-Harris           |

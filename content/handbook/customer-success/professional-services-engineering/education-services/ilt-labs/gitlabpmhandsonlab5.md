@@ -9,7 +9,7 @@ description: "This Hands-On Guide walks you through creating and managing dashbo
 
 GitLab provides different analytics insights for instances, groups, and projects. In this lab, we will explore various dashboards one can use in your system, as well as how to create your own insights.
 
-### Task A. Accessing Built-in Dashboards
+## Task A. Accessing Built-in Dashboards
 
 GitLab offers several built-in dashboards at both the project and group level. Let's look at a few of them now.
 
@@ -25,7 +25,7 @@ GitLab offers several built-in dashboards at both the project and group level. L
 
 Now that we have some understanding on how dashboards look and function, let's create a dashboard for our project. To create a custom dashboard we will need to create our own `.gitlab/insights.yml` file, define its content, and save this configuration.
 
-#### Task B. Creating an Insights File
+## Task B. Creating an Insights File
 
 1. In your repository, click the **+** button, and click **Create new directory**.
 

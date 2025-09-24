@@ -174,7 +174,7 @@
   - Elasticsearch
   use_instead:
   - Global Search with the features Basic Global Search and [Advanced Global Search](https://docs.gitlab.com/ee/user/search/advanced_search.html).
-  - "[Log Search](https://about.gitlab.com/direction/monitor/platform-insights/) for the monitor stage logging feature."
+  - "[Log Search](https://about.gitlab.com/direction/monitor/platform-insights/) for the Analytics Stage logging feature."
   - Issue Search and Merge Request search for filtering and searching in those content areas.
   - "[Elastic log Stack](https://docs.gitlab.com/ee/user/clusters/applications.html#elastic-stack) when referring to Elasticsearch and Filebeat."
   reason: There are many kinds of search in the GitLab application; use complete feature names to describe areas.

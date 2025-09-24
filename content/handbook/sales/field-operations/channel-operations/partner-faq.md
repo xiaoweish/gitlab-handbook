@@ -194,7 +194,7 @@ Yes, for the customer's overall license count to be accurate during the renewal,
 
 <details>
 <summary markdown="span">
-My customer is concerned they won't be able to renew their instance before their grace period expires and they lose access. Can a temp license extension be granted to have additional time to process the renewal?
+My customer is concerned they won't be able to renew their instance before they lose access. Can a temp license extension be granted to have additional time to process the renewal?
 </summary>
 
 On a case-by-case basis, your GitLab sales representative can request a temporary license extension in order to prevent loss of access to a subscription. Please contact your sales team for more information.

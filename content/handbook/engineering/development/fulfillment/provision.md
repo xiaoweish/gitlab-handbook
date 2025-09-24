@@ -68,7 +68,7 @@ in future milestones. Full chart [to be migrated](https://gitlab.com/gitlab-data
 
 ## Performance Indicators
 
-{{< engineering/child-dashboards filters="Provision" >}}
+{{% engineering/child-dashboards filters="Provision" %}}
 
 ### OKRs
 

@@ -12,7 +12,7 @@ description: "Legal Product and IP team page"
 ## Patents
 
 - Visit the [Patent](/handbook/legal/patent-program/) page for information on GitLab's Patents and Patent Program, including how to participate.
-- Visit the [Guidelines for reviewing third-party patents](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/productguidance/#guidelines-on-reviewing-third-party-patents) (accessible to team members only).
+- Visit the [Guidelines for reviewing third-party patents](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-patents-guidelines) (accessible to team members only).
 
 ## Trademark
 
@@ -22,7 +22,7 @@ description: "Legal Product and IP team page"
 
 ## Cleanroom development process
 
-- Visit this guidance (accessible to team members only) for further information on the [Cleanroom Development Process](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/productguidance/#cleanroom-development-process).
+- Visit this guidance (accessible to team members only) for further information on the [Cleanroom Development Process](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/cleanroom-development-process).
 
 ## Using open source software
 
@@ -71,7 +71,7 @@ Alternatively, if looking for information on contributing to GitLab see [here](h
 
 ## Authorship Criteria
 
-GitLab has established guidance to aid with determining authorship of academic papers developed at GitLab. This guidance is accessible to team members only [here](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/productguidance/#authorship-criteria)
+GitLab has established guidance to aid with determining authorship of academic papers developed at GitLab. This guidance is accessible to team members only [here](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/authorship-criteria)
 
 ## GPL Cooperation Commitment
 

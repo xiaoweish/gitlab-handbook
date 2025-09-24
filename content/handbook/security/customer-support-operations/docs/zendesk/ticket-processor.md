@@ -189,7 +189,7 @@ This adds internal notes on a ticket based off information derived from the orga
   - If the organization is using a contact management project
   - Support Operations notes (derived from the Notes/Details fields on the corganization itself in Zendesk)
   - Support notes (derived from the [Zendesk Global Organizations project](https://gitlab.com/gitlab-com/support/zendesk-global/organizations))
-- One detailing the organization's support entitlement and grace period information
+- One detailing the organization's support entitlement information
   - Only if the organization is expired or a priority prospect
 - One about the organization being GitLab Dedicated
 

@@ -20,58 +20,15 @@ A key component of Cells is [isolated Organizations](/handbook/engineering/archi
 
 ### Roadmap
 
-<table>
-<tr>
-<td>
-
-[Cells 1.0](/handbook/engineering/architecture/design-documents/cells/iterations/cells-1.0.html)
-
-</td>
-<td>
-
-[Cells 1.5](/handbook/engineering/architecture/design-documents/cells/iterations/cells-1.5.html)
-
-</td>
-<td>
-
-[Cells 2.0](/handbook/engineering/architecture/design-documents/cells/iterations/cells-2.0.html)
-
-</td>
-</tr>
-<tr>
-<td>
-
-- For internal customers only
-- Organizations are private
-- Users cannot interact with other Organizations (including GitLab Org)
-- Groups and projects are private in the Organization
-
-</td>
-<td>
-
-- For existing/new customers of GitLab.com
-- Organizations are private
-- Existing users can interact with private Organizations on Secondary Cells
-- Groups and projects are private in the Organization
-
-</td>
-<td>
-
-- Organizations are public or private
-- Users can interact with other Organizations
-- Groups and projects are private or public in the Organization
-
-</td>
-</tr>
-</table>
+* [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616)
 
 ### DRIs and Stakeholders
 
 | Stakeholder | Role | Responsibility |
 | ----------  | ---  | -------------- |
 | [Sabrina Farmer](https://gitlab.com/sabrinafarmer) | CTO | Executive Sponsor |
-| [Gerardo Lopez-Fernandez](https://gitlab.com/glopezfernandez) | Engineering Fellow | Tenant Scale Engineering DRI |
-| [Mark Wood](https://gitlab.com/mjwood) | Acting Group Product Manager | Tenant Scale Product DRI |
+| [Gerardo Lopez-Fernandez](https://gitlab.com/glopezfernandez) | Engineering Director | Tenant Scale Engineering DRI |
+| [Mark Wood](https://gitlab.com/mjwood) |  Group Product Manager | Tenant Scale Product DRI |
 | [Darby Frey](https://gitlab.com/darbyfrey) | Staff Fullstack Engineer, Expansion | Sec and Monetization DRI |
 | [Kerri Miller](https://gitlab.com/kerrizor) | Staff Backend Engineer, Create | Core Development DRI |
 
@@ -79,21 +36,25 @@ A key component of Cells is [isolated Organizations](/handbook/engineering/archi
 
 ### Slack Channels
 
-- [#f_cells_and_organizations (internal only)](https://gitlab.enterprise.slack.com/archives/C0609EXHX6F): Regular communication
+* [#f_protocells (internal only)](https://gitlab.enterprise.slack.com/archives/C0609EXHX6F): Regular communication
 
 ### Meetings
 
-- [Group Tenant Scale weekly standup (internal only)](https://docs.google.com/document/d/18V5rTAcD7mU8UfTRmhXbMLXFBZE39AuzTf2X1IAlk-0)
+* [Group Tenant Scale weekly standup (internal only)](https://docs.google.com/document/d/18V5rTAcD7mU8UfTRmhXbMLXFBZE39AuzTf2X1IAlk-0)
 
 ### Status updates
 
-Status updates are automatically rolled up in the relevant epics
-
-- [Cells 1.0](https://gitlab.com/groups/gitlab-org/-/epics/12383#hourglass-work-in-progress) epic
-- [Organizations buildout](https://gitlab.com/groups/gitlab-org/-/epics/9265#hourglass-work-in-progress) epic.
-- [Org Mover](https://gitlab.com/groups/gitlab-org/-/epics/12857#hourglass-work-in-progress) epic.
+Status updates are automatically rolled up in the
+[Protocell epic](https://gitlab.com/groups/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/-/epics/1#hourglass-work-in-progress).
 
 ## Additional Information
+
+### Group Tenant Scale Offsite
+
+Group Tenant Scale held an offsite in Madrid between 2025-06-24 and 2025-06-26.
+This offsite's major decision is to launch Protocells as soon as possible.
+
+1. [Agenda, sessions, and Decisions (internal only)](https://docs.google.com/document/d/17j_0FNMhdSM4GACIcm9AznVqW27E1-Q7fLwO3B-ogZk/)
 
 ### Cells Fast Boot 2024
 

@@ -295,7 +295,7 @@ The Director, Billing and Collections is a [grade 10](/handbook/total-rewards/co
 
 The Senior Director, Billing & Collections position provides the strategic vision for billing & collections at GitLab. The Director is responsible for the performance and effectiveness of each department. Responsibilities include, but are not limited to; managing the daily work-flow of the department, monitoring processes and performance to identify trending issues and develop training solutions or procedures to address these issues, and will lead a Billing/Collections management teams to ensure key performance goals are attained and exceeded.
 
-The Director, Billing & Collections reports to the VP, Revenue Accouting.
+The Director, Billing & Collections reports to the VP, Revenue Accounting.
 
 #### Senior Director, Billing and Collections Job Grade
 

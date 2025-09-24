@@ -160,7 +160,7 @@ hard or blocking questions.
 
 This shouldn't happen, though. What we want to do here is always encourage a fearless sense
 of collaboration between the author and reviewer through reducing any perceived
-[authority bias](/handbook/company/culture/inclusion/unconscious-bias/#unconscious-biases-to-look-out-for-in-ourselves-and-in-others).
+[authority bias](/handbook/company/culture/inclusion/unconscious-bias).
 
 As a reviewer, you need to maintain a sense of honesty above all else in a review. If you do
 not understand something, ask either the author or another reviewer. The same rings true

@@ -61,6 +61,100 @@ to those they have already triaged.
 
 Team members remain responsible for their own assigned reports.
 
+### Triage SLA policies
+
+Without clear SLA targets, requesters don't know when to expect a response, and the AppSec team lacks visibility into which requests are becoming urgent. This results in inefficient communication patterns, duplicate follow-ups, and difficulty prioritizing work based on how long requests have been waiting. Establishing formal SLAs creates transparency for both requesters and the AppSec team, reduces ad-hoc interruptions, and ensures timely responses while providing clear escalation paths when needed.
+
+#### SLA Targets
+
+| Resource Type | Response SLA | Resolution SLA |
+|---------------|--------------|----------------|
+| Issues        | 4 business days | N/A (issues are tracked for response only) |
+| Merge Requests| 2 business days | 5 business days |
+
+#### Issues
+
+**How the bot works:**
+
+When someone pings AppSec (`@gitlab-com/gl-security/product-security/appsec` or `@gitlab-com/gl-security/appsec`) in an issue:
+
+1. The bot automatically responds to acknowledge the ping
+2. Adds labels: `~AppSecResponseSLA::pinged`, `~AppSecWorkflow::new`, `~Application Security Team`
+3. Starts tracking the 4-day response SLA
+
+**SLA tracking timeline:**
+
+- **Day 2**: Bot adds `~AppSecResponseSLA::at-risk` warning label and posts a reminder
+- **Day 3**: Bot adds `~AppSecResponseSLA::near-breach` warning label with urgent notification
+- **Day 4**: Bot adds `~AppSecResponseSLA::breached` label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
+
+**What you need to do:**
+
+1. When you begin working on the issue, apply one of these labels:
+   - `~AppSecWorkflow::planned` - if scheduled for later
+   - `~AppSecWorkflow::in-progress` - if actively working on it
+2. When complete, apply `~AppSecWorkflow::complete`
+3. The bot will automatically update SLA tracking labels based on your workflow updates
+
+#### Merge Requests
+
+**How the bot works:**
+
+When someone pings AppSec in a merge request:
+
+1. The bot automatically responds to acknowledge the ping
+2. Adds labels: `~AppSecResponseSLA::pinged`, `~AppSecWorkflow::new`, `~Application Security Team`
+3. Starts tracking both response and resolution SLAs
+
+##### Response SLA (2 business days)
+
+**Timeline:**
+
+- **Day 1**: Bot adds `~AppSecResponseSLA::near-breach` warning label
+- **Day 2**: Bot adds `~AppSecResponseSLA::breached` warning label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
+
+**How to meet the Response SLA:**
+
+Apply one of these workflow labels within 2 business days:
+
+- `~AppSecWorkflow::planned` - if you've reviewed and scheduled it for later
+- `~AppSecWorkflow::in-progress` - if you're actively reviewing
+- `~AppSecWorkflow::complete` - if review is already done
+
+Once you apply any of these labels:
+
+- The bot stops the response SLA timer
+- The bot adds `~AppSecResponseSLA::completed-within-sla` (if not breached)
+- For `planned` or `in-progress` labels, the resolution SLA timer begins
+
+##### Resolution SLA (5 business days from when work begins)
+
+**Timeline (starts when `planned` or `in-progress` is applied):**
+
+- **Day 3**: Bot adds `~AppSecResolutionSLA::at-risk` warning label
+- **Day 4**: Bot adds `~AppSecResolutionSLA::near-breach` warning label with urgent notification
+- **Day 5**: Bot adds `~AppSecResolutionSLA::breached` label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
+
+**How to meet the Resolution SLA:**
+
+Complete your review and apply `~AppSecWorkflow::complete` within 5 business days of starting work.
+
+Once you apply the complete label:
+
+- The bot stops the resolution SLA timer
+- The bot adds `~AppSecResolutionSLA::completed-within-sla` (if not breached)
+- All warning labels (`at-risk`, `near-breach`) are removed
+
+**Important notes:**
+
+- Business days exclude weekends
+- Breached labels remain for visibility to leadership
+- You can add `~AppSecSLA::ignore` to exclude items from SLA tracking
+- The bot will not trigger if an AppSec team member pings the team
+
 ### Hand-off to PSIRT/SIRT during triage rotation
 
 When team members are assigned to Triage rotation and are first responder to mentions of @gitlab-com/gl-security/product-security/appsec on GitLab.com or @appsec-team in Slack, assess whether the ping is an external report of a product vulnerability or customer exploit. In these instances, hand off to @gitlab-com/gl-security/product-security/appsec/psirt-group and/or @gitlab-sirt. 

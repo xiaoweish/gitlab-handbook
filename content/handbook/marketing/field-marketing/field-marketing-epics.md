@@ -3,6 +3,8 @@ title: "Field Marketing Epics"
 description: "A comprehensive list of all of Field Marketing's epic codes."
 ---
 
+`PLEASE NOTE: THIS PAGE IS CURRENTLY DEPRECATED AND NO LONGER UTILIZED DUE TO MARKETING MOVING TO ASANA FOR PROJECT MANAGEMENT.`
+
 ## Conference (In-Person)
 
 ```markdown

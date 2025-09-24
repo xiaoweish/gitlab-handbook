@@ -31,7 +31,7 @@ Teams in the Ops Sub-Department map to several Product Sections.  Product direct
 
 ## Slack channels
 
-- [#ci-section](https://gitlab.slack.com/archives/C05B0MER7LM) - CI Section discussions spanning the Verify, Package and Monitor Stages
+- [#ci-section](https://gitlab.slack.com/archives/C05B0MER7LM) - CI Section discussions spanning the Verify, and Package Stages
 - [#cd-section](https://gitlab.slack.com/archives/C05BTB4CBGQ) - CD Section discussions spanning Deploy Stage
 - [#ops_staff_plus](https://gitlab.slack.com/archives/C0305PJB9JR) - Foster collaboration and technical leadership within Ops section
 - [#doe-ops](https://gitlab.slack.com/archives/CT9CM1VDJ) - Channel for GitLab's Director of Engineering, Ops

@@ -79,10 +79,6 @@ If you are interested in starting acquisition discussions with GitLab, please se
 
 Learn more about our internal [acquisition process](/handbook/acquisitions/acquisition-process/) and how you can prepare for an efficient process.
 
-## Performance indicators
-
-See our [performance indicators](https://internal.gitlab.com/handbook/company/performance-indicators/product/#acquisition-impact).
-
 ## Contact us
 
 For additional information contact [Corporate Development](mailto:acquisitions@gitlab.com).

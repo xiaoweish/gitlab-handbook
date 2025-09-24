@@ -12,6 +12,7 @@ twitter_creator: '@gitlab'
 - Contact routing workflow
 - Account routing workflow
 - Lead routing request or question?
+- How to Reassign a lead
 - Traction Lead Flow update process
 
 ## Overview
@@ -26,7 +27,7 @@ To read in more detail how our lead routing logic is set up, please visit the in
 
 ## Partner Lead Assignment
 
-In the first stage of the main lead assignment flow, Traction runs through its assignment rules to filter for Channel Partner and Distributor leads. They are assigned using campaign member based routing and primarily fields on the campaign member object. Most Channel related records are assigned to `Partner Queue` and passed to the Channel Partners via [Vartopia Prospect module](/handbook/marketing/marketing-operations/vartopia/), where they can accept, assign and qualify the leads. If you are having problems with syncing partner leads to Vartopia, review the Vartopia [sync requirements](/handbook/marketing/marketing-operations/vartopia/#troubleshooting-vartopia-sync).
+In the first stage of the main lead assignment flow, Traction runs through its assignment rules to filter for Channel Partner and Distributor leads. They are assigned using campaign member based routing and primarily fields on the campaign member object. Most Channel related records are assigned to `Partner Queue` and passed to Channel Partners via [Impartner](/handbook/marketing/marketing-operations/impartner/), where they can accept, assign and qualify the leads.
 
 Note: Alliance partner leads will be assigned to members of the Sales Development team for qualification.
 
@@ -34,36 +35,27 @@ GitLab collaborates with Channel Partners to develop co-marketing campaigns incl
 
 ### Partner Sponsored Event
 
-GitLab allows Channel Partners to sponsor our owned events. Traction completes the following steps when it recognizes a new campaign member is associated with a [partner sponsored event](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-sponsored-event):
+GitLab allows Channel Partners to sponsor our owned events. Traction completes the following steps when it recognizes a new campaign member is associated with a [partner sponsored event](/handbook/marketing/channel-marketing/#partner-sponsored-events):
 
-1. Reviews the lead fields for  `Lead Acquisition Source` = `Partner Sponsored Event` and `Vartopia Partner Account` is not empty
-1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
-1. Updates `Prospect Share Status` = `Sending to Partner` and `Partner Prospect Status` = `Qualifying` which enables the lead to be synced into the Vartopia Prospect module
+1. Reviews the lead fields for  `Lead Acquisition Source` = `Partner Sponsored Event` and `Impartner Partner Account` is not empty
+1. Checks the lead fields for  `Partner Recalled Date` is empty and `Partner Recalled` equals `False`
+1. Updates `Partner Share Status` = `Pending` and `Partner Lead Status` = `Qualifying` which enables the lead to be synced into the Impartner Prospects (Lead Sharing).
 1. Assigns the lead to `Partner Queue`.
 
-### MDF Campaign
+### MDF and Free Trial Campaign
 
-Traction completes the following steps when it recognizes a new campaign member is associated with a [MDF campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-only-campaigns---mdf-funded):
+Traction completes the following steps when it recognizes a new campaign member is associated with a [MDF campaign](/handbook/marketing/channel-marketing/#mdf-campaigns) and trial campaign:
 
-1. Reviews the campaign field for `Will there be MDF funding` = `Yes` and lead field for `Vartopia Partner Account` is not empty.
-1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
-1. Updates `Prospect Share Status` = `Sending to Partner` and `Partner Prospect Status` = `Qualifying` which enables the lead to be synced into the Vartopia Prospect module
-1. Assigns the lead to `Partner Queue`.
-
-### Free Trial Campaign
-
-Traction completes the following steps when it recognizes a new campaign member is associated with a [free trial campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#trials-from-partners):
-
-1. Reviews the campaign name if it starts with  `Partner - Trial` and the lead field for `Vartopia Partner Account` is not empty.
-1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
-1. Updates `Prospect Share Status` = `Sending to Partner` and `Partner Prospect Status` = `Qualifying` which enables the lead to be synced into the Vartopia Prospect module
+1. Reviews the campaign field for `Will there be MDF funding` = `Yes`, campaign name if it starts with  `Partner - Trial`and lead field for `Impartner Partner Account` is not empty.
+1. Checks the lead fields for  `Partner Recalled Date` is empty and `Partner Recalled` equals `False`
+1. Updates `Prospect Share Status` = `Sending to Partner` and `Partner Prospect Status` = `Qualifying` which enables the lead to be synced into Impartner.
 1. Assigns the lead to `Partner Queue`.
 
 ### Joint Partner Campaign
 
-Traction completes the following steps when it recognizes a new campaign member is associated with a [joint partner campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#joint-gitlab-and-partner-events):
+Traction completes the following steps when it recognizes a new campaign member is associated with a [joint partner campaign](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns):
 
-1. Reviews the campaign fields for `Is a Channel Partner Involved?` = `Yes` and  `Campaign Member Status` with regards to partner engagement, and the lead field for `Vartopia Partner Account` is not empty.
+1. Reviews the campaign fields for `Is a Channel Partner Involved?` = `Yes` and  `Campaign Member Status` with regards to partner engagement, and the lead field for `Impartner Partner Account` is not empty.
 1. Verifies the campaign member is not actively worked by GitLab, thus `Person Status` is not `Accepted`, `Qualifying` nor `Qualified`, or `Actively Being Sequenced` = `False`. <br>
 If all above is
    1. True, then Traction updates the `Partner Prospect Status` to `Qualifying`, `Prospect Share Status` = `Sending to Partner`, then assigns the lead to `Partner Queue`
@@ -75,9 +67,9 @@ When a lead/contact engages with GitLab in any shape or form, for example, via a
 
 ## Contact Routing
 
-The scope of the contact assignment flow is very limited. Records are only processed by the lead assignment flow if they are meant to be managed by partners via the Vartopia Prospect module.
+The scope of the contact assignment flow is very limited. Records are only processed by the lead assignment flow if they are meant to be managed by partners via Impartner.
 
-All other [SFDC contact ownership rules](/handbook/sales/field-operations/gtm-resources/#changing-contact-ownership-in-salesforce) are maintained outside of Traction. If you have questions or concerns about contact routing outside of partner record management processes, please reach out to [Sales Systems](/handbook/sales/field-operations/sales-systems/).
+All other [SFDC contact ownership rules](/handbook/sales/field-operations/gtm-resources/#changing-contact-ownership-in-salesforce) are maintained through [Traction](/handbook/marketing/marketing-operations/traction-lead-complete/#contact-routing). If you have questions or concerns about contact routing outside of partner record management processes, please reach out to [Sales Systems](/handbook/sales/field-operations/sales-systems/).
 
 ## Account Routing
 
@@ -100,6 +92,19 @@ Lead volume low? Receiving leads from an account or territory you're not assigne
 ### General questions
 
 Open a [Marketing Operations issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) following the format in the issue template.
+
+### How to reassign a lead step by step
+
+1. Update [Admin] Company Address Country. You will need to update the [Admin] Company Address Source field before the country field will save. 
+2. Check the box for Re-run Traction Complete. Save the lead.
+3. Refresh - the lead should now be reassigned. 
+
+Notes:
+
+- The lead will be assigned based on round robins for that region. 
+- This will only work for MQL reassignment- it will not work for HP leads. 
+- This will not work if the lead is matched to an account where there is a BDR assigned ( in APJ) and marked as Actively Working (EMEA & AMER). 
+- Remember that the '[Admin] Company Address Country' also affects account and opportunity routing so don’t update the country unless you are sure of where it is. 
 
 ## Traction Lead Flow Update Process
 

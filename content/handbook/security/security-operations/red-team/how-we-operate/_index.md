@@ -94,12 +94,8 @@ Recommendations start as GitLab.com issues in the project closest to the team th
 - Security Controls (`RTRec::Control`)
 - Processes and Procedures (`RTRec::Process`)
 
-We track what happens after a recommendation is delivered by adding a secondary label to the issue with its current status or final outcome:
+When the issue is closed, we add a second label describing the final outcome:
 
-- Under review (`RecOutcome::UnderReview`)
-- Accepted and actively being worked on (`RecOutcome::InProgress`)
-- Accepted but backlogged (`RecOutcome::Backlogged`)
-- Accepted but blocked (`RecOutcome::Blocked`)
 - Fully adopted and closed (`RecOutcome::Adopted`)
 - Partially adopted and closed (`RecOutcome::PartiallyAdopted`)
 - Not adopted and closed (`RecOutcome::NotAdopted`)

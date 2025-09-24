@@ -389,7 +389,7 @@ The team should feel empowered to make the best decisions possible for the GitLa
 - **Medium and large projects:** For larger projects, we assess the request and then propose a timeline. For campaigns or projects with a unique concept, we kick off a brainstorming session either async or on a cross-functional call with the larger team, or whoever has been assigned, and then we pitch the concept(s) to the stakeholders.
 - **Sharing work:** Work should be shared early and often, either in our team calls or async in our private `#brand-design-team` slack channel. Drafts are typically shared async with the stakeholder using the [design tab](https://docs.gitlab.com/ee/user/project/issues/design_management.html) in issues or as a screenshot in comments.
 
-#### Saving work
+### Saving work
 
 We upload and pull work locally from the [Brand Design repository](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design). Confidential projects and large print files are stored in the team [Google Drive](https://drive.google.com/drive/u/0/folders/0AG8nDFLsOkOvUk9PVA), which is organized the same way as the repository. We also have a team [Figma](https://www.figma.com/files/972612628770206748/team/997176040728593838/GitLab-Brand-Design?fuid=816750625196599153) for collaborative work.
 
@@ -397,6 +397,19 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - By default, all source files should be stored in the repository, along with smaller exported files (such as digital ads). For larger exports (such as print-ready files), please store and share them in the team Drive.
 - For folder names, use lowercase, dashes instead of space, and do not include any special characters.
   - *Example:* field-marketing-events
+
+#### Using Terminal for the Brand Design Repository
+
+- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
+- To get started with pushing and pulling our design assets, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
+  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
+  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
+  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
+  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
+  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
+  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
+  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
+  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### File naming conventions
 
@@ -406,19 +419,6 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - If the vendor specs or project requires you to follow a specific naming convention, then that convention overrides ours. No need to rename files once delivered.
 - File names should be lowercase and use hyphens in place of spaces. Include the file dimensions in the file name. [Avoid acronyms](/handbook/communication/#writing-style-guidelines).
 - Both the Google Drive and repository save version history; for that reason, files can be saved over as edits to the file are made.
-
-#### Using git and terminal
-
-- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
-- To get started, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
-  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
-  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
-  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
-  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
-  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
-  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
-  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
-  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### eBooks, whitepapers, and one-pagers
 
@@ -435,28 +435,29 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - Trade Show booths should default to using our general GitLab brand. General events such as these are organized by year within the repository.
 - Recurring events that we host (Sales Kickoff, Contribute, Commit) have a different theme each year, which inspires a new creative direction. These events have their own folder, and are then organized within by year.
 
-#### Brand Guidelines
+### Maintaining the Brand Guidelines on design.gitlab.com (Pajamas)
 
-The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/).
+The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/), with the exception of amending commits.
 
-To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team.
+To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team. To make changes locally or to amend commits, follow these [instructions for Terminal](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?tab=t.qjs7a6jmfyjx).
 
-**Using Web IDE**
+#### Using Web IDE
 
 1. Open [Pajamas](https://design.gitlab.com/) and navigate to the page you need to make updates to.
 1. Scroll to the bottom of the page and select `Open Web IDE`.
 
-**Pajamas structure**
+#### Pajamas content structure in Web IDE
 
-Our Brand Guideline pages are located in the `Contents` folder and organized accordingly:
+Our Brand Guideline pages are located in the `Contents` folder. Make your changes in the corresponding `.md` text file. Here are our related contents:
 
-1. `brand:` This folder contains the Brand Guidelines Overview page.
-1. `brand-design:` This contains pages related to design guidelines.
-1. `brand-logo:` This contains pages relating to logo guidelines.
+1. `brand-design:` This folder contains pages related to our design foundations.
+1. `brand-logo:` This folder contains pages related to our logo guidelines.
+1. `brand-messaging:` This folder contains pages related to our messaging and brand identity.
+1. `brand-introduction.md`, `resources.md`, and `style-guides.md`: These are additional top-level pages on the site related to our Brand Guidelines.
 1. `static` > `img` > `brand:` The `brand` folder is where all media will be stored that links back to the Brand Guidelines.
 1. `nav.json:` This file dictates the structure reflected in the navigation bar on Pajamas.
 
-**Creating a new page**
+#### Adding a new page to Pajamas
 
 1. Right click on the folder where the page will be located. Select `New File`.
 1. Add your file name (this is what will be reflected in the URL path). End with the `.md` extension to denote a new markdown page.
@@ -467,17 +468,17 @@ Our Brand Guideline pages are located in the `Contents` folder and organized acc
 
 **Note:** Pajamas uses markdown and the heading styles match the handbook. Add content as you normally would.
 
-**Optimizing and uploading media**
+#### Optimizing and uploading media
+
+Choose the right file format and optimize it accordingly:
 
 1. `.svg` format is ideal because it scales with the page. Optimize your file before uploading by using [SVGO](https://jakearchibald.github.io/svgomg/).
 1. `.png` or `.jpg` work well for graphics that contain images. [Optimize](https://tinypng.com/) your graphic before uploading.
 1. `.gif` format is not accepted.
-1. Upload all files to `static` > `img` > `brand` folder.
-1. Videos can be embedded (either from Vimeo or YouTube).
+1. Upload all files to the `brand` folder (`static` > `img` > `brand`).
+1. Videos can be embedded either from Vimeo or YouTube.
 
-**Adding media**
-
-Add media using `figures`, which connect the visual with a caption. Here is the breakdown of their structure:
+Add media using `figures`, which connect the visual with a caption. Here is the breakdown of the `figures` format:
 
 1. `aria-label=` This text can be the same as the `fig caption`.
 1. `img class=` This formats the image's display size. `img-50` scales the width down to 50% of the page. `gl-p-5` scales to the full width of the page.
@@ -485,22 +486,25 @@ Add media using `figures`, which connect the visual with a caption. Here is the 
 1. `alt=` This is alternate text that displays in the case that the media does not populate on the page; this should be more descriptive and unique from the `aria-label` and `fig caption`.
 1. `fig caption` This is the descriptive text displayed below the graphic.
 
-**Pushing your merge request**
+#### Pushing your merge request
 
-Smaller commits make collaboration easier.
+Smaller commits make collaboration easier. To keep things organized, only make the smallest changes necessary within a single merge request. For instance, if you need to make updates to both the Typography and the Brand Motion pages, break up the changes into two MRs.
 
-1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The title of your commit can be generic, and the merge request description can be more detailed. `Type:feature` covers most of the updates our team makes.
+1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The commit message needs to start with a capital letter and be under 72 characters in length; the merge request description is where you can add more details.
+   1. **Commit example:** `Feat(BrandMotion): embed video samples`.
+      1. '*Feat*' indicates the '*type*' of commit.
+      1. '*BrandMotion*' identifies the site page the changes were made to.
+      1. '*embed video samples*' describes the changes that were made.
+1. `push` your commit to a `new branch`. Then select `create MR`.
+1. Use the merge request description to add more detail that would be helpful for the reviewer, including the related issue or documentation for the change.
+1. Assign the merge request to yourself.
+1. Assign at least one other person from our team as the `Reviewer`. Ideally this is someone who has already been made aware of the changes needed.
+1. Add the label that reflects the type of commit you made; for our purposes, it will almost always be the `type:feature:` label.
    1. `type:feature:` Effort to deliver new features, feature changes & improvements.
    1. `type:maintenance:` Up-keeping efforts & catch-up corrective improvements that are not Features nor Bugs.
    1. `type:bug:` Defects in shipped code and fixes for those defects.
-   1. **Commit example:** `feat(BrandMotion): embed samples`.
-      1. '*feat*' indicates the '*type*' of commit.
-      1. '*BrandMotion*' identifies the page the changes were made to.
-      1. '*embed samples*' describes the update that was made.
-1. `push` your commit to a `new branch`. Then select `create MR`.
-1. Use the merge request description to add more detail that would be helpful for the reviewer.
-1. Assign the merge request to yourself.
-1. Add the label that reflects the commit type you made.
+1. Attach the [milestone](https://about.gitlab.com/releases/) that matches up with your desired timeline.
+1. Under `Merge options`, select the box for *Squash commits when merge request is accepted.*
 1. Select `create merge request`.
 1. Wait for the pipeline to complete, then assign either Jeremy or Taurie as the `reviewer`.
 1. Once the pipeline has passed, check out the `review app` to preview changes.

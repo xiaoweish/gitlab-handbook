@@ -3,7 +3,7 @@ title: "Product Security Incident Response Team (PSIRT) Services Overview"
 description: Product Security Incident Response Team (PSIRT) Services Overview
 ---
 <!-- markdownlint-disable MD052 -->
-Last updated: May 27, 2025
+Last updated: Sept 4, 2025
 
 ## Product Security Incident Response Team (PSIRT)
 
@@ -25,6 +25,8 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
 
+[**PSIRT Case Lifecycle**](/handbook/security/product-security/application-security/runbooks/psirt-case-lifecycle/)
+
 [**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
 
 [**Handling unintended vulnerability disclosures**](/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/)
@@ -37,7 +39,7 @@ Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/pr
 
 ## How to Contact the Product Security Incident Response Team
 
-- Mention `@gitlab-com/gl-security/product-security/psirt` on GitLab
+- Mention `@gitlab-com/gl-security/product-security/appsec/psirt-group` on GitLab
 - Ask in `#sec-appsec` and mention `@psirt-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 

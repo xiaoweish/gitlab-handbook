@@ -41,7 +41,7 @@ The following can be used as a guide on what actions could be taken before your 
 ### GitLab.com
 
 - Unassign yourself and re-assign any open projects, issues or merge requests to other team members or your manager.
-- Transfer ownership of any scheduled pipelines to other team members or your manager. For example [Deployment](https://gitlab.com/gitlab-org/security-products/license-db/deployment/-/pipeline_schedules) project scheduled pipelines. 
+- Transfer ownership of any scheduled pipelines to other team members or your manager. You can find the scheduled pipelines you own by going to your Profile > Settings > Account > Scheduled pipelines you own
 
 ### 1Password
 
@@ -99,7 +99,7 @@ Please follow the process as listed on the Expense Handbook [page](/handbook/fin
 
 ### Other Reimbursements, Refunds or Repurchasements
 
-- Please review our Loan Policy in the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) if it applies to you. Please also note that in the event that a loan is approved, a legal contract, in accordance to the team member's state, local or federal laws regarding loans and repayment of loans during employment, will be created by the Legal team. It will lay out the complete loan terms, repayment and refunding policy if applicable. If you leave GitLab with any loan balance not yet repaid, it will be refunded to GitLab, if applicable and legally allowed, as laid out in the terms of the original contract and with support from the Payroll team.
+- Please review our Loan Policy in the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) if it applies to you. Please also note that in the event that a loan is approved, a legal contract, in accordance to the team member's state, local or federal laws regarding loans and repayment of loans during employment, will be created by the Legal team. It will lay out the complete loan terms, repayment and refunding policy if applicable. If you leave GitLab with any loan balance not yet repaid, it will be refunded to GitLab, if applicable and legally allowed, as laid out in the terms of the original contract and with support from the Payroll team.
 - Please review our [Unpaid Leave](/handbook/people-group/paid-time-off/) section regarding payments in error.
 - Please review our policy regarding [Repurchasing Unvested Shares](/handbook/total-rewards/stock-options/#exercising-your-options).
 
@@ -131,11 +131,11 @@ More information can be found in the [Growth and Development](/handbook/people-g
 
 ## USA
 
-If you are a US-based team member, your medical, dental, and vision benefits will cease on last day of the month of your departure, all other benefits will cease on your last day. You are eligible for [Consolidated Omnibus Budget Reconciliation Act ("COBRA")](https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage.pdf), the COBRA administrator has been notified and will send out the paperwork to your home address on file. You will have 60 days from the time you receive the COBRA packet to enroll either through the mail or online, your COBRA coverage date will be backdated to the first day you are without cover. More information on timelines and contact information for our COBRA administrator can be found in the [COBRA section](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#cobra).  
+If you are a US-based team member, your medical, dental, and vision benefits will cease on last day of the month of your departure, all other benefits will cease on your last day. You are eligible for [Consolidated Omnibus Budget Reconciliation Act ("COBRA")](https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage.pdf), the COBRA administrator has been notified and will send out the paperwork to your home address on file. You will have 60 days from the time you receive the COBRA packet to enroll either through the mail or online, your COBRA coverage date will be backdated to the first day you are without cover. More information on timelines and contact information for our COBRA administrator can be found in the [COBRA section](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#cobra).
 
-You may also be eligible under the Patient Protection and Affordable Care Act ("PPACA") for subsidized health care options via the marketplace. If you are interested it is important that you sign up with the market place well before the 15th of the month to have coverage for the following month. 
+You may also be eligible under the Patient Protection and Affordable Care Act ("PPACA") for subsidized health care options via the marketplace. If you are interested it is important that you sign up with the market place well before the 15th of the month to have coverage for the following month.
 
-Under the Health Insurance Portability and Accountability Act of 1996 (HIPAA), if you need a certificate of credible coverage please download it from your current carrier's online portal or request it from the Compensation & Benefits team by emailing `total-rewards@ gitlab.com`. If you move, please email `people-connect@ gitlab.com` so that we can keep your address up to date in Workday.
+Under the Health Insurance Portability and Accountability Act of 1996 (HIPAA), if you need a certificate of credible coverage please download it from your current carrier's online portal or request it from the Compensation & Benefits team by emailing `total-rewards@ gitlab.com`. If you move, please email `people_operations@ gitlab.com` so that we can keep your address up to date in Workday.
 
 ### Where can I find my pay stubs?
 
@@ -167,7 +167,7 @@ See the [Spain Benefits page of the Handbook](/handbook/entity/iberia-srl-spain/
 
 ### What if I move?
 
-If you move, please email `people-connect@gitlab.com` so that the People Connect team can keep your address up to date in Workday.
+If you move, please email `people_operations@gitlab.com` so that the People Operations team can keep your address up to date in Workday.
 
 ### Do I need to return previously expensed Home Office Items?
 

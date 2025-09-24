@@ -3,7 +3,7 @@ title: "Candidate Experience Specialist Responsibilities"
 description: "This page is an overview of the processes, and systems that the Candidate Experience Team is responsible for."
 ---
 
-The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/project/service_desk/) and ModernLoop to track all incoming requests to the CES team. If you are a GitLab team member and you have a request or question for the Candidate Experience team, email `ces@gitlab.com` and an issue will automatically be created within the CES Service Desk. Please see the [alignment page](/handbook/hiring/recruiting-alignment/) to learn more about which CES team member will be working on your requests. Our team leverages ModernLoop for interview scheduling, seamlessly connecting with our existing calendar and ATS.
+The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/project/service_desk/) and ModernLoop to track all incoming requests to the CES team. If you are a GitLab team member and you have a request or question for the Candidate Experience team, email `ces@gitlab.com` and an issue will automatically be created within the CES Service Desk. Please see the [alignment page](/handbook/hiring/) to learn more about which CES team member will be working on your requests. Our team leverages ModernLoop for interview scheduling, seamlessly connecting with our existing calendar and ATS.
 
 #### How the CES Team will run the Service Desk
 
@@ -46,7 +46,7 @@ The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/proj
   - CES will be using the Zoom integration with ModernLoop for interviews
   - After the candidate has provided the availability, as an optional step the CES team members can send the Candidate First Touch Email from Greenhouse if there are scheduling challenges.
 - This email is sent to inform the candidates that their interview scheduling is in the process and to ensure better engagement with the candidates.
-- If CES sees an alert to merge applicant profiles, and those profiles are a match (candidates' email address, phone number, or resume matches), they will merge the applicant profiles. Visit [the Candidate Hygiene section of the home page](/handbook/hiring/#interview-stages) for instructions.
+- If CES sees an alert to merge applicant profiles, and those profiles are a match (candidates' email address, phone number, or resume matches), they will merge the applicant profiles. Visit [the Candidate Hygiene section of the home page](/handbook/hiring/) for instructions.
 - CES will send interview confirmations via ModernLoop
 - CES will not automatically schedule next interviews based off of scorecards
   - The Recruiter or Hiring Manager will need to follow the same scheduling procedures as above in ModernLoop to request scheduling assistance on the next round of interviews.
@@ -333,11 +333,11 @@ These calls don't require you to submit a scorecard in Greenhouse. If a candidat
 
 ### Send contract
 
-[See Candidate Experience Specialist Contract Processes section of the handbook](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes)
+[See Candidate Experience Specialist Contract Processes section of the handbook](/handbook/hiring/)
 
 The [Candidate Experience Specialists](/job-families/people-group/candidate-experience) will prepare the contract. While the Candidate Experience Specialist will prioritize a contract above other tasks, the expected turn around on the task is 1 business day. If the contract is time-sensitive, please provide context for the rush. If the Candidate Experience Specialist cannot meet the 1 business day they will inform the recruiter and CES manager via Greenhouse and will provide context.
 
-Recruiters should make themselves familiar with the basic knowledge of the contract processes that can be found on the [CES Contract Processes](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) page and the [Contracts, Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/) page, as well as the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/) page in the internal handbook.
+Recruiters should make themselves familiar with the basic knowledge of the contract processes that can be found on the [CES Contract Processes](/handbook/hiring/) page and the [Contracts, Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/) page, as well as the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/) page in the internal handbook.
 
 1. Check all aspects of the offer:
 
@@ -345,18 +345,18 @@ Recruiters should make themselves familiar with the basic knowledge of the contr
   - Check the candidate’s Reference Check form to confirm their legal name is correctly reflected in GH
   - It is extremely important to enter the team member's full legal name (as much as it is known before visually seeing a legal ID). Full legal name should be provided for the [background screening](/handbook/people-group/contracts-probation-periods/#background-screenings) process. It is important to be as accurate as possible, including the person's full legal name as well as any accents used for their name.
 - Is the new team members' address listed on the details page?
-- What [contract type and entity](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) are required based upon location and offer details?
+- What [contract type and entity](/handbook/hiring/) are required based upon location and offer details?
 - Is all necessary information (start date, salary, location, etc.) up to date?
 - Is the start date one that is not a "no start date" and provides an adequate amount of time for People Connect and IT to have sufficient notice? Ideally, we are providing 10 days notice, but the teams can work with less if we let them know.
-- Has the [signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) been determined by the Candidate Experience Specialist and updated?
+- Has the [signatory](/handbook/hiring/) been determined by the Candidate Experience Specialist and updated?
 - Has the Entity been selected based on the New Hire's location? If the job title has Federal or PubSec included, please check with the Recruiter if they set up the contract as Inc rather than Federal LLC to confirm.
 
-1. [Generate the contract within Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) using a template based on the details found in the offer package, paying attention to whether OTE, draw, and bonuses are included in the offer details.
+1. [Generate the contract within Greenhouse](/handbook/hiring/) using a template based on the details found in the offer package, paying attention to whether OTE, draw, and bonuses are included in the offer details.
 1. Contact the recruiter or new team member to gather any missing pieces of information (note: candidate’s address can be found in their Reference Check Form).
 1. If the contract was created outside of Greenhouse, ensure that the contract has been reviewed and approved by a member of the Legal team.
-1. [Stage the contract in DocuSign from within Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) to email the correct signing parties. In the “To” field, type the name and select the pre-determined signatory. CC the recruiter and the hiring manager in the CC field.
+1. [Stage the contract in DocuSign from within Greenhouse](/handbook/hiring/) to email the correct signing parties. In the “To” field, type the name and select the pre-determined signatory. CC the recruiter and the hiring manager in the CC field.
 1. **Before marking the candidate as hired** the Candidate Experience Specialist will reject the candidate from any other active roles including roles for which they are a prospect (without sending a rejection email). *NOTE: If this step is skipped, the profile will not be exported to Workday when the candidate is marked as hired.*
-1. **Before marking the candidate as hired** on all candidates, the CES will make sure that the profiles were merged (for internal candidates, this will be indicated if the candidate shows their original `Hired` inactive role). [View candidate merge instructions in the Candidate Hygiene section](/handbook/hiring#interview-stages).  *NOTE: If this step is skipped, it will create problems with privacy and increases the possibility of a new hire seeing their own Greenhouse profile.*
+1. **Before marking the candidate as hired** on all candidates, the CES will make sure that the profiles were merged (for internal candidates, this will be indicated if the candidate shows their original `Hired` inactive role). [View candidate merge instructions in the Candidate Hygiene section](/handbook/hiring/).  *NOTE: If this step is skipped, it will create problems with privacy and increases the possibility of a new hire seeing their own Greenhouse profile.*
 1. **Before marking the candidate as hired** the CES will ping the recruiter and give them 24 hours to contact/reject all other active candidates. Once this is complete, the CES can proceed with hiring in GH (if candidates are still present in req, select the "keep open" option when setting candidate to hired. This will trigger a new opening to ensure candidates are still present in req)
 1. **Before marking the candidate as hired** the CES will verify if the listed Recruiter and Coordinator in the `Details` >  `Source & Responsibility` section of the candidate's profile is correct to ensure accuracy in reporting.
 1. The CES will mark the candidate as "Hired" in Greenhouse: *when prompted, select the option to close the req.* Please note, the new hire's Workday profile will be generated automatically.
@@ -364,7 +364,7 @@ Recruiters should make themselves familiar with the basic knowledge of the contr
 
    - Instructions on the [Laptop Ordering Process](/handbook/security/corporate/end-user-services/laptop-management/laptop-ordering//) are included with this email.
 
-1. Should the start date change after the welcome email is sent please see the required steps [here](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed).
+1. Should the start date change after the welcome email is sent please see the required steps [here](/handbook/hiring/).
 1. Exception to the start date and onboarding date alignment: If a new team member requires a specific start date for legal reasons (cannot have break in employment) but onboarding on that specific day is restricted (because of Public Holiday, Family & Friends Day, etc.), the Candidate Experience Specialist can notify the People Connect Team in the private Slack channel `people-connect_ces`. The Contract, Greenhouse and Workday should reflect the same start date regardless of the actual onboarding date.  
 
 The last part of the Candidate Experience Specialist's responsibilities with a candidate is to hire them into the system and pass them on to People Connect. The hire-in process includes more complexities, so CES created the following guidelines to clarify start date exceptions and confidentiality around new hires.
@@ -407,7 +407,7 @@ This chart reflects the available signatories for each of GitLab's entities. The
 | GitLab Federal LLC    |       Bob Stevens     |
 | GitLab BV Belgium, Dutch & English | Marissa Farris, Jake Foster|
 | GitLab BV, Netherlands | Marissa Farris, Jake Foster|
-| GitLab Canada Corp | Simon Mundy |
+| GitLab Canada Corp | Simon Mundy, Rich Song |
 | GitLab France S.A.S. | Jake Foster, Rob Allen |
 | GitLab GK, Japan | Jess Dallmar, Rob Allen & Jack Connors Backup: Simon Mundy|
 | GitLab GmbH | Marissa Farris, Rob Allen |
@@ -565,7 +565,7 @@ The hiring manager or PBP should provide confirmation of the new start date via 
 
 ### How to Update a Start Date After a French or Spain contract has been signed
 
-   Please follow the normal start date change [process](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed), thereafter, please follow the following steps:
+   Please follow the normal start date change [process](/handbook/hiring/), thereafter, please follow the following steps:
 
    1. Make a copy of this Start Date Amendment [letter](https://docs.google.com/document/d/1qpxTi6nPrT4KXDi87tDAWm49D9NZNvTS/edit)
    1. Edit all the highlighted details and save the document on your desktop
@@ -1140,7 +1140,7 @@ Once the Labor Contract has been signed by both CIIC and the new hire the indivi
 From 1 January 2025, the wet-ink signature requirement in Germany has been removed, so that offers can be issued with e-signature via DosuSign (steps set out below). Germany payroll are now all processed through Papaya.
 
 1. CES will ensure that the start date is either a Monday, or the 1st or 16th of the month
-1. Please use the signatories listed against the German Entity as per this [table](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories)
+1. Please use the signatories listed against the German Entity as per this [table](/handbook/hiring/)
 1. Send the offer through Greenhouse and DocuSign. Use the "send through Docusign" template and add the RSU information into the body of the email.
 1. Initiate the background check. Please use the Germany Package from the drop down in Sterling.
 

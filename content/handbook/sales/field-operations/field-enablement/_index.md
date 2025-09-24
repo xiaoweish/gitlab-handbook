@@ -149,7 +149,7 @@ To reach the Field Enablement team on Slack, use #field-enablement-team
         - [Field Enablement Spotlight Sessions](/handbook/sales/training/sales-enablement-sessions/)
         - [Sales Training Resources](/handbook/sales/training/)
         - [Technical Questions for Sales](/handbook/sales/training/technical-questions-for-sales/)
-        - [Level Up: Learning & Development Platform](https://levelup.gitlab.com/learn/dashboard)
+        - [Level Up: Learning & Development Platform](https://levelup.edcast.com/home)
     - [Executive Sponsorship Program](/handbook/sales/field-operations/field-enablement/executive-sponsor-program/)
 
 ## Field Enablement groups, projects, and labels

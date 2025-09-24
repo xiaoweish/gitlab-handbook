@@ -26,7 +26,7 @@ Instead of maintaining separate materials they should link back to the most rele
 For example, we should have one SSoT for how to articulate the value of GitLab.
 
 1. [Job family requirements](/handbook/hiring/job-families#format)
-1. [Interview scoring](/handbook/hiring/talent-acquisition-framework/hiring-manager/#step-6hm-hiring-team-to-complete-feedback-in-greenhouse)
+1. [Interview scoring](/handbook/hiring)
 1. [Promotion criteria](/handbook/people-group/promotions-transfers/)
 1. [9 box assessments](https://www.predictivesuccess.com/blog/9-box/)
 1. [Performance/Potential criteria](/handbook/people-group/talent-assessment#the-performancegrowth-potential-matrix)
@@ -97,7 +97,7 @@ In addition to the knowledge assessments for each value, you can take this [Know
 1. [Manager of One](/handbook/leadership/#managers-of-one)
 1. [Effective Communication](/handbook/communication/#effective-communication-competency) : includes Working async: [Why](/handbook/company/culture/all-remote/asynchronous/) and [How](/handbook/communication/), Well written artifacts, [Single Source of Truth](https://docs.gitlab.com/development/documentation/styleguide/#documentation-is-the-single-source-of-truth-ssot) and [Producing video](/handbook/marketing/marketing-operations/youtube/)
 1. [Handbook first](/handbook/about/handbook-usage/#handbook-first-competency)
-1. [Using GitLab](/handbook/people-group/using-gitlab-at-gitlab/#using-gitlab-competency)
+1. [Using GitLab](/handbook/people-group)
 
 Test your knowledge and self-reflect on the Remote Work Competencies by completing the knowledge assessment as a [People Leader](https://docs.google.com/forms/d/e/1FAIpQLSemWK_Ki0aAMepKAQnaN-uMr1JBlkCs3O80sBli4PaTl2uoDA/viewform) or an [Individual Contributor](https://docs.google.com/forms/d/e/1FAIpQLScN70eoAjJ0tuj_iSgFRkyRbeNLrO9Yz52897619IkwoNW-cw/viewform). Earn at least an 80% to receive a certificate!
 

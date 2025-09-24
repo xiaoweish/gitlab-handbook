@@ -40,50 +40,15 @@
 {{ printf "" }}
 
 # Handbook doesn't use .html style page locations so repoint these
-/*.html /:splat/ 301
-
-# SMB team name updates - remove 2025-07-14
-/handbook/sales/commercial/global_digital_smb/* /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/self-service/ /handbook/sales/high-velocity-sales-fo-team/ 301
-/handbook/sales/self-service/self-service-data/ /handbook/sales/commercial/high_velocity_sales_first_orders/hvs_fo_data_ops/ 301
-/handbook/sales/commercial/gds-feedback/ /handbook/sales/commercial/hvs_fo_feedback/ 301
-/handbook/sales/commercial/handover/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/commercial/first-order/ /handbook/sales/commercial/ 301
-/handbook/sales/commercial/activitylogging/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/commercial/smb/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-
-# Product Dev flow moved - remove 2025-07-29
-/handbook/product-development-flow/ /handbook/product-development/how-we-work/product-development-flow/ 301
-/handbook/product-development-flow/* /handbook/product-development/how-we-work/product-development-flow/:splat 301
-
-# Non-existent Incubation department - remove 2025-07-29
-/handbook/engineering/development/incubation/ /handbook/engineering/development/ 301
-/handbook/engineering/development/incubation/5-min-production/ https://docs.gitlab.com/cloud_seed/ 301
-/handbook/engineering/development/incubation/ai-assist/ /handbook/engineering/ai/data-science/ai-powered/ 301
-/handbook/engineering/development/incubation/airflow/ https://docs.gitlab.com/ci/yaml/needs/ 301
-/handbook/engineering/development/incubation/apm/ https://docs.gitlab.com/operations/ 301
-/handbook/engineering/development/incubation/cloud-seed/ https://docs.gitlab.com/cloud_seed/ 301
-/handbook/engineering/development/incubation/dependency-firewall/ https://docs.gitlab.com/user/packages/dependency_proxy/ 301
-/handbook/engineering/development/incubation/istio/ https://docs.gitlab.com/charts/installation/tools/ 301
-/handbook/engineering/development/incubation/mlops/ /handbook/engineering/ai/data-science/modelops/ 301
-/handbook/engineering/development/incubation/mlops/* /handbook/engineering/ai/data-science/modelops/ 301
-/handbook/engineering/development/incubation/mobile-devops/ https://docs.gitlab.com/ci/mobile_devops/ 301
-/handbook/engineering/development/incubation/mobile-devops/* https://docs.gitlab.com/ci/mobile_devops/ 301
-/handbook/engineering/development/incubation/monitor-apm/ https://docs.gitlab.com/operations/ 301
-/handbook/engineering/development/incubation/okr/ /handbook/engineering/devops/dev/plan/product-planning/ 301
-/handbook/engineering/development/incubation/no-code/ https://docs.gitlab.com/user/duo_workflow/ 301
-/handbook/engineering/development/incubation/real-time-collaboration/ /handbook/engineering/infrastructure/team/cloud-connector/ 301
-/handbook/engineering/development/incubation/secrets-rotation/ https://docs.gitlab.com/user/application_security/secret_detection/automatic_response/ 301
-/handbook/engineering/development/incubation/self-healing-dependencies/ https://gitlab.com/gitlab-org/gitlab/-/issues/260291 301
-/handbook/engineering/development/incubation/server-runtime/ https://docs.gitlab.com/user/duo_workflow/ 301
-/handbook/engineering/development/incubation/service-desk/ https://docs.gitlab.com/user/project/service_desk/ 301
+/handbook/*.html /handbook/:splat/ 301
+/job-families/*.html /job-families/:splat/ 301
 
 # Source Code team pages move - remove 2025-08-01
 /handbook/engineering/development/ /handbook/engineering/devops/ 301
 
 # DevOps creation/reorg changes - remove 2025-08-01
 /handbook/engineering/development/dev/ /handbook/engineering/devops/dev/create/source-code/frontend/ 301
-/handbook/engineering/development/analytics/monitor/ /handbook/engineering/data-engineering/analytics/monitor/ 301
+/handbook/engineering/development/analytics/monitor/ /handbook/engineering/data-engineering/analytics/ 301
 /handbook/engineering/development/dev/create/ /handbook/engineering/devops/dev/create/ 301
 /handbook/engineering/development/dev/create/code-review/ /handbook/engineering/devops/dev/create/code-review/ 301
 /handbook/engineering/development/dev/create/import-and-integrate/ /handbook/engineering/devops/dev/create/import-and-integrate/ 301
@@ -150,9 +115,13 @@
 /handbook/engineering/ai/data-science/ai-powered/custom-models/ /handbook/engineering/ai/custom-models/ 301
 /handbook/engineering/ai/data-science/ai-powered/duo-chat/ /handbook/engineering/ai/duo-chat/ 301
 /handbook/engineering/ai/data-science/ai-powered/duo-chat/* /handbook/engineering/ai/duo-chat/:splat 301
-/handbook/engineering/ai/data-science/ai-powered/duo-workflow/ /handbook/engineering/ai/duo-agent-platform/ 301
-/handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/duo-agent-platform/:splat 301
+/handbook/engineering/ai/data-science/ai-powered/duo-workflow/ /handbook/engineering/ai/agent-foundations/ 301
+/handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/agent-foundations/:splat 301
 /handbook/engineering/ai/data-science/ai-powered/workflow-catalog/ /handbook/engineering/ai/workflow-catalog/ 301
+
+# Security Logging pages reorg - remove 2025-10-02
+/handbook/security/product-security/security-logging/ /handbook/security/security-operations/security-logging/ 301
+/handbook/security/product-security/security-logging/critical-logging-methodology/ /handbook/security/security-operations/security-logging/critical-logging-methodology/ 301
 
 # Product Dev pages reorg - remove 2025-10-03
 /handbook/engineering/infrastructure/engineering-productivity/issue-triage/ /handbook/product-development/how-we-work/issue-triage/ 301
@@ -161,12 +130,70 @@
 /handbook/product-development/product-development-flow/ /handbook/product-development/how-we-work/product-development-flow/ 301
 /handbook/product-development/product-development-flow/* /handbook/product-development/how-we-work/product-development-flow/:splat 301
 
+# Expansion Engineer page - remove 2025-10-07
+/handbook/engineering/expansion-development/ /handbook/engineering/development/sec/ 301
+
 # Infra library moved - remove 2025-10-10
 /handbook/engineering/infrastructure/library/ https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library
 /handbook/engineering/infrastructure/library/* https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/:splat
 
+# Duo Agent Platform team rename to Agent Foundations - remove 2025-11-19
+/handbook/engineering/ai/duo-agent-platform/ /handbook/engineering/ai/agent-foundations/ 301
+/handbook/engineering/ai/duo-agent-platform/* /handbook/engineering/ai/agent-foundations/:splat 301
+
 # Cells project moved - remove 2025-12-22
 /handbook/engineering/infrastructure/cells/ /handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/ 301
 
-# Expansion Engineer page - remove 2025-10-07
-/handbook/engineering/expansion-development/ /handbook/engineering/development/sec/ 301
+# Triage policy with Duo page moved to docs - remove 2025-12-31
+/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide/ https://docs.gitlab.com/development/duo_workflow/create_triage_policy_with_gitlab_duo_workflow_guide/ 301
+
+# Monitor Stage rename to Analytics - remove 2025-11-30
+/handbook/engineering/frontend/monitor/ /handbook/engineering/frontend/analytics/ 301
+/handbook/engineering/data-engineering/analytics/monitor/ /handbook/engineering/data-engineering/analytics/ 301
+/handbook/engineering/data-engineering/analytics/monitor/* /handbook/engineering/data-engineering/analytics/:splat 301
+
+# People Group - remove 2025-08-18
+/handbook/people-group/calendars/* https://theloop.gitlab.com/home	301
+/handbook/people-group/readmes/* /handbook/people-group/ 301
+/handbook/people-group/people-project-program/ /handbook/people-group/ 301
+/handbook/hiring/contractor-conversions/ /handbook/hiring/ 301
+/handbook/hiring/emerging-talent/ /handbook/hiring/ 301
+/handbook/hiring/gitlab-ambassadors/ /handbook/people-group/employment-branding/ 301
+/handbook/hiring/greenhouse/ /handbook/hiring/ 301
+/handbook/hiring/associate-engineer-development/ /handbook/hiring/ 301
+/handbook/hiring/sourcing/ /handbook/hiring/ 301
+/handbook/hiring/recruiting-alignment/ /handbook/hiring/ 301
+/handbook/hiring/meetings/ /handbook/hiring/ 301
+/handbook/people-group/people-ops-tech-analytics/principles/ /handbook/people-group/people-ops-tech-analytics/ 301
+/handbook/people-group/using-gitlab-at-gitlab/ /handbook/people-group/ 301
+/handbook/hiring/talent-acquisition-framework/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/acquisitions/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/evergreen-requisitions/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/hiring-manager/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/offer-process/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-creation/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-overview/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/talent-community/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/triadprocess/ /handbook/hiring/ 301
+
+# Team Members - remove 2025-08-29
+/handbook/communication/ally-resources/ /handbook/company/culture/inclusion/ 301
+/handbook/communication/video-playbook/ /handbook/communication/ 301
+/handbook/company/culture/inclusion/2023-dib-report/ /handbook/company/culture/inclusion/ 301
+/handbook/company/culture/inclusion/dib-goals/ /handbook/company/culture/inclusion/ 301
+/handbook/company/culture/inclusion/talent-acquisition-initiatives/ /handbook/company/culture/inclusion/ 301
+/handbook/company/inspired-by-gitlab/ /handbook/ 301
+/handbook/company/culture/inclusion/erg-minorities-in-tech/* /handbook/company/culture/inclusion/ 301
+/handbook/company/culture/summit/summit-leadership/ /handbook/ 301
+/handbook/company/culture/top-team-member/ /handbook/ 301
+/handbook/company/culture/internal-feedback/ /handbook/ 301
+/handbook/company/culture/inclusion/ceo-dib-statement/ /handbook/company/culture/inclusion/ 301
+
+# Cloud Connector ownership split - remove 2025-12-15
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/001_lb_entry_point/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/decisions/auth_001_lb_entry_point/ 301
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/002_remove_oidc_key_discovery/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/ 301
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/003_unit_primitives/ /handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/decisions/prov_001_unit_primitives/ 301
+
+# Database Frameworks move to Data engineering - remove 2025-12-31
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/ content/handbook/engineering/data-engineering/database-framework/ 301
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/* content/handbook/engineering/data-engineering/database-framework/:splat 301

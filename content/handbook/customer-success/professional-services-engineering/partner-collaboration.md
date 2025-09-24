@@ -97,7 +97,7 @@ If the project requirements exceed the current capacity of the available resourc
     - Sr. Channel Solutions Manager goes over with Partner Principal how consultants can record a 2-3 minute video demonstrating their soft skills & consultative skills.
     - Consultants must complete Soft Skills Course (upload their video to a google drive and share the link)
     - Sr. Channel Solutions Mgr / Director of PS reviews/approves Soft Skills Course submission
-    - Sr. Channel Solutions Mgr confirms that consultants have completed the [PSE Certificaton](https://levelup.gitlab.com/learn/learning-path/gitlab-certified-services-engineer-professional-learning-path) (at minimum the Migration & PM certs)
+    - Sr. Channel Solutions Mgr confirms that consultants have completed the [PSE Certificaton](https://university.gitlab.com/learn/learning-path/gitlab-certified-services-engineer-professional-learning-path) (at minimum the Migration & PM certs)
 
 1. Partner Onboarding
     - Partner principals requests consultants to register on [GitLab's Partner Portal](https://partners.gitlab.com).

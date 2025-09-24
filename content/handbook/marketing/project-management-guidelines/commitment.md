@@ -2,8 +2,6 @@
 title: "Managing Commitment"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ## Background
 
 Teams and individuals are often asked / requested to work on multiple efforts, across the company.  For example,

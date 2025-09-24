@@ -21,7 +21,7 @@ We've published more information about how this vision translates to strategy an
 
 You can also check out pages related to People Group in the section below. If you can not find what you are looking for please do the following:
 
-- [**The People Group**](https://gitlab.com/gitlab-com/people-ops) holds several subprojects to organize the people group; please create an issue in the appropriate subproject or `general` if you're not sure. Please use confidential issues for topics that should only be visible to GitLab team-members. Similarly, if your question can be shared please use a public issue. Tag `@gl-people-connect-team` or `@gl-hiring` so the appropriate team members can follow up.
+- [**The People Group**](https://gitlab.com/gitlab-com/people-ops) holds several subprojects to organize the people group; please create an issue in the appropriate subproject or `general` if you're not sure. Please use confidential issues for topics that should only be visible to GitLab team-members. Similarly, if your question can be shared please use a public issue. Tag `@gl-people-ops-team` or `@gl-hiring` so the appropriate team members can follow up.
   - Please note that not all People Group projects can be shared in an issue due to confidentiality. When we cannot be completely transparent, we will share what we can in the issue description, and explain why.
   - [**Employment Issue Tracker**](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates): Only Onboarding, Offboarding and Transition Issue Templates are held in this subproject, and they are created by the People Operations Team only. Interview Training Issues, are held in the [Training project](https://gitlab.com/gitlab-com/people-group/Training) and created by the Talent Acquisition team. Please see the [interviewing page](/handbook/hiring/interviewing/#typical-hiring-timeline) for more info.
 - **People Operations**; Please create a case for the People Operations team with any questions that do not seem appropriate for the issue tracker within [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/#how-do-i-use-helplab) - choosing the applicable template/category applicable. For access requests regarding Google or Slack groups, please create an issue here: https://gitlab.com/gitlab-com/team-member-epics/access-requests. For questions that relate to Payroll, Expenses or Equity, please direct your question to the respective teams in HelpLab. Regarding questions for our recruiting team, including questions relating to access, or anything to do with Greenhouse, referrals, interviewing, or interview training please use the `#talent-acquisition` channel.
@@ -48,7 +48,7 @@ The People Group works together as one team, made up of five departments: People
 
 ### In Case of Emergency
 
-If team members need emergency support from GitLab's People team, please create a case in [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). HelpLab is monitored during most working hours and is the centralized support platform for all people-related queries. Read more about our [People Connect methods of engagement](/handbook/people-group/people-connect/#methods-of-engagement).
+If team members need emergency support from GitLab's People team, please create a case in [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). HelpLab is monitored during most working hours and is the centralized support platform for all people-related queries. Read more about our [People Operations methods of engagement](/handbook/people-group/people-operations/#methods-of-engagement).
 
 We trust team members to always use their best judgement when facing any emergency. Team members are encouraged to dial their country's emergency services number for any critical and/or medical emergency. In the case that other team members are aware of a team member's emergency (during a Zoom call for example) and wish to call that country's emergency services on the original team member's behalf, we do not recommend this as only certain People Ops team members have access to team member addresses and we would take on the role of communicating with emergency services, should this extremely rare situation arise.
 
@@ -85,7 +85,7 @@ This table lists the aliases to use, when you are looking to reach a specific gr
 | [People Business Partners](/handbook/people-group/people-business-partners/) | @gl-peoplepartners, *Please add the `pbp-attention` label to any issue or MR that requires PBP review, collaboration, or feedback* | peoplepartners@ gitlab.com | @peoplepartners | n/a |  |
 | [Total Rewards](https://gitlab.com/gitlab-com/people-group/total-rewards) | @gl-total-rewards | total-rewards@ gitlab.com | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b677b7c9474c069067429ee0026d43d1) | n/a |  |
 | [People Compliance Partner](https://gitlab.com/gitlab-com/people-group/compliance) | TBA | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=274b6e52ff3c12903691fe34fc4fd9ee) | TBA | n/a |  |
-| [People Operations Team](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/) | @gl-people-ops-team | HelpLab | @people-ops-team | n/a |  |
+| [People Operations Team](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations_team/) | @gl-people-ops-team | HelpLab | @people-ops-team | n/a |  |
 | [Team Member Relations](https://gitlab.com/gitlab-com/people-group/team-member-relations) | @atisdale-ext | teammemberrelations@gitlab.com | n/a | n/a |  |
 | [Absence Management Team](/handbook/people-policies/leave-of-absence/) | @lyndemeiers | leaves@gitlab.com | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=3df7f70d474c069067429ee0026d434c&in_context=true)| n/a |  |
 | [People Group Engineering](https://gitlab.com/gitlab-com/people-group/peopleops-eng/people-operations-engineering) | @gl-people-engineering | No email group, create issues for People Engineering [here](https://gitlab.com/gitlab-com/people-group/peopleops-eng/people-operations-engineering/-/issues/new?issue%5Bassignee_id%5D=&issue%5Bmilestone_id%5D=) | #peopleops-eng | n/a | https://gitlab.com/groups/gitlab-com/people-group/peopleops-eng/-/boards/3941171 |
@@ -101,7 +101,7 @@ This table lists the aliases to use, when you are looking to reach a specific gr
 
 ## People Group Program Calendar for Managers and Team Members
 
-On [this page](/handbook/people-group/calendars) you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
+On [this page]https://theloop.gitlab.com/home you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
 
 ### Communication on People Programs that require action
 
@@ -112,7 +112,7 @@ Each quarter a Slack reminder will go out in #people-manager-and-above channel t
 Each month on the first Monday there's a calendar reminder to update the calendars on that date. This calendar reminder includes People Business Partners and the DRI in L&D.
 Also with sharing the calendars in the news letters People Business Partners and L&D will be tagged.
 
-The goal of the calendar is to include information at least two quarters ahead of the current quarter. For questions about the updates to the calendars you can always reach out to People Connect.
+The goal of the calendar is to include information at least two quarters ahead of the current quarter. For questions about the updates to the calendars you can always reach out to People Operations team via HelpLab.
 
 ## Support provided by the Legal, Employment team to the People Group
 
@@ -127,17 +127,17 @@ Invoices will be sent to Senior Director of Legal, Employment, for approval.
 The Legal, Employment team may require support from the People Operations team, for communicating a country specific legal requirement to team members, to consult with team members in an entity country if necessary or to arrange legally required contract amendments, to name just a few examples. As these matters may relate to individual team members or groups of team members, they are appropriately managed in a confidential manner.
 
 If the Legal, Employment team makes a request for support or assistance from the People Operations team, the request should be formulated using a template ([linked here](https://docs.google.com/document/d/1WFa3bJs9ryQHGr-073wjwlsF4peXml1EK1fP1aYcZag/edit), though accessible internally only to Legal, Employment and the People Operations team).
-The request should include *all* the required detail and explanation to enable people connect to support, including:
+The request should include *all* the required detail and explanation to enable People Operations to support, including:
 
 - An explanation of what is needed
-- Whether there's a timeline on the request (ensuring people connect are provided with as much lead time as possible)
+- Whether there's a timeline on the request (ensuring People Operations are provided with as much lead time as possible)
 - Whether all the information needed, has been provided, eg contact names, dual language translations if applicable, links to any relevant documents etc
-- A note on whether an FAQ to share with team members is needed or whether people connect have enough information to answer any questions which might arise
-- Whether there are any follow up actions for legal or for people connect
+- A note on whether an FAQ to share with team members is needed or whether People Operatons have enough information to answer any questions which might arise
+- Whether there are any follow up actions for legal or for People Operations
 - A short explanation or summary (if necessary) or courtesy update for the managers of any affected team members
 - Whether confirmation of completion is needed
 
-To make a request, a copy of the template should be saved, filled out as above, dated and passed to Alissa Meeks/the People Operations Manager so the request can be assessed and assigned to a member of the people connect team for completion. Once assigned, the member of the People Operations team who will be assisting with the request should touch base with the member of the Legal, Employment team who has made the request, to confirm that the request is being worked on and so it's easy to collaborate on finishing out the task.
+To make a request, a copy of the template should be saved, filled out as above, dated and passed to the People Operations Manager so the request can be assessed and assigned to a member of the People Operations team for completion. Once assigned, the member of the People Operations team who will be assisting with the request should touch base with the member of the Legal, Employment team who has made the request, to confirm that the request is being worked on and so it's easy to collaborate on finishing out the task.
 
 ## Support provided by the People Operations team to the People Business Partner team
 
@@ -145,17 +145,17 @@ Most tasks/requests from the People Business Partners for the People Operations 
 
 ## People Operations Responsibilities & Response Timeline
 
-Please note that the source of truth for role responsibilites is the job family for the [People Operations Team](/job-families/people-group/people-connect). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
+Please note that the source of truth for role responsibilities is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
 
 ### People Operations Team
 
 | Responsibility | Response Timeline |
 | -------------- | ----------------- |
-| [Onboarding](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/onboarding_process/) | 2 weeks prior to start date |
+| [Onboarding](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/) | 2 weeks prior to start date |
 | [Offboarding](/handbook/people-group/offboarding/offboarding_standards/) | Immediate action for involuntary & 24 hours for voluntary |
 | [Organizational Changes](/handbook/people-group/promotions-transfers/#organization-change-checklist) | Within 3 days of effective date of change |
-| [Letters of Employment](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/frequently_requested/#letter-of-employment) | Within 24 hours |
-| [Employment Verification](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/frequently_requested/#letter-of-employment) | Within 24 hours |
+| [Letters of Employment](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#letter-of-employment) | Within 24 hours |
+| [Employment Verification](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#letter-of-employment) | Within 24 hours |
 | [Anniversary Emails](/handbook/people-group/celebrations/#anniversary-gifts) | First day of the following month |
 | HelpLab Queries | Within 24 hours |
 | [Probation Period Notifications](/handbook/people-group/contracts-probation-periods/#probation-period) | Daily (when applicable) |
@@ -164,7 +164,7 @@ Please note that the source of truth for role responsibilites is the job family 
 | [US Unemployment Claim Management](/handbook/people-group/offboarding/#unemployment-claims-in-the-us) | As Needed and Audited Quarterly |
 | [Relocations](/handbook/people-group/relocation/) | As requested, usually completed 30 days or more prior to team member's relocation date |
 
-Other listed processes for the People Connect Team can be found [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/people_connect_team/)
+Other listed processes for the People Operations Team can be found [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)
 
 ## Employment Solutions Team
 
@@ -176,7 +176,7 @@ Other listed processes for the People Connect Team can be found [here](https://i
 
 | Responsibility | Response Timeline |
 | -------------- | ----------------- |
-| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) | Annually in Feb/March |
+| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) | Annually in Feb/March |
 
 ## Frequently Requested
 
@@ -189,7 +189,7 @@ Please review the [frequently requested section](https://internal.gitlab.com/han
 
 ## Reporting potential inaccurate LinkedIn Profiles
 
-GitLab does not actively search for LinkedIn profiles that have inaccurate information about being a GitLab Team member. However, there are instances where a profile is identified and there is question on whether the person is truly a GitLab team member. Here is the process for flagging a potentially inaccurate profile and the actions that the People Connect Team will do to confirm and potentially report a profile.
+GitLab does not actively search for LinkedIn profiles that have inaccurate information about being a GitLab Team member. However, there are instances where a profile is identified and there is question on whether the person is truly a GitLab team member. Here is the process for flagging a potentially inaccurate profile and the actions that the People Operations Team will do to confirm and potentially report a profile.
 
 - Team members should first check in Slack and/or on the organizational page to determine if the team member is a current GitLab team member.
 - If the team member cannot confirm the profile, team members should reach out to the People Operations Team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) with the LinkedIn profile in question.
@@ -257,15 +257,15 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### People Operations
 
-- [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 - [Promotions and Transfers](/handbook/people-group/promotions-transfers/)
 - [Employment Solutions (International Expansion)](/handbook/people-group/employment-solutions/)
-- [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/)
+- [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/)
 - [Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/)
 - [Onboarding](/handbook/people-group/general-onboarding/)
 - [Offboarding](/handbook/people-group/engineering/offboarding/)
 - [Celebrations](/handbook/people-group/celebrations/)
-- [People Operations](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/people_connect_team/)
+- [People Operations](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)
 - [People Analytics](people-ops-tech-analytics/people-analytics/_index.md)
 
 ### Talent Acquisition
@@ -289,6 +289,5 @@ We encourage everyone to have an ongoing conversation about career growth with t
 - [Underperformance](/handbook/leadership/underperformance/)
 - [Visas](/handbook/people-group/visas/)
 - [Leadership handbook](/handbook/leadership/)
-- [People Group READMEs](/handbook/people-group/readmes)
 - [People Key Performance Indicators](/handbook/people-group/people-success-performance-indicators/#key-performance-indicators)
 - [People Performance Indicators](/handbook/people-group/people-success-performance-indicators/#regular-performance-indicators)

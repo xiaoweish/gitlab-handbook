@@ -53,7 +53,7 @@ The Manager, Accounting and External Reporting is a [grade 8](/handbook/total-re
 - Manage the consolidated audit and review process conducted by external auditors and ensure all requests are completed timely and all necessary support is provided.
 - Work with local service providers for each operating entity to ensure compliance with statutory reporting, collaborating with the Tax team as needed.
 - Ensure efficient, accurate, and timely production of consolidated financial statements on a monthly, quarterly and annual basis.
-- Draft variance explanations around balance sheet and income statement fluctuations in conjucntion with the General Ledger team.
+- Draft variance explanations around balance sheet and income statement fluctuations in conjunction with the General Ledger team.
 - Assist with recording, reconciling, and analysis of stock based compensation and equity related accounts and ensure the proper accounting and reporting of the same.
 - Ensure compliance with Sarbanes-Oxley Section 404 key controls in the financial areas of responsibility.
 - Assist with monitoring the need for business process improvements and assist with the design processes, procedures, and reporting enhancements to improve financial and operational processes.

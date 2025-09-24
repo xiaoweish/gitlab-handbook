@@ -127,50 +127,69 @@ The team are responsible for provisioning access to the services listed below, a
 
 ## How we work
 
-We default to working inline with the GitLab [values](/handbook/values/) and by following the processes of the wider [SaaS Platforms section](/handbook/engineering/infrastructure/platforms/project-management/) and [Scalability group](/handbook/engineering/infrastructure/team/scalability/#how-we-work).
+We default to working inline with the GitLab [values](/handbook/values/) and by following the processes of the wider [Infrastructure Platforms section](/handbook/engineering/infrastructure/platforms/project-management/).
 In addition to this, listed below are some processes that are specific, or particularly important, to how we work in Observability.
 
 ### Roadmap
 
-We transparently prioritize our Roadmap in this [issue](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1295).
+We transparently prioritize our Roadmap in this [epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1295), which includes a view of how all Epics/Issues are grouped using `roadmap::` labels.
+
+### Project Management
+
+Most projects that we work on are represented by [Epics](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/) that contain multiple Issues. Simple tasks can be worked on in [Issues](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) without a parent epic. 
 
 ### Project Sizing
 
 Projects will be staffed by at least three engineers from the team, and preferably from both SRE and BE roles.  This will allow us to share knowledge and keep projects moving forward when people are unavailable.
 
-### Issue management
-
-While we mainly operate from the [observability issue tracker](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues), there are other projects under the `gl-infra` group team members are working on.
-Hence we strive to use group-level labels and boards to get the entire picture.
-
 #### Labels
 
-All issues pertaining to our team have the `~"team::Observability"` label.
+All Epics/Issues pertaining to our team have the `~"group::Observability"` label.
 
-All issues that are within scope of current work have a `~board::build` or `~board::planning` label.
-This is a measure to cut through noise on the tracker and allows us to get a view on what's currently important to us.
-See Boards below on how this is being used.
-All issues require either a Service label or the team-tasks, discussion, or capacity planning labels.
+We use the following `roadmap::` labels to represent the current priorities of our team:
+
+* `roadmap::now` items that are currently being worked on
+* `roadmap::next` items that are candidates to be picked up next
+* `roadmap::later` items that aren't directly in our plans to be worked on
+* `roadmap::perpetual` items that are always relevant, such as version upgrades
+
+We use `Category:` labels to represent the functional area of a work item. Examples include `Category:Logging` and `Category:Capacity Planning`.
+
+We use `theme::` labels to group the type of work and its benefit. Labels include:
+
+* `theme::Operational Excellence` Operations processes that keep a system running in production
+* `theme::Performance Enablement` The ability of a system to adapt to changes in load
+* `theme::Reliability` The ability of a system to recover from failures and continue to function
+* `theme::Security` Protecting applications and data from threats
+* `theme::Cost Optimization` Managing costs to maximize the value delivered
+* `theme::Shift Left` items that encourage other stage groups to self-serve
+* `theme::Enablement & Assistance` items that require directly helping other Stage Group. We try to minimize this work by Shifting Left.
+
+The first 5 `theme` labels cover the primary pillars covered by Well-Architected Frameworks. You can read more about this topic [here](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1350).
+
+We also use the `workflow-infra::` labels to show where in the work cycle a particular Epic or Issue is. 
+
+In addition, all issues require either a Service label or the team-tasks, discussion, or capacity planning labels.
+
+#### Boards
+
+* [Issues by Assignee](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339126)
+* [Epics by Workflow](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/38727?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Roadmap](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077560?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Theme](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077564?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Category](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/1060230?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
 
 #### Assignees
 
 We use issue assignments to signal who is the DRI for the issue.
 We expect issue assignees to regularly update their issues with the status, and to be as explicit as possible at what has been done and what still needs to be done.
 We expect the assignee of an issue to drive the issue to completion.
-The assignee status typically expresses, that the assigned team member is currently actively working on this or planning to come back to it relatively soon.
+The assignee status typically expresses that the assigned team member is currently actively working on this or planning to come back to it relatively soon.
 We unassign ourselves from issues we are not actively working on or planning to revisit in a few days.
 
-#### Boards
+#### Group Reviews
 
-The Observability team's [issue boards](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/boards/) track the progress of ongoing work.
-
-We use [issue boards](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/boards/) to track the progress of planned and ongoing work.
-
-| **Planning** | **Building**|
-|--------------|-------------|
-| [Planning Board](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339171) | [Build Board](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339070) |
-| Issues where we are investigating the work to be done. | Issues that will be built next, or are actively in development. |
-| ![Triage](/images/engineering/infrastructure/team/scalability/project-management/label-triage.png) <br/>![Proposal](/images/engineering/infrastructure/team/scalability/project-management/label-proposal.png) <br/>![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) | ![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) <br/>![In Progress](/images/engineering/infrastructure/team/scalability/project-management/label-in_progress.png) <br/>![Under Review](/images/engineering/infrastructure/team/scalability/project-management/label-under_review.png) <br/>![Verify](/images/engineering/infrastructure/team/scalability/project-management/label-verify.png) <br/>![Done](/images/engineering/infrastructure/team/scalability/project-management/label-done.png)|
+The Production Engineering group review happens every Thursday. We ensure that all work items with a `roadmap::now` label have a status update each Wednesday. We use [this epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1638) to share updates, which is generated by this [script](https://gitlab.com/gitlab-com/gl-infra/group-review-automator/).
 
 #### Retrospectives
 
@@ -181,6 +200,10 @@ A team-level retrospective issue is created every 6 weeks, allowing the team to 
 We are using [GeekBot](https://app.geekbot.com/dashboard/w/184476) for weekly updates, which go to the #g_observability channel.
 
 When posting updates, consider providing enough context (e.g. through links) so that interested team members are able to dive in on their own ([low context](/handbook/communication/#top-tips-and-best-practices)).
+
+### Team Happiness
+
+Each Thursday a reminder is sent in our Slack channel asking team members to score their happiness for the week using [this form](https://forms.gle/xsToh7RzGBas2rkp8). Team members can view the results in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JMYG9HCRMj6ZBMrqsRy2TCs3LwIBL3Hz44WtlbDTpQk/) (note there is also a visualization in the 'Graph' sheet). 
 
 ### Cost Management
 

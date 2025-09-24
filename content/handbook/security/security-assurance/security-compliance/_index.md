@@ -179,7 +179,7 @@ When the above information is being added, the Epic will move from Triage to Rea
 
 - Slack
   - Feel free to tag `@sec-compliance-team` to reach the entire Security Compliance team
-  - The `#sec-assurance` slack channel is the best place for questions relating to our team
+  - The `#security-help` or `#security-discuss` slack channel is the best place for questions relating to our team (you can also tag @security-assurance)
 - Tag us in GitLab
   - `@gitlab-com/gl-security/security-assurance/security-compliance`
 

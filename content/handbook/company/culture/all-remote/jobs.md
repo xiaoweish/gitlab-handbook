@@ -75,6 +75,7 @@ However, an increasing amount of startups and small-to-medium sized businesses a
 1. [Animalz](https://www.animalz.co/), an agency providing content to B2B/SaaS organizations
 1. [Iterative](https://datachain.ai/), a company building open-source developer tools for machine learning
 1. [SearchApi](https://www.searchapi.io/), a remote-only company, see their [jobs page](https://www.searchapi.io/careers)
+1. [BairesDev](https://www.bairesdev.com/), a nearshore software outsourcing company with a global distributed team working fully remotely. See their [study on remote work](https://www.bairesdev.com/blog/remote-work-life-study/),and learn more about their [remote culture](https://www.bairesdev.com/about/) and [job offers](https://www.bairesdev.com/join-us/).
 
 ### Remote-first companies
 

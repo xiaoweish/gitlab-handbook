@@ -36,8 +36,9 @@ Initiatives to improve Support workflows via AI (preferably by dogfooding Duo) w
 - {{< member-by-name "Duncan Harris" >}} (`@duncan_harris`)
 - {{< member-by-name "Edward Hilgendorf IV" >}} (`@edward`)
 - {{< member-by-name "Luminus Alabi" >}} (`@lalabi`)
-- {{< member-by-name "Hubert Maraszek" >}} (`@hmaraszek`)
+- {{< member-by-name "Simon Howlett" >}} (`@showlett1`)
 - {{< member-by-name "Brie Carranza" >}} (`@bcarranza`)
+- {{< member-by-name "Łukasz Korbasiewicz" >}} (`@lkorbasiewicz`)
 
 ## How to get involved
 

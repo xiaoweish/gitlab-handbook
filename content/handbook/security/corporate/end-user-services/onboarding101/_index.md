@@ -47,9 +47,9 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>Choose your preferred language</li>
       <li>Select your country or region</li>
-      <li>Choose accessibility options (or click **Not Now**)</li>
+      <li>Choose accessibility options (or click <b>Not Now</b>)</li>
       <li>Select your WiFi network</li>
-      <li>On the **Remote Management** screen, click **Enroll**</li>
+      <li>On the **Remote Management** screen, click <b>Enroll</b>/li>
     </ol>
   </li>
   <li>Log into GitLab Okta:
@@ -158,8 +158,11 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>On the <b>Set up Security methods</b> screen, click <b>Set up</b> for <b>Security Key or Biometric authenticator</b></li>
       <li>Click <b>Set up</b> again to confirm</li>
-      <li>On the <b>Create a passkey for gitlab.okta.com</b> pop-up, click <b>Save another way</b></li>
+      <li>On the <b>Create a passkey for gitlab.okta.com</b> pop-up, click <b>Save another way</b></li>  
       <li>Select <b>Your Chrome profile</b> followed by <b>Continue</b></li>
+        <ol>
+          <li><code><b>IMPORTANT</b>: Make sure to save the passkey to your Chrome profile and <b>NOT</b> your Google account as this will make the key inaccessible and will result in getting locked out of your account</code>
+        </ol>
     </ol>
    </li>
 </ol>

@@ -83,7 +83,7 @@ Blue arrows highlight the request path from both GitLab SaaS and GitLab self-man
 to GOB. All requests pass through the [Cloud Connector Gateway](../cloud_connector/)
 public service and on to the private GOB service. GitLab SaaS cells will all have access to the public Cloud Connector Gateway.
 
-The [Cloud Connector Gateway will be a single entry point Load balancer](../cloud_connector/decisions/001_lb_entry_point.md).
+The [Cloud Connector Gateway will be a single entry point Load balancer](../cloud_connector/authentication/decisions/auth_001_lb_entry_point.md).
 
 Detailed request architecture is outlined in the next section.
 

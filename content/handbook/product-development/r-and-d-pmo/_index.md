@@ -3,13 +3,41 @@ title: "R&D PMO"
 description: The R&D PMO is a team of Technical Program Managers working across multiple domain areas within Engineering, Product, and Security. 
 ---
 
-### Mission and Vision
+### Vision, Mission, and Values
 
-This is in progress and will be finalized at the upcoming R&D PMO offsite in Q2. 
+#### Vision
+
+The GitLab R&D PMO delivers enterprise-grade program management to enable GitLab to be the first choice DevSecOps platform for any company that delivers software.
+
+#### Mission
+
+The R&D Program Management Organization accelerates GitLab's strategic goals by driving successful delivery, proactively managing risks, and ensuring cross-functional alignment.
+
+We accomplish this through proven program management approaches that enable customer value and drive GitLab's growth toward becoming a generational company with $2B in revenue.
+
+#### Values
+
+[GitLab Values](/handbook/values) form the basis for how the R&D PMO team operates. The following principles are illustrative of the approach PMOs take for every program we manage at GitLab:
+
+**Trust** - We are trusted partners with our stakeholders and teams. We deliver on commitments, provide accurate program information, and reliably own project processes, timelines, and communications.
+
+**Collaboration** - We foster cooperative and effective execution across every function at GitLab. We connect teams, break down silos, create shared accountability, and facilitate effective cross-team decision-making.
+
+**Inclusion** - We ensure all relevant voices are heard in planning, execution, and decision-making. We actively seek out diverse perspectives from different functions, levels, and backgrounds to strengthen program outcomes.
+
+**Transparency** - We provide clear visibility into program status, risks, dependencies, and decision-making processes. All stakeholders have access to the information they need when they need it, with no hidden agendas.
+
+**Integrity** - We hold ourselves and our programs to high standards, making decisions based on what's best for GitLab as a whole, even when it's difficult or contentious. We own our mistakes and learn from them.
+
+**Adaptability** - We pivot quickly when priorities shift or new information emerges, maintaining program momentum while adjusting scope, timelines, or approaches based on changing business needs.
+
+**Efficiency** - We focus resources on highest-impact work and activities. We streamline workflows and remove blockers that slow down cross-functional delivery.
+
+**Competency** - We continuously develop our program management expertise and stay current with best practices, bringing professional excellence and strategic thinking to every initiative we lead.
 
 ### Core Responsibilities
 
-More information can be found in the R&D TPM Job Family.
+More information can be found in the [R&D TPM Job Family](/job-families/engineering/technical-program-management/).
 
 ### Team Structure
 

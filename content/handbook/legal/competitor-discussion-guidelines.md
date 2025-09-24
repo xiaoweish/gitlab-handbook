@@ -53,4 +53,4 @@ These guidelines govern how to discuss and reference competitor product features
 
   *Example: Sharing a screenshot that shows a competitor's logo in the header or footer of their website.*
 
-For additional guidelines on competitive benchmarking, GitLab team members can refer to the internal-only [Guidelines for use of third-party services for competitor benchmarking](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/productguidance/#guidelines-for-use-of-third-party-services-for-competitor-benchmarking).
+For additional guidelines on competitive benchmarking, GitLab team members can refer to the internal-only [Guidelines for use of third-party services for competitor benchmarking](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-benchmarking-guidelines).

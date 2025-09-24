@@ -8,8 +8,7 @@ description: "Contributor Success Team"
 |  | |
 |-----|-----|
 | **GitLab Team Handle** | [`@gitlab-org/developer-relations/contributor-success`](https://gitlab.com/gitlab-org/developer-relations/contributor-success) |
-| **Slack Channel** | [`#contributor-success`](https://gitlab.slack.com/archives/C02R0NE6P6C) & [`#contributor-success-confidential`](https://gitlab.slack.com/archives/C04KENT97K7) |
-| **Slack Channels from initiatives that we help drive**| [`#leading_organizations`](https://gitlab.slack.com/archives/C03KC7N184D)  |
+| **Slack Channel** | [`#contributor-success`](https://gitlab.slack.com/archives/C02R0NE6P6C) & [`#contributor-success-and-strategy-programs-confidential`](https://gitlab.slack.com/archives/C04KENT97K7) |
 | **Team Boards** | [`gitlab-org/-/boards/4296693`](https://gitlab.com/groups/gitlab-org/-/boards/4296693) |
 | **Issue Tracker** | [`gitlab-org/developer-relations/contributor-success/team-task`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues) |
 
@@ -210,7 +209,7 @@ Questions asked are
 - What should we continue?
 
 Contributor Success' DRI is responsible for creating an issue in the team tracker
-[`gitlab-org/developer-relations/contributor-success/team`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team/-/issues)
+[`gitlab-org/developer-relations/contributor-success/team-task`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues)
 so that it can be easily retrieved in the future.
 
 Contributor Success' DRI is responsible for digesting the feedback and selecting one, after votes, issue to take into the new quarter.
@@ -228,7 +227,7 @@ A curated list of external resources for improving open source community relatio
 
 - [Diversity, Equity, and Inclusion in Open Source](https://www.linuxfoundation.org/research/the-2021-linux-foundation-report-on-diversity-equity-and-inclusion-in-open-source)
 - [Working in Public: The Making and Maintenace of Open Source Software](https://press.stripe.com/working-in-public)
-- [Growing Your Contributors](https://docs.oscollective.org/guides/growing-your-contributors)
+- [Growing Your Contributors](https://docs.oscollective.org/resources#growing-your-contributors)
 - [Building Welcoming Communities](https://opensource.guide/building-community/)
 - [Open Source Survey](https://opensourcesurvey.org/2017/)
 - [Non-code contributions are the secret to open source success](https://github.com/readme/featured/open-source-non-code-contributions)

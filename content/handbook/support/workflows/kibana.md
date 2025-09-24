@@ -12,7 +12,9 @@ This document provides information on what Kibana is, how to search it, interpre
 
 [Kibana](https://log.gprd.gitlab.net/) is an [open source data visualization plugin](https://www.elastic.co/kibana) for [Elasticsearch](https://en.wikipedia.org/wiki/Elasticsearch). It provides visualization capabilities on top of the content indexed on an Elasticsearch cluster. Support Engineering uses Kibana to both search for error events on GitLab.com and to detect when specific changes were made to various aspects of it by a user.
 
->**Note:** Kibana defaults to the UTC time zone. It does not retain logs older than 7 days. If you're working on a ticket where access to older logs would have been helpful, please flag it via the `Support::SaaS::Log retention period reached` macro (This is an internal macro for tracking purposes only).
+For non-production environments such as staging (`gstg`), use https://nonprod-log.gitlab.net/
+
+>**Note:** Kibana defaults to the UTC time zone. It does not retain logs older than 30 days. If you're working on a ticket where access to older logs would have been helpful, please flag it via the `Support::SaaS::Log retention period reached` macro (This is an internal macro for tracking purposes only).
 
 ### Parameters
 
@@ -28,7 +30,7 @@ Indexes closely correlate for the most part with our [log structure](https://doc
 
 For example, if you're trying to track down failed logins you would search the index `pubsub-rails-inf-gprd-*`. To search for [`500` errors](/handbook/support/workflows/500_errors) involving a controller you'd search in `pubsub-rails-inf-gprd-*`, the default index.
 
-Along with the index, knowing *when* a specific error or event ocurred that you're trying to track down  is important and it's important to keep in mind that Kibana logs on GitLab.com persist for seven days. Kibana allows you to choose relative and absolute time ranges for search results and this can be changed by manipulating the date range:
+Along with the index, knowing *when* a specific error or event ocurred that you're trying to track down  is important and it's important to keep in mind that Kibana logs on GitLab.com persist for thirty days. Kibana allows you to choose relative and absolute time ranges for search results and this can be changed by manipulating the date range:
 
 ![Changing the date range](/images/support/kibana_changing-dates.jpg)
 
@@ -144,7 +146,7 @@ Kibana can be used to determine who triggered the deletion of a group, subgroup,
 1. Add a positive filter on `json.path` for the path of the project, including the group and subgroup, if applicable. This is `gitlab-silver/test-project-to-delete` in this example.
 1. Add a positive filter on `json.method` for `DELETE`.
 1. Observe the results. If there were any they will contain the username of the user that triggered the deletion in the `json.username` field of the result.
-When a project or a group is first going to pending deletion the log entry will have `json.params.key: [_method, authenticity_token, namespace_id, id]`, compare to when a user is [forcing the deletion](https://docs.gitlab.com/user/project/settings/#delete-a-project-immediately) then the log entry looks like `json.params.key: [_method, authenticity_token, permanently_delete, namespace_id, id]` for project or looks like `json.params.key: [_method, authenticity_token, permanently_remove, id]` for group.
+When a project or a group is first going to pending deletion the log entry will have `json.params.key: [_method, authenticity_token, namespace_id, id]`, compare to when a user is [forcing the deletion](https://docs.gitlab.com/user/project/working_with_projects/#delete-a-project) then the log entry looks like `json.params.key: [_method, authenticity_token, permanently_delete, namespace_id, id]` for project or looks like `json.params.key: [_method, authenticity_token, permanently_remove, id]` for group.
 
 To see a list of projects deleted as part of a (sub)group deletion, in sidekiq:
 
@@ -171,7 +173,7 @@ In some cases a Let's Encrypt Certificate will fail to be issued for one or more
 
 ### Deleted User
 
-Kibana can be used to find out if and when an account on GitLab.com was deleted if it occurred within the last seven days at the time of searching.
+Kibana can be used to find out if and when an account on GitLab.com was deleted if it occurred within the last thirty days at the time of searching.
 
 - Set the date range to a value that you believe will contain the result. Set it to `Last 7 days` if you're unsure.
 
@@ -266,7 +268,7 @@ To investigate if the user was deleted due to an unconfirmed email, follow the [
 
 ### Searching for Remove User from group or subgroup
 
-If it happened within the retention period (7 days), Kibana can be used to determine if, when and by whom a user was removed from a group or subgroup
+If it happened within the retention period (30 days), Kibana can be used to determine if, when and by whom a user was removed from a group or subgroup
 
 To find the log entry in `pubsub-rails-inf-gprd-*` with the following data points:
 
@@ -287,7 +289,7 @@ The following filters can help identify users that were removed and what group o
 
 ### Searching for Deleted Container Registry tags
 
-Kibana can be used to determine whether a container registry tag was deleted, when, and who triggered it, if the deletion happened in the last 7 days.
+Kibana can be used to determine whether a container registry tag was deleted, when, and who triggered it, if the deletion happened in the last 30 days.
 
 To find the log entry in `pubsub-rails-inf-gprd-*`:
 

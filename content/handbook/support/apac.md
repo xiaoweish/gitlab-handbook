@@ -262,7 +262,7 @@ each financial quarter.
            "fontColor": "",
            "thousandsSeparator": " "
        }
-       ELIF (IS_NAN(D_COUNT(Tickets updated))) THEN
+       ELIF (D_COUNT(Tickets updated) = NULL) THEN
        {
            "backgroundColor": ""
        }

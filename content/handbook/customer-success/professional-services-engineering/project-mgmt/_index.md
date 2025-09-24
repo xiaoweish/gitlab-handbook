@@ -58,7 +58,7 @@ _Billable vs NonBillable information_, please refer to [Team Metrics](/handbook/
 We follow the [PSDM (Professional Services Delivery Methodology)](../professional-services-delivery-methodology/_index.md) for all our Professional Service Engagements. The PSDM is a comprehensive framework that covers:
 
 - Managing Projects in GitLab as the single source of truth
-- Managing Projects according to SOW format (Agile, Timd and Materials, Fixed Price)
+- Managing Projects according to SOW format (Agile, Time and Materials, Fixed Price)
 - Establishing Project Velocity and Iteration scheduling
 - Setting up Agile ceremonies and processes
 - Managing labels for effective project tracking

@@ -16,7 +16,7 @@ title: "Distinguished Engineer - Secure"
 - Participate in technical interviews for the Secure team.
 - Assist the Secure team engineers with feature development and technical debt issues.
 - Mentors individuals on the team
-- Cultivate patnerships and alliances with other businesses
+- Cultivate partnerships and alliances with other businesses
 - In depth knowledge of SAST, DAST, Dependency Scanning, Container Scanning
 - Expertise in Kubernetes and Openshift
 - Proficient in Golang, SQL and shell scripting

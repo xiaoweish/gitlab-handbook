@@ -102,7 +102,7 @@ details summary * {
 - frontend
 - frontend_maintainers
 - frontend_pairs
-- g_developer_tooling
+- g_development_tooling
 - g_development-analytics
 - g_engineering_productivity
 - g_gitaly

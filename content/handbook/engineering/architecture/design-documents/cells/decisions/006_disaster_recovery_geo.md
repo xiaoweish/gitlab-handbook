@@ -10,7 +10,7 @@ We discussed whether we should use Geo for Disaster Recovery in [this issue](htt
 
 ## Decision
 
-It was decided that for Cells 1.0 we will use Geo for Disaster Recovery.
+It was decided that for Cells, we will use Geo for Disaster Recovery.
 This is the same approach we take for GitLab Dedicated.
 
 ## Consequences

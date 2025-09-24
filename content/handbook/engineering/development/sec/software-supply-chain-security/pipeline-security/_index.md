@@ -76,6 +76,24 @@ We will apply a two-step estimating process:
 
 The intention of this phased process is to enable agile planning and reduce the burden of our engineers in frequent context-switching required to investigate and refine issues throughout each milestone. Additionally, this provides our team a quarterly look ahead in the group's direction.
 
+#### Implementation Template
+
+During the refinement process (Phase 2), issues must use the [GitLab Implementation issue template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md) to ensure consistency and clarity. This template emphasizes:
+
+- **Why are we doing this work**: Clear articulation of the problem being solved, including both the "what" and "why"
+- **Non-functional requirements**: If required,  details around items such as documentation, feature flags, performance, testing, etc.
+- **Implementation Plan**: Detailed technical approach and implementation steps
+- **Verification Steps**: Step-by-step instructions for verifying the implementation
+
+When refining issues, engineers should:
+
+1. Use the Implementation template structure in the issue description
+2. Ensure all sections are completed with relevant information
+3. Provide enough detail that any engineer can understand the approach and start development immediately
+4. Include all necessary information in the issue description (not in comments) as the single source of truth.  Comments should be used for additional context as needed.
+
+This standardized approach improves clarity, reduces refinement time, and ensures all team members have consistent expectations for implementation issues.
+
 #### Issue weight system
 
 An issue weight is determined based on the complexity in the following criteria:
@@ -231,7 +249,18 @@ For iterations on features behind feature flags, even when the changes won't be 
 
 #### Issue progress updates
 
-When an engineer is actively working (workflow of ~workflow::"In dev" or further right on current milestone) on an issue they will periodically leave status updates as top-level comments in the issue. The status comment should include the updated health status, any blockers, notes on what was done, if review has started, and anything else the engineer feels is beneficial. If there are multiple people working on it also include whether this is a front end or back end update. An update for each of MR associated with the issue should be included in the update comment. Engineers should also update the [health status](https://docs.gitlab.com/ee/user/project/issues/#health-status) of the issue at this time.
+When an engineer is actively working on an issue (workflow of ~workflow::"In dev" or further right on the current milestone) or has significant details to share on an assigned issue, they will leave status updates as top-level comments in the issue to provide an end-of-week summary.
+
+The status comment should include:
+
+- Updated health status
+- Any blockers
+- Notes on what was accomplished
+- Whether review has started
+- Any other information the engineer feels is beneficial
+- cc the EM on the update provided
+
+If multiple people are working on the issue, also include whether this is a frontend or backend update. An update for each MR associated with the issue should be included in the update comment. Engineers should also update the [health status](https://docs.gitlab.com/ee/user/project/issues/#health-status) of the issue at this time.
 
 This update need not adhere to a particular format. Some ideas for formats:
 
@@ -317,12 +346,18 @@ The Pipeline Security group supports the product marketing categories described 
 
 This synchronous meeting is to discuss anything that is blocking, or notable from the past week. This meeting acts as a team touchpoint. We have two sessions of this meeting each week - one for APAC/EMEA timezones and another for AMER timezones. We record each meeting so that everyone can benefit from the discussions asynchronously.
 
-#### Async Daily Standups
+#### Async Standups
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our daily async standup. The purpose of the daily standup meeting is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot will run at 10am in the team members local time and ask 2 questions:
+We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Monday, Wednesday, and Friday at 10am in the team members local time and will ask 3 questions:
 
-1. What will you do today?
-1. Anything blocking your progress?
+1. What have you done since last update?
+2. What are you currently working on?
+3. Anything blocking your progress?
+
+On a weekly basis, team members share a brief update for any issues assigned to the current milestone.
+Updates are shared in issues in the form of comments following the [issue progress updates](#issue-progress-updates) guidelines.
+They should be posted on Friday (or on the last working day of the week) so that the engineering manager
+can publish a weekly update for the group on the following Monday.
 
 #### Async Monthly Retrospectives
 

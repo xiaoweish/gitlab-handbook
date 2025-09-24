@@ -143,7 +143,7 @@ as part of their subscription, which refresh every month:
 Units **are not a 1-to-1 translation of minutes** and are subject to
 [cost factors](https://docs.gitlab.com/ci/pipelines/compute_minutes/#cost-factor),
 including [the type of Runner being used](https://docs.gitlab.com/ci/pipelines/compute_minutes/#additional-costs-on-gitlab-saas)
-in a pipeline. A customer [can purchase additional units](https://docs.gitlab.com/ci/pipelines/compute_minutes/#purchase-additional-cicd-minutes)
+in a pipeline. A customer [can purchase additional units](https://docs.gitlab.com/subscriptions/gitlab_com/compute_minutes/)
 at any time.
 
 #### Storage and Transfer

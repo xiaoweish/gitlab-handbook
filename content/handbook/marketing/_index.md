@@ -162,7 +162,7 @@ To submit to the newsletter, please follow the [handbook instructions](/handbook
 
 ### Sponsorship
 
-We are happy to sponsor events and meet-ups where a marketing benefit exists, subject to approval by [Field Marketing](/handbook/marketing/field-marketing/) Managers. These sponsorships may be in cash or in kind, depending on individual circumstances.
+We are happy to sponsor events and meet-ups where a marketing benefit exists, subject to approval by [Regional Marketing](/handbook/marketing/field-marketing/) Managers. These sponsorships may be in cash or in kind, depending on individual circumstances.
 
 Organizational or project sponsorships may also be considered where a marketing benefit exists. Typically, these sponsorships will be in kind - e.g., developer time commitments, or [subsidized / free GitLab licenses](https://about.gitlab.com/blog/2018/06/05/gitlab-ultimate-and-gold-free-for-education-and-open-source/).
 
@@ -192,7 +192,7 @@ We use Slack internally as a communication tool. The Marketing channels are as f
 - `#mktgops`: [Marketing Ops](/handbook/marketing/marketing-operations/) communication channel for questions and project updates
 - `mktg-budget-holders`: (Private) Discussion among all Marketing team members with budget responsibility
 - `#product-marketing`: Discuss, feedback related to product news, features and vision
-- `#regional-partner-marketing`: Discuss, ask questions, stay up-to-date on events that are being organized by Regional Field Marketing, and Channel Marketing
+- `#regional-partner-marketing`: Discuss, ask questions, stay up-to-date on events that are being organized by Regional Marketing, and Channel Marketing
 - `#remote`: Discuss and share impressions on remote work experience, playbook and strategy.
 - `#sales_dev_global`: Place for the sales development team to brainstorm amd share ideas. Please refer to the [regional Slack channel list](/handbook/marketing/sales-development/#reaching-the-sales-development-organization-internally) to reach SDR/BDR teams in AMER, EMEA, APAC.
 - `#sfdc-users`: Having issues with SFDC? Ask here first.
@@ -213,14 +213,14 @@ Automated channels with feeds from different sources:
 - Analysts@ company domain: external email address for contacting Analyst Relations at GitLab. Replies are forwarded to Analyst Relations manager and VP Product and Product Marketing
 - Community@ company domain: external email address for sending confirmation emails related to GitLab products. Replies are forwarded to Zen Desk support
 - Content@ company domain: external email address associated with management of our SlideShare account. Replies are forwarded to Content Marketing team and Marketing OPS Manager
-- Events@ company domain: external email address for sending live, VIP & in-person training related emails. Replies go to Field Marketing Managers and Marketing OPS Manager
-- Fieldmarketing@ company domain: external email address for requests to the worldwide Field Marketing team
+- Events@ company domain: external email address for sending live, VIP & in-person training related emails. Replies go to Regional Marketing Managers and Marketing OPS Manager
+- Rregionalmarketing@ company domain: external email address for requests to the worldwide Regional Marketing team
 - Giveaways@ company domain: external email address for receiving content & social media related promotional giveaways. Replies go to Content Marketing Team and Marketing OPS Manager
 - Leads@ company domain: external email address for internal Lead alerts. Replies go to Marketing OPS Manager
 - News@ company domain: external email address used to send newsletter. Replies go to Marketing OPS Manager and Manager, Content Marketing
 - MPM@ company domain: external email address used to send direct generic requests to the Marketing Program Managers
 - MarketingOPS@ company domain: external email address used to direct generic operational requests to Marketing OPS Manager
-- MarketingSFDC@ company domain: external email address associated with management of Salesforce. Replies forward to Manager, Digital Marketing Programs; Field Marketing Manager; Product Marketing Manager; and Manager, Content Marketing
+- MarketingSFDC@ company domain: external email address associated with management of Salesforce. Replies forward to Manager, Digital Marketing Programs; Regonal Marketing Manager; Product Marketing Manager; and Manager, Content Marketing
 - SecurityAlerts@ company domain: external email address used to send security alerts. Replies go to Marketing OPS Manager
 - Sponsorships@ company domain: external email address used to manage sponsor requests from community. Replies forward to Developer Relations Team
 - Support@ company domain: external email address for sending Breaking Change and/or support related customer communications. Replies go to Zen Desk support
@@ -265,14 +265,14 @@ Handbook Links
 
 The Integrated Marketing team is focused on creating awareness, generating demand and collaborating with the broader ecosystem globally, through a co-ordinated and unified approach.  We connect the dots and bring content and messaging to life by leveraging various channels as our levers to communicate across segments, regions and personas.
 
-The team includes [Field Marketing](/handbook/marketing/field-marketing/), [Global Channel Marketing](/handbook/marketing/channel-marketing/), [Corporate Events](/handbook/marketing/integrated-marketing/corporate-events/), [Account Based Marketing](/handbook/marketing/account-based-marketing/), [Integrated Campaigns](/handbook/marketing/campaigns/), [Lifecycle Marketing](/handbook/marketing/lifecycle-marketing/), [Digital Strategy](/handbook/marketing/integrated-marketing/digital-strategy/) and [Digital Experience](/handbook/marketing/digital-experience/).
+The team includes [Regional Marketing](/handbook/marketing/field-marketing/), [Global Channel Marketing](/handbook/marketing/channel-marketing/), [Corporate Events](/handbook/marketing/integrated-marketing/corporate-events/), [Account Based Marketing](/handbook/marketing/account-based-marketing/), [Integrated Campaigns](/handbook/marketing/campaigns/), [Lifecycle Marketing](/handbook/marketing/lifecycle-marketing/), [Digital Strategy](/handbook/marketing/integrated-marketing/digital-strategy/) and [Digital Experience](/handbook/marketing/digital-experience/).
 
 <a href="/handbook/marketing/integrated-marketing/" class="btn btn-primary">Handbook</a>
 
 Handbook Links
 {.h4}
 
-- [Field Marketing](/handbook/marketing/field-marketing/)
+- [Regional Marketing](/handbook/marketing/field-marketing/)
 - [Channel Marketing](/handbook/marketing/channel-marketing/)
 - [Corporate Events](/handbook/marketing/integrated-marketing/corporate-events/)
 - [Account Based Marketing](/handbook/marketing/account-based-marketing/)

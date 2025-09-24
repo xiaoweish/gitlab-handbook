@@ -62,7 +62,7 @@ There will be short-term administrative tasks that you'll be asked to perform as
 ## Meetings
 
 1. The CFO's Staff Executive Business Administrator will add you to all meetings that you can attend. There will be some meetings and events the shadows do not attend. Do not feel obligated to attend every meeting — all meetings are considered optional.
-1. As a reminder, you should have your title updated within your last name on Zoom. During the Shadow rotation update your title to "CFO Shadow". [Here](/handbook/tools-and-tips/zoom#adding-your-title-to-your-name) is the how to update your title as part of your last name to ensure it shows up on zoom.
+1. As a reminder, you should have your title updated within your last name on Zoom. During the Shadow rotation update your title to "CFO Shadow". [Here](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-additional-config/#customize-your-zoom-profile) is the how to update your title as part of your last name to ensure it shows up on zoom.
 1. Meetings with those outside of GitLab may not be on Zoom. Prior to the call, check the CFO's calendar and load any other conferencing programs that may be needed. It may be necessary to dial in via phone for audio-conferences. If you have any problems confirming the link, reach out to the `#cfo-shadow` slack channel.
 
 ### Other Notes on Meetings

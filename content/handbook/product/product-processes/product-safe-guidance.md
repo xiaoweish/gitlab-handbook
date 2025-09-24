@@ -4,7 +4,7 @@ title: Product Manager SAFE Guidance
 
 ## Overview
 
-This guide for GitLab Product Managers clarifies and expands on the [Regulation FD Training](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/courses/recertify-gitlab-regulation-fd-training).
+This guide for GitLab Product Managers clarifies and expands on the [Regulation FD Training](https://levelup.csod.com/samldefault.aspx?ouid=1&returnUrl=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253d35f0e6fe-5264-4c07-8497-7e13a695e581).
 
 ### Making changes to this page
 

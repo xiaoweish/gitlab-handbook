@@ -36,18 +36,6 @@ We can help with:
 
 Our Slack channel is: [#g_observability](https://gitlab.enterprise.slack.com/archives/C065RLJB8HK)
 
-#### Ops
-
-Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-Ops.md)
-
-We can help with:
-
-1. Disaster Recovery
-2. Incident Management
-3. System and OS level patching
-
-Our Slack channel is: [#g_infra_ops](https://gitlab.enterprise.slack.com/archives/C04MH2L07JS)
-
 #### Runway
 
 Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-Runway.md)
@@ -55,35 +43,23 @@ Open a request for help in the [Request For Help Tracker](https://gitlab.com/git
 We can help with:
 
 1. Runway
+1. Fleet Management
 
-Our Slack channel is: [fg_runway](https://gitlab.enterprise.slack.com/archives/C05G970PHSA)
+Our Slack channel is: [#f_runway](https://gitlab.enterprise.slack.com/archives/C05G970PHSA)
 
-#### Foundations
+#### Networking and Incident Management
 
-Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-Foundations.md)
-
-We can help with:
-
-1. Networking and traffic management (CDN / VPCs / DNS / Load Balancing / Service Discovery)
-1. Rate Limiting: create an issue with the [rate limiting request template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)
-1. Cloudflare: create an issue with the [Cloudflare Troubleshooting template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=Cloudflare%20Troubleshooting)
-1. Kubernetes (K8s)
-1. Config
-1. Secrets Management with Vault
-1. ops.gitlab.net and ops runners
-
-Our Slack channel is: [#g_foundations](https://gitlab.enterprise.slack.com/archives/C0313V3L5T6)
-
-#### Cloud Connector
-
-Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-CloudConnector.md)
+Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-NetworkingAndIncidentManagement.md)
 
 We can help with:
 
-1. Cloud Connector
-1. GitLab Duo Healthcheck problems
+1. Networking and traffic management
+   1. Rate Limiting: create an issue with the [rate limiting request template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)
+   1. Cloudflare: create an issue with the [Cloudflare Troubleshooting template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=Cloudflare%20Troubleshooting)
+1. Incident Management
+1. Disaster Recovery
 
-Our Slack channel is: [#g_cloud_connector](https://gitlab.enterprise.slack.com/archives/CGN8BUCKC)
+Our Slack channel is: [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)
 
 #### Runners Platform
 

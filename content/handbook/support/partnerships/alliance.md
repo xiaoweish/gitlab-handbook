@@ -23,7 +23,7 @@ likely result in delays.
 Partner has on their account. These often provide critical information about how
 to provide the very best support possible.
 
-[GitLab provides no support for NFR software issued to Alliance Partners.](https://about.gitlab.com/partners/technology-partners/integrate/#-additional-resources--support)
+[GitLab provides no support for NFR software issued to Alliance Partners.](https://about.gitlab.com/partners/technology-partners/integrate/#-additional-resources--program-policies)
 
 ## File uploads
 

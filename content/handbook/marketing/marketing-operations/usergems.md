@@ -91,7 +91,14 @@ Traction Complete will be used to route the leads created by UserGems as well as
 
 Do keep in mind that the notifications will be turned off for the retro-active leads due to the high volume of these leads, notifications will be turned back on after the first initial batch is completed.
 
-UserGems leads will be marked as high priority with a high priority reason of `UserGems Lead`, which allows leads to be assigned at creation. Leads that are SMB and have no BDR assigned on a matched account will round robin to SDRs, while the remaining will be assigned to BDRs.
+UserGems leads will be marked as high priority with a high priority reason of `UserGems Lead`, which allows leads to be assigned at creation. Leads are assigned to BDR when there's a BDR assigned, and any of the following criteria below:
+
+1. MM and First Order
+2. Is Focus Account Person
+3. Actively Working
+4. PubSec, FINS, Telco, BASE or APJ
+
+If false, they will be assigned to SDR.
 
 | Notifications                                                                                                                                | Related Object | Recipients | Filter                                                                                                                                                                                                                   |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

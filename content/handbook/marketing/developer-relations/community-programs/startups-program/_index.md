@@ -9,14 +9,22 @@ GitLab is committed to supporting the startup community, and we are excited to a
 Our goal has always been to help businesses of all sizes streamline their development processes and improve collaboration, and we recognize the unique challenges that startups face.
 The GitLab for Startups program is meant to help qualifying startups access to GitLab's most advanced features.
 
-GitLab's startups program is part of the [Developer Relations team](/handbook/marketing/developer-relations/).
+GitLab's startups program is part of the [High Velocity Sales Team](/handbook/sales/high-velocity-sales-fo-team/).
 View the [program application page](https://about.gitlab.com/solutions/startups/join/) for additional details.
 
 ## How to reach us
 
-* DRI: [@akarsten1](https://gitlab.com/akarsten1)
-* Slack channel: `#startups-program-questions`
-* Email: `startups@gitlab.com`
+* DRI's:
+* [@akarsten1](https://gitlab.com/akarsten1)
+* [@mhanks](https://gitlab.com/mhanks)
+* Slack channel: `#startups-program`
+
+### Program Quoting and Internal FAQ 
+
+For questions regarding how to quote Startup Program customers and or questions regarding the approval process please refer to these internal documents linked below. 
+
+* [Startup Program FAQ](https://docs.google.com/document/d/1Poh00cgwTqeTIRHMQQ68aiUmrsrs7dOxHzy6ex6CSA8/edit?tab=t.0)
+* [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0)
 
 ## How we manage the program
 
@@ -64,28 +72,6 @@ During **Year One**, you'll receive:
 During **Year Two**, you'll receive:
 
 * 25% discount on any tier; up to 20 seats
-
-### How to Quote
-
-When creating a quote at either 50% (Seed Y2, Early Y1 ) or 25% discount (Early Y2), please follow the below steps;
-
-* Create the quote
-* Request approval from `Alex Karsten` or `Hugh Walker` on Chatter on the opp
-* Once approval granted, request Deal Desk's approval override by submitting an [Internal Support Case in Salesforce](https://gitlab.highspot.com/items/672cea6ea7be2e314c87ba3b?lfrm=srp.1). Use the below template, and amend it as required.
-
-*Deals Desk, please provide approval overide for this Startup opportunity*;
-
-* *Startup Program - Seed Y2 - 50% Discount*
-* *Startup Program - Early Y1 - 50% Discount*
-* *Startup Program - Early Y2 - 25% Discount*
-
-*Please also;*
-
-* *Disable Auto-Renewal*
-* *Disable QSRs*
-* *Change the Opportunity Order Type from 3. Growth to 1. First Order (if Seed Y2 or Early Y1)*
-
-Note:  include chatter approval message in the case.
 
 ## Additional information
 

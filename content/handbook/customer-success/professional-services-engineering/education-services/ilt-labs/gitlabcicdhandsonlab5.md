@@ -26,7 +26,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
 
       To demonstrate a common SSH related error, we will copy the SSH key and create a new variable based on its value:
 
-1. Select the group next to the `SSH_PRIVATE_KEY` variable.
+1. You are currently viewing the inherited variables at project level. To interact directly with these group-level variables, click on the group name next to the `SSH_PRIVATE_KEY` variable.
 
 1. Select **Expand** next to **Variables**.
 
@@ -110,7 +110,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
         stage: deploy
         environment:
           name: prod
-          url: "https://$ip"
+          url: "http://$ip:80"
         script: 
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)
@@ -183,7 +183,7 @@ Now that the job has been fixed, it is important to clean up the job so that the
         stage: deploy
         environment:
           name: prod
-          url: "https://$ip"
+          url: "http://$ip:80"
         before_script:
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)

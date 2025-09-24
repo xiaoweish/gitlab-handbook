@@ -180,7 +180,7 @@ To set the precedent for informal communication at GitLab, each team member is r
 
 Two GitLab team members have never worked together before, so they set up a [coffee chat](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and exchange [READMEs](/handbook/engineering/readmes/) prior to a new project starting. They learn a lot about each other, their work styles, and their backgrounds in the 25-minute video call and the asynchronous README reviews. The project runs more smoothly because of their [shared trust](/handbook/leadership/building-trust/) beyond transactional work interactions.
 
-**Resource:** [Informal Communication Definiton by BambooHR](https://www.bamboohr.com/resources/hr-glossary/informal-communication) (article)
+**Resource:** [Informal Communication Definition by BambooHR](https://www.bamboohr.com/resources/hr-glossary/informal-communication) (article)
 
 {{% /details %}}
 

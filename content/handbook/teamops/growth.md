@@ -16,19 +16,19 @@ These principles are a reflection of GitLab's evolution from prioritizing our ad
 
 ## TeamOps Learning Path
 
-Eager to learn more about TeamOps and fuel successful adoption on your team? Upskill your organization with a series of courses and certifications available on GitLab's learning platform, [LevelUp](https://levelup.gitlab.com/).
+Eager to learn more about TeamOps and fuel successful adoption on your team? Upskill your organization with a series of courses and certifications available on GitLab's learning platform, [LevelUp](https://university.gitlab.com/).
 
 ### TeamOps Foundations
 
-The best place for TeamOps enthusiasts to begin their learning journey is the introductory [TeamOps Foundations course](https://levelup.gitlab.com/courses/teamops). It's an interactive way for learners to explore TeamOps principles and tenets, not only read about them in the handbook.
+The best place for TeamOps enthusiasts to begin their learning journey is the introductory [TeamOps Foundations course](https://university.gitlab.com/courses/teamops). It's an interactive way for learners to explore TeamOps principles and tenets, not only read about them in the handbook.
 
 ### TeamOps Practitioner
 
-Ready to transform inspiration into implementation? Through the [TeamOps Practitioners Certification](https://levelup.gitlab.com/learn/learning-path/teamops-practitioner-certification), TeamOps Practitioners are able to identify their unique strengths and weaknesses in the TeamOps framework, then optimize their information management behaviors for success.
+Ready to transform inspiration into implementation? Through the [TeamOps Practitioners Certification](https://university.gitlab.com/learn/learning-path/teamops-practitioner-certification), TeamOps Practitioners are able to identify their unique strengths and weaknesses in the TeamOps framework, then optimize their information management behaviors for success.
 
 ### TeamOps for Leaders
 
-Successful change management initiatives require expert facilitation by empowered change agents. To help support the adoption and maintenance of the TeamOps operating model, the [TeamOps for Leaders course](https://levelup.gitlab.com/learn/course/teamops-for-leaders/) instructs TeamOps Practitioners on how to measure, manage, and mentor a group's adoption of virtual-first operating principles and tenets.
+Successful change management initiatives require expert facilitation by empowered change agents. To help support the adoption and maintenance of the TeamOps operating model, the [TeamOps for Leaders course](https://university.gitlab.com/learn/course/teamops-for-leaders/) instructs TeamOps Practitioners on how to measure, manage, and mentor a group's adoption of virtual-first operating principles and tenets.
 
 ### Practicing TeamOps in GitLab
 

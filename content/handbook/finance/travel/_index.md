@@ -4,7 +4,7 @@ title: "Travel Safety and Security"
 
 ### Travel Safety and Security
 
-Team member safety and security are a top priority for GitLab. If a team member feels uncomfortable or unsafe traveling to a location on GitLab's behalf due to concerns about the location, region, personal health, or other safety or security risks, please contact [People Connect](https://gitlab.slack.com/archives/C02360SQQFR) via Slack or email. The People Connect team will assist by helping to connect the team member with the right resources.
+Team member safety and security are a top priority for GitLab. If a team member feels uncomfortable or unsafe traveling to a location on GitLab's behalf due to concerns about the location, region, personal health, or other safety or security risks, please contact the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) or email. The People Operations team will assist by helping to connect the team member with the right resources.
 
 **Please note that team member travel is not required unless deemed essential to the role. Please speak to your manager about whether the travel is mandatory and required for your role.**
 
@@ -31,7 +31,7 @@ GitLab provides team members with comprehensive emergency support through Intern
 ##### When to Use International SOS
 
 - Medical emergencies or illness during travel; including payment of Emergency Medical Expenses
-- Claims Assitance for the Business Travel Insurance Policy
+- Claims Assistance for the Business Travel Insurance Policy
 - Safety and security concerns
 - Pre-trip planning and health advice
 
@@ -114,7 +114,7 @@ For additional security specifically when traveling through an airport, the foll
 
 - Completely power-off laptops and mobile devices before any security checkpoints. This reduces the risk of attacks that may be conducted against machines in a sleep mode, where the disk encryption is not being actively enforced.
 - Prior to the trip, remove any sensitive data from your local machine that is not absolutely required. Refer to the [Data Classification Standards](/handbook/security/standards/data-classification-standard/#data-classification-standards) for more information.
-- If you are aware of any circumstances with your travel that may present a unique security risk (such as traveling to speciality conferences like Defcon), you may request advice in the [#security-division](https://gitlab.slack.com/archives/CM74JMLTU) Slack channel.
+- If you are aware of any circumstances with your travel that may present a unique security risk (such as traveling to specialty conferences like Defcon), you may request advice in the [#security-division](https://gitlab.slack.com/archives/CM74JMLTU) Slack channel.
 
 ### Expenses While Traveling
 

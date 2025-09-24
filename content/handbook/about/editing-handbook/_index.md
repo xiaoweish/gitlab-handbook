@@ -6,8 +6,7 @@ description: "Information on how to edit the handbook including tips and trouble
 This page focuses on how to edit the handbook.
 Please see the [handbook usage page](../handbook-usage.md) for how and why we use the handbook, and other [docs pages](https://handbook.gitlab.com/docs/) for further reference.
 
-This page is intended to be complementary to [Using GitLab at GitLab](/handbook/people-group/using-gitlab-at-gitlab/#using-gitlab-competency).
-Reviewing the [GitLab 101](/handbook/people-group/learning-and-development/gitlab-101/) page may also be useful.
+This page is intended to be complementary to [Using GitLab at GitLab](/handbook/people-group).
 
 **Have your own practical Handbook editing tips? Drop a video below!**
 
@@ -324,6 +323,11 @@ Newly broken (only in "linkcheck.json", 3 issues):
    1. Did the MR change a heading that is being linked to? If so, you'll need to update the linked anchor to match the new heading.
    1. If you're linking to a heading, does it exists? Check the file in the repository instead of on the website. The links are checked pre-build, so generated content (from shortcodes and includes) don't "exist" for the link checker.
       - If the page you're linking to has a large amount of generated content (such as performance indicator pages), you can [add an exclusion to `hugolint`](https://gitlab.com/gitlab-com/content-sites/handbook-tools/hugolint/#configuration) in the relevant configuration file.
+
+#### Community contributions
+
+Pipelines for community contributions to the handbook from private forks will fail.
+Contributors should use a public fork, or preferably [the community fork](https://gitlab.com/gitlab-community/meta#gitlab-community-forks).
 
 ### Fixing default branch errors
 

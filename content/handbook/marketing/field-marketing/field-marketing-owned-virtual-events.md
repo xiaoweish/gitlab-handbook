@@ -1,21 +1,17 @@
 ---
-title: "Field Marketing Owned Virtual Events"
-description: "Step by Step instructions for Field Marketers on how to set up various owned virtual events."
+title: "Regional Marketing Owned Virtual Events"
+description: "Step-by-step instructions for Regional Marketers on how to set up various owned virtual events."
 ---
 
 ## Overview of Zoom Virtual Event Types
 
-## Hosted on Personal Zoom Accounts
+### Owned Events Hosted on Personal Zoom Accounts
 
-### Personal Zoom Capacity
+This is a light-weight virtual event that is [hosted on any team member's personal Zoom](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#owned-events-hosted-on-personal-zoom-accounts-1).
 
 This type of event is generally recommended for smaller virtual events (200 attendees max) and allows you to break the audience into smaller groups during the event. Attendees are able to be interactive in this event type, having the option to share both audio/video if allowed by the host. We can track registration, but there is NO Marketo integration, which requires manual list upload to Marketo post-event.
 
 Please note this option does not allow for registration to be capped. You can require approval, but Zoom doesn't allow customization of the rejection email (and it isn't clear if a rejection email is even sent).
-
-#### Owned Events Hosted on Personal Zoom Accounts
-
-This is a light-weight virtual event that is [hosted on any team member's personal Zoom](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#owned-events-hosted-on-personal-zoom-accounts-1).
 
 #### Virtual Lunch and Learn Session (Owned Events)
 
@@ -29,11 +25,9 @@ In most cases we work closely with an advocate within an account to drive produc
 
 1. The FMM works with the account team (SAL, AE, SA, TAM) to determine accounts to be targeted and choose the relevant topic ([currrently vailable topics](https://drive.google.com/drive/folders/1L_kd6QudSWcvAKDM-h6oPvvC6LiNj_ER))
 1. The FMM sets up the [event](/handbook/marketing/events/#event-execution) and is hosted on the team member's personal zoom account.
-1. Before the Lunch and Learn session, the participants receive an e-voucher (example value $25), uber eat gift card, Just Eat or similar depending on availability in their area. The FMC will coordinate the advanced purchase of these vouchers and send through a [Reachdesk campaign](/handbook/marketing/marketing-operations/#e-gift-cards-and-reward-pass). Small swag items (e.g Stickers and socks) can be sent instead of food vouchers.
-1. If budget allows, the participants may receive a GitLab swag gift through a [Reachdesk Landing Page](/handbook/marketing/marketing-operations/#creating-a-landing-page)
-1. All participants are followed up by email with session recording and SDR/SALs direct follow-up.
+1. Before the Lunch and Learn session, the participants receive an e-voucher (example value $25), uber eat gift card, Just Eat or similar depending on availability in their area. The FMC will coordinate the advanced purchase of these vouchers.
 
-## Hosted on Field Marketing Zoom License
+## Webcasts and Workshops Hosted on the Regional Marketing Zoom License
 
 ### Virtual Workshops
 
@@ -41,7 +35,7 @@ Field Marketers will work with the Customer Success teams, Product Marketing & S
 
 For more information regarding workshop capacities, please review [these details](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#workshop-registration-caps-and-closing-registration).
 
-**Virtual Workshop Links**
+#### Virtual Workshop Links
 
 - Field Marketing + SA Workshops available to date can be found [here](https://drive.google.com/drive/folders/1qAymFTiXFEk-lRSNreIhaZ6Z62fdo_y2).
 - Technical Product Marketing led workshop content is [available here](https://gitlab.com/gitlab-workshops)
@@ -59,10 +53,6 @@ This is a GitLab-hosted virtual event with [Webcast type](/handbook/marketing/fi
 #### Webcast SLA
 
 Please note that all Webcasts are considered webcasts with new content, which means they have a **-45 business day** SLA requirement. If you are considering a Webcast, please make sure to provide your [Zoom License Request](https://gitlab.com/gitlab-com/marketing/field-marketing/-/blob/master/.gitlab/issue_templates/request_zoom_license_date.md) within the [SLA timeframe](https://docs.google.com/spreadsheets/d/1YXriQ1clvYyBn-TDbbCVvNP6NEbrAF-0w6tIHKhDeZM/edit#gid=1983708280).
-
-## Additional Virtual Event Details
-
-For more information on Virtual Event type comparisons, promotion, Zoom capabilities, participant engagement, etc., please visit the [Virtual Events page](/handbook/marketing/virtual-events/). For best practices and instructions on how to set up and run your event using Zoom, please visit the [Self-Service Virtual Events page](/handbook/marketing/virtual-events/self-service-virtual-events/).
 
 ## Closed Captioning
 
@@ -126,7 +116,7 @@ The Zoom links provided to each staff participant for the webcast will be the sa
 
 This section focuses on best practices, timelines and logistical set up for a Field Marketing-run Webcasts.
 
-## Ownership of Webcast Tasks
+### Ownership of Webcast Tasks
 
 - Project Management in GitLab (epic, issue, timeline creation): FMM/FMC
 - GitLab-Hosted Webcast Calendar: FMC
@@ -136,23 +126,17 @@ This section focuses on best practices, timelines and logistical set up for a Fi
 - Landing page, email creation: Marketing Ops
 - Host dry run and run day-of event Zoom meeting: FMM
 
-## Webcast Epic Code
-
-**DRI: FMM and FMC**
-
-**Please see webcast epic code [here](/handbook/marketing/field-marketing/field-marketing-epics/#webcasts).**
-
-## Webcast Setup
+### Webcast Setup
 
 **`NOTE: Please make sure your Webcast date is confirmed before starting the below process. Moving a Webcast date is extremely time-intensive once setup is complete.`**
 
-### Step 1: Configure Zoom
+#### Step 1: Configure Zoom
 
 **DRI: FMC**
 
 **Note:** Configuring Zoom must be completed **before** the Marketo program and SFDC campaign creation.
 
-#### Logging in to the Zoom Webcast Account
+##### Logging in to the Zoom Webcast Account
 
 To configure Zoom you must be logged in to the Field Marketing Zoom Webcast account. To do this:
 
@@ -164,7 +148,7 @@ To configure Zoom you must be logged in to the Field Marketing Zoom Webcast acco
 - You will then be signed in to the Zoom Webcast Account
 - Remember to log out of the Zoom Webcast Account when you are done and sign back in to your personal Zoom account
 
-#### Hosts Versus Panelists
+##### Hosts Versus Panelists
 
 There are two types of speakers in Zoom webcasts: Host and Panelist. A Host can start/end/record/kick people out, etc. The host has full control over the webcast. Only internal GitLab speakers can be hosts because they need to be logged in to their account to use the Host link.
 
@@ -172,13 +156,13 @@ Panelists have the ability to unmute, share screen, answer chat, answer Q&A, etc
 
 It's not recommended to have more than a few hosts because it can get a bit confusing when you go to end the meeting, stop recording, etc. Recommendation is the FMC sets themselves as host, the FMM also as a host and 1-2 SAs as hosts.
 
-#### Zoom Configuration Training Video
+##### Zoom Configuration Training Video
 
 [This training video](https://www.youtube.com/watch?v=ofUPO3gHxmQ&feature=youtu.be) includes Zoom configuration setup instructions, as well as Marketo program/SFDC Campaign setup instructions.
 
 *This video has been uploaded as a private video in GitLab Unfiltered. You MUST be logged into Unfiltered to view the video. Instructions on how to log into GitLab Unfiltered can be found [here](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).*
 
-#### Zoom Configuration Instructions
+##### Zoom Configuration Instructions
 
 1. **LOGIN**: log into Zoom,  go to the Webinars tab then click "Schedule a webinar".
 1. **TEMPLATE**: make sure to select "TEMPLATE" in the "use a template" section.
@@ -223,15 +207,15 @@ It's not recommended to have more than a few hosts because it can get a bit conf
 **Adding poll questions to a webcast**
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QIrRcUIYEwo?rel=0&amp;controls=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
-### Step 2: Set up the webcast in Marketo/SFDC and integrate to Zoom
+#### Step 2: Set up the webcast in Marketo/SFDC and integrate to Zoom
 
-#### Marketo Program and SFDC Campaign Setup Training Video
+##### Marketo Program and SFDC Campaign Setup Training Video
 
 Note: This training video includes Zoom configuration setup instructions, as well as [Marketo program/SFDC Campaign setup instructions](https://www.youtube.com/watch?v=ofUPO3gHxmQ&feature=youtu.be). Marketo program/SFDC Campaign setup instructions begin around the 9.5 minute mark.
 
 *This video has been uploaded as a private video in GitLab Unfiltered. You MUST be logged into Unfiltered to view the video. Instructions on how to log into GitLab Unfiltered can be found [here](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).*
 
-#### Create Program in Marketo
+##### Create Program in Marketo
 
 **DRI: FMC**
 
@@ -242,7 +226,7 @@ Note: This training video includes Zoom configuration setup instructions, as wel
 1. Under "Folder", choose the appropriate quarter within the  `GitLab-Hosted Campaign Webcasts` or `GitLab-Hosted Workshops` folders.
 1. Click "Create" (note - you will create the SFDC campaign from Marketo in the next step!)
 
-#### Connect the Marketo program to Zoom via launchpoint integration
+##### Connect the Marketo program to Zoom via launchpoint integration
 
 **DRI: FMC**
 
@@ -251,24 +235,24 @@ Note: This training video includes Zoom configuration setup instructions, as wel
 1. In the Event Partner drop down, select `Zoom` and in the Login drop down, select `Zoom Webcast`.
 1. In the Event drop-down, select the name/topic of the Zoom webcast from [Step 1: Configure Zoom](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#step-1-configure-zoom).
 
-#### Create campaign in Salesforce
+##### Create campaign in Salesforce
 
 **DRI: FMC**
 
 Please follow [these SFDC setup instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-5-update-the-salesforce-campaign).
 
-### Step 3.A: Update Marketo Tokens
+##### Step 3.A: Update Marketo Tokens
 
 **DRI: FMC and Marketing Ops**
 
 Buckle up! There are a lot of tokens, but for good reason. This is an **advanced practice** and **best practice** within Marketo templates to increase efficiency and speed. Updating these at the top level of the program allows them to cascade through the landing page, emails, automation, and alerts creating a significantly more efficient process of launching new webcasts.
 
-#### FMC Tokens
+##### FMC Tokens
 
 These will be completed by the FMC when setting up the Marketo program.
 
 - `{{my.utm}}` - UTM to track traffic to the proper campaign in reporting dashboards (append integrated campaign utm or program name, if webcast is not part of an integrated campaign, to the utm campaign token)
-  - If this is a joint campaign with a partner, make sure the partner includes `utm_partnerid=` [more details here](/handbook/marketing/marketing-operations/campaigns-and-programs/#joint-gitlab-and-partner-campaigns). For a list of IDs for each partner, [go here](/handbook/marketing/marketing-operations/campaigns-and-programs/#crm-partner-id).
+  - If this is a joint campaign with a partner, make sure the partner includes `utm_partnerid=`.
 - `{{my.partner name}}` - If this is a campaign run with a partner, you may list mulitple here
 - `{{my.webcastDate}}` - the webcast LIVE date
 - `{{my.webcastTime}}` - token with the webcast time in local timezone/UTC timezone
@@ -276,7 +260,7 @@ These will be completed by the FMC when setting up the Marketo program.
 - `{{my.pfslidelink}}` - For virtual workshops only. Token where FMC links cloned workshop Pathfactory track for follow up email. **IMPORTANT NOTE:** The `https://` is hard-coded into the Marketo templates, which means you should not include `https://` before your Pathfactory track URL in the Marketo token. We include the Pathfactory track link in the purple `View the Slides` button at the bottom of the follow up email. To make sure this CTA works properly, the FMC must also add `?lb_email=` at the end of the URL. Your Pathfactory Track URL should look like this in the Marketo token: `learn.gitlab.com/advanced-cicd-workshop?lb_email=`.
   - A little bit behind the WHY: If you are driving to Pathfactory from Marketo, you want to use the lb_email= part of the link. This tells PF that the person is a known user (and won't present any forms) because it passes the email address from Marketo to PF. When you are in Pathfactory and get the share link for a track, you can select Marketo and it will include the complete proper code (including Marketo token). You typically won't need to do that because we already have the token coded into our emails. Also, it won't always be a ? in front of lb_email=. As long as you use a custom URL, it will be a ? and that's why we recommend always using a custom URL. Refer to [the Pathfactory page](/handbook/marketing/marketing-operations/pathfactory/#appending-utms-to-pathfactory-links) for more details.
 
-#### Marketing Ops Tokens
+##### Marketing Ops Tokens
 
 These will be completed by Marketing Ops when setting up the landing page.
 
@@ -304,14 +288,14 @@ These will be completed by Marketing Ops when setting up the landing page.
 - `{{my.webcastSubtitle}}` token with subtitle for the webcast.
 - `{{my.reply email}}` - enter the email address that cancellations and questions should be sent to. This is typically the regional FM email address. This token is used in the confirmation email.
 
-### Step 3.B: Turn on Smart Campaigns in Marketo
+#### Step 3.B: Turn on Smart Campaigns in Marketo
 
 **DRI: FMC**
 
 - Activate the `00 Interesting Moments` smart campaign by going to the `schedule` tab and selecting `activate`.
 - Activate the `01a Registration Flow (single timeslot)` smart campaign by going to the `schedule` tab and selecting `activate`.
 
-### Step 3.C: Create the Landing Page
+#### Step 3.C: Create the Landing Page
 
 **DRI: Marketing Ops**
 
@@ -323,7 +307,7 @@ These will be completed by Marketing Ops when setting up the landing page.
 - Complete the same steps for the `Thank You Page`
   - Use the format `webcast-topic-thank-you` (or `webcast-topic-region-thank-you` if region is relevant) - ex. `webcast-mastering-cicd-thank-you` or `webcast-mastering-cicd-italian-thank-you`
 
-#### Adjusting number of speakers in Marketo landing page
+##### Adjusting number of speakers in Marketo landing page
 
 **DRI: Marketing Ops**
 *This section only applies to webcasts and not workshops.*
@@ -366,7 +350,7 @@ The speaker module is controlled in the Marketo landing page module. The templat
 
 If additional assistance is required, please comment in the [#marketing_programs slack](https://gitlab.slack.com/archives/CCWUCP4MS) for assistance if needed.
 
-### Step 4: Webcast Invitations
+#### Step 4: Webcast Invitations
 
 **DRI: Marketing Ops**
 
@@ -375,7 +359,7 @@ If additional assistance is required, please comment in the [#marketing_programs
 3. Go to the List folder and edit the `Target List` smart list and input the names of past similar programs and applicable program statuses to the `Member of program` filter. This will make sure people that have attended programs with similar topics in the past are included in the invite.
 4. Once you get approval on the sample email copy, schedule the email programs outlined in step 1.
 
-### Step 5: Test Your Setup
+#### Step 5: Test Your Setup
 
 **DRI: FMC**
 
@@ -396,17 +380,17 @@ If additional assistance is required, please comment in the [#marketing_programs
   - Does the calendar invite save the correct time on your calendar?
   - Check that Marketo shows 1 person registered when you look at the main program page in Marketo.
 
-#### Removing Test Registrations
+##### Removing Test Registrations
 
 **DRI: FMC**
 
 Once your testing is complete, you can remove test registrations in Marketo by following [these instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#removing-registrations-from-marketo-programs).
 
-#### If Integration Fails
+##### If Integration Fails
 
 If your integration is failing after checking the above items, please see [**this issue**](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/3135#note_376120284) for instructions on how to fix it. Should it continue to be a problem, the Marketo program can be set up in advance to avoid the incorrect Interesting Moment push to SFDC. Those instructions are here. For continued issues with integration, please reach out to Marketing Ops in the `#mktgops` Slack channel.
 
-## Resending Attendee Invitations
+### Resending Attendee Invitations
 
 Each registrant receives a Zoom login URL unique to them so login URLs should not be shared. If an attendee needs their Zoom invitation with their unique login details re-sent to them, please follow the below instructions to access that information.
 
@@ -416,7 +400,7 @@ Each registrant receives a Zoom login URL unique to them so login URLs should no
 1. Click `Edit` and this will bring up your list of attendees with the option to copy their unique login invitation
 1. If you want to resend confirmations in bulk, you have to select the top left checkbox to highlight all attendees on that page. Then scroll down and click `Resend Confirmation Email`. It takes 60 seconds to process a page send and you will have to do this for each page in your attendee list.
 
-## Closing a Webcast Landing Page
+### Closing a Webcast Landing Page
 
 *Note: Instructions for closing registration landing pages varies, depending on the campaign type/Marketo template. Please only utilize the below instructions to close a webcast LP.*
 
@@ -603,7 +587,6 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are r
 
 #### FMC Tasks
 
-- The FMC will update the event listing in the [Marketing Calendar](/handbook/marketing/#marketing-calendar) with the updated date.
 - The FMC will update the date in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar invite.
 - The FMC will submit an MR to remove the Webcast listing on the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) so we are not promoting an outdated event (FMC will re-submit a new listing in steps further below).
 - The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. If there are any emails scheduled to send, the FMC will ping MOps specifically in those issues to have them unschedule the sends first.
@@ -637,7 +620,6 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are c
 
 ### FMC Tasks
 
-- The FMC will update the [Marketing Calendar](/handbook/marketing/#marketing-calendar) by selecting the event line item and adding a strikethrough to indicate the event has been canceled.
 - The FMC will delete the invite in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar.
 - The FMC will submit an MR to delete the event listing on the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents).
 - The FMC will comment regarding the cancellation in all open sub-issues and close out the issues. If there are any emails scheduled to send, the FMC will ping MOps specically in those issues to have them unschedule the sends first.
@@ -653,7 +635,7 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are c
 
 This section focuses on best practices, timelines and logistical set up for a Field Marketing-run Virtual Workshop.
 
-## Ownership of Virtual Workshop Tasks
+### Ownership of Virtual Workshop Tasks
 
 - Project Management in GitLab (epic, issue, timeline creation): FMM/FMC
 - GitLab-Hosted Webcast Calendar: FMC
@@ -665,7 +647,7 @@ This section focuses on best practices, timelines and logistical set up for a Fi
 - Host dry run and run day-of event Zoom meeting: FMM
 - Day of event moderator: SAE / ISR
 
-## Definitions Throughout this Page
+### Definitions Throughout this Page
 
 - Host = Person running the webcast from the technical side (start the webcast, push polls, push notifications to attendees through chat).
 - Moderator/MC = The on-screen MC of the webcast (welcomes attendees, introduces presenters, reads questions from audience to the presenter to answer)
@@ -677,19 +659,13 @@ This section focuses on best practices, timelines and logistical set up for a Fi
 - Q&A Support 2 (optional)  =  SA support for more advanced classes
 - FMM 2 = Timekeeper, and Q&A transcribing from Zoom to Slack and back to Zoom
 
-## Budget for Workshops
+### Budget for Workshops
 
 **DRI: FMM**
 
 Please note, GitLab-owned workshops have $0 cost to the team in regards to platform/environment. However, if your workshop is in-person or requires swag, you will need to budget for those items in Allocadia.
 
-## Virtual Workshop Epic Code
-
-**DRI: FMM and FMC**
-
-**Please see workshop epic code [here](/handbook/marketing/field-marketing/field-marketing-epics/#workshops).**
-
-## Virtual Workshop Set-Up
+### Virtual Workshop Set-Up
 
 NOTE: Please make sure your Webcast or Workshop date is confirmed before starting the below process. Moving a Webcast or Workshop date is extremely time-intensive once setup is complete.
 
@@ -701,7 +677,7 @@ Instructions for Virtual Workshop Zoom / Marketo / SFDC set-up can be found in t
 
 There are only minor modifications to those instructions for workshops and they are detailed out below.
 
-#### LIVE Webcast Registration and Tracking
+### LIVE Webcast Registration and Tracking
 
 #### Setting up the Webcast in Marketo/SFDC and Integrating to Zoom
 
@@ -753,15 +729,15 @@ Please see instructions [here](/handbook/marketing/field-marketing/field-marketi
 
 The GitLab Learn Labs environment can currently support up to 250 users at one time, however, capacities per workshop are highly dependent on content and how many SAs will be supporting the event. The FMM is to work with the Lead SA & Demo Engineer to determine the maximum capacity and number of SAs for each workshop. All workshops capacity is 250-450 (accounting for 40-50% workshop attendance rate) and there is a minimum requirement of 2 SAs to present. Maximum registration numbers should never exceed 500.
 
-##### Checking Registration Numbers
+#### Checking Registration Numbers
 
 FMCs are the DRIs for checking the registration numbers regularly via the Marketo program (linked in the epic code - registration numbers are listed on the main Marketo program page) or SFDC campaign (by pulling a report and sorting by the Registered field). Note that due to potential delays with the sync between Marketo and SFDC, it is recommended to check the Registration number in Marketo.
 
-##### Closing Registration
+#### Closing Registration
 
 - Once capacity is reached, the FMC will follow [these instructions](/handbook/marketing/field-marketing/#process-to-close-marketo-landing-pages-and-landing-page-forms).
 
-##### Instructions for Closing Registration for a Workshop
+#### Instructions for Closing Registration for a Workshop
 
 *Note: Instructions for closing registration landing pages varies, depending on the campaign type/Marketo template. Please only utilize the below instructions to close a workshop LP.*
 
@@ -787,49 +763,36 @@ In order to cap registration, we remove the registration form on the Landing Pag
 - Click "Preview Actions" > "Approve and Close" to save your changes. If you need to make additional edits, click "Edit Draft". Be sure to select "Approve and Close" when you are finished.
 - Check your live landing page to make sure the content displays correctly and the form has been removed.
 
-## Field Marketing Process: How to Execute a Virtual Workshop
+## How to Execute a Virtual Workshop
+
+### Past Workshops
+
+A current list of past workshops can be found [**here**](https://drive.google.com/drive/folders/1L_kd6QudSWcvAKDM-h6oPvvC6LiNj_ER).
 
 ### Pre-Event Set Up
 
 **DRI: FMM and FMC**
 
 1. Review the current workshops and identify if what is offered meets your criteria or if a new workshop needs to be created to meet your objectives.
-**Current available Workshops can be found [**Here**](https://drive.google.com/drive/folders/1L_kd6QudSWcvAKDM-h6oPvvC6LiNj_ER)**
 1. Identify if a workshop is currently planned that might support your needs. [Click here](/handbook/marketing/virtual-events/#calendar) to view calendar of scheduled events.
 1. Work with Customer Success team (SAs) to identify the lead instructors/presenters. You must have your lead instructor identified at this time and work together to select a date.
 1. Once a date has been confirmed, Lead SA must coordinate with the Demo Engineer (Logan Stucker) to obtain the demo environment redemption code and discuss SLAs to ensure demo meets code requirements.
 1. If the audience is account centric, if you are not doing paid social media, or need your own workshop due to your account goals, consider running an Owned Event utilizing your personal Zoom account. Sales can run on their own, or with field marketing. If not, then it would qualify as a Webcast. [Click here for virtual events decision tree for more information.](/handbook/marketing/virtual-events/#decision-tree)
 1. Work with the Sales Team to identify who your Moderator (MC) will be; recommend this be one of your SAEs. Moderator will set the tone for the workshop as well as introduce presenters throughout the event and announce poll questions/answers.
-1. Create a [Zoom License Request](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=request_zoom_license_date)
-   - The date reservation request must be submitted no less than 32 business days prior to event date for existing copy and content and 45 days prior to the event date for new copy and content.
-   - For workshops, the moderator and lead SA must be secured in order to reserve the date.
-   - The FMC will assign/confirm the date of the webcast according to [this process](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#securing-a-virtual-workshop-or-webcast-date).
-1. Once you have obtained a Webcast date, create a Field Marketing issue for a virtual workshop utilizing the [Virtual Workshop Template](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=Workshop_Template).
-1. FMM will ping FMC to create epic and sub-issues (linked in [epic code](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#virtual-workshop-epic-code)).
-1. Once the FMC has created the sub-issues they are responsible for (broken out in the epic code), they will then ping the FMM to create any of the optional sub-issues they may require (also broken out in the epic code).
-1. FMC and FMM will assign the due dates for their appropriate sub-issues according to the [SLA workback schedule](https://docs.google.com/spreadsheets/d/1YXriQ1clvYyBn-TDbbCVvNP6NEbrAF-0w6tIHKhDeZM/edit#gid=1983708280)
-1. Once Marketing Ops creates the landing page, they will ping the FMM to review. Once the landing page is live, the FMM will ping the FMC to add the workshop to the GitLab Events Page utilizing this [step by step guide](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents). FMC also to make sure the landing page is linked in the epic.
+1. FMM to work with their FMC through the [Plan to WIP process[(/handbook/marketing/field-marketing/#moving-from-plan-to-wip)].
 1. FMM to create the [Template for Certification of Completion](https://drive.google.com/drive/u/0/folders/1D9ReKCU7dhbHbkLotKgh4D7dZZ9m2IHS)
-1. Note about Optional Issues:
-   - For workshop design requests, you have the option of opening a [Marketing Design Request](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=request-design-general) or utilizing Canva in a self-serve capacity (see [below](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#canva) for Canva instructions and templates).
 1. Review Marketing Copy Doc - Update copy for landing page, emails, update the times, dates, redemption code in the 1-week reminder emails. Note that changes to the landing page or email copy will require the 45 day SLA noted above for new copy/content.
    - If new content: Work with Presenters/Instructors to create presentation slides, labs, demos, as well as copy for landing page and emails.
    - If existing content: Work with Presenters/Instructors to update presentation slides.
 1. FMM DRI to work together on developing the script for MC within the Dry Run document utilizing the [Dry Run Template](https://docs.google.com/document/d/1DzNkJnwlVOB1vw4yvgXtIxtddfw_x4u7WC9xAqSVEHM/edit?ts=5f2414fd).
-   - FMM also needs to compile Presenter's Bio's to include in the script for MC to announce as a brief introduction during the workshop before they begin their portion.
+   - FMM also needs to compile Presenter's bio's to include in the script for MC to announce as a brief introduction during the workshop before they begin their portion.
    - For more details, please review the [Workshop Dry Run and Q&A Section](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#workshop-dry-run-and-qa) below.
 1. FMM to fill out [Dry Run Template](https://docs.google.com/document/d/1ePmUc0ZUgO4aip8i3hjkROh2hKIO3WuQ7h0aSl0IsZA/edit) with roles/responsibilities/quick links and more.
 1. FMM will need to create the [Intro and Transition Slidedeck](https://docs.google.com/presentation/d/19BD2fZ2fN1AcvWo-Xf9bEL8AR8R6sYxY1s2aA6gfEF4/edit) and Lead SA to create remaining Workshop slides and update content in the Workshop Google drive [here](https://drive.google.com/drive/folders/1qAymFTiXFEk-lRSNreIhaZ6Z62fdo_y2).
-1. Update/Create Post event survey questions and google form.  [Click here for an Example](https://docs.google.com/forms/d/e/1FAIpQLSfHyhxwMhJz5mTqSKi9y3-hPYhPPAvsx9mvn5SGUblkFn9WPA/viewform)
-1. Create/Review polling questions for the event in the [Prepare for Webcast Issue](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=program-tracking) the FMC has opened. Reference the parent epic for suggestions/previous polling questions/when to launch and more. Once you have your polling questions finalized, ping the FMC in the issue to let them know.
-1. Sales Nomination Information:  The Sales Nomination process is critical to the success of the workshop as a sales tool to nudge accounts across the finish line or create conversation points. Video instructions on how to Sales Nominate can be found [here](https://drive.google.com/drive/folders/1QNB3DXXWtnmMBvzeHPkT7cRmigJdIWq5).  Best practices can be identified in the epic but the FMM will need assign due dates in the invite issue according to the [workback schedule](https://docs.google.com/spreadsheets/d/1YXriQ1clvYyBn-TDbbCVvNP6NEbrAF-0w6tIHKhDeZM/edit#gid=1983708280) to request the email is ready at least two weeks prior to the marketing email invites.
 1. Once a date is set with the Lead SA and FMM, continue to work with the Customer Success/SA teams to confirm who will lead each session, confirm 2-3 additional SAs for Q&A and provide the complete team in the [Dry Run Scheduling Issue](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=webcast_dry_run_scheduling).
-   - Please note for the Advanced CI/CD workshop you really need three (3) dedicated Q&A SAs to support the level and number of questions in addition to the presenters and two (2) FMMs are needed and must support transferring Q&A from the zoom webcast to the slack QA channel and back to the answers.
-1. Create Event Slack Channel for the team to discuss details, logistics, etc.
-1. FMM Create Q&A Slack Channel for the event (example channel: [#2020-virtual-workshop-qa](https://gitlab.slack.com/archives/C017TMC32EQ)) to triage questions/responses from the event.
 1. If you have budget and would like to host a virtual raffle, please follow the following process: Select the items (recommend 3 prizes total) you'd like to give away. Include the items in the [Transition Slide Deck](https://docs.google.com/presentation/d/19BD2fZ2fN1AcvWo-Xf9bEL8AR8R6sYxY1s2aA6gfEF4/edit#slide=id.g7dd1ed64d9_0_5929) to have the MC announce at the beginning of the event and at the end. For those who attend the entire event will be eligible for the raffle. You will need to provide the attendees with a code word at the end of the event via the Chat feature in Zoom Webcast during the beginning of the Closing / Final Q&A portion of the event along with the URL to the post-event survey. In addition to adding a question at the end of the Post-Event Survey (click [here](https://docs.google.com/forms/d/e/1FAIpQLSc16eOijHQqrwBvx0Uk2SZRJeIjjCR6Xt2EICUZJm6UsEbh6Q/viewform) for example of post-event survey) that allows the attendees to enter the code word.
 
-#### Canva
+### Canva
 
 **DRI: FMM**
 
@@ -839,7 +802,7 @@ In order to cap registration, we remove the registration form on the Landing Pag
 
 If you are uncertain about formatting and/or layout due to varying copy changes based on different workshops, please drop a note in the Slack channel `#marketing-design`.
 
-##### FMM Shared Canva Login
+#### FMM Shared Canva Login
 
 The Field Marketing team utilizies a shared Canva Enterprise login. The account is linked to the fieldmarketing@gitlab.com google group & the password can be found in the shared marketing 1pass account.
 
@@ -975,31 +938,15 @@ FMMs will need to keep a close eye on the time. Notify the team and the next pre
 
 ### Post-Event
 
-**DRI: FMM**
-
-- Close out reporting
-- Raffle award closing
-- Close issue
-- Deactivate Marketo registration campaigns
-  - Under "Schedule" on the `01a Registration Flow (single timeslot)` or `01b Registration Flow (Multi-timeslot)` smart campaign, click `Deactivate` once the webcast has completed.
-
-#### Logging in to the Zoom Webcast Account
-
-For many post-event tasks, you must be logged in to the Field Marketing Zoom Webcast account. To do this:
-
-- Navigate to zoom.com on your web browser
-- Click on `My Account` which will log you into your personal Zoom account
-- Click on your account picture at the top right hand corner
-- Click `Sign Out`
-- Click `Sign In` and utilize the `Zoom Webcast Login` that is saved in the Marketing 1pass
-- You will then be signed in to the Zoom Webcast Account
-- Remember to log out of the Zoom Webcast Account when you are done and sign back in to your personal Zoom account
-
 #### Downloading the Recording from Zoom
 
 **DRI: FMC**
 
-- Please see [this section](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#downloading-the-recording-from-zoom) for detailed instructions on how to download a Zoom recording.
+- Please follow detailed instructions in the Workshop/Webcast section of the Asana project.
+
+#### Virtual Workshop Recordings gdrive
+
+- Per the instructions in the Asana project, the FMC will upload the workshop recording to the [Virtual Workshop Recordings gdrive](https://drive.google.com/drive/u/0/folders/1JRy7d-_9iPhOd9KaDyHFVVIjY9twYR3U) for future internal team reference.
 
 #### Closing out Workshops
 
@@ -1061,125 +1008,29 @@ prize to. Option to CC the SAE who is tied to the account to allow them visibili
 
 Normal FM close process: Send follow-up email, gather recap information from the team and close the issue.
 
-## Proposing New Workshops
-
-If you have a new workshop idea/topic, you can build out a Parent Epic for that workshop utilizing the epic code below. Please note that the first time you set up the new workshop, it will run as a -45 SLA with all new content. If you decide you would like to repeat the workshop in the future, you will need to work with the Marketing Ops team to build out the new workshop's backend templates in Marketo. Please open an issue with them [here](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues) to work through setting up the new workshop. You would also then need to add all finalized details and link to the new workshop throughout these handbook page instructions, as well add the new workshop details to the [FM Workshop Template](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=Workshop_Template).
-
-```markdown
-
-# Collections
-
-## Workshop Theme
-
-### Workshop Description
-
-## Agenda
-
-* **Agenda Draft Approved by**
-* [ ] Instructor Approval
-* [ ] Customer Success Approval
-* [ ] Agenda updates are approved to add to Event Landing Page
-* [ ] Create Transition Slides
-
-**Example Agenda**
-| Time | Agenda Topic | Presenter Role | Name |
-| ------ | ------ | ------ | ---- |
-| 09:00-09:10 | Welcome | Moderator / MC |  |
-| 09:10-09:20 | Introduction to GitLab | SAE/ASM |   |
-| 09:20-09:40 | Using GitLab as a PM tool | SA | |
-| 09:40-09:50 | Lab for Project Management | SA |  |
-| 09:50-10:00 | Q/A | Q/A | SAs |
-| 10:00-10:10 | Break | Break |Break |
-| 10:10-10:30 | GitLab Basics for Developers | SA |  |
-| 10:30-10:40 | Lab for GitLab Basics | SAs | |
-| 10:40-10:50 | Q/A | Q/A | SAs |
-| 10:50-11:20 | Digging deeper in to CI/CD | SA |  |
-| 11:20-11:30 | Lab Digging deeper in to CI/CD | SA |    |
-| 11:30-12:00 | Questions and Answers and closing | Moderator/ MC |  |
-
-### Moderator/MC
-- [ ]
-
-Responsibilities - Face of the event / set the tone of the event. Introduction of each presenter/section and chime in during presentations to give time checks
-
-## Coordinators/Time Keepers
-
-1.
-2.
-3.
-4.
-5.
-
-Responsibilities - Keep time & collect questions via Q&A queue (and chat) and paste into internal google doc to have TA's help field questions
-
-### TAs/Panelists
-1.
-2.
-3.
-4.
-5.
-6.
-
-Responsibilities - Help field questions / assist with technical difficulties
-
-## Location for Slide decks and project references
-
-GDrive Folder:
-
-Base Lab Project (example below):
-
-| Agenda Item | Slide Deck | Labs | Project Link (If any) | Status |
-| ------ | ------ | ------ | ------ | ------ |
-| Technology Review | [Deck](https://docs.google.com/presentation/d/1XZmOqN6S2XCVrMi1UR5SYSfTdAaCLSk6u_506--5oDY/edit#slide=id.g7dd1ed64d9_0_5929)  | | |
-| Introduction to GitLab |  [Deck](https://docs.google.com/presentation/d/1ElGXe8eUwBpeZzQENYeRTHLj7TL8jdx2o44_YjuAfu4/) |  | | |
-| Using GitLab as a PM tool | [Deck](https://docs.google.com/presentation/d/1wYRdM7dIdLT0OESJDUnlpw9hqIXXtOvzE7ha3YCdq9Y/edit?usp=sharing) | [Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
-| GitLab Basics for Developers | [Deck](https://docs.google.com/presentation/d/1K1By7nvz9O0DqRFzd6QiNKWSB_14yv1gugBTYAVD8Xo/edit?usp=sharing) |[Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |
-[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
-| Digging deeper in to CI/CD | [Deck](https://docs.google.com/presentation/d/1ZI4jw0UsT-X6IkorhM5TMBDIZOXNYTk_DM9apXrtZdU/edit?usp=sharing) | [Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
-
-
-## Additional Information
-
-* **Raffle Prizes/Giveaways**
-* **Certifications**
-* **Pre Event Survey**
-* **Polling Questions**
-* **Script / Walk through Doc**
-* **Google Form/Post Event Survey**
-
-```
-
-## Changing a Workshop Date or Cancelling a Workshop
-
-For details on this process, please reference [this section](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#rescheduling-a-webcast).
-
 ## Owned Events Hosted on Personal Zoom Accounts
 
-## Capacity
+### Capacity
 
 **DRI: FMM & FMC**
 
 Note that our capacity for events run on personal Zoom accounts is 200 attendees. With our attrition rates, that means you should plan on shutting down registration at around 400 registrants. The FMC is responsible for tracking the registrations via the Marketo program.
 
-## Epic
-
-**Please see the Owned Events epic code [here](/handbook/marketing/field-marketing/field-marketing-epics/#owned-events)**
-
 **DRI: FMM & FMC**
 
-## Best Practices
+### Best Practices
 
 [Best Practices](/handbook/marketing/virtual-events/self-service-virtual-events/#best-practices)
 
 **DRI: FMM**
 
-## Promotion Guideline
+### Promotion Guideline
 
 [Promotion Guidelines](/handbook/marketing/virtual-events/self-service-virtual-events/#self-service-virtual-event-promotion-guide)
 
 **DRI: FMM**
 
-## Logistical Setup
+### Logistical Setup
 
 [Logistical Setup](/handbook/marketing/virtual-events/self-service-virtual-events/#logistical-set-up)
 
@@ -1191,20 +1042,19 @@ Note that our capacity for events run on personal Zoom accounts is 200 attendees
 - Since the Marketo LP is not integrated with the platform, this means when attendees register on the Marketo LP, that does not register them on the Zoom platform. Instead, we send every registrant a confirmation email that includes the sign in URL so they can log into the event.
 - It is recommended you also include the sign in URL in the Marketo reminder email in case registrants have lost their confirmation email.
 - If you plan on sending a Marketo reminder email to attendees, you do not need to set up the reminder email in Zoom.
-In order for your FMC to triage your Marketo LP issues, you **must** have your Zoom event set up in advance and link your URL in the FMC Checklist section of your FM issue.
 
-## During the Event
+### During the Event
 
 [During the Event](/handbook/marketing/virtual-events/self-service-virtual-events/#during-the-event)
 
 **DRI: FMM**
 
-## Post Event
+### Post Event
 
 [Post Event](/handbook/marketing/virtual-events/self-service-virtual-events/#post-event)
 
 **DRI: FMM**
 
-## Results
+### Results
 
 [Results](/handbook/marketing/virtual-events/self-service-virtual-events/#results)

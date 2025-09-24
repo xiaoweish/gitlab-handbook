@@ -55,14 +55,11 @@ We follow the same maintainer guidelines as our Engineering counterparts. Get fa
 Three key aspects of that process:
 
 1. **"Maintainer-level" MRs**: Candidates should have specific examples of recent "maintainer-level" MRs. They can work on any kind of MR, but "maintainer-level" ones are the focus of the maintainership. "Maintainer-level" MRs are described in the [Engineering Review Workflow](/handbook/engineering/workflow/code-review/#how-to-become-a-project-maintainer).
-1. **Reviews or contributions**: Contributing MRs also counts. Whether MRs are reviewed or contributed by a candidate, they should consistently make it through reviewer and/or maintainer review without significant required changes.
+1. **Contributions are a priority**: Maintainer candidates should demonstrate consistent, meaningful contributions to the design system. This means actively participating in the design system's development through MR submissions, code reviews, and collaborative problem-solving. Candidates should show they can balance their design system contributions with other responsibilities, treating design system work as an important part of their role rather than an occasional task. Quality and consistency of contributions matter more than quantity. Maintainers need to show they can reliably deliver thoughtful work that moves the design system forward.
+1. **Reviews**: Candidates should consistently make it through reviewer review without significant required changes.
 1. **Traineeship optional**: The [trainee maintainer program](#trainee-maintainer) (traineeship) supports reviewers in becoming maintainers, but the program is not a requirement. Designers that have been recenly involved in a fair amount of "maintainer-level" MRs can become maintainers without the traineeship. Anyone can nominate oneself (or someone else) for maintainership, following the process described in the [Engineering Review Workflow](/handbook/engineering/workflow/code-review/#how-to-become-a-project-maintainer).
 
 #### Trainee maintainer
-
-**We're not able to support more trainees at the moment. We can only accommodate trainee's once we have a [Support Maintainer](/handbook/engineering/projects/#design.gitlab.com) available and there is a need for additional maintainers. If you have an interest in becoming a maintainer, we encourage you to talk with your manager!**
-
-**Note: While maintainers are responsible for certain projects, becoming one is not required for career progression and this should not be the primary reason for becoming a trainee.**
 
 - We follow the same trainee maintainer program (traineeship) as our Engineering counterparts. Anyone may nominate themselves as a trainee by opening a tracking issue using the [Trainee design maintainer template](https://gitlab.com/gitlab-com/www-gitlab-com/issues/new?issuable_template=trainee-design-maintainer).
 

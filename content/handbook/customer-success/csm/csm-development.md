@@ -18,7 +18,7 @@ To this end, it is essential to understand what resources are available for your
 
 ## Customer Success Management - Learning and Development Resources
 
-The content is divided into three key categories of competencies. [LevelUp](https://levelup.gitlab.com/learn/dashboard) is GitLab's Learning Experience Platform for certifications, learning paths and more! If you have ideas about a course you'd like to develop, consider checking out the [Learning Evangelist Training](https://levelup.gitlab.com/courses/learning-evangelist-training).
+The content is divided into three key categories of competencies. [LevelUp](https://levelup.edcast.com/home) is GitLab's Learning Experience Platform for certifications, learning paths and more! If you have ideas about a course you'd like to develop, get in touch in the #learninganddevelopment channel, and the L&D team can help get you set up.
 
 **💡 [Customer Success Management](#general-csm)     💬 [Soft Skills](#soft-skills)     🚀 [Technology and Domain Knowledge](#tech-domain)**
 
@@ -74,7 +74,6 @@ As CSMs have positioned themselves to be more strategic and reach Director, VP, 
 
 - [Top Facilitation Techniques and Tactics For Great Remote Workshops](https://www.youtube.com/watch?v=JsRxF0I3eaI) - 16 minutes, timestamped per question (YouTube Video)
 - [How to Create and Run a Brilliant Remote Workshop](https://www.linkedin.com/learning/how-to-create-and-run-a-brilliant-remote-workshop/how-to-run-a-brilliant-remote-workshop?autoplay=true&resume=false&u=2255073) - 48 minutes, listen to Part 2 but know that GitLab will advise on tools to use for your workshops. (LinkedIn Learning)
-- [GitLab Speaker Training](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/gitlab-speaker-training-2021) - 35 minutes, requirement for external speakers about GitLab
 - [Tips & Tricks for an Engaging Remote Workshop](https://global.hitachi-solutions.com/blog/tips-tricks-for-remote-workshops/) (Article)
 - [How to Run an Engaging Remote Workshop: Tips for Stress-Free Collaboration](https://dscout.com/people-nerds/remote-workshops) (Article)
 - [10 tips on how to deliver an engaging remote workshop](https://excopartners.com/2021/10/09/10-tips-on-how-to-deliver-an-engaging-remote-workshop) (Article)
@@ -104,11 +103,11 @@ As CSMs have positioned themselves to be more strategic and reach Director, VP, 
 #### GitLab for CSMs
 
 - [Customer Success Education & Enablement (All-CS)](/handbook/customer-success/education-enablement/)
-- Self Certifications are available on [LevelUp](https://levelup.gitlab.com/pages/certifications). Each exam has a corresponding free, self-paced course that covers the needed knowledge and skills:
-  - [GitLab Certified Git Associate](https://levelup.gitlab.com/courses/gitlab-with-git-essentials-certification-exam)
-  - [GitLab Certified Project Management Associate](https://levelup.gitlab.com/courses/gitlab-project-management-certification-exam)
-  - [GitLab Certified CI/CD Associate](https://levelup.gitlab.com/courses/gitlab-ci-cd-certification-exam)
-  - [GitLab Certified Security Specialist](https://levelup.gitlab.com/courses/gitlab-security-essentials-certification-exam)
+- Self Certifications are available on [GitLab University](https://university.gitlab.com/pages/certifications). Each exam has a corresponding free, self-paced course that covers the needed knowledge and skills:
+  - [GitLab Certified Git Associate](https://university.gitlab.com/courses/gitlab-with-git-essentials-certification-exam)
+  - [GitLab Certified Project Management Associate](https://university.gitlab.com/courses/gitlab-project-management-certification-exam)
+  - [GitLab Certified CI/CD Associate](https://university.gitlab.com/courses/gitlab-ci-cd-certification-exam)
+  - [GitLab Certified Security Specialist](https://university.gitlab.com/courses/gitlab-security-essentials-certification-exam)
 - [Learning GitLab](https://www.linkedin.com/learning/learning-gitlab-14539757) (LinkedIn Learning)
 - [Continuous Delivery with GitLab](https://www.linkedin.com/learning/continuous-integration-and-continuous-delivery-with-gitlab) (LinkedIn Learning)
 - [Introduction to GitLab CI & DevOps with AWS](https://www.youtube.com/watch?v=PGyhBwLyK2U) (YouTube)

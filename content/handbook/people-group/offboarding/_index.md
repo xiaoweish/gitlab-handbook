@@ -17,7 +17,7 @@ For system access questions and [laptop wipes](https://internal.gitlab.com/handb
 
 For payroll questions or outstanding expense claims, please reach out to either `uspayroll@gitlab.com` or `nonuspayroll@gitlab.com`.
 
-For any other offboarding questions from active team members please reach out to People Operations via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=897eb385478c069067429ee0026d432c) or send an email to `people-connect@gitlab.com` if your access has already been terminated.
+For any other offboarding questions from active team members please reach out to People Operations via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=897eb385478c069067429ee0026d432c) or send an email to `people_operations@gitlab.com` if your access has already been terminated.
 
 **Note:** If a termination date changes, please reach out to People Operations via HelpLab. The team will update Workday.  The notice is used as supporting documentation of the change and is saved in the team members Workday record.
 
@@ -62,8 +62,8 @@ Team members the the PEO/EOR on UAE work visa's who resign, completes their cont
 1. **Manager:** If your team member completes a resignation in Workday, you will receive a prompt in your Workday inbox to terminate the team member by following the steps documented in the following [job aid](https://docs.google.com/document/d/1Fr1G1i1kssfADgDf3D6LbZHR8RZmWKZYDNV8AfduZ1c/edit). If a resignation was not submitted, you should initiate the termination by going to the departing team member's Workday Profile and selecting `Actions` followed by `Job Change` and finally `Terminate Employee`.
    - **Note**: Submitting the termination in Workday does not immediately terminate access. The offboarding issue, which is opened on the team members last day worked, initiates the deprovisioning process for terminated team members.
 1. **Manager:** You will be prompted to indicate whether the termination is regrettable or non-regrettable:
-    - Regrettable: The team members departure has a significant negative impact on the company, its customers, its projects or the team - the team member was a good and consistent performer both in terms of results and behaviours specifically upholding the GitLab values.
-    - Non-Regrettable i.e. The team members departure has a minimal impact on the company, its customers, its projects or the team - the team member has not been meeting expectations due to conduct, culture or values misalignment or performance concerns.
+    - Regrettable: The team member's departure has a negative impact on the company, its customers, its projects or the team. The team member was a consistent performer both in terms of results and behaviours, specifically upholding the GitLab values.
+    - Non-Regrettable: The team member has been not meeting expectations due to performance, conduct, culture or values misalignment and coaching has begun. The start of the coaching period - whether informal or formal, is indicated by the manager reaching out to either team member relations and/or their aligned People Business Partner.
 1. **Manager:** Once the details about the team members departure have been finalized schedule time with the team member to plan the [departure announcement](#communicating-departures). Please reach out to your PBP if you need additional guidance.
 1. **People Business Partner:** You will receive a prompt in your Workday inbox to review the termination details submitted by the Manager and to close the position in Workday. If you are aligned with the details including the final date of employment click `Approve`.  In the instance that you feel further discussion is required a sync with the Manager and/or Team Member should be arranged and the termination can be sent back for further review.
 1. **People Ops:** Once the transaction has been fully approved the team will receive a notification of the termination within the Workday Inbox.
@@ -134,7 +134,7 @@ You may also contact X at GitLab (provide phone number and email address) with a
 ### Initiating an Involuntary Termination in Workday
 
 1. **TMR:** Terminate the team member in the system by following the steps documented in the following [job aid](https://docs.google.com/document/d/1nMokz03AiUQtb0XV5zpD9CjaQKcX5Lu8p5ASZy3cJVA/edit?tab=t.0) (Workday Profile by selecting `Actions` followed by `Job Change` and finally `Terminate Employee`).
-1. **TMR:** You will be prompted to indicate whether the termination is regrettable or non-regrettable and whether the team member would be eligible for re-hire in future or not i.e. with review unless specifically relating to [conduct](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) or [job abandonment](/handbook/people-policies/#job-abandonment) in which case they would not be eligible.
+1. **TMR:** You will be prompted to indicate whether the termination is regrettable or non-regrettable and whether the team member would be eligible for re-hire in future or not i.e. with review unless specifically relating to [conduct](https://ir.gitlab.com/governance/governance-documents/default.aspx) or [job abandonment](/handbook/people-policies/#job-abandonment) in which case they would not be eligible.
 1. **TMR:** Once you have submitted the termination details, you will be prompted to complete a Questionnaire confirming that the Manager or PBP have communicated termination to the business AND confirming that access has been shut off with IT.
 
 1. **People Business Partner:** You will receive the termination transaction to review, approve, and then enter a comment to confirm termination is ready for the offboarding process to begin. **If PBP does not want the offboarding process to initiate they should NOT approve the termination until they’re ready.**
@@ -222,7 +222,7 @@ The purpose of this channel is to network and socialize with team members.
 Joining the channel is voluntary and subject to GitLab's [Code of Conduct](https://about.gitlab.com/community/contribute/code-of-conduct/).
 
 GitLab, the company, monitors the channel and can remove people from it at their sole discretion.
-The GitLab [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) is enforced in the channel.
+The GitLab [Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) is enforced in the channel.
 
 ## Communicating Departures
 
@@ -314,7 +314,7 @@ To track all tool deprovisioning, please open an offboarding issue following the
 
 As part of offboarding, any GitLab property valued above 1,000 USD needs to be returned to GitLab.
 
-For laptops, please check and refer to the [Laptop Buyback Policy](/handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/#laptop-buybacks) which states that team members *may*, at GitLab's discretion, have the option to keep or buy back their existing laptops either when it gets refreshed for a new one, or when the team member is offboarding.  However, the option to purchase or keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause of any violation of [GitLab's Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d), or other legal or security related inquiries.
+For laptops, please check and refer to the [Laptop Buyback Policy](/handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/#laptop-buybacks) which states that team members *may*, at GitLab's discretion, have the option to keep or buy back their existing laptops either when it gets refreshed for a new one, or when the team member is offboarding.  However, the option to purchase or keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause of any violation of [GitLab's Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx), or other legal or security related inquiries.
 
 To return your laptop to GitLab, please contact `gitlab-laptop-recovery@gitlab.com` immediately upon offboarding.
 

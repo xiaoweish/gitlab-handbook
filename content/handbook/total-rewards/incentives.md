@@ -14,7 +14,7 @@ The following incentives are available for GitLab team members. Also see our sep
 1. Every now and then, individual GitLab team members really shine as they live our values.  We especially like to celebrate the special moments that exemplify the behavior we want to see in all GitLab team members.
 1. We recognize this through the `#thanks` channel, and sometimes also through a discretionary bonus which is also celebrated in `#thanks`.
 1. Any GitLab team member can recommend a discretionary bonus for another GitLab team member to the GitLab team member's manager using the [Nominator Bot](#nominator-bot-process) for a $1,000 at [the exchange rate](/handbook/total-rewards/compensation/#exchange-rates). The exception is that direct reports cannot nominate their manager or anyone in their management chain for a discretionary bonus.
-1. Only [GitLab team members](/handbook/people-group/employment-solutions/#team-member-types-at-gitlab) are eligible to receive a discretionary bonus / working group bonus or nominate other GitLab team members. Hence, `Temporary Contractors` (Not included in GitLab Team Member Types) are not eligible to receive or nominate discretionary bonus / working group bonus. Any such nominations for the temporary contractors will not be approved by the People Connect team.
+1. Only [GitLab team members](/handbook/people-group/employment-solutions/#team-member-types-at-gitlab) are eligible to receive a discretionary bonus / working group bonus or nominate other GitLab team members. Hence, `Temporary Contractors` (Not included in GitLab Team Member Types) are not eligible to receive or nominate discretionary bonus / working group bonus. Any such nominations for the temporary contractors will not be approved by the People Operations team.
 1. We are fixing this amount at $1,000 thoughtfully and purposefully. We want the focus to be on the value and the behavior, not on the perceived monetary impact to GitLab. This is about recognition.
 1. A general guideline is that 1 in 10 team members might receive a discretionary bonus each month. This can vary greatly as we don't give out bonuses just to hit a quota, nor would we hold one back because a certain number had already been awarded.
 1. There is no limit to the frequency with which someone can receive a bonus. If someone deserves a bonus a day after being nominated for one we should do a second one.
@@ -104,16 +104,16 @@ If you received the same nomination twice (for the same person and the same reas
 1. Slack will open a dialog and ask you for some details about the nomination. Use the motivation text field, to write a few sentences describing how the GitLab team member has demonstrated a specific GitLab value in their work.  Please make sure you have viewed the valid and invalid criteria listed above. Don't forget that the nomination request should tie to our values and be detailed enough to ensure that the nomination meets the criteria. You can select the values it applies to.
 1. If applicable, please be sure to include any relevant issues or merge requests that support the nomination.
 1. Once submitted, the bot will send this over to the manager to kick-off the approval flow.
-1. If at any point in the approval flow the manager or the manager's manager has a question about approving the bonus they can reach out to the manager and/or nominator for more context. If they have remaining questions related to the process and logistics (e.g., where is the bonus in the approval chain?), this [FAQ guide](/handbook/people-group/engineering/nominatorbot/#frequenty-asked-questions) could help clarify, alternatively they can reach out to [people connect](/handbook/people-group/people-connect/). For remaining questions regarding guidance on whether to approve a nomination, they can reach out to their aligned [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments).
-1. If the manager or second level approver is on an extended leave and unable to respond to the nomination in a reasonable timeframe (more than 2 weeks), please create a case for the People Connect team in [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=ff7a26094784069067429ee0026d4337) with who the nomination is for, so it can be manually moved to the next level manager to be processed.
+1. If at any point in the approval flow the manager or the manager's manager has a question about approving the bonus they can reach out to the manager and/or nominator for more context. If they have remaining questions related to the process and logistics (e.g., where is the bonus in the approval chain?), this [FAQ guide](/handbook/people-group/engineering/nominatorbot/#frequenty-asked-questions) could help clarify, alternatively they can reach out to the People Operations team via[HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e7b7f30d474c069067429ee0026d431f). For remaining questions regarding guidance on whether to approve a nomination, they can reach out to their aligned [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments).
+1. If the manager or second level approver is on an extended leave and unable to respond to the nomination in a reasonable timeframe (more than 2 weeks), please create a case for the People Operations team in [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=ff7a26094784069067429ee0026d4337) with who the nomination is for, so it can be manually moved to the next level manager to be processed.
 1. Once everyone has approved the bot will report back to you with the good news. If it's rejected we ask the person who rejects, to reach out to you. That is not done by the bot.
 
 ##### Manager Process
 
 1. The Nominator bot will send you a Slack DM asking to approve or reject the nomination.
-1. When you decide to approve, all you need to do is click the approve button. The bot will take care of the next steps (sending it to the second level manager and the People Connect team).
+1. When you decide to approve, all you need to do is click the approve button. The bot will take care of the next steps (sending it to the second level manager and the People Operations team).
 1. When you decide to reject, click the reject button. The nomination will be updated as `rejected_by_manager`. The bot will ask you to reach out to the nominator as to make sure they understand why the nomination was not approved.
-1. If the next level approver is on an extended leave and unable to respond to the nomination in a reasonable timeframe (more than 2 weeks), please create a case for the People Connect team in [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=ff7a26094784069067429ee0026d4337) with who the nomination is for, so it can be manually moved to the next level manager to be processed.
+1. If the next level approver is on an extended leave and unable to respond to the nomination in a reasonable timeframe (more than 2 weeks), please create a case for the People Operations team in [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=ff7a26094784069067429ee0026d4337) with who the nomination is for, so it can be manually moved to the next level manager to be processed.
 1. When everyone else has approved, the bot will reach out to you so you can share this with the team member, in the [#thanks](https://gitlab.slack.com/archives/C038E3Q6L) Slack channel, and make sure the team member's direct peers can easily see it:
      - For example, cross-post to the team member's group channel
      - For Support, add it to the [Support Week in Review](/handbook/support/#support-week-in-review) as a "Team Member Update" item
@@ -129,7 +129,7 @@ graph TD;
   F{Manager's Leader}
   F -->|Reject| H[Bot logs];
   F -->|Approve| L;
-  L{People Connect}
+  L{People Operations}
   L -->|Reject| M[Bot logs];
   L -->|Approve| N[Bot logs and sends to Workday];
 ```
@@ -160,7 +160,7 @@ graph TD;
 **Approval Process:**
 
 1. The next level Manager receives an alert from Workday and can approve or deny.
-1. Once approved by the next level manager, the request is sent to People Connect for review and final approval.
+1. Once approved by the next level manager, the request is sent to People Operations for review and final approval.
 1. Once fully approved, Payroll is notified of the bonus and can begin processing.
 1. After this, the manager is able to notify the team member of the bonus and will announce it on the GitLab Slack channel `[#thanks](https://gitlab.slack.com/archives/C038E3Q6L)`. The announcement should include the "who" and "why" of the bonus.
 
@@ -205,7 +205,7 @@ Each fiscal year the GitLab Awards program recognizes team members who made grea
 
 ### The DZ Award
 
-In honor of our valued co-founder, [Dmitriy Zaporozhets "DZ"](https://levelup.gitlab.com/learn/video/dz-video), his contributions and him dedicating 10 years to GitLab, GitLab recognizes a team member each fiscal year who made a great impact solving a hard problem by using a [boring solution](/handbook/values/#boring-solutions).
+In honor of our valued co-founder, [Dmitriy Zaporozhets "DZ"](https://university.gitlab.com/learn/video/dz-video), his contributions and him dedicating 10 years to GitLab, GitLab recognizes a team member each fiscal year who made a great impact solving a hard problem by using a [boring solution](/handbook/values/#boring-solutions).
 
 The DZ award details:
 
@@ -304,7 +304,7 @@ Chances are that if you work at GitLab, you have great friends and peers who wou
 
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 
-Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-connect-team) mentioned referral bonus amounts apply.
+Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
 
 ### How to make a referral
 
@@ -323,19 +323,19 @@ For information regarding the program details and team member eligibility and un
 - In the event that more than one GitLab employee refers the same team member for the same role the People Ops team will ask the new team member to confirm who they were referred by (who should get the credit). If they mention two or more people then the bonus will be split between them.
 - In the event that someone wants to refer another candidate to GitLab before they have started, the referring party must have a signed contract at the time of the new candidate's application.
 - In the event that a GitLab sourcer adds a candidate to GreenHouse and the recruiter screens the candidate a referring party cannot be added to their profile after. The candidate source would be Prospecting by the GitLab sourcer.
-- If the referral was submitted on or before 2022-06-01, then refer to the bonus amounts as listed under [Referral Operations](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-connect-team).
+- If the referral was submitted on or before 2022-06-01, then refer to the bonus amounts as listed under [Referral Operations](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team).
 
 ### Referral Bonus Processing
 
-1. The People Connect team processes referral bonuses weekly out of the GitLab Referral Bonus Audit Workday report
+1. The People Operations team processes referral bonuses weekly out of the GitLab Referral Bonus Audit Workday report
 1. One Time Payments are added to Workday after reviewing the report and ensuring all qualifications have been met
 1. Payroll is notified of the completed bonus and can begin processing
 
 ### Temporary Add-on Campaign additional tracking for payout
 
 1. Talent Acquisition Manager will track all referrals set to hired in the time period of Add-on campaign.
-1. Talent Acquisition Manager will notify People Connect by Slack or email, the first of the month that aligns with the referred new hire's 3 month employment at GitLab.
-1. People Connect will follow the [steps outlined above](#referral-bonus-processing)
+1. Talent Acquisition Manager will notify People Operations by HelpLab or email, the first of the month that aligns with the referred new hire's 3 month employment at GitLab.
+1. People Operations will follow the [steps outlined above](#referral-bonus-processing)
 
 ### GitLab Anniversaries
 
@@ -392,11 +392,19 @@ As we continue to prioritize the health and safety of our team members, GitLab i
 
 Recognizing that [GitLab Team Members](/handbook/communication/top-misused-terms/) may wish to share significant events in each other's lives, such as weddings or civil partnerships, GitLab will assist with travel expenses to attend these events. This grant works the same way as the [Visiting Grant](#visiting-grant), except the reimbursement limit is $300 per team member you visit at an event.
 
-## GitLab Ultimate
+## GitLab Ultimate with Duo Enterprise
 
 Every GitLab team member can request the [Ultimate](https://about.gitlab.com/pricing/#gitlab-com) tier for GitLab.com.
 In case a team member has separate private and work accounts on GitLab.com, they can request it for both. This incentive **does not** apply to groups owned by GitLab team members (Group-level Ultimate features such as epics will not be available for Ultimate GitLab team-member personal accounts, for instance).
 
-In order to request this benefit please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission. If you have questions about this process or don't see this upgrade after 2 hours please reach out in the [#it_help GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
+In order to request Ultimate, please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission. If you have questions about this process or don't see this upgrade after 2 hours please reach out in the [#it_help GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
+
+Separately, GitLab team members can request a single seat Ultimate plan group with [Duo Enterprise](https://about.gitlab.com/gitlab-duo/#addons) for their *personal* account. Do not change the [group path](https://docs.gitlab.com/user/group/manage/#change-a-groups-path) for this group. If the subscription expires and you are still a GitLab team member, please re-request it.
+
+*The process to request Duo Enterprise is still being implemented. Once ready, the incentive will be announced on Slack, and this paragraph will be updated. For progress, please follow [the proposal issue](https://gitlab.com/gitlab-com/people-group/total-rewards/-/issues/1860).*
+
+These options are provided to encourage using all our features whenever possible as part of [dogfooding](/handbook/values/#dogfooding) our product.
+
+Ultimate and Duo Enterprise will be removed from all relevant namespaces as part of offboarding.
 
 The ownership of intellectual property (IP) created during your time as a GitLab team member is governed by your employment agreement. Choosing to develop and host this IP on a personal GitLab account that benefits from this incentive does not determine whether the IP is subject to your employment agreement's invention assignment provisions.

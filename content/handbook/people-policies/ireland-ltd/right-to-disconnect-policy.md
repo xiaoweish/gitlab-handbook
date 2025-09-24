@@ -4,7 +4,7 @@ description: GitLab Ireland Ltd Right to Disconnect Policy
 ---
 
 {{% panel header="**This is a Secure Document**" header-bg="orange" %}}
-Per the stated [Roles & Responsibilities](/handbook/people-policies/ireland-ltd/#roles--responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
+Per the stated [Roles & Responsibilities](#roles-and-responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
 {{% /panel %}}
 
 ## Roles and Responsibilities

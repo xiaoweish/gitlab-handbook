@@ -5,7 +5,7 @@ description: "Information on required offboarding documents & notices"
 
 ## GitLab, Inc. & GitLab Federal LLC
 
-Pointing you to this handbook page serves as our mechanism to provide the required notice(s) to you. Please find your specific State (if applicable) to access these notices. For any questions, please contact `people-connect@gitlab.com`.
+Pointing you to this handbook page serves as our mechanism to provide the required notice(s) to you. Please find your specific State (if applicable) to access these notices. For any questions, please contact `people_operations@gitlab.com`.
 
 {{% details summary="GitLab, Inc. & GitLab Federal LLC" %}}
 
@@ -112,7 +112,7 @@ Pointing you to this handbook page serves as our mechanism to provide the requir
 
 ### New York
 
-- [Unemployment Insurance Record of Employment IA 12.3](https://dol.ny.gov/system/files/documents/2021/02/ia12_3.pdf)
+- [Unemployment Insurance Record of Employment IA 12.3](https://dol.ny.gov/system/files/documents/2023/11/ia12.3_0.pdf)
 - [Unemployment Assistance NY State site](https://www.ny.gov/services/unemployment-0)
 
 ### Pennsylvania

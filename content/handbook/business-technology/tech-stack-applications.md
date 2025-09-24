@@ -6,9 +6,28 @@ extra_js:
   - tech-stack.js
 ---
 
-## Announcement - July'25
+## Get Ready
 
-We will be transitioning the tech_stack from current YML File to HelpLab, effective **Monday, August 4, 2025**.
+**Tech Stack will be moving to HelpLab on Wednesday, October 22nd.**
+
+- [Tech Stack on HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications) is located [here](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications). You can also find it using the **"Application Tech Stack"** App in Okta.
+
+### Have a pending Merge Request?
+
+- No need to worry. Depending on the progress, we will complete and replicate the change onto **Tech Stack on HelpLab**.
+
+### Plan on submitting a New Merge Request?
+
+- Get a head start. Use the **[Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** in HelpLab:  
+- **Okta > HelpLab > IT > Tech Stack Update**
+
+After **October 22nd**, the current `tech_stack.yml` will be archived along with the current MR process.
+
+_– Enterprise Applications Services Team_
+
+## Announcement - August'25
+
+We will be transitioning the tech_stack from current YML File to HelpLab, in September. See related [epic](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/enterprise-applications-services/-/epics/46) for details.
 
 **Why?**
 
@@ -57,7 +76,7 @@ The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be fou
 
 ## Tech Stack Updates
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 There are three main reasons you would want to change our Tech Stack:
 
@@ -100,7 +119,7 @@ Please ensure that whenever you update the tech stack, you follow the instructio
 
 ### **Add new system to the tech stack**
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 To add a new system to the tech stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) and follow the steps below.
 
@@ -143,7 +162,7 @@ The Legal, IT Compliance, Internal Audit, Security Risk, and Business Systems te
 
 ### **Update Tech Stack Information**
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 To update any system information listed in the Tech Stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). Please use the `tech-stack-update-existing-system.md` template when submitting your MR and follow the instructions in the template. Ensure to update the information following the instructions in the [Tech Stack Data section](/handbook/business-technology/tech-stack-applications/#what-data-lives-in-the-tech-stack).
 
@@ -177,7 +196,7 @@ Many applications listed in the Tech Stack are in-scope for regulatory or other 
 
 ### Updating the Offboarding Templates
 
-The offboarding templates need to be updated when a new system is added to the Tech Stack in order for GitLab to be compliant and remove Team Members from systems once they leave GitLab. There are two different ways to update the offboarding templates.  Pick the option which best suits the usage of the new system. Once the MR is ready to be merged, tag the People Connect team - `@gl-people-connect-team` - for approval and merge.
+The offboarding templates need to be updated when a new system is added to the Tech Stack in order for GitLab to be compliant and remove Team Members from systems once they leave GitLab. There are two different ways to update the offboarding templates.  Pick the option which best suits the usage of the new system. Once the MR is ready to be merged, tag the People Operations team - `@gl-people-ops-team` - for approval and merge.
 
 <details>
 <summary markdown="span">Option 1: New system used by all/many Team Members, across multiple departments</summary>
