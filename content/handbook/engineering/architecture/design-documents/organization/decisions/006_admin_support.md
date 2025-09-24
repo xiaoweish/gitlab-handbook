@@ -8,7 +8,7 @@ authors: [ "@mandrewsgl" ]
 
 ## Context
 
-GitLab provides [Admin (Black) Accounts](https://handbook.gitlab.com/handbook/security/corporate/end-user-services/access-requests/#admin-black-accounts) which give escalated privileges
+GitLab provides [Admin (Black) Accounts](/handbook/security/corporate/end-user-services/access-requests/#admin-black-accounts) which give escalated privileges
 to block users, debug issues, and impersonate users.
 
 When we provision a Cell, we need to give admin account access to that GitLab instance.
