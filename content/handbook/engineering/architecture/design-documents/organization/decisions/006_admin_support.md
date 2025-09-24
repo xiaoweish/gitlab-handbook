@@ -32,7 +32,7 @@ manually looking up customer/Cell relationships to understand where to log in.
 
 ## Alternatives
 
-One alternative is changing the policy of [one user belongs to one Organization](handbook/engineering/architecture/design-documents/organization/faq/#can-a-user-belong-to-multiple-organizations)
+One alternative is changing the policy of [one user belongs to one Organization](/handbook/engineering/architecture/design-documents/organization/faq/#can-a-user-belong-to-multiple-organizations)
 to allow for admin accounts to span multiple/all Organizations. This would require a fundamental rearchitecting of our
 user/authentication model, however, and introduce significant complexity at a late stage in the project.
 
