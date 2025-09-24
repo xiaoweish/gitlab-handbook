@@ -7,7 +7,6 @@ description: GitLab GmbH (Germany) benefits and information specific to Germany-
 Per the stated [Roles & Responsibilities](/handbook/entity/gmbh-germany/#roles--responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
 {{< /panel >}}
 
-
 ### Scope
 
 These standards apply to all GitLab team members hired through GitLab GmbH, which has a registered address at Elsenheimerstraße 7, München 80687, Germany.
@@ -26,7 +25,7 @@ These standards apply to all GitLab team members hired through GitLab GmbH, whic
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Overview
 
@@ -39,7 +38,7 @@ This guide provides clear information about the total rewards package for all Gi
 * Slack Channel: [\#gitlab-germany](https://gitlab.enterprise.slack.com/archives/CCLBN72TW)  
 * [Germany Social Security Information](https://www.gtai.de/en/invest/investment-guide/employment-social-insurance-germany-659058)
 
-## Health & Wellbeing
+## Health & Well-Being
 
 ### Eye Exam and Glasses Reimbursement
 
@@ -57,8 +56,8 @@ All team members who require glasses specifically for computer screen use.
 
 <summary>Coverage & Key Features</summary>
 
-* Reimbursement up to ‚Ç¨150 for basic frames and lenses  
-* Covers glasses required solely for VDU (computer screen) use  
+* Reimbursement up to ‚Ç¨150 for basic frames and lenses
+* Covers glasses required solely for VDU (computer screen) use
 * Prescription from optician required confirming screen-specific need
 
 </details>
@@ -85,12 +84,12 @@ Glasses must be specifically for computer use, not general daily wear
 
 GitLab and team members contribute to Germany's comprehensive social security system:
 
-* Pension insurance (Rentenversicherung)  
-* Health insurance (Krankenversicherung)  
-* Long-term care insurance (Pflegeversicherung)  
+* Pension insurance (Rentenversicherung)
+* Health insurance (Krankenversicherung)
+* Long-term care insurance (Pflegeversicherung)
 * Unemployment insurance (Arbeitslosenversicherung)
 
-Monthly contributions are calculated by payroll and shown on your payslip. Further information can be found on the [Germany Trade & Invest Website](https://www.gtai.de/en/invest/investment-guide/employment-social-insurance-germany). 
+Monthly contributions are calculated by payroll and shown on your payslip. Further information can be found on the [Germany Trade & Invest Website](https://www.gtai.de/en/invest/investment-guide/employment-social-insurance-germany).
 
 ## Financial Security
 
@@ -98,7 +97,7 @@ Financial security you can count on.
 
 ### Retirement Planning - Support Fund & Direct Insurance Plan
 
-Dual pension plan structure supplementing mandatory state pension. Review the [GitLab Germany Pension Deck](https://drive.google.com/file/d/1fdZBxhIxE0UJrrxFrIwuaL8AY5miHVRl/view) and this [one-pager](https://drive.google.com/file/d/10MKwET93ZVO6cgAS2LYmE1EfM60LpaOg/view) for an overview of your pension plans. 
+Dual pension plan structure supplementing mandatory state pension. Review the [GitLab Germany Pension Deck](https://drive.google.com/file/d/1fdZBxhIxE0UJrrxFrIwuaL8AY5miHVRl/view) and this [one-pager](https://drive.google.com/file/d/10MKwET93ZVO6cgAS2LYmE1EfM60LpaOg/view) for an overview of your pension plans.
 
 <details markdown="1">
 
@@ -119,9 +118,9 @@ Dual pension plan structure supplementing mandatory state pension. Review the [G
 * GitLab matches your contributions up to 1% of pensionable income  
 * Maximum employee contribution: \~7% of social security ceiling  
 * Flexible contribution changes allowed monthly  
-* Administered by Allianz with WTW support  
+* Administered by Allianz with WTW support
 * Eligibility: All full-time team members.  
-* Team members can also email this [form](https://drive.google.com/file/d/1YFWOK4Wsh3g8bU4EMVwYvZyfyHqvES1V/view) directly to WTW ([meinebAV@wtw.com](mailto:meinebAV@wtw.com)) to obtain a quote for the salary sacrifice on the direct insurance plan. 
+* Team members can also email this [form](https://drive.google.com/file/d/1YFWOK4Wsh3g8bU4EMVwYvZyfyHqvES1V/view) directly to WTW ([meinebAV@wtw.com](mailto:meinebAV@wtw.com)) to obtain a quote for the salary sacrifice on the direct insurance plan.
 
 </details>
 
@@ -129,8 +128,8 @@ Dual pension plan structure supplementing mandatory state pension. Review the [G
 
 <summary>How to Enroll/Amend Your Contributions</summary>
 
-* **Support Fund:** Automatic enrollment (opt-out available via [Total-Rewards@gitlab.com](mailto:Total-Rewards@gitlab.com))  
-* **Direct Insurance:**  
+* **Support Fund:** Automatic enrollment (opt-out available via [Total-Rewards@gitlab.com](mailto:Total-Rewards@gitlab.com))
+* **Direct Insurance:**
   1. Complete [Direct Insurance agreement](https://drive.google.com/file/d/1xHrUyRKjb9vISSdIBRha7pqOqmSLbInR/view?usp=sharing)  
   2. Submit to [Total-Rewards@gitlab.com](mailto:Total-Rewards@gitlab.com) and [meinebAV@wtwco.com](mailto:meinebAV@wtwco.com) before 5th of month  
   3. Changes effective 1st of current month (if submitted by 5th)
@@ -142,11 +141,11 @@ Dual pension plan structure supplementing mandatory state pension. Review the [G
 <summary>Contributions while on leave/when leaving the company</summary>
 
 * Fixed annual salary basis with monthly contributions  
-* Contract documentation arrives within 8 weeks via post  
+* Contract documentation arrives within 8 weeks via post
 * Contributions pause during unpaid leave:  
   * **Direct Insurance**: including unpaid, maternity, and paternity and extended Long Term Sickness (42 continuous calendar days of sick leave)  
-  * Support Fund: when a team member is not paid pensionable salary, with the exception of paid maternity and paternity leave. Contributions will cease the month after the team member goes on leave. ‚Äì For example if the team member goes on leave on May 2nd (i.e. they are active on the 1st of the month) they can continue the contribution for that month, the next month (June 1st) we will stop contribution. Contributions will start again the following month after the team member returns from leave.  
-* Team member leaving the company: When a team member leaves the company, Total-Rewards will notify Allianz of the GitLab alumni‚Äôs leave date. The alumni can then expect a letter from Allianz with instructions on how to update the insurer of the pension plan from GitLab to the Team Member. Please contact [meinebAV@wtw.com](mailto:meinebAV@wtw.com) if you have any questions or may not have received your letter from Allianz.  
+  * Support Fund: when a team member is not paid pensionable salary, with the exception of paid maternity and paternity leave. Contributions will cease the month after the team member goes on leave. ‚Äì For example if the team member goes on leave on May 2nd (i.e. they are active on the 1st of the month) they can continue the contribution for that month, the next month (June 1st) we will stop contribution. Contributions will start again the following month after the team member returns from leave.
+* Team member leaving the company: When a team member leaves the company, Total-Rewards will notify Allianz of the GitLab alumni‚Äôs leave date. The alumni can then expect a letter from Allianz with instructions on how to update the insurer of the pension plan from GitLab to the Team Member. Please contact [meinebAV@wtw.com](mailto:meinebAV@wtw.com) if you have any questions or may not have received your letter from Allianz.
 * Expert consultation available: [meinebAV@wtwco.com](mailto:meinebAV@wtwco.com)
 
 </details>
@@ -184,7 +183,7 @@ Follow instructions in accident fliers ([German](https://drive.google.com/file/d
 
 Accidents at work that are fatal or lead to an inability to work for more than 3 days must be reported within three days of the accident to our Berufsgenossenschaft VBG.
 
-1. If you had an accident, please review the criteria by reviewing the Information panel to clarify if the accident is insured as a work accident  
+1. If you had an accident, please review the criteria by reviewing the Information panel to clarify if the accident is insured as a work accident
 2. If it meets the criteria for a work accident, please fill in [this form](https://drive.google.com/file/d/1oIum7DOjuRBdJPGOzv07cIEEdGHVVEcp/view?usp=sharing) and report your accident to the Absence Management Team by emailing the form to leaves@gitlab.com. Fields 2 and 28 will get completed by the Absence Management Team.  
 3. The Absence Management Team will [notify the VBG](https://service.vbg.de/unfaelle-und-berufskrankheiten/unfall-anzeigen) about the accident report and inform the specialist for occupational safety.
 
@@ -194,7 +193,7 @@ Further things to note: The injured team member has the right to a copy of the a
 
 ### Personal Life Insurance
 
-GitLab does not plan to offer different Life Insurance Benefits because team members can access employer insurance and government pension schemes to help with payments in the event of a death of a family member. The [GitLab Life Insurance plan](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance) still applies.
+GitLab does not plan to offer different Life Insurance Benefits because team members can access employer insurance and government pension schemes to help with payments in the event of a death of a family member. The [GitLab Life Insurance plan](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance) still applies.
 
 ## Family & Leave Transitions
 
@@ -216,9 +215,9 @@ This section summarizes the leave benefits for Germany team members. For detaile
 
 <summary>How to Apply</summary>
 
-1. Inform your manager and [leaves@gitlab.com](mailto:leaves@gitlab.com) about your pregnancy  
-2. Submit medical certificate confirming expected due date  
-3. Protection period starts automatically 6 weeks before due date  
+1. Inform your manager and [leaves@gitlab.com](mailto:leaves@gitlab.com) about your pregnancy
+2. Submit medical certificate confirming expected due date
+3. Protection period starts automatically 6 weeks before due date
 4. Notify GitLab of actual birth date within 1 week of delivery
 
 </details>
@@ -272,9 +271,9 @@ This section summarizes the leave benefits for Germany team members. For detaile
 
 <summary>Eligibility</summary>
 
-* All parents (biological, adoptive, or registered partners)  
-* Must be living with the child in same household  
-* Available from birth until child's 8th birthday  
+* All parents (biological, adoptive, or registered partners)
+* Must be living with the child in same household
+* Available from birth until child's 8th birthday
 * Each parent has individual entitlement
 
 </details>
@@ -296,8 +295,8 @@ This section summarizes the leave benefits for Germany team members. For detaile
 <summary>Payment</summary>
 
 * Unpaid leave with job protection  
-* Optional: Apply for Elterngeld (parental allowance) from German government  
-* Elterngeld provides 65-67% of previous net income for up to 14 months  
+* Optional: Apply for Elterngeld (parental allowance) from German government
+* Elterngeld provides 65-67% of previous net income for up to 14 months
 * Can work part-time (15-32 hours/week) while on Elternzeit
 
 </details>
@@ -379,8 +378,8 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 <summary>How to Apply</summary>
 
 1. Request through Time Away by Deel selecting "Parental Leave"  
-2. Notify your manager at least 30 days in advance when possible  
-3. Can be taken continuously or in blocks (minimum 1 week)  
+2. Notify your manager at least 30 days in advance when possible
+3. Can be taken continuously or in blocks (minimum 1 week)
 4. Coordinate with Total Rewards if combining with Elternzeit  
 5. Update your availability in Slack and calendar
 
@@ -416,8 +415,8 @@ Flexible leave options for caring for family members in need, including emergenc
 
 <summary>How to Access</summary>
 
-1. Notify GitLab 10 working days before leave  
-2. Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with medical certification  
+1. Notify GitLab 10 working days before leave
+2. Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with medical certification
 3. Coordinate partial pay arrangements if applicable
 
 </details>
@@ -445,7 +444,7 @@ All team members from the start date.
 * Team members are entitled to at least 20 vacation days. The days will accrue from the start date at a rate of 1.67 days/month  
 * Must be taken within calendar year  
 * Can carry over to March 31 of following year in special circumstances, if the team member was unable to take the holiday due to operational or personal reasons  
-* Runs separately to  with [GitLab's PTO policy](https://handbook.gitlab.com/handbook/people-group/paid-time-off/#paid-time-off), which can be used, but does not accrue
+* Runs separately to  with [GitLab's PTO policy](/handbook.gitlab.com/handbook/people-group/paid-time-off/#paid-time-off), which can be used, but does not accrue
 
 </details>
 
@@ -473,7 +472,7 @@ All team members.
 
 <summary>Leave Entitlement</summary>
 
-* 100% salary for the first 6 weeks of illness. This runs concurrently with [GitLab Sick Leave Policy](https://handbook.gitlab.com/handbook/people-group/paid-time-off/#sick-time-reporting-procedures---all-team-members)  
+* 100% salary for the first 6 weeks of illness. This runs concurrently with [GitLab Sick Leave Policy](/handbook.gitlab.com/handbook/people-group/paid-time-off/#sick-time-reporting-procedures---all-team-members)  
 * Extended coverage available through health insurance after 6 weeks  
 * Electronic AU certificate submission for statutory insurance holders  
 * Simplified reporting process
@@ -484,8 +483,8 @@ All team members.
 
 <summary>How to Report</summary>
 
-1. Days 1-3: Notify manager and enter "Out Sick" in Workday  
-2. Day 4+: Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with dates  
+1. Days 1-3: Notify manager and enter "Out Sick" in Workday
+2. Day 4+: Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with dates
 3. Private insurance holders: Submit AU certificate by day 4
 
 </details>
@@ -496,14 +495,14 @@ Support that's there when you need it, how you need it.
 
 ### Key Contacts
 
-* **Total Rewards Team:** [Total-Rewards@gitlab.com](mailto:Total-Rewards@gitlab.com)   
-* **Absence Management:** [leaves@gitlab.com](mailto:leaves@gitlab.com)   
-* **Pension Expert (WTW):** [meinebAV@wtwco.com](mailto:meinebAV@wtwco.com)   
+* **Total Rewards Team:** [Total-Rewards@gitlab.com](mailto:Total-Rewards@gitlab.com)
+* **Absence Management:** [leaves@gitlab.com](mailto:leaves@gitlab.com)
+* **Pension Expert (WTW):** [meinebAV@wtwco.com](mailto:meinebAV@wtwco.com)
 * **Works Council:** [DE-workscouncil@gitlab.com](mailto:DE-workscouncil@gitlab.com)
 
 ### Important Resources
 
 * [GitLab German Pension Plan Overview](https://drive.google.com/file/d/1fdZBxhIxE0UJrrxFrIwuaL8AY5miHVRl/view?usp=sharing)  
-* [WTW Pension Support Flyer](https://drive.google.com/file/d/10MKwET93ZVO6cgAS2LYmE1EfM60LpaOg/view?usp=sharing)  
-* [Parental Benefits Calculator](https://www.elterngeld-digital.de/ams/Elterngeld)  
+* [WTW Pension Support Flyer](https://drive.google.com/file/d/10MKwET93ZVO6cgAS2LYmE1EfM60LpaOg/view?usp=sharing)
+* [Parental Benefits Calculator](https://www.elterngeld-digital.de/ams/Elterngeld)
 * [Federal Benefits Information](https://familienportal.de/)
