@@ -95,10 +95,10 @@ variables:
   ### TOOLING ###
   # Specify versions of tools used in pipelines
   HUGO_VERSION: '0.149.0'
-  HUGO_IMAGE: "docker.io/hugomods/hugo:exts-$HUGO_VERSION"
+  HUGO_IMAGE: "klakegg/hugo:ext-alpine"
   HUGOLINT_VERSION: '2.0.3'
   MARKDOWNLINT_VERSION: '0.18.1'
-  VALE_VERSION: '3.11.2'
+  VALE_VERSION: 'latest'
 
   ### CACHE DEPENDENCIES ###
   GOPATH: $CI_PROJECT_DIR/.GOPATH
@@ -264,8 +264,6 @@ markdownlint:
   image:
     name: davidanson/markdownlint-cli2:v${MARKDOWNLINT_VERSION}
     entrypoint: [""]
-    docker:
-      user: root
   stage: build
   needs: []
   variables:
@@ -288,10 +286,8 @@ markdownlint:
 
 vale:
   image:
-    name: jdkato/vale:v${VALE_VERSION}
+    name: jdkato/vale:latest
     entrypoint: [""]
-    docker:
-      user: root
   stage: build
   needs: []
   before_script:
