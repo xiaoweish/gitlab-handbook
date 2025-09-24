@@ -22,8 +22,8 @@ Whether you're planning for the future, starting a family, caring for aging pare
 **Need help with your Benefits?** Rest easy knowing you have multiple resources at your fingertips:
 
 - **Start here:** This handbook is your comprehensive guide to understanding GitLab's Benefit offerings
-- [Company-Wide & Entity/Country Specific Benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) - Complete details on benefits available company-wide and in your location
-- [**Leave Tool Kit for Managers and Team Members**](https://handbook.gitlab.com/handbook/total-rewards/benefits/parental-leave-toolkit/) - Comprehensive guidance enabling you for life transitions such as parental leave or other types of leave of absence
+- [Company-Wide & Entity/Country Specific Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) - Complete details on benefits available company-wide and in your location
+- [**Leave Tool Kit for Managers and Team Members**](/handbook/total-rewards/benefits/parental-leave-toolkit/) - Comprehensive guidance enabling you for life transitions such as parental leave or other types of leave of absence
 
 **Direct support:** Our Total Rewards team is here to guide you through any questions or life changes. Reach out to us via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b677b7c9474c069067429ee0026d43d1).
 
