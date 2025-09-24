@@ -11,7 +11,7 @@ Welcome to the GitLab Channel Partner Program! We're excited to partner with you
 |---------|-------------|
 | [Program Overview](#program-overview) | Understanding our partner ecosystem and opportunities |
 | [Getting Started](#getting-started) | Registration, onboarding, and initial requirements |
-| [30-60-90 Day Onboarding](30-60-90-onbarding.md) | Structured pathway to partner success |
+| [30-60-90 Day Onboarding](./30-60-90-onbarding.md) | Structured pathway to partner success |
 | [Training & Certification](#training--certification) | Required and recommended learning paths |
 | [Working with GitLab](#working-with-gitlab) | Sales, technical, and marketing collaboration |
 | [Resources & Support](#resources--support) | Tools, templates, and assistance channels |

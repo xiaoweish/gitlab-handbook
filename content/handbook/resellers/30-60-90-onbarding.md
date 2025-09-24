@@ -3,8 +3,6 @@ title: "GitLab Partner Onboarding"
 description: "Welcome to the GitLab Channel Partner Program - let's get started with your onboarding"
 ---
 
-# 30-60-90 Day Partner Onboarding
-
 Our structured onboarding framework ensures your success from day one. This progressive approach builds your capabilities systematically while enabling quick wins.
 
 ## Phase 1: Days 1-30 (Foundation & Welcome)
