@@ -542,6 +542,6 @@ To make updates such as grammatical fixes and typos, you can have any approver r
 
 [^footnote1]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming
 [^footnote2]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with.
-[^footnote3]: Preferred pairings include Safari + VoiceOver (MacOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11)
+[^footnote3]: Preferred pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11)
 [^footnote4]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
-[^footnote5]: ZoomText (preferred), Microsoft Magnifier, MacOS Zoom Magnifier
+[^footnote5]: ZoomText (preferred), Microsoft Magnifier, macOS Zoom Magnifier
