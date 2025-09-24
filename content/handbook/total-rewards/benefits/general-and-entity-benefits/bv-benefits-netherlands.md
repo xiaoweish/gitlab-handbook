@@ -13,7 +13,7 @@ In addition to the local benefits listed below, all Netherlands team members hav
 
 ## Getting Support When You Need It
 
-Can't find what you're looking for? Visit the main [People Operations page](https://handbook.gitlab.com/handbook/people-group/).
+Can't find what you're looking for? Visit the main [People Operations page](/handbook.gitlab.com/handbook/people-group/).
 
 ### Resources Available to You
 
@@ -154,7 +154,7 @@ Netherlands team members receive the customary vacation money payment each May, 
 
 * Paid annually in May
 * Amount determined by [government regulations](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld)
-* Built into your offer and reflected in the [Compensation Calculator](https://handbook.gitlab.com/handbook/total-rewards/compensation/compensation-calculator/)
+* Built into your offer and reflected in the [Compensation Calculator](/handbook.gitlab.com/handbook/total-rewards/compensation/compensation-calculator/)
 
 </details>
 
@@ -217,8 +217,8 @@ All Netherlands team members receive automatic accident insurance coverage at no
 <summary>Coverage & Key Features</summary>
 
 * 2x annual salary for death or permanent disability due to accident  
-* Maximum annual salary coverage: ‚Ç¨250,000  
-* Flat ‚Ç¨50,000 coverage for interns  
+* Maximum annual salary coverage: EUR 250,000  
+* Flat EUR 50,000 coverage for interns  
 * No enrollment required \- automatic coverage
 
 </details>
@@ -314,7 +314,7 @@ Support for your home internet costs as part of our remote work setup.
 
 <summary>How to Access</summary> 
 
-* See [Global Travel and Expense Policy \- Internet section](https://handbook.gitlab.com/handbook/finance/expenses/#internet)
+* See [Global Travel and Expense Policy \- Internet section](/handbook.gitlab.com/handbook/finance/expenses/#internet)
 
 </details>
 
@@ -365,7 +365,7 @@ Time to bond with your new child and support your partner.
 
 * 5 days paid leave immediately after birth
 * Additional 5 weeks paid leave within 6 months (at 70% of maximum day wage)
-* Review [company policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits
+* Review [company policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits
 
 </details>
 
