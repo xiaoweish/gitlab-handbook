@@ -194,16 +194,16 @@ Learn more about eligibility at the [Ministry of Manpower website](https://www.m
 
 ### Annual Leave
 
-* Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.
-  * 1 year of service: 7 days/year
-  * 2 years of service: 8 days/year
-  * 3 years of service: 9 days/year
-  * 4 years of service: 10 days/year
-  * 5 years of service: 11 days/year
-  * 6 years of service: 12 days/year
-  * 7 years of service: 13 days/year
-  * 8 years of service: 14 days/year
-
+- Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.
+  - 1 year of service: 7 days/year
+  - 2 years of service: 8 days/year
+  - 3 years of service: 9 days/year
+  - 4 years of service: 10 days/year
+  - 5 years of service: 11 days/year
+  - 6 years of service: 12 days/year
+  - 7 years of service: 13 days/year
+  - 8 years of service: 14 days/year
+  
 - Runs concurrently with GitLab PTO
 - Enter time off in Workday using "Paid Time Off" option
 - Coordinate with your team to ensure coverage
