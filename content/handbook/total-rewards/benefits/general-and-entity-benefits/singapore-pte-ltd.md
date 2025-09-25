@@ -6,7 +6,7 @@ description: "Discover GitLab's benefits for team members in Singapore"
 ## We've Got You Covered
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -32,6 +32,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 **Step 1**: Check if your specialist is in the [IHP Panel Clinics Directory](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
 
 **Step 2**:
+
 - **If your specialist is in the panel**: Contact IHP at +64 6715 9422 before your appointment for cashless arrangement
 - **If your specialist is not in the panel**: Obtain a specialist memo with diagnosis and submit with your claim through the IHP portal
 
@@ -41,6 +42,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 <summary>IHP Portal - Your benefits hub</summary> 
 
 Access the IHP Portal to:
+
 - Submit and track claims
 - Schedule teleconsultations
 - Find panel providers near you
@@ -149,7 +151,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 - **1st and 2nd births**: 8 weeks employer-paid + 8 weeks government-paid
 - **3rd+ births**: 16 weeks government-paid
 - First 8 weeks must be continuous; remaining weeks flexible within 12 months of birth
-- Eligible team members receive concurrent [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- Eligible team members receive concurrent [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
 </details>
 
@@ -157,7 +159,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 <summary>Employment Act Maternity Leave (12 weeks)</summary>
 
 - 8 weeks paid + 4 weeks unpaid
-- With [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), eligible team members receive up to 16 weeks paid
+- With [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), eligible team members receive up to 16 weeks paid
 
 </details>
 
@@ -175,7 +177,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 Team members employed for at least 3 months before due date may receive:
 
 - 4 weeks government-paid paternity leave
-- Up to 16 weeks total when combined with [GitLab Parental Leave](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- Up to 16 weeks total when combined with [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
  for eligible team members
 
 <details markdown="1">
@@ -192,15 +194,15 @@ Learn more about eligibility at the [Ministry of Manpower website](https://www.m
 
 ### Annual Leave
 
-- Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.
-   - 1 year of service: 7 days/year
-   - 2 years of service: 8 days/year
-   - 3 years of service: 9 days/year
-   - 4 years of service: 10 days/year
-   - 5 years of service: 11 days/year
-   - 6 years of service: 12 days/year
-   - 7 years of service: 13 days/year
-   - 8 years of service: 14 days/year
+* Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.
+  * 1 year of service: 7 days/year
+  * 2 years of service: 8 days/year
+  * 3 years of service: 9 days/year
+  * 4 years of service: 10 days/year
+  * 5 years of service: 11 days/year
+  * 6 years of service: 12 days/year
+  * 7 years of service: 13 days/year
+  * 8 years of service: 14 days/year
 
 - Runs concurrently with GitLab PTO
 - Enter time off in Workday using "Paid Time Off" option
