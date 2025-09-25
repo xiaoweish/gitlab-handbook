@@ -8,7 +8,7 @@ description: "GitLab LTD (UK) benefits specific to UK based team members."
 **Clear Benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -42,6 +42,7 @@ GitLab provides private medical insurance through AXA PPP to support your health
 <summary>How to Enroll/Access</summary>
 
 Email total-rewards@gitlab.com and Lisa.Holland@wtwco.com with:
+
 - Your full name, date of birth, and current address
 - Employee ID
 - Family member details if adding dependents (name, DOB, address)
@@ -106,6 +107,7 @@ The Team Member cost will be deducted from their paycheck on a monthly basis. Th
 **Support for your eye health while working with display screens.**
 
 As you work with display screens regularly, GitLab reimburses:
+
 - Up to £30 for eye examinations
 - Up to £120 for corrective lenses specifically required for display screen work (with optician's prescription confirming screen-only use)
 
@@ -182,7 +184,6 @@ Provides a tax-free lump sum payment to your loved ones, offering peace of mind 
 
 </details>
 
-
 ### Income Protection
 
 Provides 66% of your base salary if you cannot work due to illness or injury, plus vocational rehabilitation support.
@@ -221,7 +222,6 @@ Provides 66% of your base salary if you cannot work due to illness or injury, pl
 
 </details>
 
-
 ### Pension Scheme
 
 GitLab provides a Group Personal Pension Plan with Scottish Widows, helping you build financial security for retirement.
@@ -230,6 +230,7 @@ GitLab provides a Group Personal Pension Plan with Scottish Widows, helping you 
 <summary>Eligibility Requirements</summary>
 
 Automatic enrollment if you:
+
 - Earn over £10,000 annually
 - Are aged 22 or over
 - Are under State Pension Age
@@ -264,6 +265,7 @@ Non-Eligible jobholders must be offered the opportunity to opt in to an automati
 - Increase contributions via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352)
 
 The following process is followed by GitLab People Operations to enroll the team member under the pension scheme during onboarding:
+
 1. During onboarding, the Payroll Team informs Papaya Payroll of a new hire that joined the company in the UK.
 2. Once Papaya payroll has this information, the employee will be set up on the payroll and added to the pension file for Scottish Widows in preparation to be uploaded.
 3. The pension file is sent to Scottish Widows around the end of 6th of each month and will include any joiners/changes/leavers from the previous month’s payroll run. For example everyone who has been included on the pension file in October (the cut off is 15th October) Scottish Widows will be notified around 6th November
@@ -318,12 +320,14 @@ These contribution percentages are in line with [The Pension Regulator’s Auto-
 <summary>Opting Out</summary>
 
 If you decide to opt out of the scheme you can do this within one month of the enrollment date by following the instructions in the information from Scottish Widows. The Opt Out deadlines are:
+
 - You have four weeks from when the Scottish Widows welcome letter is dated.
 - If you do opt out by this date, any contributions that have already been taken from your pay will be returned to you and you’ll be treated as if you had never joined the pension scheme.
 - If you don’t opt out by this date, you can stop contributing at any time, in accordance with the pension scheme rules. If you do this, both your contributions and GitLab’s, up to that point, will remain invested in your pension pot until you take your benefits.
 - You can opt-out by completing the [Scottish Widows Opt-out form](https://drive.google.com/file/d/1FDCXW2qa3pniHIbkJ4vSkK-C_KGmLiNa/view?usp=sharing) for Group Pension Scheme. The form must be completed, then returned to Total Rewards at total-rewards@gitlab.com
 - The pension provider will also be able to tell you when the one month opt-out period started, if you aren’t sure.
 - An opt-out from the pension scheme normally lasts for three years. If you’ve opted out, or stopped contributions to the scheme, GitLab is required to automatically enroll you into the scheme at a later date (normally every three years).
+
 </details>
 
 <details markdown="1">
@@ -339,6 +343,7 @@ If you decide to re-join the scheme you can do so by submitting a HelpLab [ticke
 There’s a workplace pension webpage linked from this [document](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) that contains information about all the options available.
 
 When your policy is first set up, it’ll be set to:
+
 - ‘Pension Investment Approach’ (PIA)
 - A lifestyle switching approach for managing your investments as you approach retirement.
 - A default investment fund (such as ‘Scottish Widows Pension Portfolio Two Pension’)
@@ -348,12 +353,13 @@ Although you are currently invested in a Pension Investment Approach you also ha
 
 Read about all these investment options, and the funds available, on the [workplace pension webpage](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
 
-Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
+Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
 
 **Selecting funds online**
 This is an advanced feature that carries significant risk. For team-members comfortable with this, it’s not obvious how to enable it.
 
 To access ‘investing in our range of individual funds’ online you need to call Scottish Widows, and ask:
+
 - To come out of the lifestyle approach.
 - To come out of ‘Pension Investment Approach’ (PIA)
 - For online access to the range of funds.
@@ -377,7 +383,6 @@ Management charges vary by fund and are not on the fact sheets: use the charges 
 Willis Towers Watson act as employee benefit advisers to the GitLab GPPP and although cannot provide you with financial advice are available to explain the details of the GitLab GPPP and answer any questions you may have.
 </details> 
 
-
 ## Bike to Work/Tax Saver Commuter Scheme
 
 Purchase a bike and accessories tax-efficiently through salary sacrifice.
@@ -400,12 +405,12 @@ Purchase a bike and accessories tax-efficiently through salary sacrifice.
 3. Upload quote for approval
 4. Total Rewards reviews and approves
 5. Salary reduction arranged through payroll
-</details>
 
+</details>
 
 ## Growing Family leaves
 
-Supporting you through life's biggest moments. GitLab offers comprehensive parental leave benefits combining UK statutory entitlements with our [enhanced global policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+Supporting you through life's biggest moments. GitLab offers comprehensive parental leave benefits combining UK statutory entitlements with our [enhanced global policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 ### Maternity Leave
 
@@ -571,7 +576,7 @@ Time to recharge and refresh.
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](handbook/people-group/paid-time-off/#gitlab-ltd-uk) 
+- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-ltd-uk) 
 - Accrues from start date
 - Pro-rated for part-time team members
 
@@ -593,7 +598,7 @@ Support when you're unwell.
 
 - Statutory Sick Pay for up to 28 weeks
 - First 3 days unpaid ("waiting days")
-- Runs concurrently with [GitLab PTO](handbook/people-group/paid-time-off/#sick-time---taking-and-reporting)
+- Runs concurrently with [GitLab PTO](/handbook/people-group/paid-time-off/#sick-time---taking-and-reporting)
 
 </details>
 
@@ -613,5 +618,6 @@ View [Certificate](https://drive.google.com/file/d/1RCbwcUClPUxmkJALT9Ojk_TdTyCW
 ## Questions?
 
 For any questions about your benefits, reach out to our support teams:
+
 - Benefits: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 - Leave of absence: leaves@gitlab.com
