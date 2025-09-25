@@ -25,7 +25,7 @@ These standards apply to all GitLab team members hired through GitLab GmbH, whic
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
+In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Overview
 
@@ -149,7 +149,6 @@ Dual pension plan structure supplementing mandatory state pension. Review the [G
 * Expert consultation available: [meinebAV@wtwco.com](mailto:meinebAV@wtwco.com)
 
 </details>
-
 
 ### Personal Accident Insurance 
 
@@ -358,9 +357,9 @@ This section summarizes the leave benefits for Germany team members. For detaile
 
 GitLab GmbH employees in Germany are entitled to both the statutory German parental and Maternity Leave as well as GitLab’s global 16-week paid Parental Leave policy. Here’s how these policies interact:
 
-- **Maternity Leave**: The statutory Maternity Leave period (minimum 14 weeks for single births) is separate from and precedes both statutory German Parental Leave and GitLab’s paid Parental Leave.
-- **Parental Leave**: When overlapping with statutory paternity leave, GitLab’s paid Parental Leave will substitute for the gaps in payment.
-- **No statutory paternity/Maternity Leave**: If the GitLab team member does not apply for any statutory leave regarding the birth of their offspring, they are still eligible for GitLab’s global 16-week paid Parental Leave policy.
+* Maternity Leave: The statutory Maternity Leave period (minimum 14 weeks for single births) is separate from and precedes both statutory German Parental Leave and GitLab’s paid Parental Leave.
+* Parental Leave: When overlapping with statutory paternity leave, GitLab’s paid Parental Leave will substitute for the gaps in payment.
+* No statutory paternity/Maternity Leave: If the GitLab team member does not apply for any statutory leave regarding the birth of their offspring, they are still eligible for GitLab’s global 16-week paid Parental Leave policy.
 
 <details markdown="1">
 
