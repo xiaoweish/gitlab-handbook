@@ -312,6 +312,27 @@ Flexibility for ongoing childcare needs.
 
 1. Notify leaves@gitlab.com 6 weeks in advance
 2. Sign confirmation document 4 weeks before leave
+</details>
+
+### Midwife Support (for VHI Members)  
+
+VHI's Midwife Support Service provides expectant parents with dedicated support throughout pregnancy and after birth.  
+
+<details markdown="1">
+<summary>Key Features</summary>
+
+- Three antenatal consultations (one per trimester)  
+- Four postnatal consultations in first six weeks  
+- Personal guidance through your pregnancy journey  
+- Education and support at each stage
+</details>  
+
+<details markdown="1">
+<summary>How to Access</summary>
+
+- Register via VHI App or email midwife@vhi.ie
+- Receive confirmation and call within 2 working days  
+- [Service details](https://drive.google.com/file/d/1NpfuZN0GUbenPVH3hsVuTSwu4NhmgPWk/view?usp=sharing)
 </details>  
 
 ### Carer's Leave  
@@ -373,27 +394,6 @@ Paid time off for civic duty.
 <summary>Illness Benefit</summary>
 
 May be eligible for state support.  
-</details>  
-
-### Midwife Support (for VHI Members)  
-
-VHI's Midwife Support Service provides expectant parents with dedicated support throughout pregnancy and after birth.  
-
-<details markdown="1">
-<summary>Key Features</summary>
-
-- Three antenatal consultations (one per trimester)  
-- Four postnatal consultations in first six weeks  
-- Personal guidance through your pregnancy journey  
-- Education and support at each stage
-</details>  
-
-<details markdown="1">
-<summary>How to Access</summary>
-
-- Register via VHI App or email midwife@vhi.ie
-- Receive confirmation and call within 2 working days  
-- [Service details](https://drive.google.com/file/d/1NpfuZN0GUbenPVH3hsVuTSwu4NhmgPWk/view?usp=sharing)
 </details>  
 
 ## Commuter Benefits  
