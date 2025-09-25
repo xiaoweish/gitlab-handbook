@@ -367,6 +367,7 @@ To access ‘investing in our range of individual funds’ online you need to ca
 The change may take a couple of days to come into effect, and they’ll write and confirm the change.
 
 Having enabled online fund management, you can search for and select the funds on the [policy website](https://personal.secure.scottishwidows.co.uk/). The [workplace pension page](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing) also has a link to a fund list, plus a PDF which explains:
+
 - The different groups of funds Scottish Widows offers.
 - A summary of each fund.
 - A fund fact sheet is provided for each fund with usual information such as previous performance.
