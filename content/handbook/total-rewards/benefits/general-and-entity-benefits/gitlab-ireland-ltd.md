@@ -4,6 +4,7 @@ description: "Discover GitLab's benefits for team members in Ireland"
 ---
 
 ## We've Got You Covered
+
 Clear benefits, real support  
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.  
@@ -20,10 +21,12 @@ GitLab provides comprehensive private medical coverage through VHI, giving you a
 <summary>Eligibility Requirements</summary>
 
 - All full-time team members  
-- Coverage includes:  
+- Coverage includes:
+
   - Team member's spouse  
   - Domestic partner  
   - Children up to age 21 (if enrolled in school)
+
 </details>  
 
 <details markdown="1">
@@ -60,6 +63,7 @@ From 1st of May 2015, if you are 35 or over when you first take out private heal
 - Annual renewal: November 1  
 - New hires can enroll from hire date  
 - Policy auto-renews annually
+
 </details>  
 
 <details markdown="1">
@@ -67,6 +71,7 @@ From 1st of May 2015, if you are 35 or over when you first take out private heal
 
 - VHI Corporate Advice Line: 056 777 5800  
 - [Hospital Directory](https://vhi.ie/downloads)
+
 </details>  
 
 <details markdown="1">
@@ -86,6 +91,7 @@ Under the Safety, Health, and Welfare at Work Regulations 2007, GitLab provides 
 - Regular eye and eyesight exam reimbursement  
 - Up to €140 reimbursement for computer glasses (if medically required for VDU use only)  
 - Submit VHI claims first, then remaining costs through Navan
+
 </details>  
 
 <details markdown="1">
@@ -94,6 +100,7 @@ Under the Safety, Health, and Welfare at Work Regulations 2007, GitLab provides 
 1. Get eye exam and prescription
 2. Submit eligible costs through VHI first
 3. Submit remaining receipts via Navan and email the prescription to total-rewards@gitlab.com
+
 </details>  
 
 ## Financial Security  
@@ -110,6 +117,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 - Option for Additional Voluntary Contributions (AVCs)
 - Professional administration through NFP Ireland  
 - See the [Pension information video](https://docs.google.com/document/d/1i5ir2xMWMIQznq-tEGCmTkSfZ_GuuV46ARlKhAGYrS0/edit)
+
 </details>  
 
 <details markdown="1">
@@ -118,6 +126,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 1. Download the [Aviva Pension Form](https://docs.google.com/document/d/1i5ir2xMWMIQznq-tEGCmTkSfZ_GuuV46ARlKhAGYrS0/edit) (create a copy)
 2. Complete with your details
 3. Email to employeebenefits@nfpireland.ie from your GitLab email
+
 </details>  
 
 <details markdown="1">
@@ -127,6 +136,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 - Review investments through Aviva's Fund Centre
 - [New joiner FAQ](https://drive.google.com/file/d/10VEGE29XqHfCpM-axOXrW2vpmBgL3umn/view?usp=sharing)  
 - [Leaver options guide](https://drive.google.com/file/d/1GJpVSKGanT6xNg9wfKAd20N2trVjCGL5/view?usp=sharing)
+
 </details>  
 
 <details markdown="1">
@@ -134,6 +144,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 
 - Email: employeebenefits@nfpireland.ie  
 - Phone: +353 1 210 0210
+
 </details>  
 
 ### Life Insurance (Death in Service)  
@@ -146,6 +157,7 @@ All full-time team members automatically receive life insurance coverage at 4x a
 - 4x base annual salary coverage  
 - Automatic enrollment
 - [Scheme rules](https://drive.google.com/file/d/1T1HjLXj2f3FmMiX3D4HVhpYF_k8zwvyr/view?usp=sharing)
+
 </details>  
 
 <details markdown="1">
@@ -168,6 +180,7 @@ Full-time team members receive disability coverage providing 66% of base salary 
 - Coverage to age 65  
 - [Claim form](https://drive.google.com/file/d/1pHwaBoc0raokcgVsInJeE6QqhVa22XtF/view?usp=sharing)  
 - [Early intervention services](https://drive.google.com/file/d/1ESvfiqTa6Gw3OsvMvgXrykgUZA80QImn/view?usp=sharing)
+
 </details>  
 
 <details markdown="1">
@@ -176,6 +189,7 @@ Full-time team members receive disability coverage providing 66% of base salary 
 1. Notify total-rewards@gitlab.com
 2. Complete claim documentation
 3. Access support services as needed
+
 </details>  
 
 ### Additional Aviva Benefits
@@ -200,6 +214,7 @@ GitLab provides comprehensive maternity leave support that goes beyond statutory
 - Additional 16 weeks unpaid leave available  
 - Must start 2 weeks before due date  
 - Minimum 4 weeks after birth
+
 </details>  
 
 <details markdown="1">
@@ -208,6 +223,7 @@ GitLab provides comprehensive maternity leave support that goes beyond statutory
 - 100% salary for up to 16 weeks (includes state benefit top-up)  
 - State Maternity Benefit: €262/week (subject to PRSI)  
 - Support throughout your leave journey
+
 </details>  
 
 <details markdown="1">
@@ -217,6 +233,7 @@ GitLab provides comprehensive maternity leave support that goes beyond statutory
 2. Receive completed MB2 form from Absence Management
 3. Apply via [gov.ie](https://www.gov.ie/en/service/apply-for-maternity-benefit/) at least 6 weeks before leave
 4. Submit time off in Workday (Parental Leave category)
+
 </details>  
 
 ### Adoptive Leave  
@@ -229,6 +246,7 @@ Comprehensive support for growing families.
 - 24 weeks ordinary adoptive leave  
 - Additional 16 weeks unpaid leave available  
 - Begins on placement date
+
 </details>  
 
 <details markdown="1">
@@ -236,6 +254,7 @@ Comprehensive support for growing families.
 
 - 100% salary for up to 16 weeks (includes state benefit top-up)  
 - State Adoptive Benefit: €262/week (subject to PRSI)
+
 </details>  
 
 <details markdown="1">
@@ -244,6 +263,7 @@ Comprehensive support for growing families.
 1. Notify leaves@gitlab.com with dates
 2. Apply via [gov.ie](https://www.gov.ie/en/service/295b84-adoptive-benefit/) at least 6 weeks before leave
 3. Submit time off in Workday
+
 </details>  
 
 ### Paternity Leave  
@@ -256,6 +276,7 @@ Time to bond with your newborn.
 - Father of the child  
 - Partner of the mother  
 - Parent of donor-conceived child
+
 </details>  
 
 <details markdown="1">
@@ -264,6 +285,7 @@ Time to bond with your newborn.
 - 2 consecutive weeks within first 6 months  
 - State Paternity Benefit: €262/week (subject to PRSI)  
 - GitLab tops up to 100% salary
+
 </details>  
 
 <details markdown="1">
@@ -271,7 +293,8 @@ Time to bond with your newborn.
 
 1. Notify leaves@gitlab.com with due date
 2. Receive PB2 form from Absence Management
-3. Apply via [gov.ie](https://www.gov.ie/en/service/apply-for-paternity-benefit/) at least 4 weeks before leave  
+3. Apply via [gov.ie](https://www.gov.ie/en/service/apply-for-paternity-benefit/) at least 4 weeks before leave
+
 </details>  
 
 ### Parent's Leave  
@@ -285,6 +308,7 @@ Extended support for new parents.
 - Can be taken consecutively or separately  
 - State Parent's Benefit available (subject to PRSI)  
 - GitLab salary top-up applies
+
 </details>  
 
 <details markdown="1">
@@ -292,6 +316,7 @@ Extended support for new parents.
 
 1. Notify leaves@gitlab.com 6 weeks in advance
 2. Apply for benefit via [gov.ie](https://www.gov.ie/en/service/b321b1-parents-benefit/) 4 weeks before leave
+
 </details>  
 
 ### Parental Leave  
@@ -305,6 +330,7 @@ Flexibility for ongoing childcare needs.
 - For children under 12 (16 with disability)  
 - Can split into blocks with manager approval  
 - Requires 1 year employment
+
 </details>  
 
 <details markdown="1">
@@ -312,6 +338,7 @@ Flexibility for ongoing childcare needs.
 
 1. Notify leaves@gitlab.com 6 weeks in advance
 2. Sign confirmation document 4 weeks before leave
+
 </details>
 
 ### Midwife Support (for VHI Members)  
@@ -325,6 +352,7 @@ VHI's Midwife Support Service provides expectant parents with dedicated support 
 - Four postnatal consultations in first six weeks  
 - Personal guidance through your pregnancy journey  
 - Education and support at each stage
+
 </details>  
 
 <details markdown="1">
@@ -333,6 +361,7 @@ VHI's Midwife Support Service provides expectant parents with dedicated support 
 - Register via VHI App or email midwife@vhi.ie
 - Receive confirmation and call within 2 working days  
 - [Service details](https://drive.google.com/file/d/1NpfuZN0GUbenPVH3hsVuTSwu4NhmgPWk/view?usp=sharing)
+
 </details>  
 
 ### Carer's Leave  
@@ -346,6 +375,7 @@ Support when caring for loved ones.
 - For full-time care of qualifying person  
 - Minimum 13-week periods  
 - GitLab provides 100% salary for first 25 working days if receiving state benefit
+
 </details>  
 
 <details markdown="1">
@@ -354,6 +384,7 @@ Support when caring for loved ones.
 1. Submit written notice to leaves@gitlab.com 6 weeks in advance
 2. Provide Department decision on care requirements
 3. Complete confirmation document 2 weeks before leave
+
 </details>  
 
 ## Time Off Policies  
@@ -364,36 +395,42 @@ Support when caring for loved ones.
 - 4 weeks annually as per [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-ireland)  
 - Team members cannot carry over unused days without written approval  
 - Mark as “Paid Time Off” in Workday
+
 </details>  
 
 <details markdown="1">
 <summary>Statutory Sick Leave</summary>
 
-7 days in 2025 (increasing annually).  
+7 days in 2025 (increasing annually).
+
 </details>  
 
 <details markdown="1">
 <summary>Domestic Violence Leave</summary>
 
-5 paid days per year for support services.  
+5 paid days per year for support services.
+
 </details>  
 
 <details markdown="1">
 <summary>Force Majeure Leave</summary>
 
-Up to 3 days for urgent family matters.  
+Up to 3 days for urgent family matters.
+
 </details>  
 
 <details markdown="1">
 <summary>Jury Service</summary>
 
-Paid time off for civic duty.  
+Paid time off for civic duty.
+
 </details>  
 
 <details markdown="1">
 <summary>Illness Benefit</summary>
 
-May be eligible for state support.  
+May be eligible for state support.
+
 </details>  
 
 ## Commuter Benefits  
@@ -409,6 +446,7 @@ Access tax savings on bicycles and public transport through TravelHub.
 - Up to €1,500 for electric bikes  
 - Monthly or annual travel tickets  
 - Tax savings through salary sacrifice
+
 </details>  
 
 <details markdown="1">
@@ -418,6 +456,7 @@ Access tax savings on bicycles and public transport through TravelHub.
 2. Select bike shop or travel operator
 3. Upload quote for approval
 4. Receive voucher after approval
+
 </details>
 
 <details markdown="1">
@@ -426,6 +465,7 @@ Access tax savings on bicycles and public transport through TravelHub.
 - Bike scheme: Once every 4 years
 - Travel tickets: 4% fee (annual) or €10 (monthly)
 - [TravelHub FAQs](https://support.hubex.ie/hc/en-ie/articles/360044040031)
+
 </details>  
 
 ## Questions?  
