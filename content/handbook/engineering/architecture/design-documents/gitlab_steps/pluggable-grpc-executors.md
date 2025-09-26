@@ -78,6 +78,7 @@ The proposed architecture introduces pluggable gRPC executors that directly repl
 **Plugin Lifecycle Management**: Process management using HashiCorp go-plugin framework, handling plugin discovery, startup, communication, and cleanup across different platforms.
 
 **Three Plugin Types**:
+
 - **Local Plugins**: Direct job execution on the runner host or in local containers
 - **Autoscaled Plugins**: Management of dynamic fleets of VMs or containers for job execution
 - **Kubernetes Plugins**: Pod-based job execution in Kubernetes clusters
@@ -137,6 +138,7 @@ type Executor interface {
 Runner configuration remains familiar while adding plugin paths to existing executor sections:
 
 **Kubernetes Plugin Configuration:**
+
 ```toml
 [[runners]]
   name = "kubernetes-runner"
@@ -156,6 +158,7 @@ Runner configuration remains familiar while adding plugin paths to existing exec
 ```
 
 **Autoscaled Plugin Configuration:**
+
 ```toml
 [[runners]]
   name = "autoscaled-runner"
@@ -177,6 +180,7 @@ Runner configuration remains familiar while adding plugin paths to existing exec
 ```
 
 **Local Plugin Configuration:**
+
 ```toml
 [[runners]]
   name = "local-runner"
@@ -198,10 +202,12 @@ Runner configuration remains familiar while adding plugin paths to existing exec
 This design is supported by proof-of-concept implementations that demonstrate the feasibility of the proposed architecture:
 
 **Merge Requests:**
+
 - **GitLab Runner Plugin Integration**: [MR 5748](https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/5748) - Plugin executor implementation and job delegation
 - **Kubernetes Executor Plugin**: [MR 1](https://gitlab.com/josephburnett/hello-kubernetes-executor-step/-/merge_requests/1) - Standalone Kubernetes executor plugin
 
 **Documentation:**
+
 - **Demo Video**: [End-to-End Demonstration](https://www.youtube.com/watch?v=5FoeeRnpBV8)
 - **Architecture Overview**: Detailed plugin architecture and implementation examples
 
@@ -212,6 +218,7 @@ This design is supported by proof-of-concept implementations that demonstrate th
 The plugin architecture uses the HashiCorp go-plugin framework to enable external executor plugins that communicate with GitLab Runner via gRPC. This provides cross-platform compatibility, robust process management, and secure plugin sandboxing.
 
 **Plugin Discovery and Loading**:
+
 - Plugins are discovered based on the `plugin_path` configuration
 - Each plugin is a standalone executable implementing the gRPC Executor interface
 - HashiCorp go-plugin handles process lifecycle, communication, and cleanup
@@ -302,7 +309,7 @@ The Kubernetes executor plugin demonstrates the full capabilities of the plugin 
 
 **Plugin Structure**:
 
-```
+```text
 plugins/kubernetes-executor-plugin/
 ├── bin/kubernetes-executor-plugin       # gRPC plugin binary
 ├── main.go                              # Plugin implementation
@@ -363,8 +370,6 @@ func (k *KubernetesExecutorPlugin) Delete(ctx context.Context, credentials Crede
     return k.kubeClient.CoreV1().Pods(k.config.Namespace).Delete(ctx, credentials.PodName, metav1.DeleteOptions{})
 }
 ```
-
-
 
 ### Migration Strategy
 
