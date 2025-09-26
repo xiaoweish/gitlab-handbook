@@ -13,7 +13,7 @@ In addition to the local benefits listed below, all Netherlands team members hav
 
 ## Getting Support When You Need It
 
-Can't find what you're looking for? Visit the main [People Operations page](/handbook.gitlab.com/handbook/people-group/).
+Can't find what you're looking for? Visit the main [People Operations page](/handbook/people-group/).
 
 ### Resources Available to You
 
@@ -154,7 +154,7 @@ Netherlands team members receive the customary vacation money payment each May, 
 
 * Paid annually in May
 * Amount determined by [government regulations](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld)
-* Built into your offer and reflected in the [Compensation Calculator](/handbook.gitlab.com/handbook/total-rewards/compensation/compensation-calculator/)
+* Built into your offer and reflected in the [Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/)
 
 </details>
 
@@ -266,8 +266,8 @@ Eligible team members may apply for tax advantages under the 30% ruling.
 
 <summary>How to Access</summary> 
 
-* Review eligibility on our [Visas page](/handbook.gitlab.com/handbook/people-group/visas/#30-ruling-in-the-netherlands)
-* [Expense reimbursement available](/handbook.gitlab.com/handbook/people-group/visas/#expensing)
+* Review eligibility on our [Visas page](/handbook/people-group/visas/#30-ruling-in-the-netherlands)
+* [Expense reimbursement available](/handbook/people-group/visas/#expensing)
 * Contact: [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu) (copy [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com))
 
 </details>
@@ -314,7 +314,7 @@ Support for your home internet costs as part of our remote work setup.
 
 <summary>How to Access</summary> 
 
-* See [Global Travel and Expense Policy \- Internet section](/handbook.gitlab.com/handbook/finance/expenses/#internet)
+* See [Global Travel and Expense Policy \- Internet section](/handbook/finance/expenses/#internet)
 
 </details>
 
@@ -332,7 +332,7 @@ Support for your home internet costs as part of our remote work setup.
 * 10 weeks after birth
 * Can reduce pre-birth leave to minimum 4 weeks and add unused days after birth
 * 100% salary continuation (GitLab tops up [UWV benefit](https://www.uwv.nl/en/about-uwv/executive-board))
-* The statutory leave will run concurrently with [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+* The statutory leave will run concurrently with [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
 </details>
 
@@ -365,7 +365,7 @@ Time to bond with your new child and support your partner.
 
 * 5 days paid leave immediately after birth
 * Additional 5 weeks paid leave within 6 months (at 70% of maximum day wage)
-* Review [company policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits
+* Review [company policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits
 
 </details>
 
@@ -479,7 +479,7 @@ Comprehensive coverage when you're unable to work due to illness.
 
 * Select "Out Sick" in Workday
 
-Employees of GitLab B.V. have further rights and responsibilities regarding sick time based on Dutch law, as written into their employment [contracts](/internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/):
+Employees of GitLab B.V. have further rights and responsibilities regarding sick time based on Dutch law, as written into their employment [contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/):
 
 * Team members must notify their manager of any sick leave needed.
 * Team members must then enter the sick time via Workday as aligned above.
@@ -500,7 +500,7 @@ Guaranteed time to rest and recharge throughout the year.
 
 <summary>Leave Entitlement</summary>
 
-* Minimum 20 vacation days annually as per the [statutory requirements](/handbook.gitlab.com/handbook/people-group/paid-time-off/#gitlab-bv-netherlands)  
+* Minimum 20 vacation days annually as per the [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-bv-netherlands)  
 * Accrue at 1.67 days/month from start date
 * Unused days carry over to the next calendar year but expire July 1st
 * Pro-rated for partial years

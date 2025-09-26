@@ -8,7 +8,7 @@ description: "Discover GitLab's benefits for team members in Korea"
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Korea team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
+In addition to the local benefits listed below, all Korea team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -85,7 +85,7 @@ GitLab does not currently offer supplemental pension benefits, as the National P
 
 ## Growing Family Leaves
 
-GitLab Korea provides **comprehensive parental leave benefits** that go beyond statutory requirements, ensuring you have the time and financial security to focus on your family during these important moments. The information below outlines the statutory entitlement for each leave, team members may be eligible for [GitLab Parental Leave policy](./handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) in addition to their statutory coverage.
+GitLab Korea provides **comprehensive parental leave benefits** that go beyond statutory requirements, ensuring you have the time and financial security to focus on your family during these important moments. The information below outlines the statutory entitlement for each leave, team members may be eligible for [GitLab Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) in addition to their statutory coverage.
 
 ### Maternity Leave
 

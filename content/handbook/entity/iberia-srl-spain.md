@@ -37,12 +37,12 @@ Team members ought to be classified under a professional group and level (by are
 
 ### Important Policies
 
-* [People Policies](/handbook.gitlab.com/handbook/people-policies/) \- Directory of relevant policies with Spanish translations available for reference purposes [here](/handbook.gitlab.com/handbook/people-policies/#translations)  
-* [Legal Policies](/handbook.gitlab.com/handbook/legal/#gitlab-policies) \- Spanish translations available for reference purposes [here](/handbook.gitlab.com/handbook/people-policies/#translations)
+* [People Policies](/handbook/people-policies/) \- Directory of relevant policies with Spanish translations available for reference purposes [here](/handbook/people-policies/#translations)  
+* [Legal Policies](/handbook/legal/#gitlab-policies) \- Spanish translations available for reference purposes [here](/handbook/people-policies/#translations)
 * Daily time logging required (mandatory by Spanish law)  
 * Monthly timesheet submission by 2nd of following month  
 * Templates available in [English and Spanish](https://drive.google.com/drive/folders/1KFUjpX1T2EBLqsi2c6jauI7odIiu9WXF)  
-* Submit through [HelpLab](/handbook.gitlab.com/handbook/business-technology/enterprise-applications/guides/helplab-guide/) (Payroll ‚Üí Timecards)
+* Submit through [HelpLab](handbook/business-technology/enterprise-applications/guides/helplab-guide/) (Payroll ‚Üí Timecards)
 
 ## Timekeeping Policies
 
@@ -101,7 +101,7 @@ Timesheets contain 4 columns for logging worked time: **Time In, Time Out, Break
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-In addition to the local benefits listed below, all Spain team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Spain team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -526,7 +526,7 @@ Monthly allowance supporting your home office needs.
 
 Reimbursement for approved business expenses.
 
-* Follows [GitLab Global Travel and Expense Policy](/handbook.gitlab.com/handbook/finance/expenses/)  
+* Follows [GitLab Global Travel and Expense Policy](/handbook/finance/expenses/)  
 * Submit through standard expense process  
 * Subject to GitLab-established limits
 
@@ -549,7 +549,7 @@ Support that's there when you need it.
 **Payroll Support**
 
 * Contact: [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com)   
-* Access: Through [HelpLab](/handbook.gitlab.com/handbook/business-technology/enterprise-applications/guides/helplab-guide/) in Okta  
+* Access: Through [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/) in Okta  
 * For: Payslip access, payroll questions
 
 **Willis Towers Watson (Benefits Broker)**

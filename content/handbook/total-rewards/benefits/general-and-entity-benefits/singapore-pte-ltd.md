@@ -6,7 +6,7 @@ description: "Discover GitLab's benefits for team members in Singapore"
 ## We've Got You Covered
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -151,7 +151,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 - **1st and 2nd births**: 8 weeks employer-paid + 8 weeks government-paid
 - **3rd+ births**: 16 weeks government-paid
 - First 8 weeks must be continuous; remaining weeks flexible within 12 months of birth
-- Eligible team members receive concurrent [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- Eligible team members receive concurrent [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
 </details>
 
@@ -159,7 +159,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 <summary>Employment Act Maternity Leave (12 weeks)</summary>
 
 - 8 weeks paid + 4 weeks unpaid
-- With [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), eligible team members receive up to 16 weeks paid
+- With [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), eligible team members receive up to 16 weeks paid
 
 </details>
 
@@ -177,7 +177,7 @@ Team members employed for at least 3 months before birth may be eligible for the
 Team members employed for at least 3 months before due date may receive:
 
 - 4 weeks government-paid paternity leave
-- Up to 16 weeks total when combined with [GitLab Parental Leave](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- Up to 16 weeks total when combined with [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
  for eligible team members
 
 <details markdown="1">

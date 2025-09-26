@@ -8,7 +8,7 @@ description: "GitLab France S.A.S. benefits specific to France-based team member
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all France team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all France team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -159,7 +159,7 @@ GitLab France offers comprehensive parental leave benefits that meet or exceed s
 <summary>How to Apply</summary>
 
 1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
-2. Review [GitLab's Parental Leave policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 3. Apply for social security benefits as applicable
 4. Provide required documentation to leaves@gitlab.com 
 
@@ -192,7 +192,7 @@ GitLab France offers comprehensive parental leave benefits that meet or exceed s
 <summary>How to Apply</summary>
 
 1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
-2. Review [GitLab's Parental Leave policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 3. Apply for social security benefits as applicable
 4. Provide required documentation to leaves@gitlab.com 
 
@@ -249,7 +249,7 @@ Must track time in both Workday and Mihi
 - Statutory vacation days per French requirements
 - Additional RTT days for work-life balance. Team members are responsible for ensuring that they are tracking their time accurately, both in Mihi and in Workday.
 - Flexible time off through GitLab's PTO policy
-- Team members can review [statutory requirements](/handbook.gitlab.com/handbook/people-group/paid-time-off/#gitlab-sas-france) in relation to vacation
+- Team members can review [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-sas-france) in relation to vacation
 - Team members should be aware of their applicable leave categories and can [review logging requirements](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/#logging-time-away) for logging time away from work and the suggested order for using leave balances (internal access only)
 
 </details>
@@ -364,4 +364,4 @@ For any questions, reach out to our support teams:
 
 - **Benefits**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 - **Leave and absence**: leaves@gitlab.com 
-- **Additional resources**: [People Operations page](/handbook.gitlab.com/handbook/people-group/)
+- **Additional resources**: [People Operations page](/handbook/people-group/)

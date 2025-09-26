@@ -8,7 +8,7 @@ description: "GitLab LTD (UK) benefits specific to UK based team members."
 **Clear Benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Health & Wellbeing
 
@@ -353,7 +353,7 @@ Although you are currently invested in a Pension Investment Approach you also ha
 
 Read about all these investment options, and the funds available, on the [workplace pension webpage](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
 
-Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
+Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
 
 **Selecting funds online**
 This is an advanced feature that carries significant risk. For team-members comfortable with this, it’s not obvious how to enable it.
@@ -411,7 +411,7 @@ Purchase a bike and accessories tax-efficiently through salary sacrifice.
 
 ## Growing Family leaves
 
-Supporting you through life's biggest moments. GitLab offers comprehensive parental leave benefits combining UK statutory entitlements with our [enhanced global policy](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+Supporting you through life's biggest moments. GitLab offers comprehensive parental leave benefits combining UK statutory entitlements with our [enhanced global policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 ### Maternity Leave
 
