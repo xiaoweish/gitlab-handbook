@@ -495,32 +495,36 @@ For the exit criteria of **AI features**, in addition to the above, see the [UX 
 
 ## Accessibility criteria
 
-Accessibllity is a top-tier concern in the product development flow. GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
+Accessibllity is a top-tier concern in GitLab's product development flow. Accessibility empowers users by removing barriers and improving usability. To achieve these goals, new features shoudl be built to the [WCAG 2.2](https://www.w3.org/TR/WCAG22/) specification, Level AA.
+
+GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
 
 ### Tier I: experimental features
 
 All `Tier I` testing can be completed while developing a feature using the GitLab Development Kit (GDK) or Pajamas Design System. This testing is critical for ensuring features are accessible and can prevent costly delays as features move toward general availability. Features in `Tier I` must pass the following criteria:
 
-- Feature uses semantic HTML
-- Feature has no accessibility linting errors
+- Feature uses semantic HTML. The [W3C Validator](https://validator.w3.org/) is a great service for checking code snippets.
+- Feature follows best practices for accessible rich internet application (ARIA) markup:
+  - [The rules of ARIA](https://www.w3.org/TR/using-aria/#notes2)
+  - [ARIA Authoring Practices Guide (ARG)](https://www.w3.org/WAI/ARIA/apg/patterns/)
+- Feature has no [accessibility linting errors](https://docs.gitlab.com/development/fe_guide/accessibility/#linting-for-accessibility-defects)
 - Feature passes an [axe browser plugin](https://www.deque.com/get-started-axe-devtools-browser-extension/) scan
 - All interactions and tasks can be completed by [keyboard only](https://webaim.org/techniques/keyboard/)
 - Layout stays functional when feature is zoomed to 200% [^footnote1]
+- Feature has been reviewed for [color contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ### Tier II: beta features
 
 `Tier II` testing is more involved and may include design, technical writing, and accessibility engineering. Features in `Tier II` must meet all `Tier I` accessibility criteria. Features must also pass the following:
 
-- Feature has been reviewed for color contrast
 - Feature has been reviewed for colorblind usability
 - Feature has been reviewed for use of color to convey meaning
 - Layout stays functional when feature is progressively zoomed to 400%
 - Instructions, errors, and invalid states are written in plain language
-- Icons and form elements have accessible labels
 - Interactive elements have unique, descriptive text [^footnote2]
-- HTML IDs are unique and prevent collisions when multiple elements are on screen
 - Feature manages and updates keyboard focus correctly for user interactions
 - Feature has been tested with at least one preferred browser and screen reader pairing [^footnote3]
+- Unique terms, labels, and instructions are [internationalized](/handbook/marketing/localization/category_internationalization/)
 
 ### Tier III: general availability features
 
@@ -531,7 +535,6 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 - Feature has been tested with OS-level zooming software [^footnote5]
 - Errors, invalid states, and visual changes are announced to screen readers on time and in context
 - Users can easily correct errors or reset feature to a known-good state
-- Unique terms, labels, and instructions are [internationalized](/handbook/marketing/localization/category_internationalization/)
 
 ## Contributing to this page
 
@@ -540,8 +543,8 @@ To make updates such as grammatical fixes and typos, you can have any approver r
 
 ## Footnotes
 
-[^footnote1]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming
-[^footnote2]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with.
-[^footnote3]: Preferred pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11)
+[^footnote1]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming. See [SC 1.4.10: Reflow (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
+[^footnote2]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with. See GitLab's guidance on [link text](https://design.gitlab.com/patterns/contextual-help/#link-text) and [providing clarity with extra words](https://design.gitlab.com/content/ui-text/#when-extra-words-provide-clarity).
+[^footnote3]: Preferred desktop pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11). Preferred mobile pairings include Safari + VoiceOver (iOS). Learn how the Pajamas Design System team [uses screen readers](https://design.gitlab.com/accessibility/screen-readers#screen-reader-and-browser-combinations).
 [^footnote4]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
 [^footnote5]: ZoomText (preferred), Microsoft Magnifier, macOS Zoom Magnifier
