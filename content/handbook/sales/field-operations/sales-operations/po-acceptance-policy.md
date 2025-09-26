@@ -13,7 +13,7 @@ If a customer requires a Purchase Order to accept our invoice, the following inf
 1. Product Description matches Order Form
 1. Subtotal matches Order Form
 1. Payment Terms matches Order form OR is less than the Order Form
-1. GitLab entity name and address matches Order Form (top right corner of Page 1)
+1. GitLab entity name and address matches Order Form (bottom right corner of Page 1)
 1. Sold To contact name, email, and address
 1. Bill To contact name, email and address
 
@@ -23,7 +23,7 @@ If a customer requires a Purchase Order to accept our invoice, the following inf
 1. Product Description matches Order Form
 1. Subtotal matches Order Form
 1. Payment Terms matches Order form OR is less than the Order Form
-1. GitLab entity name and address matches Order Form (top right corner of Page 1)
+1. GitLab entity name and address matches Order Form (bottom right corner of Page 1)
 1. Sold To contact name, email, and address
 1. Bill To contact name, email and address
 1. Quote number reference, must match related Order Form (**required**)
