@@ -118,8 +118,8 @@ How can I get involved in Sec Pod?
 
 ### Security Dashboard / Vulnerability Report
 
-- Slack: `#g_secure_threat_insights`
-- GitLab.com label: ~"group::threat insights"
+- Slack: `#s_srm_security_insights`
+- GitLab.com label: ~"group::security insights"
 - Security Dashboard Docs: https://docs.gitlab.com/user/application_security/security_dashboard/
 - Vulnerability Report docs: https://docs.gitlab.com/user/application_security/vulnerability_report/
 - Vulnerability pages docs: https://docs.gitlab.com/user/application_security/vulnerabilities/

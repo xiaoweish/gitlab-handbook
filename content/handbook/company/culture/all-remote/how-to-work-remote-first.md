@@ -82,11 +82,11 @@ When you give the bonus and celebrate the bonus in Slack, it also serves as a re
 
 Remote teams have an easier time speaking freely about travel. Because they're remote, they're autonomous by default, and location is [decoupled from output](/handbook/values/#measure-impact-not-activity). In-office teams face stigmas related to conversing about vacations in the office.
 
-An easy way to force this toxic cloud of taboo out of your team is to use a digital program to remind team members to take time off. At GitLab, we work with [Time Off by Deel](https://www.deel.com/plugins/pto/) in conjunction with Workday to create an [opt-in program](/handbook/people-group/paid-time-off/#monthly-reminder-to-consider-taking-pto) which sends a direct message on the first working day of each month asking the individual to consider what time they plan on taking this month to rest and recharge. It also gives permission to the team member to directly confront their manager if they feel as if they cannot possibly take time off.
+An easy way to force this toxic cloud of taboo out of your team is to use a digital program to remind team members to take time off. At GitLab, we work with [Time Off by Deel](https://www.deel.com/plugins/pto/) in conjunction with Workday to create an [opt-in program](/handbook/people-group/time-off-and-absence/time-off-types/) which sends a direct message on the first working day of each month asking the individual to consider what time they plan on taking this month to rest and recharge. It also gives permission to the team member to directly confront their manager if they feel as if they cannot possibly take time off.
 
 GitLab's verbiage is below.
 
-> Hi there! Have you thought about what days you may take off this month? 🌴⛰️ We want to make sure you stay healthy! If you feel like you can't reasonably take time off, feel welcome to add this note to your next 1:1 with your manager and discuss further. Learn more about paid time off at GitLab: `https://handbook.gitlab.com/handbook/people-group/paid-time-off/`
+> Hi there! Have you thought about what days you may take off this month? 🌴⛰️ We want to make sure you stay healthy! If you feel like you can't reasonably take time off, feel welcome to add this note to your next 1:1 with your manager and discuss further. Learn more about paid time off at GitLab: `https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/`
 
 This remote-first behavior triggers a healthy reminder for people to chat about travel or spending time in their community — informal communication that is centered about prioritizing [mental health](mental-health/).
 

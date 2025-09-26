@@ -197,3 +197,6 @@
 # Database Frameworks move to Data engineering - remove 2025-12-31
 /handbook/engineering/infrastructure-platforms/data-access/database-framework/ content/handbook/engineering/data-engineering/database-framework/ 301
 /handbook/engineering/infrastructure-platforms/data-access/database-framework/* content/handbook/engineering/data-engineering/database-framework/:splat 301
+
+# Paid Time Off move to Time Off Types - remove 2025-09-24
+/handbook/people-group/paid-time-off/ /handbook/people-group/time-off-and-absence/time-off-types/ 301

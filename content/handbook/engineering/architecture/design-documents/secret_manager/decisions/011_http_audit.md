@@ -35,9 +35,6 @@ A new `http` audit device will be proposed to upstream OpenBao. This will
 support sending a POST response with the JSON audit log directly as the
 body. This will have the ability to set custom headers to be sent along with
 the request, mirroring [GitLab's webhook authorization model](https://docs.gitlab.com/user/project/integrations/webhooks/#custom-headers).
-An optional `max_queue_size=0` parameter will enable an in-memory request
-queue for when the HTTP server backs up. Events exceeding this queue will
-be silently dropped.
 
 This audit device will be added to all environments. We'll use a custom
 header, `X-GitLab-Token`, with a value provisioned from the environment

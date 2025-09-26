@@ -5,7 +5,7 @@ description: Guidelines for how time off applies to Support team members and wha
 
 ## Support Team Member Time Off
 
-The Support Team follows [GitLab's paid time off policy](/handbook/people-group/paid-time-off/).
+The Support Team follows [GitLab's paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 We balance that with the need to deliver support to our customers every day.
 This page is intended to provide all Support Team Members with an understanding
 of what we need to do to achieve that balance, making it possible for all to
@@ -70,7 +70,7 @@ A little thoughtfulness on everybody's part will go a long way toward making it
 possible for everyone to take their desired days off. As you look to plan your
 time off, please:
 
-- ensure you know the [company wide paid time off guidelines](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
+- ensure you know the [company wide paid time off guidelines](/handbook/people-group/time-off-and-absence/time-off-types/)
 - consider a different time off schedule if your [regional capacity calendar](https://gitlab.com/gitlab-com/support/toolbox/support-calendar) shows that on any of the days you would be absent, the regional team would be short by 20% or more of its people
 - check the regional calendar and coordinate with your manager to ensure we have sufficient cover for days with low availability. You can do this by ensuring that you are subscribed to your associated regional calendar (i.e., `EMEA - OOO`, `AMER - OOO`, `APAC - OOO`) and that prior to booking time off, you check the calendar:
   - 🟩 Green: You're good to book PTO.
@@ -198,7 +198,7 @@ Otherwise:
 ## General Tips
 
 In addition to the company-wide tips in
-[Communicating Your Time Off](/handbook/people-group/paid-time-off/#communicating-your-time-off),
+[Communicating Your Time Off](/handbook/people-group/time-off-and-absence/time-off-types/),
 take a look at these tips to increase your ability to disconnect from work,
 truly make the most of your time off, and make it easier to return to work:
 
@@ -267,7 +267,7 @@ The manager will inform the team and relevant stakeholders about the temporary d
 
 Conduct a Debriefing: The manager will meet with the team member to review the progress made, any challenges encountered, and the outcomes of decisions made in their absence.
 
-For more tips, check [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+For more tips, check [returning from pto](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Shift Engineer Time Off
 

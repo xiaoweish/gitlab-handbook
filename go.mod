@@ -7,5 +7,6 @@ require github.com/google/docsy v0.12.0
 require (
 	github.com/FortAwesome/Font-Awesome v0.0.0-20241216213156-af620534bfc3 // indirect
 	github.com/google/docsy/dependencies v0.7.2 // indirect
-	gitlab.com/gitlab-com/content-sites/docsy-gitlab peoplegroup // indirect
+	github.com/twbs/bootstrap v5.3.8+incompatible // indirect
+	gitlab.com/gitlab-com/content-sites/docsy-gitlab v0.3.59 // indirect
 )

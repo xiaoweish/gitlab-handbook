@@ -97,7 +97,7 @@ We have a channel on Slack called `#office-today` where our team members can sha
 
 It's important to clarify that being able to work from anywhere does **not** replace the need to take time off of work.
 
-We recognize how crucial it is to build in time when you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab.](/handbook/people-group/paid-time-off/)
+We recognize how crucial it is to build in time when you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab.](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 > **"I work closely with our executive team here, and they have been so supportive and encouraging when family-related conflicts arise. They are constantly reminding me that "family first" is our mantra, and give me ease of mind to take time away when needed. Sid, our co-founder and CEO, told me if it's a beautiful day out and I just want to go enjoy it, I should do that. Moments like these make me so proud to be a part of the GitLab team."**
 [- Cheri, Manager, Executive Assistant](/handbook/company/team#cheriholmes)
@@ -154,7 +154,7 @@ I often find the midday slump to be so real, so if I'm feeling this way I step a
 
 ### Balance work and life
 
-- Explicitly plan your [time off](/handbook/people-group/paid-time-off/) so that you'll intentionally take time for yourself.
+- Explicitly plan your [time off](/handbook/people-group/time-off-and-absence/time-off-types/) so that you'll intentionally take time for yourself.
 - When you're not working, disconnect by turning off Slack and closing down your email client. At GitLab, this only works if all team members abide by the [communication guidelines](https://about.gitlab.com/blog/2016/03/23/remote-communication/#asynchronous-communication-so-everyone-can-focus).
 - Enable the "working hours" feature on your calendar so that team members in other time zones know not to schedule meetings during times when you're not working.
 

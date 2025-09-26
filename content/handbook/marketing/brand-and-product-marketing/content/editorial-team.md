@@ -224,6 +224,11 @@ When in doubt, use the "future" styling of a word. So, "internet" is not capital
 
 How to spell and style commonly used words.
 
+- agents and flows
+  - When talking about agents and flows generically, use lowercase.
+    - Example: GitLab Duo Agent Platform agents and flows do xyz...
+  - When talking about the proper names of agents and flows, use title case.
+    - Example: The Fix Failed Pipelines Flow does xyz...
 - Agile
   - A is capitalized when referring to [Agile methodology](https://en.wikipedia.org/wiki/Agile_software_development)
 - AI-powered DevSecOps platform

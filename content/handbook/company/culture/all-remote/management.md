@@ -48,7 +48,7 @@ We have a channel on Slack called `#office-today` where our team members can sha
 
 It's important to clarify that being able to work from anywhere does **not** replace the need to take time off of work.
 
-We recognize how crucial it is to build in time where you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab](/handbook/people-group/paid-time-off/).
+We recognize how crucial it is to build in time where you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ### Dedicate time for health and fitness
 

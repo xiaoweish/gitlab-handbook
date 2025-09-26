@@ -25,6 +25,7 @@ The following teams comprise the sub-department:
   - Security Policies group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-policies/)
   - Security Platform Management group
   - Security Insights group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-insights/)
+  - Security Infrastructure group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-infrastructure/)
 
 It is important to delineate who the EM and PM DRIs are for every functionality, especially where this may not be obvious. This is documented on a dedicated [delineation page](delineate-sec.html).
 

@@ -1200,7 +1200,7 @@ The release post will link directly to closed issues or merge requests for the r
 
 - Bug fixes: `type::bug` `workflow::complete` `workflow::verification` `workflow::production`
 - Performance improvements: `bug::performance` `workflow::complete` `workflow::verification` `workflow::production`
-- UI improvements: `UI polish` `Beautifying our UI` `UX Paper Cuts`
+- UI improvements: `UI polish` `Beautifying our UI`
 
 `workflow::verification` and `workflow::production` are being included while we adopt the [addition of the `workflow::complete` label](/handbook/product-development/how-we-work/product-development-flow/#required-labels-2). `workflow::complete` is the desired label to indicate an issue is considered by users to be delivered.
 
@@ -1375,7 +1375,7 @@ When the MR is approved, add the `Ready` label before merging.
 
 ## Major releases
 
-Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release. 
+Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release.
 
 ### Communicating breaking changes
 

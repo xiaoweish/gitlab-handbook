@@ -157,7 +157,7 @@ Once planning for a milestone has been completed (see [**Monday, 5 days before t
 
 These issues will help inform teams as they plan their milestones to ensure the work teams are committed to can be achieved with the staff available, or if there will be a lack of staff to achieve those commitments, to work with team members to see what can be done to achieve the results for our customers.
 
-The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) by making the coordination with the team members manager explicit.
+The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/time-off-and-absence/time-off-types/) by making the coordination with the team members manager explicit.
 
 #### 1. Creating an Engineering coverage issue
 
@@ -169,7 +169,7 @@ It is recommended to work with your manager and other stakeholders when consider
 
 #### 2. Sharing your Engineering coverage issue with your manager
 
-Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) on how much notice is required.
+Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/) on how much notice is required.
 
 Consider whether any new commitments would be affected by your planned PTO. If a team member falls behind on something, they will need to make sure they have a coverage plan in place to ensure success of their commitments.
 
@@ -181,7 +181,7 @@ The manager will make a decision on approval or discuss different arrangements o
 
 #### 4. Communicate your time off
 
-After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/paid-time-off/#communicating-your-time-off) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
+After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/time-off-and-absence/time-off-types/) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
 
 #### 5. Take your time off
 
@@ -189,7 +189,7 @@ Please disconnect and take the time off that you need!
 
 #### 6. Returning from Time Off
 
-Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/paid-time-off/#returning-from-pto).
+Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Engineering Departments
 

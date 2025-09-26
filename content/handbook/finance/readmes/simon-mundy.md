@@ -1,6 +1,6 @@
 ---
 title: "Simon Mundy's README"
-description: "Learn more about working with Simon Mundy, VP Corporate Controller"
+description: "Learn more about working with Simon Mundy, Chief Accounting Officer"
 ---
 
 ## Why I'm at GitLab

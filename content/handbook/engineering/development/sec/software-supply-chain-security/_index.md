@@ -96,7 +96,7 @@ OKRs can be changed or closed during the quarter if they are completed, or as ou
 
 ### PTO
 
-We follow the [Engineering process for taking time off](/handbook/engineering/#taking-time-off) and [GitLab team members Guide to Time Off](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off).
+We follow the [Engineering process for taking time off](/handbook/engineering/#taking-time-off) and [GitLab team members Guide to Time Off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 #### Engineering Leadership - PTO or unavailable
 

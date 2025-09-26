@@ -18,7 +18,7 @@ While success may look different to each individual, it requires support from on
 
 At GitLab, we believe that [most jobs can be done remotely](terminology/). We are the world's largest all-remote company with no company-owned offices anywhere on the planet. We have team members in more than 65 countries, many of whom are parents. It can be done; it should be done!
 
-When looking for a parent-friendly job, instead of focusing on the specific role, look at the company. Do they offer flexible scheduling? [No-ask PTO](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)? Are they [family first](/handbook/values/#family-and-friends-first-work-second)? Choose an organization that proactively supports parents and prioritizing your kids above your job.
+When looking for a parent-friendly job, instead of focusing on the specific role, look at the company. Do they offer flexible scheduling? [No-ask PTO](/handbook/people-group/time-off-and-absence/time-off-types/)? Are they [family first](/handbook/values/#family-and-friends-first-work-second)? Choose an organization that proactively supports parents and prioritizing your kids above your job.
 
 ## Q: What are the benefits of work from home parenting?
 

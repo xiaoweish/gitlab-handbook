@@ -40,6 +40,36 @@ We follow [Infrastructure Platforms Project Management practices](/handbook/engi
 
 As a new team within Production Engineering, we are currently establishing our workflows and processes. We'll continue to update this page as our team evolves.
 
+### Labels
+
+For access requests:
+
+- `~"NIM::Todo"` - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
+- `~"NIM::Doing"` - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
+- `~"NIM::Done"` - Once an access request is actioned, change it to this label.
+
+For incoming requests and keep the lights on (KTLO) work use `~"NIM::Requests"` and `~"NIM::KTLO"` labels to help organize these issues and make them easily found. Many issues templates already apply these labels.
+
+### Recurring Task Delegation
+
+The team manages several recurring tasks that require regular attention with a small time commitment (typically around an hour per week). Individual team members own these tasks and are responsible for finding coverage when they are unavailable.
+
+#### Current Recurring Tasks
+
+- **Actioning Cloudflare access requests** - weekly - Requests ready to action can be found [with this link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues?sort=created_date&state=opened&label_name%5B%5D=NIM%3A%3ATodo&first_page_size=20).
+- **Reminding folks to do overdue post-incident tasks in incident.io** - weekly - Following up on incomplete post-incident action items.
+- **Reliability reports** - monthly - Published in https://gitlab.com/gitlab-com/gl-infra/reliability-reports/-/issues.
+- **Dealing with incident followup issues** - weekly - Managing and tracking resolution of issues identified during incidents.
+- **EOC coordinator** - ongoing - Rotation lead for the Tier 1 SRE oncall rotation.
+- **IM coordinator** - ongoing - Rotation lead for the Incident Manager oncall rotation.
+- **Issue triage** - weekly - Currently owned by the Engineering Manager, involves triaging, delegating, and scheduling incoming issues.
+
+#### Task Ownership Expectations
+
+- Each task has a [DRI](/handbook/people-group/directly-responsible-individuals/) who is accountable for its completion on a regular cadence.
+- Task owners must arrange coverage when they will be out of office.
+- Coverage arrangements should be communicated in a PTO coverage issue.
+
 ## Common Links
 
 - [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)

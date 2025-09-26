@@ -570,7 +570,7 @@ For meetings spanning across multiple time zones and with external parties, [Tim
 #### GitLab availability calendar
 
 The GitLab Availability Calendar has been deprecated to allow for GitLab to scale effectively.
-We have created [tools and tips for managing your time off](/handbook/people-group/paid-time-off/).
+We have created [tools and tips for managing your time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 #### Setting working hours & location
 

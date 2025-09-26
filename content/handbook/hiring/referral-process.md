@@ -97,7 +97,6 @@ As a way of ensuring a consistent and positive experience with both the candidat
 
 - Your Referral was referred by someone else.
   - In the event that your claimed Referral was submitted by someone else, the **first** Team Member to have submit the candidate will be considered their *Referrer*.
-  - In the event multiple Referrers have submitted a candidate and they are hired, TA will work with People Ops to split the bonus.
 - If the Referrer is part of the Hiring Team they’ll recuse themselves from interviewing the candidate and the Hiring Manager will choose a replacement Interviewer.
 - When a Referral is from a Referring Manager they:
   - May choose to move the candidate on in the interview process, even if the candidate received a “no” from a fellow Interviewer - we don’t operate on a single-veto basis

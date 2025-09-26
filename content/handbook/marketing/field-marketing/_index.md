@@ -1029,9 +1029,9 @@ New vendors are popping up frequently and in the spirit of iteration and testing
 
 ## Out of Office Process
 
-We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page. Please follow the below instructions.
+We follow the processes documented in the [Communicating your time off section](/handbook/people-group/time-off-and-absence/time-off-types/) of our handbook page. Please follow the below instructions.
 
-1. WORKDAY: Add your OOO to [Workday](/handbook/people-group/paid-time-off/#workday)
+1. WORKDAY: Add your OOO to [Workday](/handbook/people-group/time-off-and-absence/time-off-types/)
 1. COVERAGE: Notify both your manager and the person covering for you that you will be out of the office. Make sure the person covering for you has all important details needed while you are away.
 1. GMAIL: Add an OOO message for your email. Please ensure you include the contact information of the person covering for you.
 1. ASANA: Go to your Asana settings and toggle on `Set Out of Office` and fill in OOO dates. Then, go to the `About Me` section and specify the dates you are OOO and who can be contacted as your backup support for any reviews, approvals, etc.

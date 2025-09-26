@@ -201,8 +201,16 @@ For any issues with permissions, please use the knowledge dedicated Slack channe
 Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
 
 **How can YOU help?**
+
 We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
-:spiral_note_pad: Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
+Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
+
+**How do I link**
+
+- Use the Knowledge Capture app (on the right side when you are in a support ticket) 
+- Use the **Search**- to search for an article or a document.
+- You can view the article in the ticket view or you can view it on the page view.
+- Use the link icon to link the article or document to the Support Ticket. 
 
 **When to Link:**
 

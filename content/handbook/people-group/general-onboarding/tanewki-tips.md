@@ -191,7 +191,7 @@ As point 23 on our [Communication Handbook page](/handbook/communication/#writin
 | MR | Merge Request  |
 | MVC| [Minimal Valuable Change](/handbook/values/#minimal-valuable-change-mvc) (not related to Model-View-Controller)|
 | OKRs | [Objectives & Key Results](/handbook/company/okrs) |
-| PTO | [Paid Time Off](/handbook/people-group/paid-time-off/) |
+| PTO | [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) |
 | SIRT | [Security Incident Response Team](/handbook/security/security-operations/sirt) |
 | TMRG | [Team Member Resource Group](/handbook/company/culture/inclusion/#tmrgs---team-member-resource-groups) |
 

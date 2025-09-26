@@ -15,9 +15,9 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Engineering](/handbook/engineering/) | **Vange Ingan**<br>Sr EBA  | Sabrina Farmer (CTO) |
 | [Engineering](/handbook/engineering/) | **Liki Simonot**<br>Sr EBA | Marin Jankovski (Sr. Director of Infrastructure)<br>Tim Zallmann (VP of Engineering, Core Development)<br>Michael Wildpaner (VP Engineering) |
 | [Engineering](/handbook/engineering/) | **Kyra Wright**<br>EBA | Johnny Scarborough (VP of Support)<br>Michelle Gill (Director of Engineering, DevOps)<br>Nitin Singhal (VP Data Eng & Monitization) |
-| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  Brian Robins (CFO) |
-| [Finance](/handbook/finance/) | **Sarah Hobbs**<br>EBA | Simon Mundy (VP Controller)<br>Julie Malloy (VP Accounting Operations)<br>Jim Gladen (VP of Tax)<br>TBC (VP of Internal Audit) |
-| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | James Shen (VP of Finance )<br>Yao Chew (VP of Investor Relations) |
+| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  James Shen (Interim CFO) |
+| [Finance](/handbook/finance/) | **Sarah Hobbs**<br>EBA | Simon Mundy (Chief Accounting Officer)<br>Julie Malloy (VP Accounting Operations)<br>Danielle Ritter (VP of Internal Audit) |
+| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | Jim Gladen (VP of Tax )<br>Yao Chew (VP of Investor Relations) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Sharlene Seemungal**<br>Staff EBA  | Robin Schulman (CLO and Head of Corporate Affairs) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Victoria Hutson**<br> EBA | Craig Patrick (Chief of Staff, CLO & Head of Corporate Affairs) <br> Matt Taylor (VP of Legal, Commercial)<br>Rashmi Chachra (VP of Legal - Corporate & Compliance)<br>Stacy Cline (Sr. Director of ESG)|
 | [Legal & Corporate Affairs](/handbook/legal/)  | **Amanda Wells**<br>EBA  | Eliran Mesika (VP of Corporate Development)<br>Emily Plotkin (Sr. Director of Legal, Employment)<br>Lynsey Sayers (VP of Legal, Privacy & IP)<br>Dan Hodes (Sr. Director of Legal, Risk Management and Dispute Resolution)<br> Sam Rizzo (Sr. Director of Public Policy) |

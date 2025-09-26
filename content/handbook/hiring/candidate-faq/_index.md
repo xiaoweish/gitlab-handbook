@@ -161,7 +161,7 @@ The GitLab team understands the importance of inclusive interviewing, and we str
 ### How we conduct remote interviews on a global scale
 
 {{% details summary="How we work during holidays" %}}
-As an all-remote, global company, GitLab gives all team members the flexibility to determine their [time away from work](/handbook/people-group/paid-time-off/), including the holidays they observe.
+As an all-remote, global company, GitLab gives all team members the flexibility to determine their [time away from work](/handbook/people-group/time-off-and-absence/time-off-types/), including the holidays they observe.
 There will likely be holidays that our candidates observe that a Recruiter, Hiring Manager, or CES may not.
 If there's a time during the year when a significant portion of the company will be taking time off, we'll be sure to send a communication to all active candidates to let them know of a possible delay in communication.
 Please note that not every member of the team will be observing that holiday, so you may still receive emails from them.

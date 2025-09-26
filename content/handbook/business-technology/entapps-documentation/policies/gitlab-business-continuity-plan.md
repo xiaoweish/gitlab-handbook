@@ -5,7 +5,7 @@ controlled_document: true
 
 ## Purpose
 
-Business Continuity Plan is the process involved in creating a system of prevention and recovery from potential threats to GitLab. The plan ensures that personnel and assets are protected and are able to function quickly in the event of a disaster.
+Business Continuity Plan is the process involved in creating a system of prevention and recovery from potential threats to GitLab. The plan ensures that personnel and assets are protected and are able to function quickly in the event of a business disruption.
 
 ## Scope
 
@@ -30,15 +30,19 @@ In case of an all-remote company like GitLab, it is sufficient to have simple co
 
 [Procedures can be found here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
 
+Individual system outages should be escalated to system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). 
+
 ### What triggers the Business Continuity Plan
 
 The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations. 
 
 Upon activation SIRT will ping the #BCP_Events channel for triage.
 
+BCP for individual system outages are managed by system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). 
+
 #### Engagement message template
 
-When the BCP is triggered, a thread will be opened in #BCP_Events tagging all members using the template below.
+When the BCP is triggered due to a security incident, a thread will be opened in #BCP_Events tagging all members using the template below.
 
 > @here, GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Tagged stakeholders should review incident details to determine whether action is necessary.
 
@@ -52,7 +56,7 @@ When the BCP is triggered, a thread will be opened in #BCP_Events tagging all me
 
 ### Vendor communication and service restoration plan
 
-A plan cannot be successful without restoring customer confidence. As a final step, ensure that there is a detailed vendor communication plan as part of the Business continuity preparation plan. This plan will check for all the systems and services to ensure normal operations have resumed as intended once the damage is repaired in the area. Also, include the section to check with the main service providers on restoration and access. Alternate suppliers and service providers should be identified for critical services if applicable.
+System owners are responsible for maintaining vendor communication plans as part of Business Continuity preparation. These plans ensure all systems and services return to normal operations following the outage, establish communication protocols with service providers for coordination, and identify alternate suppliers for critical services when applicable.
 
 ### Root Cause Analysis
 
@@ -70,7 +74,7 @@ Note that by nature of GitLab's operating structure as a fully remote company, t
 
 ### Testing the plan
 
-Testing can present a lot of challenges and requires time and resource investment. With that in mind, it may make more sense to conduct a tabletop test at a conference room rather than involving the entire organization in a full-blown drill. An initial "dry run" of the plan can be performed by conducting a structured walk-through test of the approved BC plan. The initial testing is done in sections and after normal business hours to minimize disruptions. Subsequent tests can occur during normal business hours. An actual test-run can be performed eventually. The various types of tests that can be conducted include checklist tests, simulation tests, parallel tests, and full interruption tests.
+Testing can present a lot of challenges and requires time and resource investment. With that in mind, it may make more sense to conduct a tabletop test at a conference room rather than involving the entire organization in a full-blown drill. An initial "dry run" of the plan can be performed by conducting a structured walk-through test of the BCP. The initial testing is done in sections and after normal business hours to minimize disruptions. Subsequent tests can occur during normal business hours. An actual test-run can be performed eventually. The various types of tests that can be conducted include checklist tests, simulation tests, parallel tests, and full interruption tests.
 
 ### Requirements and Considerations
 
@@ -108,6 +112,10 @@ Some example testing scenarios that may be performed, are provided below:
     - Being able to communicate during a disaster or an emergency is crucial. Yet, the most disruptive events can leave with no traditional means of staying in contact.
     - For these scenarios, the BC plan needs to outline the actions to be taken. An alternate mode of communication should be tested for its reliability and efficiency, for a company like GitLab which has team members all around the globe.
     - Regular updates to all GitLab team members contact information, so that all of them can receive timely notifications thus streamlining the disaster scenario process.
+
+1. Individual System Outage
+
+    - System owners should have plans to ensure key operational functions remain viable in the event of a system outage. This includes understanding key system service level agreements, escalation paths and backup operations, if required.
 
 This plan is reviewed and updated annually or after significant organizational changes.
 

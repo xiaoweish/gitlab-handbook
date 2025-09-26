@@ -4,7 +4,7 @@ title: Dedicated Migration Team - Process
 
 ### Dedicated Migration Team Time Off
 
-The Dedicated Migration team follows [GitLab's paid time off policy](/handbook/people-group/paid-time-off/).
+The Dedicated Migration team follows [GitLab's paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 We balance that with the need to deliver support to our customers every day.
 This page is intended to provide an understanding of what we need to do to achieve that balance, making it possible for all to take time off as needed and desired, while we as a team continue to deliver for our customers.
 
@@ -37,7 +37,7 @@ A little thoughtfulness on everybody's part will go a long way toward making it
 possible for everyone to take their desired days off. As you look to plan your
 time off, please:
 
-- ensure you know the [company wide paid time off guidelines](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
+- ensure you know the [company wide paid time off guidelines](/handbook/people-group/time-off-and-absence/time-off-types/)
 - check the calendar and coordinate with the team to ensure we have sufficient cover for days with low availability. 
 - schedule your time off as far in advance as you can
 - don't lock yourself into nonrefundable travel itineraries before you've taken steps such as the above to be sure you can get the planned days off
@@ -49,4 +49,4 @@ Please put together a [coverage issue](https://gitlab.com/gitlab-com/gl-infra/gi
 
 ### After PTO
 
-See [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+See [returning from pto](/handbook/people-group/time-off-and-absence/time-off-types/).

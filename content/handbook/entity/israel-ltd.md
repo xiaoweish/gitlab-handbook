@@ -147,7 +147,7 @@ GitLab does not plan to offer Private Health Insurance at this time because all 
 
 ### Annual Leave
 
-Team members in Israel may make use of [GitLab's Flexible PTO Policy](/handbook/people-group/paid-time-off/), as may be amended from time to time, in addition to their statutory vacation entitlements, which will accrue in accordance with local laws. Team members should check their individual employment contracts for the minimum number of vacation days to which they are entitled and note that team members are required to take at least five consecutive vacation days each year.
+Team members in Israel may make use of [GitLab's Flexible PTO Policy](/handbook/people-group/time-off-and-absence/time-off-types/), as may be amended from time to time, in addition to their statutory vacation entitlements, which will accrue in accordance with local laws. Team members should check their individual employment contracts for the minimum number of vacation days to which they are entitled and note that team members are required to take at least five consecutive vacation days each year.
 
 The accrual and use period for statutory vacation days is the calendar year, from 1 January 1 to 31 December, and any unused statutory vacation leave will be forfeited if not used within the balance period.
 
@@ -166,7 +166,7 @@ Under the applicable Israeli law, team members are entitled to 1.5 days of sick 
 
 Under the Sick Pay Law amendment a team member suffering from a malignant disease (i.e. cancer) or a condition that requires regular dialysis treatments, or who recovered from such a disease, is eligible for full sick pay (100%) from the first day of absence, if on leave from work to receive care or undergo periodic examinations for that condition (up to a maximum of 90 days). Team members must provide a medical certificate from a medical professional confirming the necessity of treatment or examination because of the condition.
 
-Team members may be eligible for [GitLab's Sick Time Policy](../people-group/paid-time-off/#sick-time---taking-and-reporting), which runs concurrently with the statutory process, and will supplement a team member’s pay up to 100% of their regular salary for up to 25 working days of continuous absences. Eligibility is calculated on a rolling 12-month period and only pertains to absences when team members need to be away from work for 5 or more continuous days or non-continuous if related to the same illness. Team members must notify their manager first, and then enter the time away into 'Workday' by selecting the label `Out Sick`.  If a team member is out sick for more than 5 working days, they must contact the Absence Management Team (leaves@domain.com).
+Team members may be eligible for [GitLab's Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/), which runs concurrently with the statutory process, and will supplement a team member’s pay up to 100% of their regular salary for up to 25 working days of continuous absences. Eligibility is calculated on a rolling 12-month period and only pertains to absences when team members need to be away from work for 5 or more continuous days or non-continuous if related to the same illness. Team members must notify their manager first, and then enter the time away into 'Workday' by selecting the label `Out Sick`.  If a team member is out sick for more than 5 working days, they must contact the Absence Management Team (leaves@domain.com).
 
 ### Maternity Leave
 

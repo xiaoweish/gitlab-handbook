@@ -426,7 +426,7 @@ Comprehensive support when you need time away.
 
 ### Vacation Entitlement
 
-Minimum 20 days statutory annual vacation for full-time team members in line with German requirements.
+Team members are entitled to 100% of their salary, to be paid by GitLab, for up to the first six weeks if they are unable to work due to an illness. This runs concurrently with GitLab's [Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/) policy.
 
 <details markdown="1">
 

@@ -47,7 +47,7 @@ When scheduling for VPs or Directors at GitLab, please check the scheduling pref
 
 ## Scheduling for Finance VPs and Sr. Leadership
 
-**Danielle Ritter, VP Internal Audit - Jim Gladen, VP of Tax - Julie Malloy, VP Accounting Operations - Simon Mundy, VP Controller - Yao Chew, VP Investor Relations**
+**Danielle Ritter, VP Internal Audit - Jim Gladen, VP of Tax - Julie Malloy, VP Accounting Operations - Simon Mundy, Chief Accounting Officer - Yao Chew, VP Investor Relations**
 
 - Please reach out to Anita Mall (Sr. EBA) to schedule or reschedule any meetings with Yao Chew or Jim Gladen
 - Please reach out to Sarah Hobbs (EBA) to schedule or reschedule any meetings with Danielle Ritter, Julie Malloy or Simon Mundy

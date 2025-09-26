@@ -373,7 +373,7 @@ Static Application Security Testing (SAST), Dynamic Application Security Testing
 
 Some seemingly duplicate charts in Dynamic Analysis Metrics are used by the team to compare totals from different data sets.
 
-- [Threat Management Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/2238072/views) Govern:Threat Insights Group
+- [Threat Management Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/2238072/views) Security Risk Management: Security Insights Group
 
 - [Centralized Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/2069845/views): Key reporting dashboard for GitLab product usage metrics.
 

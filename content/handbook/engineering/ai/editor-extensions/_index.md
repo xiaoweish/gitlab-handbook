@@ -1,19 +1,32 @@
 ---
-title: "Create:Editor Extensions Group"
-description: The Create:Editor Extensions Group is responsible for all product categories that fall under the Editor Extensions group of the Create stage.
+title: "AI-Powered:Editor Extensions Group"
+description: The AI-Powered:Editor Extensions Group is responsible for all product categories that fall under the Editor Extensions group of the AI-Powered stage.
 ---
 
-The Create:Editor Extensions Group is responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [Create stage](/handbook/product/categories/#create-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
+The AI-Powered:Editor Extensions Group is responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
 ## Group overview
 
 ### Group members
 
+The Editor Extensions group consists of two Engineering teams in the AI Engineering department:
+
+| Team                       | Engineering Manager                                   | Focus |
+|----------------------------|-------------------------------------------------------|-------|
+| Editor Extensions (Mavryck)     | [Mavryck](/handbook/company/team/#kisha.mavryck)      | VS Code, Web IDE, and supporting features through the Language Server. |
+| Editor Extensions (Amr) | [Amr Elhusseiny](/handbook/company/team/#aelhusseiny) | Multi-platform (IDE and CLI) feature enablement and architecture of Language Server features. |
+
+#### Editor Extensions (Mavryck)
+
 {{< team-by-manager-slug "kisha.mavryck" >}}
+
+#### Editor Extensions (Amr)
+
+{{< team-by-manager-slug "aelhusseiny" >}}
 
 ### Stable counterparts
 
-The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Create:Editor Extensions Group:
+The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the AI-Powered:Editor Extensions group:
 
 {{< group-by-slugs dashaadu mcorren amyqualls scawood jay_mccure sam_reiss >}}
 
@@ -25,21 +38,23 @@ The Editor Extensions group is responsible for the following [product categories
 
 ## Communication
 
-We have a sync meeting as a team once per week.
+We have a sync meeting ([notes (internal)](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)) as a team once per week alternating between AMER/EMEA and AMER/APAC time slots weekly.
 Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) playlist on GitLab Unfiltered.
+
 When the discussion is finished, we stop the recording and stay on the call for the remaining time to have a group [coffee chat](/handbook/company/culture/all-remote/informal-communication/#coffee-chats).
 
-Additionally to our main team's slack channels, each extension/project we work on has its own slack channel:
-
-- Team:
-  - [#g_editor-extensions](https://gitlab.slack.com/archives/C058YCHP17C) - [Sync Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)
+- Our team and stable counterparts frequent the following Slack channels:
+  - [#ai-engineering](https://gitlab.slack.com/archives/C08TUAH45NG)
+  - [#g_editor-extensions](https://gitlab.slack.com/archives/C058YCHP17C)
   - [#g_editor-extensions_social](https://gitlab.slack.com/archives/C062W19B8NR)
   - [#g_editor-extensions-standup](https://gitlab.slack.com/archives/C058YCWPKMG)
-- Projects
+- Discuss specific features in their dedicated channels:
   - Language Server: [#f_language_server](https://gitlab.slack.com/archives/C05B1PFHRPU)
   - VS Code extension: [#f_vscode_extension](https://gitlab.slack.com/archives/C013QJ9NEPL)
+  - Web IDE: [#f_vscode_web_ide](https://gitlab.enterprise.slack.com/archives/C03CEHDPQGH)
   - Visual Studio extension: [#f_visual_studio_extension](https://gitlab.slack.com/archives/C0581SE363C)
-  - JetBrains extension: [#f_jetbrains_plugin](https://gitlab.slack.com/archives/C02UY9XKABH)
+  - Eclipse plugin: [#f_eclipse_plugin](https://gitlab.enterprise.slack.com/archives/C07MKHCFGHG)
+  - JetBrains plugin: [#f_jetbrains_plugin](https://gitlab.slack.com/archives/C02UY9XKABH)
   - Neovim extension: [#f_neovim_plugin](https://gitlab.slack.com/archives/C05BF7L6PEX)
 
 ## Shared calendars
@@ -139,18 +154,25 @@ You can add extra weight `1` or `2` to the base weight if you are new to the tea
 Examples:
 
 - Bob is new to the team, they are picking up an issue with weight `1` (i.e. simple). They know the technologies, but not our system. They'll add `2` subjective weight making the final weight `3`.
-- Alice is familiar with the system but is picking up an issue (weight `2`) that touches authentication. She's unfamiliar with our authentication patterns and adds `1` subjective weight to have enough time to review the existing approaches. That makes the final weight `3`.
+- Alice is familiar with the system but is picking up an issue (weight `2`) that touches authentication. Alice is unfamiliar with our authentication patterns and adds `1` subjective weight to have enough time to review the existing approaches. That makes the final weight `3`.
 
 ### Development Workflow
 
 The work in progress is captured on our [Workflow Board](https://gitlab.com/groups/gitlab-org/-/boards/7248909?milestone_title=16.8&label_name%5B%5D=group%3A%3Aeditor+extensions).
 For issues to appear on this board, they must have `~"group::editor extensions"` label and current milestone.
 
-We use the following subset of the `workflow` labels to indicate the state of the issue:
+We use [work item status](https://docs.gitlab.com/user/work_items/status/) when working with issues.
 
-- `~"workflow::ready for development"` - the issue has been described, estimated and scheduled, and it's ready to be picked up and worked on.
-- `~"workflow::in dev"` - the issue has an assigned person who started implementing it.
-- `~"workflow::in review"` - the spike/implementation is finished, and someone needs to review the spike result or the last MR (the last MR because if there are more MRs to implement, only the last one should result in the change of the workflow label).
+- `Planning breakdown` - the issue is ready for prioritization.
+- `Ready for development` - the issue has been described, estimated and scheduled, and it's ready to be picked up and worked on.
+- `In dev` - the issue has an assigned person who started implementing it.
+- `In review` - the spike/implementation is finished, and someone needs to review the spike result or the last MR (the last MR because if there are more MRs to implement, only the last one should result in the change of the workflow label).
+
+Use scoped `~workflow` labels when work item status is unavailable:
+
+- `~"workflow::ready for development"`
+- `~"workflow::in dev"`
+- `~"workflow::in review"`
 
 ### Code review
 
@@ -207,18 +229,6 @@ Maintainers are allowed to add `// FIXME` comments as the last commit to the MR 
 We use `FIXME` and `TODO` comments interchangeably.
 
 For a more detailed explanation and list of advantages of this approach, see the [proposal](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/142).
-
-### Temporary silos
-
-Our team owns several projects, written in different languages (Typescript, Kotlin, C#, Lua) and targeting different platforms.
-
-We are currently intentionally working in silos, by assigning engineers to the project/technology that they can contribute to most efficiently.
-This increases speed of development as we aim to reach GA for Code Suggestions, at the cost of knowledge sharing and team resiliency.
-
-This intentional siloing is a temporary measure.
-While we do need to cultivate deep expertise in each project,
-the mid-term vision for the team is to provide opportunities for [everyone to contribute](/handbook/company/mission/) across each project.
-This will increase collaboration, team resiliency, and provide opportunities for growth.
 
 ## Knowledge sharing
 

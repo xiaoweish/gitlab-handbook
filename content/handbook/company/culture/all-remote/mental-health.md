@@ -86,7 +86,7 @@ Traditionally, we've emphasized the importance of having a strong work ethic. Fi
 
 Examples of how you might define your rest ethic:
 
-1. Commitment to taking [time off](/handbook/people-group/paid-time-off/) every month, and truly unplugging from your laptop or work projects when you're off
+1. Commitment to taking [time off](/handbook/people-group/time-off-and-absence/time-off-types/) every month, and truly unplugging from your laptop or work projects when you're off
 1. Using a [non-linear workday](non-linear-workday/) to take a long break mid-day to walk, exercise, read, or work on a passion project
 1. Practice a morning routine to help prepare you for the workday
 1. Practice an evening routine to turn off work and be present with your friends, family, or time alone
@@ -247,19 +247,19 @@ Prevention is a [team sport](https://www.cncf.io/blog/2020/04/03/were-all-in-thi
 
 GitLab has added a number of changes to the company [handbook](/handbook), encouraging managers and team members to be proactive when it comes to recognizing and avoiding burnout, isolation, and anxiety.
 
-1. [Encourage team members to communicate with their manager when they recognize burnout](/handbook/people-group/paid-time-off/#recognizing-burnout)
-1. [Encourage team members to notice signs of burnout in their peers and direct reports](/handbook/people-group/paid-time-off/#recognizing-burnout)
-1. [Added tips to avoid burnout](/handbook/people-group/paid-time-off/#recognizing-burnout)
+1. [Encourage team members to communicate with their manager when they recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/)
+1. [Encourage team members to notice signs of burnout in their peers and direct reports](/handbook/people-group/time-off-and-absence/time-off-types/)
+1. [Added tips to avoid burnout](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 ### Block Potential PTO in advance
 
 It's therapeutic to set an annual reminder (near year-end works well) to block out windows for *potential* PTO in the year ahead. Toggle through the forward 12 months in Google Calendar and create `Busy` blocks entitled "Blocked for Potential PTO" during days or weeks where future-you may appreciate present-you scheduling time off. Days before and after major holidays, anniversaries, birthdays, daylight savings time (time off to savor more sunshine!), or other moments of importance are a great place to start.
 
-Be liberal in scheduling these blocks. They are [two-way doors](/handbook/values/#make-two-way-door-decisions), and can always be removed or reduced. This exercise serves as a forcing function to be proactive about scheduling time to [rest and recharge](/handbook/people-group/paid-time-off/) *before* you need it. It also provides a great visual pause for others. E.g. If someone wants to schedule you for a webinar in six weeks, but notices a `Potential PTO Block` on your calendar, it will prompt them to ask you if you intend to convert it to a definitive PTO block. This prevents your schedule from perpetually filling up before you have a chance to formalize a break.
+Be liberal in scheduling these blocks. They are [two-way doors](/handbook/values/#make-two-way-door-decisions), and can always be removed or reduced. This exercise serves as a forcing function to be proactive about scheduling time to [rest and recharge](/handbook/people-group/time-off-and-absence/time-off-types/) *before* you need it. It also provides a great visual pause for others. E.g. If someone wants to schedule you for a webinar in six weeks, but notices a `Potential PTO Block` on your calendar, it will prompt them to ask you if you intend to convert it to a definitive PTO block. This prevents your schedule from perpetually filling up before you have a chance to formalize a break.
 
 ### Make a PTO to-do list
 
-If you find yourself anxious about missing out, or overlooking a *work-related to-do list*, consider replacing that to-do list with a **PTO To-Do List** for the duration of your [paid time off](/handbook/people-group/paid-time-off/). This may include items such as practice yoga, schedule coffee with a family member or friend, go for a walk/hike/cycle, sleep X hours per night, nap X hours per day, read X chapters in a new book, etc.
+If you find yourself anxious about missing out, or overlooking a *work-related to-do list*, consider replacing that to-do list with a **PTO To-Do List** for the duration of your [paid time off](/handbook/people-group/time-off-and-absence/time-off-types/). This may include items such as practice yoga, schedule coffee with a family member or friend, go for a walk/hike/cycle, sleep X hours per night, nap X hours per day, read X chapters in a new book, etc.
 
 ### Take a moment for gratitude
 

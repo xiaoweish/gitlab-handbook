@@ -87,15 +87,15 @@ Selected designers participate in Up-Skill training programs and are paired with
 
 The program currently supports AI, Growth, and Analytics with the following embedded domain specialists:
 
-|             | AI                       | Growth | Analytics |
-|-------------|--------------------------|--------|-----------|
-| Plan        | TBD                      | TBD    | TBD       |
-| Create      | TBD                      | TBD    | TBD       |
-| Verify      | TBD                      | TBD    | TBD       |
-| Sec         | Andrew Cummins           | TBD    | TBD       |
-| Growth      | Jesse Young              | -      | TBD       |
-| Fulfillment | Tim Noah                 | TBD    | TBD       |
-| Platforms   | TBD                      | TBD    | TBD       |
-| Analytics   | -                        | TBD    | -         |
-| AI          | -                        | TBD    | TBD       |
-| Paper Cuts  | Julia Miocene            | -      | -         |
+|               | AI                       | Growth | Analytics |
+|---------------|--------------------------|--------|-----------|
+| Plan          | TBD                      | TBD    | TBD       |
+| Create        | TBD                      | TBD    | TBD       |
+| Verify        | TBD                      | TBD    | TBD       |
+| Sec           | Andrew Cummins           | TBD    | TBD       |
+| Growth        | Jesse Young              | -      | TBD       |
+| Fulfillment   | Tim Noah                 | TBD    | TBD       |
+| Platforms     | TBD                      | TBD    | TBD       |
+| Analytics     | -                        | TBD    | -         |
+| AI            | -                        | TBD    | TBD       |
+| Design System | Julia Miocene            | -      | -         |

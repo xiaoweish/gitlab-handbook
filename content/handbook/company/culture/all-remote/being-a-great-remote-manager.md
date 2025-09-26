@@ -197,7 +197,7 @@ It can be hard to separate personal and work life. It's important to model and e
 
 - [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), to regular [1:1s](/handbook/leadership/1-1/).
   - All-remote companies should consider putting focus on [impact (as opposed to activity)](/handbook/values/#measure-impact-not-activity). Fundamentally, this requires organizational trust — believing that colleagues will do the right thing rather than implementing rigid rules.
-  - At GitLab, we encourage team members to [communicate with their manager when they recognize burnout](/handbook/people-group/paid-time-off/#recognizing-burnout), and to be mindful of the last time a team member [took time off from work](/handbook/people-group/paid-time-off/#paid-time-off).
+  - At GitLab, we encourage team members to [communicate with their manager when they recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/), and to be mindful of the last time a team member [took time off from work](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 1. Remote work requires you to [manage your own time](/handbook/values/#managers-of-one) and be self-motivated, disciplined, and [organized](https://about.gitlab.com/blog/2019/06/18/day-in-the-life-remote-worker/).
 

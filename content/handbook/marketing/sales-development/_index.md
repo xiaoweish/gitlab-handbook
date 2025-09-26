@@ -1441,7 +1441,7 @@ A organizational change issue is opened the day of the transition date by the Pe
 If an SDR will be out for a prolonged period of time, please follow the proper processes and complete the SDR leave checklist.
 
 - [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- [Emergency Situations](/handbook/people-group/paid-time-off/#communicating-time-off-for-emergency-situations)
+- [Emergency Situations](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Unpaid leave](/handbook/people-policies/leave-of-absence/us/#which-leave-is-right-for-me)
 
 #### Manager Sales Development Leave Checklist
@@ -1933,7 +1933,7 @@ In addition to the above, BDR team members are expected to:
 
 #### Sales Development Organization Time Off
 
-In accordance with the [Time Off Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
+In accordance with the [Time Off Policy](/handbook/people-group/time-off-and-absence/time-off-types/), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
 
 We want to help our team members being able to fully unplug from work during their PTO, while not having to worry about their workload or target attainment. Based on this, we have created this PTO Territory Planning Issue that you can use to strategize your work and be aligned to the GitLab value of being a [Manager of One.](/handbook/leadership/#managers-of-one)
 

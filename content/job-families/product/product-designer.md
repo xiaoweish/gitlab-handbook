@@ -159,19 +159,6 @@ In addition to embedding in [groups](/handbook/product/categories/#hierarchy) th
 
 You'll spend your time collaborating with a [cross-functional team](/handbook/product/categories/#ecosystem-group), implementing our [design system](https://design.gitlab.com/), building comprehensive accessibility standards into our workflows, and defining guidelines and best practices that will inform how teams are designing and building products. A breakdown of the vision you'll be helping to deliver within the UX Foundation category can be found on our [product direction page](https://about.gitlab.com/direction/foundations/#personal-productivity).
 
-## UX Paper Cuts Specialty
-
-The UX Paper Cuts team is responsible for identifying and fixing small, impactful usability issues in the GitLab product. Like the Foundations team, UX Paper Cuts doesn't work within a specific product area, but across the product as a whole, identifying issues and creating merge requests to continually [improve the user experience](https://papercuts.gitlab.com/). You'll also spend your time helping to implement and evolve the design system and GitLab UI and assist in burning down backlogs of known UI and usability problems. By focusing on small details, you'll help create a more polished and user-friendly interface, leading to increased user satisfaction, engagement, and ultimately a more successful product.
-
-### UX Paper Cuts Responsibilities
-
-Everything in the various levels of product designer roles, plus:
-
-- **Intermediate development skills** We work primarily with Vue, Rails, and SCSS, so designers should be comfortable updating, building, and reviewing code within those frameworks.
-- **Advanced Git knowledge** Since we spend most of our time working in merge requests, designers should be comfortable using Git effectively.
-- **Creation and management of feature flags** Know when to use feature flags, how to create them, and monitor their progress and potential feedback.
-- **Familiarity with unit testing** The ability to fix, update, and write RSpec and Jest tests.
-
 ## AI Specialty
 
 Everything in the various levels of product designer roles, plus:
@@ -214,10 +201,6 @@ Candidates for this position can expect the hiring process to follow the order b
 - If you successfully pass the previous interviews, you'll meet with a senior manager of product design for a 50-minute interview. This interview will focus on assessing your research, strategy, and design skills. The interviewer will want to understand how you have incorporated research into your work and get a feel for your understanding of the fundamentals of research and UX methodology. Be prepared to answer questions around the soft skills product designers need, and be prepared to talk to the interviewer about how you apply these skills in the real world.
 - The final interview will be with a product manager and engineering manager. They'll focus on your ability to collaborate with product and engineering teams and determine how well your skills align with the needs of a specific stage group.
 - Successful candidates will subsequently be made an offer through a video call or phone call.
-
-### Hiring process for UX Paper Cuts Specialty
-
-The UX Paper Cuts specialty has an emphasis on basic coding skills as the role involves making changes to the product by creating, reviewing, and merging MRs. The final interview will be with a member of the UX Paper Cuts team and will focus on discussing the technical exercise you'll receive a couple of days prior to the scheduled call. The technical exercise is brief and to be completed in advance. It's an opportunity to learn your comfort and capability in making small frontend changes. This final interview and exercise replaces the product manager and engineering manager mentioned above.
 
 ### Preparing for your interviews
 

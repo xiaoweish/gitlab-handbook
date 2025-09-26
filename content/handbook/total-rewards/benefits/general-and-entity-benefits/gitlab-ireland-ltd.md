@@ -172,8 +172,7 @@ All full-time team members automatically receive life insurance coverage at 4x a
 
 Full-time team members receive disability coverage providing 66% of base salary (less social welfare) to age 65.  
 
-<details markdown="1">
-<summary>Coverage & Key Features</summary>
+Ireland's statutory sick leave policy offers a floor level of protection and does not interfere with existing, more favorable, sick pay schemes such as GitLab's [Sick Time policy](/handbook/people-group/time-off-and-absence/time-off-types/). When allowed by law, GitLab's Sick Leave policy will run concurrently with this leave policy.
 
 - 66% of base salary coverage  
 - 13-week deferred period  

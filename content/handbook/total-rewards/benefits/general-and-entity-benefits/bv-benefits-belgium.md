@@ -91,6 +91,6 @@ Pursuant to article 13 of the law on paid public holidays, employers are obliged
       2. Type Of Absence > Leaves > Belgium Circumstantial > Continue 
       3. Select the appropriate Reason > Submit
 
-***Note: GitLab has a global [`flexible paid time off policy`](/handbook/people-group/paid-time-off/#paid-time-off), which is the guideline for all GitLab employees globally. We highlight statutory requirements for some countries as well to ensure local compliance, but stress that our Paid Time Off policy is applicable for all GitLab team members globally irrespective of local policy.**-
+***Note: GitLab has a global [`flexible paid time off policy`](/handbook/people-group/time-off-and-absence/time-off-types/), which is the guideline for all GitLab employees globally. We highlight statutory requirements for some countries as well to ensure local compliance, but stress that our Paid Time Off policy is applicable for all GitLab team members globally irrespective of local policy.**-
 
 People Ops will consult with Vistra to ensure that the statute is met.

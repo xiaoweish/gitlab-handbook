@@ -28,10 +28,9 @@ GitLab Delivery stage is responsible for ensuring seamless, reliable, and effici
 
 The GitLab Delivery Stage is composed by the following teams:
 
-- [GitLab Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
-- [Operate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#distribution-deploy-team) (subject to change)
-- [Framework](/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/)
-- [GitLab Release & Deploy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
+- [Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
+- [Operate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/)
+- [Release & Deploy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
 
 <!-- to add links to single teams pages -->
 
