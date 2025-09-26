@@ -42,7 +42,7 @@ Team members ought to be classified under a professional group and level (by are
 * Daily time logging required (mandatory by Spanish law)  
 * Monthly timesheet submission by 2nd of following month  
 * Templates available in [English and Spanish](https://drive.google.com/drive/folders/1KFUjpX1T2EBLqsi2c6jauI7odIiu9WXF)  
-* Submit through [HelpLab](handbook/business-technology/enterprise-applications/guides/helplab-guide/) (Payroll ‚Üí Timecards)
+* Submit through HelpLab (Payroll ‚Üí Timecards)
 
 ## Timekeeping Policies
 

@@ -9,7 +9,7 @@ description: "GitLab BV (Netherlands) benefits specific to Netherlands based tea
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-In addition to the local benefits listed below, all Netherlands team members have access to the [company-wide benefits](/handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
+In addition to the local benefits listed below, all Netherlands team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Getting Support When You Need It
 

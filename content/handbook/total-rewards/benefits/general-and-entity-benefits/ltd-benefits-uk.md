@@ -353,7 +353,7 @@ Although you are currently invested in a Pension Investment Approach you also ha
 
 Read about all these investment options, and the funds available, on the [workplace pension webpage](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
 
-Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#contacts).
+Changing your investment approach or funds could adversely affect your retirement income. Get advice, such as from [Oakley Financial](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/).
 
 **Selecting funds online**
 This is an advanced feature that carries significant risk. For team-members comfortable with this, it’s not obvious how to enable it.
