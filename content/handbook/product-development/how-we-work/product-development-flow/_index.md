@@ -495,7 +495,7 @@ For the exit criteria of **AI features**, in addition to the above, see the [UX 
 
 ## Accessibility criteria
 
-Accessibllity is a top-tier concern in GitLab's product development flow. Accessibility empowers users by removing barriers and improving usability. To achieve these goals, new features shoudl be built to the [WCAG 2.2](https://www.w3.org/TR/WCAG22/) specification, Level AA.
+Accessibllity is a top-tier concern in GitLab's product development flow. Accessibility empowers users by removing barriers and improving usability. To achieve these goals, new features should be built to the [WCAG 2.2](https://www.w3.org/TR/WCAG22/) specification, Level AA.
 
 GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
 
