@@ -14,55 +14,35 @@ toc_hide: true
 
 ## Summary
 
-This design document presents a fundamental architectural transformation of GitLab Runner from a monolithic executor framework to a pluggable gRPC executor architecture. The proposal introduces standalone gRPC executor plugins that replace GitLab Runner's built-in executors (Kubernetes, Docker, Shell, etc.) while maintaining complete backward compatibility with existing configurations.
+This design document presents the architectural transformation of GitLab Runner from built-in executors to pluggable gRPC executor plugins. The proposal introduces three plugins to replace existing executors: **local** (replaces shell/docker), **autoscaled** (replaces instance/docker-autoscaler), and **kubernetes** (replaces kubernetes executor), while maintaining complete backward compatibility.
 
-The architecture enables three primary plugin types: **local** plugins for direct job execution, **autoscaled** plugins for managing fleets of execution environments, and **kubernetes** plugins for pod-based execution. Each plugin implements a standardized gRPC interface that supports all GitLab Runner features including real-time log streaming, artifact management, and job lifecycle management.
-
-This transformation decouples execution logic from the core runner process, enabling users to implement custom executors that integrate seamlessly with GitLab's CI/CD pipeline without modifying GitLab Runner source code. The plugin system uses the HashiCorp go-plugin framework for cross-platform compatibility and robust process management.
+Each plugin implements Arran's standardized gRPC interface and uses the HashiCorp go-plugin framework. This decouples execution logic from GitLab Runner core, enabling users to implement custom executors without modifying GitLab Runner source code.
 
 ## Motivation
 
-GitLab Runner's current monolithic architecture presents several challenges that limit its extensibility, maintainability, and ability to serve diverse user needs. These challenges have grown more pronounced as the platform scales and users require increasingly specialized execution environments.
+GitLab Runner's current architecture embeds all executor logic within the binary, creating limitations for extensibility and independent development. Users requiring custom execution environments must either modify GitLab Runner source code or use the limited "custom executor" which lacks native integration with GitLab features.
 
-### Current Architectural Limitations
+The plugin architecture addresses these limitations by:
 
-**Monolithic Executor Framework**: All executor logic is embedded within the GitLab Runner binary, making it difficult to add new executor types, customize execution behavior, or maintain independent versioning cycles for different execution capabilities.
-
-**Limited Extensibility**: Users requiring custom execution environments must either modify GitLab Runner source code or use the limited "custom executor" which lacks native integration with GitLab features like artifact management, service containers, and real-time log streaming.
-
-**Configuration Complexity**: The runner configuration file has become increasingly complex, with different sections for each executor type and limited validation capabilities, making it difficult to manage and troubleshoot in large deployments.
-
-**Coupling Between Components**: Execution logic is tightly coupled with runner infrastructure, making it challenging to test executors independently, implement new features, or provide consistent behavior across different executor types.
-
-**Policy Enforcement Limitations**: Administrators have limited ability to enforce organizational policies on job execution environments, such as constraining resource usage, applying security policies, or modifying container specifications.
-
-### Opportunities
-
-**Decoupled Architecture**: Moving to a plugin-based architecture enables independent development, testing, and deployment of executor functionality while maintaining backward compatibility with existing configurations.
-
-**Enhanced Extensibility**: gRPC-based plugins provide a rich interface that supports all GitLab Runner features including real-time log streaming, artifact management, debugging capabilities, and service container management.
-
-**User Empowerment**: Users can write custom executors that integrate seamlessly with GitLab's CI/CD pipeline, enabling solutions for specialized environments like edge computing, specialized hardware, or compliance-constrained environments.
-
-**Policy and Governance**: Policy steps enable administrators to enforce organizational standards, security requirements, and resource constraints through composable, reusable components.
-
-**Debugging and Observability**: The gRPC interface enables advanced debugging capabilities, including breakpoints, step-through debugging, and real-time inspection of job execution environments.
+- **Decoupling execution logic** from GitLab Runner core for independent development and testing
+- **Enabling extensibility** through gRPC plugins with full GitLab feature integration
+- **Supporting specialized environments** like HPC clusters and specialized hardware
 
 ### Goals
 
-- **Executor Decoupling**: Replace monolithic built-in executors with standalone gRPC plugins that implement the same functionality
+- **Executor Decoupling**: Replace built-in executors with standalone gRPC plugins that implement the same functionality
 - **Plugin Framework**: Establish a comprehensive gRPC plugin framework that supports all GitLab Runner features including log streaming, artifact management, and job lifecycle management
 - **Backward Compatibility**: Ensure existing GitLab Runner configurations and job definitions continue to work without modification
-- **Three Plugin Types**: Support local, autoscaled, and kubernetes plugin architectures for different execution patterns
+- **Built-in Executor Replacement**: Implement three plugins to replace existing built-in executors: local plugin (replaces shell/docker), autoscaled plugin (replaces instance/docker-autoscaler), and kubernetes plugin (replaces kubernetes)
 - **Extensibility Platform**: Provide a platform for users to implement custom executors that integrate fully with GitLab's CI/CD ecosystem
 - **Cross-Platform Support**: Enable plugin development across Linux, Windows, and macOS using the HashiCorp go-plugin framework
 
 ### Non-Goals
 
+- **Configuration Simplification**: This proposal does not address runner configuration complexity and maintains existing configuration formats
 - **Performance Optimization**: While decoupling may enable future performance improvements, this change prioritizes architectural flexibility over immediate performance gains
 - **Breaking Changes**: This proposal does not introduce breaking changes to existing GitLab Runner APIs or configuration formats
 - **Runner Core Modification**: The proposal does not require significant changes to GitLab Runner's core job processing logic beyond delegation
-- **Immediate Migration**: Existing built-in executors will continue to function alongside the new plugin architecture during transition
 - **Protocol Changes**: The proposal does not modify GitLab's job API or communication protocols with GitLab Rails
 
 ## Proposal
@@ -77,11 +57,11 @@ The proposed architecture introduces pluggable gRPC executors that directly repl
 
 **Plugin Lifecycle Management**: Process management using HashiCorp go-plugin framework, handling plugin discovery, startup, communication, and cleanup across different platforms.
 
-**Three Plugin Types**:
+**Built-in Executor Replacements**:
 
-- **Local Plugins**: Direct job execution on the runner host or in local containers
-- **Autoscaled Plugins**: Management of dynamic fleets of VMs or containers for job execution
-- **Kubernetes Plugins**: Pod-based job execution in Kubernetes clusters
+- **Local Plugin**: Replaces shell and docker executors - direct job execution on the runner host or in local containers
+- **Autoscaled Plugin**: Replaces instance and docker-autoscaler executors - manages dynamic fleets of VMs with optional containerization
+- **Kubernetes Plugin**: Replaces kubernetes executor - creates and manages pods for job execution
 
 ### Execution Flow
 
@@ -223,21 +203,22 @@ The plugin architecture uses the HashiCorp go-plugin framework to enable externa
 - Each plugin is a standalone executable implementing the gRPC Executor interface
 - HashiCorp go-plugin handles process lifecycle, communication, and cleanup
 
-**Three Plugin Types**:
+**Built-in Executor Replacements**:
 
-**Local Plugins**: Execute jobs directly on the runner host or in local containers
+**Local Plugin**: Replaces shell and docker executors
 
 - Direct job execution with minimal overhead
 - Can use Docker for containerization or run directly on host
 - Suitable for single-machine deployments or development environments
 
-**Autoscaled Plugins**: Manage dynamic fleets of VMs or containers for job execution
+**Autoscaled Plugin**: Replaces instance and docker-autoscaler executors
 
-- Creates and manages pools of execution environments
+- Creates and manages pools of VMs for job execution
 - Scales capacity based on job demand
-- Integrates with cloud providers (AWS, GCP, Azure) or container orchestrators
+- Integrates with cloud providers (AWS, GCP, Azure)
+- Can run jobs with or without Docker within the VMs
 
-**Kubernetes Plugins**: Execute jobs in Kubernetes pods
+**Kubernetes Plugin**: Replaces kubernetes executor
 
 - Creates pods for job execution with full Kubernetes integration
 - Supports service containers, volumes, and Kubernetes-specific features
