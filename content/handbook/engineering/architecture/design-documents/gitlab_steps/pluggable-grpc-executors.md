@@ -16,7 +16,7 @@ toc_hide: true
 
 This design document presents the architectural transformation of GitLab Runner from built-in executors to pluggable gRPC executor plugins. The proposal introduces three plugins to replace existing executors: **local** (replaces shell/docker), **autoscaled** (replaces instance/docker-autoscaler), and **kubernetes** (replaces kubernetes executor), while maintaining complete backward compatibility.
 
-Each plugin implements Arran's standardized gRPC interface and uses the HashiCorp go-plugin framework. This decouples execution logic from GitLab Runner core, enabling users to implement custom executors without modifying GitLab Runner source code.
+Each plugin implements a standardized gRPC interface and uses the HashiCorp go-plugin framework. This decouples execution logic from GitLab Runner core, enabling users to implement custom executors without modifying GitLab Runner source code.
 
 ## Motivation
 
@@ -45,6 +45,21 @@ The plugin architecture addresses these limitations by:
 - **Runner Core Modification**: The proposal does not require significant changes to GitLab Runner's core job processing logic beyond delegation
 - **Protocol Changes**: The proposal does not modify GitLab's job API or communication protocols with GitLab Rails
 
+### Plugin Architecture vs Custom Executor
+
+The plugin architecture provides significant advantages over the existing custom executor approach:
+
+| Feature | Custom Executor | gRPC Plugin Architecture |
+|---------|-----------------|-------------------------|
+| **Integration** | Script-based with limited GitLab feature access | Native gRPC integration with full GitLab features |
+| **Real-time Logging** | No real-time log streaming | Bidirectional streaming for real-time logs |
+| **Artifact Management** | Limited artifact handling | Full artifact upload/download support |
+| **Resource Management** | Manual script-based cleanup | Built-in reservation and cleanup lifecycle |
+| **Debugging** | Basic script debugging only | Full debugging support through gRPC |
+| **Language Support** | Any language via scripts | Go primary, other languages via gRPC |
+| **Process Management** | Manual process handling | HashiCorp go-plugin framework |
+| **Security** | Script execution risks | Process sandboxing and isolation |
+
 ## Proposal
 
 The proposed architecture introduces pluggable gRPC executors that directly replace GitLab Runner's built-in executors. This approach uses the HashiCorp go-plugin framework to enable external executor plugins that communicate with GitLab Runner via gRPC while maintaining full backward compatibility with existing configurations.
@@ -65,13 +80,31 @@ The proposed architecture introduces pluggable gRPC executors that directly repl
 
 ### Execution Flow
 
+The execution flow demonstrates how GitLab Runner coordinates with plugins through specific gRPC method calls:
+
 1. **Job Reception**: GitLab Runner receives a job as normal
 2. **Plugin Selection**: Runner identifies the appropriate executor plugin based on configuration
-3. **Plugin Initialization**: Plugin is loaded and initialized with executor-specific configuration
-4. **Resource Reservation**: Plugin reserves capacity for the incoming job
-5. **Environment Creation**: Plugin creates the execution environment (VM, container, pod, etc.)
-6. **Job Execution**: Plugin manages job execution with real-time log streaming back to Runner
-7. **Resource Cleanup**: Plugin handles environment cleanup and resource release
+3. **Plugin Initialization**: `Init(ctx, logger, config)` - Plugin is loaded and initialized with executor-specific configuration
+4. **Resource Reservation**: `Reserve(ctx)` - Plugin reserves capacity and returns a reservation ID
+5. **Environment Creation**: `Create(ctx, credentials, reservation, writer, options)` - Plugin creates the execution environment (VM, container, pod, etc.)
+6. **Job Execution**: `Connect(ctx, credentials)` - Plugin provides connection for job execution with real-time log streaming back to Runner
+7. **Resource Cleanup**: `Delete(ctx, credentials)` and `Unreserve(ctx, reservation)` - Plugin handles environment cleanup and resource release
+
+**Example Method Call Sequence:**
+
+```go
+// Plugin initialization
+plugin.Init(ctx, logger, configBytes)
+
+// Job execution cycle
+reservationID, _ := plugin.Reserve(ctx)
+workloadOpts, _ := plugin.WorkloadOptions(ctx, jobSpec)
+plugin.Create(ctx, creds, reservationID, logWriter, workloadOpts)
+conn, _ := plugin.Connect(ctx, creds)
+// ... execute job through connection ...
+plugin.Delete(ctx, creds)
+plugin.Unreserve(ctx, reservationID)
+```
 
 ### Plugin Interface
 
@@ -86,7 +119,8 @@ type Executor interface {
     Init(ctx context.Context, log *slog.Logger, config []byte) error
 
     // Discover discovers work that has been assigned to the executor, this
-    // could be recent work or previous unfinished work from the past. Iteration
+    // could be recent work or previous unfinished work from the past. This method
+    // is used for reconnecting to existing jobs after a runner restart. Iteration
     // is controlled with the cursor.
     Discover(ctx context.Context, cursor uint64, follow bool, fn func(Credentials, uint64) error) error
 
@@ -108,14 +142,14 @@ type Executor interface {
     // Reserve provides a reservation for ensuring work can be created.
     Reserve(ctx context.Context) (string, error)
 
-    // Unreserves removes a reversation.
+    // Unreserves removes a reservation.
     Unreserve(ctx context.Context, reservation string) error
 }
 ```
 
 ### Configuration Examples
 
-Runner configuration remains familiar while adding plugin paths to existing executor sections:
+Runner configuration remains familiar while adding plugin paths to existing executor sections. The `plugin_path` specifies the executable binary that implements the gRPC Executor interface for the desired plugin:
 
 **Kubernetes Plugin Configuration:**
 
@@ -286,7 +320,7 @@ func (p *executor) Run(cmd common.ExecutorCommand) error {
 
 ### Kubernetes Executor Plugin
 
-The Kubernetes executor plugin demonstrates the full capabilities of the plugin architecture using Arran's interface:
+The Kubernetes executor plugin demonstrates the full capabilities of the plugin architecture:
 
 **Plugin Structure**:
 
@@ -382,7 +416,42 @@ The migration strategy ensures backward compatibility while enabling gradual ado
 
 **Backward Compatibility**:
 
-- Existing executor configurations continue to work without modification
+Existing executor configurations continue to work without modification. Users can gradually migrate when ready:
+
+**Before (Current Configuration):**
+
+```toml
+[[runners]]
+  name = "kubernetes-runner"
+  url = "https://gitlab.com/"
+  token = "runner-token"
+  executor = "kubernetes"
+
+  [runners.kubernetes]
+    namespace = "gitlab-runner"
+    cpu_limit = "1000m"
+    memory_limit = "2Gi"
+```
+
+**After (Plugin Configuration):**
+
+```toml
+[[runners]]
+  name = "kubernetes-runner"
+  url = "https://gitlab.com/"
+  token = "runner-token"
+  executor = "plugin"
+
+  [runners.plugin]
+    plugin_path = "./plugins/kubernetes-executor-plugin"
+
+  [runners.kubernetes]
+    # Same configuration preserved
+    namespace = "gitlab-runner"
+    cpu_limit = "1000m"
+    memory_limit = "2Gi"
+```
+
 - No changes to job definitions or GitLab Rails job API
 - Plugin executor runs alongside existing executors during transition
 - Gradual migration timeline with comprehensive testing
@@ -473,7 +542,7 @@ The proposed gRPC plugin architecture provides the best balance of extensibility
 
 ### Deployment and Operations Complexity
 
-- **Distribution**: Mechanism for distributing, versioning, and updating plugins across runner fleets
+- **Distribution**: Mechanism for distributing, versioning, and updating plugins across runner fleets. Initially, plugins will be deployed as standalone binaries alongside GitLab Runner installations.
 - **Configuration Management**: Managing plugin-specific configuration alongside runner configuration, including validation and schema evolution
 - **Monitoring and Observability**: Comprehensive observability into plugin health, performance metrics, and failure modes
 - **Debugging Distributed Systems**: Troubleshooting issues that span multiple processes and gRPC boundaries
@@ -489,7 +558,11 @@ The proposed gRPC plugin architecture provides the best balance of extensibility
 
 ## Implementation Status
 
-This design document describes the target architecture for production implementation. A proof-of-concept has been developed to validate the feasibility of this approach, demonstrating end-to-end job execution through the proposed architecture with real Kubernetes clusters and GitLab.com integration.
+**Current Status**: This design document describes the target architecture for production implementation. A proof-of-concept has been developed and successfully tested, demonstrating end-to-end job execution through the plugin architecture with real Kubernetes clusters and GitLab.com integration.
+
+**Proof-of-Concept Scope**: The PoC validates the core plugin framework, gRPC communication, and basic job execution flow. It demonstrates that the proposed architecture is technically feasible but is not production-ready for customer use.
+
+**Production Readiness**: Full production implementation requires additional development work outlined below.
 
 The production implementation will require:
 
