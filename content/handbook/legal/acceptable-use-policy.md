@@ -42,12 +42,14 @@ By using our services, you agree to abide by the latest version of this policy, 
     - To publish content you authored that was created in part with our AI-powered services, unless you attribute the content to your name or organization.
     - In any of the following fields:
       - Medical applications.
-      - Provision of legal or financial services.
+      - Provision of legal or financial services or any other tailored advice that requires a license, without appropriate involvement by a licensed professional.
       - Censorship or surveillance (e.g. tracking, locating, or monitoring an individual).
+      - National security or intelligence.
       - Administration of justice, law enforcement, immigration or asylum processes.
       - Designing, modifying, promoting, or distributing weapons or other illegal, highly regulated, or dangerous materials.
       - Political campaigning, election interference, or lobbying.
       - Gambling or sports betting.
       - Adult industries or sexually explicit content and services.
       - Emotional recognition systems that are used to infer people's emotions.
+      - Facial recognition databases without data subject consent.
       - Biometric categorization systems for categorizing people based on their biometric data to infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation.
