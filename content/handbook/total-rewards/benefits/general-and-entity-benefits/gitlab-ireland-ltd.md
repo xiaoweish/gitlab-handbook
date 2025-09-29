@@ -391,7 +391,7 @@ Support when caring for loved ones.
 <details markdown="1">
 <summary>Vacation Leave</summary>
 
-- 4 weeks annually as per [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-ireland)  
+- 4 weeks annually as per [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/)  
 - Team members cannot carry over unused days without written approval  
 - Mark as “Paid Time Off” in Workday
 

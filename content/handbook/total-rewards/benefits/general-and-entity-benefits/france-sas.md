@@ -253,7 +253,7 @@ Must track time in both Workday and Mihi
 - Statutory vacation days per French requirements
 - Additional RTT days for work-life balance. Team members are responsible for ensuring that they are tracking their time accurately, both in Mihi and in Workday.
 - Flexible time off through GitLab's PTO policy
-- Team members can review [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-sas-france) in relation to vacation
+- Team members can review [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/) in relation to vacation
 - Team members should be aware of their applicable leave categories and can [review logging requirements](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/#logging-time-away) for logging time away from work and the suggested order for using leave balances (internal access only)
 
 </details>

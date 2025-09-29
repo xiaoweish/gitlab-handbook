@@ -577,7 +577,7 @@ Time to recharge and refresh.
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-ltd-uk) 
+- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/) 
 - Accrues from start date
 - Pro-rated for part-time team members
 
@@ -599,7 +599,7 @@ Support when you're unwell.
 
 - Statutory Sick Pay for up to 28 weeks
 - First 3 days unpaid ("waiting days")
-- Runs concurrently with [GitLab PTO](/handbook/people-group/paid-time-off/#sick-time---taking-and-reporting)
+- Runs concurrently with [GitLab PTO](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 </details>
 

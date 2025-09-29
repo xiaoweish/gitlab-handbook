@@ -443,7 +443,7 @@ All team members from the start date.
 * Team members are entitled to at least 20 vacation days. The days will accrue from the start date at a rate of 1.67 days/month  
 * Must be taken within calendar year  
 * Can carry over to March 31 of following year in special circumstances, if the team member was unable to take the holiday due to operational or personal reasons  
-* Runs separately to  with [GitLab's PTO policy](/handbook/people-group/paid-time-off/#paid-time-off), which can be used, but does not accrue
+* Runs separately to  with [GitLab's PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/), which can be used, but does not accrue
 
 </details>
 
@@ -471,7 +471,7 @@ All team members.
 
 <summary>Leave Entitlement</summary>
 
-* 100% salary for the first 6 weeks of illness. This runs concurrently with [GitLab Sick Leave Policy](/handbook/people-group/paid-time-off/#sick-time-reporting-procedures---all-team-members)  
+* 100% salary for the first 6 weeks of illness. This runs concurrently with [GitLab Sick Leave Policy](/handbook/people-group/time-off-and-absence/time-off-types/)  
 * Extended coverage available through health insurance after 6 weeks  
 * Electronic AU certificate submission for statutory insurance holders  
 * Simplified reporting process

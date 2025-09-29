@@ -156,12 +156,12 @@ Netherlands team members receive the customary vacation money payment each May, 
 * Amount determined by [government regulations](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld)
 * Built into your offer and reflected in the [Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/)
 
-- Statutory Sick Leave
-  - Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). Team members will receive 100% of their salary for the first 25 days of illness.
-  - GitLab complies with [Dutch local Laws](https://business.gov.nl/regulation/reporting-employee-illness-recovery/) regarding sick leave. Local laws override any leave policy we have in the benefit of the team members.
-  - Team members must select `Out Sick` in Workday to ensure that all sick time is properly tracked. For complete reporting procedures, please review [the sick time procedure for The Netherlands here](/handbook/people-group/time-off-and-absence/time-off-types/).
-- Statutory Vacation Leave
-  - Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.
+* Statutory Sick Leave
+  * Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). Team members will receive 100% of their salary for the first 25 days of illness.
+  * GitLab complies with [Dutch local Laws](https://business.gov.nl/regulation/reporting-employee-illness-recovery/) regarding sick leave. Local laws override any leave policy we have in the benefit of the team members.
+  * Team members must select `Out Sick` in Workday to ensure that all sick time is properly tracked. For complete reporting procedures, please review [the sick time procedure for The Netherlands here](/handbook/people-group/time-off-and-absence/time-off-types/).
+* Statutory Vacation Leave
+  * Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.
 
 ### Retirement Plan
 
@@ -505,7 +505,7 @@ Guaranteed time to rest and recharge throughout the year.
 
 <summary>Leave Entitlement</summary>
 
-* Minimum 20 vacation days annually as per the [statutory requirements](/handbook/people-group/paid-time-off/#gitlab-bv-netherlands)  
+* Minimum 20 vacation days annually as per the [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/)  
 * Accrue at 1.67 days/month from start date
 * Unused days carry over to the next calendar year but expire July 1st
 * Pro-rated for partial years
