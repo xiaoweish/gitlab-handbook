@@ -32,13 +32,17 @@ The DevSecOps market continues to expand, with enterprises seeking comprehensive
 The GitLab Channel Partner Program currently offers two primary tracks:
 
 #### Open Partner Track
+
 This entry-level track welcomes new partners who are building their GitLab practice. Suggested starting points include:
+
 - Identifying team members to complete GitLab training
 - Establishing initial customer opportunities
 - Developing a basic go-to-market approach
 
-#### Select Partner Track
+#### Select Partner Track  
+
 Select partners have demonstrated GitLab expertise and customer success. Typical characteristics include:
+
 - Multiple certified team members (specific numbers vary by region)
 - Established customer base using GitLab
 - Regular engagement with GitLab teams when available
@@ -48,19 +52,24 @@ Select partners have demonstrated GitLab expertise and customer success. Typical
 ### Getting Started
 
 **Application Process**
+
 1. Submit your application through the [Partner Portal](https://partners.gitlab.com/partner/registration)
 2. Our team will review and respond within 5-7 business days
 3. Upon approval, you'll receive portal access and onboarding information
 
 **Initial Onboarding (First 30 Days)**
+
 During your first month, we suggest focusing on:
+
 - Completing partner portal setup
 - Reviewing available training materials at your own pace
 - Identifying initial opportunities in your customer base
 - Scheduling an introductory call with available GitLab representatives
 
 **Ongoing Enablement**
+
 Partners can access self-service resources including:
+
 - Technical documentation and training materials
 - Deal registration system
 - Marketing resources (as available)
@@ -86,6 +95,7 @@ Partners can access self-service resources including:
 **Documentation**: Technical documentation available at [docs.gitlab.com](https://docs.gitlab.com)
 
 **Support Channels**:
+
 - Email: partnersupport@gitlab.com
 - Partner Community: Authorized partners gain access to community channels during onboarding
 
@@ -94,8 +104,9 @@ Partners can access self-service resources including:
 ### Program Requirements Notice
 
 This handbook provides general guidance about the GitLab Channel Partner Program. Specific requirements, benefits, and terms are:
+
 - Documented in your partner agreement
-- Discussed during onboarding based on your region and business model
+- Discussed during onboarding based on your region and business model  
 - Subject to periodic updates based on program evolution
 
 We maintain flexibility to work with diverse partner types and adapt requirements based on market conditions and partner capabilities.
@@ -103,6 +114,7 @@ We maintain flexibility to work with diverse partner types and adapt requirement
 ### Contact Us
 
 For questions about the Channel Partner Program:
+
 - **Email**: partnersupport@gitlab.com
 - **Existing Partners**: Contact your partner manager if assigned, or use partnersupport@gitlab.com
 - **Prospective Partners**: Begin with the [application process](https://partners.gitlab.com/partner/registration)
@@ -114,14 +126,17 @@ Authorized GitLab partners are invited to join partner community channels. Acces
 ### Quick Links for Partners
 
 **Getting Started**
+
 - [Channel Program Guide](/handbook/resellers/channel-program-guide/)
 - [Partner Training](/handbook/resellers/training/)
 
 **Operations**
+
 - [Deal Registration](/handbook/resellers/channel-working-with-gitlab/#deal-registration)
 - [Ordering Process](/handbook/resellers/channel-working-with-gitlab/)
 
 **Building Your Practice**
+
 - [Services Partner Information](/handbook/resellers/services/)
 - [Technical Enablement](/handbook/resellers/partner-enablement/)
 
@@ -129,4 +144,4 @@ Authorized GitLab partners are invited to join partner community channels. Acces
 
 *Last Updated: September 2025*
 
-*This page is maintained by the GitLab Channel Team. For corrections or suggestions, please contact partnersupport@gitlab.com or use the Edit button above.*%
+*This page is maintained by the GitLab Channel Team. For corrections or suggestions, please contact partnersupport@gitlab.com or use the Edit button above.*
