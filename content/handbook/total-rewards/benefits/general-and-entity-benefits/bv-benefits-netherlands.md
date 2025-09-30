@@ -348,6 +348,7 @@ Support for your home internet costs as part of our remote work setup.
 * Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with your desired start date
 * Can start 6 weeks before, but no later than 4 weeks before due date
 * HR Savvy handles UWV application on your behalf
+* The benefit is always directly paid to Gitlab so that there is once source of pay”
 
 </details>
 
@@ -406,7 +407,9 @@ Extended unpaid leave available for parents of children 8 years or younger.
 <summary>Leave Entitlement</summary>
 
 * Up to 26 times your weekly work hours
-* Partial payment (70% of daily wage) for up to 9 weeks within child's first year 
+* Partial payment (70% of daily wage) for up to 9 weeks within child's first year
+* Must be used before the child turns 8 years old
+* The parental leave entitlement is per child
 * GitLab applies for UWV benefit on your behalf
 
 </details>
@@ -489,11 +492,12 @@ Employees of GitLab B.V. have further rights and responsibilities regarding sick
 * Team members must notify their manager of any sick leave needed.
 * Team members must then enter the sick time via Workday as aligned above.
 * If the sick leave extends 8 days it should be reported to the Absence Management team via leaves@gitlab.com by the Manager and team member (if able).
-* If team members are reporting multiple instances of sick leave in a 28 day timeframe, please reach out to the Absence Management team.
+* If team members are reporting multiple instances of sick leave in a 28 day timeframe, if this happens, it will be considered the same sickness. Please reach out to the Absence Management team.
 * Once the Absence Management team has been notified of the sick time they will inform HRSavvy.
 * HRSavvy will be registering the sick time in their HR portal from the first day of absence (retrospectively).
 * GitLab has engaged with an occupational health and safety centre, called Leuk Personeel, to assist employees of GitLab B.V. who may need support while being on long-term sick leave.
 * If the team members is on long-term sick leave (8 days of more), the Absence Management team will instruct HRSavvy to register the team member at the occupational health and safety service, depending on the situation and agreement with the team member.
+* Team members are expected to be available and follow the applicable Act (Gatekeeper Act) and internal policy. 
 
 </details>
 
