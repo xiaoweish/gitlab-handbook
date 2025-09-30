@@ -1,299 +1,132 @@
 ---
 title: "GitLab Channel Partner Program"
-description: "Welcome to the GitLab Channel Partner Program - your gateway to success in the $40 billion DevSecOps market"
+description: "Resources and information for GitLab Channel Partners"
 ---
 
-Welcome to the GitLab Channel Partner Program! We're excited to partner with you in delivering the industry's most comprehensive AI-powered DevSecOps platform. This handbook serves as your single source of truth for all partner program information, resources, and support.
+## GitLab Channel Partner Program
 
-## Quick Navigation
+Welcome to the GitLab Channel Partner Program handbook. This page serves as an introduction and directory for channel partners working with GitLab.
 
-| Section | Description |
-|---------|-------------|
-| [Program Overview](#program-overview) | Understanding our partner ecosystem and opportunities |
-| [Getting Started](#getting-started) | Registration, onboarding, and initial requirements |
-| [30-60-90 Day Onboarding](./30-60-90-onbarding.md) | Structured pathway to partner success |
-| [Training & Certification](#training--certification) | Required and recommended learning paths |
-| [Working with GitLab](#working-with-gitlab) | Sales, technical, and marketing collaboration |
-| [Resources & Support](#resources--support) | Tools, templates, and assistance channels |
-| [Partner Program Guide](#partner-program-guide) | Detailed program requirements and benefits |
+<a href="https://partners.gitlab.com/partner/registration" class="btn btn-primary">Apply to Become a Partner</a>
 
-## Program Overview
+### About the Channel Partner Program
 
-GitLab's Channel Partner Program enables solution providers, integrators, resellers, distributors, and managed service providers to maximize the value customers derive from adopting GitLab as their one DevSecOps platform. With an estimated $40 billion addressable market, early adoption presents significant growth opportunities for our partners.
+The GitLab Channel Partner Program enables value-added resellers (VARs), systems integrators (SIs), managed service providers, and similar organizations to resell and implement GitLab solutions. Partners gain access to training, support resources, and deal registration opportunities while helping customers adopt modern DevSecOps practices.
+
+Our program operates with flexibility to accommodate different partner business models and regional market conditions. We work with partners ranging from specialized DevOps consultancies to large global integrators.
 
 ### Why Partner with GitLab?
 
-- **Market Leadership**: The most comprehensive DevSecOps platform in the industry
-- **AI-Powered Innovation**: GitLab Duo AI assistant for accelerated development
-- **Strong ROI**: Proven customer value with measurable business outcomes
-- **Comprehensive Support**: Training, enablement, and go-to-market resources
-- **Growing Ecosystem**: Join thousands of successful GitLab partners worldwide
+Organizations worldwide are modernizing their software development practices, and GitLab partners play a crucial role in this transformation. As a GitLab partner, you can:
 
-### Partner Program Structure
+- Access competitive margins on GitLab licenses (specific rates discussed during onboarding)
+- Register deals for opportunity protection
+- Leverage GitLab's technical resources and support teams
+- Participate in joint marketing activities when resources permit
+- Build services practices around the GitLab platform
 
-Our program offers three distinct tracks to match your business model and investment level:
+The DevSecOps market continues to expand, with enterprises seeking comprehensive platforms that consolidate their toolchains. Partners who develop GitLab expertise position themselves at the center of this digital transformation.
 
-| Track | Target Audience | Key Requirements | Status |
-|-------|----------------|------------------|--------|
-| **Open** | Partners entering DevSecOps space | 2 Sales Accredited, 1 Solutions Architect, $300K business plan | Open enrollment |
-| **Select** | Partners with greater investment | 4 Sales Accredited, 2 Solutions Architects, Joint business plan | Invitation only |
-| **Select Services** | Services-focused partners | PSP designation, 4 Sales Accredited, Services business plan | Invitation only |
+### Program Structure
 
-## Getting Started
+The GitLab Channel Partner Program currently offers two primary tracks:
 
-### Partner Registration
+#### Open Partner Track
+This entry-level track welcomes new partners who are building their GitLab practice. Suggested starting points include:
+- Identifying team members to complete GitLab training
+- Establishing initial customer opportunities
+- Developing a basic go-to-market approach
 
-Ready to join the GitLab partner ecosystem? Start your journey here:
+#### Select Partner Track
+Select partners have demonstrated GitLab expertise and customer success. Typical characteristics include:
+- Multiple certified team members (specific numbers vary by region)
+- Established customer base using GitLab
+- Regular engagement with GitLab teams when available
 
-1. **Apply Online**: [Partner Registration Portal](https://partners.gitlab.com/partner/registration)
-2. **Email Registration**: [Partner Portal Email Registration](https://partners.gitlab.com/english/register_email.aspx)
-3. **Access Partner Portal**: [GitLab Partner Portal](https://partners.gitlab.com/)
+*Note: Specific requirements and benefits for each track may vary by region and are discussed during partner onboarding. We encourage flexibility based on partner capabilities and market conditions.*
 
-### Initial Requirements
+### Getting Started
 
-Before you begin, ensure you have:
+**Application Process**
+1. Submit your application through the [Partner Portal](https://partners.gitlab.com/partner/registration)
+2. Our team will review and respond within 5-7 business days
+3. Upon approval, you'll receive portal access and onboarding information
 
-- [ ] Completed company information for registration
-- [ ] Identified initial team members for training
-- [ ] Reviewed GitLab Partner Agreement terms
-- [ ] Prepared initial business plan outline
+**Initial Onboarding (First 30 Days)**
+During your first month, we suggest focusing on:
+- Completing partner portal setup
+- Reviewing available training materials at your own pace
+- Identifying initial opportunities in your customer base
+- Scheduling an introductory call with available GitLab representatives
 
-## Training & Certification
+**Ongoing Enablement**
+Partners can access self-service resources including:
+- Technical documentation and training materials
+- Deal registration system
+- Marketing resources (as available)
+- Partner community forums
 
-### Learning Pathways
+*Note: Due to current resource transitions, partner manager availability may vary. We encourage partners to leverage self-service resources and peer community support.*
 
-Our role-based certification paths ensure your team develops the right skills:
+### GitLab Channel Partner Program Sections
 
-#### Sales Professional Track
+| Section | Purpose |
+|---------|---------|
+| [Channel Program Guide](/handbook/resellers/channel-program-guide/) | Detailed program structure, tiers, and benefits |
+| [Working with GitLab](/handbook/resellers/channel-working-with-gitlab/) | Operational processes including deal registration and ordering |
+| [Developing Your Practice](/handbook/resellers/services/) | Guidance for building services capabilities |
+| [Partner Training](/handbook/resellers/training/) | Training and certification resources |
+| [Technical Enablement](/handbook/resellers/partner-enablement/) | Technical resources and presales support |
+| [Alliance Program](https://about.gitlab.com/partners/technology-partners/) | Information about technology partnerships |
 
-1. **Foundation** (Required)
-   - GitLab Platform Fundamentals
-   - DevSecOps Methodology
-   - Value-Based Selling
+### Resources and Support
 
-2. **Advanced** (Recommended)
-   - Competitive Positioning
-   - Customer Success Strategies
-   - Executive Engagement
+**Partner Portal**: Access deal registration, training, and resources at [partners.gitlab.com](https://partners.gitlab.com/)
 
-#### Technical Professional Track
+**Documentation**: Technical documentation available at [docs.gitlab.com](https://docs.gitlab.com)
 
-1. **Foundation** (Required)
-   - GitLab Technical Foundations
-   - Architecture & Deployment
-   - Integration Capabilities
+**Support Channels**:
+- Email: partnersupport@gitlab.com
+- Partner Community: Authorized partners gain access to community channels during onboarding
 
-2. **Specialized** (Choose One)
-   - GitLab Security Specialist
-   - GitLab CI/CD Expert
-   - GitLab Migration Specialist
+**Training Platform**: [GitLab University](https://university.gitlab.com/) provides self-paced learning paths
 
-#### Professional Services Track
+### Program Requirements Notice
 
-1. **Core Certifications**
-   - GitLab Professional Services Engineer (PSE)
-   - Implementation Best Practices
-   - Customer Success Methodologies
+This handbook provides general guidance about the GitLab Channel Partner Program. Specific requirements, benefits, and terms are:
+- Documented in your partner agreement
+- Discussed during onboarding based on your region and business model
+- Subject to periodic updates based on program evolution
 
-### Certification Resources
+We maintain flexibility to work with diverse partner types and adapt requirements based on market conditions and partner capabilities.
 
-- **Primary Access**: [GitLab University](https://university.gitlab.com/)
-- **Partner-Specific Training**: Access through [Partner Portal](https://partners.gitlab.com/)
-- **Badge Management**: [Credly Platform](https://www.credly.com/organizations/gitlab)
-- **Support**: partnersupport@gitlab.com
+### Contact Us
 
-*Note: Certifications process through Credly within 7-10 business days*
+For questions about the Channel Partner Program:
+- **Email**: partnersupport@gitlab.com
+- **Existing Partners**: Contact your partner manager if assigned, or use partnersupport@gitlab.com
+- **Prospective Partners**: Begin with the [application process](https://partners.gitlab.com/partner/registration)
 
-## Working with GitLab
-
-### Sales Collaboration
-
-#### Deal Registration
-
-Protect your opportunities and maximize margins:
-
-1. Submit through [Partner Portal](https://partners.gitlab.com/)
-2. Include customer details and opportunity size
-3. Receive approval within 2 business days
-4. Collaborate with GitLab sales team
-
-#### Discounts & Incentives
-
-- Open partners: Standard program discounts
-- Select partners: Enhanced margins and incentives
-- Referral fees available for qualified opportunities
-
-### Technical Resources
-
-#### Not-for-Resale (NFR) Licenses
-
-- Available for demo and training purposes
-- Request through Partner Portal
-- Up to 25 users for Open partners
-- Up to 100 users for Select partners
-
-#### Technical Support
-
-- **Partner Support Email**: partnersupport@gitlab.com
-- **Slack Channel**: #resellers (authorized partners only)
-- **Technical Documentation**: [docs.gitlab.com](https://docs.gitlab.com/)
-
-### Marketing Resources
-
-#### Co-Marketing Programs
-
-- **Instant Marketing Campaigns**: Pre-built campaigns in 6 languages
-- **Partner Sites**: SEO-optimized co-branded sites
-- **Marketing Development Funds**: Available for Select partners
-- **Content Library**: Access through Partner Portal
-
-#### Lead Management
-
-- Lead sharing program for qualified partners
-- Prospect management tools
-- Campaign tracking and attribution
-- ROI reporting capabilities
-
-## Resources & Support
-
-### Essential Links
-
-#### Registration & Access
-
-- [Partner Registration](https://partners.gitlab.com/partner/registration)
-- [Partner Portal Login](https://partners.gitlab.com/)
-- [Email Registration](https://partners.gitlab.com/english/register_email.aspx)
-
-#### Training & Certification
-
-- [GitLab University](https://university.gitlab.com/)
-- [Partner Training Guide](/handbook/resellers/training/)
-- [Certification Paths](https://university.gitlab.com/pages/certifications)
-
-#### Sales & Marketing Tools
-
-- [Deal Registration System](https://partners.gitlab.com/)
-- [Marketing Resources](https://partners.gitlab.com/prm/English/s/assets)
-- [Co-Branded Materials](https://partners.gitlab.com/)
-
-#### Technical Resources
-
-- [GitLab Documentation](https://docs.gitlab.com/)
-- [Partner Demos Repository](https://gitlab.com/gitlab-partner-demos)
-- [Implementation Guides](https://docs.gitlab.com/ee/administration/)
-
-### Support Channels
-
-| Channel | Purpose | Access |
-|---------|---------|--------|
-| **Email** | General partner support | partnersupport@gitlab.com |
-| **Partner Portal** | Deal registration, resources | [partners.gitlab.com](https://partners.gitlab.com/) |
-| **Slack** | Real-time collaboration | #resellers (authorized partners) |
-| **Marketing** | Campaign support | partner-marketing@gitlab.com |
-
-### Templates & Tools
-
-#### Business Planning
-
-- [30-Day Checkpoint Template](/handbook/resellers/templates/30-day-checkpoint/)
-- [60-Day Checkpoint Template](/handbook/resellers/templates/60-day-checkpoint/)
-- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
-- [Partner Business Plan Template](https://partners.gitlab.com/prm/English/s/assets)
-- [Territory Mapping Worksheet](https://partners.gitlab.com/prm/English/s/assets)
-
-#### Sales Enablement
-
-- [Discovery Question Framework](https://partners.gitlab.com/prm/English/s/assets)
-- [ROI Calculator](https://about.gitlab.com/calculator/)
-- [Competitive Battle Cards](https://partners.gitlab.com/)
-
-#### Service Delivery
-
-- [Implementation Checklist](https://partners.gitlab.com/prm/English/s/assets)
-- [Migration Assessment Template](https://partners.gitlab.com/prm/English/s/assets)
-- [Customer Success Playbook](https://partners.gitlab.com/prm/English/s/assets)
-
-## Partner Program Guide
-
-### Program Benefits by Tier
-
-| Benefit | Open | Select | Select Services |
-|---------|------|--------|-----------------|
-| Product Discounts | Standard | Enhanced | Enhanced |
-| Deal Registration | ✓ | ✓ | ✓ |
-| Partner Portal Access | ✓ | ✓ | ✓ |
-| Training & Certification | ✓ | ✓ | ✓ |
-| Marketing Resources | Basic | Advanced | Advanced |
-| Dedicated Partner Manager | - | ✓ | ✓ |
-| MDF Eligibility | - | ✓ | ✓ |
-| Executive Engagement | - | ✓ | ✓ |
-
-### Professional Services Partner (PSP) Designation
-
-Demonstrate your GitLab expertise with PSP designation:
-
-**Requirements:**
-
-- 3+ GitLab Certified Professional Service Engineers
-- 2+ service engagements per fiscal quarter
-- 8+ Service Attach Registrations (past 12 months)
-
-**Benefits:**
-
-- PSP badge in Partner Locator
-- Priority referrals for services opportunities
-- Enhanced services support from GitLab
-
-### Partner Success Metrics
-
-Track your progress with these key performance indicators:
-
-#### Activity Metrics
-
-- Training completion rate: 100% required
-- Portal engagement: Weekly minimum
-- Deal registration frequency: 1+ monthly
-- Customer engagement: 5+ activities monthly
-
-#### Business Metrics
-
-- Pipeline development: Per business plan
-- Deal closure rate: 20%+ target
-- Customer satisfaction: 4.5+ rating
-- Service attach rate: 30%+ for Professional Services Partners
-
-## Additional Resources
-
-### Related Handbook Pages
-
-- [Channel Program Guide](/handbook/resellers/channel-program-guide/)
-- [Partner Training](/handbook/resellers/training/)
-- [Partner Enablement](/handbook/resellers/partner-enablement/)
-- [Developing Your Practice](/handbook/resellers/services/)
-
-### Checkpoint Templates
-
-- [30-Day Checkpoint Template](/handbook/resellers/templates/30-day-checkpoint/)
-- [60-Day Checkpoint Template](/handbook/resellers/templates/60-day-checkpoint/)
-- [90-Day QBR Template](/handbook/resellers/templates/90-day-qbr/)
-
-### External Resources
-
-- [GitLab Platform Overview](https://about.gitlab.com/platform/)
-- [Customer Success Stories](https://about.gitlab.com/customers/)
-- [GitLab Blog](https://about.gitlab.com/blog/)
-- [Developer Portal](https://developer.gitlab.com/)
-
-## Feedback & Contributions
-
-We continuously improve our partner program based on your feedback:
-
-- **Suggestions**: partnersupport@gitlab.com
-- **Program Feedback**: Quarterly partner surveys
-- **Handbook Updates**: Submit merge requests through GitLab
+Authorized GitLab partners are invited to join partner community channels. Access instructions are provided during onboarding.
 
 ---
 
-*Last Updated: September 2025*  
-*Handbook Maintainer: Channel Partner Team*  
-*Questions? Contact partnersupport@gitlab.com*
+### Quick Links for Partners
+
+**Getting Started**
+- [Channel Program Guide](/handbook/resellers/channel-program-guide/)
+- [Partner Training](/handbook/resellers/training/)
+
+**Operations**
+- [Deal Registration](/handbook/resellers/channel-working-with-gitlab/#deal-registration)
+- [Ordering Process](/handbook/resellers/channel-working-with-gitlab/)
+
+**Building Your Practice**
+- [Services Partner Information](/handbook/resellers/services/)
+- [Technical Enablement](/handbook/resellers/partner-enablement/)
+
+---
+
+*Last Updated: September 2025*
+
+*This page is maintained by the GitLab Channel Team. For corrections or suggestions, please contact partnersupport@gitlab.com or use the Edit button above.*%
