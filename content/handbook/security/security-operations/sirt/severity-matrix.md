@@ -1,5 +1,5 @@
 ---
-title: "Security Incident Severity and Priority Matrix"
+title: "Security Incident Severity Matrix"
 description: " "
 weight: 30
 controlled_document: true
