@@ -33,7 +33,7 @@ Infrastructure uses [incident.io](https://incident.io/) to [declare incidents th
 
 1. Automatically page the EOC, IM, and CMOC.
 1. Create an issue for the incident in the [Production](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/) issue tracker.
-1. Create a dedicated Slack channel for the incident. It also generates an incident zoom call and an incident.io homepage to keep track of private comments and timeline, read more [here](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/incident-io-onboard/incident-management.md?ref_type=heads)
+1. Create a dedicated Slack channel for the incident. It also generates an incident zoom call and an incident.io homepage to keep track of private comments and timeline, read more [here](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/incident-io/incident-management.md?ref_type=heads)
 
 This information will all be posted to Slack in the `#incidents` channel by incident.io and it'll look similar to the following example.
 
