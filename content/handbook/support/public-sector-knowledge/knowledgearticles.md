@@ -44,21 +44,21 @@ See [examples and learn more here](../knowledge-base/docs-vs-kb/)
 
 Docs answer: "How does this work?"
 
-- Offers comprehensive information about Product features, architecture and Usage.
-- Provides an overview of the current version of our products.
-- Often more technical and detailed
-- Updated less frequently (New Feature releases)
-- Primarily created for engineers, advanced users, Product details
+- Offers comprehensive information about product features, architecture and usage
+- Provides an overview of the current version of our products
+- Is often more technical and detailed
+- Is updated less frequently (new feature releases)
+- Is primarily created for engineers, advanced users, product details
 
 ### Knowledge Articles
 
 Knowledge Articles answer: "How do I fix this?"
 
-- Solves problems encountered while using our products.
-- provides solutions to common issues and questions
-- typically task oriented and includes videos, screenshots
-- Updated frequently based on new issues, new workarounds, new troubleshooting and feedback
-- Primarily created for customer self-service
+- Solves problems encountered while using our products
+- Provides solutions to common issues and questions
+- Is typically task oriented and includes videos, screenshots
+- Is updated frequently based on new issues, new workarounds, new troubleshooting and feedback
+- Is primarily created for customer self-service
 
 ## Why you should create a knowledge article
 
