@@ -82,7 +82,7 @@ Partners can access self-service resources including:
 | Section | Purpose |
 |---------|---------|
 | [Channel Program Guide](/handbook/resellers/channel-program-guide/) | Detailed program structure, tiers, and benefits |
-| [Working with GitLab](/handbook/resellers/channel-working-with-gitlab/) | Operational processes including deal registration and ordering |
+| [Working with GitLab](/handbook/resellers/channel-working-with-gitlab/index.md) | Operational processes including deal registration and ordering |
 | [Developing Your Practice](/handbook/resellers/services/) | Guidance for building services capabilities |
 | [Partner Training](/handbook/resellers/training/) | Training and certification resources |
 | [Technical Enablement](/handbook/resellers/partner-enablement/) | Technical resources and presales support |
@@ -132,8 +132,8 @@ Authorized GitLab partners are invited to join partner community channels. Acces
 
 **Operations**
 
-- [Deal Registration](/handbook/resellers/channel-working-with-gitlab/#deal-registration-program-overview)
-- [Ordering Process](/handbook/resellers/channel-working-with-gitlab/)
+- [Deal Registration](/handbook/resellers/channel-working-with-gitlab/index.md#deal-registration-program-overview)
+- [Ordering Process](/handbook/resellers/channel-working-with-gitlab/index.md)
 
 **Building Your Practice**
 
