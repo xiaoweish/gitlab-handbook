@@ -154,6 +154,7 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 Self-managed runners are [GitLab Runner](https://docs.gitlab.com/runner/) instances that you install, configure, and manage in your own infrastructure. The [GitLab Runner](https://docs.gitlab.com/runner/) is an application that works with GitLab CI/CD to run jobs in a pipeline. 
 
 Follow these steps to install GitLab Runner on macOS:
+
 - Download the binary for your system: `sudo curl --output /usr/local/bin/gitlab-runner "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/latest/binaries/gitlab-runner-darwin-arm64"`
 - Give it permissions to execute: `sudo chmod +x /usr/local/bin/gitlab-runner`
 
@@ -161,7 +162,8 @@ Enable instance runners
 
 Use instance runners when you have multiple jobs with similar requirements. Rather than having multiple runners idling for many projects, you can have a few runners that handle multiple projects.
 To create an instance runner:
-- On the left sidebar, at the bottom, select Admin.
+
+- On the left sidebar, at the bottom, select Admin.  
 -  CI/CD -> Runners -> Create Instance Runner
 - Check `Run untagged jobs` this will allow the runner the pick any job.
 - Leave everything empty and click `Create runner`
@@ -173,9 +175,7 @@ To create an instance runner:
   - Use `gitlab-runner list` in your termninal to confirm it was registered
   - Go back to the UI or `http://127.0.0.1:3000/admin/runners` to verifiy the runners status
 
-
 [Here](https://docs.gitlab.com/runner/install/osx/#macos-troubleshooting) are tips for macOS troubleshooting.
-
 
 ### Step through execution chains
 
