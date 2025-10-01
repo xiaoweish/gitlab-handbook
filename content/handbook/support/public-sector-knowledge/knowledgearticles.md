@@ -82,7 +82,7 @@ Some questions to consider:
 - Will it help customers find information quickly?
 - Does it answer a common question / issue?
 - Does it document a repeatable way to do something?
-- Would this information help a customer get what they need without Support intervention?
+- Will it help a customer get what they need without Support intervention?
 - Is this information that may need frequent updates?
 - Is this a new issue (with or without a solution) that may cause an influx of support tickets?
 
