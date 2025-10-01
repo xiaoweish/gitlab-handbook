@@ -11,7 +11,6 @@ This page details processes and general guidelines specific to the Executive Bus
 | ORG |  EBA / SR EBA  | EXECUTIVE  |
 | --- | --- | --- |
 | [CEO](/job-families/chief-executive-officer/) | **Jeanne Rotenberry**<br>Staff EBA | Bill Staples (CEO) |
-| [Chief of Staff](/job-families/chief-executive-officer/chief-of-staff/) | **Linsea O'Shea**<br>Sr EBA | Stella Treas (VP, Chief of Staff to the CEO, Interim Head of Product Marketing) |
 | [Engineering](/handbook/engineering/) | **Vange Ingan**<br>Sr EBA  | Sabrina Farmer (CTO) |
 | [Engineering](/handbook/engineering/) | **Liki Simonot**<br>Sr EBA | Marin Jankovski (Sr. Director of Infrastructure)<br>Tim Zallmann (VP of Engineering, Core Development)<br>Michael Wildpaner (VP Engineering) |
 | [Engineering](/handbook/engineering/) | **Kyra Wright**<br>EBA | Johnny Scarborough (VP of Support)<br>Michelle Gill (Director of Engineering, DevOps)<br>Nitin Singhal (VP Data Eng & Monitization) |
@@ -24,8 +23,8 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA | Billy Stallings (Sr. Director of Digital Marketing)<br>Laura Fagan (VP of Regional Marketing)<br>Özer Dondurmacioǧlu  |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) | **TBA**<br>EBA|  Sarah Waldner (Linsea O'Shea Interim) |
-| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA | Justin Farris (VP of Product Management)<br>Mike Flouton (VP of Product Management)<br>Fabian Zimmer (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **TBA**<br>EBA|  
+| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA | Fabian Zimmer (Sr. Director, Product Management) | Omer Azaria (VP, Product for Security & Compliance) <br> Sarah Waldner (Sr. Director, Product Management)
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture) <br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
