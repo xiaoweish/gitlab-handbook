@@ -23,8 +23,8 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA | Billy Stallings (Sr. Director of Digital Marketing)<br>Laura Fagan (VP of Regional Marketing)<br>Özer Dondurmacioǧlu  |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) | **TBA**<br>EBA|  TBA
-| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA | Fabian Zimmer (Sr. Director, Product Management) | Omer Azaria (VP, Product for Security & Compliance) <br> Sarah Waldner (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **TBA**<br>EBA|  TBA |
+| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA | Fabian Zimmer (Sr. Director, Product Management)<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture) <br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
