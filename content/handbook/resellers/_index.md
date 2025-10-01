@@ -132,7 +132,7 @@ Authorized GitLab partners are invited to join partner community channels. Acces
 
 **Operations**
 
-- [Deal Registration](/handbook/resellers/channel-working-with-gitlab/#deal-registration)
+- [Deal Registration](/handbook/resellers/channel-working-with-gitlab/#deal-registration-program-overview)
 - [Ordering Process](/handbook/resellers/channel-working-with-gitlab/)
 
 **Building Your Practice**
