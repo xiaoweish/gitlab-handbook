@@ -13,11 +13,11 @@ The knowledge base turns the effort used to solve a single ticket for one custom
 
 **Benefits**:
 
-- Deflects ticket creation.
-- Resolves user problems faster.
-- Creates consistent, standard answers.
-- Creates an environment of trust.
-- Gives Support more time to focus on harder issues or improvements.
+- Deflects ticket creation
+- Resolves user problems faster
+- Creates consistent, standard answers
+- Creates an environment of trust
+- Gives Support more time to focus on harder issues or improvements
 
 ## Principles
 
