@@ -1,13 +1,13 @@
 ---
-title: Support Team Skill Areas
-description: "Single source of truth (SSoT) for GitLab Support's skill areas based on the product categories."
+title Support Team Skill Areas
+description "Single source of truth (SSoT) for GitLab Support's skill areas based on the product categories."
 ---
 
 ## Skill Areas
 
-Below is the single source of truth (SSoT) for the Support Team's skill areas based on the [product categories](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml).
+Below is the single source of truth (SSoT) for the Support Team's skill areas based on the [product categories](https//gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml).
 
-### GitLab Duo:
+### GitLab Duo
 
 - AI Abstraction Layer
 - AI Evaluation
@@ -21,7 +21,7 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Self-Hosted Models
 - MLOps
 
-### Security:
+### Security
 
 - Fuzz Testing
 - GitLab Advisory Database
@@ -41,52 +41,52 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Code Testing and Coverage
 - Insider Threat
 
-### Security Scanning:
+### Security Scanning
 
 - Container Scanning
 - DAST
 - SAST
 - Secret Detection
 
-### Advanced Search:
+### Advanced Search
 
 - Code Search
 - Global Search
 
-### Authentication:
+### Authentication
 
 - System Access
 
-### Import:
+### Import
 
 - Importers
 
-### GitLab Runner:
+### GitLab Runner
 
 - GitLab Runner Core
 
-### Backup/Restore:
+### Backup/Restore
 
 - Backup/Restore of GitLab instances
 
-### Registry:
+### Registry
 
 - Container Registry
 - Helm Chart Registry
 - Package Registry
 - Virtual Registry
 
-### Gitaly:
+### Gitaly
 
 - Gitaly
 - Git
 
-### Database:
+### Database
 
 - Database
 - Redis
 
-### CI/CD:
+### CI/CD
 
 - Continuous Delivery
 - Deployment Management
@@ -100,7 +100,7 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Continuous Integration (CI)
 - Component Catalog
 
-### License and renewals:
+### License and renewals
 
 - Add-on Provisioning
 - Consumables Cost Management
@@ -110,25 +110,25 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Subscription Management
 - User Management
 
-### GitLab Dedicated:
+### GitLab Dedicated
 
 - GitLab Dedicated
 - Switchboard
 
-### GitLab Installation and Administration:
+### GitLab Installation and Administration
 
 - Cloud Native Installation
 - Delivery
 - Settings
 - Omnibus Package
 
-### Geo:
+### Geo
 
 - Disaster Recovery
 - Geo Replication
 - Instance Resiliency
 
-### Code Management & Development:
+### Code Management & Development
 
 - Editor Extensions
 - Source Code Management
@@ -138,7 +138,7 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Build
 - Merge Trains
 
-### Monitoring & Analytics:
+### Monitoring & Analytics
 
 - Application Instrumentation
 - Custom Dashboards Foundation
@@ -151,13 +151,13 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Service Ping
 - Value Stream Management
 
-### Release Management:
+### Release Management
 
 - Feature Flags
 - Infrastructure as Code
 - Release Orchestration
 
-### Groups and Projects:
+### Groups and Projects
 
 - Design Management
 - Markdown
@@ -172,7 +172,7 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Groups & Projects
 - Organization
 
-### GitLab.com (SaaS):
+### GitLab.com (SaaS)
 
 - GitLab Hosted Runners
 - Rate Limiting Framework
