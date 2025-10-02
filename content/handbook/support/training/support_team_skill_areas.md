@@ -1,6 +1,6 @@
 ---
-title Support Team Skill Areas
-description "Single source of truth (SSoT) for GitLab Support's skill areas based on the product categories."
+title: Support Team Skill Areas
+description: "Single source of truth (SSoT) for GitLab Support's skill areas based on the product categories."
 ---
 
 ## Skill Areas
