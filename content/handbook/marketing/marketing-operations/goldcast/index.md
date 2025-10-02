@@ -636,6 +636,7 @@ _Available Data_
 - Attendance: Registration and show-up rates
  _Note: you can share your event dashboard from Goldcast via email or link sharing._
 - More about Analytics and Reporting in Goldcast [here](https://help.goldcast.io/en_US/reporting-analytics).
+- Information on how to share reports via magic links can be found [here](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:)
 
 _Magic Links_
 
