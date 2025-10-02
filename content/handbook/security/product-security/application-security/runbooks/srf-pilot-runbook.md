@@ -4,7 +4,7 @@ title: "AppSec process for SRF pilot"
 
 ## Purpose
 
-This page outline the AppSec process while SRF pilot testing happnes. AppSec will have to do additional tasks for driving the security review requests through thr SRF workflow. An automation is proposed for this purpose in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270)
+This page outline the AppSec process for the SRF pilot testing. SRF workflow automation is proposed in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) but since this automation is not inplace, manual intervention is required to drive the SRF workflow.
 
 ```mermaid
 sequenceDiagram
@@ -32,3 +32,6 @@ sequenceDiagram
         A->>F: 15. Add label `SecurityReview:Queued`
 
 ```
+
+## Overall process
+
