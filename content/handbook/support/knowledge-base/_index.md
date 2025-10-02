@@ -192,25 +192,25 @@ For any issues with permissions, please use the knowledge dedicated Slack channe
 ### Using AI to generate content
 
 - **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
-- Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](../../security/standards/data-classification-standard.md#red).
+- Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](/handbook/security/policies_and_standards/data-classification-standard/#red).
 
 ### Linking knowledge and other Content to Support Tickets
 
 **Are you Linking Content to a Support Ticket?**
 
-Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
+Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it!
 
 **How can YOU help?**
 
-We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
+We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely.
 Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
 
 **How do I link**
 
-- Use the Knowledge Capture app (on the right side when you are in a support ticket) 
+- Use the Knowledge Capture app (on the right side when you are in a support ticket)
 - Use the **Search**- to search for an article or a document.
 - You can view the article in the ticket view or you can view it on the page view.
-- Use the link icon to link the article or document to the Support Ticket. 
+- Use the link icon to link the article or document to the Support Ticket.
 
 **When to Link:**
 
