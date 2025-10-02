@@ -62,7 +62,7 @@ At GitLab we value [being as transparent as possible](/handbook/values/#transpar
 1. If an issue does not have `~keep confidential`, remove sensitive information from the description and comments, e.g.
    1. Proof-of-concept videos & screenshots showing researcher account information
    1. Tokens, Access Keys, and other secrets
-   1. Information which our [Data Classification Standard](/handbook/security/standards/data-classification-standard/) and [SAFE framework](/handbook/legal/safe-framework/) say to not disclose
+   1. Information which our [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) and [SAFE framework](/handbook/legal/safe-framework/) say to not disclose
 1. Issues related to personal data leaks are not disclosed since they are not security issues related to the product. If for some reason it needs to be disclosed then consult with Legal and the Corporate Comms team before disclosing.
 1. Identify all issue description changes, click to expand "Compare with previous version" and click the trash icon to "Remove description history"
 1. Optionally mention issue participants to notify them you intend to make the issue public
@@ -126,9 +126,9 @@ the triage process:
     impacts GitLab operations.
   - `~dependency update` if issue is related to updating to newer versions of the dependencies GitLab requires.
   - `~featureflag::` scoped labels if issue is for a functionality behind a feature flag
-- Some issues should be assigned `~keep confidential`. These issues include: 
+- Some issues should be assigned `~keep confidential`. These issues include:
   - Issues that contain customer specific data, such as private repository contents, should be assigned `~keep confidential`. If possible avoid this by linking resources only available to GitLab team member, for example, the originating ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
-  - Issues that contain information or relate to another wider initiative that fixes a larger problem but cannot be disclosed yet  
+  - Issues that contain information or relate to another wider initiative that fixes a larger problem but cannot be disclosed yet
 
 Occasionally, data that should remain confidential, such as the private
 project contents of a user that reported an issue, may get included in an

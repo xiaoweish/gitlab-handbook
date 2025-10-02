@@ -5,6 +5,7 @@ aliases:
 - /handbook/security/cryptographic-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
 controlled_document: true
+toc_hide: true
 tags:
   - security_standard
   - security_standard_caplscsi

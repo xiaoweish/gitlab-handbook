@@ -85,7 +85,7 @@ Every MR follows the applicable MR template. When a MR is ready for review, assi
 
 #### Merge Request approval requirements
 
-Because of quality and [security](/handbook/security/standards/gitlab_projects_baseline_requirements/#mr-approval-rule-configurations) we require every MR to be approved before merged with multiple Team Members involved. By default the CODEOWNER file sets that an approval is needed and by who. But if a file or folder is not present in the CODEOWNER file a MR still can be merged without approval or without other Team Members involvement. To enforce the following 2 settings must be applied on projects within the [GitLab-Data Group](https://gitlab.com/gitlab-data/) if it meets the criteria mentioned in [this handbook section](/handbook/security/standards/gitlab_projects_baseline_requirements/#purpose).
+Because of quality and [security](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/#mr-approval-rule-configurations) we require every MR to be approved before merged with multiple Team Members involved. By default the CODEOWNER file sets that an approval is needed and by who. But if a file or folder is not present in the CODEOWNER file a MR still can be merged without approval or without other Team Members involvement. To enforce the following 2 settings must be applied on projects within the [GitLab-Data Group](https://gitlab.com/gitlab-data/) if it meets the criteria mentioned in [this handbook section](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/#purpose).
 
 1. `Approvals required` = `1`
 [setting 1](/handbook/enterprise-data/how-we-work/sett1.png)

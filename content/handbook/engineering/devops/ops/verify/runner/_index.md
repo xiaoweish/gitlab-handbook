@@ -255,7 +255,7 @@ At GitLab, our release post policy specifies that deprecation notices need to be
 
 Managing CVE vulnerability issues is part of GitLab's vulnerability management effort
 ([1](https://internal.gitlab.com/handbook/security/product_security/vulnerability_management/),
-[2](../../../../../security/product-security/vulnerability-management/)), and is an important part of maintaining the
+[2](/handbook/security/product-security/vulnerability-management/)), and is an important part of maintaining the
 GitLab FedRAMP certification.
 
 Using the [`container-scanners`](https://gitlab.com/gitlab-com/gl-security/appsec/container-scanners) project, GitLab
@@ -329,7 +329,7 @@ Once the deviation request issue is created, add:
 
 - A note to all the relevant `gitlab-runner` issues pointing to the deviation request issue
 - The label `FedRAMP::DR Status::Open`
-- The [most relevant label](../../../../../security/product-security/vulnerability-management/labels) from this list:
+- The [most relevant label](/handbook/security/product-security/vulnerability-management/labels/) from this list:
 
   - `Vulnerability::Vendor Base Container::Fix Unavailable`
   - `Vulnerability::Vendor Base Container::Will Not Be Fixed`

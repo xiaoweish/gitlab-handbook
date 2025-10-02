@@ -57,7 +57,7 @@ Systems are designated a Critical System Tier based on the following matrix:
   </tr>
   <tr>
     <td class="tg-e02t">Tier 1 Mission Critical<span style="color:#DB3B21;">**</span></td>
-    <td class="tg-zqun">Disruption or breach has an immediate and significant impact on the availability/security of GitLab SaaS subscriptions and Customer data (See <a href="/handbook/security/standards/data-classification-standard/#data-classification-definitions">Data Classification Standard</a> for definitions).</td>
+    <td class="tg-zqun">Disruption or breach has an immediate and significant impact on the availability/security of GitLab SaaS subscriptions and Customer data (See <a href="/handbook/security/policies_and_standards/data-classification-standard/#data-classification-definitions">Data Classification Standard</a> for definitions).</td>
     <td class="tg-zqun">GitLab.com, Google Cloud Platform, Devo</td>
   </tr>
   <tr>
@@ -81,10 +81,10 @@ Systems are designated a Critical System Tier based on the following matrix:
 
 {{% panel header="**Notes**" header-bg="primary" %}}
 {{% note %}}
-<span style="color:#DB3B21;"><b>\*</b></span> As an extension of tiering methodology, the [Data Classification Standard](/handbook/security/standards/data-classification-standard/) prescribes **specific** [Security and Privacy](/handbook/security/standards/data-classification-standard/) control requirements for each data classification level. These requirements should be followed based on a system's data classification, regardless of the system's tier.
+<span style="color:#DB3B21;"><b>\*</b></span> As an extension of tiering methodology, the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) prescribes **specific** [Security and Privacy](/handbook/security/policies_and_standards/data-classification-standard/) control requirements for each data classification level. These requirements should be followed based on a system's data classification, regardless of the system's tier.
 {{% /note %}}
 {{% note %}}
-<span style="color:#DB3B21;"><b>\**</b></span> By default, any system that contains <b>RED Data</b> per the [Data Classification Standard](/handbook/security/standards/data-classification-standard/#red) OR is a [Third Party Sub-Processor](https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors) will be a **Tier 1 Mission Critical** system. This is due to the fact that this data is Customer-owned and uploaded and as such, has been deemed to be mission critical in nature.
+<span style="color:#DB3B21;"><b>\**</b></span> By default, any system that contains <b>RED Data</b> per the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/#red) OR is a [Third Party Sub-Processor](https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors) will be a **Tier 1 Mission Critical** system. This is due to the fact that this data is Customer-owned and uploaded and as such, has been deemed to be mission critical in nature.
 {{% /note %}}
 {{% note %}}
 <span style="color:#DB3B21;"><b>*\*\*</b></span> By default, any system in-scope for [SOX](https://internal.gitlab.com/handbook/internal-audit/sarbanes-oxley/) will be a **Tier 2 Business Critical** system, at minimum.
@@ -110,4 +110,4 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 ## References
 
 - [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)

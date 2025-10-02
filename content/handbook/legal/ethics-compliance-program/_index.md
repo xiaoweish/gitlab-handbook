@@ -35,7 +35,7 @@ Listed below are GitLab's policies and procedures, as well as guidance and other
 - [Partner Code of Ethics](/handbook/legal/partner-code-of-ethics/)
 - [Privacy Statement](https://about.gitlab.com/privacy/)
 - [Record Retention Policy](/handbook/legal/record-retention-policy/)
-- [Record Retention and Disposal Standards](/handbook/security/standards/records-retention-deletion/)
+- [Record Retention and Disposal Standards](/handbook/security/policies_and_standards/records-retention-deletion/)
 - [Related Party Transactions](/handbook/legal/gitlab-related-party-transactions-policy/)
 - [SAFE Framework](/handbook/legal/safe-framework/)
 - [Social Media Policy](/handbook/marketing/team-member-social-media-policy/)
@@ -51,7 +51,7 @@ Certain policies are now available [here](/handbook/people-policies/#translation
 - [Conflicts of Interest Disclosure Form](https://docs.google.com/forms/d/e/1FAIpQLSegpCkaD8L6mnCuT4cMnC1ohfE9mqEnoenx7h5YmT-OJqSyAA/viewform?usp=sf_link)
 - [Gifts & Entertainment Inquiry Form](https://docs.google.com/forms/d/e/1FAIpQLSfVOYD-YFXd-DZAOkzCukFLQWWT9tOSKOKd5ESI4kLP2zx3pA/viewform?usp=sf_link)
 - [AI Ethics Principles for Product Development](/handbook/legal/ethics-compliance-program/ai-ethics-principles/)
-- [Data Classification Standards](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/)
 - [Designated Insider Pre-Clearance Process and FAQs](https://docs.google.com/document/d/1mcBtnfGbv4jSsJUklMQYyj2052MBHe4Lf9RkE-B9yvA/edit#heading=h.b3pm8ljoip1y)
 - [External Materials Compliance Tips](/handbook/legal/external-materials-compliance-tips/)
 - [Insider Trading Policy FAQs](https://docs.google.com/document/d/1vKFiYuieDQtKmrak-aAB2dTT3B3Q-aU4DtbcRm27X4U/edit)
@@ -70,15 +70,15 @@ We anticipate the need for policy amendments and new policies and procedures, as
 
 Compliance training is critical to GitLab's success and the success of its team members. Effective training helps team members achieve a more meaningful understanding of what our Compliance Standards require and puts them in a better position to recognize and escalate (as required) unethical and unlawful behavior when they see it.
 
-All team members are required, as part of their onboarding, to complete compliance training within 30 days of starting at GitLab. This training addresses key compliance topics such as anti-harassment, security, data privacy, and insider training, and must read and acknowledge GitLab's Code of Business Conduct and Ethics. Laws and regulations are constantly evolving, which is why GitLab also provides annual and refresher training as appropriate. Currently, training is provided through [Level Up](https://university.gitlab.com/learn/dashboard). Additional information about required courses are available [here](/handbook/legal/legalops/navex/). 
+All team members are required, as part of their onboarding, to complete compliance training within 30 days of starting at GitLab. This training addresses key compliance topics such as anti-harassment, security, data privacy, and insider training, and must read and acknowledge GitLab's Code of Business Conduct and Ethics. Laws and regulations are constantly evolving, which is why GitLab also provides annual and refresher training as appropriate. Currently, training is provided through [Level Up](https://university.gitlab.com/learn/dashboard). Additional information about required courses are available [here](/handbook/legal/legalops/navex/).
 
 We recognize that some team members are subject to additional or heightened compliance requirements as a result of their roles and responsibilities or the geographies in which they operate. Depending on these factors, those team members may receive additional training. As an example, team members employed by or working closely with GitLab Federal, our United States public sector entity, must complete a training course titled Government Contracting: Gifts, Gratuities, and Bribery.
 
 ## Annual Certification
 
-All team members must annually recertify that they have read our Code of Business Conduct and Ethics to meet SOX compliance requirements. This certification is delivered through our dedicated Code of Conduct training course in Level Up. To ensure 100% completion, we implement a structured follow-up process that includes automated pre-deadline reminders, progressive post-deadline escalation with manager involvement, and individual outreach as needed. 
+All team members must annually recertify that they have read our Code of Business Conduct and Ethics to meet SOX compliance requirements. This certification is delivered through our dedicated Code of Conduct training course in Level Up. To ensure 100% completion, we implement a structured follow-up process that includes automated pre-deadline reminders, progressive post-deadline escalation with manager involvement, and individual outreach as needed.
 
-For example, our typical follow-up schedule includes automated reminders at 7 days and 1 day before the applicable due date, and on the due date itself, followed by additional reminders at 3, 7, 14, 21, and 30 days after the due date. Manager are engaged, via the #people-managers-and-above Slack channel for support beginning 7-days after the deadline has passed and may be engaged, individually, as necessary. Individual outreach to delinquent team members begins around 30 days after the deadline has passed. The timing and methods may be adjusted based on team member availability and other relevant circumstances, with exceptions made for those on extended leave or facing extenuating situations. 
+For example, our typical follow-up schedule includes automated reminders at 7 days and 1 day before the applicable due date, and on the due date itself, followed by additional reminders at 3, 7, 14, 21, and 30 days after the due date. Manager are engaged, via the #people-managers-and-above Slack channel for support beginning 7-days after the deadline has passed and may be engaged, individually, as necessary. Individual outreach to delinquent team members begins around 30 days after the deadline has passed. The timing and methods may be adjusted based on team member availability and other relevant circumstances, with exceptions made for those on extended leave or facing extenuating situations.
 
 ## Reporting
 

@@ -23,7 +23,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 **Ideal for:** Quick GitLab feature questions, code explanations, standard troubleshooting
 
-**Data Classification:** [RED](../../security/standards/data-classification-standard.md#red)
+**Data Classification:** [RED](/handbook/security/policies_and_standards/data-classification-standard/#red)
 
 **Strengths:**
 
@@ -43,7 +43,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 **Ideal for:** Research across GitLab ecosystem, complex multi-step workflows
 
-**Data Classification:** [RED](../../security/standards/data-classification-standard.md#red)
+**Data Classification:** [RED]/handbook/security/policies_and_standards/data-classification-standard/#red)
 
 **Strengths:**
 
@@ -64,7 +64,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 **Ideal for:** Fast reasoning, communication enhancement, general problem-solving
 
-**Data Classification:** [ORANGE](../../security/standards/data-classification-standard.md#orange)
+**Data Classification:** [ORANGE](/handbook/security/policies_and_standards/data-classification-standard/#orange)
 
 **Strengths:**
 
@@ -85,7 +85,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 **Ideal for:** Summarizing Zendesk ticket conversations and suggesting relevant GitLab KB articles
 
-**Data Classification:** [RED](../../security/standards/data-classification-standard.md#red)
+**Data Classification:** [RED](/handbook/security/policies_and_standards/data-classification-standard/#red)
 
 **Strengths:**
 

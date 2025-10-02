@@ -4,6 +4,10 @@ description: "The hb page outlines baseline configurations that should be setup 
 aliases:
 - /handbook/security/gitlab_projects_baseline_requirements
 note: Do not remove alias due to extensive external use where it cannot be updated.
+toc_hide: true
+tags:
+  - security_standard
+  - security_standard_cmma
 ---
 
 ## Purpose
@@ -47,7 +51,7 @@ As a general rule, we want to protect our branches in such a way that we [requir
 
 ![Example 1 of Protected Branch Settings configured to Require an MR](https://about.gitlab.com/images/protected_branch_settings_example.jpg "Example of Protected Branch Settings")
 
-See [Note on usage of Code Owners](/handbook/security/standards/gitlab_projects_baseline_requirements/#note-on-usage-of-code-owners)
+See [Note on usage of Code Owners](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/#note-on-usage-of-code-owners)
 
 ## MR Approval Rule Configurations
 
@@ -61,7 +65,7 @@ MRs should be reviewed following GitLab's [Code Review Guidelines](/handbook/eng
 
 ![Example 2 of MR Approval Rules configured WITH Code Owners](https://about.gitlab.com/images/MR_approvals_with_code_owners.png "Example 2 of MR Approval Rules configured WITH Code Owners")
 
-See [Note on usage of Code Owners](/handbook/security/standards/gitlab_projects_baseline_requirements/#note-on-usage-of-code-owners)
+See [Note on usage of Code Owners](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/#note-on-usage-of-code-owners)
 
 ## Note on usage of Code Owners
 

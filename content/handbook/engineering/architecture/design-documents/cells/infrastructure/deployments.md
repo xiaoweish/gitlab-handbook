@@ -531,7 +531,7 @@ No. Our current labeling schema is primarily to showcase that the commit landed 
 
 Cells are still a part of .com, thus our existing
 [bug](/handbook/product-development/how-we-work/issue-triage/#severity-slos)
-and [vulnerability](../../../../security/threat-management/vulnerability-management/#remediation-slas)
+and [vulnerability](/handbook/security/product-security/vulnerability-management/sla/)
 SLA's for remediation apply. We can deploy whatever we want to Cells
 so long as it's considered `graduated`. If a high priority issue comes about, we
 should be able to freely leverage our existing procedures to update our code
