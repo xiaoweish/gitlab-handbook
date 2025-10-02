@@ -211,6 +211,7 @@ Finally all the compiled inputs and outputs for each step are collected in a ste
 
 - [Step Definition](step-definition.md).
 - [Syntactic Sugar extensions](steps-syntactic-sugar.md).
+- [Nix Package Manager](nix-package-manager.md).
 
 ### Integration of GitLab Steps
 
