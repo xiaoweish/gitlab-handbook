@@ -519,31 +519,32 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 
 `Tier II` testing is more involved and may include design, technical writing, and accessibility engineering. Features in `Tier II` must meet all `Tier I` accessibility criteria. Features must also pass the following:
 
-- Feature has been reviewed for colorblind usability
-- Feature has been reviewed for use of color to convey meaning
-- Layout stays functional when feature is progressively zoomed to 400% [^2]
+- Feature has been reviewed for [colorblind usability](https://www.smashingmagazine.com/2024/02/designing-for-colorblindness/) [^2]
+- Feature has been reviewed for [use of color to convey meaning](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+- Layout stays functional when feature is progressively zoomed to 400% [^3]
 - Instructions, errors, and invalid states are written in plain language
-- Interactive elements have unique, descriptive text [^3]
+- Interactive elements have unique, descriptive text [^4]
 - Feature manages and updates keyboard focus correctly for user interactions
-- Feature has been tested with at least one preferred browser and screen reader pairing [^4]
+- Feature has been tested with at least one preferred browser and screen reader pairing [^5]
 - Unique terms, labels, and instructions are [internationalized](/handbook/marketing/localization/category_internationalization/)
 
-[^2]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming feature. See [SC 1.4.10: Reflow (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
-[^3]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with. See GitLab's guidance on [link text](https://design.gitlab.com/patterns/contextual-help/#link-text) and [providing clarity with extra words](https://design.gitlab.com/content/ui-text/#when-extra-words-provide-clarity).
-[^4]: Preferred desktop pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11). Preferred mobile pairings include Safari + VoiceOver (iOS). Learn how the Pajamas Design System team [uses screen readers](https://design.gitlab.com/accessibility/screen-readers#screen-reader-and-browser-combinations).
+[^2]: See [Emulate vision deficiencies in DevTools](https://addyosmani.com/blog/emulate-vision-deficiencies-devtools/) for manual colorblind and visual acuity testing.
+[^3]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming feature. See [SC 1.4.10: Reflow (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
+[^4]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with. See GitLab's guidance on [link text](https://design.gitlab.com/patterns/contextual-help/#link-text) and [providing clarity with extra words](https://design.gitlab.com/content/ui-text/#when-extra-words-provide-clarity).
+[^5]: Preferred desktop pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11). Preferred mobile pairings include Safari + VoiceOver (iOS). Learn how the Pajamas Design System team [uses screen readers](https://design.gitlab.com/accessibility/screen-readers#screen-reader-and-browser-combinations).
 
 ### Tier III: general availability features
 
 `Tier III` testing polishes the user experience and looks for minute regressions. It is primarily done by accessibility engineers and teammates familiar with assistive technologies. Features in `Tier III` must meet all `Tier I` and `Tier II` accessibility criteria. Features must also pass the following:
 
 - Feature has been tested with preferred browser and screen reader pairings
-- Feature has been tested with voice command software [^5]
-- Feature has been tested with OS-level zooming software [^6]
+- Feature has been tested with voice command software [^6]
+- Feature has been tested with OS-level zooming software [^7]
 - Errors, invalid states, and visual changes are announced to screen readers on time and in context
 - Users can easily correct errors or reset feature to a known-good state
 
-[^5]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
-[^6]: ZoomText (preferred), Microsoft Magnifier, macOS Zoom Magnifier
+[^6]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
+[^7]: ZoomText (preferred), Microsoft Magnifier, macOS Zoom Magnifier
 
 ## Contributing to this page
 
