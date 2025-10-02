@@ -158,7 +158,7 @@ In accordance with ISO 27001:2022 Clause 7.4 and ISO 42001:2023 Clause 7.4, GitL
 
 The [GitLab team handbook](/) is the central repository for how we run the company. Everything at GitLab is handbook first, to include development of company policies, standards and procedures. Key controlled documents that support the management system include:
 
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)
 - [Internal Acceptable Use Policy](/handbook/people-group/acceptable-use-policy/)
 - [Security Policies](/handbook/security/security-and-technology-policies/security-and-technology-policies-management/)
 - [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)

@@ -101,7 +101,7 @@ GitLab customers are responsible for managing their own accounts and tokens, sho
     - Impersonation Tokens – 24 hours
     - Runner Tokens – 1 year
     - Runner Registration Keys – 72 hours
-1. The "random" part of a token (excluding prefixes and other additions) will be generated using a [FIPS-certified and cryptographically-approved algorithm](/handbook/security/standards/cryptographic-standard/).
+1. The "random" part of a token (excluding prefixes and other additions) will be generated using a [FIPS-certified and cryptographically-approved algorithm](/handbook/security/policies_and_standards/cryptographic-standard/).
 
 ### Token Storage
 

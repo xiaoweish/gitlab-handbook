@@ -52,7 +52,7 @@ Regardless of whether customer uploaded/created/generated data exists within pri
 
 ### Data Classification Levels
 
-Examples of each data type: [See Data Classification Index](https://internal.gitlab.com/handbook/security/standards/data_classification/) (internal only)
+Examples of each data type: [See Data Classification Index](https://internal.gitlab.com/handbook/security/policies_and_standards/data_classification/) (internal only)
 
 #### RED{.text-danger #red}
 
@@ -60,7 +60,7 @@ Restricted and must remain confidential. This is GitLab's most sensitive data an
 
 Examples include:
 
-- Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
+- Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-definitions))
 
 Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to @Security-Risk within the #Sec-Assurance channel.
 
@@ -77,7 +77,7 @@ Examples include:
   - Any vendor who is in possession of any form of Personal Data must have appropriate contractual terms that address GitLab data protection requirements (e.g. a Data Processing Agreement).
   - If Personal Data comprises a part of the data set to be processed, then the data classification for that data set should be Orange and the classification cannot be Yellow or Green, even if the majority of the data set is Yellow or Green data.
   - The source of the Personal Data should not change its classification to a level below Orange since Personal data gathered from public sources is not exempt from protection under certain data protection laws.
-  - If you have doubts as to whether something is Personal Data, please see an exhaustive list of Personal Data elements in the [Data Classification Index](https://internal.gitlab.com/handbook/security/standards/data_classification/) (internal only)
+  - If you have doubts as to whether something is Personal Data, please see an exhaustive list of Personal Data elements in the [Data Classification Index](https://internal.gitlab.com/handbook/security/policies_and_standards/data_classification/) (internal only)
 - GitLab Intellectual property
 - Customer metadata
 - Audit logs
@@ -138,4 +138,4 @@ Exceptions to this policy will be tracked as per the [Information Security Polic
 ## References
 
 - [Controlled Document Procedure](/handbook/security/controlled-document-procedure/)
-- [Data Classification Index](https://internal.gitlab.com/handbook/security/standards/data_classification/) (internal only)
+- [Data Classification Index](https://internal.gitlab.com/handbook/security/policies_and_standards/data_classification/) (internal only)

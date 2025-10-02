@@ -100,7 +100,7 @@ This will enable detailed tracing in LangSmith, which provides the most comprehe
 
 **⚠️ Data Privacy Warning**: Extended logging captures detailed workflow execution data in LangSmith, including LLM completions, tool calls, prompts, and model responses.
 
-* **NO [RED](../../../security/standards/data-classification-standard#red) DATA**: Do not use Agentic Chat with [RED](../../../security/standards/data-classification-standard#red) data when the `duo_workflow_extended_logging` feature flag is enabled
+* **NO [RED](/handbook/security/policies_and_standards/data-classification-standard#red) DATA**: Do not use Agentic Chat with [RED](/handbook/security/policies_and_standards/data-classification-standard#red) data when the `duo_workflow_extended_logging` feature flag is enabled
 * **Forward-only logging**: This feature only logs new interactions after it's enabled. If you experienced an issue before enabling the flag, you'll need to reproduce the issue after enabling the enhanced logging
 * **Access restrictions**: Only GitLab AI Engineering team members have access to the LangSmith logs for troubleshooting purposes
 

@@ -86,7 +86,7 @@ All artifacts from an investigation must be handled per the [Artifact Handling a
 
 Assigning severity to an incident isn't an exact science and it takes some rational concepts mixed with past experiences and gut feelings to decide how bad a situation may be. When considering severity, look at:
 
-- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/standards/data-classification-standard/)
+- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/policies_and_standards/data-classification-standard/)
   - Was this data leaked or disclosed to parties who should not have visibility to it?
   - Has the data been modified in our records? (either confirmed or believed to be)
 - Was a user or service account taken over?

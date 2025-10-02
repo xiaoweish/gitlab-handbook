@@ -64,19 +64,19 @@ Systems are assigned a Critical Logging tier based on the following matrix:
   </tr>
   <tr>
     <td class="tg-e02t">Tier 1 Mission Critical<span style="color:#DB3B21;">**</span></td>
-    <td class="tg-zqun">Systems that have an immediate and significant impact to the security of GitLab and/or contains [red](/handbook/security/standards/data-classification-standard/#red) [customer data](/handbook/security/standards/data-classification-standard/#data-classification-definitions).</td>
+    <td class="tg-zqun">Systems that have an immediate and significant impact to the security of GitLab and/or contains [red](/handbook/security/policies_and_standards/data-classification-standard/#red) [customer data](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-definitions).</td>
     <td class="tg-zqun">Cloudflare, GitLab.com, Teleport</td>
     <td class="tg-zqun">Tier 1 Product</td>
   </tr>
   <tr>
     <td class="tg-e02t">Tier 2 Business Critical<span style="color:#DB3B21;">***</span></td>
-    <td class="tg-zqun">Systems that have an immediate and significant impact to critical business functions and customer service and/or contain [orange data](/handbook/security/standards/data-classification-standard/#orange).</td>
+    <td class="tg-zqun">Systems that have an immediate and significant impact to critical business functions and customer service and/or contain [orange data](/handbook/security/policies_and_standards/data-classification-standard/#orange).</td>
     <td class="tg-zqun">customers.gitlab.com/subscription, Netsuite, Salesforce</td>
     <td class="tg-zqun">Tier 1 Business and Tier 2 Core</td>
   </tr>
   <tr>
     <td class="tg-e02t">Tier 3 Business Operational</td>
-    <td class="tg-zqun">Disruption affects operational business functions, negatively impacting efficiency/cost of operation across departments and/or systems contain [yellow data](/handbook/security/standards/data-classification-standard/#yellow)</td>
+    <td class="tg-zqun">Disruption affects operational business functions, negatively impacting efficiency/cost of operation across departments and/or systems contain [yellow data](/handbook/security/policies_and_standards/data-classification-standard/#yellow)</td>
     <td class="tg-zqun">Clearwater, PagerDuty, ZenGRC</td>
     <td class="tg-zqun">Combination of Tier 2 Support and Tier 3 Non-critical and influenced by responses to BIA</td>
   </tr>
@@ -91,9 +91,9 @@ Systems are assigned a Critical Logging tier based on the following matrix:
 <br/>
 
 {{% panel header="**Note**" header-bg="primary" %}}
-<span style="color:#DB3B21;"><b>\*</b></span> As an extension of tiering methodology, the [Data Classification Standard](/handbook/security/standards/data-classification-standard/) prescribes **specific** [Security and Privacy](/handbook/security/standards/data-classification-standard/) control requirements for each data classification level. These requirements should be followed based on a system's data classification, regardless of the system's tier.
+<span style="color:#DB3B21;"><b>\*</b></span> As an extension of tiering methodology, the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) prescribes **specific** [Security and Privacy](/handbook/security/policies_and_standards/data-classification-standard/) control requirements for each data classification level. These requirements should be followed based on a system's data classification, regardless of the system's tier.
 
-<span style="color:#DB3B21;"><b>\**</b></span> By default, any system that contains <b>RED Data</b> per the [Data Classification Standard](/handbook/security/standards/data-classification-standard/#red) OR is a [Third Party Sub-Processor](https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors) will be a **Tier 1 Mission Critical** system. This is due to the fact that this data is customer owned and uploaded and as such, has been deemed to be mission critical in nature.
+<span style="color:#DB3B21;"><b>\**</b></span> By default, any system that contains <b>RED Data</b> per the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/#red) OR is a [Third Party Sub-Processor](https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors) will be a **Tier 1 Mission Critical** system. This is due to the fact that this data is customer owned and uploaded and as such, has been deemed to be mission critical in nature.
 
 <span style="color:#DB3B21;"><b>*\*\*</b></span> By default, any system in-scope for [SOX](/handbook/security/security-assurance/security-compliance/sec-controls/) will be a **Tier 2 Business Critical** system, at minimum.
 {{% /panel %}}
@@ -108,9 +108,9 @@ A Critical Logging assessment is performed on an annual cadence in alignment wit
 
 #### Exceptions
 
-Systems that are exempt from this methodology include any system which carries a data classification of Green. All remaining systems which store or process YELLOW, ORANGE, or RED data are required to have a Critical Logging tier assigned. Data classification will be validated to corroborate that the data stored or processed by the system is truly Green data, per the [Data Classification Standard](/handbook/security/standards/data-classification-standard/#green).
+Systems that are exempt from this methodology include any system which carries a data classification of Green. All remaining systems which store or process YELLOW, ORANGE, or RED data are required to have a Critical Logging tier assigned. Data classification will be validated to corroborate that the data stored or processed by the system is truly Green data, per the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/#green).
 
 #### References
 
 - [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)
