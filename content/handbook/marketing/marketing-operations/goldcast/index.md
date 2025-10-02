@@ -492,7 +492,7 @@ When the Goldcast event and Marketo program are connected, Goldcast will automat
 - **Registration** - Registrant management (custom Magic links)
 - **Email** - Coordination of your email communications (Schedule, Templates)
  _The `Email` tab will only be utilized when you need to send reschedule-related emails, as described further down this page, or cancellation emails._
-- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side and or the [Share Engagement Analytics](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:) feature)
 - **Integrations** - Marketo integration settings (typically pre-configured)
 - **Edit Event** - Event configuration and asset management (Details, Subtitles, Captions,  Assets including polls, surveys, videos and slides and Settings like Q&A, Audience count, Chat settings)
 
@@ -543,7 +543,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 - **Email** - Coordination of your email communications
 - **Recording** - An event recording will appear in this tab after the event
 - **Integrations** - Marketo integration settings (typically pre-configured)
-- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side and or the [Share Engagement Analytics](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:) feature))
 - **Edit Event** - Event configuration
 
 ![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
