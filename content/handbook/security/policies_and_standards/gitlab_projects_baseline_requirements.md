@@ -4,6 +4,10 @@ description: "The hb page outlines baseline configurations that should be setup 
 aliases:
 - /handbook/security/gitlab_projects_baseline_requirements
 note: Do not remove alias due to extensive external use where it cannot be updated.
+toc_hide: true
+tags:
+  - security_standard
+  - security_standard_cmma
 ---
 
 ## Purpose

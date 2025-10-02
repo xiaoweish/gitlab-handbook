@@ -3,6 +3,7 @@ title: "Software Development Lifecycle Standard"
 aliases:
 - /handbook/security/software-development-lifecycle-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
+toc_hide: true
 controlled_document: true
 tags:
   - security_standard

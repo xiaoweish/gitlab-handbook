@@ -4,6 +4,7 @@ description: "This is the GitLab Token Management Standard. It defines approved 
 aliases:
 - /handbook/security/token-management-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
+toc_hide: true
 tags:
   - security_standard
   - security_standard_caplscsi
