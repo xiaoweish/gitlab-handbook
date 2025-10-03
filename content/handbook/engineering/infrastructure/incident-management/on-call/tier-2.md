@@ -37,12 +37,12 @@ If you have team members that don't natually align to these times, it is at the 
 
 It is very difficult for the rotation leader to know the public holidays for every team member in their rotation. It is the team member's responsibility to find coverage if they are scheduled for on-call on a public holiday.
 
-If a team members would like to work on a public holiday, they may switch their public holiday to a different day in accordance with our [Public Holiday Policy](https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#overview-1). This is a voluntary action.
+If a team members would like to work on a public holiday, they may switch their public holiday to a different day in accordance with our [Public Holiday Policy](/handbook/people-group/time-off-and-absence/time-off-types/#overview-1). This is a voluntary action.
 
 Exceptions:
 
 1. The Netherlands - If a team member cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover. (As agreed with the Works Council).
-2. New Zealand - If a team member wants to volunteer for a pulic holiday shift, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
+2. New Zealand - If a team member wants to volunteer for a pulic holiday shift, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
 
 ## How to determine if we need a specific set of Subject Matter Experts to form a Tier 2 rotation
 
