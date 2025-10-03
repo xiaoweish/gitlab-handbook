@@ -60,39 +60,11 @@ Exceptions:
 
 ## How to create a Tier 2 rotation
 
-### Identifying participants
+Tier 2 rotations are for subject matter experts. On average, they should know more about their subject matter than engineers outside of the group. Consider providing training material to confirm that participants are subject matter experts.
 
-Identify which team members will participate in the new rotation.
+See the [general information about how to set up an on-call rotation](_index.md#how-to-set-up-an-on-call-rotation).
 
-Tier 2 rotations are for subject matter experts. On average, they should know more about their subject matter than engineers outside of the group.
-
-Consider providing training material to confirm that participants are subject matter experts.
-
-### Defining a rotation pattern
-
-The recommendation is to create three groups of team members: AMER, EMEA and APAC
-
-For example, the Tier 1 EOC rotation uses the following times for shifts (all times UTC):
-
-- EMEA 07:00 to 15:00
-- AMER 15:00 to 23:00
-- APAC 23:00 to 07:00
-
-Rotations do not need to stick to these times and rotation leaders can be flexible with how the shifts are arranged. 3 shifts of equal length are recommended to make it easier to manage, but the rotation leader should consider the ordinary working hours of team members and incorporate this as far as possible.
-
-Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up the new rotation.
-
-### Defining escalation paths
-
-Define the escalation procedures for when an on-call team member doesn't respond to a page. These escalation paths will be encoded in Incident.io for each rotation. Some options are below:
-
-Options include:
-
-1. Setting the page to round-robin all team members after 15 minuntes
-2. Creating an escalation schedule of a smaller group
-3. Creating a shared escalation schedule consisting of rotation leaders
-
-Escalations are rare, but it's still important to have a plan to respond to requests for help.
+Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up a new Tier 2 rotation.
 
 ## When does Tier 2 get paged?
 

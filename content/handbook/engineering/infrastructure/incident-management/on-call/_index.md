@@ -95,3 +95,45 @@ If you are on-call, you are expected to:
 
 1. You don’t need to install anything specific on your phone. The paging system can be set to notify you by email, phonecall, sms or (if you choose to install the app) in-app notification.
 1. You can take breaks during your shift. You need to ensure that you are able to acknowledge a page within 15 minutes and be back at your desk shortly thereafter.
+
+## How to set up an on-call rotation
+
+### Identifying participants
+
+Identify which team members will participate in the new rotation.
+
+### Create training and onboarding
+
+Use LevelUp to construct and issue training for team members joining this rotation.
+
+### How many people are needed to set up a rotation?
+
+To provide coverage across all timezones, you should aim for a minimum of 4 people per region. This will enable a 1-in-4 week rotation pattern (where a person is on-call 1 week every 4 weeks).
+
+If you have more than 12 team members per region, you risk having team members forgetting that they are on-call or not knowing what to do when paged. It is acceptable to have a large rotation.
+
+If you have fewer team members than this, you can consider a [Best Effort rotation](./best-effort-rotations.md).
+
+### Defining a rotation pattern
+
+The recommendation is to create three groups of team members: AMER, EMEA and APAC
+
+For example, the Tier 1 EOC rotation uses the following times for shifts (all times UTC):
+
+- EMEA 07:00 to 15:00
+- AMER 15:00 to 23:00
+- APAC 23:00 to 07:00
+
+Rotations do not need to stick to these times and rotation leaders can be flexible with how the shifts are arranged. 3 shifts of equal length are recommended to make it easier to manage, but the rotation leader should consider the ordinary working hours of team members and incorporate this as far as possible.
+
+### Defining escalation paths
+
+Define the escalation procedures for when an on-call team member doesn't respond to a page. These escalation paths will be encoded in Incident.io for each rotation. Some options are below:
+
+Options include:
+
+1. Setting the page to round-robin all team members after 15 minuntes
+2. Creating an escalation schedule of a smaller group
+3. Creating a shared escalation schedule consisting of rotation leaders
+
+Escalations are rare, but it's still important to have a plan to respond to requests for help.
