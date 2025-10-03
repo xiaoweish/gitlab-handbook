@@ -24,6 +24,7 @@ Incidents are _always_ given immediate attention.
 The goal of incident management is to organize chaos into swift incident
 resolution. To that end, incident management provides:
 
+1. [staffing arrangements](./on-call/_index.md) for response teams to make sure that there are team members available to resolve incidents,
 1. well-defined [roles and responsibilities](#incident-response-roles) and [workflow](#incident-workflow) for members of the incident team,
 1. control points to manage the flow information and the resolution path,
 1. an incident review where lessons and techniques are extracted and shared
@@ -78,42 +79,33 @@ Clear delineation of responsibilities is important during an incident. Quick res
 
 ## Response Teams
 
-These are the specific teams that staff the incident response roles or provide additional support during incidents. Each team has specific on-call rotations and engagement processes.
+We make sure that there are team members available to resolve incidents by maintaining on-call schedules.
+
+When on-call team members are paged, they join an incident and take on one of the incident response roles listed above.
+
+Details of the on-call processes and policies are found in the [on-call handbook pages](./on-call/_index.md).
+
+Below is a summary of the on-call rotations that support incident resolution:
+
+### Tier 1
+
+On-Call rotations notified by automated systems:
 
 | **Team** | **Role(s)/Function** | **Environment** | **Who?** |
 | ---- | ----------- | ---- | ---- |
 | **Engineer On Call (EOC)** | Primarily serves as the initial Incident Responder to automated alerting, and GitLab.com escalations - expectations for the role are in the [Handbook for oncall](/handbook/engineering/on-call/#expectations-for-on-call). The checklist for the EOC is in our [runbooks](https://gitlab.com/gitlab-com/runbooks/blob/master/on-call/checklists/eoc.md). There are runbooks designed to help EOC troubleshoot a broad range of issues - in the case where the runbooks are insufficient, the EOC will escalate by [engaging the Incident Manager and CMOC](#how-to-engage-response-teams). | GitLab.com | Generally an SRE and can declare an incident. Part of the "SRE 8 Hour" on call shift in PagerDuty. |
 | **Incident Manager On Call (IMOC)** | Provides tactical coordination and leadership during complex incidents | GitLab.com | Rotation in [PagerDuty](https://gitlab.pagerduty.com/schedules#?query=incident%20manager) |
+
+### Tier 2
+
+On-Call rotations notified by a human:
+
+| **Team** | **Role(s)/Function** | **Environment** | **Who?** |
+| ---- | ----------- | ---- | ---- |
 | **Communications Manager On Call (CMOC)** | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
 | **Infrastructure Leadership** | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
 | **Infrastructure Liaison** | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
-| **IM Coordinator** | Coordinates IMOC coverage and onboarding | GitLab.com | A single person dedicated to this function in the Infrastructure department |
-| **EOC Coordinator** | Maintains EOC quality of life and confidence | GitLab.com | A single person dedicated to this function in the Infrastructure department |
-| **Subject Matter Expert (SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
-
-### Response Team Tiers
-
-There are different tiers for on-call rotations.
-
-#### Tier 1
-
-The first responders to an incident. Usually paged by the system.
-
-#### Tier 2
-
-Provide subject matter expertise when required. Usually paged by a Tier 1 rotation team-member.
-
-To read more about the setup and expectations of a Tier 2 rotation, please see the related page on [tier 2 on-call](/handbook/engineering/infrastructure/incident-management/tier2-oncall) for more details.
-
-To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd like to contact.
-
-#### Best Effort Rotations
-
-Some systems use a best-effort rotation rather than an on-call system. For example, the Release Managers rotation is best effort where a pair of engineers are on duty for a week at a time.
-
-Best effort rotations do not have an SLA and lack of response will not lead to an incident. 
-
-The decision to use a best effort rotation should center around the on-call requirements rather than the size or nature of the team.
+| **Subject Matter Expert (Tier 2 SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
 
 ## Role-Team Mapping
 
