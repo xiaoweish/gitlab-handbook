@@ -122,6 +122,8 @@ graph TD
   ns[Namespace] -. has many .- ns[Namespace]
 ```
 
+An expanded [Organization Level](organization_level.md) page is available.
+
 ## Roles and Permissions
 
 Organizations will have an Owner role. Compared to other Organization Members, they can perform the following actions:
