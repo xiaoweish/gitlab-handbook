@@ -38,7 +38,7 @@ There are two tiers of rotations:
 There are several different levels of cover:
 
 1. 24x7 - At any time there is always a named team member available to respond to a page. Tier 1 rotations are always 24x7.
-2. 24x5 (full coverage)- At any time during the working week (M/T/W/T/F) there is always a named team member available to respond to a page.
+2. 24x5 (full coverage) - At any time during the working week (M/T/W/T/F) there is always a named team member available to respond to a page.
 3. 24x5 (partial coverage) - At most times during the working week (M/T/W/T/F) there is a named team member available to respond to a page. There are documented gaps in coverage.
 4. Best Effort Rotation - Pages are sent to a group of team members instead of a named team member. There is no single team member with the responsibility of responding to the page at any given time.
 
@@ -57,7 +57,7 @@ The distinction is important because there are legal and HR implications for on-
    1. Onboarding materials to help team members join the rotation
    1. Documentation and runbooks.
 1. Maintain your rotation at the agreed level of coverage paying careful consideration to timezones.
-1. Prepare and publish a [holiday coverage plan](/holiday-coverage-planning.md) before the 4th Thursday in November each year.
+1. Prepare and publish a [holiday coverage plan](./holiday-coverage-planning.md) before the 4th Thursday in November each year.
    1. There are higher levels of PTO between American Thanksgiving and the end of the year than any other time of year, so we request special coverage plans.
 1. Maintain an escalation path to handle unacknowledged pages.
 
