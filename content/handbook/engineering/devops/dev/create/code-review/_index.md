@@ -94,7 +94,7 @@ Weekly calls between the product manager and engineering managers (frontend and 
 
 The monthly milestone planning issue is triggered to be created the week before the next milestone starts. The PM, EM, and PD will work together to plan the milestone. Product Designers are reponsible for:
   * **Triaging UX bugs on a monthly basis:** The Product Design Manager for Create will ping the PD for that group to look through the unscheduled list of bugs. We recommend you timebox this exercise and start by scanning through the list and see if anything jumps out rather than opening each issue 1 by 1. The PD will assign a `severity` and `bug::ux` labels to triaged issues. 
-  * **Recommending up to 5 UX bugs and/or UX enhancements for each milestone:** We use GLQL to display the backlog of UX bugs and UX enhancements in [this Wiki page](#). During the week leading up to the milestone, the PD should add a list of up to 5 bugs and/or UX enhancements to the planning issue that are most impactful and important to prioritize, and collaborate with their EM & PM to get these added to the milestone.
+  * **Recommending up to 5 UX bugs and/or UX enhancements for each milestone:** We use GLQL to display the backlog of UX bugs and UX enhancements in [this Wiki page](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/Code-Review---UX-Bugs-Dashboard). During the week leading up to the milestone, the PD should add a list of up to 5 bugs and/or UX enhancements to the planning issue that are most impactful and important to prioritize, and collaborate with their EM & PM to get these added to the milestone.
 
 ### Collaborating with other counter parts
 
