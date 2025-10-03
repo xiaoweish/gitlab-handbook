@@ -4,10 +4,10 @@ description: "GitLab Security Review Framework (SRF) helps to prioritize feature
 security review along with the type of review that needs to be conducted."
 ---
 
-## Security Review Framework
-
 > [!WARNING]
 > This process is currently being tested by the AppSec team and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
+
+## Security Review Framework
 
 This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with 
 the right security partners based on your feature's needs, risk profile, and 
@@ -97,7 +97,7 @@ When a product team initiates a [feature](#security-review-phase-1-initial-triag
 
 #### Secure Design and Development Triggers
 
-* Does this feature handle customer repositories, credentials, PII data? (Y/N)
+* Does this feature change/introduce projects/groups related features or handles credentials/PII data? (Y/N)
 * Does this feature add or modify any core mechanisms related to authentication, authorization or cryptography? (Y/N)
 * Does this feature interact with third-party services? (Y/N)
 * Does this feature add a [new service component](https://docs.gitlab.com/development/adding_service_component/)? (Y/N)
@@ -134,12 +134,11 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 
 | Dimension | Description | Score Range |
 | ----- | ----- | ----- |
-| Data Processing Impact | Level of sensitive data access or processing | 1-4 |
+| Data Processing Impact | Level of sensitive data access or processing | 1-5 |
 | Feature Exposure | How widely accessible the feature is | 1-5 |
-| Architecture Impact | Degree of changes to the system architecture | 1-4 |
+| Architecture Impact | Degree of changes to the system architecture | 1-5 |
 | Implementation Complexity | Technical complexity of the implementation | 2-3 |
 | Launch Tier Impact | [Launch tier](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) indicates what kind of announcements will be accompanied with the feature launch | 0-3 |
-| Past Security Issues | Whether this feature was involved in past security issues | 0-5 |
 
 ### Infrastructure Security Risk Dimensions
 
@@ -155,27 +154,29 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 
 #### Secure Design and Development Risk Dimensions
 
-##### Data Processing Impact (1-4)
+##### Data Processing Impact (1-5)
 
-* 4: Direct access/modification to customer repositories, credentials, PII data.
-* 3: Processes untrusted data, even if it is coming from a trusted component
+* 5: Direct access/modification to customer repositories, credentials, PII data.
+* 4: Processes untrusted data, even if it is coming from a trusted component
+* 3: Related to administration of the instance, group or a project. 
 * 2: Access to metadata about projects/pipelines
 * 1: No sensitive data access or display-only features
 
 ##### Feature Exposure (1-5)
 
 * 5: Public-facing API or web interface accessible without authentication
-* 4: Features available to all authenticated users
-* 3: Features behind proper role permissions but widely used
+* 4: Features available to all authenticated users irrespective of their role.
+* 3: Features is restricted to specific roles
 * 2: Admin-only features or limited to specific user roles
 * 1: Internal tooling not exposed to customers
 
-##### Architecture Impact (1-4)
+##### Architecture Impact (1-5)
 
-* 4: Changes to core authentication, authorization, or system architecture
-* 3: New service (GitLab or third-party) integrations that are outside the trust boundary of the current application
+* 5: Changes to core authentication, authorization, or system architecture
+* 4: New service (GitLab or third-party) integrations that are outside the trust boundary of the current application
+* 3: Modifications to existing service integrations or trust boundary configurations
 * 2: Feature additions within the trust boundary of the current application.
-* 1: UI changes with no backend implications
+* 1: UI changes with no backend implications or Backend changes with no user implications.
 
 ##### Implementation Complexity (2-3)
 
@@ -187,14 +188,11 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 * 3: Tier 0
 * 2: Tier 1
 * 1: Tier 2
-* 0: Tier 3
+* 0: Tier 3 (Default)
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied 
 with the feature launch. Definitions can be found in 
 [this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).
-
-**Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2/3"` and `~"bug::vulnerability"` labels can be used to search in 
-project's issue tracker to identify this.
 
 #### Infrastructure Security Risk Dimensions
 
@@ -232,7 +230,7 @@ project's issue tracker to identify this.
 * 3: Tier 0
 * 2: Tier 1
 * 1: Tier 2
-* 0: Tier 3
+* 0: Tier 3 (Default)
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be 
 accompanied with the feature launch. Definitions can be found in 
@@ -271,14 +269,13 @@ Security review process for each risk level is detailed in [Infrastructure Secur
 
 ### Security Review Priority
 
-Priority of a Security review is determined by taking into account [roadmap priority](https://gitlab.com/groups/gitlab-org/gitlab-rd-planning/-/wikis/R&D-Interlock-Process/#labels-guide) of the feature (`Interlock Priority::P1`,
-`Interlock Priority::P2`, `Interlock Priority::P3`) and the feature [risk score](#risk-categorization)
+Priority of a Security review is determined by taking into account [Interlock priority](../../product-development/how-we-work/r-and-d-interlock/#labels-guide) of the feature (P1/E1, P2/E2, P3/E3) and the feature [risk score](#risk-categorization)
 
-|#| (Risk score) <br>Critical | High | Medium | Low |
+|Interlock priority| (Risk score) <br>Critical | High | Medium | Low |
 | ------ | ------ | ------ |--|--|
-| (Roadmap priority) <br> P1     |  Review-Priority:1      |    Review-Priority:2    |Review-Priority:3 | Self-Service|
-|    P2   |  Review-Priority:2      |   Review-Priority:3     |Review-Priority:4 | Self-Service|
-|     P3   |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
+|P1/E1   |  Review-Priority:1      |    Review-Priority:2    |Review-Priority:3 | Self-Service|
+|P2/E2   |  Review-Priority:2      |   Review-Priority:3     |Review-Priority:4 | Self-Service|
+|P3/E3 (Default)  |  Review-Priority:3      |  Review-Priority:4      | Review-Priority:4|Self-Service |
 
 ### SPA and Data Security team engagement criteria
 
@@ -325,10 +322,10 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **Feature Design Review**
   * **DRI:** SD&D
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
-* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
+* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-5) >= 4_)
   * **DRI:** [SPA](/handbook/security/product-security/security-platforms-architecture/)
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
-* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
+* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
   * **DRI:** [Data Security](/handbook/security/product-security/data-security/)
   * **Deliverable:** Data access controls, data infrastructure, data lifecycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
 
@@ -366,10 +363,10 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **Change focused Design Review**
   * **DRI:** SD&D
   * **Deliverable:** Design will be verified against best practices and recommendations will be provided.
-* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-4) >= 4_)
+* **SPA review** (_IF [`Architecture Impact`](#architecture-impact-1-5) >= 4_)
   * **DRI:** SPA
   * **Deliverable:** System design, data flows, architectural patterns, trust boundaries, component interactions will be verified aganist best practices and recommendations will be provided. 
-* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-4) >= 4_)
+* **Data Security review** (_IF [`Data Processing Impact`](#data-processing-impact-1-5) >= 4_)
   * **DRI:** Data Security
   * **Deliverable:** Data access controls, data infrastructure, data life cycle, cryptography, key management, third-party services will be verified aganist best practices and recommendations will be provided.
 
@@ -433,7 +430,9 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 
 ### Review SLO
 
-These are initial estimates and are subjected to change as we adopt the framework.
+These are initial estimates and are subjected to change as we adopt the framework. The Security Review Priority(#security-review-priority) will be used to prioritise the review requests. Feature with higher the risk 
+level(#risk-categorization) will take longer to be reviewed since the complexity and review depth increases with increasing risk 
+level.
 
 Note: _Low risk level is not mentioned here since Product team is the DRI for those reviews._
 
@@ -450,7 +449,7 @@ Review requests received at least 10 calendar days before the next milestone sta
 
 Requests received later than 10 days before the next milestone starts will be scoped for milestone+2.
 
-The SLO will start from the date on which the planned milestone starts.
+The SLO will start from the date on which the review is started. 
 
 ### Infrastructure Security Review Process
 
@@ -530,3 +529,70 @@ redirect the request to the team members.
 ### Security Review Phase 3: Conduct Security Review
 
 Based on the risk score the ProdSec conducts Critical, High or Medium level Security review.
+
+## 5. Metrics
+
+Following are the list of the metrics that are planned to be tracked for SRF.
+
+### Process Efficiency Metrics
+
+#### Review Cycle Time
+
+1. Time from SecurityReview::Requested label addition to security review completion
+1. Time spent in each state label
+1. Comparison of state times by risk level (Critical/High/Medium/Low)
+
+#### Automation Effectiveness
+
+1. Percentage of reviews that complete Phase 1 and Phase 2 without manual intervention
+
+#### Resource Allocation
+
+1. Number of reviews across risk levels (Critical/High/Medium/Low)
+1. Percentage of reviews requiring SPA, Data Security team engagement or infrasec
+1. Queue depth and wait times for each team
+
+#### SLO Compliance
+
+1. Percentage of reviews completed within defined SLOs (10 days for Critical, 5 days for High, etc.)
+1. Average actual completion times vs. SLO targets
+1. Aging in the ProdSec ingestion queue
+
+### Quality Metrics
+
+#### Framework Accuracy
+
+##### Risk categorisation accuracy
+
+1. Number of review requests escalated to a higher risk level (e.g., a high-risk review that was subsequently upgraded to critical risk during the review process)
+1. Number of review requests downgraded during review (e.g., critical risk features reclassified as high risk after detailed analysis)
+1. Number of review requests where severity of security issues exceeded the initial feature risk assessment
+1. Risk prediction accuracy rate = (Total review - (1+2+3) / Total reviews) × 100
+
+##### Security Team Routing Accuracy
+
+1. Number of reviews that triggered AppSec review but didn't require an AppSec review
+1. Number of reviews that triggered InfraSec reviews but didn't require an InfraSec review
+1. Security Team Routing Accuracy rate = (Total reviews - (1+2) / Total reviews) × 100
+
+#### Coverage and Adoption
+
+1. Percentage of features that completed security reviews before GA.
+1. Adoption rate across different product teams and groups
+1. Self-service completion rates for Medium and Low risk features
+
+### Developer Experience Metrics
+
+1. Developer satisfaction with the new framework vs. previous process
+1. Completion rates for Phase 1 and Phase 2 questionnaires
+1. Number of Support requests and questions about framework usage
+
+### Business Impact Metrics
+
+#### Risk Management
+
+1. Number and severity of security issues identified during reviews.
+1. Number of of security issues identified in different risk levels.
+1. Number and severity of security issues identified outside of SRF triggered reviews.
+1. Bounty saved = Security issues identified during reviews * bounty amount
+1. Reduction in post-release security incidents for reviewed features
