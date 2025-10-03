@@ -48,4 +48,18 @@ When someone is on-call, we are giving them a specific duty to perform. They wil
 
 When on a best-effort rotation, there is no single team member with role responsibility for responding at any given time. You can choose to respond or not. We really hope you do, but there is no expectation that you will.
 
-The distinction is important because there are legal and HR implications for on-call cover (which differs by level) but there are no legal or HR implications for best effort rotations. 
+The distinction is important because there are legal and HR implications for on-call cover (which differs by level) but there are no legal or HR implications for best effort rotations.
+
+## On-Call Responsibilities and Expectations for both Tier 1 and Tier 2
+
+If you are on-call, you are expected to:
+
+1. Regularly check your on-call schedule and know when you are on-call. You can use our incident management system to alert you before your on-call shifts start.
+1. If you are assigned a shift that you cannot take due to external commitments, it is your responsibility to find cover. Use your team’s slack channel and notify your rotation leader that you are looking for cover. You can look for partial cover (a few hours), day cover, or full cover.
+1. If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
+1. Acknowledge a page within 15 minutes and be at your place of work shortly thereafter to assist with incident resolution.
+1. If you will be on extended leave, you need to contact your toation owner to adjust the on-call schedule.
+
+**Exceptions to the above**
+
+1. For team members in The Netherlands, if they cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover.
