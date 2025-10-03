@@ -28,10 +28,11 @@ A rotation has a tier and a coverage target.
 
 ### Tiers
 
-There are two tiers of rotations:
+There are three tiers of rotations:
 
 1. Tier 1 - where a team member is paged by a system (through automated alerting)
 2. Tier 2 - where a team member is paged by a human (a human involved in an incident makes a specific decision to request more help)
+3. Escalations - where leadership intervention is required or when a page is missed
 
 ### Coverage
 
@@ -49,6 +50,20 @@ When someone is on-call, we are giving them a specific duty to perform. They wil
 When on a best-effort rotation, there is no single team member with role responsibility for responding at any given time. You can choose to respond or not. We really hope you do, but there is no expectation that you will.
 
 The distinction is important because there are legal and HR implications for on-call cover (which differs by level) but there are no legal or HR implications for best effort rotations.
+
+#### Coverage Periods
+
+The 24 hour period of one day is broken up into three periods of 8 hours each. We are standardizing on 8 hour coverage periods that happen 3 times per day for rotations that are not escalation rotations.
+
+Team members are able to choose which of the three slots best matches their ordinary working hours and they are able to move between slots with three months notice.
+
+The recommendation is (UTC):
+
+1. APAC 23:00 - 07:00
+2. EMEA 07:00 - 15:00
+3. AMER 15:00 - 23:00
+
+Rotation leaders may choose different 8-hour periods to suit their needs.
 
 ## Responsibilies for Rotation Leaders
 
@@ -73,7 +88,7 @@ If you are on-call, you are expected to:
 
 **Exceptions to the above**
 
-1. For team members in The Netherlands, if they cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover.
+1. For team members in The Netherlands, if they cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover. (As agreed with the Works Council).
 
 ## Practical aspects of being on-call
 
