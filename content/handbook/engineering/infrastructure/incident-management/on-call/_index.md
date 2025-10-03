@@ -50,6 +50,17 @@ When on a best-effort rotation, there is no single team member with role respons
 
 The distinction is important because there are legal and HR implications for on-call cover (which differs by level) but there are no legal or HR implications for best effort rotations.
 
+## Responsibilies for Rotation Leaders
+
+1. Define and maintain:
+   1. Escalation rules
+   1. Onboarding materials to help team members join the rotation
+   1. Documentation and runbooks.
+1. Maintain your rotation at the agreed level of coverage paying careful consideration to timezones.
+1. Prepare and publish a [holiday coverage plan](/holiday-coverage-planning.md) before the 4th Thursday in November each year.
+   1. There are higher levels of PTO between American Thanksgiving and the end of the year than any other time of year, so we request special coverage plans.
+1. Maintain an escalation path to handle unacknowledged pages.
+
 ## On-Call Responsibilities and Expectations for both Tier 1 and Tier 2
 
 If you are on-call, you are expected to:
@@ -63,3 +74,8 @@ If you are on-call, you are expected to:
 **Exceptions to the above**
 
 1. For team members in The Netherlands, if they cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover.
+
+## Practical aspects of being on-call
+
+1. You don’t need to install anything specific on your phone. The paging system can be set to notify you by email, phonecall, sms or (if you choose to install the app) in-app notification.
+1. You can take breaks during your shift. You need to ensure that you are able to acknowledge a page within 15 minutes and be back at your desk shortly thereafter.
