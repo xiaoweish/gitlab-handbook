@@ -26,7 +26,7 @@ Rotation leaders are responsible for arranging their rotation's coverage. This c
 
 ### Can a rotation leader deny leave?
 
-According to the [PTO Policy](https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#pto-protocols-planning-and-coordination), a manager needs to request a change to PTO plans within 48 hours of those plans being entered into Workday.
+According to the [PTO Policy](/handbook/people-group/time-off-and-absence/time-off-types/#pto-protocols-planning-and-coordination), a manager needs to request a change to PTO plans within 48 hours of those plans being entered into Workday.
 
 This is why we ask for end-of-year planning to begin in October, so that we can be ahead of PTO requests.
 
