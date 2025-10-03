@@ -100,7 +100,7 @@ Below is the single source of truth (SSoT) for the Support Team's skill areas ba
 - Continuous Integration (CI)
 - Component Catalog
 
-### License and renewals
+### License and Renewals
 
 - Add-on Provisioning
 - Consumables Cost Management
