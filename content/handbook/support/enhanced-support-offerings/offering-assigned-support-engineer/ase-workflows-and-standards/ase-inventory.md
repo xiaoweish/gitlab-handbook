@@ -32,18 +32,43 @@ Please add any items that are missing from the list that you have found helpful.
 - User access
   - Access method (basic auth, SSO, LDAP)
   - SSO Identity Provider (like Entra ID, Okta, other)
+  - 2FA/MFA enforcement
+  - Username format (`first.last`, `flast`, `n12345`...)
+- Habits
+  - Upgrade cadence (GitLab, Runner, toolkits)
+  - Major or notable groups and projects
+  - Monorepo 
+- CI/CD
+  - Components
+  - [CI/CD inputs](https://docs.gitlab.com/ci/inputs/)
+  - Common configurations
+- Security
+  - SAST
+  - DAST
+  - Secret push protection
+  - Secret detection
+  - Compliance policies
 
 ### GitLab.com
 
+- Top-level namespace path
+- Group owners (reminder: can also been seen with admin/auditor)
 - Runners
   - GitLab hosted or self-hosted
   - Review average minute consumption, note highest users of minutes
+  - Architecture (if self-hosted)
   - Versions (if self-hosted)
 
 ### GitLab Self-Managed
 
+- Deployment and architecture
+  - Type (single/multi-node Omnibus, Docker, Helm...)
+  - Install method (manual, custom, GET...)
+  - Reference architecture
+    - Deviations (managed Redis, RDS read replicas...)
+  - GitLab version
 - Runners
-  - Types of runners
+  - Runner architecture
   - Versions
 
 ### GitLab Dedicated
@@ -52,3 +77,4 @@ Please add any items that are missing from the list that you have found helpful.
   - [GitLab-hosted runners](https://docs.gitlab.com/ci/runners/hosted_runners/), self-hosted runners,
     or a combination
   - Versions (if self hosted)
+- Architecture (can also be seen in Switchboard)
