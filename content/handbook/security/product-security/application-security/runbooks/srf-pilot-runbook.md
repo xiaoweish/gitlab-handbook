@@ -4,36 +4,130 @@ title: "AppSec process for SRF pilot"
 
 ## Purpose
 
-This page outline the AppSec process for the [SRF](https://handbook.gitlab.com/handbook/security/product-security/security-review-framework/) pilot testing. SRF workflow automation is proposed in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) but since this automation is not inplace, manual intervention is required to drive the SRF workflow. Following the process flow which shows the tasks of the proposed automation and these are the tasks that needs to be carried out manually by AppSec.
+This page outline the AppSec process for the [SRF](https://handbook.gitlab.com/handbook/security/product-security/security-review-framework/) pilot testing. SRF workflow automation is proposed in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) but since this automation is not inplace yet, manual intervention is required to drive the SRF workflow. Following the process flow shows the tasks that will be carried out by the proposed automation and these are the tasks that needs to be carried out manually by AppSec.
+
+## Pilot process
+
+During the pilot roll out the SRF will be tested with a selected list of product groups. There are two issue board one for tracking Security Review request of issues https://gitlab.com/groups/gitlab-org/-/boards/9761359 and another for epics https://gitlab.com/groups/gitlab-org/-/epic_boards/2080040
 
 ```mermaid
 sequenceDiagram
 
-        participant S as Product Security Engagements Group
-        participant A as Automation
+        participant ProdSecQueue as Product Security Engagements Group
+        participant Auto as Automation
         participant F as Feature Epic/Issue
         participant P as Product team
 
 
         P->>F: 1. Add label `SecurityReview:Requested`
-        A->>F: 2. Comment Initial Triage Question
-        A->>F: 3. Add label `initial-triage:pending-answers`, `SecurityReview:InitialTriage`
+        Auto->>F: 2. Comment Initial Triage Question
+        Auto->>F: 3. Add label `initial-triage:pending-answers`, `SecurityReview:InitialTriage`
         P->>F: 4. Respond to Initial Triage Questions
         P->>F: 5. Add label `initial-triage:answered`
-        A->>F: 6. Run Decision logic on Answers
-        A->>F: 7. Add label `initial-triage:completed`
-        A->>F: 8. Comment Risk Dimensions questionnaire
-        A->>F: 9. Add label `risk-calculation:pending-answers`,`SecurityReview:RiskCalculation`
+        Auto->>F: 6. Run Decision logic on Answers
+        Auto->>F: 7. Add label `initial-triage:completed`
+        Auto->>F: 8. Comment Risk Dimensions questionnaire
+        Auto->>F: 9. Add label `risk-calculation:pending-answers`,`SecurityReview:RiskCalculation`
         P->>F: 10. Respond to Risk Dimensions questionnaire
         P->>F: 11. Add label `risk-calculation:answered`
-        A->>F: 12. Run Decision logic on Answers
-        A->>S: 13. Create an Epic to track the Security Review
-        A->>S: 14. Create Child issue for each Activity
-        A->>F: 15. Add label `SecurityReview:Queued`
+        Auto->>F: 12. Run Decision logic on Answers
+        Auto->>ProdSecQueue: 13. Create an Epic to track the Security Review
+        Auto->>ProdSecQueue: 14. Create Child issue for each Activity
+        Auto->>F: 15. Add label `SecurityReview:Queued`
+
 
 ```
+## Label Guide
+### Feature Issue/Epic Labels
 
-## Pilot process
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|SecurityReview::Requested|SecurityReview status|Label to be added to feature issue or epic for requesting a security review|Review requestor|
+|SecurityReview::In-Triage|SecurityReview status|Indicates that the feature issue or epic is being triaged to determine the feature risk level and type of security review|SRF|
+|SecurityReview::Queued|SecurityReview status|Indicates that the feature risk level and type of security review is determined by SRF and is queued for security review|SRF|
+|SecurityReview::In-Progress|SecurityReview status|Indicates that the feature is being reviewed by Security Team|Reviewer|
+|SecurityReview::Completed|SecurityReview status|Indicates that the Security review is completed|Reviewer|
+|InitialTriage:pending-answers|InitialTriage status|Initial triage questions are added to the feature issue or epic for response from product team|SRF|
+|InitialTriage:answered|InitialTriage status|Initial triage questions are answered from product team and is queued for review by SRF|Review requestor|
+|InitialTriage:Completed|InitialTriage status|Review of initial triage questions are completed and team routing logic is executed|SRF|
+|AppSecReview:Triggered|InitialTriage outcome|Indicated AppSec review was triggered based on the review of initial triage questions|SRF|
+|InfraSecReview:Triggered|InitialTriage outcome|Indicated InfraSec review was triggered based on the review of initial triage questions|SRF|
+|RiskAssessment:pending-answers|RiskAssessment status|Risk assessment questions are added to the feature issue or epic for response from product team|SRF|
+|RiskAssessment:answered|RiskAssessment status|Risk assessment questions are answered by the product team and is queued for review by SRF|Review requestor|
+|RiskAssessment:Completed|RiskAssessment status|Review of risk assessment questions are completed and risk score is determined|SRF|
+|RiskScore:Critical/High/Medium/Low|RiskAssessment outcome|Indicated the determined risk level of the feature|SRF|
+|DataSecReview:Triggered|RiskAssessment outcome|Indicates Data Security review is triggered based on the RiskAssessment outcome|SRF|
+|SPAReview:Triggered|RiskAssessment outcome|Indicates SPA Security review is triggered based on the RiskAssessment outcome|SRF|
+|SPAReview:Queued|SPAReview status|Indicates feature is in queue for SPA Security review and a corresponding SPA Security review request is created|SRF|
+|SPAReview:In-Progress|SPAReview status|Indicates SPA Security review is in progress|SPA reviewer|
+|SPAReview:Completed|SPAReview status|Indicates that SPAReview Security review is in completed|SPAReview reviewer|
+|DataSecReview:Queued|DataSecReview status|Indicates feature is in queue for Data Security review and a corresponding DataSec review request is created|SRF|
+|DataSecReview:In-Progress|DataSecReview status|Indicates DataSecReview Security review is in progress|DataSecReview reviewer|
+|DataSecReview:Completed|DataSecReview status|Indicates that DataSecReview Security review is in completed|DataSecReview reviewer|
+|InfraSecReview:Queued|InfraSecReview status|Indicates feature is in queue for InfraSec Security review and a corresponding InfraSec review request is created|SRF|
+|InfraSecReview:In-Progress|InfraSecReview status|Indicates InfraSecReview Security review is in progress|InfraSecReview reviewer|
+|InfraSecReview:Completed|InfraSecReview status|Indicates that InfraSecReview Security review is in completed|InfraSecReview reviewer|
+|AppSecReview:Queued|AppSecReview outcome|Indicates that the feature is in queue for AppSecReview Security review and a corresponding AppSecReview review request is created|SRF|
+|AppSecReview:In-Progress|AppSecReview status|Indicates that InfraSecReview Security review is in progress|AppSec reviewer|
+|AppSecReview:Completed|AppSecReview status|Indicates that AppSecReview Security review is in completed|AppSec reviewer|
+|Process::ManualIntervention|Process Automation|When automation fails and manual intervention steps are required|Reviewer|
+|Process::AutoCompleted|Process Automation|When triage/assessment phases complete fully through automation|Reviewer|
+|SRFFeedback::Positive|Developer Experience|Direct positive satisfaction tracking from developers|Developer/Survey|
+|SRFFeedback::Negative|Developer Experience|Direct negative feedback tracking from developers|Developer/Survey|
+|PostReview::IncidentOccurred|Post-Review Tracking|Link security incidents to previously reviewed features|Security team|
 
-There are two issue board one for tracking Security Review request one for issues https://gitlab.com/groups/gitlab-org/-/boards/9761359 and another for epics https://gitlab.com/groups/gitlab-org/-/epic_boards/2080040
+### Issues Labels
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|SDX-Design::Flaw|SDX-Design review outcome|Flag design flaw issues created from SDX-Design review|SDX-Design reviewer|
+|SDX-Design::Recommendation|SDX-Design review outcome|Flag security recommendation issue created from SDX-Design review|SDX-Design reviewer|
+|SDX-Code::Vulnerability|SDX-Code review outcome|Flag `bug::vulnerability` issues created from SDX-Code review of MRs|SDX-Code reviewer|
+|SDX-Code::Recommendation|SDX-Code review outcome|Flag code recommendation issues created from SDX-Code review of MRs|SDX-Code reviewer|
+
+### MR Labels
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|SDX-Code::Issue-Identified|SDX-Code review outcome|To indicate that security vulnerability or recommendation was identified in the MR|SDX-Code reviewer|
+|SDX:Code|SDX-Code review|Indicates that the MR is for a feature that is flagged by the SRF for SDX code review and code review is requested. AppSecWorkflow labels will be used to track the status of code review|SDX-Code reviewer|
+
+### Security Review Epic Labels
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|SLO::Breached|SLO Tracking|To directly flag when reviews exceed defined SLO timeframes|Automated system/SRF|
+|SLO::AtRisk|SLO Tracking|Early warning when review is approaching SLO time limits|Automated system/SRF|
+|SLO::Met|SLO Tracking|Positive confirmation that review completed within SLO|Automated system/SRF|
+
+### Security Review Team-Specific Issue Labels
+
+#### Security Review AppSec Review Issue
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|AssignedTo::AppSec|Team Assignment|Clear ownership tracking for AppSec team assignments|SRF|
+
+#### Security Review InfraSec Review Issue
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|AssignedTo::InfraSec|Team Assignment|Clear ownership tracking for InfraSec team assignments|SRF|
+
+#### Security Review DataSec Review Issue
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|AssignedTo::DataSec|Team Assignment|Clear ownership tracking for DataSec team assignments|SRF|
+
+#### Security Review SPA Review Issue
+
+|Labels|Category|Purpose|Added by|
+|---|---|---|---|
+|AssignedTo::SPA|Team Assignment|Clear ownership tracking for SPA team assignments|SRF|
+
+
+
+
+
 
