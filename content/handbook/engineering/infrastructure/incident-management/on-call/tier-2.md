@@ -37,3 +37,70 @@ Exceptions:
 
 1. The Netherlands - If a team member cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover. (As agreed with the Works Council).
 2. New Zealand - If a team member wants to volunteer for a pulic holiday shift, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
+
+## How to create a Tier 2 rotation
+
+### Identifying participants
+
+Identify which team members will participate in the new rotation.
+
+Tier 2 rotations are for subject matter experts. On average, they should know more about their subject matter than engineers outside of the group.
+
+Consider providing training material to confirm that participants are subject matter experts.
+
+### Defining a rotation pattern
+
+The recommendation is to create three groups of team members: AMER, EMEA and APAC
+
+For example, the Tier 1 EOC rotation uses the following times for shifts (all times UTC):
+
+- EMEA 07:00 to 15:00
+- AMER 15:00 to 23:00
+- APAC 23:00 to 07:00
+
+Rotations do not need to stick to these times and rotation leaders can be flexible with how the shifts are arranged. 3 shifts of equal length are recommended to make it easier to manage, but the rotation leader should consider the ordinary working hours of team members and incorporate this as far as possible.
+
+Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up the new rotation.
+
+### Defining escalation paths
+
+Define the escalation procedures for when an on-call team member doesn't respond to a page. These escalation paths will be encoded in Incident.io for each rotation. Some options are below:
+
+Options include:
+
+1. Setting the page to round-robin all team members after 15 minuntes
+2. Creating an escalation schedule of a smaller group
+3. Creating a shared escalation schedule consisting of rotation leaders
+
+Escalations are rare, but it's still important to have a plan to respond to requests for help.
+
+## When does Tier 2 get paged?
+
+### Tier 1 EOC or IM requests
+
+#### Escalation Criteria
+
+The Tier-1 Engineer On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. Pages may also be initiated by the Incident Manager (IM) supporting the incident.
+
+##### Before Escalating to Tier-2
+
+Tier-1 must:
+
+1. Follow all recommendations in runbooks and playbooks for the affected area
+2. Document attempted solutions and outcomes in the incident issue
+
+###### Resource Locations
+
+- [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)
+- [Playbooks](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/)
+
+#### By Severity Level
+
+- **S1/S2 Incidents**: When the Tier-1 team cannot resolve them independently using runbooks, documentation or other sources. Due to their critical nature, Tier-2 SMEs should expect to be paged for these incidents when domain-specific expertise is needed.
+
+- **S3/S4 Incidents**: These typically do not require escalation to Tier-2 SMEs during weekends. However, Tier-1 may escalate S3/S4 incidents in specific circumstances:
+  - When the customer impact is unclear and requires domain expertise to assess
+  - When there's uncertainty about whether the issue might develop into a higher severity incident
+  - When multiple lower-severity incidents combined create a potentially broader impact
+
+- If Tier-1 needs help determining whether errors or unusual behavior in a service will affect customers, they may consult with Tier-2 SMEs
