@@ -44,6 +44,20 @@ Exceptions:
 1. The Netherlands - If a team member cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover. (As agreed with the Works Council).
 2. New Zealand - If a team member wants to volunteer for a pulic holiday shift, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
 
+## How to determine if we need a specific set of Subject Matter Experts to form a Tier 2 rotation
+
+1. Any new feature or service arriving through the Component Owner Model should have a 24x5 Tier 2 SME for at least the first six months.
+2. Any feature or service that generates many incidents regardless of severity.
+3. Any feature or service where frequent incidents would cause reputational damage.
+4. Any feature or service where the mean time to recover from incidents is consistently high.
+
+### Metrics that can be reviewed to assist in this decision
+
+1. Trend analysis of incidents. This can be done by searching the [Production Incident tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues?sort=created_date&state=opened&first_page_size=100) for the `~incident` label and narrowing your search by group.
+   1. Look at how often incidents occur and see if there are any patterns.
+   2. Consider incident severity.
+2. Incident resolution time.
+
 ## How to create a Tier 2 rotation
 
 ### Identifying participants
