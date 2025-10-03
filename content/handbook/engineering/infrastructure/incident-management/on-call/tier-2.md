@@ -10,6 +10,12 @@ The Tier-2 SME On-Call program enhances incident response by establishing a seco
 
 This program was introduced at GitLab in 2025 with a target of providing 24x7 coverage for areas where specialised domain knowledge will improve incident response. In practise, many teams are not set up to provide this level of cover. As such, we began with a Pilot Program to understand these gaps and learn how to support these teams to achieve this level of cover.
 
+## Active Tier 2 Rotations
+
+1. Gitaly
+2. AI Powered
+3. DevOps
+
 ### Pilot Program
 
 The Pilot Program aims to cover ordinary working hours with 24x5 coverage. The Pilot was viewed as an acceptable first iteration towards full coverage because 90% of S1 and S2 incidents take place during ordinary working hours.

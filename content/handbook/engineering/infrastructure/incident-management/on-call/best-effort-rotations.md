@@ -21,3 +21,8 @@ If you want to use a Best Effort Rotation, you need to [create an issue for trac
 2. The location of the participants
 3. Why you are choosing a Best Effort Rotation
 4. How you are preparing to elevate your rotation to 24x5 and what timeframe you expect for this
+
+## Active Best Effort Rotations
+
+1. Dev-on-call
+2. Release Managers
