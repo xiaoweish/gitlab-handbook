@@ -14,9 +14,10 @@ This page serves as the **index** for all **shared Create & Package processes** 
 ## Purpose
 
 The goal of this shared space is to:
-- Document processes that are **common across the Create and Package stages**.  
-- Align on **consistent approaches** to engineering excellence, quality, and collaboration.  
-- Enable easier onboarding and reduce confusion for team members who interact across both stages.  
+
+- Document processes that are **common across the Create and Package stages**.
+- Align on **consistent approaches** to engineering excellence, quality, and collaboration.
+- Enable easier onboarding and reduce confusion for team members who interact across both stages.
 - Provide a single reference for stage-agnostic practices that improve transparency and velocity.
 
 This shared section ensures we can **iterate faster together** while maintaining the flexibility for each stage to adapt where needed.
@@ -27,9 +28,9 @@ This shared section ensures we can **iterate faster together** while maintaining
 
 The following types of content will live under this shared handbook section:
 
-- **Cross-Stage Engineering Processes** — Common workflows such as retrospectives, approvals, and communication guidelines.  
-- **Shared Metrics and Reporting** — Definitions and processes that apply to both Create and Package engineering performance.  
-- **Collaboration Practices** — How Create and Package teams coordinate during planning, delivery, and incident response.  
+- **Cross-Stage Engineering Processes** — Common workflows such as retrospectives, approvals, and communication guidelines.
+- **Shared Metrics and Reporting** — Definitions and processes that apply to both Create and Package engineering performance.
+- **Collaboration Practices** — How Create and Package teams coordinate during planning, delivery, and incident response.
 - **AI and GitLab Duo Guidance** — Shared recommendations on how teams can use Duo to improve productivity, communication, and quality across both stages.  
 
 ---
