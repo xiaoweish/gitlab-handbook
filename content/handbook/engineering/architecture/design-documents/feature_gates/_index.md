@@ -13,9 +13,9 @@ toc_hide: true
 
 ## Executive Summary
 
-Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution—which doesn't extend to GitLab Dedicated—has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
+Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
 
-This blueprint introduces feature gates, a broader solution that would transform feature management from a tactical development utility into a strategic business enabler.
+This blueprint introduces feature gates, a broader framework for feature rollout and access control that would transform feature management from a tactical development utility into a strategic business enabler.
 
 ## Context
 
@@ -32,16 +32,12 @@ This document defines the conceptual design, objectives, and requirements for th
 
 GitLab's rapid growth has resulted in a portfolio of three major products deployed across diverse environments, supported by a feature flag solution managing over 700 active flags. Originally designed for a simpler architecture, this solution has not scaled with our business needs and technical evolution, limiting our competitive advantage in modern feature management and impeding our ability to deliver value efficiently and safely.
 
-### The Current State Analysis
+### Status Quo Analysis
 
 - **Market Limitations**: GitLab Dedicated teams lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
-
 - **Product Blindness**: limited visibility into feature performance, user engagement, or business impact—leaving product decisions to guesswork rather than data.
-
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
-
 - **Security Gaps**: No access controls allow any authorized user to modify production, while missing central audit trails and incident correlation create compliance risks.
-
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 
 ## Objectives
@@ -52,107 +48,44 @@ Empower GitLab teams to have safe, controlled and data-driven feature releases a
 
 **Release Safety & Quality**
 
-- **Prevent incomplete features from reaching production** in monthly releases through robust automated gating controls and gradual rollouts
-- **Support multi-cell deployment** - Enable package deployment to all cells with cell-by-cell feature activation
+- **Prevent incomplete features from reaching production** in monthly releases through robust automated gating controls and gradual rollouts.
+- **Support multi-cell deployment:** Enable package deployment to all cells with cell-by-cell feature activation.
 
 **Incident Response & Recovery**
 
-- **Accelerate incident resolution** - Integrate with monitoring tools to correlate errors with feature states and provide instant visibility during incidents
-- **Ensure system resilience** - Enable external control of feature gates independent of the GitLab monolith, ensuring features can be disabled even during catastrophic system failures
+- **Accelerate incident resolution:** Integrate with monitoring tools to correlate errors with feature states and provide instant visibility during incidents.
+- **Ensure system resilience:** Enable external control of feature gates independent of the GitLab monolith, ensuring features can be disabled even during system failures.
 
 **Compliance & Governance**
 
-- **Meet regulatory requirements** - Provide complete audit trails of all gate changes with role-based access controls to satisfy compliance standards
+- **Meet regulatory requirements:** Provide complete audit trails of all gate changes with role-based access controls to satisfy compliance standards.
 
 **Operational Excellence**
 
-- **Automate at scale** - Support GitLab's daily deployments with automated workflows that trigger gate state changes based on predefined success criteria
-- **Democratize feature management** - Provide intuitive self-service tools allowing any team to create, configure, and retire feature gates independently
+- **Automate at scale:** Support GitLab's daily deployments with automated workflows that trigger gate state changes based on predefined success criteria.
+- **Democratize feature management:** Provide intuitive self-service tools allowing any team to create, configure, and retire feature gates independently.
 
 **Development Productivity & Analytics**
 
-- **Simplify feature testing** - Enable comprehensive testing across different gate configurations, manage inter-feature dependencies, and provide full observability of feature behavior
-- **Empower Dedicated operations** - Enable controlled access to beta features and give Dedicated operators kill-switch capabilities for rapid response to customer-impacting issues without requiring code deployments
-- **Enable data-driven rollouts** - Track user engagement, conversion rates, and custom metrics for better decision making
+- **Simplify feature testing:** Enable comprehensive testing across different gate configurations, manage inter-feature dependencies, and provide full observability of feature behavior.
+- **Empower Dedicated operations:** Enable controlled access to beta features and give Dedicated operators kill-switch capabilities for rapid response to customer-impacting issues without requiring code deployments.
+- **Enable data-driven rollouts:** Track user engagement, conversion rates, and custom metrics for better decision making.
 
 ## Proposal
 
-**Feature Gates** is envisioned as a framework for feature management that provides a set of tools and processes to enable safe feature rollout at scale and controlled access.
+**Feature Gates** is envisioned as a framework designed to manage the rollout and access control of product features across all GitLab environments and offerings. The framework represents the evolution from basic, tactical feature flags to a strategic system that integrates feature management with governance, automation, monitoring, and analytics. The framework would support modern software delivery needs—including multi-cloud, multi-cell, and increasingly complex product portfolios—while ensuring stability, security, and compliance.
 
-### Key Concepts
+### Key Characteristics
 
-Featue gates is an overarching conept, in which a gate can be perceived as the following:
- > Feature Gate = Feature Flags + Development Workflows + Telemetry
+- **Centralized Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
+- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments.
+- **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
+- **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
+- **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
+- **Integrated Monitoring & Analytics:** Real-time dashboards and alerting to track feature health, adoption, and impact, enabling data-driven decision making and rapid incident response.
+- **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
 
-Therefore, feature flags and feature gates serve different purposes in modern software delivery, though they work together as complementary tools.
-
-#### Core Differences
-
-**Feature Flags** are tactical, code-level toggles that control specific functionality implementation or behavior:
-
-- Fine-grained control over individual components
-- Developer-focused implementation details
-- Minimal governance and lifecycle management
-- Example: "Should this button be visible?" or "Enable new API endpoint?"
-
-**Feature Gates** are strategic, product-level controls that manage entire features:
-
-- Coarse-grained control over complete user experiences and access
-- Business-aligned with full lifecycle management
-- Comprehensive governance, ownership, and automation
-- Example: "Launch AI Assistant for US Enterprise customers"
-
-#### Practical Example: AI Code Suggestions
-
-Consider how both tools work together for an AI Code Suggestions feature:
-
-| Component                 | Tool         | Purpose                                                                                                              |
-|---------------------------|--------------|----------------------------------------------------------------------------------------------------------------------|
-| Backend API toggle        | Feature Flag | e.g. `ai_backend_inference` - Toggles access to inference engine logic                                               |
-| UI element visibility     | Feature Flag | e.g. `ai_ui_inference` - Shows/hides suggestion button                                                                                                                                                            |
-| Complete feature rollout  | Feature Gate | e.g. `ai_code_suggestions` - Manages entire experience across environments and scopes rollouts to users/groups                                                                                                                                                            |
-| Operations & monitoring   | Feature Gate | integrates with Grafana and Slack for kill switch activation, logs, and alerting if the feature causes regressions   |
-
-#### Key Distinctions at a Glance
-
-| Aspect          | Feature Flag            | Feature Gate                       |
-|-----------------|-------------------------|------------------------------------|
-| **Scope**       | Implementation detail   | Complete product feature           |
-| **Management**  | Ad hoc, often orphaned  | Automated lifecycle with ownership |
-| **Integration** | Limited observability   | Full metrics and incident response |
-| **Philosophy**  | Tactical enablement     | Strategic product delivery         |
-
-### Framework Overview
-
-#### Core Components
-
-The system representing the feature gates framework would consist of the following:
-
-- **Control Plane**
-
-  The heart of the system is a centralized global service that operates independently from the GitLab Rails monolith. This separation ensures resilience and scalability while managing all gate definitions, rollout strategies, and access rules across the entire platform.
-
-- **SDKs**
-
-  Multi-language SDKs (e.g. Ruby, Go, Python, JavaScript, Rust) run within applications to evaluate feature states. These SDKs maintain local caches and synchronize with the control plane in the background, ensuring continuous operation even during control plane outages through cached configurations.
-
-- **APIs**
-
-  Comprehensive APIs serve as the system's backbone, handling:
-  - Feature gate and rollout management, e.g. Gate CRUD operations, rollout and rollback policies.
-  - A/B/n Tests management
-  - User and access management
-  - External integrations with other systems, e.g. Slack, CI/CD pipelines, Grafana, etc.
-  
-- **Management UI**
-  
-  A web-based UI provides intuitive control over feature gates, releases, experiments, and access controls. Teams can manage their features independently while administrators maintain system-wide oversight through a dedicated admin panel.
-
-- **Monitoring and Analytics**
-
-  Real-time dashboards display telemetry collected via SDKs, showing feature health, performance impacts, adoption rates, user engagement, and conversion metrics. This data enables informed decision-making throughout the feature lifecycle.
-
-#### Processes
+### Design Principles
 
 - **Feature Development Workflow**
 
@@ -191,7 +124,7 @@ The system representing the feature gates framework would consist of the followi
       
       Beta -.-> BetaNote[1.Wider testing phase with expanded user access.<br/>2.Final testing before release.]
       
-      Public -.-> PubNote[1.Feature gate removed from codebase OR defaulted to ON.<br/>2.Available to all users.]
+      Public -.-> PubNote[1.Feature gate defaulted to ON.<br/>2.Available to all users.]
       
       Decision -.-> DecNote[Simple features can jump directly to Public Availability.]
       
@@ -209,16 +142,7 @@ The system representing the feature gates framework would consist of the followi
 
   - **Guarded Rollouts**: using predefined thresholds (e.g. latency) or anomaly detection (e.g. error rate), gate rollout is gaurded to be automatically reverted (e.g. reduce % or disable) in case these thresolds are exceeded.
 
-### Business Value
-
-Feature Gates would enable teams to:
-
-- **Control releases precisely** - Target specific segments and environments
-- **Make data-driven decisions** - Measure actual user impact before full rollout
-- **Respond instantly** - Disable problematic features without redeployment
-- **Scale confidently** - Consistent management from 10 to 10 million users
-
-## Requirements Correlation
+## Working with Feature Gates
 
 ### Support automated release workflows
 
@@ -601,7 +525,7 @@ The core problem is that the existing feature flag solution is based on a global
 
 ## Success Metrics
 
-The following are proposed success metrics to measure how effective the feature gates solution is:
+The following are proposed success metrics to measure how effective the feature gates framework is:
 
 ### Quantitative Metrics (Data-Driven)
 
@@ -630,6 +554,33 @@ The following are proposed success metrics to measure how effective the feature 
 - **Product Team Autonomy**: non-technical teams can manage features independently, e.g. PMs should be able leverage feature gates without engineering help.
 
 - **Customer Satisfaction**: tacks NPS, feedback, and support tickets, e.g. smooth rollouts would result in fewer disruption complaints.
+
+## Requirements Correlation
+
+**Release Safety & Quality**
+
+- **Prevent incomplete features from reaching production** in monthly releases: Mandatory gating and staged workflows ensure only completed, approved features enter production.
+- **Support multi-cell deployment:** Gates can be managed independently for each cell, allowing controlled and gradual feature rollouts across multiple, distributed environments.
+
+**Incident Response & Recovery**
+
+- **Accelerate incident resolution:** Instant gate toggling (e.g. Kill switches) and monitoring integrations enable rapid issue isolation and rollback.
+- **Ensure system resilience:** Decoupled control plane and SDK caching allow gates to function even during outages.
+
+**Compliance & Governance**
+
+- **Meet regulatory requirements:** Role-based access and full audit trails ensure compliance and traceability for all gate changes.
+
+**Operational Excellence**
+
+- **Automate deployments at scale:** Automated workflows and CI/CD integration streamline safe, large-scale rollouts.
+- **Democratize feature management:** Intuitive UI and permissions let teams independently manage gates without engineering bottlenecks.
+
+**Development Productivity & Analytics**
+
+- **Simplify feature testing:** Gates support environment simulation and parallel test isolation for efficient, comprehensive testing.
+- **Empower Dedicated operations:** Dedicated operators gain direct control over feature management, including access to beta features and emergency kill-switch capabilities.
+- **Enable data-driven rollouts:** Built-in analytics and dashboards track feature adoption, engagement, and impact.
 
 ## Conclusion
 
