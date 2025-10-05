@@ -50,6 +50,23 @@ Work in the 40% time budget should be coordinated and prioritized by the Enginee
 
 Engineering Innovation is a new process geared toward individual or small-team collaboration that encourages engineers to explore new ideas and Proof-of-Concepts. These projects are typically lean, time-boxed, iterative, and designed to validate whether an idea has the potential to evolve into a viable experimental feature or product.  See the [Innovation at GitLab Guide](./engineering-innovation.md).
 
+### Using GitLab Duo to Unleash Engineering Excellence
+
+GitLab Duo empowers every engineer and engineering leader to work more creatively and efficiently by enhancing our existing workflows with intelligent assistance. Duo is not a replacement for human expertise — it’s a multiplier that helps teams focus on solving meaningful problems, improving collaboration, and continuously refining how we build at scale.
+
+By integrating directly into GitLab, Duo supports both day-to-day engineering tasks and higher-level planning processes. It enables teams to explore new ideas faster, maintain higher code quality, and make data-driven decisions that improve outcomes across the engineering organization. Duo can help during **sprint planning** and **interlock meetings** by summarizing priorities, identifying dependencies, and ensuring alignment between teams. During **retrospectives**, it can analyze feedback, detect recurring themes, and surface opportunities for improvement or efficiency.
+
+When reviewing issues and merge requests, Duo can assist engineers in **digging deeper** into problem areas, uncovering root causes, and learning what could be improved the next time around. It can also **evaluate comments** and discussions to highlight areas where processes, communication, or technical quality could be strengthened. These insights help us continuously raise the bar for engineering excellence while maintaining velocity.
+
+#### How Duo Supports Our Engineering Principles
+
+- **Unleash creativity** – Encourages experimentation by reducing repetitive work and surfacing new ideas and approaches.  
+- **Improve quality** – Provides context-aware suggestions that enhance code, test coverage, and documentation.  
+- **Maximize productivity** – Streamlines internal processes from sprint planning to retrospectives, enabling teams to focus on high-impact work.  
+- **Enable learning** – Helps engineers and leaders reflect on what went well and what can improve, reinforcing a culture of continuous growth.
+
+Duo strengthens our ability to work transparently, collaboratively, and efficiently. By pairing human insight with AI-driven analysis, we turn every interaction — from planning through delivery — into an opportunity to learn, improve, and innovate.
+
 ### Technical Roadmaps
 
 Some of the above examples for the 40% time budget can help in forming a long-term technical roadmap for your group, and determine how best to prioritize your technical work to support overall business goals. In addition to the examples above:
