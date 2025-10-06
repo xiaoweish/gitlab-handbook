@@ -1,4 +1,8 @@
-# 📣 Monthly Engineering Retrospectives — New Practice Announcement
+---
+title: Retrospectives
+---
+
+# 📣  Create & Package Stage Monthly Retrospective
 
 To continue strengthening our culture of **learning, transparency, and continuous improvement**, we’re introducing **monthly engineering retrospectives** across all teams.
 
@@ -9,7 +13,7 @@ These retrospectives are designed to help us:
 - Share impactful lessons, ideas, and patterns across teams.  
 - Reinforce a culture of open feedback and growth.  
 
-### 🧩 Roles & Responsibilities
+## 🧩 Roles & Responsibilities
 
 **Engineering Managers and Senior Engineering Managers who manage engineers directly** are responsible for:
 
@@ -22,12 +26,12 @@ The **Director of Engineering** will:
 - Collect all team retrospectives after the first week of the month.  
 - Prepare the **larger team retrospective agenda**, focusing on topics that meet the criteria for shared discussion, such as lessons that have been broadly impactful or problems that appear across multiple teams.  
 
-### 🗓️ Larger Team Retrospective — Agenda and Purpose
+## 🗓️ Larger Team Retrospective — Agenda and Purpose
 
 The **larger team retrospective** will take place **one week after the beginning of each month** and is open to all engineers, EMs, and Sr. EMs.  
 Its purpose is to **bring everyone together to share meaningful lessons, uncover common challenges, and align on improvements that benefit the entire organization**.
 
-#### 🧭  Agenda
+### 🧭  Agenda
 
 | Topic | Description |
 |--------|-------------|
@@ -37,7 +41,7 @@ Its purpose is to **bring everyone together to share meaningful lessons, uncover
 | **Appreciations & Recognitions** | Recognize teams or individuals who contributed to meaningful improvements or creative problem-solving. |
 | **Closing Reflection** | Ask: “What’s one thing we learned today that we’ll apply this month?” Capture responses in the meeting notes. |
 
-### 💡 Why This Matters
+## 💡 Why This Matters
 
 - **Transparency** — Teams learn from each other’s successes and struggles.  
 - **Efficiency** — Shared challenges can be solved once instead of many times.  

@@ -9,8 +9,6 @@ To promote **clarity, consistency, and efficiency**, we’ve established this sh
 
 This page serves as the **index** for all **shared Create & Package processes** — centralizing documentation that benefits both teams while reducing duplication and drift across the handbook.
 
----
-
 ## Purpose
 
 The goal of this shared space is to:
