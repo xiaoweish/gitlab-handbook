@@ -19,7 +19,7 @@ These retrospectives are designed to help us:
 
 1. **Creating monthly retrospective issues** for their teams.  
 2. **Facilitating team-level discussions** asynchronously or synchronously, depending on team preference.  
-3. **Ensuring retrospectives are completed no later than the end of the first week of the month.**
+3. **Ensuring retrospectives are completed no later than the Friday after the release.**
 
 The **Director of Engineering** will:
 
