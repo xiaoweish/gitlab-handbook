@@ -6,7 +6,26 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 ## Active Tier 1 Rotations
 
-1. SRE EOC GitLab.com
-2. GitLab Dedicated Platform
-3. GitLab Dedicated PubSec
-4. Incident Managers (aka IMOC)
+### SRE EOC GitLab.com
+
+- Rotation Leader: Devin Sylva
+- Coverage: 24x7
+- Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/sre_locals.tf?ref_type=heads)
+
+### GitLab Dedicated Platform
+
+- Rotation Leader: Florbela Viegas
+- Coverage: 24x7
+- Schedule: [schedule](https://gitlab.pagerduty.com/schedules#PE57MNA)
+
+### GitLab Dedicated PubSec
+
+- Rotation Leader: Florbela Viegas
+- Coverage: 24x7
+- Schedule: [schedule](https://gitlab.pagerduty.com/schedules#PRP4EC1)
+
+### Incident Managers (aka IMOC)
+
+- Rotation Leader: Sarah Walker
+- Coverage: 24x7
+- Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/im_locals.tf?ref_type=heads)
