@@ -24,5 +24,12 @@ If you want to use a Best Effort Rotation, you need to [create an issue for trac
 
 ## Active Best Effort Rotations
 
-1. Dev-on-call
-2. Release Managers
+### Dev-on-call
+
+(coming soon)
+
+### Release Managers
+
+- Rotation Leader: Michele Bursi
+- Coverage: best-effort
+- Schedule: [schedule](https://gitlab.pagerduty.com/schedules#PY12KEX)
