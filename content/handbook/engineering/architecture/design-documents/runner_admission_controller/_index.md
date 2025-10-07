@@ -12,275 +12,266 @@ toc_hide: true
 
 {{< engineering/design-document-header >}}
 
-The GitLab `admission controller` (inspired by the [Kubernetes admission controller concept](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)) is a proposed technical solution to intercept jobs before they're persisted or added to the build queue for execution.
+The GitLab `admission controller` (inspired by the [Kubernetes admission controller concept](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)) is a security-focused solution to validate jobs before they are routed for execution.
 
-An admission controller can be registered to the GitLab instance and receive a payload containing jobs to be created. Admission controllers can be _mutating_, _validating_, or both.
-
-- When _mutating_, mutable job information can be modified and sent back to the GitLab instance. Jobs can be modified to conform to organizational policy, security requirements, or have, for example, their tag list modified so that they're routed to specific runners.
-- When _validating_, a job can be denied execution.
+Admission controllers are external services that connect to the [GitLab KAS Job Router](../runner_job_router/) through gRPC streaming connections. They receive job validation requests and respond with binary accept/reject decisions based on organizational security policies, compliance requirements, and access control rules.
 
 ## Motivation
 
-To comply with the segregation of duties, organizational policy, or security requirements, customers in financial services, the US federal government market segment, or other highly regulated industries must ensure that only authorized users can use runners associated with particular CI job environments.
+To comply with segregation of duties, organizational policy, or security requirements, customers in financial services, the US federal government market segment, or other highly regulated industries must ensure that only authorized users can execute jobs on specific runner environments.
 
 In this context, using the term environments is not equivalent to the definition of the environment used in the GitLab CI environments and deployments documentation. Using the definition from the [SLSA guide](https://slsa.dev/spec/v0.1/terminology), an environment is the "machine, container, VM, or similar in which the job runs."
 
-An additional requirement comes from the Remote Computing Enablement (RCE) group at [Lawrence Livermore National Laboratory](https://hpc.llnl.gov/). In this example, users must have a user ID on the target Runner CI build environment for the CI job to run. To simplify administration across the entire user base, RCE needs to be able to associate a Runner with a GitLab user entity.
+Key use cases include:
 
-### Current GitLab CI job handling mechanism
+- **Lawrence Livermore National Laboratory (RCE)**: Users must have a system account on the target runner environment for CI jobs to execute. The admission controller validates user permissions against internal directory services before allowing job execution.
+- **Financial Services**: Segregation of duties requires that only authorized personnel can execute jobs in production-adjacent environments, with validation against compliance management systems.
+- **Federal Government**: Security clearance levels must be validated against external systems before allowing access to classified runner environments.
 
-Before going further, it is helpful to level-set the current job handling mechanism in GitLab CI and GitLab Runners.
+### Current Access Control Limitations
 
-- First, a runner associated with a GitLab instance continuously queries the GitLab instance API to check if there is a new job that it could run.
-- With every push to a project repository on GitLab with a `.gitlab-ci.yml` file present, the CI service present on the GitLab instance catches the event and triggers a new CI job.
-- The CI job enters a pending state in the queue until a Runner requests a job from the instance.
-- On the request from a runner to the API for a job, the database is queried to verify that the job parameters matches that of the runner. In other words, when runners poll a GitLab instance for a job to execute they're assigned a job if it matches the specified criteria.
-- If the job matches the runner in question, then the GitLab instance connects the job to the runner and changes the job state to running. In other words, GitLab connects the `job` object with the `Runner` object.
-- A runner can be configured to run un-tagged jobs. Tags are the primary mechanism used today to enable customers to have some control of which Runners run certain types of jobs.
-- So while runners are scoped to the instance, group, or project, there are no additional access control mechanisms today that can be expanded on to deny access to a runner based on a user or group identifier.
+GitLab's current job-to-runner assignment mechanism provides basic filtering based on:
 
-The current CI jobs queue logic is as follows. **Note - in the code we still use the very old `build` naming construct, but we've migrated from `build` to `job` in the product and documentation.
+- **Runner scope**: Instance, group, or project-level runners
+- **Tag matching**: Jobs specify required tags that runners must possess
+- **Protected runners**: Special runners for protected branches and tags
 
-```ruby
-jobs =
-  if runner.instance_type?
-   jobs_for_shared_runner
-  elsif runner.group_type?
-    jobs_for_group_runner
-  else
-    jobs_for_project_runner
-  end
+However, these mechanisms lack fine-grained access control based on:
 
-jobs = jobs.matches_tag_ids(runner.tags.ids)
-
-unless runner.run_untagged?
-  jobs = jobs.with_any_tags
-end
-
-```
+- **User identity**: No validation of which users can access specific runners
+- **External systems**: No integration with organizational directory services or compliance systems
+- **Dynamic policies**: No ability to apply complex business rules or time-based restrictions
+- **Audit requirements**: Limited visibility into access control decisions
 
 ## Goals
 
-- Implement an initial solution that provides an easy-to-configure and use mechanism to `allow`, `deny` or `redirect` CI job execution on a specific runner entity based on some basic job details (like user, group or project membership).
+- Implement a security-focused admission control system that allows external policy engines to validate job execution permissions
+- Provide binary accept/reject decisions based on organizational security policies and compliance requirements
+- Enable integration with external systems (LDAP, compliance databases, quota systems) for access control decisions
+- Support hierarchical policy enforcement at instance, group, and project levels
+- Maintain fail-closed security model where jobs cannot execute without explicit admission approval
 
 ## Non-Goals
 
-- A re-design of the CI job queueing mechanism is not in the scope of this blueprint.
+- **Intelligent job routing**: Optimizing job-to-runner assignment based on cost, performance, or capacity is handled by the job router's selection engine
+- **Job mutation**: Modifying job properties (tags, variables, etc.) for convenience or routing optimization
+- **Runner pool management**: Automatic scaling or load balancing of runner resources
+- **Performance optimization**: Improving job throughput or reducing latency (separate from security validation)
 
 ## Proposal
 
-Implement a mechanism, `admission controllers`, to intercept CI jobs, allowing them to either mutate jobs, validate them or do both. An admission controller is a mutating webhook that can modify the CI job or reject the job according to a policy. The webhook is called before the job is inserted into the CI jobs queue.
+Implement admission controllers as external security policy engines that connect to the GitLab KAS Job Router through gRPC streaming connections. These controllers validate jobs before runner routing and provide binary accept/reject decisions based on organizational policies.
 
-### Guiding principles
+### Architecture Overview
 
-- The webhook payload schema will be part of our public facing APIs.
-- We must maintain backwards compatibility when extending the webhook payload.
-- Controllers should be idempotent.
+```text
+External Admission Controllers
+            ↓ (gRPC streaming)
+GitLab Rails → KAS Job Router → GitLab Runner
+            (job validation)
+```
 
-### How will the admissions controller work?
+### Guiding Principles
 
-**Scenario 1**: I want to deny access to a certain runner.
+- **Security-first**: Fail-closed model where jobs cannot execute without explicit admission approval
+- **External integration**: Controllers can consult any external system for policy decisions
+- **Hierarchical enforcement**: Sequential validation through instance, group, and project-level controllers
+- **Operational simplicity**: Controllers connect outbound to KAS, enabling deployment behind firewalls
+- **Audit transparency**: All admission decisions are logged with reasoning
 
-1. Configure an admissions controller to only accept jobs from specific projects.
-1. When a job is created the `project information` (`project_id`, `job_id`, `api_token`) will be used to query GitLab for specific details.
-1. If the `project information` matches the allow list, then the job payload is not modified and the job is able to run on the target runner.
-1. If the `project information` does not match the allow list, then the job payload is not modified and the job is dropped.
-1. The job tags are not changed.
-1. Admission controller may optionally send back an arbitrary text description of why a decline decision was made.
+### How Admission Controllers Work
 
-**Scenario 2**: Large runner fleet with using a common configuration and tags.
+Admission controllers are configured through runner `config.toml` files using a `required_admission_controllers` field. When runners connect to the job router, they register their scope and required controllers, enabling KAS to determine which controllers to consult for each job based on the project hierarchy.
 
-Each runner has a tag such as `zone_a`, `zone_b`. In this scenario the customer does not know where a specific job can run as some users have access to `zone_a`, and some to `zone_b`. The customer does not want to fail a job that should run on `zone_a`, but instead redirect a job if it is not correctly tagged to run in `zone_a.`
+#### Runner Registration and Controller Discovery
 
-1. Configure an admissions controller to mutate jobs based on `user_id`.
-1. When a job is created the `project information` (`project_id`, `job_id`, `api_token`) will be used to query GitLab for specific details.
-1. If the `user_id` matches then the admissions controller modifies the job tag list. `zone_a` is added to the tag list as the controller has detected that the user triggering the job should have their jobs run IN `zone_a`.
+**Runner Registration Process:**
 
-**Scenario 3**: Runner pool with specific tag scheme, user only has access to a specific subset
+When runners connect to KAS, they register with their scope and admission control requirements:
 
-Each runner has a tag identifier unique to that runner, e.g. `DiscoveryOne`, `tugNostromo`, `MVSeamus`, etc. Users have arbitrary access to these runners, however we don't want to fail a job on access denial, instead we want to prevent the job from being executed on runners to which the user does not have access. We also don't want to reduce the pool of runners the job can be run on.
+1. **Scope Registration**: Runners identify their level (instance, group, or project) and which namespace they belong to
+2. **Controller Requirements**: Runners report their `required_admission_controllers` from config.toml
+3. **Capability Tracking**: KAS maintains a registry of which controllers are required at each hierarchy level
 
-1. Configure an admissions controller to mutate jobs based on `user_id`.
-1. When a job is created the `project information` (`project_id`, `job_id`, `api_token`) will be used to query GitLab for specific details.
-1. The admission controller queries available runners with the `user_id` and collects all runners for which the job cannot be run. If this is _all_ runners, the admission controller rejects the job, which is dropped. No tags are modified, and a message is included indicating the reasoning. If there are runners for which the user has permissions, the admission controller filters the associated runners for which there are no permissions.
+**Controller Discovery Logic:**
 
-### MVC
+When KAS receives a job in `preparing` state from GitLab Rails:
 
-#### Admission controller
+1. **Project Context**: KAS identifies the job's full project hierarchy (for example, `acme-corp/finance/trading-app`)
+2. **Hierarchy Traversal**: KAS traverses instance → group → project levels to collect all required controllers
+3. **Controller Consultation**: KAS consults all discovered controllers before responding to GitLab Rails with accept/reject
+4. **Hierarchical Validation**: All controllers at all applicable levels must approve for the job to be accepted
 
-1. A single admission controller can be registered at the instance level only.
-1. The admission controller must respond within 1 hr.
-1. The admission controller will receive individual jobs. The response must contain only responses to that job.
-1. The admission controller will recieve an API callback for rejection and acceptance, with the acceptance callback accepting mutation parameters.
+**Scenario 1**: Project-based access control
+
+A financial services organization needs to ensure only authorized projects can execute jobs on production runners.
+
+1. **Runner Configuration**: Production runners specify required controller in `config.toml`:
+
+   ```toml
+   [[runners]]
+     name = "production-runner"
+     required_admission_controllers = ["compliance-check"]
+   ```
+
+2. **Controller Registration**: Deploy "compliance-check" admission controller that connects to KAS through gRPC streaming
+
+3. **Job Routing**: When job targets production runner, KAS identifies "compliance-check" requirement and sends validation request
+
+4. **Policy Validation**: Controller receives job validation request containing user ID, project ID, and job details, then queries internal compliance database
+
+5. **Decision**: If project is authorized, controller responds with "accept"; if unauthorized, responds with "reject" with audit reasoning
+
+**Scenario 2**: User-based runner access validation
+
+Lawrence Livermore National Laboratory requires users to have system accounts on target runners.
+
+1. **Runner Configuration**: LLNL runners specify user validation requirement:
+
+   ```toml
+   [[runners]]
+     name = "llnl-secure-runner"
+     required_admission_controllers = ["user-account-check"]
+   ```
+
+2. **Controller Deployment**: Deploy "user-account-check" controller behind LLNL firewall that connects outbound to KAS
+
+3. **Validation Flow**: When job targets LLNL runner, KAS consults "user-account-check" controller with user information
+
+4. **Directory Integration**: Controller queries internal directory service to verify user has account on target system
+
+5. **Access Decision**: Controller responds with "accept" if account exists, "reject" with detailed reasoning if not
+
+**Scenario 3**: Time-based and quota enforcement
+
+An organization implements business hours restrictions and resource quotas.
+
+1. **Runner Configuration**: Quota-managed runners specify policy controller:
+
+   ```toml
+   [[runners]]
+     name = "quota-managed-runner"
+     required_admission_controllers = ["resource-policy"]
+   ```
+
+2. **Policy Integration**: "resource-policy" controller integrates with quota management system and scheduling policies
+
+3. **Multi-Policy Validation**: For each job request targeting quota-managed runners, KAS consults controller which validates:
+   - Current time against business hours policy
+   - User's current resource consumption against quotas
+   - Project's remaining compute budget
+
+4. **Comprehensive Decision**: Controller responds with "accept" only if all policies are satisfied, "reject" with specific policy violation details for user feedback
 
 #### Job Lifecycle
 
-1. The `preparing` job state will be expanded to include the validation process prerequisite.
+Jobs requiring admission control follow an extended lifecycle with validation before runner routing:
 
-   ```mermaid
-   stateDiagram-v2
-      created --> preparing
-      state preparing {
-          [*] --> accept
-          [*] --> reject
-      }
-      reject --> failed
-      accept --> pending
-      pending --> running: picked by runner
-      running --> executed
-      state executed {
-          [*] --> failed
-          [*] --> success
-          [*] --> canceled
-      }
-      executed --> created: retry
-   ```
-
-1. When the state is `preparing`, the mutating webhook payload is sent to the admission controller asynchronously. This will be retried a number of times as needed.
-1. The `preparing` state will wait for a response from the webhook or until timeout.
-1. The UI should be updated with the current status of the job prerequisites and admission
-1. For jobs where the webhook times out (1 hour) their status should be set as though the admission was denied with a timeout reasoning. This should
-   be rare in typical circumstances.
-1. Jobs with denied admission can be retried. Retried jobs will be resent to the admission controller without tag mutations or runner filtering reset.
-1. [`allow_failure`](https://docs.gitlab.com/ee/ci/yaml/index.html#allow_failure) should be updated to support jobs that fail on denied admissions, for example:
-
-   ```yaml
-   job:
-     script:
-       - echo "I will fail admission"
-     allow_failure:
-       on_denied_admission: true
-   ```
-
-1. The UI should be updated to display the reason for any job mutations (if provided) or rejection.
-1. Tag modifications applied by the Admission Controller should be persisted by the system with associated reasoning for any modifications, acceptances, or rejections
-
-#### Payload
-
-1. The payload is comprised of individual job entries consisting of:
-   - Job ID.
-   - [Predefined variables](https://docs.gitlab.com/ee/ci/variables/predefined_variables.html)
-   - Job tag list.
-1. The response payload is comprised of individual job entries consisting of:
-   - Job ID.
-   - Admission state: `accepted` or `denied`.
-   - Mutations: `additions` and `removals`. `additions` supplements the existing set of tags, `removals` removes tags from the current tag list
-   - Reason: A controller can provide a reason for admission and mutation.
-   - Accepted Runners: runners to be considered for job matching, can be empty to match all runners
-   - Rejected Runners: runners that should not be considered for job matching, can be empty to match all runners
-
-##### Example request
-
-```json
-[
-  {
-    "id": 123,
-    "variables": {
-      # predefined variables: https://docs.gitlab.com/ee/ci/variables/predefined_variables.html
-      "CI_PROJECT_ID": 123,
-      "CI_PROJECT_NAME": "something",
-      "GITLAB_USER_ID": 98123,
-      ...
-    },
-    "tags": [ "docker", "windows" ]
-  }
-]
-[
-  {
-    "id": 245,
-    "variables": {
-      "CI_PROJECT_ID": 245,
-      "CI_PROJECT_NAME": "foobar",
-      "GITLAB_USER_ID": 98123,
-      ...
-    },
-    "tags": [ "linux", "eu-west" ]
-  }
-]
-[
-  {
-    "id": 666,
-    "variables": {
-      "CI_PROJECT_ID": 666,
-      "CI_PROJECT_NAME": "do-bad-things",
-      "GITLAB_USER_ID": 98123,
-      ...
-    },
-    "tags": [ "secure-runner" ]
-  },
-]
+```mermaid
+stateDiagram-v2
+   created --> preparing
+   preparing --> accept
+   preparing --> reject
+   reject --> failed
+   accept --> pending
+   pending --> running
+   running --> completed
+   running --> failed
+   failed --> created: retry
+   completed --> created: retry
 ```
 
-##### Example response
+**State Descriptions:**
 
-```json
-[
-  {
-    "id": 123,
-    "admission": "accepted",
-    "reason": "it's always-allow-day-wednesday"
-  }
-]
-[
-  {
-    "id": 245,
-    "admission": "accepted",
-    "tags": {
-      "add": [ "linux", "us-west" ],
-      "remove": [...]
-    },
-    "runners": {
-      "accepted_ids": ["822993167"],
-      "rejected_ids": ["822993168"]
-    },
-    "reason": "user is US employee: retagged region; user only has uid on runner 822993167"
-  }
-]
-[
-  {
-    "id": 666,
-    "admission": "rejected",
-    "reason": "you have no power here"
-  }
-]
+1. **preparing**: Job is being validated by admission controllers
+1. **accept**: All required controllers have approved the job
+1. **reject**: At least one controller has denied the job
+1. **pending**: Job is waiting to be picked up by a runner
+1. **running**: Runner is executing the job
+
+**Admission Control Process:**
+
+1. When job enters `preparing` state, KAS sends validation requests to all applicable controllers in hierarchy order (instance → group → project)
+1. Controllers must respond within configured timeout (default: 30 seconds)
+1. If any controller rejects or times out, job transitions to `reject` → `failed`
+1. If all controllers accept, job transitions to `accept` → `pending` and becomes eligible for runner routing
+1. When a runner picks up the job, it transitions from `pending` to `running`
+1. Rejected jobs are terminal failures and cannot be automatically retried
+
+**Hierarchical Validation Example:**
+
+For a job in project `acme-corp/finance/trading-app` targeting a group runner with `required_admission_controllers = ["security-clearance"]`:
+
+1. **Instance-level**: Check if any instance-wide "security-clearance" controller is connected
+2. **Group-level**: Check "acme-corp/finance" group for "security-clearance" controller
+3. **Project-level**: Check "acme-corp/finance/trading-app" project for "security-clearance" controller
+4. **Validation**: All found controllers must approve before job can be routed
+
+**UI Integration:**
+
+1. Job status displays current admission control state and which controllers are being consulted
+1. Rejection reasons are shown to users for transparency
+1. Admission control history is preserved for audit purposes
+
+#### gRPC Protocol
+
+**Validation Request Payload:**
+
+```protobuf
+message JobValidationRequest {
+  string job_id = 1;
+  map<string, string> variables = 2;  // GitLab predefined variables
+  repeated string tags = 3;
+  repeated string project_path = 4;  // e.g., ["acme-corp", "secure-app"]
+  string user_login = 5;
+  int64 user_id = 6;
+  string ref = 7;
+  bool protected_ref = 8;
+}
 ```
 
-### MVC +
+**Validation Response Payload:**
 
-1. Multiple admissions controllers on groups and project levels.
-1. Passing job definition through a chain of the controllers (starting on the project, through all defined group controllers up to the instance controller).
-1. Each level gets the definition modified by the previous controller in the chain and makes decisions based on the current state.
-1. Modification reasons, if reported by multiple controllers, are concatenated.
-1. Usage of the admission controller is optional, so we can have a chain containing project+instance, project+group+parent group+instance, project+group, group+instance, etc
+```protobuf
+message JobValidationResponse {
+  string job_id = 1;
+  AdmissionDecision decision = 2;
+  string reason = 3;  // Optional explanation for decision
+}
+
+enum AdmissionDecision {
+  ACCEPT = 0;
+  REJECT = 1;
+}
+```
 
 ### Implementation Details
 
-#### GitLab
+#### KAS Job Router Integration
 
-1. Expand `preparing` state to engage the validation process via the `prerequsite` interface.
-1. Amend `preparing` state to indicate to user, via the UI and API, the status of job preparation with regard to the job prerequisites
-   1. Should indicate status of each prerequisite resource for the job separately as they are asynchronous
-   1. Should indicate overall prerequisite status
-1. Introduce a 1 hr timeout to the entire `preparing` state
-1. Add an `AdmissionValidation` prerequisite to the `preparing` status dependencies via `Gitlab::Ci::Build::Prerequisite::Factory`
-1. Convert the Prerequisite factory and `preparing` status to operate asynchronously
-1. Convert `PreparingBuildService` to operate asynchronously
-1. `PreparingBuildService` transitions the job from preparing to failed or pending depending on success of validation.
-1. AdmissionValidation performs a reasonable amount of retries when sending request
-1. Add API endpoint for Webhook/Admission Controller response callback
-   1. Accepts Parameters:
-      - Acceptance/Rejection
-      - Reason String
-      - Tag mutations (if accepted, otherwise ignored)
-   1. Callback encodes one time auth token
-1. Introduce new failure reasoning on validation rejection
-1. Admission controller impacts on job should be persisted
-1. Runner selection filtering per job as a function of the response from the Admission controller (mutating web hook) should be added
+1. **gRPC Service**: Implement admission control service in KAS for controller connections
+1. **Controller Registry**: Maintain registry of connected controllers with their scope and capabilities
+1. **Validation Pipeline**: Integrate admission control into job routing pipeline before runner routing
+1. **Hierarchical Processing**: Consult controllers in instance → group → project order
+1. **State Management**: Track job admission status and controller responses in Redis
+1. **Timeout Handling**: Implement configurable timeouts with automatic job failure on timeout
 
-## Technical issues to resolve
+#### GitLab Rails Integration
 
-| Issue                                                                                                                                                                                                     | Resolution |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| Rule definition for the queue web hook                                                                                                                                                                    |            |
-| What data to send to the admissions controller? Is it a subset or all of the [predefined variables](https://docs.gitlab.com/ee/ci/variables/predefined_variables.html)?                                                       |            |
-| Is the `queueing web hook` able to run at GitLab.com scale? On GitLab.com we would trigger millions of webhooks per second and the concern is that would overload Sidekiq or be used to abuse the system. |            |
+1. **Job State Extension**: Add `preparing`, `accept`, and `reject` states to job lifecycle
+1. **UI Updates**: Display admission control status and rejection reasons in job details
+1. **API Extensions**: Expose admission control status through GraphQL and REST APIs
+1. **Audit Logging**: Log all admission control decisions for compliance and debugging
+
+#### Controller SDK
+
+1. **gRPC Client Library**: Provide SDK for implementing admission controllers in various languages
+1. **Connection Management**: Handle automatic reconnection and health checking
+1. **Configuration**: Standardized configuration for controller scope and connection parameters
+1. **Examples**: Reference implementations for common use cases (LDAP, quota enforcement, etc.)
+
+## References
+
+- [GitLab Runner Job Router Design](../runner_job_router/)
+- [Kubernetes Admission Controllers](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)
+- [SLSA Terminology Guide](https://slsa.dev/spec/v0.1/terminology)
