@@ -2,7 +2,7 @@
 title: "GitLab Runner Admissions Controller"
 status: proposed
 creation-date: "2023-03-07"
-authors: [ "@ajwalker", "@johnwparent"  ]
+authors: [ "@ajwalker", "@johnwparent", "@josephburnett" ]
 coach: [ "@ayufan" ]
 approvers: [ "@DarrenEastman", "@engineering-manager" ]
 owning-stage: "~devops::<stage>"
