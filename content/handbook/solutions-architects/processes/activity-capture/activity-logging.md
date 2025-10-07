@@ -132,10 +132,12 @@ Please DO add an MBO related Activity Type on an activity as an overlay tag when
 
 :movie_camera: Video on [How to quickly Log, Classify and Triage lots of Rattle Entries for the busy Solutions Architect 9:17, Highspot.](https://gitlab.highspot.com/items/67be46c991e055ef7c36de79?lfrm=shp.0) Supplements the below text.
 
-- **ESA MBO Strategic** - Activation activity toward the Strategic Partner Activation MBO category
-- **ESA MBO Contribution** - Activation activity toward the Partner Contribution to Revenue MBO category
-- **ESA MBO Capability** - Activation activity toward the Ecosystem Services Capability MBO category
-- **ESA MBO Commitment** - Activation activity toward the Commitment to GitLab MBO category
+- **ESA MBO Strategic** - _Strategic Partner Activation_ - Partner Activation Plans in place to drive mutual partner technical relationship goals against an agreed timeline.  Leverage the PAP to track partner capabilities, champions, people resources, and Activation Outcomes.
+- **ESA MBO Contribution** - _Partner Contribution to Pipeline_ - Elevate partner technical presales capabilities through a structured readiness program defined in the PAP that generates qualified pipeline and revenue contribution
+- **ESA MBO Capability** - _Ecosystem Services Capability_ - Accelerate customer onboarding and adoption through integration of services offerings in customer account relationships
+- **ESA MBO Commitment** - _Commitment and Advocacy_ - Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources
+
+Additionally, Also tag each Rattle Activity with one (and only one) of the following Rattle tags. Partner Opportunity :money_with_wings: :money_with_wings: :money_with_wings: :money_with_wings: :money_with_wings: is the most valueable activity, Partner Cadence Calls is the least valuable activity.
 
 - **Partner Opportunity** - :money_with_wings: :money_with_wings: :money_with_wings: :money_with_wings: :money_with_wings: Sales opportunity # aligned work alongside field SA on specific sales opportunities with a partner involvement. This includes being an overlay SME on partner technologies and its joint value proposition with GitLab and/or helping a channel/services partner become successful with joint customers.
 - **Partner Assisted Demand Gen** - :money_with_wings: :money_with_wings: :money_with_wings: :money_with_wings: Delivering or developing customer facing webinars, workshops, roadshows and similar activities in collaboration with a partner, focussed on demand generation / lead generation.
