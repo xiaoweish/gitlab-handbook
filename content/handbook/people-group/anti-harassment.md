@@ -242,7 +242,7 @@ In addition to the prohibitions listed above, team members are prohibited from a
 
 **Complaint Procedure**
 
-1. Written complaints must be submitted to [ICC](/handbook/people-policies/india/#internal-complaints-committee-(icc)) within 3 months of the incident. This period may be extended by another 3 months if ICC is satisfied that circumstances prevented filing.
+1. Written complaints must be submitted to [ICC](/handbook/people-policies/india/#internal-complaints-committee-icc) within 3 months of the incident. This period may be extended by another 3 months if ICC is satisfied that circumstances prevented filing.
 1. If the complainant cannot make a written complaint due to physical or mental incapacity, the ICC shall render reasonable assistance to file the complaint.
 1. Complaint should include details of incident(s), dates, places, witnesses if any, and any supporting evidence.
 
@@ -351,7 +351,7 @@ The Company is aware of and recognises the effect that bullying, harassment and 
 
 ### GitLab Inc and GitLab Federal LLC
 
-In addition to [EthicsPoint](https://secure.ethicspoint.com/domain/media/en/gui/74686/index.html) and [Lighthouse](/handbook/people-group/#how-to-report-violations), please review the [Team Member Relations Specialist](/handbook/people-group/#team-member-relations-specialist) section. GitLab also offers a [Harassment Complaint Form](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing) that any team member may use to document any instance of any type of workplace harassment. Simply copy the form, fill it out with your information and send it to our Team Member Relations Specialist at teammemberrelations@gitlab.com.
+In addition to [EthicsPoint](https://secure.ethicspoint.com/domain/media/en/gui/74686/index.html) and [Lighthouse](/handbook/people-group/#how-to-report-violations), please review the [Team Member Relations](/handbook/people-group/team-member-relations) handbook page. GitLab also offers a [Harassment Complaint Form](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing) that any team member may use to document any instance of any type of workplace harassment. Simply copy the form, fill it out with your information and send it to our Team Member Relations Specialist at teammemberrelations@gitlab.com.
 
 ### California Law Requirements
 

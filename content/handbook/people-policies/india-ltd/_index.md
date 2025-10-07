@@ -36,7 +36,7 @@ GitLab India Private Limited complies with the Rights of Persons with Disabiliti
 
 ## Reasonable Accommodations
 
-GitLab provides [reasonable accommodation](https://handbook.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation) to qualified team members with disabilities to enable them to perform essential job functions, unless doing so would cause undue hardship to the company.
+GitLab provides [reasonable accommodation](/handbook/people-policies/inc-usa/#reasonable-accommodation) to qualified team members with disabilities to enable them to perform essential job functions, unless doing so would cause undue hardship to the company.
 
 ## Non-Discrimination
 
