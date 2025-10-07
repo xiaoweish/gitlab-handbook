@@ -45,6 +45,11 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 1. Make the GitPod webserver reachable: In the Ports pane of Gitpod, find the row with port 3000 and click the lock icon to make the port public.
 In the same Ports pane, and the same port 3000 row, click the URL to visit the GitLab instance.
 
+## Validating using Omnibus package
+
+1. Trigger a tier 3 pipeline on the MR after adding the `pipeline::tier-3` label.
+2. Trigger the manual job `e2e:test-on-omnibus-ee` which will create the Omnibus package.
+
 ## Validating security fixes using `package-and-qa`
 
 **Note**: The Delivery team recorded [a video](https://youtu.be/0IP3m48zWRg) about summarizing this process, it's highly encouraged for AppSec team members
