@@ -15,15 +15,9 @@ toc_hide: true
 
 Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
 
-This blueprint introduces feature gates, a broader framework for feature rollout and access control that would transform feature management from a tactical development utility into a strategic business enabler.
+This blueprint introduces feature gates, a broader framework that would transform feature management from a tactical development utility into a strategic business enabler with better control over rollouts and incident management.
 
-## Context
-
-### Scope
-
-This document defines the conceptual design, objectives, and requirements for the feature gates framework at GitLab.
-
-### Non-Scope
+## Non-Scope
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
 - Existing feature flags in the codebase will not be migrated to the new Feature Gates solution. They will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
@@ -35,14 +29,14 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 ### Status Quo Analysis
 
 - **Market Limitations**: GitLab Dedicated teams lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
-- **Product Blindness**: limited visibility into feature performance, user engagement, or business impact—leaving product decisions to guesswork rather than data.
+- **Product Limitations**: Insifficient visibility into feature performance, user engagement, or business impact—leading to decisions based on incomplete data rather than actionable insights.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
-- **Security Gaps**: No access controls allow any authorized user to modify production, while missing central audit trails and incident correlation create compliance risks.
+- **Security Gaps**: Lack of access controls and audit trails means any authorized user can alter production features, creating compliance and incident response risks.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 
 ## Objectives
 
-Empower GitLab teams to have safe, controlled and data-driven feature releases across all GitLab product portfolios.
+Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all product portfolios—eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
 
 ## Requirements
 
@@ -225,6 +219,22 @@ Our goal is simple: create experiences that feel personal and valuable, not over
 **Qualify-Time Tesing** - Each feature should expose configuration options designed to customize and personalize the user experience as settings in the App settings–e.g. Feature gates are only intended to controll rollouts not feature behaviour. Settings changes are scoped to individual users allowing multiple users from testing simultaneously, each with its own isolated settings configuration, without conflict.
 
 **Test Reporting** - Test reports would capture the exact feature gate configuration and environment context used for each test. This would aid in debugging by connecting test failures to specific gate states.
+
+Here's an example of testing on Dedicated Using Feature Gates During Development:
+
+While developing a new feature for GitLab Dedicated, teams can leverage feature gates to safely validate and iterate before general availability:
+
+**Development Phase** -  The feature is implemented behind a feature gate, which is disabled by default on all Dedicated instances. 
+
+**Qualify Phase** - Dedicated teams selectively enable the gate on testing environment for internal testing groups. 
+
+**Safe Iteration** - Developers and operators can adjust, refine, or disable the feature instantly through the gate as issues or feedback arise—no redeployment or service interruption required.
+
+**Parallel Validation** - After feature is stabilized, Dedicated operators selectively enable the gate for specific customer pilot groups, allowing the feature to be exercised in real-world Dedicated environments without exposing it to all users. Multiple Dedicated instances or customer environments (e.g. preproduction) can participate in testing, each with independent gate controls. This supports A/B testing, customer feedback, and performance monitoring under different configurations.
+
+**Metrics & Feedback** - Usage analytics, error rates, and logs tied to the feature gate provide actionable feedback on Dedicated, ensuring the feature meets quality and performance standards specific to this environment.
+
+**Progressive Expansion** - Once initial testing succeeds and confidence grows, the feature gate can be incrementally enabled for broader customer segments or additional Dedicated instances.
 
 ### Lifecycle Automation & Accountability
 
@@ -438,7 +448,7 @@ This where Feature Gates enhance this model by making each Cell operationally au
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
 - Deploying Feature Gates on self-managed and Dedicated instances without external API calls with safe defaults.
 
-### Practical Examples
+### Feature Gates In Practice - Examples
 
 #### Scenario 1: A new feature without any preview stage
 
