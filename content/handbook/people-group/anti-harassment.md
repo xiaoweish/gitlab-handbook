@@ -242,7 +242,7 @@ In addition to the prohibitions listed above, team members are prohibited from a
 
 **Complaint Procedure**
 
-1. Written complaints must be submitted to [ICC](/handbook/people-policies/india/#internal-complaints-committee-icc) within 3 months of the incident. This period may be extended by another 3 months if ICC is satisfied that circumstances prevented filing.
+1. Written complaints must be submitted to [ICC](/handbook/people-policies/india-ltd/#internal-complaints-committee-icc) within 3 months of the incident. This period may be extended by another 3 months if ICC is satisfied that circumstances prevented filing.
 1. If the complainant cannot make a written complaint due to physical or mental incapacity, the ICC shall render reasonable assistance to file the complaint.
 1. Complaint should include details of incident(s), dates, places, witnesses if any, and any supporting evidence.
 
