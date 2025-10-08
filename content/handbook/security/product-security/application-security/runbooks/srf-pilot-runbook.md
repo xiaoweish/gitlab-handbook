@@ -71,9 +71,30 @@ flowchart LR
     style SecurityReviewPhase fill:#e8f5e9,stroke:#4caf50,stroke-width:3px
 ```
 
-### Feature triage triage
+### Security review triage
 
-This workflow is centered around the product issue/epic which have the details about the product feature that needs a security review. The workflow can be
+This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be brokendown further into two stage:
+Initial Triage Phase and Risk Assessment Phase.
+
+#### Initial Triage phase
+
+In this phase the aim is to decide whether the product feature should be primary reviwed by InfraSec or/and AppSec and following are the main steps.
+
+1. Product team request a security review of a feature by adding label `SecurityReview::Requested`.
+1. AppSec team add the [intial triage questions](../product-security/security-review-framework/#initial-triage-questions) in the requested issue and add the labels `initial-triage::pending-answers` and `SecurityReview::InitialTriage` to the issue and ping product team for adding Y/N resposnes.
+1. The product team then adda response to intial triage questions and adds the label `initial-triage::answered`.
+1. AppSec team then review the answers based and based on the [team routing logic](../product-security/security-review-framework/#team-routing-logic) decides whether to add AppSec or InfraSec risk assessment questions. Also, `initial-triage::completed` is added to the issue to indicate the completion of initial triage.
+
+#### RiskAssessmentPhase phase
+
+In this phase the target is to identify the security risk score of the feature and determine which type of review is required for the feature. The steps involved are
+
+1. The AppSec team, based on the outcome of Initial triage phases select the [relevant risk dimension](../product-security/security-review-framework/#2-team-specific-risk-assessment-models) questions and add them to the feature issue/epic and ping the product team for answers. `risk-calculation::pending-answers` and `SecurityReview::RiskCalculation` labels are also added.
+1. The product team then answers these questions and adds the label `risk-calculation::answered`.
+1. The AppSec team review these answers and [calculates the Risk Score](../product-security/security-review-framework/#risk-score-calculation) and [Security Review Priority](../product-security/security-review-framework/#security-review-priority) for the review request.
+1. The AppSec team then creates a security review epic in the ProdSec Ingestion group or project to track the security review of the product feature.
+1. AppSec team adds
+
 
 ### State changes on the feature issues or epic
 
