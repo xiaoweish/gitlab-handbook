@@ -13,7 +13,6 @@ Operate team endeavors to empower engineering teams to add scalable components a
 
 ### External Customers
 
-
 ## Team members
 
 The following people are members of the team:
@@ -25,7 +24,6 @@ The following people are members of the team:
 ### What We Maintain
 
 ### Tools We Use
-
 
 ## Working with the community
 
@@ -73,7 +71,6 @@ If you need to submit a sensitive issue, please use confidential issues.
 If you are unsure whether something needs to remain private, check with the team Engineering Manager.
 
 ## How To Contact Us
-
 
 ## Work/life harmony
 
