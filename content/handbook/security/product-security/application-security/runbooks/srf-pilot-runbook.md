@@ -6,7 +6,103 @@ title: "AppSec process for SRF pilot"
 
 This page outline the AppSec process for the [SRF](https://handbook.gitlab.com/handbook/security/product-security/security-review-framework/) pilot testing. SRF workflow automation is proposed in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) but since this automation is not inplace yet, manual intervention is required to drive the SRF workflow. Following the process flow shows the tasks that will be carried out by the proposed automation and these are the tasks that needs to be carried out manually by AppSec.
 
-## Pilot process
+## SRF workflow for AppSec
+
+From the AppSec prespective there are two main SRF workflows:
+1. Security review triage
+1. Security review execution
+
+```mermaid
+flowchart LR
+    Start([Product Team Initiates<br/>Security Review]) --> Requested
+
+    subgraph RequestToQueuePhase[" Security Review Triage & Assessment "]
+        Requested[SecurityReview::Requested]
+        InTriage[SecurityReview::In-Triage]
+
+        Requested --> InTriage
+
+        InTriage --> TriagePending
+
+        subgraph InitialTriagePhase[" Initial Triage Phase "]
+            TriagePending[InitialTriage:pending-answers]
+            TriageAnswered[InitialTriage:answered]
+            TriageCompleted[InitialTriage:Completed]
+
+            TriagePending --> TriageAnswered
+            TriageAnswered --> TriageCompleted
+        end
+
+        TriageCompleted --> RiskPending
+
+        subgraph RiskAssessmentPhase[" Risk Assessment Phase "]
+            RiskPending[RiskAssessment:pending-answers]
+            RiskAnswered[RiskAssessment:answered]
+            RiskCompleted[RiskAssessment:Completed]
+
+            RiskPending --> RiskAnswered
+            RiskAnswered --> RiskCompleted
+        end
+
+        RiskCompleted --> Queued[SecurityReview::Queued]
+    end
+
+    Queued --> InProgress
+
+    subgraph SecurityReviewPhase[" Security Review Execution "]
+        InProgress[SecurityReview::In-Progress]
+        Completed[SecurityReview::Completed]
+
+        InProgress --> Completed
+    end
+
+    Completed --> End([Security Review<br/>Complete])
+
+    style Start fill:#e1f5e1
+    style Requested fill:#cce5ff
+    style InTriage fill:#fff3cd
+    style Queued fill:#d1ecf1
+    style InProgress fill:#ffeaa7
+    style Completed fill:#d4edda
+    style End fill:#e1f5e1
+    style RequestToQueuePhase fill:#f0f8ff,stroke:#4a90e2,stroke-width:3px
+    style InitialTriagePhase fill:#fff9e6,stroke:#f39c12,stroke-width:2px
+    style RiskAssessmentPhase fill:#fff9e6,stroke:#f39c12,stroke-width:2px
+    style SecurityReviewPhase fill:#e8f5e9,stroke:#4caf50,stroke-width:3px
+```
+
+### Feature triage triage
+
+This workflow is centered around the product issue/epic which have the details about the product feature that needs a security review. The workflow can be
+
+### State changes on the feature issues or epic
+
+```mermaid
+flowchart LR
+    Start([Product Team Initiates<br/>Security Review]) --> Requested[SecurityReview::Requested]
+
+    Requested --> InTriage[SecurityReview::In-Triage]
+
+    InTriage --> Queued[SecurityReview::Queued]
+
+    Queued --> InProgress[SecurityReview::In-Progress]
+
+    InProgress --> Completed[SecurityReview::Completed]
+
+    Completed --> End([Security Review<br/>Complete])
+
+    style Start fill:#e1f5e1
+    style Requested fill:#cce5ff
+    style InTriage fill:#fff3cd
+    style Queued fill:#d1ecf1
+    style InProgress fill:#ffeaa7
+    style Completed fill:#d4edda
+    style End fill:#e1f5e1
+```
+
+### 1. Security Team Routing
+
+
 
 During the pilot roll out the SRF will be tested with a selected list of product groups. There are two issue board one for tracking Security Review request of issues https://gitlab.com/groups/gitlab-org/-/boards/9761359 and another for epics https://gitlab.com/groups/gitlab-org/-/epic_boards/2080040
 
