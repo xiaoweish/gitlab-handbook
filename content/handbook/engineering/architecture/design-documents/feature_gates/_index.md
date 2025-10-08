@@ -13,7 +13,7 @@ toc_hide: true
 
 ## Executive Summary
 
-Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution has reached its operational limits leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
+Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution has reached its operational limits, leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
 
 This blueprint introduces feature gates, a broader framework that would transform feature management from a tactical development utility into a strategic business enabler with better control over rollouts and incident management.
 
@@ -29,14 +29,14 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 ### Status Quo Analysis
 
 - **Market Limitations**: GitLab Dedicated teams lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
-- **Product Limitations**: Insifficient visibility into feature performance, user engagement, or business impact—leading to decisions based on incomplete data rather than actionable insights.
+- **Product Limitations**: Insufficient visibility into feature performance, user engagement, and business impact—leading to decisions based on incomplete data rather than actionable insights.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
 - **Security Gaps**: Lack of access controls and audit trails means any authorized user can alter production features, creating compliance and incident response risks.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 
 ## Objectives
 
-Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all product portfolios—eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
+Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all product portfolios by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
 
 ## Requirements
 
@@ -81,7 +81,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 ## Framework Pillars
 
-### Automated & Standardised Workflows
+### Automated & Standardized Workflows
 
 Feature Gates enforce mandatory gating as an integral part of every feature’s lifecycle. This is ensured during feature inception via a new mandatory development stage called **Discovery** in our [Experimental, Beta, and Public Availability workflow](https://docs.gitlab.com/policy/development_stages_support).
 
@@ -160,7 +160,7 @@ Feature Gates provide unified, end-to-end visibility into feature performance ac
 
 A release overview dashboard tracks new and expiring gates, stage transitions, rollout progress, and ownership changes across releases.
 
-**Intellegent Alerting** - Alerts are fully configurable—teams can select notification channels, define anomaly detection after gate state changes, and set multi-level severity thresholds (so not every alert is urgent). Rules can be tailored for error rates, performance drops, or unexpected rollout activity.
+**Intelligent Alerting** - Alerts are fully configurable—teams can select notification channels, define anomaly detection after gate state changes, and set multi-level severity thresholds (so not every alert is urgent). Rules can be tailored for error rates, performance drops, or unexpected rollout activity.
 
 All alerts include gate metadata, making it simple to identify if a particular feature triggered or contributed to the incident (e.g., “Error spike detected in production — correlated with gate ai_code_suggestions recently toggled on.”).
 
