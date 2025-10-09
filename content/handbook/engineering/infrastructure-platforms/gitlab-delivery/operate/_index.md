@@ -33,7 +33,7 @@ We develop and maintain deployment tools that support multiple deployment patter
 
 The following people are members of the team:
 
-{{< team-by-manager-slug "cjwilburn" >}}
+{{< team-by-manager-slug manager="cjwilburn" team="Operate">}}
 
 Product Manager: [Martin Brümmer](/handbook/company/team/#mbruemmer)
 
