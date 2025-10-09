@@ -19,6 +19,10 @@ graph LR
     E -->|No| G[Wonder if this is flaky and retry the job]
 ```
 
+### Automated reporting for the most flaky tests
+
+Automated reporting process for the most flaky tests is described in [Automated Reporting of the most flaky tests](/handbook/engineering/testing/flaky-tests/automated-reporting-of-the-most-flaky-tests).
+
 ## Why is flaky tests management important?
 
 - Flaky tests undermine test results, leading to engineers disregarding test failures as flaky.
