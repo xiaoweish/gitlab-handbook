@@ -137,7 +137,7 @@ Run through this 5-minute evaluation for each initiative:
 
 #### 1. The Size Test
 
-```
+```markdown
 Is this ≥ 1 FTE quarter of work?
 ├─ Yes → Continue to test 2
 └─ No → Can I combine with related work?
@@ -147,7 +147,7 @@ Is this ≥ 1 FTE quarter of work?
 
 #### 2. The Track Test
 
-```
+```markdown
 Is this primarily engineering-driven or product-driven?
 ├─ Engineering (E-track) → Internal improvements, no customer visibility
 └─ Product (P-track) → Customer-facing features, external visibility
@@ -155,7 +155,7 @@ Is this primarily engineering-driven or product-driven?
 
 #### 3. The Dependency Test
 
-```
+```markdown
 Count your dependencies:
 - Teams needed: ___
 - Shared components touched: ___
@@ -178,7 +178,7 @@ Total ≥ 6 points → Proceed with interlock
 
 #### 5. The Confidence Test
 
-```
+```markdown
 My confidence we can deliver this:
 □ 100% → P1/E1 candidate
 □ 80% → P2/E2 candidate
