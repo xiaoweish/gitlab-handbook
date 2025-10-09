@@ -30,7 +30,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
 
 1. Select **Expand** next to **Variables**.
 
-1. Select the **Copy** icon next to the value of the `SSH_PRIVATE_KEY` variable .
+1. Select the **Copy** icon next to the **value** of the `SSH_PRIVATE_KEY` variable .
 
 1. Select **Add variable**.
 
@@ -63,7 +63,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
       - deploy
     ```
 
-1. For this stage, we will have a single job named deploy app.The first thing this job will do is check if there is an SSH agent available, and install one if not.
+1. For this stage, we will have a single job named deploy app. The first thing this job will do is check if there is an SSH agent available, and install one if not.
 
     ```yaml
     deploy app:
@@ -73,7 +73,7 @@ As a part of this course, you were provided with an SSH key to use for deploymen
         - eval $(ssh-agent -s)
     ```
 
-1. Next, we will setup a pem file from our SSH key variable, setting the required permissions on the file so it can be used for SSH purposes. Note that we are using the `SSH_INVALID_KEY` variable.
+1. Next, we will set up a pem file from our SSH key variable, setting the required permissions on the file so it can be used for SSH purposes. Note that we are using the `SSH_INVALID_KEY` variable.
 
     ```yaml
     deploy app:
@@ -108,9 +108,6 @@ As a part of this course, you were provided with an SSH key to use for deploymen
       ```yaml
       deploy app:
         stage: deploy
-        environment:
-          name: prod
-          url: "http://$ip:80"
         script: 
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)
@@ -120,6 +117,9 @@ As a part of this course, you were provided with an SSH key to use for deploymen
           - chmod 700 ~/.ssh
           - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
           - ssh root@$ip 'ls /'
+        environment:
+          name: prod
+          url: "http://$ip:80"
       ```
 
 When you commit these changes, you will see an error in your deploy job. To view this error, navigate to the **Build** > **Pipelines** page and view the failed pipeline and job. The output should look similar to the one below:
@@ -146,7 +146,7 @@ In these cases, often the variable/input of the command is the main source of th
 
 Often, common errors will be present in our documentation with solutions to the problems. To find this error:
 
-1. Try searching for the error in the [documentation](https://docs.gitlab.com/). The first result you get is an article titled: **Using SSH keys with GitLab CI/CD**.
+1. Try searching for the error in the [documentation](https://docs.gitlab.com/). The first result you get is an article titled: **Using SSH keys with GitLab CI/CD**. Click onto this page.
 
 1. If you scroll to the Troubleshooting section of this page, you will see a section on the exact error we are facing.
 
@@ -174,16 +174,13 @@ Often, common errors will be present in our documentation with solutions to the 
 
 Now that the job has been fixed, it is important to clean up the job so that the steps of the job are more clear. For example, we can move parts of the jobs from the `script` section to the `before_script` section.
 
-1. Let's move the steps from the `'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'` to `chmod 700 ~/.ssh` into a `before_script` section. That way, it is clear which parts of the job are for setup, and which are the actual tasks being performed.
+1. Let's move the steps from the `'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'` to `chmod 700 ~/.ssh` into a `before_script` section. That way, it is clear which parts of the job are for setup, and which are the actual tasks being performed. Also, remember to change the SSH key variable back to the SSH_PRIVATE_KEY.
 
       The deploy job should now look like this:
 
       ```yaml
       deploy app:
         stage: deploy
-        environment:
-          name: prod
-          url: "http://$ip:80"
         before_script:
           - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
           - eval $(ssh-agent -s)
@@ -194,6 +191,9 @@ Now that the job has been fixed, it is important to clean up the job so that the
         script:
           - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
           - ssh root@$ip 'ls /'
+        environment:
+          name: prod
+          url: "http://$ip:80"
       ```
 
 1. Run the pipeline to make sure the changes did not break anything in the pipeline.

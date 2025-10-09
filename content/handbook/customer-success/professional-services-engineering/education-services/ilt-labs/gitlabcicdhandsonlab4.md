@@ -84,17 +84,19 @@ Let's create a component to use in our GitLab project.
         script:
           - echo "Releasing the latest version of our component."
         release: 
-          tag_name: '1.$CI_PIPELINE_IID.0'
+          tag_name: '1.0.$CI_PIPELINE_IID'
           description: 'The latest component release.'
         rules:
           - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
       ```
 
-      This code looks similar to our release component we made in a similar lab, but there is one key difference- component releases require a release format in semantic versioning (MAJOR.MINOR.PATCH). We use the PATCH version to differentiate between each commit.
+      This code looks similar to our release job we made in a similar lab, but there is one key difference - component releases require a release format in semantic versioning (MAJOR.MINOR.PATCH). We use the PATCH version to differentiate between each commit.
 
 1. Click **Commit changes**, and then click **Commit changes** in the pop-up screen.
 
 1. Wait for the pipeline to complete.
+
+1. To verify that the release has successfully completed, navigate to **Deploy > Releases** to see the released version of your component. 
 
 ## Task C. Adding the Created Component to our Project
 
@@ -104,7 +106,7 @@ Let's create a component to use in our GitLab project.
 
 1. Click on the **Example component** component. This component will be only visible to you.
 
-1. Copy the `include` statmement in the component. It should look similar to this:
+1. Copy the `include` statement in the component. It should look similar to this:
 
       ```yaml
 

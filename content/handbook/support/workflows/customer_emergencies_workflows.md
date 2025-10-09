@@ -67,6 +67,13 @@ We use PagerDuty to keep track of emergencies raised by GitLab customers. For an
 
 **Note:** "Resolved" in PagerDuty does not mean the underlying issue has been resolved.
 
+### Slack Handles
+
+You can use the following Slack handles to reach out to the assigned CEOC engineer.
+
+- **@ceoc** - If you need to reach out to the current on-call engineer.
+- **@ceoc-next** - If you need to reach out to the next on-call engineer. This is useful for scenarios where advanced communication would be beneficial like during warm handovers.
+
 ## Key Responsibilities for Customer Emergency On-Call
 
 When serving as the Customer Emergency On-Call (CEOC) engineer, follow these key principles to ensure clear ownership and accountability:

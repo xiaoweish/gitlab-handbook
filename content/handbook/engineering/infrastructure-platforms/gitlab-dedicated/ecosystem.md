@@ -4,9 +4,9 @@ title: Environment Automation Ecosystem Team
 
 ## Summary
 
-Ecosystem is part of [Environment Automation](/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation/) team, which is within the [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/). Our mission is to maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies.
+Ecosystem is part of [Environment Automation](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation/) team, which is within the [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/). Our mission is to maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies.
 
-We follow the same processes as listed on the [Environment Automation](/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation/) and [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) pages, unless a difference exists which is explicitly noted on this page.
+We follow the same processes as listed on the [Environment Automation](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation/) and [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/) pages, unless a difference exists which is explicitly noted on this page.
 
 ## Team Mission
 

@@ -2,7 +2,7 @@
 title: "GitLab Dedicated Group"
 ---
 
-![GitLab Dedicated Group logo](/images/engineering/infrastructure/team/gitlab-dedicated/dedicated_team_logo.png)
+![GitLab Dedicated Group logo](/images/engineering/infrastructure-platforms/gitlab-dedicated/dedicated_team_logo.png)
 
 ## Mission
 
@@ -302,7 +302,7 @@ click J "https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/epics/
 
 #### Epic Owners
 
-Each epic has a single DRI who is responsible for delivering the project. DRIs for each epic are listed at the top of the description of each epic per Epic Structure. Epic DRI responsibilities are in [https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/#epic-owner-responsibilities](/handbook/engineering/infrastructure/team/gitlab-dedicated/#epic-owner-responsibilities)
+Each epic has a single DRI who is responsible for delivering the project. DRIs for each epic are listed at the top of the description of each epic per Epic Structure. Epic DRI responsibilities are in [https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-owner-responsibilities](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-owner-responsibilities)
 
 1. Engineering epic DRIs can be found within children epics of [GitLab Dedicated epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/479).
 
@@ -311,8 +311,8 @@ Each epic has a single DRI who is responsible for delivering the project. DRIs f
 The DRI needs to:
 
 1. Work with others to move issues through the boards
-1. Ensure epic meets criteria outlined in [Epic Structure](/handbook/engineering/infrastructure/team/gitlab-dedicated/#epic-structure)
-1. Provide updates on DRI's epic in epic description according to process outlined in [Status Update Process](/handbook/engineering/infrastructure/team/gitlab-dedicated/#status-update-process) below.
+1. Ensure epic meets criteria outlined in [Epic Structure](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-structure)
+1. Provide updates on DRI's epic in epic description according to process outlined in [Status Update Process](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-update-process) below.
 
 Throughout the project, the DRI should continue to adjust the epic description and structure to keep it current with the project status.
 
@@ -412,15 +412,15 @@ Both Engineering Cross-Functional DRIs should provide weekly updates for the DRI
 1. **By Wednesday at 21:00 UTC** the DRI for a project is expected to update the status block in the epic description to:
     1. Format for weekly update: **Date of Update** (YYYY-MM-DD)
     1. Brief update for each of these four areas:
-        1. Indicate project [Health Status by label](/handbook/engineering/infrastructure/team/gitlab-dedicated/#workflow-labels).
+        1. Indicate project [Health Status by label](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels).
         1. Briefly highlight project status.
         1. Indicate progress items since the last update.
         1. Indicate any project blockers.
         1. Indicate planned next steps, or mitigations required to progress. This enables other engineers and other managers to have good information about projects in an asynchronous fashion.
     1. If the DRI for a sub-epic is different than the epic DRI, the epic DRI is responsible for getting updates from the sub-epic DRI.
-    1. **Update Workflow and Health label** - After each status update, the Workflow label and Health label should be updated. See [Epic labels criteria](/handbook/engineering/infrastructure/team/gitlab-dedicated/#workflow-labels)
+    1. **Update Workflow and Health label** - After each status update, the Workflow label and Health label should be updated. See [Epic labels criteria](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels)
 
-1. **Top-Level Epic Status Update** [automation synthesizes updates from status section](/handbook/engineering/infrastructure/team/gitlab-dedicated/#status-update-automation) from description of active epics to provide initiative status in the status section in the description of the top-level initiative Epic.
+1. **Top-Level Epic Status Update** [automation synthesizes updates from status section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-update-automation) from description of active epics to provide initiative status in the status section in the description of the top-level initiative Epic.
 
 1. **Weekly engineering/product sync at 16:30 UTC on Mondays** Dedicated engineering/product meeting is used to discuss status updates and potential mitigations as necessary.
 
@@ -438,6 +438,8 @@ We provide reports on status of GitLab Dedicated to meet Top Cross-Functional In
 
 ### Backlog Refinement
 
+> **Note:** Epic backlog refinement is integrated into the [Environment Automation team's Quarterly Planning Process](environment-automation/#quarterly-planning-process) and occurs during **Step 4 (Weeks -2 to -1)** prior to each quarter.
+
 Prior to the start of a new quarter, the team will spend time refining the Epic backlog. This process will be led by the EM + PM, who will go through the Epics targeted for the upcoming quarter (according to the [roadmap](https://about.gitlab.com/direction/gitlab_dedicated/#roadmap)) and ensure each Epic contains the following information (pulling in different stakeholders to help fill in the details as necessary):
 
 - MVC Scope
@@ -445,7 +447,7 @@ Prior to the start of a new quarter, the team will spend time refining the Epic 
 - Link to high-level design
 - Estimated level of complexity
 
-While the above information is being added, the Epic will move from ![Triage](/images/engineering/infrastructure/team/gitlab-dedicated/label-triage.png) to ![Proposal](/images/engineering/infrastructure/team/gitlab-dedicated/label-proposal.png).  Once the information has been finalized, the Epic will move to ![Ready](/images/engineering/infrastructure/team/gitlab-dedicated/label-ready.png).
+While the above information is being added, the Epic will move from ![Triage](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-triage.png) to ![Proposal](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-proposal.png).  Once the information has been finalized, the Epic will move to ![Ready](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-ready.png).
 
 Having this set of refined epics will help us plan for the upcoming quarter and allow engineers to quickly get started on an Epic once it's ready to be picked up during the quarter.
 
@@ -476,7 +478,7 @@ GitLab Dedicated team respects the Company principle of [everything starting wit
 1. Ensure that merge requests include in the description `Closes #<issue>` or `Related to #<issue>` so that the merge request change is linked to the appropriate issue within GitLab.
 1. Use draft to indicate the readiness of the MR. In general, remove draft before going into the review process.
 1. It is expected that MR author assigns reviewers once the MR is ready to go.
-1. Reviewers should review the change and leave comments with questions or suggestions. Please follow the [merge request reviewer guidelines](/handbook/engineering/infrastructure/team/gitlab-dedicated/#merge-request-reviewers) and the [resolving threads guidelines](/handbook/engineering/infrastructure/team/gitlab-dedicated/#resolving-threads-on-a-merge-request) documented below.
+1. Reviewers should review the change and leave comments with questions or suggestions. Please follow the [merge request reviewer guidelines](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#merge-request-reviewers) and the [resolving threads guidelines](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#resolving-threads-on-a-merge-request) documented below.
 
 The MR approval rule settings for all projects should be:
 
@@ -570,19 +572,19 @@ The standard progression of workflow is from top to bottom in the table below:
 
 | State Label | Description |
 | ----------- | ----------- |
-| ![Triage](/images/engineering/infrastructure/team/gitlab-dedicated/label-triage.png) | Default label added to issues created. Issues with this label need to be confirmed as work we would consider. If we don't want to consider the issue further, we mark it with `workflow-infra::Cancelled` and close it. If this issue does not need Product validation, and we are ready for implementation, issue is moved to `workflow-infra::Ready`. Otherwise, we move it to the next stage `workflow-infra::Proposal`. |
-| ![Proposal](/images/engineering/infrastructure/team/gitlab-dedicated/label-proposal.png) | In this stage, proposal is being created and put forward for review with the rest of the team. Issues in this stage are also a part of Product validation workflow. If there are no further questions or blockers, the issue is supposed to be sufficiently refined and ready for implementation and can be moved into `workflow-infra::Ready`. The epics that encapsulate the implementation work for customer facing features must have a Product Manager sign-off before they can be moved to `workflow-infra::Ready` |
-| ![Ready](/images/engineering/infrastructure/team/gitlab-dedicated/label-ready.png) | The issue is waiting to be picked up for work. |
-| ![In Progress](/images/engineering/infrastructure/team/gitlab-dedicated/label-in_progress.png) | Issue is assigned to a DRI and work has started. |
-| ![Done](/images/engineering/infrastructure/team/gitlab-dedicated/label-done.png) | Issue is updated with the outcome of the work that was done, and this label is applied and issue closed. |
+| ![Triage](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-triage.png) | Default label added to issues created. Issues with this label need to be confirmed as work we would consider. If we don't want to consider the issue further, we mark it with `workflow-infra::Cancelled` and close it. If this issue does not need Product validation, and we are ready for implementation, issue is moved to `workflow-infra::Ready`. Otherwise, we move it to the next stage `workflow-infra::Proposal`. |
+| ![Proposal](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-proposal.png) | In this stage, proposal is being created and put forward for review with the rest of the team. Issues in this stage are also a part of Product validation workflow. If there are no further questions or blockers, the issue is supposed to be sufficiently refined and ready for implementation and can be moved into `workflow-infra::Ready`. The epics that encapsulate the implementation work for customer facing features must have a Product Manager sign-off before they can be moved to `workflow-infra::Ready` |
+| ![Ready](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-ready.png) | The issue is waiting to be picked up for work. |
+| ![In Progress](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-in_progress.png) | Issue is assigned to a DRI and work has started. |
+| ![Done](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-done.png) | Issue is updated with the outcome of the work that was done, and this label is applied and issue closed. |
 
 There are three other workflow labels of importance:
 
 | State Label | Description |
 | ----------- | ----------- |
-| ![Cancelled](/images/engineering/infrastructure/team/gitlab-dedicated/label-cancelled.png) | Work in the issue is being abandoned due to external factors or decision to not resolve the issue. After applying this label, issue will be closed. |
-| ![Stalled](/images/engineering/infrastructure/team/gitlab-dedicated/label-stalled.png) | If no update has been provided in an issue for over a week, the issue will get this label. The team Engineering Manager is responsible for reviewing the status of the issue and helping it move along. |
-| ![Blocked](/images/engineering/infrastructure/team/gitlab-dedicated/label-blocked.png) | Work is blocked due external dependencies or other external factors. Where possible, a [blocking issue](https://docs.gitlab.com/ee/user/project/issues/related_issues.html) should also be set. After applying this label, issue will be regularly triaged by the team until the label can be removed. |
+| ![Cancelled](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-cancelled.png) | Work in the issue is being abandoned due to external factors or decision to not resolve the issue. After applying this label, issue will be closed. |
+| ![Stalled](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-stalled.png) | If no update has been provided in an issue for over a week, the issue will get this label. The team Engineering Manager is responsible for reviewing the status of the issue and helping it move along. |
+| ![Blocked](/images/engineering/infrastructure-platforms/gitlab-dedicated/label-blocked.png) | Work is blocked due external dependencies or other external factors. Where possible, a [blocking issue](https://docs.gitlab.com/ee/user/project/issues/related_issues.html) should also be set. After applying this label, issue will be regularly triaged by the team until the label can be removed. |
 
 #### Support labels
 
@@ -607,8 +609,8 @@ These scoped labels are intended to distinguish generic work to everything made 
 
 | Cloud Provider Label | Description |
 | ----------- | ----------- |
-| ![AWS](/images/engineering/infrastructure/team/gitlab-dedicated/cloud-provider-aws.png) | Amazon Cloud specific implementation |
-| ![AWS](/images/engineering/infrastructure/team/gitlab-dedicated/cloud-provider-gcp.png) | Google Cloud specific implementation |
+| ![AWS](/images/engineering/infrastructure-platforms/gitlab-dedicated/cloud-provider-aws.png) | Amazon Cloud specific implementation |
+| ![AWS](/images/engineering/infrastructure-platforms/gitlab-dedicated/cloud-provider-gcp.png) | Google Cloud specific implementation |
 
 #### Workaround labels
 
@@ -616,7 +618,7 @@ Scoped workaround labels are intended to track temporary workarounds applied to 
 
 | Workaround label | Description |
 | ----------- | ----------- |
-| ![workaround active](/images/engineering/infrastructure/team/gitlab-dedicated/workaround-active.png) | This label is applied to issues describing workarounds applied to tenant instances |
+| ![workaround active](/images/engineering/infrastructure-platforms/gitlab-dedicated/workaround-active.png) | This label is applied to issues describing workarounds applied to tenant instances |
 
 ### Capacity Planning
 

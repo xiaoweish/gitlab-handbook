@@ -20,6 +20,26 @@ We focus on several key activities:
 - Provide analysis on spend trends, forecasting future expenses, and helping teams plan their budgets accordingly.
 - Helping stakeholders access and interpret the cloud cost data they need for decision-making.
 
+We achieve these responsbilies by:
+
+- **Forecasting**: To help predict future cloud spending based on historical trends, planned initiatives, and business growth patterns. Accurate forecasting enables proactive budget planning, prevents unexpected cost overruns, and supports strategic decision-making around infrastructure investments and capacity needs.
+
+- **Budgeting**: To ensure consistent and expected cloud spend across teams and projects by establishing clear financial guardrails. This process involves setting spending limits, allocating costs to appropriate cost centers, and creating accountability mechanisms that align cloud consumption with business objectives and financial constraints.
+
+- **Wastage Monitoring (Resource Optimization)**: To proactively ensure efficient resource utilization by identifying and eliminating unnecessary spending. This includes detecting idle resources, rightsizing over-provisioned instances, removing orphaned assets, and optimizing reserved capacity to maximize the value derived from every dollar spent on cloud infrastructure.
+
+- **Label Compliance (Tagging Strategy)**: To ensure the fundamentals of our infrastructure are properly attributed, which forms the bedrock of proper reporting. Consistent tagging enables accurate cost allocation and granular visibility into spending patterns across teams, projects, environments, and business units.
+
+It's important to also call out there is a lifecycle to these items and it all starts with **Label Compliance**. 
+
+Effective cloud resource and cost management begins with Label Compliance to establish proper attribution and visibility, which then enables three parallel disciplines: 
+
+- **Budgeting** to set spending guardrails and accountability, 
+- **Forecasting** to predict and plan for future spend
+- **Wastage Monitoring** to continuously identify optimization opportunities
+
+All three work simultaneously and interdependently once the foundational tagging strategy is in place.
+
 ## Our Goals
 
 - **Enable comprehensive cost visibility and accountability**

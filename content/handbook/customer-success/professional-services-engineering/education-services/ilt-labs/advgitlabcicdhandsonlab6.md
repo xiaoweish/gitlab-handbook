@@ -197,7 +197,7 @@ To test that your review app works, let's create a new merge request.
       })
       ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message and select **Commit changes**.
 
 1. Select **Create merge request**.
 

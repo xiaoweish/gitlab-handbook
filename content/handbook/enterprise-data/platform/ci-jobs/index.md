@@ -483,7 +483,7 @@ These jobs are defined in [`.gitlab-ci.yml`](https://gitlab.com/gitlab-data/anal
 
 #### `clone_stop`
 
-Runs automatically when MR is merged or closed. Do not run manually.
+Runs automatically when MR is merged or closed. In general, this should not be run manually but it can also be used to remove the MR development database. Once completed, starting a new pipeline or re-running the `clone_prod` job will then re-clone the empty database and you can start again
 
 ## Data Test Pipelines
 
