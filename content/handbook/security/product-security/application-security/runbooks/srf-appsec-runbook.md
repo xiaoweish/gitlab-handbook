@@ -4,7 +4,10 @@ title: "AppSec process for SRF pilot"
 
 ## Purpose
 
-This page outline the AppSec process for the [SRF](https://handbook.gitlab.com/handbook/security/product-security/security-review-framework/) pilot testing. SRF workflow automation is proposed in [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) but since this automation is not inplace yet, manual intervention is required to drive the SRF workflow. Following the process flow shows the tasks that will be carried out by the proposed automation and these are the tasks that needs to be carried out manually by AppSec.
+This page outlines the AppSec process for feature reviews using the [Security Review Framework](https://handbook.gitlab.com/handbook/security/product-security/security-review-framework/). There are two main workflows related to SRF: Security review triage and Security review execution which is explained in the handbook page along with list of the labels used as part of SRF.
+
+> [Automations](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/270) are proposed to automate these workflows.
+
 
 ## SRF workflow for AppSec
 
@@ -190,7 +193,6 @@ Security review of the feature is conducted in this phase. Based on the calculat
 |Labels|Category|Purpose|Added by|
 |---|---|---|---|
 |AssignedTo::SPA|Team Assignment|Clear ownership tracking for SPA team assignments|SRF|
-
 
 
 
