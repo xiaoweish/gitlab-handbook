@@ -32,7 +32,6 @@ Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 - Team:
   - [#g_editor-extensions](https://gitlab.slack.com/archives/C058YCHP17C) -
   - [#g_editor-extensions_social](https://gitlab.slack.com/archives/C062W19B8NR)
-  - [#g_editor-extensions-standup](https://gitlab.slack.com/archives/C058YCWPKMG)
 - Projects
   - Language Server: [#f_language_server](https://gitlab.slack.com/archives/C05B1PFHRPU)
   - JetBrains extension: [#f_jetbrains_plugin](https://gitlab.slack.com/archives/C02UY9XKABH)
@@ -240,6 +239,86 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 | [`Editor Extensions::Language Server`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ALanguage%20Server) | Shared LSP features, maintenance, and IDE-parity efforts. |
 | [`Editor Extensions::All`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AAll) | Cross-cutting items impacting multiple editor extensions. |
 | [`Deliverable`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) | Committed items for the milestone / must-ship work. |
+
+### Bug Hunt Challenge 🐞
+
+- **Purpose:** Improve product stability, quality and reliability through proactive testing
+  - Focus on finding and fixing issues before users do
+  - Surface usability issues and UX inconsistencies early
+  - Knowledge sharing about edge cases and real-world use
+
+{{% details summary="Expand for more details"%}}
+
+#### Who’s Involved
+
+- Small rotating groups (2–3 people per session)
+- Participants are listed in bug hunt issue created every by milestone by EM.
+- Should include at least one engineer from an **Editor Extensions** group, and can also include engineers from related groups such as [Duo Chat](http://localhost:1313/handbook/engineering/ai/duo-chat/) or [Agent Foundations](http://localhost:1313/handbook/engineering/ai/agent-foundations/), as well as PMs and UX designers depending on the theme.
+
+#### Cadence
+
+- **Weekly** (2-hour working session)
+- Runs until the end of milestone **18.6 (GA)**, after which we’ll evaluate its effectiveness and determine whether it is still needed or adjust the cadence.
+
+#### Preparation
+
+- One **session lead** each week (rotating)
+  - Prepares test **scenarios** and ensures local setups are ready, if needed.
+    - Optional: use one shared AI-use cases sheet to track and expand the list of user journeys and aspects we want to cover over time and pick untested subset every session
+  - Defines the **theme** for that week (suggestion: Mix & match one of each of the columns below)
+
+    | Functionality Focus | Quality Aspect | UX |
+    |----------------------|----------------|----------------|
+    | Chat (stack overflow on steroids) | Speed & latency | Ease of prompt |
+    | Complex user flows (multi-step tasks) | Reliability with bulks of data | Follow up prompts to tweak output |
+    | Code rewriting and refactoring | Reliability across sessions | Showing reasoning, progress & steps |
+    | Bulk operations (multi-file, batch) | Consistency of output  for repeated prompts & also across sessions | Able to correct and interpolate despite spelling mistakes in prompt |
+    | Bootstrapping from scratch | Distributed context | Recovery after interruption |
+    | Git-related operations | Edge-case handling | Error recovery, clear fallback & user guidance |
+    | Code generation (docs, tests, linting rules, pipelines |  |  |
+
+  - Decides if a [competitive analysis](#competitive-analysis-optional) is relevant.
+
+**Notes:**
+
+- If this exercise proves useful, we can also extend it to include different setups as self-hosted, gitlab version compatibility, ...
+- Consider how **different clients** play into each theme — for example:
+  - Focusing only on one IDE (e.g., JetBrains) for a given session
+  - Having each participant use a different IDE or environment (e.g., VS Code, Visual Studio, JetBrains, Web IDE, ...t)
+
+#### During the Session
+
+1. Review the week’s theme and target scenarios
+2. Reproduce user flows, intentionally push limits "try to break it"
+3. Capture observations and potential improvements
+4. Discuss findings briefly at the end (10-15 minutes) & document them
+
+#### Findings & Next Steps
+
+- List all **bugs & improvements**
+  - In the bug hunt issues summary section
+  - Create issues and link them if needed
+- Fill out a **short survey** (5 min.) to evaluate:
+  - Usefulness of the exercise
+  - Clarity of scenarios and effectiveness of the preparations
+  - Suggestions for next round
+
+#### Competitive Analysis (Optional)
+
+Each rotation, participants may also explore **similar features in other tools** to compare usability, performance, or robustness.
+Findings can be added to a shared **Competitive Insights** section in the scenario sheet or summarized in a single recurring issue.
+
+- Should be decided by the session lead 1 week before the session at least.
+- Make sure to verify we can use those tools from legal perspective, and if yes, if we can use them on our code or demo repos.
+- Share with the session participants:
+  - What tool to use and how to set up
+  - Ask to use the tool during the full week before the session to get a proper sense of its features and how it compares
+
+#### Output
+
+- List of reported or improvements issues (bugs, UX improvements, suggested features, ...)
+
+{{% /details %}}
 
 ---
 
