@@ -76,85 +76,32 @@ flowchart LR
 This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be brokendown further into two stage:
 Initial Triage Phase and Risk Assessment Phase.
 
-#### Initial Triage phase
+#### Initial Triage Phase
 
 In this phase the aim is to decide whether the product feature should be primary reviwed by InfraSec or/and AppSec and following are the main steps.
 
 1. Product team request a security review of a feature by adding label `SecurityReview::Requested`.
 1. AppSec team add the [intial triage questions](../product-security/security-review-framework/#initial-triage-questions) in the requested issue and add the labels `initial-triage::pending-answers` and `SecurityReview::InitialTriage` to the issue and ping product team for adding Y/N resposnes.
 1. The product team then adda response to intial triage questions and adds the label `initial-triage::answered`.
-1. AppSec team then review the answers based and based on the [team routing logic](../product-security/security-review-framework/#team-routing-logic) decides whether to add AppSec or InfraSec risk assessment questions. Also, `initial-triage::completed` is added to the issue to indicate the completion of initial triage.
+1. AppSec team then review the answers based and based on the [team routing logic](../product-security/security-review-framework/#team-routing-logic) decides whether to add AppSec or InfraSec risk assessment questions. Also, `AppSecReview::Triggered` and/or `InfraSecReview::Triggered` labels are added to indicate the outcome of the review and `initial-triage::completed` is added to indicate the completion of initial triage.
 
-#### RiskAssessmentPhase phase
+#### Risk Assessment Phase
 
 In this phase the target is to identify the security risk score of the feature and determine which type of review is required for the feature. The steps involved are
 
-1. The AppSec team, based on the outcome of Initial triage phases select the [relevant risk dimension](../product-security/security-review-framework/#2-team-specific-risk-assessment-models) questions and add them to the feature issue/epic and ping the product team for answers. `risk-calculation::pending-answers` and `SecurityReview::RiskCalculation` labels are also added.
+1. The AppSec team, based on the outcome of Initial triage phases select the [relevant risk dimension](../product-security/security-review-framework/#2-team-specific-risk-assessment-models) questions and add them to the feature issue/epic and ping the product team for answers. `risk-calculation::pending-answers`, `SecurityReview::RiskCalculation` labels are also added.
 1. The product team then answers these questions and adds the label `risk-calculation::answered`.
-1. The AppSec team review these answers and [calculates the Risk Score](../product-security/security-review-framework/#risk-score-calculation) and [Security Review Priority](../product-security/security-review-framework/#security-review-priority) for the review request.
-1. The AppSec team then creates a security review epic in the ProdSec Ingestion group or project to track the security review of the product feature.
-1. AppSec team adds
+1. The AppSec team review these answers and [calculates the Risk Score](../product-security/security-review-framework/#risk-score-calculation) and [Security Review Priority](../product-security/security-review-framework/#security-review-priority) for the review request. Labels `RiskScore::Critical/High/Medium/Low` is then addded to represent the calculated risk score and `DataSecReview::Triggered` and/or `SPAReview::Triggered` lables are added if respective reviews are triggered. Label `SecurityReviewPriority:*` is added to indicate the determined priority of the review.
+1. The AppSec team then creates a security review epic in the ProdSec Ingestion group to track the security review of the product feature. The intial triage questions and answers, risk dimension questions and answers are also included in the epic along with the required labels  `[SecurityTeam]Review::Triggered` and `RiskScore::*`
+1. AppSec team also creates child issues under this epic for each seperate security team review e.g AppSec review, DataSec review or InfraSec review and adds lable `AssignedTo::[SecurityTeamName]`. Under each such issue, seperate tasks could be created to track sub reviews like threat modelling code review etc.
 
 
-### State changes on the feature issues or epic
+### Security Review Execution
 
-```mermaid
-flowchart LR
-    Start([Product Team Initiates<br/>Security Review]) --> Requested[SecurityReview::Requested]
+Security review of the feature is conducted in this phase. Based on the calculated risk score indicated by `RiskScore::*` label on the security review epic conduct the appropriate review and update the product issue/epic which appropriate status labels `DataSec/InfraSec/AppSecReview::[status]` and also over-all review status `SecurityReview::*`
 
-    Requested --> InTriage[SecurityReview::In-Triage]
-
-    InTriage --> Queued[SecurityReview::Queued]
-
-    Queued --> InProgress[SecurityReview::In-Progress]
-
-    InProgress --> Completed[SecurityReview::Completed]
-
-    Completed --> End([Security Review<br/>Complete])
-
-    style Start fill:#e1f5e1
-    style Requested fill:#cce5ff
-    style InTriage fill:#fff3cd
-    style Queued fill:#d1ecf1
-    style InProgress fill:#ffeaa7
-    style Completed fill:#d4edda
-    style End fill:#e1f5e1
-```
-
-### 1. Security Team Routing
-
-
-
-During the pilot roll out the SRF will be tested with a selected list of product groups. There are two issue board one for tracking Security Review request of issues https://gitlab.com/groups/gitlab-org/-/boards/9761359 and another for epics https://gitlab.com/groups/gitlab-org/-/epic_boards/2080040
-
-```mermaid
-sequenceDiagram
-
-        participant ProdSecQueue as Product Security Engagements Group
-        participant Auto as Automation
-        participant F as Feature Epic/Issue
-        participant P as Product team
-
-
-        P->>F: 1. Add label `SecurityReview:Requested`
-        Auto->>F: 2. Comment Initial Triage Question
-        Auto->>F: 3. Add label `initial-triage:pending-answers`, `SecurityReview:InitialTriage`
-        P->>F: 4. Respond to Initial Triage Questions
-        P->>F: 5. Add label `initial-triage:answered`
-        Auto->>F: 6. Run Decision logic on Answers
-        Auto->>F: 7. Add label `initial-triage:completed`
-        Auto->>F: 8. Comment Risk Dimensions questionnaire
-        Auto->>F: 9. Add label `risk-calculation:pending-answers`,`SecurityReview:RiskCalculation`
-        P->>F: 10. Respond to Risk Dimensions questionnaire
-        P->>F: 11. Add label `risk-calculation:answered`
-        Auto->>F: 12. Run Decision logic on Answers
-        Auto->>ProdSecQueue: 13. Create an Epic to track the Security Review
-        Auto->>ProdSecQueue: 14. Create Child issue for each Activity
-        Auto->>F: 15. Add label `SecurityReview:Queued`
-
-
-```
 ## Label Guide
+
 ### Feature Issue/Epic Labels
 
 |Labels|Category|Purpose|Added by|
@@ -167,12 +114,13 @@ sequenceDiagram
 |InitialTriage:pending-answers|InitialTriage status|Initial triage questions are added to the feature issue or epic for response from product team|SRF|
 |InitialTriage:answered|InitialTriage status|Initial triage questions are answered from product team and is queued for review by SRF|Review requestor|
 |InitialTriage:Completed|InitialTriage status|Review of initial triage questions are completed and team routing logic is executed|SRF|
-|AppSecReview:Triggered|InitialTriage outcome|Indicated AppSec review was triggered based on the review of initial triage questions|SRF|
-|InfraSecReview:Triggered|InitialTriage outcome|Indicated InfraSec review was triggered based on the review of initial triage questions|SRF|
+|AppSecReview:Triggered|InitialTriage outcome|Indicates AppSec review was triggered based on the review of initial triage questions|SRF|
+|InfraSecReview:Triggered|InitialTriage outcome|Indicates InfraSec review was triggered based on the review of initial triage questions|SRF|
 |RiskAssessment:pending-answers|RiskAssessment status|Risk assessment questions are added to the feature issue or epic for response from product team|SRF|
 |RiskAssessment:answered|RiskAssessment status|Risk assessment questions are answered by the product team and is queued for review by SRF|Review requestor|
 |RiskAssessment:Completed|RiskAssessment status|Review of risk assessment questions are completed and risk score is determined|SRF|
-|RiskScore:Critical/High/Medium/Low|RiskAssessment outcome|Indicated the determined risk level of the feature|SRF|
+|RiskScore:Critical/High/Medium/Low|RiskAssessment outcome|Indicates the determined risk level of the feature|SRF|
+|SecurityReviewPriority:P1/P2/P3/P4/self-servive|RiskAssessment outcome|Indicates the determined review priority of the feature|SRF|
 |DataSecReview:Triggered|RiskAssessment outcome|Indicates Data Security review is triggered based on the RiskAssessment outcome|SRF|
 |SPAReview:Triggered|RiskAssessment outcome|Indicates SPA Security review is triggered based on the RiskAssessment outcome|SRF|
 |SPAReview:Queued|SPAReview status|Indicates feature is in queue for SPA Security review and a corresponding SPA Security review request is created|SRF|
