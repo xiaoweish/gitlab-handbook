@@ -107,15 +107,18 @@ Here is a sample of the template with examples:
 > - **Sentiment: Customer is actively working towards evaluating Ultimate\Duo with increased executive buy in.**
 >
 > *Considerations*
+>
 > - **Customer has recently acquired several other organizations that have slowed GitLab and Partner conversations around expansions.**
 > - **Our core contact at Customer has been added to the internal AI board to evaluate and recommend AI options for the company. This board reports directly to the executive team.**
 > 
 > *Watch Items*
+>
 > - **Renewal conversations are beginning soon. There is still tension from the previous multi year renewal.**
 > - **Extended conversations for Duo POV are in progress.**
 > - **Main contact has taken over another organization and will take advantage of enablement starting in the next month or so.**
 >
 > *Next Steps*
+>
 > - **Duo Workshop**
 > - **Executive alignment call**
 > - **Generation of quote options for Premium renewal and renewal including Duo\Ultimate**
