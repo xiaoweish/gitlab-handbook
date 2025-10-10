@@ -23,11 +23,8 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Sep 18 | GitLab 18.4 Release  |  Product Marketing  |
-| Sep 25 |  Gong <> Best Practices Enablement   |  Sales Ops  |
-| Oct 2  |  TBD  |    |
-| Oct 9 |  GitLab 18.5 Release  | Product Marketing   |
-| Oct 16 |  First Order Enablement  |  Field Enablement  |
+| Oct 9 |  Gartner AST Magic Quadrant  |  Product Marketing  |
+| Oct 16 |  GitLab 18.5 Release  |  Field Enablement  |
 | Oct 23 |  *No session during the last two weeks of the quarter*   |    |
 | Oct 30 |  *No session during the last two weeks of the quarter*   |    |
 
@@ -38,6 +35,9 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-00-30  | **[First Order Competitive Takeout + Gartner DevOps MQ](https://gitlab.highspot.com/items/68dc3823c7989a81fd4776b4)** |  Private  |
+| 2025-09-25 |  **[Gong AI Workflows & Best Practices](https://gitlab.highspot.com/items/68d587162f37e29e87ed94ee)**   |  Private  |
+| 2025-09-23 | **[GitLab 18.4 Release + Gartner AI Code Assistants Magic Quadrant](https://gitlab.highspot.com/items/68d2d0df5e698e6ee5c31e31)**  |  Private  |
 | 2025-09-11 |  **[Mastering the Art of Pipeline Generation](https://gitlab.highspot.com/items/68c3004d1210c2073ae7c8d7)** | Private |
 | 2025-09-04 |  **[Duo Agent Platform: Dedicated Updates](https://gitlab.highspot.com/items/68b9ce4f686bf998ab6dbfc0)**  | Private   |
 | 2025-08-28 |  **[Two New Game Changing Professional Services Offerings](https://gitlab.highspot.com/items/68b096b0b52e064147872ed5)**  |  Private  |

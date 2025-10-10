@@ -99,7 +99,7 @@ With the project created, we need to manually verify all the settings. While the
       - Squash commits: Require
     - master
       - Requires CODEOWNERS approval
-      - Allowed to merge: Maintainers
+      - Allowed to merge: Developers+Maintainers
       - Allowed to push and merge: 1 user
   - Push rules
     - [ ] Reject unverified users
@@ -237,8 +237,9 @@ With the project created, we need to manually verify all the settings. While the
 
 After ensuring the settings are accurate, you need to add the correct memberships to the project.
 
-- If this is a US Government only project, then add the group `gitlab-support-readiness/readiness-us-gov-only` as `Maintainers`
-- For everything else, then add the group `gitlab-support-readiness/all-readiness` as `Maintainers`
+- If this is a US citizen only project (which should be very rare), then add the group `gitlab-support-readiness/cust_support_ops_team_us_citizens` as `Developers`
+- If this is something requiring critical level approval (which should be very rare), then add the group `gitlab-support-readiness/cust_support_ops_critical_access` as `Developers`
+- For everything else, then add the group `gitlab-support-readiness/cust_support_ops_team` as `Developers`
 
 ## Step 4 - Setup CI/CD variables
 

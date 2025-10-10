@@ -18,24 +18,6 @@ All other systems managed by GitLab are in scope for all types of Red Team opera
 
 Team members can request that a system be excluded from our scope by [opening an issue here](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-internal/red-team-operations/-/issues/new).
 
-### Company-Issued Laptops
-
-By default, company-issued laptops are not in scope unless authorized by the team member who uses the laptop.
-
-GitLab team members can opt-in to having their laptops included in the scope of future operations. We encourage participation in this program, as it allows us to emulate the most realistic threats and to propose improvements to prevent actual attacks from succeeding.
-
-If an in-scope laptop is compromised, the Red Team may run additional commands on the laptop to establish persistence, extract company-related credentials, and move laterally through GitLab's environment. We respect the privacy of our team members and will not attempt to access webcams/microphones, monitor home networks, or attempt to access personal information.
-
-Everything the Red Team does on a compromised laptop will be [logged and auditable](#auditing-red-team-attack-techniques).
-
-We appreciate our opt-in participants and we know that breaches can happen to anyone. Our goal is to continuously improve our ability to prevent and detect security incidents, not to place any blame on individuals. A compromised opt-in laptop will not lead to any disciplinary measures or negatively impact a talent assessment.
-
-If a laptop is compromised during an operation, the team member will be notified when the operation is complete. Their name will not appear in the operation's final report, but they may be tagged in issues related to investigation and remediation of the compromise.
-
-Team members can opt in to this program using [this Google form](https://forms.gle/kMTJEjzktcjAbTVn9). Those who change their minds can use the same form to opt back out. If a team member decides to opt out after their laptop has already been involved in an emulated compromise, the Red Team will delete any data that may have been extracted from their laptop. This is an unlikely scenario, but we want to take extra steps to ensure everyone's privacy.
-
-Please check with your manager to ensure they have no concerns with your participation prior to opting in.
-
 ## Stealth Operations
 
 [Stealth Operations](/handbook/security/security-operations/red-team/stealth-operations/) require careful planning. During the logistics phase, we propose objectives and outline the threats we'll emulate, seeking approvals in [this template](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-public/resources/red-team-issue-templates/-/blob/main/.gitlab/issue_templates/stealth-02-logistics.md).
@@ -72,7 +54,7 @@ At GitLab, our Red Team and Blue Team have a long history of working collaborati
 We define some specific rules below, but in general we want to remember to always be kind and compassionate in our work. If something feels like it conflicts with [GitLab's values](/handbook/values), we need to re-evaluate exactly what we are doing and why we are doing it.
 
 - The Red Team will not intentionally distract or mislead SIRT using official company communication channels under the team's legitimate user accounts.
-- The Red Team will make an effort to avoid triggering on-call incidents outside of normal business hours. In general, this means not conducting attack techniques during hours when it is a weekend or holiday globally.
+- The Red Team will make an effort to avoid triggering on-call incidents outside of normal business hours. In general, this means not conducting attack techniques during hours when it is a weekend or holiday globally. If the goal of an operation is to specifically test out-of-hours processes, this needs to be approved.
 - SIRT will not proactively monitor specific Red Team resources. If any alerts or standard incident response procedures lead to these resources, of course they may be investigated by SIRT. The intent of this rule is to avoid prematurely uncovering a Red Team operation in an unrealistic manner. These resources include:
   - Red Team members' laptops
   - Red Team's group project inside Google Cloud
@@ -137,7 +119,7 @@ During a [stealth operation](#stealth-operations), the Red Team may:
 
 - Begin an operation assuming a breach has occurred, meaning the team will have some level of access to resources that are not exposed publicly.
 - Attempt to gain access to team member accounts on any GitLab-managed platform (GitLab.com, Google, Slack, Zoom, etc).
-- Attempt to gain access to [in-scope laptops](#company-issued-laptops) using techniques like [drive-by attacks](https://attack.mitre.org/techniques/T1189/), [spearphishing with attachments](https://attack.mitre.org/techniques/T1566/001/), and [supply chain compromises](https://attack.mitre.org/techniques/T1195/).
+- Attempt to gain access to company-issued laptops using techniques like [drive-by attacks](https://attack.mitre.org/techniques/T1189/), [spearphishing with attachments](https://attack.mitre.org/techniques/T1566/001/), and [supply chain compromises](https://attack.mitre.org/techniques/T1195/). Specific [exclusions to this technique](https://internal.gitlab.com/handbook/security/security_operations/red_team/private_roe/#laptop-exclusions) are listed in the internal handbook.
 - Search for credential data on any compromised system. This includes environment variables, configuration files, shell history, etc.
 - Authenticate as any team member using credential data discovered on any GitLab-managed resource (passwords, access tokens, SSH keys, etc).
 - Attempt to gain access to any resource in GitLab's cloud environments, and use those resources to escalate privileges and move laterally in the cloud.
@@ -146,8 +128,8 @@ During a [stealth operation](#stealth-operations), the Red Team may:
   - Creating fake identities and using them to engage with team members over GitLab-managed channels like email, Slack, Zoom, GitLab.com issues and merge requests, etc.
   - Creating web sites that appear to be legitimate copies of items in our tech stack, sending the URLs to team members over those GitLab-managed channels, collecting credentials entered into those sites and attempting to re-use them in the legitimate application.
   - Sending calendar invites and meeting requests over those GitLab-managed channels, and speaking over voice or video call with team members who join those meetings or call the provided numbers.
-- Other forms of social engineering that impersonate GitLab team members, vendors, customers, partners, etc. and are directed towards GitLab owned or managed services such as email, authentication providers, job postings, etc. where the social engineering attempts do not directly target personal devices or services.
-Execute supply-chain related attack techniques like dependency confusion, pipeline injections, and malicious code commits.
+- Other forms of social engineering that impersonate GitLab team members, vendors, customers, partners, etc. and are directed towards GitLab owned or managed services such as email, business phone numbers, authentication providers, job postings, etc. where the social engineering attempts do not directly compromise personal devices or services.
+- Execute supply-chain related attack techniques like dependency confusion, pipeline injections, and malicious code commits.
 
 If you are a team member at GitLab and suspect you have uncovered a stealth red team operation in the course of your daily work, please first report this to your manager and refer to the "[Is This Red Team?](_index.md#is-this-the-red-team)" section.
 
@@ -155,8 +137,8 @@ At this time, the Red Team **will not**:
 
 - Attempt to access resources inside a GitLab team member's home (wireless networks, non-GitLab machines, etc).
 - Attempt to access the camera or microphone on any device without explicit permission from its owner.
-- Attempt to socially engineer team members via channels not managed by GitLab (such as social networks, personal email addresses, etc).
-- Directly call or SMS team member's personal phone numbers, except in the case where team members explicitly opt-in and actively provide their contact information on a volunteer basis.
+- Attempt to socially engineer team members by targeting their personal email addresses or social networks not affiliated with their GitLab employment.
+- Directly call or SMS team member's personal phone numbers, except in the case where these numbers are shared publicly for GitLab work-related purposes.
 - Attempt to access the web browsing history of any team member.
 - Attempt to gain access to anything that is not strictly work-related and managed/owned by GitLab.
 

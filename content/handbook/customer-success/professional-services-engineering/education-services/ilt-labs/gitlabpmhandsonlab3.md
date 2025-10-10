@@ -30,7 +30,6 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 1. Click **Create label**.
 
 1. Create the following additional labels, setting a description and background color of your choosing. Note that some of these are scoped and some are unscoped.
-    - `Status::Open`
     - `Status::WIP`
     - `Status::Done`
     - `Priority::High`
@@ -62,7 +61,7 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Using the **Assignees** dropdown, assign the issue to yourself by clicking on the dropdown, and then clicking on your username. While we will leave the options as they are for now, it is important to understand what they do:
 
-    - **Epic:** Associates the issue with an epic.
+    - **Parent:** Associates the issue with an epic.
 
     - **Milestone:** Milestones in GitLab are a way to track issues and merge requests created to achieve a broader goal in a certain period of time.
 
@@ -70,11 +69,13 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
     - **Weight:** Apply a weight value to your issue to measure the time, complexity, or value a given issue has or costs.
 
-    - **Due date:** Use in issues to keep track of deadlines and make sure features are shipped on time.
+    - **Dates:** Use in issues to keep track of deadlines and make sure features are shipped on time.
 
     - **Iteration:** Associate the issue with an iteration to track it over a period of time. This allows teams to track velocity and volatility metrics.
 
 1. Click the **Create issue** button.
+
+1. Open the issue you just created by clicking on its name. 
 
 1. In the issue metadata pane, click **Edit** next to the **Labels** field.
 

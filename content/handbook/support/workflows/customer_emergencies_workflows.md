@@ -67,6 +67,13 @@ We use PagerDuty to keep track of emergencies raised by GitLab customers. For an
 
 **Note:** "Resolved" in PagerDuty does not mean the underlying issue has been resolved.
 
+### Slack Handles
+
+You can use the following Slack handles to reach out to the assigned CEOC engineer.
+
+- **@ceoc** - If you need to reach out to the current on-call engineer.
+- **@ceoc-next** - If you need to reach out to the next on-call engineer. This is useful for scenarios where advanced communication would be beneficial like during warm handovers.
+
 ## Key Responsibilities for Customer Emergency On-Call
 
 When serving as the Customer Emergency On-Call (CEOC) engineer, follow these key principles to ensure clear ownership and accountability:
@@ -191,6 +198,7 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - Feel free to open a new emergency request if the need arises.
 1. In case another emergency comes in while you are still engaged with an ongoing emergency, follow [handling multiple simultaneous emergencies](#handling-multiple-simultaneous-emergencies).
 1. If the emergency was raised due to a GitLab.com Incident, follow [customer emergencies are triggered by a GitLab incident](#customer-emergencies-are-triggered-by-a-gitlab-incident).
+1. Monitor the number of Support Engineers actively participating in the emergency response. If multiple Support Engineers join the call to assist, assess whether all are actively contributing to the resolution. As the DRI, don't hesitate to ask colleagues to step back from active participation if their input isn't currently needed - they can monitor passively and re-engage if circumstances change. Note that Support Engineers [shadowing customer emergencies](#customer-emergency-shadow-pagerduty-schedule) should continue observing as part of their learning process.
 
 **NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
 
@@ -216,6 +224,9 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
    to help support engineers identify any areas that can be improved and iterate on it.
+3. For valid emergencies, consider using [Pairify](https://gitlab.com/gitlab-com/support/toolbox/pairify) to help you capture relevant information after the emergency. 
+   This includes GitLab URLs, Zendesk URLs, Slack handles, and Slack conversations. This helps ensure nothing gets lost in the shuffle. 
+   You can schedule this by using the ![Pairify emoji](/images/support/workflows/assets/pairify.png "Pairify emoji") (`:pairify:`).
 
 #### Determine if the situation qualifies as an emergency
 
@@ -458,6 +469,12 @@ On rare occasions, you and the manager on-call may decide it's necessary to init
 To trigger a developer escalation, see [this process outline](/handbook/engineering/development/processes/infra-dev-escalation/process/#process-outline).
 
 You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
+
+When initiating developer escalations ([including Gitaly EOCs](#for-gitaly-specific-emergencies)), monitor whether their continued active participation remains necessary as the situation evolves. If the issue moves away from their area of expertise, proactively ask if they can disengage from active participation while remaining available for re-engagement if needed. This helps maintain focus and reduces noise for both the customer and Support.
+
+#### For Gitaly specific emergencies
+
+If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/data-access/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
 
 ## Other forms of Emergencies
 

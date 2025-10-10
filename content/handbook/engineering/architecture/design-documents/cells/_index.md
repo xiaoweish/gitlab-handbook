@@ -219,12 +219,13 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
 - [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
 - [ADR 019: AWS Primary Region for Cell Services](decisions/019_aws_primary_region_selection_for_cells.md)
+- [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
 
 ## Links
 
 - [Internal Pods presentation](https://docs.google.com/presentation/d/1x1uIiN8FR9fhL7pzFh9juHOVcSxEY7d2_q4uiKKGD44/edit#slide=id.ge7acbdc97a_0_155)
 - [Cells Epic](https://gitlab.com/groups/gitlab-org/-/epics/7582)
-- [Database group investigation](../../../infrastructure-platforms/data-access/database-framework/doc/root-namespace-sharding/)
+- [Database group investigation](../../../data-engineering/data-frameworks/database-framework/doc/root-namespace-sharding/)
 - [Shopify Pods architecture](https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale)
 - [Opstrace architecture](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/docs/architecture/overview.md)
 - [Adding Diagrams to this blueprint](diagrams/_index.md)

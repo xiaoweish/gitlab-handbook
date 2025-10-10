@@ -97,4 +97,6 @@ Because of that I will close this MR but please feel free to reopen if you are s
 If you have any other questions please don't hesitate and ping me 🙂
 ```
 
+This is available as a comment template in [the `gitlab-org` group](https://gitlab.com/groups/gitlab-org/-/comment_templates).
+
 More information on the Merge Request Coach role is available in the [handbook](/handbook/marketing/developer-relations/contributor-success/merge-request-coach-lifecycle/).

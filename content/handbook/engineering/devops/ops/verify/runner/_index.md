@@ -11,36 +11,32 @@ By 2025, our vision for GitLab Runner is that the runner's setup and day-to-day 
 
 Our mission is to enable organizations to efficiently run GitLab CI/CD jobs on any computing platform and do so in an operationally efficient and highly secure way at any scale.
 
-This team maps to [Verify](/handbook/product/categories/#verify-stage) DevOps stage.
+## Who We Are
 
-## Product Strategy and Roadmap
+Verify:Runner is made up of two teams:
 
-The product strategy and roadmap for the runner product categories are covered on the following direction pages.
+- [CI Functions Platform](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
+- [Runner Core](/handbook/engineering/devops/ops/verify/runner/runner-core/_index.md)
 
-- [Runner Core](https://about.gitlab.com/direction/verify/runner_core/)
-- [Hosted Runners](https://about.gitlab.com/direction/verify/hosted_runners/)
-- [Fleet Visibility](https://about.gitlab.com/direction/verify/fleet_visibility/)
+### CI Functions Platform
 
-## UX strategy
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Functions)" >}}
 
-Our UX vision, more information around how UX and Development collaborate, and other UX-related information will be documented in the [UX Strategy page](/handbook/product/ux/product-design/ux-roadmaps/).
-Our [Jobs to be Done](/handbook/product/ux/jobs-to-be-done) are documented in [Verify:Runner JTBD](/handbook/engineering/devops/ops/verify/runner/jtbd/) and provide a high-level view of the main objectives. Our User Stories are documented in [Runner Group - User Stories](/handbook/engineering/devops/ops/verify/runner/user-stories/) which guide our solutions as we create design deliverables, and ultimately map back to JTBDs.
+### Runner Core
 
-## Performance Indicator
+{{< team-by-manager-slug manager="adebayo_a" >}}
 
-In the [OPS section](https://internal.gitlab.com/handbook/company/performance-indicators/product/ops-section/), we continuously define, measure, analyze, and iterate or Performance Indicators (PIs). One of the PI process goals is to ensure that, as a product team, we are focused on strategic and operational improvements to improve leading indicators, precursors of future success.
+### Runner Leadership
 
-## Team Members
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
 
-The following people are permanent members of the Verify:Runner group:
+## How To Contact Us
 
-{{< team-by-manager-role "Engineering Manager(.*)Verify:Runner" >}}
+Slack: [`#g_runner`](https://gitlab.slack.com/archives/CBQ76ND6W)
 
 ## Stable Counterparts
 
-{{< engineering/stable-counterparts role="Verify:Runner" manager-role="Engineering Manager(.*)Verify:Runner" >}}
-
-For a more comprehensive list of counterparts, look at the [runner product categtory](/handbook/product/categories/#runner-group)
+For a comprehensive list of counterparts, look at the [runner product categories](/handbook/product/categories/#runner-group).
 
 ## Projects we maintain
 
@@ -259,7 +255,7 @@ At GitLab, our release post policy specifies that deprecation notices need to be
 
 Managing CVE vulnerability issues is part of GitLab's vulnerability management effort
 ([1](https://internal.gitlab.com/handbook/security/product_security/vulnerability_management/),
-[2](../../../../../security/product-security/vulnerability-management/)), and is an important part of maintaining the
+[2](/handbook/security/product-security/vulnerability-management/)), and is an important part of maintaining the
 GitLab FedRAMP certification.
 
 Using the [`container-scanners`](https://gitlab.com/gitlab-com/gl-security/appsec/container-scanners) project, GitLab
@@ -333,7 +329,7 @@ Once the deviation request issue is created, add:
 
 - A note to all the relevant `gitlab-runner` issues pointing to the deviation request issue
 - The label `FedRAMP::DR Status::Open`
-- The [most relevant label](../../../../../security/product-security/vulnerability-management/labels) from this list:
+- The [most relevant label](/handbook/security/product-security/vulnerability-management/labels/) from this list:
 
   - `Vulnerability::Vendor Base Container::Fix Unavailable`
   - `Vulnerability::Vendor Base Container::Will Not Be Fixed`

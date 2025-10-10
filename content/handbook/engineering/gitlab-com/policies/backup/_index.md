@@ -2,6 +2,9 @@
 title: "Backups of GitLab.com"
 description: "This policy specifies requirements for backups of GitLab.com"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 ## Purpose
@@ -96,6 +99,6 @@ Exceptions to this policy will be managed in accordance with the [Information Se
 
 ## References
 
-- [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
+- [Records Retention & Disposal](/handbook/security/policies_and_standards/records-retention-deletion/)
 - [Disaster Recovery runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/disaster-recovery)
 - [GameDays](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md)

@@ -583,10 +583,9 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 
 ### Feature flags and licensed feature
 
-We use the feature flag `work_item_status_feature_flag` throughout the development of the GA release of the feature.
-This flag is enabled by default in the `18.2` release and is scheduled for removal in `18.4`.
+For MVC1, we used the feature flag `work_item_status_feature_flag`, which was enabled by default in `18.2` and removed in `18.4`.
 
-For the next release we'll use the feature flag `work_item_status_mvc2` which is disabled by default.
+For MVC2, we use the feature flag `work_item_status_mvc2`, which is currently disabled by default and planned to be enabled by default in `18.5`.
 
 The actor always needs to be the root group.
 
@@ -672,6 +671,7 @@ The following internal events are available to track changes to statuses, either
 - `change_work_item_status_value`
 - `create_custom_lifecycle`
 - `update_custom_lifecycle`
+- `delete_custom_lifecycle`
 
 [Here's the work item statuses dashboard](https://app.snowflake.com/ys68254/gitlab/#/custom-statuses-d8Wd9wmn7) in Snowflake.
 

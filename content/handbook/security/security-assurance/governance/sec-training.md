@@ -2,6 +2,9 @@
 title: "Security Awareness Training Standard"
 description: "Security Training Standard"
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_at
 ---
 
 ## Purpose
@@ -68,4 +71,4 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 
 - [Security Awareness Training Program](/handbook/security/security-assurance/governance/sec-awareness-training/)
 - [Phishing Program](/handbook/security/security-assurance/governance/phishing/)
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)

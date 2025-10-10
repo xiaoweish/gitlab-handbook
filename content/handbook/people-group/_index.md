@@ -205,7 +205,7 @@ GitLab does not actively search for LinkedIn profiles that have inaccurate infor
 We use Workday to maintain team member information.  All team members (all contract types) are in Workday.
 Workday is managed and maintained by the People Tools and Technology team.
 
-See our [Workday Guide](/handbook/people-group/workday-guide/) to  learn more about how to use Workday.
+See our [Workday Guide](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) to  learn more about how to use Workday.
 
 ## Using Culture Amp
 
@@ -263,7 +263,7 @@ We encourage everyone to have an ongoing conversation about career growth with t
 - [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/)
 - [Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/)
 - [Onboarding](/handbook/people-group/general-onboarding/)
-- [Offboarding](/handbook/people-group/engineering/offboarding/)
+- [Offboarding](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
 - [Celebrations](/handbook/people-group/celebrations/)
 - [People Operations](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)
 - [People Analytics](people-ops-tech-analytics/people-analytics/_index.md)

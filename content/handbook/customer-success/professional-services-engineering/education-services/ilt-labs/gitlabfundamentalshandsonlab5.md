@@ -40,7 +40,7 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
 
 1. Leave all the merge request options at their defaults and select **Create merge request**.
 
-From here, we have one additional file to add to our code, which is a `go.mod` file. To add this:
+    From here, we have one additional file to add to our code, which is a `go.mod` file. To add this:
 
 1. In the left sidebar, select **Code > Branches**.
 
@@ -52,11 +52,11 @@ From here, we have one additional file to add to our code, which is a `go.mod` f
 
 1. Add the following code to the file:
 
-```go
-module array
+    ```go
+    module array
 
-go 1.22.2
-```
+    go 1.22.2
+    ```
 
 1. Select **Commit changes**. 
 
@@ -122,32 +122,35 @@ Let’s walk through the job log to better understand each job stage. The first 
 **Setting up your job environment**
 
 ```bash
-Running with gitlab-runner 17.0.0~pre.88.g761ae5dd (761ae5dd)
-  on green-6.saas-linux-small-amd64.runners-manager.gitlab.com/default YKxHNyexq, system ID: s_a201ab37b78a
+Running with gitlab-runner 17.0.0 (44feccdf)
+  on ilt-gitlab-runner xZL9uN-ry, system ID: s_e1aab81f250d
 Resolving secrets
-Preparing the "docker+machine" executor
-00:19
+Preparing the "docker-autoscaler" executor
+00:33
+Dialing instance https://www.googleapis.com/compute/v1/projects/demosys-ilt-training-cloud/zones/us-central1-c/instances/added-scale-ilt-runner-group-1138177e63ca2c1e...
+Instance https://www.googleapis.com/compute/v1/projects/demosys-ilt-training-cloud/zones/us-central1-c/instances/added-scale-ilt-runner-group-1138177e63ca2c1e connected
 Using Docker executor with image golang ...
-Using docker image sha256:5905f95343e84d1f8f14aff8f8b83747fb39ea0e0fad52a9d14cf41860295fff for golang with digest golang@sha256:f43c6f049f04cbbaeb28f0aad3eea15274a7d0a7899a617d0037aec48d7ab010 ...
-Preparing environment
-00:06
-Running on runner-ykxhnyexq-project-58378461-concurrent-0 via runner-ykxhnyexq-s-l-s-amd64-1717165680-d1e5066e...
+Pulling docker image golang ...
+Using docker image sha256:92c72d51a65b247eb5672073192030d4964cee907770b0569665499e9880fa48 for golang with digest golang@sha256:ab1f5c47de0f2693ed97c46a646bde2e4f380e40c173454d00352940a379af60 ...
 ```
 
 The GitLab lab environment uses runner managers to help with scaling jobs. When your job starts, it first enters a queue. When a runner manager is available, it picks up the job. It then creates an instance and sets it up with the defined Docker image, in this case, the golang image. This image is pulled and loaded onto the runner, making it ready to start processing your job request.
 
 **Cloning your Git repository**
+
 After the environment setup, GitLab will clone your repository onto the runner.
 
 ```bash
+Preparing environment
+00:02
+Running on runner-xzl9un-ry-project-25858-concurrent-0 via ilt-autoscale-runner-manager-2...
 Getting source from Git repository
-00:01
+00:02
 Fetching changes with git depth set to 20...
-Initialized empty Git repository in /builds/scottcosentinogitlab/cicd_lab_rewrite/.git/
+Initialized empty Git repository in /builds/training-users/session-c68006ec/iua7f2zr/fundamentals/qa/cool-app-qa/.git/
 Created fresh repository.
-Checking out 4ae4ca35 as detached HEAD (ref is main)...
+Checking out e4f0de4d as detached HEAD (ref is initial-code)...
 Skipping Git submodules setup
-$ git remote set-url origin "${CI_REPOSITORY_URL}"
 ```
 
 After doing this, all of your code will be available on the runner. One important note is that your runner now has access to your Git repository and has a link to your remote repository. This means two things:

@@ -69,11 +69,11 @@ To initiate your parental leave, submit your time off by selecting `Parental Lea
 
 ## GitLab France S.A.S. Paid Time Off (Vacation)
 
-- GitLab France S.A.S. team members can review [statutory requirements for paid time off in relation to vacation](/handbook/people-group/paid-time-off/#gitlab-sas-france).
+- GitLab France S.A.S. team members can review [statutory requirements for paid time off in relation to vacation](/handbook/people-group/time-off-and-absence/time-off-types/).
 - GitLab France S.A.S. team members should be aware of their applicable leave categories and can review [the requirements for logging time away from work and the suggested order for using leave balances](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/#logging-time-away). (*_internally accessible only_)
 - Team members must always submit and carefully categorise their leave via Workday, which can be accessed via Okta, mobile and Slack.
 For any support or inquiries relating to Workday absence management or leave balances please open a [HelpLab ticket](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=2d2194a6475b7d1067429ee0026d4307) with the People Operations team, who will support or direct the query as needed.
-- GitLab team members are also entitled to [RTT time](/handbook/people-group/paid-time-off/#reduction-of-working-time-rtt) and we recognise this is different from PTO. Team members are responsible for ensuring that they are tracking and categorising their time accurately in Workday. When entering RTT time, team members should select the RTT time off category in Workday.
+- GitLab team members are also entitled to [RTT time](/handbook/people-group/time-off-and-absence/time-off-types/) and we recognise this is different from PTO. Team members are responsible for ensuring that they are tracking and categorising their time accurately in Workday. When entering RTT time, team members should select the RTT time off category in Workday.
 
 ## Sick Time
 

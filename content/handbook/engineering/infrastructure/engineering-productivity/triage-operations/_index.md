@@ -410,9 +410,15 @@ graph LR
 * Automation conditions:
   * A new note that starts with `@gitlab-bot label ~"label-name"` or `@gitlab-bot unlabel ~"label-name"` where `label-name` matches:
     * `group::*`, `type::*`, `feature::*`, `bug::*`, `maintenance::*`, `category:*`
-    * `backend`, `Contributor Success`, `database`, `documentation`, `frontend`, `handbook`, `UX`
-    * `security` (`label` only for community members)
+    * `backend`, `database`, `documentation`, `frontend`, `handbook`, `UX`
+    * `issues`, `issue list`, `merge requests`, `merge request widget`, `labels`
     * `workflow::in dev`, `workflow::ready for review`, `workflow::in review`, `workflow::complete`, `workflow::blocked`
+    * `aws:first-review-approved`, `aws:second-review-approved`
+    * `pipeline:run-all-jest`, `pipeline:run-all-rspec`
+    * `automation:ml wrong`
+    * `reproduced on GitLab.com`, `reproduced on GitLab Dedicated`, `reproduced on GitLab Self-Managed`, `reproduced on GitLab Dedicated for Gov`
+    * `Contributor Success`, `ActivityPub`
+    * `security` (label only for community members)
   * The note is posted by the author, an assignee, or a team member
 * **Note**: to add or remove multiple labels, list all labels after the command, for example: `@gitlab-bot label ~"group::project management" ~"type::bug"`
 * Automation actions:
@@ -859,6 +865,16 @@ Issues with the ~customer and ~type::bug labels should have a [severity label](/
 Note:
 
 1. The `~"automation:customer-bug-missing-labels"` is automatically removed when a severity label is set on the issue.
+
+#### Post a note on new epics missing the type label
+
+When a new epic is created, post a note addressing the author to consider adding a type label.
+
+* Automation conditions:
+  * For new epics under gitlab/gitlab-org group
+  * When a `~type::*` label is not present
+* Automation actions:
+  * Post a comment asking the author to consider adding one of the labels from ~type::feature, ~type::maintenance, ~type::bug or ~type::ignore.
 
 ## Resources
 

@@ -8,7 +8,7 @@ description: "This Hands-On Guide demonstrates how to configure testing for a bi
 ## Objectives
 
 - Handling different test types (unit, integration, end to end)
-- Using the `allow_failure`, `dependencies` / `needs`, and `before_script` / `after_script` keywords
+- Using the `allow_failure` keyword
 - Including a code coverage job
 
 In this lab, we will create a simple testing procedure for our Go application.
@@ -46,7 +46,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Leave all other options as default and select **Commit changes**.
+1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
 
 1. In your `ArrayUtils` directory, select **+ > New file**.
 
@@ -78,7 +78,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Leave all other options as default and select **Commit changes**.
+1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
 
       To run these tests, you can use the command `go test array/ArrayUtils`. Let’s see how we can integrate these tests into our CI/CD pipeline.
 
@@ -112,11 +112,11 @@ Generally, tests will run inside of the test stage of a CI/CD process.
 
 1. View the resulting pipeline. You will now see a test stage appear. In the test stage, you will see your test job. When you select the test job, you will see that the job runs the `go test array/ArrayUtils` command. If all of your code is correct, this stage should succeed without any errors.
 
-      Note that when we add the test stage, it automatically precedes our other stages like release. In this setup, if the tests fail for any reason, the stages afterwards will not run. In some cases, we may not want to cause future stages to fail if our current job fails.
+      Note that when we add the test stage to the start of our stages block, it precedes our other stages such as release. In this setup, if the tests fail for any reason, the stages afterwards will not run. In some cases, we may still want future stages to run if our current job fails. The next task will show you how to do that.
 
 ## Task C. Creating a failable job
 
-1. To allow a job to fail, you can add the `allow_failure` attribute to a job. The job should look like the code below.
+1. To allow a job to fail, you can add the `allow_failure` attribute to a job. Add the allow_failure attribute to your test job so it looks like the code below:
 
     ```yaml
     test go:
@@ -161,7 +161,7 @@ Generally, tests will run inside of the test stage of a CI/CD process.
 
     In this example, the final test looks for a value that does not exist in the array, but expects it to find the value. This test will always fail as we are expecting the wrong result.
 
-1. Select **Commit changes** and, commit the changes to a new branch called `failable-tests-branch`. Commit the code without a Merge Reuqest.
+1. Select **Commit changes** and commit the changes to a new branch called `failable-tests-branch`. Commit the code without a Merge Request.
 
 1. Monitor the progress of your test job.
 

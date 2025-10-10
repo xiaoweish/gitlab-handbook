@@ -736,6 +736,10 @@ Below is some more information to help you get set up with your [Navan](https://
 - Team members can view if their reimbursements have been processed successfully or failed on both mobile and desktop versions. If the reimbursement fails, the team member will receive a notification and how to fix it in Navan.
 - Now let's start booking!
 
+### Navan End Users Guide
+
+- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab. 
+
 ### Navan Loyalty Program
 
 - Travelers earn Navan Loyalty Points s when booking hotels in Navan.

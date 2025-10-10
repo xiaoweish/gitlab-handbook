@@ -161,7 +161,7 @@ If you worked at an office before, you might miss interacting with your coworker
 
 ### Set up work-life boundaries
 
-Be intentional about planning your [time off](/handbook/people-group/paid-time-off/).
+Be intentional about planning your [time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 When you're not working, disconnect by turning off Slack and closing down your email client. At GitLab, this only works if all team members abide by the [communication guidelines](https://about.gitlab.com/blog/2016/03/23/remote-communication/#asynchronous-communication-so-everyone-can-focus). It also helps to enable the "working hours" feature on your calendar so that team members in other time zones know when to schedule meetings.
 
 ### Get accustomed to the communication preferences of your co-workers

@@ -25,7 +25,7 @@ description: >-
 
 ### Schedule
 
-Forums are scheduled every two weeks. They are 60 minutes long to allow up to three team members to share for 15 minutes, plus 5 minutes of discussion time with the attendees.
+Forums are scheduled every two weeks. They are 60 minutes long to allow up to three team members to share for 15 minutes, plus 5 minutes of discussion time with the attendees. A fourth speaker spot is available to allow for flexibility in scheduling, but ideally most UX forums should only have three speakers.
 
 - To be inclusive of our distributed team, we alternate the meeting start time every other occurrence to be either Americas/LAC/EMEA friendly or APAC friendly.
 - Each forum is hosted by a Product Design Manager.
@@ -39,9 +39,11 @@ Forums are scheduled every two weeks. They are 60 minutes long to allow up to th
 
 If a speaker can't share on their assigned date, it's their responsibility to make a trade. To make a trade:
 
-- Announce in the `#ux` channel and during the UX weekly call that you'd like to trade.
+- Announce in the `#ux` channel that you'd like to trade.
 - After you identify a trade, make an MR to update the schedule.
 - Ask your Product Design Manager to review and merge.
+
+**Live presentation is required**. Please do not record your topic in advance. The value of UX Forums comes from real-time discussion, the ability for attendees to ask questions and engage directly with you about your work, and the opportunity to share your work live with team members. Since we work remotely, these forums are one of the few occasions for this kind of direct interaction.
 
 {{% include "includes/product/ux-forum-schedule.md" %}}
 

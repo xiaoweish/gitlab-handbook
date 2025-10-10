@@ -55,7 +55,7 @@ At minimum, controlled documents should cover the following key topic areas:
 
 Creation of, or changes to, controlled documents must be approved by management or a formally designated representative of the owning department as defined in the Code Owners file prior to publishing.
 
-Most controlled documents will be published to our public facing [handbook](/). However, if there is [non public data](/handbook/security/standards/data-classification-standard/) included in the controlled document, it should be published via an *internal facing only* mechanism (e.g. an internal GitLab project or an internal only handbook page). Controlled documents should be accessible to all internal team members.
+Most controlled documents will be published to our public facing [handbook](/). However, if there is [non public data](/handbook/security/policies_and_standards/data-classification-standard/) included in the controlled document, it should be published via an *internal facing only* mechanism (e.g. an internal GitLab project or an internal only handbook page). Controlled documents should be accessible to all internal team members.
 
 #### Handbook header
 
@@ -80,7 +80,7 @@ Exceptions to Controlled Documents must be tracked and approved by the Controlle
 
 Information security considerations such as regulatory, compliance, confidentiality, integrity and availability requirements are most easily met when companies employ centrally supported or recommended industry standards. Whereas GitLab operates under the principle of least privilege, we understand that centrally supported or recommended industry technologies are not always feasible for a specific job function or company need. Exceptions from the aforementioned standard or recommended technologies is discouraged. However, it may be considered provided that there is a reasonable, justifiable business and/or research case for a Controlled Document exception; resources are sufficient to properly implement and maintain the alternative technology; the process outlined in this and other related documents is followed and other policies and standards are upheld.
 
-In the event a team member requires an exception from the standard course of business or otherwise allowed by policy, the requester must submit an [Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/exceptions/issues/new?issuable_template=exception_request) to the Security Assurance Department, which contains, at a minimum, the elements outlined in the issue template.
+In the event a team member requires an exception from the standard course of business or otherwise allowed by policy, the requester must submit an [Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/exceptions-management/-/issues/new?issuable_template=controlled_documents_exception_request) to the Security Assurance Department, which contains, at a minimum, the elements outlined in the issue template.
 
 Exception request approval requirements are documented within the issue template. The requester should tag the appropriate individuals who are required to provide an approval per the approval matrix.
 
@@ -104,5 +104,5 @@ Once an exception request is submitted, the following general flow will commence
 ## References
 
 - [GCF Compliance Controls](/handbook/security/security-assurance/security-compliance/sec-controls/)
-- [Data Classifiation Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classifiation Standard](/handbook/security/policies_and_standards/data-classification-standard/)
 - [Controlled Documents Work Instruction](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance/controlled-documents-program/-/blob/main/runbooks/controlled_document_annual_review_work_instruction.md)

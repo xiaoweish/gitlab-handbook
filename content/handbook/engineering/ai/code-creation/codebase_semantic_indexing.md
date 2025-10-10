@@ -5,7 +5,7 @@ description: "Advanced code search and discovery capabilities"
 
 ## Overview
 
-Codebase Semantic Indexing enhances code search and discovery by understanding the meaning and context of code, rather than relying solely on keyword matching. This enables developers to find relevant code more effectively and discover related functionality across large codebases. This is done by indexing projects and creating code embeddings which are searchable. 
+Codebase Semantic Indexing enhances code search and discovery by understanding the meaning and context of code, rather than relying solely on keyword matching. This enables developers to find relevant code more effectively and discover related functionality across large codebases. This is done by indexing projects and creating code embeddings which are searchable.
 
 This project is also known as:
 
@@ -29,3 +29,10 @@ Embeddings are numerical representations that capture the semantic meaning of te
 ## Documentation
 
 - [Epic](https://gitlab.com/groups/gitlab-org/-/epics/16910)
+- [Blueprint: Codebase as Chat Context](../../architecture/design-documents/codebase_as_chat_context/_index.md)
+- [Blueprint: Code Embeddings](../../architecture/design-documents/codebase_as_chat_context/code_embeddings.md)
+
+## Runbook and Monitoring
+
+- [Runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/ai-active-context/README.md#monitoring)
+- [Dashboard](https://log.gprd.gitlab.net/app/r/s/tyyS8)

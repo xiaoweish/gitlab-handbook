@@ -11,7 +11,7 @@ This handbook page provides an overview of data definitions and data models used
 - [DBT Docs](https://dbt.gitlabdata.com/#!/overview) - This resource contains comprehensive documentation on all available dbt models. This is a great starting point to understanding our models. For specific People Models, please reference the **Commonly Used Data Models** section below for a starting point.
 - [Definitive guides to data subject areas](/handbook/enterprise-data/data-governance/data-catalog/) managed by the Data team.
 - [Documentation on data pipelines](/handbook/enterprise-data/platform/pipelines/) for the technically curious analyst. This page goes into each data source and extraction details.
-- [People Group Tech Stack Guide](/handbook/people-group/tech-stack-guide-workday/) for overview of all the integrations that go into and out of our HR systems and all the tools we use.
+- [People Group Tech Stack Guide](/handbook/people-group/) for overview of all the integrations that go into and out of our HR systems and all the tools we use.
 
 ## People Group Data Dictionary
 
@@ -139,7 +139,7 @@ Systems used by the People Group
 |---|---|---|---|
 | [R (Language)](/handbook/enterprise-data/platform/rstudio/)   | A programming language and software environment used for statistical analysis, graphical representation, and reporting, popular in data analysis and scientific research. |  |  |
 | [Tableau](/handbook/enterprise-data/platform/tableau/) | Primary data visualization tool at GitLab |  |  |
-| [Workday](/handbook/people-group/tech-stack-guide-workday/) | Current Human Resource Management Systems (HRMS) and the SSoT for all team member related data on or after 2022-06-16 and SSoT for all Absence data on or after 2024-09-01 |  |  |
+| [Workday](/handbook/people-group/) | Current Human Resource Management Systems (HRMS) and the SSoT for all team member related data on or after 2022-06-16 and SSoT for all Absence data on or after 2024-09-01 |  |  |
 | [Greenhouse](/handbook/hiring/) | Current Applicant Tracking System (ATS) at GitLab and the SSOT for all recruiting metrics |  |  |
 | Time Off by Deel | Current absence management support tool at GitLab integrated with Workday which is the SSoT for Absence. |  |  |
 | Sisense (formerly Periscope) | Former data visualization tool at GitLab |  |  |

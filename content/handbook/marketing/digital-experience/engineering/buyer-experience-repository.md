@@ -6,6 +6,8 @@ description: >-
 
 ## Overview
 
+NOTE: This repository is deprecated. Content for the marketing website now lives at the [about.gitlab.com repository](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com). Stay tuned for updates to this page. 
+
 ### Technical Architecture
 
 1. **[Nuxt.js](https://nuxt.com/):** A vue.js static site generator

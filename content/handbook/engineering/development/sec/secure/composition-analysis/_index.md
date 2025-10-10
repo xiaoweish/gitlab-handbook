@@ -220,7 +220,7 @@ You can search for `SLA::Breached` issues in the issue tracker using the followi
 #### Gemnasium vulnerabilities
 
 Since the new Dependency Scanner analyzer is FedRAMP supported, Gemnasium is no longer FedRAMP supported. Therefore, treat all Gemnasium vulnerabilities as `non-FedRAMP findings` when following SLA exception processes.
-Refer to the [SLA exceptions handbook page](../../../../../security/product-security/vulnerability-management/sla-exceptions.md) for process details.
+Refer to the [SLA exceptions handbook page](/handbook/security/product-security/vulnerability-management/sla-exceptions.md) for process details.
 
 #### Triaging vulnerabilities
 
@@ -434,6 +434,11 @@ Additional notes:
 
 The OCS module is part of the [`gitlab-agent`](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent) project which is maintained by the `Environments` group. The `Composition Analysis` group is responsible for maintaining only the OCS module.
 
+### Dependency Management
+
+- [orchestrator](https://gitlab.com/gitlab-org/security-products/dependency-management/orchestrator)
+- [updater](https://gitlab.com/gitlab-org/security-products/dependency-management/updater)
+
 ### Semver dialects gem
 
 - [semver_dialects](https://gitlab.com/gitlab-org/ruby/gems/semver_dialects)
@@ -509,6 +514,8 @@ and follow the included directions.
 
 - [Stage Group dashboard on Grafana](https://dashboards.gitlab.net/d/stage-groups-composition_analysis/stage-groups-group-dashboard-secure-composition-analysis?orgId=1)
 - [Continuous Vulnerability Scanning (background processing on the gitlab.com rails platform)](https://log.gprd.gitlab.net/app/r/s/OBQOB)
+- [Dependency Scanning SBOM scan API](https://log.gprd.gitlab.net/app/r/s/fhYY5)
+- [Dependency Scanning analyzers metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3648287/views)
 
 ## Runbooks
 

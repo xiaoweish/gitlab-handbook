@@ -164,7 +164,7 @@ The impact of changes to sections, stages, groups, and categories is felt [acros
 
 For all additions, renames, and removals, use the [Group-Stage-Category-Change issue template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md) for a list of tasks, which includes:
 <!-- If updating these links, please update the template as well. -->
-1. [Workday changes](/handbook/people-group/workday-guide/#workday-guides)
+1. [Workday changes](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
 1. [GitLab Bot auto-labeling](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#auto-labelling-of-issues-and-merge-requests)
 1. [Slack channel naming](/handbook/communication/chat/#channel-categories)
 1. [Updating handbook references](/handbook/about/editing-handbook/#moving-deleting-or-renaming-a-page)

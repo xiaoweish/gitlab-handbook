@@ -30,7 +30,7 @@ This page outlines the DBO team's incident escalation policy.
 
   * NB1: Due to limited staffing, i.e. having only one person in AMER timezone, there will be times during the business day, within multiple timezones, where there will not be anyone able to respond.  We understand the criticality of responding to S1/S2 incidents and we will make every effort to ensure there is adequete and timeliness in our responses, but given the current staffing levels, we are not at this point adhereing to a hard SLO. To do justice to this situation, it is also expected that schedules are changed on an ad-hoc bases.
 
-  * NB2: DBRE will join incidents as a subject matter expert in a consultative capacity and there should be no expectation that the DBRE is solely responsible for a resolution of the escalation. There may be times where DBRE needs to escalate to other subject matter experts, such as the [Database Framework (DBF) team](../database-framework/), in order to make headway on the incident at hand.
+  * NB2: DBRE will join incidents as a subject matter expert in a consultative capacity and there should be no expectation that the DBRE is solely responsible for a resolution of the escalation. There may be times where DBRE needs to escalate to other subject matter experts, such as the [Database Framework (DBF) team](../../../data-engineering/data-frameworks/database-framework/), in order to make headway on the incident at hand.
 
 ## Escalation Process
 

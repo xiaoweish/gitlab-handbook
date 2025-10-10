@@ -197,7 +197,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
   counterpart: aromaniello
   gitlab_saas_tag: '@ajrom'
   slack_channel: '#people-connect|#peopleops-eng'
-  handbook_page: 'https://handbook.gitlab.com/handbook/people-group/engineering/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/people-group/'
   issue_tracker: 'https://gitlab.com/gitlab-com/people-group/peopleops-eng/people-group-engineering/-/issues'
 - sec_compliance_commercial:
   team_name: 'Security Compliance (Commercial)'

@@ -1,6 +1,6 @@
 ---
 title: "Simon Mundy's README"
-description: "Learn more about working with Simon Mundy, VP Corporate Controller"
+description: "Learn more about working with Simon Mundy, Chief Accounting Officer"
 ---
 
 ## Why I'm at GitLab
@@ -39,7 +39,7 @@ I am at GitLab as I believe in the huge market opportunity and best in class fun
 
 ## My Role
 
-1. VP Corporate Controller leading:
+1. Chief Accounting Officer leading:
     - SEC Reporting
     - Technical Accounting
     - General Ledger (GL) Accounting

@@ -358,6 +358,10 @@ We use dbt for all transformations in the warehouse. [We require tests on all ne
 
 ### Data Quality Incidents
 
+Data quality incidents are a subset of the broader [Data Team Incident Management](/handbook/enterprise-data/data-governance/incident-management/) process. 
+
+When data quality issues meet the [incident criteria](/handbook/enterprise-data/data-governance/incident-management#3-incident-creation), they should be escalated to incident status following the established incident management procedures.
+
 #### Resulting in Permanently Lost Data
 
 | Line | Issue | Impacted Data Source | Impact                                                                                                                            | Impact Window                                                                             |

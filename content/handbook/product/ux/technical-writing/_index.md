@@ -285,7 +285,7 @@ and the docs.gitlab.com [LookerStudio dashboard](https://lookerstudio.google.com
 
 ## Technical Writer PTO
 
-When Technical Writers take [paid time off](/handbook/people-group/paid-time-off/), the rest of the team provides coverage for them.
+When Technical Writers take [paid time off](/handbook/people-group/time-off-and-absence/time-off-types/), the rest of the team provides coverage for them.
 These team members may require additional context for requests. Requests are incorporated into the list of stage/group and
 feature priorities for *their* primary groups.
 
@@ -306,7 +306,7 @@ This issue can describe exactly who is providing coverage, for what, and by what
 
 When taking PTO, Technical Writers:
 
-1. Ensure their [out-of-office messaging](/handbook/people-group/paid-time-off/#communicating-your-time-off) reflects the available mechanisms for coverage.
+1. Ensure their [out-of-office messaging](/handbook/people-group/time-off-and-absence/time-off-types/) reflects the available mechanisms for coverage.
    It's important to keep GitLab.com statuses up-to-date to ensure:
 
    - [Reviewer Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg7&order=-1&visible=maintainer%7Cdocs) can make accurate suggestions.
@@ -338,50 +338,32 @@ The assigned writer does not need to do the work. When they check the queue, the
 Along with Technical Writers' normally assigned work, there are recurring tasks
 that need to be regularly completed:
 
-- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
-- **Monthly doc version:** At the end of each milestone, a Technical Writer [creates the monthly version for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
-
-  Schedule:
-
-  <!-- vale handbook.Spelling = NO -->
-
-  - 18.9: {{< member-by-name "Brendan Lynch" >}}
-  - 18.8: {{< member-by-name "Evan Read" >}}
-  - 18.7: {{< member-by-name "Amy Qualls" >}}
-  - 18.6: {{< member-by-name "Ashraf Khamis" >}}
-  - 18.5: {{< member-by-name "Zach Painter" >}}
-  - 18.4: {{< member-by-name "Lysanne Pinto" >}}
-  - 18.3: {{< member-by-name "Isaac Durham" >}}
-  - 18.2: {{< member-by-name "Lorena Ciutacu" >}}
-  - 18.1: {{< member-by-name "Phillip Wells" >}}
-  - 18.0: {{< member-by-name "Roshni Sarangadharan" >}}
-  - 17.11: {{< member-by-name "Achilleas Pipinellis" >}}
-
-  <!-- vale handbook.Spelling = YES -->
-
+- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. For assignments, see the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) page.
+- **Monthly documentation release:** At the end of each milestone, a Technical Writer [creates the monthly release for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
 - **Docs project maintenance tasks:** Each month, one Technical Writer is assigned to complete maintenance tasks for the documentation site and its content. This involves [creating a new issue using the `tw-monthly-tasks` template](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues/new?issue[title]=Docs%20project%20maintenance%20tasks%2C%20Month%20YYYY&issuable_template=tw-monthly-tasks) in the `technical-writing` project to track maintenance work. If additional work beyond what's described in the maintenance issue is required, the Technical Writer creates merge requests and additional issues as needed.
 
-  Schedule:
+### Schedule
 
-  <!-- vale handbook.Spelling = NO -->
+<!-- vale handbook.Spelling = NO -->
 
-  - April 2026: {{< member-by-name "Ryan Lehmann" >}}
-  - March 2026: {{< member-by-name "Brendan Lynch" >}}
-  - February 2026: {{< member-by-name "Evan Read" >}}
-  - January 2026: {{< member-by-name "Amy Qualls" >}}
-  - December 2025: {{< member-by-name "Ashraf Khamis" >}}
-  - November 2025: {{< member-by-name "Zach Painter" >}}
-  - October 2025: {{< member-by-name "Lysanne Pinto" >}}
-  - September 2025: {{< member-by-name "Isaac Durham" >}}
-  - August 2025: {{< member-by-name "Lorena Ciutacu" >}}
-  - July 2025: {{< member-by-name "Phillip Wells" >}}
-  - June 2025: {{< member-by-name "Achilleas Pipinellis" >}}
+| Version | Month | Release post check | Monthly doc release | Maintenance tasks |
+|---------|-------|------------------------------|---------------------|-------------------|
+| 18.10| March 2026 | TBD | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
+| 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
+| 18.8 | January 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} |
+| 18.7 | December 2025 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} | {{< member-by-name "Ashraf Khamis" >}} |
+| 18.6 | November 2025 | {{< member-by-name "Amy Qualls" >}} | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} |
+| 18.5 | October 2025 | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} |
+| 18.4 | September 2025 | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Isaac Durham" >}} |
+| 18.3 | August 2025 | {{< member-by-name "Russell Dickenson" >}} | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} |
+| 18.2 | July 2025 | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} |
+| 18.1 | June 2025 | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
 
-  <!-- vale handbook.Spelling = YES -->
+<!-- vale handbook.Spelling = YES -->
 
 ## Reviews
 
-Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](../../product/product-categories/#devops-stages) or other specialties.
+Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](/handbook/product/categories/#devops-stages) or other specialties.
 
 ### Levels of edit
 
@@ -427,7 +409,7 @@ These items receive a **light** edit:
 These items receive a **medium** edit:
 
 - Day-to-day product documentation requests:
-  - New feature work (from [stage groups](../../categories/#devops-stages))
+  - New feature work (from [stage groups](/handbook/product/categories/#devops-stages))
   - Improvements
   - Bug fixes
   - Community contributions
@@ -445,7 +427,7 @@ can efficiently perform the necessary verification.
 
 ### Review workflow
 
-To balance [velocity](/handbook/engineering/development/principles/#the-importance-of-velocity) and quality, the Technical Writers use this workflow:
+To balance [velocity](/handbook/engineering/development/principles/#velocity) and quality, the Technical Writers use this workflow:
 
 - When a Technical Writer opens a merge request, another Technical Writer must review and merge.
   - The Technical Writer should not approve or merge their own MR. Instead, they should [request a review](#selecting-a-reviewer) from a peer with Maintainer access. The reviewer merges the MR after the final approval.

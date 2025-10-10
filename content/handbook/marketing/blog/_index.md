@@ -28,15 +28,19 @@ If you have questions about the GitLab Blog, please reach out to [sgittlen@gitla
 
 ## How to suggest a blog idea - NEW PROCESS {#how-to-suggest-a-blog-post}
 
-Please create an issue using the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+To suggest a blog idea, create an issue using the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
 
-- Answer all the questions on the template. They help us provide feedback on your idea.
+When submitting your idea:
+
+- Answer all the questions in the template. They help us provide feedback on your idea.
 - Submit your idea at least two weeks before your targeted publication date.
-- For corporate/comms requests or blogs on a tight turnaround, please submit an issue and reach out to @sgittlen directly.
+- For corporate/comms requests or blogs on a tight turnaround, submit the issue and reach out to @sgittlen directly.
 
-The blog editor will review the pitch and either a) greenlight the post, b) offer suggestions for improvements, or c) explain why the idea might not be a fit for the blog and offer other ideas for getting the message out.
+**Note:** You can also notify the Blog team of a typo or request a change via the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
 
-**Note: You can also notify the Blog team of a typo or request a change via the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+The blog editor will review your pitch and either a) approve the post, b) offer suggestions for improvements, or c) explain why the idea might not be a fit for the blog and offer other ideas for getting the message out.
+
+**For newsletter content requests:** Add your request to [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902).
 
 ### External contributions
 
@@ -142,7 +146,6 @@ Chat channels:
 - Use `#content` for questions (also tag @sgittlen)
 - Use `#content-updates` to see updates on recently published articles
 - Slack @sgittlen directly
-- Add newsletter content requests to [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902)
 
 ## Other related pages
 

@@ -1,6 +1,9 @@
 ---
 title: "Security and Technology Operational Risk Management (STORM) Program & Procedures"
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_ra
 ---
 
 {{% panel header="**Not a GitLab team member but want to provide feedback on our STORM program?**" header-bg="primary" %}}

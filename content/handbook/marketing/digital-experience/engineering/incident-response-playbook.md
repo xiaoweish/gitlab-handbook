@@ -9,9 +9,9 @@ This page offers insights into incidents occurring on the GitLab marketing site,
 
 At the outset, it's important to note the diverse composition of our marketing site, consisting of multiple projects. While all deployments converge into the same GCP bucket, they employ varying technologies for website generation.
 
-1. The Marketing site is composed of multiple repositories: the [blog](https://gitlab.com/gitlab-com/marketing/digital-experience/gitlab-blog), [www](https://gitlab.com/gitlab-com/www-gitlab-com), [navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), [slippers](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui) and [buyer experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience).
+1. The Marketing site is composed of multiple repositories: [www](https://gitlab.com/gitlab-com/www-gitlab-com), [navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), [slippers](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui) and primarily [about.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com).
 
-1. www-gitlab-com, Buyer Experience, and the Blog generate pages during the build process and upload these artifacts to a single GCP bucket. Upon pipeline execution, all artifacts are consolidated within the `/public` directory on our GCP bucket.
+1. www-gitlab-com and about.gitlab.com generate pages during the build process and upload these artifacts to a single GCP bucket. Upon pipeline execution, all artifacts are consolidated within the `/public` directory on our GCP bucket.
 
 ### What level is this incident?
 
@@ -83,7 +83,7 @@ We now use [incidents](https://docs.gitlab.com/ee/operations/incident_management
         1. [Megan Filo](https://gitlab.enterprise.slack.com/archives/D02SNEUHZ3L)
     3. Pacific Timezone (UTC−8):
         1. [Javier Garcia](https://gitlab.enterprise.slack.com/team/U014QDEP73L)
-1. Incident created by DEX team member based on the project. For example, an outage in the Buyer Experience project would be created [here](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new?issuable_template=root-cause-analysis&issue%5Bissue_type%5D=incident#). Note: Any time we would create an issue for an outage, **create an incident instead**. Make sure we open incidents in the appropriate project as this affects our reporting and metrics. As a general rule, an incident should be created if we are [circumventing the triage process](/handbook/marketing/digital-experience/#labels-and-workflow-boards), there is no existing open issue, and our site uptime is affected.
+1. Incident created by DEX team member based on the project. For example, an outage in the about.gitlab.com project would be created [here](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/new?type=ISSUE). Note: Any time we would create an issue for an outage, **create an incident instead**. Make sure we open incidents in the appropriate project as this affects our reporting and metrics. As a general rule, an incident should be created if we are [circumventing the triage process](/handbook/marketing/digital-experience/#labels-and-workflow-boards), there is no existing open issue, and our site uptime is affected.
     1. Consider filling the Severity, and [Timeline Events](https://docs.gitlab.com/ee/operations/incident_management/incident_timeline_events.html) when appropriate. 
     1. After the incident is resolved, you may close the incident. This is what affects our time to resolve outage metric(Time to Resolve = Time Incident was closed - Time Incident was opened). 
 

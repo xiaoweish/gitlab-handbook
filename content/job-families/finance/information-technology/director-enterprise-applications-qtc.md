@@ -51,7 +51,7 @@ The Director, Enterprise Applications (Lead to Cash) is a [grade 10](/handbook/t
 
 - [Benefits to support your health, finances, and well-being](https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [All remote](https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/), [asynchronous](https://about.gitlab.com/company/culture/all-remote/asynchronous/) work environment
-- [Flexible Paid Time Off](/handbook/people-group/paid-time-off/)
+- [Flexible Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Team Member Resource Groups](https://about.gitlab.com/company/culture/inclusion/erg-guide/#:~:text=Definition%20of%20the%20TMRG%20%2D%20Team%20Member%20Resource%20Groups,-TMRGs%20are%20voluntary&text=The%20purpose%20for%20this%20type,developing%20the%20sense%20of%20belonging.)
 - [Equity Compensation & Employee Stock Purchase Plan](/handbook/total-rewards/stock-options/)
 - [Growth and Development Fund](/handbook/people-group/learning-and-development/growth-and-development/)

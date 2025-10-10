@@ -15,11 +15,11 @@ To start, in the left sidebar, select **Groups**.
 
 1. In the **Groups** section, select the dropdown arrow on the left of **Training Users**. 
 
-1. Below **Training users**, you should now see a group with a name like **Session <string of characters and numbers>**.
+1. Below **Training users**, you should now see a group with a name like **Session XXXXXXXX**.
 
-1. Click the dropdown arrow next to the **Session** group. You should now see a group named **My Test Group - <string of characters and numbers>**. Click this group to access it.
+1. Click the dropdown arrow next to the **Session** group. You should now see a group named **My Test Group - XXXXXXXX**. Click this group to access it.
 
-This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session <string of characters and numbers>**. Inside of these groups is a set of subgroups, one group for each student in the class. The **My Test Group** subgroup is your own group, which you can organize and modify in any way you like.
+This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session XXXXXXXX**. Inside of these groups is a set of subgroups, one group for each student in the class. The **My Test Group** subgroup is your own group, which you can organize and modify in any way you like.
 
 ## Task B. Creating a Group Structure
 
@@ -42,7 +42,7 @@ Take some time here to consider a structure for these two teams. After consideri
 
 1. Select **My Test Group** from the breadcrumbs again to return to your main group. You will now see two groups: `Development` and `QA`. 
 
-Next, we can structure subgroups for both team's projects. Since the development applications have many projects, it makes sense to create a subgroup for each project type.
+    Next, we can structure subgroups for both team's projects. Since the development applications have many projects, it makes sense to create a subgroup for each project type.
 
 1. Select the `Development` group.
 
@@ -93,6 +93,8 @@ Let's learn the basics of creating issues in GitLab.
 1. Enter any description you like.
 
 1. Select **Create issue**.
+
+1. Open up your new issue by clicking on the name of the issue in the issue list. This will open it up in a side pane on the right hand side of your screen. 
 
 By following this process, you created an issue related to your **Cool App QA** project. Let's discuss some of the details related to your issue. In the center, you will see your issue description, as well as activity for the issue and an area to add comments and discussions. Every issue can have child items, which are smaller tasks related to the issue. Issues can also be linked to other issues to show relationships between issues. 
 

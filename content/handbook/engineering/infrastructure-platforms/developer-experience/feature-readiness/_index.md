@@ -5,36 +5,51 @@ description: "Feature Readiness group within Developer Experience sub-department
 
 ## Mission
 
-To build and maintain a framework to ensure the readiness and consistent high quality of features being developed, maintained and delivered by GitLab. 
+The Feature Readiness team empowers GitLab's development teams to deliver high-quality, production-ready features through comprehensive assessment frameworks and actionable quality insights. We provide the tools, processes, and visibility needed to ensure features meet GitLab's platform readiness standards before reaching our customers.
 
 ## Vision
 
-To enable GitLab's development teams to follow the same readiness criteria for each feature developed and the ability to ensure the consistent high quality of each feature throughout each stage of the SDLC.
+Establish feature readiness as a foundational component of GitLab's DevEx platform that provides a single, easily discoverable entry point to platform readiness requirements. Through this platform, every engineer will confidently ship high-quality features with rapid feedback on production readiness, feature quality, and compliance—strengthening cross-department alignment and standardizing development practices to enable more consistent and efficient feature delivery across all GitLab platform offerings.
 
-- Optimized and efficient feedback loops
-  - Automate feature readiness policies with actionable feedback
-  - The use of data to ensure critical user journeys meet quality scorecard expectations and feature readiness criteria
-- Reduced cognitive load
-  - Simplify operation of test tools and frameworks used for e2e testing
-- Improved flow state
-  - Define feature readiness policies that can be adopted to use by all development teams
-  - Enable self-servicing capabilities of testing tools and test failure triage 
+## What We Do
 
-Engineers in this team support Feature Readiness projects.
+### Quality Insights
+
+We develop and maintain an analytics dashboard that provides continuous visibility into feature quality health through measurable criteria across multiple categories including Test Health, Security, Performance, Infrastructure, and User Impact.
+Our Quality Insights app serves as both a measurement tool and a quality benchmark, helping teams make data-driven decisions to improve feature quality.
+
+## Framework for Platform Readiness Enablement Process (PREP)
+
+We provide automated, AI assisted assessment capabilities that evaluate features against requirements in multiple categories across all development stages,
+integrated directly into the development workflow. Our systems ensure every feature meets platform expectations across the SDLC, reducing manual overhead while maintaining comprehensive quality checks.
+
+## Roadmap
+
+### Immediate (FY26-Q3)
+
+For the PREP process, our immediate focus is on establishing automated discovery capabilities for [Platform Readiness Enablement Process (PREP)](https://gitlab.com/gitlab-org/architecture/readiness) process:
+
+1. **Feature Epic Discovery System**: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
+2. **Framework Awareness & Adoption**: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
+
+At the same time we are investigating options for automating the PREP process. Options we are investigating are:
+
+* Using Duo Agent Platform (DAP) for initiating, coordinating and completing the assessments
+* Using a custom tool that utilizes an LLM (such as Claude) along with GitLab's official MCP server to initiate, drive and complete the assessments.
+
+For the Quality insights, the team is focused on introducing Quarantine Tests metric in the Test Health vertical.
+
+### Next (FY26-Q4 to FY27-Q1)
+
+TBA
+
+### Future (FY27-Q2 and beyond)
+
+TBA
 
 ## Team members
 
-Engineering Manager: Kassandra Svoboda
-
-| S.No     |                    |
-|------    |-------------------------|
-| 1        | Richard Chong (@richard.chong)   |
-| 2        | Sanad Liaquat (@sliaquat)    |
-| 3        | Sofia Vistas (@svistas)      |
-
-## OKRs
-
-Every quarter, the team commits to [Objectives and Key Results (OKRs)](/handbook/company/okrs/). The below shows current quarter OKRs and is updated regularly as the quarter progresses.
+{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 ## Working with us
 
@@ -54,19 +69,15 @@ Our preference is to work asynchronously, within our projects issues trackers.
 
 The team does have a set of regular synchronous calls:
 
-- Feature Readiness Team meeting
-- 1-1s between the Individual Contributors and Engineering Manager
+* Feature Readiness Team meeting
+* 1-1s between the Individual Contributors and Engineering Manager
 
 ### Project Management
 
-The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure/platforms/project-management/) and is shared between all Infrastructure Platform teams. Please read this first.
+The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure/platforms/project-management/) and is shared between all Infrastructure Platform teams.
 
-Project management links
-
-- [Team board for Developer Experience: Performance Enablement](https://gitlab.com/groups/gitlab-org/-/boards/8955771?label_name[]=team%3A%3Aperformance%20enablement)
-- Team [project status epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/102)
-- Team [roadmap epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/134)
+For more information on current projects, refer to [parent epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/102).
 
 #### Status Updates
 
-- ASYNC weekly epic project status updates
+* ASYNC weekly epic project status updates

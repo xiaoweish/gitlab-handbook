@@ -51,7 +51,13 @@ We will manage the association of the runner and deployment of runner configurat
 
 Let's take a look at how this is structured:
 
-1. First, let's add our token securely to our project as a project-level variable. Navigate to **Settings > CI/CD** and expand the **Variables** section. Select **Add variable**. In the pane on the right, type GITLAB_RUNNER_TOKEN into the **Key** field, and paste your runner token into the **Value** field.
+1. First, let's add our token securely to our project as a project-level variable. Navigate to **Settings > CI/CD** and expand the **Variables** section.
+
+1. Select **Add variable**. In the pane on the right, type GITLAB_RUNNER_TOKEN into the **Key** field, and paste your runner token into the **Value** field.
+
+1. Set the **Visibility** of your variable to **Visible**. This will make sure that the value written to the `config.toml` file is not set to **[MASKED]**, which is the value printed out for masked variables.
+
+1. Click **Add variable**.
 
 1. Navigate to your project repository.
 
@@ -277,7 +283,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
 
 1. Click the arrow next to **Runners** to expand the Runners section.
 
-1. Toggle Enable instance runners for this project **off**.
+1. Toggle `Turn on instance runners for this project` **off**.
 
 1. Navigate back to your code repository.
 
@@ -292,7 +298,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
       CMD ["npm", "start"]
       ```
 
-1. Select **Commit changes**.
+1. Commit this file.
 
 1. Select your `.gitlab-ci.yml` file.
 
@@ -337,7 +343,7 @@ For future labs, it is best to use the instance runners to ensure consistency in
 
 1. Click the arrow next to **Runners** to expand the Runners section.
 
-1. Toggle **Enable instance runners for this project** to **on**.
+1. Toggle `Turn on instance runners for this project` to **on**.
 
 1. Pause your assigned project runner by selecting the pause button.
 

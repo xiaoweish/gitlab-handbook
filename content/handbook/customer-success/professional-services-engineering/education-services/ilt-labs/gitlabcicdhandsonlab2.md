@@ -63,7 +63,7 @@ Let’s introduce a new job that adds a release based on the current project cod
         - echo "Generating the latest release!"
     ```
 
-1. The release job requires a special CLI tool. Copy the code below to specify an image that contains the required tool:
+1. The release job requires a special CLI tool. Add the image that contains the required tool to your release job as per the code below:
 
     ```yml
     release job:
@@ -73,7 +73,7 @@ Let’s introduce a new job that adds a release based on the current project cod
         - echo "Generating the latest release!"
     ```
 
-1. To create a release, you need to provide a `tag_name` and a `description` for the release. To produce a unique version number, we will use the `CI_PIPELINE_IID` built in variable. This variable contains a project level ID of the current pipeline. Add the code below the `image` of your `release job` job.
+1. To create a release, you need to provide a `tag_name` and a `description` for the release. To produce a unique version number, we will use the `CI_PIPELINE_IID` built in variable. This variable contains a project level ID of the current pipeline. Add the release keyword below the `script` of your `release job` job:
 
     ```yml
       image: registry.gitlab.com/gitlab-org/release-cli:latest
@@ -119,9 +119,9 @@ Let’s introduce a new job that adds a release based on the current project cod
 
 ## Task B. Merge Request Pipelines
 
-Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit, however, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a Merge Request pipeline.
+Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit. However, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a Merge Request pipeline.
 
-A Merge Request pipeline will run every time you make a change to a branch in a Merge Request. By controlling the flow for Merge Requests, we can prevent releases from running until they are fully merged.
+A Merge Request pipeline will run every time you make a change to a branch with an open Merge Request. By controlling the flow for Merge Requests, we can prevent releases from running until they are fully merged.
 
 To define a job that runs in a Merge Request, we will add a rules definition to the job. The rule we add will check the `CI_PIPELINE_SOURCE` to see if it is merge_request_event.
 
@@ -213,7 +213,7 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
 
 1. Once complete, select **Source Control > Commit and push**.
 
-1. Select **Go to MR** to return to your Merge Request.
+1. From the pop-up that appears on the bottom right of your screen, select **Go to MR** to return to your Merge Request.
 
 1. Navigate to **Build > Pipelines**.  You will see a new pipeline with the Merge Request label.
 

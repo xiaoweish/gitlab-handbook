@@ -5,9 +5,52 @@ description: "Accelevents is an all-in-one event registration and event manageme
 
 # Accelevents
 
+## Accelevents Support and Documentation Hub
+
+Detailed and continuously updated documentation from the Accelevents team can be found by following the topic paths [here](https://support.accelevents.com/en/).
+
 ## Okta 
 
 Logins for Accelvents need to be requested via Lumos because the platform is integrated with SSO/Okta. All users are currently given `Admin` permissions upon a successful Lumos request. If a login does not work after the Lumos request is fulfilled, ping MktgOps to investigate if a user seat was created within Accelevents.
+
+## Accelevents Navigation
+
+Special Note: **DO NOT HAVE MULTIPLE EVENTS OPEN IN THE SAME BROWSER**. This can lead to cache contamination across your events when changing settings.
+
+The Accelevents UX for our instance is split into 2 distinct areas:
+
+- `White Label Plan` Dashboard: This area controls the instance and a number of the instance's settings. Most immediate examples of what to find here: instance-wide integrations, user management, billing, audience analytics (across all events), branding, SSO settings and email+landing page settings.
+- `Event Settings` Dashboard: Control settings per event. Examples of things to control within events: changes to form fields here (under `Registration; Order form`), changes to event details (time/date, place, name), select event type (in-person, hybrid, online), create ticket types for attendees (e.g. paid vs free or customer vs partner), create confirmation emails, view attendee lists, select settings for sponsors and control third party integrations at the event level.
+  - Custom scripts created by the Accelevents team exist in the `Landing Page` settings, found under `Integrations -> Landing page`. Do not adjsut these settings as doing so will affect registration forms. Consult Accelevents Support or MOps before making any changes
+
+## Event Creation in Accelevents
+
+1. From the Events screen, click on `Templates`
+1. Accelevents currently has two templates for two usage scenarios: 
+   - Use `GitLab Owned + Public Event Template (w/ Marketo connection)` for any event that will be public. This template includes the Marketo integration for transferring registrant info into our CRM
+   - Use `Internal GitLab Template (w/o Marketo connection)` for any internal event where registrant info will not be used for sales purposes. This template is not connected to Marketo by default
+1. Select the correct template from the options above and select `Use Template (create event)`
+1. Name your event
+1. Create the Event URL, using our [Landing Page naming convention](/handbook/marketing/demand-generation/campaigns/landing-pages/#landing-page-naming-convention). These naming conventions are used in our reporting systems and will be shown to attendees. This is also how the event will appear in Marketo.
+1. The Event Organizer is GitLab Events
+1. Click "Create"
+1. Update your date, settings, descriptions, location, etc.
+1. If you set-up an external facing (Public) event, you must also set-up the Marketo program. After setting up the event in Accelevents, submit a test registration via a form fill. A Marketo program will be automatically created after the first registrant is added to the event.
+   - To complete the Marketo set-up, visit the [Campaigns and Programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#adding-linkedin-lead-gen-forms-to-drive-event-registration) for detailed instructions to set-up Marketo and SFDC. If you are promoting the event on LinkedIn, you also need to follow the detailed setup instructions on the [Campaigns and Programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#adding-linkedin-lead-gen-forms-to-drive-event-registration).
+   - Marketo programs created by Accelevents are assigned a name based on the URL of the Accevelents registration landing page and the programs are added to the Marketo folder `Program_Events`. The name and location of the Marketo program cannot be changed or it will break the sync between the two platforms (This remains true as of Aug 2025). The Salesforce campaign name can be changed, however.
+
+**Event Creation without a template (not recommended)**
+
+1. To create a new event within the Accelevents platform, press the blue `+ Create Event` button found at the top right of the `White Label Plan` dashboard. 
+2. The prompt will ask to choose if the event format is `Online`, `Hybrid` and `In Person`. The next prompt will ask the event's elements - see Accelevents documentation for more details. For ticketed events, choose `Registration`. The last prompted will be for filling in the event details, like name, location and time/date. 
+3. Fill in your event details
+4. All other steps above apply (Event URL, Marketo set-up)
+ 
+If an event needs to be deleted, click the 3 dots found to the right of the event name seen on the events list page
+
+### Making Updates to the Registration Forms
+
+The Accelevents team has created many custom scripts that run on registration landing pages. These control many aspects of the registration form's appearance and actions. Any changes to the registration landing pages' form fields need to be tested to verify the custom scripts are not affected. 
 
 ## Marketo Sync
 
@@ -15,24 +58,16 @@ Logins for Accelvents need to be requested via Lumos because the platform is int
 
 Please note the Accevelents engineering team is updating the Marketo integration. This section will be updated as we learn the progress of new features. 
 
-### Creating Events and Understanding the Marketo Sync
-
-In order to create a Marketo program synced to an Accelevents event, create an event within Accelevents and submit a test registration via a form fill. A Marketo program will be automatically created after the first registrant is added to the event.
-
-We currently do not use a standard Marketo program template for Accelevents sycned programs. Tokens and smart campaigns need to be added manually and by copying assets from [this program template](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/ME24226A1) into newly made programs. This will occur until further updates have been completed by the Accelevents team, so until then please consult MktgOps for Marketo program setup.
-
-Marketo programs created by Accelevents are assigned a name based on the URL of the Accevelents registration landing page and the programs are added to the Marketo folder `Program_Events`. The name and location of the Marketo program cannot be changed or it will break the sync between the two platforms (This remains true as of Aug 2025). The Salesforce campaign name can be changed, however.
+#### Accelevents and Marketo templates
 
 Specific fields within Accelevents run through automations to clean the data for Marketo. Due to conditional formatting on the Accelevents registration form differing from Marketo's conditional formatting, Marketo moves data around for `State`, `Province` and `Territory` values via [this smart campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC63981A1ZN19). Accelevents collects data on those fields separately, Marketo combines them all to the `State` field.
-
-The Marketo sync for events using the `Internal GitLab Template` template has been deactivated at the template level. Using the `GitLab Epic Conference Template` template will sync as normal. If an event will be for internal staff only and there is no need to collect prospect data for sales outreach, please ensure the sync has been deactivated for that event by toggling off the Marketo sync. Find this setting by clicking into the event's `Settings` -> `Integrations`. 
 
 ### Fields Being Synced to Marketo
 
 | Field Name | Sync Behavior |
 | ------ | ------ |
-|   First Name     |   Update if target is empty     |
-|   Last Name     |   Update if target is empty     |
+|   First Name     |   Always update     |
+|   Last Name     |   Always update     |
 | Email Address| Always update |
 |Country/Region|Always update|
 |State (US)| Update if target is empty|
@@ -41,9 +76,10 @@ The Marketo sync for events using the `Internal GitLab Template` template has be
 |Job Title| Update if target is empty|
 |Company Name| Update if target is empty|
 |Work phone number|Update if target is empty|
-|||
-|||
-|||
+|Working City|Update if tartget is empty|
+|Opt-in version 1 | Always update|
+|Opt-in version 2| Update if target is empty|
+| Ticket Type | Always update|
 
 ## Google Sheet Integration
 
@@ -58,3 +94,14 @@ Click `Configure` to map what fields are exported to the Google Sheet. Determine
 Registrants are exported automatically on form fill so it is best to check the integration is live before opening registration.
 
 Official Accelevents documentation can be found [here](https://support.accelevents.com/en/articles/10085600-integrate-with-google-sheets). 
+
+## Stripe Integration
+
+The Stripe integration has been set up to run platform-wide, so implementing on any form is possible. 
+
+More info to come as integration is completed.
+
+## Frequently Asked Questions
+
+Q: If my event is synced to Marketo, do I need to complete a list upload after the event?
+A: No. If you check-in registrants at the event, you do not need to complete a separate list load. The registrations will be updated to Attendees in near real-time in both Marketo and SFDC (if you have wifi, otherwise they will update when connected).

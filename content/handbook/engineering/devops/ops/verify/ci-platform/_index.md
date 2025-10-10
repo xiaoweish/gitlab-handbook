@@ -5,20 +5,24 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 
 ## Vision
 
+To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
+
 Our team is responsible for the following categories:
 
-- [CI Scaling](https://about.gitlab.com/direction/verify/#continuous-integration-ci-scaling)
+- [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
+- [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility)
 
 ## Mission
 
-- Ensure that GitLab Continuous Integration is scalable, performant and reliable, by improving the resiliency of our product, as well as future proofing the CI platform as we grow.
-- Support database and infrastructure initiatives that our CI Platform requires to remain operational.
+- Ensure that GitLab Continuous Integration is scalable, performant and reliable by improving product resiliency and future-proofing the CI platform as we grow.
+- Provide fleet visibility and CI/CD analytics to enable proactive management of CI/CD efficiency and infrastructure costs.
+- Support database and infrastructure initiatives that our CI Platform requires to remain operational. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
 
 ## Team Members
 
 The following people are permanent members of the Verify:CI Platform group:
 
-{{< team-by-manager-role role="Senior Manager(.+)Verify" team="CI Platform" >}}
+{{< team-by-manager-role role="Engineering Manager(.*)Verify:CI Platform" >}}
 
 ## Useful Links
 
@@ -62,7 +66,7 @@ Instrumentation is a key requirement for all features to measure impact and effe
 We use the issue status field to note the current state of the issue.
 
 - **New/Start**: issues that have just been created
-- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details (need refinement)
+- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details ([need refinement](#problem-validation--refinement))
 - **Blocked**: issues that require other issues to be completed first
 - **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
 - **In dev**: work has started and is currently in progress
@@ -81,6 +85,20 @@ We use the issue status field to note the current state of the issue.
 | Larger | Should be broken down into smaller issues | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
+
+#### Problem Validation / Refinement
+
+When an issue is in the `Problem Validation` state and is part of the current milestone, the aim is to have it ready for development
+in the following milestone. For example, if issue #123 state is `Problem Validation` in milestone 18.4, refinement should have been completed
+before the end of the milestone. It should be `Ready for development` in 18.5.
+
+Follow these steps:
+
+1. Review description for accuracy and verify if proposal/solution is ready for development
+   1. If issue it's not ready, schedule time during the milestone to clarify the requirements
+   1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
+1. Assign [appropriate weight](#issue-weighting-guidelines)
+1. Set status to `Ready for development`
 
 #### Async Status Updates
 
@@ -107,9 +125,16 @@ The async update comment should include:
 
 ### Async Collaboration
 
+#### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+
 #### Every other day
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
+We use [Geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
 
 #### Weekly
 

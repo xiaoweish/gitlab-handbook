@@ -117,6 +117,17 @@ Localization Engineering helps review MRs that are authored in Decap CMS by the 
 
 [Work in progress guidelines](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/blob/main/translation_mr_review_workflow.md)
 
+### Syncing product documentation forks with upstream projects
+
+We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
+
+* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/). 
+* At the top of each hour, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from master/main branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to its `main-translation` branch.
+
+#### `#Localization-alerts` Slack channel
+
+We've created a public [#localization-alerts](https://gitlab.enterprise.slack.com/archives/C095BS4NLE4) channel where users can subscribe to receive up-to-date information about failures for this [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines). Since this pipeline runs every hour, the channel is designed to only receive failure reports. 
+
 ## Localization engineering by partnership with Spartan Software
 
 The Localization team partners with [Spartan Software, Inc.](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/41) to develop and maintain the [localization request management system](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) and a suite of microservices and integrations. Spartan Software engineers and architects provide specialized expertise in language technology platforms and integrations.

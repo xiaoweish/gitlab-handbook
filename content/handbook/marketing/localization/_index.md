@@ -130,7 +130,7 @@ We are working on localizing GitLab product documentation. To learn more, see th
 
 ## Marketing Localization
 
-Our website is now available in 6 languages. The translated content of our website pages is stored across the [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/tree/main/content) projec, and the [about-gitlab-com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content) project. For further technical details on localizing marketing content, go to the [Digital Experience's Localization best practices team Handbook page](/handbook/marketing/digital-experience/engineering/localization/)
+Our website is now available in 6 languages. The translated content of our website pages is stored across the [about-gitlab-com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content) project. For further technical details on localizing marketing content, go to the [Digital Experience's Localization best practices team Handbook page](/handbook/marketing/digital-experience/engineering/localization/)
 
 ### List of localized websites
 

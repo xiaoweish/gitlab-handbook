@@ -41,7 +41,7 @@ Once you’ve signed in to Okta, access your work Gmail and look for a 1Password
 
 <div class="w3-panel w3-yellow">
   <h3>Important:</h3>
-  <p>Follow our [IT Onboarding Guide](/handbook/security/corporate/end-user-services/onboarding101) closely to ensure that your Okta account is configured correctly</p>
+  <p>Follow our [IT Onboarding Guide](/handbook/security/corporate/end-user-services/onboarding101/) closely to ensure that your Okta account is configured correctly</p>
 </div> 
 
 GitLab requires all team members to use either Biometrics or a YubiKey as your [Okta authentication](/handbook/security/corporate/end-user-services/onboarding101/onboarding-mobile-devices/#mobile-passkey-and-yubikey-setup)
@@ -52,7 +52,7 @@ Okta Device Trust ensures that team members are acccessing Okta applications fro
 
 ## Adding New Applications to Okta
 
-Create a [new CorpSec issue](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?issuable_template=corpsec_general_change) and tag `@gitlab-com/gl-security/corp/identity`
+Create a [new CorpSec issue](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?description_template=okta_app_change) and tag `@gitlab-com/gl-security/corp/identity`
 
 Okta is currently configured with assigned groups/roles based on a team member's role/group.
 Refer to the [Access Change Request](/handbook/security/corporate/end-user-services/access-requests/) section of the handbook for additional information on why an application may not be available in Okta.

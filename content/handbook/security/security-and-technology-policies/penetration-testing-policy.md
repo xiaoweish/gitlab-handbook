@@ -1,5 +1,8 @@
 ---
 title: "Penetration Testing Policy"
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 A penetration test is a process to identify security vulnerabilities in an application or infrastructure in order to evaluate the security of the system.

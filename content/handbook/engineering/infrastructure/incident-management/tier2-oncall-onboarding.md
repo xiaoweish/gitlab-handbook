@@ -38,6 +38,10 @@ Options include:
 
 Escalations are rare, but it's still important to have a plan to respond to requests for help.
 
+## Slack Channels
+
+There is currently a single Slack channel for all on-call related discussions. This channel is used for trading shifts and arranging coverage, as well as questions and escalations. When onboarding, new engineers and schedule owners should join or be added to `#on-call-general`
+
 ### Holiday Coverage and Team Events
 
 At certain times of year there are fewer people available to be on-call.

@@ -117,6 +117,10 @@ You Should Know:
 If any of the automated checks fail, the user will receive an auto-generated response detailing the reason we are unable to process their request. The issue created will be marked as invalid with "Invalid Request Received" noted in the title. These issues are scheduled to automatically close, and the label "account-deletion::invalid" will be applied. No action is required.
 ```
 
+###### **Step 0:** Check for duplicate requests
+
+Check for existing requests from the user. Should an existing request be found close the current issue as duplicate, see [Duplicate Form Submissions](#duplicate-form-submissions). No further action is required.
+
 ###### **Step 1:** Await Challenges
 
 If all of the automated checks succeed, the user will receive a set of [Verification Challenge questions](https://internal.gitlab.com/handbook/support/#account-verification-challenge-questions) in an auto-generated response. Users have a total of **7 calendar days** to respond to the challenge questions.

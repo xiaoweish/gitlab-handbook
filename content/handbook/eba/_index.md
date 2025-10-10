@@ -11,21 +11,20 @@ This page details processes and general guidelines specific to the Executive Bus
 | ORG |  EBA / SR EBA  | EXECUTIVE  |
 | --- | --- | --- |
 | [CEO](/job-families/chief-executive-officer/) | **Jeanne Rotenberry**<br>Staff EBA | Bill Staples (CEO) |
-| [Chief of Staff](/job-families/chief-executive-officer/chief-of-staff/) | **Linsea O'Shea**<br>Sr EBA | Stella Treas (VP, Chief of Staff to the CEO, Interim Head of Product Marketing) |
 | [Engineering](/handbook/engineering/) | **Vange Ingan**<br>Sr EBA  | Sabrina Farmer (CTO) |
 | [Engineering](/handbook/engineering/) | **Liki Simonot**<br>Sr EBA | Marin Jankovski (Sr. Director of Infrastructure)<br>Tim Zallmann (VP of Engineering, Core Development)<br>Michael Wildpaner (VP Engineering) |
 | [Engineering](/handbook/engineering/) | **Kyra Wright**<br>EBA | Johnny Scarborough (VP of Support)<br>Michelle Gill (Director of Engineering, DevOps)<br>Nitin Singhal (VP Data Eng & Monitization) |
-| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  Brian Robins (CFO) |
-| [Finance](/handbook/finance/) | **Sarah Hobbs**<br>EBA | Simon Mundy (VP Controller)<br>Julie Malloy (VP Accounting Operations)<br>Jim Gladen (VP of Tax)<br>TBC (VP of Internal Audit) |
-| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | James Shen (VP of Finance )<br>Yao Chew (VP of Investor Relations) |
+| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  James Shen (Interim CFO) |
+| [Finance](/handbook/finance/) | **Sarah Hobbs**<br>EBA | Simon Mundy (Chief Accounting Officer)<br>Julie Malloy (VP Accounting Operations)<br>Danielle Ritter (VP of Internal Audit) |
+| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | Jim Gladen (VP of Tax )<br>Yao Chew (VP of Investor Relations) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Sharlene Seemungal**<br>Staff EBA  | Robin Schulman (CLO and Head of Corporate Affairs) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Victoria Hutson**<br> EBA | Craig Patrick (Chief of Staff, CLO & Head of Corporate Affairs) <br> Matt Taylor (VP of Legal, Commercial)<br>Rashmi Chachra (VP of Legal - Corporate & Compliance)<br>Stacy Cline (Sr. Director of ESG)|
 | [Legal & Corporate Affairs](/handbook/legal/)  | **Amanda Wells**<br>EBA  | Eliran Mesika (VP of Corporate Development)<br>Emily Plotkin (Sr. Director of Legal, Employment)<br>Lynsey Sayers (VP of Legal, Privacy & IP)<br>Dan Hodes (Sr. Director of Legal, Risk Management and Dispute Resolution)<br> Sam Rizzo (Sr. Director of Public Policy) |
-| [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA | Billy Stallings (Sr. Director of Digital Marketing)<br>Laura Fagan (VP of Regional Marketing)<br>Özer Dondurmacioǧlu  |
+| [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA | <br>Laura Fagan (VP of Regional Marketing)<br>Özer Dondurmacioǧlu (VP Product Marketing)<br>TBA (VP, Digital Marketing) |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) | **TBA**<br>EBA|  Sarah Waldner (Linsea O'Shea Interim) |
-| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA | Justin Farris (VP of Product Management)<br>Mike Flouton (VP of Product Management)<br>Fabian Zimmer (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **TBA**<br>EBA|  <br>TBA |
+| [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA |<br>Fabian Zimmer (Sr. Director, Product Management)<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture) <br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
@@ -144,7 +143,7 @@ Please remember to reach out to the EBA of the executive you need to schedule fo
 
 <p class="h4"><a href="/handbook/eba/e-group-scheduling/">Scheduling with the E-Group</a></p>
 
-<p class="h4"><a href="/handbook/eba/vp-scheduling/">Scheduling with VPs or Directors</a></p>
+<p class="h4"><a href="/handbook/eba/">Scheduling with VPs or Directors</a></p>
 
 ## What to expect when joining a meeting with E-Group
 

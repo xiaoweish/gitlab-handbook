@@ -84,7 +84,7 @@ When triaging issues, apply appropriate backlog labels based on commitment level
 
 - Assign to appropriate epics
 - Apply priority labels (`priority::1` through `priority::4`) to all epics
-- Close issues for unsupported formats (Go repository, RPM) 
+- Close issues for unsupported formats (Go repository, RPM)
 - Move low-demand format requests to `backlog::no-commitment` (Rust, Dart, Swift, etc.)
 
 ##### Maintenance Issues (`type::maintenance`)
@@ -185,6 +185,8 @@ We follow a structured process for releasing new package formats:
    - Feature flag removal
    - Self-managed release
    - Release communications
+
+Review the [guidelines on multi-version compatibility](https://docs.gitlab.com/development/multi_version_compatibility/) to ensure appropriate handling of changes relating to the backend and frontend.
 
 ### Alert and CI Flake Management
 

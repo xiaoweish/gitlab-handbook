@@ -25,6 +25,8 @@ Compliance scans allow you to control merge requests and security scans in your 
 
 1. For **Policy Scope**, apply to **all projects in this group without exceptions**.
 
+1. Change the Configuration Type from `Template` to `Custom`.
+
 1. Under Actions, set the scan to run a **SAST scan**. Ensure that **Runner Tags** is set to **selected automatically** and **Security job template** is set to **default**.
 
 1. Under Conditions, select **Triggers**. Have the policy run for **all branches** with **No exceptions**.
@@ -133,7 +135,7 @@ With security scans in place, it would be ideal to be able to block merge reques
     print("Application authentication was successful")
     ```
 
-1. Select the source control icon, then select `Commit and push to test_policy'`. 
+1. Select the source control icon, then select `Commit and push to 'test_policy'`. 
 
 1. Return to your MR.
 
@@ -148,7 +150,7 @@ With security scans in place, it would be ideal to be able to block merge reques
     print("Application authentication was successful")
     ``` 
 
-1. Select the source control icon, then select `Commit and push to 'test_policy`. 
+1. Select the source control icon, then select `Commit and push to 'test_policy'`. 
 
 1. Return to your MR. 
 

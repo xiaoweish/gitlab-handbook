@@ -63,9 +63,9 @@ reduced-risk upgrade process across all implementations.
 
 ### Goals
 
-- Provide an Edge/WAF abstraction suitable for GitLab's requirements, 
-  offering a well-defined and easy-to-understand interface, 
-  encouraging encapsulation, modularization and replaceability of implementation. 
+- Provide an Edge/WAF abstraction suitable for GitLab's requirements,
+  offering a well-defined and easy-to-understand interface,
+  encouraging encapsulation, modularization and replaceability of implementation.
 - Establish consistent security and compliance standards across all Cloudflare
   implementations
 - Deliver flexible and extensible modular configurations that accommodate both
@@ -117,7 +117,7 @@ support team autonomy, creating a sustainable platform for edge networking
 across GitLab.
 
 Security will be a priority in our design, with pre-configured security settings
-aligned with [GitLab's requirements](/handbook/security/standards/) built into the modules.
+aligned with [GitLab's requirements](/handbook/security/policies_and_standards/) built into the modules.
 This includes [WAF rule sets](https://developers.cloudflare.com/waf/) optimized for common GitLab
 application patterns and rate limiting configurations to prevent abuse. By
 establishing secure defaults, we ensure that all Cloudflare implementations

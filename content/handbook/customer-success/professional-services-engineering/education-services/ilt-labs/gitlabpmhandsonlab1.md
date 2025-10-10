@@ -60,7 +60,7 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 1. Navigate to the **Awesome Inc > Software > Core** subgroup that you just created.
 
-1. Click the **Create new project** tile.
+1. Click the **Create project** tile.
 
 1. Click the **Create blank project** tile.
 
@@ -70,13 +70,13 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 1. Leave the project slug as the default value, `family-budget-calculator`.
 
-1. Set the **Visibility Level** to private.
+1. Notice that the **Visibility Level** is set to private.
 
    > See the [visibility docs](https://docs.gitlab.com/ee/user/public_access.html) to learn more. Keep in mind that any parent groups that have `Private` visibility will be inherited for all child groups and projects and cannot be changed.
    >
    > **Training Environment Limitation:** In the training environment, your group is part of a private parent group so you will not be able to make a group or project `Public`. To test working with public projects, you can create a project in your personal namespace.
 
-1. Enable the **Initialize repository with a README** checkbox.
+1. Ensure that the **Initialize repository with a README** checkbox is checked (this is checked by default).
 
 1. Leave **Enable Static Application Security Testing (SAST)** unchecked.
 
@@ -88,7 +88,7 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 1. Click the **Invite members** button in the top right corner.
 
-1. Type in your email address into the **Username, name or email address** box.
+1. Type in your email address into the **Username, name or email address** box, and click on the selection box that appears with that email address in it.
 
 1. In the **Select a role** dropdown, select **Developer**.
 
@@ -96,7 +96,7 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 1. Click the **Invite** button.
 
-1. Refresh the page to see the user invited as a _Direct Member_.
+1. Switch to the **Pending Invitations** tab to see the user invited as a _Direct Member_.
 
    > Users will inherit permissions from the parent group hierarchy that this project exists in. If a user already has a higher level of access in a parent group (ex. `Maintainer`), that access level supersedes a lower level of permission assigned at the project level (ex. `Developer`).
 

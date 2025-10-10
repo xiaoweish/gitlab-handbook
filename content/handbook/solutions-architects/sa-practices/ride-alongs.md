@@ -40,7 +40,6 @@ To become a driver, submit an MR to this page adding yourself to the table below
 | **Dominique Top**      | EMEA, Enterprise             |
 | **Sameer Kamani**      | PubSec                       |
 | **Linc Williams**      | PubSec USN, USMC,DHA         |
-| **Ben Ridley**         | APAC PubSec                  |
 | **Sophia Manicor**     | Americas SMB, Mid-Market     |
 | **Ken McKnight**       | Americas Enterprise West     |
 | **__**                 |                              |

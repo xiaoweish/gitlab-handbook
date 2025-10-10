@@ -193,3 +193,36 @@
 /handbook/engineering/architecture/design-documents/cloud_connector/decisions/001_lb_entry_point/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/decisions/auth_001_lb_entry_point/ 301
 /handbook/engineering/architecture/design-documents/cloud_connector/decisions/002_remove_oidc_key_discovery/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/ 301
 /handbook/engineering/architecture/design-documents/cloud_connector/decisions/003_unit_primitives/ /handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/decisions/prov_001_unit_primitives/ 301
+
+# Database Frameworks move to Data engineering - remove 2025-12-31
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/ /handbook/engineering/data-engineering/data-frameworks/database-framework/ 301
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/* /handbook/engineering/data-engineering/data-frameworks/database-framework/:splat 301
+
+# Paid Time Off move to Time Off Types - remove 2025-09-24
+/handbook/people-group/paid-time-off/ /handbook/people-group/time-off-and-absence/time-off-types/ 301
+
+# AI Engineering: Split editor extensions team into 2 teams  - remove 2025-12-29
+/handbook/engineering/ai/editor-extensions/ /handbook/engineering/ai/ 301
+
+# People Group deletes move to Loop - remove 2025-09-26
+/handbook/people-group/engineering/employment-issues/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/miscellaneous/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/nominatorbot/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/offboarding/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/onboarding/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/organization-change/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/ /handbook/people-group/ 301
+/handbook/people-group/engineering/pops-internal-handbook/ /handbook/people-group/ 301
+/handbook/people-group/systems-architecture/ /handbook/people-group/ 301
+/handbook/people-group/tech-stack-guide-workday/ /handbook/people-group/ 301
+/handbook/people-group/engineering/slack-integrations/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/team-pto-calendar/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/workday-guide/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/eba/vp-scheduling/ /handbook/eba/ 301
+/handbook/people-group/employment-branding/awards-process/ /handbook/people-group/employment-branding/ 301
+/handbook/people-group/employment-branding/glassdoor-escalation/ /handbook/people-group/employment-branding/ 301
+
+# Moving GitLab Dedicated Tam pages from old infrastructure tree - remove 2026-01-09
+
+/handbook/engineering/infrastructure/team/gitlab-dedicated/ /handbook/engineering/infrastructure-platforms/gitlab-dedicated/ 301
+/handbook/engineering/infrastructure/team/gitlab-dedicated/* /handbook/engineering/infrastructure-platforms/gitlab-dedicated/:splat 301

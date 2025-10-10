@@ -265,7 +265,7 @@ For the `traversal_ids`, we need four more indexes (three for `traversal_ids[0]`
 ## Why not partition the issues table?
 
 Even after decomposing the table, the table size of `issues` is still larger than 100GB, which is our limit for large tables.
-So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](/handbook/engineering/infrastructure-platforms/data-access/database-framework/doc/issue-group-search-partitioning/). Assuming we'd partition by `root_namespace_id`:
+So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](/handbook/engineering/data-engineering/data-frameworks/database-framework/doc/issue-group-search-partitioning/). Assuming we'd partition by `root_namespace_id`:
 
 - Access patterns do not always match the partition key (e.g., assigned work items to a user, or linked work items across hierarchy)
 - Self-Managed instances have fewer root_namespace_ids compared to GitLab.com

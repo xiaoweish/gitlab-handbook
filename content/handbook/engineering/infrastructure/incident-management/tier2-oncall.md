@@ -4,7 +4,7 @@ title: Tier 2 On-Call
 
 The Tier-2 SME On-Call program enhances incident response by establishing a second tier of specialized support. Subject Matter Experts (SMEs) provide domain-specific knowledge to help resolve complex incidents faster, improve MTTR (Mean Time To Recover), and increase ownership and accountability for service reliability.
 
-## Pilot Program
+## Pilot Program (24x5 Coverage)
 
 Tier 2 was introduced at GitLab in 2025. The target for the program is to provide 24/7/365 coverage but in practise many teams are not set up for this coverage.
 
@@ -18,6 +18,12 @@ Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is r
 
 To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
 
+## Slack Channels
+
+There is currently a single Slack channel for all on-call related discussions. This channel is used for trading shifts and arranging coverage, as well as questions and escalations. When onboarding, new engineers and schedule owners should join or be added to `#on-call-general`. 
+
+We will be monitoring the traffic level in this channel during the pilot program and if there is too much traffic, we may split it into smaller channels focused on individual teams.
+
 ## Expectations for rotation owners
 
 - Maintain a 24/7/365 rotation with reliable coverage across time zones (24x5 for pilot rotations)
@@ -28,6 +34,8 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
   - Onboarding material to help team members join this rotation
   - Documentation and runbooks
 - Rotation owners must be in the escalation path for their rotations
+- Start arranging [holiday on-call coverage](#how-does-coverage-work-during-holiday-seasons) in October
+- Publish the final holiday plan before the 4th Thursday in November (US Thanksgiving holiday)
 
 ## Expectations for rotation members
 
@@ -44,6 +52,27 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 - You can take breaks during your shift. You need to ensure that you are able to acknowledge a page within 15 minutes and be back at your desk shortly thereafter.
 - If you are assigned a shift an you can no longer take it, it is your responsibility to find cover. Use your team's slack channel and notify your rotation leader that you are looking for cover.
 - If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
+
+## How can teams participate in Tier 2 when they don't have enough team members?
+
+If your team is too small to sustain an on-call rotation, we can use a Best Effort Rotation in it's place.
+
+Best Effort Rotations are normally used when urgent response is not required. However, this is the most reasonable alternative to help when we have a small team.
+
+With a Best Effort Rotation:
+
+1. There is no set on-call rotation (team members are not on-call).
+2. When there is an escalation to this group, every team member in that region is paged.
+3. If you are paged, there is an expectation that you will make your best effort to respond to the page.
+4. Conversely, Tier 1 rotations will make their best effort to only escalate in dire circumstances.
+5. Unanswered pages revert back to Tier 1. 
+
+If you want to use a Best Effort Rotation, you need to [create an issue for tracking](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-best-effort-rotation). Please include:
+
+1. The participants for this rotation
+2. The location of the participants
+3. Why you are choosing a Best Effort Rotation
+4. How you are preparing to elevate your rotation to 24x5 and what timeframe you expect for this
 
 ## When does Tier 2 get paged?
 
@@ -75,3 +104,35 @@ Tier-1 must:
   - When multiple lower-severity incidents combined create a potentially broader impact
 
 - If Tier-1 needs help determining whether errors or unusual behavior in a service will affect customers, they may consult with Tier-2 SMEs
+
+## How does coverage work during holiday seasons?
+
+Holiday coverage for Tier 2 rotations requires advance planning to ensure continuous support during periods when team members may be taking time off. Each rotation owner is responsible for coordinating holiday coverage within their team.
+
+### Planning Timeline
+
+- Holiday coverage planning must begin in **October**
+- Final holiday coverage plans must be published **before the 4th Thursday in November** (US Thanksgiving holiday)
+
+### Coverage Options
+
+Teams are responsible for arranging their own coverage. This can be done through several suggested approaches:
+
+- **Extended shifts**: Team members volunteer for longer coverage periods
+- **Trades and Overrides**: Team members who are not scheduled can provide coverage for primary on-call engineers
+- **Cross-team support**: Coordination with related teams that have overlapping expertise
+- **Splitting the shift**: Have several team members each cover a smaller time period
+- **Deny Leave**: If an easy solution can't be found, managers can deny leave requests to ensure coverage
+- **Reduced scope**: For teams who can't arrange 24/7 coverage, start a conversation with the Network and Incident Management team to explore other options early
+
+### Communication Requirements
+
+- Rotation owners must communicate holiday plans to the [Networking and Incident Management](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team by [opening an issue in the Production Engineering tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=request-networking-and-incident-management)
+- Any changes to normal escalation procedures during holidays must be documented
+- Holiday coverage information should be shared in the relevant team channels and with stakeholders
+
+### Escalation During Holidays
+
+If Tier 2 coverage is unavailable during holiday periods, incidents will escalate according to standard procedures to the Engineer on Call (EOC) and Incident Manager on Call (IMOC) rotations, which maintain continuous coverage.
+
+Teams should prioritize volunteer-based holiday coverage and avoid mandating coverage that conflicts with approved time off policies.

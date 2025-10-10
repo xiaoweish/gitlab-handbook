@@ -19,7 +19,7 @@ When prospects interact with GitLab marketing campaigns, they submit their job t
 
 - **Self-Reported Data**: All titles are self-reported by form submitters. This means the data reflects how people describe their own roles, not verified organizational titles.
 - **Free-Form Challenges**: Since title is a free-text field, expect variations in spelling, formatting, and completeness. The mapping logic handles common variations but some edge cases may be uncategorized.
-- **Total Populate**: Before categorization, we exclude persons with missing, empty, or single-character titles. We only include people with touchpoints where the person was created from January 2023 onwards.
+- **Total Populate**: Before categorization, we exclude persons with missing, empty, or single-character titles.
 
 ## Persona Categories
 

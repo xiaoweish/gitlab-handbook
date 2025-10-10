@@ -278,9 +278,9 @@ As a later iteration, we will begin tracking the number of emoji reactions for e
 
 Indicate your availability by updating your own calendar using Google's ["out of office"](https://www.theverge.com/2018/6/27/17510656/google-calendar-out-of-office-option) feature and include the dates you plan to be away in your automated response. Note that this feature will automatically decline any meeting invitations during the time frame you select.
 
-1. Put your planned away time including holidays, vacation, travel time, and other leave in your own calendar. Please see [Communicating your time off](/handbook/people-group/paid-time-off/#communicating-your-time-off) for more.
+1. Put your planned away time including holidays, vacation, travel time, and other leave in your own calendar. Please see [Communicating your time off](/handbook/people-group/time-off-and-absence/time-off-types/) for more.
 1. Set your working hours in your Google Calendar settings.
-1. Utilize Time Off by Deel to keep other GitLab team members aware of your [planned time away](/handbook/people-group/paid-time-off/) within Slack.
+1. Utilize Time Off by Deel to keep other GitLab team members aware of your [planned time away](/handbook/people-group/time-off-and-absence/time-off-types/) within Slack.
 
 #### Informal communication
 

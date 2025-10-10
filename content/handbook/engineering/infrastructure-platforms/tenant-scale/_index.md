@@ -40,3 +40,7 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 ## Requests for Help
 
 We have a process for Requesting For Help from the Tenant Scale Group, please see [process](request-for-help.md)
+
+## Operating System
+
+The Group Tenant Scale [Operating System](./operating-system) serves as our team's central framework for consistent, effective, low-friction engineering management practices. 

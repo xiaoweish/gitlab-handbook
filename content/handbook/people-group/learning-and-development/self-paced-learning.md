@@ -7,7 +7,7 @@ Teams around GitLab utilize other training providers for accessing role specific
 
 ## O'Reilly Learning
 
-The O'Reilly Learning library, contains thousands of books, videos and live learning courses to assist team members' with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members's can utilize to practice new skills or hone existing ones.
+The O'Reilly Learning library, contains thousands of books, videos and live learning courses to assist team members with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members can utilize to practice new skills or hone existing ones.
 
 ### How to get an O'Reilly license
 
@@ -15,13 +15,13 @@ The Customer Success and Development departments each have a number of licenses 
 
 #### Solutions Architecture
 
-- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/access-requests/).
+- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/).
 - If you are unable to log in from the Okta O'Reilly App, ask your manager to ensure you are part of the sales-sa google group
 - If you are still unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
 
 #### Customer Success
 
-- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/access-requests/).
+- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/).
 - If you are unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
 
 #### Development
@@ -34,7 +34,7 @@ If you aren't in Customer Success or Development but would still like access to 
 
 ### Accessing O'Reilly content
 
-Once you have an active license, we have a content integration set up in [GitLab Learn](https://gitlab.edcast.com/), so you can find and filter O'Reilly content using the search function, alongside all our other self-paces learning materials.
+Once you have an active license, we have a content integration set up in [GitLab Learn](https://gitlab.edcast.com/), so you can find and filter O'Reilly content using the search function, alongside all our other self-paced learning materials.
 
 You can also access via the [O'Reilly platform](https://www.oreilly.com/online-learning/) directly.
 
@@ -52,11 +52,11 @@ Once you've submitted the form, you should receive a welcome email from partner-
 
 ### Certifications
 
-Some learning paths are meant to give you knowledge and experience to pass a certification. To get the voucher code for passing a Google Cloud Certification please reach out to the #learninganddevelopment slack channel.
+Some learning paths are meant to give you knowledge and experience to pass a certification. To get the voucher code for passing a Google Cloud Certification please reach out to the [#learninganddevelopment](https://gitlab.enterprise.slack.com/archives/CMRAWQ97W) slack channel.
 
 ## Hone Learning
 
-From January 2025, GitLab has partnered with the Hone employee development platform to provide licenses for all of GitLab's manager population. You can read more about the system and how to access, (including access or ICs) in the Hone handbook page.
+From January 2025, GitLab has partnered with the Hone employee development platform to provide licenses for all of GitLab's manager population. You can read more about the system and how to access, (including access or ICs) in the [Hone handbook page](/handbook/people-group/learning-and-development/hone/).
 
 ## Linux Foundation Courses
 
@@ -86,15 +86,15 @@ The L&D team will conduct a voluntary audit at the end of Q1 & Q3 each fiscal ye
 
 ### Learning Portal Access
 
-After your access request as been approved, team members should follow these steps for activating their license:
+After your access request has been approved, team members should follow these steps for activating their license:
 
 - Go to: <https://trainingportal.linuxfoundation.org/redeem>
-- Log in if you already have an LF-ID, or click `Create an Account`
-- For new accounts, check your email and validate your email address. Please use your `@gitlab.com` email address-
+- Log in if you already have an LF-ID, or click `Create an Account`.
+- For new accounts, check your email and validate your email address. Please use your `@gitlab.com` email address.
 - When back at the LF page, enter your assigned redemption code (case-sensitive) as the `Registration Code`. You will receive this code after your access request has been approved.
-- Accept the terms and conditions and click `Redeem`
+- Accept the terms and conditions and click `Redeem`.
 - You should then land in the learner dashboard where you can start scrolling through courses and exams. Click any title to begin.
-- For support, please log a ticket at <https://trainingsupport.linuxfoundation.org/>
+- For support, please log a ticket at <https://trainingsupport.linuxfoundation.org/>.
 
 ### FAQs
 

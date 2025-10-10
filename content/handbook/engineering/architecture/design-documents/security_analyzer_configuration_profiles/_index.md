@@ -124,7 +124,7 @@ sequenceDiagram
 
 ### Non-Goals
 
-- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the resulting scan is out of scope of initial design
+- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the results is out of scope of initial design
 - Configuration profiles are not enforced for third-party scans, but are made available if a compliant scan wishes to consume them
 
 ## Terminology
@@ -159,7 +159,7 @@ For example:
 ## Proposal
 
 1. Persistent Configuration Profiles
-    1. Define data model for persisting group-level configuration profiles
+    1. Define data model for persisting customizable group-level configuration profiles
     1. Support exclusions
         1. Associate path and value-based exclusions with configuration profiles
         1. Associate rule customization with configuration profiles
@@ -174,6 +174,90 @@ For example:
     1. Update analyzers to provide `configuration` used to execute each scan
     1. Generate audit events on configuration profile changes
     1. Create both a new default and new custom role for scan configuration profile modification
+
+### Requirements
+
+1. [Core data model](#profiles-db-schema)
+1. [Workload orchestration of scan triggers](#workload-orchestration-of-scan-triggers)
+1. Migration strategy - from existing enablement to profiles
+1. Migration strategy - from profiles to advanced configuration
+1. Persistence of configuration parameter overrides - [Flow](#sequence-for-ci-based-scans-utilizing-custom-configuration-parameters) is largely defined, but data model needs further definition. This is a blocker for DAST and DS auto-remediation, but nice to have for general behavioral config
+
+### Phase 1 - enablement-only profiles
+
+For this phase, we provide read-only profiles meant to facilitate rapid onboarding.
+
+1. Predefined instance-wide configuration profiles, defined per scanner
+1. Profiles are associated to individual projects
+1. Profiles have *predefined scan triggers*; i.e. "Secret Detection Push Protection Profile" and  "Secret Detection Pipeline Protection Profile"
+1. Profiles *cannot* customize exclusions, rules under test, and scanner parameters
+1. When a profile is applied, an on-demand scan is immediately triggered. Subsequently, the [trigger condition](#workload-orchestration-of-scan-triggers) is used to inform future scans.
+
+### Phase 2 - customizable profiles
+
+Customizable configuration profiles, per scanner that can be enabled for each project.
+
+1. Profiles are defined at the group-level, inheritable by subgroups
+1. Profile can have many scan triggers
+1. Profiles can customize exclusions, rules under test, and scanner parameters
+1. When a profile is applied, an on-demand scan is immediately triggered. Subsequently, the [trigger condition](#workload-orchestration-of-scan-triggers) is used to inform future scans.
+
+### Workload orchestration of scan triggers
+
+Profiles include a definition of the triggers by which a scan must run. Alongside [persistence of trigger conditions](#profiles-db-schema), we need an orchestration layer capable of scheduling and initiating scan using several criteria:
+
+1. Event-based executions, such as git push events, advisory updates, or deployments
+1. Time-based executions, such as scheduled pipelines
+1. Pipeline-based executions, such as branch and MR pipelines
+
+These strategies will be further explored in [[Spike] Profile Workload Orchestration](https://gitlab.com/gitlab-org/gitlab/-/issues/573723)
+
+```mermaid
+flowchart LR
+  A1[Assign Profile]
+  subgraph "Enabled triggers"
+    B1[Branch Pipelines]
+    C1[MR Pipelines]
+    D1[Scheduled scans]
+    E1[Push Events]
+    F1[IDE Scanning]
+    G1[Advisory Updates]
+  end
+
+  subgraph "Classification"
+    B2[Pipeline-based]
+    D2[Time-based]
+    E2[Event-based]
+  end
+
+  subgraph "Workload Orchestration"
+    H1[Scan Execution Policy]
+    I1[Pipeline Schedules]
+    I2[Scheduled SEP]
+    K1[On-Demand]
+  end
+
+  A1-->B1
+  A1-->C1
+  A1-->D1
+  A1-->E1
+  A1-->F1
+  A1-->G1
+
+  B1-->B2
+  C1-->B2
+  B2-->H1
+
+  D1-->D2
+  D2-->I1
+  D2-->I2
+
+  E1-->E2
+
+  F1-->E2
+  G1-->E2
+  E2-->K1
+```
 
 ### Configuration JSON schema
 
@@ -206,7 +290,7 @@ Example schema:
 }
 ```
 
-### Configuration DB Schema
+### Profiles DB Schema
 
 ```mermaid
 classDiagram

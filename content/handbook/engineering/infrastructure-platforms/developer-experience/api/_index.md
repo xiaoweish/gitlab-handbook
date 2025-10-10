@@ -91,7 +91,7 @@ In addition to planned work, the API team will also be responsible for ongoing m
 
 - For REST API questions: Start in `#f_rest_api` where domain experts can help
 - For GraphQL questions: Start in `#f_graphql` where domain experts can help
-- For platform-level API improvements: Engage us in `#g_developer-experience_api`
+- For platform-level API improvements: Please **[create an issue](https://gitlab.com/gitlab-org/quality/request-for-help/-/issues/new?issuable_template=api_team_request)** in our [RFH repo](https://gitlab.com/gitlab-org/quality/request-for-help#developer-experience---request-for-help). Or you can Engage us in `#g_developer-experience_api`
 - We're not yet requiring reviews by API team until we've built up toward that capability
 
 For individual questions, please mention team members directly on GitLab.com or reach out to the team through our Slack channels.

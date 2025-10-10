@@ -106,7 +106,7 @@ This section will list the top three most recent, exciting accomplishments from 
 
 ## Team Members
 
-{{< team-by-manager-role "Engineering Manager(.*)Verify:Pipeline Authoring" >}}
+{{< team-by-manager-role role="Engineering Manager(.*)Pipeline Authoring" >}}
 
 ## Stable Counterparts
 

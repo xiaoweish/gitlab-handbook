@@ -195,7 +195,7 @@ These are our high-level engineering driven goals for the year. As with any of o
 
 ## Team Members
 
-{{< team-by-manager-role role="Fullstack Engineering Manager, Verify:Pipeline Execution" >}}
+{{< team-by-manager-role role="Engineering Manager(.*)Verify:Pipeline Execution" >}}
 
 ### Additional Team Responsibilities
 

@@ -6,6 +6,25 @@ extra_js:
   - tech-stack.js
 ---
 
+## Get Ready
+
+**Tech Stack will be moving to HelpLab on Wednesday, October 22nd.**
+
+- [Tech Stack on HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications) is located [here](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications). You can also find it using the **"Application Tech Stack"** App in Okta.
+
+### Have a pending Merge Request?
+
+- No need to worry. Depending on the progress, we will complete and replicate the change onto **Tech Stack on HelpLab**.
+
+### Plan on submitting a New Merge Request?
+
+- Get a head start. Use the **[Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** in HelpLab:
+- **Okta > HelpLab > IT > Tech Stack Update**
+
+After **October 22nd**, the current `tech_stack.yml` will be archived along with the current MR process.
+
+_– Enterprise Applications Services Team_
+
 ## Announcement - August'25
 
 We will be transitioning the tech_stack from current YML File to HelpLab, in September. See related [epic](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/enterprise-applications-services/-/epics/46) for details.
@@ -20,12 +39,12 @@ We will be transitioning the tech_stack from current YML File to HelpLab, in Sep
 - Here is an early preview of the **[tech_stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
 - We will be publishing IT Request form to add/manage Software Entitlements in HelpLab
 - We will also publish a Self-Service API Integration instructions
-- Invitations to Office Hour / AMA Sessions 
+- Invitations to Office Hour / AMA Sessions
 
 **Roadmap**
 
 - Field name standardization
-- Generalized field requirements 
+- Generalized field requirements
 - Access Control of fields adhering to the Principle of Least privilege
 
 ## Definition and Access
@@ -57,7 +76,7 @@ The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be fou
 
 ## Tech Stack Updates
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 There are three main reasons you would want to change our Tech Stack:
 
@@ -82,7 +101,7 @@ Please ensure that whenever you update the tech stack, you follow the instructio
 | group_owner_slack_channel | Text | Add the Slack channel where the group owner  can be reached out for help. Example: #infrastructure-lounge | MR Author and contributors |
 | business_owner | Text | The Business Owner is the individual(s) responsible for all budget and decision making around the tool. They should define how the tool is used and by whom. This person(s) usually has login access to the tool as `Owner` but login access isn't necessary in all cases. Please make sure you list individual people in this field, rather than teams. Example: Jane Doe, John Doe | MR Author and contributors |
 | technical_owner | Text | The Technical Owner(s) all the `administrators` of a tool. This includes everyone with the administrative clearance to provision and deprovision access of a tool and/or as the technical expertise needed to manage it. Example: Jane Doe, John Doe. See guidance [above](/handbook/business-technology/tech-stack-applications/#tech-stack-definitions) for instances where a system does not require/have an administrator function | MR Author and contributors |
-| data_classification | Text (Red, Orange, Yellow, Green) or Unknown** | Decided upon by the Security team, please leave as `null` while this process is completed. More information on [Data Classification Standards](/handbook/security/standards/data-classification-standard/).| Security Risk |
+| data_classification | Text (Red, Orange, Yellow, Green) or Unknown** | Decided upon by the Security team, please leave as `null` while this process is completed. More information on [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/).| Security Risk |
 | authentication_method | Text (Okta SWA, Okta SAML, ID and password, other) or Unknown** | Authentication method used to access the system. It can be [SWA](https://help.okta.com/en-us/content/topics/apps/apps_overview_of_managing_apps_and_sso.htm), [SAML](https://support.okta.com/help/s/article/okta-saml?language=en_US) or other such as direct access (email and password login).  | MR Author and contributors |
 |critical_systems_tier|Text (Tier 1 Mission Critical, Tier 2 Business Critical, Tier 3 Business Operational, Tier 4 Administrative, TBD) or Unknown**|This field classifies the system based on GitLab's [Critical System Tier Definitions](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/). The assignment of a critical system tier is dependent on the completion of a [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) (BIA) questionnaire. The Security Risk Team will coordinate the completion of a BIA if it has not yet been completed at the time a system is being added to the Tech Stack.|Security Risk|
 | collected_data | Text or Unknown**  | Data that is collected by the tool | MR Author and contributors |
@@ -100,7 +119,7 @@ Please ensure that whenever you update the tech stack, you follow the instructio
 
 ### **Add new system to the tech stack**
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 To add a new system to the tech stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) and follow the steps below.
 
@@ -143,7 +162,7 @@ The Legal, IT Compliance, Internal Audit, Security Risk, and Business Systems te
 
 ### **Update Tech Stack Information**
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+**We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.**
 
 To update any system information listed in the Tech Stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). Please use the `tech-stack-update-existing-system.md` template when submitting your MR and follow the instructions in the template. Ensure to update the information following the instructions in the [Tech Stack Data section](/handbook/business-technology/tech-stack-applications/#what-data-lives-in-the-tech-stack).
 

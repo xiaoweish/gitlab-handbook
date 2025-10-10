@@ -61,16 +61,15 @@ We can also use this workflow when a user cannot add an email address to their a
 
 For more information on unverified/unconfirmed accounts, please see the [confirmation emails](/handbook/support/workflows/confirmation_emails/) workflow.
 
-The primary (for paid users only, all users should be able to get a new confirmation email) and secondary email (for all users until [#367823](https://gitlab.com/gitlab-org/gitlab/-/issues/367823) is resolved) can be released following one of the processes below.
+The primary and secondary email can be released for paid users only, following one of the processes below.
 
 ### Release an unverified secondary email address
 
 1. Confirm the email address as an unverified secondary email address.
-1. If the ticket was submitted via the ZD form, please perform an email verification.
+1. If the ticket requester email does not match, perform an email verification by asking the customer to comment on the ticket from the secondary email.
 1. Once the user has replied to confirm they own the email address, remove the secondary email from the account
 1. Add an Admin Note to the user's account: `2024-01-30 | removed secondary unverified email address from the account john@xyz.com| https://gitlab.zendesk.com/agent/tickets/`
 1. Reply to the user saying that their email address is now released and they can use it to create a new account.
-1. Comment on this feature request
 
 ### Release an email address for an inactive account
 
@@ -80,11 +79,11 @@ Check the user's activity page:
 
 1. If an account shows any activity tied to any type of contribution (such as snippets, or comments in a project or group), use the [Account Ownership Verification](/handbook/support/workflows/account_verification/) workflow to verify ownership.
 1. If the account shows **no** activity:
-1. Confirm that the email address the user is trying to add exists on a different account.
-1. Verify that the account shows **no activity** and is not a member of any projects or groups. Additionally, confirm that the following are true:
-      - The user is unverified
-      - The user has never logged in
-      - The user has no data (No groups or projects)
+   1. Confirm that the email address the user is trying to add exists on a different account.
+   1. Verify that the account shows **no activity** and is not a member of any projects or groups. Additionally, confirm that the following are true:
+     - The user is unverified
+     - The user has never logged in
+     - The user has no data (No groups or projects)
 1. If the account **is** verified or data exists, inform the original requestor that the email is **not eligible** for release. They can [request an account deletion](/handbook/support/workflows/personal_data_access_account_deletion#zendesk) if necessary.
 
 #### If eligible for email release
@@ -92,6 +91,8 @@ Check the user's activity page:
 1. If applicable, add the new email address as a CC to the ticket and ask the user to respond to the ticket from the email address they wish to add.
 1. Once the user has replied to confirm they own the email address, update the email address with `+release`. For example, if the email address is `johndoe@example.com`, then update the email address on the account to `johndoe+release@example.com`.
     - This can be done with Admin access or [via Chatops](/handbook/support/workflows/chatops/#user)
+    - If release is done through the UI, the original email needs to be deleted from the list of secondary emails.
+      Chatops will handle this automatically.
 1. Add an [Admin Note](/handbook/support/workflows/admin_note/) to the user's account.
 1. Advise the customer to add the newly released email address again to their primary account.
 1. Consider commenting on [this feature request](https://gitlab.com/gitlab-org/gitlab/-/issues/352514)

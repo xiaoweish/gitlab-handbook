@@ -1,6 +1,9 @@
 ---
 title: "Production Architecture"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 Our GitLab.com core infrastructure is primarily hosted in Google Cloud Platform's (GCP) `us-east1` region (see [Regions and Zones](https://cloud.google.com/compute/docs/regions-zones/)).

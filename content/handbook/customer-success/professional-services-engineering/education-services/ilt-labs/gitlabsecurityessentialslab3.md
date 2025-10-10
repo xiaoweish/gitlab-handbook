@@ -82,7 +82,7 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 1. Click on each vulnerability to review the findings. In the results, you will see various vulnerabilities in our version of the requests library. Let's fix these issues in our `requirements.txt` file.
 
-1. When you select a vulnerability in the report, you will see a target version number to fix each issue. The first vulnerability recommends an upgrade to version 2.32.0 or above, the second vulnerability recommends an upgrade to version 2.31.0 or above. From this, we can determine that 2.32.0 will fix all our vulnerabilities. To set this version, edit your existing `requirements.txt` file. Update the `requests` import to:
+1. When you select a vulnerability in the report, you will see a target version number to fix each issue. The first vulnerability recommends an upgrade to version 2.32.4, the second vulnerability recommends an upgrade to version 2.32.0 or above, and the third vulnerability recommends an upgrade to version 2.31.0 or above. From this, we can determine that 2.32.4 will fix all our vulnerabilities. To set this version, edit your existing `requirements.txt` file. Update the `requests` import to:
 
     ```python
     #
@@ -91,7 +91,7 @@ Now that you have dependencies added to your project, you want to ensure that th
     #
     #    pip-compile --output-file=requirements.txt requirements.in
     #
-    requests==2.32.0
+    requests==2.32.4
     ...
     ```
 
@@ -123,7 +123,7 @@ To add infrastructure as code scanning to your project:
 
 1. Navigate to **Secure > Vulnerability Reports**.
 
-1. Review the results of your IaC scan. We can filter by selecting the **Scanner** dropdown in th **Search or filter vulnerabilities...** bar and selecting **kics**. These results will be labeled as the SAST tool. Some examples include **Missing User Instructions** and **S3 bucket allows public policy**.
+1. Review the results of your IaC scan. We can filter by selecting the **Scanner** dropdown in the **Search or filter vulnerabilities...** bar and selecting **kics**. These results will be labeled as the SAST report type.
 
 ## Lab Guide Complete
 

@@ -124,8 +124,8 @@
           url: benefits
         - name: Incentives
           url: incentives
-        - name: Paid time off
-          url: paid-time-off
+        - name: Time Off
+          url: /handbook/people-group/time-off-and-absence
         - name: Compensation
           url: compensation
         - name: Equity Compensation

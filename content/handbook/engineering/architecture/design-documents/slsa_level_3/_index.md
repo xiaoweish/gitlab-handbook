@@ -68,9 +68,13 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 The sequence diagrams below show the interactions that take place during both the Signing and Verification workflows. The diagrams also show the various systems involved and grouped in the following areas:
 
 - `Build Environment` is the GitLab Runner infrastructure and can be either GitLab SaaS, Dedicated or Self-Managed.
-- `Control Plane` is the GitLab Backend and includes Sidekiq, DB, and Object Storage
+- `Trusted Control Plane` is the GitLab Backend and includes Sidekiq, DB, and Object Storage
 - `Sigstore Infrastructure` is the Sigstore services like Fulcio and Rekor, and can be either the Public Good instance, or self-hosted.
 - `Verification Environment` is any system performing the verification. It could be an external build system, another GitLab CI job, or user's personal computer.
+
+#### Overall Architecture
+
+<img src="/images/engineering/architecture/design-documents/slsa_level_3/arch.png" alt="">
 
 #### Signing Workflow
 
@@ -79,7 +83,7 @@ sequenceDiagram
   box LightGrey Build Environment
     participant Runner
   end
-  box LightGreen Control Plane
+  box LightGreen Trusted Control Plane
     participant Rails Backend
     participant Sidekiq
     participant Database
@@ -113,7 +117,7 @@ sequenceDiagram
   box LightPink Verification<br> Environment
     participant Verification System
   end
-  box LightGreen Control Plane
+  box LightGreen Trusted Control Plane
     participant Rails Backend
     participant Database
     participant File Storage

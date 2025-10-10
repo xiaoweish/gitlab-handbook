@@ -132,12 +132,6 @@ Below are the dates for the FY26-Q4 promotion cycle:
 
 Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
-#### Manager Enablement Sessions (People Manager Pivotal Moments Series)
-
-As part of our new People Manager Pivotal Moments series, the Talent Management & Development team will host specialized sessions focusing on those critical interactions that define your effectiveness as a leader. To support the promotion cycle, these sessions will help managers gain confidence in handling any promotion conversation scenario that comes their way, transforming discussions into opportunities for building trust and driving development.
-
-- Enablement sessions will be available in August - session dates and sign-ups to come
-
 ### FY27-Q2 (May 1)
 
 Status: Dates are to be determined and posted.  Check back!
@@ -370,7 +364,7 @@ The steps below outline the process promotion candidates should follow to reques
     - Requirements for feedback providers are:
         - Feedback providers should have direct experience working with the team member on one or more of the [business results](/handbook/people-group/promotions-transfers/#business-results) highlighted in their [promotion document](/handbook/people-group/promotions-transfers/#promotion-document) as a project team member, DRI, or stakeholder.
         - Feedback provider is not in the same reporting line as the manager (I.E. not team member's manager, skip level, etc.)
-        - Feedback providers can be cross-functional or within the division, with a mix of both being the preference and recommendation. The core focus when thinking through who the most appropriate team members to provide feedback are is to reflect on who worked most closely with the promotion candidate on the business results highlighted in the promotion document.
+        - Feedback providers can be cross-functional or within the division, with a mix of both being the preference and recommendation. The core focus when thinking through who the most appropriate team members to provide feedback are is to reflect on who worked most closely with the promotion candidate on the business results highlighted in the promotion document. **Note: Cross-functional feedback is defined as feedback outside of the Security division for calibration purposes. Cross-functional feedback is required for Staff+ promotions. Any exception to this rule needs to be justified and explain in calibration by the CISO direct.**
         - Feedback providers should be at or above the target promotion level (I.E. if a Security Engineer is targeting a Senior Security Engineer promotion, the feedback provider's level should be Senior Security Engineer or higher). Feedback providers can be individual contributors or people managers at or above the target promotion level. The reason we require feedback providers to be at or above the target promotion level is to ensure they are able to speak to business results and collaboration in the context of next level expectations as team members who are already operating at the next level.
     - You can reference our [job grades](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) for a refresh on the people management and individual contributor corresponding job levels, [GitLab Job Frameworks](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) for an overview of key differences by level company-wide, and our [job families](/job-families/security/) as a resource for Security-specific differences in expectations by level.
     - If you need assistance meeting these requirements for selecting feedback providers, please discuss with your manager for support.
@@ -797,7 +791,7 @@ The [People Operations Specialist](/job-families/people-group/people-operations)
 
 The People Operations Leads will pull a monthly report to check that any qualifying team members did get their Organization Change Checklist is opened.
 
-The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](/handbook/people-group/engineering/employment-issues/#organization-change-issues) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
+The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
 
 Important things to ensure:
 

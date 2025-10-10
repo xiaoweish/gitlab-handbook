@@ -44,7 +44,7 @@ First, let’s make some small adjustments to our code so that it runs as a web 
             - when: always
 
         default:
-        image: golang
+            image: golang
 
         include:
             - component: $CI_SERVER_FQDN/training-users/session-0a9ee9b9/iu6t0rjr/example-component/sample-template@v0.36.0
@@ -52,63 +52,63 @@ First, let’s make some small adjustments to our code so that it runs as a web 
                 stage: build
 
         stages:
-        - test
-        - build
-        - run
-        - release
-        - deploy
+            - test
+            - build
+            - run
+            - release
+            - deploy
 
         test go:
-        stage: test
-        script: go test array/ArrayUtils
-        allow_failure: true
+            stage: test
+            script: go test array/ArrayUtils
+            allow_failure: true
 
         build go:
-        stage: build
-        script:
-            - go build
-        artifacts:
-            paths: 
-            - array
-        rules:
-            - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+            stage: build
+            script:
+                - go build
+            artifacts:
+                paths: 
+                - array
+            rules:
+                - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
         run go:
-        stage: run
-        script:
-            - ./array
-        rules:
-            - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+            stage: run
+            script:
+                - ./array
+            rules:
+                - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
         release job:
-        stage: release
-        image: registry.gitlab.com/gitlab-org/release-cli:latest
-        script:
-            - echo "Generating the latest release!"
-        release: 
-            tag_name: 'v0.$CI_PIPELINE_IID'
-            description: 'The latest release!'
-        rules:
-            - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+            stage: release
+            image: registry.gitlab.com/gitlab-org/release-cli:latest
+            script:
+                - echo "Generating the latest release!"
+            release: 
+                tag_name: 'v0.$CI_PIPELINE_IID'
+                description: 'The latest release!'
+            rules:
+                - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
 
         deploy app:
-        stage: deploy
-        environment:
-            name: prod
-            url: "http://$ip:80"
-        before_script:
-            - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
-            - eval $(ssh-agent -s)
-            - chmod 400 "$SSH_PRIVATE_KEY"
-            - ssh-add "$SSH_PRIVATE_KEY"
-            - mkdir -p ~/.ssh
-            - chmod 700 ~/.ssh
-        script:
-            - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
-            - ssh root@$ip 'ls /'
+            stage: deploy
+            environment:
+                name: prod
+                url: "http://$ip:80"
+            before_script:
+                - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
+                - eval $(ssh-agent -s)
+                - chmod 400 "$SSH_PRIVATE_KEY"
+                - ssh-add "$SSH_PRIVATE_KEY"
+                - mkdir -p ~/.ssh
+                - chmod 700 ~/.ssh
+            script:
+                - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
+                - ssh root@$ip 'ls /'
     ```
 
-1. To ensure we have access to the build artifact in the deploy job, remove the run condition from the job:
+1. To ensure we have access to the build artifact in the deploy job, remove the run condition (rules block) from the job:
 
     ```yaml
     build go:
@@ -130,9 +130,6 @@ We now have an SSH connection working between the GitLab runner and our target s
     deploy app:
         stage: deploy
         image: ubuntu:latest
-        environment:
-            name: prod
-            url: "http://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)
@@ -143,43 +140,11 @@ We now have an SSH connection working between the GitLab runner and our target s
         script:
             - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
             - ssh root@$ip 'ls /'
+        environment:
+            name: prod
+            url: "http://$ip:80"
         rules:
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
-    ```
-
-    Now, the job will only run on commits to the default branch. With this set, we can now deploy the application.
-
-1. We will need to get the binary of the application. Right now, the build only runs on merge requests, so we can either modify the rule or add a new build. For this example, let’s opt to move the build to the default branch.
-
-    ```yaml
-    build go:
-        stage: build
-        script:
-            - go build
-        artifacts:
-            paths:
-                - array
-        rules:
-            - if: $CI_PIPELINE_SOURCE != 'merge_request_event'
-
-        deploy app:
-            stage: deploy
-            image: ubuntu:latest
-            environment:
-                name: prod
-                url: "http://$ip:80"
-            before_script:
-                - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
-                - eval $(ssh-agent -s)
-                - chmod 400 "$SSH_PRIVATE_KEY"
-                - ssh-add "$SSH_PRIVATE_KEY"
-                - mkdir -p ~/.ssh
-                - chmod 700 ~/.ssh
-            script:
-                - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
-                - ssh root@$ip 'ls /'
-            rules:
-                - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
     To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
@@ -205,9 +170,6 @@ We now have an SSH connection working between the GitLab runner and our target s
     deploy app:
         stage: deploy
         image: ubuntu:latest
-        environment:
-            name: prod
-            url: "http://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)
@@ -226,6 +188,9 @@ We now have an SSH connection working between the GitLab runner and our target s
             - ssh root@$ip 'systemctl enable array.service'
             - ssh root@$ip 'systemctl restart array.service'
             - ssh root@$ip 'systemctl status array.service'
+        environment:
+            name: prod
+            url: "http://$ip:80"
         rules:
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```

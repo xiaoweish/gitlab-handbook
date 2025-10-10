@@ -41,6 +41,17 @@ For lower-priority tickets:
 2. Set your ticket to Pending status.
 3. Apply the `General::OOO Ticket Summary` macro to all tickets.
 
+#### For solved tickets
+
+Solved tickets can reopen if the customer replies. We need to tag them as well.
+
+1. In Zendesk click on your profile icon on the top right and then "View profile"
+2. Under "status: solved" select the tickets by adding a checkbox
+3. Click on the black "Edit X ticket(s)" button on the top right
+4. Apply "OOO Solved" macro
+
+This will apply the `ooo_summary` tag to those tickets so they are properly unassigned and returned to the queue.
+
 ### Workflow
 
 Go to the My Assigned Tickets view in Zendesk. For each ticket you wish to summarize because you anticipate on-going work will be required, do the following:

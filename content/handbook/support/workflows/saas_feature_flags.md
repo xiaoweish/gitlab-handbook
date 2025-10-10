@@ -1,7 +1,7 @@
 ---
 title: Enabling feature flags for projects or groups on GitLab.com
 category: GitLab.com
-description: "Workflow to follow when customers request for feature flags to be enabled on theire GitLab.com projects or groups"
+description: "Workflow to follow when customers request that a feature flag be enabled for a GitLab.com project or group"
 ---
 
 ## Overview

@@ -45,7 +45,7 @@ On the main merge request page, you will four tabs available:
 
 Return to the **Overview** tab. In this tab, there are a few important details to note:
 
-1. In the right sidebar, you will see details about your merge request. The merge request is currently assigned to you, meaning you are the one currently working on the merge request contents.
+- In the right sidebar, you will see details about your merge request. The merge request is currently assigned to you, meaning you are the one currently working on the merge request contents.
 
 - The **Reviewers** section shows any reviewers that have been assigned to a merge request. Currently this is empty, since approval is optional. 
 

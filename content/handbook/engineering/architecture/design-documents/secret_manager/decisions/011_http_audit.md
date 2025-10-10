@@ -35,9 +35,6 @@ A new `http` audit device will be proposed to upstream OpenBao. This will
 support sending a POST response with the JSON audit log directly as the
 body. This will have the ability to set custom headers to be sent along with
 the request, mirroring [GitLab's webhook authorization model](https://docs.gitlab.com/user/project/integrations/webhooks/#custom-headers).
-An optional `max_queue_size=0` parameter will enable an in-memory request
-queue for when the HTTP server backs up. Events exceeding this queue will
-be silently dropped.
 
 This audit device will be added to all environments. We'll use a custom
 header, `X-GitLab-Token`, with a value provisioned from the environment
@@ -169,10 +166,14 @@ This will ensure a reasonable amount of emitted audit events.
 
 | Path | Operation | Event Type | Stored |
 | :--- | :-------- | :--------- | :----- |
-| `*/project_<id>/secrets/kv/data/explicit/*` | `read` | `repository_read_secret` | No |
-| `*/project_<id>/secrets/kv/data/explicit/*` | `update` | `repository_update_secret` | Yes |
-| `*/group_<id>/secrets/kv/data/explicit/*` | `read` | `group_read_secret` | No |
-| `*/group_<id>/secrets/kv/data/explicit/*` | `update` | `group_update_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `read` | `read_project_secret` | No |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `update` | `update_project_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `create` | `create_project_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `delete` | `delete_project_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `read` | `read_group_secret` | No |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `update` | `update_group_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `create` | `create_group_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `delete` | `delete_group_secret` | Yes |
 
 ## Consequences
 

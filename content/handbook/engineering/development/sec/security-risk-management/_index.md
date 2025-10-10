@@ -35,11 +35,11 @@ EM: {{< member-by-gitlab "nmccorrison" >}}
 
 ### Security Platform Management
 
-PM: {{< member-by-gitlab "smeadzinger" >}}
+PM: {{< member-by-gitlab "g.hickman" >}}
 
 EM: {{< member-by-gitlab "or-gal" >}}
 
-{{< member-and-role-by-gitlab "djadmin" "mamos-gl" "rossfuhrman" "ysiev" "ccharnolevsky" "gkatz1" "mfluharty" >}}
+{{< member-and-role-by-gitlab "djadmin" "mamos-gl" "rossfuhrman" "ccharnolevsky" "gkatz1" "mfluharty" "nrotaru" >}}
 
 ### Security Policies
 

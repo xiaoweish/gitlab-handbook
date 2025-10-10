@@ -186,7 +186,7 @@ After the escalation case is opened in Salesforce, a post will be automatically 
 - __SFDC Escalation case URL__: "<LINK: escalation case>
 - __Severity__: High
 - __Status__: Opened
-- __Product DRI__: "[Assigned Product DRI](https://docs.google.com/spreadsheets/d/1x44kzJE4_Ixj20utn4g5Mggn1Jc3kKMWaY16F2WmLWg/edit#gid=242012002)"
+- __Product DRI__: "[Assigned Product DRI](https://docs.google.com/spreadsheets/d/124nDAb7p6yViLCsEHaqQTcDTMMT2-FPxeTwZxKOyLwM/edit?gid=0#gid=0)"
 - __Support DRI__: "If support involvement is necessary use the @support-manager-oncall slack handle. Please ensure a support ticket is opened with a description of the issue. Support will engage with Engineering by following their [RFH process](/handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team)."
 - __Description__: "<Example <Customer> platform is impacted by performance problems since several weeks and users are affected on a daily base which is driving the customer into a critical state. The performance problems are also risking their our license expansion.>"
 - __FYI__: "<TAG_YOUR_MANAGER_HERE>"

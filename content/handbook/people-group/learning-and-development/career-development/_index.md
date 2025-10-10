@@ -21,7 +21,7 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/career-development/#tracking-your-progress" class="btn btn-primary" style="margin:5px;">Goal Tracking Resources</a>
     <a href="/handbook/people-group/learning-and-development/career-development/#having-career-conversations" class="btn btn-primary" style="margin:5px;">Career Development Conversations </a>
     <a href="/handbook/company/structure/#job-frameworks" class="btn btn-primary" style="margin:5px;">Job Frameworks</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
   </div>
 </div>
 
@@ -36,13 +36,13 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="margin:5px;">Elevate Manager Training</a>
     <a href="/handbook/people-group/learning-and-development/self-paced-learning/#linux-foundation-courses" class="btn btn-primary" style="margin:5px;">Linux Foundation Courses</a>
     <a href="/handbook/people-group/learning-and-development/self-paced-learning/#oreilly-learning" class="btn btn-primary" style="margin:5px;">O'Reilly Learning</a>
-    <a href="/handbook/people-group/learning-and-development/self-paced-learning/#gcp-learning" class="btn btn-primary" style="margin:5px;">GCP Learning</a>
+    <a href="/handbook/people-group/learning-and-development/self-paced-learning/#google-cloud-skills-boost-learning" class="btn btn-primary" style="margin:5px;">GCP Learning</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#professional-developmentcertificationscourses" class="btn btn-primary" style="margin:5px;">Professional Certifications</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#conferences-and-live-workshops" class="btn btn-primary" style="margin:5px;">Attend a Workshop/Conference</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#academic-study" class="btn btn-primary" style="margin:5px;">Academic Study</a>
     <a href="/job-families/expert/merge-request-coach" class="btn btn-primary" style="margin:5px;">MR Coaching</a>
     <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/teamops" class="btn btn-primary" style="margin:5px;">TeamOps Certification</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
+    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
   </div>
 </div>
 
@@ -55,7 +55,7 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M Groups</a>
     <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/mitigating-risk" class="btn btn-primary" style="margin:5px;">Mitigating Risk Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M-Team Groups</a>
-    <a href="https://luniversity.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
+    <a href="https://university.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
   </div>
 </div>
 
@@ -84,7 +84,7 @@ Navigate to career development resources located throughout the GitLab handbook:
 
 A live speaker series hosted in March 2022 with [Lavinia Mehedintu](https://www.linkedin.com/in/laviniamehedintu/) gets to the 'why' of career development. Embrace your own self-authorship while using the following tools to fit your goals. In the session, Lavinia spoke about:
 
-1. The impact of growth mindet on career development, and tips for shifting out of a fixed mindset
+1. The impact of growth mindset on career development, and tips for shifting out of a fixed mindset
 1. Trust building in an all remote space and the role that people managers play in building this trust
 1. Learning and building out loud, sharing career development externally, and the power of social learning
 
@@ -106,7 +106,7 @@ You are encouraged to learn and develop skills without pressure to in turn seek 
 
 | Topic | Definition | Examples |
 | ----- | ----- | ----- |
-| Development | Choosing and building a career path that accelerates professional growth. | Learn new skills, complete a course, be a mentee |
+| Development | Choosing and building a career path that accelerates professional growth. | Learn new skills, complete a course, be a mentee. |
 | Mobility | Career mobility involves both lateral (promotions) and horizontal (transfers) movement along a career path. Mobility involves applying experience and skills as leverage for a new role. | Mentor to learn leadership skills with the intention of applying for a manager role; Complete a job shadow or internship and upskill to transfer to a new team. |
 
 ### Career Development and Well-being
@@ -154,7 +154,7 @@ Watch: interview with a GitLab team member who's used the Individual Growth Plan
 
 #### Accomplishment Tracker
 
-Some call it a "brag sheet". Some call it a CREDIT Tracker. Either way, it's a great place to collect your accomplishments and feedback. Utizlize the accomplishment tracker in conjunction with the IGP and GitLab Epics.
+Some call it a "brag sheet". Some call it a CREDIT Tracker. Either way, it's a great place to collect your accomplishments and feedback. Utilize the accomplishment tracker in conjunction with the IGP and GitLab Epics.
 
 1. Make a copy of the [Accomplishment Tracker Template](https://docs.google.com/document/d/1tBjEbX-p4MYinEsdU-91KDQ_BJkihwrBKZ0n9yfdLjo/edit?usp=sharing) + save to your drive
 1. Start filling it out (check out the video below for a walkthrough) with links, notes, and screenshots
@@ -322,7 +322,7 @@ This process is just an acknowledgement by the team member that they have had ca
 - Once in Q2
 - Once in Q4
 
-The bi-annual cadence is not required, but recommended. Some team members may prefer annual career conversations, other team members may prefer more informal check-ins quarterly. This is a personal decision that should be made between team member and manager. The minimal recommended cadence for career development conversations is annnually, the most frequency recommended cadence is quarterly.
+The bi-annual cadence is not required, but recommended. Some team members may prefer annual career conversations, other team members may prefer more informal check-ins quarterly. This is a personal decision that should be made between team member and manager. The minimal recommended cadence for career development conversations is annually, the most frequency recommended cadence is quarterly.
 
 ### Process
 

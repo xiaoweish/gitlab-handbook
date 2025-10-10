@@ -1,5 +1,8 @@
 ---
 title: "Change Management Policy"
+tags:
+  - security_policy
+  - security_policy_cmma
 ---
 
 ## Purpose

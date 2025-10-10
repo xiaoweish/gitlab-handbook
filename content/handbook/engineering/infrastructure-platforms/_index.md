@@ -36,7 +36,7 @@ flowchart LR
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience/"
 
     I --> GD[GitLab Dedicated]
-    click GD "/handbook/engineering/infrastructure/team/gitlab-dedicated/"
+    click GD "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/"
     I --> PRODENG[Production Engineering]
     click PRODEND "/handbook/engineering/infrastructure/team/production-engineering/"
     I --> SD[GitLab Delivery]
@@ -44,7 +44,7 @@ flowchart LR
     I --> TS[Tenant Scale]
     click TS "/handbook/engineering/infrastructure-platforms/tenant-scale/"
 
-    PRODENG --> Networking & Incident Management
+    PRODENG --> NIM[Networking & Incident Management]
     click Foundations "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/"
     PRODENG --> Runners[Runners Platform]
     click Runners "/handbook/engineering/infrastructure-platforms/production-engineering/runners-platform/"
@@ -68,21 +68,20 @@ flowchart LR
     click TG "/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/"
 
     GD --> E[Environment Automation]
-    click E "/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation/"
+    click E "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation/"
     GD --> PSS[Public Sector Services]
-    click PSS "/handbook/engineering/infrastructure/team/gitlab-dedicated/us-public-sector-services/"
+    click PSS "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/"
     GD --> Switchboard
-    click Switchboard "/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard/"
+    click Switchboard "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/"
 
     SD --> B[Build]
     click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
-    SD --> Framework
-    click Framework "/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/"
+    SD --> Operate
+    click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
     SD --> R[Release]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> D[Deploy]
-    click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-
+    SD --> O[Operate]
+    click O "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/operate/"
 
     TS --> DA[Data Access]
     click DA "/handbook/engineering/infrastructure-platforms/data-access/"
@@ -293,7 +292,7 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
   - Production Engineering: run by the Production Engineering Sr. EM and Group PM
   - Software Delivery: run by the Software Delivery Acting Sr. EM and Group PM
   - Developer Experience: run by the Developer Experience Director and a rotation of Product Managers
-  - Dedicated: run by the Dedicated Sr. EM and a rotation of of Product Managers
+  - Dedicated: run by the Dedicated Director and a Group PM
 - Friday: Leadership Review, run by the Sr. Director of Infrastructure Platforms and the Director of Product Infrastructure Platforms. Review the group-level summaries added as threads in the [Infrastructure Platforms Top Level epic](https://gitlab.com/groups/gitlab-com/-/epics/2115), then conduct a deep dive into one specific group to ensure comprehensive project coverage.
 - Friday: Group level and the leadership level reviews are released together in #infrastructure_platforms
 
@@ -368,7 +367,7 @@ All team members are encouraged to schedule time for personal development. The f
 | SaaS Platforms | [Product direction](https://about.gitlab.com/direction/saas-platforms/) |
 | Delivery Group | [Delivery Group](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) |
 | Production Engineering Group| [Production Engineering](/handbook/engineering/infrastructure-platforms/production-engineering/) |
-| Dedicated Group | [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) |
+| Dedicated Group | [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/) |
 | Tenant Scale | [Group Page](/handbook/engineering/infrastructure-platforms/tenant-scale/) |
 
 ### Learn about tools and technologies used within Platforms

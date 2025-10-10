@@ -8,6 +8,7 @@ description: "GitLab Data Team Workflow"
 ### <i class="fas fa-map-marked-alt fa-fw -text-purple"></i>Quick Links
 
 - [Calendar](/handbook/enterprise-data/how-we-work/calendar/)
+- [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 - [MR Roles and Responsibilities](/handbook/enterprise-data/how-we-work/mr-review/)
 - [New Data Source](/handbook/enterprise-data/how-we-work/new-data-source/)
 - [Planning Drumbeat](/handbook/enterprise-data/how-we-work/planning/)
@@ -315,14 +316,46 @@ This helps verify that numbers are accurate and the original data source and the
 
 ### Incidents
 
-Incidents are times when a problem is discovered and some immediate action is required to fix the issue. When this happens, we make an [Incident Issue](https://docs.gitlab.com/ee/operations/incident_management/incidents.html) in the Data Team Project. The process for working through incidents is as follows:
+Incidents are anomalous conditions that result in—or may lead to—service degradation, data quality issues, or system outages that require immediate human intervention to prevent disruptions or restore operational status. For data systems, this includes:
 
-- Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template
-- Detail the relevant information with appropriate timestamps
-- Tag and assign people on the Data Team and any other teams that need to be informed
-- Review the Security Team's documentation on [Incident Response](/handbook/security/security-operations/sirt/sec-incident-response/) and take any necessary action
+- **Data unavailability or inaccessibility**
+- **Data inaccuracy or corruption** 
+- **Data freshness violations** (stale/outdated data)
+- **Unauthorized data exposure or leakage**
 
-Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the main project.
+**Incident Criteria**: Not all technical failures constitute incidents. The key criteria are:
+
+1. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
+2. Whether there is immediate impact on downstream models, business operations or data consumers
+3. Whether immediate action is needed to resolve the incident
+
+The following events typically qualify as incidents; others may also apply:
+
+- **Infrastructure outages**: Snowflake, Tableau, or other critical platform unavailability
+- **Source system failures**: External data sources stopped or corrupted
+- **Access issues**: **Multiple** Users unable to can login into our Data Platform systems to reach essential
+- **Source freshness failures** SLO breaches
+- **dbt model failures** When (downstream) data models are impacted
+- **dbt test failures** Indicating data quality issues
+- **Incorrect data** Report shows incorrect data
+
+**Incident Criteria**. Not all technical failures constitute incidents: The key criteria are:
+
+1. Whether there is immediate impact on data, downstream models, business operations or data consumers
+2. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
+3. Whether immediate action is needed to resolve the incident
+
+For detailed incident definitions, severity levels, and creation procedures, see the [Data Team Incident Management](/handbook/enterprise-data/data-governance/incident-management/) handbook page.
+
+#### Process for working through incidents
+
+- Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template. Alternatively, you can convert an existing issue into an incident if it meets the incident criteria. (Note: this can be done by adding a new line and typing `/incident` in the respective issue).
+  - Note: Incidents related to the [Data Program](https://gitlab.com/gitlab-data/) are always created in the [Analytics project](https://gitlab.com/gitlab-data/analytics/) to maintain centralized incident tracking and management.
+- Detail the relevant information with appropriate timestamps and [severity level](/handbook/enterprise-data/data-governance/incident-management.md#2-incident-severity).
+- Tag and assign people on the Data Team and any other teams that need to be informed.
+- For infrastructure issues requiring SRE collaboration, also use [incident.io](https://incident.io/) while maintaining a corresponding GitLab incident.
+
+Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the Analytics project.
 
 ### Workflow Summary
 

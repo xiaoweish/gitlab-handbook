@@ -87,3 +87,4 @@ See the [Pajamas maintainer ratio dashboard (internal)](https://10az.online.tabl
 | Project                                | Trainee                                       | Support Maintainer                                 |
 | -------------------------------------- | --------------------------------------------- | -------------------------------------------------- |
 | Pajamas Design System (Figma) - PAUSED | [Michael Le](https://gitlab.com/mle)          | [Jeremy Elder](https://gitlab.com/jeldergl)        |
+| design.gitlab.com (Brand) | [Monica Galletto](https://gitlab.com/monica_galletto) | [Pedro Moreira da Silva](https://gitlab.com/pedroms) |

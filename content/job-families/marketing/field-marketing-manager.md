@@ -158,7 +158,7 @@ The Field Marketing Manager is a [grade 6](/handbook/total-rewards/compensation/
 
 - [8X spend contribution to sales pipeline](https://app.periscopedata.com/app/gitlab/556414/Marketing-Linear-Attribution) for region responsible for.
 - Contribution to the outlined FMM ORKs, in alignment with the [Marketing ORKs](/handbook/company/okrs/).
-- Field Marketing plans completed in alignment [with planning schedule](/handbook/marketing/field-marketing/#field-marketing-planning).
+- Field Marketing plans completed in alignment with planning schedule.
 - Spending of the regional budget within 5% variance.
 
 ## Senior Field Marketing Manager

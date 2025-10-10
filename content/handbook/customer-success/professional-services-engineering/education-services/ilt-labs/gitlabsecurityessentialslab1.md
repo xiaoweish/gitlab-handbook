@@ -23,7 +23,7 @@ For this section of the course, we will use a template with prepopulated code to
 
 1. In the **Project URL** field, click the dropdown for the second half of the URL to make sure it's pointing to a **group name** (starts with `training-users/*`) and not a **username**. You should create this project inside a group, not directly in your user's namespace.
 
-1. Under **Visibility Level**, click **Private**.
+1. Notice that the **Visibility level** is set to **Private**.
 
     > Since the parent group above your group is private, all child groups and projects below will be private. You can learn more about project visibility levels in the [documentation](https://docs.gitlab.com/ee/user/public_access.html).
 
@@ -127,7 +127,7 @@ To provide more thorough scanning and vulnerability detection, we will opt to en
         run_advanced_sast: true
     ```
 
-1. Set the branch name to `sast-update`. Ensure that **Start a new merge request with this change** is checked, and add dd an appropriate commit message (ex. `Add Advanced SAST functionality`). Click the **Commit changes** button.
+1. Set the branch name to `sast-update`. Ensure that **Start a new merge request with this change** is checked, and add an appropriate commit message (ex. `Add Advanced SAST functionality`). Click the **Commit changes** button.
 
 1. In the MR page after this, provide an appropriate title (such as `Enabled Advanced SAST in our pipeline`), and click **Create Merge Request**.
 
@@ -206,7 +206,7 @@ The Secret Detection job belongs to the **test** stage by default. Since your `.
 
 1. Looking at the **Report Type** column in the **Development vulnerabilities** table, you'll see a variety of vulnerability detections for each tool we enabled.
 
-1. We want to see only the vulnerabilities found by the Advanced SAST scanner. We can filter by selecting the **Scanner** dropdown in th **Search or filter vulnerabilities...** bar and selecting **GitLab Advanced SAST** .
+1. We want to see only the vulnerabilities found by the Advanced SAST scanner. We can filter by selecting the **Scanner** dropdown in the **Search or filter vulnerabilities...** bar and selecting **GitLab Advanced SAST** .
 
 1. Select one of the **Improper neutralization of special elements used in an SQL command ('SQL Injection')** vulnerability. You will see two tabs here, **Details** and **Code flow**. The **Details** tab shows general details about the vulnerability. The **Code flow** tab is a special feature provided by the advanced SAST scanner. This shows how your vulnerability is reached in your code.
 

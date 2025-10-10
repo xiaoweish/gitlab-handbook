@@ -175,29 +175,32 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 
 List of sync fields in draft currently. Let MOps know of any more fields to consider. 
 
-| Goldcast Field Name | Marketo Field Name | Update Cadence |
-| ------ | ------ | ------ |
-|   First Name     |   First Name     | Don't update if source is empty |
-|   Last Name     |  Last Name     | Don't update if source is empty |
-| Email| email | Lookup Field |
-|Job Title | Job Title| Don't update if source is empty |
-| Company | Company Name| Don't update if source is empty|
-|City | City| Don't update if source is empty|
-| Country | Country|Don't update if source is empty|
-<!--| State |State |Don't update if source is empty|
-| Data Share Content | Opt-in| Don't update if source is empty |
-|Province|Canadian Province|Don't update if source is empty|
-|State/Territory|Australian State/Territory|Don't update if source is empty|
-| UTM Campaign |original UTM campaign|Only update if target is empty|
-| UTM Campaign | last UTM campaign| Always update|
-| UTM Medium |original UTM medium|Only update if target is empty |
-| UTM Medium |last UTM medium|Always update |
-| UTM Term | original UTM term|Only update if target is empty |
-| UTM Term | last UTM term| Always update |
-| UTM Source |original UTM source|Only update if target is empty |
-| UTM Source |last UTM source|Always update |
-| UTM Content |original UTM content|Only update if target is empty|
-| UTM Content |last UTM content|Always update| -->
+The definition of a `Standard` field vs a `Custom` field is based on what fields are out of the box within Goldcast. Fields labeled as `Standard` have been synced at the instance level, but `Custom` fields are synced on the form object. This means any new forms created that exist outside of the form library will need to have their `Custom` fields synced to Marketo by MOps.
+
+Forms within Goldcast's "form library" are all designed to support UTM parameters and Google Analytics IDs.
+
+| Goldcast Field Name | Marketo Field Name | Update Cadence | Custom or standard field?|
+| ------ | ------ | ------ | ------ |
+|   First Name     |   First Name     | Always update | Standard |
+|   Last Name     |  Last Name     | Always uodate | Standard |
+| Email| email | Lookup Field | Standard |
+|Job Title | Job Title| Only update if target is empty | Standard |
+| Company | Company Name| Only update if target is empty|Standard |
+|City | City| Only update if target is empty|Standard |
+| Country | Country|Only update if target is empty|Standard |
+| State |State |Only update if target is empty|Standard |
+|Province|Canadian Province|Don't update if source is empty| Custom |
+|Australian State/Territory|Australian State/Territory|Only update if target is empty| Custom |
+| UTM Campaign |original UTM campaign|Only update if target is empty|Standard |
+| UTM Campaign | last UTM campaign| Always update|Standard |
+| UTM Medium |original UTM medium|Only update if target is empty |Standard |
+| UTM Medium |last UTM medium|Always update |Standard |
+| UTM Source |original UTM source|Only update if target is empty |Standard |
+| UTM Source |last UTM source|Always update |Standard |
+| UTM Content |original UTM content|Only update if target is empty|Standard |
+| UTM Content |last UTM content|Always update|Standard |
+| UTM Partner ID|lastCRMPartnerID|Always update|Standard |
+| GACLIENTID__c| GACLIENTID__c| Only update if target is empty |Custom |
 
 ## Event Tags
 
@@ -235,6 +238,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 #### Event Type Tags
 
 - Type: Workshop (Used for Field Marketing Hands-on workshops)
+- Type: Executive Roundtable (Used for the Executive Roundtable event type)
 - Type: Webcast (only used when another type is not used)
 - Type: ABM Webcast (Used for events designed for a single or small subset of specific accounts)
 - Type: GTM Webcast (A webcast aligned with a GTM, produced by the GTM team)
@@ -274,7 +278,13 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 
 ## Marketo Program Cloning and Tokens
 
-The primary Marketo program template to use is named `YYYYMMDD_EventName_Webcast_Goldcast_template` and is found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
+There are twmultiple Marketo program templates to use between event types to accommodate for attribution: 
+
+- For webcasts, the template is named `YYYYMMDD_EventName_Webcast_Goldcast_template`
+- For workshops it is `YYYYMMDD_EventName_Workshop_Goldcast_template`
+- For executive roundtables it is `YYYYMMDD_EventName_Roundtable_Goldcast_template`
+
+All are found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
 
 When working correctly, the Marketo program's tokens will auto-populate - either on program creation (via Goldcast's program cloning feature) or when manually connected to a Goldcast event. The relevant tokens for this process are:
 
@@ -360,7 +370,7 @@ Users can start event creation in either Goldcast or Marketo. Choose based on yo
 
 1. Click the + icon in the top right of Goldcast
 2. Select your event type from primary options (all options are available here > lined to the second above)
-3. For Auto-Marketo Program Creation: Choose  `Gitlab Primary Template (auto-Marketo program creation)`
+3. For Auto-Marketo Program Creation: Choose the appropriate template for the event type 
 
 Note: All localized templates automatically create Marketo programs
 
@@ -404,11 +414,11 @@ More about it [here](https://help.goldcast.io/en_US/virtual-events/1661631140431
 
 #### Step 6: Marketo Program Management
 
-If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the Templates - Goldcast Webcasts folder or within whichever folder the program template lives in Marketo. 
+If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo. 
 
 The name given to the new Marketo program will match the Goldcast event, plus a timestamp. 
 
-Rename the Marketo program to fit the regular naming convention (`YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. 
+Rename the Marketo program to fit the regular naming convention (e.g., `YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. 
 
 _Note: Renaming doesn't affect sync or Goldcast event_
 
@@ -416,7 +426,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 #### Step 1: Program Setup
 
-1. Duplicate the template: `YYYYMMDD_EventName_Webcast_Goldcast_template`
+1. Duplicate the template labeled for the event type
 2. Move to appropriate quarter folder
 3. Follow standard naming convention
 
@@ -449,10 +459,10 @@ Once connected, Marketo program tokens will automatically populate, confirming s
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
-|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo) |
+|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation)  |
 |   Need custom Marketo setup first |  Marketo First  | GitLab Primary Template (w/o Marketo) |
 | Localized event | Goldcast First | Localized Template | 
-| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo) |
+| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation) |
 
 ### Important Notes
 
@@ -489,7 +499,7 @@ When the Goldcast event and Marketo program are connected, Goldcast will automat
 - **Registration** - Registrant management (custom Magic links)
 - **Email** - Coordination of your email communications (Schedule, Templates)
  _The `Email` tab will only be utilized when you need to send reschedule-related emails, as described further down this page, or cancellation emails._
-- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side and or the [Share Engagement Analytics](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:) feature)
 - **Integrations** - Marketo integration settings (typically pre-configured)
 - **Edit Event** - Event configuration and asset management (Details, Subtitles, Captions,  Assets including polls, surveys, videos and slides and Settings like Q&A, Audience count, Chat settings)
 
@@ -540,7 +550,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 - **Email** - Coordination of your email communications
 - **Recording** - An event recording will appear in this tab after the event
 - **Integrations** - Marketo integration settings (typically pre-configured)
-- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side and or the [Share Engagement Analytics](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:) feature))
 - **Edit Event** - Event configuration
 
 ![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
@@ -633,6 +643,7 @@ _Available Data_
 - Attendance: Registration and show-up rates
  _Note: you can share your event dashboard from Goldcast via email or link sharing._
 - More about Analytics and Reporting in Goldcast [here](https://help.goldcast.io/en_US/reporting-analytics).
+- Information on how to share reports via magic links can be found [here](https://help.goldcast.io/en_US/reporting-analytics/16604032249371-engagement-analytics-dashboard#:~:text=Engagement%20Analytics%20dashboard.-,Share%20Engagement%20Analytics,steps%20to%20generate%20a%20link:)
 
 _Magic Links_
 

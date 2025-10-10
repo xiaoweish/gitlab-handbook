@@ -20,6 +20,7 @@ Snowflake contains all of our analytical data and [Data Sources](/handbook/enter
 - [Compute Resources](/handbook/enterprise-data/platform/#compute-resources)
 - [Data Masking](/handbook/enterprise-data/platform/#data-masking)
 - [Backups](/handbook/enterprise-data/platform/#backups)
+- [AI Function Guide](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-function.md)
 
 ## Logging In
 

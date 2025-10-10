@@ -114,6 +114,8 @@ The GitLab Support pathway covers all platforms that we offer. In completing the
 | [Self-Managed Support Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Self-Managed%20Basics&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Self-Managed%20Basics)                                                                                    | 2 Weeks  | Understand the basics to answer Self Managed product related tickets       |
 | [GitLab Dedicated Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab%20Dedicated&%5Bissue%5Dtitle=YOUR%20NAME%20-%20GitLab%20Dedicated)                                                                                              | 1 Week   | Understand the basics to answer GitLab Dedicated related tickets           |
 
+#### Role-specific Modules
+
 For some roles, additional modules are also required. Your manager may direct you to complete one or more of the following modules.
 
 | Module | Duration | Description |

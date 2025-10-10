@@ -4,14 +4,13 @@ category: Handling tickets
 description: "Support Engineering workflow detailing how to work on US Government Tickets"
 ---
 
-US Government Support generally follows the [working on tickets](/handbook/support/workflows/working-on-tickets#what-is-the-working-on-tickets-workflow) flow for global with a few exceptions.
+US Government Support assigns tickets to Support Engineers using a [weighted Round Robin algorithm](#ticket-assignment-via-round-robin).
 
 US Government Support has a number of engineers with [verified US Citizenship](#access-limited-to-us-citizens) that have a 100% focus on addressing new and existing cases in the US Government Support Portal. The agents focused on this instance should distribute effort and work new cases from the [Support view](https://gitlab-federal-support.zendesk.com/agent/filters/360196736831). When replying to a new case the agent making the public comment should also assign the case to themselves. Those without a 50% or higher focus on US Government but do have access to the instance are still encouraged to participate through pairing sessions, joining customer calls, and assisting with gaps in knowledge where possible. Non-fully focused global engineers are not encouraged to assign new cases to themselves.
 
-After 7 days of a case being in the `pending` state an automation will run that puts the case back into an `open` state. This allows for the agent to either [follow up with the user](#following-up) on the requested actions or move the case to a `solved` state if they believe the issue in the case is resolved.
+After 7 days of a case being in the `pending` state an automation will run that notifies the requestor that we are waiting on their response. After 7 more days in the `pending` state an automation will run to move the case to a `solved` state.
 
-There are events where customers will request to re-assign a Zendesk case to a co-worker. We handle this using the `Change` option at the top of the ticket by the respondents email.
-The context for this flow is because [CCs are disabled](https://about.gitlab.com/support/us-government-support/#ccs-are-disabled).
+Customers will occasionally request to add a co-worker to a Zendesk case. Because [CCs are disabled](https://support.gitlab.com/hc/en-us/articles/11626578409756-Operational-Guidelines-for-U-S-Government-Support#ccs-are-disabled) on the US Government ZenDesk instance, we offer instead [Shared Organizations](https://support.gitlab.com/hc/en-us/articles/11626528150172-Managing-Support-Contacts#shared-organizations).
 
 ## Access limited to US Citizens
 

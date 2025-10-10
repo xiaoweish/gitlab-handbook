@@ -2,6 +2,9 @@
 title: "GitLab Offboarding Standards"
 description: "Offboarding process and steps on the backend"
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_ps
 ---
 
 ## Purpose
@@ -38,7 +41,7 @@ Per the People Operations Rotation, the offboarding will be assigned directly in
 
 ### Creating the Offboarding Issue
 
-Offboarding issues are created [automatically](/handbook/people-group/engineering/offboarding#scheduled-offboarding-issue-creation) using the data that is populated by Workday. The assigned People Operations team member will be automatically added to the list of assignees once the offboarding issue is created.
+Offboarding issues are created [automatically](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) using the data that is populated by Workday. The assigned People Operations team member will be automatically added to the list of assignees once the offboarding issue is created.
 
 Many teams work to deprovision access including the IT Operations, this should be regarded as urgent and all tasks expected to be completed within 5 working days, with the exception of [laptop returns](/handbook/security/corporate/end-user-services/laptop-management/), which can take 2-4 weeks.
 
@@ -74,7 +77,7 @@ IT Ops check if the team member has created any bots before disabling the accoun
 
 #### Team Page
 
-As per the [automation](/handbook/people-group/engineering/offboarding/#offboarding-merge-request) in place, a merge request is automatically created to remove the team member from the team page. This will update the following:
+As per the [automation](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) in place, a merge request is automatically created to remove the team member from the team page. This will update the following:
 
 - Removing the individual file from the data/team_members/person directory
 - Removing the picture used in the previous file
@@ -110,4 +113,4 @@ Exceptions to this policy must be approved by the People Operations team.
 - [Information Security Parent Policy](/handbook/security/)
 - [GitLab Offboarding](/handbook/people-group/offboarding/)
 - [GitLab Offboarding FAQ](/handbook/people-group/offboarding/faq/)
-- [Offboarding Automation Flow](/handbook/people-group/engineering/offboarding/)
+- [Offboarding Automation Flow](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854/)

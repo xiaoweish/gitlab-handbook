@@ -43,9 +43,9 @@ In this lab, you will explore the process of creating a build process for an app
     }
     ```
 
-1. Leave all options as default and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
-    > Next, we will create a `go.mod` file:
+    Next, we will create a `go.mod` file:
 
 1. Navigate back to your project main page.
 
@@ -61,7 +61,7 @@ In this lab, you will explore the process of creating a build process for an app
     go 1.22.2
     ```
 
-1. Leave all options as default and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 If we were developing this locally, we would be able to run this application using the command `go run .` and we could build the application using `go build`. Let’s see how we can replicate this process in a GitLab pipeline.
 
@@ -90,7 +90,7 @@ You will write all of your pipeline jobs in the `.gitlab-ci.yml file`. To start,
         - go build
     ```
 
-1. Leave all options as default and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 ## Task D. View the Build
 
@@ -112,39 +112,42 @@ You will write all of your pipeline jobs in the `.gitlab-ci.yml file`. To start,
 
 1. Select **Build > Jobs**.
 
-1. Select your *build go* job.
+1. Select your **build go** job.
 
       Let’s walk through the job log to better understand each job stage. The first thing you will see is something like this:
 
       **Setting up your job environment**
 
       ```bash
-      Running with gitlab-runner 17.0.0~pre.88.g761ae5dd (761ae5dd)
-        on green-6.saas-linux-small-amd64.runners-manager.gitlab.com/default YKxHNyexq, system ID: s_a201ab37b78a
+      Running with gitlab-runner 17.0.0 (44feccdf)
+        on ilt-gitlab-runner xZL9uN-ry, system ID: s_e1aab81f250d
       Resolving secrets
-      Preparing the "docker+machine" executor
-      00:19
+      Preparing the "docker-autoscaler" executor
+      00:33
+      Dialing instance https://www.googleapis.com/compute/v1/projects/demosys-ilt-training-cloud/zones/us-central1-c/instances/added-scale-ilt-runner-group-1138177e63ca2c1e...
+      Instance https://www.googleapis.com/compute/v1/projects/demosys-ilt-training-cloud/zones/us-central1-c/instances/added-scale-ilt-runner-group-1138177e63ca2c1e connected
       Using Docker executor with image golang ...
-      Using docker image sha256:5905f95343e84d1f8f14aff8f8b83747fb39ea0e0fad52a9d14cf41860295fff for golang with digest golang@sha256:f43c6f049f04cbbaeb28f0aad3eea15274a7d0a7899a617d0037aec48d7ab010 ...
-      Preparing environment
-      00:06
-      Running on runner-ykxhnyexq-project-58378461-concurrent-0 via runner-ykxhnyexq-s-l-s-amd64-1717165680-d1e5066e...
+      Pulling docker image golang ...
+      Using docker image sha256:92c72d51a65b247eb5672073192030d4964cee907770b0569665499e9880fa48 for golang with digest golang@sha256:ab1f5c47de0f2693ed97c46a646bde2e4f380e40c173454d00352940a379af60 ...
       ```
 
       The GitLab lab environment uses runner managers to help with scaling jobs. When your job starts, it first enters a queue. When a runner manager is available, it picks up the job. It then creates an instance and sets it up with the defined Docker image, in this case, the golang image. This image is pulled and loaded onto the runner, making it ready to start processing your job request.
 
       **Cloning your Git repository**
+
       After the environment setup, GitLab will clone your repository onto the runner.
 
       ```bash
+      Preparing environment
+      00:02
+      Running on runner-xzl9un-ry-project-25858-concurrent-0 via ilt-autoscale-runner-manager-2...
       Getting source from Git repository
-      00:01
+      00:02
       Fetching changes with git depth set to 20...
-      Initialized empty Git repository in /builds/scottcosentinogitlab/cicd_lab_rewrite/.git/
+      Initialized empty Git repository in /builds/training-users/session-c68006ec/iua7f2zr/fundamentals/qa/cool-app-qa/.git/
       Created fresh repository.
-      Checking out 4ae4ca35 as detached HEAD (ref is main)...
+      Checking out e4f0de4d as detached HEAD (ref is initial-code)...
       Skipping Git submodules setup
-      $ git remote set-url origin "${CI_REPOSITORY_URL}"
       ```
 
       After doing this, all of your code will be available on the runner. One important note is that your runner now has access to your Git repository and has a link to your remote repository. This means two things:
@@ -193,6 +196,8 @@ You will write all of your pipeline jobs in the `.gitlab-ci.yml file`. To start,
 When we explored the way jobs run, you saw that each job runs on its own runner. In some cases, you will want to share data between jobs to avoid duplication of work. To do this, you can use an artifact. An artifact saves a result from a job and stores it in GitLab for use by other jobs.
 
 Without artifacts, we need to build our application twice. 
+
+1. Navigate back to your pipeline editor.
 
 1. Create a new stage called `run` and a job called `run go`.
 
@@ -260,12 +265,6 @@ Without artifacts, we need to build our application twice.
       When this job runs, `go build` will build a new binary named `array`. The path property of artifacts tells GitLab to save the array file. Now, all future jobs will download the array binary and use it in their execution.
 
       With this setup, we no longer need to run a `go build` command in the `run go` job, we can just run the binary, since it was downloaded from the previous job.
-
-      To test this:
-
-1. Navigate to your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
 
 1. Remove the `go build` command from the `run go` script. Doing this gives you the following configuration:
 

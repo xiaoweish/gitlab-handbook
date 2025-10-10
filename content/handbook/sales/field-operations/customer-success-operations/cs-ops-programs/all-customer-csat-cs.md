@@ -8,15 +8,16 @@ Administered by the Customer Success team via Gainsight to a larger audience, th
 
 ## **Send Schedules**
 
-| CSAT Survey | Send Schedule | Follow-up Date | Close Schedule |
+| CSAT Survey (FY26) | Send Date | Close Date |
 | :---- | :---- | :---- | :---- |
-| All-Customer CSAT Survey   |  May 27, 2025 | June 3, 2025 | Jun 20, 2025 |
+| Q2 Send (May) |  May 27, 2025 | Jun 20, 2025 |
+| Q4 Send (Nov) |  Nov 3, 2025 | Dec 19, 2025 |
 
 ## **About**
 
 ### Subject line
 
-Starting May 27, 2025, customers will receive an email with the subject line: **“We’re listening. What do you REALLY think?”**. The survey should take no more than 8 min to complete, and the feedback will be a direct input into new internal initiatives and product roadmap recommendations.
+On send date, customers will receive an email link to our CSAt survey. The survey should take no more than 5 min to complete, and the feedback will be a direct input into new internal initiatives and product roadmap recommendations.
 
 ### Questions
 
@@ -45,6 +46,7 @@ In order to target leaders and decision-makers on accounts, the following custom
 * Sold-To Billing Contact (if no GitLab Admin exists)
 * GitLab.com Owner role
 * Executive Sponsor
+* Champions
 
 ## **Process**
 
@@ -63,10 +65,6 @@ Survey results are analyzed and made available in the following formats:
 **Scoring Methodology**
 
 Each question is scored by dividing the total number of customers who select “Very Satisfied” (5) or “Satisfied” (4) by the total number of responses, then multiplied by 100\.
-
-**Tableau Dashboards**
-
-The CSSO team is creating a dashboard to be available in Tableau by EO FY25Q4.
 
 **Gainsight, SalesForce**
 
@@ -97,12 +95,3 @@ In customer success, the primary teams in Customer Success who action survey fee
 * Customer Success leadership (both CSM and CSE) will schedule calls with customers, focusing on those who score as dissatisfied responses to understand where the customer experience is insufficient and what improvements we can make.
   * Future state: there will be a formal program to track and manage customer programs that are born as a direct result of customer feedback (likely in FY26 Q1).
 * The CSSO team will provide resources and guidance for CS leaders and their teams to ensure that they have the tools and knowledge necessary to effectively manage CSAT surveys and leverage customer feedback to improve GitLab's products and services.
-
-## ---
-
-| Page Metadata | |
-| :---- | :---- |
-| Last Updated | Mar 19, 2025 |
-| Next Update | Oct 1, 2025 |
-| Owner | Sarah Schuster |
-| Sponsor | Brittney Sinq |

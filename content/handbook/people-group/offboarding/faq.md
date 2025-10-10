@@ -100,7 +100,7 @@ Please follow the process as listed on the Expense Handbook [page](/handbook/fin
 ### Other Reimbursements, Refunds or Repurchasements
 
 - Please review our Loan Policy in the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) if it applies to you. Please also note that in the event that a loan is approved, a legal contract, in accordance to the team member's state, local or federal laws regarding loans and repayment of loans during employment, will be created by the Legal team. It will lay out the complete loan terms, repayment and refunding policy if applicable. If you leave GitLab with any loan balance not yet repaid, it will be refunded to GitLab, if applicable and legally allowed, as laid out in the terms of the original contract and with support from the Payroll team.
-- Please review our [Unpaid Leave](/handbook/people-group/paid-time-off/) section regarding payments in error.
+- Please review our [Unpaid Leave](/handbook/people-group/time-off-and-absence/time-off-types/) section regarding payments in error.
 - Please review our policy regarding [Repurchasing Unvested Shares](/handbook/total-rewards/stock-options/#exercising-your-options).
 
 ## Total Rewards - Benefits

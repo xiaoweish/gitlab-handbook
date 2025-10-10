@@ -110,11 +110,11 @@ These services will run in separate containers within the same Kubernetes Pod.
 ```mermaid
 flowchart TD
     subgraph "Kubernetes Pod"
-      subgraph "Zoekt Container"
-        ZO[zoekt orchestrator proxy]
+      subgraph "Knowledge Graph Proxy Container"
+        KGP[KG Proxy]
       end
       subgraph "Knowledge Graph Indexer Container"
-        KGIL[KG Indexer Service]
+        KGIS[KG Indexer Service]
       end
       subgraph "Knowledge Graph Web Container"
         KGWS[KG Web Service]
@@ -124,17 +124,17 @@ flowchart TD
       end
     end
 
-    ZO --> |HTTP POST /api/v1/index| KGIL
-    ZO --> |HTTP GET /api/v1/query| KGWS
-    ZO --> |writes git repo to| PVC
-    KGIL --> |writes graph to| PVC
+    KGP --> |HTTP POST /api/v1/index| KGIS
+    KGP --> |HTTP GET /api/v1/query| KGWS
+    KGP --> |writes git repo to| PVC
+    KGIS --> |writes graph to| PVC
     KGWS --> |reads graph from| PVC
 ```
 
 The pod contains the following containers:
 
-- `zoekt-orchestrator` act as lightweight proxy handling authentication,
-  node registration, and task orchestration
+- `gkg-proxy` act as lightweight proxy handling authentication,
+  node registration, and task orchestration. Running the same code as the zoekt indexer, but in different mode.
 - `gkg-indexer` - long-running Rust service for Knowledge
   Graph indexing jobs via internal HTTP API
 - `gkg-webserver` - long-running Rust HTTP server for graph
@@ -191,7 +191,7 @@ index 100 000 repositories.
 Apart from serving graph DB queries, the API layer on graph node will also allow
 graph DB management - creation, update, deletion of graph DBs.
 
-On repository creation/update, a graph node (Zoekt Orchestrator service) will accept a
+On repository creation/update, a graph node (Knowledge Graph Proxy service) will accept a
 task to parse the repository. Parsing will be done on the graph node. Because
 Kuzu doesn't support multiple read-write connections to the same DB, a new DB
 for the repository will be created in a separate directory and then when import
@@ -337,21 +337,21 @@ The existing `gitlab-zoekt-indexer` service will evolve to act as a proxy
 responsible for JWT authentication, node registration, task management, and
 Gitaly interaction, while forwarding all knowledge graph-specific indexing and
 querying requests to the dedicated Rust process over an internal API. It's
-called "Zoekt Orchestrator" in diagram below. In the future
+called "Knowledge Graph Proxy" in diagram below. In the future
 we plan to re-evaluate if this proxy is still needed or if it's better to move the
-remaining logic to the GKG service.
+remaining logic to the GKG services.
 
 When a graph database for a project repository should be updated:
 
 - For each repository GitLab maintains: a primary node for the repository, a list
   of replicas where the repository is synced, a list of replicas where the repository
   should be synced and a list of nodes from where the repository should be removed
-- The Zoekt Orchestrator service periodically sends heartbeat requests to GitLab Rails,
+- The GKG proxy service periodically sends heartbeat requests to GitLab Rails,
   in response it receives indexing tasks, fetches git repositories (using Gitaly)
   and stores them to a directory, then sends an
   HTTP request to index the repository to the GKG indexing service.
 - The GKG indexer service stores the parser's output data in the graph database
-- The Zoekt Orchestrator reports the indexing result back to Rails
+- The GKG proxy service reports the indexing result back to Rails
 - Rails updates replica's status in DB and schedules tasks for other replica nodes
 - For providing more replicas for a repository, we just schedule indexing
   task also for other replica nodes where the repository should be available. In
@@ -365,8 +365,8 @@ sequenceDiagram
     box Rails
     participant A as Internal API
     end
-    box Zoekt Orchestrator container (currently named Zoekt)
-    participant G as Graph API
+    box Knowledge graph proxy container
+    participant GKP as Graph API
     end
     box Knowledge graph indexing container
     participant GKG as GKG indexer
@@ -374,21 +374,21 @@ sequenceDiagram
     box Knowledge graph webserver container
     participant GKGW as GKG webserver
     end
-    G->>GKG: GET /health
-    GKG-->>G: OK
-    G->>GKGW: GET /health
-    GKGW-->>G: OK
-    G->>A: heartbeat request (and get list of tasks to process in response)
-    A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123, repo_id: 100}}]
-    G->>G: use gitaly to fetch repo 100 and save to disk
-    G->>GKG: POST /api/v1/index?repo_dir=/tmp/repo100&namespace_id=123
+    GKP->>GKG: GET /health
+    GKG-->>GKP: OK
+    GKP->>GKGW: GET /health
+    GKGW-->>GGP: OK
+    GKP->>A: heartbeat request (and get list of tasks to process in response)
+    A-->>GKP: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123, repo_id: 100}}]
+    GKP->>GKP: use gitaly to fetch repo 100 and save to disk
+    GGP->>GKG: POST /api/v1/index?repo_dir=/tmp/repo100&namespace_id=123
     GKG->>GKG: parse repository in the directory
-    GKG-->>G: {status: "success", payload: {knowledge graph specific payload data}}
-    G->>A: POST {task_id: 1, status: success, payload: {payload response from GKG}}
-    A-->>G: OK
+    GKG-->>GKP: {status: "success", payload: {knowledge graph specific payload data}}
+    GKP->>A: POST {task_id: 1, status: success, payload: {payload response from GKG}}
+    A-->>GGP: OK
 ```
 
-**Note**: Zoekt Orchestrator will periodically check health status of both GKG
+**Note**: The GKG Proxy will periodically check health status of both GKG
 containers. If any of them will not respond, it will not send heartbeat requests
 to rails, so this node will be considered as "unavailable" both for idnexing and
 querying.

@@ -91,6 +91,7 @@ The rotation is staffed during working hours of team members (no weekends). This
   - Triage new Request for Help issues: establish urgency and work with EM/PM to assign a milestone.
 - Ongoing production incidents and customer escalations are explicitly handed off by the outgoing on-call to the next Gitaly on-call using the incident channel on Slack.
 - Team members are responsible for finding coverage for PTO and Holidays. Install [`incident.io` mobile application](https://play.google.com/store/apps/details?id=com.incidentio.incidentio&hl=en_IN), navigate to `Schedules` then click on the person icon with arrows to request for cover
+- During extended customer emergency calls where you've been paged by Support, if the issue has moved away from Gitaly and your expertise is no longer actively needed, take initiative to ask the Support Engineer if you can step back from active participation. You can continue to monitor passively and can always be re-engaged if Gitaly involvement becomes necessary again.
 
 ### Customer issues
 

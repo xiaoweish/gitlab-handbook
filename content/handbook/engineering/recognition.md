@@ -57,7 +57,7 @@ Winners will be announced at the Engineering All Hands. The program DRI Liki Sim
 
 ### Categories
 
-In total, 15 team members from across the Engineering organization will be recognized. The categories by segment for FY6 include:
+In total, 15 team members from across the Engineering organization will be recognized. The categories by segment for FY26 include:
 
 #### Engineering Efficiency
 

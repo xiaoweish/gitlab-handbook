@@ -43,10 +43,10 @@ Below is the information related to Brazil's statutory leave policies.  Please n
 
 ### Annual leave
 
-Brazil has specific requirements that govern statutory leave to remain compliant. For reference, after 12 months of service, you are entitled to 30 calendar days of paid time off. Team members are also eligible for [GitLab's paid time off policy](/handbook/people-group/paid-time-off/#paid-time-off). If the time off taken falls under the requirements for statutory time then the time off will automatically be deducted from the statutory allowance first (you may see this reflected as "dummy days" on your pay slip).
+Brazil has specific requirements that govern statutory leave to remain compliant. For reference, after 12 months of service, you are entitled to 30 calendar days of paid time off. Team members are also eligible for [GitLab's paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/). If the time off taken falls under the requirements for statutory time then the time off will automatically be deducted from the statutory allowance first (you may see this reflected as "dummy days" on your pay slip).
 If the time off does not fall under the requirements it will be used as Flex Time Off, then once you have exhausted the full statutory leave allowance all ongoing time off will be Flex Time Off per GitLab policy.
 
-Please keep the below in mind before [submitting your time off request via Workday or the Workday Slack App](/handbook/people-group/paid-time-off/#communicating-your-time-off).
+Please keep the below in mind before [submitting your time off request via Workday or the Workday Slack App](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 - Vacations can only be divided in up to 3 periods. One of the vacation periods must be at least 14 days long, while the other two vacation periods need to be at least five days long each.
 - Team members cannot start their vacation two days before a holiday or a weekend as per the leave rules in Brazil. This means the team member cannot start their vacation on Thursday or Friday under the Statutory Leave allowance.
@@ -82,7 +82,7 @@ Please enter the dates in Workday and select the `Bereavement` option.
 
 ### Marriage Leave
 
-Team Members in Brazil are entitled to three consecutive days of paid leave when they get married.  Team members needing more time away should refer to our [PTO policy](/handbook/people-group/paid-time-off/).
+Team Members in Brazil are entitled to three consecutive days of paid leave when they get married.  Team members needing more time away should refer to our [PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 Please enter the time away in Workday and select the `Paid Time Off` option.
 
@@ -98,7 +98,7 @@ All of the benefits listed below are administered and managed by [Remote](https:
 
 ### Medical
 
-Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll (usd) $106.50 (for partner), $85.20 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
+Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll (usd) $123.16 (for partner), $61.58 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
 
 More information can be found below:
 
@@ -215,7 +215,7 @@ All of the benefits listed below are administered and managed by [Remote](https:
 
 ### Healthcare
 
-Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll (usd) $106.50 (for partner), $85.20 (children under 18).  Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
+Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll (usd) $123.16 (for partner), $61.58 (children under 18).  Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
 
 More information can be found below:
 
@@ -279,7 +279,7 @@ All of the benefits listed below are administered and managed by [Remote](https:
 
 ### Health Insurance
 
-Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $135.92 (for partner), $108.73 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
+Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $157.09 (for partner), $78.55 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
 
 More information can be found below:
 
@@ -446,7 +446,7 @@ The Hungarian Social Security Act has employer and team member contributions to 
 
 ### Medical
 
-Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $106.50 (for partner), $85.20 (children under 18).  Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
+Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $123.16 (for partner), $61.58 (children under 18).  Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
 
 More information can be found below:
 
@@ -505,7 +505,7 @@ All of the benefits listed below are administered and managed by [Remote](https:
 
 ### Medical
 
-Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $135.92 (for partner), $108.73 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
+Team members have the option to select Remotes medical insurance through Allianz (for team members only). If they wish to add dependents this will be deducted through the Payroll each month (usd) $157.09 (for partner), $78.55 (children under 18). Dependents will need to be added within 30 days from the start date, however, if this window is missed team members can reach out to help@remote.com to connect with the benefits team to see if this option can be unlocked and enable the team member to enroll the same (this may depend of circumstances). Dependents can be added through the [ThanksBen](https://www.thanksben.com/) platform (this is where team members can view their Allianz information).
 
 More information can be found below:
 

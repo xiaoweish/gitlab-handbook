@@ -60,8 +60,8 @@ To create an open, supportive environment where team members can:
 
 To accommodate GitLab's global workforce, we alternate between different time zones:
 
-* **Rotation 1**: Wednesdays, 10:00 AM PT / 1:00 PM ET / 6:00 PM UTC
-* **Rotation 2**: Wednesdays, 7:00 AM PT / 10:00 AM ET / 3:00 PM UTC
+* **Rotation 1**: Wednesdays, 8:30 AM PT / 11:30 AM ET / 3:30 PM UTC
+* **Rotation 2**: Wednesdays, 11:00 AM PT / 2:00 PM ET / 6:00 PM UTC
 
 ### How to Participate
 

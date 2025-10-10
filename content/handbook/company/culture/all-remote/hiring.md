@@ -89,7 +89,7 @@ Remote work is the last great competitive advantage for employers. Remote maximi
 We've gathered extra ways to attract top talent to your organization (Note: this list assumes a workplace supports remote and [permission to play](/handbook/values/#permission-to-play) behaviors.)
 
 1. Benefits for families and caregivers (daycare stipend, cleaning/laundry stipend, meal stipend, enhanced health insurance options, continuing education, adoption/fertility support, etc.)
-1. [No ask, must tell vacation policy](/handbook/people-group/paid-time-off/) which senior leaders visibly model
+1. [No ask, must tell vacation policy](/handbook/people-group/time-off-and-absence/time-off-types/) which senior leaders visibly model
 1. The ability to [expense](/handbook/finance/expenses/#co-working-space) a "third space" for working — an external office, coworking space, or residential community space through the likes of [Codi](https://www.codi.com)
 1. Caregiver leave (maternity, paternity, eldercare, etc.)
 1. [De-location stipend](https://web.archive.org/web/20220202064653/https://zapier.com/blog/move-away-from-sf-get-remote-job/) (supporting relocation away from a high cost-of-market location)

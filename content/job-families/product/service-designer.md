@@ -2,7 +2,7 @@
 title: Service Designer
 ---
 
-At GitLab, Service Design is a discipline within User Experience Research (UXR). Service Designers collaborate with Product teams and stakeholders in the business to design and optimize end-to-end experiences across products, ensuring users can successfully achieve their goals throughout their lifecycle with GitLab.
+At GitLab, [Service Design](/handbook/product/ux/ux-research/service-design/) is a discipline within User Experience Research (UXR). Service Designers collaborate with Product teams and stakeholders in the business to design and optimize end-to-end experiences across products, ensuring users can successfully achieve their goals throughout their lifecycle with GitLab.
 
 ## Basic Responsibilities
 
