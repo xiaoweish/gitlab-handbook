@@ -11,7 +11,7 @@ The Knowledge Graph unlocks querying capabilities across an entire GitLab namesp
 - filtering at the query layer
 - final redaction at the application layer
 
-All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader [Code Purple](../../strategic-priority-codes/#code-purple-high-impact-strategic-initiative) program, these controls will evolve to integrate with the planned GitLab [Auth Service](docs/redaction-security-architecture.md), but until we have a finalized auth service Rails remains the enforcement point and source of truth.
+All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader Auth Architecture program, these controls will evolve to integrate with GitLab future auth services. Until we have a finalized auth service, Rails remains the enforcement point and source of truth.
 
 ### Request Flow
 

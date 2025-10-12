@@ -250,7 +250,11 @@ Here are the differences and similarities between the two:
 
 While the topics of Code Indexing and SDLC Indexing differ in the *way* they are indexing, the above architecture enables a platform for both Code Indexing and SDLC data.
 
+Please see the [Code Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/code_indexing/) and [SDLC Metadata Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/sdlc_indexing/) design documents for more details.
+
 ### Phase 1 - Project Level Code Graph Indexing and SDLC Metadata Indexing
+
+For the first phase, we will keep code graphs and SDLC metadata graphs separate (as separate databases), but they will share the same architecture and codebase and API layer. We will expose 
 
 ### Phase 2 - Multi-Project Code Graphs
 
