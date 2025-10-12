@@ -22,9 +22,9 @@ GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agent
 
 ### Solution Proposal
 
-Graph technology empowers both developers and AI agents to reason over a large corpus of data types.
+Graph technology empowers both developers and AI agents to reason over a *large corpus of data types*.
 
-We aim to build the "Knowledge Graph as a service", which will as a separate component and service outside of GitLab Rails to index both Code and SDLC metadata. This service will expose an API layer that enables developers and AI agents to efficiently query over the entire software development lifecycle.
+We aim to build the *"Knowledge Graph as a service"*, which will as a separate component and service outside of GitLab Rails to index both Code and SDLC metadata. This service will expose an **API layer** that enables developers and AI agents to efficiently query over the entire software development lifecycle.
 
 The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with our existing Code Graph indexing technology. We aim for this service to transform how teams understand, navigate, and automate their software ecosystem.
 
@@ -34,21 +34,102 @@ The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with 
 
 Graph storage optimizes for adjacency lookups, making variable-length path searches, cycle detection, and neighborhood expansion operations near constant with respect to hop count. Relational databases store rows and rely on indexing strategies for traversal, which makes recursive joins or transitive closure computation slower and often impractical for large hierarchies.
 
-Graph query languages (Cypher, GQL, openCypher) expose pattern matching, weighted path scoring, and graph algorithms that unlock impact analysis, dependency discovery, and traversal features that are awkward or impossible to express in SQL without custom procedures.
+Graph query languages (`Cypher`, `openCypher`) expose pattern matching, weighted path scoring, and graph algorithms that unlock impact analysis, dependency discovery, and traversal features that are awkward or impossible to express in SQL without custom procedures.
 
 Graph schemas tolerate frequent evolution because new node and edge labels can be introduced without back-filling wide relational tables. This agility lets us incorporate new SDLC artifacts quickly while still enforcing constraints through the graph API layer.
+
+Here is an example of GitLab's Graph Structure:
+
+```mermaid
+graph TD
+
+    %% === STYLE DEFINITIONS ===
+    classDef group fill:#ffeaea,stroke:#cc4444,stroke-width:2px,color:#aa2222,font-weight:bold;
+    classDef project fill:#ffe8cc,stroke:#ff9900,stroke-width:2px,color:#cc6600,font-weight:bold;
+    classDef epic fill:#fff5d6,stroke:#ffaa33,stroke-width:2px,color:#cc7700,font-weight:bold;
+    classDef issue fill:#fff8e1,stroke:#ffb347,stroke-width:2px,color:#cc7a00,font-weight:bold;
+    classDef mr fill:#fff1d6,stroke:#ff9900,stroke-width:2px,color:#cc6600,font-weight:bold;
+    classDef file fill:#fff7e6,stroke:#ffaa33,stroke-width:2px,color:#cc7700,font-weight:bold;
+    classDef codeGraph fill:#fffbe6,stroke:#ffcc33,stroke-width:2px,color:#cc9900,font-weight:bold;
+    classDef classNode fill:#e7f1ff,stroke:#80aaff,stroke-width:1.5px,color:#004499;
+    classDef methodNode fill:#ecffe7,stroke:#66cc66,stroke-width:1.5px,color:#006600;
+
+    %% === GITLAB HIERARCHY ===
+    subgraph "Parent Group"
+        PG((Parent<br/>Group))
+        EG((Epic A))
+    end
+
+    subgraph "Subgroup"
+        SG((Subgroup))
+        E2((Epic B))
+    end
+
+    subgraph "Project"
+        PJ((User Service<br/>Project))
+        IS1((Issue 1:<br/>Add Authentication))
+        IS2((Issue 2:<br/>Fix Auth Bug))
+        MR1((MR 1:<br/>Add Authentication))
+        MR2((MR 2:<br/>Fix Auth Bug))
+        F1((fileA.ts))
+        F2((fileB.ts))
+        CG((Code Graph))
+    end
+
+    %% === CODE GRAPH EXPANSION ===
+    subgraph CODEGRAPH["Code Graph (Expanded)"]
+        direction LR
+        C1(("Class Foo"))
+        M1(("hello()"))
+        C2(("Class Bar"))
+        M2(("myMethod()"))
+        C1 -->|"defines"| M1
+        C2 -->|"defines"| M2
+        M1 -.->|"calls"| M2
+    end
+
+    %% === CONNECTIONS BETWEEN LAYERS ===
+    PG --> SG
+    PG --> EG
+    SG --> E2
+    SG --> PJ
+
+    EG -->|contains| IS1
+    E2 -->|contains| IS2
+
+    PJ --> MR1
+    PJ --> MR2
+    MR1 -->|closes| IS1
+    MR2 -->|closes| IS2
+
+    MR1 --> F1
+    MR1 --> F2
+    MR2 --> F1
+    MR2 --> F2
+
+    F1 -->|belongs to| CG
+    F2 -->|belongs to| CG
+    CG --> CODEGRAPH
+
+    %% === STYLE ASSIGNMENTS ===
+    class PG,SG group
+    class PJ project
+    class EG,E2 epic
+    class IS1,IS2 issue
+    class MR1,MR2 mr
+    class F1,F2 file
+    class CG codeGraph
+    class C1,C2 classNode
+    class M1,M2 methodNode
+```
 
 ### Knowledge Graph is OLAP, not OLTP
 
 The Knowledge Graph can be best thought of as an **OLAP application** over an OLTP one. The service is not required to provide transaction guarantees or real-time data for the first iteration. The Knowledge Graph initial iteration will serve as a **read-only** analytical data store and data retrieval API for users and AI agents on code and SDLC metadata.
 
-#### Code Indexing vs SDLC Metadata Indexing
-
-Part of the goal is to marry the code graph with the SDLC metadata graph, so that both developers and AI agents can effectively reason over the entire software development lifecycle.
-
 ## Knowledge Graph Architecture High Level Overview
 
-The Knowledge Graph problem to solve is a data engineering problem at heart. The Knowledge Graph service will leverage the prior work of the Data Insights Platform as the primary backbone for indexing both code and SDLC metadata at scale. For an end-to-end overview of that backbone (ingesters, logical replication, NATS JetStream, Delta Lake writers, and querying services), see the [Data Insights Platform design doc](/handbook/engineering/architecture/design-documents/data_insights_platform/).
+The Knowledge Graph problem to solve is a **data engineering** problem at heart. The Knowledge Graph service will leverage the prior work of the Data Insights Platform as the primary backbone for indexing both code and SDLC metadata at scale. For an end-to-end overview of that backbone (ingesters, logical replication, NATS JetStream, Delta Lake writers, and querying services), see the [Data Insights Platform design doc](/handbook/engineering/architecture/design-documents/data_insights_platform/).
 
 We will then build a secure query layer on top of the Data Insights Platform to allow developers and AI agents to query the graph for various product use cases. Siphon acts as the CDC bridge that streams PostgreSQL logical replication events into NATS, compressing them with zstd, encoding protobuf payloads, and fanning topics per table so that downstream Knowledge Graph services can materialize Lake tables through either ClickHouse or Delta Lake. We then will build namespace graphs, and project-level indexes without touching production databases directly.
 
@@ -111,11 +192,15 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 - Have a **thorough review process** and **security test checks** for SDLC metadata indexing algorithms to ensure that customer data is not indexed incorrectly.
 - **Sanitization, redaction, and validation** of all input queries to avoid Cypher injection and DDOS attacks.
 
-##### Operational Observability
+Please see the [Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/) design document for more details.
+
+#### Operational Observability
 
 - Integrate **observability metrics** into the service to monitor the service and database health and performance.
 - Add **logging**  and **tracing** best practices to the service.
 - Provide observability to both **self-managed** and **.com** customers.
+
+Please see the [Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/) design document for more details.
 
 #### Scalability & Reliability
 
@@ -135,7 +220,15 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 - Build a **Data model configuration layer** for SDLC metadata sources to enable Rails database migrations, schema changes, and ability to add new data sources across teams and topics. 
 - Package service components and dependencies in a way for a **"one-click install" experience** for self-managed customers. Avoid requiring customers to run any scripts (rake tasks) to fix data state issues.
 
-## How Code Indexing Differs from SDLC (Namespace) Indexing
+To get an overview of how we set out to understand how this would look like in a deployed environment, please see the [Hybrid Architecture Experiment](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/hybrid_architecture/) design document.
+
+## Code Indexing vs SDLC Metadata Indexing
+
+Our eventual goal is to have a unified Code Indexing and SDLC data graph. It's important to distinguish between the two to understand the conceptual differences and similarities they share. The primary point to understand is that both indexing pipelines and query services can reuse the **same** architecture and codebase.
+
+Here are the differences and similarities between the two:
+
+### Differences
 
 - **Where the data starts**:
   - *Code indexing* reads repositories directly—no database required. Everything is inferred from the files themselves.
@@ -146,9 +239,12 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 - **How the load phase runs**:
   - *Code indexing* writes Parquet, then creates or mutates a repository-scoped Kùzu file. Incremental updates happen by re-importing deltas inside a single transaction.
   - *Namespace indexing* writes Parquet manifests per top-level namespace, produces versioned Kùzu files (`namespace_graph_v<timestamp>.kz`), and hot-swaps them when ready.
+
+### Similarities
+
 - **What they share**:
-  - Both pipelines reuse the same schema definitions, Parquet conversion helpers, and `SchemaManager`, so query services, MCP adapters, and AI experiences can traverse either dataset without translation layers.
-  - Eventing, configuration knobs, and observability patterns are consistent, which keeps operations predictable even though the upstream data sources differ.
+  - Both indexing pipelines and query services can reuse the **same** architecture and codebase, as they will be able to share the same graph technology, indexing patterns, and architectural components. Because we are leveraging the Data Insights Platform, we will be able to share the same ingesters, NATS JetStream, and Lake writers (like ClickHouse). This allows us to have an event driven platform for both Code Indexing and SDLC Metadata Indexing.
+  - They will share all technology choices outlined in [ADR-001: FFI vs Dedicated Process Integration](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/decisions/001_dedicated_processes.md), including the same codebase, [observability patterns](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/), and [security patterns](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/).
 
 ### Iteration Plan
 
