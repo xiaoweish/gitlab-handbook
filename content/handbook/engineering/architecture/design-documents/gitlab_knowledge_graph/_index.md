@@ -1,0 +1,108 @@
+---
+title: GitLab Knowledge Graph
+status: proposed
+creation-date: "2025-10-12"
+authors: ["@michaelangelo", "@dgruzd", "@michaelusa", "@OmarQunsulGitlab", "@jgdoyon1", "@bohdanpk"]
+coaches: [ "@ahegyi", "@shekharpatnaik" ]
+dris: [ "@michaelangelo", "@bvenker", "@mnohr" ]
+owning-stage: "~devops::create"
+participating-stages: ["~devops::analytics"]
+# Hides this page in the left sidebar. Recommended so we don't pollute it.
+toc_hide: true
+---
+
+# Motivation
+
+## Problem Statement
+Both code data and SDLC platform metadata are inherently interconnected network graphs. Modern software development operates across a complex web of repositories, issues, merge requests, CI/CD pipelines, deployment environments, infrastructure, and assets. While GitLab is a single vehicle to deliver these features in a cohesive way, our ability to consume and analyze this data is fragmented, forcing developers and AI agents to piece together context through dozens of API and Agent-tool calls.
+
+Additionally, our analytics should empower customers with data-driven answers to critical business questions, not just showcase GitLab features. While anlytical databases like ClickHouse are well-suited for timeseries and aggregations, they are not well-suited for complex queries over interconnected data graphs.
+
+GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agents need to be able to reason the data in a way that is not practical with traditional database queries. 
+
+### Solution Proposal
+
+Graph technology empowers both developers and AI agents to reason over a large corpus of data types.
+
+We aim to build the "Knowledge Graph as a service", which will as a separate component service outside of GitLab Rails to index both Code and SDLC metadata. This service will expose an API layer that enables developers and AI agents to efficiently query over the entire software development lifecycle.
+
+The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with our existing Code Graph indexing technology. This transforms how teams understand, navigate, and automate their software ecosystem, from instant impact analysis across services to AI agents that can reason over entire development workflows.
+
+## Why a Graph Database?
+
+### Graph DBs vs Relational DBs
+
+Graph storage optimizes for adjacency lookups, making variable-length path searches, cycle detection, and neighborhood expansion operations near constant with respect to hop count. Relational databases store rows and rely on indexing strategies for traversal, which makes recursive joins or transitive closure computation slower and often impractical for large hierarchies.
+
+Graph query languages (Cypher, GQL, openCypher) expose pattern matching, weighted path scoring, and graph algorithms that unlock impact analysis, dependency discovery, and traversal features that are awkward or impossible to express in SQL without custom procedures.
+
+Graph schemas tolerate frequent evolution because new node and edge labels can be introduced without back-filling wide relational tables. This agility lets us incorporate new SDLC artifacts quickly while still enforcing constraints through the graph API layer.
+
+### Knowledge Graph is OLAP, not OLTP
+
+The Knowledge Graph can be best thought of as an OLAP application over an OLTP one. The service is not required to provide transaction guarantees or real-time data for the first iteration. The Knowledge Graph initial iteration will serve as a read-only analytical data store and data retrieval API for users and AI agents on code and SDLC metadata.
+
+
+#### Code Indexing vs SDLC Metadata Indexing
+
+Part of the goal is to marry the code graph with the SDLC metadata graph, so that both developers and AI agents can effectively reason over the entire software development lifecycle.
+
+## Knowledge Graph Architecture High Level Overview
+
+The Knowledge Graph service will leverage the Data Insights platform as the primary mechnism for indexing data at scale. 
+
+### Current State
+
+It is important to explain what we currently offer today, and what we aim to build.
+
+
+### Binary Breakdown
+
+- Diagram
+- Knowledge Graph Service (embedded Rust service with Kuzu)
+- Siphon Binary 
+- Clickhouse 
+- NATS Binary
+
+
+
+
+### Architecture Goals
+
+We aim to build the Knowledge Graph service with the following goals in mind:
+
+#### Security
+- Build a **multi-tenant architecture** so that customer data is completely isolated from each other.
+- Add **authorization layers** throughout the service so that we can restrict access to nodes in the graph to only the necessary data based on the user's permissions.
+- Have a **thorough review process** and **security test checks** for SDLC metadata indexing algorithms to ensure that customer data is not indexed incorrectly.
+- **Sanitization, redaction, and validation** of all input queries to avoid Cypher injection and DDOS attacks.
+
+##### Operational Observability
+- Integrate **observability metrics** into the service to monitor the service and database health and performance.
+- Add **logging**  and **tracing** best practices to the service.
+- Provide observability to both **self-managed** and **.com** customers.
+
+#### Scalability & Reliability
+- Build a **multi-node and replica architecture** to provide high-availability and redundancy for the web service and database.
+- Retain a **service performance obsession mindset** for handling an estimated throughput of up to 50MBs per second of data ingestion.
+- Use the correct **database technology** to store and query up to 25GB of data in the graph database.
+
+#### FinOps & Cost-Effectiveness
+- Aim for **cost-effective storage and compute resource requirements** for self-managed customers with resource and budget constraints.
+- For .com, aim for the ability to **scale up and down** based on demand.
+
+#### Maintainability & Delivery
+- Aim for **independent upgrade & security patch ability** without Rails as a dependency to enable continuous delivery to both .com and self-managed customers.
+- Build a **Data model configuration layer** for SDLC metadata sources to enable Rails database migrations, schema changes, and ability to add new data sources across teams and topics. 
+- Package service components and dependencies in a way for a **"one-click install" experience** for self-managed customers. Avoid requiring customers to run any scripts (rake tasks) to fix data state issues.
+
+
+### Iteration Plan
+
+While the topics of Code Indexing and SDLC Indexing differ in the *way* they are indexing, the above architecture enables a platform for both Code Indexing and SDLC data.
+
+### Phase 1 - Project Level Code Graph Indexing and SDLC Metadata Indexing
+
+### Phase 2 - Multi-Project Code Graphs
+
+### Phase 3 - Self-Sovereign GitLab AI Agents
