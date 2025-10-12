@@ -167,19 +167,63 @@ Today, we offer a local code indexing CLI tool that agents can connect to with M
 - The bundled Vue/Vite UI is embedded in the desktop HTTP server, letting users launch `gkg server start` and browse indexed projects through the local web experience; see the [Usage guide](https://gitlab-org.gitlab.io/rust/knowledge-graph/getting-started/usage/).
 - We have a *full delivery pipeline* for all major OSs for the CLI, including Windows. See this [epic](https://gitlab.com/groups/gitlab-org/rust/-/epics/3) and the [release page](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/releases) for more details.
 
-### Binary Breakdown
+## Binary Breakdown
 
-- Diagram
-- Knowledge Graph Service (embedded Rust service with Kuzu)
-- Siphon Binary 
-- Clickhouse 
-- NATS Binary
+Below is a breakdown of the components, their respective binaries, and their roles in the system.
 
-Kubernetes / Omnibus Split 
+```mermaid
+flowchart LR
+    subgraph GitLab_VM [GitLab VM]
+        PG[(PostgreSQL)]
+        Gitaly[(Gitaly)]
+    end
 
-Logical Replication Stream 
+    subgraph GKE_Cluster [GKE Cluster]
+        subgraph Siphon_Wrapper [Siphon - Go Binary]
+            Siphon[siphon-main & siphon-ci]
+        end
 
-Varations on RDS 
+        subgraph NATS_Wrapper [NATS - Go Binary/Server]
+            NATS[nats-jetstream]
+        end
+
+        subgraph KG_Wrapper [Knowledge Graph - Rust Binary]
+            Indexer[gkg-indexer]
+            Web[gkg-webserver]
+        end
+
+        subgraph Storage
+            CH[(ClickHouse Server)]
+            PD[(Persistent Disk)]
+        end
+    end
+
+    %% Data Flow
+    PG -- Logical Replication --> Siphon
+    Siphon -- CDC Events --> NATS
+    NATS -- Event Stream --> Indexer
+    Indexer -- Writes Graph/Lake --> PD
+    Indexer -- Ingests Data --> CH
+    Web -- Reads Graph/Lake --> PD
+    Web -- Queries Data --> CH
+    Gitaly -- Git RPC --> Indexer
+```
+
+## Component Descriptions
+
+- **GitLab VM (Omnibus) or CNG:** This is the source of truth. The production GitLab application runs here, with its **PostgreSQL** database providing the raw data via logical replication, and **Gitaly** serving repository content over RPC.
+
+- **Siphon (Go Binary):** Siphon acts as the data extractor. This Go binary connects to the GitLab database's logical replication slot, captures every data change (CDC), and reliably publishes these events as protobuf messages to NATS. It also performs an initial bulk snapshot of the data.
+
+- **NATS (Go Binary/Server):** NATS JetStream serves as the message bus and streaming backbone of the pipeline. This Go server receives events from Siphon and provides a persistent, bufferable stream that downstream services can subscribe to, ensuring data is not lost.
+
+- **Knowledge Graph (Single Rust Binary):** This is the **new** service we'd be adding to GitLab. It's a single Rust binary deployed in two modes:
+  - The **`gkg-indexer`** consumes the event stream from NATS or Data Lake (like ClickHouse or S3), transforms the data, and loads it into the storage backends. For code, it will fetch directly from Gitaly.
+  - The **`gkg-webserver`** exposes an API (including GraphQL and MCP for AI agents) that allows users to query the processed data.
+
+- **Storage Backends:**
+  - **ClickHouse (Server):** Will be used as the primary data lake for storing and querying the raw, replicated SDLC data in a structured format.
+  - **Persistent Disk:** A standard block storage volume mounted by the GKE pods. It's used to store the final, materialized Kùzu graph files and can also be used for Delta Lake/S3 tables. The webserver pods mount this read-only to serve graph queries.
 
 ### Architecture Goals
 
@@ -207,6 +251,11 @@ Please see the [Observability](/handbook/engineering/architecture/design-documen
 - Build a **multi-node and replica architecture** to provide high-availability and redundancy for the web service and database.
 - Retain a **service performance obsession mindset** for handling an estimated throughput of up to 50MBs per second of data ingestion.
 - Use the correct **database technology** to store and query up to 25GB of data in the graph database.
+
+For how we will achieve this, please see the following design documents:
+
+- See the [SDLC Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/sdlc_indexing/) for how SDLC metadata will be indexed.
+- See the [Querying](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/) for how queries will be served.
 
 #### FinOps & Cost-Effectiveness
 
