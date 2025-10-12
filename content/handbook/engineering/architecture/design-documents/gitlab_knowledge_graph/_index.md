@@ -49,7 +49,9 @@ Part of the goal is to marry the code graph with the SDLC metadata graph, so tha
 
 ## Knowledge Graph Architecture High Level Overview
 
-The Knowledge Graph service will leverage the Data Insights platform as the primary mechnism for indexing both code and SDLC metadata at scale. 
+The Knowledge Graph problem to solve is a data engineering problem at heart. The Knowledge Graph service will leverage the prior work of the Data Insights Platform as the primary backbone for indexing both code and SDLC metadata at scale. For an end-to-end overview of that backbone (ingesters, logical replication, NATS JetStream, Delta Lake writers, and querying services), see the [Data Insights Platform design doc](/handbook/engineering/architecture/design-documents/data_insights_platform/).
+
+We will then build a secure query layer on top of the Data Insights Platform to allow developers and AI agents to query the graph for various product use cases. Siphon acts as the CDC bridge that streams PostgreSQL logical replication events into NATS, compressing them with zstd, encoding protobuf payloads, and fanning topics per table so that downstream Knowledge Graph services can materialize Lake tables through either ClickHouse or Delta Lake. We then will build namespace graphs, and project-level indexes without touching production databases directly.
 
 ```mermaid
 graph TD
@@ -77,16 +79,14 @@ graph TD
 ```
 
 
-
 ### Current State
 
-What we currently offer today includes the following:
+Today, we offer a local code indexing CLI tool that agents can connect to with MCP. We currently include the following:
 
 - The `gkg` CLI provides local indexing for workspaces, supports parallel parsing across multiple repositories, emits statistics, and comes with server controls plus developer tools for direct graph queries via `gkg server`, `gkg index`, and related commands; see [Usage guide][usage-doc] and [Server reference][server-doc].
 - [`Kuzu`](https://kuzudb.com/docs/) ships statically linked inside the CLI so the graph runtime travels as a single binary for local MCP servers, while contributors can switch to dynamic linking for faster builds; see [Build guide][build-doc].
 - The bundled Vue/Vite UI is embedded in the desktop HTTP server, letting users launch `gkg server start` and browse indexed projects through the local web experience; see [Usage guide][usage-doc].
-- We have a *full delivery pipeline* for all major OSs for the CLI, including Windows. See this [epic](https://gitlab.com/groups/gitlab-org/rust/-/epics/3) and the [release page](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/releases) for more details..
-
+- We have a *full delivery pipeline* for all major OSs for the CLI, including Windows. See this [epic](https://gitlab.com/groups/gitlab-org/rust/-/epics/3) and the [release page](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/releases) for more details.
 [usage-doc]: https://gitlab-org.gitlab.io/rust/knowledge-graph/getting-started/usage/
 [server-doc]: https://gitlab-org.gitlab.io/rust/knowledge-graph/cli/server/
 [build-doc]: https://gitlab-org.gitlab.io/rust/knowledge-graph/contribute/build/
