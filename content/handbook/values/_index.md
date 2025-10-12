@@ -598,7 +598,7 @@ We believe that being willing to embrace discomfort is the path forward to a saf
 
 Microaggressions are much more than merely rude or insensitive comments. They can wear people down by slowly chipping away their sense of belonging/safety/inclusion over time. What is a microaggression?
 
->  'The everyday slights, indignities, putdowns, and insults that targeted people experience in their day-to-day interactions with other people.' - Andreas Engel, CD
+>  "The everyday slights, indignities, putdowns, and insults that targeted people experience in their day-to-day interactions with other people." - Andreas Engel, CD
 
 At GitLab we believe that everyone is entitled to a safe working space where they can express who they are and participate in conversations without worry of being spoken to in a harmful way, given that we want to encourage everyone to be mindful of what is a microaggression and be mindful of their potential impact.
 
