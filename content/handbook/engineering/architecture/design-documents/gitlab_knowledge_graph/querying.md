@@ -82,17 +82,6 @@ This design gives LLMs a stable vocabulary—“find_nodes”, “traverse_relat
 
 For code graphs, the MCP tools in `crates/mcp/src/tools` follow the same pattern: each tool defines a JSON schema, the service resolves the project database, and the query layer emits parameterized Cypher via `QueryLibrary` helpers, keeping runtime safe from arbitrary query construction.
 
-## Guaranteed File Context from Gitaly
-
-Several endpoints (for example, `/api/v1/references` and `/api/v1/dependency`) enrich query hits with the surrounding code snippet. The sequence is:
-
-1. Resolve the project database path via `resolve_project_database_path` and fetch the primary Cypher results (definition FQNs, line ranges, import metadata).
-2. If the caller supplied `gitaly` connection details—or the server can derive them via the internal GitLab client (`gitlab_client.rs`)—the handler instantiates a Gitaly client.
-3. For each reference or import, the handler lazily retrieves the file at the requested revision (`revision` defaults to `HEAD`). Content is cached per file to minimize RPCs.
-4. The response embeds `content` fields containing the requested line slices, so Duo tools or UI clients can display inline code.
-
-This keeps query execution decoupled from repository storage while still returning actionable context. The same path is used by dependency analysis, references lookup, and future tools that need code slices.
-
 ## Hot Reloading with NATS JetStream
 
 The deployed server supports “always-on” namespace graphs. The flow is:

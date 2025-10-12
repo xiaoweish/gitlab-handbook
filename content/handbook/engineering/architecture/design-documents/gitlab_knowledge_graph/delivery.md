@@ -12,6 +12,7 @@ As part of the Knowledge Graph discovery effort, we created a full end to end in
 - Everything is wired together through VPC firewall rules, logical replication slots, and a shared Artifact Registry, letting us validate operations, cost, and performance before formal productisation.
 
 ## Component Map
+
 - **GitLab VM**
   - PostgreSQL emits logical replication streams (`siphon_main`, `siphon_ci` publications) consumed by the cluster.
   - Gitaly serves repository RPCs; the VM hosts the git-data volume that the indexer reaches via HMAC-authenticated calls.
@@ -72,6 +73,7 @@ flowchart TD
 ```
 
 ## Data and Control Flow
+
 1. **Replication setup** – `setup_siphon_source_db.sh` provisions logical replication users and publications on the VM. Firewall rules (`10.80.0.0/14`) allow GKE nodes to reach Postgres (`5432`) and Gitaly (`8075`).
 2. **CDC ingestion** – Siphon deployments read WAL segments, wrap them into Arrow batches, and publish to NATS streams partitioned by domain (main, CI).
 3. **Delta processing** – The indexer consumes NATS messages, writes Delta Lake tables on the PD, and immediately imports the data into Kùzu graphs used by the webservers.
@@ -79,23 +81,27 @@ flowchart TD
 5. **Pipeline integration** – The Kubernetes GitLab Runner executes CI jobs that interact with the Knowledge Graph APIs, validating that the hybrid stack supports GitLab-native workflows.
 
 ## Networking and Security
+
 - **Ingress** – `k8s/overlays/test/ingress.yaml` plus `frontend-config.yaml` enable HTTPS with Google-managed certificates and WebSocket upgrades. BackendConfig sets `sessionAffinity: CLIENT_IP` with a one-hour TTL to stabilise MCP conversations.
 - **Northbound access** – Users reach `gkg-webserver` via `kg-api.gitlab-knowledge-graph.michaelangelo.io`; health checks hit `/health`.
 - **Southbound access** – GKE workloads call back to the GitLab VM over private IP. Secrets inject the HMAC token used to authorise Gitaly RPCs (`authorization: Bearer v2.<mac>.<issued>`).
 - **Secrets lifecycle** – Plaintext credential files live only under `secrets/` (gitignored). `apply-secrets.sh` runs `kubectl create secret --dry-run` to update Kubernetes without exposing values in commits.
 
 ## Storage Strategy
+
 - Single-writer assumption keeps the zonal PD simple while maintaining performance: the indexer is pinned to one replica, and web pods schedule onto the same node to reuse the attached disk.
 - Delta directories (`/var/lib/gkg/delta/<table>/`) accumulate both live parquet files and `_delta_log/` metadata, allowing time travel if needed.
 - Kùzu databases (`namespace_graph_v*.kz`, project-level `.kuzu`) sit beside Delta exports on the same disk so the web tier can serve both SDLC and code graphs with consistent latency.
 
 ## Operational Workflows
+
 - **Image updates** – Build Knowledge Graph and Siphon images from the `knowledge-graph-workspace` root, tag with the source commit, push to Artifact Registry, and bump deployment manifests before rolling workloads (`kubectl rollout restart`).
 - **Reindexing** – Call the `index_project` MCP tool or reapply the `siphon` snapshot job to refresh Delta tables; the indexer reacts automatically because it tails the NATS stream.
 - **Secret rotation** – Update `secrets/gitlab-db-credentials.txt` and `secrets/current-gitlab-tokens.txt`, rerun `apply-secrets.sh`, then restart dependent deployments to reload environment variables.
 - **Diagnostics** – Use `k9s` or `kubectl logs` against `gkg-indexer` for ingestion errors, `nats` pod logs for stream health, and `grpcurl` tests with a freshly minted HMAC header to confirm Gitaly connectivity.
 
 ## Lessons from the Hybrid Trial
+
 - Maintaining GitLab on a VM while running Knowledge Graph on GKE is viable when firewall rules, replication slots, and secret rotation are scripted.
 - PersistentDisk sharing with a single writer proved enough for indexer throughput; read-only mounts scale web traffic horizontally.
 - Session affinity at the load balancer is mandatory for MCP clients—without it, multi-pod web deployments drop long-lived agent sessions.

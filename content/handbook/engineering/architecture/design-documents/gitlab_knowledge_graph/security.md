@@ -6,6 +6,7 @@ description: How the Knowledge Graph enforces GitLab's permission model through 
 ## Overview
 
 The Knowledge Graph unlocks querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is rigorously enforced on every query. This document outlines the three layers of defense that work together to protect user data:
+
 - segregation and tenant isolation at the storage layer
 - filtering at the query layer
 - final redaction at the application layer
@@ -117,6 +118,7 @@ graph TD
     Q -.-> A
     Q -.-> C
 ```
+
 This serves as an efficient first pass of authorization and reduces the result set. However, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
 
 ## Layer 3: Final Redaction Layer in Rails (via GKG)
@@ -143,4 +145,5 @@ sequenceDiagram
     GKG-->>Rails: 3. Return sanitized payload
     Note right of Rails: Client receives filtered data
 ```
+
 This final check guarantees that no matter what the graph query returns, the user only ever sees data they are explicitly authorized to view, closing any gaps left by the `traversal_ids` filtering and providing defense-in-depth for the entire system.
