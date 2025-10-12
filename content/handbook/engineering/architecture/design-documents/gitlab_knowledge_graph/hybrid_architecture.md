@@ -1,5 +1,5 @@
 ---
-title: Hybrid Architecture
+title: Hybrid Architecture Expirement
 description: How the Knowledge Graph cluster integrates GitLab VM services with GKE workloads, storage, and networking.
 ---
 

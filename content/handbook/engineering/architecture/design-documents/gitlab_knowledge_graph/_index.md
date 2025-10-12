@@ -7,7 +7,6 @@ coaches: [ "@ahegyi", "@shekharpatnaik" ]
 dris: [ "@michaelangelo", "@bvenker", "@mnohr" ]
 owning-stage: "~devops::create"
 participating-stages: ["~devops::analytics"]
-toc_hide: true
 ---
 
 ## Motivation
