@@ -5,11 +5,14 @@ description: How the Knowledge Graph enforces GitLab's permission model through 
 
 ## Overview
 
-The Knowledge Graph unlocks powerful querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is rigorously enforced on every query. This document outlines the three layers of defense that work together to protect user data: segregation at the storage layer, filtering at the query layer, and final redaction at the application layer.
+The Knowledge Graph unlocks querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is rigorously enforced on every query. This document outlines the three layers of defense that work together to protect user data:
+- segregation and tenant isolation at the storage layer
+- filtering at the query layer
+- final redaction at the application layer
 
-All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model.
+All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader [Code Purple](../../strategic-priority-codes/#code-purple-high-impact-strategic-initiative) program, these controls will evolve to integrate with the planned GitLab [Auth Service](docs/redaction-security-architecture.md), but until we have a finalized auth service Rails remains the enforcement point and source of truth.
 
-### Secure Request Flow
+### Request Flow
 
 The following diagram illustrates the end-to-end flow of a secure query, from the initial tool call to the final, redacted response.
 
@@ -51,7 +54,7 @@ graph TD
         PG[(PostgreSQL)] --> Siphon
     end
 
-    subgraph Data_Lake ["Data Lake (Delta Lake / ClickHouse)"]
+    subgraph Data_Lake ["Data Lake"]
         direction TB
         subgraph Namespace_A ["Partition: namespace_id=A"]
             TableA1["issues"]
@@ -73,10 +76,6 @@ graph TD
     Namespace_A --> GraphA
     Namespace_B --> GraphB
 
-    style Namespace_A fill:#eef2ff,stroke:#4338ca
-    style Namespace_B fill:#eef2ff,stroke:#4338ca
-    style GraphA fill:#dcfce7,stroke:#16a34a
-    style GraphB fill:#dcfce7,stroke:#16a34a
 ```
 
 ## Layer 2: Query-Time Filtering with Traversal IDs
@@ -117,40 +116,31 @@ graph TD
     TIDs --> Q
     Q -.-> A
     Q -.-> C
-
-    style A fill:#dcfce7,stroke:#16a34a
-    style C fill:#dcfce7,stroke:#16a34a
-    style B fill:#fee2e2,stroke:#dc2626
-    style D fill:#fee2e2,stroke:#dc2626
 ```
-This serves as a highly efficient first pass of authorization, dramatically reducing the result set. However, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
+This serves as an efficient first pass of authorization and reduces the result set. However, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
 
-## Layer 3: Final Redaction Layer in Rails
+## Layer 3: Final Redaction Layer in Rails (via GKG)
 
-The final and most authoritative security layer is the redaction step performed in GitLab Rails after the Knowledge Graph service returns its results. This layer ensures perfect parity with GitLab's complex permission model, including custom roles, confidential resources, and private projects.
-
-After receiving the pre-filtered data from the Knowledge Graph, Rails iterates through each resource in the response payload. For every item, it performs a permission check against the canonical GitLab policy engine (e.g., `Ability.allowed?(user, :read_issue, issue)`).
-
-Any resource that fails this check is removed from the response before it is sent back to the client.
+The final and most authoritative security layer is executed by the Knowledge Graph service, which calls back to GitLab Rails for permissions. After receiving the pre-filtered data, the Knowledge Graph batches the results, queries Rails for authorization decisions (for example, `Ability.allowed?(user, :read_issue, issue)`), removes any disallowed resources, and only then returns the sanitized response to Rails for delivery to the client. This keeps Rails as the source of truth while offloading the response parsing from the application layer.
 
 ```mermaid
 sequenceDiagram
     participant GKG as Knowledge Graph Service
     participant Rails as GitLab Rails
-    participant AuthZ as Rails Permission Model
 
-    GKG->>Rails: 1. Return pre-filtered results<br/>[{id:1, type:'Issue'}, {id:2, type:'Issue', confidential:true}]
+    note over GKG: GKG holds pre-filtered results
 
-    loop For each result
-        Rails->>+AuthZ: 2. CheckPermission(user, :read, result)
-        alt result is Issue 1 (public)
-            AuthZ-->>-Rails: ALLOW
-        else result is Issue 2 (confidential)
-            AuthZ-->>-Rails: DENY
+    loop For each resource (batch aware)
+        GKG->>Rails: 1. Permission check<br/>(user, resource)
+        alt Authorized
+            Rails-->>GKG: ALLOW
+        else Unauthorized
+            Rails-->>GKG: DENY
         end
     end
 
-    Rails->>Rails: 3. Construct final response<br/>with allowed resources only
-    Note right of Rails: Final payload: [{id:1, type:'Issue'}]
+    GKG->>GKG: 2. Remove denied resources
+    GKG-->>Rails: 3. Return sanitized payload
+    Note right of Rails: Client receives filtered data
 ```
 This final check guarantees that no matter what the graph query returns, the user only ever sees data they are explicitly authorized to view, closing any gaps left by the `traversal_ids` filtering and providing defense-in-depth for the entire system.

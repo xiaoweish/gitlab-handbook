@@ -137,47 +137,6 @@ flowchart LR
     ID -->|events + stats| EB[NATS Event Bus]
 ```
 
-## Guided Walkthrough
-1. **Start a workspace run**  
-   `IndexingExecutor::execute_workspace_indexing` discovers projects, sends a `WorkspaceIndexingStarted` event, and prepares per-project configs.
-2. **Process each repository**  
-   `RepositoryIndexer::index_files` drives file discovery, parsing, analysis, Parquet writing, and database load. A `RepositoryIndexingResult` captures skipped/errored files plus timing information.
-3. **Publish results**  
-   Statistics flow through `finalize_project_statistics` and roll up into `WorkspaceStatistics`. Completion events reference the workspace folder and include the list of indexed projects.
-4. **Expose the graph**  
-   The new Kùzu file can be mounted by the desktop server, queried through the MCP adapter, or fed into AI experiences as part of the wider Knowledge Graph platform.
-
-## Incremental Updates
-- `FileChanges` derives changed and deleted paths from Git status or file watcher inputs. `ChangesFileSource` narrows extraction to the affected files.
-- `RepositoryIndexer::reindex_repository` parses only those files, rebuilds a mini graph, and uses `KuzuChanges` to:
-  - Query current max IDs so new nodes continue existing sequences.
-  - Delete stale nodes/relationships via `NodeDatabaseService`.
-  - Import the fresh Parquet files within a single transaction (`SchemaManager::import_graph_data_with_existing_connection`).
-- The workflow preserves the same ETL shape, just scoped to a delta. Output directories are flushed before writing to avoid mixing stale Parquet parts.
-
-## Outputs You Can Rely On
-- **Nodes** carry repository name, relative and absolute paths, language labels, definition signatures, and import metadata. Byte offsets make it possible to map a graph node back to exact lines of code.
-- **Relationships** capture:
-  - Directory hierarchy.
-  - Files defining symbols.
-  - Files depending on imported symbols.
-  - Call graph edges (definition → definition) including language-specific semantics like inheritance or mixins.
-  - Import edges linking usage sites back to definitions when the analyzer can resolve them.
-- Everything conforms to the schema in `crates/database/src/schema`, so downstream queries can pivot between code graphsand namespace graphs using the same table names.
-
-## Operating the Indexer
-- **Concurrency**: async IO plus a bounded `tokio_rayon` pool keep CPU usage predictable. `IndexingConfigBuilder::build(0)` defaults to the machine’s core count.
-- **Resilience**: unsupported languages or non-text files are skipped with clear log entries; fatal pipeline errors bubble up with context (`FailedToGetFiles`, `FailedToAnalyze`, `FailedToWrite`, `FailedToLoadDatabase`, `FailedToSyncChanges`).
-- **Observability**: every run emits structured logs for progress and totals, publishes event-bus signals, and produces JSON statistics if configured.
-- **Configuration**: operators can tweak worker threads, file-size thresholds, and gitignore handling to suit desktop agents, CI jobs, or fleet workers running inside the GitLab infrastructure.
-
-
-## Operating the Indexer
-- **Concurrency**: async IO plus a bounded `tokio_rayon` pool keep CPU usage predictable. `IndexingConfigBuilder::build(0)` defaults to the machine’s core count.
-- **Resilience**: unsupported languages or non-text files are skipped with clear log entries; fatal pipeline errors bubble up with context (`FailedToGetFiles`, `FailedToAnalyze`, `FailedToWrite`, `FailedToLoadDatabase`, `FailedToSyncChanges`).
-- **Observability**: every run emits structured logs for progress and totals, publishes event-bus signals, and produces JSON statistics if configured.
-- **Configuration**: operators can tweak worker threads, file-size thresholds, and gitignore handling to suit desktop agents, CI jobs, or fleet workers running inside the GitLab infrastructure.
-
 ## How Code Querying Works
 - **Purpose-built MCP tools**  
   - The Knowledge Graph MCP service surfaces code-specific tools implemented under `crates/mcp/tools`. Each tool wraps a focused workflow on top of the indexed call graph. Reference documentation lives at [`docs/mcp/tools`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/).
@@ -195,16 +154,3 @@ flowchart LR
 - **Other consumers**  
   - The HTTP/GQL surfaces continue to use the shared schema metadata published at [`docs/reference/schema`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/reference/schema/); the MCP tools simply package the most common graph traversals for AI agents and IDE features while reusing the same underlying query service.
 
-## How Code Indexing Differs from SDLC (Namespace) Indexing
-- **Where the data starts**:
-  - *Code indexing* reads repositories directly—no database required. Everything is inferred from the files themselves.
-  - *Namespace indexing* listens to GitLab PostgreSQL through Siphon, stages CDC events in Delta Lake, and queries them with DataFusion.
-- **What transformation looks like**:
-  - *Code indexing* is parser-driven and produces a call graph plus file system hierarchy.
-  - *Namespace indexing* is SQL-on-lake driven, calculating nodes for namespaces, projects, issues, merge requests, pipelines, runners, vulnerabilities, and their relationships.
-- **How the load phase runs**:
-  - *Code indexing* writes Parquet, then creates or mutates a repository-scoped Kùzu file. Incremental updates happen by re-importing deltas inside a single transaction.
-  - *Namespace indexing* writes Parquet manifests per top-level namespace, produces versioned Kùzu files (`namespace_graph_v<timestamp>.kz`), and hot-swaps them when ready.
-- **What they share**:
-  - Both pipelines reuse the same schema definitions, Parquet conversion helpers, and `SchemaManager`, so query services, MCP adapters, and AI experiences can traverse either dataset without translation layers.
-  - Eventing, configuration knobs, and observability patterns are consistent, which keeps operations predictable even though the upstream data sources differ.

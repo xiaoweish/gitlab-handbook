@@ -109,8 +109,6 @@ Logical Replication Stream
 Varations on RDS 
 
 
-
-
 ### Architecture Goals
 
 We aim to build the Knowledge Graph service with the following goals in mind:
@@ -141,6 +139,19 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 - Build a **Data model configuration layer** for SDLC metadata sources to enable Rails database migrations, schema changes, and ability to add new data sources across teams and topics. 
 - Package service components and dependencies in a way for a **"one-click install" experience** for self-managed customers. Avoid requiring customers to run any scripts (rake tasks) to fix data state issues.
 
+## How Code Indexing Differs from SDLC (Namespace) Indexing
+- **Where the data starts**:
+  - *Code indexing* reads repositories directly—no database required. Everything is inferred from the files themselves.
+  - *Namespace indexing* listens to GitLab PostgreSQL through Siphon, stages CDC events in Delta Lake, and queries them with DataFusion.
+- **What transformation looks like**:
+  - *Code indexing* is parser-driven and produces a call graph plus file system hierarchy.
+  - *Namespace indexing* is SQL-on-lake driven, calculating nodes for namespaces, projects, issues, merge requests, pipelines, runners, vulnerabilities, and their relationships.
+- **How the load phase runs**:
+  - *Code indexing* writes Parquet, then creates or mutates a repository-scoped Kùzu file. Incremental updates happen by re-importing deltas inside a single transaction.
+  - *Namespace indexing* writes Parquet manifests per top-level namespace, produces versioned Kùzu files (`namespace_graph_v<timestamp>.kz`), and hot-swaps them when ready.
+- **What they share**:
+  - Both pipelines reuse the same schema definitions, Parquet conversion helpers, and `SchemaManager`, so query services, MCP adapters, and AI experiences can traverse either dataset without translation layers.
+  - Eventing, configuration knobs, and observability patterns are consistent, which keeps operations predictable even though the upstream data sources differ.
 
 ### Iteration Plan
 
