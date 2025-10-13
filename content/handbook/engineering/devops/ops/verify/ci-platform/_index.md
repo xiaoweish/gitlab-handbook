@@ -76,13 +76,13 @@ We use the issue status field to note the current state of the issue.
 
 #### Issue Weighting Guidelines
 
-| Weight | Description | Confidence Level |
-|--------|-------------|------------------|
-| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
-| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
-| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
-| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
-| Larger | Should be broken down into smaller issues | ≥40% |
+| Weight | Description | Confidence Level | Days Estimate |
+| ------ | ----------- | -----------------| ------------- | 
+| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% | 0.5 days |
+| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% | 1-2 days |
+| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% | 3-5 days |
+| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% | 5-10 days (Break down recommended)|
+| Larger | Should be broken down into smaller issues | ≥40% | Break down required |
 
 An issue with weight 1 should take no more than 2 days to complete.
 
