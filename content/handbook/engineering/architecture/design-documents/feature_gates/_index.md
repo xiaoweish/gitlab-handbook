@@ -17,7 +17,7 @@ Feature flags have been fundamental to GitLab's success, enabling us to safely a
 
 This blueprint introduces feature gates, a broader framework that would transform feature management from a tactical development utility into a strategic business enabler with better control over rollouts and incident management.
 
-## Non-Scope
+## Out of Scope
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
 - Existing feature flags in the codebase will not be migrated to the new Feature Gates solution. They will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
@@ -26,13 +26,14 @@ This blueprint introduces feature gates, a broader framework that would transfor
 
 GitLab's rapid growth has resulted in a portfolio of three major products deployed across diverse environments, supported by a feature flag solution managing over 700 active flags. Originally designed for a simpler architecture, this solution has not scaled with our business needs and technical evolution, limiting our competitive advantage in modern feature management and impeding our ability to deliver value efficiently and safely.
 
-### Status Quo Analysis
+### The existing Feature Flag solution
 
 - **Market Limitations**: The GitLab Dedicated product lacks access to progressive delivery, creating inconsistent experiences across our product portfolio.
 - **Product Limitations**: Insufficient visibility into feature performance, user engagement, and business impact—leading to decisions based on incomplete data rather than actionable insights.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
 - **Compliance **: Improved user management  and audit logs to simplify compliance workflows.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
+- **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as SaaS users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
 
 ## Objectives
 
