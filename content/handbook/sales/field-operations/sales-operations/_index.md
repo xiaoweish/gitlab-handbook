@@ -17,7 +17,7 @@ Sales Operations main focus is on the Sales organization.
 - [Marketing Operations](/handbook/marketing/marketing-operations/)
 - [Business Operations](/handbook/business-technology/)
 - [Deal Desk](/handbook/sales/field-operations/sales-operations/deal-desk/)
-- [Data Intelligence](/handbook/sales/field-operations/data-intellience/)
+- [Data Intelligence](/handbook/sales/field-operations/data-intelligence/)
 - [Order Management](/handbook/sales/field-operations/sales-operations/order-management/)
 - [Channel Partner](/handbook/resellers/)
 - [Field Enablement](/handbook/sales/field-operations/field-enablement/)
