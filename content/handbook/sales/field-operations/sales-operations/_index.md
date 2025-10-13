@@ -3,8 +3,6 @@ title: 'Sales Operations'
 description: "Sales Operations aim to help facilitate new and existing processes throughout our field organization via the use of systems, policies, and direct support. "
 ---
 
-<link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
-
 ## **Charter**
 
 Sales Operations is a part of Field Operations.
@@ -13,26 +11,17 @@ Sales Operations main focus is on the Sales organization.
 
 ## **Teams We Work Closely With**
 
-<div class="flex-row" markdown="0" style="height:80px">
-    <a href="/handbook/customer-success/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Customer Success</a>
-    <a href="/handbook/sales/field-operations/sales-systems/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Sales Systems</a>
-    <a href="/handbook/sales/commissions/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Commissions</a>
-    <a href="/handbook/marketing/marketing-operations/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Marketing Operations</a>
-    <a href="/handbook/business-technology/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Business Operations</a>
-</div>
-
-<div class="flex-row" markdown="0" style="height:80px">
-    <a href="/handbook/sales/field-operations/sales-operations/deal-desk/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Deal Desk</a>
-    <a href="/handbook/sales/field-operations/data-intellience/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Data Intelligence</a>
-    <a href="/handbook/sales/field-operations/sales-operations/order-management/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Order Management</a>
-    <a href="/handbook/resellers/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Channel Partner</a>
-    <a href="/handbook/sales/field-operations/field-enablement/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Field Enablement</a>
-    <a href="/handbook/sales/field-operations/sales-strategy/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Sales Strategy</a>
-  </div>
-
-<div class="flex-row" markdown="0" style="height:80px">
-    <a href="/handbook/sales/field-operations/data-intelligence/" class="btn btn-purple-inv" style="width:20%;height:100%;margin:1px;display:flex;justify-content:center;align-items:center;">Data Intelligence</a>
-</div>
+- [Customer Success](/handbook/customer-success/)
+- [Sales Systems](/handbook/sales/field-operations/sales-systems/)
+- [Commissions](/handbook/sales/commissions/)
+- [Marketing Operations](/handbook/marketing/marketing-operations/)
+- [Business Operations](/handbook/business-technology/)
+- [Deal Desk](/handbook/sales/field-operations/sales-operations/deal-desk/)
+- [Data Intelligence](/handbook/sales/field-operations/data-intellience/)
+- [Order Management](/handbook/sales/field-operations/sales-operations/order-management/)
+- [Channel Partner](/handbook/resellers/)
+- [Field Enablement](/handbook/sales/field-operations/field-enablement/)
+- [Sales Strategy](/handbook/sales/field-operations/sales-strategy/)
 
 ## **Sales Operations Process Links**
 
