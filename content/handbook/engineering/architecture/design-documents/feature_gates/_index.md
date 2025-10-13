@@ -28,10 +28,10 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ### Status Quo Analysis
 
-- **Market Limitations**: GitLab Dedicated teams lack access to progressive delivery, creating inconsistent experiences across our product portfolio.
+- **Market Limitations**: The GitLab Dedicated product lacks access to progressive delivery, creating inconsistent experiences across our product portfolio.
 - **Product Limitations**: Insufficient visibility into feature performance, user engagement, and business impact—leading to decisions based on incomplete data rather than actionable insights.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
-- **Security Gaps**: Lack of access controls and audit trails means any authorized user can alter production features, creating compliance and incident response risks.
+- **Compliance **: Improved user management  and audit logs to simplify compliance workflows.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 
 ## Objectives
@@ -170,7 +170,7 @@ Wireframe of possible dashboard template:
 
 **Incident Mitigation** - In the event of critical bugs or security incidents, instant rollback and kill-switch capabilities are available to minimize user disruption—no redeployment is necessary. This can be done in the following ways:
 
-- **Manual Response** - Engineers or on-call responders can quickly reduce rollout percentages or disable problematic gates through the UI or API.
+- **Manual Response** - Engineers or the EOC can quickly reduce rollout percentages or disable problematic gates through the UI or API.
 - **Automated Response** - Guarded rollouts can automatically revert rollouts or disable gates, and trigger incident workflows, creating incidents (e.g. incident.io) with full gate state and logs attached.
 
 #### Dependencies
@@ -205,7 +205,7 @@ Our goal is simple: create experiences that feel personal and valuable, not over
 
 **Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction). This ensures that enabling or disabling a gate for testing does not impact production or other parallel environments.
 
-**Ad-Hoc Test Environments with SDKs** - Via the feature gates SDK, engineers would be able to create dedicated, ephemeral test environments. Each test (or test suite) can connect to a unique environment namespace, ensuring that gate state changes are visible only to that specific test run. This would enable multiple tests from running simultaneously, each with its own isolated gate configuration, without conflict.
+**Ad-Hoc Test Environments with SDKs** - Via the feature gates SDK, engineers would be able to create dedicated, ephemeral test environments. Each test (or test suite) can connect to a unique environment namespace, ensuring that gate state changes are visible only to that specific test run. This would enable multiple tests running simultaneously, each with its own isolated gate configuration, without conflict.
 
 **Development-Time Testing** - Testing in DevEnv would be as follows:
 
@@ -214,9 +214,9 @@ Our goal is simple: create experiences that feel personal and valuable, not over
 
 **CI/CD Integration** - In CI pipelines, each test job should be configured to interact with its own isolated feature gate environment. Temporary test environments can be automatically spun up and destroyed, preventing cross-test contamination.
 
-**Fallback & Edge Case Validation** - Fallback scenarios should be expliciltly tested, such as what happens if the gate server is unreachable or returns unexpected data, as well as behavior for all possible gate states: enabled, disabled, and any custom rollout percentages or audience targeting.
+**Fallback & Edge Case Validation** - Fallback scenarios should be explicitly tested, such as what happens if the gate server is unreachable or returns unexpected data, as well as behavior for all possible gate states: enabled, disabled, and any custom rollout percentages or audience targeting.
 
-**Qualify-Time Tesing** - Each feature should expose configuration options designed to customize and personalize the user experience as settings in the App settings–e.g. Feature gates are only intended to controll rollouts not feature behaviour. Settings changes are scoped to individual users allowing multiple users from testing simultaneously, each with its own isolated settings configuration, without conflict.
+**Qualify-Time Testing** - Each feature should expose configuration options designed to customize and personalize the user experience as settings in the App settings–e.g. Feature gates are only intended to control rollouts not feature behaviour. Settings changes are scoped to individual users allowing multiple users to test simultaneously, each with its own isolated settings configuration, without conflict.
 
 **Test Reporting** - Test reports would capture the exact feature gate configuration and environment context used for each test. This would aid in debugging by connecting test failures to specific gate states.
 
@@ -240,7 +240,7 @@ While developing a new feature for GitLab Dedicated, teams can leverage feature 
 
 #### Gate Creation and Configuration
 
-Feature gates can be created through the UI or API, with bots suggestting configuration from the merge requests such as:
+Feature gates can be created through the UI or API, with bots suggesting configuration from the merge requests such as:
 
 - Name, description, owner (group or stage), and expiry date
 - Dependencies between gates (e.g. to be shown in a dependency graph)
