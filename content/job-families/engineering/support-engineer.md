@@ -18,8 +18,8 @@ The Customer Support Representative is a [grade 5](/handbook/total-rewards/compe
 
 For a Customer Support Representative role we expect:
 
-- Someone who's been in a previous customer facing role, whether in a technical or non-technical company, and thrives on supporting other people
-- Someone who is able to understand process workflow and communicate via written word and video conferencing
+- Someone who's been in a previous customer facing role, whether in a technical or non-technical company, and thrives on supporting other people.
+- Someone who is able to understand process workflow and communicate via written word and video conferencing.
 
 As we evolve our handbook and adopt a career matrix approach, you can read more about a Customer Support Representative on our [Customer Support Representative Career Matrix Page](/handbook/engineering/careers/matrix/support/csr/) which covers more of the details you see in the roles below.
 
@@ -31,7 +31,7 @@ The Associate Support Engineer is a [grade 5](/handbook/total-rewards/compensati
 
 For an Associate Support Engineer role we expect:
 
-- Someone who's been in a previous customer facing role, maybe in a technical company, but also maybe outside of tech
+- Someone who's been in a previous customer facing role, maybe in a technical company, but also maybe outside of tech.
 - We expect this person to be early in their career of "technical debugging" - They may have worked support before, but not deep technical troubleshooting.
 
 As we evolve our handbook and adopt a career matrix approach, you can read more about associate engineer on our [Associate Support Engineer Career Matrix Page](/handbook/engineering/careers/matrix/support/associate/) which covers more of the details you see in the roles below.
@@ -46,26 +46,26 @@ The Support Engineer is a [grade 6](/handbook/total-rewards/compensation/compens
 
 As a Support Engineer, you will:
 
-- resolve customer issues via email and video conferencing.
-- support a mix of Self-managed and GitLab.com (SaaS) customers.
-- collaborate with our [Product](/handbook/product/) and [Development](/handbook/engineering/development/) Teams to build new features and fix bugs.
-- create and update documentation based on customer interactions.
-- work hard to solve customer problems while delighting them along the way.
-- participate in regular rotations for weekday and weekend on-call coverage (daytime only), providing emergency support to our Self-managed and SaaS customers, or working with our SaaS Production team to coordinate incident communications.
-- work alongside Product Managers to define and shape the product goals, roadmap, priorities, and strategy based on your frontline knowledge of customer needs.
-- continually research and learn the current and future best practices of using GitLab.
-- participate in our hiring processes by reviewing applications and assessments, and by participating in interviews.
-- suggest and implement improvements to Support workflows.
+- Resolve customer issues via email and video conferencing.
+- Support a mix of Self-managed and GitLab.com (SaaS) customers.
+- Collaborate with our [Product](/handbook/product/) and [Development](/handbook/engineering/development/) Teams to build new features and fix bugs.
+- Create and update documentation based on customer interactions.
+- Work hard to solve customer problems while delighting them along the way.
+- Participate in regular rotations for weekday and weekend on-call coverage (daytime only), providing emergency support to our Self-managed and SaaS customers, or working with our SaaS Production team to coordinate incident communications.
+- Work alongside Product Managers to define and shape the product goals, roadmap, priorities, and strategy based on your frontline knowledge of customer needs.
+- Continually research and learn the current and future best practices of using GitLab.
+- Participate in our hiring processes by reviewing applications and assessments, and by participating in interviews.
+- Suggest and implement improvements to Support workflows.
 
 ### Projects you might work on
 
 When you're not tackling difficult customer challenges, you'll have a lot of freedom to work on things that will make your life, and the lives of your coworkers, easier. Current and past support engineers have:
 
-- created a tool to [quickly analyze strace output](https://gitlab.com/gitlab-com/support/toolbox/strace-parser)
-- built and maintained tooling to handle our call scheduling
-- scripted a [solution to capture the state of a customer's server](https://gitlab.com/gitlab-com/support/toolbox/gitlabsos) for easier troubleshooting
-- added functionality to [ChatOps](https://docs.gitlab.com/ee/ci/chatops/) to make it easier to identify user accounts on GitLab.com
-- written a [Chrome Extension to route downloads from Zendesk tickets into organized folders](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router)
+- Created a tool to [quickly analyze strace output](https://gitlab.com/gitlab-com/support/toolbox/strace-parser).
+- Built and maintained tooling to handle our call scheduling.
+- Scripted a [solution to capture the state of a customer's server](https://gitlab.com/gitlab-com/support/toolbox/gitlabsos) for easier troubleshooting.
+- Added functionality to [ChatOps](https://docs.gitlab.com/ee/ci/chatops/) to make it easier to identify user accounts on GitLab.com.
+- Written a [Chrome Extension to route downloads from Zendesk tickets into organized folders](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router).
 - … [done even more](https://gitlab.com/gitlab-com/support/toolbox?sort=latest_activity_desc)!
 
 ## Requirements
@@ -74,33 +74,33 @@ You should [apply](https://job-boards.greenhouse.io/gitlab) if:
 
 ### You've got the personality
 
-- you're a natural communicator and delight in using those skills to help others.
-- you love exploring new technologies and figuring things out the hard way.
-- you enjoy solving many small problems per day.
+- You're a natural communicator and delight in using those skills to help others.
+- You love exploring new technologies and figuring things out the hard way.
+- You enjoy solving many small problems per day.
 
 ### You're a support professional
 
-- you've got 2+ years of experience in a support or other service-oriented customer facing role.
-- within the last 5 years, you've worked at one company for at least 2 years.
-- you're experienced in writing support content.
-- you're experienced in managing cases throughout the entire support lifecycle from initial customer inquiry to triage and reproduction, writing bug reports for hand off to the development team, and case resolution.
-- you have experience being on-call and can jump into a complex situation and make sense of and communicate clearly to stakeholders what's going on.
-- you're comfortable using support platforms such as ZenDesk and Salesforce.
+- You've got 2+ years of experience in a support or other service-oriented customer facing role.
+- Within the last 5 years, you've worked at one company for at least 2 years.
+- You're experienced in writing support content.
+- You're experienced in managing cases throughout the entire support lifecycle from initial customer inquiry to triage and reproduction, writing bug reports for hand off to the development team, and case resolution.
+- You have experience being on-call and can jump into a complex situation and make sense of and communicate clearly to stakeholders what's going on.
+- You're comfortable using support platforms such as ZenDesk and Salesforce.
 
 ### You've got the technical acumen
 
-- you have knowledge of DevOps methodologies and you appreciate the value technologies like Serverless and Kubernetes bring to the software deployment and development process.
-- you're able to communicate complex technical topics to customers and coworkers of varying technical skill levels.
-- you have excellent Ruby on Rails knowledge and are fluent on the Rails console, or you're proficient in working with another MVC framework (Django, Laravel or others) and will be able to pick up Rails quickly.
-- you're experienced with Git and CI/CD.
-- you have excellent Linux systems administration knowledge (LFCE or RHCE equivalent knowledge).
+- You have knowledge of DevOps methodologies and you appreciate the value technologies like Serverless and Kubernetes bring to the software deployment and development process.
+- You're able to communicate complex technical topics to customers and coworkers of varying technical skill levels.
+- You have excellent Ruby on Rails knowledge and are fluent on the Rails console, or you're proficient in working with another MVC framework (Django, Laravel or others) and will be able to pick up Rails quickly.
+- You're experienced with Git and CI/CD.
+- You have excellent Linux systems administration knowledge (LFCE or RHCE equivalent knowledge).
 
 ### You'll be able to thrive at GitLab
 
 - You can successfully complete a background check -- see the [GitLab Code of Business Conduct and Ethics](/handbook/legal/gitlab-code-of-business-conduct-and-ethics/).
-- you can demonstrate excellent spoken and written English.
-- you have the ability to use GitLab.
-- our [values](/handbook/values/) of collaboration, results, efficiency, diversity, iteration, and transparency resonate with you.
+- You can demonstrate excellent spoken and written English.
+- You have the ability to use GitLab.
+- Our [values](/handbook/values/) of collaboration, results, efficiency, diversity, iteration, and transparency resonate with you.
 
 ## Nice-to-Haves
 
@@ -122,18 +122,18 @@ For Support Engineers who are nearing or at Senior Level
 
 #### The ASE role
 
-- Prioritize a mix of Self-managed and GitLab.com (SaaS) customers with a higher support offering and resolve their issues via Zendesk tickets, merge requests, email and video conferencing
-- Lead the relationship with up to 5 assigned accounts while also contributing to global tickets
-- Become familiar with customer environments and business - to provide an enhanced support experience
-- Build relationship with customer's team
-- Build a relationship with internal field team
-- Be available during timezone business hours (or arrange temporary cover when not available)
-- Take assignment of, own communication for, and progress all non emergency tickets for your Assigned Accounts within SLAs
-- Be available to take Emergency tickets during business hours for ASE contract (Tickets will be handled via CEOC/CMOC rotation who will engage ASE during agreed ASE availability hours)
-- Provide timely ticket updates at a cadence agreed with customer
-- Partner with CSM (where allocated) in scheduled review calls to discuss ticket priorities and progression
-- Coordinate with internal teams as necessary to drive decreased time to resolution
-- Coordinate with customer to enable successful upgrades
+- Prioritize a mix of Self-managed and GitLab.com (SaaS) customers with a higher support offering and resolve their issues via Zendesk tickets, merge requests, email and video conferencing.
+- Lead the relationship with up to 5 assigned accounts while also contributing to global tickets.
+- Become familiar with customer environments and business - to provide an enhanced support experience.
+- Build relationship with customer's team.
+- Build a relationship with internal field team.
+- Be available during timezone business hours (or arrange temporary cover when not available).
+- Take assignment of, own communication for, and progress all non emergency tickets for your Assigned Accounts within SLAs.
+- Be available to take Emergency tickets during business hours for ASE contract (Tickets will be handled via CEOC/CMOC rotation who will engage ASE during agreed ASE availability hours).
+- Provide timely ticket updates at a cadence agreed with customer.
+- Partner with CSM (where allocated) in scheduled review calls to discuss ticket priorities and progression.
+- Coordinate with internal teams as necessary to drive decreased time to resolution.
+- Coordinate with customer to enable successful upgrades.
 
 #### What is it like to be an ASE?
 
@@ -196,11 +196,11 @@ The Senior Support Engineer is a [grade 7](/handbook/total-rewards/compensation/
 
 Generally they meet the following criteria. They:
 
-- are involved in mentoring teammates on new technologies and new GitLab features.
-- possess expert debugging skills.
-- submit merge requests to resolve GitLab bugs.
-- drive product enhancements and fixes based on product expertise and customer interactions.
-- contribute to one or more complementary projects.
+- Are involved in mentoring teammates on new technologies and new GitLab features.
+- Possess expert debugging skills.
+- Submit merge requests to resolve GitLab bugs.
+- Drive product enhancements and fixes based on product expertise and customer interactions.
+- Contribute to one or more complementary projects.
 
 A Senior Support Engineer may be interested in exploring Support Management as an alternative at this point. See [Engineering Career Development](/handbook/engineering/careers/) for more detail.
 
