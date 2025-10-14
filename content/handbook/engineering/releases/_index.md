@@ -22,6 +22,10 @@ GitLab has three different release types:
 * **[Auto-deploy](/handbook/engineering/deployments-and-releases/deployments/)**: GitLab process to deploy application changes to GitLab.com
 * **[Release managers](https://about.gitlab.com/community/release-managers/)**: DRI's to deliver GitLab releases and performing deployments to GitLab.com
 
+## Schedule
+
+{{< release-schedule >}}
+
 ## Resources
 
 ### Monthly release
