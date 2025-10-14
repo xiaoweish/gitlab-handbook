@@ -17,7 +17,7 @@ The objectives for this lab are:
 
 To start, let's create a basic `Node.js` application to use for demonstration of pipeline builds.
 
-1. Navigate to your ILT group, named "My Test Group - <your-username>".
+1. Navigate to your ILT group, named "My Test Group - XXXXXXXX" (Where the Xs are replaced by your username).
 
 1. Select **New project**.
 
@@ -68,7 +68,7 @@ To start, let's create a basic `Node.js` application to use for demonstration of
 
       > This code is a simple binary search, which will search a sorted array for a value, returning either the index of the value if it exists in the array, or -1 if the value is not found.
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
       To create a Node project, we need to also create a `package.json` file.
 
@@ -92,7 +92,7 @@ To start, let's create a basic `Node.js` application to use for demonstration of
       }
       ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 ## Task B. Creating tests
 
@@ -127,7 +127,7 @@ To demonstrate the concepts of caching, let's introduce some testing into our ap
       });
       ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 1. We will create a similar set of tests for the linear search. Create a new file named `linearsearch.test.js` and add the following code:
 
@@ -186,7 +186,7 @@ To demonstrate the concepts of caching, let's introduce some testing into our ap
           - node_modules/.bin/jest linearsearch.test.js
       ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 ## Task C. Using caching to optimize jobs
 

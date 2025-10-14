@@ -9,7 +9,7 @@ Accelerate GitLab's engineering velocity while elevating quality standards by co
 
 ## Request for Help Process
 
-Create issues to request support via the RFH process below. This will allow us to prioritize requests against our planned project roadmaps.
+Create issues to request support through the RFH process below. This will allow us to prioritize requests against our planned project roadmaps.
 
 - Please follow the instructions in the [Request for Help](https://gitlab.com/gitlab-org/quality/request-for-help) project. Some teams in Developer Experience have their own Request for Help processes. If you are not sure where your request goes, please use the Developer Experience RFH project and we will route appropriately.
 - Complete all sections of the template so we can quickly triage your request
@@ -25,9 +25,9 @@ All work is tracked in epics and issues. We follow the [The Infrastructure Platf
 Every project starts with an epic. Follow the [Infrastructure Platforms epic guide](/handbook/engineering/infrastructure/platforms/project-management/#epics) to create a new epic with the required information. The epic description should give the context, project scope, and intended outcomes. Often the epic will be an iteration of a larger project.
 
 - Every project should have a DRI assigned. The DRI is responsible for making decisions, maintaining the epic and issues, and providing the weekly epic status update.
-- We aim to have more than one person working on each project to allow for knowledge sharing. On prorjects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work.
+- We aim to have more than one person working on each project to allow for knowledge sharing. On projects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work.
 
-Follow the steps on https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries#child-epics to enable the weekly epic status automation used for Grand Reviews. 
+Follow the steps on https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries#child-epics to enable the weekly epic status automation used for Grand Reviews.
 
 ### Completing a project
 
@@ -35,15 +35,15 @@ After the planned work is completed, follow the [Infrastructure Platforms guide 
 
 ## DevEx Grand Reviews
 
-Every Thursday, the DevEx Senior EM, and one of the DevEx EMs, or their delegates, record a DevEx Grand Review to walk through the projects that are in progress. The goal is to improve project visibility across the section. [Top level epics](https://gitlab.com/groups/gitlab-org/quality/-/epics/113) are used to identify these projects. 
+Every Thursday, the DevEx Senior EM, and one of the DevEx EMs, or their delegates, record a DevEx Grand Review to walk through the projects that are in progress. The goal is to improve project visibility across the section. [Top level epics](https://gitlab.com/groups/gitlab-org/quality/-/epics/113) are used to identify these projects.
 
-Before Thursday 17:00UTC, DevEx EMs use the epic status updates to [draft updates for the Friday Platforms Grand Review - internal link](https://docs.google.com/document/d/1gnoXNSpMXPfDqOyKRfIUHfNHUmSu88x8vjIeDOv73dE/edit?usp=sharing). The DevEx updates are finalized on [the internal issue before the Friday Grand Review](https://gitlab.com/groups/gitlab-com/-/epics/2115) recording. 
+Before Thursday 17:00UTC, DevEx EMs use the epic status updates to [draft updates for the Friday Platforms Grand Review - internal link](https://docs.google.com/document/d/1gnoXNSpMXPfDqOyKRfIUHfNHUmSu88x8vjIeDOv73dE/edit?usp=sharing). The DevEx updates are finalized on [the internal issue before the Friday Grand Review](https://gitlab.com/groups/gitlab-com/-/epics/2115) recording.
 
 See the [Platforms Grand Review handbook section](/handbook/engineering/infrastructure/platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review) for more details about the department approach
 
 ## Developer Experience Demos
 
-The DevEx section has internal sync demo calls scheduled for every other week. The goal of the demo calls is to build connections and share knowledge across the entire DevEx grup.
+The DevEx section has internal sync demo calls scheduled for every other week. The goal of the demo calls is to build connections and share knowledge across the entire DevEx group.
 
 People who want to demo something should add their name to the demo agenda sheet. Demos do not need to be polished or prepared in advance.
 

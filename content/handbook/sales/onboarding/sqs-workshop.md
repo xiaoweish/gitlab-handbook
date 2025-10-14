@@ -18,7 +18,7 @@ This [SQS 2025 Agenda sheet](https://docs.google.com/spreadsheets/d/1f64fZCKbrz7
 
 ## Sales Quick Start Remote Agenda
 
-Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see all current and future SQS workshop sessions this month and beyond. Please feel free to drop in on any sessions this month, or in the future for a refresh or to ask questions, you are always welcome! 
+Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see all current and future SQS workshop sessions this month and beyond. Please feel free to drop in on any sessions this month, or in the future for a refresh or to ask questions, you are always welcome!
 
 ### SQS 50 - September 2025
 

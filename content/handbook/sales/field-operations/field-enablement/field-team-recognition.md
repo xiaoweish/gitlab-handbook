@@ -28,18 +28,18 @@ The program recognizes one MVP per team (10 total) each quarter.
 
 1. AMER/PubSec Sales MVP
 1. APJ Sales MVP
-1. Customer Success Manager / Renewal Manager MVP 
+1. Customer Success Manager / Renewal Manager MVP
 1. EMEA Sales MVP
-1. Enablement MVP 
-   1. Eligible teams: Field Enablement AND enablement as a motion (GitLab team members who are enabling the Field and/or customers) 
-1. Global Ecosystem & Professional Services MVP 
+1. Enablement MVP
+   1. Eligible teams: Field Enablement AND enablement as a motion (GitLab team members who are enabling the Field and/or customers)
+1. Global Ecosystem & Professional Services MVP
 1. High-Velocity Sales (SMB + FO) MVP
 1. Revenue Strategy and Operations (RSO) MVP
 1. Solution Architect MVP
 1. Cross-Functional MVP
    1. Eligible teams: Any team outside of the Sales division (ex. Product, Marketing, Legal, Finance, etc.)
 
-MVPs are recognized by the CRO on the WW Field Org Call (and/or in an asynchronous Slack post based on meeting scheduling) and they can enjoy a recognition dinner to celebrate their accomplishments with family and friends. 
+MVPs are recognized by the CRO on the WW Field Org Call (and/or in an asynchronous Slack post based on meeting scheduling) and they can enjoy a recognition dinner to celebrate their accomplishments with family and friends.
 
 Team members can only win the MVP title once in a fiscal year. We reserve one of the six MVP seats at President's Club for this program, meaning CRO LT will select one Quarterly MVP from the pool of all Quarterly MVPs in a fiscal year to fill a Club seat each year.
 

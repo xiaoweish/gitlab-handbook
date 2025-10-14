@@ -42,13 +42,16 @@ As a new team within Production Engineering, we are currently establishing our w
 
 ### Labels
 
-For access requests:
+- For incoming requests use `~"NIM::Requests"`. These are requests coming from outside the team.
+- For keeping the lights on (KTLO) issues use `~"NIM::KTLO"`. These are issues related to maintaining our areas of ownership that may not be a full project.
+- For project work use `~"NIM::Project Work"`. This should be applied to any issues that are part of epics being surfaced in the [top level epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676).
+- For issues related to team processes (retros, planning, NIM team process changes) use `~"NIM::Meta"`.
+- For access requests:
+  - `~"NIM::Todo"` - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
+  - `~"NIM::Doing"` - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
+  - `~"NIM::Done"` - Once an access request is actioned, change it to this label.
 
-- `~"NIM::Todo"` - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
-- `~"NIM::Doing"` - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
-- `~"NIM::Done"` - Once an access request is actioned, change it to this label.
-
-For incoming requests and keep the lights on (KTLO) work use `~"NIM::Requests"` and `~"NIM::KTLO"` labels to help organize these issues and make them easily found. Many issues templates already apply these labels.
+Many issues templates already apply these labels.
 
 ### Recurring Task Delegation
 

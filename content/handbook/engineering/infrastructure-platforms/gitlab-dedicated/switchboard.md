@@ -4,7 +4,7 @@ title: Switchboard team
 
 ## Summary
 
-Switchboard is a team within the [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/). Our mission is to empower external GitLab Dedicated customers to manage their tenant environments and reduce the operational overhead on the Environment Automation team so we can scale up the GitLab Dedicated offering. We follow the same processes as listed on the [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/), unless a difference exists which is explicitly noted on this page.
+Switchboard is a team within the [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/). Our mission is to empower external GitLab Dedicated customers to manage their tenant environments and reduce the operational overhead on the Environment Automation team so we can scale up the GitLab Dedicated offering. We follow the same processes as listed on the [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/), unless a difference exists which is explicitly noted on this page.
 
 ### Resources
 
@@ -29,7 +29,7 @@ To engage with the Switchboard team:
   - `workflow-infra::Triage`
   - `group::switchboard`
 - When creating an issue, it is not necessary to `@`mention anyone
-- In case you want to get attention please use the specific team handle, `@gitlab-dedicated/switchboard`, as defined in [Dedicated group hierarchy](/handbook/engineering/infrastructure/team/gitlab-dedicated/#gitlab-group-hierarchy)
+- In case you want to get attention please use the specific team handle, `@gitlab-dedicated/switchboard`, as defined in [Dedicated group hierarchy](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#gitlab-group-hierarchy)
 - As a cross-functional team Switchboard uses `@gitlab-dedicated/switchboard/frontend-engineers` and `@gitlab-dedicated/switchboard/backend-engineers` internally to seek input from engineers with specific expertise
 - [Switchboard issue board](https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/boards/4498935?label_name[]=component%3A%3ASwitchboard) tracks all of the team's current work
 
@@ -53,7 +53,7 @@ To engage with the Switchboard team:
 
 ### Meetings and Scheduled Calls
 
-Our preference is to work asynchronously, within our project issue tracker as described in [the project management section](/handbook/engineering/infrastructure/team/gitlab-dedicated/#project-management).
+Our preference is to work asynchronously, within our project issue tracker as described in [the project management section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#project-management).
 
 The team does have a set of regular synchronous calls:
 
@@ -204,7 +204,7 @@ Switchboard maintains the following issue templates:
 ### Merge Request Review Guidelines
 
 We specifically adhere to the [GitLab Code Review Guidelines](#gitlab-code-review-guidelines) and follow
-the [Dedicated group principles](/handbook/engineering/infrastructure/team/gitlab-dedicated/#merge-requests) when requesting merge request reviews.
+the [Dedicated group principles](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#merge-requests) when requesting merge request reviews.
 
 #### Merge request review process
 
@@ -379,7 +379,7 @@ If visible to external customers please provide the following information:
 
 ## Demo Description :movie_camera: #
 
-Demo Link - see https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard/#switchboard-demos
+Demo Link - see https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/#switchboard-demos
 
 ---
 

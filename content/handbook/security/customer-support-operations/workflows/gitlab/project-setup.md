@@ -143,7 +143,7 @@ With the project created, we need to manually verify all the settings. While the
     - Merge checks
       - [x] Pipelines must succeed
         - NOTE: This will vary based on project template type.
-      - [x] All threads must be resolved 
+      - [x] All threads must be resolved
       - [ ] Status checks must succeed
     - Status checks
       - None
@@ -183,7 +183,7 @@ With the project created, we need to manually verify all the settings. While the
     - [ ] Public pipelines
     - [x] Auto-cancel redundant pipelines
     - [x] Prevent outdated deployment jobs
-      - [x] Allow job retries even if the deployment job is outdated. 
+      - [x] Allow job retries even if the deployment job is outdated.
     - [x] Use separate caches for protected branches
     - Minimum role required to cancel a pipeline or job: Developer
     - CI/CD configuration file: blank

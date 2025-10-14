@@ -5,7 +5,7 @@ description: "Working processes, communication practices, and operational proced
 
 ## Introduction
 
-Welcome to the Code Creation group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes. 
+Welcome to the Code Creation group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes.
 
 We're a globally distributed team working on AI-powered code creation features, and we've developed these practices to ensure clear communication, transparency, and effective collaboration across time zones. These processes help us maintain alignment with our goals while providing the flexibility needed for innovation and problem-solving.
 

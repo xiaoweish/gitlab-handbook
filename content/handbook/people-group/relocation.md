@@ -62,6 +62,8 @@ It is at the company's discretion to determine whether it can approve the reloca
 - Some job positions require GitLab team members to be located in particular countries, locations, regions, or time zones.  For example, a salesperson hired to serve a specific region may need to stay in that region, or an engineer hired to respond to customer requests in a specific region/country.
 - GitLab only allows relocations to countries in which we already have a formed entity that carries no hiring restrictions. Review our [Country hiring guidelines](/handbook/people-group/employment-solutions/#country-hiring-guidelines) to see if the country is eligible for a relocation.
 - GitLab cannot accept relocation requests to a location where there might be the possibility of the formation of a new entity until it is formally established, open for hiring, and the business objectives are fully understood.
+- GitLab cannot accept relocation requests to a US-embargoed location, including but not limited to Cuba, Iran, North Korea, Syria, Russia, Belarus, and the Crimea, Donetsk, and Luhansk regions of Ukraine.
+- In addition to the U.S. embargoed countries identified above, GitLab cannot accept requests from GitLab Federal team members to the following countries without approval from GitLab's Trade Compliance Counsel: Afghanistan, Belarus, Burma (Myanmar), Central African Republic, China (PRC), Democratic Republic of Congo (DRC), Eritrea, Ethiopia, Haiti, Iraq, Lebanon, Libya, Nicaragu,Somalia, South Sudan, Sudan, Venezuela, Yemen, and Zimbabwe.
 - You can only work in countries where you can establish eligibility to work in the country without visa sponsorship provided by GitLab.
 - Relocations can also result in an adjustment to compensation, including equity eligibility, based on the location and the location factor. Depending on the location factor and the benefits offered in the particular country, the adjustment will result in an increase or a decrease to the compensation package. The Company retains discretion to determine whether it can support the relocation due to the required adjustment.
 
@@ -259,9 +261,9 @@ These are the steps our People Operations team uses to send contracts to team me
 
 - Relocation Contract and Mutual Termination Agreement Process for Germany
 
-The requirement for a wet ink signature in Germany, although removed for certain employment documents, will still apply to termination documents in order for them to be valid. If a team member is relocating *from* Germany resignation letter or a Mutual Termination Agreement (MTA) must be wet ink signed by an authorised signatory for the German entity.   
+The requirement for a wet ink signature in Germany, although removed for certain employment documents, will still apply to termination documents in order for them to be valid. If a team member is relocating *from* Germany resignation letter or a Mutual Termination Agreement (MTA) must be wet ink signed by an authorised signatory for the German entity.
 
-Once a Mutual Termination Agreement (MTA) has been created by the People Operations Team member, next steps are to stage the documents in DocuSign, while also sending the documents to an authorised signatory for the German entity to have them physically sign and mail the documents. 
+Once a Mutual Termination Agreement (MTA) has been created by the People Operations Team member, next steps are to stage the documents in DocuSign, while also sending the documents to an authorised signatory for the German entity to have them physically sign and mail the documents.
 
 1. Stage the documents for signature in DocuSign. This document will be sent to the Signatory first and then to the team member.
 
@@ -307,7 +309,7 @@ Once a Mutual Termination Agreement (MTA) has been created by the People Operati
 
 1. The People Operations Lead shares the relocation contract with gitlabHRSS@globalupside.com. Global Upside then sends an Egnyte (payroll platform) login invitation email to the relocating team member.
 
-##### Relocating **to** France 
+##### Relocating **to** France
 
 1. [France requires contracts to be individually drafted by the Legal team.](/handbook/hiring)
 1. Team member relocating to France will also receive an invite to Mihi (time tracking)

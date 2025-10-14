@@ -53,7 +53,7 @@ Please reach out in the #brand Slack channel if you have questions.
 
 ### Naming process
 
-Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process. 
+Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process.
 
 ### Vendor reference requests
 
@@ -68,20 +68,13 @@ Examples of reference requests include:
 
 For public relations requests or support, please reference the [Corporate Communications handbook page](/handbook/marketing/corporate-communications).
 
-#### Vendor reference criteria
+#### Vendor reference evaluation criteria
 
-Before starting the approval process, please ensure that the vendor meets this criteria. If you have any questions, reach out to us in the #brand Slack channel.
+Before starting the approval process, please ensure that the vendor meets all the criteria outlined in [this issue template](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?description_template=vendor-reference-request).
 
-1. The GitLab team must have used the product, service, or technology for **at least 12 months** prior to the reference request.
-1. The product, service, or technology must have met or exceeded your expectations. We prefer that this satisfaction is documented via a recent QBR.
-1. GitLab must have an official vendor relationship with the product, service, or technology.
-1. The appropriate e-group member (from the department using the vendor) will review most reference requests. The only type of request that does not require e-group approval is the use of the GitLab logo on a vendor’s website. 
-1. If the request involves the GitLab logo or brand use, please ensure the vendor follows these guidelines:
-    - [Trademark Guidelines](/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/)
-    - [Brand Guidelines](https://design.gitlab.com/brand-introduction)
-1. We will consider social media posts or promotions if we've done a case study or blog post with the vendor. All social posts must be reviewed and approved via this process.
+If you have any questions about the evaluation criteria, reach out to us in the #brand Slack channel.
 
-#### Stakeholder reviewers 
+#### Stakeholder reviewers
 
 The following teams will review the request as part of this process:
 
@@ -92,7 +85,7 @@ The following teams will review the request as part of this process:
 
 #### Approval process
 
-1. Before opening an issue, please ensure the vendor has met the above criteria.
+1. Before opening an issue, please ensure the vendor has met all the criteria listed in the issue template.
 1. [Open an issue](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=vendor-reference-request) and submit details on the request.
 1. Once the issue has been opened, the Brand team will pass the request through the appropriate stakeholder reviewers in the issue.
 1. Please allow for 7-10 business days for the review process. This may take longer depending on how responsive the vendor is to questions, signatures on authorization agreements, etc.

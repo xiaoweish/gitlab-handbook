@@ -392,11 +392,7 @@ WHERE LOWER(name) IN ($username);
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 * ***State:* User does not exist in Snowflake:**
   * Create user in Snowflake
-    * The requesting user can do this step themselves via Lumos
-    * sometimes it's easier in bulk requests for the provisioner to do this. options include:
-      * via CI job `👥 users_snowflake_provisioning_snowflake`
-      * manually using snowflake commands
-  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+    * via CI job `👥 users_snowflake_provisioning_snowflake`
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 
 </details>

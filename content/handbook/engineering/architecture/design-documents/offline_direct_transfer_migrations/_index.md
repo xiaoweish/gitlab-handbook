@@ -28,7 +28,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them. 
+This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them.
 
 Currently, direct transfer requires a network connection between the source and destination GitLab instances throughout the migration process. This change would allow GitLab data to be exported on an isolated GitLab instance and manually moved and imported into a destination instance, regardless of the network policies on either end. This change also maintains the functionality and efficiency of direct transfer migrations for those who can take advantage of it.
 
@@ -91,7 +91,9 @@ This feature should enable customers with the following restrictions to do conve
 
 With an offline transfer, the export and import sides of direct transfer will be separated into two sequential steps: export entities to files, then import those files into another instance. The user can manually move the files to an external object storage provider if the source is unable to upload them directly on export. Offline transfers won't be able to benefit from the same efficiency as online migrations that concurrently import and export entities, but it will allow them to be possible.
 
-### Proposed User Flow
+**Note:** The model names, class names, file names, and bounded contexts specified in this document might be changed during implementation. However, the implementation should strive to use the `Import` bounded context and maintain consistency in naming conventions. Because offline transfer is quite similar to direct transfer, the implementation should also follow naming patterns already used in direct transfer when possible.
+
+### Proposed user flow
 
 1. The user on the source instance calls an offline transfer export API endpoint to export groups and projects to an object storage location.
 1. Groups and projects begin exporting to the provided object storage location. The user can check on the status of the export using another API endpoint.
@@ -237,7 +239,7 @@ sequenceDiagram
 Once data has been exported from the source instance, the user will be able to input the credentials of the object storage instance that contains their exported data.
 
 - Object storage providers must be one that's currently supported in [GitLab's configuration](https://docs.gitlab.com/administration/object_storage/) because GitLab already has the gems necessary to interface with those. In future iterations, additional [`Fog`](https://fog.github.io/) providers may be added if needed.
-- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves. 
+- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves.
 - When the user begins an offline import on the destination, they query a new API endpoint to begin an offline export with the following params:
 
   ```ruby
@@ -288,19 +290,20 @@ The metadata file holds the following information:
 - `export_tag`: Prefix for all files included in the current export. This allows multiple exports of the same entities to exist in object storage at the same time.
 - `source_hostname`: Source hostname specified by the user.
 - `batched`: Whether or not relations were exported in batches. In the current architecture, either all relations are exported in batches or none is exported. There is no way to batch some relations but not others.
-- `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported or on the hierarchy of the entities.
+- `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported or on the hierarchy of the entities. Entity prefixes are the entity type and its ID (for example, `project_52` or `group_28`).
 
 Example metadata file:
 
-```ndjson
-{"instance_version":"17.0.0"}
-{"instance_enterprise":true}
-{"export_tag":"export_2025-09-18_1hrwkrv"}
-{"source_hostname":"https://airgappedinstance.com"}
-{"batched":true}
-{"entities_mapping":
+```json
+{
+  "instance_version":"17.0.0",
+  "instance_enterprise":true,
+  "export_tag":"export_2025-09-18_1hrwkrv",
+  "source_hostname":"https://offline-environment-gitlab.example.com",
+  "batched":true,
+  "entities_mapping":
   {
-    "top_level_group":"group_1"
+    "top_level_group":"group_1",
     "top_level_group/group":"group_2",
     "top_level_group/group/first_project":"project_1",
     "top_level_group/group/second_project":"project_2",
@@ -331,9 +334,72 @@ The `user_contributions` relation export file was implemented in direct transfer
 
 In direct transfer, the destination instance periodically queries the status of exporting relations. There's no export-side process to determine when relation exports are done and ready to be transferred to an object storage location accessible to the destination instance. New models will need to be made within GitLab so that export progress can be tracked, the user can be notified when the export is complete, and export errors can be better tracked.
 
-#### GitLab Export Architecture
+#### New offline transfer models and relationships
 
-To facilitate offline transfer exports from the source instance without a destination instance driving the export, we will need to introduce new models to track export progress on the source.
+The only new model is `Import::Offline::Export` in order to connect all related `BulkImports::Export` records and determine an overall export status. `Import::Offline::Export` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
+
+`BulkImports::Configuration` attributes needed for offline transfer imports will be reused for `Import::Offline::Export` to store object storage export credentials on the source. `BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `BulkImports::Configuration`.
+
+```mermaid
+---
+title: Offline transfer export model relationships
+config:
+  class:
+    hideEmptyMembersBox: true
+---
+classDiagram
+    class OfflineExport["Import::Offline::Export"] {
+      +Enum status(created, started, finished, timed out, failed, canceled)
+      +Boolean batched
+      +Boolean has_failures
+      +update_has_failures
+    }
+
+    class BulkImportsExport["BulkImports::Export"] {
+      +Enum status
+    }
+
+    class BulkImportsConfiguration["BulkImports::Configuration"] {
+      +Boolean offline
+      +String export_prefix
+      +String bucket
+      +String source_hostname
+      +Hash offline_entities_mapping
+      +AttrEncrypted<Hash> object_storage_credentials
+    }
+
+    class BulkImportsExportUpload["BulkImports::ExportUpload"]
+
+    class BulkImportsExportBatch["BulkImports::ExportBatch"]
+
+    %% Relationships
+    OfflineExport "*" -- "1" User
+    OfflineExport "0..1" -- "*" BulkImportsExport
+    OfflineExport "0..1" -- "1" BulkImportsConfiguration
+
+    BulkImportsExport "1" -- "0..1" BulkImportsExportUpload
+    BulkImportsExport "1" -- "*" BulkImportsExportBatch
+    BulkImportsExportBatch "0..1" -- "0..1" BulkImportsExportUpload
+```
+
+#### Backend export process
+
+The process for exporting relations will be nearly identical to the export process in direct transfer. However, a new worker on the source instance will orchestrate exporting entities instead of the destination instance:
+
+1. The user calls an API endpoint with object storage credentials, configuration, and a list of entities to export.
+1. The API endpoint executes a new service, `Import::Offline::Export::CreateService`, to create `Import::Offline::Export`.
+1. `Import::Offline::Export::CreateService` validates the configuration, the user's permissions for the entities, and access to the object storage provider. If any are invalid, an error is returned to the user.
+1. When validations pass, `Import::Offline::Export::CreateService` creates a new `Import::Offline::Export`. It begins the export using a new async worker, `Import::Offline::ExportWorker`, and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
+1. `Import::Offline::ExportWorker` executes a new service, `Import::Offline::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
+1. `BulkImports::Export` is created and exported like in direct transfer. However, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
+1. When the exports are complete, `Import::Offline::Export::ProcessService` writes `metadata.json` based on `Import::Offline::Export` attributes, its `BulkImports::Export`, instance metadata, and `BulkImport::Configuration`. A new service might be the best approach for writing `metadata.json` files.
+1. `Import::Offline::Export::ProcessService` sets the status of `Import::Offline::Export` to `complete` and sends a notification email to the exporting user.
+
+The offline export process supports canceling and stopping exports that have unexpectedly failed or timed out. Direct transfer has established patterns for these actions, which should be followed for consistency when possible:
+
+- When a user cancels an offline transfer export, no new relation exports should begin.
+- Similar to `BulkImport` records, `Import::Offline::Export` records that have not been updated in over 24 hours are considered stale and are cleaned up. It might be possible to reuse the existing `BulkImports::StaleImportWorker` to clean up these records.
+- A failing `BulkImport::Export` should not automatically fail the entire `Import::Offline::Export`. Instead, `has_failures` should be set to `true` on the `Import::Offline::Export` record. `Import::Offline::Export` is only considered `failed` when all exported relations fail.
 
 ### User Contribution Mapping
 
@@ -346,7 +412,7 @@ To facilitate offline transfer exports from the source instance without a destin
 
 **Proposed solution:**
 
-Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.ndjson` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments. Using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
+Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.json` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments. Using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
 
 Additionally, the email to accept user contributions must be updated to display a warning that the source hostname was manually entered by a user and it should not be trusted. It should also explicitly tell the user that the import type was offline transfer. This way, a malicious user can't send a reassignment request to a user from offline transfer where the source hostname was manually set to a trusted domain like `https://github.com`.
 

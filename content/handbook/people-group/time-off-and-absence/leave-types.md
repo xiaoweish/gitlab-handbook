@@ -13,7 +13,7 @@ GitLab's Parental Leave is available for any active team member (regardless of g
 
 GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the child's first birthday or the first anniversary of the adoption. Team members are encouraged to decide for themselves how much time they’d like to take, but there are some parameters to keep in mind when planning your leave:
 
-- We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request. 
+- We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request.
 - You may take your Parental Leave all at once or split it into up to three segments.
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.

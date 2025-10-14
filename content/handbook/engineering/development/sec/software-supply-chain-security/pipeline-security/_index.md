@@ -76,6 +76,8 @@ We will apply a two-step estimating process:
 
 The intention of this phased process is to enable agile planning and reduce the burden of our engineers in frequent context-switching required to investigate and refine issues throughout each milestone. Additionally, this provides our team a quarterly look ahead in the group's direction.
 
+For assistance with creating detailed implementation plans during the refinement process, see our [Issue Refinement AI prompt](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/#issue-refinement).
+
 #### Implementation Template
 
 During the refinement process (Phase 2), issues must use the [GitLab Implementation issue template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md) to ensure consistency and clarity. This template emphasizes:
@@ -364,6 +366,8 @@ can publish a weekly update for the group on the following Monday.
 We use a GitLab issue in [this project](https://gitlab.com/gl-retrospectives/sscs/pipeline-security/-/issues) for our monthly retrospective. The issue is created automatically towards the end of the current milestone. The purpose of the monthly retrospective issue is to reflect on the milestone and talk about what went well, what didn't go so well, and what we can do better.
 Instead of waiting until the end of the milestone to add items to the retrospective issue, we encourage team members to add comments throughout the month. We have a slack reminder on our #g_pipeline-security channel to remind us to add items to the issue each Friday.
 
+For assistance with analyzing retrospective comments and extracting actionable insights, see our [Retrospective Summary AI prompt](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/#retrospective-summary).
+
 ## How to work with us
 
 ### On issues
@@ -371,3 +375,9 @@ Instead of waiting until the end of the milestone to add items to the retrospect
 Issues worked on by the Pipeline Security group have a group label of ~"group::pipeline security". Issues that contribute to the SSCS stage of the DevOps toolchain have the ~"devops::software supply chain security" label.
 
 You can tag a team member with `@mention` in the issue if you have someone specific to address. If you need to call the attention of the entire group, you can tag `@gitlab-com/pipeline-security-group` which notifies the entire team.
+
+## AI Prompts
+
+We maintain a collection of AI prompts designed for use with GitLab Duo to assist with common day-to-day tasks. These prompts are tailored to our team's specific workflows and processes.
+
+- [AI Prompts for Pipeline Security Group](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/)

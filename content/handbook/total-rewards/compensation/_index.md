@@ -9,7 +9,7 @@ GitLab is currently undergoing a Job Architecture project to modernize our compe
 
 ### What's Changing
 
-We are transitioning from our current San Francisco-anchored compensation model to market-aligned compensation ranges that use local market data in local currencies. 
+We are transitioning from our current San Francisco-anchored compensation model to market-aligned compensation ranges that use local market data in local currencies.
 
 This change will:
 
@@ -33,9 +33,9 @@ This change will:
 
 ### For Teams in the Netherlands and Germany
 
-Please note that all changes described above are proposals subject to required works council consultation and approval processes. We are actively engaging with the works councils in these countries and will incorporate their input before finalizing any changes. 
+Please note that all changes described above are proposals subject to required works council consultation and approval processes. We are actively engaging with the works councils in these countries and will incorporate their input before finalizing any changes.
 
-No decisions have been made final for these regions, and we are committed to following 
+No decisions have been made final for these regions, and we are committed to following
 all requirements for consultation.
 
 ### Additional Information
@@ -71,7 +71,7 @@ If you have any feedback or questions relating to compensation, please reach out
 1. We will update this page and the processes throughout the year.
 1. We'll review your pay as soon as your job-family or level factor changes.
 1. If we change our [SF benchmark](/handbook/total-rewards/compensation/compensation-calculator/#sf-benchmark) for a job family without changing the requirements, we review the compensation both for existing team members and new hires. If the SF benchmark is changed together with the requirements this review might happen at the time of the change or in our yearly cycle.
-1. We offer [bonuses and incentives](/handbook/total-rewards/incentives/), but we don't offer ping pong tables or free lunches. We think it is more important to offer people flexibility and freedom. 
+1. We offer [bonuses and incentives](/handbook/total-rewards/incentives/), but we don't offer ping pong tables or free lunches. We think it is more important to offer people flexibility and freedom.
 1. We hire across the globe, but we're not location agnostic. Your timezone, the location factor in your region, and the vicinity to users, customers, and partners can all be factors. For example, we may favor one applicant over another because they live in a region with a lower location factor or because we need someone in that timezone.
 1. People on quota (account executives, account managers, and sales leadership) have variable compensation that is about 50% of their On Target Earnings (OTE). Individual contributors in the sales organization have variable compensation that is purely based on commission.
 1. Compensation decisions around level and experience levels and for functions not in the calculator are taken by the [Compensation Group](#compensation-group).

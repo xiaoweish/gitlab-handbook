@@ -43,4 +43,4 @@ We have a process for Requesting For Help from the Tenant Scale Group, please se
 
 ## Operating System
 
-The Group Tenant Scale [Operating System](./operating-system) serves as our team's central framework for consistent, effective, low-friction engineering management practices. 
+The Group Tenant Scale [Operating System](./operating-system) serves as our team's central framework for consistent, effective, low-friction engineering management practices.

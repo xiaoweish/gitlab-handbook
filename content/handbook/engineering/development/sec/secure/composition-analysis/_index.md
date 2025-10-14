@@ -434,6 +434,11 @@ Additional notes:
 
 The OCS module is part of the [`gitlab-agent`](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent) project which is maintained by the `Environments` group. The `Composition Analysis` group is responsible for maintaining only the OCS module.
 
+### Dependency Management
+
+- [orchestrator](https://gitlab.com/gitlab-org/security-products/dependency-management/orchestrator)
+- [updater](https://gitlab.com/gitlab-org/security-products/dependency-management/updater)
+
 ### Semver dialects gem
 
 - [semver_dialects](https://gitlab.com/gitlab-org/ruby/gems/semver_dialects)

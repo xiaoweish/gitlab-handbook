@@ -5,7 +5,7 @@ description: "Process for a Conference Sweepstakes (w/wo a Survey)"
 
 ## Overview
 
-This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a GitLab booth at a non-GitLab sponsored conference. 
+This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a GitLab booth at a non-GitLab sponsored conference.
 
 This process uses an automated workflow to generate rules. This is accomplished through a Google Form and not through a GitLab issue. Provided that the request satisfies the [eligibility requirements](#eligibility-requirements-for-proceeding-under-this-process), the requestor will receive a set of abbreviated rules almost immediately (minutes to an hour). If the request does not satisfy the pre-determined requirements, use of the [Promotional Games Legal Template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=promotional_games_legal_template) will be required. Team members should also be familiar with GitLab's [Gifts and Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy), particularly, restrictions that may apply to government official participation.
 
@@ -29,11 +29,11 @@ This process uses an automated workflow to generate rules. This is accomplished 
 1. The total aggregate value of all prizes must be less than $1,000 USD. See #5.10. and #5.11. for exceptions.
 1. **Eligible countries where a sweepstakes can be conducted:**
    1. Austria
-   1. Canada (excluding Quebec) 
-   1. Ireland 
-   1. Japan 
-   1. Switzerland 
-   1. United Kingdom 
+   1. Canada (excluding Quebec)
+   1. Ireland
+   1. Japan
+   1. Switzerland
+   1. United Kingdom
    1. United States
    1. France and Germany can be included provided the rules and all promotional materials are translated into French and German. Legal does not provide translation services.
    1. Denmark can be included provided the value of each individual prize is less than $30 USD.
@@ -41,12 +41,12 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. The Netherlands can be included provided:
       1. The total aggregate value of all prizes is less than $500 USD;
       1. Advertisements include the full Abbreviated Rules.
-   1. Australia can be included provided: 
-      1. Winners are notified within 2 days of the drawing; 
+   1. Australia can be included provided:
+      1. Winners are notified within 2 days of the drawing;
       1. Records are kept of entries and winners for 12 months after the promotion ends;  
-      1. Any prizes shown in advertisements are the actual prizes awarded; 
-      1. Prizes are not substituted. 
-1. **Prohibited Countries where a sweepstakes cannot be conducted:** 
+      1. Any prizes shown in advertisements are the actual prizes awarded;
+      1. Prizes are not substituted.
+1. **Prohibited Countries where a sweepstakes cannot be conducted:**
    1. Not allowed due to gambling laws:
       1. South Korea
       1. Indonesia
@@ -101,7 +101,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
              Zip/Postal Code:
 ```
 
-1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference. 
+1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference.
 1. No changes are permitted to the sweepstakes, the abbreviated rules, or the plan for advertising after the time period to enter has begun. The reason for this is that the countries designated as eligible under this process were selected in part on the basis that sweepstakes are allowed, and for some countries, under specific conditions. If you wish to advertise to additional persons or a broader audience to raise interest in the survey using the sweepstakes as an incentive, then you should not use this process and instead use the [regular channel of seeking legal approval for a promotional game](/handbook/legal/marketing-collaboration/#promotional-games).
 
 ## Administrative Responsibilities
@@ -109,7 +109,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, and the rejection of any entries which do not meet eligibility requirements.
 1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/file/d/1LsYGszz9B8RYq-oCG46e6ubz9XTvDNk2/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
    - [Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. **Please create a separate folder for each sweepstakes.**
-1. If the prize will be shipped to the winner(s) rather than distributed at the conference, the DRI will need to confirm with GitLab's vendor, Brilliant, that they will ship to the winner's country, as Brilliant does not ship to all countries/territories. 
+1. If the prize will be shipped to the winner(s) rather than distributed at the conference, the DRI will need to confirm with GitLab's vendor, Brilliant, that they will ship to the winner's country, as Brilliant does not ship to all countries/territories.
 
 ## Marketing Materials Opt-in Language
 
@@ -120,7 +120,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Standard Promotional Rules and Abbreviated Rules
 
 - There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
-- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
+- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc).
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 

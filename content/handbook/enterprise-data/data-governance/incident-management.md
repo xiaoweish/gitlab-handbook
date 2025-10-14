@@ -55,7 +55,7 @@ Incidents may manifest through:
 
 ### 2. Incident Severity
 
-Incident severity is determined by evaluating three key dimensions: 
+Incident severity is determined by evaluating three key dimensions:
 
 * Business disruption and impact
 * Data criticality and impact

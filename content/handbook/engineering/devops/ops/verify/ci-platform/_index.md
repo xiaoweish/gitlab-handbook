@@ -5,13 +5,17 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 
 ## Vision
 
+To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
+
 Our team is responsible for the following categories:
 
-- [CI Scaling](https://about.gitlab.com/direction/verify/#continuous-integration-ci-scaling)
+- [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
+- [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility)
 
 ## Mission
 
-- Ensure that GitLab Continuous Integration is scalable, performant and reliable, by improving the resiliency of our product, as well as future proofing the CI platform as we grow.
+- Ensure that GitLab Continuous Integration is scalable, performant and reliable by improving product resiliency and future-proofing the CI platform as we grow.
+- Provide fleet visibility and CI/CD analytics to enable proactive management of CI/CD efficiency and infrastructure costs.
 - Support database and infrastructure initiatives that our CI Platform requires to remain operational. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
 
 ## Team Members

@@ -1,17 +1,137 @@
 ---
 title: "GitLab Delivery: Operate"
-description: "The primary user persona for Operate is all the system administrator, including gitlab.com and dedicated, responsible for managing one or more GitLab instances. The team goals are to make it as easy as possible to deploy, scale, upgrade, and fine tune a GitLab instance on a range of on-prem and cloud platforms."
+description: "The Operate team enables operators to deploy and maintain GitLab environments at any scale through standardized tooling, reference architectures, and operational excellence frameworks. We deliver the deployment infrastructure and operational tooling for GitLab deployments."
 ---
 
 ## Overview
 
-Operate team is focused on installation and upgrade mechanisms to ensure smooth deployments. This includes system integration, scripting, templating, and related configuration management tooling.
+The Operate team builds and maintains the deployment tooling and operational infrastructure that enable GitLab to be deployed across various environments and scales. We develop the tools, automation, and guidance that make GitLab deployments viable and maintainable, while development teams retain ownership of GitLab's application features and functionality.
+
+## Mission
+
+The Operate team builds and maintains the deployment automation, infrastructure tooling, and operational frameworks that enable GitLab to be installed and operated reliably across different environments. We develop the tools that bridge the gap between GitLab's packaged components and successful deployments in diverse infrastructure environments.
+
+Our focus is on creating standardized deployment tooling, infrastructure automation, and operational guidance that simplify GitLab deployments and reduce operational complexity.
+
+## Strategic Vision
+
+We develop and maintain deployment tools that support multiple deployment patterns:
+
+### Single Node Deployments
+
+- Tooling: Co-ownership of Omnibus deployment mechanics with the [Build](../build/_index.md) team
+- Focus: Simple installation automation, upgrade processes, operational guidance
+- Support: Documentation and troubleshooting for single-node configurations
+
+### Multi-Node and Cloud Native Deployments
+
+- Tooling: Omnibus, GitLab Charts, GitLab Operator, GitLab Environment Toolkit (GET), Reference Architectures
+- Focus: Infrastructure automation, orchestration at scale, zero-downtime operations
+- Support: Sizing guidance, architectural reviews, and operational runbooks.
 
 ## Team members
 
 The following people are members of the team:
 
-{{< team-by-manager-slug "plu8" >}}
+{{< team-by-manager-slug "cjwilburn" >}}
+
+Product Manager: [Martin Brümmer](/handbook/company/team/#mbruemmer)
+
+## Core Responsibilities
+
+### Deployment Tooling Development
+
+- **Omnibus Integration:** Co-development of deployment mechanics with the Build team
+- **GitLab Charts (Helm):** Primary Kubernetes deployment method with comprehensive configuration options
+- **GitLab Operator:** Kubernetes operator for deploying GitLab on OpenShift and vanilla Kubernetes (with a new version in development)
+- **GitLab Environment Toolkit (GET):** Infrastructure provisioning and configuration automation
+- **Reference Architectures:** Deployment patterns, sizing guidance, and architectural specifications
+
+### Infrastructure Automation
+
+- **Provisioning Automation:** Tools for consistent infrastructure setup across cloud providers
+- **Configuration Management:** Automated configuration of GitLab deployments
+- **Scaling Automation:** Tools and processes for horizontal and vertical scaling
+
+### Operational Guidance and Standards
+
+- **Documentation:** Installation procedures, operational runbooks, and troubleshooting guides  
+- **Architectural Reviews:** Environment design consultations and recommendations
+- **Best Practices:** Operational standards and deployment guidance
+
+## Primary Projects and Tools
+
+### GitLab Charts (Helm) - Primary Kubernetes Deployment
+
+**Repository:** [gitlab-org/charts/gitlab](https://gitlab.com/gitlab-org/charts/gitlab)
+**Documentation:** [docs.gitlab.com/charts/](https://docs.gitlab.com/charts/)
+
+The primary method for deploying GitLab on Kubernetes, providing:
+
+- Comprehensive Helm charts for all GitLab components
+- Flexible configuration options for various deployment scenarios
+- Integration with cloud-native ecosystem (Ingress, cert-manager, etc.)
+- Production-ready defaults with extensive customization capabilities
+- Regular updates aligned with GitLab releases
+
+### GitLab Operator (Limited Availability)
+
+**Repository:** [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)
+
+Currently in limited availability with plans for replacement:
+
+- Kubernetes-native lifecycle management (limited scope)
+- Being replaced with [new operator version](https://gitlab.com/gitlab-org/cloud-native/operator)
+- Current focus on GitLab Charts for production Kubernetes deployments
+
+### GitLab Environment Toolkit (GET)
+
+**Repository:** [gitlab-org/gitlab-environment-toolkit](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
+
+Opinionated Terraform and Ansible scripts for deploying scaled GitLab environments following Reference Architectures. GET provides:
+
+- Standardized infrastructure provisioning across cloud providers
+- Integration with GitLab Operator for Cloud Native environments  
+- Automated configuration management
+- Clear migration paths between deployment models
+
+### Reference Architectures
+
+**Repository:** [gitlab-org/quality/reference-architectures](https://gitlab.com/gitlab-org/quality/reference-architectures)
+
+Scaled deployment patterns that provide:
+
+- Real-world sizing guidance based on actual usage metrics
+- Validated configurations for various scales and requirements
+- Architecture reviews and environment design consultations
+- Integration patterns for new services
+
+## Working with the Operate Team
+
+### Slack Channels
+
+- **#g_operate** - Primary team channel for discussions and requests
+- **#gitlab_environment_toolkit** - GET-specific discussions and questions  
+- **#reference-architectures** - Reference Architecture discussions and requests
+- Team handle: `@gitlab-org/software-delivery/operate`
+
+### Support Requests for Help
+
+GitLab provides a unified process to open a request for help (RFH) to support customers. This process is in place to ensure we have a single source of truth for those, so that we better collaborate cross-functionally as, many times, the requests actually require expertize of multiple areas of the product, or is not initially clear which area is more suitable to support the customer. When sharing the information with multiple relevant groups, within the same support request process, we’re able to get to a solution much more efficiently.
+
+To open an RFH, refer to the procedures of our [how to get help](/handbook/support/workflows/how-to-get-help.md) handbook page.
+
+This process allows us to track time involved and ensure that the right parties are involved at the correct time.
+
+### Environment Build Requests
+
+**The Operate team cannot fulfil bespoke environment build requests due to capacity constraints.** Also, building large sandbox environments with GET should be generally discouraged due to cost implications unless strictly required. However, here are some options to self-serve in building these types of environments:
+
+- Self-service using GET documentation
+  - Teams can follow the comprehensive [GET documentation](https://gitlab.com/gitlab-org/gitlab-environment-toolkit#documentation) to build their own environments. This is the primary recommended approach for teams that need custom environments.
+  - Using the automated [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/) offering is recommended for setting up a cloud account for testing and development purposes.
+- Run GitLab locally: For simpler needs, running GDK or Docker locally is recommended instead of building large environments to reduce costs and complexity.
+- Use shared environments from Infra: Utilizing existing shared environments provided by the Infrastructure team.
 
 ## Working with the community
 

@@ -33,7 +33,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 1. On the groups page, click on the **Awesome Inc** subgroup. Inside the subgroup, click **Software**.
 
-1. In the left pane of the **Software** group landing page, click **Epics**.
+1. In the left pane of the **Software** group landing page, click **Plan > Epics**.
 
 1. Click on the **New epic** button.
 
@@ -59,13 +59,17 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
     - **Label**: Apply labels to your epic, which are metadata tags that can be used to sort and filter your epics.
 
+    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task.
+
+    - **Milestone**: Epics can be assigned to milestones to ensure comprehensive planning.
+
     - **Dates**: When work on the epic is scheduled to begin, and be completed. You have two options for dates - fixed (you can set them manually) and inherited (they 'inherit' the dates from the issues associated with the epic).
 
     - **Health status**: A way to identify if the epic is in danger of falling behind in schedule.
 
     - **Color**: Customize the display color of the epic when used in roadmap timeline bars. Look at the **GitLab.org** group's Roadmap in Task A for an example.
 
-    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task. 
+1. Once you have reviewed the metadata, select **Create epic**.
 
 ## Task C: Create a child epic
 
@@ -93,11 +97,11 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
     > You can also use this menu to create a child epic from scratch.
 
-1. Type `&` in the field provided, and select **Investment Tracking** from the list of epics.
+1. Type `&2` in the field provided, and select **Investment Tracking** from the list of epics.
 
     > The `&` symbol lets you refer to epics by their unique epic ID rather than their name. This is useful for when you have a large number of epics with similar names.
 
-1. Click **Add** to link **Investment Tracking** as a child epic to the **Retirement Planning** parent epic.
+1. Click **Add Epic** to link **Investment Tracking** as a child epic to the **Retirement Planning** parent epic.
 
 ## Task D. Set milestones to represent product goals
 
@@ -107,7 +111,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 1. In the left pane, click **Plan > Milestones**. This will take you to the Milestones page.
 
-1. Click **New milestone** in the top right corner.
+1. Click **New milestone**.
 
 1. In the **Title** section, type in `Organization Kickoff`.
 
@@ -149,7 +153,7 @@ You will later assign tasks to the epics and milestones you created, allowing yo
 
 1. In the **Description** section, type in `Tracking team progress toward minimum viable product` .
 
-1. In the **Automatic start date** input, use the calendar to enter today's date.
+1. In the **Automation start date** input, use the calendar to enter today's date.
 
 1. In the **Duration** section, select 2 weeks as the duration of each iteration.
 

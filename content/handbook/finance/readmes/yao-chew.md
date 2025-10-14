@@ -50,7 +50,7 @@ In investing terms, I view this career stop as a levered long-only bet on Gitlab
 
 1. Slack
 1. Email
-1. Meetings: 
+1. Meetings:
     - Please contact Anita Mall, my EBA, if you need to schedule time on my calendar
 1. Phone/text if absolutely necessary and urgent especially around earnings
 

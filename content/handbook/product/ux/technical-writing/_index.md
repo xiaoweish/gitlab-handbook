@@ -21,7 +21,11 @@ For more information on the team size and team members, see [Meet Our Team](/han
 
 ## Contact Us
 
-To contact the entire team in a GitLab issue or MR, use `@gl-docsteam`.
+You can contact us through the various Slack channels or the dedicated GitLab
+group aliases. `@gl-docsteam` is a large group. For MR reviews, check the docs page metadata
+and assign or at mention the [designated Technical Writer](#assignments-to-devops-stages-and-groups) directly.
+
+### Slack channels
 
 The team manages general documentation-related and team-specific Slack channels:
 
@@ -32,6 +36,17 @@ The team manages general documentation-related and team-specific Slack channels:
 - `#docs-site-changes-hugo`: Automated messages from the [`docs-gitlab-com`](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project.
 - `#tw-team`: Technical Writing team chat.
 - `#tw-social`: Technical Writing team social chat.
+
+### GitLab group aliases
+
+Some team members are part of specific groups. To contact all the members of
+those groups in a GitLab issue or MR, use the following aliases:
+
+| Alias | GitLab group | Description |
+| ----- | ------------ | ----------- |
+| `@gl-docsteam`                            |[gl-docsteam](https://gitlab.com/groups/gl-docsteam/-/group_members) | Entire Technical Writing team (leadership, writers, engineers) |
+| `@gitlab-org/tw-leadership`               |[gitlab-org/tw-leadership](https://gitlab.com/groups/gitlab-org/tw-leadership/-/group_members?with_inherited_permissions=exclude) | Leadership (Managers, Staff techical writers, and some engineers) |
+| `@gitlab-org/technical-writing/tw-docops` | [gitlab-org/technical-writing/tw-docops](https://gitlab.com/groups/gitlab-org/technical-writing/tw-docops/-/group_members?with_inherited_permissions=exclude) |  [DocOps](#docops-group) |
 
 ## Learn GitLab tech writing fundamentals
 

@@ -15,7 +15,7 @@ The API team transforms GitLab into an API-first platform where APIs are a core 
 
 - **Documentation**
   - Automated OpenAPI specifications for REST API endpoints
-  - Interactive documentation and practical workflow examples 
+  - Interactive documentation and practical workflow examples
 
 - **Deprecations**
   - Clear lifecycle progression from experimental to GA

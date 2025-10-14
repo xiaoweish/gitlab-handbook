@@ -70,7 +70,7 @@ Check out the [professional services team page](/handbook/company/team/?departme
 
 ## Team metrics
 
-GitLab Professional Services measures success through tracking business profitability and resource utilization. 
+GitLab Professional Services measures success through tracking business profitability and resource utilization.
 
 <!-- The targets are as follows.
 

@@ -19,9 +19,9 @@ View the [program application page](https://about.gitlab.com/solutions/startups/
 * [@mhanks](https://gitlab.com/mhanks)
 * Slack channel: `#startups-program`
 
-### Program Quoting and Internal FAQ 
+### Program Quoting and Internal FAQ
 
-For questions regarding how to quote Startup Program customers and or questions regarding the approval process please refer to these internal documents linked below. 
+For questions regarding how to quote Startup Program customers and or questions regarding the approval process please refer to these internal documents linked below.
 
 * [Startup Program FAQ](https://docs.google.com/document/d/1Poh00cgwTqeTIRHMQQ68aiUmrsrs7dOxHzy6ex6CSA8/edit?tab=t.0)
 * [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0)

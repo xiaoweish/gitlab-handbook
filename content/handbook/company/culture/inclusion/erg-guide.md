@@ -56,14 +56,14 @@ An Executive Sponsor can be any leader at GitLab who is an E-Group, Functional L
 - An executive sponsor does not have to be a member of the community but must have the capacity to be an ally to the group
 - Be able to offer a 1-2 hour per quarter time commitment to the TMRG or TMAG - sync and/or async as agreed upon
 - Have the capacity to learn more about the community if they are unfamiliar with the needs of the group
-- Minimum 12-month commitment with annual renewal recommitment 
+- Minimum 12-month commitment with annual renewal recommitment
 - Establish communication rhythm with quarterly meetings scheduled (recommended)
 - Complete 90 day check in with the DIB team for feedback and adjustment (can be fulfilled via Chief of Staff/EBA)
 
 **Diversity Inclusion & Belonging Team Support:**
 
-- Guidance around executive communication in #company-fyi in support of Cultural competency guidance 
-- Quarterly strategy consultations with Executive Sponsor Chief of Staff and/or EBA 
+- Guidance around executive communication in #company-fyi in support of Cultural competency guidance
+- Quarterly strategy consultations with Executive Sponsor Chief of Staff and/or EBA
 - Event planning and logistics coordination (pending in person events)
 - Data analysis and impact reporting (Division + latest TMRG/AG lead & Member/Ally survey data)
 - Training around community engagement with team members, if applicable
@@ -93,9 +93,9 @@ Provide visibility to lead with E-Group/Functional leaders
 
 **Choosing an Executive Sponsor:**
 
-- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor. 
+- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor.
 - If an E-Group or Functional Leader is not available for executive sponsorship, TMRG/TMAG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMRG must be approved by the E-Group in the E-Group weekly meeting.
-- Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor. 
+- Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor.
 - The Chief of Staff and/or Executive Business Administrator will assist in .
 
 ### The Importance of Executive Sponsorship
@@ -199,7 +199,7 @@ All names, because they are visible externally and could compete with other proj
 
 ### Defining your TMRGs or TMAG mission statement
 
-A mission statement is the simplest and clearest way to explain the purpose of your group and how it will achieve its goals. Keep your mission statement short, and use simple terms that everyone understands. Finally, make sure the mission is flexible enough to allow for goals and activities to change over time. 
+A mission statement is the simplest and clearest way to explain the purpose of your group and how it will achieve its goals. Keep your mission statement short, and use simple terms that everyone understands. Finally, make sure the mission is flexible enough to allow for goals and activities to change over time.
 
 ### Create a project
 

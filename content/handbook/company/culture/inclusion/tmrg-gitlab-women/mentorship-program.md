@@ -50,7 +50,7 @@ Fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSf5yUA-H0RS
 | ----- | ----- | ----- |
 | 2025-09-22  | Call for Mentors |  |
 | 2025-09-22 | Call for Mentees |  |
-| 2025-10-10 | Applications Close | |
+| 2025-10-19 | Applications Close | |
 | 2025-11-05 | Pairing of mentor relationships complete and communicated to applicants | |
 | By 2025-11-10 | Pre-Program survey sent via Culture Amp | |
 | By 2025-11-21 | Mentor/Mentee pre-program coffee chats | |

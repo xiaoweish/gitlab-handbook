@@ -79,7 +79,7 @@ Owner: UX, Support: Product
 
 #### Proposed Process
 
-Brainstorm possible critical experience candidates, and assign them into one of two categories: 
+Brainstorm possible critical experience candidates, and assign them into one of two categories:
 
 - User Journeys: Experiences in which users follow a relatively predictable sequence of steps to achieve a goal, and failure at any step prevents goal achievement
   - Key product capabilities: Experiences where users derive value through feature adoption, and the success is about accessing and utilizing capabilities effectively.
@@ -188,16 +188,16 @@ Owner: Product Data Insights
 - Recommended Dashboard Requirements:
   - For Critical User Journeys:
     - Journey Overview: High-level success rates for each CUJ
-    - Step Breakdown: Detailed metrics for each critical step within journeys 
+    - Step Breakdown: Detailed metrics for each critical step within journeys
     - Funnel Analysis: Drop-off points and conversion rates between steps
   - For Critical Features:
     - Feature Adoption: Percentage of eligible users actively using each feature
-    - Capability Utilization: How extensively users explore feature capabilities 
-    - Engagement Patterns: Usage frequency, session depth, and interaction sequences 
+    - Capability Utilization: How extensively users explore feature capabilities
+    - Engagement Patterns: Usage frequency, session depth, and interaction sequences
   - For All Critical Experiences:
-    - Trend Analysis: Performance over time with comparative periods 
+    - Trend Analysis: Performance over time with comparative periods
     - Segmentation: Performance by user type, experience level, feature flags, etc.
-    - Alert Thresholds: Visual indicators for metric degradation and escalation triggers 
+    - Alert Thresholds: Visual indicators for metric degradation and escalation triggers
     - Drill-down Capabilities: Detailed views for root cause analysis when issues arise
 - Recommended Dashboard Design Principles:
   - Keep the most critical metrics prominent and easy to find

@@ -23,7 +23,7 @@ Anyone at GitLab can contribute an experiment idea.
 
 ### Step 2: Prioritization
 
-The [DEx Experimentation Roadmap Google Sheet](https://docs.google.com/spreadsheets/d/1WWL40CEV8ZIi8uBSorbGg-uZWUty8tx2/edit?gid=1692352114#gid=1692352114) contains planned experiments and priority scoring. 
+The [DEx Experimentation Roadmap Google Sheet](https://docs.google.com/spreadsheets/d/1WWL40CEV8ZIi8uBSorbGg-uZWUty8tx2/edit?gid=1692352114#gid=1692352114) contains planned experiments and priority scoring.
 
 ### Step 3: Design Experiment
 
@@ -45,9 +45,9 @@ The [DEx Experimentation Roadmap Google Sheet](https://docs.google.com/spreadshe
 
 Examples:
 
-- Home - Hero Trial CTA 
+- Home - Hero Trial CTA
 - /pricing/premium/ - Anchor Links Blue vs Green
-- /why-gitlab/ - Sticky CTA vs Fixed 
+- /why-gitlab/ - Sticky CTA vs Fixed
 
 **Description**: Include your hypothesis, design changes, and a link to the GitLab issue.
 
@@ -107,20 +107,20 @@ Examples:
 - Custom - /sales/ - Form
 - Click - Navigation Menu - Platform
 
-### Step 5: QA and Publishing 
+### Step 5: QA and Publishing
 
 **QA Checklist**:
 
 - Designer: Verify desktop and mobile layouts
-- Designer: Verify visual requirements are met based on mockups 
+- Designer: Verify visual requirements are met based on mockups
 - Analyst: Verify tracking for all variants
-- Analyst: Confirm metrics are tracking correctly on Optimizely and Google Analytics 
+- Analyst: Confirm metrics are tracking correctly on Optimizely and Google Analytics
 
 **Approval Process**: All experiments require approval from the Design Manager, Engineering Manager, Director of DEx, or Marketing Analyst before launching to production.
 
-**Launch Times**: Tuesday through Thursday are often preferred for launches, avoiding Monday (when user behavior can be irregular after the weekend) and Friday (to avoid weekend monitoring issues). And early in the day (morning hours of targeted audience) gives us time to monitor for issues and make adjustments if needed. 
+**Launch Times**: Tuesday through Thursday are often preferred for launches, avoiding Monday (when user behavior can be irregular after the weekend) and Friday (to avoid weekend monitoring issues). And early in the day (morning hours of targeted audience) gives us time to monitor for issues and make adjustments if needed.
 
-**Note**: If an experiment needs to be edited after its published, you must create a new experiment, otherwise the data can be skewed. 
+**Note**: If an experiment needs to be edited after its published, you must create a new experiment, otherwise the data can be skewed.
 
 ### Step 6: Analysis and Next Steps
 
@@ -135,9 +135,9 @@ Once the experiment reaches statistical significance (ideally 95% confidence), t
   - Roll out the variant to 100% of traffic
   - Create a new Engineering issue to implement the winning design permanently
   - Turn off the experiment after the permanent implementation goes live
- 
+
 - **If the control wins or data is inconclusive**: The Designer will turn off the experiment.
 
 ### Step 7: Announcement
 
-Once the experiment launches, announce it in the #digital-experience-team Slack channel for team visibility. The Designer will update the  issue with next steps based on results. 
+Once the experiment launches, announce it in the #digital-experience-team Slack channel for team visibility. The Designer will update the  issue with next steps based on results.

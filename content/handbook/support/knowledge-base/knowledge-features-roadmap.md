@@ -5,7 +5,7 @@ description: This section provides the features requested or being worked on, al
 
 ### This table provides an overview of what we are working on **IN PROGRESS**
 
-| Feature                                                                | Status          | Notes    |                                                                                   
+| Feature                                                                | Status          | Notes    |
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
 |Local Repository using Markdown. Sync Repository                        | BLOCKED-Future  | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
 |Add Internal comments to articles.  Investigating workaround.           | Active          | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |

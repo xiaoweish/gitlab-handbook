@@ -24,7 +24,7 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 1. If you haven't already, add the security repository as a remote:
 `git remote add security git@gitlab.com:gitlab-org/security/gitlab.git git fetch security`
 1. Verify access (Should show both origin and security remotes):
-`git remote -v` 
+`git remote -v`
 1. Switch to Security Branch:
      - Fetch the latest security changes `git fetch security`
      - List available security branches (optional) `git branch -r | grep PATCH_BRANCH_NAME`
@@ -33,7 +33,7 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 
 **Note**: Switching branches could lead to GDK issue:
 
-1. Refer [GDK trouble shooting guide](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/troubleshooting/_index.md). 
+1. Refer [GDK trouble shooting guide](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/troubleshooting/_index.md).
 1. Request for help in #gdk slack channel
 
 ## Validating security fixes using Gitpod

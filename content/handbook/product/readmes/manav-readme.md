@@ -4,7 +4,7 @@ description: "Learn more about working with Manav Khurana, CPMO at GitLab."
 job: "Chief Product and Marketing Officer"
 ---
 
-## Why I’m at GitLab 
+## Why I’m at GitLab
 
 As AI tools continue to improve, we will see a lot more code being written, a lot more people writing code, and people knowing a lot less about the code they own. That’s why the work saved for an individual writing code tends to create a lot more work for the team and the company. This exposes unacceptable risks to the software experience and its security posture. It’s a reality that threatens any gains from AI investments and is holding back the true potential of AI-driven software development.
 
@@ -14,7 +14,7 @@ GitLab is uniquely placed to solve that problem. We have the opportunity to be t
 
 ## About Me
 
-I am a business-minded technical person. Two things drive my work practice: 
+I am a business-minded technical person. Two things drive my work practice:
 
 1. Solving customer problems – more of them and doing so in the best way.  
 
@@ -66,7 +66,7 @@ I ask every function and initiative owner to have clear metrics of success tied 
 
 ### Operating Rhythm
 
-I usually start with reviewing and establishing an operating plan with function and initiative owners. The goal is to be aligned on desired outcomes, strategy, big rock activities, and related resources we invest in, and a scorecard to measure progress on inputs & outcomes. Once established, I trust the owners to run their show. I do expect owners to run a weekly review on progress & next steps with the team involved. There are obviously natural moments in a year - annual planning, quarterly planning, new initiatives - when we will be planning together. Outside of that, you can expect my involvement using the following rubric: 
+I usually start with reviewing and establishing an operating plan with function and initiative owners. The goal is to be aligned on desired outcomes, strategy, big rock activities, and related resources we invest in, and a scorecard to measure progress on inputs & outcomes. Once established, I trust the owners to run their show. I do expect owners to run a weekly review on progress & next steps with the team involved. There are obviously natural moments in a year - annual planning, quarterly planning, new initiatives - when we will be planning together. Outside of that, you can expect my involvement using the following rubric:
 
 - **Green (on track)** → Monthly engagement, evolving plans based on learnings.  
 
@@ -80,7 +80,7 @@ I expect to (and will) raise misalignments directly with the involved party befo
 
 ### “By When”
 
-I expect (and will often ask) for due dates. They are important to me and to the company. We should define them early and do our best to manage risk. And, when we can’t, we should come back with a reset, as soon as possible. You can expect the same from me when you have requests for me. 
+I expect (and will often ask) for due dates. They are important to me and to the company. We should define them early and do our best to manage risk. And, when we can’t, we should come back with a reset, as soon as possible. You can expect the same from me when you have requests for me.
 
 ### Meetings
 

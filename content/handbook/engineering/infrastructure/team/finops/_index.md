@@ -20,11 +20,31 @@ We focus on several key activities:
 - Provide analysis on spend trends, forecasting future expenses, and helping teams plan their budgets accordingly.
 - Helping stakeholders access and interpret the cloud cost data they need for decision-making.
 
+We achieve these responsbilies by:
+
+- **Forecasting**: To help predict future cloud spending based on historical trends, planned initiatives, and business growth patterns. Accurate forecasting enables proactive budget planning, prevents unexpected cost overruns, and supports strategic decision-making around infrastructure investments and capacity needs.
+
+- **Budgeting**: To ensure consistent and expected cloud spend across teams and projects by establishing clear financial guardrails. This process involves setting spending limits, allocating costs to appropriate cost centers, and creating accountability mechanisms that align cloud consumption with business objectives and financial constraints.
+
+- **Wastage Monitoring (Resource Optimization)**: To proactively ensure efficient resource utilization by identifying and eliminating unnecessary spending. This includes detecting idle resources, rightsizing over-provisioned instances, removing orphaned assets, and optimizing reserved capacity to maximize the value derived from every dollar spent on cloud infrastructure.
+
+- **Label Compliance (Tagging Strategy)**: To ensure the fundamentals of our infrastructure are properly attributed, which forms the bedrock of proper reporting. Consistent tagging enables accurate cost allocation and granular visibility into spending patterns across teams, projects, environments, and business units.
+
+It's important to also call out there is a lifecycle to these items and it all starts with **Label Compliance**.
+
+Effective cloud resource and cost management begins with Label Compliance to establish proper attribution and visibility, which then enables three parallel disciplines:
+
+- **Budgeting** to set spending guardrails and accountability,
+- **Forecasting** to predict and plan for future spend
+- **Wastage Monitoring** to continuously identify optimization opportunities
+
+All three work simultaneously and interdependently once the foundational tagging strategy is in place.
+
 ## Our Goals
 
 - **Enable comprehensive cost visibility and accountability**
   - Build and maintain the foundational infrastructure for accurate cost tracking (tagging, account structure, governance)
-  - Establish clear cost allocation and real-time spending visibility across teams and business units 
+  - Establish clear cost allocation and real-time spending visibility across teams and business units
   - Create dashboards and reporting that tie infrastructure cloud costs directly to business outcomes and ownership (DRI-level attribution)
 
 - **Drive proactive cost optimization and efficiency**
@@ -41,10 +61,10 @@ We focus on several key activities:
 
 ## How We Work
 
-If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency. 
+If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency.
 DMs and ad-hoc requests can lead to duplicated work or missed context and should be avoided in favor of formal issue submission. Slack should be used primarily for quick clarifications or urgent escalations but not for initiating work requests.
 
-Whenever possible, we encourage stakeholders to refer to the data available in our data warehouses (e.g., Snowflake, Google BigQuery, etc) to find the data they need. When in doubt, [check dbt](https://dbt.gitlabdata.com/#!/overview). If you still can't find what you need, reach out to us in an issue. 
+Whenever possible, we encourage stakeholders to refer to the data available in our data warehouses (e.g., Snowflake, Google BigQuery, etc) to find the data they need. When in doubt, [check dbt](https://dbt.gitlabdata.com/#!/overview). If you still can't find what you need, reach out to us in an issue.
 
 - **Work Requests:** All tasks and requests should be tracked via [issues in GitLab](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new?description_template=issue). This allows for clear documentation, prioritization, and tracking of requests.
 - **Roadmap**: Our [roadmap](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198) is updated weekly.

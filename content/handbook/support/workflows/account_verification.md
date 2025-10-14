@@ -59,7 +59,7 @@ See the [Enterprise User section](../workflows/gitlab-com_overview.md#enterprise
 
 ### Step 1: Sending Challenges
 
-Before sending challenges, determine whether the ticket was opened by an Enterprise Owner. If so, please use the [`Support::SaaS::GitLab.com::Account Ownership Verification - GitLab.com - Enterprise Owner` macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Account%20Ownership%20Verification%20-%20GitLab.com%20Enterprise%20Owner.md?ref_type=heads). 
+Before sending challenges, determine whether the ticket was opened by an Enterprise Owner. If so, please use the [`Support::SaaS::GitLab.com::Account Ownership Verification - GitLab.com - Enterprise Owner` macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Account%20Ownership%20Verification%20-%20GitLab.com%20Enterprise%20Owner.md?ref_type=heads).
 Otherwise, use the [`Support::SaaS::GitLab.com::Account Ownership Verification - GitLab.com` macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Account%20Ownership%20Verification%20-%20GitLab.com.md?ref_type=heads).
 
 ### Step 2: Checking challenge answers

@@ -6,7 +6,7 @@ title: LevelUp
 
 We're currently rolling out a new platform for LevelUp to better support the pace, demand, complexity, and culture of GitLab. This overhaul will allow team members to engage around learning in a completely different way, that links in with Talent, career pathing, project opportunities, and more.
 
-Learning today goes way beyond self-paced content, far passed webinars, leaps above documents; learning is much much more. And GitLab's new "**LevelUp**" (integrated talent EXPERIENCE platform) will show you just how dynamic learning, growth, skills development, and performance can go. 
+Learning today goes way beyond self-paced content, far passed webinars, leaps above documents; learning is much much more. And GitLab's new "**LevelUp**" (integrated talent EXPERIENCE platform) will show you just how dynamic learning, growth, skills development, and performance can go.
 
 Consider this page your LevelUp information highway. Over the coming weeks, you'll see updates, announcements, and rollout plans here.
 
@@ -30,7 +30,7 @@ The new Cornerstone Talent Experience Platform (TXP) offers significant improvem
 - Enhanced management tools for training assignment and recommendations
 - Advanced user-generated content capabilities
 - Seamless integration with our talent management infrastructure, ensuring skills development is reflected in performance data
-- Skills library linked to GitLab job architecture 
+- Skills library linked to GitLab job architecture
 
 ## Project Team
 
@@ -40,7 +40,7 @@ The new Cornerstone Talent Experience Platform (TXP) offers significant improvem
 
 ## Timeline
 
-The system is currently live for our engineering and security divisions, details on the company wide rollout to follow, but all team members will have access by the end of Q2. 
+The system is currently live for our engineering and security divisions, details on the company wide rollout to follow, but all team members will have access by the end of Q2.
 
 ## FAQs
 
@@ -182,7 +182,7 @@ In Cornerstone, skills are the metadata that describe what you can do and know -
 
 ## Early Access for Compliance Training
 
-While LevelUp is being rolled out division by division, some team members outside of Engineering and Security are being granted early access to complete required compliance training. This ensures all team members can complete their mandatory training in one consistent platform. Compliance training was previously deployed through NavexENGAGE and other platforms; we will now centralize all compliance trainings on LevelUp. 
+While LevelUp is being rolled out division by division, some team members outside of Engineering and Security are being granted early access to complete required compliance training. This ensures all team members can complete their mandatory training in one consistent platform. Compliance training was previously deployed through NavexENGAGE and other platforms; we will now centralize all compliance trainings on LevelUp.
 
 ### What you need to know
 

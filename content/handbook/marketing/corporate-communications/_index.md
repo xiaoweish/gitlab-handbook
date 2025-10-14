@@ -90,9 +90,9 @@ If you are staffing the GitLab booth at an in-person or virtual event, you are r
 
 ### Event Support Requests
 
-The PR team supports corporate-sponsored industry shows such as RSA, Black Hat, KubeCon NA, Google Cloud Next, and AWS re:Invent, where we make announcements and/or an e-group member attends. 
+The PR team supports corporate-sponsored industry shows such as RSA, Black Hat, KubeCon NA, Google Cloud Next, and AWS re:Invent, where we make announcements and/or an e-group member attends.
 
-Our media strategy focuses on technology publications, business media, and vertical media only if we have a brand-name customer who will speak to the press or a product announcement tied to a vertical. 
+Our media strategy focuses on technology publications, business media, and vertical media only if we have a brand-name customer who will speak to the press or a product announcement tied to a vertical.
 
 The full criteria for PR support at events includes:
 
@@ -171,7 +171,7 @@ Any use of GitLab’s name, brand, or logo requires prior email approval by GitL
   
 * Note that GitLab requires up to 6 weeks of lead time to support external communications requests.
 * Please email your account representative for guidance on the approvals required and copy the GitLab Corporate Communications team at press@gitlab.com.
-* GitLab account representatives: Any requests for public relations support requires approval from your executive sponsor, Nick Cayou. Please reach out via `#external-comms` in Slack if you have questions about this.
+* GitLab account representatives: Any requests for public relations support requires approval from your executive sponsor. Please reach out via `#external-comms` in Slack if you have questions about this.
 
 ### GitLab Vendor Reference Requests
 

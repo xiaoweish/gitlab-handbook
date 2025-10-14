@@ -7,9 +7,9 @@ title: "GitLab Secret Detection ADR 006: Unified SD Support for all GitLab Envir
 We need to take steps in making Secret Detection features scalable and consistently accessible across GitLab.com, Self-Managed (including air-gapped) and Dedicated environments.
 
 There are two problems that we should address, preferably both at the same time to avoid the expensive redesigns.
-      
+
 1. The standalone Secret Detection Service (deployed via Runway) is currently not accessible by GitLab Dedicated and Self-Managed(SM) environments (because Runway [isn't supporting](https://docs.runway.gitlab.com/reference/blueprints/runway-satellite-services-vision/) in those environments yet). [GitLab Cloud Connector](https://docs.gitlab.com/development/cloud_connector/) was [considered](https://gitlab.com/gitlab-org/gitlab/-/work_items/525472) for a brief moment but discarded due to [certain limitations](https://gitlab.com/gitlab-org/gitlab/-/work_items/525472#note_2418504073).
-     
+
 2. The current design of Rails directly invoking the Secret Scan engine(Gem/Secret Detection Service(SDS)) supports only blocking scan requests. However, it is not scalable to do run blocking scans on large objects like Job Artifacts or Job Logs as it affects the throughput of the Scan engine. We need to adopt a non-blocking approach where the scans are run in the background and provide results eventually, similar to how we generate and [ingest](https://docs.gitlab.com/development/sec/security_report_ingestion_overview/#vulnerability-creation-from-security-reports) [Security Reports](https://docs.gitlab.com/development/integrations/secure/#report).
 
 ## Proposal

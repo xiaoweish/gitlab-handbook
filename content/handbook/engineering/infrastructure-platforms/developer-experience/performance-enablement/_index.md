@@ -3,12 +3,11 @@ title: "Performance Enablement"
 description: "Performance Enablement group within Developer Experience sub-department"
 ---
 
-
 ![DevPerfOps Logo](/images/engineering/infrastructure-platforms/developer-experience/performance-enablement/devperfops-diagram.svg)
 
 ## Mission
 
-Enable developers to proactively build performance into the system and provide insight into feature performance health pre and post deployment. 
+Enable developers to proactively build performance into the system and provide insight into feature performance health pre and post deployment.
 
 ## Vision
 
@@ -25,26 +24,20 @@ In order to transform GitLab's performance testing from reactive to proactive wh
   - Define feature readiness at the performance level
   - Ensure seamless self-servicing of performing performance testing at the adequate layer of the SDLC
 
+## Team Members
+
+{{< team-by-manager-slug manager="mkomor1" team="Performance Enablement(.*)" >}}
+
 ## Common Links
 
-| S.No     | Section                                                                                                             |
+| What     | Links                                                                                                             |
 |------    |---------------------------------------------------------------------------------------------------------------------|
 | **GitLab Team Handle** | [`@gl-dx/performance-enablement`](https://gitlab.com/gl-dx/dperformance-enablement)                               |
-| **Team Boards** | [Team Board](https://gitlab.com/groups/gitlab-org/-/boards/8955771?label_name%5B%5D=group%3A%3Aperformance+enablement) |
-
-Engineers in this team support Performance Enablement projects.
-
-## Team members
-
-Engineering Manager: Marek Komor
-
-| S.No     |                    |
-|------    |-------------------------|
-| 1        | Andy Hohenner    |
-| 2        | Brittany Wilkerson     |
-| 3        | John McDonnell      |
-| 4        | Nivetha Prabakaran |
-| 5        | Vishal Patel  |
+| **Team Boards** | [Epic Board](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079993) \| [Issue Board (by assignee)](https://gitlab.com/groups/gitlab-org/-/boards/8955771)  \| [Issue Board (by status)](https://gitlab.com/groups/gitlab-org/-/boards/9759214) |
+| **Recently created** | [Issues](https://gitlab.com/groups/gitlab-org/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aperformance%20enablement&first_page_size=100) \| [Epics](https://gitlab.com/groups/gitlab-org/-/epics?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aperformance%20enablement&first_page_size=100)|
+| **Work rollup Epic** | [DevEx: Performance Enablement](https://gitlab.com/groups/gitlab-org/quality/-/epics/96)|
+| **Business as usual epic** | [Performance Enablement: Business as usual](https://gitlab.com/groups/gitlab-org/quality/-/epics/99)|
+| **Services and component ownership** | [Performance Enablement Ownership](https://docs.google.com/spreadsheets/d/1529zsP-rdml_pI7pfCHwBTzHzXjV38sun4F8N57GTLw/edit?gid=0#gid=0)|
 
 ## Primary Projects
 

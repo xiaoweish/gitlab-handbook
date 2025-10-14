@@ -23,7 +23,7 @@ When you select a CI/CD component, you will see a `Readme`, which describes how 
 
 ```yaml
 include:
-  - component: ilt.gitlabtraining.cloud/components/sast/sast@1.0.0
+  - component: $CI_SERVER_FQDN/components/sast/sast@1.0.0
 ```
 
 Let’s add this to our CI/CD file.
@@ -42,10 +42,10 @@ Let’s add this to our CI/CD file.
 
 1. At the top of your file, below the image, add the SAST import at version main.
 
-```yaml
-include:
-  - component: ilt.gitlabtraining.cloud/components/sast/sast@main
-```
+    ```yaml
+    include:
+      - component: ilt.gitlabtraining.cloud/components/sast/sast@main
+    ```
 
 1. In the stages section of the file, add a stage named `test`, as shown below:
 
@@ -58,11 +58,11 @@ include:
     After making these changes, your file will look like this:
 
       ```yaml
-      include:
-        - component: ilt.gitlabtraining.cloud/components/sast/sast@main
-
       default:
         image: golang
+
+      include:
+        - component: ilt.gitlabtraining.cloud/components/sast/sast@main
 
       stages:
         - build
@@ -76,7 +76,7 @@ include:
 
 1. Ensure that your **Branch** is set to `initial-code`. Select **Commit changes**.
 
-1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**. 
+1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**.
 
 1. Select the most recent pipeline.
 
@@ -87,6 +87,8 @@ include:
 In this task, you'll add a file with known vulnerabilities and see if SAST detects it.
 
 1. Return to the **Project overview** page by clicking on the name of your project in the breadcrumbs section.
+
+1. Switch to your initial-code branch using the branch dropdown.
 
 1. At the top of the project landing page, to the right of the branch dropdown, click **(+) > This directory > New file**.
 
@@ -104,7 +106,7 @@ In this task, you'll add a file with known vulnerabilities and see if SAST detec
     print("Application authentication was successful")
     ```
 
-1. Add an appropriate **Commit message** and click the **Commit changes** button. Merge the code on the `initial-code` branch.
+1. Select **Commit changes**, add an appropriate **Commit message** and click the **Commit changes** button. Merge the code on the `initial-code` branch.
 
 1. In the left-hand navigation pane, click **Build > Pipelines**.
 
@@ -112,7 +114,7 @@ In this task, you'll add a file with known vulnerabilities and see if SAST detec
 
     > The SAST scan may take a few moments, so feel free to grab a cup of coffee while you wait.
 
-1. Once the SAST scan has completed, in the left-hand pane, refresh the page, and click on the new tab in the pipeline details page called **Security**.
+1. Once the SAST scan has completed, refresh the page and click on the new tab in the pipeline details page called **Security**.
 
 1. Click on the vulnerability listed and read about a potential security problem detected by SAST scanning in `run.py`.
 

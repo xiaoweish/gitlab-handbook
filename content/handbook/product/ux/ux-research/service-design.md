@@ -12,7 +12,7 @@ description: "Service Design helps GitLab connect teams, match business goals wi
 - **Front stage**: what users see and interact with  
 - **Back stage**: the processes, policies, and systems that enable those interactions
 
-GitLab specific example of a journey that we can understand using Service Design mindset: 
+GitLab specific example of a journey that we can understand using Service Design mindset:
 
 | Step | Hearing about GitLab | trying the product | Concinving their organisation to become a customer | Adopting it in their org-wide tech stack |
 | ------ | ------ | ------ | ------ | ------ |

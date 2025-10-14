@@ -30,12 +30,12 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
 
 1. Navigate to **Code > Repository** and edit `.gitlab-ci.yml`.
 
-1. Define a `build` stage by pasting this in your `.gitlab-ci.yml`, at the top of the stages list, before the `test` stage. Make sure it has the same indentation as the existing `test` stage beneath it:
+1. Define a `build` stage by adding this in your `.gitlab-ci.yml`, at the top of the stages list, **before** the `test` stage. Make sure it has the same indentation as the existing `test` stage beneath it:
 
     ```yml
     stages:
-    - build
-    - test
+      - build
+      - test
     ```
 
 1. Name your new job and assign it to the **build** stage by pasting the code below at the end of `.gitlab-ci.yml`:
@@ -45,7 +45,7 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
       stage: build
     ```
 
-1. Your job must run on a Docker image that contains Docker tools. This approach is sometimes called "Docker in Docker" or "dind". You'll need to specify a version of the image that we've tested and know to work well for this task. Paste this underneath the `build-and-push-docker-image` job that you added in the previous step:
+1. Your job must run on a Docker image that contains Docker tools. This approach is sometimes called "Docker in Docker" or "dind". You'll need to specify a version of the image that we've tested and know to work well for this task. Add this into the `build-and-push-docker-image` job that you added in the previous step:
 
     ```yml
     build-and-push-docker-image:
@@ -53,7 +53,7 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
       image: docker:20.10.17
     ```
 
-1. Your job also needs a second Docker image that enables the Docker in Docker workflow. Specify the second image with the `services` keyword, by pasting this into your job definition:
+1. Your job also needs a second Docker image that enables the Docker in Docker workflow. Specify the second image with the `services` keyword, by adding this into your job definition:
 
     ```yml
     build-and-push-docker-image:
@@ -63,7 +63,7 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
         - docker:20.10.17-dind
     ```
 
-1. It's helpful to define a variable to hold the full name and version of the Docker image you're creating, because you'll need to refer to that information more than once. You can assemble the name and version out of predefined variables that GitLab provides (remember that predefined variables generally start with `CI_`). Paste this into your job definition:
+1. It's helpful to define a variable to hold the full name and version of the Docker image you're creating, because you'll need to refer to that information more than once. You can assemble the name and version out of predefined variables that GitLab provides (remember that predefined variables generally start with `CI_`). Add this into your job definition:
 
     ```yml
     build-and-push-docker-image:

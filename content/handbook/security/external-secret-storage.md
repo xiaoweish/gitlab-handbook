@@ -16,23 +16,23 @@ External secrets are particularly valuable in these scenarios. Note that this li
 
 **[GitLab CI/CD Pipeline Operations](https://docs.gitlab.com/ci/variables/)**
 
-- Deploying from GitLab CI 
-- Authenticating with external services (AWS, Docker Hub, cloud providers) during pipeline execution 
+- Deploying from GitLab CI
+- Authenticating with external services (AWS, Docker Hub, cloud providers) during pipeline execution
 - Running automated tests that require database or API connections
-- Publishing packages to registries (npm, Maven, PyPI) from GitLab pipelines 
+- Publishing packages to registries (npm, Maven, PyPI) from GitLab pipelines
 
 **[Personal Access Tokens](https://docs.gitlab.com/user/profile/personal_access_tokens/)**
 
-- Using GitLab Personal Access Tokens to access GitLab API programmatically 
-- Cloning private repositories during CI/CD processes 
-- Automating GitLab operations like creating merge requests or managing issues 
-- Integrating GitLab with external tools and services 
-- Scope tokens appropriately - grant minimal required API permissions and set expiration dates 
+- Using GitLab Personal Access Tokens to access GitLab API programmatically
+- Cloning private repositories during CI/CD processes
+- Automating GitLab operations like creating merge requests or managing issues
+- Integrating GitLab with external tools and services
+- Scope tokens appropriately - grant minimal required API permissions and set expiration dates
 
 **[GitLab Runner Configuration](https://docs.gitlab.com/runner/)**
 
-- Configuring GitLab Runners to access private container registries 
-- Setting up runners to deploy to protected environments 
+- Configuring GitLab Runners to access private container registries
+- Setting up runners to deploy to protected environments
 - Authenticating runners with cloud infrastructure services
 
 Secrets are credentials like API keys and passwords that should be kept unknown or unseen by others. While GitLab CI has a built-in variable area with [masking capability](https://docs.gitlab.com/ee/ci/variables/#mask-a-cicd-variable), this feature has limitations:
@@ -72,7 +72,7 @@ Leaked secrets can lead to data breaches affecting customers, unauthorized crypt
 
 HashiCorp Vault is used for external secrets solutions for GitLab. Details on how to use Vault for secrets managed can be found [here](https://runbooks.gitlab.com/vault/usage/#secrets-management).
 
-Any other form of external secret storage that is called via a CI pipeline must be first approved by [CorpSec](https://internal.gitlab.com/handbook/security/corporate/) prior to being implemented. 
+Any other form of external secret storage that is called via a CI pipeline must be first approved by [CorpSec](https://internal.gitlab.com/handbook/security/corporate/) prior to being implemented.
 The integration between Vault and GitLab works via a JWT-based authentication flow:
 
 1. GitLab generates a JWT and provides it to the CI job
@@ -162,7 +162,7 @@ Note the following:
 
 ### Step 9: Use Secrets in Your Scripts
 
-Secrets can be used as environment variables: 
+Secrets can be used as environment variables:
 
 For ruby scripts use this:
 
@@ -198,7 +198,7 @@ end
 headers = { "Private-Token" => gitlab_token }
 ```
 
-For Python scripts use this: 
+For Python scripts use this:
 
 ```python
 # check if running in CI and get variables as required

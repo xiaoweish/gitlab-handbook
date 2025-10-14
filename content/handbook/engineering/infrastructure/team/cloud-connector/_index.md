@@ -8,7 +8,7 @@ The Cloud Connector team was disbanded as of 2025-06-16. Ownership of Cloud Conn
 
 - [Permissions & entitlements](#permissions--entitlements)
 - [Key & token management](#key--token-management)
-- [Duo Healthcheck](#duo-healthcheck) 
+- [Duo Healthcheck](#duo-healthcheck)
 - [Network ingress & service infrastructure](#network-ingress--service-infrastructure)
 
 ### Permissions & entitlements

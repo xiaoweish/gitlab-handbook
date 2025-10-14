@@ -42,7 +42,7 @@ This gearing ratio is owned by the [Security Operations](/handbook/security/secu
 
 ## Security Compliance Team Staffing
 
-The weighted gearing ratio for Security Compliance team size accounts for 
+The weighted gearing ratio for Security Compliance team size accounts for
 certification complexity:
 
 **Certification Complexity Weighting:**
@@ -51,7 +51,7 @@ certification complexity:
 - Medium Complexity (1.0 FTE): ISO standards, PCI DSS, ISMAP, IRAP, CMMC  
 - Standard Complexity (0.5 FTE): SOC 2, TISAX, Cyber Essentials
 
-**Formula**: Required FTE = Σ(Active Certifications × Complexity Weight) + 
+**Formula**: Required FTE = Σ(Active Certifications × Complexity Weight) +
 1 Core Operations Staff
 
 This ratio should be re-evaluated when:
@@ -60,7 +60,7 @@ This ratio should be re-evaluated when:
 - Certification requirements significantly change
 - Automation capabilities reduce manual effort by >30%
 
-This gearing ratio is owned by the Security Compliance team and should be 
+This gearing ratio is owned by the Security Compliance team and should be
 re-evaluated annually during budget planning.
 
 ## Security Compliance External Audit Budget
@@ -73,8 +73,8 @@ Annual audit budget is tiered based on certification complexity and requirements
 - Tier 2 ($100-150K): ISO 27001, IRAP, CMMC
 - Tier 3 ($50-75K): SOC 2, PCI SAQ, TISAX, ISO, Cyber Essentials
 
-Budget should include 10% contingency for scope changes and remediation 
+Budget should include 10% contingency for scope changes and remediation
 validation audits.
 
-This gearing ratio is owned by the Security Compliance team and should be 
+This gearing ratio is owned by the Security Compliance team and should be
 re-evaluated annually during budget planning.

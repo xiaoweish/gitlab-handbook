@@ -3,7 +3,7 @@ title: Rapid Validations ("Rapids")
 description: A quick validation method that offers passable confidence when we need to move fast.
 ---
 
-While comprehensive research provides valuable deep insights, teams often need focused validation to maintain velocity and make confident tactical decisions on specific concepts and designs. To address this need, the UX Research team offers *Rapid Validations (or "Rapids")*, a research-led process designed to help teams quickly validate design decisions with real users. 
+While comprehensive research provides valuable deep insights, teams often need focused validation to maintain velocity and make confident tactical decisions on specific concepts and designs. To address this need, the UX Research team offers *Rapid Validations (or "Rapids")*, a research-led process designed to help teams quickly validate design decisions with real users.
 
 ## What are Rapids
 
@@ -15,7 +15,7 @@ UX Researcher responsible for the product domain or the initiative works with th
 
 **Not for** complex research questions or broad exploratory studies. The process is optimized for narrow, targeted testing.
 
-## What to Expect from Rapids 
+## What to Expect from Rapids
 
 Rapids will inform you with quantified scores and qualitative insights around how well your concept or design performs with users, and clear recommendations to help guide your next steps. See report template [here](https://docs.google.com/document/d/1l3GoZslHhSzYBtM1rjMwS4etHsZufVuRvFWPf0aOd78/edit?usp=sharing) (internal link).
 

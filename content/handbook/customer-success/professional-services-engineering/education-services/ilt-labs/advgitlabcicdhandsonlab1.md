@@ -283,7 +283,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
 
 1. Click the arrow next to **Runners** to expand the Runners section.
 
-1. Toggle Enable instance runners for this project **off**.
+1. Toggle `Turn on instance runners for this project` **off**.
 
 1. Navigate back to your code repository.
 
@@ -298,7 +298,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
       CMD ["npm", "start"]
       ```
 
-1. Select **Commit changes**.
+1. Commit this file.
 
 1. Select your `.gitlab-ci.yml` file.
 
@@ -343,7 +343,7 @@ For future labs, it is best to use the instance runners to ensure consistency in
 
 1. Click the arrow next to **Runners** to expand the Runners section.
 
-1. Toggle **Enable instance runners for this project** to **on**.
+1. Toggle `Turn on instance runners for this project` to **on**.
 
 1. Pause your assigned project runner by selecting the pause button.
 

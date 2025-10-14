@@ -16,7 +16,7 @@ The Multinational Senior Tax Manager (Non US) is a job [grade 9](/handbook/total
 - Manages and reviews quarterly transfer pricing invoicing
 - Assists with transfer pricing audits
 - Administers intercompany agreements
-- Manages local income tax compliance (EMEA and APAC) with our outside tax service providers 
+- Manages local income tax compliance (EMEA and APAC) with our outside tax service providers
 - Manages local income tax and indirect tax audits
 - Maintains cumulative book/tax differences for our multinational entities for local and US GAAP purposes. Works with our Accounting team to understand GAAP to statutory book differences.
 - Assists with VAT/GST compliance and audits

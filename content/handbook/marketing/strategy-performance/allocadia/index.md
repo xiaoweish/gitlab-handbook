@@ -165,7 +165,7 @@ Any line items within a category or subcategory default inherit the details from
 
 ##### Useful tricks inside the Activity Grid
 
-1. Do you find yourself wanting to copy & paste a line item from a differnt activity plan into your activity plan? If so, then you will need to (right click) Copy/Paste the line item within the same activity plan, and then use the right-click "Move" option to move the line item copy to the correct activity plan. Within the Field Marketing team, we ask FMMs to transfer dollars to the ALL plans for shared activity, vs. having multiple line items for the same activity in multiple activity plans. 
+1. Do you find yourself wanting to copy & paste a line item from a differnt activity plan into your activity plan? If so, then you will need to (right click) Copy/Paste the line item within the same activity plan, and then use the right-click "Move" option to move the line item copy to the correct activity plan. Within the Field Marketing team, we ask FMMs to transfer dollars to the ALL plans for shared activity, vs. having multiple line items for the same activity in multiple activity plans.
 
 #### Channel Marketing Set up
 
@@ -331,7 +331,7 @@ If you have tried to create from the subcategory and you're still not able to cr
    - `Campaign Owner` = `Select CMM`
    - `Operational Program Owner` = `Select Operational Campaign Owner`
 3. Create a Line Item with a naming convention: `MDF 000  Partner Name  Details Related to Spend`
-   
+
    Note, `MDF 000` is a placeholder that will automatically be updated once the MDF Request has been selected in the Salesforce campaign.
 4. In the details panel under Line Item, scroll to actions and select `Create/Edit MDF Issue` to create a Channel Marketing issue.
 5. In the Channel Marketing issue, update the campaign details, user journey, joint messaging and all sections.

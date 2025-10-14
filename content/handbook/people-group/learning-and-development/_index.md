@@ -107,7 +107,7 @@ Rise 360 is an excellent tool for creating engaging, interactive elearning conte
 
 ## Developing Learning Content
 
-If you're looking to develop your own e-learning content, there are a number of things to think about in order to maximize it's effectiveness. 
+If you're looking to develop your own e-learning content, there are a number of things to think about in order to maximize it's effectiveness.
 
 ### Learning Content Accessibility Guidelines
 
@@ -169,11 +169,11 @@ Please let us know how you would prefer to learn by [filling out this form](http
 
 ### Leveraging Content Partner Resources
 
-GitLab provides access to premium content from leading industry partners to support diverse learning objectives across all teams. 
+GitLab provides access to premium content from leading industry partners to support diverse learning objectives across all teams.
 
-Through Masterclass, team members can access world-class instruction from renowned experts across business, leadership, creative, and technical disciplines. 
+Through Masterclass, team members can access world-class instruction from renowned experts across business, leadership, creative, and technical disciplines.
 
-For technical teams, Google Cloud Skills Boost offers hands-on labs and courses to build cloud computing expertise and earn Google Cloud certifications. 
+For technical teams, Google Cloud Skills Boost offers hands-on labs and courses to build cloud computing expertise and earn Google Cloud certifications.
 
 O'Reilly provides an extensive library of technical books, videos, and interactive learning resources covering programming, data science, cybersecurity, and emerging technologies.
 

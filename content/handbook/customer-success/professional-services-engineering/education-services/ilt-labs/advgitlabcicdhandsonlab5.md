@@ -42,6 +42,8 @@ To demonstrate a merge train, let’s create a purposefully long CI/CD job.
           - sleep 4m
       ```
 
+      Adding this job will ensure that you have enough time to create two merge requests.
+
 1. Add in the following rules to ensure jobs run on merge request pipelines:
 
     ```yml
@@ -52,8 +54,6 @@ To demonstrate a merge train, let’s create a purposefully long CI/CD job.
         - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
     ```
-
-1. Commit these changes.
 
       The current pipeline should look like this:
 
@@ -110,8 +110,6 @@ To demonstrate a merge train, let’s create a purposefully long CI/CD job.
 
 1. Select **Commit changes** to update your `.gitlab-ci.yml` file.
 
-      Adding this job will ensure that you have enough time to create two merge requests.
-
       To start, create your two merge requests. For the first merge request:
 
 1. Select **Code > Branches**.
@@ -156,7 +154,7 @@ To demonstrate a merge train, let’s create a purposefully long CI/CD job.
 
 When multiple users work on a project at the same time, merge conflicts are often inevitable. In this lab, you will learn how to handle merge requests in your project.
 
-1. Remove the `pause` job from your CI/CD project to avoid slowdowns. Right now, your file will look like this:
+1. Remove the `pause` job from your CI/CD project on the `main` branch to avoid slowdowns. Right now, your file will look like this:
 
       ```yml
       stages:

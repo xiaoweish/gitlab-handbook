@@ -53,7 +53,7 @@ After you populated your spreadsheet with lead data, Download the leads tab as a
 
 ### Step 4 - Drop the CSV in the Google Drive folder
 
-1. Go to the [Google Drive folder](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv?usp=share_link) called `List Import Automation`. 
+1. Go to the [Google Drive folder](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv?usp=share_link) called `List Import Automation`.
 1. Drop your CSV containing lead data into the folder
 1. An automated process will pick up your CSV and start processing each record in your file, validating the data.
 
@@ -102,9 +102,9 @@ Pubsec field marketers need to use `List Upload Complete - PubSec` label on eith
 ## Data Cleaning Instructions
 
 {{% panel header="**Caution**" header-bg="danger" %}}
-DO NOT MAKE CHANGES TO THE ORIGINAL SPREADSHEET OR INPUT DATA INTO IT. MAKE A COMPLETE COPY AS INDICATED IN THE LIST UPLOAD ISSUE TEMPLATE. 
+DO NOT MAKE CHANGES TO THE ORIGINAL SPREADSHEET OR INPUT DATA INTO IT. MAKE A COMPLETE COPY AS INDICATED IN THE LIST UPLOAD ISSUE TEMPLATE.
 
-The list upload spreadsheet includes a protected range on the header. Changes to the header may break the bot. All spreadsheet changes need to be through Marketing Ops, with the following individuals having edit access: Bryce, Amy, Jameson, Rob and Jenny.    
+The list upload spreadsheet includes a protected range on the header. Changes to the header may break the bot. All spreadsheet changes need to be through Marketing Ops, with the following individuals having edit access: Bryce, Amy, Jameson, Rob and Jenny.
 {{% /panel %}}
 
 <details>

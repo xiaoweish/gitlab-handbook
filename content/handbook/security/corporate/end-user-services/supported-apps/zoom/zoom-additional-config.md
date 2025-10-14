@@ -28,12 +28,12 @@ You can customize various settings in Zoom; including your display name, locatio
 
 ## Create a customized Personal link
 
-Personalized links allow you to create shorter and more memorble links for your Zoom meetings. 
+Personalized links allow you to create shorter and more memorble links for your Zoom meetings.
 
 <div class="w3-panel w3-yellow">
   <h3>Talent Acquisition Team</h3>
   <p>Personalized Links are used to schedule interviews. It is important that the default naming convention (<code>gitlab.firstnamelastname</code>) is used and there is no password set for meetings.</p>
-</div> 
+</div>
 
 Your personal link is a great way to provide a consistent, easy-to-read-and-remember meeting room for colleagues and customers.\
  However, there are some drawbacks to reusing the same meeting, such as participants joining an ongoing meeting when two are scheduled back to back. In some cases it may be better to use a unique meeting link.
@@ -42,7 +42,7 @@ Your personal link is a great way to provide a consistent, easy-to-read-and-reme
 
 1. Go to your [profile page](https://gitlab.zoom.us/profile).
 1. In the Meeting section, you can see your "Personal Link"
-1. Select **Customize** and **Save Change** once you are done 
+1. Select **Customize** and **Save Change** once you are done
 1. Navigate to the [meetings page](https://gitlab.zoom.us/meeting).
 1. Select the top tab "Personal Room".
 1. Towards the bottom of the page, select "Edit" and uncheck the "Passcode" box.
@@ -66,7 +66,7 @@ In order to share your screen with call participants, you need to grant Zoom the
 <div class="w3-panel w3-yellow">
   <h3>Attention!</h3>
   <p>We recommend to enable this setting ASAP as enabling this setting will require restarting the Zoom app and the EUS team may ask you to share your screen during support sessions.</p>
-</div> 
+</div>
 
 1. Open Zoom and start a meeting using **New meeting**
 1. Click **Share** and select a screen or application window to share

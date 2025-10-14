@@ -140,13 +140,15 @@
 /content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
+/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @adebayo_a
+/content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
-/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @jayswain @nrosandich @ken.mcdonald @mmishaev
+/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @ken.mcdonald @mmishaev
 /content/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse.md @jayswain
 /content/handbook/engineering/development/sec/software-supply-chain-security/authentication.md @adil.farrukh
-/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @jayswain
+/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @ajaythomasinc
 /content/handbook/engineering/development/sec/software-supply-chain-security/compliance.md @nrosandich
 /content/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ @ken.mcdonald
 /content/handbook/engineering/development/sec/secure/ @maw
@@ -177,7 +179,7 @@
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @rmar1
+/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @andrashorvath
 /content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
@@ -198,10 +200,11 @@
 /content/handbook/engineering/infrastructure-platforms/service-maturity-model.md @rnienaber @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure/team/ @marin
 /content/handbook/engineering/infrastructure/team/dei.md @andrewn
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/ @marin @fviegas
 /content/handbook/engineering/infrastructure/team/gitlab-dedicated/ @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation.md @o-lluch @denhams @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/us-public-sector-services.md @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation.md @o-lluch @denhams @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md @marin @fviegas @mckgl
 /content/handbook/engineering/infrastructure/team/scalability/ @rnienaber @lmcandrew @marin
 /content/handbook/engineering/monitoring/ @marin @sabrinafarmer
 /content/handbook/engineering/releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
@@ -337,8 +340,8 @@
 /content/handbook/marketing/inbound-marketing/search-marketing/seo-strategy.md @ncregan @hsmith-watson @bill_staples
 /content/handbook/marketing/inbound-marketing/search-marketing/testing.md @bill_staples
 /content/handbook/marketing/journeys.md @bill_staples
-/content/handbook/marketing/lifecycle-marketing/ @aklatzkin @bstallings
-/content/handbook/marketing/lifecycle-marketing/emails-nurture/ @aklatzkin @bstallings
+/content/handbook/marketing/lifecycle-marketing/ @aklatzkin @manav-gl
+/content/handbook/marketing/lifecycle-marketing/emails-nurture/ @aklatzkin @manav-gl
 /content/handbook/marketing/localization/ @djsulliv
 /content/handbook/marketing/marketing-career-development/ @bill_staples
 /content/handbook/marketing/marketing-enablement.md @manav-gl
@@ -350,7 +353,7 @@
 /content/handbook/marketing/readmes/michael-friedrich.md @dnsmichi
 /content/handbook/marketing/sales-development/ @jlarramendy @bill_staples
 /content/handbook/marketing/sales-plays-cicd/ @bill_staples
-/content/handbook/marketing/smb-marketing.md @ikryzeviciene @meilynda @bstallings @waarias @bill_staples
+/content/handbook/marketing/smb-marketing.md @ikryzeviciene @meilynda @waarias @bill_staples @manav-gl
 /content/handbook/marketing/strategy-performance/ @vhempel @bill_staples
 /content/handbook/marketing/strategy-performance/allocadia/ @rcallam @emathis
 /content/handbook/marketing/strategy-performance/google-analytics-4.md @dennischarukulvanich
@@ -389,7 +392,7 @@
 /content/handbook/marketing/field-marketing/ @laurafagan
 /content/handbook/marketing/integrated-marketing/ @laurafagan @bill_staples
 /content/handbook/marketing/integrated-marketing/corporate-events.md @kdemarest
-/content/handbook/marketing/integrated-marketing/digital-strategy/ @bstallings
+/content/handbook/marketing/integrated-marketing/digital-strategy/ @manav-gl
 /content/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/ @award4
 /content/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/social-reporting.md @award4
 
@@ -464,7 +467,7 @@
 /content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl
 
 [product-dev-flow required]
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md  @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms

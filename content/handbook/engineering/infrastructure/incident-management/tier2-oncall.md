@@ -20,7 +20,7 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 
 ## Slack Channels
 
-There is currently a single Slack channel for all on-call related discussions. This channel is used for trading shifts and arranging coverage, as well as questions and escalations. When onboarding, new engineers and schedule owners should join or be added to `#on-call-general`. 
+There is currently a single Slack channel for all on-call related discussions. This channel is used for trading shifts and arranging coverage, as well as questions and escalations. When onboarding, new engineers and schedule owners should join or be added to `#on-call-general`.
 
 We will be monitoring the traffic level in this channel during the pilot program and if there is too much traffic, we may split it into smaller channels focused on individual teams.
 
@@ -65,7 +65,7 @@ With a Best Effort Rotation:
 2. When there is an escalation to this group, every team member in that region is paged.
 3. If you are paged, there is an expectation that you will make your best effort to respond to the page.
 4. Conversely, Tier 1 rotations will make their best effort to only escalate in dire circumstances.
-5. Unanswered pages revert back to Tier 1. 
+5. Unanswered pages revert back to Tier 1.
 
 If you want to use a Best Effort Rotation, you need to [create an issue for tracking](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-best-effort-rotation). Please include:
 
