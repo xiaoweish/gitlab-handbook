@@ -42,11 +42,12 @@ The team manages general documentation-related and team-specific Slack channels:
 Some team members are part of specific groups. To contact all the members of
 those groups in a GitLab issue or MR, use the following aliases:
 
-| Alias | GitLab group | Description |
-| ----- | ------------ | ----------- |
-| `@gl-docsteam`                            |[gl-docsteam](https://gitlab.com/groups/gl-docsteam/-/group_members) | Entire Technical Writing team (leadership, writers, engineers) |
-| `@gitlab-org/tw-leadership`               |[gitlab-org/tw-leadership](https://gitlab.com/groups/gitlab-org/tw-leadership/-/group_members?with_inherited_permissions=exclude) | Leadership (Managers, Staff techical writers, and some engineers) |
-| `@gitlab-org/technical-writing/tw-docops` | [gitlab-org/technical-writing/tw-docops](https://gitlab.com/groups/gitlab-org/technical-writing/tw-docops/-/group_members?with_inherited_permissions=exclude) |  [DocOps](#docops-group) |
+| Alias                                                          | GitLab group                                                                                                                                                                                            | Description |
+|:---------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+| `@gl-docsteam`                                                 | [gl-docsteam](https://gitlab.com/groups/gl-docsteam/-/group_members)                                                                                                                                    | Entire Technical Writing team (leadership, writers, engineers) |
+| `@gitlab-org/tw-leadership`                                    | [gitlab-org/tw-leadership](https://gitlab.com/groups/gitlab-org/tw-leadership/-/group_members?with_inherited_permissions=exclude)                                                                       | Leadership (Managers, Staff technical writers, and some engineers) |
+| `@gitlab-org/technical-writing/tw-docops`                      | [gitlab-org/technical-writing/tw-docops](https://gitlab.com/groups/gitlab-org/technical-writing/tw-docops/-/group_members?with_inherited_permissions=exclude)                                           | [DocOps](#docops-group) |
+| `@gitlab-org/maintainers/gitlab-development-kit/documentation` | [gitlab-org/maintainers/gitlab-development-kit/documentation](https://gitlab.com/groups/gitlab-org/maintainers/gitlab-development-kit/documentation/-/group_members?with_inherited_permissions=exclude) | Technical writers who review [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) documentation |
 
 ## Learn GitLab tech writing fundamentals
 
