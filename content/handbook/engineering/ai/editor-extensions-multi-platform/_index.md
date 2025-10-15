@@ -253,7 +253,7 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 
 - Small rotating groups (2–3 people per session)
 - Participants are listed in bug hunt issue created every by milestone by EM.
-- Should include at least one engineer from an **Editor Extensions** group, and can also include engineers from related groups such as [Duo Chat](http://localhost:1313/handbook/engineering/ai/duo-chat/) or [Agent Foundations](http://localhost:1313/handbook/engineering/ai/agent-foundations/), as well as PMs and UX designers depending on the theme.
+- Should include at least one engineer from an **Editor Extensions** group, and can also include engineers from related groups such as [Duo Chat](/handbook/engineering/ai/duo-chat/) or [Agent Foundations](/handbook/engineering/ai/agent-foundations/), as well as PMs and UX designers depending on the theme.
 
 #### Cadence
 
