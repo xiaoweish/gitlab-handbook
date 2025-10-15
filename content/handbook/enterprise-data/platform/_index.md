@@ -443,7 +443,7 @@ For more information, watch this [recorded pairing session](https://youtu.be/-vp
 
 ### System accounts
 
-System accounts are fully created and managed via code in our [Snowflake Terraform project](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/merge_requests/53), except for the token key which is stored and configured separately.
+System accounts are fully created and managed via code in our [Snowflake Terraform project](https://gitlab.com/gitlab-data/snowflake-infrastructure/), except for the token key which is stored and configured separately.
 
 1. System accounts are created via Terraform code
 2. System roles (standard equals the user) are created via Terraform code
