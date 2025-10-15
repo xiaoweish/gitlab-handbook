@@ -450,8 +450,8 @@ System accounts are fully created and managed through code in our [Snowflake Ter
 3. Network security policies are created and corresponding IPs are set via Terraform code
 4. Token keys are created, stored, and set separately. See these handbooks:
 
-  * Key-pair authentication -> _Link will be added when runbook is available_
-  * Personal Access Tokens (PAT) -> _Link will be added when runbook is available_
+* Key-pair authentication -> *Link will be added when runbook is available*
+* Personal Access Tokens (PAT) -> *Link will be added when runbook is available*
 
 ### Snowflake Permissions Paradigm
 
