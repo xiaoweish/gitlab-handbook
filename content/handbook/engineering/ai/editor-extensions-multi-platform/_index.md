@@ -258,7 +258,6 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 #### Cadence
 
 - **Weekly** (2-hour working session)
-- Runs until the end of milestone **18.6 (GA)**, after which we’ll evaluate its effectiveness and determine whether it is still needed or adjust the cadence.
 
 #### Preparation
 
