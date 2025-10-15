@@ -62,6 +62,7 @@ For a high level overview (7 minutes), see the [Using Product Usage Reporting in
   background-color: #6666c4;
   color: white;
 }
+</style>
 
 ## Gainsight reports and dashboards
 
