@@ -20,7 +20,7 @@ flowchart LR
 
         InTriage --> TriagePending
 
-        subgraph InitialTriagePhase[" Initial Triage Phase "]
+        subgraph InitialTriagePhase[" Team routing "]
             TriagePending[InitialTriage:pending-answers]
             TriageAnswered[InitialTriage:answered]
             TriageCompleted[InitialTriage:Completed]
@@ -31,7 +31,7 @@ flowchart LR
 
         TriageCompleted --> RiskPending
 
-        subgraph RiskAssessmentPhase[" Risk Assessment Phase "]
+        subgraph RiskAssessmentPhase[" Risk score calculation "]
             RiskPending[RiskAssessment:pending-answers]
             RiskAnswered[RiskAssessment:answered]
             RiskCompleted[RiskAssessment:Completed]
@@ -71,7 +71,7 @@ flowchart LR
 
 This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be broken down further into two stages: Initial Triage Phase and Risk Assessment Phase.
 
-#### Initial Triage Phase
+#### Team routing
 
 In this phase, the aim is to decide whether the product feature should be primarily reviewed by InfraSec and/or AppSec. The following are the main steps:
 
@@ -80,7 +80,7 @@ In this phase, the aim is to decide whether the product feature should be primar
 1. The product team then adds responses to the initial triage questions and adds the label `initial-triage::answered`.
 1. The AppSec team then reviews the answers and, based on the [team routing logic](../../security-review-framework/#team-routing-logic) decides whether to add AppSec or InfraSec risk assessment questions. Additionally, `AppSecReview::Triggered` and/or `InfraSecReview::Triggered` labels are added to indicate the outcome of the review, and `initial-triage::completed` is added to indicate the completion of initial triage.
 
-#### Risk Assessment Phase
+#### Risk score calculation
 
 In this phase, the goal is to identify the security risk score of the feature and determine which type of review is required. The steps involved are:
 
