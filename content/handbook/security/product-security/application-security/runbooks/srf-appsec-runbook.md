@@ -12,7 +12,7 @@ This page outlines the AppSec process for feature reviews using the [Security Re
 flowchart LR
     Start([Product Team Initiates<br/>Security Review]) --> Requested
 
-    subgraph RequestToQueuePhase[" Security Review Triage & Assessment "]
+    subgraph RequestToQueuePhase["Security Review Triage"]
         Requested[SecurityReview::Requested]
         InTriage[SecurityReview::In-Triage]
 
