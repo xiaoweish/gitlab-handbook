@@ -293,7 +293,7 @@ GitLab provides several resources to support team members experiencing grief:
 
 ### Overview
 
-GitLab encourages team members to volunteer within their community to take care of others. Volunteer time-off at GitLab falls under our Flexible PTO framework, allowing team members to take time off to support causes that matter to you and your personal commitment to GitLab’s values such as diversity, inclusion and belonging.
+GitLab encourages team members to volunteer within their community to take care of others. Volunteer time-off at GitLab falls under our Flexible PTO framework, allowing team members to take time off to support causes that matter to you and your personal commitment to GitLab’s values such as diversity, inclusion and belonging. Please visit [this page](/handbook/legal/esg/#utilizing-gitlabs-pto-policy-to-volunteer) for more information about using GitLab’s PTO Policy to Volunteer.
 
 {{% details summary="Request Process" %}}
 
