@@ -42,7 +42,18 @@
   {{- /* Use Hugo's sort function for ascending order by date */ -}}
   {{- $sortedReleases := sort $upcomingReleases "date" -}}
 
-  <div style="overflow-x: auto;">
+  {{- $currentDate := now.Format "2006-01-02" -}}
+{{- $startDate := "2017-05-22" -}}
+{{- $pastReleasesCount := 0 -}}
+{{- range site.Data.public.releases -}}
+  {{- if and (gt .date $startDate) (lt .date $currentDate) -}}
+    {{- $pastReleasesCount = add $pastReleasesCount 1 -}}
+  {{- end -}}
+{{- end -}}
+  {{- /* 67 is added to the date for the number of historical releases prior to the "cut-off" date */ -}}
+GitLab has been releasing every month for the last {{ add $pastReleasesCount 67 }} months straight!
+
+<div style="overflow-x: auto;">
     <table style="display: table; width: 100%;">
       <thead>
         <tr>
