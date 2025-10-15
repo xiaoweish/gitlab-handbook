@@ -29,9 +29,9 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 ### The existing Feature Flag solution
 
 - **Market Limitations**: The GitLab Dedicated product lacks access to progressive delivery, creating inconsistent experiences across our product portfolio.
-- **Product Limitations**: Insufficient visibility into feature performance, user engagement, and business impact—leading to decisions based on incomplete data rather than actionable insights.
+- **Product Limitations**: The lack of integration between technical and business metrics undermines confident, data-driven rollout decisions, ultimately impacting product quality, and business performance.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
-- **Compliance **: Improved user management  and audit logs to simplify compliance workflows.
+- **Compliance**: Improved user management  and audit logs to simplify compliance workflows.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
 - **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as SaaS users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
 
@@ -134,7 +134,7 @@ The following chart explains the Feature Gates development workflow:
 
 ### Progressive & Guarded Rollouts
 
-With the introduction of the automated workflows, rollouts are cohort-based and managed incrementally—via A/B tests, beta programs, internal dogfooding, etc—enabling controlled exposure and targeted feedback.
+With the introduction of the automated workflows, rollouts are cohort-based and managed incrementally—via beta programs, internal dogfooding, etc—enabling controlled exposure and targeted feedback.
 
 Automated safeguards, such as anomaly detection and metric thresholds (e.g., latency, error rate), allow for immediate rollback or scaling back of features if issues are detected, ensuring user impact is minimized.
 
@@ -146,16 +146,16 @@ Additionally with automated Workflows, CI/CD pipelines can be configured to depl
 
 ### Integrated Incident Response & Monitoring
 
-Feature Gates provide unified, end-to-end visibility into feature performance across all platforms and environments, ensuring that incidents can be traced directly to specific features rather than isolated system fragments (e.g. backend services or infra alone).
+Feature Gates would provide unified, end-to-end visibility into feature performance across all platforms and environments accessible to GitLab, ensuring that incidents can be traced directly to specific features rather than isolated system fragments (e.g. backend services or infra alone).
 
-**Tool Integration** - Feature gate state is embedded into events, logs, and alerts through integrations with tools like Kibana, Grafana, and Sentry. This ensures instant identification of which features were active during an incident.
+**Tool Integration** - Feature gate state would be embedded into events, logs, and alerts through integrations with tools like Kibana, Grafana, and Sentry. When gates are toggled, annotations would be automatically added (e.g., in Grafana), and, crucially, gate state information would be logged alongside event and error data, allowing teams to analyze which gates were most commonly enabled during incidents or anomalies.
 
-**Automated Monitoring** - Each feature gate is paired with auto-generated dashboards and alerts, based on standardized templates. Teams can further customize metrics and thresholds as needed. Key default metrics include:
+**Automated Monitoring** - Each feature gate would be paired with auto-generated dashboards and alerts, based on standardized templates. Teams can further customize metrics and thresholds as needed. Key default metrics include:
   
 - **Health Status**: Real-time operational state (Green = good, Red = investigate)
 - **Performance**: Response latency (avg/P95), error rates, resource usage
 - **Environment Comparison**: Side-by-side metrics for staging, production, etc
-- **Environment Stage Comparison**: Side-by-side metrics for canary vs main
+- **Environment Stage Comparison**: Side-by-side metrics for canary vs main for SaaS multi-tenant
 - **Business Impact**: Feature analytics and user adoption
 - **Error Analysis**: Detailed breakdown to see what broke
 
@@ -165,13 +165,9 @@ A release overview dashboard tracks new and expiring gates, stage transitions, r
 
 All alerts include gate metadata, making it simple to identify if a particular feature triggered or contributed to the incident (e.g., “Error spike detected in production — correlated with gate ai_code_suggestions recently toggled on.”).
 
-Wireframe of possible dashboard template:
-
-![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_gates_dashboard.png)
-
 **Incident Mitigation** - In the event of critical bugs or security incidents, instant rollback and kill-switch capabilities are available to minimize user disruption—no redeployment is necessary. This can be done in the following ways:
 
-- **Manual Response** - Engineers or the EOC can quickly reduce rollout percentages or disable problematic gates through the UI or API.
+- **Manual Response** - Engineers or on-call responders can quickly reduce rollout percentages or disable problematic gates through the UI or API.
 - **Automated Response** - Guarded rollouts can automatically revert rollouts or disable gates, and trigger incident workflows, creating incidents (e.g. incident.io) with full gate state and logs attached.
 
 #### Dependencies
@@ -204,9 +200,13 @@ Our goal is simple: create experiences that feel personal and valuable, not over
 
 ### Streamlined Testing
 
-**Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction). This ensures that enabling or disabling a gate for testing does not impact production or other parallel environments.
+**Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to—either through configuration files, environment variables, or centralized management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
 
-**Ad-Hoc Test Environments with SDKs** - Via the feature gates SDK, engineers would be able to create dedicated, ephemeral test environments. Each test (or test suite) can connect to a unique environment namespace, ensuring that gate state changes are visible only to that specific test run. This would enable multiple tests running simultaneously, each with its own isolated gate configuration, without conflict.
+**Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure.
+
+During the test run, only the specific test runner or CI process has access to its ephemeral namespace, ensuring that gate state changes are scoped exclusively to that test and invisible to others. After the test completes, the namespace and its gate state are automatically cleaned up, preventing state leakage or cross-test contamination.
+
+This approach enables safe, parallel execution of multiple tests—each with its own isolated feature gate configuration. Engineers can comprehensively verify application behavior under various gate states, simulate edge conditions, and test fallback scenarios, all without risk of conflict or unintended impact on other environments or users.
 
 **Development-Time Testing** - Testing in DevEnv would be as follows:
 
@@ -241,11 +241,13 @@ While developing a new feature for GitLab Dedicated, teams can leverage feature 
 
 #### Gate Creation and Configuration
 
-Feature gates can be created through the UI or API, with bots suggesting configuration from the merge requests such as:
+Feature Gates would be created early in the development process (e.g. discovery phase) by engineers through the UI or API. Automated bots may also suggest or pre-populate gate configurations based on new merge requests such as:
 
-- Name, description, owner (group or stage), and expiry date
+- Name, description, owner (e.g. feature group or stage), and expiry date
 - Dependencies between gates (e.g. to be shown in a dependency graph)
 - New gates start disabled by default
+
+Dashboards and reports in the management UI would provide visibility into gate status, usage, ownership, and lifecycle events.
     
 #### Gate Cleanup
 
