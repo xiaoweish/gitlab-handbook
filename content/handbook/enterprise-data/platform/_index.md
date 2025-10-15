@@ -441,6 +441,17 @@ Finally, are the proper steps for deprovisioning existing users which are not ma
 
 For more information, watch this [recorded pairing session](https://youtu.be/-vpH0aSeO9c) (must be viewed as GitLab Unfiltered).
 
+### System accounts
+
+System accounts are fully created and managed via code in our [Snowflake Terraform project](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/merge_requests/53), except for the token key which is stored and configured separately.
+
+1. System accounts are created via Terraform code
+2. System roles (standard equals the user) are created via Terraform code
+3. Network security policies are created and corresponding IPs are set via Terraform code
+4. Token keys are created, stored, and set separately. See these handbooks.
+    - Key-pair authentication -> _Link will be added when runbook is available_
+    - Personal Access Tokens (PAT) -> _Link will be added when runbook is available_
+
 ### Snowflake Permissions Paradigm
 
 We use [Permifrost](https://gitlab.com/gitlab-data/permifrost/) to help manage permissions for Snowflake.
