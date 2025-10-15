@@ -5,6 +5,35 @@ description: "Effective ways to apply product usage reporting for Sales and Cust
 
 <link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
 
+<style>
+  .td-content {
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+      width: 100%;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 15px;
+      height: 100%;
+      min-height: 80px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    .btn-purple {
+      background-color: #6666c4;
+      color: white;
+    }
+  }
+</style>
+
 ---
 
 ## Purpose
@@ -36,33 +65,6 @@ For a high level overview (7 minutes), see the [Using Product Usage Reporting in
   <a href="/handbook/customer-success/product-usage-data/freemium-saas-usage-data/" class="btn btn-purple">SaaS Free/Trial <br>Usage Reporting</a>
   <a href="/handbook/customer-success/product-usage-data/using-product-usage-data-in-gainsight/#frequently-asked-questions" class="btn btn-purple"> Product Usage Reporting FAQs </a>
 </div>
-
-<style>
-.grid-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 10px;
-  width: 100%;
-}
-
-.btn {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 15px;
-  height: 100%;
-  min-height: 80px;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 5px;
-}
-
-.btn-purple {
-  background-color: #6666c4;
-  color: white;
-}
-</style>
 
 ## Gainsight reports and dashboards
 
