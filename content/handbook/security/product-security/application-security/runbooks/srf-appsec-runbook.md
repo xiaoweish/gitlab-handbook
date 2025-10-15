@@ -69,7 +69,7 @@ flowchart LR
 
 ### Request triage
 
-This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be broken down further into two stages: Initial Triage Phase and Risk Assessment Phase.
+This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be broken down further into two stages: Team routing Phase and Risk score calculation.
 
 #### Team routing
 
