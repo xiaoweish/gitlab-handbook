@@ -443,12 +443,13 @@ For more information, watch this [recorded pairing session](https://youtu.be/-vp
 
 ### System accounts
 
-System accounts are fully created and managed via code in our [Snowflake Terraform project](https://gitlab.com/gitlab-data/snowflake-infrastructure/), except for the token key which is stored and configured separately.
+System accounts are fully created and managed through code in our [Snowflake Terraform project](https://gitlab.com/gitlab-data/snowflake-infrastructure/), except for the token key which is stored and configured separately.
 
-1. System accounts are created via Terraform code
-2. System roles (standard equals the user) are created via Terraform code
+1. System accounts are created through Terraform code
+2. System roles (standard equals the user) are created through Terraform code
 3. Network security policies are created and corresponding IPs are set via Terraform code
-4. Token keys are created, stored, and set separately. See these handbooks.
+4. Token keys are created, stored, and set separately. See these handbooks:
+
   * Key-pair authentication -> _Link will be added when runbook is available_
   * Personal Access Tokens (PAT) -> _Link will be added when runbook is available_
 
