@@ -467,7 +467,7 @@ UUID is the GitLab-assigned ID of a server. There can be more than one server fo
 
 ### What is the difference between Product Usage Stats and telemetry?
 
-Telemetry has the connotation of third-party analytics, so we avoid using this word. See more information and alternatives on the [Top Misused Terms Handbook Page](/handbook/communication/top-misused-terms/#telemetry).
+Telemetry has the connotation of third-party analytics, so we avoid using this word. See more information and alternatives on the [Top Misused Terms Handbook Page](/handbook/communication/top-misused-terms/).
 
 ---
 
