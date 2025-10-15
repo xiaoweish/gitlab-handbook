@@ -449,8 +449,8 @@ System accounts are fully created and managed via code in our [Snowflake Terrafo
 2. System roles (standard equals the user) are created via Terraform code
 3. Network security policies are created and corresponding IPs are set via Terraform code
 4. Token keys are created, stored, and set separately. See these handbooks.
-    - Key-pair authentication -> _Link will be added when runbook is available_
-    - Personal Access Tokens (PAT) -> _Link will be added when runbook is available_
+  * Key-pair authentication -> _Link will be added when runbook is available_
+  * Personal Access Tokens (PAT) -> _Link will be added when runbook is available_
 
 ### Snowflake Permissions Paradigm
 
