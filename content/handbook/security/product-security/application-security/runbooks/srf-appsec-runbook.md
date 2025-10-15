@@ -12,7 +12,7 @@ This page outlines the AppSec process for feature reviews using the [Security Re
 flowchart LR
     Start([Product Team Initiates<br/>Security Review]) --> Requested
 
-    subgraph RequestToQueuePhase["Security Review Triage"]
+    subgraph RequestToQueuePhase["Request Triage"]
         Requested[SecurityReview::Requested]
         InTriage[SecurityReview::In-Triage]
 
@@ -45,7 +45,7 @@ flowchart LR
 
     Queued --> InProgress
 
-    subgraph SecurityReviewPhase[" Security Review Execution "]
+    subgraph SecurityReviewPhase[" Security Assessment "]
         InProgress[SecurityReview::In-Progress]
         Completed[SecurityReview::Completed]
 
@@ -67,7 +67,7 @@ flowchart LR
     style SecurityReviewPhase fill:#e8f5e9,stroke:#4caf50,stroke-width:3px
 ```
 
-### Security review triage
+### Request triage
 
 This workflow is centered around the product issue/epic for which the security review is requested. The workflow can be broken down further into two stages: Initial Triage Phase and Risk Assessment Phase.
 
@@ -90,7 +90,7 @@ In this phase, the goal is to identify the security risk score of the feature an
 1. The AppSec team then creates a security review epic in the ProdSec Ingestion group to track the security review of the product feature. The initial triage and risk dimension questions and answers are also included in the epic, along with the required labels `[SecurityTeam]Review::Triggered` and `RiskScore::*`.
 1. The AppSec team also creates child issues under this epic for each separate security team review (e.g., AppSec review, DataSec review, or InfraSec review) and adds the label `AssignedTo::[SecurityTeamName]`. Under each such issue, separate tasks could be created to track sub-reviews like threat modeling, code review, etc.
 
-### Security Review Execution
+### Security Assessment
 
 The security review of the feature is conducted in this phase. Based on the calculated risk score indicated by the `RiskScore::*` label, conduct the appropriate review and update the product issue/epic with individual status labels `DataSec/InfraSec/AppSecReview::[status]` and overall review status `SecurityReview::*`.
 
