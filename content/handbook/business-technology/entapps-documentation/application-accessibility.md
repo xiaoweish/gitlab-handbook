@@ -41,21 +41,21 @@ GitLab provides a range of **Accommodation-only tools** designed to support team
 
 The following table includes both accessibility solutions available to all team members that can be requested as needed.
 
-| **Solution Name**                         | **Category **              | **Availability**      | **Reason**                 | **Estimated Cost **|
+| **Solution Name**                         | **Category**              | **Availability**      | **Reason**                 | **Estimated Cost**|
 |---------------------------------------|------------------------|-------------------|------------------------|----------------|
 | Hearing Aids                          | Hearing Aids           | Accommodation     |                        |                |
 | Humanware Braile Devices              | Braile Device          | Accommodation     |                        |                |
 | Humanware Magnifier                   | Magnifier              | Accommodation     |                        |                |
 | [Be My Eyes](https://www.bemyeyes.com/)                            | Screen Reader          | Accommodation     |                        |                |
 | [TapTapSee](https://taptapseeapp.com/)                             | Screen Reader          | Accommodation     |                        |                |
-| [Lookout By Google ](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal)                    | Screen Reader          | Accommodation     |                        |                |
-| [Seeing AI ](https://apps.apple.com/ke/app/seeing-ai/id999062298)                            | Screen Reader          | Accommodation     |                        |                |
+| [Lookout By Google](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal)                    | Screen Reader          | Accommodation     |                        |                |
+| [Seeing AI](https://apps.apple.com/ke/app/seeing-ai/id999062298)                            | Screen Reader          | Accommodation     |                        |                |
 | [Supersense](https://www.supersense.app/)                            | Screen Reader          | Accommodation     |                        |                |
-| [Cash Reader ](https://iphonearena.com/cash-reader-review-money-identifier-app-for-blind/)                          | Screen Reader          | Accommodation     |                        |                |
+| [Cash Reader](https://iphonearena.com/cash-reader-review-money-identifier-app-for-blind/)                          | Screen Reader          | Accommodation     |                        |                |
 | [AccessNote](https://www.iaccessibility.com/apps/low-vision/index.cgi/product?ID=4)                            | Screen Reader          | Accommodation     |                        |                |
 | [Big Digital Clock](https://play.google.com/store/apps/details?id=de.andreas1724.bigdigitalclock&hl=en_US)                     | Screen Reader          | Accommodation     |                        |                |
 | [Aipoly Vision](http://aipoly.com/index.html)                         | Screen Reader          | Accommodation     |                        |                |
-| [My Vision Helper ](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |                        |                |
+| [My Vision Helper](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |                        |                |
 | WCAG Compliant Applications           |                        | All Team Members  |                        |                |
 | Apple VoiceOver                       | Screen Reader          | All Team Members  |                        |                |
 | Siri                                  | Voice Assistants       | All Team Members  |                        |                |
@@ -70,7 +70,7 @@ The following table includes both accessibility solutions available to all team 
 | JAWS (Job Access With Speech)         | Screen Reader          | Will Not Support  | Undue Hardship         | Est $155,000   |
 | NVDA (Non-Visual Desktop Access)      | Screen Reader          | Will Not Support  | Undue Hardship         | Est $155,000   |
 | Alexa                                 | Voice Assistants       | Will Not Support  | Siri is available      |                |
-| [Microsoft Adaptive Accessories ](https://support.microsoft.com/en-us/adaptiveaccessories)       | Ergonomic - RSI        | Will Not Support  | Undue Hardship         | Est $155,000   |
-| [Windows Voice Access ](https://zapier.com/blog/best-text-dictation-software/#windowsspeech)                 | Voice Assistants       | Will Not Support  | Undue Hardship         | Est $155,000   |
+| [Microsoft Adaptive Accessories](https://support.microsoft.com/en-us/adaptiveaccessories)       | Ergonomic - RSI        | Will Not Support  | Undue Hardship         | Est $155,000   |
+| [Windows Voice Access](https://zapier.com/blog/best-text-dictation-software/#windowsspeech)                 | Voice Assistants       | Will Not Support  | Undue Hardship         | Est $155,000   |
 
-If you need access to any of these tools or would like to request an accommodation, please refer to the [Accessibility and Accommodation guidelines](https://handbook.gitlab.com/handbook/people-group/benefits/#accommodation-support) or contact the **#enterprise-applications** Slack channel for assistance.
+If you need access to any of these tools or would like to request an accommodation, please contact the `#enterprise-applications`slack channel for assistance.
