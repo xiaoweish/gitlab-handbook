@@ -37,9 +37,9 @@ Most SaaS applications support the Web Content Accessibility Guidelines (WCAG) i
 
 ### Accommodation Tools
 
-GitLab provides a range of accessibility and accommodation tools designed to support all team members and ensure an inclusive, productive work environment. Some tools are available to everyone, while accommodation-only tools can be requested as needed.
+GitLab provides a range of accessibility and accommodation tools designed to support team members and ensure an inclusive, productive work environment. 
 
-The following table includes both accessibility solutions available to all team members that can be requested as needed.
+The following table lists accessibility solutions that can be requested as needed.
 
 | **Solution Name**                         | **Category**              | **Availability**      | **Reason**                 | **Estimated Cost**|
 |---------------------------------------|------------------------|-------------------|------------------------|----------------|
@@ -56,21 +56,5 @@ The following table includes both accessibility solutions available to all team 
 | [Big Digital Clock](https://play.google.com/store/apps/details?id=de.andreas1724.bigdigitalclock&hl=en_US)                     | Screen Reader          | Accommodation     |                        |                |
 | [Aipoly Vision](http://aipoly.com/index.html)                         | Screen Reader          | Accommodation     |                        |                |
 | [My Vision Helper](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |                        |                |
-| WCAG Compliant Applications           |                        | All Team Members  |                        |                |
-| Apple VoiceOver                       | Screen Reader          | All Team Members  |                        |                |
-| Siri                                  | Voice Assistants       | All Team Members  |                        |                |
-| Ergonomic Keyboards                   | Ergonomic - RSI        | All Team Members  |                        |                |
-| Apple Magnifier                       | Magnifier              | All Team Members  |                        |                |
-| [Apple Dictation](https://zapier.com/blog/best-text-dictation-software/#appledictation)                       | Voice Assistants       | All Team Members  |                        |                |
-| [Dragon by Nuance](https://zapier.com/blog/best-text-dictation-software/#dragon)                      | Voice Assistants       | All Team Members  |                        |                |
-| [Gboard](https://zapier.com/blog/best-text-dictation-software/#gboard)                                | Voice Assistants       | All Team Members  |                        |                |
-| [Google Docs voice typing](https://zapier.com/blog/best-text-dictation-software/#googledocs)              | Voice Assistants       | All Team Members  |                        |                |
-| [Letterly](https://zapier.com/blog/best-text-dictation-software/#letterly)                              | Voice Assistants       | All Team Members  |                        |                |
-| [Voicenotes](https://zapier.com/blog/best-text-dictation-software/#voicenotes)                            | Voice Assistants       | All Team Members  |                        |                |
-| JAWS (Job Access With Speech)         | Screen Reader          | Will Not Support  | Undue Hardship         | Est $155,000   |
-| NVDA (Non-Visual Desktop Access)      | Screen Reader          | Will Not Support  | Undue Hardship         | Est $155,000   |
-| Alexa                                 | Voice Assistants       | Will Not Support  | Siri is available      |                |
-| [Microsoft Adaptive Accessories](https://support.microsoft.com/en-us/adaptiveaccessories)       | Ergonomic - RSI        | Will Not Support  | Undue Hardship         | Est $155,000   |
-| [Windows Voice Access](https://zapier.com/blog/best-text-dictation-software/#windowsspeech)                 | Voice Assistants       | Will Not Support  | Undue Hardship         | Est $155,000   |
 
 If you need access to any of these tools or would like to request an accommodation, please contact the `#enterprise-applications`slack channel for assistance.
