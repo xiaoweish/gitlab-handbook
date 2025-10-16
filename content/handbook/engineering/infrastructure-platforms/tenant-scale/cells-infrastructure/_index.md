@@ -3,17 +3,117 @@ title: Cells Infrastructure Team
 description: "Information about the Cells Infrastructure Team"
 ---
 
-## Vision
+## About
 
-The Cells Infrastructure team is responsible for developing key services and components of the Cells architecture. The team also collaborates closely with other infrastructure and development teams on their contributions to Cells.
+The Cells Infrastructure team is responsible for developing key services and components of the [Cells](/handbook/engineering/architecture/design-documents/cells/) architecture. The team also collaborates closely with other infrastructure and development teams on their contributions to Cells.
 
-## Team Members
+### Contact
+
+To get in touch with us, it's best to create an issue [issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues?sort=label_priority_desc&state=opened&first_page_size=50)
+
+For general questions around protocells, feel free to use the Slack channel (internal): [#f_protocells](https://gitlab.enterprise.slack.com/archives/C0609EXHX6F)
+
+To contact the team use the Slack channel (internal): [#g_cells_infrastructure](https://gitlab.enterprise.slack.com/archives/C07URAK4J59)
+
+### Team Members
 
 {{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
 
 ## How We Work
 
 ### Project Management
+
+[Follows Tenant Scale project management guidance](../../operating-system/project-management.md) with one exception: **uses issue status instead of workflow labels**
+
+### Development workflow
+As owners of the issues assigned to them, engineers are expected to keep the status of their issues up to date. When an engineer starts working an issue, they mark it with the "In Dev" status as the starting point and continue updating the issue throughout development.
+As we're also required to update epics for the grand review weekly on a Wednesday the owners of the issue are also expected to provide any relevant updates to the issue they're working on if they're not also the DRI of the epic it belongs to. You can use the duo prompt
+for [Issue Update](ai-prompts.md)
+
+The process primarily follows this diagram:
+```mermaid
+graph LR
+
+  classDef statusNew fill:#6c757d,color:#fff;
+  classDef statusReady fill:#adb5bd,color:#000;
+  classDef statusActive fill:#428BCA,color:#fff;
+  classDef statusComplete fill:#5cb85c,color:#fff;
+  classDef statusWontDo fill:#d9534f,color:#fff;
+  classDef statusBlocked fill:#d9534f,color:#fff;
+
+  A(New):::statusNew
+  B(Ready for development):::statusReady
+  C(In dev):::statusActive
+  D(In review):::statusActive
+  E(Complete):::statusComplete
+  F(Won't do):::statusWontDo
+  G(Blocked):::statusBlocked
+
+  A -- Ready to start --> B
+  B -- Development starts --> C
+  C -- Create MR/s --> D
+  D -- Merged & verified --> E
+  E --> H[Issue Closed]
+  C -- Cannot proceed --> G
+  B -- Cannot proceed --> G
+  G -- Unblocked --> C
+  A -- Not needed --> F
+  F --> I[Issue Closed]
+```
+
+**Code reviews**
+
+Code reviews follow the standard guidelines outlined in this [acceptance checklist](https://docs.gitlab.com/development/code_review/#acceptance-checklist)
+
+**Maintainers**
+
+To become a maintainer of a cells infrastructure owned project use the maintainer template in [cells infrastructure](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team)
+
+#### DRI & Supporting contributors
+
+The [DRI](/handbook/people-group/directly-responsible-individuals/) of an epic
+will be responsible for [making decisions](/handbook/leadership/making-decisions/#making-decisions)
+regarding technical direction of a project. Making a decision will involve
+creating proposals and gathering feedback from peers and the Engineering
+Manager. It also involves reaching out and collaborating with stakeholders
+external to the team when applicable.
+
+The DRI is also responsible for project management, which means
+keeping the epic up to date with relevant issues, removing issues that are no
+longer relevant, and writing weekly updates the automatically generated comment
+in the epic with the following format:
+
+```markdown
+HIGH_LEVEL_SUMMARY
+
+:tada: **achievements**:
+-
+
+:issue-blocked: **blockers**:
+-
+
+:arrow_forward: **next**:
+-
+```
+
+
+#### Issue Status Reference
+
+| Status | Description | When to Use |
+|--------|-------------|-------------|
+| **New** | Initial state for newly created issues | When first creating an issue |
+| **Ready for development** | Issue is ready to be worked on | When all planning is complete issue has been reviewed by a peer and work can begin |
+| **In dev** | Active development is in progress | When a developer is actively working on the issue or MR related to the issue |
+| **In review** | Issues merge requests are under review | When all active MRs relating to the issue are awaiting peer review |
+| **Blocked** | Work cannot proceed due to dependencies | When external dependencies or other issues prevent progress |
+| **Complete** | Work is finished and verified | When the issue is fully implemented, tested, and meets exit criteria |
+| **Won't do** | Issue is being closed without completion | When the issue is no longer applicable or deprioritized |
+| **Duplicate** | Issue is a duplicate of another issue | When the issue is a duplicate of another issue |
+
+#### Issue Descriptions
+
+All issues need to include a description of the work, any identified `action items` or `exit criteria`. When decisions are made regarding implementation details that change the initial description, update the description (and issue title if necessary) so that it always accurately reflects what the issue is implementing or achieving. The issue should also be evaluated by a peer as "Ready for development" to ensure enough context has been provided. We also have a duo agent called *Cells-project-issue-creator* which can be used when creating
+issues in [cells infrastructure](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team)
 
 #### Issue Tracking
 
@@ -32,28 +132,6 @@ For issues tracked in the team's issue tracker or other `gitlab-com/gl-infra` pr
 
 Sometimes we'll need to track issues contained in the `gitlab-org` top-level group. For these issues, we also use GitLab's built-in issue status feature. We track these issues using a [workflow issue board for gitlab-org](https://gitlab.com/groups/gitlab-org/-/boards/9762600). If you need to make an issue in `gitlab-org` please mention @daveyleach by using /cc @daveyleach.
 
-Having two issue boards is not ideal and is a result of our recent reorganization into the Infrastructure Platforms department. Our long-term goal is to minimize the amount of issues that we need to track in the `gitlab-org` group and to primarily use the team's issue tracker in `gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team`.
-
-##### When to Use Issue Status
-
-Issue status should be used to track the current state of work items throughout their lifecycle. Update issue status when:
-
-- **Creating new issues**: All new issues should start with an appropriate status (typically "New" or "Planning breakdown")
-- **Transitioning between work phases**: Update the status whenever work moves from one phase to another (e.g., from "Ready for development" to "In dev")
-- **Indicating blockers or delays**: Use "Blocked" status to communicate when work cannot proceed. Alternatively use `/blocked_by #item, group/project#item, url` quick action. If an issue is blocked by work required from another team please make sure that team is aware and the appropriate labels are applied.
-- **When work needs validation**: Use appropriate validation statuses ("Problem validation", "Solution validation") when research or validation is needed
-- **Showing completion**: Apply "Complete" status when work is finished and verified, closing the issue will also mark an issue as complete
-- **Closing Issues when not complete**: Use the "Won't Do" status when work is not applicable
-
-#### Issue Descriptions
-
-All issues need to include a description of the work, any identified `action items` or `exit criteria`. When decisions are made regarding implementation details that change the initial description, update the description (and issue title if necessary) so that it always accurately reflects what the issue is implementing or achieving.
-
-#### Epic Tracking
-
-[TODO]
-
-### Ways of Working
 
 #### Team Meetings
 
@@ -76,103 +154,6 @@ Each week the EM will review the issue boards. The intent of the review is to:
 - Check on the status of in progress, blocked, and in review issues.
 - Ensure that there are refined issues ready to be worked on. Refined issues are weighted, have sufficient context in the description, and have the **Ready for development** status indicating that it is ready to be worked on.
 - Check that issues are aligned to our roadmap and status updates on relevant epics.
-
-## AI Prompts used by the team
-
-### Weekly Epic Summaries
-
-Each week we have to generate a status report of what happened during the week across in cells infrastructure for tenant scale level reporting.  The following is an AI prompt that can be used to generate this status report
-
-```markdown
-Using this markdown template write a summary for cells infrastructure this week using the most recent epic updates in cells infrastructure
-
-2025-xx-xx Update for Grand Review
-:issue-blocked: Help Needed / Blockers
-
-None this week
-
-:closed_book: To Be Closed
-
-None this week
-
-:star2: Highlights
-
-None this week
-
-```
-
-### Issue Readiness
-
-```markdown
-Evaluate this issue based on the following checklist and provide recommendations
-
-### Core Requirements
-- [ ] **Context**: Team/section identified with labels?
-- [ ] **Problem**: Clear current vs desired state?
-- [ ] **Action**: Next steps with checkboxes or clear options?
-- [ ] **Links**: Parent epic/initiative referenced?
-- [ ] **Specifics**: Exact component/table/index/config names provided where known?
-
-### Discussion Issues Must Have
-- [ ] **Questions**: Specific items needing input listed?
-- [ ] **Stakeholders**: Tagged with reason for involvement?
-- [ ] **Timeline**: Decision or action timeline indicated?
-
-### Labels Present
-- [ ] Category label (e.g., `Category:Cell`)
-- [ ] Team/group label (e.g., `group::cells infrastructure`)
-- [ ] Type label (e.g., `type::maintenance`)
-
-### Communication
-- [ ] Resources/documentation linked?
-
-## Score
-- **Ready**: 80%+ checked
-- **Needs work**: 50-79% checked
-- **Not ready**: <50% checked
-```
-
-### Issue Summary on close
-
-```markdown
-Provide a concise summary to put in issue description upon close, include reference to any threads where research, discussion or data was referenced, create a summary table where appropriate
-```
-
-### Manual Testing Plan Creation
-
-This prompt helps create testing plans for merge requests. Usually requires refinement to specify the testing approach:
-
-```markdown
-Create a manual testing plan for this merge request so I can run it myself.
-```
-
-Example refinement for specific scenarios:
-
-```markdown
-Create a manual testing plan using grpcurl for the new protofiles that are added.
-```
-
-### Code Review and Explanation
-
-During code reviews, use this prompt to understand changes:
-
-```markdown
-Why are the changes in file X needed? What are they doing?
-```
-
-Alternative prompt for more comprehensive analysis:
-
-```markdown
-explain what these changes are doing, why they are necessary, and what other possible alternatives to the current approach are.
-```
-
-### Documentation Updates
-
-During merge requests, check if documentation needs updating:
-
-```markdown
-Should I update any documentation anywhere?
-```
 
 ## Resources
 
