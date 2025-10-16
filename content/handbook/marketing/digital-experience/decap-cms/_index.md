@@ -186,7 +186,7 @@ To access a customer case study, visit Decap at about.gitlab.com/admin, and logi
 
 ### Creating a new Full Event Landing Page
 
-. On the Main Dashboard :house:, select `Event - Full Event Pages` from the left hand sidebar. You should see the existing event pages listed.
+1. On the Main Dashboard :house:, select `Event - Full Event Pages` from the left hand sidebar. You should see the existing event pages listed.
 1. Click the `New Event - Full Event Pages` button at the top of the page.
 1. Fill in the fields:
 
