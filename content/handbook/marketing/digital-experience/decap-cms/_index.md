@@ -186,19 +186,19 @@ To access a customer case study, visit Decap at about.gitlab.com/admin, and logi
 
 ### Creating a new Full Event Landing Page
 
-1. On the Main Dashboard :house:, select `Event - Full Event Pages` from the left hand sidebar. You should see the existing event pages listed.
-2. Click the `New Event - Full Event Pages` button at the top of the page.
-3. Fill in the fields:
+. On the Main Dashboard :house:, select `Event - Full Event Pages` from the left hand sidebar. You should see the existing event pages listed.
+1. Click the `New Event - Full Event Pages` button at the top of the page.
+1. Fill in the fields:
 
 - **Config**: URL is the filename/slug of your event. So if you'd like your event to be at `about.gitlab.com/events/my-event-name`, this field should be `my-event-name` 
 - **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field.
 - **Content**: These are customizable blocks, which you can click `Add content blocks` and select different types of content from the dropdown. You can delete content blocks, or drag and drop them to reorder. Details on each content block below.
 
-4. Save your changes by clicking Save at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
-5. Visit the list of merge requests and find the one with your Event title.
-6. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
-7. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request.
-8. Merge your MR, and the changes will be live on the site after about 15 minutes.
+1. Save your changes by clicking Save at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
+1. Visit the list of merge requests and find the one with your Event title.
+1. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
+1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request.
+1. Merge your MR, and the changes will be live on the site after about 15 minutes.
 
 ### Content Blocks
 
@@ -286,30 +286,30 @@ To access a customer case study, visit Decap at [about.gitlab.com/admin](https:/
 ### Creating a new Customer Case Study
 
 1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order. 
-2. Click the `New Customers Case Studies` button at the top of the page. 
-3. Fill in the fields:
+1. Click the `New Customers Case Studies` button at the top of the page. 
+1. Fill in the fields:
 
-  - **Config**: Size, Region, and Industry dropdowns are used for filtering on the [All Customers page](https://about.gitlab.com/customers/all/)
-  - **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field. 
-  - **Content**: This is what displays on the webpage.
-  - **Name**: Company name. This will also create the url by taking the company name, converting it to lowercase, and adding hyphens where any spaces are. i.e. `/my-case-study/`
-  - **Logo**: Select `Choose an Image`, and upload the logo to Cloudinary so that it can be used throughout the website
-  - **Hero Heading**: The large text that appears above the hero image. 
-  - **Hero image**: Upload or select an existing image from Cloudinary
-  - **Image Attribution**: If the hero image requires a source or credit from a photographer, you can place it here. [Example](https://about.gitlab.com/customers/deutsche-bahn-ag/)
-  - **3 Benefits**: will appear above your hero image. Please note that the `icon` should be one of the icons listed [here](https://slippers.gitlab.com/?path=/story/foundations-icons--icons), with the exact spelling/capitalization.
-  - **Industry/Location/Solution/Employee count**: Appear below the hero image
-  - **3 Stats**: These appear on the left hand side of the page, and move as you scroll. 
-  - **Headline**: Appears in bold at the top of the article
-  - **Summary**: Right below the headline 
-  - **Quote**: Will have a purple background
-  - **Content**: Can have as many sections as you'd like.
+- **Config**: Size, Region, and Industry dropdowns are used for filtering on the [All Customers page](https://about.gitlab.com/customers/all/)
+- **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field. 
+- **Content**: This is what displays on the webpage.
+- **Name**: Company name. This will also create the url by taking the company name, converting it to lowercase, and adding hyphens where any spaces are. i.e. `/my-case-study/`
+- **Logo**: Select `Choose an Image`, and upload the logo to Cloudinary so that it can be used throughout the website
+- **Hero Heading**: The large text that appears above the hero image. 
+- **Hero image**: Upload or select an existing image from Cloudinary
+- **Image Attribution**: If the hero image requires a source or credit from a photographer, you can place it here. [Example](https://about.gitlab.com/customers/deutsche-bahn-ag/)
+- **3 Benefits**: will appear above your hero image. Please note that the `icon` should be one of the icons listed [here](https://slippers.gitlab.com/?path=/story/foundations-icons--icons), with the exact spelling/capitalization.
+- **Industry/Location/Solution/Employee count**: Appear below the hero image
+- **3 Stats**: These appear on the left hand side of the page, and move as you scroll. 
+- **Headline**: Appears in bold at the top of the article
+- **Summary**: Right below the headline 
+- **Quote**: Will have a purple background
+- **Content**: Can have as many sections as you'd like.
 
-4. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review. 
-5. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
-6. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
-7. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request. 
-8. Merge your MR, and the changes will be live on the site after about 15 minutes. 
+1. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review. 
+1. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
+1. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
+1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request. 
+1. Merge your MR, and the changes will be live on the site after about 15 minutes. 
 
 ### Editing an existing Customer Case Study
 
