@@ -4,7 +4,7 @@ description: "This page provides end-user guides on how to activate, enable, or 
 ---
 <link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
 
-### Overview (Preferred)
+### Overview
 
 The GitLab CorpSec and Enterprise Applications teams are committed to ensuring accessibility across our applications for the widest possible audience. We actively work to support all team members by enabling services and features already available within the products we use.
 
@@ -20,7 +20,7 @@ MacOS has features that support the following:
 
 3. [Speech](https://support.apple.com/guide/mac-help/speech-mchl6972f04a/15.0/mac/15.0) - Live Speech, Personal Voice
 
-To activate these features, you can access them by going to System Settings and selecting Accessibility. If you need help with anything, you may reach out to #it_help on Slack.
+To enable these features, go to System Settings and select Accessibility. For any assistance, contact #it_help on Slack.
 
 ### WCAG Compliant Applications
 
