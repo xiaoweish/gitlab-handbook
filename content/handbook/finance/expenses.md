@@ -107,7 +107,7 @@ GitLab's Global Travel & Expense Policy is meant to provide guidance to all Team
 
 All business related flights need to be booked through Navan, and will be paid by GitLab travel card. For each flight search, Navan determines the price in real time. Also to note that while it is sometimes possible to find a cheaper flight outside of Navan, we get overall better rates in the aggregate with the buying power of the whole company. Even if a flight is cheaper outside of Navan, please book in Navan. Also submit a request under the `Expenses -> Travel Related Expenses` page of [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/) with screenshots of Navan's rate and the other airlines rate so the Expense team can address with Navan.
 
-#### Advance Purchase
+##### Advance Purchase
 
 - Team Members should make air reservations as early as possible, in order to take advantage of discounted fares. Travelers will ideally book:
   - Domestic: At least 14 days in advance
@@ -115,15 +115,15 @@ All business related flights need to be booked through Navan, and will be paid b
 
 The airfare policy in Navan is set up as a "Dynamic Policy" which calculates a fair market price for every search based on travel dates and destinations. Any purchases that are over 20% of the Dynamic Policy will be flagged for further review by your manager. Also note that anything booked outside of Navan will flag as "Out of Policy", and will need to be reviewed by your manager and the AP team.
 
-#### Class of Service
+##### Class of Service
 
 - One class of upgrade is permitted with Manager approval for team members over 6'5"/2m in height.
 
-#### Domestic Flights
+##### Domestic Flights
 
 - **Flights over 5 hours of consecutive flight time** - For domestic flights with a duration greater than 5 hours of consecutive flight time (each segment must be 5+ hours), team members are authorized to book the next class up from standard economy as long as it is below business class.
 
-#### International Flights
+##### International Flights
 
 - **Flights greater than 5 hours of consecutive flight time** - For international flights with a duration greater than 5 hours of consecutive flight time (each segment must be 5+ hours), team members are authorized to book the next class up from standard economy as long as it is below business class.
 - **Flights exceeding 8 hours of consecutive flight time** - For those who travel frequently, defined as 3 or more trips per quarter internationally on flights of 8 hrs+ continuous flight time (minimum 6 flight segments with 8+ hours per segment), business class is permitted when traveling for any of the following reasons:
@@ -131,12 +131,12 @@ The airfare policy in Navan is set up as a "Dynamic Policy" which calculates a f
   - Speaking engagement
   - Representing GitLab at a conference
 
-#### Frequent Flyer Programs
+##### Frequent Flyer Programs
 
 - Participation in frequent flyer programs must not influence airfare selection if it results in an out-of-policy option.
 - Team Members may use personal frequent flyer miles or points for upgrades on business travel, however, Team Members will not be reimbursed for any respective charges.
 
-#### Cancellations, Unused Tickets and Exchanges
+##### Cancellations, Unused Tickets and Exchanges
 
 - Team Members are responsible for canceling trips that they will no longer be able to attend.
 - Flight cancellations typically result in flight credit/unused tickets that can be used going forward.
@@ -144,7 +144,7 @@ The airfare policy in Navan is set up as a "Dynamic Policy" which calculates a f
 - Team Members may not personally benefit from any unused airline tickets.
 - Please reach out to Navan Support if you need to change a flight.
 
-#### Common Out-of-policy Airfare Flags in Navan
+##### Common Out-of-policy Airfare Flags in Navan
 
 - The system automatically flags the following as out-of-policy:
   - Flight price selected is more expensive than the cheapest option + our buffer
@@ -157,7 +157,7 @@ The airfare policy in Navan is set up as a "Dynamic Policy" which calculates a f
 **Expense Type / Navan Policy Category:** Airfare
 {{% /panel %}}
 
-### Car Rental
+#### Car Rental
 
 - Rental Cars are reimbursable and should be booked through Navan, up to the intermediate car class, with a 7 day booking lead time. Rental Cars are reimbursable and should be booked through Navan, up to the intermediate car class, with a 7 day booking lead time.
 - Please note that anything booked outside of Navan will flag as "Out of Policy", and will need to be reviewed by your manager and the AP team.
@@ -165,7 +165,7 @@ The airfare policy in Navan is set up as a "Dynamic Policy" which calculates a f
 - Team Members can claim gas expenses but not mileage, when renting a car.
 - Fuel at $300 limit per day.
 
-#### Additional Car Rental Guidelines
+##### Additional Car Rental Guidelines
 
 **A. Third Party Liability**
 
@@ -190,7 +190,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Rental cars
 {{% /panel %}}
 
-### Hotels
+#### Hotels
 
 - To be booked in Navan. When booked outside Navan - approval required by Manager and AP Admin.
 - When you book Hotels through Navan Travel, the costs will need to be charged to a personal credit card.
@@ -204,20 +204,20 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 - Conference hotel room blocks or Corporate Events organized blocks will still need to be charged to a personal credit card and then submitted for reimbursement via Navan Expense.
 - Always bring a credit card with you when traveling for company business if you have one. Hotels will generally expect you to have a physical credit card to present upon check-in. This credit card will be kept on file for the duration of your stay. Even if your lodging was pre-paid by the company or by using a company credit card, the Hotel may still require a card to be on file for "incidentals".
 
-#### Additional Hotel Guidelines
+##### Additional Hotel Guidelines
 
 - Dry cleaning is allowable if the stay is over 5 days. Room service is allowable as a meal for e.g. breakfast/lunch/dinner.
 - Meals are to be segregated from the hotel bill and tagged under "Meals Company Provided" Category.
 - Parking must be segregated and tagged under "Transportation".
 - Movies, mini bars are not allowed as a claim.
 
-#### Booking accommodations through Airbnb
+##### Booking accommodations through Airbnb
 
-- To be booked on the AIRBNB platform. Same restrictions in amount applies as the hotel expense.
+- To be booked on the Airbnb platform. Same restrictions in amount applies as the hotel expense.
 - Booking through Airbnb is permitted if it is cheaper than a hotel stay for your trip
 - Team Member to submit a manual expense in Navan using expense type "Lodging" and attach the receipt/invoice.
 
-#### Self Stay Incentive Policy
+##### Self Stay Incentive Policy
 
 - If you decide to stay with friends or family instead of a hotel / Airbnb for a business trip, you may expense up to a $50 appropriate host/hostess gift.
 
@@ -225,7 +225,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Lodging
 {{% /panel %}}
 
-### Meals: Company Provided while Traveling
+#### Meals: Company Provided while Traveling
 
 - Meals while traveling on Company business  are reimbursable, up to $100 USD (or local equivalent currency) per day.
 - Each Team Member must submit their own receipts for reimbursement, so ensure to separate billing when going to meals with groups of Team Members. If this is not practicable to do due to the group size, then the most senior Team Member present should pay the bill and submit for reimbursement.
@@ -237,7 +237,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Traveling: meals for myself
 {{% /panel %}}
 
-### Traveling: Team Events and Meals
+#### Traveling: Team Events and Meals
 
 - To be used for team activities and food/beverages.
 - Each Team Member must submit their own receipts for reimbursement, so ensure to separate billing when going to meals with groups of Team Members. If this is not practicable to do due to the group size, then the most senior Team Member present should pay the bill and submit for reimbursement.
@@ -249,7 +249,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Traveling: Team Events and meals
 {{% /panel %}}
 
-### Mileage
+#### Mileage
 
 - Based on Mileage driven and calculated by Navan. Team Members are prompted by Navan to enter their start and end locations.
 - Mileage is reimbursed according to local law, e.g.  US rate per mile, rate per km in the Netherlands, or rate in Belgium. Refer to "How Mileage Rates are Based" section below.
@@ -257,7 +257,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 - Please include a reason for the trip in the description box.
 - Team Members cannot claim both mileage and Electric Vehicle charging fees.
 
-#### How Mileage Rates are Based
+##### How Mileage Rates are Based
 
 - The mileage rate is based on your legal entity's mileage rates for the current year. These will be updated yearly for tax compliance.
 - However, for the following entities (due to limited visibility online), the default rate is set at $.50/mile… so please update the rate on your mileage if needed to match your local compliance laws: GitLab IT BV, GitLab Korea and GitLab Japan.
@@ -266,7 +266,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Distance Driven
 {{% /panel %}}
 
-### Train
+#### Train
 
 - The Train policy in Navan is set up as a "Dynamic Policy" which calculates a fair market price for every search based on travel dates and destinations. Any purchases that are over 20% of the Dynamic Policy will be flagged for further review by your manager.  Also note that anything booked outside of Navan will flag as "Out of Policy", and will need to be reviewed by your manager and the AP team.
 - Trains booked through Navan will be paid by GitLab travel card.
@@ -280,7 +280,7 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Train travel
 {{% /panel %}}
 
-### Transportation/Parking
+#### Transportation/Parking
 
 - Parking, Tolls, Taxi, Uber pertaining to travel to/from GitLab events, clients, or conferences is acceptable. Team Members are not permitted to expense both fuel/EV charging fees and mileage.
 - Full Description of Trip should be stated in the Description box.
@@ -292,9 +292,9 @@ In the event of an accident resulting in damage to the rental car, the Non-US re
 **Expense Type / Navan Policy Category:** Public transport, tolls & parking
 {{% /panel %}}
 
-### Travel (Other)
+#### Travel (Other)
 
-#### Travel Dates - Days before and after
+##### Travel Dates - Days before and after
 
 The company will cover all work-related travel expenses. This includes lodging and meals during the part of the trip that is work-related. Depending on the distance of your travel, it can also include one day before and one day after the work related business. For example, if you are attending a 3 day conference in a jet lag-inducing location, the company will cover your lodging and meals those 3 days as well as one day before and one day after.
 
@@ -414,9 +414,9 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
 
-## Approved WFH Equipment List
+##### Approved WFH Equipment List
 
-### Computer Equipment/Other
+###### Computer Equipment/Other
 
 - Keyboard
 - Mouse
@@ -430,19 +430,19 @@ The company will cover all work-related travel expenses. This includes lodging a
 - Replacement for Laptop battery
 - Replacement for Laptop charger
 
-### Furniture
+###### Furniture
 
 - Desk or Work Table
 - Ergonomic office chair
 - Footrest
 - Laptop Stand
 
-### Lighting & Environmental
+###### Lighting & Environmental
 
 - Desk Lamp or task lighting
 - Whiteboard or bulletin board
 
-### Other
+###### Other
 
 - Printer, scanner, or all-in-one device
 - Shredder
@@ -455,7 +455,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Work from home
 {{% /panel %}}
 
-### Team Member Significant Life Events and Team Member Gifts
+#### Team Member Significant Life Events and Team Member Gifts
 
 - Cash or cash equivalents, such as gift cards, are not allowed; Qualified gifts are capped at $125 per transaction.
 - Managers are able to send Gifts and Flowers on behalf of their team members in acknowledgment of significant life events such as well wishes ahead of surgery, or the loss of a loved one. Baby gifts are not reimbursable as GitLab already sends them a [gift](/handbook/people-group/celebrations/#new-parent-swag).
@@ -475,7 +475,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - **Classification:** EmployeeGiftsFlowers
 {{% /panel %}}
 
-### Internet
+#### Internet
 
 - Monthly service charges for the internet are reimbursable, but GitLab will not reimburse for any initial setup, equipment, change fees, or monthly insurance charges.
 - Please expense internet costs monthly, reflecting current charges only (even if you pay by a different cadence).
@@ -494,12 +494,12 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Internet access
 {{% /panel %}}
 
-### Laptops, insurance and repairs
+#### Laptops, insurance and repairs
 
 - All laptops are purchased through GitLab unless a Team Member is in a region where GitLab cannot deliver a laptop.
 - Team Member laptops can be refreshed after three years of employment. If a Team Member needs a replacement laptop due to damage, they must reach out to IT via an issue before purchasing a new one. See [Laptop handbook page](/handbook/security/corporate/end-user-services/access-requests/) for your reference.
 
-#### Repairs to company issued equipment
+##### Repairs to company issued equipment
 
 - If you need to replace a battery, laptop charger, or something small that does not affect the productivity or speed of the device, please go ahead and get that small item replaced and expensed.
 - The category to use in Navan is 'Office Supplies'.
@@ -514,7 +514,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Office Supplies
 {{% /panel %}}
 
-### Marketing- related expenses
+#### Marketing- related expenses
 
 - Small purchases for marketing events which are under $5,000 USD and which cannot be paid through the Procurement Process (Zip) are reimbursable.
 - Up to $5,000 can be expensed via Navan.
@@ -527,7 +527,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - **GL Code COGS:** Multiple- will be required to choose GL account
 {{% /panel %}}
 
-### Meals with Clients and Partners
+#### Meals with Clients and Partners
 
 - Team Members are prohibited from providing anything of value, including meals, to any government official, government Team Member, or government representative (including any government prospects and government customers).
 - Meals are otherwise reimbursable, however Team Members should be mindful of budget while claiming meals with clients and partners.
@@ -540,15 +540,15 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Entertaining clients
 {{% /panel %}}
 
-### Office Supplies & consumables
+#### Office Supplies & consumables
 
 - To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
 ![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
 
-## Approved Office Supplies List
+##### Approved Office Supplies List
 
-### Office Supplies
+###### Office Supplies
 
 - Printer ink, toner, and paper
 - Stapler
@@ -562,7 +562,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Office Supplies
 {{% /panel %}}
 
-### Phone Service
+#### Phone Service
 
 - Monthly service charges for cell phones are reimbursable for Team Members whose phones are vital to their position.
 - Actual cell phone, phone accessories and family plans are not reimbursable.
@@ -577,7 +577,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Cell phone
 {{% /panel %}}
 
-### Postage/Shipping/Customs Fees
+#### Postage/Shipping/Customs Fees
 
 - Postage/shipping/custom charges related to the sending and or receiving of work documentation or special packages can be reimbursed.
 - Limit is set at $100.00 per transaction before being flagged for approval.
@@ -586,7 +586,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** Shipping & postage
 {{% /panel %}}
 
-### Professional dues, membership fees
+#### Professional dues, membership fees
 
 - For bar license dues / fees, Team Members who are employed by GitLab as an attorney will supply evidence of payment for such fees and expensed via Navan.
 - Other costs associated with professional dues and membership fees are reimbursable and an approved completed G&D issue will need to be noted in the expense report upon submission.
@@ -597,20 +597,20 @@ The company will cover all work-related travel expenses. This includes lodging a
 **Expense Type / Navan Policy Category:** G&D (Growth & Development)
 {{% /panel %}}
 
-### Software
+#### Software
 
 - No software subscriptions are reimbursable.
 - Team Members that would like to purchase software will need to go through the Procurement process.
 - Please follow the Guidance from the [Individual Use Software Handbook Page](/handbook/finance/procurement/individual-use-software/).
 
-### Swag
+#### Swag
 
 - All Swag related to customers, your team, events, giveaways, TMRG's, etc., are not to be expensed.
 - For conferences, any gifts or swag related items to be given out are not to be expensed.
 - Please refer to the [Merchandise Workflow Guidance](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#swag-shop) in the Handbook.
 - Exceptions are only reimbursable with approval from the VP of department or the Swag team.
 
-### Team Building
+#### Team Building
 
 - To be used for team activities and food/beverages associated with special team events. Amount allowed is dependent on their department budget for the year.
 - Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation) and tagging the classification to "FY26 Team Building Budget"
@@ -627,7 +627,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - **Classification:** FY26 Team Building Budget
 {{% /panel %}}
 
-### Training/Tuition
+#### Training/Tuition
 
 - All costs associated with training or tuition are reimbursable.
 - An approved [completed G&D issue](/handbook/people-group/learning-and-development/growth-and-development/) will need to be noted in the expense report upon submission.
@@ -642,7 +642,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - **GL Code COGS:** 5065 - Training & Development COGS
 {{% /panel %}}
 
-### VPN Subscription
+#### VPN Subscription
 
 - Please read [Why We Don't Have A Corporate VPN](/handbook/security/product-security/security-platforms-architecture/security-architecture/zero-trust/#why-we-dont-have-a-corporate-vpn), and check out our [Personal VPN](/handbook/tools-and-tips/personal-vpn/) page regarding usage at GitLab.
 - Policy is set at $150 per year.
@@ -658,7 +658,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - **GL Code COGS:** 5060 - Software Subscriptions COGS
 {{% /panel %}}
 
-### Visas/Permits/Covid Tests
+#### Visas/Permits/Covid Tests
 
 - Travel Visas, Travel Permits, Covid Tests pertaining to travel to/from GitLab events, clients, or conferences is acceptable.
 - Please provide a detailed description of expenses in the description box.
