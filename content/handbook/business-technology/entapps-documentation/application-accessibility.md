@@ -37,7 +37,7 @@ Most SaaS applications support the Web Content Accessibility Guidelines (WCAG) i
 
 ### Accommodation Tools
 
-GitLab provides a range of **Accommodation-only tools** designed to support team members who may require additional accessibility assistance. These tools are available upon request and aim to ensure an inclusive and productive work environment for everyone.
+GitLab provides a range of accessibility and accommodation tools designed to support all team members and ensure an inclusive, productive work environment. Some tools are available to everyone, while accommodation-only tools can be requested as needed.
 
 The following table includes both accessibility solutions available to all team members that can be requested as needed.
 
