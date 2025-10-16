@@ -3,36 +3,15 @@ title: "AI Prompts"
 description: "A library of useful prompts for Duo and other AI tools used by our team"
 ---
 
-### Weekly Epic Summaries
+← [Back to Cells Infrastructure Team](_index.md)
 
-Each week we have to generate a status report of what happened during the week across in cells infrastructure for tenant scale level reporting.  The following is an AI prompt that can be used to generate this status report
+This page contains AI prompts organized by workflow stages to support our [Development Workflow](_index.md#development-workflow) and team processes.
 
-```markdown
-Using this markdown template write a summary for cells infrastructure this week using the most recent epic updates in cells infrastructure. Include links.
-
-2025-xx-xx Update for Grand Review
-:issue-blocked: Help Needed / Blockers
-
-None this week
-
-:closed_book: To Be Closed
-
-None this week
-
-:star2: Highlights
-
-None this week
-
-```
-### Issue Update
-
-Each week we have to generate a status report for epics, this can be made more accurate by also updating child issues
-
-```markdown
-Can you provide a status update for this issue by looking at issue discussion and MR progress to give a very concise summary of last 7 days activity. Include links.
-```
+## Issue Management & Planning
 
 ### Issue Readiness
+
+Use this prompt to evaluate if an issue is ready for development, following our [Issue Status Reference](_index.md#issue-status-reference):
 
 ```markdown
 Evaluate this issue based on the following checklist and provide recommendations
@@ -63,11 +42,21 @@ Evaluate this issue based on the following checklist and provide recommendations
 - **Not ready**: <50% checked
 ```
 
-### Issue Summary on close
+### Issue Update
+
+Use this prompt for weekly issue updates as part of our [Development Workflow](_index.md#development-workflow):
+
+```markdown
+Can you provide a status update for this issue by looking at issue discussion and MR progress to give a very concise summary of last 7 days activity. Include links.
+```
+
+### Issue Summary on Close
 
 ```markdown
 Provide a concise summary to put in issue description upon close, include reference to any threads where research, discussion or data was referenced, create a summary table where appropriate
 ```
+
+## Development & Code Review
 
 ### Manual Testing Plan Creation
 
@@ -103,4 +92,28 @@ During merge requests, check if documentation needs updating:
 
 ```markdown
 Should I update any documentation anywhere?
+```
+
+## Team Reporting & Communication
+
+### Weekly Epic Summaries
+
+Use this prompt for generating status reports for our [Team Meetings](_index.md#team-meetings) and grand review updates:
+
+```markdown
+Using this markdown template write a summary for cells infrastructure this week using the most recent epic updates in cells infrastructure. Include links.
+
+2025-xx-xx Update for Grand Review
+:issue-blocked: Help Needed / Blockers
+
+None this week
+
+:closed_book: To Be Closed
+
+None this week
+
+:star2: Highlights
+
+None this week
+
 ```

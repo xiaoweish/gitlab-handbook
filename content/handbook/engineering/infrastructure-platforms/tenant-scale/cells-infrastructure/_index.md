@@ -10,6 +10,13 @@ components of the [Cells](/handbook/engineering/architecture/design-documents/ce
 architecture. The team also collaborates closely with other infrastructure and
 development teams on their contributions to Cells.
 
+## Documentation Navigation
+
+This page provides an overview of the Cells Infrastructure team. For specific workflows and processes, see:
+
+- **[Decision-Making & Transparency Guidelines](process.md)** - How we make decisions and maintain transparency
+- **[AI Prompts](ai-prompts.md)** - Library of AI prompts for common team workflows
+
 ### Team Members
 
 {{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
@@ -29,8 +36,7 @@ To contact the team use the Slack channel (internal):
 
 ### Project Management
 
-[Follows Tenant Scale project management guidance](../../operating-system/project-management.md)
-with one exception: **uses issue status instead of workflow labels**
+[Follows Tenant Scale project management guidance](../operating-system/project-management.md)with one exception: **uses issue status instead of workflow labels**
 
 #### DRI & Supporting contributors
 
@@ -41,6 +47,8 @@ regarding technical direction of a project. Making a decision will involve
 creating proposals and gathering feedback from peers and the Engineering
 Manager. It also involves reaching out and collaborating with stakeholders
 external to the team when applicable.
+
+For detailed guidance on decision-making authority and transparency practices, see our [Decision-Making & Transparency Guidelines](process.md).
 
 The DRI is also responsible for project management, which means keeping the epic
 up to date with relevant issues, removing issues that are no longer relevant,
@@ -94,7 +102,9 @@ what the issue is implementing or achieving. The issue should also be evaluated
 by a peer as "Ready for development" to ensure enough context has been provided.
 We also have a duo agent called *Cells-project-issue-creator* which can be used
 when creating issues in
-[cells infrastructure](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team)
+[cells infrastructure](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team).
+
+For help with issue creation and evaluation, see our [AI Prompts](ai-prompts.md) including the Issue Readiness and Issue Summary prompts.
 
 #### Issue Status Reference
 
@@ -121,6 +131,7 @@ they're not also the DRI of the epic it belongs to. You can use the duo prompt
 for [Issue Update](ai-prompts.md)
 
 The process primarily follows this diagram:
+
 ```mermaid
 graph LR
 
@@ -173,6 +184,8 @@ to:
 - Share information that the team should know
 - Team discussions (process, roadmaps/upcoming work, company items, etc.)
 
+For generating weekly status reports and epic summaries for these meetings, see the [AI Prompts](ai-prompts.md) for Weekly Epic Summaries.
+
 ### Geekbot/Status Updates
 
 We use an integration with Slack, Geekbot, to provide updates on work in
@@ -200,3 +213,17 @@ Each week the EM will review the issue boards. The intent of the review is to:
 - [Team Member Assigned Issues Board](https://gitlab.com/groups/gitlab-com/-/boards/8981056)
 - [Issue Board gl-infra](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/9026689)
 - [Issue Board gitlab-org](https://gitlab.com/groups/gitlab-org/-/boards/7739216)
+
+## Related Documentation
+
+### Team Process & Guidelines
+
+- **[Decision-Making & Transparency Guidelines](process.md)** - Guide on how we make decisions, escalation paths, and documentation principles
+- **[AI Prompts](ai-prompts.md)** - Collection of AI prompts for issue management, code reviews, testing, and status reporting
+
+### External Resources
+
+- [Tenant Scale project management guidance](../operating-system/project-management.md)
+- [GitLab DRI Handbook](/handbook/people-group/directly-responsible-individuals/)
+- [GitLab Decision Making Guidelines](/handbook/leadership/making-decisions/#making-decisions)
+- [Code Review Acceptance Checklist](https://docs.gitlab.com/development/code_review/#acceptance-checklist)
