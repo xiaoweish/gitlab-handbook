@@ -41,20 +41,20 @@ GitLab provides a range of accessibility and accommodation tools designed to sup
 
 The following table lists accessibility solutions that can be requested as needed.
 
-| **Solution Name**                         | **Category**              | **Availability**      | **Reason**                 | **Estimated Cost**|
-|---------------------------------------|------------------------|-------------------|------------------------|----------------|
-| Hearing Aids                          | Hearing Aids           | Accommodation     |                        |                |
-| Humanware Braile Devices              | Braile Device          | Accommodation     |                        |                |
-| Humanware Magnifier                   | Magnifier              | Accommodation     |                        |                |
-| [Be My Eyes](https://www.bemyeyes.com/)                            | Screen Reader          | Accommodation     |                        |                |
-| [TapTapSee](https://taptapseeapp.com/)                             | Screen Reader          | Accommodation     |                        |                |
-| [Lookout By Google](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal)                    | Screen Reader          | Accommodation     |                        |                |
-| [Seeing AI](https://apps.apple.com/ke/app/seeing-ai/id999062298)                            | Screen Reader          | Accommodation     |                        |                |
-| [Supersense](https://www.supersense.app/)                            | Screen Reader          | Accommodation     |                        |                |
-| [Cash Reader](https://iphonearena.com/cash-reader-review-money-identifier-app-for-blind/)                          | Screen Reader          | Accommodation     |                        |                |
-| [AccessNote](https://www.iaccessibility.com/apps/low-vision/index.cgi/product?ID=4)                            | Screen Reader          | Accommodation     |                        |                |
-| [Big Digital Clock](https://play.google.com/store/apps/details?id=de.andreas1724.bigdigitalclock&hl=en_US)                     | Screen Reader          | Accommodation     |                        |                |
-| [Aipoly Vision](http://aipoly.com/index.html)                         | Screen Reader          | Accommodation     |                        |                |
-| [My Vision Helper](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |                        |                |
+| **Solution Name**                         | **Category**              | **Availability**      |
+|---------------------------------------|------------------------|-------------------|
+| Hearing Aids                          | Hearing Aids           | Accommodation     |
+| Humanware Braile Devices              | Braile Device          | Accommodation     |
+| Humanware Magnifier                   | Magnifier              | Accommodation     |
+| [Be My Eyes](https://www.bemyeyes.com/)                            | Screen Reader          | Accommodation     |
+| [TapTapSee](https://taptapseeapp.com/)                             | Screen Reader          | Accommodation     |
+| [Lookout By Google](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal)                    | Screen Reader          | Accommodation     |
+| [Seeing AI](https://apps.apple.com/ke/app/seeing-ai/id999062298)                            | Screen Reader          | Accommodation     |
+| [Supersense](https://www.supersense.app/)                            | Screen Reader          | Accommodation     |
+| [Cash Reader](https://iphonearena.com/cash-reader-review-money-identifier-app-for-blind/)                          | Screen Reader          | Accommodation     |
+| [AccessNote](https://www.iaccessibility.com/apps/low-vision/index.cgi/product?ID=4)                            | Screen Reader          | Accommodation     |
+| [Big Digital Clock](https://play.google.com/store/apps/details?id=de.andreas1724.bigdigitalclock&hl=en_US)                     | Screen Reader          | Accommodation     |
+| [Aipoly Vision](http://aipoly.com/index.html)                         | Screen Reader          | Accommodation     |
+| [My Vision Helper](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |
 
 If you need access to any of these tools or would like to request an accommodation, please contact the `#enterprise-applications`slack channel for assistance.
