@@ -221,9 +221,8 @@ This approach enables safe, parallel execution of multiple tests—each with its
 
 **Test Reporting** - Test reports would capture the exact feature gate configuration and environment context used for each test. This would aid in debugging by connecting test failures to specific gate states.
 
-Here's an example of testing on Dedicated Using Feature Gates During Development:
+Here's an example of testing on Dedicated using Feature Gates during development:
 
-While developing a new feature for GitLab Dedicated, teams can leverage feature gates to safely validate and iterate before general availability:
 
 **Development Phase** -  The feature is implemented behind a feature gate, which is disabled by default on all Dedicated instances. 
 
@@ -282,7 +281,7 @@ In case feature groups change function or get dissolved, feature gates in posess
   | Environment | Restrictions                          |
   | ----------- | ------------------------------------- |
   | Dev         | All devs can create & toggle          |
-  | Staging     | anyone can toggle                     |
+  | Staging     | Anyone can toggle                     |
   | Production  | Feature groups can toggle             |
   | Cell (X/Y)  | Role-based per cell                   |
 
@@ -292,19 +291,19 @@ In case feature groups change function or get dissolved, feature gates in posess
       1. **Creation**: Feature developer creates via Feature Gate platform
       2. **Review**: Product Manager approves rollout plan
       3. **Deployment**: Automated deployment through CI/CD
-      4. **Activation**: automated rollout based on rules
+      4. **Activation**: Automated rollout based on rules
       5. **Monitoring**: Automated alerts for gate state changes
       6. **Cleanup**: Scheduled cleanup with Product Manager and EM confirmation
 
   - Emergency Procedures
       1. **Incident Detection**: SRE/Infra/RM identifies gate-related issues
-      2. **Immediate Response**: emergency rollback manual or automated using rules
+      2. **Immediate Response**: Emergency rollback manual or automated using rules
       3. **Escalation**: Product Manager notified for business impact assessment
       4. **Resolution**: Coordinated fix with Feature developer, EM, SRE and Release Manager
   
-- Every feature gate state change is logged eliminating the  need for rollout issues.  
+- Every feature gate state change is logged eliminating the need for rollout issues.  
 
-- Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. slack).
+- Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. Slack).
   
 - A comprehensive dashboard would be provided showing the status of all gates across environments and platforms showing the impact of each feature gate state change on our systems. This would cover the needs of Developers, SRE, and Product Managers.
 
@@ -334,7 +333,7 @@ This where Feature Gates enhance this model by making each Cell operationally au
   - Workflow 1:
     > GitLab Controls Instance Features → Group Owners Enable → Project Maintainers Configure → Users Opt-in
   - Workflow 2:
-    > GitLab Controls Instance Features → Organisation Owners Enable → Users Opt-in
+    > GitLab Controls Instance Features → Organization Owners Enable → Users Opt-in
   - GitLab would control which features to be available via a **tiered enablement model**, example:
     - **Platform Level (Admin Panel):**
       - New section: "Admin Area > Settings > Feature Availability" with subsections for:
@@ -445,7 +444,7 @@ This where Feature Gates enhance this model by making each Cell operationally au
 #### Dependencies
 
 - Admin panel: Feature configuration UI.
-- Organisation, Project and User settings: Feature configuration.
+- Organization, Project and User settings: Feature configuration.
 - Operator driven Feature configuration: Dedicated Commercial & Gov.
 - Aligned rollout process with clear ownership.
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
@@ -455,40 +454,40 @@ This where Feature Gates enhance this model by making each Cell operationally au
 
 #### Scenario 1: A new feature without any preview stage
 
-- If we have a feature that will not require a preview stage (Experiment or Beta) it will begin in the Discovery stage with an assigned feature gate.
+- If we have a feature that will not require a preview stage (Experiment or Beta), it will begin in the Discovery stage with an assigned feature gate.
 
-- In this workflow the feature gate acts as a simple control to enable a feature.
+- In this workflow, the feature gate acts as a simple control to enable a feature.
 
 - **Workflow:**  
-    1. In the first rollout the gate will be OFF
+    1. In the first rollout, the gate will be OFF.
     2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
-    3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
-    4. The feature may or may not require adjustments, when ready they will enable a gradual rollout that will safely increase the functionality exposure to our users.
-    5. When the feature hits a full rollout and is stable for a while, it can be defaulted to ON and later gate is removed from the codebase. Effectively moving the feature to the Public Availability stage.
+    3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members.
+    4. The feature may or may not require adjustments. When ready, they will enable a gradual rollout that will safely increase the functionality exposure to our users.
+    5. When the feature hits a full rollout and is stable for a while, it can be defaulted to ON and later the gate is removed from the codebase. Effectively moving the feature to the Public Availability stage.
 
 #### Scenario 2: A new feature with Experiment and Beta - multi-tenant SaaS
 
 - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
 
 - **Workflow:**
-    1. In the first rollout the gate will be OFF.
+    1. In the first rollout, the gate will be OFF.
     2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
-    3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+    3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
     4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experimental stage.
     5. When the feature is set to Experimental, it will show up in the feature preview panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
     6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
-    7. As the team keeps working on the feature and the feedback it will move to Beta and later to Public Availability.
+    7. As the team keeps working on the feature and the feedback, it will move to Beta and later to Public Availability.
 
 #### Scenario 3: A new feature with Beta - Dedicated
 
 - **Workflow:**
-  1. In the first rollout the gate will be OFF.
+  1. In the first rollout, the gate will be OFF.
   2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
-  3. The feature may or may not require adjustments, when ready they will enable it for all gitlab employees. 
+  3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
   4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Beta stage.
   5. Operator enables feature category in Switchboard.
   6. Configuration deploys to tenant (immediate or maintenance window).
-  7. Customer's GitLab admin sees new features in Admin Panel (Feature Preview).
+  7. The customer's GitLab admin sees new features in Admin Panel (Feature Preview).
   8. Admin selectively enables desired features.
   9. Features become available to end users with appropriate non-GA warnings.
 
