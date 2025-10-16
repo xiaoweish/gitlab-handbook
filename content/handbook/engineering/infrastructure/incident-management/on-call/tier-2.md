@@ -19,6 +19,10 @@ This program was introduced at GitLab in 2025 with a target of providing 24x7 co
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01JJWAE08T9WDE8T6D4VZPBNXE)
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01JJWB07RXAG02RXYR4QR47J9E)
 
+#### More information
+
+- ([Details](/handbook/engineering/infrastructure-platforms/data-access/gitaly/#on-call-rotation))
+
 ### AI Powered
 
 - Rotation Leader: Martin Wortschack
@@ -32,6 +36,17 @@ This program was introduced at GitLab in 2025 with a target of providing 24x7 co
 - Coverage: 24x5
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
 - Escalation History Link: [escalation](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K6P0Q3D6B7AYV0JT41DP0VME)
+
+### Dev Escalation
+
+- This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.
+- Development team currently does NOT use PagerDuty for scheduling and paging. On-call schedule is maintained in this [schedule sheet](https://docs.google.com/spreadsheets/d/10uI2GzqSvITdxC5djBo3RN34p8zFfxNASVnFlSh8faU/edit#gid=0).
+- Issues are escalated in the Slack channel [#dev-escalation](https://gitlab.slack.com/messages/CLKLMSUR4) by the Infrastructure team.
+- First response SLO is 15 minutes. If no response within the first 5 minutes, the infrastructure team will call the engineer's phone number on the schedule sheet.
+- Development engineers do 4-hour shifts.
+- Engineering managers do monthly shifts as scheduling coordinators.
+- Check out [process description and on-call workflow](/handbook/engineering/development/processes/infra-dev-escalation/process/) when escalating GitLab.com operational issue(s).
+- Check out more detail for [general information](/handbook/engineering/development/processes/infra-dev-escalation/) of the escalation process.
 
 ### Pilot Program
 
