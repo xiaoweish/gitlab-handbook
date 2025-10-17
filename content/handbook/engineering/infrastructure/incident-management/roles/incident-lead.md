@@ -14,7 +14,7 @@ title: Incident Roles: Incident Lead
 6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using the `:pushpin:` (📌) emoji or confidential follow-up if the root cause cannot be made public.
 7. Ensure all follow-up items are properly documented and assign initial owners when possible.
 
-#### After the incident
+### After the incident
 
 1. Review automatically created follow-up issues within one business day. Issues pasted into the incident channel are automatically linked as follow-ups, so it is possible some of these are not valid follow-up items.
 2. Verify each follow-up issue has appropriate context from the incident.
