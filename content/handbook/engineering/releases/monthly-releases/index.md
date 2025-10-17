@@ -8,6 +8,10 @@ The monthly release is a [semver](https://semver.org) versioned package containi
 
 The [deployments and releases page](/handbook/engineering/deployments-and-releases/) details how the two processes work together.
 
+## Monthly release schedule
+
+{{< release-schedule >}}
+
 ### Monthly release process
 
 The monthly release timelines are concentrated around the [release date](/handbook/engineering/releases/).
