@@ -1,5 +1,5 @@
 ---
-title: Incident Roles: Incident Responder
+title: Incident Roles - Incident Responder
 ---
 
 1. **As an Incident Responder, your highest priority for the duration of your shift is the stability of GitLab.com.**

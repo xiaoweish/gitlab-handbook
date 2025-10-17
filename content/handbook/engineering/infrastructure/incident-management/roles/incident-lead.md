@@ -1,5 +1,5 @@
 ---
-title: Incident Roles: Incident Lead
+title: Incident Roles - Incident Lead
 ---
 
 ## Responsibilities of the Incident Lead

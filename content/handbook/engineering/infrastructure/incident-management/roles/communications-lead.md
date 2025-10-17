@@ -1,5 +1,5 @@
 ---
-title: Incident Roles: Communications Lead
+title: Incident Roles - Communications Lead
 ---
 
 The GitLab support team staffs an oncall rotation (CMOC) via the `Incident Management - CMOC` service in PagerDuty. They have a section in [the support handbook](/handbook/support/workflows/cmoc_workflows/) for getting new CMOC people up to speed.
