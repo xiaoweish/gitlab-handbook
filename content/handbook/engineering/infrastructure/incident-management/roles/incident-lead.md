@@ -4,7 +4,7 @@ title: Incident Roles: Incident Lead
 
 ## Responsibilities of the Incident Lead
 
-#### During the incident
+### During the incident
 
 1. Responsible for posting regular status updates using the `/incident update` in the incident Slack channel. These updates should summarize the current customer impact of the incident and actions we are taking to mitigate the incident. This is the most important section of the incident timeline. It will be referenced to status page updates and should provide a summary of the incident and impact that can be understood by the wider community.
 2. Ensure that the incident issue has all of the required fields applied. If not set them using `/incident field` command from the incident slack channel
