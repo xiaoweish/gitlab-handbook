@@ -24,7 +24,7 @@ Incidents are _always_ given immediate attention.
 The goal of incident management is to organize chaos into swift incident
 resolution. To that end, incident management provides:
 
-1. [on-call arrangements](./on-call/_index.md) for response teams to make sure that there are team members available to resolve incidents,
+1. [on-call arrangements](./on-call/) for response teams to make sure that there are team members available to resolve incidents,
 1. well-defined [roles and responsibilities](#incident-response-roles) and [workflow](#incident-workflow) for members of the incident team,
 1. control points to manage the flow information and the resolution path,
 1. an incident review where lessons and techniques are extracted and shared
@@ -83,7 +83,7 @@ We make sure that there are team members available to resolve incidents by maint
 
 When on-call team members are paged, they join an incident and take on one of the incident response roles listed above.
 
-Details of the on-call processes and policies are found in the [on-call handbook pages](./on-call/_index.md).
+Details of the on-call processes and policies are found in the [on-call handbook pages](./on-call/).
 
 Below is a summary of the on-call rotations that support incident resolution:
 
@@ -107,7 +107,7 @@ On-Call rotations notified by a human:
 | **Communications Manager On Call (CMOC)** | [Communications Lead](./roles/communications-lead.html) | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
 | **Infrastructure Leadership** | n/a | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
 | **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
-| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.md) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
+| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
 
 ## Role-Team Mapping
 
@@ -115,7 +115,7 @@ This table shows which teams typically fulfill which roles during incident respo
 
 | **Role** | **Primary Team(s)** | **Alternative Team(s)** |
 | ---- | ---- | ---- |
-| Incident Lead | Varies by incident type (see [Incident Lead](./roles/incident-lead.md) | EOC, IMOC, Product Engineers |
+| Incident Lead | Varies by incident type (see [Incident Lead](./roles/incident-lead.html) | EOC, IMOC, Product Engineers |
 | Incident Responder | EOC | Product Engineers, Other Subject Matter Experts |
 | Communications Lead | CMOC | N/A |
 
