@@ -49,4 +49,3 @@ To page the Infrastructure Leadership directly, run `/inc escalate` and choose t
 During a verified Severity 1 Incident the IMOC will page the Infrastructure Liaison.
 
 To page the Infrastructure Liaison directly, run `/pd trigger` and choose the `Infrastructure Liaison` as the impacted service.
-
