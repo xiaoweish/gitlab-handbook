@@ -263,6 +263,7 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 
 - One **session lead** each week (rotating)
   - Prepares test **scenarios** and ensures local setups are ready, if needed.
+    - Also, check existing related bug and share those to avoid duplication or wasted effort identifying them again
     - Optional: use one shared AI-use cases sheet to track and expand the list of user journeys and aspects we want to cover over time and pick untested subset every session
   - Defines the **theme** for that week (suggestion: Mix & match one of each of the columns below)
 
