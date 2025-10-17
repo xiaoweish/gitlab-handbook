@@ -157,7 +157,6 @@ IMOCs should review both [incident lead responsibilities](./roles/incident-lead.
 
 _For general information about how shifts are scheduled and common scenarios about what to do when you have PTO or need coverage, see the [Incident Manager onboarding documentation](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions)_
 
-
 ### Infrastructure Leadership Responsibilities
 
 The Infrastructure Leadership is on the escalation path for both Engineer On Call (EOC) and Incident Manager On Call (IMOC).
