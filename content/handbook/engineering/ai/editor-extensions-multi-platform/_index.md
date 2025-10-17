@@ -277,8 +277,6 @@ Team members post weekly async updates on the in progress issues using the [Dev 
     | Git-related operations | Edge-case handling | Error recovery, clear fallback & user guidance |
     | Code generation (docs, tests, linting rules, pipelines |  |  |
 
-  - Decides if a [competitive analysis](#competitive-analysis-optional) is relevant.
-
 **Notes:**
 
 - If this exercise proves useful, we can also extend it to include different setups as self-hosted, gitlab version compatibility, ...
@@ -302,17 +300,6 @@ Team members post weekly async updates on the in progress issues using the [Dev 
   - Usefulness of the exercise
   - Clarity of scenarios and effectiveness of the preparations
   - Suggestions for next round
-
-#### Competitive Analysis (Optional)
-
-Each rotation, participants may also explore **similar features in other tools** to compare usability, performance, or robustness.
-Findings can be added to a shared **Competitive Insights** section in the scenario sheet or summarized in a single recurring issue.
-
-- Should be decided by the session lead 1 week before the session at least.
-- Make sure to verify we can use those tools from legal perspective, and if yes, if we can use them on our code or demo repos.
-- Share with the session participants:
-  - What tool to use and how to set up
-  - Ask to use the tool during the full week before the session to get a proper sense of its features and how it compares
 
 #### Output
 
