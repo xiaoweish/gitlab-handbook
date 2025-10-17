@@ -88,7 +88,7 @@ Weights should be considered an output of the refinement process rather than its
 ##### Possible Values
 
 It is perfectly acceptable if items take longer than the initial weight. We do not want to inflate weights,
-as [velocity is more important than predictability](/handbook/engineering/development/principles/#velocity-over-predictability) and weight inflation over-emphasizes predictability.
+as [velocity](/handbook/engineering/development/principles/#velocity) is more important than predictability and weight inflation over-emphasizes predictability.
 
 | Weight | Description | Reference issues |
 | ------ | ----------- | ---------------- |
