@@ -38,7 +38,7 @@ When paged, the IMOC has the following responsibilities during a Sev1 or Sev2 in
 
 The IMOC is the DRI for all of the items listed above, but it is expected that they will do it with the support of the Incident Lead, Incident Responder, or others who are involved with the incident. If an incident runs beyond a scheduled shift, the IMOC is responsible for handing over to the incoming IMOC member.
 
-The IMOC won't be engaged on these tasks unless they are paged, which is why the default is to page them for all Sev1 and Sev2 incidents. In other situations, [page the IMOC](#how-to-engage-response-teams) to engage them.
+The IMOC won't be engaged on these tasks unless they are paged, which is why the default is to page them for all Sev1 and Sev2 incidents. In other situations, [page the IMOC](/handbook/engineering/infrastructure/incident-management/#how-to-engage-response-teams) to engage them.
 
 ### Paging Infrastructure Leadership
 
