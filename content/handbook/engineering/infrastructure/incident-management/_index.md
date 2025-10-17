@@ -24,7 +24,7 @@ Incidents are _always_ given immediate attention.
 The goal of incident management is to organize chaos into swift incident
 resolution. To that end, incident management provides:
 
-1. [on-call arrangements](./on-call/_index.md) for response teams to make sure that there are team members available to resolve incidents,
+1. [on-call arrangements](./on-call/) for response teams to make sure that there are team members available to resolve incidents,
 1. well-defined [roles and responsibilities](#incident-response-roles) and [workflow](#incident-workflow) for members of the incident team,
 1. control points to manage the flow information and the resolution path,
 1. an incident review where lessons and techniques are extracted and shared
@@ -73,9 +73,9 @@ Clear delineation of responsibilities is important during an incident. Quick res
 
 | **Role** | **Description** | **When Needed** |
 | ---- | ----------- | ---- |
-| **Incident Lead** | The owner of the incident who is responsible for the coordination of the incident response and will drive the incident to resolution. The Incident Lead should always be assigned the role in incident.io. | All incidents require an Incident Lead, which must be set purposefully per-incident. More information on choosing an Incident Lead can be found in the [workflow section](#incident-lead) |
-| **Incident Responder** | Performs technical investigation and mitigation. Responsible for the actual troubleshooting and resolving of the technical issues causing the incident. | All incidents |
-| **Communications Manager** | Disseminates information to stakeholders and customers across multiple media. Manages external communications and status updates. | S1/S2 incidents or when significant communication is required |
+| [**Incident Lead**](./roles/incident-lead.html) | The owner of the incident who is responsible for the coordination of the incident response and will drive the incident to resolution. The Incident Lead should always be assigned the role in incident.io. | All incidents require an Incident Lead, which must be set purposefully per-incident. More information on choosing an Incident Lead can be found in the [workflow section](#incident-lead) |
+| [**Incident Responder**](./roles/incident-responder.html) | Performs technical investigation and mitigation. Responsible for the actual troubleshooting and resolving of the technical issues causing the incident. | All incidents |
+| [**Communications Lead**](./roles/communications-lead.html) | Disseminates information to stakeholders and customers across multiple media. Manages external communications and status updates. | S1/S2 incidents or when significant communication is required |
 
 ## Response Teams
 
@@ -83,7 +83,7 @@ We make sure that there are team members available to resolve incidents by maint
 
 When on-call team members are paged, they join an incident and take on one of the incident response roles listed above.
 
-Details of the on-call processes and policies are found in the [on-call handbook pages](./on-call/_index.md).
+Details of the on-call processes and policies are found in the [on-call handbook pages](./on-call/).
 
 Below is a summary of the on-call rotations that support incident resolution:
 
@@ -91,21 +91,23 @@ Below is a summary of the on-call rotations that support incident resolution:
 
 On-Call rotations notified by automated systems:
 
-| **Team** | **Role(s)/Function** | **Environment** | **Who?** |
-| ---- | ----------- | ---- | ---- |
-| **Engineer On Call (EOC)** | Primarily serves as the initial Incident Responder to automated alerting, and GitLab.com escalations - expectations for the role are in the [Handbook for oncall](/handbook/engineering/on-call/#expectations-for-on-call). The checklist for the EOC is in our [runbooks](https://gitlab.com/gitlab-com/runbooks/blob/master/on-call/checklists/eoc.md). There are runbooks designed to help EOC troubleshoot a broad range of issues - in the case where the runbooks are insufficient, the EOC will escalate by [engaging the Incident Manager and CMOC](#how-to-engage-response-teams). | GitLab.com | Generally an SRE and can declare an incident. Part of the "SRE 8 Hour" on call shift in PagerDuty. |
-| **Incident Manager On Call (IMOC)** | Provides tactical coordination and leadership during complex incidents | GitLab.com | Rotation in [PagerDuty](https://gitlab.pagerduty.com/schedules#?query=incident%20manager) |
+| **Team** | **Primary Role** | **Function** | **Environment** | **Who?** |
+| ---- | ---- | ----------- | ---- | ---- |
+| **Engineer On Call (EOC)** | [Incident Responder](./roles/incident-responder.html)| Primarily serves as the initial Incident Responder to automated alerting, and GitLab.com escalations - expectations for the role are in the [Handbook for oncall](/handbook/engineering/on-call/#expectations-for-on-call). The checklist for the EOC is in our [runbooks](https://gitlab.com/gitlab-com/runbooks/blob/master/on-call/checklists/eoc.md). There are runbooks designed to help EOC troubleshoot a broad range of issues - in the case where the runbooks are insufficient, the EOC will escalate by [engaging the Incident Manager and CMOC](#how-to-engage-response-teams). | GitLab.com | Generally an SRE and can declare an incident. Part of the "SRE 8 Hour" on call shift in PagerDuty. |
+| **Incident Manager On Call (IMOC)** |[Incident Lead](./roles/incident-lead.html) | Provides tactical coordination and leadership during complex incidents | GitLab.com | Rotation in [PagerDuty](https://gitlab.pagerduty.com/schedules#?query=incident%20manager) |
+
+In low severity incidents, paged individuals may play multiple roles. For example, in an S4 incident the EOC may both perform the duties of the Incident Lead and Incident Responder. As severity increases, it becomes more important to have single individuals playing these roles; individuals in [Tier 2](#tier-2) will need to be paged.
 
 ### Tier 2
 
 On-Call rotations notified by a human:
 
-| **Team** | **Role(s)/Function** | **Environment** | **Who?** |
-| ---- | ----------- | ---- | ---- |
-| **Communications Manager On Call (CMOC)** | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
-| **Infrastructure Leadership** | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
-| **Infrastructure Liaison** | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
-| **Subject Matter Expert (Tier 2 SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
+| **Team** | **Role(s)** | **Function** | **Environment** | **Who?** |
+| ---- | ---- | ----------- | ---- | ---- |
+| **Communications Manager On Call (CMOC)** | [Communications Lead](./roles/communications-lead.html) | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
+| **Infrastructure Leadership** | n/a | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
+| **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
+| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
 
 ## Role-Team Mapping
 
@@ -113,9 +115,9 @@ This table shows which teams typically fulfill which roles during incident respo
 
 | **Role** | **Primary Team(s)** | **Alternative Team(s)** |
 | ---- | ---- | ---- |
-| Incident Lead | Varies by incident type (see [Incident Lead](#incident-lead)) | EOC, IMOC, Product Engineers |
+| Incident Lead | Varies by incident type (see [Incident Lead](./roles/incident-lead.html) | EOC, IMOC, Product Engineers |
 | Incident Responder | EOC | Product Engineers, Other Subject Matter Experts |
-| Communications Manager | CMOC | N/A |
+| Communications Lead | CMOC | N/A |
 
 ## Detailed Role Responsibilities
 
@@ -123,66 +125,21 @@ This table shows which teams typically fulfill which roles during incident respo
 
 The Incident Lead is responsible for ensuring that the incident progresses and is kept updated. This role is not set automatically and should be assigned based on the type of incident. For more guidance on assigning Incident Lead, check out the [workflow section](#incident-lead). The Incident Lead should feel empowered to engage other parties such as the EOC or IMOC as necessary.
 
-#### During the incident
-
-1. Responsible for posting regular status updates using the `/incident update` in the incident Slack channel. These updates should summarize the current customer impact of the incident and actions we are taking to mitigate the incident. This is the most important section of the incident timeline. It will be referenced to status page updates and should provide a summary of the incident and impact that can be understood by the wider community.
-2. Ensure that the incident issue has all of the required fields applied. If not set them using `/incident field` command from the incident slack channel
-3. Ensure that the incident issue is appropriately restricted based on [data classification](#incident-data-classification), to mark the issue as confidential use `/incident field` and set the `Keep GitLab Issue Confidential` to `true`
-4. The Incident Lead should not consider immediate work on an incident completed until the Incident Summary is filled out with useful information to describe all the key aspects of the Incident.
-5. Ensuring that the Timeline section of the incident in the `post-incident` tab is accurate and complete with the start and end of the customer impact.
-6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using the `:pushpin:` (📌) emoji or confidential follow-up if the root cause cannot be made public.
-7. Ensure all follow-up items are properly documented and assign initial owners when possible.
-
-#### After the incident
-
-1. Review automatically created follow-up issues within one business day. Issues pasted into the incident channel are automatically linked as follow-ups, so it is possible some of these are not valid follow-up items.
-2. Verify each follow-up issue has appropriate context from the incident.
-3. Move follow-up issues from the [follow-up issues project](https://gitlab.com/gitlab-com/gl-infra/incident-follow-ups/-/issues) to the correct project for the responsible team (typically this will be `gitlab-org/gitlab` or `production-engineering`.
-4. Apply appropriate labels such as team and group to follow-up issues.
-5. The Incident Lead should review the comments and ensure that the [corrective actions](#corrective-actions) are added to the issue description, regardless of the incident severity.
-6. For all Severity 1 and Severity 2 incidents, [initiate an async incident review](/handbook/engineering/infrastructure-platforms/incident-review/#incident-review-process) and inform the Engineering Manager of the team owning the root cause that they may need to initiate [the Feature Change Lock process](/handbook/engineering/#feature-change-locks).
+See a more detailed breakdown of [incident lead responsibilities](./roles/incident-lead.html).
 
 ### Incident Responder Responsibilities
 
-An Incident Responder is anyone who contributes to the technical investigation and resolution of an incident. While the EOC team typically serves as primary responders, any GitLab team member with relevant expertise may be called upon to assist. Incident Responders should:
+An Incident Responder is anyone who contributes to the technical investigation and resolution of an incident. While the EOC team typically serves as primary responders, any GitLab team member with relevant expertise may be called upon to assist. 
 
-1. **As an Incident Responder, your highest priority for the duration of your shift is the stability of GitLab.com.**
-2. When there is uncertainty of the cause of a degradation or outage, the **first action of the Incident Responder** is to evaluate whether any changes can be reverted. It is always appropriate to toggle (to previous state) any recently changed application feature flags without asking for permission and without hesitation. The next step is to review Change Requests and validate the eligibility criteria for application rollbacks.
-3. The SSOT for who is the current EOC is the [GitLab Production](https://gitlab.pagerduty.com/service-directory/PATDFCE) service definition in PagerDuty.
-    1. SREs are responsible for arranging coverage if they will be unavailable for a scheduled shift.  To make a request, send a message indicating the days and times for which coverage is requested to the `#eoc-general` Slack channel.  If you are unable to find coverage reach out to the [EOC coordinator](#engineer-on-call-coordinator) for assistance.
-4. Alerts that are routed to PagerDuty require acknowledgment within 15 minutes, otherwise they will be escalated to the oncall Incident Manager.
-    1. Alerts that page PagerDuty will automatically create a triage incident in [`#incidents-dotcom-triage`](https://gitlab.slack.com/archives/alerts).
-       1. If it is determined to be a true incident, the triage incident should be accepted by joining the channel and choosing "Accept it".
-       1. The triage incident will automatically declined if no action is taken and the generating alert clears.
-    1. Alert-manager alerts in [`#alerts`](https://gitlab.slack.com/archives/alerts) and [`#feed_alerts-general`](https://gitlab.slack.com/archives/feed_alerts-general) are an important source of information about the health of the environment and should be monitored during working hours.
-    1. If the PagerDuty alert noise is too high, your task as an EOC is clearing out that noise by either fixing the system or changing the alert.
-    1. If you are changing the alert, it is your responsibility to explain the reasons behind it and inform the next EOC that the change occurred.
-    1. Each event (may be multiple related pages) should result in an issue in the `production` tracker. See [production queue usage](/handbook/engineering/infrastructure/production/#implementation) for more details.
-5. If sources outside of our alerting are reporting a problem, and you have not received any alerts, it is still your responsibility to investigate. [Declare a low severity incident](#reporting-an-incident) and investigate from there.
-    1. Low severity ([S3/S4](#severities)) incidents (and issues) are cheap, and will allow others a means to communicate their experience if they are also experiencing the issue.
-    2. **"No alerts" is not the same as "no problem"**
-6. GitLab.com is a complex system. It is ok to not fully understand the underlying issue or its causes. However, if this is the case, as Incident Responder you should [page the IMOC](#how-to-engage-response-teams) to find a team member with the appropriate expertise. Requesting assistance does not mean relinquishing your responsibility.
-7. As soon as an [S1/S2](#severities) [incident is declared](#report-an-incident-via-slack), join the Zoom room for the incident. The Zoom link is in the bookmarks of the relevant incident channel.
-    1. GitLab works in an asynchronous manner, but incidents require a synchronous response. Our collective goal is high availability of 99.95% and beyond, which means that the timescales over which communication needs to occur during an incident is measured in seconds and minutes, not hours.
-8. Keep in mind that a GitLab.com incident is not an "infrastructure problem". It is a company-wide issue, and as Incident Responder, you are leading the response on behalf of the company.
-    1. If you need information or assistance, engage with Engineering teams. If you do not get the response you require within a reasonable period, escalate through the IMOC.
-    2. As Incident Responder, require that those who may be able to assist to join the Zoom call and ensure that they post their findings in Slack and pin (📌) the message to the incident timeline.
-9. By acknowledging an incident in PagerDuty, you are implying that you are working on it. To further reinforce this acknowledgement, post a note in Slack that you are joining the incident Zoom as soon as possible.
-10. _Be inquisitive_. _Be vigilant_. If you notice that something doesn't seem right, investigate further.
+See a more detailed breakdown of [incident responder responsibilities](./roles/incident-responder.html)
 
-### Communications Manager Responsibilities
+### Communications Lead Responsibilities
 
-For serious incidents that require coordinated communications across multiple channels, the IMOC will rely on the Communications Manager for the duration of the incident.
+The Communications Lead serves as GitLab's official voice during serious incidents by managing status page updates, coordinating stakeholder notifications, and ensuring timely public communications about incidents with confirmed significant external customer impact.
 
-The GitLab support team staffs an oncall rotation (CMOC) via the `Incident Management - CMOC` service in PagerDuty. They have a section in [the support handbook](/handbook/support/workflows/cmoc_workflows/) for getting new CMOC people up to speed.
+For serious incidents that require coordinated communications across multiple channels, the IMOC will rely on the Communications Lead for the duration of the incident.
 
-During an incident, the Communications Manager will:
-
-1. Be the voice of GitLab during an incident by updating our end-users and internal parties through updates to our [status page](https://status.gitlab.com/) hosted by Status.io.
-    - Tip: use `/woodhouse incident post-statuspage` on Slack to create an incident on Status.io. Any updates to the incident will have to be done manually by following [these instructions](/handbook/support/workflows/cmoc_workflows/#stage-2-manage).
-2. Update the status page at regular intervals in accordance with [the severity of the incident](/handbook/support/workflows/cmoc_workflows/#frequency-of-updates).
-3. Notify GitLab stakeholders (customer success and community team) of current incident and reference where to find further information. Provide additional update when the incident is mitigated.
-4. Given GitLab's directive to [err on the side of declaring incidents early and often](/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack), it is important for the Communications Manager not to make public communications without first confirming with the Incident Responder and IMOC that the incident has significant external customer impact. Rushing to communicate incidents before understanding impact can lead to a public perception of reliability impacts that may not be accurate, because we regularly declare an incident at Severity 1 or 2 initially and then downgrade it one or even two levels once the scope of customer impact is more clearly understood.
+See a more detailed breakdown of [communications lead responsibilities](./roles/communications-lead.html)
 
 ## Detailed Team Responsibilities
 
@@ -190,52 +147,22 @@ During an incident, the Communications Manager will:
 
 The Engineer On Call typically serves as the primary Incident Responder and is responsible for the mitigation of impact and resolution to the incident that was declared. The EOC should reach out to the IMOC for support if help is needed or others are needed to aid in the incident investigation.
 
-1. **As an EOC, your highest priority for the duration of your shift is the stability of GitLab.com.**
-2. When there is uncertainty of the cause of a degradation or outage, the **first action of the EOC** is to evaluate whether any changes can be reverted. It is always appropriate to toggle (to previous state) any recently changed application feature flags without asking for permission and without hesitation. The next step is to review Change Requests and validate the eligibility criteria for application rollbacks.
-3. The SSOT for who is the current EOC is the [GitLab Production](https://gitlab.pagerduty.com/service-directory/PATDFCE) service definition in PagerDuty.
-    1. SREs are responsible for arranging coverage if they will be unavailable for a scheduled shift.  To make a request, send a message indicating the days and times for which coverage is requested to the `#eoc-general` Slack channel.  If you are unable to find coverage reach out to the [EOC coordinator](#engineer-on-call-coordinator) for assistance.
-4. Alerts that are routed to PagerDuty require acknowledgment within 15 minutes, otherwise they will be escalated to the oncall Incident Manager.
-    1. Alerts that page PagerDuty will automatically create a triage incident in [`#incidents-dotcom-triage`](https://gitlab.slack.com/archives/alerts).
-       1. If it is determined to be a true incident, the triage incident should be accepted by joining the channel and choosing "Accept it".
-       2. The triage incident will automatically declined if no action is taken and the generating alert clears.
-       3. If there are multiple pages/triage incidents created for the same incident, merge them into the primary incident. However, resolving the incident takes precedence. It is fine if a related triage incident auto-closes instead of getting merged while you're working an incident.
-5. If sources outside of our alerting are reporting a problem, and you have not received any alerts, it is still your responsibility to investigate. [Declare a low severity incident](#reporting-an-incident) and investigate from there.
-    1. Low severity ([S3/S4](#severities)) incidents (and issues) are cheap, and will allow others a means to communicate their experience if they are also experiencing the issue.
-    2. **"No alerts" is not the same as "no problem"**
-6. GitLab.com is a complex system. It is ok to not fully understand the underlying issue or its causes. However, if this is the case, as EOC you should [page the IMOC](#how-to-engage-response-teams) to find a team member with the appropriate expertise. Requesting assistance does not mean relinquishing your responsibility.
-7. As soon as an [S1/S2](#severities) [incident is declared](#report-an-incident-via-slack), join the Zoom room for the incident. The Zoom link is in the bookmarks of the relevant incident channel.
-    1. GitLab works in an asynchronous manner, but incidents require a synchronous response. Our collective goal is high availability of 99.95% and beyond, which means that the timescales over which communication needs to occur during an incident is measured in seconds and minutes, not hours.
-8. Keep in mind that a GitLab.com incident is not an "infrastructure problem". It is a company-wide issue, and as EOC, you are leading the response on behalf of the company.
-    1. If you need information or assistance, engage with Engineering teams. If you do not get the response you require within a reasonable period, escalate through the IMOC.
-    2. As EOC, require that those who may be able to assist to join the Zoom call and ensure that they post their findings in Slack and pin (📌) the message to the incident timeline.
-9. By acknowledging an incident in PagerDuty, you are implying that you are working on it. To further reinforce this acknowledgement, post a note in Slack that you are joining the incident Zoom as soon as possible.
-10. _Be inquisitive_. _Be vigilant_. If you notice that something doesn't seem right, investigate further.
+EOCs should review [incident responder responsibilities](./roles/incident-responder.html).
 
 ### Incident Manager On Call (IMOC) Responsibilities
 
+The Incident Manager On Call typically serves as the Incident Lead and is responsible for tactical leadership and coordination during incidents. 
+
+IMOCs should review both [incident lead responsibilities](./roles/incident-lead.html) and [communications lead responsibilities](./roles/communications-lead.html) since the Incident Lead may also act as the communications lead in many lower severity incidents.
+
 _For general information about how shifts are scheduled and common scenarios about what to do when you have PTO or need coverage, see the [Incident Manager onboarding documentation](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions)_
-
-When paged, the IMOC has the following responsibilities during a Sev1 or Sev2 incident and should be engaged on these tasks immediately when an incident is declared:
-
-1. **In the event of an incident which has been triaged and confirmed as a clear Severity 1 impact:**
-    1. Notify Infrastructure Leadership by typing `/incident escalate` in Slack. In the `On-call teams` drop-down menu, select `dotcom leadership escalation` with the appropriate message in the `Notification Message`. This notification should happen 24/7.
-    2. In the case of a large scale outage where there is a serious disruption of service, the IMOC should check in with Infrastructure Leadership whether a senior member should be brought into the incident to coordinate and manage recovery efforts. This is to ensure that the person in charge of coordinating multiple parallel recovery efforts has a deeper understanding of what is required to bring services back online.
-2. Consider engaging the release-management team if a code change related issue is identified as a potential cause and we need to explore rollbacks or expedited deployment. This can be done by using their slack handle `release-managers`
-3. Ensure that necessary public communications are made accurately and in a timely fashion by the [Communications Manager](#communications-manager-responsibilities). Be mindful that, due to the directive to [err on the side of declaring incidents early and often](/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack), we should first confirm customer impact with the Incident Responder prior to approving customer status updates.
-4. If necessary, help the Incident Responder to engage development using the [InfraDev escalation process](/handbook/engineering/development/processes/infra-dev-escalation/process/).
-5. If applicable, coordinate the incident response with [business contingency activities](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
-6. Following the first significant Severity 1 or 2 incident for a new member of the IMOC, schedule a feedback coffee chat with the Engineer On Call, Communications Manager On Call, and (optionally) any other key participants to receive actionable feedback on your engagement.
-
-The IMOC is the DRI for all of the items listed above, but it is expected that they will do it with the support of the Incident Lead, Incident Responder, or others who are involved with the incident. If an incident runs beyond a scheduled shift, the IMOC is responsible for handing over to the incoming IMOC member.
-
-The IMOC won't be engaged on these tasks unless they are paged, which is why the default is to page them for all Sev1 and Sev2 incidents. In other situations, [page the IMOC](#how-to-engage-response-teams) to engage them.
 
 ### Infrastructure Leadership Responsibilities
 
-To page the Infrastructure Leadership directly, run `/inc escalate` and choose the `dotcom leadership escalation` from the `Oncall Teams` drop-down menu
-
 The Infrastructure Leadership is on the escalation path for both Engineer On Call (EOC) and Incident Manager On Call (IMOC).
 This is not a substitute or replacement for the active IMOC (unless the current IMOC is unavailable).
+
+To page the Infrastructure Leadership directly, run `/inc escalate` and choose the `dotcom leadership escalation` from the `Oncall Teams` drop-down menu
 
 They will be paged in the following circumstances:
 
