@@ -122,7 +122,7 @@ The Notable Contributor write-up section should:
   - Consistency and accuracy
   - Correct and working links for user information, issues, MRs, etc.
   - Correct spelling of names, organizations, product features, etc.
-  - Correct [prounoun](/handbook/people-group/pronouns/) usage
+  - Correct [prounoun](/handbook/company/culture/inclusion/#pronouns) usage
 - The write-up should be merged by the Tuesday of release week to the `data/release_posts/x_y/mvp.yml` file targeting the specific release branch
 
 You can use the sample message below when pinging the Notable Contributor winner and team members into the merge request:
