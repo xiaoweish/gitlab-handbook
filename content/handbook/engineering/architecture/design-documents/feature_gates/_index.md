@@ -68,7 +68,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 ## Proposal
 
-**Feature Gates** is envisioned as a framework designed to manage the rollout and access control of product features across all GitLab environments and offerings. The framework represents the evolution from basic, tactical feature flags to a strategic system that integrates feature management with governance, automation, monitoring, and analytics. The framework would support modern software delivery needs—including multi-cloud, multi-cell, and increasingly complex product portfolios—while ensuring stability, security, and compliance.
+**Feature Gates** is a framework designed to manage the rollout and access control of product features across all GitLab environments and offerings. The framework represents the evolution from basic, tactical feature flags to a strategic system that integrates feature management with governance, automation, monitoring, and analytics. The framework would support modern software delivery needs—including multi-cloud, multi-cell, and increasingly complex product portfolios—while ensuring stability, security, and compliance.
 
 ### Key Characteristics
 
@@ -132,13 +132,54 @@ The following chart explains the Feature Gates development workflow:
     style DecNote fill:#ffebcd,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
   ```
 
+#### How does this match to the monthly release?
+
+Let's recap the process:
+
+- When the monthly release is cut, the code for all gated merged features is included in the release, regardless of rollout stage.
+- Feature gates control which features are visible or active:
+  - Gates for new/incomplete features are OFF by default in the shipped release.
+
+  - Only features that have completed the gating workflow (“Public Availability” or “GA”) are enabled by default in releases - product decides on GA features.
+
+  - Features in “Experiment” or “Beta” stages are only enabled to respective cohorts (e.g. internal staff, beta users) yet remain disabled by default for remaining cohorts in the release package unless promoted.
+
+- Feature teams check that only completed, approved features are enabled by default.
+- Progressive rollouts/partial enablement have no effect on the default gate state in the monthly release.
+
+#### Interaction between Application and Feature Gates
+
+1. A Developer uses the **Gate Management UI** to configure the gate of their feature. 
+2. These settings are stored in the **Centralized Feature Gate Service**.
+3. The merged code for the gated feature is deployed as per release pipelines to designated environments.
+4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Centralized Feature Gate Service**, fetching the state of the gate given the platform and environment context.
+5. The **Feature Gate SDK** uses the information received from  the **Centralized Feature Gate Service** to evaluate the gate state locally and cache it.
+6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
+
 ### Progressive & Guarded Rollouts
 
-With the introduction of the automated workflows, rollouts are cohort-based and managed incrementally—via beta programs, internal dogfooding, etc—enabling controlled exposure and targeted feedback.
+With the introduction of automated workflows, feature releases are now managed via progressive, cohort-based rollouts. This approach enables features to be incrementally exposed to targeted user groups -such as internal teams (dogfooding), beta testers, or randomized user cohorts—through beta programs, and controlled experiments. The process is tightly coupled with real-time monitoring and automated safeguards to ensure user impact is minimized.
 
-Automated safeguards, such as anomaly detection and metric thresholds (e.g., latency, error rate), allow for immediate rollback or scaling back of features if issues are detected, ensuring user impact is minimized.
+#### How It Works
 
-Additionally with automated Workflows, CI/CD pipelines can be configured to deploy code as often as needed and at any time but leave gates "off" until business or product readiness is confirmed, empowering continuous deployment.
+- **Cohort-Based Rollout** - A cohort is a specific, isolated group of users who are exposed to a feature based on a defined rule (e.g., all internal staff, all users in Cell X, or users who have explicitly opted into a Beta program). Each stage of the rollout workflow includes one or more cohorts. The framework uses targeting rules to advance rollout between cohorts until the feature has made it to all cohorts.
+- **Incremental Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
+- **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics—such as error rate, latency, and resource utilization—using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back or scale down exposure, and notify the appropriate teams.
+
+#### Who Sets the Thresholds?
+
+- **Product Managers and Engineers** set business and technical success criteria for each feature (e.g., “error rate must not exceed 1%,” “latency increase must remain under 100ms”) in collaboration with SRE and DevOps teams.
+- **Thresholds and rollback rules** are configured directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis.
+- **SRE/DevOps Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
+
+#### Automated Workflow Example
+
+1. A new feature is deployed to 5% of users.
+2. Predefined thresholds are set for critical metrics (e.g., error rate \< 1%, latency increase \< 100ms).
+3. Monitoring tools continuously track these metrics in real time.
+4. If a threshold is breached (e.g., error rate spikes to 1.5%), the feature gate system triggers an immediate rollback for all or affected cohorts, and sends alerts to engineering.
+5. All rollout actions, threshold breaches, and rollbacks are logged for audit and future analysis.
+6. Once the issue is addressed, the rollout can safely resume.
 
 #### Dependencies
 
@@ -177,52 +218,67 @@ All alerts include gate metadata, making it simple to identify if a particular f
 
 ### Built-in Product Analytics
   
-Our goal is simple: create experiences that feel personal and valuable, not overwhelming or generic. With cohort targeting and A/B/N experiments, feature gates let us control who sees what features and when, creating experiences that boost engagement and conversions.
+Our goal is to move beyond simple activation metrics to understanding the **long-term business value** of new features. Feature Gates would achieve this by tightly integrating **cohort-based rollouts** with built-in analytics, transforming the rollout process into a structured, measurable experiment.
 
-#### Engagement Impact
+By using cohorts, Feature Gates would enable **A/B/N testing** and controlled progressive delivery, while providing the necessary isolation to reliably measure impact without contaminating the results of the control group.
 
-- **Gradual onboarding:** We don't overwhelm new users with everything at once.
-- **Targeted exposure:** Users see features that actually matter to them.
-- **Strategic guidance:** We naturally lead users toward features they'll love and use.
+#### Impact on GitLab and Users
 
-#### Conversion Impact
+| Audience         | Impact of Cohort-Based Analytics |
+| :--------------- | :------------------------------- |
+| **GitLab Teams** | **Enables Data-Driven Rollouts** - Provides reliable, isolated data on feature performance, user engagement, and conversion rates, so teams can confidently stop, adjust, or accelerate a rollout based on real-world impact metrics, reducing time-to-market. |
+| **End Users**    | **Consistent Experience** - Users assigned to a cohort are not subjected to the current traffic-based toggling, which can cause features to appear and disappear on page refresh throughout their session. |
 
-- **Optimized journeys:** Users encounter value at the perfect moments.
-- **Increased value perception:** They discover features that solve their specific problems.
+#### How Cohorts Function Within Feature Gates
 
-#### How We'll Measure Success
+The framework would leverage cohorts to achieve both **engagement** and **conversion** goals:
 
-- **Adoption**: % of users trying new features
-- **Retention**: Do they come back? (weekly/monthly rates)
-- **Engagement**: DAU/WAU/MAU, session duration, discovery time, onboarding completion
-- **Conversion**: Feature-specific and overall rates, funnel drop-offs
-- **Churn**: Where and why we're losing users
+**1. Engagement Impact (Increased Adoption)**
+Cohorts allow for **gradual user exposure** to guide adoption strategically.
+
+- **Targeted Exposure** - Different cohorts can receive varied onboarding journeys, messaging, or notification strategies of feature updates to identify what drives discovery and adoption.
+- **Strategic Guidance** - Features can be enabled first for users who are most likely to benefit, allowing Product Managers to measure discovery time and onboarding completion for that specific cohort.
+
+**2. Conversion Impact (Optimized Journeys)**
+Cohorts allow Product Managers to test which combinations of features and user journeys lead to better business outcomes.
+
+- **Goal-oriented Cohorts** - Define cohorts around business objectives (e.g., free vs. trial users, .com vs dedicated vs self-managed, or industry-based).
+- **Feature Variation Testing** - Different cohorts could be exposed to different versions or workflows of a feature where early feedback helps teams refine features before a full launch.
+- **Isolation of Variables** - Isolated cohorts ensure that observed differences in conversion rates can be confidently attributed to the feature or journey under test.
+
+#### Measuring Success with Cohort Data
+
+Feature Gates would provide **auto-generated dashboards** with customized metrics that are tracked against each cohort, eliminating the need for separate instrumentation setup.
+
+| Metric Category     | Key Cohort Metrics Tracked |
+| :------------------ | :------------------------- |
+| **Adoption**        | Percentage of users *in the target cohort* trying the new feature. |
+| **Engagement**      | DAU/WAU/MAU, session duration, and discovery time within the exposed cohort. |
+| **Conversion**      | Feature-specific conversion rates and funnel drop-offs (e.g., "Users in Cohort A complete the setup wizard 15% faster than Cohort B"). |
+| **Retention/Churn** | Long-term weekly/monthly retention rates, showing the permanent impact of the feature on the exposed user group. |
 
 ### Streamlined Testing
 
-**Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to—either through configuration files, environment variables, or centralized management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
+Feature gates achieves isolation using the following:
 
-**Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure.
+- **Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to—either through configuration files, environment variables, or centralized management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
 
-During the test run, only the specific test runner or CI process has access to its ephemeral namespace, ensuring that gate state changes are scoped exclusively to that test and invisible to others. After the test completes, the namespace and its gate state are automatically cleaned up, preventing state leakage or cross-test contamination.
+- **Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure.
 
-This approach enables safe, parallel execution of multiple tests—each with its own isolated feature gate configuration. Engineers can comprehensively verify application behavior under various gate states, simulate edge conditions, and test fallback scenarios, all without risk of conflict or unintended impact on other environments or users.
+  During the test run, only the specific test runner or CI process has access to its ephemeral namespace, ensuring that gate state changes are scoped exclusively to that test and invisible to others. After the test completes, the namespace and its gate state are automatically cleaned up, preventing state leakage or cross-test contamination.
 
-**Development-Time Testing** - Testing in DevEnv would be as follows:
+**Development Testing** - Testing in Devlopement environemnts would be as follows:
 
 - **Offline:** Engineers could use mock configuration files or objects to simulate gate states for unit tests. No external dependencies required.
 - **Online:** Engineers would connect to the actual feature gates service in a sandboxed environment for integration tests, directly setting and verifying gate states.
 
-**CI/CD Integration** - In CI pipelines, each test job should be configured to interact with its own isolated feature gate environment. Temporary test environments can be automatically spun up and destroyed, preventing cross-test contamination.
+Fallback scenarios should be explicitly tested, such as what happens if the gate server is unreachable or returns unexpected data, as well as behavior for all possible gate states: enabled, disabled, and any custom rollout percentages or audience targeting.
 
-**Fallback & Edge Case Validation** - Fallback scenarios should be explicitly tested, such as what happens if the gate server is unreachable or returns unexpected data, as well as behavior for all possible gate states: enabled, disabled, and any custom rollout percentages or audience targeting.
-
-**Qualify-Time Testing** - Each feature should expose configuration options designed to customize and personalize the user experience as settings in the App settings–e.g. Feature gates are only intended to control rollouts not feature behaviour. Settings changes are scoped to individual users allowing multiple users to test simultaneously, each with its own isolated settings configuration, without conflict.
+**CI Testing** - In CI pipelines, environment scoping and adhoc environment namspacing would enable safe, parallel execution of multiple tests—each with its own isolated feature gate configuration. Engineers can comprehensively verify application behavior under various gate states, simulate edge conditions, and test fallback scenarios, all without risk of conflict or unintended impact on other environments or users, preventing cross-test contamination.
 
 **Test Reporting** - Test reports would capture the exact feature gate configuration and environment context used for each test. This would aid in debugging by connecting test failures to specific gate states.
 
 Here's an example of testing on Dedicated using Feature Gates during development:
-
 
 **Development Phase** -  The feature is implemented behind a feature gate, which is disabled by default on all Dedicated instances. 
 
@@ -230,7 +286,7 @@ Here's an example of testing on Dedicated using Feature Gates during development
 
 **Safe Iteration** - Developers and operators can adjust, refine, or disable the feature instantly through the gate as issues or feedback arise—no redeployment or service interruption required.
 
-**Parallel Validation** - After feature is stabilized, Dedicated operators selectively enable the gate for specific customer pilot groups, allowing the feature to be exercised in real-world Dedicated environments without exposing it to all users. Multiple Dedicated instances or customer environments (e.g. preproduction) can participate in testing, each with independent gate controls. This supports A/B testing, customer feedback, and performance monitoring under different configurations.
+**Parallel Validation** - After feature is stabilized, Dedicated operators selectively enable the gate for specific customer pilot groups, allowing the feature to be exercised in real-world Dedicated environments without exposing it to all users. Multiple Dedicated instances or customer environments (e.g. preproduction) can participate in testing, each with independent gate controls. This supports opt-in beta testing, customer feedback, and performance monitoring under different configurations.
 
 **Metrics & Feedback** - Usage analytics, error rates, and logs tied to the feature gate provide actionable feedback on Dedicated, ensuring the feature meets quality and performance standards specific to this environment.
 
@@ -439,7 +495,7 @@ This where Feature Gates enhance this model by making each Cell operationally au
   
 - Here is a wireframe of a possible “Feature Preview” admin page, where the instance administrator selects a features channel (e.g. stable, beta, or experiment) and a list of toggles is displayed to select what they want to enable. Based on the admin choices, a similar page will be available for other actors:
 
-    ![alt text](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
+    ![feature_preview](/images/engineering/architecture/design-documents/feature_gates/feature_preview.png)
 
 #### Dependencies
 
