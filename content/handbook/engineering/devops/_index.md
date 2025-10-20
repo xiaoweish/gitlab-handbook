@@ -58,15 +58,17 @@ We are at an inflection point. Our enterprise customers consistently tell us the
 
 With limited resources and a lot of surface-area to maintain, we cannot afford to "build blindly." We must become ruthlessly data-driven and customer-focused in our prioritization. This means:
 
-#### Seeking truth with data:
+#### Seeking truth with data
+
 - Using instrumentation and telemetry to understand where customers hit walls
 - Analyzing support tickets and customer feedback to identify pain points that cost them real money
 - Leveraging Customer Zero insights to validate what actually matters in production environments
 - Measuring competitive displacement opportunities by customer value, not feature count
 - Working back from business outcomes to prioritize work that we drive
 
-#### Delivering depth where it drives proven wins:
+#### Delivering depth where it drives proven wins
 Using our data and customer insights, we will identify the high-value areas where deep implementation beats our competition and drives expansion. Examples of this strategic focus might include:
+
 - **Enterprise-Grade Repository Management as the Foundation:** In organizations managing massive monorepos or complex multi-repo architectures with thousands of contributors - our depth in merge request performance, branch protection rules, and code ownership creates workflows that remain fast and manageable at scales where simpler platforms break down. Source code management isn't just storage but the foundation for planning, CI/CD, and deployment - our native integration eliminates the context-switching and data fragmentation that occurs when repositories live separate from the rest of the development lifecycle.
 - **Planning with Development Context:** Where product and engineering teams need planning tools that understand development reality - our platform connects planning to actual code changes, epics and issues directly to merge requests, pipelines, and deployments, creating visibility and code velocity, and most of all production impact, that external planning tools require extensive API integration to accomplish.
 - **Artifact Management as Platform Intelligence:** Where enterprises manage millions of artifacts across containers, packages, and dependencies - our native integration with source control and CI/CD creates artifact lifecycle management with automatic cleanup, vulnerability tracking, and build-time optimizations.
@@ -77,6 +79,7 @@ Every feature we build must pass this test: What are you optimizing for, and Why
 ### Innovation and Creativity
 
 In those areas where our platform can become a differentiator from others, we strive to innovate in ways like harnessing AI throughout the SDLC and promoting intelligence and simplicitly across our platform. Our integrated platform has long been GitLab's primary differentiator, but this advantage faces erosion from multiple directions: 
+
 - Integration between stages often feels surface-level (planning items connect to merge requests but the workflow isn't seamless)
 - We cover many use-cases but do not deliver such depth to create workflow transformations
 - Assembled platforms (Atlassian, GitHub) improve as fast as we do, or faster
