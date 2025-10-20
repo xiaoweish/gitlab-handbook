@@ -10,7 +10,7 @@ Ensure our product excels in all aspects especially for our primary customer [or
 
 Develop our technical, diverse and global team to drive results that support our product and customer growth, while maintaining [our values](/handbook/values/) and [unique way of working](/handbook/company/culture/all-remote/guide/).
 
-## Our culture is to make workflows simple and intuitive
+## Our mission is to make workflows simple and intuitive
 
 We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance.
 
