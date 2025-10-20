@@ -274,7 +274,7 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 #### Eligibility Requirements
 
-- Authorized Open or Select Partner in good standing as shown in the [GitLab Open and Select Partner Requirements & Benefits handbook.](https://handbook.gitlab.com/handbook/resellers/channel-program-guide/#gitlab-open-and-select-partner-requirements--benefits)
+- Authorized Open or Select Partner in good standing as shown in the [GitLab Open and Select Partner Requirements & Benefits handbook.](/handbook/resellers/channel-program-guide/#gitlab-open-and-select-partner-requirements--benefits)
 
 #### Permitted Uses
 
