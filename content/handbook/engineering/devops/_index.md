@@ -10,15 +10,11 @@ Ensure our product excels in all aspects especially for our primary customer [or
 
 Develop our technical, diverse and global team to drive results that support our product and customer growth, while maintaining [our values](/handbook/values/) and [unique way of working](/handbook/company/culture/all-remote/guide/).
 
-## Mission
-
-GitLab's unique way of working asynchronously, handbook first method, utilization of the product we develop and clear focus on our values enables very high productivity. We focus on constantly improving quality, usability and reliability of our product to reach maximum customer satisfaction. Community contributions and customer interactions rely on efficient and effective communication. We are a data-driven, customer experience first, open core organization delivering one secure, reliable, world leading DevSecOps platform. Join us in setting new standards, driving innovation, pushing the boundaries of DevSecOps, and consistently delivering exceptional results for our customers.
-
-### We make complex workflows simple and intuitive
+## Our culture is to make workflows simple and intuitive
 
 We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance.
 
-#### Key Focus Areas
+### Key Focus Areas
 
 1. **Having a rock-solid foundation**
    - Moving from reactive (bug burndowns) to proactive (pushing scalability boundaries)
@@ -35,7 +31,7 @@ We **are** the platform advantage -- we deliver unmatched DevOps acceleration an
    - Key differentiators
    - Platform intelligence
 
-We aim to create an environment where high-performing teams can thrive, innovate and execute efficiently, ultimately driving GitLab's competitive edge in the market.
+We aim to create an environment where teams bring each other along the path of high-performance, where they can thrive with efficiency, innovate and execute with autonomy, and ultimately drive GitLab's competitive edge and future in the market. Today, GitLab has succeeded in it's first 10-year vision of creating the DevOps Platform category as part of Gartner &reg; Magic Quadrant. Now, it is DevOps Engineering who will take us into the next 10 years with the cornerstone functionalities of our product.
 
 ### Having a rock-solid foundation
 
@@ -49,12 +45,44 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
     - Clearing critical issue backlogs
 2. Raising the quality bar to meet customer expectations
     - Implementing higher quality standards (99.9% → 8.76 hours of downtime per year)
-    - Delivering the improvements customers have been waiting for
-    - Transitioning from “good enough” to “reliably good”
+    - Delivering the improvements customers have been waiting for 
+    - Transitioning from “good enough” to “reliably good” 
 3. Optimizing golden journeys and workflows
     - Identifying and perfecting key user paths
     - Creating seamless experiences in critical workflows
     - Organization-wide alignment around experience excellence
+
+### Competitive Displacement
+
+We are at an inflection point. Our enterprise customers consistently tell us the same thing: they need **depth**, not breadth. They need features that handle complex workflows, scale to thousands of users, and support sophisticated enterprise requirements - customers need us to simplify or mature our product and we will do so by eliminating adoption barriers to our platform along the way.
+
+With limited resources and a lot of surface-area to maintain, we cannot afford to "build blindly." We must become ruthlessly data-driven and customer-focused in our prioritization. This means:
+
+#### Seeking truth with data:
+- Using instrumentation and telemetry to understand where customers hit walls
+- Analyzing support tickets and customer feedback to identify pain points that cost them real money
+- Leveraging Customer Zero insights to validate what actually matters in production environments
+- Measuring competitive displacement opportunities by customer value, not feature count
+- Working back from business outcomes to prioritize work that we drive
+
+#### Delivering depth where it drives proven wins:
+Using our data and customer insights, we will identify the high-value areas where deep implementation beats our competition and drives expansion. Examples of this strategic focus might include:
+- **Enterprise-Grade Repository Management as the Foundation:** In organizations managing massive monorepos or complex multi-repo architectures with thousands of contributors - our depth in merge request performance, branch protection rules, and code ownership creates workflows that remain fast and manageable at scales where simpler platforms break down. Source code management isn't just storage but the foundation for planning, CI/CD, and deployment - our native integration eliminates the context-switching and data fragmentation that occurs when repositories live separate from the rest of the development lifecycle.
+- **Planning with Development Context:** Where product and engineering teams need planning tools that understand development reality - our platform connects planning to actual code changes, epics and issues directly to merge requests, pipelines, and deployments, creating visibility and code velocity, and most of all production impact, that external planning tools require extensive API integration to accomplish.
+- **Artifact Management as Platform Intelligence:** Where enterprises manage millions of artifacts across containers, packages, and dependencies - our native integration with source control and CI/CD creates artifact lifecycle management with automatic cleanup, vulnerability tracking, and build-time optimizations.
+- **Deploy with Intelligence and Safety + Orchestration that scales:** In environments where deployment failures cost millions and organizations must manage deployments across multiple environments, cloud, and regulatory boundies, enterprises need more than basic CD - they need deployment strategies informed by pipeline history, artifact provenance, and real-time production signals, all unified in a single platform rather than stitched together from point solutions.
+
+Every feature we build must pass this test: What are you optimizing for, and Why? If we cannot answer that with data, we should not build it.
+
+### Innovation and Creativity
+
+In those areas where our platform can become a differentiator from others, we strive to innovate in ways like harnessing AI throughout the SDLC and promoting intelligence and simplicitly across our platform. Our integrated platform has long been GitLab's primary differentiator, but this advantage faces erosion from multiple directions: 
+- Integration between stages often feels surface-level (planning items connect to merge requests but the workflow isn't seamless)
+- We cover many use-cases but do not deliver such depth to create workflow transformations
+- Assembled platforms (Atlassian, GitHub) improve as fast as we do, or faster
+- Point solutions, especially AI-Native startups, might be ideal in cases where GitLab's ecosystem becomes overhead (e.g. running a CI pipeline without a repository)
+
+Our platform advantage becomes even more compelling in the AI-era where agents that require crucial context and domain expertise can inherit it easily from the domains that we manage and operate daily. Our unique skillsets and subject matter expertise are what make the GitLab Vision possible: by leveraging our expertise in Core DevOps, we can build agents alongside new capabilities as part of delivery. We can proactively suggest improvements and reduce toil on behalf of our customers by providing agents that contain knowledge around CI/CD artifacts, dependencies, production environments, and a comprehensive understanding of codebases (and more) -- using our platform advantage to address true workflow transformation, tight integration between stages, and ultimately deep customer value.
 
 ## Organization
 
