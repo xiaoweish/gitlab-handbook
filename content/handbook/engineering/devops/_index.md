@@ -67,6 +67,7 @@ With limited resources and a lot of surface-area to maintain, we cannot afford t
 - Working back from business outcomes to prioritize work that we drive
 
 #### Delivering depth where it drives proven wins
+
 Using our data and customer insights, we will identify the high-value areas where deep implementation beats our competition and drives expansion. Examples of this strategic focus might include:
 
 - **Enterprise-Grade Repository Management as the Foundation:** In organizations managing massive monorepos or complex multi-repo architectures with thousands of contributors - our depth in merge request performance, branch protection rules, and code ownership creates workflows that remain fast and manageable at scales where simpler platforms break down. Source code management isn't just storage but the foundation for planning, CI/CD, and deployment - our native integration eliminates the context-switching and data fragmentation that occurs when repositories live separate from the rest of the development lifecycle.
