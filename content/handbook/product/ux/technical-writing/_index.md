@@ -364,9 +364,9 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 19.0| May 2026 | TBD | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski"} |
-| 18.11| April 2026 | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski"} | {{< member-by-name "Ryan Lehmann" >}} |
-| 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
+| 19.0| May 2026 | TBD | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski"}} |
+| 18.11| April 2026 | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski"}} | {{< member-by-name "Ryan Lehmann" >}} |
+| 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski"}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
 | 18.8 | January 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} |
 | 18.7 | December 2025 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} | {{< member-by-name "Ashraf Khamis" >}} |
