@@ -46,7 +46,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 2. Raising the quality bar to meet customer expectations
     - Implementing higher quality standards (99.9% → 8.76 hours of downtime per year)
     - Delivering the improvements customers have been waiting for 
-    - Transitioning from “good enough” to “reliably good” 
+    - Transitioning from "good enough" to "reliably good"
 3. Optimizing golden journeys and workflows
     - Identifying and perfecting key user paths
     - Creating seamless experiences in critical workflows
@@ -74,7 +74,7 @@ Using our data and customer insights, we will identify the high-value areas wher
 - **Artifact Management as Platform Intelligence:** Where enterprises manage millions of artifacts across containers, packages, and dependencies - our native integration with source control and CI/CD creates artifact lifecycle management with automatic cleanup, vulnerability tracking, and build-time optimizations.
 - **Deploy with Intelligence and Safety + Orchestration that scales:** In environments where deployment failures cost millions and organizations must manage deployments across multiple environments, cloud, and regulatory boundies, enterprises need more than basic CD - they need deployment strategies informed by pipeline history, artifact provenance, and real-time production signals, all unified in a single platform rather than stitched together from point solutions.
 
-Every feature we build must pass this test: What are you optimizing for, and Why? If we cannot answer that with data, we should not build it.
+Every feature we build must pass this test: **What are you optimizing for, and Why?** If we cannot answer that with data, we should not build it.
 
 ### Innovation and Creativity
 
