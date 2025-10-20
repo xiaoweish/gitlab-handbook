@@ -52,6 +52,9 @@ ensure we can continue to scale efficiently.
 
 At GitLab, **Architecture** is a collaborative process. It is also:
 
+- A [catalog of **key abstractions**](abstractions/) that defines the approved
+  foundational technologies and patterns engineers must use, ensuring consistency
+  and reducing complexity across the organization.
 - A [collection of practices](practice/) that provide technical frameworks to
   **guide** (rather than dictate) our thinking, design, and discussions so we
   can *iterate* quickly and deliver *results*. These include the
