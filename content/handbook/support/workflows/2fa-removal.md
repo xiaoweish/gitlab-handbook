@@ -320,3 +320,52 @@ As stressed in the Slack notification template, we will wait for the customer's 
 Once the customer has approved the request, disable 2FA on the user's account, add an [Admin Note](/handbook/support/workflows/admin_note/) on the user's account, and then close both the support ticket and issue.
 
 Peer review is **not** required. You may make the change yourself.
+
+## Flowchart
+
+Below is a flowchart that can help you to visualize the steps described in the [2FA removal within GitLab](#2fa-removal-within-gitlab) section above.
+
+```mermaid
+flowchart TD
+    A[Customer opens ticket]
+    B{Is user a support contact?}
+    C[Autoresponse is sent]
+    D{🟡 Use Incorrect Form Macro}
+    E[🛑 Ticket is closed]
+    F[Follow Account Holder workflow]
+    G[Follow Enterprise Owner workflow]
+    H([Score challenges using Acct Verify App])
+    I{Challenges passed?}
+    J[Peer Review]
+    K{Peer Review passed?}
+    L{Check Appropriate workflow}
+    M[Account Holder workflow]
+    N[Enterprise Owner workflow]
+    O[🛑 Close ticket]
+    P([🟡 Send additional challenges - if none exist, 🛑 close ticket])
+    Q((🟢 Peer reviewer disables 2FA, sends response, solves ticket))
+    A ---> B
+    B ---> |Yes| C
+    B ---> |No| D
+    D ---> |Associated?| C
+    D ---> | Not associated? | E
+    C ---> |Request initiated by the account holder| F
+    C ---> |Request initiated by an Enterprise owner| G
+    F ---> H
+    G ---> H
+    H ---> I
+    I ---> |Yes| J
+    I ---> |No| L
+    J ---> K
+    K ---> |Yes| Q
+    K ---> |No| P
+    L ---> M
+    L ---> N
+    M ---> O
+    N ---> P
+    P ---> I
+
+click D href "#step-0-validation"
+click F href "#request-for-2fa-removal-initiated-by-the-account-holder"
+click G href "#request-for-2fa-removal-initiated-by-an-enterprise-owner"
+    ```
