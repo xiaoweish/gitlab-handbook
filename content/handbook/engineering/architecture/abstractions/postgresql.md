@@ -55,25 +55,9 @@ Consider alternatives for:
 - **Full-text search**: Use Elasticsearch/OpenSearch
 - **Code search**: Use GitLab Zoekt
 
-## Integration Guidance
-
-### For New Features
-
-When building new features that require data persistence:
-
-1. **Start in the Monolith**: Follow the `[AMF]` principle - Always Monolith First
-2. **Use Existing Patterns**: Follow GitLab's established database patterns and conventions
-3. **Consider Scalability**: Think about relationships and future componentization needs
-4. **Review Schema Changes**: All schema changes must go through proper review processes
-
 ### Best Practices
 
 - Follow [Database Guidelines](/handbook/engineering/architecture/guidelines/database/)
-- Ensure proper indexing for query performance
-- Use database migrations for schema changes
-- Monitor query performance and database load
-- Consider read replica usage for read-heavy workloads
-- Avoid storing large binary data directly in PostgreSQL
 - Read through our [database development docs](https://docs.gitlab.com/development/database/) for more information
 
 ## Related Key Abstractions

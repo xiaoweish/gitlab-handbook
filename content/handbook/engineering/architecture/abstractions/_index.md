@@ -4,26 +4,45 @@ title: "Key Abstractions"
 
 ## Overview
 
-Key Abstractions (also known as Key Primitives) are foundational technologies, patterns, and components that have been approved for use across GitLab's engineering organization. Once a key abstraction is approved, engineers must use it when building functionality that requires that capability.
+Key Abstractions (also known as Key Primitives) are foundational technologies,
+patterns, and components that have been approved for use across GitLab's
+engineering organization. Once a key abstraction is approved, engineers must use
+it when building functionality that requires that capability.
 
 ## Governance
 
 - **Approval Process**: Adding a new key abstraction requires VP approval
-- **Ownership**: Each approved key abstraction must have a designated owner within the company
-- **Compliance**: If a technology or abstraction is in the approved catalog, teams must use it rather than introducing alternatives
-- **Architecture Board**: The Architecture Board reviews and approves items for the catalog of key abstractions
+- **Ownership**: Each approved key abstraction must have a designated owner
+  within the company
+- **Compliance**: If a technology or abstraction is in the approved catalog,
+  teams must use it rather than introducing alternatives
+- **Architecture Board**: The Architecture Board reviews and approves items for
+  the catalog of key abstractions
 
-If a needed capability is not in the catalog, teams should discuss it with the Architecture Board.
+If a needed capability is not in the catalog, teams should discuss it with the
+Architecture Board.
 
 ## Architecture Board
 
-The Architecture Board is a lightweight, informally structured group that reviews and stewards the catalog of key abstractions. This group ensures that architectural decisions are made collaboratively while maintaining technical consistency across GitLab's engineering organization.
+The Architecture Board is a lightweight, informally structured group that
+reviews and stewards the catalog of key abstractions. This group ensures that
+architectural decisions are made collaboratively while maintaining technical
+consistency across GitLab's engineering organization.
+
+The board operates using a lightweight, informal approach that prioritizes
+collaboration and rapid iteration while ensuring proper oversight of
+foundational technology decisions. This represents the starting point for the
+Architecture Board. As the organization's needs evolve, the board's structure,
+scope, and processes may be expanded and formalized.
 
 ### Composition
 
-- VPs appoint the initial Architecture Board members
-- Membership is managed through CODEOWNERS for the `architecture/abstractions` directory
-- Only Architecture Board members can approve and merge changes to the key abstractions catalog
+- VPs appoint Architecture Board members
+- We initially started with appointing all Distinguished Engineer+ as members.
+- Membership is managed through CODEOWNERS for the `architecture/abstractions`
+  directory
+- Only Architecture Board members can approve and merge changes to the key
+  abstractions catalog
 
 ### Responsibilities
 
@@ -34,13 +53,14 @@ The Architecture Board reviews and approves:
 - Updates to existing key abstraction documentation
 - Deprecation or removal of abstractions from the catalog
 
-### Approach
+## Maturity States
 
-The board operates using a lightweight, informal approach that prioritizes collaboration and rapid iteration while ensuring proper oversight of foundational technology decisions.
+Key abstractions can be in one of the following states:
 
-### Future Evolution
+- **Candidate**: Under consideration, requires Architecture Board review
+- **Graduated**: Approved for use, requires an assigned owner
 
-This represents the starting point for the Architecture Board. As the organization's needs evolve, the board's structure, scope, and processes may be expanded and formalized.
+All graduated key abstractions must have a designated owner.
 
 ## Approved Key Abstractions
 
@@ -58,14 +78,14 @@ This represents the starting point for the Architecture Board. As the organizati
 | **Object Storage** | Data & Storage | Binary and large file storage | |
 | **Elasticsearch/OpenSearch** | Data & Storage | Natural language search | |
 | **GitLab Zoekt** | Data & Storage | Code search | |
-| [**NATS**](candidate/nats/) | Messaging & Processing | Message bus for high-throughput event streaming | Use for very high throughput. Not for self-managed foundational features. Cannot migrate from NATS back to Sidekiq. See [decision guidelines](candidate/nats/#decision-guidelines). |
-| [**Sidekiq**](candidate/sidekiq/) | Messaging & Processing | Background processing | Default choice for background jobs. Use for SMF/SMA features. See [decision guidelines](candidate/sidekiq/#decision-guidelines). |
+| [**NATS**](candidate/nats/) | Messaging & Processing | Message bus for high-throughput event streaming | Use for very high throughput and durable messages. |
+| [**Sidekiq**](candidate/sidekiq/) | Messaging & Processing | Background processing | Default choice for background jobs. |
 | **Active Context** | Search & AI | Semantic search (embeddings) | |
 | **Ruby, Go, Python, Rust** | Languages & Frameworks | Backend languages with LabKit support | |
 | **VueJS, JavaScript, TypeScript** | Languages & Frameworks | Frontend technologies | |
 | **gRPC, REST** | Languages & Frameworks | Communication protocols | |
 | **RAFT** | Distributed Systems | Consensus algorithm | |
-| **GitLab Zoekt-like Architecture** | Distributed Systems | Pattern for stateful services | |
+| **GitLab Zoekt** | Distributed Systems | Pattern for stateful services | |
 | **Secrets Storage** | Security | Secure secrets management | Includes proper database encryption (avoid initialization vector reuse) |
 | **JSON Schema** | Security | Data validation | |
 | **OpenMetrics** | Observability | Metrics collection | Prometheus compatible |
@@ -74,21 +94,12 @@ This represents the starting point for the Architecture Board. As the organizati
 | **Circuit Breaker** | Architecture Patterns | Fault tolerance pattern | Implemented through LabKit where possible |
 | **UBI-9** | Infrastructure | Supported Cloud Native GitLab images | |
 
-## Services Non-Grata
+## Services we don't want to use
 
 The following technologies should **not** be used:
 
-- **Consul** - Do not introduce
-- **Kafka** - Do not introduce (use [NATS](candidate/nats/) or [Sidekiq](candidate/sidekiq/) instead)
-
-## Maturity States
-
-Key abstractions can be in one of the following states:
-
-- **Candidate**: Under consideration, requires Architecture Board review
-- **Graduated**: Approved for use, requires an assigned owner
-
-All graduated key abstractions must have a designated owner.
+- **Consul**
+- **Kafka** - use [NATS](candidate/nats/) or [Sidekiq](candidate/sidekiq/) instead
 
 ## Contributing
 
