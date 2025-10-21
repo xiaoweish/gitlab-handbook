@@ -57,4 +57,4 @@ The following table lists accessibility solutions that can be requested as neede
 | [Aipoly Vision](http://aipoly.com/index.html)                         | Screen Reader          | Accommodation     |
 | [My Vision Helper](https://apps.apple.com/us/app/my-vision-helper/id1494081755)                     | Screen Reader          | Accommodation     |
 
-If you need access to any of these tools, please reach out in the `#enterprise-applications` Slack channel for assistance. The Enterprise Team will then coordinate with TMR for any accommodation-related requests.
+If you need access to any of these tools, please reach out in the `#enterprise-applications` Slack channel for assistance. The Enterprise Team will then coordinate with Team Member Relations team (TMR) for any accommodation-related requests.
