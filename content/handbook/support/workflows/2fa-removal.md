@@ -208,3 +208,52 @@ If a group owner does not include the owner vouch, you may use another method to
 {{< alert type="note" >}}
 Note: This process was [deprecated on April 30, 2025](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/462). All customers using this process have been notified.
 {{< /alert >}}
+
+## Flowchart
+
+Below is a flowchart that can help you to visualize the steps described in the [2FA removal within GitLab](#2fa-removal-within-gitlab) section above.
+
+```mermaid
+flowchart TD
+    A[Customer opens ticket]
+    B{Is user a support contact?}
+    C[Autoresponse is sent]
+    D{🟡 Use Incorrect Form Macro}
+    E[🛑 Ticket is closed]
+    F[Follow Account Holder workflow]
+    G[Follow Enterprise Owner workflow]
+    H([Score challenges using Acct Verify App])
+    I{Challenges passed?}
+    J[Peer Review]
+    K{Peer Review passed?}
+    L{Check Appropriate workflow}
+    M[Account Holder workflow]
+    N[Enterprise Owner workflow]
+    O[🛑 Close ticket]
+    P([🟡 Send additional challenges - if none exist, 🛑 close ticket])
+    Q((🟢 Peer reviewer disables 2FA, </br> sends response, solves ticket))
+    A ---> B
+    B ---> |Yes| C
+    B ---> |No| D
+    D ---> |Associated?| C
+    D ---> | Not associated? | E
+    C ---> |Request initiated by the account holder| F
+    C ---> |Request initiated by an Enterprise owner| G
+    F ---> H
+    G ---> H
+    H ---> I
+    I ---> |Yes| J
+    I ---> |No| L
+    J ---> K
+    K ---> |Yes| Q
+    K ---> |No| P
+    L ---> M
+    L ---> N
+    M ---> O
+    N ---> P
+    P ---> I
+
+click D href "#step-0-validation"
+click F href "#request-for-2fa-removal-initiated-by-the-account-holder"
+click G href "#request-for-2fa-removal-initiated-by-an-enterprise-owner"
+```
