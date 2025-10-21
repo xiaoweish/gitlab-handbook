@@ -15,6 +15,7 @@ Key principle: The DRI has final decision-making power but should consult and co
 1. This prevents projects from "flying under the radar" due to fear of endless explanation cycles
 
 Collaboration
+
 1. DRIs must consult with all relevant teams and stakeholders
 1. They should gather context, input, and feedback before making decisions
 1. While empowered to decide, they should leverage team expertise and judgment
@@ -60,6 +61,7 @@ The DRI is empowered to make decisions and drive results
 Reduces decision-making bottlenecks by having clear ownership
 
 DACI: A framework for clarifying roles and responsibilities
+
 - DRI: This is the person ultimately accountable for the successful completion of a specific task, decision, or project. They own the outcome and are the point person for that particular effort.
 - Accountable: The person who is ultimately answerable for the completion and success of the task. There should be only one person accountable for each task and it’s often the same as the DRI.
 - Consulted: These are individuals whose opinions and expertise are sought and valued before a decision or action is taken. They provide input and feedback, but they are not ultimately responsible for the outcome. 
