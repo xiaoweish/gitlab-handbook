@@ -328,13 +328,14 @@ The Feature Gates framework would simplify the testing process for features unde
 
     **Step 3 - Controlled SaaS Rollout**
 
-    - Gate promoted to **Experiment**; 1% of GitLab.com users in Ring 0 enabled.
-    - Gradual rollout via Rings 0 → 3 based on health metrics.
+    - Gate promoted to **Experiment**; e.g. 10% of GitLab.com staff in Cohort 0 enabled.
+    - After a stability period (e.g. 80% adoption amond Gitlab.com staff and 99% SLA for error rate), Gate promoted to **Beta**; 1% of GitLab.com users in Cohort 1 enabled.
+    - Gradual rollout via Cohorts 1 → 3 based on health metrics.
 
     **Step 4 - Public Availability**
 
     - Product marks gate as **Public** once stable.
-    - Defaults to ON for all SaaS users.
+    - Defaults to ON for all multi-tenant SaaS users.
     - Next self-managed release bundle includes the gate marked "Public".
 
 - **GitLab Dedicated - Commercial**
