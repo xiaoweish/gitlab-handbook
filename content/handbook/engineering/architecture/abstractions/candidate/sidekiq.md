@@ -37,7 +37,7 @@ Use Sidekiq for:
 Consider alternatives for:
 
 - **Very high throughput scenarios**: Use NATS (candidate key abstraction) for extreme throughput requirements
-- **Real-time event streaming**: NATS may be more appropriate for sub-second latency requirements
+- **Real-time event streaming**: NATS may be more appropriate for under 1ms latency requirements
 
 ## Decision Guidelines
 
@@ -89,9 +89,9 @@ When implementing background processing for new features:
 
 ## Support and Resources
 
-- GitLab Sidekiq documentation and guidelines
-- Sidekiq configuration and best practices
-- Internal monitoring dashboards and runbooks
+- GitLab [Sidekiq development documentation](https://docs.gitlab.com/development/sidekiq/)
+- Sidekiq [development configuration](https://docs.gitlab.com/development/sidekiq/worker_attributes/) and [operator configuration](https://docs.gitlab.com/administration/sidekiq/)
+- Internal [monitoring dashboards](https://dashboards.gitlab.net/dashboards/f/sidekiq/sidekiq-service) and [runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/sidekiq)
 - Infrastructure team office hours and Slack channels
 
 ## Questions or Issues

@@ -44,9 +44,9 @@ Use NATS for:
 
 **Use NATS when:**
 
-- Very high throughput is required (beyond Sidekiq's capacity)
+- Very high throughput is required (beyond Sidekiq's capacity). Sidekiq handles hundreds of millions of jobs per day. You might be at this point if you are exceeding 1B messages per day.
 - Real-time event streaming is critical
-- You need low-latency message delivery
+- You need very low-latency message delivery. Our urgent Sidekiq shards maintain a 95th percentile queueing latency of <10ms
 
 **Use Sidekiq when:**
 

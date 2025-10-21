@@ -30,7 +30,7 @@ PostgreSQL has been selected as the standard OLTP database for GitLab because:
 GitLab.com is currently running PostgreSQL at scale coordinates `[1,1,0]` in the [Scale Cube](/handbook/engineering/architecture/practice/scalability/#the-scale-cube):
 
 - **X-axis (Cloning)**: Multiple fully replicated instances (primary read-write with several read-only secondaries)
-- **Y-axis (Componentization)**: Some data (e.g., diffs) is being migrated off the database to other storage systems
+- **Y-axis (Componentization)**: We already partition all our data across 3 independent vertical domains called Main, CI and SEC. Each is it's own separate postgres database
 - **Z-axis (Federation)**: Not currently implemented
 
 ## Use Cases
@@ -74,15 +74,7 @@ When building new features that require data persistence:
 - Monitor query performance and database load
 - Consider read replica usage for read-heavy workloads
 - Avoid storing large binary data directly in PostgreSQL
-
-### Performance Considerations
-
-- Design schemas with scalability in mind
-- Use appropriate data types and constraints
-- Implement proper connection pooling
-- Monitor and optimize slow queries
-- Consider partitioning for large tables
-- Be mindful of replication lag when using read replicas
+- Read through our [database development docs](https://docs.gitlab.com/development/database/) for more information
 
 ## Related Key Abstractions
 
@@ -94,7 +86,7 @@ When building new features that require data persistence:
 
 - [Database Guidelines](/handbook/engineering/architecture/guidelines/database/)
 - [Scalability Practice](/handbook/engineering/architecture/practice/scalability/)
-- Internal PostgreSQL documentation and runbooks
+- [Internal database development documentation](https://docs.gitlab.com/development/database/) and [runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/patroni)
 - Database team office hours and Slack channels
 
 ## Questions or Issues
@@ -102,5 +94,5 @@ When building new features that require data persistence:
 For questions about using PostgreSQL or proposing changes to this key abstraction:
 
 1. Consult the Database Guidelines
-2. Reach out to the Database team
+2. Reach out to the Database Frameworks team
 3. For architectural decisions, engage the Architecture Board through the [Architecture Workflow](/handbook/engineering/architecture/workflow/)
