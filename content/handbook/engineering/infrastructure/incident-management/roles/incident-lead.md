@@ -13,6 +13,7 @@ title: Incident Roles - Incident Lead
 5. Ensuring that the Timeline section of the incident in the `post-incident` tab is accurate and complete with the start and end of the customer impact.
 6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using the `:pushpin:` (📌) emoji or confidential follow-up if the root cause cannot be made public.
 7. Ensure all follow-up items are properly documented and assign initial owners when possible.
+8. Be available for customer interactions when requested by the Communications Lead. See [Communications Lead - Customer Call Management](communications-lead.html#customer-call-management).
 
 ### After the incident
 
