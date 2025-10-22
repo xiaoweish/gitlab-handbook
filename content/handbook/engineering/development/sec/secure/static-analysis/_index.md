@@ -109,7 +109,7 @@ delivering work once an issue is in the `workflow::ready for development` state.
 The decision on when to use the `~Deliverable` label is made through answering the following questions.
 
 - Given the issue's weight, are we reasonably confident there is enough time left in the milestone for the engineer to deliver the issue?
-  - We currently assume that an issue with weight 9 can be delivered in a single milestone.
+  - We currently assume that an issue with weight 8 can be delivered in a single milestone.
 - Would the issue be achievable early in the next milestone if work began now?
   - If so, discuss with the Product Manager about the situation. Work can begin if the Product Manager agrees with the proposed timeline and would like to proceed.
   - Please make sure the milestone is updated before continuing with work.
