@@ -29,6 +29,7 @@ The Communications Lead is responsible for three main areas of communication:
 - Coordination with internal stakeholders
 
 ### Status Page Management
+
 - **GitLab.com**: Regular updates to [status.gitlab.com](https://status.gitlab.com/) via Status.io
 - **Dedicated**: Updates to Switchboard Communications page
 
@@ -39,12 +40,14 @@ The Communications Lead is responsible for three main areas of communication:
 The Communications Lead must maintain regular update schedules:
 
 #### GitLab.com
+
 - Follow the [established frequency guidelines](/handbook/support/workflows/cmoc_workflows/#frequency-of-updates)
 - Coordinate with Incident Manager for update content
 - Use `/woodhouse incident post-statuspage` in Slack to create incidents on Status.io
 - Manual updates follow [these instructions](/handbook/support/workflows/cmoc_workflows/#stage-2-manage)
 
 #### Dedicated
+
 - **S1/S2 incidents**: Updates every 60 minutes
 - **Initial response**: Immediate status page message upon incident confirmation
 - **Ongoing updates**: Automated canned messages every 60 minutes
@@ -106,6 +109,7 @@ For special communications like bug notices or external communications:
 There are times when there's an individual customer requesting synchronous communication during incidents. Depending on the specific circumstances, the Communications Lead (in consultation with customer support, account teams and SREs) will decide if synchronous communication is the best option to resolve the customer's concern.
 
 #### When Customer Calls Are Needed
+
 - **Dedicated**: When incidents are highly impactful, long lasting, or both calls may be a helpful avenue for giving customers what they need to keep their own stakeholders and leadership informed.
 - **GitLab.com**: Evaluated case-by-case, typically if there's a significant impact on only a single customer.
 - **Trigger**: When direct customer interaction would help resolve the incident or address customer concerns
@@ -138,16 +142,19 @@ Incident Leads should be available to help with customer calls if the Communicat
 ## Key Principles
 
 ### Communication Timing
+
 - **Immediate notification**: Customers expect prompt notification of incidents affecting them
 - **Regular updates**: Consistent cadence is more important than detailed technical information
 - **Quality vs. Speed**: Focus on synchronous signals and timely updates; detailed analysis can follow
 
 ### Coordination Requirements
+
 - **Always coordinate** with Incident Responder(s) and Incident Lead before public communications
 - **Avoid premature communication** that could create inaccurate perception of reliability impacts
 - **Remember**: GitLab often declares incidents early and may downgrade severity as impact becomes clearer
 
 ### Scope Boundaries
+
 - **In Scope**: Status updates, customer actions, immediate incident communications
 - **Out of Scope**: Public RCAs, detailed technical analysis, long-term architectural discussions
 - **Escalation**: When communications needs exceed role scope, escalate to Infrastructure Leadership
