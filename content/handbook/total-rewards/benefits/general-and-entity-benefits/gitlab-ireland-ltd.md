@@ -103,49 +103,60 @@ Under the Safety, Health, and Welfare at Work Regulations 2007, GitLab provides 
 
 </details>  
 
-## Financial Security  
+## Financial Security 
 
-### Pension Plan  
+### Pension Plan 
 
-GitLab offers a defined contribution pension scheme through Aviva, administered by NFP Ireland, designed to help you build financial security for retirement.
+GitLab offers a defined contribution pension scheme through Aviva, administered by NFP Ireland, designed to help you build financial security for retirement. Effective 2025-11-01, all new hires will be automatically enrolled under our company plan. 
 
 <details markdown="1">
-<summary> Coverage & Key Features</summary>
+<summary> NEW (January 2026) - Pension Auto Enrolment Regulation </summary>
 
-- GitLab matches up to 5% of annual base salary  
+- Starting January 1, 2026, Ireland's new Auto Enrolment pension scheme (called "My Future Fund") becomes mandatory. All eligible employees who are not already contributing to a workplace pension scheme will be automatically enrolled in this government-run pension program.
+- **Opportunity**: Team Members can join our superior company DC pension plan and avoid being automatically enrolled in the less beneficial government scheme.
+- **Key Advantages of our Company Plan**: 5% employer contribution (compared to 1.5% employer contribution in Auto Enrolment's first phase), complete contribution flexibility - contribute any amount 1% and above and still be exempt from Auto Enrolment - (compared to mandatory 1.5% employee contribution), Income tax relief on your contributions, reducing your actual cost, Flexible investment options with professional fund management, No mandatory waiting periods or restricted opt-out windows.
+- See the [Ireland Auto Enrolment Pension Transition FAQ](https://docs.google.com/document/d/1m2wG90cXvKGB7IK4IR22sbfp5GzTntZw/edit?usp=sharing&ouid=108025801343696146787&rtpof=true&sd=true) for detailed information
+
+</details> 
+
+<details markdown="1">
+<summary> GitLab Pension Scheme Coverage </summary>
+
+- New hires are automatically enrolled under the Aviva plan, with a 1.5% Employee and Employer contribution
+- Team members can increase their contribution and GitLab matches up to 5% of annual base salary 
+- Option for team members to make Additional Voluntary Contributions (AVCs)
+- Professional administration through NFP Ireland
 - Transfers accepted from other pension plans  
-- Option for Additional Voluntary Contributions (AVCs)
-- Professional administration through NFP Ireland  
 - See the [Pension information video](https://docs.google.com/document/d/1i5ir2xMWMIQznq-tEGCmTkSfZ_GuuV46ARlKhAGYrS0/edit)
 
-</details>  
+</details> 
 
 <details markdown="1">
-<summary>How to Enroll</summary>
+<summary>How to Enroll or Change Your Contributions</summary>
 
 1. Download the [Aviva Pension Form](https://docs.google.com/document/d/1i5ir2xMWMIQznq-tEGCmTkSfZ_GuuV46ARlKhAGYrS0/edit) (create a copy)
 2. Complete with your details
 3. Email to employeebenefits@nfpireland.ie from your GitLab email
 
-</details>  
+</details> 
 
 <details markdown="1">
-<summary>Important Details</summary>
+<summary>Important Details & Resources</summary>
 
-- Enrollments after the 7th process the following month  
+- Enrollments after the 7th process the following month 
 - Review investments through Aviva's Fund Centre
-- [New joiner FAQ](https://drive.google.com/file/d/10VEGE29XqHfCpM-axOXrW2vpmBgL3umn/view?usp=sharing)  
+- [New joiner FAQ](https://drive.google.com/file/d/10VEGE29XqHfCpM-axOXrW2vpmBgL3umn/view?usp=sharing) 
 - [Leaver options guide](https://drive.google.com/file/d/1GJpVSKGanT6xNg9wfKAd20N2trVjCGL5/view?usp=sharing)
 
-</details>  
+</details> 
 
 <details markdown="1">
 <summary>Contact Details</summary>
 
-- Email: employeebenefits@nfpireland.ie  
+- Email: employeebenefits@nfpireland.ie 
 - Phone: +353 1 210 0210
 
-</details>  
+</details> 
 
 ### Life Insurance (Death in Service)  
 
