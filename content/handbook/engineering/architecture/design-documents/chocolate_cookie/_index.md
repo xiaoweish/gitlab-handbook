@@ -60,6 +60,22 @@ infrastructure.
 
 - Replace existing microservice architectures, we still need Runway.
 
+### Relationship to Modular Monolith
+
+While chocolate cookie shares similarities with [modular monolith](../modular_monolith/)
+architectures, it enforces stronger isolation and decoupling. In a modular
+monolith, modules share the same process space, memory, and often have implicit
+coupling through shared code paths. The boundaries are primarily organizational
+and enforced through tooling like Packwerk.
+
+Chocolate cookie services are more isolated: each maintains independent
+dependencies (except the shared infrastructure layer), communicates through
+explicit network protocols even when deployed in-process, and can be deployed
+to separate processes or isolated environments without code changes. This
+stronger decoupling makes services easier to extract, test independently, and
+scale separately. The tradeoff is additional infrastructure complexity in the
+shared layer to manage inter-service communication and deployment topologies.
+
 ### Relationship to GitLab Runway
 
 Chocolate cookie and [Runway](../runway/) address different concerns in the
