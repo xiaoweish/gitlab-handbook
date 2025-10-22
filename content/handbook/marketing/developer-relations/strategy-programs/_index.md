@@ -44,26 +44,26 @@ We manage programs and initiatives that expand GitLab's impact in key strategic 
 
 Enabling educational institutions to build the next generation of developers
 
-| Program | Overview | Website |  Email Address |
-|-----------|-----------|-----------|-----------|
-|GitLab for Education| [Handbook](/handbook/marketing/developer-relations/strategy-programs/education-program/) | [GitLab for Education](https://about.gitlab.com/solutions/education/join/)  | `education@gitlab.com` |
+| Program | Overview | Website |  Email Address | DRI
+|-----------|-----------|-----------|-----------|-----|
+|GitLab for Education| [Handbook](/handbook/marketing/developer-relations/strategy-programs/education-program/) | [GitLab for Education](https://about.gitlab.com/solutions/education/join/)  | `education@gitlab.com` | [@daniel-murphy](https://gitlab.com/daniel-murphy)
 
 ### Open Source
 
 Fostering thriving open source ecosystems. [Landing Website](https://about.gitlab.com/solutions/open-source/).
 
-| Program | Overview | Website |  Email Address |
-|-----------|-----------|-----------|-----------|
-| GitLab for Open Source | [Handbook](/handbook/marketing/developer-relations/strategy-programs/open-source-program/) | [GitLab for Open Source](https://about.gitlab.com/solutions/open-source/join/) | `opensource@gitlab.com` |
+| Program | Overview | Website |  Email Address | DRI
+|-----------|-----------|-----------|-----------|-----|
+| GitLab for Open Source | [Handbook](/handbook/marketing/developer-relations/strategy-programs/open-source-program/) | [GitLab for Open Source](https://about.gitlab.com/solutions/open-source/join/) | `opensource@gitlab.com` | [@daniel-murphy](https://gitlab.com/daniel-murphy)
 
 ### Contributors
 
 Empowering the individual contributors who drive innovation across GitLab's software development landscape.
 
-| Program | Overview | Website |  Email Address |
-|-----------|-----------|-----------|-----------|
-| Co-Create|| [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` |
-|Notable Contributors|  | [Website](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` |
+| Program | Overview | Website |  Email Address | DRI
+|-----------|-----------|-----------|-----------|-----|
+| Co-Create|| [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext) |
+|Notable Contributors|  | [Website](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext) |
 
 ## Non DevRel programs
 
