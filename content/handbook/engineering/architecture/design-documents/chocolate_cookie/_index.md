@@ -103,6 +103,7 @@ Implement "chocolate cookie pattern" with:
    - GRPC server setup.
    - HTTP server primitives.
    - Database access.
+   - Other infrastructure components such as Redis, NATS, etc.
    - Migration management.
    - Configuration primitives.
    - Observability (logging, metrics, tracing).
