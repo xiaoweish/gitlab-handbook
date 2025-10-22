@@ -72,8 +72,6 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 The framework is designed to meet modern software delivery needs—including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively —while ensuring **stability, scalability, and compliance**. 
 
-
-
 ### Key Characteristics
 
 - **Centralized Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
