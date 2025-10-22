@@ -505,3 +505,10 @@ Support that's there when you need it, how you need it.
 * [WTW Pension Support Flyer](https://drive.google.com/file/d/10MKwET93ZVO6cgAS2LYmE1EfM60LpaOg/view?usp=sharing)
 * [Parental Benefits Calculator](https://www.elterngeld-digital.de/ams/Elterngeld)
 * [Federal Benefits Information](https://familienportal.de/)
+
+### Payslip provider
+
+[Papaya Global](https://gitlab.papayaglobal.com/) is the current pay slip provider. It is recommended to regularly download the pay slip pdf documents (German / English) and store them in a safe place. The provider also allows to access important tax documents:
+
+- Meldebescheinigung zur Sozialversicherung (this is an important document to keep because in this is proof that you paid into the pension funds).
+- Ausdruck der elektronischen Lohnsteuerbescheinigung (yearly tax certificate)
