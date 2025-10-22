@@ -70,7 +70,8 @@ Chocolate Cookie pattern focuses on how internally built services are
 structured, how they share infrastructure code, and how deployment topology is
 decoupled from service implementation. A chocolate cookie application would
 typically be deployed using Runway, with the cookie's build pipeline producing
-container images that Runway's reconciler deploys.
+container images that Runway's reconciler deploys. Externally built services
+will be managed by Runway directly, without using the Chocolate Cookie pattern.
 
 The two patterns are complementary: chocolate cookie provides the service
 structure and shared infrastructure layer that makes service development
