@@ -80,6 +80,26 @@ The process for monitoring, responding to, and mitigating incidents is documente
 
 We follow the AST stage [Planning](/handbook/engineering/development/sec/secure/planning) process.
 
+#### Weights
+
+Weights are used as a *rough* order of magnitude to help signal to the rest of the team how much work is involved.
+Weights should be considered an output of the refinement process rather than its purpose.
+
+##### Possible Values
+
+It is perfectly acceptable if items take longer than the initial weight. We do not want to inflate weights,
+as [velocity](/handbook/engineering/development/principles/#velocity) is more important than predictability and weight inflation over-emphasizes predictability.
+
+| Weight | Description | Reference issues |
+| ------ | ----------- | ---------------- |
+| 1 | Trivial task | [Update Bandit analyzer to v1.6.2](https://gitlab.com/gitlab-org/gitlab/-/issues/12926) |
+| 2 | Small task | [Security Dashboard should show dismissal details on issues](https://gitlab.com/gitlab-org/gitlab/-/issues/9715) |
+| 3 | Medium task | [Dependency Scanning Fails: "engine 'node' is incompatible with this module"](https://gitlab.com/gitlab-org/gitlab/-/issues/12471), [Dependency List contains duplicates (npm project)](https://gitlab.com/gitlab-org/gitlab/-/issues/12162), [Support setup.py in Dependency Scanning](https://gitlab.com/gitlab-org/gitlab/issues/11244), [Make vulnerability-details receive a vulnerability as a prop](https://gitlab.com/gitlab-org/gitlab/-/issues/14006) |
+| 5 | Large task | [Engineering Discovery: reconsider Gemnasium client/server architecture](https://gitlab.com/gitlab-org/gitlab/issues/12930) |
+| 8 | Extra-large task | [SAST for Apex](https://gitlab.com/gitlab-org/gitlab/-/issues/10680), [Add License information to the Dependency List - add license info backend](https://gitlab.com/gitlab-org/gitlab/issues/13084), [WAF statistics reporting](https://gitlab.com/gitlab-org/gitlab/-/issues/14707) |
+| 13 | Extra-extra-large task | [Add support for REST API scans to DAST](https://gitlab.com/gitlab-org/gitlab/-/issues/10928) |
+| Bigger | Epic in disguise |  |
+
 #### How we commit to delivering work in a milestone
 
 In GitLab, the `~Deliverable` label is referred to as a [release scoping label](https://docs.gitlab.com/ee/development/labels/index.html#release-scoping-labels). Applying this label
@@ -89,7 +109,7 @@ delivering work once an issue is in the `workflow::ready for development` state.
 The decision on when to use the `~Deliverable` label is made through answering the following questions.
 
 - Given the issue's weight, are we reasonably confident there is enough time left in the milestone for the engineer to deliver the issue?
-  - We currently assume that an issue with weight 9 can be delivered in a single milestone.
+  - We currently assume that an issue with weight 8 can be delivered in a single milestone.
 - Would the issue be achievable early in the next milestone if work began now?
   - If so, discuss with the Product Manager about the situation. Work can begin if the Product Manager agrees with the proposed timeline and would like to proceed.
   - Please make sure the milestone is updated before continuing with work.
