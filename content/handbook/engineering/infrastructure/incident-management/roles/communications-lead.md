@@ -1,12 +1,12 @@
- ---
- title: Incident Roles - Communications Lead
- ---
+---
+title: Incident Roles - Communications Lead
+---
  
 
 ## Role Assignment
  
- A separate Communications Lead is assigned based on need, and not automatically paged.
- Incident Leads may play this role by default
+A separate Communications Lead is assigned based on need, and not automatically paged.
+Incident Leads may play this role by default
 
 - **GitLab.com**: Communications Managers On Call (CMOC) performs the role
 - **Dedicated**: GitLab Dedicated Communications Manager On Call (GDCMOC) performs the role
@@ -15,18 +15,20 @@
 
 The Communications Lead is responsible for three main areas of communication:
 
-### 1. Customer-Facing Communications
+### Customer-Facing Communications
+
 - Incident status updates
 - Required customer actions
 - Legal notices when applicable
 - **Note**: Public RCAs are out of scope for this role, and are covered [through our RCA process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md?ref_type=heads#external-rcas)
 
-### 2. Internal Communications
+### Internal Communications
+
 - Information about impacted customers
 - Details of what information has been shared with customers
 - Coordination with internal stakeholders
 
-### 3. Status Page Management
+### Status Page Management
 - **GitLab.com**: Regular updates to [status.gitlab.com](https://status.gitlab.com/) via Status.io
 - **Dedicated**: Updates to Switchboard Communications page
 
