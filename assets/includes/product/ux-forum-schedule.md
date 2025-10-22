@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4\*             |
 |------------|----------------------|------------------------|------------------------|------------------------|------------------------|
-| 2025-10-15 | Marcel van Remmerden | Veethika Mishra           | Emily Bauman           | Becka Lippert          |                        |
 | 2025-10-29 | Chris Micek          | Nick Leonard           | Divya Alagarsamy       | Torian Parker          | Jesse Young            |
 | 2025-11-12 | Justin Mandell       | Camellia Yang          | Libor Vanc             | Jason Hung             | Austin Regnery         |
 | 2025-11-26 | Gina Doyle           | Alyssa Trinh           | Sascha Eggenberger     | Andrew Cummins         |                        |

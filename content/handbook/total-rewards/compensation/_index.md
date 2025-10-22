@@ -349,21 +349,6 @@ The Compensation Leadership Development Committee approves all bonus payouts for
 
 As part of our Q1 OKR, we will be working on ensuring there are materials for a compensation certification. The following are the initial questions to generate the certification.
 
-### Compensation Fundamentals Training
-
-Please take time to complete the [Total Rewards Compensation Fundamentals Training](https://university.gitlab.com/courses/total-rewards-compensation-fundamentals-training) in Level Up.
-
-This training includes details such as:
-
-* Purpose of Total Rewards
-* Components of Total Rewards (Cash, Equity, Benefits) resulting in a Total Package
-* Cash comp versus Equity
-* Market Pay Practices
-* Pay Ranges and how they operate
-* Pay for Performance vs Market Rates
-* Cost of Labor Market vs Cost of Living
-* Compensation in an emerging remote environment
-
 ### The Why Questions
 
 * [Why do we have the compensation framework we have now?](#gitlabs-compensation-principles)

@@ -18,7 +18,9 @@ Apple hardware is the recommended choice for GitLab team members. Team members m
 
 ### Apple Hardware
 
-We pre-order laptops through our global vendors to ensure on time delivery and a consistent experience for all team members.
+We order Apple laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
+
+**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
 
 **Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
 

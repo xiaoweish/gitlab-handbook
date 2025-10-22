@@ -9,7 +9,7 @@ description: "This Hands-On Guide demonstrates how to monitor your GitLab Omnibu
 
 The objective of this lab is to demonstrate how to use Prometheus and Grafana for log analysis and monitoring.
 
-### Task A. Access the Prometheus Service
+## Task A. Access the Prometheus Service
 
 1. GitLab's Prometheus server can be reached via TCP port 9090. Unfortunately, the training environment currently blocks inbound traffic to that port. As a workaround, you can open an SSH tunnel as follows.
 
@@ -24,7 +24,7 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
 
     > To see a more detailed list of each metric, check out the [documentation](https://docs.gitlab.com/ee/administration/monitoring/prometheus/gitlab_metrics.html).
 
-### Task B. Viewing Prometheus Metrics
+## Task B. Viewing Prometheus Metrics
 
 > For this example, suppose you wanted to monitor HTTP requests sent into your GitLab instance. To achieve this, we can use some built in GitLab metrics.
 
@@ -42,7 +42,7 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
 
     > On the left hand side of the graph, you will see a **-** and **+** button. You can click these buttons to change the scale of the graph. Try adjusting the scale to see how it impacts your data.
 
-### Task C. Alert Configurations
+## Task C. Alert Configurations
 
 > Prometheus can be used to alert administrators based on specific metrics. GitLab comes with a set of predefined alerts for Prometheus.
 
@@ -56,7 +56,7 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
 
     > As an administrator, you can define custom rules inside this file to use for alerting. This will allow you to monitor your system for any potential issues.
 
-### Task D. Common Performance Metrics
+## Task D. Common Performance Metrics
 
 There are a variety of different metrics administrators can use to monitor the performance of their GitLab instances. Let's examine a few common queries you can use to monitor an instance.
 
@@ -84,7 +84,7 @@ There are a variety of different metrics administrators can use to monitor the p
 
     > For these metrics and many others, you may want to consider alerting for specific conditions. For example, you could alert for cases where the CPU usage exceeds 50% consistently, as it might indicate an issue.
 
-## Task B. Install Grafana
+## Task E. Install Grafana
 
 Grafana provides you with a method of visualizing logs and metrics for your GitLab instance. Let's start by installing Grafana
 
@@ -102,7 +102,7 @@ Grafana provides you with a method of visualizing logs and metrics for your GitL
 
 1. To verify that Grafana is running, navigate to `http://your-omnibus-ip:3000/login`. Your default username and password are `admin`.
 
-## Task C. Configure Grafana to collect logs
+## Task F. Configure Grafana to collect logs
 
 Grafana provides you with useful tools for log collection and analysis. Let's see how Grafana can be configured to capture and display some of our GitLab log files.
 
@@ -243,7 +243,7 @@ Grafana provides you with useful tools for log collection and analysis. Let's se
 
 1. You should see the message **Data source successfully connected**.
 
-## Task D. Analyze data with Grafana
+## Task G. Analyze data with Grafana
 
 1. Navigate to your Grafana instance.
 
@@ -263,6 +263,6 @@ Grafana provides you with useful tools for log collection and analysis. Let's se
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
 If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.

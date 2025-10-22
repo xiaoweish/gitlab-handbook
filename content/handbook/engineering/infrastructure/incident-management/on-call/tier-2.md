@@ -12,6 +12,8 @@ This program was introduced at GitLab in 2025 with a target of providing 24x7 co
 
 ## Active Tier 2 Rotations
 
+A summary of currently active Tier 2 rotations is listed below.  For more detail on expertise and when to escalate to each team, see the [Tier 2 Escalations](/handbook/engineering/infrastructure/incident-management/tier2-escalations.md) page.
+
 ### Gitaly
 
 - Rotation Leader: John Cai

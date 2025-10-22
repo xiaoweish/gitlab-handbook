@@ -7,11 +7,11 @@ When developing materials for external use, follow the [SAFE Framework](/handboo
 
  The tips on this page serve as a quick-reference guide, and should not be used as a substitute for reviewing and following the SAFE Framework and the IP Guidelines in full.
 
-**Examples of common legal review feedback**
+## Examples of common legal review feedback
 
 - Refer to the [Examples of common legal review feedback](https://docs.google.com/document/d/1LwubBXXsacErxmrE4F_x3AOk2b6V4ZJU_tCLUgTZ1kc/preview?tab=t.0) document.
 
-**Compliance checklist**
+## Compliance checklist
 
 Before sharing materials for review, or publishing or using materials you've created, confirm the materials comply with the items in this checklist:
 

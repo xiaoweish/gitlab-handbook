@@ -77,7 +77,7 @@ We use the issue status field to note the current state of the issue.
 #### Issue Weighting Guidelines
 
 | Weight | Description | Confidence Level |
-|--------|-------------|------------------|
+| ------ | ----------- | -----------------|
 | 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
 | 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
 | 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
@@ -102,25 +102,33 @@ Follow these steps:
 
 #### Async Status Updates
 
-The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
+**Why we do this:** In our globally distributed team, async updates are our superpower - they help teammates across timezones stay connected to your work, prepare for handoffs, and jump in to help when needed.
 
-The async update communicates the progress and confidence using an issue comment and the milestone health status. Add a comment in your issue with the title `Async Update` once per week, or when something notable happens with regard to the issue. It's preferable to update the issue rather than the related merge requests.
+**When:** Please update your assigned issues by Friday midday GMT each week at the latest (or more frequently when significant changes occur). This ensures everyone has visibility and sufficient time to adjust plans for next week if necessary
 
-The async update comment should include:
+**Where:** Add updates directly in the issue comments rather than merge requests - this keeps the full story in one place.
+
+**Update Template**
 
 ```markdown
-## Async Status Update yyyy-mm-dd
+## Status Update
 
-- **Progress & Status**: _What progress have you made? What's the current state?_
-- **Next Steps**: _What are your planned next actions?_
-- **Blockers**: _Are you blocked or need assistance with this?_
-- **How confident are you that this will make it to the current milestone?**
-  - [ ] Not confident
-  - [ ] Slightly confident
-  - [ ] Very confident
+**Progress this week:** <!-- What got done? Any wins or learnings? --->
+- ... 
+
+**What's next:** <!-- Planned work for next week -->
+- ...
+
+**Blockers:** <!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
+
+**Confidence for current milestone:**
+- [ ] :red_circle: At risk - may not make it
+- [ ] :yellow_circle: Some concerns - watching closely
+- [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
-/cc @jaime
+/cc @gitlab-com/ci-platform-group
 ```
 
 ### Async Collaboration

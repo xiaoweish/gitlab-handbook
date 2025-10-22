@@ -5,24 +5,21 @@ description: "Performance Enablement group within Developer Experience sub-depar
 
 ![DevPerfOps Logo](/images/engineering/infrastructure-platforms/developer-experience/performance-enablement/devperfops-diagram.svg)
 
+[[_TOC_]]
+
 ## Mission
 
-Enable developers to proactively build performance into the system and provide insight into feature performance health pre and post deployment.
+Enable GitLab's R&D teams to deliver fast, reliable customer experiences by making performance testing accessible, actionable, and embedded throughout the development lifecycle.
 
 ## Vision
 
-In order to transform GitLab's performance testing from reactive to proactive while fostering a culture of performance awareness we must:
+A GitLab where every engineer confidently owns performance, catches issues before customers do, and takes pride in building fast, efficient software.
 
-- Optimize feedback loops
-  - Faster times between test setup, execution, and result analysis
-  - Enable engineers to detect and prevent performance issues as early as possible
-  - Enable engineers to be in the know of current Feature Performance Health pre and post-deployments
-- Reduce cognitive load
-  - Improve documentation for better clarity and accessibility of performance testing best practices and available tooling
-  - Simplify complexity in tools and dashboards used for performance awareness
-- Improve flow state
-  - Define feature readiness at the performance level
-  - Ensure seamless self-servicing of performing performance testing at the adequate layer of the SDLC
+## Goals
+
+1. Enable development teams to prevent performance-related incidents by providing tools to detect and resolve issues before they reach customers
+2. Accelerate organization-wide performance improvements by making trends visible, measurable, and actionable for all teams
+3. Establish a performance-centric culture where every development team owns performance throughout the SDLC
 
 ## Team Members
 
@@ -32,10 +29,10 @@ In order to transform GitLab's performance testing from reactive to proactive wh
 
 | What     | Links                                                                                                             |
 |------    |---------------------------------------------------------------------------------------------------------------------|
-| **GitLab Team Handle** | [`@gl-dx/performance-enablement`](https://gitlab.com/gl-dx/dperformance-enablement)                               |
+| **GitLab Team Handle** | [`@gl-dx/performance-enablement`](https://gitlab.com/gl-dx/performance-enablement)                               |
 | **Team Boards** | [Epic Board](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079993) \| [Issue Board (by assignee)](https://gitlab.com/groups/gitlab-org/-/boards/8955771)  \| [Issue Board (by status)](https://gitlab.com/groups/gitlab-org/-/boards/9759214) |
 | **Recently created** | [Issues](https://gitlab.com/groups/gitlab-org/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aperformance%20enablement&first_page_size=100) \| [Epics](https://gitlab.com/groups/gitlab-org/-/epics?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aperformance%20enablement&first_page_size=100)|
-| **Work rollup Epic** | [DevEx: Performance Enablement](https://gitlab.com/groups/gitlab-org/quality/-/epics/96)|
+| **Work roll up Epic** | [DevEx: Performance Enablement](https://gitlab.com/groups/gitlab-org/quality/-/epics/96)|
 | **Business as usual epic** | [Performance Enablement: Business as usual](https://gitlab.com/groups/gitlab-org/quality/-/epics/99)|
 | **Services and component ownership** | [Performance Enablement Ownership](https://docs.google.com/spreadsheets/d/1529zsP-rdml_pI7pfCHwBTzHzXjV38sun4F8N57GTLw/edit?gid=0#gid=0)|
 
@@ -52,7 +49,7 @@ In order to transform GitLab's performance testing from reactive to proactive wh
 
 | Name | Description |
 | :---: | :--- |
-| [Test Data Generator](https://gitlab.com/gitlab-org/quality/test-data-generator)| Tool designed to populate a GitLab instance with dummy data that can be used to simulate a larger production instance. |
+| [Test Data Generator](https://gitlab.com/gitlab-org/quality/test-data-generator)| Tool designed to populate a GitLab instance with simulated data that can be used to simulate a larger production instance. |
 | [Performance Test Data](https://gitlab.com/gitlab-org/quality/performance-data)| This Project serves as an LFS data repository for the GitLab Performance Tool |
 | [Performance Docker Images](https://gitlab.com/gitlab-org/quality/performance-images)| Docker builder and registry for GitLab Performance testing |
 | [AI Gateway Latency Baseline Executor](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/aigw-latency-baseline-executor)| Gets the latency baseline for AI Gateway in a specific region |
@@ -88,3 +85,60 @@ Project management links
 
 - Team [Project Status epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/96)
 - Team [Roadmap epic](https://gitlab.com/groups/gitlab-org/quality/quality-engineering/-/epics/117)
+
+## Our Strategy
+
+### Observations
+
+**Performance is treated as a specialized function, rather than a shared responsibility**
+Currently, performance testing and optimization is viewed as the Performance Enablement team's function. Dev teams see performance as something that happens later, and by another team, and not something that is a fundamental part of feature development and ownership. This means that performance issues go unaddressed and are discovered in production, rather than prevented as part of development. Without a shared responsibility mindset, teams lack accountability for performance outcomes.
+
+**Our team currently operates at a hands-on support level rather than as a force multiplier across R&D**
+We've seen successes building tooling and providing bespoke environment setup and testing for a small fraction of R&D teams. However, these tools require significant manual involvement from our team, such as environment setup, custom configurations, and ongoing testing support. This limits our ability to scale across R&D and creates a bottleneck.
+
+**We lack holistic visibility and governance of performance**
+While we trust development teams, we have no systematic way to track performance trends across features or releases. We miss opportunities to celebrate wins, identify degradation patterns early, and make data-driven decisions around staffing and investment strategies relating to performance. Without this visibility, we're limited in our ability to prevent incidents and drive global performance improvements.
+
+**The gap between test and production environments limits effectiveness**
+Many performance issues manifest at production scale and data volumes. Our current approach to performance is primarily limited to small scale testing environments and doesn't adequately utilize production-like environments. Additionally, we do not leverage existing observability platforms or incident data to inform our performance testing guidelines. This means customers often discover performance issues before we do.
+
+### Our guiding policies
+
+**Transform from service providers to platform builders**
+Our team will shift from providing hands-on support and focus on building self-serve platforms and onboarding teams to use them. We will lean heavily into software development that enables all R&D teams to own performance within their area of responsibility independently. We build leverage through technology, and not by being on a team's critical path
+
+Tradeoffs: Teams that rely on our direct involvement will need to adopt self-serve tooling and platforms. We will give up direct involvement with individual teams to focus on providing a greater impact to the entire R&D organization.
+
+Resource allocation: Allocate 80% of team capacity to platform building, enhancements, and guidance, and 20% to providing direct services and support. We will measure this quarterly and adjust our goal as needed.
+
+**Shift performance ownership to development teams**
+Performance becomes a fundamental part of each team's responsibility throughout the SDLC, from local development, through MRs, CI/CD pipelines, and production monitoring. Development teams will leverage our tooling, platform, and general guidance to test, interpret, and remediate issues.
+
+Tradeoffs: Development teams take on additional responsibilities for performance testing and monitoring, but gain faster feedback loops, catch issues early, and prevent leaked performance issues to customers. They gain autonomy, but accept accountability for performance outcomes. 
+
+How performance decisions are made: Teams choose their performance thresholds. This includes input from their PM or other representatives close to customers. Teams are welcome to escalate Performance Enablement platform and tooling issues, as well as add or request additional functionality from the Performance Enablement team. The Performance Enablement team will prioritize work with the largest potential customer impact.
+
+**Establish organization-wide performance visibility and governance**
+We will systematically track, measure, and report on performance trends across all features, teams, and releases. This allows us to provide an early warning indicator that identifies trends before they become incidents, as well as enables data-driven investment decisions, and allows us to identify and celebrate wins.
+
+How this will work: We will publish monthly performance trends to engineering leadership to highlight top performance improvements and successes, degradations, and their associated teams or areas of ownership. Each team will have access to dashboards showing their performance metrics and trends.
+
+**Test across all deployment models with real data, and leverage existing observability**
+We prioritize enabling testing for all deployment models with real data to reflect a real customer experience. We integrate with existing observability tools and platforms to surface additional performance insights and identify performance challenges.
+
+Tradeoffs: This will require teams to understand additional deployment models (.com, self-managed, dedicated), environments, and tooling, which require additional time. In exchange, we catch issues early and prevent escape defects.
+
+How this will work: Teams will need to validate performance across .com, self-managed, and dedicated environments as part of the SDLC. The performance enablement team will provide platforms, environments, and tooling for the deployment models to enable teams to perform testing with as little friction as possible.
+
+**Self-service first, escalations only for critical issues or requests**
+R&D Teams must use self-service platforms, tooling, and documentation to test, identify, and remediate performance challenges. Escalations and manual work should be rare and reserved for business-critical reasons.
+
+Tradeoff: R&D teams will invest more time learning tooling and platforms. Requests for Help (RFH) will not receive immediate help, except for critical escalations. As a result, teams will build additional autonomy.
+
+Escalation criteria & RFH guidelines:
+
+- Critical (immediate response): customer impacting production incident or complete platform outage preventing releases
+- High priority (2 business days): General platform bugs or missing required functionality
+- Standard priority (1 week): Usage questions/shadowing, interpreting results, or other general platform interactions or teachings
+
+Teams should consult documentation and attend office hours (to be booked) for general questions and concerns before escalating standard priority issues.

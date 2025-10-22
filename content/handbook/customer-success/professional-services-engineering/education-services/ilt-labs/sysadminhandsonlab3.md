@@ -9,7 +9,7 @@ description: "This Hands-On Guide demonstrates how to backup and restore your Om
 
 The objective of this lab is to demonstrate how to back up a GitLab instance on a virtual machine, and restore said instance to a previous state. For more information about backing up/restoring a GitLab instance, click [here](https://docs.gitlab.com/ee/administration/backup_restore/).
 
-### Task A. Configure backup settings
+## Task A. Configure backup settings
 
 1. Open an SSH session on your GitLab instance server.
 
@@ -47,7 +47,7 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
     sudo gitlab-ctl reconfigure
     ```
 
-### Task B. Backup the GitLab instance
+## Task B. Backup the GitLab instance
 
 1. Take a full backup of the GitLab instance.
 
@@ -64,7 +64,7 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
     sudo tar -tvf /tmp/backups/<backup_filename>
     ```
 
-### Task C. Make some changes to GitLab settings
+## Task C. Make some changes to GitLab settings
 
 1. Sign into your GitLab instance with a web browser and open your sidebar. In the bottom left corner, click **Admin area**.
 
@@ -76,7 +76,7 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
 
 5. Refresh the page and verify your changes were applied.
 
-### Task D. Restore from backup
+## Task D. Restore from backup
 
 1. Return to the SSH session on your GitLab instance server.
 
@@ -124,6 +124,6 @@ The objective of this lab is to demonstrate how to back up a GitLab instance on 
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
 If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.

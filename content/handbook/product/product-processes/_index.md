@@ -113,6 +113,20 @@ Some **internal** methods for communication include:
 - Recording walkthroughs on Unfiltered and promoting on social accounts
 - Writing a blog about the changes, if they are significant or disruptive
 
+### End-of-Line Testing Communication
+
+When conducting [End-of-Line testing](/handbook/engineering/devops/dev/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
+
+#### End-of-Line Communication Guidelines
+
+- Internal announcement should precede End-of-Line Testing. Some suggested locations for the announcement and for cross-posting are the Slack channels: `#whats-happening-at-gitlab`, `#product`, `#customer-success`, `#solution-architects`. 
+- Coordinate with field teams who may be impacted during customer demonstrations
+- Use appropriate communication channels based on the scope of impact
+
+#### Responsibility
+
+This communication is a product-led responsibility, with product managers coordinating with their engineering counterparts to ensure appropriate stakeholder notification.
+
 ### Writing to inspire action
 
 As a PM, it is important to remember a [bias towards action](/handbook/values/#operate-with-a-bias-for-action) (and other value actions like [sense of urgency](/handbook/values/#sense-of-urgency), [make a proposal](/handbook/values/#make-a-proposal), [boring solutions](/handbook/values/#boring-solutions), [write things down](/handbook/values/#write-things-down), [don't wait](/handbook/values/#dont-wait), and [make two way doors decisions](/handbook/values/#make-two-way-door-decisions)

@@ -1,5 +1,4 @@
 ---
-layout: default
 title: "pmm inventory"
 suppress_header: true
 extra_css:

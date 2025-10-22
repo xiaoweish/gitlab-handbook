@@ -205,7 +205,7 @@ Each fiscal year the GitLab Awards program recognizes team members who made grea
 
 ### The DZ Award
 
-In honor of our valued co-founder, [Dmitriy Zaporozhets "DZ"](https://university.gitlab.com/learn/video/dz-video), his contributions and him dedicating 10 years to GitLab, GitLab recognizes a team member each fiscal year who made a great impact solving a hard problem by using a [boring solution](/handbook/values/#boring-solutions).
+In honor of our valued co-founder, Dmitriy Zaporozhets "DZ", his contributions and him dedicating 10 years to GitLab, GitLab recognizes a team member each fiscal year who made a great impact solving a hard problem by using a [boring solution](/handbook/values/#boring-solutions).
 
 The DZ award details:
 

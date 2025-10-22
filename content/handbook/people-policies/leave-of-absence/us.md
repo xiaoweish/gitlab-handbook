@@ -48,7 +48,7 @@ Below are the GitLab and US-specific leave policies available to US team members
 
 *If leave is taken continuously
 
-If you live in a state where disability or paid family leave benefits are available, GitLab will offset your pay minus these benefits. Please refer to GitLab's [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#parental-leave) policy for more information.
+If you live in a state where disability or paid family leave benefits are available, GitLab will offset your pay minus these benefits. Please refer to GitLab's [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) policy for more information.
 
 ## What Happens Next?
 

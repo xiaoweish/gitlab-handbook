@@ -1,5 +1,4 @@
 ---
-layout: markdown_page
 title: "David Wainaina README"
 description: "Read Me for David Wainaina, Support Engineer, GitLab"
 job: "Support Engineering"

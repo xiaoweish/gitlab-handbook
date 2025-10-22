@@ -1276,32 +1276,6 @@ You can read about the reasons [here](https://gitlab.com/gitlab-com/content-site
 
 ## Alternative Approaches to Consider
 
-### **In-Transaction Claims Processing**
-
-Execute claims within the Rails transaction rather than before it:
-
-```text
-1. Local DB: BEGIN
-2. Local DB: INSERT/UPDATE/DESTROY (local operations)
-3. TS DB: BeginUpdate() => lease (~100ms)
-4. Local DB: INSERT lease
-5. Local DB: COMMIT
-6. TS DB: CommitUpdate(lease)
-```
-
-**Considerations**:
-
-- **Connection Pool Impact**: Would require strict 250ms timeout on TS BeginUpdate to prevent connection pool bottlenecks
-- **Transaction Duration**: Extends every local database transaction by network round-trip time
-- **Lock Contention**: Holds database locks and connections during network operations
-- **Scalability Impact**: Could exhaust connection pools under high concurrency
-
-**Trade-offs**:
-
-- **Error handling**: Simpler error handling vs. resource contention and scalability concerns
-- **Implementation**: Follows well current lazy evaluation approach in Rails allowing to properly capture
-  all claims as they are saved to database significantly reducing development complexity.
-
 ### **Separate Leased Table with UUID Cross-Join**
 
 Create a separate `leased` table that references claims by UUID:

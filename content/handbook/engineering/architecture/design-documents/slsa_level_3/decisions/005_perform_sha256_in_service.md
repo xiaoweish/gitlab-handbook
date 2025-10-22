@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "ADR 005: Perform sha256 calculation in PublishProvenanceService"
 description: "Architecture Decision Record for decision surrounding the appropriate location for the calculation of SHA-256 hash of artifact file which is required for provenance attestations."
 ---

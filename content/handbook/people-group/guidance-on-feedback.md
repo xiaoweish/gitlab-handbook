@@ -91,7 +91,7 @@ It's safer to give and receive feedback from those with whom you have already es
 | Strategy for Building Trust | Description |
 | ----- | ---------- |
 | **Start with task based trust** | Giving feedback can build trust. Start with task based feedback, like  sharing a typo in something they have written. Starting with the task based feedback can lead to more transformational behavior feedback. |
-| **Build relational trust** | Trust enables safety and productive conversations about feedback. Review the [building trust handbook page]/handbook/leadership/building-trust/) for guidance. |
+| **Build relational trust** | Trust enables safety and productive conversations about feedback. Review the [building trust handbook page](/handbook/leadership/building-trust/) for guidance. |
 | **Be candid** | Being candid builds trust. Willingness to give feedback shows honesty. |
 
 ## Giving Feedback
@@ -211,9 +211,8 @@ Take a moment to identify situations in which you or your team are saying "Thank
 - [Hofstede Country Comparison Tool](https://www.theculturefactor.com/country-comparison-tool)
 - [Kim Malone Scott speaking about Radical Candor - The Surprising Secret to being a good Boss](https://www.youtube.com/embed/4yODalLQ2lM)
 - [Radical Candor and giving constructive feedback](https://www.youtube.com/embed/0YaXSbLqork)
-- [Giving and Receiving Feedback](https://www.linkedin.com/learning/giving-and-receiving-feedback-18926015) - a 28 minute LinkedIn Learning course by Dr. Gemma Lee Roberts
 - [Coaching Feedback Model](https://www.coachingcultureatwork.com/coaching-feedback-model/)
-- COIN & COILED feedback models - [World of Work Project Article](https://worldofwork.io/2019/07/the-coin-coiled-feedback-models/), 3 minute LinkedIn Learning [video](https://www.linkedin.com/learning/coaching-virtually/use-the-coin-model-to-give-feedback-virtually) on COIN.
+- COIN & COILED feedback models - [World of Work Project Article](https://worldofwork.io/2019/07/the-coin-coiled-feedback-models/)
 - CEDAR Feedback model - introduction and overview from [join.com](https://join.com/recruitment-hr-blog/feedback-models#6thecedarfeedbackmodel:~:text=6.%20The%20CEDAR,way%20of%20working), and a more comprehensive article and sample conversation at [World of Work Project](https://worldofwork.io/2019/07/the-cedar-feedback-model/)
 
 ## Modeling a Culture of Feedback Manager Competency

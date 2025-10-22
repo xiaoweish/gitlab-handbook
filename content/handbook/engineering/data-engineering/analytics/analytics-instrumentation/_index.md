@@ -203,6 +203,34 @@ We prioritize our product roadmap in the [Issue Board by Milestone](https://gitl
 
 60% of our development time is spent on issues priotized by product management and the remaining 40% on issues prioritized by engineering as described in our [engineering initiatives](/handbook/engineering/).
 
+### Quarterly OKRs planning
+
+The Analytics Instrumentation team uses OKRs to provide clear alignment between company objectives and team execution. The OKRs are defined by the EM and the PM with close involvement from the team members. The goal of the OKR process is to define measurable outcomes that track progress against company-wide objectives.
+
+**Timeline: 1 month before the [finacial quarter](/handbook/finance/#fiscal-year) begins**
+
+- **Week 1:** Identify broad themes we should work on.
+  - PM/EM identify 3-4 major themes for the quarter based on:
+    - [Company-wide objectives](https://university.gitlab.com/learn/course/draft-fy26-company-memo/main/fy26-company-memo)
+    - Product direction and roadmap priorities
+    - Technical debt and platform improvement epics labelled [Analytics Instrumentation: Engineering & Tech Debt](https://gitlab.com/gitlab-org/gitlab/-/issues?sort=updated_desc&state=opened&label_name%5B%5D=Analytics%20Instrumentation%3A%3AEngineering%20%26%20Tech%20Debt&first_page_size=100)
+
+- **Week 2:** Get team input on the themes
+  - PM/EM present themes to engineering team.
+  - Gather feedback on feasibility, dependencies, and technical considerations.
+  - Refine themes based on team input.
+
+- **Week 3:** OKR Drafting
+  - PM/EM draft Objectives and Key Results
+  - Each Objective should clearly state how it contributes to company goals
+  - Key Results should be measurable and time-bound
+
+- **Week 4:** Finalization
+  - PM/EM present draft OKRs to team
+  - Incorporate feedback and refine
+  - Finalize OKRs before quarter begins
+  - Add OKR's to wiki roadmap for transparency
+
 ### Milestone Planning and Timeline
 
 Our team mostly follows the [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline) as our group is dependent on the [GitLab self-managed release cycle](https://about.gitlab.com/upcoming-releases/).

@@ -1,7 +1,6 @@
 ---
 title: Security Risk Management, Security Insights
 description: "The Security Insights group at GitLab is charged with developing solutions to enable customers to manage their security risks effectively and efficiently."
-layout: single
 ---
 
 ## Customer outcomes we are driving for at GitLab

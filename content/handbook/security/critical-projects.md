@@ -22,11 +22,11 @@ In essence, SMART goals are about setting clear, achievable objectives, while OK
 
 A SMART goal is a framework for setting clear, attainable objectives, characterized by the acronym SMART, which stands for Specific, Measurable, Achievable, Relevant, and Time-bound:
 
-Specific: The goal is well-defined and clear to anyone who has a basic knowledge of the project.
-Measurable: The goal has criteria for measuring progress and completion, making it easy to track success.
-Achievable: The goal is realistic and attainable, not something too far out of reach.
-Relevant: The goal matters to the business or individual, aligning with broader objectives.
-Time-bound: The goal has a deadline or defined timeframe, giving it a sense of urgency and a timeline for completion.
+- **S**pecific: The goal is well-defined and clear to anyone who has a basic knowledge of the project.
+- **M**easurable: The goal has criteria for measuring progress and completion, making it easy to track success.
+- **A**chievable: The goal is realistic and attainable, not something too far out of reach.
+- **R**elevant: The goal matters to the business or individual, aligning with broader objectives.
+- **T**ime-bound: The goal has a deadline or defined timeframe, giving it a sense of urgency and a timeline for completion.
 
 ### Relationship to Security OKRs
 

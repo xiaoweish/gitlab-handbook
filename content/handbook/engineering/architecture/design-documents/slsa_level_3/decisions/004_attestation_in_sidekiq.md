@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "ADR 004: Bundle cosign with GitLab Rails, perform attestation in GitLab Rails backend"
 description: "Architecture Decision Record for changes in location for attestation and technical means for signing."
 ---

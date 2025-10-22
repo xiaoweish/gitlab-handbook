@@ -111,7 +111,7 @@ For this example, let's suppose that an issue occurred in GitLab Rails. To simul
     kubectl get pods
     ```
 
-## Task D. Collecting SOS
+## Task C. Collecting SOS
 
 In some cases, troubleshooting will require the assistance of GitLab Support. To help GitLab Support troubleshoot any errors, it is helpful to provide a full account of your instance logs. For this purpose, you can use the GitLab SOS tool.
 
@@ -129,6 +129,6 @@ In some cases, troubleshooting will require the assistance of GitLab Support. To
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
 If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.

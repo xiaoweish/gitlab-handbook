@@ -9,7 +9,7 @@ description: "This Hands-On Guide demonstrates how to upgrade your GitLab Omnibu
 
 The objective of this lab is to demonstrate how to upgrade a GitLab instance.
 
-### Task A. View your current GitLab version
+## Task A. View your current GitLab version
 
 1. Navigate to your GitLab instance and sign in as the root user.
 
@@ -71,6 +71,6 @@ At this point, you have been redirected to the login page of your instance. To v
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
 If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.

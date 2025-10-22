@@ -22,7 +22,7 @@ We seek to build and evolve the networking infrastructure that powers GitLab wit
 The Networking and Incident Management team focuses on:
 
 1. Incident Management - we are responsible for improving the processes GitLab uses for incident management.
-1. Disaster Recovery - we are responsible for managing our disaster recovery processes with a particular focus on reducing our [Recovery time objective](../../../gitlab-com/policies/backup/_index.md#disaster-recovery) (RTO).
+1. Disaster Recovery - we are responsible for managing our disaster recovery processes with a particular focus on reducing our [Recovery time objective](../../../gitlab-com/policies/disaster-recovery/) (RTO).
 1. Networking infrastructure - we actively work to improve and expand our services that manage traffic from the edge of our network to the application layer.
 
 ## Getting Assistance

@@ -1,12 +1,16 @@
 ---
 title: "Monthly releases"
---- 
+---
 
 ## Monthly release overview
 
 The monthly release is a [semver](https://semver.org) versioned package containing changes from many successful [deployments on GitLab.com](/handbook/engineering/deployments-and-releases/deployments/). Users on GitLab.com, therefore, receive features and bug fixes earlier than users of self-managed installations.
 
 The [deployments and releases page](/handbook/engineering/deployments-and-releases/) details how the two processes work together.
+
+## Monthly release schedule
+
+{{< release-schedule >}}
 
 ### Monthly release process
 
@@ -176,9 +180,9 @@ The earlier in the monthly cycle your MR is merged, the higher the chances are f
 There is no guaranteed "cut-off", "freeze" or any other date defined under which the MR will be included.
 
 Availability, security and performance of GitLab.com is a pre-requisite for any monthly release.
-When GitLab.com was not experiencing any issues, MRs merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
+When GitLab.com was not experiencing any issues, MRs merged as late as 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) were included in the release.
 
-On the opposite side, when GitLab.com stability was lower, MRs merged as early as one week before the [release date](https://about.gitlab.com/releases/) of the month were not included.
+On the opposite side, when GitLab.com stability was lower, MRs merged as early as one week before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) of the month were not included.
 
 In other words:
 

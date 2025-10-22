@@ -23,7 +23,6 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Oct 21 |  GitLab 18.5 Release  |  Field Enablement  |
 | Oct 23 |  *No session during the last two weeks of the quarter*   |    |
 | Oct 30 |  *No session during the last two weeks of the quarter*   |    |
 
@@ -34,6 +33,7 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-10-21 |  **[GitLab 18.5 Release Enablement](https://gitlab.highspot.com/items/68f7be2993bdcc0dfdcb4c3a)**  |  Private  |
 | 2025-10-09 | **[Gartner Application Security Magic Quadrant + Critical SFDC Updates](https://gitlab.highspot.com/items/68e7ee9e09da0b5885d6646e)**  |  Private  |
 | 2025-00-30  | **[First Order Competitive Takeout + Gartner DevOps MQ](https://gitlab.highspot.com/items/68dc3823c7989a81fd4776b4)** |  Private  |
 | 2025-09-25 |  **[Gong AI Workflows & Best Practices](https://gitlab.highspot.com/items/68d587162f37e29e87ed94ee)**   |  Private  |

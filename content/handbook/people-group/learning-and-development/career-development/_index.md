@@ -21,7 +21,6 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/career-development/#tracking-your-progress" class="btn btn-primary" style="margin:5px;">Goal Tracking Resources</a>
     <a href="/handbook/people-group/learning-and-development/career-development/#having-career-conversations" class="btn btn-primary" style="margin:5px;">Career Development Conversations </a>
     <a href="/handbook/company/structure/#job-frameworks" class="btn btn-primary" style="margin:5px;">Job Frameworks</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
   </div>
 </div>
 
@@ -41,8 +40,6 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#conferences-and-live-workshops" class="btn btn-primary" style="margin:5px;">Attend a Workshop/Conference</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#academic-study" class="btn btn-primary" style="margin:5px;">Academic Study</a>
     <a href="/job-families/expert/merge-request-coach" class="btn btn-primary" style="margin:5px;">MR Coaching</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/teamops" class="btn btn-primary" style="margin:5px;">TeamOps Certification</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
   </div>
 </div>
 
@@ -51,11 +48,9 @@ Navigate to career development resources located throughout the GitLab handbook:
 <div class="flex-row" markdown="0">
   <div>
     <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="margin:5px;">Elevate</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
+    <a href="https://levelup.csod.com/ui/lms-learning-details/app/course/9ca2cbac-f6cb-4dd2-9462-94c899f64b7d" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M Groups</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/mitigating-risk" class="btn btn-primary" style="margin:5px;">Mitigating Risk Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M-Team Groups</a>
-    <a href="https://university.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
   </div>
 </div>
 
@@ -102,7 +97,7 @@ A live speaker series hosted in March 2022 with [Lavinia Mehedintu](https://www.
 
 GitLab team members [should not feel pressure to climb the career ladder](/handbook/leadership/1-1/#key-points). Skill development and promotion are not mutually exclusive. [Unique experience influences problem solving](/handbook/company/culture/inclusion/) and views of success.
 
-You are encouraged to learn and develop skills without pressure to in turn seek promotion. Team members will not be thought less of or penalized if they don't view promotion as a success measure. If you feel you are not being supported in this way, please [reach out to People Operations or your People Business Partner](/handbook/people-group/people-connect#-connect-with-us).
+You are encouraged to learn and develop skills without pressure to in turn seek promotion. Team members will not be thought less of or penalized if they don't view promotion as a success measure. If you feel you are not being supported in this way, please reach out to People Operations or your People Business Partner.
 
 | Topic | Definition | Examples |
 | ----- | ----- | ----- |
@@ -132,7 +127,6 @@ Looking for a step-by-step guide on filling out the IGP? Use the resources below
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Short Course: How to use the IGP</a>
     <a href="/handbook/people-group/learning-and-development/career-development/igp-guide/" class="btn btn-primary" style="margin:5px;"> Handbook: The GitLab IGP Guide </a>
     <a href="https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#" class="btn btn-primary" style="margin:5px;">Workday User Guide: Individual Growth Plans</a>
   </div>
@@ -203,13 +197,7 @@ The video below is a recording of the Live Learning that took place in August 20
 
 ### Having Career Development Conversations with your Team
 
-Team Members: Take the [Support your team with Career Conversations course in Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations) to review the material below!
-
-<div class="flex-row" markdown="0">
-  <div>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="width:200px;margin:5px;">Take the Course</a>
-  </div>
-</div>
+Take the [Support your team with Career Conversations course in Level Up](https://levelup.csod.com/ui/lms-learning-details/app/course/9ca2cbac-f6cb-4dd2-9462-94c899f64b7d).
 
 #### Manager responsibilities
 

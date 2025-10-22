@@ -1,5 +1,4 @@
 ---
-layout: default
 title: "Professional Services Engineering Workflows"
 ---
 

@@ -25,8 +25,6 @@ If it's your first time using the Fund, we've created a comprehensive guide on L
 
 Start by having a [growth conversation](/handbook/people-group/learning-and-development/career-development/#what-is-career-development) with your manager to discuss the learning opportunity. It’s important to talk through the timing, workload, and application timeline of the program to ensure coverage for your team. This conversation should allow time for you to apply for the program before it begins and allow your manager to ensure team capacity.
 
-[G&D Select](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/pages/gd-select) is a directory of opportunities of recommended opportunities from GitLab team members.
-
 <details>
 <summary>Manager Guidance: Growth Conversations & Recommending Opportunities </summary>
 
@@ -108,7 +106,7 @@ In most cases, the costs of Growth and Development requests are paid back to tea
 
 However, all requests are eligible to have [50% of the costs repaid upfront](/handbook/people-group/learning-and-development/growth-and-development/#50-upfront-reimbursement), and 50% upon completion.
 
-All expenses should be claimed via [Navan](/handbook/finance/expenses/#-introduction) using the following process:
+All expenses should be claimed via Navan using the following process:
 
 1. Open a new expense claim in Navan using the Expense type `G&D (Growth and Development)`.
 1. Include a screenshot of your approved G&D issue, and add the link to your issue in the description.
@@ -130,7 +128,7 @@ Here's how this workflow works:
 1. The team member can submit the proof of payment in a Navan expense request, and the approved GitLab issue, to receive a reimbursement of 50% of the total costs.  When submitting in Navan, please state explicitly in the `Description` section of your expense claim that this is for a 50% reimbursement, with a link to your approved G&D issue.
 1. Upon completion, the team member will submit the proof of completion (certificate, completion email, etc.) along with that same approved issue to receive the remaining 50% of total costs.
 
-Please note that upfront reimbursement does not extend to travel, hotel, or meals expenses as these are expensed from a separate budget, it can only be used for the cost of the Growth and Development opportunity, more details in the [Workshops and Conferences](/handbook/people-group/learning-and-development/growth-and-development/#workshops-and-conferences) section.
+Please note that upfront reimbursement does not extend to travel, hotel, or meals expenses as these are expensed from a separate budget, it can only be used for the cost of the Growth and Development opportunity, more details in the Workshops and Conferences section.
 
 ### Step 6 - Close & Feedback
 

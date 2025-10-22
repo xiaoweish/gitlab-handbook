@@ -145,3 +145,27 @@ notes: |
 
   The on-call engineer will continue to handle emergency tickets, which will not get assigned to Jill. However, inform her when an emergency comes in so she can assist if available.
 ```
+
+### Set up notification alerts
+
+#### Using SupportLogic to be notified of newly created tickets
+
+You can use [SupportLogic](../../../tools/supportlogic.md) to be notified of newly created tickets from the assigned customer through Slack and email. For the setup, see the section **Notification when a new ticket is submitted by specific customers** under [Use cases](../../../tools/supportlogic.md#use-cases).
+
+#### Using Incident.io to be notified of updates on Dedicated incidents
+
+NOTE: This is applicable only for customers on GitLab Dedicated.
+
+You can subscribe to [Incident.io](https://app.incident.io) personal alerts to be notified of updates on Dedicated incidents for your customers. You can set this up through the following steps:
+
+1. Navigate to your user profile and click on **Incident subscriptions** tab.
+1. Under **Subscription destinations**, select your preferred mode of notification, such as through Slack and email.
+1. Under **Auto-subscribe**, click on **Add auto-subscribe rule** and on **Add condition** to specify conditions for the notifications, such as **Severity** is at least Severity 2 (High).
+   1. Configure the rule specific to your customer by specifying the **internal_reference** or the **tenant_id** for your customer. You can retrieve this information from the [Dedicated Switchboard](https://console.gitlab-dedicated.com/tenants) under **Internal reference** and **Identifier**, respectively.
+   1. Click on **Create** to save the rule.
+
+For Slack notifications, you will be notified through a direct message from the Slack user "incident". For email notifications, you will be notified by the email user "incident.io".
+
+The following image shows the configuration.
+
+![Incident.io personal alert configuration](/images/support/incident-io-personal-notifications.png)
