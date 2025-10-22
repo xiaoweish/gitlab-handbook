@@ -20,7 +20,7 @@ This blueprint introduces feature gates, a broader framework that would transfor
 ## Out of Scope
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
-- Existing feature flags in the codebase will not be migrated to the new Feature Gates solution. They will either be removed entirely or converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426).
+- Existing feature flags in the codebase will not be migrated automatically to the new Feature Gates solution. They will be assessed by the owners and either be removed entirely if expired or not used, converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426) or be replaced by gates as per the guidelines in this document.
 
 ## Motivation
 
@@ -68,7 +68,11 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 ## Proposal
 
-**Feature Gates** is a framework designed to manage the rollout and access control of product features across all GitLab environments and offerings. The framework represents the evolution from basic, tactical feature flags to a strategic system that integrates feature management with governance, automation, monitoring, and analytics. The framework would support modern software delivery needs-including multi-cloud, multi-cell, and increasingly complex product portfolios-while ensuring stability, security, and compliance.
+**Feature Gates** is a framework for feature rollout and access control across all GitLab environments and offerings. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
+
+The framework is designed to meet modern software delivery needs—including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively —while ensuring **stability, scalability, and compliance**. 
+
+
 
 ### Key Characteristics
 
@@ -355,7 +359,7 @@ The Feature Gates framework would simplify the testing process for features unde
 
     **Step 2 - Beta Pilot Customers**
 
-    - Switchboard enables "Beta features" for selected pilot tenants (3 customers).
+    - Switchboard enables "Beta features" for selected pilot tenants (e.g. 3 customers).
     - Tenant Admins toggle `ai_code_suggestions` for user groups/projects.
 
     **Step 3 - Feedback & Rollback**
@@ -449,11 +453,9 @@ In case feature groups change function or get dissolved, feature gates in posess
       3. **Escalation**: Product Manager notified for business impact assessment
       4. **Resolution**: Coordinated fix with Feature developer, EM, SRE and Release Manager
   
-- Every feature gate state change is logged eliminating the need for rollout issues.  
+- Logging feature gate state change would eliminate the need for rollout issues.  
 
 - Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. Slack).
-  
-- A comprehensive dashboard would be provided showing the status of all gates across environments and platforms showing the impact of each feature gate state change on our systems. This would cover the needs of Developers, SRE, and Product Managers.
 
 ### Cell-architecture Support
   
