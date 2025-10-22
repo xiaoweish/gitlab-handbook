@@ -45,7 +45,7 @@ The IMOC won't be engaged on these tasks unless they are paged, which is why the
 
 To page the Infrastructure Leadership directly, run `/inc escalate` and choose the `dotcom leadership escalation` from the `Oncall Teams` drop-down menu
 
-### Paging the Infrastructure Liason
+### Paging the Infrastructure Liaison
 
 During a verified Severity 1 Incident the IMOC will page the Infrastructure Liaison.
 

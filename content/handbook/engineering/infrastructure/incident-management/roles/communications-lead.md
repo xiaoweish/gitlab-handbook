@@ -153,9 +153,11 @@ Incident Leads should be available to help with customer calls if the Communicat
 ## Resources
 
 ### Key Resources
+
 - [CMOC Workflows](/handbook/support/workflows/cmoc_workflows/) - Support team guidance
 - [Customer Communications Approval Process](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/comms-approval-process/) - For special communications
 - [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) - For role delegation
 
 ### Getting Started
+
 New Communications Leads should review the [support handbook section](/handbook/support/workflows/cmoc_workflows/) for detailed operational guidance and onboarding information.
