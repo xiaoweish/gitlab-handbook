@@ -22,19 +22,19 @@ These are values extracted from our current Values framework that have assisted 
 
 > We value caring for others. Demonstrating we care for people provides an effective framework for challenging directly and delivering feedback. **Kindness doesn't mean holding back on feedback or avoiding disagreements, these are crucial to professional growth and getting results for customers.** Kindness means you make a separation between the work and the person, you can criticize someone's work but still be respectful to the person. Give as much positive feedback as you can, and do it in a public way.
 
-[https://handbook.gitlab.com/handbook/values/#kindness](https://handbook.gitlab.com/handbook/values/#kindness)
+[/handbook/values/#kindness](/handbook/values/#kindness)
 
 ### Results for Customers: Operate with a bias for action
 
 > It's important that we **keep our focus on action, and don't fall into the trap of analysis paralysis** or sticking to a slow, quiet path without risk. Decisions should be thoughtful, but delivering fast results requires the fearless acceptance of occasionally making mistakes; our bias for action also allows us to course correct quickly. Try to get results as fast as possible, but without compromising our other values and ways of working.
 
-[https://handbook.gitlab.com/handbook/values/#operate-with-a-bias-for-action](https://handbook.gitlab.com/handbook/values/#operate-with-a-bias-for-action)
+[/handbook/values/#operate-with-a-bias-for-action](/handbook/values/#operate-with-a-bias-for-action)
 
 ### Results for Customers: Sense of urgency
 
 > Time gained or lost has compounding effects. Try to get the results as fast as possible, but without compromising our other values and ways we communicate, so the compounding of results can begin and we can focus on the next improvement.
 
-[https://handbook.gitlab.com/handbook/values/#sense-of-urgency](https://handbook.gitlab.com/handbook/values/#sense-of-urgency)
+[/handbook/values/#sense-of-urgency](/handbook/values/#sense-of-urgency)
 
 ### Efficiency: Freedom and responsibility over rigidity
 
@@ -42,7 +42,7 @@ These are values extracted from our current Values framework that have assisted 
 >
 > When team members have freedom and responsibility over rigidity, they have more room to help others.
 
-[https://handbook.gitlab.com/handbook/values/#freedom-and-responsibility-over-rigidity](https://handbook.gitlab.com/handbook/values/#freedom-and-responsibility-over-rigidity)
+[/handbook/values/#freedom-and-responsibility-over-rigidity](/handbook/values/#freedom-and-responsibility-over-rigidity)
 
 </summary>
 
@@ -61,15 +61,15 @@ These are values extracted from our current Values framework that have assisted 
 
 **Sources:**
 
-- [Cross Functional Prioritization - PM:Features, EM:Maintenance and Bugs](https://handbook.gitlab.com/handbook/product/product-processes/cross-functional-prioritization/#prioritization-and-dri-by-component)
-- [Severity DRI per bug type](https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#severity)
-- [Priority DRI](https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#priority)
+- [Cross Functional Prioritization - PM:Features, EM:Maintenance and Bugs](/handbook/product/product-processes/cross-functional-prioritization/#prioritization-and-dri-by-component)
+- [Severity DRI per bug type](/handbook/product-development/how-we-work/issue-triage/#severity)
+- [Priority DRI](/handbook/product-development/how-we-work/issue-triage/#priority)
 
 ## Practice
 
 ### Issues/Triage
 
-Each decision taken around an issue will have a formal DRI (see DRI Table) that will always have the last word on said decision. Team members must always push the decision to the right DRI whether about Severity or Priority.
+Each decision taken around an issue will have a formal DRI (see [DRI Table](#dri-table)) that will always have the last word on said decision. Team members must always push the decision to the right DRI whether about Severity or Priority.
 
 When someone other than the strict DRI has high confidence or strong suggestion on an outcome, can and should apply the changes to the issue, write a comment (outcome needs to be in a public comment, discussions may happen in internal notes) documenting the reasoning and ensuring the DRI is pinged at the same moment via @mention (and optionally via Slack, too). The DRI needs to give an explicit reaction through a comment or a clearly positive emoji reaction.
 
@@ -93,7 +93,7 @@ Issues may require input from another team or, upon investigation, be identified
 
 ### Merge Requests
 
-[Code Review Guidelines](https://handbook.gitlab.com) need to be followed and any overrides need to be explicitly approved in the Merge Request by the Engineering Manager of the team of the author.
+[Code Review Guidelines](https://docs.gitlab.com/development/code_review/) need to be followed and any overrides need to be explicitly approved in the Merge Request by the Engineering Manager of the team of the author.
 
 ### Launches of Feature Flag rollouts
 
