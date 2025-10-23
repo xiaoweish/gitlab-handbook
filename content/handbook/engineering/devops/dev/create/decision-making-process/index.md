@@ -44,7 +44,7 @@ These are values extracted from our current Values framework that have assisted 
 
 [/handbook/values/#freedom-and-responsibility-over-rigidity](/handbook/values/#freedom-and-responsibility-over-rigidity)
 
-</summary>
+</details>
 
 ## DRI table
 
