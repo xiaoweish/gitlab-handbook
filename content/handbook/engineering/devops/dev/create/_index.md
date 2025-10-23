@@ -78,6 +78,10 @@ Each team work in the manner that best meets the needs of their product and thei
 - [Code Review Team](/handbook/engineering/devops/dev/create/code-review/#work)
 - Source Code Team [Backend](/handbook/engineering/devops/dev/create/source-code/backend/#workflow), [Frontend](/handbook/engineering/devops/dev/create/code-review/frontend/#work)
 
+## Decision-making process
+
+See [Decision-making process](/handbook/engineering/devops/dev/create/decision-making-process) for details on the workflows the teams in Create follow to ensure a clear and dependable process for decision-making.
+
 ## Templates
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.
