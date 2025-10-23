@@ -1,9 +1,7 @@
 ---
-title: "Create Stage: Decision-making process"
+title: "Decision-making process: Clarifying roles and responsibilities"
 description: This page documents relevant information to help our team members follow a consistent and dependable process when making decisions
 ---
-
-# Decision-making process: Clarifying roles and responsibilities
 
 In order to increase visibility and consistency of the decision making process within the groups within Create, this section aims at clarifying expectations and best practices.
 
