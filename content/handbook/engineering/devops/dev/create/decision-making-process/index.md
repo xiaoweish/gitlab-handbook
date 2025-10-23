@@ -73,9 +73,9 @@ Each decision taken around an issue will have a formal DRI (see [DRI Table](#dri
 
 When someone other than the strict DRI has high confidence or strong suggestion on an outcome, can and should apply the changes to the issue, write a comment (outcome needs to be in a public comment, discussions may happen in internal notes) documenting the reasoning and ensuring the DRI is pinged at the same moment via @mention (and optionally via Slack, too). The DRI needs to give an explicit reaction through a comment or a clearly positive emoji reaction.
 
-✅ **Do:** Leave a comment in an issue pinging the DRIs while at the same time triaging said issue by setting ~severity::*, ~priority::* and milestone.
+✅ **Do:** Leave a comment in an issue pinging the DRIs while at the same time triaging said issue by setting `severity::*`, `priority::*` and milestone.
 
-❌ **Don't:** Triage an issue by setting ~severity::*, ~priority::* and milestone without pinging the DRIs for each task.
+❌ **Don't:** Triage an issue by setting `severity::*`, `priority::*` and milestone without pinging the DRIs for each task.
 
 ### Collaborating Across Teams on Issues
 
