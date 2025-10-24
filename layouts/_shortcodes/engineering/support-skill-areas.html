@@ -1,0 +1,7 @@
+{{ range $category, $skills := .Site.Data.support_skill_areas }}
+
+### {{ $category }}
+{{ range $skills }}
+- {{ . }}
+{{ end }}
+{{ end }}
