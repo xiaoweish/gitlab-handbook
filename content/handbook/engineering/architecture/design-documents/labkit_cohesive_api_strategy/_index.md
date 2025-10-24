@@ -274,4 +274,18 @@ we can continue to scale quicly and deliver features in a timely fashion.
 Fragmented setups and the lack of standardisation around observability has so far led us to a situation where, in some situations,
 we have little to no true understanding as to how our systems are behaving in production.
 
+## Opportunity Cost
+
+Given that this is a fairly sweeping proposal that impacts the vast majority of engineers at GitLab, one of the key questions
+we need to ask ourselves before we roll this out is "what is the cost if we get this wrong?".
+
+I'm hoping that, by adopting a composable architectural style where the Reporter is broken down into 3 sub-components that
+are independently implemented, if we decide that the Reporter abstraction is not something we wish to maintain, then we have
+the option to rethink how we present these core constructs.
+
+Provided we follow a clean architectural pattern when developing out further composite features, our ability to backtrack on
+this proposed Reporter abstraction is kept intact.
+
+The other thing that's worth bearing in mind is this abstraction isn't a significant investment, it should remain a lightweight
+aggregator of functionality.
 
