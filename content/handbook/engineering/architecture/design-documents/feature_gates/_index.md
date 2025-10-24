@@ -70,7 +70,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 **Feature Gates** is a framework for feature rollout and access control across all GitLab environments and offerings. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
 
-The framework is designed to meet modern software delivery needs—including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively —while ensuring **stability, scalability, and compliance**. 
+The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, scalability, and compliance**. 
 
 ### Key Characteristics
 
@@ -81,6 +81,101 @@ The framework is designed to meet modern software delivery needs—including mul
 - **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
 - **Integrated Monitoring & Analytics:** Real-time dashboards and alerting to track feature health, adoption, and impact, enabling data-driven decision making and rapid incident response.
 - **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
+
+### Architectural Overview & Deployment Model
+
+The deployment of the **Feature Gates Centralized Service (FGCS)** is adapted for each GitLab environment to meet its **privacy, compliance, and operational** requirements.
+While the **Global FGCS** defines and signs all feature gate configurations, each environment operates its own control or caching layer for resilience and governance.
+
+#### GitLab.com (Multi-tenant SaaS)
+
+- **Model:** Global, centralized FGCS operated by GitLab.
+- **Purpose:** Deliver fast, consistent feature gating across all Cells while minimizing latency and inter-cell dependencies.
+- **Architecture Highlights:**
+
+  - Each Cell runs a lightweight **Local Gate Proxy** that caches feature states and metadata.
+  - The proxy enables low-latency, fault-tolerant gate evaluations, reducing direct calls to FGCS.
+- **Workflow:**
+
+  1. Global FGCS pushes signed configuration bundles or deltas to each Cell's Local Gate Proxy.
+  2. The proxy serves gate states to SDKs within that Cell (Rails, Gitaly, Workhorse, etc.).
+  3. SDKs perform local gate evaluations.
+  4. Proxies aggregate metrics and heartbeats and report back to the Global FGCS.
+
+#### GitLab Dedicated - Commercial
+
+- **Model:** **Two-tier control plane** (FGCS → Switchboard → Tenant Proxy).
+- **Purpose:** Provide centralized governance with per-tenant isolation and operational control.
+- **Architecture Highlights:**
+
+  - **FGCS** defines global feature gates.
+  - **Switchboard** acts as an operational and policy layer that filters, signs, and distributes per-tenant configurations.
+  - Each tenant runs a **Local Gate Proxy** serving SDK queries within its isolated environment.
+  - Tenant Admins can enable or disable gates locally within permitted policy boundaries.
+- **Workflow:**
+
+  1. FGCS syncs signed configurations to **Switchboard**.
+  2. Switchboard validates, signs, and pushes tenant-specific bundles to each **Local Gate Proxy**.
+  3. SDKs query the proxy for gate evaluations.
+  4. Tenant Admin overrides are applied locally and reported upstream.
+  5. Metrics and change logs flow from proxies → Switchboard → FGCS.
+
+#### GitLab Dedicated - Public Sector / Gov
+
+- **Model:** **Air-gapped, standalone FGCS** per tenant.
+- **Purpose:** Guarantee complete isolation, data sovereignty, and compliance with regulatory frameworks (e.g., FedRAMP, DoD SRG).
+- **Architecture Highlights:**
+
+  - Feature gate configurations are **created, validated, and signed centrally**, then **manually transferred** into the tenant environment.
+  - A **Local FGCS** operates fully offline to evaluate gates for in-cluster SDKs.
+- **Workflow:**
+
+  1. Global FGCS generates and signs gate manifests.
+  2. **SecureOps** packages and re-signs them for integrity verification.
+  3. Operators perform a **manual, audited transfer** (e.g., encrypted USB or controlled SFTP).
+  4. Local FGCS imports and verifies the manifests, then serves SDK queries offline.
+  5. Optional: Audit logs and metrics are exported manually for compliance review.
+
+#### GitLab Self-Managed
+
+- **Model:** **Embedded FGCS** packaged within each GitLab release (no external control plane).
+- **Purpose:** Allow fully autonomous operation with local control and policy-enforced admin overrides.
+- **Architecture Highlights:**
+
+  - The Embedded FGCS and signed gate configurations are shipped as part of the release bundle.
+  - Self-managed Admins may apply local overrides within permitted scopes.
+  - All evaluations and logs remain local to the instance.
+- **Workflow:**
+
+  1. Global FGCS validates and signs gate configurations for each release.
+  2. The signed manifest is distributed within the GitLab release package.
+  3. On startup or upgrade, the Embedded FGCS verifies signatures, loads configurations, and applies admin overrides.
+  4. SDKs query the local FGCS for evaluations; no external connectivity is required.
+
+#### JiHu (GitLab China)
+
+- **Model:** **Fully independent FGCS instances** operated by JiHu within mainland China.
+- **Purpose:** Ensure regulatory compliance and performance within the Chinese network boundary.
+- **Architecture Highlights:**
+
+  - JiHu operates its own centralized FGCS for **gitlab.cn SaaS**.
+  - SDKs connect exclusively to JiHu-managed infrastructure.
+  - JiHu's **self-managed and dedicated** offerings follow the same air-gapped or embedded FGCS models, with manifests signed and distributed by JiHu.
+
+#### Development / Testing Environments
+
+- **Model:** **Ephemeral, sandboxed FGCS instances** per developer, pipeline, or staging environment.
+- **Purpose:** Enable safe, isolated feature gate experimentation without risk to production or shared environments.
+- **Architecture Highlights:**
+
+  - Developers or CI jobs can spin up transient FGCS containers or namespaces (e.g., CNG images).
+  - Long-lived environments such as *Staging* maintain persistent FGCS instances (e.g., `fgcs.staging.gitlab.com`).
+- **Workflow:**
+
+  1. CI or developer environment starts a sandboxed FGCS.
+  2. SDKs connect to that isolated instance for evaluation.
+  3. Gate states and metrics remain scoped to the test namespace.
+  4. Upon environment teardown, data is discarded automatically.
 
 ## Framework Pillars
 
