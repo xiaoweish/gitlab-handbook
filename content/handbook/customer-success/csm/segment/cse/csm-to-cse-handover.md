@@ -1,4 +1,6 @@
+---
 # CSM to CSE+ Account Transition Process
+---
 
 ## Overview
 
@@ -180,6 +182,7 @@ Create issues in [CSM-to-CSE-Handover project](https://gitlab.com/gitlab-com/cus
 Download: [Customer Transition Letter Template](https://gitlab.com/-/project/42504524/uploads/36d5cb3fc13f971e0af65ad321fea3fb/__NEW___CSM_Email_to_Customers_Moving_into_Scale_.docx)
 
 **Instructions:**
+
 - Align with AE on timing before sending
 - Replace all {PLACEHOLDERS} with customer-specific information
 - BCC your Gainsight email address
@@ -198,5 +201,3 @@ Download: [Customer Transition Letter Template](https://gitlab.com/-/project/425
 | Validate success | C | R/A | I | R/A |
 
 **R** = Responsible | **A** = Accountable | **C** = Consulted | **I** = Informed
-
-
