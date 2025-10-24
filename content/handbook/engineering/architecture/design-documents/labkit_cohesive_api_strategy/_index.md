@@ -38,6 +38,9 @@ What I'd like to avoid is engineers driving forward with the creation of new ser
 or non-existant observability setups and remove the need for duplicated efforts across all of these
 teams.
 
+Defining a consistent set of standards can help us to build better solutions for our customers to also
+better observe how the platforms they are operating and performing.
+
 ## Considerations
 
 This design doc has been created with a bias towards the Go variant of Labkit, but what I'd like to highlight is
@@ -250,7 +253,7 @@ One such immediate fast-follow topic is around profiling and how we can unlock t
 profile their systems.
 
 Another is how we can intertwine well structured environment variables into things like our client constructors to
-ensure we have consistency on that front. 
+ensure we have consistency on that front.
 
 ## Alternative Solutions
 
