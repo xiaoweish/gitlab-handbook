@@ -1,4 +1,3 @@
-
 # CSM to CSE+ Account Transition Process
 
 ## Overview
@@ -10,7 +9,6 @@ This process transitions customer accounts from dedicated CSM engagement to the 
 - Customer engagement is **AE-led**
 - **CSEs do NOT join customer transition calls**
 - Timeline: **3-4 weeks**
-
 
 ## Process Flow
 
@@ -46,7 +44,6 @@ graph TD
     style ManagerActions fill:#f8d7da
 ```
 
----
 
 ## Step-by-Step Process
 
@@ -65,8 +62,6 @@ graph TD
 - Tag CSE Territory Owner with `@mention`
 - Link issue in Gainsight Timeline
 
----
-
 ### 2. Review & Approval (Week 2)
 
 **CSE Territory Owner Review** (within 3 business days):
@@ -80,8 +75,6 @@ graph TD
 - Adjust compensation pool
 - Check "Manager actions complete" in issue
 
----
-
 ### 3. Internal Handover (Week 2-3)
 
 **Handover Call** (30-60 min | CSM + CSE Territory Owner):
@@ -90,8 +83,6 @@ graph TD
 - Cover relationship dynamics and watch-outs
 - Address questions
 - Update issue and check "Handover call completed"
-
----
 
 ### 4. Customer Communication (Week 3) - CSM
 
@@ -109,16 +100,12 @@ graph TD
 
 **❗ CSEs do NOT join customer calls**
 
----
-
 ### 5. Completion (Week 3-4) - CSM
 
 - Update Gainsight Timeline (completion date, handover link, feedback)
 - Remove customer from active book
 - Get CSE+ sign-off in issue
 - Close handover issue
-
----
 
 ## Handover Issue Template
 
@@ -183,8 +170,6 @@ Create issues in [CSM-to-CSE-Handover project](https://gitlab.com/gitlab-com/cus
 /label ~"CSM to CSE+ Transition" ~"Handover"
 ```
 
----
-
 ## Customer Letter Template
 
 Download: [Customer Transition Letter Template](https://gitlab.com/-/project/42504524/uploads/36d5cb3fc13f971e0af65ad321fea3fb/__NEW___CSM_Email_to_Customers_Moving_into_Scale_.docx)
@@ -193,8 +178,6 @@ Download: [Customer Transition Letter Template](https://gitlab.com/-/project/425
 - Align with AE on timing before sending
 - Replace all {PLACEHOLDERS} with customer-specific information
 - BCC your Gainsight email address
-
----
 
 ## RACI
 
@@ -211,5 +194,4 @@ Download: [Customer Transition Letter Template](https://gitlab.com/-/project/425
 
 **R** = Responsible | **A** = Accountable | **C** = Consulted | **I** = Informed
 
----
 
