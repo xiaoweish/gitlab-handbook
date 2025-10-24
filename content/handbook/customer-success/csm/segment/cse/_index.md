@@ -61,7 +61,6 @@ At GitLab, we take customer success seriously, and our Customer Success Engineer
 
 - [CSM to CSE+ Account Transition Process](/handbook/customer-success/csm/segment/cse/csm-to-cse-handover/)
 
-
 ### **CSE Operating Rhythm**
 
 The [CSE operating rhythm](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/) outlines procedures CSEs use to engage with customers as well as how account owners can request CSE engagement outside of the normal operating rhythm during the customer lifecycle.
