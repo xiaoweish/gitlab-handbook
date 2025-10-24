@@ -255,6 +255,12 @@ profile their systems.
 Another is how we can intertwine well structured environment variables into things like our client constructors to
 ensure we have consistency on that front.
 
+## Non-Observability Future Enhancements
+
+There's a significant effort going into the improving our rate limiting setup within the company. One potential future
+enhancement of this work is to tie in the observability aspect with consistent HTTP middleware and server constructs that
+would be able to emit metrics and or logs whenever these rate limits are being exceeded.
+
 ## Alternative Solutions
 
 **Do Nothing:** we've already determined through interviews with corresponding staff+ engineers across the company
