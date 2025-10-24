@@ -36,7 +36,6 @@ instructions:
       - "*.json"
       - "*.mod"
       - "*.sum"
-      - "*.md"
     instructions: |
       1. If a file gets deleted, flag this in a comment as not allowed, and tag `@gitlab-com/content-sites/handbook-tools` for review.
 
