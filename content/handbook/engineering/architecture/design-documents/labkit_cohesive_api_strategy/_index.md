@@ -289,3 +289,45 @@ this proposed Reporter abstraction is kept intact.
 The other thing that's worth bearing in mind is this abstraction isn't a significant investment, it should remain a lightweight
 aggregator of functionality.
 
+## Rollout and Culture Shifting
+
+The implementation of this pattern is a fairly minimal effort in comparison with the work that comes after.
+
+The key challenge with this proposal isn't in the implementation, but rather, how can we shift the culture within
+GitLab to consistently lean on Labkit for all of these core features within a system.
+
+### Phase 1 - Initial Validation
+
+There's a Scottish poem from Robert Burns that goes:
+
+```
+The best laid schemes o’ Mice an’ Men
+          Gang aft agley,
+An’ lea’e us nought but grief an’ pain,
+          For promis’d joy!
+```
+
+If you ask me about this in a call, I'm happy to give you an authentic Scottish re-enactment, however, this
+equates to `the best laid plans of mice and men often go astray`.
+
+The initial phase of this project will be trying to validate that these plans that I've laid out are fit
+for purpose with some initial implementations landing in production.
+
+### Phase 2 - Backend Maintainer Upskilling
+
+Once validation has taken place, and we're confident that this bet is good, we'll be focusing on pushing
+a strong message across our engineering org to ensure that:
+
+1. All internal engineers are aware of Labkit and understand its' positioning
+2. Maintainers in particular are encouraging the adoption of Labkit and pushing for consistency
+and standardisation.
+
+There will likely be a period of time where additional engineering effort is put into migrating particularly
+bulky sections of our code, but the emphasis will be more towards internal developers being responsible for
+upholding this consistency.
+
+### Phase 3 - BAU and further enhancements
+
+At this point, we'll have validated that this works and the goal will be to start capturing additional
+functional requirements from development teams and figuring out how we can continue to build value within
+Labkit.
