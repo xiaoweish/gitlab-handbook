@@ -12,7 +12,6 @@ instructions:
       - "content/**/*.md"
     instructions: |
       1. Ensure markdown formatting follows Hugo syntax standards.
-      2. Ensure new or updated content aligns with existing content in technical meaning and style.
       3. Avoid using meaningless text for links, such as "this article" or "read here". The link text should be meaningful even if taken out of context; this makes the links more useful and accessible for people using screen readers.
       4. Use inline links, such as [Text to display](link), as they are easier to maintain.
       5. Use relative links when referring to links found on the same handbook site: handbook.gitlab.com for the public handbook, and internal.gitlab.com for the internal handbook.
@@ -21,21 +20,23 @@ instructions:
       8. Always leave a blank line between block-level markup elements, except between list items.
       9. Use ordered lists when you have multiple items, because Numbered lists are easier to reference during a discussion over bulleted lists.
       10. Use fenced codeblocks with syntax highlighting to display code examples for better readability.
-      11. Use tables for better readability, especially when comparing data. Use of tables is recommended for displaying complex data.
-      12. Do not skip headings. Always do h1 → h2 → h3 → h4. Never h2 → h4.
+      11. Do not skip headings. Always do h1 → h2 → h3 → h4. Never h2 → h4.
+      12. Always add image ALT text for accessibility.
+      13. Do not allow newly added files with spaces and capitalized letters. For example, `Business Objective One.md` needs to be renamed to `business-objective-one.md`.
 
   # Protect maintainer files
   - name: Maintainer Files
     fileFilters:
-      - ".gitlab/**"
-      - "config/**"
-      - "layouts/**"
-      - "*.yml"
-      - "*.yaml"
-      - "*.ini"
-      - "*.json"
-      - "*.mod"
-      - "*.sum"
+      - "config/**/*.yaml"
+      - "assets/**/*.js"
+      - "assets/**/*.css"
+      - "layouts/**/*.html"
+      - "/*.yml"
+      - "/*.yaml"
+      - "/*.ini"
+      - "/*.json"
+      - "/*.mod"
+      - "/*.sum"
     instructions: |
       1. If a file gets deleted, flag this in a comment as not allowed, and tag `@gitlab-com/content-sites/handbook-tools` for review.
 
@@ -52,3 +53,4 @@ instructions:
   - name: General instructions
     instructions: |
       1. Be respectful and constructive in comments
+      2. When suggesting a change, link to the handbook styleguide to learn more: https://handbook.gitlab.com/docs/markdown-guide/
