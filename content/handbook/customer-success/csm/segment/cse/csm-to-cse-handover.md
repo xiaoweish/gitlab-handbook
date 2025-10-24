@@ -5,6 +5,7 @@
 This process transitions customer accounts from dedicated CSM engagement to the CSE+ pooled support model.
 
 **Key Principles:**
+
 - CSE+ is an **on-demand, pooled resource** (not dedicated)
 - Customer engagement is **AE-led**
 - **CSEs do NOT join customer transition calls**
@@ -44,18 +45,19 @@ graph TD
     style ManagerActions fill:#f8d7da
 ```
 
-
 ## Step-by-Step Process
 
 ### 1. Pre-Handover (Week 1-2) - CSM
 
 **Data Cleanup:**
+
 - Close all Success Plans and CTAs
 - Verify instance classification (production vs non-production)
 - Flag instances not pinging for 6+ months
 - Update: Gainsight, Salesforce, GDocs, Gong
 
 **Create Handover Issue:**
+
 - Use template in [CSM-to-CSE-Handover project](https://gitlab.com/gitlab-com/customer-success/csm-to-cse-handover/-/issues)
 - Fill in all required info
 - Add links: Collaboration Project, Customer Notes GDoc, Gong recordings
@@ -65,12 +67,13 @@ graph TD
 ### 2. Review & Approval (Week 2)
 
 **CSE Territory Owner Review** (within 3 business days):
+
 - Check all Success Plans/CTAs closed
 - Verify instance classification accurate
 - Confirm systems up to date
-- **Outcome:** ✅ Approve or ❌ Request fixes
 
 **Manager Actions** (after CSE approval):
+
 - Update account to TAM Scale tier
 - Adjust compensation pool
 - Check "Manager actions complete" in issue
@@ -78,6 +81,7 @@ graph TD
 ### 3. Internal Handover (Week 2-3)
 
 **Handover Call** (30-60 min | CSM + CSE Territory Owner):
+
 - Review handover issue together
 - Discuss Top 3 things to know
 - Cover relationship dynamics and watch-outs
@@ -87,6 +91,7 @@ graph TD
 ### 4. Customer Communication (Week 3) - CSM
 
 **Process:**
+
 1. Draft transition letter using [approved template](https://gitlab.com/-/project/42504524/uploads/36d5cb3fc13f971e0af65ad321fea3fb/__NEW___CSM_Email_to_Customers_Moving_into_Scale_.docx)
 2. Align timing with AE
 3. Send letter (BCC: Gainsight email)
@@ -94,11 +99,11 @@ graph TD
 5. Address customer questions
 
 **Letter emphasizes:**
+
 - AE = primary contact
 - CSE = on-demand via AE (pooled model, not dedicated)
 - Self-service resources available
-
-**❗ CSEs do NOT join customer calls**
+- **❗ CSEs do NOT join customer calls**
 
 ### 5. Completion (Week 3-4) - CSM
 
