@@ -249,6 +249,9 @@ comprehensive setups that tie-in directly with the planned work of the Runway te
 One such immediate fast-follow topic is around profiling and how we can unlock the ability for engineers to
 profile their systems.
 
+Another is how we can intertwine well structured environment variables into things like our client constructors to
+ensure we have consistency on that front. 
+
 ## Alternative Solutions
 
 **Do Nothing:** we've already determined through interviews with corresponding staff+ engineers across the company
