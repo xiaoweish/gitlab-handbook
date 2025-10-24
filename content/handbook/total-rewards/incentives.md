@@ -262,7 +262,7 @@ All team members can make nominations for both The DZ Award and Values Awards. W
 - The People Communications and Engagement DRI will create a document looping in the nominator's manager and Department Head to review the nomination.
 - When the nomination window closes the People Communications and Engagement DRI will ensure all nomination documents are completed before calibration.
 - The People Communications and Engagement DRI and People Business Partners will then calibrate between department nominations with the E-group leader to select one team member nomination for The DZ Award and up to one team member per Value for the Values Awards.
- - Engineering and Sales will be able to nominate two team members for The DZ Award.
+- Engineering and Sales will be able to nominate two team members for The DZ Award.
 - The nominations are finalized and E-group will discuss the nominees from each group and select the award winners.
 - The award winners will be announced.
 
