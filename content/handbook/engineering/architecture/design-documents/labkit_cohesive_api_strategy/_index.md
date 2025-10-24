@@ -1,0 +1,265 @@
+---
+title: Building a Cohesive Labkit Experience around Observability
+status: proposed
+creation-date: "2025-10-24"
+coaches: [ "@e_forbes" ]
+authors: [ "@e_forbes" ]
+dris: [ "@swiskow", "@amyphillips" ]
+owning-stage: "~devops::developer experience"
+participating-stages: []
+# Hides this page in the left sidebar. Recommended so we don't pollute it.
+toc_hide: true
+---
+
+<!-- This renders the design document header on the detail page, so don't remove it-->
+{{< engineering/design-document-header >}}
+
+## Summary
+
+This document outlines how we'd like the Labkit ecosystem to evolve in order to provide a
+more cohesive, standardised, and fully-featured experience when it comes to instrumenting systems.
+
+## Motivation
+
+Our observability setup has already been determined to be lacking from our engineer's perspective
+based on the results of the DX Surveys published in FY2025, Q3.
+
+This is due to a myriad of reasons, one of the key ones being the fact that engineers lack an easy-to-adopt
+observability setup that ties into the underlying GitLab observability infrastructure seamlessly.
+
+This is where I feel Developer Experience can step in and help raise the bar internally and provide
+a cohesive and expressive setup that caters for the vast majority of use-cases.
+
+With the recent developments around the Chocolate Cookie Architecture and discussions around how we're going
+to facilitate more services being built on top of our Runway offering, this higher level strategy
+doc feels fairly urgent and important.
+
+What I'd like to avoid is engineers driving forward with the creation of new services that have fragmented
+or non-existant observability setups and remove the need for duplicated efforts across all of these
+teams.
+
+## Considerations
+
+This design doc has been created with a bias towards the Go variant of Labkit, but what I'd like to highlight is
+that how I'm proposing we evolve Labkit should be cohesive across Go, Ruby, Python, and whatever future runtimes
+we choose to officially support as an organisation.
+
+## Goals
+
+- Internal Engineers have a cohesive, cross-language set of APIs that are intuitive when it comes to instrumenting
+their code.
+- Concrete implementation details around our observability stack configuration is abstracted away from engineers to
+reduce the cognitive load.
+- We've distilled the components within Labkit down into a set of building blocks that can be pieced together in order
+to build more complex functionality for our engineers.
+- To reduce the need for custom observability implementations such as the ones present in Gitaly/internal/log.
+
+The overarching goal of this doc is to provide a bit of a long-term roadmap for the Labkit ecosystem and ensure
+we've key stakeholders are bought into said roadmap.
+
+## Non-Goals
+
+- This document is not intended to drive decisions within the Observability domain. However, the Observability
+team will be key stakeholders when it comes to ensuring there is alignment in the roadmap.
+
+## Proposal
+
+I'm sure the above all sounds wonderful, but how do we go about delivering on these promises?
+
+Ultimately, we're going to have to become somewhat more opinionated about the abstractions that
+we provide to our engineers, whilst still giving our engineers the ability to access these lower-level
+constructs when needed.
+
+What I'd like to do is to extract the core concepts of the current library out into specific components.
+This will be important as it allows us to follow Clean Architecture principles and ensure we're not
+tightly coupling constructs within our library together.
+
+## The Reporter Interface
+
+The first thing I'd like to introduce into the Labkit setup is the concept of a `Reporter`. This is
+going to be the abstraction over how we enable engineers to emit logs, metrics and traces and should
+be easy and intuitive to understand.
+
+This is going to be one of the fundamental building blocks when it comes to building out other
+experiences such as instrumented gRPC and HTTP clients.
+
+### Logging
+
+The first problem we're looking to solve is the standardisation of logging and how that's handled
+under the reporter construct.
+
+I'd like to standardise on one best-in-class logging library and provide a helpful abstraction around
+that library that will bake in GitLab specifics.
+
+The logging functionality will be exposed as methods under the `Reporter` interface:
+
+```go
+type Reporter interface {
+	Info(ctx context.Context, msg string, fields ...Fields)
+    Warn(ctx context.Context, msg string, fields ...Fields)
+    Error(ctx context.Context, msg string, fields ...Fields)
+    // and so on
+
+    Shutdown(ctx context.Context) error
+}
+```
+
+The key outcome from this setup is that I want the standard concrete implementation of this interface to
+abstract away all of the implementation details about how the Observability wish to standardise the logs.
+
+Adopting this will allow us to facilitate a smoother transition from our current structured logging setup,
+to an OTEL based solution should that be the direction we wish to go in. Fundamentally though, we'll be
+able to holistically roll out that transition by implementing the changes in one place and having
+consumers of Labkit bump to the latest version when they are ready.
+
+#### High-Performance Logging
+
+We're undoubtedly going to run into the situations where the standard concrete implementation does not
+fit the needs of all our engineers. This is entirely expected and as long as the respective engineering teams
+adhere to the interfaces defined above, they will be able to plug and play their own concrete logger
+implementations into the myriad of other features that Labkit provides whilst still being able to address
+their specific needs.
+
+### Contextual Information Propagation
+
+A primary concern of the Reporter construct will be how it enables the propagation of contextually
+relevant information along the lifecycle of a request.
+
+Contextual information propagation is going to be critical to ensuring that logs and traces are
+enriched with enough information that our engineers are able to drill down into problems and
+mitigate against them.
+
+This isn't a new construct as it's already defined as the ApplicationContext within the monolith.
+However, it's one that we currently lack first-class support for in our Go Labkit library and it's
+something that I'd like to bring into the fold alongside the Reporter.
+
+In order to help highlight how powerful this is, let's have a look at some code snippets. Let's imagine
+that, as an engineer, I'd like to emit a log highlighting that an error has occurred:
+
+```go
+import "gitlab.com/gitlab-org/labkit/fields"
+
+s.reporter.Error(ctx, "process terminated due to arbitrary reason", reporter.Fields{
+    fields.Error: error.Error(),
+})
+```
+
+This historically would emit a structured log message that would look like this:
+
+```json
+{"message": "process terminated due to arbitrary reason", "error": "error reason"}
+```
+
+However, with the contextual propagation, we could enrich this automagically for our
+engineers in such a way that information such as the `correlation_id` or the `traceparent`
+are enriched into these logs due to the fact we've passed the `ctx` struct into the
+reporter.
+
+In future iterations, HTTP and gRPC middleware methods built on-top of this Reporter construct
+would ensure that all of these logs have the contextual information an engineer needs without
+the engineering having to worry about these things.
+
+#### Examples of Enrichment
+
+Engineers will have the ability to either permanently enrich the context as the request progresses,
+or do one-off emissions based on their needs:
+
+```go
+ctx := reporter.WithFields(ctx, reporter.Fields{
+    "some": "vital information"
+})
+// subsequent log emissions that use this context will then be enriched
+// with `some: vital information`
+s.reporter.Info(ctx, "howdy!")
+```
+
+An example of one-off log enrichment can be seen in the error example above.
+
+## Metrics
+
+Metrics will be handled in much the same way as logs. The Reporter implementation will abstract
+away the commplexity of setting up how metrics are emitted and ensure that for all current and future
+servers, we will see consistency.
+
+The methods I have in mind for metrics are:
+
+```go
+Incr(ctx context.Context, metricName string, ...reporter.Fields)
+Decr(ctx context.Context, metricName string, ...reporter.Fields)
+Timing(ctx context.Context, metricName string, duration time.Duration, ...reporter.Fields)
+// can be expanded to fit more metric types
+```
+
+Again, this is a fairly simple and intuitive API that our engineers can reach for when they wish to
+instrument specific parts of their systems.
+
+And to continue to hammer home the point, the way that the metric configuration is setup will be
+consistent in such a way.
+
+## Tracing
+
+Whilst the infrastructure for tracing isn't yet in place, it's worth highlighting how it fits into
+this holistic picture I'm trying to paint.
+
+Once again, the key methods that developers will need to instrument will be available under this
+`Reporter` interface.
+
+```go
+s.reporter.Span(ctx, "my-span-name")
+s.reporter.SpanAttributes(ctx, app.Fields{"http.status": 200})
+s.reporter.SpanError(ctx, err)
+s.reporter.SpanEvent(ctx, "event-name", app.Fields{})
+```
+
+## Composibility of the Reporter
+
+One of the key points I'd like to make with this design is that it's not an all-or-nothing setup.
+
+Engineers will have the ability to plug-and-play different concrete implementations of tracing, metrics
+and logging should they see fit.
+
+However, we will be offering a blessed path that we'd encourage the vast majority of engineers to walk
+down.
+
+## Future Enhancements
+
+I've somewhat eluded to what some of the future enhancements I'd like to make already. The key ones being:
+
+**Standardised HTTP metrics:** Ideally, I'd like for an engineer to be able to spin up a new service and
+as long as they have the middleware setup with the reporter, they'll be able to understand how their
+application is operating in production through the use of selectors in a Grafana dashboard.
+
+**Standardised gRPC metrics:** The same as above, if something new is spun up and released into production,
+I want to see metrics start flowing immediately.
+
+**Centralised API Health Dashboards:** Once we have rolled this out holistically, we'll be able to surface the
+health of our services in a clear and consistent way. This will aide our debugging and investigation efforts as
+we try to understand what API endpoints are returning 500s, or what APIs have regressed after a release.
+
+This standardisation will hopefully address a key problem that has been highlighted with the Chocolate Cookie
+Architecture in which we are pushing more operational concerns onto the customer. If we intend to do this, we
+must endeavour to ensure that they are able to observe the health of these servers in a way that is congruent
+with their own observability stacks.
+
+## Collaboration with the Runway Team
+
+This work is very much intended to be a first step, but in time, I intend for us to build more complex and
+comprehensive setups that tie-in directly with the planned work of the Runway team.
+
+One such immediate fast-follow topic is around profiling and how we can unlock the ability for engineers to
+profile their systems.
+
+## Alternative Solutions
+
+**Do Nothing:** we've already determined through interviews with corresponding staff+ engineers across the company
+and through the DX survey that the current setup is too fragmented and doesn't sufficiently address our debugging and
+production investigation needs.
+
+**A Less Opinionated Approach:** through conversations with senior leadership, we've determined that this is unfortunately
+not an option. As a maturing engineering company, there has to be a certain level of standardisation defined so that
+we can continue to scale quicly and deliver features in a timely fashion.
+
+Fragmented setups and the lack of standardisation around observability has so far led us to a situation where, in some situations,
+we have little to no true understanding as to how our systems are behaving in production.
+
+
