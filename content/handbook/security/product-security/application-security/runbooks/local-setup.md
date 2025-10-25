@@ -4,7 +4,7 @@ title: "AppSec Engineer's Local Setup"
 
 When evaluating security issues or MRs, it can be useful to have a way to reproduce issues, dig in to root causes, look for further impacts. This can also be a great way to get familiar with GitLab during your first few weeks of onboarding. Here are some handy tips & tricks.
 
-## How to setup a local GDK environment 
+## How to setup a local GDK environment
 
 1. Request a license using [this form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to `Request a team member license` with Ultimate and at least 100 seats (this would avoid removing the ~50 users allready added to the gdk at install)
 1. If you plan to replace an existing local install of a GDK or do the setup for [geo](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/geo.md), first run in the existing gdk folder `gdk kill`. This will stop the processes and release the ports used by different services.
@@ -19,13 +19,13 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 
 ## Enable Gitlab Duo in GDK
 
-Prerequisites: 
+Prerequisites:
 
-- Working GDK intall 
+- Working GDK intall
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
 - gcloud CLI is installed. Run `glcoud init` to setup the default configuration
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
-- Search for Fireworks license key from 1password. 
+- Search for Fireworks license key from 1password.
 
 ## Setting up the Gitlab AI Gateway
 
@@ -148,6 +148,10 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 2025-08-20T11:13:46:503 [debug]: [WorkflowTokenService] Reusing existing valid token for workflow "3"
 2025-08-20T11:13:46:503 [debug]: [DuoWorkflowNodeExecutor][3] Received new checkpoint: {"workflowStatus":"RUNNING"}
 ```
+
+## Run a different branch of AI Gateway and Duo Agent Platform Service
+
+When reviewing MRs in [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist), instead of following the setup steps in [README.md](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/README.md?ref_type=heads), AppSec engineers often times just need to follow these [instructions](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md#optional-run-a-different-branch-of-ai-gateway-and-duo-agent-platform-service) to test changes on a specific branch.
 
 ### Step through execution chains
 

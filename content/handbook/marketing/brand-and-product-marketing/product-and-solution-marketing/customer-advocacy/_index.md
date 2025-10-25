@@ -54,7 +54,7 @@ We focus on two categories of earnings references:
 
 ### Customer Logo & Name Usage — Referenceable Customers
 
-In addition to earnings calls, the Customer Advocacy team manages all approved customer references. 
+In addition to earnings calls, the Customer Advocacy team manages all approved customer references.
 
 Customer reference types vary, and include all approved customer names, logos and pieces of customer evidence that can be leveraged in varied formats publicly in market. These may appear as long-form stories like case studies, blogs, and videos, short proof points like earnings mentions, quotes, and ROI metrics, or simple name and logo placements on GTM materials.
 
@@ -74,14 +74,14 @@ At this time, CA supports customer speaker sourcing for Corporate Events based o
 
 #### Regional Marketing
 
-Regional Marketing event speaker sourcing is supported by the Regional Marketers directly. However, CA needs visibility and proactive alignment for all ways we are activating customers in market in order to protect our customer’s experience and align our key customers to the most strategic opportunities. 
+Regional Marketing event speaker sourcing is supported by the Regional Marketers directly. However, CA needs visibility and proactive alignment for all ways we are activating customers in market in order to protect our customer’s experience and align our key customers to the most strategic opportunities.
 
 - FMM partners with their sales counterpart to develop a specific event and identify when a customer speaker is needed
 - FMM and sales create a copy of the [Customer Speaker Brief template](https://docs.google.com/document/d/1AcWpc0pVjeV29GxL_d9uVWdQyyHjgSp8r9Oe13TFL94/edit?tab=t.0) to identify the ideal customer profile for the event, based on goals and audience demographics, and also compile a list of speaker options.
 - Ideal customer speaker profile parameters include:
   - Account segment
   - Account region
-  - Account vertical 
+  - Account vertical
   - Account plan and add ons
   - Account use cases
   - Speaker title / level

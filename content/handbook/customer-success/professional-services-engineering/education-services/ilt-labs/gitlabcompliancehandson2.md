@@ -11,7 +11,7 @@ Scan execution policies allow you to run security scans against projects and gro
 
 ## Task A. Create a scan execution policy
 
-1. In the left sidebar, select **Secure > Policies**. 
+1. In the left sidebar, select **Secure > Policies**.
 
 1. Select **New policy**.
 
@@ -47,4 +47,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *Hands-On Guide for GitLab Compliance*, please submit them via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

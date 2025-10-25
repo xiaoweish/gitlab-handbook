@@ -35,7 +35,7 @@ To update the milestones in GitLab, Product Operations follows these steps:
 1. Click on `New milestone` in the top right
 1. Title the milestone with the `dot` release that makes sense.
    - Note: We iterate through the `.0` and further for each release with the `.0` release every May.
-1. Set the start date to be the Saturday prior to the previous releases [release date](https://about.gitlab.com/releases/)
+1. Set the start date to be the Saturday prior to the previous releases [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)
 1. Set the end date to be the Friday prior to the third Thursday of the release month
 1. Closing milestones happens in the [Engineering workflow](/handbook/engineering/workflow/#milestone-cleanup)
 
@@ -46,7 +46,7 @@ To update the milestones in GitLab, Product Operations follows these steps:
 1. Click on `New milestone` in the top right
 1. Title the milestone with the `dot` release that matches `.org`.
    - Note: We iterate through the `.0` and further for each release with the `.0` release every May.
-1. Set the start date to be the Saturday prior to the previous releases [release date](https://about.gitlab.com/releases/)
+1. Set the start date to be the Saturday prior to the previous releases [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)
 1. Set the end date to be the Friday prior to the third Thursday of the release month
 1. Closing milestones happens in the [Engineering workflow](/handbook/engineering/workflow/#milestone-cleanup)
 

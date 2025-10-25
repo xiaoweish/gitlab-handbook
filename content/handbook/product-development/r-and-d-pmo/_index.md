@@ -69,4 +69,4 @@ Incoming project requests will be routed to the right TPM based on resource avai
 
 Please don’t directly DM individual members of the TPM team to ask for their support on a project. This can seem like a fast way to get support, but it doesn’t allow for proper resource allocation across the PMO. Filing an issue ensures that you are connected with a program manager who is a good fit for your project and has bandwidth to take on something new.
 
-If you’d like to contact the team for general questions or advice, please reach out over slack in #r-and-d-pmo. 
+If you’d like to contact the team for general questions or advice, please reach out over slack in #r-and-d-pmo.

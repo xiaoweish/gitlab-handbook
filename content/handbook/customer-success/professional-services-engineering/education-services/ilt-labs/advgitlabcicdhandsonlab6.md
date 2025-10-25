@@ -197,7 +197,7 @@ To test that your review app works, let's create a new merge request.
       })
       ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message and select **Commit changes**.
 
 1. Select **Create merge request**.
 
@@ -213,4 +213,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

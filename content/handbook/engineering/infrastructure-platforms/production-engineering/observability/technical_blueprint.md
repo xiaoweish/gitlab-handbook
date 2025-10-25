@@ -229,7 +229,7 @@ This federation engine would enable both visualization and direct programmatic a
 - Complete request lifecycle tracking
 - Integration with profiling data
 
-#### Wide Events 
+#### Wide Events
 
 - Structured event data for unknown unknowns
 - Flexible schema for exploratory analysis

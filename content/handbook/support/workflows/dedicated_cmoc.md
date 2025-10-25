@@ -17,7 +17,7 @@ The GDCMOC can be paged via Slack or directly via PagerDuty.
 - **Slack**: Using the `/pd trigger` command in Slack, select `Incident Management - GDCMOC` in the **Impacted Service** modal. Fill in the **Title** and click the **Add Details** button. Add a description with a link to the issue or Slack channel where you need the GDCMOC's attention, then click **Create**.
 - **PagerDuty**: From the [Incident Management - GDCMOC](https://gitlab.pagerduty.com/service-directory/P8WVAI0) page, click **New Incident**. Fill in the **Title**, add a desscription with a link to the issue or Slack channel where you need the GDCMOC's attention, and click **Create Incident**.
 
-The **Description** field is optional, however it is the only way to inform the on-call support engineer about what is required or where they are needed, so please ensure it is filled in. 
+The **Description** field is optional, however it is the only way to inform the on-call support engineer about what is required or where they are needed, so please ensure it is filled in.
 
 There is additional information about engaging the GDCMOC in the [on-call runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#paging-the-gdcmoc) for the GitLab Dedicated team.
 

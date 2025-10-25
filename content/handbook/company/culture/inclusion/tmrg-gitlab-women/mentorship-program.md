@@ -50,7 +50,7 @@ Fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSf5yUA-H0RS
 | ----- | ----- | ----- |
 | 2025-09-22  | Call for Mentors |  |
 | 2025-09-22 | Call for Mentees |  |
-| 2025-10-10 | Applications Close | |
+| 2025-10-19 | Applications Close | |
 | 2025-11-05 | Pairing of mentor relationships complete and communicated to applicants | |
 | By 2025-11-10 | Pre-Program survey sent via Culture Amp | |
 | By 2025-11-21 | Mentor/Mentee pre-program coffee chats | |
@@ -71,7 +71,6 @@ As a mentor, you benefit from:
 - You have availability in your schedule to meet with your mentee on a bi-weekly basis for at least 30 minute meetings for the entire length of the program
 - You plan to make every effort to attend all live trainings included in the program structure
 - You are not on a [Formal Coaching plan](/handbook/leadership/underperformance/#options-for-remediation) or PIP (Performance Improvement Plan)
-- You can complete the [DIB training certification](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/dib-training-certification) before the program begins
 
 Note: Anyone at GitLab, regardless of gender identity, can apply to be a mentor in the Women at GitLab mentorship program.
 

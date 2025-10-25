@@ -142,11 +142,10 @@ An issue with weight 1 should take no more than 2 days to complete.
 
 #### Container Registry
 
-- [Tag immutability](https://gitlab.com/groups/gitlab-org/-/epics/15139) (DRI: @jdrpereira)
-- [Protected tags](https://gitlab.com/groups/gitlab-org/-/epics/15608) (DRI: @rchanila)
 - [Metadata database GA](https://gitlab.com/groups/gitlab-org/-/epics/5521) (DRI: @hswimelar)
 - [Database load balancing](https://gitlab.com/groups/gitlab-org/-/epics/8591) (DRI: @jdrpereira)
 - [Background migration support](https://gitlab.com/groups/gitlab-org/-/epics/13609) (DRI: @suleimiahmed)
+- [Beta: Docker Virtual Registry](https://gitlab.com/groups/gitlab-org/-/epics/6061) (DRI: @adie.po)
 
 #### Package Registry
 

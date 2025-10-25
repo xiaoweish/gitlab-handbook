@@ -197,9 +197,9 @@ We also support community programs aimed at organizations that align with our [v
 
 GitLab community programs
 
-- The [GitLab for Education](/handbook/marketing/developer-relations/community-programs/education-program/) program's mission is to facilitate and drive the adoption of GitLab at educational institutions around the globe and to build an engaged community of GitLab evangelists and contributors in the next generation of the workforce. As of January 2023, the GitLab for Education program has over 3 million seats of GitLab's top-tier subscription plan at over 1,000 educational institutions in more than 65 countries.
+- The [GitLab for Education](/handbook/marketing/developer-relations/strategy-programs/education-program/) program's mission is to facilitate and drive the adoption of GitLab at educational institutions around the globe and to build an engaged community of GitLab evangelists and contributors in the next generation of the workforce. As of January 2023, the GitLab for Education program has over 3 million seats of GitLab's top-tier subscription plan at over 1,000 educational institutions in more than 65 countries.
 - The [GitLab for Open Source](https://about.gitlab.com/solutions/open-source/) program supports GitLab's mission to make the world a place where anyone can contribute. We help make GitLab the best place for open source projects to grow and thrive.
-- The [GitLab for Startups](/handbook/marketing/developer-relations/community-programs/startups-program/) program launched early in 2023 and helps qualifying startups get access to our top tiers for free or at a deep discount for up to two years.
+- The [GitLab for Startups](/handbook/marketing/developer-relations/strategy-programs/startups-program/) program launched early in 2023 and helps qualifying startups get access to our top tiers for free or at a deep discount for up to two years.
 
 *"Community is core to who we are and what we do. Our mission is to help these communities experience GitLab's vision of a world where everyone can contribute."*
 -Emilio Salvador, GitLab Vice President of Developer Relations

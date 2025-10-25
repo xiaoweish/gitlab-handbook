@@ -40,7 +40,7 @@ The first month in a remote role can feel [lonely](https://about.gitlab.com/blog
 **Solutions**
 
 - To prevent loneliness, all-remote companies should consider an [intentional structure to informal communications](informal-communication/).
-- Scheduling [coffee chats](informal-communication/#coffee-chats), [social calls](informal-communication/#team-days-and-social-calls), and [incentivizing in-person visits](/handbook/total-rewards/incentives/#visiting-grant) between team members are several of the ways in which GitLab accomplishes this.
+- Scheduling [coffee chats](informal-communication/#coffee-chats), [social calls](informal-communication/#team-days-and-social-calls), and incentivizing in-person visits between team members are several of the ways in which GitLab accomplishes this.
 
 ### Challenge: Communication breakdown
 
@@ -140,7 +140,7 @@ A remote role can feel [lonely](https://about.gitlab.com/blog/2018/04/27/remote-
 **Solutions**
 
 - Build an [intentional structure for informal communication](informal-communication/) to help combat loneliness.
-- Schedule regular [coffee chats](informal-communication/#coffee-chats), [social calls](informal-communication/#team-days-and-social-calls), and [incentivize in-person visits](/handbook/total-rewards/incentives/#visiting-grant) between team members to encourage team building and prevent isolation.
+- Schedule regular [coffee chats](informal-communication/#coffee-chats), [social calls](informal-communication/#team-days-and-social-calls), and incentivize in-person visits between team members to encourage team building and prevent isolation.
 
 ### Challenge: Communication
 

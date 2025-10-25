@@ -441,7 +441,7 @@ The Principal Security Assurance Engineer is a [grade 9](/handbook/total-rewards
 #### Principal Security Assurance Engineer Responsibilities
 
 - The responsibilities of a Staff Security Assurance Engineer, plus;
-- The responsibilities of a Principal Security Engineer defined at the [Security Division level](/job-families/security/security-engineer/#principal-security-engineer) 
+- The responsibilities of a Principal Security Engineer defined at the [Security Division level](/job-families/security/security-engineer/#principal-security-engineer)
 - Ownership of at least one team-level (e.g. Sec. Risk) program and one or more cross-functional (cross-departmental or cross-divisional) programs
 - Drive cross-functional GRC initiatives as a trusted advisor to Sales, Product, Legal and/or Engineering leadership; influence strategic decisions on go-to-market and enterprise risk
 - Mentor Security Assurance engineers while building scalable operational frameworks; bridge technical GRC expertise with business strategy
@@ -578,11 +578,11 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 - Collaborate with cross-divisional leadership to quantifiably reduce risk
 - Design, implement and maintain metrics to guide decision making within the Security Division
-- Leverage data to make division-wide recommendations which drives executive decision making 
+- Leverage data to make division-wide recommendations which drives executive decision making
 - Act as an Artificial Intelligence (AI) SME staying up to date on trends in the Risk industry
 - Develop strong relationships with industry peers to gauge the efficacy of GitLab's risk management practice
 - Collaborate with Security Risk Leadership to delegate work effectively when applicable
-- Regularly identify opportunities to create internal process improvements driving efficiency and quality 
+- Regularly identify opportunities to create internal process improvements driving efficiency and quality
 - Mentor Security Risk ICs
 
 ###### Requirements

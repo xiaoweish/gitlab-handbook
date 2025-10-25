@@ -7,7 +7,7 @@ description: Common prompts we can use with Duo Chat to be more efficient
 
 ### Use Case / Impact
 
-Generating a detailed issue from a thread/discussion. 
+Generating a detailed issue from a thread/discussion.
 
 Impact: summarizing detailed discussions and capturing them in follow-up issues favour the iteration and time to merge of each individual step.
 

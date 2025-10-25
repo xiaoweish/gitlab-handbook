@@ -295,8 +295,8 @@ The Component Owner will commit to the following SLAs.
 
 1. **On-call Coverage**:
     - The Component Owner team must provide either a
-      [Tier 1 On-Call](../../infrastructure/incident-management/_index.md) or
-      [Tier 2 On-Call](../../infrastructure/incident-management/tier2-oncall.md).
+      [Tier 1 On-Call](../../infrastructure/incident-management/on-call/tier-1.md) or
+      [Tier 2 On-Call](../../infrastructure/incident-management/on-call/tier-2.md).
       Note: a new 24x5 Pilot On-Call is being considered at present,
       and this may be used once it is available.
     - Escalation path configured in PagerDuty, through automation

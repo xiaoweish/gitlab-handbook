@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "SAST analyzer deprecation and removal instructions"
 ---
 

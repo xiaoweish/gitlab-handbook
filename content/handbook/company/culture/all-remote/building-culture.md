@@ -268,10 +268,6 @@ If this is not feasible, and your company operates elsewhere on the [spectrum of
 
 Creating and evolving company culture is something that all remote organizations must tackle. If you or your company has an experience that would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.
 
-## GitLab Knowledge Assessment: Building and reinforcing a sustainable culture
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
 ---
 
 Return to the main [all-remote page](_index.md)

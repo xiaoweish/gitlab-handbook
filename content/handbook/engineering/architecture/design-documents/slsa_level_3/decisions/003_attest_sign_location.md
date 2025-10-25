@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "ADR 003: Generate and sign SLSA attestation in glgo"
 description: "Architecture Decision Record for where to generate and sign SLSA attestations."
 ---

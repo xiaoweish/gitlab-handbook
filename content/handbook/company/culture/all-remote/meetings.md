@@ -69,7 +69,7 @@ Color coding (such as red/yellow/green status indicators) creates barriers for p
 
 - **Text labels**: "Complete", "In Progress", "Not Started" instead of green/yellow/red dots
 - **Shapes with meaning**: ✓ (checkmark) for complete, ⟳ (circular arrow) for in progress, ○ (empty circle) for not started
-- **Icons and symbols**: 
+- **Icons and symbols**:
   - ✅ for approved/complete
   - ⚡ for urgent/attention needed  
   - ⏸️ for paused/blocked
@@ -351,10 +351,6 @@ While GitLab uses Zoom as the primary video platform for communications, others 
 - WebEx
 - MS Teams
 - Skype
-
-## GitLab Knowledge Assessment: All-Remote Meetings
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
 
 ---
 

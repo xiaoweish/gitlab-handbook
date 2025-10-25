@@ -46,7 +46,7 @@ Ensure your use of Reclaim.ai aligns with GitLab's data classification and handl
 
 ## Disaster Recovery and Business Continuity
 
-Users of Reclaim.ai should: 
+Users of Reclaim.ai should:
 
 - Maintain alternative scheduling and productivity workflows that do not depend solely on Reclaim.ai
 - Ensure critical meetings and tasks are also tracked in GitLab's primary systems (Google Calendar, GitLab issues, etc.)
@@ -87,7 +87,7 @@ If you suspect a security incident involving Reclaim.ai:
 
 ## Data Accuracy and Completeness
 
-Users of Reclaim.ai should: 
+Users of Reclaim.ai should:
 
 - Ensure all calendar entries are accurate and up-to-date
 - Verify that sensitive or confidential information is appropriately classified and protected

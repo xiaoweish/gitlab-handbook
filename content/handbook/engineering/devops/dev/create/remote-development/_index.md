@@ -496,10 +496,73 @@ In this case, if issues should be good for any contribution it should be treated
 
 The Remote Development Group collates all video recordings related to the group and its team members in [a playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KrRQhnSYRNh1s1mEUypx67-) in the [GitLab Unfiltered](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A) YouTube channel.
 
-### Create:Remote Development Error Budget
+### Operational Health Guide
 
-- https://dashboards.gitlab.net/d/stage-groups-detail-ide/stage-groups-ide-group-error-budget-detail?orgId=1
-- https://dashboards.gitlab.net/d/stage-groups-ide/stage-groups-ide-group-dashboard?orgId=1
+#### Core Principle
+
+Error budgets and availability metrics must accurately reflect the actual customer experience with Workspaces.
+The focus here should be on behaviours that impact customers.
+
+#### Learnings So Far
+
+Our error budgets went red at different points in the past despite having monitoring in place.
+We were reviewed dashboards weekly on a fixed schedule, but errors sometimes accumulated between reviews.
+We had postponed setting up Sentry alerts because we wanted to avoid noise, but this "pull" approach meant we missed early warning signs that could have prevented impact.
+
+**The key lesson:** it's better to start with noisy alerts that push issues to you immediately and refine them over time. This shift from reactive weekly reviews to proactive, real-time alerting has kept our dashboards consistently green for a long time now.
+
+#### Customer Impact Validation
+
+Prioritise alerts and errors that impact users' ability to:
+
+- Create new workspaces
+- Connect to existing workspaces
+- Use workspaces with reasonable performance
+- Maintain development flow
+- Trust data persistence
+
+#### Availability Champion
+
+Each milestone, we designate an Availability Champion who owns operational health for ~4 weeks.
+
+**This isn't on-call duty** - it's about being the team's eyes on our system health and ensuring nothing slips through the cracks.
+
+**Responsibilities:**
+
+- Monitor #f_workspaces_alerts channel
+- Run the weekly operational health review every Monday
+- Create issues for any error budget consumption
+- Be the go-to person for "is this error important?" questions
+
+#### Sentry Alerts in #f_workspaces_alerts
+
+When an alert appears in the channel, the Availability Champion should:
+
+1. Assess Customer Impact (during working hours)
+    - Check: Does this affect workspace creation, access, or core features?
+    - If YES, Create P1 issue
+    - If NO, but frequent enough to burn through our budget, Create P2 issue
+1. Create Issue Using Template - https://gitlab.com/gitlab-com/create-stage/remote-development/-/blob/main/.gitlab/issue_templates/workspace-availability.md
+1. Start Investigation for P1s
+    - Post a reply in the alert thread in #f_worksapces_alerts that you're investigating
+    - Begin root cause analysis
+    - Update issue with findings
+    - Note:
+      - For P2s, Tag the EM for scheduling during regular milestone planning
+      - For non issues, simply ✅ the alert so everyone can know you've seen it
+
+#### Weekly Review
+
+**Principle:** Strive to understand every minute of error budget spent.
+
+- Check the weekly error budget notification in #g_remote_development every Monday and investigate consumption.
+- React to the notification with ✅ to show review is done.
+
+##### References
+
+- **Grafana:** https://dashboards.gitlab.net/d/stage-groups-detail-remote_development/1270664?orgId=1&from=now-7d&to=now&timezone=utc&var-PROMETHEUS_DS=mimir-gitlab-gprd&var-environment=gprd&var-stage=main
+- **Sentry:** https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/gitlabcom/50/details/
+- **Tableau (Workspace Reliability):** https://10az.online.tableau.com/#/site/gitlab/views/WorkspaceUsage/WorkspaceReliability?:iid=1
 
 ## Automations
 

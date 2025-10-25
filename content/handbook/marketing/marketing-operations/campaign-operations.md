@@ -34,13 +34,13 @@ If you are managing a project in Asana, the required tasks for MOps support on e
 
 ## Project Management
 <!-- DO NOT CHANGE THIS ANCHOR -->
-All email and landing page builds are handled in Asana. 
+All email and landing page builds are handled in Asana.
 
 [Video Explainer (3-minute video)](https://drive.google.com/file/d/18rRtY0YUMphfY9ztPNX7PNO1z5Ju1B_7/view?usp=sharing)
 
 **Process**
 
-- FMM completes copy. Do not complete the next steps until copy is complete. 
+- FMM completes copy. Do not complete the next steps until copy is complete.
 - FMM moves the "Write Copy" task to the appropriate section in the project. To move a task, you can either drag and drop it to the section you want, or if you are on the task, select the down arrow next to the project name and select the appropriate section.
 - The system will create any necessary subtasks and assign Lifecycle and MOps. This process takes a minute, so please wait until the process is complete.
 - FMM checks the due date on the main task and adjusts to the desired send date or Landing Page live date. Please be sure to stay in line with [SLAs](/handbook/marketing/marketing-operations/campaign-operations/#slas) and we do not send invite or follow-up emails on Thursday.
@@ -51,7 +51,7 @@ All email and landing page builds are handled in Asana.
 - Landing Page Requests (all types) - If your "Write Copy" task is for the landing page and your copy is complete, move the task to this section.
 - Email Requests (non-workshop) - Use this section if your email requires Lifecycle review. All non-workshop emails require Lifecycle review.
 - Email Requests (Workshop) - Use this section if your email does not require Lifeycle review. Reminder emails and Workshop emails do not require Lifecycle review.
- 
+
 ### Shortcut list views
 <!-- DO NOT CHANGE THIS ANCHOR -->
 [Marketing Operations Support board](https://app.asana.com/1/306855239930259/project/1209435555145979/board/1209446656810646)
@@ -73,7 +73,7 @@ Please see Regional Marketing SLAs pertaining to this process [here](/handbook/m
 ### Triage Steps
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-1. **Regional Marketing / Corporate Events**: Create a new project using either the Regional Marketing or Corporate Events template. For Regional Marketing, this process is automated through a sync from GitLab > Asana. 
+1. **Regional Marketing / Corporate Events**: Create a new project using either the Regional Marketing or Corporate Events template. For Regional Marketing, this process is automated through a sync from GitLab > Asana.
 1. **Regional Marketing / Corporate Events**: If the copy references analyst reports, the FMM must open the [Analyst Citation Review issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/new?issuable_template=AR-CitationReview) and associate it to the MOps email request. You do not need to complete the entire issue, but you must link the email issue and the copy doc with your proposed copy. To expedite email approval, you can use the content found [here](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/7130#previously-approved-email-copy-still-requires-reapproval) as it is most likely to be approved quickly. We do not have previously approved landing page copy.
 1. **Regional Marketing / Corporate Events**: For Regional Marketing, follow the steps outlined in [Project Management](/handbook/marketing/marketing-operations/campaign-operations/#project-management).
     - At this time, all details must be provided and final (including copy reviewed by relevant stakeholders, and all hyperlinks double-checked and confirmed).

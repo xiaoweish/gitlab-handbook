@@ -156,7 +156,7 @@ The Staff EBA to the CEO shall ensure that there are separate calendar invites f
 This section is updated after every Board Meeting by the Staff EBA to the CFO for the next Board Meeting.
 
 1. Meeting is scheduled for 2025-12-11.
-1. 2025-10-30 (TBC) - The CEO and CFO finalize the agenda. [At least 6 weeks before BoD Meeting] 
+1. 2025-10-30 (TBC) - The CEO and CFO finalize the agenda. [At least 6 weeks before BoD Meeting]
 1. 2025-11-14 - The CFO adds another reminder to the E-Group. [A week before pencils down]
 1. 2025-11-21 - The E-Group has completed all materials by 12pm Pacific time for review by the CLO and CFO. [A week before BoD Meeting materials distribution]
 1. 2025-12-04 - Once approved by the CLO, CFO and CEO, the CFO authorizes the Corporate Paralegal to upload the materials into NBV and attach them to the corresponding NBV Meeting. The CFO then notifies the Board via email that materials are ready for review in NBV 7 days before the meeting. The Staff EBA to the CFO is responsible for sharing settings on all materials linked in the Google doc BOD Agenda. Materials should be shared with the E-Group, the board members, and the outside legal firm. Any exceptions must be confirmed by the CLO and relayed to the Corporate Paralegal before shipping.

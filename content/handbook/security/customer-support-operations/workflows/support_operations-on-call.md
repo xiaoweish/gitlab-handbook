@@ -22,8 +22,8 @@ You can manually trigger a PagerDuty notification through PagerDuty itself.
 
 Login to [gitlab.pagerduty.com](https://gitlab.pagerduty.com) and select **+ New Incident** from the upper right corner. Then fill out the form as follows:
 
-- **Impacted Service**: Customer Support
-- **Assign to**: Support Readiness
+- **Impacted Service**: Customer Support Operations
+- **Assign to**: Customer Support Operations
 - **Title**: Add a description here
 
 No other fields need to be filled out, therefore you may then click **Create Incident**

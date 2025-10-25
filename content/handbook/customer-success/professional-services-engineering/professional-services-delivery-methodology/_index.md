@@ -85,7 +85,7 @@ Please reference [Backlog Management](./backlog-management/_index.md) for guidan
 
 If the scope of work is more strictly defined within the SOW, the PM is expected to assess the impact of any changes and work with the Customer to either reprioritize or initiate the Change Order process.
 
-## Status and Burndown Reporting 
+## Status and Burndown Reporting
 
 ### Who Updates What?
 
@@ -126,13 +126,13 @@ The RAID (Risks, Actions, Issues, and Decisions) framework serves as our single 
 When documenting a risk, follow these guidelines:
 
 1. **Apply appropriate labels:**
-   - "PS RAID Log" 
-   - "PS Risk" 
+   - "PS RAID Log"
+   - "PS Risk"
    - "PSD Workflow::Not Started"
 
 2. **Define severity using priority labels:**
    - "PS:: Priority High"
-   - "PS:: Priority Medium" 
+   - "PS:: Priority Medium"
    - "PS:: Priority Low"
 
 3. **Quantify impact in terms of:**

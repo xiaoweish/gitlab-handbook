@@ -17,7 +17,7 @@ If you are looking for information about maintaining round robin, please see [Ro
 The round robin runs via [gitLab Scheduled pipelines](https://docs.gitlab.com/ci/pipelines/schedules/) using a specific schedule for each Zendesk instance:
 
 - Global: N/A
-- US Government: Every 10 minutes between the hours 0500 to 1700 (Pacific time) Monday through Friday (`*/10 5-17 * * 1-5`)
+- US Government: Every 10 minutes between the hours 05xx to 16xx (Pacific time) Monday through Friday (`*/10 5-16 * * 1-5`)
 
 ## How it works
 

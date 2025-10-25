@@ -13,9 +13,9 @@ Escalations can take at least two different forms:
 1. Account Escalation.  This occurs when the customer expresses or a GitLab team member identifies that a customer is facing a challenging situation that may or may not relate to a specific support ticket. Anyone in GitLab can [open an account escalation](#opening-the-escalation) and [circulate it to the leadership of the appropriate group to find a DRI](#escalation-dri).
 1. Support Ticket Attention Requests (STAR).  This occurs when an open support ticket is deemed moving too slowly or needs to be raised in priority.
 
-The purpose of this handbook entry is to describe the process for __account escalations__.  If a support case needs attention or needs to be raised in severity, please follow the STAR process rather than using account escalations. Please see the [Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests/) for details on how to request a support ticket escalation. 
+The purpose of this handbook entry is to describe the process for __account escalations__.  If a support case needs attention or needs to be raised in severity, please follow the STAR process rather than using account escalations. Please see the [Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests/) for details on how to request a support ticket escalation.
 
-Support account escalations should be focused on delays across multiple support tickets, customer satisfaction with support response in a ticket, systemic support experience concerns, or other account related issues. Please __do not__ open an account escalation to raise the priority of a Support ticket. 
+Support account escalations should be focused on delays across multiple support tickets, customer satisfaction with support response in a ticket, systemic support experience concerns, or other account related issues. Please __do not__ open an account escalation to raise the priority of a Support ticket.
 
 For a detailed walkthrough of the process, please login to GitLab Unfiltered and view this [video](https://youtu.be/-nDaRndgy4Y).
 
@@ -75,7 +75,7 @@ At the beginning of the escalation, the DRI must be determined - the DRI owns th
   - Managing all assigned escalation tasks in Gainsight
   - Acting as an escalation point for customer-related issues (for example, delayed response, open actions, non-compliance installation or product use, etc.)
   - Developing the business case justification and escalation to Product for escalations related to enhancement requests
-  - Posting updates to Gainsight timeline & keeping the temporary Slack channel and the `#escalated_customers` slack channel updated.
+  - Posting updates to Gainsight timeline, which will trigger notifications to both the temporary Slack channel and the `#escalated_customers` slack channel
 
 - Support Engineering is responsible for:
 
@@ -117,12 +117,12 @@ __Within 24 hours__
 
 __Ongoing__
 
-1. Post updates in the Gainsight case CTA & Slack channels according to the cadence described in the [definitions of severity levels](#definitions-of-severity-levels).
+1. Post updates in the Gainsight case CTA according to the cadence described in the [definitions of severity levels](#definitions-of-severity-levels).
 1. Keep exit criteria and DRIs up to date in the [CS Help request](#cs-help-request)
 
 #### Temporary Slack Channel
 
-This channel will remain open until the escalation is closed and should be listed in the escalation case. Name the channel #esc_customername (must start with #esc_ to be included in our data retention policy) and ensure it is a public channel so that relevant parties can be easily added/find the channel. Some more tips & tricks for opening and managing the temporary slack channel can be found below:
+This channel will remain open until the escalation is closed and should be listed in the escalation case. Name the channel #esc_customername (must start with #esc_ to be included in our data retention policy) and ensure it is a public channel so that relevant internal GitLab parties can be easily added/find the channel. Some more tips & tricks for opening and managing the temporary slack channel can be found below:
 
 - a. Create an opening message in the escalation channel which should include the link to the escalation case + the initial ask. Also link to the customer notes doc.
   - Example for a potential opening message to get things going:
@@ -141,12 +141,13 @@ This channel will remain open until the escalation is closed and should be liste
 If an [Escalation (For Non Professional Services Projects)](#escalation-for-non-professional-services-projects) has been identified, create an escalation case in Salesforce. Steps for opening the case:
 
 1. Navigate to the account page in Salesforce
-1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
+1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corner and change the Salesforce App to "Sales")
 1. In the top right corner, click on "Request Support" and then in the drop down field on "CS Help"
 1. Select the case type: Escalations (CSM/CSE Accounts)
-1. Fill out the required fields in the Escalation Case
+1. Fill out the required fields in the Escalation Case, including the link to the Internal Customer Escalation Slack Channel that was previously created.
+1. For the required field "Internal Customer Escalation Slack Channel" paste the Slack channel link (not just the channel name). To get this link, hover over the #esc_customername channel in Slack and right-click, then go to Copy > Copy Link. Paste this link in the required field in Salesforce.
 1. Click "Create case"
-1. Complete other fields in the opened case: Customer Escalation Slack channel, Customer Collaboration project, Customer meeting notes, Escalation Exit criteria. At this time, you can also edit any of the fields initially filled out when opening the case.
+1. Complete other fields in the opened case: Customer Collaboration project, Customer meeting notes, Escalation Exit criteria. At this time, you can also edit any of the fields initially filled out when opening the case.
 
 For a CSM Managed account, the Case Owner will be the assigned CSM. For a CSE account, the Case Owner will be the regional CSE leader.
 
@@ -197,7 +198,7 @@ If the escalation is product related, a Product DRI is required. Please assign t
 
 The DRI owns the functions as outlined here:
 
-- If an escalation status changes significantly, ensure that updates are captured in the Gainsight Escalation CTA > Timeline > Activity Type = "Health Update". 
+- If an escalation status changes significantly, ensure that updates are captured in the Gainsight Escalation CTA > Timeline > Activity Type = "Health Update".
 - Select "Update" in the "Post to Slack" field dropdown, which will be used to trigger an automated notification to be sent to the `#escalated_ customers` channel. This hourly process is followed for all except PubSec customers, where you will need to post the update manually.
 - Apply the "Escalation Update" Timeline template (selectable from top right hand corner of the "Notes" box in Timeline) to ensure consistency of the information presented in escalation updates.
 - The Gainsight Escalation Update Timeline template questions are :
@@ -230,7 +231,7 @@ In rare instances, there may be multiple reasons for a customer to be escalated 
 - When the issue(s) related to the escalation are resolved or move into a non-escalated state:
 
   - Post an Escalation Closure Timeline entry in the Gainsight CTA with the status and resolution. Be sure to use the "Escalation Closure" Timeline template in the update (selectable from top right hand corner of the "Notes" box in Timeline).
-  - Select "Closure" in the "Post to Slack" field dropdown, which will be used to trigger an automated notification to be sent to the `#escalated_ customers` channel. This hourly process is followed for all except PubSec customers, where you will need to post the escalation closure update manually. 
+  - Select "Closure" in the "Post to Slack" field dropdown, which will be used to trigger an automated notification to be sent to the `#escalated_ customers` channel. This hourly process is followed for all except PubSec customers, where you will need to post the escalation closure update manually.
   - Archive the temporary Slack channel
   - Update the customer's CSM Sentiment in Gainsight to reflect the new state of the account.
 
@@ -265,7 +266,7 @@ Occasionally, customers will require a product leader to act as a stable counter
 
 ## CSE's role in Escalations
 
-If necessary, a regional CSE leader will request a CSE to support on an escalation. The CSE should work with the regional CSE leader to determine next steps. 
+If necessary, a regional CSE leader will request a CSE to support on an escalation. The CSE should work with the regional CSE leader to determine next steps.
 
 ## Related Links
 

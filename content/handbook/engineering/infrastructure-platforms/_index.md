@@ -80,8 +80,8 @@ flowchart LR
     click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
     SD --> R[Release]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> D[Deploy]
-    click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
+    SD --> O[Operate]
+    click O "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/operate/"
 
     TS --> DA[Data Access]
     click DA "/handbook/engineering/infrastructure-platforms/data-access/"

@@ -18,7 +18,7 @@ See the following resources:
 
 - [Meritz Claims Guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing)
 - [Korea WTW Launch Webinar](https://drive.google.com/file/d/1-aTALYufjFpDjufnf1yZuJRFx2G7jXzq/view?usp=sharing)
-- [WTW Presentation Deck](https://drive.google.com/file/d/1r7CFoowINib_ebABEpO99uVQZzClFR7T/view?usp=sharing) 
+- [WTW Presentation Deck](https://drive.google.com/file/d/1r7CFoowINib_ebABEpO99uVQZzClFR7T/view?usp=sharing)
 
 </details>
 
@@ -36,7 +36,7 @@ Please note that team members are subject to tax on the employer-paid premiums f
 
 Team Members who wish to join the plans will be prompted to enroll in their new hire onboarding issue.  The Total Rewards team will share your enrollment details with our brokers at WTW within the first week of their start date. Please refer to the [claim guide](https://drive.google.com/file/d/1-NYWAkT1G1ci2k0HAKnvCAsvr2lzdkVC/view?usp=sharing) for detailed information on how to make a claim.
 
-If you would like to opt-out from the plan, please reach out to *total-rewards@gitlab.com*. 
+If you would like to opt-out from the plan, please reach out to *total-rewards@gitlab.com*.
 
 </details>
 

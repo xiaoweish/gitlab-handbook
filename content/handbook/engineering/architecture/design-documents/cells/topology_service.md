@@ -935,7 +935,7 @@ However looking at the [performance documentation](https://cloud.google.com/span
 
 ## Disaster Recovery
 
-We must stay in our [Disaster Recovery targets](../disaster_recovery/#dr-implementation-targets) for the Topology Service.
+We must align with [Disaster Recovery policies for GitLab.com](/handbook/engineering/gitlab-com/policies/disaster-recovery) for the Topology Service.
 Ideally, we need smaller windows for recovery because this service is in the critical path.
 
 The service is stateless, and is deployed to multiple regions using runway

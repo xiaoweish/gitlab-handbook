@@ -20,43 +20,43 @@ We allocate 100% of our research capacity to strategic business areas that drive
 
 #### Principle 2: Innovative Insights Over Confirmation Studies
 
-We prioritize research that could reveal game-changing opportunities over studies that confirm what we already suspect with high confidence. 
+We prioritize research that could reveal game-changing opportunities over studies that confirm what we already suspect with high confidence.
 
-Our research will be hypotheses led, and we prioritize: 
+Our research will be hypotheses led, and we prioritize:
 
-- **High-Risk, Low-Confidence Hypotheses**: Questions where being wrong could cost us significantly, but being right could unlock major opportunities 
-- **Differentiation Gaps**: Understanding where users struggle in ways our competitors haven't solved 
+- **High-Risk, Low-Confidence Hypotheses**: Questions where being wrong could cost us significantly, but being right could unlock major opportunities
+- **Differentiation Gaps**: Understanding where users struggle in ways our competitors haven't solved
 - **Unmet User Needs**: Discovering problems users can't articulate but would pay to solve
 
-How we work: 
+How we work:
 
 - We partner with Product, Engineering, Design, Data, Customer Success and Marketing teams to identify knowledge gaps, and validate them
 - We observe and focus on real user behaviors and needs, and opportunities in core journeys, not edge cases
 
 #### Principle 3: Sustainable Intelligence Over One-Off Studies
 
-We build instrumentation that provides continuous insights with minimal ongoing effort, enabling faster decision-making. 
+We build instrumentation that provides continuous insights with minimal ongoing effort, enabling faster decision-making.
 
-Our instrumentation strategy: 
+Our instrumentation strategy:
 
-- We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track 
-- We identify and report openly and frequently on core UX quality metrics and deep-dives for strategic insights intervention 
-- We work with our counterparts to prioritize improvements when metrics drop below defined thresholds 
+- We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track
+- We identify and report openly and frequently on core UX quality metrics and deep-dives for strategic insights intervention
+- We work with our counterparts to prioritize improvements when metrics drop below defined thresholds
 
 ### How We Say No
 
-We decline research that: 
+We decline research that:
 
-- Doesn't connect to strategic business areas 
+- Doesn't connect to strategic business areas
 - Seeks to confirm high-confidence, low-risk assumptions and table-stakes
-- Can be answered through existing data or quick usability tests 
+- Can be answered through existing data or quick usability tests
 - Addresses edge cases affecting a small percentage of users
 
-Instead we offer: 
+Instead we offer:
 
-- Guidance on self-service research methods, see [this section](### How to Work with UX Research) for more information. 
-- Data analysis support from our analytics partners 
-- Inclusion in future strategic research cycles 
+- Guidance on self-service research methods, see [this section](### How to Work with UX Research) for more information.
+- Data analysis support from our analytics partners
+- Inclusion in future strategic research cycles
 
 ### Success Metrics
 
@@ -249,4 +249,4 @@ Below is a full list of our UX Research team handbook content:
 - [Tracking research velocity](/handbook/product/ux/ux-research/tracking-research-velocity/)
 - [Tracking gold, silver, and bronze UX research projects](/handbook/product/ux/ux-research/tracking-research-projects/)
 - [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/)
-- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) 
+- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/)

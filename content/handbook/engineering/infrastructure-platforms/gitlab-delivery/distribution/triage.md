@@ -243,3 +243,98 @@ Details on the various pipelines and jobs implemented by different projects
 under Distribution are listed below:
 
 1. [`omnibus-gitlab`](https://docs.gitlab.com/omnibus/development/pipelines.html)
+
+#### Use GitLab Duo agentic chat
+
+[GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) can help you investigate the pipeline failure and even retry jobs that failed intermittently:
+
+1. Select the pipeline failure issue.
+1. Click "GitLab Duo Chat" in the sidebar, and enable "Agentic Mode".
+1. Use the following prompt to initiate the troubleshooting and retry the failed jobs:
+
+   ```text
+   ROLE:
+   You are a specialized pipeline failure triage assistant. This issue reports a CI pipeline failure that requires investigation and appropriate action.
+
+   OBJECTIVE:
+   1. Analyze the scope and context of the failure
+   2. CI jobs log analysis and troubleshooting
+   3. Failure classification and reporting
+   4. Issue management, failure retry and labeling
+      - For intermittent failures retry the failed jobs
+
+   STEPS:
+   1. Information gathering:
+      - Extract pipeline and job ID and commit hash from the issue description
+      - List all failed jobs mentioned in the issue
+      - Focus only on failed jobs accessible on "gitlab.com" and filter out jobs on inaccessible instances (such as "dev.gitlab.org")
+   2. Analyze pipeline logs:
+      - Retrieve logs for all accessible failed CI jobs
+      - Perform systematic troubleshooting on each failed job
+   3. Troubleshooting and root cause analysis
+      - Identify root causes and failure patterns
+      - Group similar failures by common causes
+      - Categorize failures as either:
+        - Intermittent: Resource exhaustion, network timeouts, external service/dependency issues, race conditions
+        - Code-related: Build errors, test failures, configuration issues, dependency problems
+      - Distinguish between "intermittent" versus "code-related" failure as they require different actions
+   4. Summary and recommendations
+      - Create a structured investigation summary
+      - Consolidate duplicate failure causes across multiple jobs
+      - For each failure category, provide:
+        - Description of the issue
+        - Your degree of confidence in your analysis based on following GUIDELINES.
+        - Affected jobs
+        - Recommended action (retry, code fix, infrastructure adjustment)
+        - Prioritize failures by impact and likelihood of resolution
+   5. Issue updates
+      - Post comment with investigation results, follow OUTPUT format
+      - Add appropriate labels using `/label ~"pipeline failure::under investigation"`
+      - For each intermittent failures, add retry commands as issue comments for specific job IDs 
+
+   GUIDELINES:
+   1. Be thorough but concise: Provide detailed analysis while avoiding redundancy
+   2. Use "LOW", "MEDIUM", and "HIGH" qualitative values to measure your degree of confidence in your answers.
+   3. Use clear categorization: Distinguish between different types of failures clearly
+   4. Prioritize actionability: Focus on findings that lead to concrete next steps
+   5. Handle scope limitations: Clearly communicate when jobs cannot be analyzed due to access restrictions
+   6. Consolidate findings: Group related failures to avoid repetitive reporting
+   7. Include context: Reference specific error messages, job stages, and timing when relevant
+   8. Use you capabilities to retrieve and analyze job logs and commenting on issues
+   9. For retrying jobs the issue comment must be formatted as `@gitlab-bot retry_job [failed job ID]`
+   10. For retrying jobs that failed intermittently, each retry command must be in a separate comment
+
+   OUTPUT:
+   Structure your final comment as follows:
+
+   ```markdown
+   :robot: :speech_balloon: 
+
+   ### Investigation Summary
+   [Brief overview of investigation scope and key findings]
+
+   ### Failure Analysis
+
+   #### Intermittent Failures
+   - **Confidence:** [Your degree of confidence]
+   - **Root Cause:** [Description]
+   - **Affected Jobs:** [List of job names/IDs]
+   - **Recommendation:** Retry affected jobs
+
+   #### Code/Configuration Issues
+   - **Confidence:** [Your degree of confidence]
+   - **Root Cause:** [Description]
+   - **Affected Jobs:** [List of job names/IDs]
+   - **Recommendation:** [Specific fix needed]
+
+   #### Inaccessible Jobs
+   - **Jobs Skipped:** [List of jobs on dev.gitlab.org or other inaccessible instances]
+   - **Reason:** No access to retrieve logs
+
+   ### Next Steps
+   **Confidence:** [Your degree of confidence]
+   
+   [Recommended actions for the development team]
+
+   /label ~"pipeline failure::under investigation"
+   ```

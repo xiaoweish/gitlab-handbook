@@ -33,24 +33,9 @@ We envision a Field organization that has easy and intuitive access to the infor
 1. View the Rhythm of Enablement, Comms, Content and Events (our operating cadence) on slides 8-10
 1. View our team org chart on slide 23
 
-### Field Enablement Team
+### Org Chart
 
-| **Name** | **Title** | **Role** |
-| ------ | ------ | ------ |
-| Ali Shahrazad  | Sr. Director, Field Enablement | Mgr |
-| Kelley Shirazi | Director, Global Sales and Customer Success Enablement | Mgr |
-| Monica Gomez | Director, Enablement Operations | Mgr |
-| Steve Wilson | Sr. Manager, Product Enablenent | IC |
-| Emelie Rodriguez | Staff Program Manager, GTM Enablement | IC |
-| Shannon Thompson | Sr. Field Communications Manager | IC |
-| Pallavi Daliparthi | Staff Program Manager, Customer Success / Solutions Architect Enablement | IC |
-| Cristian Enache | Staff Program Manager, EMEA Field Enablement | IC |
-| Jess Stetson | Staff Program Manager, AMER Field Enablement | IC |
-| John Blevins | Sr. Program Manager, Onboarding & Continuing Education | IC |
-| Joshua Jones | Sr. Program Manager, Partner Enablement | IC |
-| Omnia Radwan | Associate Program Manager, Customer Success / Solutions Architect Enablement | IC |
-| Tess Dutton | Program Manager, Field Enablement Content | IC |
-| Emily Hiett | Field Communications Manager | IC |
+![Enablement Org Chart](/images/sales/field-operations/enablement_team_org_chart.png)
 
 ### How We Measure Success
 

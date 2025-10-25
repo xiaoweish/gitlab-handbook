@@ -12,15 +12,17 @@ At GitLab, we use centralized laptop management for company issued devices. If y
 
 GitLab approves and supports the use of Linux and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
 
-Further information on GitLab authorized operating systems, versions, and exception process is available on the [Approved Operating Systems for GitLab Team Member Endpoint Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page.
+Further information on GitLab authorized operating systems, versions, and exception process is available on the internal [Approved Operating Systems for GitLab Team Member Endpoint Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page.
 
 Apple hardware is the recommended choice for GitLab team members. Team members may select a Dell Linux laptop if they are familiar with Linux and are capable of self-support.
 
 ### Apple Hardware
 
-We pre-order laptops through our global vendors to ensure on-time delivery and a consistent experience for all team members.
+We order Apple laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
 
-**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver. 
+**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
+
+**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
 
 > **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
 
@@ -38,7 +40,7 @@ Most roles that require higher performance machines are approved for a 14" or 16
 IT strongly encourages team members to select Macs; please only request a Linux laptop if you are experienced in Linux and capable of self-support.
 {{% /alert %}}
 
-We have standardized on the [Dell Precision 5690](https://www.dell.com/en-us/shop/dell-computer-laptops/new-precision-5690-workstation/spd/precision-16-5690-laptop/s004p5690usvp) Mobile Workstation laptop. Due to supply constraints, specific models available from these lines may vary.
+We have standardized on the [Dell Precision](https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=precision-product-line) Mobile Workstation laptop. Due to supply constraints, specific models available from these lines may vary.
 
 Dell does not currently sell laptops pre-installed with Linux in some countries; team members will need to install Linux themselves in those cases.
 
@@ -54,7 +56,7 @@ Dell is GitLab's exclusive Linux vendor for the following reasons:
     Standardization on a single platform for Linux simplifies this.
 * The current Ubuntu LTS is the preferred Linux platform; Ubuntu LTS has a record of stability and quick patching.
 * Purchasing laptops from a single vendor opens the possibility of corporate discounts.
-* [Dell is a certified Ubuntu vendor](https://certification.ubuntu.com/desktop/models?query=&category=Desktop&category=Laptop&level=&release=18.04+LTS&vendors=Dell) with multiple laptop choices available. They even have their own Ubuntu OEM release of Ubuntu they maintain, and as a result of their effort, the standard Ubuntu Linux 20.04 LTS image natively supports Dell hardware and even firmware updates.
+* [Dell is a certified Ubuntu vendor](https://certification.ubuntu.com/desktop/models?query=&category=Desktop&category=Laptop&level=&release=18.04+LTS&vendors=Dell) They even have their own Ubuntu OEM release of Ubuntu they maintain, and as a result of their effort, the standard Ubuntu Linux 20.04 LTS image natively supports Dell hardware and even firmware updates.
 * To date, all of Dell's major security issues have not been related to their hardware.
 
 ### Windows for Customer Support and Product Development

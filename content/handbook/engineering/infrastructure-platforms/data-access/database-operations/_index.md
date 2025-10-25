@@ -46,13 +46,11 @@ Systems or services explicitly not owned by us:
 | Reaching us | [`#g_database_operations`](https://gitlab.enterprise.slack.com/archives/C02K0JTKAHJ) <br> `@gitlab-org/data-access/dbo` |
 | Weekly Agenda | [Weekly APAC and EMEA/AMER](https://docs.google.com/document/d/1d8YrRO4Vw_pHXohgwq-lEBM75ihMtkLpcd2_cFa6Yrs/edit#) |
 
-## DBO Escalations
+## How to contact the team
 
-We have a detailed [DBO escalation process](dbre-escalation-process) which provides escalation guidelines for handling database related production incidents.
-
-## OKRs
-
-We use quarterly [Objectives and Key Results](/handbook/company/okrs/) to plan and measure our Key Performance Indicators (KPIs).
+1. Outages and customer emergencies: please use the [DBO escalation process](dbre-escalation-process)
+1. Customer issues: please open a RFH issue [here](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=SupportRequestTemplate-DatabaseOperations)
+1. Project work and other requests: please open an issue [in the team issue tracker](https://gitlab.com/gitlab-com/gl-infra/data-access/dbo/dbo-issue-tracker/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=New_DBO_Project)
 
 ## Performance indicators
 

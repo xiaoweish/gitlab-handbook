@@ -43,12 +43,43 @@ The charter of the Global Ecosystem Team is to develop a partner ecosystem that 
 
 **25% of the variable Bonus component** of ESA compensation is awarded based on the completion of quarterly SMART Objectives. Approximately four quarterly SMART Objectives are assigned by the Ecosystem SA Manager to each Ecosystem team member. These objectives vary quarter over quarter within major themes to align with changing business needs. Payout is a single payment after the quarter concludes. The MBO payout evaluation is holistic, with different percentages awarded based on whether the team member does not meet (0%), meets some (75%), meets majority (100%), or exceeds majority (110%) of expectations.
 
-**MBO Categories for FY26** have been established. These categories include:
+### MBO Categories for FY26
 
-* **Partner Activation:** Develop and implement Partner Activation Plans to systematically advance partner capability maturity, focusing on structured approaches aligned with Partner Business Plans from Ecosystem Sales Managers and directly supporting revenue/growth objectives.  
-* **Technical Sales Readiness:** Elevate partner technical sales capabilities through a structured program, aiming to generate qualified pipeline and revenue contribution. This involves developing standardized enablement materials, tracking conversion of enablement to partner-led opportunities, and supporting partners in landing Ultimate \+ Duo and Premium offers.  
-* **Partner Services Capability:** Accelerate customer onboarding and adoption by integrating partner services offerings into customer account relationships. Focus areas include partner attach rates, CAPs Program participation, subcontracting, greater coordination with GitLab Professional Services, and enabling partners to deliver high-quality implementation services.  
-* **Champions Program:** Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources. This includes driving participation in certification and advocacy programs, cultivating technical champions, and creating a network of GitLab experts across the partner ecosystem.
+#### Strategic Partner Activation
+
+Partner Activation Plans (PAP) in place to drive mutual partner technical relationship goals against an agreed timeline.  Leverage the PAP to track partner capabilities, champions, people resources, and Activation Outcomes.
+
+**Q3 Requirements:**
+
+ 1. Ensure that 80% of your top partners as agreed with your manager are represented in Partner Activation Plans.
+ 1. Incorporate common elements from other team members’ plans
+
+#### Partner Contribution to Pipeline
+
+Elevate partner technical presales capabilities through a structured readiness program defined in the PAP that generates qualified pipeline and revenue contribution
+
+**Q3 Requirements**
+
+ 1. Account in Rattle your support of at least 2 Partner Sourced new First Order (FO) opportunities
+ 1. Document in PAP, conduct, and account in Rattle, at least 8 Partner Activation sessions that build partner “Demo Ready” presales skills, marketing / tech evangelism events, or tech enablement to drive partner sourced business
+
+#### Ecosystem Services Capability
+
+Accelerate customer onboarding and adoption through integration of services offerings in customer account relationships
+
+**Q3 Requirements**
+
+1. Ensure that 80% of your top partners (as agreed with your manager) have a PAP documented plan for compliance with program certifications
+1. Support and account in Rattle at least 4 opportunities advising field teams where a partner can propose services
+
+#### Commitment and Advocacy
+
+Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources
+
+**Q3 Requirements**
+
+1. Collaborate with at least one Champion to deliver a technical session or create a high-value advocacy artifact (e.g., a workshop, demo, or whitepaper) that is directly linked to a solution or service being offered by the partner.
+1. Document Champions in PAPs and identify gaps needing Champion recruitment
 
 ## Partner Activation
 

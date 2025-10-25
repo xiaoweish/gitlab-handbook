@@ -73,7 +73,7 @@ If you have any questions or concerns about your creative request, feel free to 
 
 Please fill out one of these issue templates to request support. Please note, if these are not filled out we won't have the proper information for us to support your request.
 
-Please note that if a request is submitted through Asana, Slack, or other unofficial channels, you will be asked to resubmit your request using the appropriate intake form. This ensures we have all the necessary information to begin work efficiently and keep everything properly tracked in GitLab. 
+Please note that if a request is submitted through Asana, Slack, or other unofficial channels, you will be asked to resubmit your request using the appropriate intake form. This ensures we have all the necessary information to begin work efficiently and keep everything properly tracked in GitLab.
 
 ### **Brand Design and Video Issue Templates**
 
@@ -503,7 +503,7 @@ Smaller commits make collaboration easier. To keep things organized, only make t
    1. `type:feature:` Effort to deliver new features, feature changes & improvements.
    1. `type:maintenance:` Up-keeping efforts & catch-up corrective improvements that are not Features nor Bugs.
    1. `type:bug:` Defects in shipped code and fixes for those defects.
-1. Attach the [milestone](https://about.gitlab.com/releases/) that matches up with your desired timeline.
+1. Attach the [milestone](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) that matches up with your desired timeline.
 1. Under `Merge options`, select the box for *Squash commits when merge request is accepted.*
 1. Select `create merge request`.
 1. Wait for the pipeline to complete, then assign either Jeremy or Taurie as the `reviewer`.

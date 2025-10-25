@@ -28,7 +28,7 @@ GitLab's Global Travel & Expense Policy is meant to provide guidance to all Team
 - Ensure that Team members' expenses are in compliance with GitLab's Global Travel & Expense policy.
 - We ask that managers set pre-trip awareness expectations within their teams to ensure that trips are business critical and budgeted for.
 - Please work with your respective Finance Partner to know your specific team's budget and amount spent to date.
-- Managers are expected to review their team's expenses in their entirety every month, and must flag any concerns immediately to the Accounts Payable team. Potential violations of GitLab's expense Policy as it relates to gifts and entertainment should also be flagged to the Legal department in a manner consistent with [GitLab's Whistleblower Policy](https://drive.google.com/drive/folders/1kB3k5FRnR3OUBP0Eyo3SxxyPKeiRFfUk).
+- Managers are expected to review their team's expenses in their entirety every month, and must flag any concerns immediately to the Accounts Payable team. Potential violations of GitLab's [Gifts & Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy) should also be flagged to the Legal department, as necessary.  
 - Managers will be required to sign off that they have reviewed their team's expenses.
 - Managers will be held accountable for any unreported abuse by their Team Members.
 - AP will flag Managers if further information is required for their direct reports.
@@ -50,7 +50,7 @@ GitLab's Global Travel & Expense Policy is meant to provide guidance to all Team
 
 - Team members should submit receipts for every business expense. For Non-US Team Members, receipts are required for all expenses. US Team Members are required to only submit receipts for any expenses over $50 USD.  Receipts must contain vendor name, date of purchase, listing of what was purchased, and contains a full breakout of the subtotal and tax amounts. Snapshot from phone/computer screen of Applications, Card/Bank Statements are not an acceptable form of receipt.
 - Team Members are not allowed to expense items on behalf of their managers.
-Payments, gifts, favors, or entertainment for officials, employees, or representatives of government-owned entities are strictly prohibited, regardless of value.
+- Exenses for gifts and entertainment must be incurred and reimbursed in accordance with GitLab's [Gifts & Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy) and [Antibribery Policy](/handbook/legal/anti-corruption-policy/).
 - Expense claims for a single item up to $5,000 can be expensed via Navan. >$5,000 needs to go through the procurement process in Zip.
 - Expense claims over 90 days from purchase date will not be reimbursed unless approved by the Manager.
 - Navan Description box: Expense items must have a description filled out. This box is showing as optional but we require this to be filled in. This helps to correctly record the transaction and assist any reporting purposes downstream.
@@ -738,7 +738,7 @@ Below is some more information to help you get set up with your [Navan](https://
 
 ### Navan End Users Guide
 
-- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab. 
+- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab.
 
 ### Navan Loyalty Program
 

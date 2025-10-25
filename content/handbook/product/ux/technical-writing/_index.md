@@ -21,7 +21,11 @@ For more information on the team size and team members, see [Meet Our Team](/han
 
 ## Contact Us
 
-To contact the entire team in a GitLab issue or MR, use `@gl-docsteam`.
+You can contact us through the various Slack channels or the dedicated GitLab
+group aliases. `@gl-docsteam` is a large group. For MR reviews, check the docs page metadata
+and assign or at mention the [designated Technical Writer](#assignments-to-devops-stages-and-groups) directly.
+
+### Slack channels
 
 The team manages general documentation-related and team-specific Slack channels:
 
@@ -32,6 +36,18 @@ The team manages general documentation-related and team-specific Slack channels:
 - `#docs-site-changes-hugo`: Automated messages from the [`docs-gitlab-com`](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project.
 - `#tw-team`: Technical Writing team chat.
 - `#tw-social`: Technical Writing team social chat.
+
+### GitLab group aliases
+
+Some team members are part of specific groups. To contact all the members of
+those groups in a GitLab issue or MR, use the following aliases:
+
+| Alias                                                          | GitLab group                                                                                                                                                                                            | Description |
+|:---------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+| `@gl-docsteam`                                                 | [gl-docsteam](https://gitlab.com/groups/gl-docsteam/-/group_members)                                                                                                                                    | Entire Technical Writing team (leadership, writers, engineers) |
+| `@gitlab-org/tw-leadership`                                    | [gitlab-org/tw-leadership](https://gitlab.com/groups/gitlab-org/tw-leadership/-/group_members?with_inherited_permissions=exclude)                                                                       | Leadership (Managers, Staff technical writers, and some engineers) |
+| `@gitlab-org/technical-writing/tw-docops`                      | [gitlab-org/technical-writing/tw-docops](https://gitlab.com/groups/gitlab-org/technical-writing/tw-docops/-/group_members?with_inherited_permissions=exclude)                                           | [DocOps](#docops-group) |
+| `@gitlab-org/maintainers/gitlab-development-kit/documentation` | [gitlab-org/maintainers/gitlab-development-kit/documentation](https://gitlab.com/groups/gitlab-org/maintainers/gitlab-development-kit/documentation/-/group_members?with_inherited_permissions=exclude) | Technical Writers who review [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) documentation |
 
 ## Learn GitLab tech writing fundamentals
 
@@ -276,9 +292,9 @@ The technical writing team tracks documentation performance across three key are
 
 We track statistics in the five primary projects: GitLab, Omnibus, Charts, Operator, and Runner:
 
-- There are over 2,600 documentation pages and 3,800,00 words in the documentation projects.
-- Since May 2020, the page count has increased by over 125%, and the word count by over 220%.
-- The majority of pages (over 30%) and words (over 28%) are in the **Use GitLab** section of the left navigation.
+- There are over 2,700 documentation pages and 3,800,00 words in the documentation projects.
+- Since May 2020, the page count has increased by over 132%, and the word count by over 220%.
+- The majority of pages (over 30%) and words (over 30%) are in the **Use GitLab** section of the left navigation.
 
 GitLab team members can view additional documentation metrics on the [doc metrics page](https://internal.gitlab.com/handbook/product/ux/technical-writing/metrics-kpis/)
 and the docs.gitlab.com [LookerStudio dashboard](https://lookerstudio.google.com/reporting/d6af7a2b-2aaa-4f30-8742-811e62777c93/page/IeVBD). For dashboard instructions, see [Google Analytics](https://internal.gitlab.com/handbook/product/ux/technical-writing/google-analytics/).
@@ -348,7 +364,9 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 18.10| March 2026 | TBD | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
+| 19.0| May 2026 | TBD | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
+| 18.11| April 2026 | TBD | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
+| 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
 | 18.8 | January 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} |
 | 18.7 | December 2025 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} | {{< member-by-name "Ashraf Khamis" >}} |
@@ -357,7 +375,6 @@ that need to be regularly completed:
 | 18.4 | September 2025 | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Isaac Durham" >}} |
 | 18.3 | August 2025 | {{< member-by-name "Russell Dickenson" >}} | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} |
 | 18.2 | July 2025 | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} |
-| 18.1 | June 2025 | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
 
 <!-- vale handbook.Spelling = YES -->
 

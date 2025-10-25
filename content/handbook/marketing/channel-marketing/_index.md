@@ -247,7 +247,7 @@ Two smart campaigns filter leads by partner type:
 
 Interesting Moments automatically identify partner type:
 > ALLIANCE LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
-> 
+>
 > CHANNEL LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
 
 For Channel Partner CRM IDs critical to the lead flow, click [here](https://gitlab.my.salesforce.com/00O4M000004aSq6). Alliance Partner CRM IDs can be found [here](https://gitlab.my.salesforce.com/00O8X000008mxIb).
@@ -258,7 +258,7 @@ Channel campaigns lead flows from Marketo → SFDC → Impartner via the ["Prosp
 
 General steps:
 
-1. Clone and update Marketo program template 
+1. Clone and update Marketo program template
 2. Sync Marketo program to Salesforce
 3. Import partner lead list
 
@@ -314,8 +314,8 @@ The notification system depends on two critical Impartner fields:
 Partners have many different type of campaigns that fit into specific categories. Each campaign has it's own ROE for lead routing and email practices. See the campaign [flow chart](https://www.figma.com/file/vOe7ohMpZfYCGEG3siIpbU/Partner-%2B-GitLab-Campaign-Workflows_2023-08-28_19-18-38?type=whiteboard&t=QvcXdK9p5nlkFL2I-1) to understand how leads are distributed.
 
 - [MDF Campaigns](/handbook/marketing/channel-marketing/#mdf-campaigns)
-- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns) 
-- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events) 
+- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns)
+- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events)
 - [Partner Managed Campaigns](/handbook/marketing/channel-marketing/#partner-managed-campaigns)
 
 ### MDF Campaigns
@@ -364,7 +364,7 @@ The process above will work for an event with **multiple partners** driving to i
 
 If a form/landing page isn't available to capture registrations, see [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
 
-The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list. 
+The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list.
 
 ### Partner Sponsored Events
 

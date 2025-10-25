@@ -9,7 +9,7 @@ description: We own and maintain code editor extensions for VS Code, WebIDE as w
 
 ### Group members
 
-{{< team-by-manager-slug "kisha.mavryck" >}}
+{{< team-by-manager-slug "donaldcook" >}}
 
 ### Stable counterparts
 

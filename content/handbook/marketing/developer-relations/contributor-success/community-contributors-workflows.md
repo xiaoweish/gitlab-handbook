@@ -404,15 +404,25 @@ Community contributors receive GitLab Duo once approved for [requesting access t
 
 This is an experiment that we run in FY25Q4 (November 2024 - January 2025).
 
-To highlight high-value contribution directions, the contributor success team might set up a dedicated budget that product managers (PM) can give out to contributors in their area in a given timeframe. The overall budget is shared equally across user-facing product stages where PMs can apply labels (`community-bonus::100`. `community-bonus::300`. `community-bonus::500`) to show how much value they give to the specific issue/epic. The bonus is accounted for when the issue is closed or in case of an epic, the contributor success team can give out part of the bonus for specific issues as discussed by the respective PM. PMs are expected to stay within their budgets when selecting issues.
+To highlight high-value contribution directions, the contributor success team might set up a dedicated budget that product managers (PM) can give out to contributors in their area in a given timeframe. The overall budget is shared equally across user-facing product stages where PMs can apply labels (`community-bonus::100`. `community-bonus::200`, `community-bonus::300`. `community-bonus::500`) to show how much value they give to the specific issue/epic. The bonus is accounted for when the issue is closed or in case of an epic, the contributor success team can give out part of the bonus for specific issues as discussed by the respective PM. PMs are expected to stay within their budgets when selecting issues.
 
 Bonuses can be granted after the contribution too.
 
 A bonus in this context is not a monetary grant. These bonus points can only be used to make purchases in the [contributor store](https://gitlab-contributor.brilliantmade.com/).
 
-Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960).
-The Contributor Success team will award the points using the [Contributor platform](https://contributors.gitlab.com),
-and add the `community-bonus-awarded` label.
+#### Process
+
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Contributor Success team member will award the bonus points via the [Contributor platform](https://contributors.gitlab.com):
+
+- Go to https://contributors.gitlab.com/users/[GitLab username]
+- Scroll down to **Bonus Points**
+- Click **Add points**
+  - Use the issue link as the reason
+  - Enter the number of bonus points
+  - Select `Community bonus` as the activity type
+  - Select **Add points**
+- Verify that the points you awarded are displayed in the **Bonus Points** section
+- On GitLab, add the `community-bonus-awarded` label to the issue
 
 ### For contributors who don't own a credit card
 

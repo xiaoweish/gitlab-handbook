@@ -51,13 +51,13 @@ This occurs when the Corporate Events team sponsors a large conference and reque
 
 ##### Setup
 
-Once the program tracking task is completed in Asana for the main conference by the Marketing Ops team, that will trigger a task to be assigned to the AMER Regional Marketing Director to begin the executive meeting planning process utilizing [this Executive Meetings Asana template](https://app.asana.com/0/project-templates/1210812724499350/list). 
+Once the program tracking task is completed in Asana for the main conference by the Marketing Ops team, that will trigger a task to be assigned to the AMER Regional Marketing Director to begin the executive meeting planning process utilizing [this Executive Meetings Asana template](https://app.asana.com/0/project-templates/1210812724499350/list).
 
 #### Executive meetings at conferences run by Regional Marketing
 
 This occurs when the Regional Marketing team sponsors a large conference and obtains a separate meeting room to run executive meetings. The FMC will set up the Marketo program and SFDC campaign for both the conference and the executive meetings.  Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. Both the conference and executive meetings will be owned by Regional Marketing.
 
-##### Setup 
+##### Setup
 
 The Regional Marketing Manager will follow the general [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip) for the main conference. The [Regional Marketing Asana Events template](https://app.asana.com/0/project-templates/1208622308556886/list) that is utilized during that process, includes a section for creating the [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list). That template will be utilized for planning the executive meetings.
 
@@ -75,24 +75,24 @@ To find out what upcoming events GitLab will be involved in please visit the [As
 
 If you are interested in requesting Regional Marketing's support for a particular in-person or virtual event or tactic, please use the below chart to reach out to the correct marketer.
 
-| Region | FM DRI | GitLab User ID | 
-| ------ | ------ | -------------- | 
-| AMER - FinServ | Beth Parker | `@BParker` | 
-| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | 
-| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | 
-| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | 
-| AMER - LATAM  |  Amy Moy | `@amoy1` | 
-| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` | 
-| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` | 
+| Region | FM DRI | GitLab User ID |
+| ------ | ------ | -------------- |
+| AMER - FinServ | Beth Parker | `@BParker` |
+| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  |
+| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` |
+| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` |
+| AMER - LATAM  |  Amy Moy | `@amoy1` |
+| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` |
+| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` |
 | AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` |
-| APJ - APAC/ANZ | Kate Baker | `@kbaker4` | 
-| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | 
-| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | 
-| EMEA Southern Europe | Juliette Francon | `@ju` | 
+| APJ - APAC/ANZ | Kate Baker | `@kbaker4` |
+| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` |
+| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` |
+| EMEA Southern Europe | Juliette Francon | `@ju` |
 | EMEA Northern Europe | Neha Pujari | `@npujari2` |
-| EMEA UK | Neha Pujari | `@npujari2` | 
-| EMEA Central Europe| Sarina Kraft | `@sarinakraft` | 
-| EMEA Telco| Sergei Rogalin | @srogalin | 
+| EMEA UK | Neha Pujari | `@npujari2` |
+| EMEA Central Europe| Sarina Kraft | `@sarinakraft` |
+| EMEA Telco| Sergei Rogalin | @srogalin |
 
 ## Confidentiality in GitLab Issues and Epics
 
@@ -106,7 +106,7 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 ## How Regional Marketing utilizes Claude
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, improving overall work quality and saving significant time (an estimated 11.5 to 25.5 hours for various campaign types based on the below list, and Regional Marketing has already run over 213 events in FY26 H1). Claude even assisted in refining and organizing the following examples! 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, improving overall work quality and saving significant time (an estimated 11.5 to 25.5 hours for various campaign types based on the below list, and Regional Marketing has already run over 213 events in FY26 H1). Claude even assisted in refining and organizing the following examples!
 
 ### Event Planning & Logistics
 
@@ -199,7 +199,7 @@ The global Regional Marketing team has worked closely with the Marketing Operati
 
 ### Asana Marketing Calendar
 
-Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details. 
+Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details.
 
 ### Asana tips and best practices
 
@@ -249,9 +249,9 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 - Please add any appropriate sub-region or country tags to your project. NOTE: The main region categories (AMER, APAC, EMEA, PubSec) will be automatically associated. Many tags are already created in Asana, please utilize these tags and do not edit any existing tags.
   - If you need a new tag created, please request your tag in this [Tag Request Form](https://form.asana.com/?k=iROsm3N8LW4Wb8HY0PFxeQ&d=306855239930259).
 
-#### Closing out Asana Projects 
+#### Closing out Asana Projects
 
-- Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`. 
+- Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`.
 
 ## Event Lead Collection Should-Knows
 
@@ -500,7 +500,7 @@ The AMER Regional Marketing team utilizes GitLab's swag and fulfillment vendor [
 
 #### Brilliant Store Portal
 
-Regional Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events. 
+Regional Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events.
 
 ##### Brilliant Store Portal Training
 
@@ -579,7 +579,7 @@ In order to stay environmentally-friendly, we generally do not provide large qua
 
 #### Ordering Items from the GitLab Swag Shop
 
-If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.gitlab.com/) for an event, Please reach out to Betsy Bula and let her know the item(s) you are interested in and the quantity and she will make sure she has enough in stock to spare. Then, please fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfCeJSeJaafhh4Xxv2fC3mUSMEIWtQSOqy7S9ErwdX0iECk-Q/viewform) for the total $ amount of the item(s) and the Brilliant team will grant you a store credit for the shop. You can use that store credit to pay for the items, and GitLab FP&A will "charge" your budget/Allocadia ID on the back end at the end of the month.
+If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.gitlab.com/) for an event, Please reach out to Betsy Bula and let her know the item(s) you are interested in and the quantity and she will make sure she has enough in stock to spare. Then, please fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfCeJSeJaafhh4Xxv2fC3mUSMEIWtQSOqy7S9ErwdX0iECk-Q/viewform) for the total $ amount of the item(s) and the Brilliant team will grant you a store credit for the shop. You will use that store credit to pay for the items(s) when you place the order. Please add the total cost for the item(s) to your forecast for the month you place the order and GitLab FP&A will add the cost for the order on the back end in Allocadia in actuals (like any other order) at the end of that month.
 
 **Note:** Order Code = Allocadia line item ID
 
@@ -597,7 +597,7 @@ Bill Joseph
 Boston Business Printing  
 Phone (617) 482-7955  
 www.bostonbusinessprinting.com  
-info@bostonbusinessprinting.com   
+info@bostonbusinessprinting.com
 
 ## Regional Marketing Fedex Account
 
@@ -909,15 +909,15 @@ Requests will be reviewed by the Public Sector Regional Marketing team. Even if 
 
 ### Memberships Owned by US PubSec Regional Marketing
 
-- [AFCEA](https://www.afcea.org/) 
-- [ACT-IAC](https://www.actiac.org) 
-- [Charleston DCA](https://www.charlestondca.org/) 
-- [G2xExchange](https://g2xchange.com/) 
-- [NASCIO](https://www.nascio.org/) 
-- [GBEF](https://gbeftech.com) 
-- [INSA](https://www.insaonline.org/) 
-- [USGIF](https://usgif.org/) 
-- [NASTD](https://www.nastd.org/home)   
+- [AFCEA](https://www.afcea.org/)
+- [ACT-IAC](https://www.actiac.org)
+- [Charleston DCA](https://www.charlestondca.org/)
+- [G2xExchange](https://g2xchange.com/)
+- [NASCIO](https://www.nascio.org/)
+- [GBEF](https://gbeftech.com)
+- [INSA](https://www.insaonline.org/)
+- [USGIF](https://usgif.org/)
+- [NASTD](https://www.nastd.org/home)
 
 ### Charitable Donations for Event Attendance
 
@@ -977,7 +977,7 @@ If you are looking into a new tool, platform, or software product for your team,
 
 *Note: We are currently working with the Procurement, Legal and Billing teams to create a template for this types of event in ZIP.*
 
-**SLA:** Please start working with legal as early as possible, but a quarter in advance is preferred. 
+**SLA:** Please start working with legal as early as possible, but a quarter in advance is preferred.
 
 #### Events where partners are NOT paying sponsorship fees
 
@@ -998,7 +998,7 @@ If you are looking into a new tool, platform, or software product for your team,
 
 ### Events where partners ARE paying sponsorship fees
 
-- Please follow the steps [above](/handbook/marketing/field-marketing/#events-where-partners-are-not-paying-sponsorship-fees) 
+- Please follow the steps [above](/handbook/marketing/field-marketing/#events-where-partners-are-not-paying-sponsorship-fees)
 - Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
   - Requester name
   - Department: Regional Marketing
@@ -1013,7 +1013,7 @@ If you are looking into a new tool, platform, or software product for your team,
   - Attach countersigned agreement(s) with partner(s)
   - Link the legal issue created in the step above
   - Description of deliverables or payment details
-  - Assign `@shorton77` and `@KingaPolgardi` 
+  - Assign `@shorton77` and `@KingaPolgardi`
 
 ### GitLab Company Information (Including Tax ID)
 

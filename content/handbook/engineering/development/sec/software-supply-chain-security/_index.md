@@ -1,6 +1,5 @@
 ---
 title: Software Supply Chain Security Sub-department
-layout: single
 ---
 
 The Software Supply Chain Security sub-department teams are the engineering teams in the [Software Supply Chain Security Stage](https://about.gitlab.com/direction/software_supply_chain_security/) of the product.

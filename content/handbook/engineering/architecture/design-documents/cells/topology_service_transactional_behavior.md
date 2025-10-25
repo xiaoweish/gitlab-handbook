@@ -14,7 +14,7 @@ This document does simplify some concepts (intentionally or unintentionally), so
 
 > Note:
 The protobuf and database structures used in this document are only for presenting the behavior
-and does not represent the final data structures used. 
+and does not represent the final data structures used.
 
 ## Essential Concepts
 
@@ -88,7 +88,7 @@ Leases are time-bounded through the reconciliation process:
 - **Frequency**: Every minute
 - **Operation**: Reconciles leases that exist in Topology Service and in Rails (or vice versa)
 - **Strategy**: Rails-driven cleanup with idempotent Topology Service operations
-- **Process**: 
+- **Process**:
   - List outstanding leases from Topology Service with cursor-based pagination
   - Separate stale and active leases based on creation time and staleness threshold
   - Commit active leases that exist locally, rollback stale leases
@@ -99,7 +99,7 @@ Leases are time-bounded through the reconciliation process:
 - **Frequency**: A few times a day. The cron job execution should be best randomizes between cells to avoid creating spiky workload. This might mean limiting concurrency globally via Topology Service.
 - **Operation**: Validates the consistency of claims between Rails and Topology Service
 - **Strategy**: Rails-driven validation process
-- **Process**: 
+- **Process**:
   - Iterate information stored on Topology Service
   - Compare with information stored in Rails DB
   - Process all claims defined in Rails codebase
@@ -131,36 +131,38 @@ sequenceDiagram
     Rails->>RailsDB: BEGIN Transaction
 
     Rails->>Rails: Validate all models
+
+    Rails->>RailsDB: Save user changes
+    Rails->>RailsDB: Save email changes
+    Rails->>RailsDB: Save route changes
+
     Rails->>Rails: Collect claims from all models
     Rails->>Rails: Generate batch BeingUpdateRequest
-    
+
     Rails->>TopologyService: BeginUpdate(batched creates, destroys)
-    
+
     TopologyService->>CloudSpanner: BEGIN
     TopologyService->>CloudSpanner: INSERT INTO leases_outstanding SET lease_id=@id
     TopologyService->>CloudSpanner: INSERT INTO claims SET claim_attributes, lease_id=@id,<br/>lease_op='create', cell_id=@id
     TopologyService->>CloudSpanner: UPDATE claims SET lease_id=@id, lease_op='destroy'<br/>WHERE lease_id IS NULL AND cell_id=@id (destroys)
     Note over CloudSpanner: Primary key constraints + conditional updates enforce exclusivity
-    CloudSpanner-->>TopologyService: Success - All constraints satisfied
     TopologyService->>CloudSpanner: COMMIT Transaction
-    
+    CloudSpanner-->>TopologyService: Success - All constraints satisfied
+
     TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-    
-    Rails->>RailsDB: Save user changes
-    Rails->>RailsDB: Save email changes
-    Rails->>RailsDB: Save route changes
+
     Rails->>RailsDB: Insert lease in leases_outstanding
     Rails->>RailsDB: COMMIT Transaction
-    
+
     Note over Rails: Step 2: Lease Commitment
     Rails->>TopologyService: CommitUpdate(lease_id)
-    
+
     TopologyService->>CloudSpanner: BEGIN Transaction
     TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='destroy' AND lease_id=@id, cell_id=@id
     TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op=NULL<br/>WHERE lease_op='create' AND lease_id=@id AND cell_id=@id
     TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
-    
+
     TopologyService-->>Rails: CommitUpdateResponse()
     Rails->>RailsDB: DELETE lease from leases_outstanding
     Rails-->>User: Success - All models saved atomically
@@ -170,7 +172,7 @@ sequenceDiagram
 
 1. **Pre-flight Validation**: Rails validates all models locally and generates batch claim requests
 2. **Lease Acquisition**: Single atomic transaction in Topology Service acquires leases for all claims
-3. **Local Database Transaction**: Rails saves all changes and creates lease tracking record
+3. **Commit Local Database Transaction**: Rails saves all changes and creates lease tracking record
 4. **Lease Commitment**: Topology Service finalizes all claims and removes lease
 5. **Cleanup**: Rails removes local lease tracking record
 
@@ -179,21 +181,34 @@ sequenceDiagram
 #### **Phase 1: Pre-Flight Claims Acquisition**
 
 ```text
-User saves models → Rails validates → Claims generated → Topology Service called
+User saves models → Rails DB Transaction → Rails validates → Model changes → Claims generated → Topology Service called
 ```
 
 **What happens:**
 
-1. **Model Validation**: Rails validates the model locally first
-2. **Claim Generation**: For each changed unique attribute, generate create/destroy claims
-3. **Batch Collection**: If multiple models are being saved, collect all claims together
-4. **Topology Service Call**: Send `BeginUpdate()` request with all claims BEFORE local DB transaction
+1. **Local Database Transaction Start**: When engineer calls `User.save` begin Rails database transaction.
+1. **Model Validation**: Rails validates the model locally first.
+1. **Database Update**: Insert/Update the records inside of the rails database, still uncommitted.
+1. **Claim Generation**: For each changed unique attribute, generate create/destroy claims.
+1. **Batch Collection**: If multiple models are being saved, collect all claims together.
+1. **Topology Service Call**: Send `BeginUpdate()` request with all claims BEFORE local DB transaction.
 
 **Why this order:**
 
-- **Fail Fast**: If claims conflict, fail before making any local changes
+- **Fail Fast**: If claims conflict, fail before committing any local changes.
 - **Atomicity**: Either all claims succeed or all fail
 - **Efficiency**: Single network call for multiple models. Important due to long write latency on doing multi-region writes.
+
+**Handling long database transaction:**
+
+It is considered an [anti-pattern to send network requests during database transactions](https://docs.gitlab.com/development/database/transaction_guidelines/#dangerous-example-third-party-api-calls).
+We got [explicit approval](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/488#note_2777159474) from the database frameworks team that this is a risk we are going to take.
+As long as we have the following mechanism in place:
+
+1. Hard timeout on Topology Service requests during database transactions.
+1. Claim behind feature flag, especially at the start with incremental increase.
+1. Circuit breaker pattern to only have 300 concurrent requests to Topology
+   Service that happen during the database transaction.
 
 #### **Phase 2: Atomic Lease Creation in Topology Service**
 
@@ -205,16 +220,16 @@ BeginUpdate() → Single transaction → Database constraints + lease exclusivit
 
 1. **Lease Record**: Insert into `leases_outstanding` with full payload
 2. **Create Claims**: Insert new claims with `lease_op='create'` and the lease_id
-   - Primary key constraint on (claim_type, claim_value) prevents duplicates
-   - **Constraint**: Creates must reference claims that don't exist in the system
+    - Primary key constraint on (claim_type, claim_value) prevents duplicates
+    - **Constraint**: Creates must reference claims that don't exist in the system
 3. **Mark Destroys**: Update existing claims ONLY if it's not leased (`lease_id IS NULL`) AND `cell_id` matches the requesting cell
-   - Conditional update ensures no concurrent operations on same object AND only creator can destroy
-   - **Constraint**: Destroys must reference claims that are committed and not leased, and are owned by the requesting cell
+    - Conditional update ensures no concurrent operations on same object AND only creator can destroy
+    - **Constraint**: Destroys must reference claims that are committed and not leased, and are owned by the requesting cell
 4. **Batch Validation**: The same claim (`claim_type`, `claim_value`) can only have one operation (create or destroy) to avoid irreconcilable state transitions
 5. **Lease Exclusivity**: Only objects not being leased (`lease_id IS NULL`) are open for new operations
 6. **Atomic Success/Failure**: If any operation fails, entire transaction automatically rolls back
 
-**Ownership Rule**: 
+**Ownership Rule**:
 
 - **Only unlocked objects** (where `lease_id IS NULL`) can be claimed
 - **Owned by Cell** only claims that belong to the cell can be modified
@@ -229,18 +244,16 @@ BeginUpdate() → Single transaction → Database constraints + lease exclusivit
 - **Database-Level Enforcement**: Constraints are faster and more reliable than application checks
 - **No Explicit Conflict Checking**: Database constraints handle uniqueness automatically
 
-#### **Phase 3: Local Database Transaction**
+#### **Phase 3: Commit Local Database Transaction**
 
 ```text
-Lease acquired → Rails DB transaction → Save all models → Create lease record
+Lease acquired → Create lease record in local database → Commit Transaction
 ```
 
 **What happens in Rails:**
 
-1. **Transaction Start**: Begin Rails database transaction
-2. **Model Saves**: Save all the model changes that generated the claims
-3. **Lease Tracking**: Create `leases_outstanding` record with `lease_id` and creation date
-4. **Transaction Commit**: Commit all changes together
+1. **Lease Tracking**: Create `leases_outstanding` record with `lease_id` and creation date
+1. **Transaction Commit**: Commit all changes together
 
 **Why after lease acquisition:**
 
@@ -315,7 +328,7 @@ end
 # Example model implementation
 class Route < ApplicationRecord
   include CellsUniqueness
-  
+
   self.cell_cluster_table_name = Gitlab::Cells::ClaimRecord::TableName::ROUTES
   self.cell_cluster_table_record_id = :id
 
@@ -343,11 +356,11 @@ end
 # Rails-driven cleanup with idempotent Topology Service operations
 class ClaimsLeaseReconciliationService
   LEASE_STALENESS_THRESHOLD = 10.minutes  # Consider lease stale if older than threshold
-  
+
   def self.reconcile_outstanding_leases
     topology_service = Gitlab::Cells::TopologyServiceClient.new
     cursor = nil
-    
+
     loop do
       # Get leases from Topology Service with cursor-based pagination
       response = topology_service.list_outstanding_leases(
@@ -356,36 +369,36 @@ class ClaimsLeaseReconciliationService
           cursor: cursor
         )
       )
-      
+
       break if response.leases.empty?
 
       # Process active leases: commit if they exist locally
       local_active_leases = LeasesOutstanding.where(lease_id: response.leases.pluck(:lease_id)).pluck(:lease_id)
-      
+
       local_active_leases.each do |lease_id|
         topology_service.commit_update(CommitUpdateRequest.new(cell_id: current_cell_id, lease_id: lease_id))
         LeasesOutstanding.find_by(lease_id: lease_id)&.destroy!
       end
-      
+
       # Find stale leases that are missing locally
       now = Time.current
       local_active_leases = local_active_leases.to_set
       stale_leases = response.leases
         .reject { |lease| local_active_leases.include?(lease.lease_id) }
         .select { |lease| lease.created_at.to_time < (now - LEASE_STALENESS_THRESHOLD) }
-      
+
       # Process stale leases: rollback all (idempotent)
       stale_leases.each do |lease|
         topology_service.rollback_update(RollbackUpdateRequest.new(cell_id: current_cell_id, lease_id: lease.lease_id))
         # Clean up any local record that might exist
         LeasesOutstanding.find_by(lease_id: lease.lease_id)&.destroy!
       end
-      
+
       # Update cursor for next iteration
       cursor = response.next_cursor
       break if cursor.blank?  # No more pages
     end
-    
+
     # Exception case: leases missing from TS but present locally
     # This might happen during "Scenario 5A: Failed to Delete Local Lease Record"
     stale_local_leases = LeasesOutstanding.where('created_at < ?', Time.current - LEASE_STALENESS_THRESHOLD)
@@ -428,7 +441,7 @@ flowchart TD
     J -->|No| K[Next Model]
     K --> B
     K -->|Done| L[End]
-    
+
     style A fill:#e1f5fe
     style L fill:#e8f5e8
     style G fill:#fff3e0
@@ -449,17 +462,17 @@ class ClaimsVerificationService
   CURSOR_RANGE_SIZE = 1000  # Records per TS request
   LOCAL_BATCH_SIZE = 500    # Local records per batch
   RECENT_RECORD_THRESHOLD = 1.hour  # Skip recent records
-  
+
   def self.verify_all_claim_models(models_with_claims)
     models_with_claims.each do |model_class|
       verify_model_claims(model_class)
     end
   end
-  
+
   def self.verify_model_claims(model_class)
     topology_service = Gitlab::Cells::TopologyServiceClient.new
     cursor = 0
-    
+
     loop do
       # Fetch claims from TS in cursor-based ranges
       response = topology_service.list_claims(
@@ -471,10 +484,10 @@ class ClaimsVerificationService
         )
       )
       break if response.claims.empty?
-      
+
       # Process the returned ID range
       process_claims_range(model_class, response.claims, response.start_range, response.end_range, config)
-      
+
       cursor = response.next_cursor
       break if cursor.nil?
     end
@@ -498,7 +511,7 @@ class ClaimsVerificationService
         model_class.cell_claim_attributes.each do |claim_attributes|
           # Generate expected claim from local record
           claim_record = record.generate_claim_record(claim_attributes)
-          
+
           # Look up and remove from hash (tracks processed claims)
           ts_claim_record = mapped_ts_claims.delete(claim_key(claim_record))
 
@@ -508,7 +521,7 @@ class ClaimsVerificationService
           elsif ! claim_records_match?(claim_record, ts_claim_record)
             # Different: both exist but data differs
             next if ts_claim_is_recent?(ts_claim_record, recent_threshold)
-            
+
             different_local_claims << claim_record
             different_ts_claims << ts_claim_record
           end
@@ -529,7 +542,7 @@ class ClaimsVerificationService
         begin_update_and_commit(creates: different_local_claims)
       end
     end
-    
+
     # Remaining hash entries are extra TS claims
     extra_ts_claims = mapped_ts_claims.values.reject { |ts_claim| ts_claim_is_recent?(ts_claim, recent_threshold) }
     if extra_ts_claims.present?
@@ -553,10 +566,10 @@ class ClaimsVerificationService
     # Unique identifier for hash lookups
     "#{ts_claim.claim_type}/#{ts_claim.claim_value}"
   end
-  
+
   def self.begin_update_and_commit(creates: [], destroys: [])
     topology_service = Gitlab::Cells::TopologyServiceClient.new
-    
+
     # Use standard BeginUpdate/CommitUpdate pattern
     response = topology_service.begin_update(
       BeginUpdateRequest.new(
@@ -565,7 +578,7 @@ class ClaimsVerificationService
         destroys: destroys
       )
     )
-    
+
     # Immediate commit (no local DB changes for verification)
     topology_service.commit_update(
       CommitUpdateRequest.new(
@@ -573,12 +586,12 @@ class ClaimsVerificationService
         lease_id: response.lease_payload.lease_id
       )
     )
-    
+
     Rails.logger.info "Verified: #{creates.size} creates, #{destroys.size} destroys"
   end
-  
+
   private
-  
+
   def self.current_cell_id
     Gitlab::Cells.current_cell_id
   end
@@ -630,7 +643,7 @@ CREATE TABLE claims (
   updated_at TIMESTAMP NOT NULL OPTIONS (allow_commit_timestamp=true),
 ) PRIMARY KEY (claim_type, claim_value);
 
--- CRITICAL CONSTRAINTS: 
+-- CRITICAL CONSTRAINTS:
 -- 1. Objects with lease_id != NULL cannot be claimed by other operations
 -- 2. Only the cell that created a claim (cell_id) can destroy it
 -- These constraints prevent concurrent operations and unauthorized access
@@ -669,16 +682,16 @@ import "google/protobuf/timestamp.proto";
 service ClaimsService {
   // BeginUpdate creates/destroys with lease - atomic operation
   rpc BeginUpdate(BeginUpdateRequest) returns (BeginUpdateResponse);
-  
+
   // CommitUpdate finalizes the operations and removes lease
   rpc CommitUpdate(CommitUpdateRequest) returns (CommitUpdateResponse);
-  
+
   // RollbackUpdate reverts the operations and removes lease
   rpc RollbackUpdate(RollbackUpdateRequest) returns (RollbackUpdateResponse);
-  
+
   // List outstanding leases for a client (for reconciliation)
   rpc ListOutstandingLeases(ListOutstandingLeasesRequest) returns (ListOutstandingLeasesResponse);
-  
+
   // List claims by table for verification
   rpc ListClaims(ListClaimsRequest) returns (ListClaimsResponse);
 }
@@ -697,7 +710,7 @@ message ClaimRecord {
     PROJECT = 2;
     USER = 3;
   }
-  
+
   enum TableName {
     TABLE_UNSPECIFIED = 0;
     USERS = 1;
@@ -711,7 +724,7 @@ message ClaimRecord {
   string claim_value = 2;  // The actual value being claimed (e.g., "john@example.com")
   Owner owner = 3;
   string owner_value = 4;  // Owner identifier
-  
+
   // Table information for verification
   TableName table_name = 6;
   int64 table_record_id = 7;
@@ -826,7 +839,7 @@ message ListClaimsResponse {
 sequenceDiagram
     participant User
     participant Rails
-    
+
     User->>Rails: Save invalid model
     Rails->>Rails: Validate model
     Note over Rails: Validation fails
@@ -853,7 +866,7 @@ sequenceDiagram
     Rails->>Rails: Validate model and generate claims
     Rails->>Rails: Validate batch (creates/destroys reference different claims)
     Rails->>TopologyService: BeginUpdate(creates, destroys)
-    
+
     TopologyService->>CloudSpanner: BEGIN Transaction
     TopologyService->>CloudSpanner: Validate batch constraints
     TopologyService->>CloudSpanner: Insert lease in leases_outstanding
@@ -862,7 +875,7 @@ sequenceDiagram
     Note over CloudSpanner: Object already exists OR has active lease (lease_id != NULL)
     CloudSpanner-->>TopologyService: ABORTED: Constraint/lease violation
     TopologyService->>CloudSpanner: Transaction automatically rolled back
-    
+
     TopologyService-->>Rails: gRPC Error (AlreadyExists/FailedPrecondition)
     Rails->>Rails: Add validation error to model
     Rails-->>User: Save failed: "Object already claimed or temporarily locked"
@@ -882,7 +895,7 @@ sequenceDiagram
 sequenceDiagram
     participant Rails
     participant TopologyService
-    
+
     Rails->>TopologyService: BeginUpdate(creates, destroys)
     Note over TopologyService: Network timeout
     TopologyService->>Rails: Connection lost
@@ -909,22 +922,22 @@ sequenceDiagram
     Rails->>TopologyService: Execute(creates, destroys)
     TopologyService->>CloudSpanner: Execute operations successfully
     TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-    
+
     Rails->>RailsDB: BEGIN Transaction
     Rails->>RailsDB: Save user (success)
     Rails->>RailsDB: Save email (database constraint violation)
     RailsDB-->>Rails: ERROR (unique constraint violated)
     Rails->>RailsDB: ROLLBACK Transaction
-    
+
     Note over Rails: Cleanup lease - Rails DB failed
     Rails->>TopologyService: RollbackUpdate(lease_id)
-    
+
     TopologyService->>CloudSpanner: BEGIN Transaction
     TopologyService->>CloudSpanner: DELETE FROM claims WHERE lease_op='create' AND lease_id=@id
     TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op='no-op'<br/>WHERE lease_op='destroy' AND lease_id=@id
     TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
-    
+
     TopologyService-->>Rails: RollbackUpdateResponse()
     Rails-->>User: Save failed: Database constraint violation
 ```
@@ -946,18 +959,18 @@ sequenceDiagram
     Rails->>TopologyService: BeginUpdate(creates, destroys)
     TopologyService->>CloudSpanner: Execute operations successfully
     TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-    
+
     Rails->>RailsDB: BEGIN Transaction
     Rails->>RailsDB: Start saving changes
     Note over Rails: Application crash / Network failure
     Note over Rails: Transaction lost, no commit/rollback
-    
+
     Note over Reconciliation: Background reconciliation detects issue
     Reconciliation->>TopologyService: ListOutstandingLeases()
     TopologyService-->>Reconciliation: Returns lease still outstanding
     Reconciliation->>RailsDB: Check if lease exists locally
     RailsDB-->>Reconciliation: Lease NOT found (was never committed)
-    
+
     Note over Reconciliation: Lease older than LEASE_STALENESS_THRESHOLD
     Reconciliation->>TopologyService: RollbackUpdate(lease_id)
     TopologyService->>CloudSpanner: Process rollback operation
@@ -990,21 +1003,21 @@ sequenceDiagram
     Rails->>TopologyService: BeginUpdate(creates, destroys)
     TopologyService->>CloudSpanner: Execute operations successfully
     TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-    
+
     Rails->>RailsDB: BEGIN Transaction
     Rails->>RailsDB: Save all changes successfully
     Rails->>RailsDB: Insert lease in leases_outstanding
     Rails->>RailsDB: COMMIT Transaction
-    
+
     Note over Rails: Network failure / Application crash
     Note over Rails: CommitUpdate() call to TS never made
-    
+
     Note over Reconciliation: Background reconciliation detects issue
     Reconciliation->>TopologyService: ListOutstandingLeases()
     TopologyService-->>Reconciliation: Returns lease still outstanding
     Reconciliation->>RailsDB: Check if lease exists locally
     RailsDB-->>Reconciliation: Lease found (should be committed)
-    
+
     Reconciliation->>TopologyService: CommitUpdate(lease_id)
     TopologyService->>CloudSpanner: Process commit operation
     TopologyService-->>Reconciliation: Success
@@ -1019,7 +1032,7 @@ sequenceDiagram
 sequenceDiagram
     participant Rails
     participant TopologyService
-    
+
     Note over Rails: Local transaction committed
     Rails->>TopologyService: CommitUpdate(lease_id)
     Note over TopologyService: Service unavailable
@@ -1040,13 +1053,13 @@ sequenceDiagram
     participant Rails
     participant Reconciliation as Rails Reconciliation
     participant RailsDB
-    
+
     Note over Rails: Commit successful
     Rails->>RailsDB: DELETE lease record
     Note over RailsDB: Delete fails
     RailsDB-->>Rails: ERROR
     Rails->>Rails: Log warning, continue
-    
+
     Note over Reconciliation: Background cleanup finds orphaned record
     Reconciliation->>RailsDB: DELETE stale lease records
 ```
@@ -1262,32 +1275,6 @@ user experience.
 You can read about the reasons [here](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14565#note_2628736240).
 
 ## Alternative Approaches to Consider
-
-### **In-Transaction Claims Processing**
-
-Execute claims within the Rails transaction rather than before it:
-
-```text
-1. Local DB: BEGIN
-2. Local DB: INSERT/UPDATE/DESTROY (local operations)
-3. TS DB: BeginUpdate() => lease (~100ms)
-4. Local DB: INSERT lease
-5. Local DB: COMMIT
-6. TS DB: CommitUpdate(lease)
-```
-
-**Considerations**:
-
-- **Connection Pool Impact**: Would require strict 250ms timeout on TS BeginUpdate to prevent connection pool bottlenecks
-- **Transaction Duration**: Extends every local database transaction by network round-trip time
-- **Lock Contention**: Holds database locks and connections during network operations
-- **Scalability Impact**: Could exhaust connection pools under high concurrency
-
-**Trade-offs**:
-
-- **Error handling**: Simpler error handling vs. resource contention and scalability concerns
-- **Implementation**: Follows well current lazy evaluation approach in Rails allowing to properly capture
-  all claims as they are saved to database significantly reducing development complexity.
 
 ### **Separate Leased Table with UUID Cross-Join**
 

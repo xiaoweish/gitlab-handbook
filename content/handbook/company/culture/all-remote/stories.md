@@ -1,5 +1,4 @@
 ---
-layout: default
 title: Remote Working Experiences
 description: "GitLab is an all-remote company. Read about how working remotely has changed our lives."
 suppress_header: true

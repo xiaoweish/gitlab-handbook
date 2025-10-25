@@ -72,6 +72,66 @@ The groups cover the following use-cases:
 
 Do note that the transition between `reviewers` and `maintainers` groups is still not fully defined, and this will be defined as the team continues to grow. Currently, the founding team-members with a significant early contribution to the specific codebase and specific topic knowledge have been granted `maintainers` rights.
 
+### Collaboration Guide
+
+Our teams collaborate using two official issue trackers to track our work in GitLab US Public Sector Services.
+
+### 1. CompSecGov (Secure Tenant)
+
+**Link:** https://compsecgov.gitlab-dedicated.us/gitlab-dedicated-us-public-sector/
+**Label:** `group::US PubSec`
+
+| Attribute | Details |
+|-----------|---------|
+| **Purpose** | Customer-sensitive data and FedRAMP-compliant information |
+| **Access** | US PubSec eng team, US PubSec Product Management, Security Compliance, Security Teams, Support, Public Sector field team members (no customer access) |
+| **Access Requirement** | [FedRAMP onboarding and Citizen Validation](https://gitlab.com/gitlab-com/gl-security/security-assurance/fedramp/fedramp-certification/-/blob/main/.gitlab/issue_templates/FedRAMP_Onboarding-Current_Employees.md) |
+| **Owner** | Engineering / Product Management |
+| **Response SLA** | 24 hours (excluding holidays/weekends) to respond to account team on issues/comments (excluding incidents or RFHs) |
+
+**Use Cases:**
+
+- Security-sensitive customer information
+- Compliance documentation
+- Internal planning with customer-specific details
+- RFH (Requests for Help)
+- Incidents
+- Trials
+- Customer Onboarding
+- Self-service access point for account teams
+
+### 2. Dedicated Team Tracker
+
+**Link:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues  
+**Label:** `group::US PubSec`
+
+| Attribute | Details |
+|-----------|---------|
+| **Purpose** | Internal planning and feature development |
+| **Access** | GitLab internal team only (no customer access). Shared with other Dedicated teams |
+| **Owner** | Product Management / Engineering |
+
+**Use Cases:**
+
+- Sprint planning and roadmaps
+- Feature development (using codenames where needed)
+- Grand Review items
+- Self-service access point for account teams
+- Feature requests
+- Migration planning
+
+> NOTE: Additional collaboration issue trackers for specific customers may be owned and operated by field teams (CSMs/SAs). Only the two official issue trackers serve as the SSOT for US Pubsec PM/Engineering teams
+
+### Channels
+
+We collaborate over slack. Here is a guide to understand the purpose of each channel
+
+| Channel Name | Purpose |
+|--------------|---------|
+| **dedicated-for-gov-field** | Private channel to discuss dedicated for gov. This channel is private to protect public sector information of our customers. Membership is restricted to US Pubsec members of the Field, Dedicated for Gov R&D staff, Security, Compliance & Support among others to answer product questions |
+| **g_dedicated-us-pubsec** | Public channel. Use this for any general engineering discussions. |
+| **dedicated-for-gov-stable** | Private channel. For members of the dedicated for gov stable working group. |
+
 ### Project Management
 
 We use [epics](https://docs.gitlab.com/ee/user/group/epics/), [issues](https://docs.gitlab.com/ee/user/project/issues/), and [issue boards](https://docs.gitlab.com/ee/user/project/issue_board.html) to organize our work, as they complement each other.
@@ -99,8 +159,8 @@ Each epic has a single DRI who is responsible for delivering the project. DRIs f
 The DRI needs to:
 
 1. Work with others to move issues through the boards
-2. Ensure epic meets criteria outlined in [Epic Structure](/handbook/engineering/infrastructure/team/gitlab-dedicated/#epic-structure)
-3. Provide updates on DRI's epic in epic description according to process outlined in [Status Update Process](/handbook/engineering/infrastructure/team/gitlab-dedicated/#status-update-process) below.
+2. Ensure epic meets criteria outlined in [Epic Structure](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-structure)
+3. Provide updates on DRI's epic in epic description according to process outlined in [Status Update Process](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-update-process) below.
 
 #### Epic structure
 
@@ -137,7 +197,7 @@ Labels are described in the [epic label section](#epic-structure).
 
 ### Execution
 
-The team operates in a kanban fashion. Issues are prioritized in the kanban board and self-assigned. We leverage scoped [workflow labels](/handbook/engineering/infrastructure/team/gitlab-dedicated/#workflow-labels) to track different stage of work.
+The team operates in a kanban fashion. Issues are prioritized in the kanban board and self-assigned. We leverage scoped [workflow labels](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels) to track different stage of work.
 
 ### Status Updates
 
@@ -147,7 +207,7 @@ The status for all work for the team is maintained in the description of the top
 
 Both Engineering Cross-Functional DRIs should provide weekly updates for the DRI's epics according to following process:
 
-1. **By 17:00 PST on Thursdays** DRIs of _active_ epics (or the person covering if DRI OOO) provide an update in the [status section of the description](/handbook/engineering/infrastructure/team/gitlab-dedicated/#epic-structure) of the epic regarding status of the epic including any relevant details of active sub-epics.
+1. **By 17:00 PST on Thursdays** DRIs of _active_ epics (or the person covering if DRI OOO) provide an update in the [status section of the description](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-structure) of the epic regarding status of the epic including any relevant details of active sub-epics.
     - If the DRI for a sub-epic is different than the epic DRI, the epic DRI is responsible for getting updates from the sub-epic DRI.
     - Format for weekly update:
       - **Date of Update** (YYYY-MM-DD)
@@ -155,9 +215,9 @@ Both Engineering Cross-Functional DRIs should provide weekly updates for the DRI
          - **Progress since last update** - Changes deployed to production, unblocked blockers, any other progress achieved.
          - **Risk and Confidence** - Any new blockers identified or existing blockers that persist? Any other challenges now or in the near future? How do these blockers and/or challenges affect our confidence of completing by scheduled due date from [Phase timeline](https://internal.gitlab.com/handbook/engineering/dedicated/)?
          - **Mitigations** -  What is required to overcome challenges or blockers identified?  Should this be escalated to other team members, teams, executives, or domain experts?
-    - **Update Workflow and Health label** - After each status update, the Workflow label and Health label should be updated. See [Epic labels criteria](/handbook/engineering/infrastructure/team/gitlab-dedicated/#workflow-labels)
+    - **Update Workflow and Health label** - After each status update, the Workflow label and Health label should be updated. See [Epic labels criteria](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels)
 
-2. **Top-Level Epic Status Update** [automation synthesizes updates from status section](/handbook/engineering/infrastructure/team/gitlab-dedicated/#status-update-automation) from description of active epics to provide initiative status in the status section in the description of the top-level initiative Epic.
+2. **Top-Level Epic Status Update** [automation synthesizes updates from status section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-update-automation) from description of active epics to provide initiative status in the status section in the description of the top-level initiative Epic.
 
 3. **Weekly engineering/product sync at 16:30 UTC / 11:30 AM ET on Mondays** Dedicated engineering/product meeting is used to discuss status updates and potential mitigations as necessary.
 

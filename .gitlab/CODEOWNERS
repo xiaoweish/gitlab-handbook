@@ -27,7 +27,7 @@
 /content/handbook/about/ @gitlab-com/content-sites
 
 # The higher level job-families directory needs to be outside of a section and near the top of this CODEOWNERS file as job-families require additional approvals beyond what's listed in other sections below
-/content/job-families/ @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @amccrank
+/content/job-families/ @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @mwilkins @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
 
 ##
 ## Add handbook sections below in alphabetical order, except Controlled Documents
@@ -96,13 +96,16 @@
 /content/handbook/engineering/cross-functional-prioritization.md @sabrinafarmer @bill_staples
 /content/handbook/engineering/developer-onboarding.md @jeromezng @timzallmann
 /content/handbook/engineering/open-source/ @rymai @sabrinafarmer @nick_vh
-/content/handbook/engineering/on-call.md @jfuentes2 @sabrinafarmer @jscarborough @marin
+/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos
 /content/handbook/engineering/performance.md @timzallmann
-/content/job-families/engineering/ @sabrinafarmer @cbednarz @dparsonage @glucchesi @carlierussell @amccrank
-/content/job-families/engineering/incubation/ @jeromezng @cbednarz @dparsonage @glucchesi @carlierussell @amccrank
+/content/job-families/engineering/ @sabrinafarmer @dparsonage @glucchesi @carlierussell @amccrank @rallen3
+/content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
 /content/handbook/engineering/architecture/ @ayufan @grzesiek @glopezfernandez @andrewn @nicholasklick @DylanGriffith @theoretick @shekharpatnaik @stanhu @fabiopitino @tkuah @ntepluhina @jessieay @vitallium
+
+[Eng-Architecture-Abstractions]
+/content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
 
 ^[Eng-Development-department]
 /content/handbook/engineering/devops/ @m_gill
@@ -114,7 +117,7 @@
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
 /content/handbook/engineering/ai/search/ @changzhengliu
 /content/handbook/engineering/ai/code-creation/ @mnohr @jordanjanes
-/content/handbook/engineering/ai/editor-extensions-vscode/ @mcorren @dashaadu @kisha.mavryck
+/content/handbook/engineering/ai/editor-extensions-vscode/ @mcorren @dashaadu @donaldcook
 /content/handbook/engineering/ai/editor-extensions-multi-platform/ @mcorren @dashaadu @aelhusseiny
 /content/handbook/engineering/ai/ai-framework/ @timzallmann
 /content/handbook/engineering/ai/custom-models/ @timzallmann
@@ -124,10 +127,10 @@
 /content/handbook/engineering/devops/dev/ @m_gill
 /content/handbook/engineering/devops/dev/create/ @dsatcher
 /content/handbook/engineering/devops/dev/create/remote-development/ @adebayo_a
-/content/handbook/engineering/devops/dev/plan/ @donaldcook @m_gill @johnhope @acroitor @blabuschagne @vshushlin
+/content/handbook/engineering/devops/dev/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
 /content/handbook/engineering/devops/dev/plan/knowledge.md @acroitor
 /content/handbook/engineering/devops/dev/plan/product-planning/ @vshushlin
-/content/handbook/engineering/devops/dev/plan/project-management.md @donaldcook
+/content/handbook/engineering/devops/dev/plan/project-management.md @acroitor
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
@@ -140,13 +143,15 @@
 /content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
+/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @adebayo_a
+/content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
-/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @jayswain @nrosandich @ken.mcdonald @mmishaev
+/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @ken.mcdonald @mmishaev
 /content/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse.md @jayswain
 /content/handbook/engineering/development/sec/software-supply-chain-security/authentication.md @adil.farrukh
-/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @jayswain
+/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @ajaythomasinc
 /content/handbook/engineering/development/sec/software-supply-chain-security/compliance.md @nrosandich
 /content/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ @ken.mcdonald
 /content/handbook/engineering/development/sec/secure/ @maw
@@ -177,7 +182,7 @@
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @rmar1
+/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @andrashorvath
 /content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
@@ -198,10 +203,11 @@
 /content/handbook/engineering/infrastructure-platforms/service-maturity-model.md @rnienaber @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure/team/ @marin
 /content/handbook/engineering/infrastructure/team/dei.md @andrewn
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/ @marin @fviegas
 /content/handbook/engineering/infrastructure/team/gitlab-dedicated/ @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation.md @o-lluch @denhams @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
-/content/handbook/engineering/infrastructure/team/gitlab-dedicated/us-public-sector-services.md @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation.md @o-lluch @denhams @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
+/content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md @marin @fviegas @mckgl
 /content/handbook/engineering/infrastructure/team/scalability/ @rnienaber @lmcandrew @marin
 /content/handbook/engineering/monitoring/ @marin @sabrinafarmer
 /content/handbook/engineering/releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
@@ -258,7 +264,7 @@
 /content/handbook/finance/timekeeping/ @cgudgenov @simon-mundy
 /content/handbook/finance/internal-audit/ @atoomer @james.shen
 /content/handbook/finance/tax/ @jgladen
-/content/job-families/finance/ @james.shen @cbednarz @dparsonage @glucchesi @carlierussell @amccrank
+/content/job-families/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 [Finance required approvals]
 /content/handbook/finance/expenses.md @james.shen @RendiMiller @juliemalloy @gitlab-com/egroup @gitlab-com/content-sites
@@ -315,16 +321,16 @@
 /content/handbook/marketing/demand-generation/ @bill_staples
 /content/handbook/marketing/demand-generation/campaigns/ @aoetama @eirinipan @ikryzeviciene @meilynda @ttran5 @kparisi
 /content/handbook/marketing/developer-relations/ @esalvadorp @bill_staples
-/content/handbook/marketing/developer-relations/cocreate/ @esalvadorp @nick_vh @stingrayza
-/content/handbook/marketing/developer-relations/community-programs/ @esalvadorp @nick_vh @daniel-murphy
-/content/handbook/marketing/developer-relations/community-programs/education-program/ @esalvadorp @nick_vh @daniel-murphy
-/content/handbook/marketing/developer-relations/community-programs/open-source-program/ @esalvadorp @nick_vh @daniel-murphy
-/content/handbook/marketing/developer-relations/community-programs/startups-program/ @esalvadorp
+/content/handbook/marketing/developer-relations/cocreate/ @esalvadorp @nick_vh @ihuerga
+/content/handbook/marketing/developer-relations/strategy-programs/ @esalvadorp @nick_vh @ihuerga
+/content/handbook/marketing/developer-relations/strategy-programs/education-program/ @esalvadorp @nick_vh @ihuerga
+/content/handbook/marketing/developer-relations/strategy-programs/open-source-program/ @esalvadorp @nick_vh @ihuerga
+/content/handbook/marketing/developer-relations/strategy-programs/startups-program/ @akarsten1
 /content/handbook/marketing/developer-relations/contributor-success/ @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 /content/handbook/marketing/developer-relations/developer-advocacy/ @dnsmichi @johncoghlan @sugaroverflow @waarias @csaavedra1 @fjdiaz @iganbaruch @dhelfand @clavin1
 /content/handbook/marketing/developer-relations/leading-organizations/ @nick_vh
-/content/handbook/marketing/developer-relations/program-resources.md @esalvadorp @johncoghlan
-/content/handbook/marketing/developer-relations/project-management.md @esalvadorp @johncoghlan
+/content/handbook/marketing/developer-relations/program-resources.md @esalvadorp @johncoghlan @ihuerga
+/content/handbook/marketing/developer-relations/project-management.md @esalvadorp @johncoghlan @ihuerga
 /content/handbook/marketing/developer-relations/strategic-plans/contributor-program-unification.md @nick_vh @johncoghlan
 /content/handbook/marketing/developer-relations/technical-marketing/ @johncoghlan @csaavedra1 @fjdiaz @iganbaruch
 /content/handbook/marketing/developer-relations/workflows-tools/ @dnsmichi @johncoghlan @sugaroverflow @waarias
@@ -357,7 +363,7 @@
 /content/handbook/marketing/strategy-performance/google-tag-manager.md @dennischarukulvanich
 /content/handbook/marketing/team-member-social-media-policy.md @rchachra @robin @award4
 /content/handbook/marketing/utm-strategy.md @ikryzeviciene @rkohnke @aoetama
-/content/job-families/marketing/ @cbednarz @dparsonage @glucchesi @carlierussell @bill_staples @amccrank
+/content/job-families/marketing/ @dparsonage @glucchesi @carlierussell @bill_staples @amccrank @rallen3
 # The MR Coach speciality is owned by Contributor Success
 /content/job-families/expert/merge-request-coach.md @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 
@@ -395,12 +401,12 @@
 
 ^[People]
 /content/handbook/company/family-and-friends-day.md @rallen3
-/content/handbook/company/structure.md @rallen3  @cbednarz @dparsonage @glucchesi @carlierussell
+/content/handbook/company/structure.md @rallen3 @dparsonage @glucchesi @carlierussell
 /content/handbook/hiring/ @rallen3 @jdallmar @jakefoster1 @jconnors3
-/content/handbook/leadership/underperformance.md @rallen3 @cbednarz @glucchesi
-/content/handbook/people-group/ @rallen3 @cbednarz @cgudgenov @kiacobucci
+/content/handbook/leadership/underperformance.md @rallen3 @glucchesi
+/content/handbook/people-group/ @rallen3 @cgudgenov @kiacobucci
 /content/handbook/people-group/celebrations.md @rallen3 @kiacobucci
-/content/handbook/people-group/competencies.md @rallen3 @glucchesi @cbednarz
+/content/handbook/people-group/competencies.md @rallen3 @glucchesi
 /content/handbook/people-group/contracts-probation-periods.md @shensiek @alex_venter @Mowry @kiacobucci
 /content/handbook/people-group/employment-branding/ @jdallmar @drogozinski @cchiodo
 /content/handbook/people-group/employment-branding/people-communications.md @drogozinski @kimhaile
@@ -410,12 +416,12 @@
 /content/handbook/people-group/incident-response.md @rallen3 @drogozinski @dmezza
 /content/handbook/people-group/offboarding/ @rallen3 @kiacobucci
 /content/handbook/people-group/organizational-change-management.md @rallen3
-/content/handbook/people-group/people-business-partners/_index.md @cbednarz
+/content/handbook/people-group/people-business-partners/_index.md @rallen3
 /content/handbook/people-group/people-compliance/ @cgudgenov
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/ @aperez349 @mccormack514
 /content/handbook/people-group/promotions-transfers.md @rallen3 @kiacobucci
 /content/handbook/people-group/pronouns.md @klang @ahanselka @sheridam
-/content/handbook/people-group/talent-assessment.md @rallen3 @glucchesi @cbednarz
+/content/handbook/people-group/talent-assessment.md @rallen3 @glucchesi
 /content/handbook/people-group/team-member-relations.md @atisdale @lyndemeiers @dgoodgame @rallen3
 /content/handbook/people-policies/ @emilyplotkin @rallen3
 /content/handbook/people-policies/leave-of-absence/ @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
@@ -442,19 +448,19 @@
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @vkarnes @cbednarz @dparsonage @glucchesi @carlierussell @bill_staples @manav-gl @amccrank
-/content/job-families/product/pricing.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @amccrank
-/content/job-families/product/product-analyst.md @cbraza @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @amccrank
-/content/job-families/product/product-design-management.md @vkarnes @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
-/content/job-families/product/product-designer.md @vkarnes @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
-/content/job-families/product/product-management-leadership.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl @amccrank
-/content/job-families/product/product-manager.md @fzimmer @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl @amccrank
-/content/job-families/product/technical-writer.md @dianalogan @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @amccrank
-/content/job-families/product/technical-writing-manager.md @dianalogan @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @amccrank
-/content/job-families/product/ux-fullstack-engineer.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @amccrank
-/content/job-families/product/ux-research-manager.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
-/content/job-families/product/ux-research-operations-specialist.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
-/content/job-families/product/ux-researcher.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
+/content/job-families/product/ @david @vkarnes @mflouton @justinfarris @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins
+/content/job-families/product/pricing.md @justinfarris @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-analyst.md @justinfarris @cbraza @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-design-management.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-designer.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-management-leadership.md @david @mflouton @justinfarris @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-manager.md @david @justinfarris @mflouton @fzimmer @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/technical-writer.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @david @dweiskopf
+/content/job-families/product/technical-writing-manager.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @david @dweiskopf
+/content/job-families/product/ux-fullstack-engineer.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @david @dweiskopf
+/content/job-families/product/ux-research-manager.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/ux-research-operations-specialist.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/ux-researcher.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 
 [product-ai]
 /content/handbook/product/ai/continuity-plan.md @robin @ktesh @m_taylor @dfrhodes @tichen @tmccaslin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
@@ -464,7 +470,7 @@
 /content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl
 
 [product-dev-flow required]
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md  @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms
@@ -488,7 +494,7 @@
 /content/handbook/sales/field-operations/ @isteward
 /content/handbook/sales/field-operations/channel-operations/ @davemhayward
 /content/handbook/sales/field-operations/customer-success-operations/ @isteward
-/content/handbook/sales/field-operations/field-enablement/ @aileenlu @danielhaden
+/content/handbook/sales/field-operations/field-enablement/ @danielhaden @isteward
 /content/handbook/sales/field-operations/gtm-resources/ @isteward
 /content/handbook/sales/field-operations/order-processing.md @jrabbits
 /content/handbook/sales/field-operations/release-schedule.md @danielhaden
@@ -532,7 +538,7 @@
 /content/handbook/sales/training/sales-enablement-sessions/ @jblevins608
 /content/handbook/sales/training/sko/ @kdemarest @kagarrett
 /content/handbook/sales/understand-customer-gitlab-use.md @isteward
-/content/job-families/sales/ @cbednarz @dparsonage @glucchesi @carlierussell @isteward @amccrank
+/content/job-families/sales/ @dparsonage @glucchesi @carlierussell @isteward @amccrank @rallen3
 
 ^[security]
 /content/handbook/security/ @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken
@@ -554,12 +560,12 @@
 /content/handbook/security/threat-management/identity/ @gitlab-com/gl-security/identity
 /content/handbook/security/security-operations/red-team/ @cmoberly
 /content/handbook/security/security-operations/threat-intelligence/ @cmoberly
-/content/job-families/security/ @joshlemos @jlongo_gitlab @juliedavila @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @cibericua @amccrank
-/content/job-families/chief-information-security-officer/chief-information-security-officer.md @joshlemos @robin @brianwald @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
+/content/job-families/security/ @joshlemos @jlongo_gitlab @juliedavila @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf
+/content/job-families/chief-information-security-officer/chief-information-security-officer.md @joshlemos @robin @brianwald @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Security Operations]
-/content/handbook/security/policies_and_standards/security-logging-standard.md @mcoons @joshlemos @jfuentes2 @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/policies_and_standards/security-logging-standard.md @mcoons @joshlemos @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[solutions-architects]
 /content/handbook/solutions-architects/ @jfullam
@@ -597,13 +603,13 @@
 /content/handbook/support/support-pods/geo @rvzon @anton
 /content/handbook/support/support-pods/get @lwbrown
 /content/handbook/support/support-pods/git-and-gitaly @jessie
-/content/handbook/support/support-pods/gitlab-dedicated @bcarranza @weimeng-gtlb
+/content/handbook/support/support-pods/gitlab-dedicated @weimeng-gtlb @leeeee-gtlb
 /content/handbook/support/support-pods/import @anton
 /content/handbook/support/support-pods/kubernetes @lwbrown
 /content/handbook/support/support-pods/licensing-and-renewals @jemcgrew
 /content/handbook/support/support-pods/performance-and-reliability @cody
 /content/handbook/support/support-pods/runner @jfarmiloe @tmarsh1
-/content/handbook/support/support-pods/sec @katrinleinweber-gtlb @bcarranza
+/content/handbook/support/support-pods/sec @katrinleinweber-gtlb @leeeee-gtlb
 /content/handbook/support/support-pods/training @mbadeau @jgaughan
 /content/handbook/support/support-pods/upgrade @davinwalker
 /content/handbook/support/support-pods/example-pod.md @weimeng-gtlb
@@ -675,9 +681,9 @@
 
 ## Job Families that require an approval, near the end to override any optional listing
 [Job Families]
-/content/job-families/legal-and-corporate-affairs/ @robin @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @amccrank
-/content/job-families/people-group/ @rallen3 @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @amccrank
-/content/job-families/people-group/candidate-experience.md @rallen3 @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @amccrank
+/content/job-families/legal-and-corporate-affairs/ @robin @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @dweiskopf
+/content/job-families/people-group/ @rallen3 @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
+/content/job-families/people-group/candidate-experience.md @rallen3 @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
 
 ## This section is for policies that Security Governance manages and aren't Controlled Documents. This should remain near the Controlled Documents section.
 [Security and Technology Policies]
@@ -695,6 +701,7 @@
 [Controlled-Documents]
 /content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @james.shen @mnarayan-gl @ccurato @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/backup/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites

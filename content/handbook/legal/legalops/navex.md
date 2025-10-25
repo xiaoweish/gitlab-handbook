@@ -5,9 +5,9 @@ description: "Compliance training processes, course info, and FAQ"
 
 ## Access
 
-We are transitioning GitLab's learning and compliance training to LevelUp, our central portal for talent enblement and on-demand learning. During this transition period, annual refresher training will be delivered through LevelUp with the exception of new hire training. New hire training will be delivered through NAVEX until we have completed our transition to LevelUp. 
+We are transitioning GitLab's learning and compliance training to LevelUp, our central portal for talent enblement and on-demand learning. During this transition period, annual refresher training will be delivered through LevelUp with the exception of new hire training. New hire training will be delivered through NAVEX until we have completed our transition to LevelUp.
 
-All team members will receive automatic access to their assigned compliance training courses. New team members have a task in their onboarding issue to complete assigned compliance courses within 30 days of starting. 
+All team members will receive automatic access to their assigned compliance training courses. New team members have a task in their onboarding issue to complete assigned compliance courses within 30 days of starting.
 
 ## Courses
 

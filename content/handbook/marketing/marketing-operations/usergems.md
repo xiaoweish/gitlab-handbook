@@ -93,10 +93,8 @@ Do keep in mind that the notifications will be turned off for the retro-active l
 
 UserGems leads will be marked as high priority with a high priority reason of `UserGems Lead`, which allows leads to be assigned at creation. Leads are assigned to BDR when there's a BDR assigned, and any of the following criteria below:
 
-1. MM and First Order
-2. Is Focus Account Person
-3. Actively Working
-4. PubSec, FINS, Telco, BASE or APJ
+1. Actively Working
+2. PubSec, FINS, Telco, BASE or APJ
 
 If false, they will be assigned to SDR.
 

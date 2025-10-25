@@ -22,6 +22,8 @@ GitLab.com is a unique site and it brings unique challenges: it's the biggest Gi
 - Make monitoring and alerting alert on symptoms and SLOs, and not on outages.
 - Document every action so your learnings turn into repeatable actions and then into automation.
 
+- Participate in regularly scheduled maintenance rotations, over weekends, public holidays and during evening hours when necessary, to ensure the functionality of the product, network and systems where the required work cannot be carried out on working days
+
 ## The GitLab Database Ecosystem
 
 The GitLab Database Ecosystem has the following areas of interest:

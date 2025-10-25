@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "Python/Tools package management and inventory"
 description: "Inventory list for Python version, tools and libraries"
 ---

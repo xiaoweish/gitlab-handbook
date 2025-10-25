@@ -149,4 +149,3 @@ Candidates should be prepared to:
 - Show strong technical understanding and ability to collaborate with engineering.
 - Explain approaches to architectural decision-making and documentation.
 - Share examples of influencing design and engineering teams across an organization.
-   

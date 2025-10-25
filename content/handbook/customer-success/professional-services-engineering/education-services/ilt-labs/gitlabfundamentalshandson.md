@@ -22,4 +22,4 @@ description: "This Hands-On Guide walks you through the lab exercises used in th
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Fundamentals Hands-on Guide*, please submit them via merge request.
+If you wish to make a change to the labs, please submit your changes via Merge Request.
