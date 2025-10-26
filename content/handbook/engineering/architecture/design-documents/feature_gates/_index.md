@@ -284,37 +284,90 @@ With the introduction of automated workflows, feature releases are now managed v
 
 ### Integrated Incident Response & Monitoring
 
-The Feature Gates framework establishes **unified, end-to-end visibility** into feature performance across all platforms and environments accessible to GitLab. This ensures that incidents can be traced directly to specific features and their configurations, rather than fragmented system components (e.g. infra alone or backend alone).
+The framework establishes a feature-centric observability and incident response layer across all GitLab offerings.
+It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or components).
 
-- **Automated Rollbacks & Kill Switches** - Implement **automated rollback mechanisms** triggered by predefined error rate thresholds, alongside **operator-triggered kill switches**. This provides instant feature disablement capabilities to prevent widespread impact and restore system stability without requiring code redeployment. This can be achieved via:
-  - **Manual Response** - Engineers or on-call responders can quickly reduce rollout percentages or disable problematic gates through the UI or API.
-  - **Automated Response** - Guarded rollouts automatically revert rollouts or disable gates, triggering incident workflows (e.g., in incident.io) with full gate state and logs attached.
+**1. Observability Strategy**
 
-- **Proactive & Automated Monitoring** - Each feature gate is paired with **auto-generated dashboards and alerts**, based on standardized templates, fully customizable with specific metrics and thresholds.
-  - **Key Default Metrics** - Includes:
-    - **Health Status:** real-time operational state.
-    - **Performance:** latency, error rates, resource usage.
-    - **Environment Comparison:** staging vs. production.
-    - **Environment Stage Comparison:** canary vs. main for multi-tenant SaaS.
-    - **Business Impact:** feature analytics, user adoption.
-    - **Error Analysis:** detailed breakdown.
-  - **Release Overview Dashboard** - Tracks new/expiring gates, stage transitions, rollout progress, and ownership changes across releases.
+Each GitLab offering operates an independent observability stack to meet privacy, compliance, and scalability requirements:
 
-- **Intelligent Alerting** - Alerts are fully configurable, allowing teams to select notification channels, define anomaly detection after gate state changes, and set multi-level severity thresholds. All alerts include comprehensive gate metadata, making it simple to identify if a particular feature triggered or contributed to the incident (e.g., "Error spike detected in production - correlated with gate `ai_code_suggestions` recently toggled on.").
+| Platform                      | Observability Setup                                | Data Control                  |
+| ----------------------------- | -------------------------------------------------- | ----------------------------- |
+| **GitLab.com**                | Central multi-tenant stack | GitLab                        |
+| **Dedicated (Commercial)**    | One stack per tenant                 | Tenant-scoped, GitLab-managed |
+| **Dedicated (Public Sector)** | Local, air-gapped stack per tenant   | Operator-controlled           |
+| **Self-Managed**              | Instance-local stack          | Customer-controlled           |
+| **JiHu**                      | Independent regional stack           | JiHu                          |
 
-- **Optimized Error Correlation & Diagnostics** - Achieve precise correlation of errors with feature gate states through an efficient logging strategy, avoiding excessive data overhead.
+The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting offering boundaries.
 
-  - **Tool Integration** - Feature gate state is embedded into events, logs, and alerts through deep integrations with tools like Kibana, Grafana, and Sentry. When gates are toggled, annotations are automatically added (e.g., in Grafana).
-  - **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key operational logs.
-    - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
-    - For global incidents, states of predefined **high-impact, recently changed, or potentially problematic gates** are captured.
-    - This dynamic tagging ensures critical context is available for diagnosis.
-  - **Configuration Snapshots** - The **entire configuration of all active feature gates** is snapshotted and logged as a single, timestamped event during deployments or significant gate configuration changes, providing a crucial historical record of the system's "feature state."
-  - **Audit Logs for Gate Changes** - A comprehensive audit trail logs every change to a feature gate's state (who, when, what change, which environment), ensuring full traceability.
-  - **Streamlined Incident Analysis** - When an incident occurs, teams can rapidly diagnose issues by:
-    1. Reviewing error logs with embedded **contextual gate state tags**.
-    2. Consulting **gate change audit logs** for recent, high-impact alterations.
-    3. Referring to **configuration snapshots** to understand the global feature landscape at the time of the incident.
+**2. Core Capabilities**
+
+- **Feature-Context-Aware Observability** - Every feature gate includes a unique ID, version, rollout stage, offering, and environment scope.
+  These attributes are automatically attached to metrics (e.g. labels, structured fields in logs, OpenTel tags). This enables accurate correlation between feature changes and performance signals.
+
+- **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
+
+- **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the Global Feature Gates Centralized Service (**FGCS**) for correlation.
+
+**3. Intelligent Alerting & Correlation**
+
+- Alerts are **policy-driven** and **feature-aware**, triggered by anomalies after gate-state changes during rollout workflow.
+- Alert payloads include gate ID, rollout stage, offering, environment, and timestamp.
+- Local observability stacks retain raw alerts, while summarized metadata is exported to the global FGCS which serves as a global store of:
+
+  - Gate-level alert counts and severities
+  - Version and rollout metadata
+  - Correlation timestamps and anomaly scores
+
+Global FGCS runs a correlation engine that detects patterns such as multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows.
+
+**4. Error Correlation & Diagnostics**
+
+Feature gates establish consistent, lightweight correlation primitives across all telemetry types:
+
+| Mechanism                   | Description                                                                                              |
+| --------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **Contextual Gate Tags**    | Embeds gate state into logs, traces, and metrics upon significant change                                 |
+| **Auto-Annotations**        | Gate toggles automatically create Grafana/Kibana annotations for temporal correlation                    |
+| **Configuration Snapshots** | Records complete gate configurations at each deployment or significant change (e.g., GA, rollback)       |
+| **Audit Logs**              | Immutable records of all gate changes (who, what, when, where) for compliance                            |
+
+**Triage Workflow**
+
+In case of an error, engineers (e.g. feature groups or on-call) would:
+
+- Inspect error logs and traces enriched with gate metadata.
+- Review recent gate-change and audit entries.
+- Compare configuration snapshots to verify correlation.
+- Roll back or adjust rollout policy via FGCS or local proxy.
+
+**5. Federated Aggregation Model**
+
+Feature-gate observability operates through local telemetry storage and global metadata aggregation:
+
+| Layer                                   | What It Holds                                                                    | Who Owns It                                   | Purpose                                                                                   |
+| --------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | Local operators (GitLab SRE, tenant operator) | Fine-grained debugging and performance visibility                                        |
+| **Local Exporter / Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (local + GitLab Ops)                  | Produces sanitized summaries for FGCS ingestion                                          |
+| **FGCS (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product.                 | Enables trend detection, cross-environment correlation, and feature-level health scoring |
+
+**Secure Aggregation Path**
+
+- Data is pushed into global FGCS since it has no direct access to tenant telemetry stores.
+- Only signed, schema-validated summaries are accepted via the FGCS API.
+- All metadata is anonymized and auditable, containing no customer-identifying content.
+
+**6. Example Correlation Flow**
+
+- Local Prometheus in three Dedicated tenants detects rising latency on `ai_code_suggestions`.
+- Each tenant's Local Gate Proxy exports a JSON summary to FGObs.
+- FGCS aggregates summaries, detects a common pattern across tenants, and triggers:
+  - An alert to global incident management (incident.io, PagerDuty).
+  - A recommendation or automated rollback through FGCS, e.g., "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-rolled back."
+- FGCS logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
+
+> Only metadata is centralized - no raw logs or metrics leave tenant boundaries.
 
 #### Dependencies
 
