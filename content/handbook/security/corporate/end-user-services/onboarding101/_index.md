@@ -50,7 +50,7 @@ You will receive an Okta activation email in your personal email. This is the fi
       <li>On the Transfer Your Data to This Mac screen, select <b>Set up as new</b></li>
       <li>Choose accessibility options (or click <b>Not Now</b>)</li>
       <li>Select your WiFi network</li>
-      <li>On the **Remote Management** screen, click <b>Enroll</b>/li>
+      <li>On the **Remote Management** screen, click <b>Enroll</b></li>
     </ol>
   </li>
   <li>Log into GitLab Okta:
