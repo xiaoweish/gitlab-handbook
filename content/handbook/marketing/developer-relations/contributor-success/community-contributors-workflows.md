@@ -190,6 +190,8 @@ Caution: If an organization reaches the threshold it will be auto-enrolled in th
 ## GitLab Notable Contributor Selection Process
 
 See [GitLab Notable Contributor Selection Process](/handbook/marketing/developer-relations/contributor-success/notable-contributor-process).
+<!--
+ARCHIVED SECTION - Not currently in use but preserved for potential future reference
 
 ## Contributor Thanks messages
 
@@ -246,6 +248,7 @@ To generate the external community message:
 1. Send the message and join in the celebrations!
 1. Record the PI numbers from the message in the [tracking issue](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/186) if necessary.
 1. Update the assignee of the tracking issue and due date.
+-->
 
 ## Organizing and promoting events
 
