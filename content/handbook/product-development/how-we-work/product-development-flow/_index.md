@@ -518,6 +518,7 @@ In addition to all Limited Availability requirements above:
 
 Features requiring exception to move to GA (incomplete security review, open S1/S2 vulnerabilities, missing requirements) require E-Group approval with documented risk acceptance, compensating controls, and remediation timeline. See [Feature Maturity Security Gates: Exception Process](/handbook/security/product-security/feature-maturity-security-gates/#exception-process).
 
+
 ### Provide earlier access
 
 Our [mission is "everyone can contribute"](/handbook/company/mission/),
