@@ -7,6 +7,7 @@ If you are an Engineering Manager responsible for an area of the product which r
 ## Your Role and Responsibilities
 
 Rotation Leaders are expected to:
+
 - [align according to Infrastructure Platform expectations](/handbook/engineering/infrastructure/incident-management/on-call/#responsibilities-for-rotation-leaders),
 - coordinate the DevOps on-call rotation (adding and removing shifts), 
 - ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure/incident-management/tier2-escalations/), 
@@ -42,7 +43,7 @@ While [general guidance is provided](/handbook/engineering/infrastructure/incide
 
 ### Public Holidays
 
-[See here.](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#public-holidays)
+[See here.](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#public-holidays)
 
 ## Regular Reviews
 
