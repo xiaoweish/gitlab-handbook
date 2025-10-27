@@ -92,7 +92,7 @@ A good summary is probably at least a paragraph in length.
 -->
 
 Provide the possibility to self-service Duo Enterprise licenses.
-This can be done similar to the already [established process](https://handbook.gitlab.com/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members) to self-service GitLab Enterprise licenses.
+This can be done similar to the already [established process](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members) to self-service GitLab Enterprise licenses.
 Potentially getting a Duo Enterprise license can be integrated in the GDK (GitLab-Development-Kit).
 This document is about finding a path to provide Duo Enterprise licenses to engineers in the easiest way possible requirering the least amount of manual steps.
 
@@ -166,11 +166,12 @@ compared with the pros and cons of alternatives.
 -->
 
 Start by just having a purchase flow on customers.staging.gitlab.com and documenting the purchase flow in the handbook.
-The same as for [GitLab Enterprise Licenses](https://handbook.gitlab.com/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members). 
+The same as for [GitLab Enterprise Licenses](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members).
 
-Automate the license provisioning process to be able to control it via the GDK and hide it from developers
+Automate the license provisioning process to be able to control it by using the GDK and hiding it from developers
 
 Questions:
+
 - Do we provide an option to submit an already existing license?
 - How are licenses rotated?
 - How are new licenses created?
@@ -202,7 +203,7 @@ Diagrams authored in GitLab flavored markdown are preferred. In cases where
 that is not feasible, images should be placed under `images/` in the same
 directory as the `index.md` for the proposal.
 -->
-- Use the GitLab account of the respectiv GDK user to authenticate and retrieve a GitLab license.
+- Use the GitLab account of the respective GDK user to authenticate and retrieve a GitLab license.
 - Store the license encrypted in the file system of the user.
 - Add the license automatically when seeding or resetting data for GitLab.
 
@@ -218,7 +219,8 @@ each alternative solution/path.
 Have a single enterprise license shared across all engineers in the organisation
 
 Questions:
+
 - Who owns the license?
 - How is the access to a license granted?
 - Is the license generated through the so far established path?
-- How do we guarantee a smooth license rotation? 
+- How do we guarantee a smooth license rotation?
