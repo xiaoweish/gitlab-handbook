@@ -967,11 +967,13 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 **Description**: Build attribution models in dbt, managed by Data team, output to Snowflake
 
 **Pros**:
+
 - Leverage existing Data team expertise and infrastructure
 - Standardized tooling across GitLab (consistency)
 - Snowflake available for FP&A and other consumers
 
 **Cons**:
+
 - **Dependency on Data team roadmap** (major blocker for velocity)
 - Cross-department coordination overhead
 - Snowflake costs higher than BigQuery for this use case
@@ -985,11 +987,13 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 **Description**: Purchase a commercial FinOps platform that includes cost attribution
 
 **Pros**:
+
 - Faster time-to-value (pre-built attribution models)
 - Industry best practices built-in
 - Includes dashboards, forecasting, recommendations
 
 **Cons**:
+
 - **Expensive**
 - Limited customization for GitLab-specific attribution (db table ownership, stages.yml)
 - Vendor lock-in
@@ -997,6 +1001,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 - Black-box attribution logic (hard to debug or trust)
 
 **Decision**: **Rejected**. Build vs buy tradeoff favors build:
+
 - Our attribution needs are GitLab-specific (table ownership, stage groups)
 - We have engineering capacity and domain expertise
 - Building gives us full control and transparency
@@ -1007,11 +1012,13 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 **Description**: Only attribute costs for resources with direct `stage_group` labels; don't tackle shared resources
 
 **Pros**:
+
 - Simpler implementation (no proportional allocation complexity)
 - Faster to initial value
 - Easier to understand and trust
 
 **Cons**:
+
 - **Low coverage**
 - Doesn't address the hard problem (shared databases, shared infrastructure)
 - Misses the highest-value attribution (databases, GKE)
@@ -1128,7 +1135,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 
 - [Issue #292: FinOps Maturity Model](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/292)
 - [FinOps Maturity Model](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/292)
-- [Cloud Cost Utilization Team Handbook](/handbook/engineering/infrastructure/team/cloud-cost-utilization/)
+- [Cloud Cost Utilization Team Handbook](/handbook/engineering/infrastructure/team/finops/)
 - [Stage Groups Metadata (stages.yml)](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)
 - [Database Documentation (db/docs/*.yml)](https://gitlab.com/gitlab-org/gitlab/-/tree/master/db/docs)
 - [SQLMesh Documentation](https://sqlmesh.readthedocs.io/)
