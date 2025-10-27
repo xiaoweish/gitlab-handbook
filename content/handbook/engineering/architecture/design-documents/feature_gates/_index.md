@@ -37,7 +37,7 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ## Objectives
 
-Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all product portfolios by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
+Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all platforms by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
 
 ## Requirements
 
@@ -68,7 +68,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 ## Proposal
 
-**Feature Gates** is a framework for feature rollout and access control across all GitLab environments and offerings. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
+**Feature Gates** is a framework for feature rollout and access control across all GitLab platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
 
 The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, scalability, and compliance**. 
 
@@ -85,7 +85,7 @@ The framework is designed to meet modern software delivery needs-including multi
 ### Deployment Model
 
 **Centrialised-first Model** - A single global service (FGCS) managed by GitLab, acts as the authoritative control plane for all connected environments. Local proxies cache and evaluate gates, but all definitions, signing, and updates originate from the same central service.
-This applies for GitLab.com, Dedicated Commercial, non-air-gapped Government, connected Self-managed deployments.
+This applies to GitLab.com, Dedicated Commercial, non-air-gapped Government, connected Self-managed deployments.
 
 Air-gapped installations (where customers demand or require it) are out of scope in this model, those instances (e.g. air-gapped self-managed and Dedicated Gov) will fall back to packaged/default gate values.
 
@@ -108,7 +108,7 @@ subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
 end
 
 %% --- DEDICATED COMMERCIAL ---
-subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
+subgraph DedicatedComm["🔐 GitLab Dedicated - Commercial"]
     direction TB
     SW[(Switchboard<br/>Ops Control Layer)]:::infra
     ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
@@ -117,7 +117,7 @@ subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
 end
 
 %% --- DEDICATED GOV (CONNECTED) ---
-subgraph DedicatedGov["🏛️ GitLab Dedicated – Public Sector (Connected Mode)"]
+subgraph DedicatedGov["🏛️ GitLab Dedicated - Public Sector (Connected Mode)"]
     direction TB
     GovProxy[(Local Gate Proxy<br/>Controlled Connectivity)]:::infra
     SDKsGov[(Feature Gate SDKs)]:::client
@@ -169,8 +169,8 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | **GDK / Development**                | Local, ephemeral FGCS instance (containerized or namespace-scoped) running alongside the GDK installation for safe local testing.                                            | Maintained automatically by CI or developer environments; updated continuously from main branch.      |
 | **GitLab.com (SaaS)**                | Global FGCS deployed on independent GitLab-managed infrastructure. Local **Gate Proxies** per Cell cache and serve feature states for performance and fault tolerance.       | Managed and updated by GitLab Infrastructure through continuous delivery.        |
-| **GitLab Dedicated – Commercial**    | Central FGCS pushes **signed, tenant-scoped bundles** via **Switchboard** to each instance. Each tenant operates a **Local Gate Proxy** serving SDKs and collecting metrics. | FGCS maintained by GitLab Infra; Switchboard and tenant proxies managed by Dedicated Ops.             |
-| **GitLab Dedicated – Public Sector (non-air-gapped)** | **Connected Gov mode**: tenant allows tightly controlled outbound connectivity (mTLS, IP whitelist, SSO+approval). Central FGCS syncs signed bundles; local cache & policies apply.             | Central FGCS managed by GitLab Infra; tenant operators manage local policy, change control and caching.                                                               |
+| **GitLab Dedicated - Commercial**    | Central FGCS pushes **signed, tenant-scoped bundles** via **Switchboard** to each instance. Each tenant operates a **Local Gate Proxy** serving SDKs and collecting metrics. | FGCS maintained by GitLab Infra; Switchboard and tenant proxies managed by Dedicated Ops.             |
+| **GitLab Dedicated - Public Sector (non-air-gapped)** | **Connected Gov mode**: tenant allows tightly controlled outbound connectivity (mTLS, IP whitelist, SSO+approval). Central FGCS syncs signed bundles; local cache & policies apply.             | Central FGCS managed by GitLab Infra; tenant operators manage local policy, change control and caching.                                                               |
 | **Self-Managed (non-air-gapped)**                     | **Connected self-managed mode**: self-managed instances optionally connect to Central FGCS (+ mTLS, signed configs) for live gate updates. If connectivity unavailable, local fallback applies. | Central FGCS signs configs; updates shipped live when connected. Customer admins maintain instance and local overrides; release bundle still available for offline upgrades. |
 
 Supporting air-gapped installations would require each tenant/instance to run its own autonomous FGCS instance, federated through schema consistency and optional metadata exchange.
@@ -194,7 +194,7 @@ subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
 end
 
 %% --- DEDICATED COMMERCIAL ---
-subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
+subgraph DedicatedComm["🔐 GitLab Dedicated - Commercial"]
     direction TB
     SW[(Switchboard<br/>Ops Control Layer)]:::infra
     ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
@@ -203,7 +203,7 @@ subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
 end
 
 %% --- DEDICATED GOV ---
-subgraph DedicatedGov["🏛️ GitLab Dedicated – Public Sector (Air-gapped)"]
+subgraph DedicatedGov["🏛️ GitLab Dedicated - Public Sector (Air-gapped)"]
     direction TB
     LocalFGCS[(Local FGCS Instance<br/>Offline Control Plane)]:::core
     SDKsGov[(Feature Gate SDKs)]:::client
@@ -244,7 +244,7 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 | Deployment Type                                   | Proposed Topology (centralised-first)                                                                                                                                                      | Maintenance & Updates                                                                                                                                                    |
 | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                      
-| **GitLab Dedicated – Public Sector (air-gapped)** | Fully isolated **Local FGCS instance** per environment. Feature gate bundles delivered as **signed YAML manifests** via secure, audited manual transfer.                     | Local FGCS operated by tenant or government operators; GitLab provides signed manifests and binaries. |
+| **GitLab Dedicated - Public Sector (air-gapped)** | Fully isolated **Local FGCS instance** per environment. Feature gate bundles delivered as **signed YAML manifests** via secure, audited manual transfer.                     | Local FGCS operated by tenant or government operators; GitLab provides signed manifests and binaries. |
 | **Self-managed (air-gapped)**                     | **Embedded FGCS** packaged with GitLab releases (Omnibus / Helm). Runs locally and evaluates gates offline; no dependency on Global FGCS.                                    | Maintained by customer admins as part of normal GitLab upgrades; updated with each release.           |
 
 A federated FGCS deployment requires joint evaluation by compliance, product, and engineering teams to balance ROI, operational overhead, and compliance obligations before implementation.
@@ -356,12 +356,12 @@ With the introduction of automated workflows, feature releases are now managed v
 
 ### Integrated Incident Response & Monitoring
 
-The framework establishes a feature-centric observability and incident response layer across all GitLab offerings.
+The framework establishes a feature-centric observability and incident response layer across all GitLab platforms.
 It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or components).
 
 **1. Observability Strategy**
 
-Each GitLab offering operates an independent observability stack to meet privacy, compliance, and scalability requirements:
+Each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
 
 | Platform                      | Observability Setup                                | Data Control                  |
 | ----------------------------- | -------------------------------------------------- | ----------------------------- |
@@ -370,11 +370,11 @@ Each GitLab offering operates an independent observability stack to meet privacy
 | **Dedicated (Public Sector)** | Local, air-gapped stack per tenant                 | Operator-controlled           |
 | **Self-Managed**              | Instance-local stack                               | Customer-controlled           |
 
-The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting offering boundaries.
+The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
 
 **2. Core Capabilities**
 
-- **Feature-Context-Aware Observability** - Every feature gate includes a unique ID, version, rollout stage, offering, and environment scope.
+- **Feature-Context-Aware Observability** - Every feature gate includes a unique ID, version, rollout stage, platform, and environment scope.
   These attributes are automatically attached to metrics (e.g. labels, structured fields in logs, OpenTel tags). This enables accurate correlation between feature changes and performance signals.
 
 - **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
@@ -384,7 +384,7 @@ The framework implements a federated observability model that relies on standard
 **3. Intelligent Alerting & Correlation**
 
 - Alerts are **policy-driven** and **feature-aware**, triggered by anomalies after gate-state changes during rollout workflow.
-- Alert payloads include gate ID, rollout stage, offering, environment, and timestamp.
+- Alert payloads include gate ID, rollout stage, platform, environment, and timestamp.
 - Local observability stacks retain raw alerts, while summarized metadata is exported to the global FGCS which serves as a global store of:
 
   - Gate-level alert counts and severities
@@ -688,7 +688,7 @@ This where Feature Gates enhance this model by making each Cell operationally au
   | ProtoCells (temporary solution)     | Code deployment |
   | Feature Gates                       | Feature release | 
 
-### Integration with all GitLab offerings
+### Integration with GitLab platforms
    
 - The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality to all of our platforms:
 
