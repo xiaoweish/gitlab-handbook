@@ -38,7 +38,7 @@ instructions:
       - "/*.mod"
       - "/*.sum"
     instructions: |
-      1. If a file gets deleted, flag this in a comment as not allowed, and tag `@gitlab-com/content-sites/handbook-tools` for review.
+      1. If a file gets deleted, flag this in a comment as a possible breaking change, and tag `@gitlab-com/content-sites/handbook-tools` for review.
 
   # CI/CD configuration
   # Inspired by https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/challenges/tanuki-iot-platform/-/blob/main/.gitlab/duo/mr-review-instructions.yaml?ref_type=heads
@@ -53,4 +53,4 @@ instructions:
   - name: General instructions
     instructions: |
       1. Be respectful and constructive in comments
-      2. When suggesting a change, link to the handbook styleguide to learn more: https://handbook.gitlab.com/docs/markdown-guide/
+      2. When suggesting a formatting change, link to the handbook style guide to learn more: https://handbook.gitlab.com/docs/markdown-guide/
