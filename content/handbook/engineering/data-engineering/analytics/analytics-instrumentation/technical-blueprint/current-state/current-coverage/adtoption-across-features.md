@@ -13,7 +13,7 @@ Selecting the `Product Categories` dimension and the `Total Metric Count` metric
 
 ## Observations
 
-### Product category information is missing in more than half of the metrics, but we have ways to attribute them.
+### Product category is missing in 53.2% of the metrics
 
 - Currently there are a total of 4522 metrics
 - Out of these, 4010 metrics are active.
