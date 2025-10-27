@@ -91,6 +91,11 @@ community members.
 A good summary is probably at least a paragraph in length.
 -->
 
+Provide the possibility to self-service Duo Enterprise licenses.
+This can be done similar to the already [established process](https://handbook.gitlab.com/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members) to self-service GitLab Enterprise licenses.
+Potentially getting a Duo Enterprise license can be integrated in the GDK (GitLab-Development-Kit).
+This document is about finding a path to provide Duo Enterprise licenses to engineers in the easiest way possible requirering the least amount of manual steps.
+
 ## Motivation
 
 <!--
@@ -111,6 +116,14 @@ problem is not well-defined or design details not yet established.
 Current pain points
 Integration directly in the GDK to remove friction on setting up local environment
 
+When developing AI features for the GitLab product, the local development environment requires engineers to have a Duo Enterprise license.
+At the moment (2025-10-27), these licenses can only be provisioned by the Fulfillment team.
+This creates a bottleneck during the setup process and increases the TTD (Time to Development/Deployment).
+Removing this bottleneck is an important part in improving the developer experience for team members not only developing, but also reviewing AI features.
+The current high friction on AI feature reviews drastically reduces the quality of the reviews as new features are not tested locally.
+Reducing the friction of the local development environment setup by integrating Duo Enterprise licenses will enable engineers to ship faster and test more reliably.
+This will speed up the development cycle while ensuring high quality.
+
 ### Goals
 
 <!--
@@ -121,6 +134,13 @@ List the specific goals / opportunities of the document.
 - What are other less tangible opportunities here?
 -->
 
+- streamline Duo Enterprise license provisioning
+- reduce TTD (Time to Development/Deployment)
+- increase shipped code quality
+- reduce setup frustration for the engineers
+- reduce workload from provisioning requests for the Fulfillment team
+- (stretch) integrate the provisioning of licenses within the GDK
+
 ### Non-Goals
 
 <!--
@@ -129,6 +149,8 @@ optional.
 
 - What is out of scope for this document?
 -->
+
+- streamline the purchase flow for customers
 
 ## Proposal
 
@@ -142,6 +164,17 @@ real nitty-gritty.
 You might want to consider including the pros and cons of the proposed solution so that they can be
 compared with the pros and cons of alternatives.
 -->
+
+Start by just having a purchase flow on customers.staging.gitlab.com and documenting the purchase flow in the handbook.
+The same as for [GitLab Enterprise Licenses](https://handbook.gitlab.com/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members). 
+
+Automate the license provisioning process to be able to control it via the GDK and hide it from developers
+
+Questions:
+- Do we provide an option to submit an already existing license?
+- How are licenses rotated?
+- How are new licenses created?
+- How do we store licenses for when data is reset?
 
 ## Design and implementation details
 
@@ -169,6 +202,9 @@ Diagrams authored in GitLab flavored markdown are preferred. In cases where
 that is not feasible, images should be placed under `images/` in the same
 directory as the `index.md` for the proposal.
 -->
+- Use the GitLab account of the respectiv GDK user to authenticate and retrieve a GitLab license.
+- Store the license encrypted in the file system of the user.
+- Add the license automatically when seeding or resetting data for GitLab.
 
 ## Alternative Solutions
 
@@ -178,3 +214,11 @@ each alternative solution/path.
 
 "Do nothing" and its pros and cons could be included in the list too.
 -->
+
+Have a single enterprise license shared across all engineers in the organisation
+
+Questions:
+- Who owns the license?
+- How is the access to a license granted?
+- Is the license generated through the so far established path?
+- How do we guarantee a smooth license rotation? 
