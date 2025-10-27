@@ -33,7 +33,7 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
 - **Compliance**: Improved user management  and audit logs to simplify compliance workflows.
 - **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
-- **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as SaaS users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
+- **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as .com users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
 
 ## Objectives
 
@@ -57,7 +57,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 **Operational Excellence**
 
-- **Automate at scale:** Support GitLab's daily deployments with automated workflows that trigger gate state changes based on predefined success criteria.
+- **Automate at scale:** Support GitLab's auto-deployments with automated workflows that trigger gate state changes based on predefined success criteria.
 - **Democratize feature management:** Provide intuitive self-service tools allowing any team to create, configure, and retire feature gates independently.
 
 **Development Productivity & Analytics**
@@ -293,11 +293,10 @@ Each GitLab offering operates an independent observability stack to meet privacy
 
 | Platform                      | Observability Setup                                | Data Control                  |
 | ----------------------------- | -------------------------------------------------- | ----------------------------- |
-| **GitLab.com**                | Central multi-tenant stack | GitLab                        |
-| **Dedicated (Commercial)**    | One stack per tenant                 | Tenant-scoped, GitLab-managed |
-| **Dedicated (Public Sector)** | Local, air-gapped stack per tenant   | Operator-controlled           |
-| **Self-Managed**              | Instance-local stack          | Customer-controlled           |
-| **JiHu**                      | Independent regional stack           | JiHu                          |
+| **GitLab.com**                | Central multi-tenant stack                         | GitLab                        |
+| **Dedicated (Commercial)**    | One stack per tenant                               | Tenant-scoped, GitLab-managed |
+| **Dedicated (Public Sector)** | Local, air-gapped stack per tenant                 | Operator-controlled           |
+| **Self-Managed**              | Instance-local stack                               | Customer-controlled           |
 
 The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting offering boundaries.
 
