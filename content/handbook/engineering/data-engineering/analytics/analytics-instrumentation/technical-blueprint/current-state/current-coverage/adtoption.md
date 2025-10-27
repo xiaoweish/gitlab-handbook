@@ -7,7 +7,7 @@ description: "How good is the instrumentation coverage across teams and categori
 
 This [Current Metrics](https://10az.online.tableau.com/#/site/gitlab/views/AnalyticsInstrumentationCoverage/CurrentMetrics?:iid=1) tab within the [Analytics Instrumentation Coverage](https://10az.online.tableau.com/#/site/gitlab/workbooks/2437638/views) dashboard provides an overview of the coverage of metrics across the GitLab product. This page presents an aggregated view of the data displayed in the [Metrics Dictionary](https://metrics.gitlab.com/). 
 
-The catetories listed in the dashboard are described in the [product categories](https://handbook.gitlab.com/handbook/product/categories/) handbook page, and sourced from the [categories.json](https://about.gitlab.com/categories.json) file. The [categories lookup](https://handbook.gitlab.com/handbook/product/categories/lookup/) page provides a lookup table with the details around each product category.
+The catetories listed in the dashboard are described in the [product categories](/handbook/product/categories/) handbook page, and sourced from the [categories.json](https://about.gitlab.com/categories.json) file. The [categories lookup](/handbook/product/categories/lookup/) page provides a lookup table with the details around each product category.
 
 Selecting the `Product Categories` dimension and the `Total Metric Count` metric gives a breakdown of the different metrics by each category.
 
