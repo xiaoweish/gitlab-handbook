@@ -41,7 +41,7 @@ An Incident is an unplanned service disruption or degradation affecting GitLab.c
 
 ### PagerDuty
 
-We use PagerDuty to keep track of emergencies raised by GitLab customers. For any [customer emergency](#emergencies), you will receive a notification in the `#support_self-managed`.
+We use PagerDuty to keep track of emergencies raised by GitLab customers. For any [customer emergency](#emergencies), there will be a notification in `#support_us-government`.
 
 ### PagerDuty Status
 
@@ -51,18 +51,11 @@ We use PagerDuty to keep track of emergencies raised by GitLab customers. For an
 
 **Note:** "Resolved" in PagerDuty does not mean the underlying issue has been resolved.
 
-### Slack Handles
-
-You can use the following Slack handles to reach out to the assigned CEOC engineer.
-
-- **@ceoc** - If you need to reach out to the current on-call engineer.
-- **@ceoc-next** - If you need to reach out to the next on-call engineer. This is useful for scenarios where advanced communication would be beneficial like during warm handovers.
-
 ## Key Responsibilities for Customer Emergency On-Call
 
 When serving as the Customer Emergency On-Call (CEOC) engineer, follow these key principles to ensure clear ownership and accountability:
 
-1. **Take Assignment**: Immediately assign yourself to any emergency ticket you acknowledge and begin working on. This establishes you as the Directly Responsible Individual (DRI) and ensures clear ownership throughout the emergency response process.
+1. **Take Assignment**: Zendesk will assign any emergency ticket send a response on. This establishes you as the Directly Responsible Individual (DRI) and ensures clear ownership throughout the emergency response process.
 
 2. **Document Everything**: Keep thorough notes in both Slack threads and the ticket to maintain transparency, reproducibility, and enable asynchronous collaboration.
 
