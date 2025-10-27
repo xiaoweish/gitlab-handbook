@@ -47,9 +47,10 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>Choose your preferred language</li>
       <li>Select your country or region</li>
+      <li>On the Transfer Your Data to This Mac screen, select <b>Set up as new</b></li>
       <li>Choose accessibility options (or click <b>Not Now</b>)</li>
       <li>Select your WiFi network</li>
-      <li>On the **Remote Management** screen, click <b>Enroll</b>/li>
+      <li>On the **Remote Management** screen, click <b>Enroll</b></li>
     </ol>
   </li>
   <li>Log into GitLab Okta:
@@ -74,6 +75,7 @@ You will receive an Okta activation email in your personal email. This is the fi
       <li>Click <b>Continue</b></li>
     </ol>
   </li>
+  <li>Agree to the Apple Terms and Conditions</li>
   <li>Configure system settings:
     <ol type="a">
       <li>On the <b>Enable Location Services</b> screen, check <b>Enable Location Services on this Mac</b></li>
