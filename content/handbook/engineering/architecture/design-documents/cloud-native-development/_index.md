@@ -103,6 +103,9 @@ problem is not well-defined or design details not yet established.
 
 ### Goals
 
+- Make development setups more stable through reproducibility.
+- Allow GDK services to run in isolated runtimes.
+
 <!--
 List the specific goals / opportunities of the document.
 
@@ -112,6 +115,8 @@ List the specific goals / opportunities of the document.
 -->
 
 ### Non-Goals
+
+- Create parity with production environments.
 
 <!--
 Listing non-goals helps to focus discussion and make progress. This section is
