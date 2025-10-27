@@ -13,8 +13,11 @@ Selecting the `Product Categories` dimension and the `Total Metric Count` metric
 
 ## Observations
 
+### Product category information is missing in more than half of the metrics, but we have ways to attribute them.
+
 - Currently there are a total of 4522 metrics
 - Out of these, 4010 metrics are active.
+- The metrics are owned by 39 distinct groups, across 16 stages and 11 sections. 
 - Out of the 4010 active metrics, 111 metrics do not have any section+stage+group information.
 - Out of 4010 active metrics, 2134 metrics do not have any product category information. 
 - Out of 2134 metrics without any product category information, only 5 metrics are missing the team information as well.
