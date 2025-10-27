@@ -13,12 +13,12 @@ Use this content library as a resource whenever you're acting as a talent ambass
 
 ## Quick facts
 
-| Fact | To date 2022-09-28 |
+| Fact | To date 2025-10-27 |
 | ------ | ------ |
 | Headcount | 2,500+ |
-| Countries | 62 |
+| Countries | 65 |
 | Remote team members | 100% |
-| Pets | 330+ |
+| Pets | 370+ |
 
 Source: [GitLab team page](/handbook/company/team/)
 
