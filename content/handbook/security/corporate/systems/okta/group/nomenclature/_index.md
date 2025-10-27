@@ -24,14 +24,28 @@ Okta Groups need to follow standardized naming conventions for better discovery,
 
 **Example:** `app.salesforce.prod.account_exec_emea`
 
-### App approver group
+### App approver groups
 
 `corpsys.approver.{system}`
 
 **Example:** `corpsys.approver.salesforce`
 
-### App provisioner group
+### App provisioner groups
 
 `corpsys.provisioner.{system}`
 
 **Example:** `corpsys.provisioner.salesforce`
+
+### Okta Administrator role groups
+
+`admin.{role_name}`
+
+**Example:** `admin.group_admin`
+
+### Okta Policy groups
+
+`policy.auth.{descriptor}`
+`policy.factors.{descriptor}`
+
+**Example:** `policy.auth.employees`
+
