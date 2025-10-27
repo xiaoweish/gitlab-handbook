@@ -82,100 +82,172 @@ The framework is designed to meet modern software delivery needs-including multi
 - **Integrated Monitoring & Analytics:** Real-time dashboards and alerting to track feature health, adoption, and impact, enabling data-driven decision making and rapid incident response.
 - **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
 
-### Architectural Overview & Deployment Model
+### Deployment Model
 
-The deployment of the **Feature Gates Centralized Service (FGCS)** is adapted for each GitLab environment to meet its **privacy, compliance, and operational** requirements.
-While the **Global FGCS** defines and signs all feature gate configurations, each environment operates its own control or caching layer for resilience and governance.
+**Centrialised-first Model** - A single global service (FGCS) managed by GitLab, acts as the authoritative control plane for all connected environments. Local proxies cache and evaluate gates, but all definitions, signing, and updates originate from the same central service.
+This applies for GitLab.com, Dedicated Commercial, non-air-gapped Government, connected Self-managed deployments.
 
-#### GitLab.com (Multi-tenant SaaS)
+Air-gapped installations (where customers demand or require it) are out of scope in this model, those instances (e.g. air-gapped self-managed and Dedicated Gov) will fall back to packaged/default gate values.
 
-- **Model:** Global, centralized FGCS operated by GitLab.
-- **Purpose:** Deliver fast, consistent feature gating across all Cells while minimizing latency and inter-cell dependencies.
-- **Architecture Highlights:**
+```mermaid
+flowchart TB
 
-  - Each Cell runs a lightweight **Local Gate Proxy** that caches feature states and metadata.
-  - The proxy enables low-latency, fault-tolerant gate evaluations, reducing direct calls to FGCS.
-- **Workflow:**
+%% --- GLOBAL CONTROL PLANE ---
+subgraph Global["🧭 Global Control Plane (GitLab-managed)"]
+    FGCS[(🌐 Global FGCS<br/>Feature Gates Centralized Service)]:::core
+    FGObs[(📈 FGObs<br/>Observability Index & Metadata Correlation)]:::data
+    FGCS --> FGObs
+end
 
-  1. Global FGCS pushes signed configuration bundles or deltas to each Cell's Local Gate Proxy.
-  2. The proxy serves gate states to SDKs within that Cell (Rails, Gitaly, Workhorse, etc.).
-  3. SDKs perform local gate evaluations.
-  4. Proxies aggregate metrics and heartbeats and report back to the Global FGCS.
+%% --- GITLAB.COM / CELLS ---
+subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
+    direction TB
+    ProxyCell1[(Local Gate Proxy<br/>per Cell)]:::infra
+    SDKsSaaS[(Feature Gate SDKs<br/>Rails, Gitaly, Workhorse)]:::client
+    ProxyCell1 --> SDKsSaaS
+end
 
-#### GitLab Dedicated - Commercial
+%% --- DEDICATED COMMERCIAL ---
+subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
+    direction TB
+    SW[(Switchboard<br/>Ops Control Layer)]:::infra
+    ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
+    SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
+    SW --> ProxyTenant --> SDKsComm
+end
 
-- **Model:** **Two-tier control plane** (FGCS → Switchboard → Tenant Proxy).
-- **Purpose:** Provide centralized governance with per-tenant isolation and operational control.
-- **Architecture Highlights:**
+%% --- DEDICATED GOV (CONNECTED) ---
+subgraph DedicatedGov["🏛️ GitLab Dedicated – Public Sector (Connected Mode)"]
+    direction TB
+    GovProxy[(Local Gate Proxy<br/>Controlled Connectivity)]:::infra
+    SDKsGov[(Feature Gate SDKs)]:::client
+    GovProxy --> SDKsGov
+end
 
-  - **FGCS** defines global feature gates.
-  - **Switchboard** acts as an operational and policy layer that filters, signs, and distributes per-tenant configurations.
-  - Each tenant runs a **Local Gate Proxy** serving SDK queries within its isolated environment.
-  - Tenant Admins can enable or disable gates locally within permitted policy boundaries.
-- **Workflow:**
+%% --- SELF-MANAGED (CONNECTED) ---
+subgraph SelfManaged["🏠 GitLab Self-managed (Connected)"]
+    direction TB
+    SMProxy[(Local FGCS / Proxy<br/>Connected Mode)]:::infra
+    SDKsSM[(Feature Gate SDKs)]:::client
+    SMProxy --> SDKsSM
+end
 
-  1. FGCS syncs signed configurations to **Switchboard**.
-  2. Switchboard validates, signs, and pushes tenant-specific bundles to each **Local Gate Proxy**.
-  3. SDKs query the proxy for gate evaluations.
-  4. Tenant Admin overrides are applied locally and reported upstream.
-  5. Metrics and change logs flow from proxies → Switchboard → FGCS.
+%% --- AIR-GAPPED (OUT OF SCOPE) ---
+subgraph AirGapped["🚫 Air-gapped / Offline (Out of Scope)"]
+    direction TB
+    LocalFGCS[(Local FGCS Instance<br/>Manual Manifests / Packaged Configs)]:::core
+    SDKsAir[(Feature Gate SDKs)]:::client
+    LocalFGCS --> SDKsAir
+end
 
-#### GitLab Dedicated - Public Sector / Gov
+%% --- DEVELOPMENT / GDK ---
+subgraph Dev["🧩 GDK / Development & Testing"]
+    direction TB
+    LocalDevFGCS[(Ephemeral FGCS<br/>Containerized / Namespace)]:::core
+    SDKsDev[(Feature Gate SDKs<br/>Dev / CI)]:::client
+    LocalDevFGCS --> SDKsDev
+end
 
-- **Model:** **Air-gapped, standalone FGCS** per tenant.
-- **Purpose:** Guarantee complete isolation, data sovereignty, and compliance with regulatory frameworks (e.g., FedRAMP, DoD SRG).
-- **Architecture Highlights:**
+%% --- CONNECTIONS ---
+FGCS -->|API Sync - Signed Configs| ProxyCell1
+FGCS -->|Signed Bundles via Switchboard| SW
+SW -->|Tenant Sync| ProxyTenant
+FGCS -->|Controlled Sync e.g. mTLS - Signed| GovProxy
+FGCS -->|Optional Sync e.g. mTLS - Signed| SMProxy
+FGCS -->|Sandbox Configs| LocalDevFGCS
+%% Note: Air-gapped FGCS instances operate offline with no sync
 
-  - Feature gate configurations are **created, validated, and signed centrally**, then **manually transferred** into the tenant environment.
-  - A **Local FGCS** operates fully offline to evaluate gates for in-cluster SDKs.
-- **Workflow:**
+%% --- STYLES ---
+classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
+classDef infra fill:#fcd34d,stroke:#92400e,color:#000;
+classDef client fill:#fef9c3,stroke:#78350f,color:#000;
+classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
-  1. Global FGCS generates and signs gate manifests.
-  2. **SecureOps** packages and re-signs them for integrity verification.
-  3. Operators perform a **manual, audited transfer** (e.g., encrypted USB or controlled SFTP).
-  4. Local FGCS imports and verifies the manifests, then serves SDK queries offline.
-  5. Optional: Audit logs and metrics are exported manually for compliance review.
+```
 
-#### GitLab Self-Managed
+| Deployment Type                      | Proposed Topology                                                                                                                                                        | Maintenance & Updates                                                                             |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **GDK / Development**                | Local, ephemeral FGCS instance (containerized or namespace-scoped) running alongside the GDK installation for safe local testing.                                            | Maintained automatically by CI or developer environments; updated continuously from main branch.      |
+| **GitLab.com (SaaS)**                | Global FGCS deployed on independent GitLab-managed infrastructure. Local **Gate Proxies** per Cell cache and serve feature states for performance and fault tolerance.       | Managed and updated by GitLab Infrastructure through continuous delivery.        |
+| **GitLab Dedicated – Commercial**    | Central FGCS pushes **signed, tenant-scoped bundles** via **Switchboard** to each instance. Each tenant operates a **Local Gate Proxy** serving SDKs and collecting metrics. | FGCS maintained by GitLab Infra; Switchboard and tenant proxies managed by Dedicated Ops.             |
+| **GitLab Dedicated – Public Sector (non-air-gapped)** | **Connected Gov mode**: tenant allows tightly controlled outbound connectivity (mTLS, IP whitelist, SSO+approval). Central FGCS syncs signed bundles; local cache & policies apply.             | Central FGCS managed by GitLab Infra; tenant operators manage local policy, change control and caching.                                                               |
+| **Self-Managed (non-air-gapped)**                     | **Connected self-managed mode**: self-managed instances optionally connect to Central FGCS (+ mTLS, signed configs) for live gate updates. If connectivity unavailable, local fallback applies. | Central FGCS signs configs; updates shipped live when connected. Customer admins maintain instance and local overrides; release bundle still available for offline upgrades. |
 
-- **Model:** **Embedded FGCS** packaged within each GitLab release (no external control plane).
-- **Purpose:** Allow fully autonomous operation with local control and policy-enforced admin overrides.
-- **Architecture Highlights:**
+Supporting air-gapped installations would require each tenant/instance to run its own autonomous FGCS instance, federated through schema consistency and optional metadata exchange.
 
-  - The Embedded FGCS and signed gate configurations are shipped as part of the release bundle.
-  - Self-managed Admins may apply local overrides within permitted scopes.
-  - All evaluations and logs remain local to the instance.
-- **Workflow:**
+```mermaid
+flowchart TB
 
-  1. Global FGCS validates and signs gate configurations for each release.
-  2. The signed manifest is distributed within the GitLab release package.
-  3. On startup or upgrade, the Embedded FGCS verifies signatures, loads configurations, and applies admin overrides.
-  4. SDKs query the local FGCS for evaluations; no external connectivity is required.
+%% --- GLOBAL CONTROL PLANE ---
+subgraph Global["🧭 Global Control Plane (GitLab-managed)"]
+    FGCS[(🌐 Global FGCS<br/>Feature Gates Centralized Service)]:::core
+    FGObs[(📈 FGObs<br/>Observability Index & Metadata Correlation)]:::data
+    FGCS --> FGObs
+end
 
-#### JiHu (GitLab China)
+%% --- GITLAB.COM / CELLS ---
+subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
+    direction TB
+    ProxyCell1[(Local Gate Proxy<br/>per Cell)]:::infra
+    SDKsSaaS[(Feature Gate SDKs<br/>Rails, Gitaly, Workhorse)]:::client
+    ProxyCell1 --> SDKsSaaS
+end
 
-- **Model:** **Fully independent FGCS instances** operated by JiHu within mainland China.
-- **Purpose:** Ensure regulatory compliance and performance within the Chinese network boundary.
-- **Architecture Highlights:**
+%% --- DEDICATED COMMERCIAL ---
+subgraph DedicatedComm["🔐 GitLab Dedicated – Commercial"]
+    direction TB
+    SW[(Switchboard<br/>Ops Control Layer)]:::infra
+    ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
+    SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
+    SW --> ProxyTenant --> SDKsComm
+end
 
-  - JiHu operates its own centralized FGCS for **gitlab.cn SaaS**.
-  - SDKs connect exclusively to JiHu-managed infrastructure.
-  - JiHu's **self-managed and dedicated** offerings follow the same air-gapped or embedded FGCS models, with manifests signed and distributed by JiHu.
+%% --- DEDICATED GOV ---
+subgraph DedicatedGov["🏛️ GitLab Dedicated – Public Sector (Air-gapped)"]
+    direction TB
+    LocalFGCS[(Local FGCS Instance<br/>Offline Control Plane)]:::core
+    SDKsGov[(Feature Gate SDKs)]:::client
+    LocalFGCS --> SDKsGov
+end
 
-#### Development / Testing Environments
+%% --- SELF-MANAGED ---
+subgraph SelfManaged["🏠 GitLab Self-managed"]
+    direction TB
+    EmbeddedFGCS[(Embedded FGCS<br/>Packaged in GitLab Release)]:::core
+    SDKsSM[(Feature Gate SDKs)]:::client
+    EmbeddedFGCS --> SDKsSM
+end
 
-- **Model:** **Ephemeral, sandboxed FGCS instances** per developer, pipeline, or staging environment.
-- **Purpose:** Enable safe, isolated feature gate experimentation without risk to production or shared environments.
-- **Architecture Highlights:**
+%% --- DEVELOPMENT / GDK ---
+subgraph Dev["🧩 GDK / Development & Testing"]
+    direction TB
+    LocalDevFGCS[(Ephemeral FGCS<br/>Containerized / Namespace)]:::core
+    SDKsDev[(Feature Gate SDKs<br/>Dev / CI)]:::client
+    LocalDevFGCS --> SDKsDev
+end
 
-  - Developers or CI jobs can spin up transient FGCS containers or namespaces (e.g., CNG images).
-  - Long-lived environments such as *Staging* maintain persistent FGCS instances (e.g., `fgcs.staging.gitlab.com`).
-- **Workflow:**
+%% --- CONNECTIONS ---
+FGCS -->|Signed Configs / API Sync| ProxyCell1
+FGCS -->|Signed Bundles via Switchboard| SW
+SW -->|Tenant Sync| ProxyTenant
+FGCS -->|Manual Signed Manifests| LocalFGCS
+FGCS -->|Packaged Configs| EmbeddedFGCS
+FGCS -->|Sandbox Configs| LocalDevFGCS
 
-  1. CI or developer environment starts a sandboxed FGCS.
-  2. SDKs connect to that isolated instance for evaluation.
-  3. Gate states and metrics remain scoped to the test namespace.
-  4. Upon environment teardown, data is discarded automatically.
+%% --- STYLES ---
+classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
+classDef infra fill:#fcd34d,stroke:#92400e,color:#000;
+classDef client fill:#fef9c3,stroke:#78350f,color:#000;
+classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
+
+```
+
+| Deployment Type                                   | Proposed Topology (centralised-first)                                                                                                                                                      | Maintenance & Updates                                                                                                                                                    |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                      
+| **GitLab Dedicated – Public Sector (air-gapped)** | Fully isolated **Local FGCS instance** per environment. Feature gate bundles delivered as **signed YAML manifests** via secure, audited manual transfer.                     | Local FGCS operated by tenant or government operators; GitLab provides signed manifests and binaries. |
+| **Self-managed (air-gapped)**                     | **Embedded FGCS** packaged with GitLab releases (Omnibus / Helm). Runs locally and evaluates gates offline; no dependency on Global FGCS.                                    | Maintained by customer admins as part of normal GitLab upgrades; updated with each release.           |
+
+A federated FGCS deployment requires joint evaluation by compliance, product, and engineering teams to balance ROI, operational overhead, and compliance obligations before implementation.
 
 ## Framework Pillars
 
