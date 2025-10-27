@@ -1,8 +1,8 @@
 ---
-# CSM to CSE+ Account Transition Process
+title: "CSM to CSE+ Account Transition Process"
 ---
 
-## Overview
+**Overview**
 
 This process transitions customer accounts from dedicated CSM engagement to the CSE+ pooled support model.
 
