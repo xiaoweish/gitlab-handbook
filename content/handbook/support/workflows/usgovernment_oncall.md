@@ -6,9 +6,9 @@ description: "Describes the role and responsibilities for US Government On-Call 
 
 ## Introduction
 
-Support Engineers in the Customer Emergencies rotation coordinate operational emergencies from GitLab customers.
+Support Engineers in the US Government Emergencies rotation coordinate operational emergencies from GitLab customers.
 
-The Customer Emergencies rotation is one of the rotations that make up [GitLab Support On-call](/handbook/support/on-call/).
+The US Government Emergencies rotation is one of the rotations that make up [GitLab Support On-call](/handbook/support/on-call/).
 
 ## Things to Know
 
@@ -20,7 +20,7 @@ To be added to the Customer Emergency On Call Rotation, you should have first co
 
 #### Considerations in AMER
 
-Customer Emergency shifts are 12-hour long.
+Customer Emergency shifts are 12-hours long, 8a-8p / 8p-8a (Eastern).
 
 ### Emergencies
 
