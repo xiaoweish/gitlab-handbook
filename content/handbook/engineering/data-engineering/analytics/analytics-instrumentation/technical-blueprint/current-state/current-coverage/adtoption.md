@@ -1,6 +1,6 @@
 ---
-title: Adoption Across Features
-description: "How good is the instrumentation coverage by stage, section and categories"
+title: Adoption Across Teams and Categories
+description: "How good is the instrumentation coverage across teams and categories"
 ---
 
 ## Overview
