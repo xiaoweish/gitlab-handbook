@@ -19,6 +19,20 @@ Feature development is expected to pass through all phases to achieve specified 
 
 As teams leverage the product development flow, they may find that certain strategies/tactics are serving their teams well toward success. Therefore, we welcome MRs to this page, so we can create a robust playbook of options to build valuable features for customers. All team members are encouraged to follow the [change process](#contributing-to-this-page) for this page to share their best practices.
 
+## Security Requirements by Maturity Stage
+
+Features must meet security requirements appropriate to their maturity stage. This page covers the product development workflow; for detailed security gate requirements, approval processes, and operational guidance, see:
+
+- **Customer-facing policy:** [Development Stages Support Policy](https://docs.gitlab.com/policy/development_stages_support/) (what customers can expect)
+- **Internal operational guidance:** [Feature Maturity Security Gates](/handbook/security/product-security/feature-maturity-security-gates/) (how teams implement requirements)
+
+Key security concepts integrated throughout this workflow:
+
+- **Explicit opt-in:** Pre-GA features must be disabled by default; users must explicitly enable them
+- **Tenant isolation:** Multi-tenant features must not allow opt-in users to create risk for other tenants
+- **Incident response test:** Features shouldn't ship with risks that would trigger urgent post-GA patching
+- **Exception governance:** Deviations from security requirements require VP or E-Group approval with documented risk acceptance
+
 ## But Wait, Isn't This Waterfall?
 
 No. Although the phases described on this page appear to be independent and linear, they are not. They're presented in this way for simplicity and ease of navigation. At GitLab, we do not promote working in a linear manner. Phases in the product development lifecycle may overlap or occur in parallel.
@@ -152,8 +166,8 @@ The growth of a world class product is built from a well maintained backlog. Pro
 
 | Outcomes | Activities |
 |----------|------------|
-| <i aria-hidden="true" style="color:rgb(252,109,38); font-size:1.25em" class="fab fa-gitlab fa-fw"></i>**Up to date issues and epics**: At GitLab, issues are the single source of truth for any change to the product. Keeping these up to date increases efficiency and transparency by allowing all team members to understand the planned work. | - Create issues in response to a [sensing mechanism](/handbook/product/product-processes/sensing-mechanisms/). Consider using the *Problem Validation* issue template for new features. <br/>- Review issue discussions and update relevant info in the description. <br/>- Keep metadata (such as labels) up-to-date. <br/>- Actively respond to stakeholder comments. <br/>- Transfer discussion notes, and external information to the issue (as links or discussion/description details). |
-| <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i>[**Prioritized backlog**](/handbook/product-development/programs/backlog/): The issue and epic backlog is the primary signal stakeholders use to know what's "up next" for a group. The backlog is also the queue for a group to work from, as features progress through the Product Development Flow phases. This queue is kept up to date with milestones and rank ordering on issue boards. | - Regular review of issue prioritization (such as issue board ordering and milestone assignment). <br/>- Align prioritized backlog to category direction and category maturity state. <br/>- Consider using the [RICE formula](https://www.productplan.com/glossary/rice-scoring-model/) to help make prioritization tradeoffs.<br/>- Consider holding [prioritization sessions](/handbook/product/product-processes/#prioritization-sessions) to collect priority feedback from stable counterparts as there are [other DRIs for bug and maintenance work](/handbook/product/product-processes/). |
+| <i aria-hidden="true" style="color:rgb(252,109,38); font-size:1.25em" class="fab fa-gitlab fa-fw"></i>**Up to date issues and epics**: At GitLab, issues are the single source of truth for any change to the product. Keeping these up to date increases efficiency and transparency by allowing all team members to understand the planned work. | - Create issues in response to a [sensing mechanism](/handbook/product/product-processes/sensing-mechanisms/). Consider using the *Problem Validation* issue template for new features. <br/>- Review issue discussions and update relevant info in the description. <br/>- Keep metadata (such as labels) up-to-date. <br/>- Actively respond to stakeholder comments. <br/>- Transfer discussion notes, and external information to the issue (as links or discussion/description details). |
+| <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i>[**Prioritized backlog**](/handbook/product-development/programs/backlog/): The issue and epic backlog is the primary signal stakeholders use to know what's "up next" for a group. The backlog is also the queue for a group to work from, as features progress through the Product Development Flow phases. This queue is kept up to date with milestones and rank ordering on issue boards. | - Regular review of issue prioritization (such as issue board ordering and milestone assignment). <br/>- Align prioritized backlog to category direction and category maturity state. <br/>- Consider using the [RICE formula](https://www.productplan.com/glossary/rice-scoring-model/) to help make prioritization tradeoffs.<br/>- Consider holding [prioritization sessions](/handbook/product/product-processes/#prioritization-sessions) to collect priority feedback from stable counterparts as there are [other DRIs for bug and maintenance work](/handbook/product/product-processes/). |
 
 ### Validation phase 2: Problem validation
 
@@ -217,6 +231,7 @@ To start the Solution Validation phase, the DRI applies the `workflow::solution 
 |----------|------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **High confidence in the proposed solution**: Confidence that the jobs to be done outlined within the problem statement can be fulfilled by the proposed solution. | - Gather feedback from relevant stakeholders. <br>- Follow [solution validation guidance](/handbook/product/ux/ux-research/solution-validation-and-methods/) to gather feedback. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Documented Solution validation Learnings**: The results of the solution validation is communicated to and understood by team members. | - Document solution validation findings as [insights in Dovetail](/handbook/product/ux/dovetail/). <br>- Update the [opportunity canvas](/handbook/product/product-processes/#opportunity-canvas) (if used) with relevant insights. <br>- Update issue or epic description to contain or link to the findings. |
+| **Security and compliance considerations documented**: Non-functional security requirements are identified and planning begins for Beta/GA transitions. | - Review [Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/legal-risk-checklist/) for compliance considerations<br>- Begin planning security release process if feature will reach Beta/GA<br>- Begin planning audit logging requirements if feature will process user data or handle authentication/authorization<br>- Engage AppSec for early architecture review if feature includes [security red flags](/handbook/security/product-security/feature-maturity-security-gates/#red-flags-requiring-early-security-engagement): authentication changes, external integrations, AI/ML with customer data, cryptographic operations<br>- Consider multi-tenant isolation requirements for SaaS deployment |
 
 ## Build track
 
@@ -231,6 +246,8 @@ The build track is where we plan, develop, and deliver value to our users by bui
 **What:**
 
 ✅ **Release** to a subset or full set of customers as appropriate.
+
+✅ **Ensure** security requirements for target maturity stage are met before launch.
 
 ✅ **Assess** UX, functional, technical performance, and customer impact.
 
@@ -269,6 +286,7 @@ During this phase, it's important to keep Application Security Engineers informe
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Well-scoped MVC issues** - Issues are the [SSOT](/handbook/values/#single-source-of-truth) for all feature development. | - Refine issues into something that can be delivered within a single milestone<br>- Open follow on issues to track work that is de-prioritized<br>- Promote existing issues to Epics and open implementation issues for the upcoming milestone<br>- Review feature issues with contributors<br>- Consider scheduling a POC or engineering investigation issue<br>- Make scope tradeoffs to reach for a [right-sized MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)<br>- Request an issue review to ensure communication is clear and have proposed the [right iteration plan](/handbook/product/product-processes/#iteration-strategies) to execute on the solution. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Prioritized Milestone** - The team should understand what issues should be delivered during the next milestone  | - The DRI sets `workflow::ready for development`, `type::`, and a milestone signaling intent to prioritize <br> - The DRI applies `Deliverable` label signaling acceptance of issue in the next milestone - DRI creates a planning issue                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Defined Plan** - DRI ensures they are able to understand and effectively plan their own capacity before engineering is truly underway.| Coordinated Planning                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Security readiness for target maturity stage**: Team confirms feature can meet security requirements for intended maturity stage (Experimental/Beta/GA). | - Confirm opt-in mechanism design (feature flags, admin settings, user preferences)<br>- Validate tenant isolation approach for multi-tenant deployments<br>- If targeting Beta: Confirm security release process plan is documented<br>- If targeting Beta: Confirm audit logging plan is documented<br>- If targeting GA: Request security review (2-3 sprints lead time via [Security Review Framework](/handbook/security/product-security/security-review-framework/))<br>- Review exception process if gaps identified: [Feature Maturity Security Gates: Exception Process](/handbook/security/product-security/feature-maturity-security-gates/#exception-process) |
 |**Implementation Issue Refinement** - Some teams have found it useful to treat issue refinement as a separate, iterative task from planning breakdown. This separation allows them to focus backlog refinement on the aspects of the original feature that will be delivered first.| - Further refine implementation issues identified in the `workflow::planning breakdown` step by  additionally applying `workflow::refinement`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
 ### Build phase 2: Develop & Test
@@ -289,7 +307,11 @@ The develop and test phase is where we build the features, address bugs or techn
 
 This phase begins after work has been broken down, and [prioritized](/handbook/product/product-processes/) in Phase 1. Work is completed in priority order as set at the beginning of the milestone. The DRI will assign an issue to an engineer who is responsible for building the feature or addressing a bug or maintenance issue. An engineer can also self-serve and pick up the next priority order issue from the `workflow::ready for development` queue on their team's board. That engineer will update its `workflow::` label to indicate where it's position in the [development process](/handbook/engineering/workflow/#basics).
 
-When an issue is in `workflow::in review`, the Application Security Engineer would help validate the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
+When an issue is in `workflow::in review`, the Application Security Engineer validates risk mitigations through the [non-blocking application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
+
+**For features targeting GA:** Security review must be completed before GA launch. If timeline does not allow for complete review, engage VP Product Security early to discuss exception process and E-Group approval requirements. See [Feature Maturity Security Gates: Completed Security Review](/handbook/security/product-security/feature-maturity-security-gates/#1-completed-security-review).
+
+**For features with security requirements:** Ensure audit logging instrumentation is implemented if feature is targeting Beta or GA. See [Feature Maturity Security Gates: Audit Logging](/handbook/security/product-security/feature-maturity-security-gates/#3-operational-audit-logging).
 
 Documentation for the work will be developed by the engineer and the Technical Writer (see [Documentation with code as a workflow](https://docs.gitlab.com/development/documentation/workflow/#documentation-with-code-as-a-workflow)). The Technical Writer should review the documentation as part of the development process. Items discovered during a documentation review should not block issues moving into the next phase. This may drive the creation of follow-on improvement MRs for the documentation, after release.
 
@@ -303,7 +325,7 @@ When an issue is in `workflow::verification`, the responsible engineer will [man
 | Outcomes | Activities |
 |----------|------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Feature is built** | - DRI checks that [definition of done](https://gitlab.com/gitlab-org/gitlab-foss/-/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done) is met<br/>- Provide regular status updates to stakeholders<br/>- Provide asynchronous updates to avoid status check-ins and synchronous stand-ups<br/> - Engineers follow the [engineering process](/handbook/engineering/workflow/#basics) to implement assigned issues. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Feature is tested** | - Engineers test features they implement (see [Definition of done](https://gitlab.com/gitlab-org/gitlab-foss/-/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done)).<br/>- DRI sets testing requirements on the issue.<br/>- DRI follows up on any specific test coverage changes necessary as an outcome of Quad Planning. <br/>- Technical Writers complete a [review](/handbook/product/ux/technical-writing/#reviews) of any developed documentation. <br/>- Application Security Engineer validates the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/). |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Feature is tested** | - Engineers test features they implement (see [Definition of done](https://gitlab.com/gitlab-org/gitlab-foss/-/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done)).<br/>- DRI sets testing requirements on the issue.<br/>- DRI follows up on any specific test coverage changes necessary as an outcome of Quad Planning. <br/>- Technical Writers complete a [review](/handbook/product/ux/technical-writing/#reviews) of any developed documentation. <br/>- Application Security Engineer validates the risk mitigations through the [non-blocking application security review process](/handbook/security/product-security/application-security/appsec-reviews/). |
 
 ### Build phase 3: Launch
 
@@ -347,45 +369,71 @@ After launch, the DRI should pay close attention to product usage data. This sta
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Benchmark the experience**: | Consider performing a [UX Scorecard](/handbook/product/ux/ux-scorecards/) to score and benchmark the usability of the experience in the product based on a core set of heuristics and create new issues when identifying opportunities for improvement. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Take action on Learnings**: After you understand the qualitative and quantitative impact, you can take action on your learnings by creating new issues or updating existing open issues with more information. | - Open new issues or revise existing open issues for [follow-on iterations](/handbook/product/product-processes/#iteration-strategies) and improvements. <br/>- Ensure you've captured feedback in issues or as updates to your direction pages. <br/>- If applicable, update your category maturity score and timeline. <br/>- Share learnings with your group and stage. <br/>- Consider sharing learnings with the broader team. <br/>- Coordinate with your [PMM](/job-families/marketing/product-marketing-manager/) to understand if there are any relevant Go-To-Market motions you should consider updating. <br/> - Update experiment follow-up issue with results and specific next steps. <br/>- Potentially create issues or MRs for updates to the documentation site, to provide useful information in advance of potential product updates related to learnings. |
 
-## Release stages guidelines
+## Release Stages and Security Requirements
 
-Teams should release features as generally available from the start unless there are strong reasons to release them as experimental, beta, or limited availability first.
+Features must meet security requirements appropriate to their maturity stage as defined in the [Development Stages Support Policy](https://docs.gitlab.com/policy/development_stages_support/).
 
-Product development teams should refrain from making changes that they believe
-could create significant risks or friction for GitLab users or the platform, such as:
+### Key Principles
 
-- Risking damage or exfiltration of existing production data accessed by our users.
-- Destabilizing other parts of the application.
-- Introducing friction into high Monthly Active User (MAU) areas.
+- Features should release as Generally Available unless there is a validated need for pre-GA deployment (problem validation, solution validation, controlled rollout)
+- Pre-GA features (Experimental/Beta) require explicit opt-in and cannot be enabled by default
+- Multi-tenant features must maintain tenant isolation to prevent opt-in users from creating risk for other tenants
+- Features must pass the **incident response test** before GA: "Would this risk trigger urgent patching if discovered post-GA?"
+
+### Security Gates by Maturity Stage
+
+| Stage | Security Requirements | Reference |
+|-------|----------------------|-----------|
+| **Experimental** | Explicit opt-in, tenant isolation (multi-tenant platforms), VP approval for Beta transition exceptions | [Policy: Experimental](https://docs.gitlab.com/policy/development_stages_support/#experiment) |
+| **Beta** | All Experimental requirements + documented plans for security release process and audit logging, E-Group approval for GA transition exceptions | [Policy: Beta](https://docs.gitlab.com/policy/development_stages_support/#beta) |
+| **Limited Availability** | Operational security release process, operational audit logging, runbook documentation | [Policy: Limited Availability](https://docs.gitlab.com/policy/development_stages_support/#limited-availability) |
+| **Generally Available** | Completed security review, no S1/S2 vulnerabilities without E-Group approval, operational security release process, operational audit logging | [Policy: GA](https://docs.gitlab.com/policy/development_stages_support/#generally-available) |
+
+For detailed operational guidance on security gates, see [Feature Maturity Security Gates](/handbook/security/product-security/feature-maturity-security-gates/).
+
+Product development teams should refrain from changes that could create significant risks:
+
+- Damage or exfiltration of production data
+- Platform destabilization
+- Friction in high MAU areas
+- Cross-tenant security or resource isolation violations
 
 ### Experiment features
 
 In addition to the [experiment details](https://docs.gitlab.com/policy/development_stages_support/#experiment) for users, experiments:
 
-- Are not by default a “scope” or feature-set, nor a “maturity” level or quality bar.
+- Are not by default a "scope" or feature-set, nor a "maturity" level or quality bar.
 - Are a tool project leads can use to validate their feature, most commonly to validate the **problem**.
 - Are not required, can be skipped and indeed should be skipped if the problem is already validated, for example via user research or other methods.
-- Shouldn’t be used as a way to get feedback on something that is broken.
-- Shouldn’t be used to release a feature early.
+- Shouldn't be used as a way to get feedback on something that is broken.
+- Shouldn't be used to release a feature early.
 - Not all experiments are expected to become GA.
 - experiments should follow the scientific method and use a templated structure.
 - Have a testable hypothesis you need an answer to with clear success/failure criteria defined in advance.
   - Design an experiment that has the ability to test that hypothesis.
   - Run the experiment for the shortest possible time period.
-  - Report the results of the experiment (even if it’s just a few lines).
+  - Report the results of the experiment (even if it's just a few lines).
   - Decide if the experiment was successful or not and next steps.
   - Should ideally last only 1-2 milestones.
-- TODO: [DRI needed] Telemetry requirements should be added or linked to here.
-- TODO: [DRI needed] UX requirements for experiment should be added or linked to here.
-- TODO: [DRI needed] Engineering requirements for experiment should be added or linked to here.
+
+**Security and operational requirements:**
+
+- **Opt-in mechanism:** Must be disabled by default; users must explicitly enable (feature flag, admin setting, user preference). See [Policy: Explicit opt-in definition](https://docs.gitlab.com/policy/development_stages_support/#terminology).
+- **Tenant isolation (multi-tenant platforms):** Must maintain tenant isolation such that users who opt-in do not create risk for other tenants. See [Feature Maturity Security Gates: Multi-Tenant Requirements](/handbook/security/product-security/feature-maturity-security-gates/#multi-tenant-platform-requirements).
+- **Internal testing (Customer Zero):** Features used for engineering validation follow standard experimental controls. Features affecting company-wide business processes require documented risk acceptance from Engineering and Security leadership. See [Customer Zero Requirements](/handbook/security/product-security/feature-maturity-security-gates/#customer-zero-internal-testing-requirements).
+- **Telemetry:** Experimental features should instrument usage tracking to validate hypotheses. Minimum: feature enablement events, core interaction events.
+- **UX requirements:** [UI must reflect experimental status](https://design.gitlab.com/usability/feature-management/#highlighting-feature-versions) with appropriate badges and warnings.
+- **Exception process:** Requires VP Product Security approval to move to Beta without meeting Beta requirements.
+
+**Additional requirements:**
+
 - Offer a way to opt in with minimal friction.
 - Link out to the [GitLab Testing Agreement](/handbook/legal/testing-agreement/) in the opt-in.
 - Have documentation that reflects that the feature is subject to the [GitLab Testing Agreement](/handbook/legal/testing-agreement/).
 - Have [UI that reflects the experiment status](https://design.gitlab.com/usability/feature-management/#highlighting-feature-versions).
 - Have a feedback issue to engage with internal and external users.
 - Not be announced in a release post.
-- Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments),
-  if needed.
+- Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments), if needed.
 
 All experimental features that [meet the review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review)
 must [initiate Production Readiness Review](/handbook/engineering/infrastructure/production/readiness/#process)
@@ -395,56 +443,80 @@ and complete the [experiment section in the readiness template](https://gitlab.c
 
 In addition to the [beta details](https://docs.gitlab.com/policy/development_stages_support/#beta) for users, beta features:
 
-- Are not by default a “scope” or feature-set, nor a “maturity” level or quality bar.
+- Are not by default a "scope" or feature-set, nor a "maturity" level or quality bar.
 - Are a tool project leads can use to validate their feature, most commonly to validate the solution.
 - Should be used when the problem is already validated and we have confidence in the solution but want to verify with customers.
 - Are not required, and can be skipped.
-- Shouldn’t be used as a way to get feedback on something that is broken.
-- Shouldn’t be used to release a feature early.
+- Shouldn't be used as a way to get feedback on something that is broken.
+- Shouldn't be used to release a feature early.
 - Have a high likelihood of becoming GA.
 - Project leads should consider using the CAB, EAP to recruit beta users.
 - Project leads should consider how external contributors can participate in betas.
 - Project leads running betas should define beta exit criteria, ideally before work begins and after discussion with UX and Engineering.
-- TODO: [DRI needed] Telemetry requirements should be added or linked to here.
-- TODO: [DRI needed] UX requirements for beta should be added or linked to here.
-- TODO: [DRI needed] Engineering requirements for beta should be added or linked to here.
+
+**Security and operational requirements:**
+
+- **Opt-in mechanism:** Must be disabled by default; users must explicitly enable. Cannot be enabled by default on any platform.
+- **Tenant isolation (multi-tenant platforms):** Must maintain tenant isolation such that users who opt-in do not create risk for other tenants.
+- **Security release process plan:** Must have documented and stakeholder-aligned plan for establishing security release process before GA. Plan must address vulnerability identification, tracking, coordinated disclosure, and patching. See [Policy: Beta security requirements](https://docs.gitlab.com/policy/development_stages_support/#beta).
+- **Audit logging plan:** Must have documented plan for implementing audit logging before GA. Plan must specify events logged, format, retention, access mechanisms, and integration points. See [Feature Maturity Security Gates: Audit Logging Plan](/handbook/security/product-security/feature-maturity-security-gates/#2-audit-logging-plan).
+- **Telemetry:** Beta features must instrument comprehensive usage tracking to validate solution effectiveness and inform GA readiness. Include feature adoption, engagement patterns, and error rates.
+- **UX requirements:** [UI must reflect beta status](https://design.gitlab.com/usability/feature-management/#highlighting-feature-versions) with appropriate badges.
+- **Exception process:** Requires E-Group approval to move to GA without meeting GA requirements.
+
+**Additional requirements:**
+
 - Have documentation that reflects the beta status.
 - Have [UI that reflects the beta status](https://design.gitlab.com/usability/feature-management/#highlighting-feature-versions).
 - Have a feedback issue to engage with internal and external users.
 - Be announced in a release post that reflects the beta status, if desired.
-- Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments),
-  if needed.
+- Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments), if needed.
 
 All beta features that [meet the review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review)
 must complete all sections up to and including the [beta section in the readiness template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#beta)
 by following the [Production Readiness Review process](/handbook/engineering/infrastructure/production/readiness/#process).
 
-### Publicly available features
+### Limited Availability Features
 
-Publicly available features must:
+Limited availability features are **production-ready** and follow the same security requirements as GA features, but may be deployed on a subset of platforms or with scale limitations during initial rollout.
 
-1. Meet the [review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review).
-1. Complete the [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness/).
-1. Complete all sections up to and including the [General availability section in the readiness template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#general-availability).
-1. TODO: [DRI needed] Terms and conditions (or other agreements and legal) added or linked here.
-1. TODO: [DRI needed] Telemetry requirements added or linked to here.
-1. TODO: [DRI needed] Audit event requirements added or linked to here.
-1. TODO: [DRI needed] Geo (disaster recovery) required added or linked to here.
-1. TODO: [DRI needed] SLA added or linked to here.
-1. TODO: [DRI needed] Support level customers can expect added or linked to here.
-1. TODO: [DRI needed] Security requirements added or linked to here.
-1. TODO: [DRI needed] Information on level and number of known bugs allowed added or linked to here.
-1. TODO: [DRI needed] Scalability requirements added or linked to here.
-1. TODO: [DRI needed] Availability requirements added or linked to here.
-1. TODO: [DRI needed] UX requirements added or linked to here.
-1. TODO: [DRI needed] Future deprecation commitments added or linked to here.
-1. TODO: [DRI needed] Readiness as a platform (API, etc) information added or linked to here.
+**Required before Limited Availability:**
 
-#### Generally Available
+- **Operational security release process:** Proven capability to handle vulnerability remediation without premature public disclosure. Must be operational (not just planned). See [Feature Maturity Security Gates: Security Release Process](/handbook/security/product-security/feature-maturity-security-gates/#2-operational-security-release-process).
+- **Operational audit logging:** Deployed capability for security teams to detect anomalous behavior and investigate incidents. Must provide programmatic access to security-relevant events. See [Feature Maturity Security Gates: Audit Logging](/handbook/security/product-security/feature-maturity-security-gates/#3-operational-audit-logging).
+- **Operational runbook documentation:** [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs) must exist for operational teams.
+- **Production Readiness Review:** Complete all sections up to and including [Limited Availability in PRR template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md).
 
-In addition to the publicly available criteria above, GA features:
+**Support and quality expectations:**
 
-1. Must be available on all GitLab platforms (GitLab.com, GitLab Self-Managed, GitLab Dedicated, GitLab Dedicated for Government).
+- [Fully supported](https://about.gitlab.com/support/statement-of-support/) with complete documentation
+- Complete user experience aligned with GitLab design standards
+- Adhere to vulnerability remediation SLOs
+
+### Generally Available Features
+
+**Required before General Availability:**
+
+In addition to all Limited Availability requirements above:
+
+- **Completed security review:** Security review scope determined by feature characteristics (customer-facing functionality, infrastructure impact, data access patterns). See [Security Review Framework](/handbook/security/product-security/security-review-framework/). Features with partially complete reviews require E-Group approval.
+- **No S1/S2 vulnerabilities:** Cannot ship with critical vulnerabilities without documented E-Group risk acceptance.
+- **Incident response test passed:** Features must not ship with risks that would trigger urgent patching if discovered post-GA. See [Policy: Feature Maturity Transition Principle](https://docs.gitlab.com/policy/development_stages_support/#feature-maturity-transition-principle).
+- **Platform availability:** Must be available on all GitLab platforms (GitLab.com, Cells, Self-Managed, Dedicated, Dedicated for Government).
+- **Production Readiness Review:** Complete all sections including [General Availability in PRR template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#general-availability).
+
+**Additional GA requirements:**
+
+- **Documentation:** Complete and published to docs.gitlab.com
+- **Telemetry:** Comprehensive usage instrumentation for [AMAU/GMAU/SMAU tracking](https://internal.gitlab.com/handbook/company/performance-indicators/product/)
+- **Feature flags:** Removed or maintained only for operational safety (not for feature gating post-GA)
+- **Geo support:** Consider disaster recovery requirements if feature manages critical data
+- **Scalability validation:** Performance tested at expected scale
+- **Support readiness:** Support team trained and documentation available
+
+**Exception governance:**
+
+Features requiring exception to move to GA (incomplete security review, open S1/S2 vulnerabilities, missing requirements) require E-Group approval with documented risk acceptance, compensating controls, and remediation timeline. See [Feature Maturity Security Gates: Exception Process](/handbook/security/product-security/feature-maturity-security-gates/#exception-process).
 
 ### Provide earlier access
 
@@ -465,6 +537,29 @@ so we are allowed to make mistakes here and literally experiment.
 To ensure the phases before general availability are as short as possible each phase of experiment,
 beta, and limited availability should include exit criteria. This encourages rapid iteration and
 reduces [cycle time](/handbook/values/#reduce-cycle-time).
+
+#### Security Exit Criteria
+
+In addition to product and business exit criteria below, features must meet security requirements to transition maturity stages:
+
+**Experimental → Beta:**
+
+- Documented security release process plan (how vulnerabilities will be handled)
+- Documented audit logging plan (what events, format, retention, access)
+- VP-level approval if gaps exist
+
+**Beta → GA:**
+
+- Operational security release process (proven capability, integrated with vulnerability management)
+- Operational audit logging (deployed, queryable, accessible to security teams)
+- Completed security review appropriate to feature characteristics
+- No open S1/S2 vulnerabilities without E-Group risk acceptance
+- Passes incident response test: "Would you urgently patch this if discovered post-GA?"
+- E-Group approval if gaps exist
+
+See [Development Stages Support Policy](https://docs.gitlab.com/policy/development_stages_support/) for complete requirements.
+
+#### Product and Business Exit Criteria
 
 GitLab Product Managers must take the following into account when deciding what exit criteria
 to apply to their experimental and beta features:
