@@ -1,5 +1,5 @@
 ---
-title: Measuring Success of the Tier 2 On-Call Program
+title: Measuring Success
 ---
 
 How do we know if the Tier 2 on-call program is working? We measure it through specific metrics that reflect both operational excellence and engineer well-being. This page explains what we track and why it matters.
