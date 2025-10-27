@@ -15,14 +15,14 @@ participating-stages: []
 <!-- This renders the design document header on the detail page, so don't remove it-->
 {{< engineering/design-document-header >}}
 
-
-# Cloud Cost Attribution to Stage Groups
+## Cloud Cost Attribution to Stage Groups
 
 ## Summary
 
 This blueprint defines the architecture and implementation for attributing GitLab's cloud infrastructure costs (GCP and AWS) within GitLab's organizational hierarchy. The system combines cloud billing data with resource labels, operational metrics, and ownership metadata to enable accurate cost allocation.
 
 **Attribution Granularity**: We attribute costs at the most detailed level possible in the organizational hierarchy:
+
 - **Stage Group** (ideal): Most granular level, enables direct team accountability
 - **Stage** (fallback): When stage group attribution isn't possible
 - **Section** (fallback): When only section-level attribution is possible
@@ -44,6 +44,7 @@ GitLab's cloud infrastructure costs are growing with the business, but today the
 5. **Distributed Ownership Without Data**: Stage groups own features that incur infrastructure costs, but have no visibility into the financial impact
 
 The core technical challenge is bridging the gap between:
+
 - **Cloud billing data** (line items per resource, with labels/tags)
 - **Stage group ownership** (defined in stages.yml, feature ownership in code)
 
@@ -117,9 +118,11 @@ graph TB
 #### 1. Cloud Billing Data
 
 **GCP Billing Export (BigQuery)**
+
 - **Location**: GCP billing export to BigQuery dataset
 - **Granularity**: Line item per resource, hourly
 - **Key Fields**:
+
   - `billing_account_id`, `project.id`, `project.name`
   - `service.description` (e.g., "Compute Engine", "Cloud Storage")
   - `sku.description` (specific resource type)
@@ -131,9 +134,11 @@ graph TB
 - **Challenges**: Label inconsistency, shared project structures
 
 **AWS Billing (Cost and Usage Report)**
+
 - **Location**: S3 export → imported to BigQuery
 - **Granularity**: Line item per resource, hourly
 - **Key Fields**:
+
   - `line_item/usage_account_id`, `line_item/product_code`
   - `line_item/resource_id`, `line_item/usage_type`
   - `line_item/usage_start_date`, `line_item/usage_end_date`
@@ -145,6 +150,7 @@ graph TB
 #### 2. Operational Metrics (Prometheus/Mimir)
 
 **Database Table Sizes**
+
 - **Source**: Prometheus metrics exported from PostgreSQL
 - **Metric Example**: `pg_stat_user_tables_n_tup_ins{table="ci_builds"}` or custom table size metrics
 - **Granularity**: Daily rollup sufficient
@@ -152,41 +158,50 @@ graph TB
 - **Access Pattern**: Query Mimir/Prometheus via API, import results to BigQuery
 
 **GKE Resource Usage** (Future)
+
 - **Source**: Kubernetes metrics (CPU, memory by namespace/pod)
 - **Usage**: Allocate shared cluster costs proportionally
 - **Granularity**: Hourly aggregates
 
 **Network Egress** (Future)
+
 - **Source**: Network flow logs, load balancer metrics
 - **Usage**: Allocate shared networking costs by service traffic
 
 #### 3. GitLab Metadata
 
 **stages.yml - Stage Group Definitions**
+
 - **Location**: `https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml`
 - **Structure**:
+
   ```yaml
   - name: verify
     groups:
       - name: runner
         label: group::runner
   ```
+
 - **Usage**: Canonical source of stage group names and labels
 
 **db/docs/*.yml - Database Table Ownership**
+
 - **Location**: `https://gitlab.com/gitlab-org/gitlab/-/tree/master/db/docs`
 - **Structure**:
+
   ```yaml
   table_name: ci_builds
   feature_categories:
     - continuous_integration
   gitlab_schema: gitlab_ci
   ```
+
 - **Mapping**: Feature category → stage group (via features.yml or similar mapping)
 - **Usage**: Attribute database table storage to stage groups
 - **Coverage**: All tables documented
 
 **features.yml - Feature Ownership**
+
 - **Location**: `https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/features.yml`
 - **Usage**: Map features to stage groups for additional context
 
@@ -199,10 +214,12 @@ The attribution engine supports multiple attribution methods, applied in priorit
 **Description**: Resources with explicit labels indicating their purpose/owner
 
 **Labels Used**:
+
 - `service`: Resource category (e.g., `postgresql`, `gitaly`, `redis`)
 - `env`: Environment (`gprd` for production, `gstg` for staging)
 
 **Example**:
+
 ```yaml
 GCP Persistent Disk:
   labels:
@@ -226,13 +243,14 @@ Attribution:
 **Description**: Database storage costs allocated by table size contribution
 
 **Data Sources**:
+
 1. Cloud billing: PostgreSQL storage costs (disks, snapshots, backups) with `service=postgresql` label
 2. Prometheus metrics: Daily table sizes (`pg_table_size` or similar)
 3. db/docs/*.yml: Table to stage group mapping
 
 **Attribution Algorithm**:
 
-```
+```text
 For each day:
   1. Total PostgreSQL storage cost = SUM(billing items WHERE service=postgresql AND resource_type=storage)
 
@@ -248,7 +266,8 @@ For each day:
 ```
 
 **Example Calculation**:
-```
+
+```text
 Day: 2025-10-27
 Total PostgreSQL storage cost: $10,000
 
@@ -270,10 +289,12 @@ Confidence: MEDIUM (depends on metric accuracy)
 ```
 
 **Scope**:
+
 - Includes persistent disks, snapshots, and backups labeled as `service=postgresql`
 - Excludes compute costs (future enhancement)
 
 **Edge Cases**:
+
 - **Missing table size data**: Exclude table from allocation for that period (don't guess)
 - **Tables with no stage_group**: Flagged as "unattributed" to create visibility and pressure to document
 - **Shared/system tables**: Can be labeled with special `stage_group=shared-platform` in db/docs
@@ -283,12 +304,14 @@ Confidence: MEDIUM (depends on metric accuracy)
 **Description**: Shared Kubernetes cluster costs allocated by namespace resource usage
 
 **Data Sources**:
+
 1. Cloud billing: GKE cluster costs with `service=gke` label
 2. Kubernetes metrics: CPU/memory usage by namespace
 3. Namespace labels: `stage_group` or service mapping
 
 **Attribution Algorithm**:
-```
+
+```text
 For each day:
   1. Total GKE cost = SUM(billing items WHERE service=gke)
 
@@ -308,6 +331,7 @@ For each day:
 **Description**: Shared networking costs allocated by service egress traffic
 
 **Data Sources**:
+
 1. Cloud billing: Network egress costs
 2. Network flow logs: Egress bytes by source service/resource
 3. Service-to-stage-group mapping
@@ -319,12 +343,14 @@ For each day:
 **Description**: Costs that cannot be attributed with available data
 
 **Handling**:
+
 - Tracked as separate line item: `stage_group=unattributed`
 - Reported with reason codes: `missing_label`, `no_owner_mapping`, `shared_platform`
 - Creates visibility and pressure to improve labeling/documentation
 - Goal: Reduce to <20% of total spend over time
 
 **Reporting**:
+
 - Weekly reports of top unattributed costs
 - Issues created automatically for high-value unattributed resources
 - Dashboard showing unattributed cost trends
@@ -334,7 +360,8 @@ For each day:
 While **stage group** is the ideal attribution granularity (enabling direct team accountability), it may not always be possible to attribute costs at this level. In such cases, we follow GitLab's organizational hierarchy and attribute at the most detailed level possible:
 
 **Organizational Hierarchy** (from most to least granular):
-```
+
+```text
 Section → Stage → Stage Group
 ```
 
@@ -402,6 +429,7 @@ WHERE usage_date = '2025-10-27';
 ```
 
 This approach ensures:
+
 - **Maximum visibility**: Costs are attributed at the most detailed level possible
 - **Flexibility**: System accommodates varying levels of ownership metadata
 - **Transparency**: Users can see at which level attribution occurred
@@ -421,6 +449,7 @@ The Cloud Cost Utilization team requires **end-to-end ownership** of the cost at
 - Limited ability to rapidly prototype and refine attribution models
 
 **With SQLMesh and BigQuery**, the Cloud Cost Utilization team owns the full stack:
+
 - Self-service pipeline development and deployment
 - Rapid iteration on attribution models without cross-team dependencies
 - Direct control over processing schedules and optimization
@@ -440,6 +469,7 @@ SQLMesh provides critical capabilities for refining attribution logic:
 - **Plan Preview**: See exactly what SQLMesh will do before applying changes
 
 These features are essential for attribution work, where we expect to:
+
 - Iteratively refine allocation algorithms as we learn
 - Multiple team members working on different attribution models simultaneously
 - Add new attribution models (GKE, network, etc.)
@@ -473,6 +503,7 @@ graph TB
 ```
 
 **Why BigQuery?**
+
 - GCP billing data lands natively in BigQuery (no export needed)
 - Excellent performance for large-scale aggregations
 - Cost-effective storage and compute separation
@@ -490,11 +521,13 @@ graph TB
 | **Cost** | ~$300-500/mo for always-on instance | Pay per job (serverless) |
 
 **Recommendation**:
+
 - **Initial Approach**: GitLab CI scheduled pipelines to trigger SQLMesh runs daily
   - Leverage existing GitLab infrastructure
   - Simple, no additional orchestration infrastructure needed
   - CI configuration provides scheduling, monitoring, and basic retry logic
 - **Future Enhancement**: Add Cloud Composer when we need:
+
   - Complex multi-step dependencies (e.g., wait for Prometheus export before running attribution)
   - Advanced monitoring and alerting beyond CI capabilities
   - Multi-cloud orchestration (GCP + AWS coordination)
@@ -504,7 +537,7 @@ graph TB
 
 #### SQLMesh Model Structure
 
-```
+```text
 models/
 ├── raw/
 │   ├── gcp_billing.sql              # GCP billing export (external table)
@@ -607,6 +640,7 @@ All infrastructure resources MUST have the following labels:
 | `env` | Environment | `gprd` (prod), `gstg` (staging), `gdev` (dev) | `env=gprd` |
 
 **Rationale**:
+
 - **No `stage_group` label on resources**: Stage groups are determined via secondary attribution (proportional models), not direct resource labeling. This is because:
   - Many resources are multi-tenant (one database, many stage groups)
   - Stage group ownership is fluid (features move between teams)
@@ -618,7 +652,7 @@ All infrastructure resources MUST have the following labels:
 
 All infrastructure is managed via Terraform. Label enforcement happens at CI time:
 
-```
+```text
 common-ci-tasks/
 └── terraform/
     └── lint/
@@ -626,12 +660,14 @@ common-ci-tasks/
 ```
 
 **Linting Rules**:
+
 1. All GCP resources must have `service` and `env` labels
 2. All AWS resources must have corresponding `Service` and `Environment` tags
 3. Label values must match allowed list (defined in central config)
 4. CI pipeline fails if labels are missing or invalid
 
 **Example Terraform**:
+
 ```hcl
 resource "google_compute_disk" "postgresql_data" {
   name = "postgresql-data-01"
@@ -651,22 +687,27 @@ resource "google_compute_disk" "postgresql_data" {
 **Challenge**: Large number of existing resources without required labels
 
 **Approach**:
+
 1. **Discovery Phase**:
+
    - Audit all resources, identify unlabeled count
    - Prioritize by cost (label highest-spend resources first)
    - Auto-generate labeling issues in GitLab
 
 2. **Grace Period**:
+
    - CI warnings for missing labels (does not fail build)
    - Regular reports to DRIs showing unlabeled resources
    - Unattributed costs in dashboards create pressure to fix
 
 3. **Enforcement**:
+
    - CI fails for missing labels on NEW resources
    - Existing unlabeled resources allowed (but flagged)
    - Gradual migration as resources are touched
 
 **Visibility Strategy**:
+
 - Unlabeled resources show up as `stage_group=unattributed` in cost reports
 - % unattributed tracked as KPI
 - Regular reports: "Top unattributed costs" to drive remediation
@@ -680,24 +721,28 @@ resource "google_compute_disk" "postgresql_data" {
 FOCUS is an open standard for cloud cost and usage data, developed by the FinOps Foundation. It defines a common schema that normalizes cost data across cloud providers.
 
 **Key Characteristics**:
+
 - **Provider-agnostic**: Unified schema for GCP, AWS, Azure
 - **Flat, denormalized structure**: All dimensions in one table (optimized for analytics)
 - **Extensive metadata**: Standardized columns for billing period, charge type, pricing model, etc.
 - **Column-level specifications**: Precise definitions for cost calculations, amortization, etc.
 
 **Example FOCUS Schema**:
-```
+
+```text
 BillingPeriodStart, BillingPeriodEnd, ProviderName, ServiceName,
 ResourceId, ResourceName, Region, BilledCost, EffectiveCost, Tags, ...
 ```
 
 **Pros**:
+
 - Industry standard (easier to integrate with tools)
 - Well-documented specifications
 - Future-proof as standard evolves
 - Potential to contribute back to community
 
 **Cons**:
+
 - Wider schema (more columns, some unused)
 - Less flexible for custom dimensions (like attribution method)
 - Denormalized (may incur higher storage costs)
@@ -707,7 +752,8 @@ ResourceId, ResourceName, Region, BilledCost, EffectiveCost, Tags, ...
 Traditional data warehouse design with fact table(s) and dimension tables.
 
 **Structure**:
-```
+
+```text
 Fact Table: fct_attributed_costs
 - cost_id (PK)
 - usage_date
@@ -732,28 +778,33 @@ Dimensions:
 ```
 
 **Pros**:
+
 - Normalized (smaller storage footprint)
 - Flexible for custom dimensions (attribution method, confidence)
 - Better for drill-down queries (join only needed dimensions)
 - Easier to maintain reference data (stage groups in one place)
 
 **Cons**:
+
 - Requires joins for analysis (slightly more complex queries)
 - Not an industry standard (less portable)
 
 #### Recommendation: Hybrid Approach
 
 **Primary Schema: Star Schema**
+
 - Use dimensional modeling for our core attributed cost data
 - Optimized for our specific use cases (stage group analysis, attribution method comparison)
 - Maintains normalization benefits
 
 **Secondary View: FOCUS-Compatible**
+
 - Create a BigQuery view that reshapes our star schema into FOCUS format
 - Enables integration with FOCUS-compliant tools (if needed in future)
 - Best of both worlds: optimized storage, standards-compliant output
 
 **Implementation**:
+
 ```sql
 -- Core fact table (star schema)
 CREATE TABLE cost_attribution.fct_attributed_costs AS ...
@@ -779,6 +830,7 @@ JOIN cost_attribution.dim_cloud_providers cp USING (cloud_provider_id);
 ```
 
 **References**:
+
 - [FOCUS Specification](https://focus.finops.org/)
 - [Star Schema vs. FOCUS: FinOps Foundation Discussion](https://www.finops.org/insights/)
 
@@ -791,24 +843,29 @@ The implementation follows an **iterative approach**, starting with a concrete f
 **Goal**: Deliver working cost attribution for one complete example (PostgreSQL storage)
 
 **Infrastructure & Data Ingestion**
+
 - Fork the [SLA analytics project](https://gitlab.com/gitlab-com/gl-infra/data/sla-analytics-pipeline) and adjust to use separate GCP project
 - Set up GitLab CI scheduled pipeline for daily runs
 - Implement foundational models:
+
   - `raw.gcp_billing` (external table pointing to billing export)
   - `raw.aws_billing` (import AWS CUR to BigQuery)
   - `stg_billing_normalized` (unified schema)
 
 **Database Attribution Model**
+
 - Import Prometheus table size metrics to BigQuery (daily job via GitLab CI) - use existing example from SLA analytics project to connect to Prometheus
 - Parse `db/docs/*.yml` from `gitlab-org/gitlab` repo, load to BigQuery
 - Parse `stages.yml` from `gitlab-com/www-gitlab-com` repo, load to BigQuery
 - Build attribution models:
+
   - `int_table_sizes` (table sizes + stage group mapping)
   - `int_postgresql_storage` (storage costs by resource)
   - `fct_attributed_costs` (proportional allocation)
 - Create dimension tables: `dim_stage_groups`, `dim_services`, `dim_attribution_methods`
 
 **Validation & Consumption**
+
 - Validate attribution logic with manual calculations
 - Test edge cases: missing table sizes, unmapped tables
 - Review results with database DRI and sample stage groups
@@ -817,6 +874,7 @@ The implementation follows an **iterative approach**, starting with a concrete f
 - Document BigQuery schema and example queries
 
 **First Iteration Deliverables**:
+
 - Working attribution for PostgreSQL storage costs (disks, snapshots, backups)
 - Daily automated runs via GitLab CI
 - Reference Grafana dashboard
@@ -827,25 +885,30 @@ The implementation follows an **iterative approach**, starting with a concrete f
 **Goal**: Improve labeling coverage and enable direct attribution for resources with explicit labels
 
 **Label Enforcement**
+
 - Implement Terraform linting in common-ci-tasks
 - Audit existing resources, generate labeling issues
 - Begin grace period (CI warnings, not failures initially)
 - Transition to enforcement after grace period
 
 **Direct Label Attribution Model**
+
 - Implement Model 1 (direct label attribution)
 - Attribute costs for resources with `service` labels:
+
   - Redis, Gitaly VMs, Runner infrastructure
   - Any resource with clear `service=X` label
 - Update `fct_attributed_costs` to include direct attribution method
 
 **Expand Coverage**
+
 - Add attribution for AWS resources (following GCP pattern)
 - Backfill historical data (90+ days)
 - Expand Grafana dashboards to cover all attributed services
 - Establish regular "unattributed cost reports" to drive labeling improvements
 
 **Second Iteration Deliverables**:
+
 - Label enforcement in CI pipeline
 - Direct attribution for labeled resources
 - Multi-cloud coverage (GCP + AWS)
@@ -854,17 +917,20 @@ The implementation follows an **iterative approach**, starting with a concrete f
 #### Future Iterations: Advanced Attribution Models
 
 **Proportional GKE Attribution (Model 3)**
+
 - Import Kubernetes resource usage metrics (CPU, memory by namespace)
 - Map namespaces to stage groups (via labels or configuration)
 - Implement proportional GKE cost allocation
 - Attribute shared cluster costs
 
 **Network Egress Attribution (Model 4)**
+
 - Import network flow logs or load balancer metrics
 - Build service-to-egress mapping
 - Allocate shared networking costs proportionally
 
 **System Refinement**
+
 - Optimize SQLMesh models for performance
 - Add Cloud Composer orchestration (when complexity justifies it)
 - Implement automated anomaly detection (cost spikes)
@@ -1028,6 +1094,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 ## Success Criteria
 
 ### Iteration 1 Success: Database Storage Attribution
+
 - ✅ PostgreSQL storage costs attributed to stage groups
 - ✅ High attribution coverage for database storage specifically
 - ✅ Daily automated pipeline running reliably via GitLab CI
@@ -1035,6 +1102,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 - ✅ Validated accuracy with database DRI and sample stage groups
 
 ### Iteration 2 Success: Label Enforcement & Direct Attribution
+
 - ✅ Required labels enforced in CI (grace period complete)
 - ✅ Direct attribution working for labeled resources
 - ✅ Multi-cloud coverage (GCP + AWS)
@@ -1042,6 +1110,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 - ✅ Regular unattributed cost reports driving labeling improvements
 
 ### Advanced Iterations Success: Expanded Coverage
+
 - ✅ Significant attribution coverage for total cloud spend
 - ✅ GKE and network costs attributed proportionally
 - ✅ Historical trend data available (90+ days)
@@ -1049,6 +1118,7 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 - ✅ Cost Attribution maturity level progressing (per FinOps Maturity Model)
 
 ### Long-Term Success
+
 - 📈 Measurable cost reductions driven by stage group optimization
 - 📊 Accurate forecasting enabled by historical attributed costs
 - 💰 Stage group budgets established based on attributed costs
@@ -1057,19 +1127,20 @@ This cost attribution system is a **prerequisite** for the FinOps Maturity Model
 ## References
 
 - [Issue #292: FinOps Maturity Model](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/292)
-- [FinOps Maturity Model Blueprint](./finops-maturity-model-blueprint.md)
-- [Cloud Cost Utilization Team Handbook](https://handbook.gitlab.com/handbook/engineering/infrastructure/team/cloud-cost-utilization/)
+- [FinOps Maturity Model](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/292)
+- [Cloud Cost Utilization Team Handbook](/handbook/engineering/infrastructure/team/cloud-cost-utilization/)
 - [Stage Groups Metadata (stages.yml)](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)
 - [Database Documentation (db/docs/*.yml)](https://gitlab.com/gitlab-org/gitlab/-/tree/master/db/docs)
 - [SQLMesh Documentation](https://sqlmesh.readthedocs.io/)
 - [FOCUS Specification](https://focus.finops.org/)
-- [Observability SLA Analytics Project](https://gitlab.com/gitlab-com/gl-infra/observability) (reference implementation)
+- [Observability SLA Analytics Project](https://gitlab.com/gitlab-com/gl-infra/data/sla-analytics-pipeline) (reference implementation)
 - [GCP Billing Export](https://cloud.google.com/billing/docs/how-to/export-data-bigquery)
 - [AWS Cost and Usage Report](https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html)
 
 ## Appendix: Example Queries
 
 ### Query 1: Stage Group Cost Over Time
+
 ```sql
 -- Daily cost trend for a specific stage group
 SELECT
@@ -1085,6 +1156,7 @@ ORDER BY 1;
 ```
 
 ### Query 2: Attribution Coverage Report
+
 ```sql
 -- What percentage of costs are attributed vs unattributed?
 WITH totals AS (
@@ -1108,6 +1180,7 @@ FROM totals;
 ```
 
 ### Query 3: Top Unattributed Costs (Prioritization)
+
 ```sql
 -- Find the most expensive unattributed costs to prioritize labeling efforts
 SELECT
@@ -1124,6 +1197,7 @@ LIMIT 20;
 ```
 
 ### Query 4: Attribution Method Breakdown
+
 ```sql
 -- How are costs being attributed? (Direct vs proportional)
 SELECT
@@ -1139,6 +1213,7 @@ ORDER BY 3 DESC;
 ```
 
 ### Query 5: Attribution by Granularity Level
+
 ```sql
 -- Breakdown of costs by organizational granularity level
 SELECT
@@ -1155,6 +1230,7 @@ ORDER BY 5 DESC;
 ```
 
 ### Query 6: Section Rollup with Granularity Details
+
 ```sql
 -- View costs rolled up to section level, showing granularity breakdown
 SELECT
