@@ -35,19 +35,22 @@ The attribution engine will be built using SQLMesh and BigQuery, owned end-to-en
 
 ### Problem Statement
 
-GitLab's cloud infrastructure costs are growing with the business, but today there is **no systematic way to attribute costs to the stage groups responsible for them**. This creates several critical challenges:
+GitLab's cloud infrastructure costs and complexity are growing with the business, and as we scale further, we aim to improve and streamline our internal practices for managing cloud spend and strengthen our attribution capabilities.
 
-1. **No Accountability**: Stage groups cannot proactively act on managing their cost, because they don't know which costs are theirs
-2. **Invisible Waste**: Teams cannot identify optimization opportunities in infrastructure they don't know they're using
-3. **Inefficient Prioritization**: The Cloud Cost Utilization team cannot focus optimization efforts without knowing which stage groups drive the most cost
-4. **Distributed Ownership Without Data**: Stage groups own features that incur infrastructure costs, but have no visibility into the financial impact
+The challenge is that as infrastructure complexity increases, attribution becomes more difficult, happens at the wrong level, and lacks the precision needed:
+
+1. **Wrong Granularity**: Cost visibility exists primarily at infrastructure service level, not at the stage group level where teams can act on it
+2. **Limited Precision**: Shared resource costs (like multi-tenant databases) cannot be accurately allocated to the teams that drive them
+3. **Scaling Complexity**: Manual tracking becomes increasingly difficult as services, projects, and teams grow
+4. **Missed Optimization**: Teams cannot proactively optimize when they lack visibility into which costs belong to their features
 
 The core technical challenge is bridging the gap between:
 
 - **Cloud billing data** (line items per resource, with labels/tags)
 - **Stage group ownership** (defined in stages.yml, feature ownership in code)
+- **Operational metrics** (table sizes, resource usage patterns)
 
-Resources are spread across multiple GCP projects and AWS accounts, with inconsistent and unenforced labeling. Some costs (like multi-tenant databases or shared networking) require proportional allocation using operational metrics, not just direct label mapping.
+We need a systematic attribution engine that combines these data sources to deliver accurate, granular cost visibility at the stage group level.
 
 ### Goals
 
