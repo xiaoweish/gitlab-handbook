@@ -43,17 +43,9 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 
 - Rotation Leader: Kam Kyrala
 - Coverage: Best Effort - 24x5 (Monday–Friday)
-- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules) <!-- update to specific URL when available -->
-- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations) <!-- update to specific URL when available -->
-- Primary Slack Channel: #g_runner_saas_infrastructure
-
-### Runners Platform
-
-- Rotation Leader: Kam Kyrala
-- Coverage: Best Effort - 24x5 (Monday–Friday)
-- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules) <!-- update to specific URL when available -->
-- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations) <!-- update to specific URL when available -->
-- Primary Slack Channel: #g_runner_saas_infrastructure
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K7HSQ433CMD61V4RNS70BJ47) 
+- Primary Slack Channel: #g_runners_platform
 
 ### Pilot Program
 
