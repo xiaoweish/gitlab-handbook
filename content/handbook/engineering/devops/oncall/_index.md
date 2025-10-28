@@ -1,5 +1,5 @@
 ---
-title: DevOps Tier2 On Call
+title: Tier 2 On Call
 ---
 
 Welcome to the DevOps Tier 2 On-Call program! This documentation will guide you through everything you need to know about being on-call for our platform.
