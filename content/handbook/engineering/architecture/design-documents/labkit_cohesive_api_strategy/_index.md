@@ -98,6 +98,49 @@ The logging package in question is `slog` - this package features an API that al
 propagation, so we'll be able to build tooling on top of this that will allow for successful
 context propagation.
 
+#### Helper Methods
+
+We'll likely need to provide a way for us to easily set values and create child loggers as well as
+pass child logger instances through the request chain via the context.
+
+It's possible we'll want some form of interface such as this:
+
+```go
+type Reporter interface {
+	Logger(ctx context.Context) *slog.Logger
+	WithLogger(ctx context.Context, logger *slog.Logger) context.Context
+	WithField(ctx context.Context, field slog.Attr) context.Context
+
+	Shutdown(ctx context.Context) error
+}
+```
+
+This will then mean engineers have a fairly straightforward means of retrieving the logger
+whenever they need it:
+
+```go
+// fetch the logger
+log := s.reporter.Logger(ctx)
+log.Info("howdy")
+
+// an example of creating a child logger using the
+// standard slog With syntax
+childLogger := log.With(slog.String(fields.CorrelationID, "some-correlation-id"))
+childLogger.InfoContext(ctx, "hello method hit")
+childLogger.Info("hello")
+
+// Update the context to have the new logger with fields
+// that we want to live alongside the request
+ctx = s.reporter.WithLogger(ctx, childLogger)
+anotherLog := childLogger.With(slog.String("another", "value"))
+ctx = s.reporter.WithLogger(ctx, anotherLog)
+
+// syntactic sugar
+ctx = s.reporter.WithField(ctx, slog.Bool("enabled", true))
+ctxlog := s.reporter.Logger(ctx)
+ctxlog.InfoContext(ctx, "another thing happened", slog.String("key_1", "value"))
+```
+
 #### High-Performance Logging
 
 One requirement we'll have to ensure we're adhering to is that of performance. The `slog` package is
