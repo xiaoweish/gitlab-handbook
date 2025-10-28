@@ -39,7 +39,7 @@ flowchart LR
         SMain[siphon-main]
         SCI[siphon-ci]
         NATS[(NATS JetStream)]
-        Indexer[gkg-indexer<br/>(single writer)]
+        Indexer[(gkg-indexer)]
         Web1[gkg-webserver pod A]
         Web2[gkg-webserver pod B]
         Runner[gitlab-runner]
