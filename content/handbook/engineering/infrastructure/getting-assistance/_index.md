@@ -19,7 +19,7 @@ We aim to respond to your request within 24 hours. If you raise your request on 
 
 #### Teleport Requests
 
-Teleport is now owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/) for further details.
+Teleport is owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/) for further details.
 
 #### Observability
 
