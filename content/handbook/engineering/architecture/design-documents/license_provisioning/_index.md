@@ -83,35 +83,19 @@ problem is not well-defined or design details not yet established.
 - Integration directly in the GDK to remove friction on setting up local environment
 - Add conducted investigations
 
-When developing or reviewing AI features for the GitLab product, engineers require a Duo Enterprise license in their local development environment (GitLab Development Kit, or GDK).
-This license requirement creates a significant bottleneck in the development workflow due to the current manual provisioning process.
-
-As of October 27, 2025, Duo Enterprise licenses can only be obtained through manual intervention by the Fulfillment team.
-There is no self-service provisioning flow available in CustomersDot (CDot), GitLab's customer portal, which means engineers must submit requests and wait for manual license assignment, taking up to several hours.
-
-This manual process exists as a temporary solution because the Subscription Management team has identified
-the integration of Duo Enterprise licenses into CustomersDot as blocked by a [larger initiative to unify purchase flows](https://gitlab.com/groups/gitlab-org/-/epics/12199).
-The estimated timeline for adding Duo Enterprise licenses to CustomersDot is after FY27-Q1.
-
-## Problem Statement
-
 The current manual provisioning process creates several problems:
 
-**Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
-
-**Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environment to test changes, they rely more heavily on code review alone, which reduces the quality of shipped features.
-
-**Team load:** The Fulfillment team bears the operational burden of processing individual license requests, creating inefficiency for both requesters and provisioners.
-
-## Proposed Solution
+- **Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
+- **Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environment to test changes, they rely more heavily on code review alone, which reduces the quality of shipped features.
+- **Team load:** The Fulfillment team bears the operational burden of processing individual license requests, creating inefficiency for both requesters and provisioners.
 
 This document proposes integrating Duo Enterprise license provisioning directly into the GitLab Development Kit (GDK) setup process. By enabling self-service license provisioning for internal development purposes, we can:
 
-- **Increase development speed** by giving engineers immediate access to required licenses
-- **Improve code quality** by removing barriers to local testing for both developers and reviewers
-- **Reduce operational overhead** by eliminating the Fulfillment team bottleneck for internal development licenses
+- **Increase development speed** by giving engineers immediate access to required licenses.
+- **Improve code quality** by removing barriers to local testing for both developers and reviewers.
+- **Reduce operational overhead** by eliminating the Fulfillment team bottleneck for internal development licenses.
 
-This integration will serve as a long-term solution that improves developer experience independent of the CustomersDot purchase flow unification initiative.
+This integration will serve as a long-term solution that improves developer experience.
 
 When developing AI features for the GitLab product, the local development environment requires engineers to have a Duo Enterprise license.
 As of 2025-10-27, these licenses can only be provisioned by the Fulfillment team because there is no purchase flow integrated in CustomersDot (also known as CDot).
@@ -134,12 +118,23 @@ List the specific goals / opportunities of the document.
 - What are other less tangible opportunities here?
 -->
 
-- streamline Duo Enterprise license provisioning
-- reduce TTD (Time to Development/Deployment)
-- increase shipped code quality
-- reduce setup frustration for the engineers
-- reduce workload from provisioning requests for the Fulfillment team
-- (stretch) integrate the provisioning of licenses within the GDK
+This proposal seeks to:
+
+- **Streamline license provisioning** by replacing manual requests with automated or self-service license assignment.
+- **Reduce Time to Development (TTD)** by eliminating delays in obtaining required licenses.
+- **Improve shipped code quality** by enabling reviewers to test AI features locally.
+- **Enhance developer experience** by removing setup friction and external team dependencies.
+- **Reduce operational burden** on the Fulfillment team by automating internal license requests.
+- **Integrate seamlessly with GDK** by embedding license provisioning into the standard setup workflow.
+
+The ultimate outcome is a development environment where engineers can contribute to AI features immediately, without manual intervention or waiting periods.
+
+A successful implementation will demonstrate:
+
+- **DX survey improvement:** At least a 15-point increase in developer satisfaction scores for "local environment setup" within two quarters of deployment.
+- **Eliminated manual requests:** Reduction of Fulfillment team license provisioning requests by 90% or more within the first month.
+- **Faster onboarding:** Average TTD for AI feature development reduced from up to several days to under 1 hour for environment setup.
+- **Higher code quality:** 25% reduction in production bugs for AI features within six months, attributed to increased local testing by reviewers.
 
 ### Non-Goals
 
