@@ -85,9 +85,9 @@ The framework is designed to meet modern software delivery needs-including multi
 ### Deployment Model
 
 **Centrialised-first Model** - A single global service (FGCS) managed by GitLab, acts as the authoritative control plane for all connected environments. Local proxies cache and evaluate gates, but all definitions, signing, and updates originate from the same central service.
-This applies to GitLab.com, Dedicated Commercial, non-air-gapped Government, connected Self-managed deployments.
+This applies to GitLab.com, Dedicated, connected Self-managed deployments.
 
-Air-gapped installations (where customers demand or require it) are out of scope in this model, those instances (e.g. air-gapped self-managed and Dedicated Gov) will fall back to packaged/default gate values.
+Air-gapped installations (where customers demand or require it) are out of scope in this model, those instances (e.g. air-gapped self-managed) will fall back to packaged/default gate values.
 
 ```mermaid
 flowchart TB
@@ -185,31 +185,6 @@ subgraph Global["🧭 Global Control Plane (GitLab-managed)"]
     FGCS --> FGObs
 end
 
-%% --- GITLAB.COM / CELLS ---
-subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
-    direction TB
-    ProxyCell1[(Local Gate Proxy<br/>per Cell)]:::infra
-    SDKsSaaS[(Feature Gate SDKs<br/>Rails, Gitaly, Workhorse)]:::client
-    ProxyCell1 --> SDKsSaaS
-end
-
-%% --- DEDICATED COMMERCIAL ---
-subgraph DedicatedComm["🔐 GitLab Dedicated - Commercial"]
-    direction TB
-    SW[(Switchboard<br/>Ops Control Layer)]:::infra
-    ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
-    SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
-    SW --> ProxyTenant --> SDKsComm
-end
-
-%% --- DEDICATED GOV ---
-subgraph DedicatedGov["🏛️ GitLab Dedicated - Public Sector (Air-gapped)"]
-    direction TB
-    LocalFGCS[(Local FGCS Instance<br/>Offline Control Plane)]:::core
-    SDKsGov[(Feature Gate SDKs)]:::client
-    LocalFGCS --> SDKsGov
-end
-
 %% --- SELF-MANAGED ---
 subgraph SelfManaged["🏠 GitLab Self-managed"]
     direction TB
@@ -218,21 +193,9 @@ subgraph SelfManaged["🏠 GitLab Self-managed"]
     EmbeddedFGCS --> SDKsSM
 end
 
-%% --- DEVELOPMENT / GDK ---
-subgraph Dev["🧩 GDK / Development & Testing"]
-    direction TB
-    LocalDevFGCS[(Ephemeral FGCS<br/>Containerized / Namespace)]:::core
-    SDKsDev[(Feature Gate SDKs<br/>Dev / CI)]:::client
-    LocalDevFGCS --> SDKsDev
-end
 
 %% --- CONNECTIONS ---
-FGCS -->|Signed Configs / API Sync| ProxyCell1
-FGCS -->|Signed Bundles via Switchboard| SW
-SW -->|Tenant Sync| ProxyTenant
-FGCS -->|Manual Signed Manifests| LocalFGCS
 FGCS -->|Packaged Configs| EmbeddedFGCS
-FGCS -->|Sandbox Configs| LocalDevFGCS
 
 %% --- STYLES ---
 classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
@@ -244,7 +207,6 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 | Deployment Type                                   | Proposed Topology (centralised-first)                                                                                                                                                      | Maintenance & Updates                                                                                                                                                    |
 | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                      
-| **GitLab Dedicated - Public Sector (air-gapped)** | Fully isolated **Local FGCS instance** per environment. Feature gate bundles delivered as **signed YAML manifests** via secure, audited manual transfer.                     | Local FGCS operated by tenant or government operators; GitLab provides signed manifests and binaries. |
 | **Self-managed (air-gapped)**                     | **Embedded FGCS** packaged with GitLab releases (Omnibus / Helm). Runs locally and evaluates gates offline; no dependency on Global FGCS.                                    | Maintained by customer admins as part of normal GitLab upgrades; updated with each release.           |
 
 A federated FGCS deployment requires joint evaluation by compliance, product, and engineering teams to balance ROI, operational overhead, and compliance obligations before implementation.
@@ -367,7 +329,7 @@ Each GitLab platform operates an independent observability stack to meet privacy
 | ----------------------------- | -------------------------------------------------- | ----------------------------- |
 | **GitLab.com**                | Central multi-tenant stack                         | GitLab                        |
 | **Dedicated (Commercial)**    | One stack per tenant                               | Tenant-scoped, GitLab-managed |
-| **Dedicated (Public Sector)** | Local, air-gapped stack per tenant                 | Operator-controlled           |
+| **Dedicated (Public Sector)** | Local stack per tenant                             | Operator-controlled           |
 | **Self-Managed**              | Instance-local stack                               | Customer-controlled           |
 
 The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
@@ -588,22 +550,6 @@ The Feature Gates framework would simplify the testing process for features unde
 
     - After validation, gate promoted to **Public**.
     - Switchboard updates tenant configs; feature ON by default at next update.
-
-- **GitLab Dedicated - Public Sector (Gov)**
-
-  - **Key Difference**
-
-    - Fully **air-gapped** (no external API calls).
-    - Local **FGCS** (Feature Gates Control Service) runs inside the tenant.
-    - Configurations imported manually via **signed YAML manifests**.
-
-  - **Testing Workflow**
-
-    1. Feature merged behind gate (`ai_code_suggestions`).
-    2. Operator imports signed gate manifest into local FGCS.
-    3. Gate enabled for internal cohort (`ops_internal`).
-    4. Metrics collected locally → exported via secure audit channel.
-    5. After security/compliance validation → gate promoted to GA.
 
 ### Lifecycle Automation & Accountability
 
