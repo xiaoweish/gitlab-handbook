@@ -110,19 +110,21 @@ Please do not escalate for general Rails concerns.
 
 ### Runners Platform
 
-- Expertise Areas:
-  - Runner platform infrastructure and SaaS runner managers
-  - Job execution issues related to runners (provisioning, startup, teardown)
-  - Runner registration, capacity, and scheduling concerns
-  - Runner manager service performance and connectivity
-- When to Escalate:
-  - Incidents impacting job execution attributable to runners or runner managers
-  - Widespread runner provisioning failures, hangs, or unexpected timeouts
-  - Capacity shortfalls or saturation in runner managers affecting customers
-  - Repeated job failures suspected to be caused by runner platform issues
-- Coverage: Best-effort 24x5 (Monday–Friday). Flexible hours; no strict desk availability. If unacknowledged within a reasonable window, escalate to EOC.
-- Primary Slack channel: #g_runner_saas_infrastructure
-- Notes: Best-effort rotation with round-robin paging to available team members during working hours; ultimate escalation is EOC.
+**Expertise Areas:**
+
+- Runner platform infrastructure and SaaS runner managers
+- Job execution issues related to runners (provisioning, startup, teardown)
+- Runner registration, capacity, and scheduling concerns
+- Runner manager service performance and connectivity
+
+**When to Escalate:**
+
+- Incidents impacting job execution attributable to runners or runner managers
+- Widespread runner provisioning failures, hangs, or unexpected timeouts
+- Capacity shortfalls or saturation in runner managers affecting customers
+- Repeated job failures suspected to be caused by runner platform issues
+
+**Coverage:** Best Effort - 24x5 (Monday-Friday)
 
 ---
 
