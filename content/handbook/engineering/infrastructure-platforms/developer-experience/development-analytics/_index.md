@@ -17,6 +17,7 @@ description: "Development Analytics Group under Developer Experience Stage"
 ## Mission
 
 Our mission is to enhance developer efficiency by delivering actionable insights, enabling teams to optimize development experience. To build scalable tools that measurably improve the software development lifecycle for our teams and customers.
+
 ## Vision
 
 Support the establishment and enforcement of Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
@@ -25,9 +26,9 @@ Support the establishment and enforcement of Platforms department KPIs. The team
 - Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified at each stage of the SDLC, customer-reported bugs, incidents, and other Production-data to guide engineering teams 
 - Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
 
-## Roadmap
+## FY26-FY27 Roadmap
 
-###Now
+### Now
 
 **Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
 
@@ -40,17 +41,19 @@ Support the establishment and enforcement of Platforms department KPIs. The team
 
 See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
 
-###Next
+### Next
 
 **Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
+
 - Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
 - Build scalable CI job telemetry reporting (into product, via runners)
 - Improved master branch broken detection process to improve time to recovery.
 - Dogfood Data Insight Platform Dashboarding capabilities (if ready)
 - Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
 
-###Later
+### Later
 **Focus: Move from custom tooling to product features** (FY27-Q3 and beyond)
+
 - Prioritise custom tooling owned by the team to build into the product. 
 
 ## Team members
