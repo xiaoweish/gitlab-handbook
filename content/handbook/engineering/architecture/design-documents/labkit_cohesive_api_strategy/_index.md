@@ -94,34 +94,18 @@ under the reporter construct.
 I'd like to standardise on one best-in-class logging library and provide a helpful abstraction around
 that library that will bake in GitLab specifics.
 
-The logging functionality will be exposed as methods under the `Reporter` interface:
-
-```go
-type Reporter interface {
-	Info(ctx context.Context, msg string, fields ...Fields)
-    Warn(ctx context.Context, msg string, fields ...Fields)
-    Error(ctx context.Context, msg string, fields ...Fields)
-    // and so on
-
-    Shutdown(ctx context.Context) error
-}
-```
-
-The key outcome from this setup is that I want the standard concrete implementation of this interface to
-abstract away all of the implementation details about how the Observability wish to standardise the logs.
-
-Adopting this will allow us to facilitate a smoother transition from our current structured logging setup,
-to an OTEL based solution should that be the direction we wish to go in. Fundamentally though, we'll be
-able to holistically roll out that transition by implementing the changes in one place and having
-consumers of Labkit bump to the latest version when they are ready.
+The logging package in question is `slog` - this package features an API that allows for context
+propagation, so we'll be able to build tooling on top of this that will allow for successful
+context propagation.
 
 #### High-Performance Logging
 
-We're undoubtedly going to run into the situations where the standard concrete implementation does not
-fit the needs of all our engineers. This is entirely expected and as long as the respective engineering teams
-adhere to the interfaces defined above, they will be able to plug and play their own concrete logger
-implementations into the myriad of other features that Labkit provides whilst still being able to address
-their specific needs.
+One requirement we'll have to ensure we're adhering to is that of performance. The `slog` package is
+a zero-allocation provided you use it in a specific way. If we're aiming to build helpful context
+propagation functions, we'll have to ensure that we're doing it in a way that still adheres to
+these performance requirements.
+
+This will effectively allow us to use this logger as the standard going forward for GitLab.
 
 ### Contextual Information Propagation
 
@@ -142,9 +126,9 @@ that, as an engineer, I'd like to emit a log highlighting that an error has occu
 ```go
 import "gitlab.com/gitlab-org/labkit/fields"
 
-s.reporter.Error(ctx, "process terminated due to arbitrary reason", reporter.Fields{
-    fields.Error: error.Error(),
-})
+s.reporter.ErrorContext(ctx, "process terminated due to arbitrary reason", slog.String(
+    fields.Error, err.Error(),
+))
 ```
 
 This historically would emit a structured log message that would look like this:
@@ -164,6 +148,10 @@ the engineering having to worry about these things.
 
 #### Examples of Enrichment
 
+> Note: this syntax isn't fixed, but more of an example of how engineers will be able to perform
+context enrichment going forward. We'll have to work to ensure we are meeting the allocation
+requirements outlined above.
+
 Engineers will have the ability to either permanently enrich the context as the request progresses,
 or do one-off emissions based on their needs:
 
@@ -171,9 +159,10 @@ or do one-off emissions based on their needs:
 ctx := reporter.WithFields(ctx, reporter.Fields{
     "some": "vital information"
 })
-// subsequent log emissions that use this context will then be enriched
+
+// subsequent log emissions that use ths context will then be enriched
 // with `some: vital information`
-s.reporter.Info(ctx, "howdy!")
+s.reporter.InfoContext(ctx, "howdy!")
 ```
 
 An example of one-off log enrichment can be seen in the error example above.
