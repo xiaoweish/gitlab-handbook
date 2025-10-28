@@ -230,3 +230,7 @@
 # Moving Programs pages to new tree - remove 2026-01-27
 /handbook/marketing/developer-relations/community-programs/ /handbook/marketing/developer-relations/strategy-programs/ 301
 /handbook/marketing/developer-relations/community-programs/* /handbook/marketing/developer-relations/strategy-programs/:splat 301
+
+# Rename finops group to cloud cost utilization - remove 2026-01-27
+/handbook/engineering/infrastructure/team/finops/ /handbook/engineering/infrastructure-platforms/production-engineering/cloud_cost_utilization/ 301
+/handbook/engineering/infrastructure/team/finops/* /handbook/engineering/infrastructure-platforms/production-engineering/cloud_cost_utilization/:splat 301
