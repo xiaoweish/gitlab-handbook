@@ -23,8 +23,9 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA | <br>Laura Fagan (VP of Regional Marketing)<br>Özer Dondurmacioǧlu (VP Product Marketing)<br>TBA (VP, Digital Marketing) |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) | **TBA**<br>EBA|  <br>TBA |
+| [Product](/handbook/product/) & [Marketing](/handbook/marketing/) | **Lisette Kok**<br>Sr EBA| Manav Khurana (CPMO)|
 | [Product](/handbook/product/) | **Lindsey Beyl**<br>EBA |<br>Fabian Zimmer (Sr. Director, Product Management)<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **Sara Jamieson**<br>Sr EBA (interim)| Jonah Sterling (Chief Design Officer) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture) <br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
@@ -37,7 +38,7 @@ This page details processes and general guidelines specific to the Executive Bus
 
 ## Contact us
 
-Please feel free to ping/hang out with us in slack at #eba-team. If you need to quickly communicate with the entire team please @ mention exec-admins in slack. For requests for the CEO, please tag @ceoeba.
+Please feel free to ping/hang out with us in slack at #eba-team. If you need to quickly communicate with the entire team please @ mention exec-admins in slack. 
 
 ## Meeting request requirements
 
@@ -49,13 +50,12 @@ If you would like to schedule a meeting with a Leader at GitLab, please slack th
 1. Duration: 25 mins, 50 mins, etc.
 1. Subject of the meeting
 1. Desired outcome of the meeting
-1. Provide context: include a link to the [agenda doc](https://docs.google.com/document/d/1eH-adpjfyo_RnlfbPvJ3i0e1Qb-aVoNc4yajnkZgJcU/edit?usp=sharing) and provide context in the document so that the EBA can adequately understand and prioritize your meeting with E-Group. The google doc is required to be included in the calendar invite. If you're requesting the meeting, it is your responsibility to prepare the agenda document.
-1. For meetings with the CEO, please tag @ceoeba in your slack message to reach the CEO EBA team.
+1. Provide context: include a link to the [agenda doc](https://docs.google.com/document/d/1NOrWfwnbnas4jktAsgiFKSKY787xNKbBx1siLIAoV4M/edit?usp=sharing) and provide context in the document so that the EBA can adequately understand and prioritize your meeting with E-Group. The google doc is required to be included in the calendar invite. If you're requesting the meeting, it is your responsibility to prepare the agenda document.
 1. When scheduling an internal call with the CEO, confirm that there are attendees in non-United States time zones before requesting meetings before 10am PST.
 
 ### Agenda Document Templates
 
-1. [Agenda Document Template](https://docs.google.com/document/d/1eH-adpjfyo_RnlfbPvJ3i0e1Qb-aVoNc4yajnkZgJcU/edit?usp=sharing) should be used for all meetings with members of our E-Group and provided at the time of the meeting request. Select file > make a copy to use this template. If relevant to your meeting request, the agenda document should include links relevant MRs, issues, slides, or helpful background material and information. This document is sufficient for most internal meetings.
+1. [Agenda Document Template](https://docs.google.com/document/d/1NOrWfwnbnas4jktAsgiFKSKY787xNKbBx1siLIAoV4M/edit?usp=sharing) should be used for all meetings with members of our E-Group and provided at the time of the meeting request. Select file > make a copy to use this template. If relevant to your meeting request, the agenda document should include links relevant MRs, issues, slides, or helpful background material and information. This document is sufficient for most internal meetings.
 
 ### Customer, Prospect and Partner Meetings with an E-Group Member
 
@@ -63,6 +63,7 @@ Please follow the instructions above for scheduling a call with your customer, p
 
 1. [Executive Meeting Request & Briefing Document](https://docs.google.com/document/d/17Sd8bjWsj30kvSqIMk1_crLwuBGBSHUjUybOknblOgM/edit?usp=sharing) should be used for all meetings with Customers, Prospects, or Partners and provided to the EA at the time of the meeting request. Select file > Make a copy to use this template and please make sure it is editable by all relevant parties. If you have any questions related to this document, please ping the Executive Business Administrator Team in #eba-team in slack.
 1. For meeting with the CEO, the same briefing document applies, however please follow the instructions [here](https://docs.google.com/document/d/1BMXa_cQfdIO0E-BUVv4zkEcUpTze1ZaOTGuzGEsfQbE/preview).
+1. For meetings with any E-Group member, please complete the briefing document and submit your request in #egroup-customer-meetings using the workflow in the channel.
 1. For in-person customer meetings, please coordinate with the [respective EBAs](https://docs.google.com/presentation/d/1_tRO-5bDjcwUfqsLazfy4AcqeCLe8jOvDl04BHYlhEE/edit?usp=sharing) on aligning all visit details. If the requested GitLab Executive does not have an EBA, please work with them directly. Please tag applicable EBAs in the #eba-team Slack channel to get the process started.
 
 ### Requesting Customer Meetings for your Executive
@@ -70,8 +71,8 @@ Please follow the instructions above for scheduling a call with your customer, p
 If you are an EBA and your Executive is requesting customer meetings while onsite or virtually, please reach out to the relevant sales account teams, or refer to the following contacts as a helpful starting point. These contacts will assist in engaging the proper Sales representatives:
 
 - **AMER**: Bob Stevens, VP AMER Sales
-- **APJ (APAC/Japan)**: Craig Nielsen, VP Sales APAC
-- **EMEA**: Michel Isnard, VP of Enterprise Sales
+- **APJ (APAC/Japan)**: Craig Nielsen, VP APJ Sales 
+- **EMEA**: Duncan Greenwood, VP EMEA Sales
 
 Please contact the @sales-eba-team with any questions.
 
