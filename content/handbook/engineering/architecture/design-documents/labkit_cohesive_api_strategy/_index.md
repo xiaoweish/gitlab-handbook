@@ -119,7 +119,8 @@ This will then mean engineers have a fairly straightforward means of retrieving 
 whenever they need it:
 
 ```go
-// fetch the logger
+// fetch the logger - probably the most common usecase
+// you can inline the Info call if you're doing one-off logs
 log := s.reporter.Logger(ctx)
 log.Info("howdy")
 
@@ -128,18 +129,22 @@ log.Info("howdy")
 childLogger := log.With(slog.String(fields.CorrelationID, "some-correlation-id"))
 childLogger.InfoContext(ctx, "hello method hit")
 childLogger.Info("hello")
+// this call ensures we're persisting the same correlation-id
+// in subsequent logs
+ctx = s.reporter.WithLogger(ctx, childLogger)
 
 // Update the context to have the new logger with fields
 // that we want to live alongside the request
-ctx = s.reporter.WithLogger(ctx, childLogger)
 anotherLog := childLogger.With(slog.String("another", "value"))
 ctx = s.reporter.WithLogger(ctx, anotherLog)
 
-// syntactic sugar
+// syntactic sugar - an example of us making the experience of
+// enriching logs with fields we want to continually emit
 ctx = s.reporter.WithField(ctx, slog.Bool("enabled", true))
 ctxlog := s.reporter.Logger(ctx)
 ctxlog.InfoContext(ctx, "another thing happened", slog.String("key_1", "value"))
 ```
+
 
 #### High-Performance Logging
 
