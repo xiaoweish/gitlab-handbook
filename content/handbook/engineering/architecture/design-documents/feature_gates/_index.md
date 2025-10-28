@@ -336,9 +336,10 @@ The framework implements a federated observability model that relies on standard
 
 **2. Core Capabilities**
 
-- **Feature-Context-Aware Observability** - Every feature gate includes a unique ID, version, rollout stage, platform, and environment scope.
-  These attributes are automatically attached to metrics (e.g. labels, structured fields in logs, OpenTel tags). This enables accurate correlation between feature changes and performance signals.
-
+- **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key operational logs. This dynamic tagging ensures critical context is available for diagnosis:
+  - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
+  - For global incidents, states of predefined **high-impact, recently changed, or potentially problematic gates** are captured.
+ 
 - **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
 
 - **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the Global Feature Gates Centralized Service (**FGCS**) for correlation.
