@@ -674,6 +674,8 @@ as a high priority task that is second only to active incidents:
         or if we will need to add capabilities to handle the particular saturation problem.
         Err on the side of raising an issue for further discussion;
         we can always close it and return to monitoring status.
+      - Any permanent change to a Tenant's environment requires approval
+        from the PM. The remediation issue template has further details.
    - If it's in `capacity-planning::in-progress` check on the remediation issue and ensure it is making progress,
      and update the due-date to be 1 week in the future.
      If remediation has completed,
