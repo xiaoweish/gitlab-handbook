@@ -19,7 +19,7 @@ We aim to respond to your request within 24 hours. If you raise your request on 
 
 #### Teleport Requests
 
-Requests for access via teleport should go exclusively in the #teleport-requests channel. This type of request is responded to with best effort, but without a formal SLA. Please avoid using any other channel to escalate these requests, and do not directly ping the sre-oncall as they will not respond to these requests.
+Teleport is now owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/_index.md) for further details.
 
 #### Observability
 
