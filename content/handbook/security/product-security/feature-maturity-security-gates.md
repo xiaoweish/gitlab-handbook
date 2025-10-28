@@ -51,10 +51,10 @@ This test operationalizes "production-ready" using GitLab's existing incident se
 
 **Must include:**
 
-- How vulnerabilities will be identified and tracked
+- Where vulnerabilities will be tracked when identified
 - Coordinated disclosure timeline and procedures
 - Internal notification and escalation paths
-- Patch development and distribution strategy
+- Adaption of [security patch development process](https://gitlab-org.gitlab.io/release/docs/general/security/engineer/) to the feature development process
 - Customer communication approach
 
 **Validation:** Product Security departmental review of documented plan
@@ -147,8 +147,8 @@ This test operationalizes "production-ready" using GitLab's existing incident se
 
 **Timeline expectations:**
 
-- **Standard review:** Request 2-3 sprints before target GA date
-- **Expedited review:** 1 sprint (requires VP approval and alignment with business justification)
+- **Standard review:** Request 2-3 milestones before target GA date
+- **Expedited review:** 1 milestone (requires VP approval and alignment with business justification)
 - **Architecture consultation:** Engage during design phase (no timeline pressure)
 
 #### 2. Operational Security Release Process
