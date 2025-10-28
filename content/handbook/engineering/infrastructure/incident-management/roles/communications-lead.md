@@ -25,7 +25,7 @@ This includes incident status updates, required customer actions, and legal noti
 
 The Communications Lead also owns internal communications during incidents, serving as the central coordination point for information flow within GitLab. This role ensures that tactical stakeholders have clear channels for questions, updates, and coordination.
 
-**Note**: The exception here is e-group communications, which are overseen by the [Infrastructure Liaison](../index.html#tier-2)
+**Note**: The exception here is e-group communications, which are overseen by the [Infrastructure Liaison](../#tier-2)
 
 **Information Coordination**: The Communications Lead maintains awareness of what information has been shared with customers and ensures internal teams understand the current status. This includes sharing details about impacted customers and coordinating messaging across different internal groups.
 
