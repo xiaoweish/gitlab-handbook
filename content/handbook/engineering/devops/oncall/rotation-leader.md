@@ -31,8 +31,8 @@ While [general guidance is provided](/handbook/engineering/infrastructure/incide
 **To publish, manage, or view the schedule which includes AMER, EMEA, and APAC DevOps Rotations within it:**
 
 - Use Incident.io as your single source of truth for all scheduling
-  - [Access the on-call schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z?startTime=2025-10-27T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline)
-  - [Access the escalation schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G?startTime=2025-10-27T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline)
+  - [Access the on-call schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
+  - [Access the escalation schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G)
 - Create overrides when someone needs coverage swapped
 - Communicate schedule changes promptly to affected team members
 - Track future scheduling 3-6 months in advance when possible
