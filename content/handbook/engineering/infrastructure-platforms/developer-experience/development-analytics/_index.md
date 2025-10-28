@@ -16,7 +16,7 @@ description: "Development Analytics Group under Developer Experience Stage"
 
 ## Mission
 
-Our mission is to enhance developer efficiency by delivering actionable insights, enabling teams to optimize development experience. To build scalable tools that measurably improve the software development lifecycle for our teams and customers.
+Our mission is to enhance developer efficiency by delivering actionable insights, enabling teams to optimize development experience, and to build scalable tools that measurably improve the software development lifecycle for our teams and customers.
 
 ## Vision
 
