@@ -169,39 +169,16 @@ An example of one-off log enrichment can be seen in the error example above.
 
 ## Metrics
 
-Metrics will be handled in much the same way as logs. The Reporter implementation will abstract
-away the commplexity of setting up how metrics are emitted and ensure that for all current and future
-servers, we will see consistency.
-
-The methods I have in mind for metrics are:
-
-```go
-Incr(ctx context.Context, metricName string, ...reporter.Fields)
-Decr(ctx context.Context, metricName string, ...reporter.Fields)
-Timing(ctx context.Context, metricName string, duration time.Duration, ...reporter.Fields)
-// can be expanded to fit more metric types
-```
-
-Again, this is a fairly simple and intuitive API that our engineers can reach for when they wish to
-instrument specific parts of their systems.
-
-And to continue to hammer home the point, the way that the metric configuration is setup will be
-consistent in such a way.
+Metrics will be handled in much the same way as logs. The Reporter implementation will handle
+the complexities around setting up the prometheus client in a GitLab-specific way.
 
 ## Tracing
 
 Whilst the infrastructure for tracing isn't yet in place, it's worth highlighting how it fits into
 this holistic picture I'm trying to paint.
 
-Once again, the key methods that developers will need to instrument will be available under this
-`Reporter` interface.
-
-```go
-s.reporter.Span(ctx, "my-span-name")
-s.reporter.SpanAttributes(ctx, app.Fields{"http.status": 200})
-s.reporter.SpanError(ctx, err)
-s.reporter.SpanEvent(ctx, "event-name", app.Fields{})
-```
+Once again, the client that developers will need to instrument will be available under this
+`Reporter` struct and it'll be instantiated in a consistent way.
 
 ## Composibility of the Reporter
 
