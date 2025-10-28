@@ -117,12 +117,7 @@ As the CEOC you will work with the customer along with other Support Engineers t
 
 1. When an emergency is triggered, you will receive an alert from PD. This could be a text, phone call, email, Slack message, or a combination of those (depending on your PagerDuty notification preferences).
 1. Acknowledge the alert in PagerDuty or Slack. This means that you received the emergency page, and are starting the response process.
-1. **OPTIONAL:** Create a new Issue to guide you through the emergency response process for Customer Emergency tickets. You can use either of these tools:
-    1. [Emergency Runbook Issue Template](https://gitlab.com/gitlab-com/support/emergency-runbook/-/issues/new)
-    1. [Fieldnote's emergency template](https://gitlab.com/gitlab-com/support/fieldnotes/-/issues/new?description_template=Emergency%20-%20Self-Managed)
-1. Open the Zendesk ticket. Assign yourself as the ticket owner to establish yourself as the Directly Responsible Individual (DRI), which prevents confusion about emergency response, ensures consistent customer communication, and creates accountability for follow-through until resolution or proper handoff.
-    1. Most PagerDuty notification formats provide a direct link to the ticket.
-    1. Alternatively, use Zendesk search with the term `priority: urgent` to find the ticket.
+1. Find and Open the Zendesk ticket.
 
 ### Stage 2: Evaluate
 
@@ -153,7 +148,6 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - After another 15 minutes without response the bridge will be closed and the ticket will be assigned a `HIGH` priority.
     - Feel free to open a new emergency request if the need arises.
 1. In case another emergency comes in while you are still engaged with an ongoing emergency, follow [handling multiple simultaneous emergencies](#handling-multiple-simultaneous-emergencies).
-1. If the emergency was raised due to a GitLab.com Incident, follow [customer emergencies are triggered by a GitLab incident](#customer-emergencies-are-triggered-by-a-gitlab-incident).
 1. Monitor the number of Support Engineers actively participating in the emergency response. If multiple Support Engineers join the call to assist, assess whether all are actively contributing to the resolution. As the DRI, don't hesitate to ask colleagues to step back from active participation if their input isn't currently needed - they can monitor passively and re-engage if circumstances change. Note that Support Engineers [shadowing customer emergencies](#customer-emergency-shadow-pagerduty-schedule) should continue observing as part of their learning process.
 
 **NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
@@ -263,10 +257,6 @@ In rare cases, the on-call engineer may experience concurrent emergencies trigge
 1. **You**: [Contact the on-call Support Manager](/handbook/support/on-call/#paging-the-on-call-manager) to inform them of the new incoming emergency. The Support Manager is responsible for finding an engineer to own the new emergency page.
 1. **Support Manager**: In Slack, ping the regional support group (*e.g.* `@support-team-americas`) and request assistance from anyone who is available to assist with the new incoming emergency case.
 1. **Second Support Engineer**: Acknowledge and resolve the emergency page to indicate that you are assisting the customer with the case.
-
-#### Customer emergencies are triggered by a GitLab incident
-
-If a GitLab incident is the cause for customer emergencies, check in with the CMOC and the Support Manager On-Call about whether a [Support Response](/handbook/support/workflows/cmoc_workflows.md#about-coordinating-a-support-response) is relevant. A [Support Response issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/Support%20Response.md) will be created when the incident requires a non-standard workflow or communication from Support; use this issue as a guide when you work on the emergencies. You can also collaborate on the workflow and share any information you find that would help Support Engineers to handle related tickets.
 
 ### Situations that Might or Might not Be Emergencies
 
@@ -492,66 +482,10 @@ If a customer is reporting that behaviour has recently changed, first check [Git
 
 1. [Page the Support Manager on-call](/handbook/support/on-call/#engaging-the-on-call-manager) to review the best way to unblock the customer. It may be that you will need someone with .com console access to fully investigate / resolve.
 
-##### Broken functionality due to an incident
-
-If there is a known incident, it's acceptable to link to the public status page and related incident issue. Consider using [`Support::SaaS::Gitlab.com::Incident First Response`](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Incident%20First%20Response.md?ref_type=heads).
-
 ##### Example tickets
 
 - [Feature flag broke previously working behaviour](https://gitlab.zendesk.com/agent/tickets/204073): resolution was to turn off a feature-flag.
-- [Regression on GitLab.com broke previously working pipeline](https://gitlab.zendesk.com/agent/tickets/147266): resolution was to revert a recently deployed MR.
 - [Customer locked themselves out of their group by changing SAML settings](https://gitlab.zendesk.com/agent/tickets/146611)
-
-#### A widespread incident causes multiple, successive PagerDuty alerts
-
-If an incident occurs on GitLab.com and hasn't been posted on the status page, SaaS customers may raise emergencies in bulk.
-Success in such a situation is two-fold:
-
-1. Route customers reporting the incident to our status page, `@gitlabstatus` on Twitter and the production incident issue.
-1. Sort through the alerts to ensure that there are no emergencies raised that are unrelated to the on-going incident.
-
-If this occurs:
-
-1. Don't panic! Slack and PD alerts may come quickly and frequently. Consider silencing both temporarily and focus on ZD.
-1. Verify that an [incident has been declared](/handbook/support/workflows/cmoc_workflows/#how-incidents-are-declared) and that the incident is actively being worked.
-1. If there is no update on the status page yet, advocate for urgency with the [CMOC](/handbook/support/workflows/cmoc_workflows/#how-incidents-are-declared).
-1. Choose a unique tag that will help you identify tickets, using the incident number would be typical. For example: `incident-12345`
-1. Create a bulk response that points to the incident on the status page, `@gitlabstatus` on Twitter and the production issue. If any of these aren't available yet, you can send a response without to keep customers informed. You can include them in a future update.
-   - Share the response that you draft or otherwise coordinate with `#support_gitlab-com` and others fielding first responses. There are likely non-emergency tickets being raised about the incident. Using the same response increases the efficiency with which we can all respond to customer inquiries about the problem.
-1. Create the tag by typing it into the tag field of at least **one** ticket and submitting it - if you don't, it won't show as available in the bulk edit view of Zendesk.
-1. Use Zendesk search to identify customer-raised emergencies:
-   - [`priority:urgent order_by:created_at sort:desc`](https://gitlab.zendesk.com/agent/search/1?type=ticket&q=priority%3Aurgent%20order_by%3Acreated_at%20sort%3Adesc) will show all emergency tickets, sorted by those opened most recently
-   - [`priority:urgent order_by:created_at sort:desc status:new`](https://gitlab.zendesk.com/agent/search/1?type=ticket&q=priority%3Aurgent%20order_by%3Acreated_at%20sort%3Adesc%20status%3Anew) will show all **new** emergencies
-   - **CAREFUL**: Verify that each ticket is related to the incident - if it is not, follow [handling multiple simultaneous emergencies](#handling-multiple-simultaneous-emergencies)
-1. Use [Zendesk Bulk Update](#using-zendesk-bulk-update) to respond to all open tickets.
-
-At any point, you may ack/resolve PD alerts. It may be faster to do so through the PagerDuty web interface.
-
-During an incident:
-
-- *If there is no production issue to link to yet*: let customers know we are actively working to address the problem and that we will follow-up with a link to a tracking issue as soon as one is created. Set the ticket to **Open**. Once the issue is available, send a follow-up note letting the customer know that they should follow along with the issue and that we are marking the ticket as **Solved**. Include a note that they should reply if they still have trouble once the production issue has been closed / the incident has been declared resolved.
-- *If there is a production issue to link to*: let customers know we are actively working to address the problem, that they should follow along at the issue, that we are marking the ticket as **Solved** and they should reply if they still have trouble once the production issue has been closed / the incident has been declared resolved.
-
-##### Using Zendesk Bulk Update
-
-[Zendesk Bulk Update](https://support.zendesk.com/hc/en-us/articles/4408886890906-Managing-tickets-in-bulk#topic_oth_lkp_gk) is a way to mass edit and respond to tickets. During an incident, you can use it to:
-
-- automatically tag tickets
-- send a bulk response
-- set status *en masse*
-
-You can bulk edit tickets by:
-
-1. From a Zendesk search click one or more checkboxes
-1. Click "Edit `n` tickets" in the upper right-hand corner
-1. Edit the properties of the ticket you'd like to update. During an incident that will probably be:
-
-- A public reply
-- A ticket tag
-
-1. Click Submit with the appropriate status change
-
-![ZD Bulk Update View](/images/support/zd-bulk-update.png)
 
 ### US Government On-call
 
@@ -653,10 +587,6 @@ This is being closely monitored by Manager DRIs (@erikamiklos (EMEA), @ralfaro (
 ### SIRT Emergencies
 
 In the event that an emergency is raised about a compromised self-managed instance or a GitLab.com group, we can engage the SIRT team by following one of these workflows.
-
-#### GitLab.com SIRT Emergency
-
-For GitLab.com related SIRT emergencies, you can directly raise a SIRT incident by following this [workflow](/handbook/security/customer-requests).
 
 #### Self-managed SIRT Emergency
 
