@@ -51,7 +51,7 @@ Communications follow the [established frequency guidelines](/handbook/support/w
 
 #### Dedicated
 
-For **S1/S2 incidents**, updates are provided every 60 minutes. The initial response includes an immediate status page message upon incident confirmation, followed by ongoing automated canned messages every 60 minutes. Coordination happens through 5-10 minute sync calls with the Incident Manager to gather update information.
+For **S1/S2 incidents**, updates are provided every 60 minutes. If the customer didn't raise an emergency ticket through which to centralize communications, [create an outreach ticket](/handbook/support/workflows/dedicated_cmoc/#keep-the-customer-informed). Follow-up with ongoing updates messages every 60 minutes, unless otherwise arranged with the customer. Coordination happens through 5-10 minute sync calls with the Incident Manager to gather update information.
 
 ### Status Page Management Process
 
