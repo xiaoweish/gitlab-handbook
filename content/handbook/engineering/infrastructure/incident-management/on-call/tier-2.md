@@ -47,6 +47,14 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations) <!-- update to specific URL when available -->
 - Primary Slack Channel: #g_runner_saas_infrastructure
 
+### Runners Platform
+
+- Rotation Leader: Kam Kyrala
+- Coverage: Best Effort - 24x5 (Monday–Friday)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules) <!-- update to specific URL when available -->
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations) <!-- update to specific URL when available -->
+- Primary Slack Channel: #g_runner_saas_infrastructure
+
 ### Pilot Program
 
 The Pilot Program aims to cover ordinary working hours with 24x5 coverage. The Pilot was viewed as an acceptable first iteration towards full coverage because 90% of S1 and S2 incidents take place during ordinary working hours.
