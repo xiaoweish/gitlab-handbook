@@ -16,16 +16,42 @@ description: "Development Analytics Group under Developer Experience Stage"
 
 ## Mission
 
-Our mission is to enhance developer efficiency by delivering actionable insights, optimizing pipeline performance, and building scalable productivity tools that measurably improve the software development lifecycle.
-
+Our mission is to enhance developer efficiency by delivering actionable insights, enabling teams to optimize development experience. To build scalable tools that measurably improve the software development lifecycle for our teams and customers.
 ## Vision
 
-We envision a future where GitLab's development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
+Support the establishment and enforcement of Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
+- Enable data visualisation from every test suite, job, and pipeline.
+- Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
+- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified at each stage of the SDLC, customer-reported bugs, incidents, and other Production-data to guide engineering teams 
+- Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
 
-- Establish GitLab as the industry benchmark for measurable developer productivity
-- Improve cycle time to industry-leading standards through tooling and practices
-- Create intuitive, powerful analytics dashboards that drive informed development decisions
-- Deploy AI-powered systems that optimize pipeline performance and resource utilization
+## Roadmap
+
+###Now
+
+**Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
+
+- Create test health dashboards and alerting for teams to enable them to improve CI stability.
+- Enable SaaS availability call with dashboards
+- Provide data to support auto-quarantine system with Test Governance, to drive CI stability.
+- Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability
+- Support consolidation of Devex dashboards and data to Grafana/ClickHouse
+- Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support)
+
+See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
+
+###Next
+
+**Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
+- Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
+- Build scalable CI job telemetry reporting (into product, via runners)
+- Improved master branch broken detection process to improve time to recovery.
+- Dogfood Data Insight Platform Dashboarding capabilities (if ready)
+- Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
+
+###Later
+**Focus: Move from custom tooling to product features** (FY27-Q3 and beyond)
+- Prioritise custom tooling owned by the team to build into the product. 
 
 ## Team members
 
