@@ -21,6 +21,8 @@ We aim to respond to your request within 24 hours. If you raise your request on 
 
 Teleport is owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/) for further details.
 
+Requests will appear in the #teleport-requests channel. Engineering division managers approve all read-only teleport requests for team members. SRE or infrastructure managers are responsible for approving any write requests.
+
 #### Observability
 
 Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ProductionEngineering-Observability.md)
