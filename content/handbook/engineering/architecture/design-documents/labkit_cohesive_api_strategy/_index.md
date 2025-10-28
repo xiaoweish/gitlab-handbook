@@ -2,7 +2,7 @@
 title: Building a Cohesive Labkit Experience around Observability
 status: proposed
 creation-date: "2025-10-24"
-coaches: [ "@e_forbes" ]
+coaches: [ "@andrewn" ]
 authors: [ "@e_forbes" ]
 dris: [ "@swiskow", "@amyphillips" ]
 owning-stage: "~devops::developer experience"
@@ -47,6 +47,8 @@ This design doc has been created with a bias towards the Go variant of Labkit, b
 that how I'm proposing we evolve Labkit should be cohesive across Go, Ruby, Python, and whatever future runtimes
 we choose to officially support as an organisation.
 
+We'll want to try and ensure feature-parity across the variants of the library where it is pragmatic to do so.
+
 ## Goals
 
 - Internal Engineers have a cohesive, cross-language set of APIs that are intuitive when it comes to instrumenting
@@ -69,7 +71,7 @@ team will be key stakeholders when it comes to ensuring there is alignment in th
 
 I'm sure the above all sounds wonderful, but how do we go about delivering on these promises?
 
-Ultimately, we're going to have to become somewhat more opinionated about the abstractions that
+Ultimately, we're going to have to become somewhat more opinionated about the libraries and tooling that
 we provide to our engineers, whilst still giving our engineers the ability to access these lower-level
 constructs when needed.
 
@@ -80,7 +82,7 @@ tightly coupling constructs within our library together.
 ## The Reporter Interface
 
 The first thing I'd like to introduce into the Labkit setup is the concept of a `Reporter`. This is
-going to be the abstraction over how we enable engineers to emit logs, metrics and traces and should
+going to be the overarching abstraction over how we enable engineers to emit logs, metrics and traces and should
 be easy and intuitive to understand.
 
 This is going to be one of the fundamental building blocks when it comes to building out other
@@ -98,6 +100,17 @@ The logging package in question is `slog` - this package features an API that al
 propagation, so we'll be able to build tooling on top of this that will allow for successful
 context propagation.
 
+#### Why slog?
+
+There's a few key reasons why we've opted for `slog` as the logging library of choice:
+
+Design doc: https://go.dev/blog/slog
+
+- It's part of the standard Go library, which means less dependency management and importantly
+a smaller attack surface for our system.
+- It's a low-to-no allocation log library that is designed for performance.
+- It's likely to become the defacto ways for libraries to incorporate logging needs in the future.
+
 #### Helper Methods
 
 We'll likely need to provide a way for us to easily set values and create child loggers as well as
@@ -105,13 +118,13 @@ pass child logger instances through the request chain via the context.
 
 It's possible we'll want some form of interface such as this:
 
+> Note: none of this is set in stone, we'll be discussing concrete implementation details around how
+we offer this in the follow-up MRs. This section exists to shine some light on how one might expect to
+use the logger going forward.
+
 ```go
 type Reporter interface {
-	Logger(ctx context.Context) *slog.Logger
-	WithLogger(ctx context.Context, logger *slog.Logger) context.Context
-	WithField(ctx context.Context, field slog.Attr) context.Context
-
-	Shutdown(ctx context.Context) error
+  Logger(ctx context.Context) *slog.Logger
 }
 ```
 
@@ -123,7 +136,25 @@ whenever they need it:
 // you can inline the Info call if you're doing one-off logs
 log := s.reporter.Logger(ctx)
 log.Info("howdy")
+```
 
+### Contextual Information Propagation
+
+A primary concern of the Reporter construct will be how it enables the propagation of contextually
+relevant information along the lifecycle of a request.
+
+Contextual information propagation is going to be critical to ensuring that logs and traces are
+enriched with enough information that our engineers are able to drill down into problems and
+mitigate against them.
+
+In order to prevent ourselves reinventing the wheel, we can lean on the concept of child loggers and
+defining loggers that exist throughout the lifecycle of a request. These would be injected into the
+context and retrieved at the point at which they're needed.
+
+```go
+import "gitlab.com/gitlab-org/labkit/fields"
+
+// miiddleware will likely handle this, but it's a good indication as to
 // an example of creating a child logger using the
 // standard slog With syntax
 childLogger := log.With(slog.String(fields.CorrelationID, "some-correlation-id"))
@@ -145,51 +176,6 @@ ctxlog := s.reporter.Logger(ctx)
 ctxlog.InfoContext(ctx, "another thing happened", slog.String("key_1", "value"))
 ```
 
-
-#### High-Performance Logging
-
-One requirement we'll have to ensure we're adhering to is that of performance. The `slog` package is
-a zero-allocation provided you use it in a specific way. If we're aiming to build helpful context
-propagation functions, we'll have to ensure that we're doing it in a way that still adheres to
-these performance requirements.
-
-This will effectively allow us to use this logger as the standard going forward for GitLab.
-
-### Contextual Information Propagation
-
-A primary concern of the Reporter construct will be how it enables the propagation of contextually
-relevant information along the lifecycle of a request.
-
-Contextual information propagation is going to be critical to ensuring that logs and traces are
-enriched with enough information that our engineers are able to drill down into problems and
-mitigate against them.
-
-This isn't a new construct as it's already defined as the ApplicationContext within the monolith.
-However, it's one that we currently lack first-class support for in our Go Labkit library and it's
-something that I'd like to bring into the fold alongside the Reporter.
-
-In order to help highlight how powerful this is, let's have a look at some code snippets. Let's imagine
-that, as an engineer, I'd like to emit a log highlighting that an error has occurred:
-
-```go
-import "gitlab.com/gitlab-org/labkit/fields"
-
-s.reporter.ErrorContext(ctx, "process terminated due to arbitrary reason", slog.String(
-    fields.Error, err.Error(),
-))
-```
-
-This historically would emit a structured log message that would look like this:
-
-```json
-{"message": "process terminated due to arbitrary reason", "error": "error reason"}
-```
-
-However, with the contextual propagation, we could enrich this automagically for our
-engineers in such a way that information such as the `correlation_id` or the `traceparent`
-are enriched into these logs due to the fact we've passed the `ctx` struct into the
-reporter.
-
 In future iterations, HTTP and gRPC middleware methods built on-top of this Reporter construct
 would ensure that all of these logs have the contextual information an engineer needs without
 the engineering having to worry about these things.
@@ -204,21 +190,18 @@ Engineers will have the ability to either permanently enrich the context as the 
 or do one-off emissions based on their needs:
 
 ```go
-ctx := reporter.WithFields(ctx, reporter.Fields{
-    "some": "vital information"
-})
-
 // subsequent log emissions that use ths context will then be enriched
 // with `some: vital information`
-s.reporter.InfoContext(ctx, "howdy!")
+log.InfoContext(ctx, "howdy!", slog.String("some", "vital information"))
 ```
-
-An example of one-off log enrichment can be seen in the error example above.
 
 ## Metrics
 
 Metrics will be handled in much the same way as logs. The Reporter implementation will handle
 the complexities around setting up the prometheus client in a GitLab-specific way.
+
+It's important to note that the logging work will be the primary focus and that work on metrics
+and tracing will only commence after we've achieved a high enough adoption of the logging setup.
 
 ## Tracing
 
@@ -227,16 +210,6 @@ this holistic picture I'm trying to paint.
 
 Once again, the client that developers will need to instrument will be available under this
 `Reporter` struct and it'll be instantiated in a consistent way.
-
-## Composibility of the Reporter
-
-One of the key points I'd like to make with this design is that it's not an all-or-nothing setup.
-
-Engineers will have the ability to plug-and-play different concrete implementations of tracing, metrics
-and logging should they see fit.
-
-However, we will be offering a blessed path that we'd encourage the vast majority of engineers to walk
-down.
 
 ## Future Enhancements
 
