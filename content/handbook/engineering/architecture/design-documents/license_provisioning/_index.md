@@ -15,20 +15,9 @@ toc_hide: true
 ---
 
 <!--
-Before you start:
-
-- Copy this file to a sub-directory and call it `_index.md` for it to appear in
-  the design documents list.
 - Remove comment blocks for sections you've filled in.
   When your document ready for review, all of these comment blocks should be
   removed.
-
-To get started with a document you can use this template to inform you about
-what you may want to document in it at the beginning. This content will change
-/ evolve as you move forward with the proposal.  You are not constrained by the
-content in this template. If you have a good idea about what should be in your
-document, you can ignore the template, but if you don't know yet what should
-be in it, this template might be handy.
 
 - **Fill out this file as best you can.** At minimum, you should fill in the
   "Summary", and "Motivation" sections.  These can be brief and may be a copy
@@ -41,9 +30,6 @@ be in it, this template might be handy.
   The best way to do this is to just start with the high-level sections and fill
   out details incrementally in subsequent MRs.
 
-Just because a document is merged does not mean it is complete or approved.
-Any document is a working document and subject to change at any time.
-
 When editing documents, aim for tightly-scoped, single-topic MRs to keep
 discussions focused. If you disagree with what is already in a document, open a
 new MR with suggested changes.
@@ -55,15 +41,6 @@ The canonical place for the latest set of instructions (and the likely source
 of this file) is
 [content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
 
-Document statuses you can use:
-
-- "proposed"
-- "accepted"
-- "ongoing"
-- "implemented"
-- "postponed"
-- "rejected"
-
 -->
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -72,29 +49,18 @@ Document statuses you can use:
 <!-- This renders the design document header on the detail page, so don't remove it-->
 {{< engineering/design-document-header >}}
 
-<!--
-Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
-
-For long pages, consider creating a table of contents.
--->
-
 ## Summary
 
-<!--
-This section is very important, because very often it is the only section that
-will be read by team members. We sometimes call it an "Executive summary",
-because executives usually don't have time to read entire documents like this.
-Focus on writing this section in a way that anyone can understand what it says,
-the audience here is everyone: executives, product managers, engineers, wider
-community members.
+When developing or reviewing AI features for the GitLab product, engineers require a Duo Enterprise license in their local development environment (GitLab Development Kit, or GDK).
+As of October 27, 2025, these licenses can only be obtained through manual intervention by the Fulfillment team, creating a significant bottleneck in the development workflow.
 
-A good summary is probably at least a paragraph in length.
--->
+There is no self-service provisioning flow available in CustomersDot (CDot), GitLab's customer portal, which means engineers must submit requests and wait for manual license assignment, which can take several hours.
 
-Provide the possibility to self-service Duo Enterprise licenses.
-This can be done similar to the already [established process](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members) to self-service GitLab Enterprise licenses.
-Potentially getting a Duo Enterprise license can be integrated in the GDK (GitLab-Development-Kit).
-This document is about finding a path to provide Duo Enterprise licenses to engineers in the easiest way possible requirering the least amount of manual steps.
+This manual process exists because the Subscription Management team has identified
+the integration of Duo Enterprise licenses into CustomersDot as blocked by the [larger initiative to unify purchase flows](https://gitlab.com/groups/gitlab-org/-/epics/12199).
+The estimated timeline for adding Duo Enterprise licenses to CustomersDot is after FY27-Q1.
+
+This document proposes a solution that integrates Duo Enterprise license provisioning into the GDK setup process, minimizing manual steps and enabling engineers to contribute immediately through development or code review.
 
 ## Motivation
 
@@ -113,16 +79,50 @@ but this section may be framed in terms of problem statements, challenges, or
 opportunities. The latter may be a more suitable framework in cases where the
 problem is not well-defined or design details not yet established.
 -->
-Current pain points
-Integration directly in the GDK to remove friction on setting up local environment
+- Current pain points
+- Integration directly in the GDK to remove friction on setting up local environment
+- Add conducted investigations
+
+When developing or reviewing AI features for the GitLab product, engineers require a Duo Enterprise license in their local development environment (GitLab Development Kit, or GDK).
+This license requirement creates a significant bottleneck in the development workflow due to the current manual provisioning process.
+
+As of October 27, 2025, Duo Enterprise licenses can only be obtained through manual intervention by the Fulfillment team.
+There is no self-service provisioning flow available in CustomersDot (CDot), GitLab's customer portal, which means engineers must submit requests and wait for manual license assignment, taking up to several hours.
+
+This manual process exists as a temporary solution because the Subscription Management team has identified
+the integration of Duo Enterprise licenses into CustomersDot as blocked by a [larger initiative to unify purchase flows](https://gitlab.com/groups/gitlab-org/-/epics/12199).
+The estimated timeline for adding Duo Enterprise licenses to CustomersDot is after FY27-Q1.
+
+## Problem Statement
+
+The current manual provisioning process creates several problems:
+
+**Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
+
+**Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environment to test changes, they rely more heavily on code review alone, which reduces the quality of shipped features.
+
+**Team load:** The Fulfillment team bears the operational burden of processing individual license requests, creating inefficiency for both requesters and provisioners.
+
+## Proposed Solution
+
+This document proposes integrating Duo Enterprise license provisioning directly into the GitLab Development Kit (GDK) setup process. By enabling self-service license provisioning for internal development purposes, we can:
+
+- **Increase development speed** by giving engineers immediate access to required licenses
+- **Improve code quality** by removing barriers to local testing for both developers and reviewers
+- **Reduce operational overhead** by eliminating the Fulfillment team bottleneck for internal development licenses
+
+This integration will serve as a long-term solution that improves developer experience independent of the CustomersDot purchase flow unification initiative.
 
 When developing AI features for the GitLab product, the local development environment requires engineers to have a Duo Enterprise license.
-At the moment (2025-10-27), these licenses can only be provisioned by the Fulfillment team.
-This creates a bottleneck during the setup process and increases the TTD (Time to Development/Deployment).
-Removing this bottleneck is an important part in improving the developer experience for team members not only developing, but also reviewing AI features.
-The current high friction on AI feature reviews drastically reduces the quality of the reviews as new features are not tested locally.
+As of 2025-10-27, these licenses can only be provisioned by the Fulfillment team because there is no purchase flow integrated in CustomersDot (also known as CDot).
+The Subscription Management team mentioned the integration of Duo Enterprise Licenses into CustomersDot as blocked by the [bigger initiative](https://gitlab.com/groups/gitlab-org/-/epics/12199) to unify purchase flows.
+Therefore, adding Duo Enterprise licenses to the customer platform is estimated to be addressed after FY27-Q1.
+The temporary solution is, as mentioned, the Fulfillment team provisioning named licenses.
+As a result, waiting for the Fulfillment team creates a bottleneck during the setup process and increases the TTD (Time to Development/Deployment).
+This document aims to propose a way of removing this bottleneck as an important part in improving the developer experience for team members, not only developing, but also reviewing AI features.
+The current high friction on AI feature reviews drastically reduces the quality of the reviews, as new features are not tested locally.
 Reducing the friction of the local development environment setup by integrating Duo Enterprise licenses will enable engineers to ship faster and test more reliably.
-This will speed up the development cycle while ensuring high quality.
+This will: speed up the development cycle by giving engineers more autonomy, reduce the load on the Fulfillment team, and ensure a higher quality of shipped features.
 
 ### Goals
 
