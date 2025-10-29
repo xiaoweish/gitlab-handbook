@@ -2,7 +2,7 @@
 title: "Security Analyzer Configuration Profiles"
 status: proposed
 creation-date: "2024-10-31"
-authors: [ "@theoretick", "@ahmed.hemdan" ]
+authors: [ "@theoretick", "@ahmed.hemdan", "@minac" ]
 coach: [ ]
 approvers: [ "@or-gal", "@g.hickman" ]
 owning-stage: "~sec::security risk management"
@@ -98,28 +98,39 @@ sequenceDiagram
 
 ### Sequence for CI-based scans utilizing custom rule exclusions
 
+Here we are describing the process of configuring analyzers without requiring any changes on the analyzer side.
+
 ```mermaid
 sequenceDiagram
     autonumber
-    Analyzer->>+Rails: GET /api/projects/:id/security_profiles/:scan_type via ci_job_token
-    Rails-->>+Analyzer: {excluded_paths: ["vendor"], rule_overrides: {"gitlab_pat": {status: "disabled"} } }
-    Analyzer->>Analyzer: Execute scan with configuration profile
-    Analyzer->>-Analyzer: Generate report with configuration used
-    Analyzer->>+Rails: Store security report
-    Rails-->>-Rails: Associate profile to security_scan
+    Rails Backend->>+Rails Backend: Configure analyzer CI job
+    GitLab Runner->>+Rails Backend: Get Job
+    GitLab Runner->>+Rails Backend: Get configurations and place them under `.gitlab` folder as toml files`
+    GitLab Runner->>+GitLab Runner: Execute analyzer
+    Analyzer->>+Analyzer: Scan code and generate artifact
+    Runner->>+Rails Backend: Upload artifacts
+```
+
+The CI template for each analyzer will have the following `script` section;
+
+```yaml
+script:
+  - wget https://gitlab.com/api/..../$profileID/configurations
+  - /analyzer run
 ```
 
 ### Sequence for CI-based scans utilizing custom configuration parameters
 
+Here we describing the process of storing the rulesets from analyzers without requiring any changes on the analyzer side.
+
 ```mermaid
 sequenceDiagram
     autonumber
-    Analyzer->>+Rails: Provide list of configuration options via versioned configuration schema
-    Rails-->>+Analyzer: Use user-defined overrides + defaults
-    Analyzer->>Analyzer: Execute scan with configuration profile
-    Analyzer->>-Analyzer: Generate report with configuration used
-    Analyzer->>+Rails: Store security report
-    Rails-->>-Rails: Store scan configuration
+    Rails Backend->>+Rails Backend: Run migration to schedule a background job
+    Rails Backend->>+Image Registry: Pull image from the image registry
+    Rails Backend->>+Rails Backend: Pull image from the image registry
+    Rails Backend->>+Rails Backend: Extracts layers of the image
+    Rails Backend->>+Rails Backend: Save rules extracted from the image
 ```
 
 ### Non-Goals
