@@ -5,7 +5,9 @@ description: "Team Decision-Making & Transparency Guidelines"
 
 ## Decision Authority Framework
 
-The DRI (Directly Responsible Individual) for an epic has primary decision-making authority within their scope. For more details on DRI responsibilities, see the [DRI & Supporting contributors section](_index.md#dri--supporting-contributors) in our team overview.
+The decision authority framework exists to accellerate the decision making process while maintaining the minimum amount of noise and distraction for developers
+
+The [DRI (Directly Responsible Individual)](/handbook/people-group/directly-responsible-individuals/) for an epic has primary decision-making authority within their scope. For more details on DRI responsibilities, see the [DRI & Supporting contributors section](_index.md#dri--supporting-contributors) in our team overview.
 
 Use this matrix to determine when to escalate:
 
@@ -20,7 +22,7 @@ Use this matrix to determine when to escalate:
 
 ### 1. Say Why, Not Just What
 
-Document the reasoning behind every decision. Include:
+Document the reasoning behind every decision. Consider the following when writing a summary:
 
 - What problem we're solving
 - What alternatives we considered
@@ -28,13 +30,16 @@ Document the reasoning behind every decision. Include:
 - How it affects other teams
 - How we'll measure success
 
-**In practice**: Document decisions in GitLab issues with clear titles, proper labels, and links to related work. For detailed guidance on issue tracking and labeling requirements, see our [Issue Tracking section](_index.md#issue-tracking).
+[Example issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/519)
+[Example issue (Includes ADR)](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/364)
+
+**In practice**: Document decisions in GitLab issues with clear titles, proper labels, and links to related work. For detailed guidance on issue tracking and labeling requirements, see our [Issue Tracking section](_index.md#issue-tracking). When making a decision that will impact the project in general we make an [ADR](/handbook/engineering/architecture/design-documents/cells/#decision-log)
 
 ### 2. Document Synchronous Decisions
 
 Discussions happen in meetings, but decisions must be written down:
 
-- Meeting summary and recording link
+- Meeting summary and optionally a recording link
 - Action items with owners
 - The rationale (why we decided)
 
