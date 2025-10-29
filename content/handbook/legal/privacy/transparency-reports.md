@@ -77,7 +77,7 @@ GitLab provides the following reporting options for users and non-users:
 
 ### 2. Monthly Active Recipients information (Article 24(2))
 
-GitLab publishes information about the average monthly active recipients of our services in the European Union (EU) every six months. The most current information about GitLab's average monthly active recipients in the EU can be found on our public handbook page [here](handbook/legal/dmca/#monthly-active-recipients-in-the-european-union---digital-services-act-article-242-disclosure).
+GitLab publishes information about the average monthly active recipients of our services in the European Union (EU) every six months. The most current information about GitLab's average monthly active recipients in the EU can be found on our [public handbook page]([public handbook page](/handbook/legal/dmca/#monthly-active-recipients-in-the-european-union---digital-services-act-article-242-disclosure).
 
 ### 3. EU Content moderation (Article 15(1)(c))
 
