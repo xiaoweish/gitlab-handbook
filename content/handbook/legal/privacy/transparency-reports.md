@@ -67,17 +67,17 @@ The team is responsible for:
 - Reviewing account reinstatement requests
 - Processing intellectual property notices, including DMCA notices
 
-#### Submitting a report:
+#### Submitting a report
 
 GitLab provides the following reporting options for users and non-users:
 
 - **In-platform reporting**: GitLab users may click the "report abuse" button available throughout GitLab.com from user profiles, issues, merge requests, comments, and other areas.
 - **Via email**: Anyone may contact abuse@gitlab.com directly. Note that copyright infringement notices should be submitted to dmca@gitlab.com.
-- **EU illegal content**: Anyone in the EU can also submit a report via the [Illegal Content Reporting Form](https://handbook.gitlab.com/handbook/legal/dsa/).
+- **EU illegal content**: Anyone in the EU can also submit a report via the [Illegal Content Reporting Form](/handbook/legal/dsa/).
 
 ### 2. Monthly Active Recipients information (Article 24(2))
 
-GitLab publishes information about the average monthly active recipients of our services in the European Union (EU) every six months. The most current information about GitLab's average monthly active recipients in the EU can be found on our public handbook page [here](https://handbook.gitlab.com/handbook/legal/dmca/#monthly-active-recipients-in-the-european-union---digital-services-act-article-242-disclosure).
+GitLab publishes information about the average monthly active recipients of our services in the European Union (EU) every six months. The most current information about GitLab's average monthly active recipients in the EU can be found on our public handbook page [here](handbook/legal/dmca/#monthly-active-recipients-in-the-european-union---digital-services-act-article-242-disclosure).
 
 ### 3. EU Content moderation (Article 15(1)(c))
 
@@ -92,7 +92,7 @@ GitLab's content moderation approach involves two user-level actions:
 
 During the reporting period, GitLab took 1,597 Moderation Actions related to users based in the EU as outlined below:
 
-#### EU Content Moderation Category Overview:
+#### EU Content Moderation Category Overview
 
 | DSA Category | Sub-Category | Automated Account Moderation Actions | Manual Account Moderation Actions | Total Moderation Actions |
 |--------------|--------------|:------------------------------------:|:---------------------------------:|:------------------------:|
