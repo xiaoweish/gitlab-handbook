@@ -55,7 +55,7 @@ For example, for Co-Create an epic is created to track a customer lifecycle from
 
 * [Issues by status](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764050): Pipeline view of discrete tasks executed by our team
 
-* [Issues by team member](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111): Workload and backlog per team member ([filter status:dev to see current](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111?status=In%20dev))
+* [Issues by team member](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111): Workload and backlog per team member ([filter status:In dev to see current](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111?status=In%20dev))
 
 * Program-specific boards: check the corresponding handbook program page
 
@@ -77,13 +77,13 @@ Status
 Issues can be closed as:
 
 * `Complete` - Activity is done
-* `Dup[licate` - Should be closed with link to open issue
+* `Duplicate` - Should be closed with link to open issue
 * `Won't do` - Items that won't be actioned now or in the future
 
 ## Labels
 
 Epics are labeled with `FYXX::QX` - Corresponding to Fiscal Year and Quarter when activity is expected to be complete.
 
-Issues and epics are labeled with specific program labels such as `Strategy program::GitLab for Education` or  `Strategy program::Co-Create`. When it doesn't fall into a specific program, use `Strategy program`.
+Issues and epics are labeled with specific program labels such as `Strategy Programs::GitLab for Education` or  `Strategy programs::Co-Create`. When it doesn't fall into a specific program, use `Strategy Programs`.
 
 OKRs are labeled with `OKR` as well as the corresponding `FYXX::QX`
