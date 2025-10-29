@@ -173,6 +173,8 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 - **Maintenance & Updates:** The central control plane remains GitLab infrastructure-managed, ensuring authoritative signing and configuration governance. **Tenant operators** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
+**GitLab Self-managed** - Instances will fall back to packaged default values of the gates for non-GA features.
+
 ## Framework Pillars
 
 ### Automated & Standardized Workflows
