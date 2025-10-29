@@ -21,6 +21,7 @@ Our mission is to enhance developer efficiency by delivering actionable insights
 ## Vision
 
 Support the establishment and enforcement of the Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
+
 - Enable data visualisation from every test suite, job, and pipeline.
 - Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
 - Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified at each stage of the SDLC, customer-reported bugs, incidents, and other Production-data to guide engineering teams 
@@ -52,6 +53,7 @@ See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team
 - Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
 
 ### Later
+
 **Focus: Move from custom tooling to product features** (FY27-Q3 and beyond)
 
 - Prioritise custom tooling owned by the team to build into the product. 
