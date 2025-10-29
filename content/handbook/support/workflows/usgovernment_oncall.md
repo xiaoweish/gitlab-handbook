@@ -27,7 +27,7 @@ Customers are permitted to submit emergencies via email or via the emergency for
 
 #### On-call Shift Coverage in US Government
 
-In the event that a Support Engineer needs coverage for a scheduled On-call shift, open an issue in Support Team Meta using the `us-gov-oncall-coverage` template.
+In the event that a Support Engineer needs coverage for a scheduled On-call shift, open an issue in Support Team Meta using the `us-gov-oncall-coverage` template, and share the link with the team in Slack.
 
 #### Emergencies outside on-call hours
 
