@@ -11,16 +11,16 @@ Our activities and related resources are in the [Strategy Program](https://gitla
 ```mermaid
 graph TD
     A[Strategy Programs]
-    
+
     A --> B[Education]
     A --> C[Open Source]
     A --> D[Contributors]
-    
+
     B --> B1[GitLab for Education]
     C --> C1[GitLab for Open Source]
     D --> D1[Co-Create]
     D --> D2[Notable Contributors]
-    
+
     style A fill:#FC6D26,color:#fff
     style B fill:#E24329,color:#fff
     style C fill:#E24329,color:#fff
@@ -33,47 +33,56 @@ graph TD
 
 ### Team activities
 
-Operational tasks that are not specific to a program are logged with issues in [Strategy Prograsm team-task]([https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task). This [issue board](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task/-/boards) allows to see our operational workload by status.
+Operational tasks that are not specific to a program are logged with issues in [Strategy Programs team-task](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task). This [issue board](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task/-/boards) allows to see our operational workload by status.
 
 ### Program activities
 
-Activities related to a program are logged as epics and issues, in its corresponding project, under the relevant subgroup (Contributors, Education, Open Source). 
+Activities related to a program are logged as epics and issues, in its corresponding project, under the relevant subgroup (Contributors, Education, Open Source).
 
-**Epics** allow to log time-bounded or complex activities and capture the outcomes that contribute to our OKRs. 
+**Epics** allow to log time-bounded or complex activities and capture the outcomes that contribute to our OKRs.
 
-**Issues** allow to log discrete tasks required to execute on the epics or other program work. 
+**Issues** allow to log discrete tasks required to execute on the epics or other program work.
 
-For example, for Co-Create an epic is created to track a customer lifecycle from onboarding to first contributio, and an issue to track an onboarding workshop. For GitLab for Education, an epic is created for the creation a new blog post from idea to promotion in social media, and an issue for content writing with the customer.
+For example, for Co-Create an epic is created to track a customer lifecycle from onboarding to first contribution, and an issue to track an onboarding workshop. For GitLab for Education, an epic is created for the creation a new blog post from idea to promotion in social media, and an issue for content writing with the customer.
 
-## Boards
+## Monitoring and reporting
 
-* [OKRs]()
-* [Epics by quarter](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660): View of outputs expected each quarter 
+### GitLab Boards
 
-* [Issues by status](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764050): Pipeline view of discrete tasks executed by our team  
+* [OKRs](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=Division%3A%3AMarketing&label_name%5B%5D=Department%3A%3ADevRel%20%26%20Strategy&first_page_size=20)
+
+* [Epics by quarter](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660): View of outputs expected each quarter
+
+* [Issues by status](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764050): Pipeline view of discrete tasks executed by our team
 
 * [Issues by team member](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111): Workload and backlog per team member ([filter status:dev to see current](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/boards/9764111?status=In%20dev))
 
-* Program-specific boards: check the corresponding handbook program page 
+* Program-specific boards: check the corresponding handbook program page
+
+### Dashboards
+
+* Tableau: WIP
 
 ## Status
 
 Status
-- `New` - Starting point for newly submitted issues
-- `Refinement` - Requires more information
-- `Validation backlog` - Not prioritized, to be reconsidered in the future
-- `Planning breakdown` - WIP, planning
-- `In dev`- WIP, executing
-- `Blocked` - Progress is blocked and requires additional support or escalation
 
-Issues can be closed as: 
-- `Complete` - Activity is done
-- `Dup[licate` - Should be closed with link to open issue
-- `Won't do` - Items that won't be actioned now or in the future
+* `New` - Starting point for newly submitted issues
+* `Refinement` - Requires more information
+* `Validation backlog` - Not prioritized, to be reconsidered in the future
+* `Planning breakdown` - WIP, planning
+* `In dev`- WIP, executing
+* `Blocked` - Progress is blocked and requires additional support or escalation
+
+Issues can be closed as:
+
+* `Complete` - Activity is done
+* `Dup[licate` - Should be closed with link to open issue
+* `Won't do` - Items that won't be actioned now or in the future
 
 ## Labels
 
-Epics are labeled with `FYXX::QX` - Corresponding to Fiscal Year and Quarter when activity is expected to be complete. 
+Epics are labeled with `FYXX::QX` - Corresponding to Fiscal Year and Quarter when activity is expected to be complete.
 
 Issues and epics are labeled with specific program labels such as `Strategy program::GitLab for Education` or  `Strategy program::Co-Create`. When it doesn't fall into a specific program, use `Strategy program`.
 
