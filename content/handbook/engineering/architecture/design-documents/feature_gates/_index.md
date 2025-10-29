@@ -422,7 +422,7 @@ The Feature Gates framework would simplify the testing process for features unde
 
 #### How to test features with Feature Gates
 
-- **Testing in Devlopement Environments** - Integrated Feature Gates SDKs would grant the developers the following modes to test features during active development:
+- **Testing in Development Environments** - Integrated Feature Gates SDKs would grant the developers the following modes to test features during active development:
 
   - **Offline:** Engineers could use mock configuration files or objects to simulate gate states for unit tests. No external dependencies required.
   - **Online:** Engineers would connect to the actual feature gates service in a sandboxed environment for integration tests, directly setting and verifying gate states. 
@@ -584,15 +584,10 @@ In case feature groups change function or get dissolved, feature gates in posess
   
 The Cells project introduces the concept of [Rings](/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) partitioning our infrastructure into isolated segments called Cells. Each ring consists of a set of Cells, and successive rings incrementally expand coverage across the user base. Each organization and its users are assigned to a specific Cell and, by extension, a ring. All users within a ring share the same risk profile for changes. 
 
-To control risk exposure, feature flags and staged feature rollouts would be key in -e.g. code changes can pause at a defined perimeter ring-protecting certain users from the latest updates (see [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)). While [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) solution reduces database load by reallocating large sets of users and incrementally migrating them through rings as more features become Cell-ready, yet the use of feature flags remain a challenge as the current implmentation relies on a global shared database with the application, which complicates synchronization and consistency across distributed Cells. 
+To control risk exposure, feature flags and staged feature rollouts would be key in -e.g. code changes can pause at a defined perimeter ring-protecting certain users from the latest updates (see [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)). While [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) solution reduces database load by reallocating large sets of users and incrementally migrating them through rings as more features become Cell-ready, yet the use of feature flags remain a challenge as the current implementation relies on a global shared database with the application, which complicates synchronization and consistency across distributed Cells. 
 
-This where Feature Gates enhance this model by making each Cell operationally autonomous, requiring only periodic synchronization with the central global gates server and its independent database. This enables automatic, ring-by-ring feature rollouts, tightly isolates feature releases, and marries the familiar mental model of rings to both product and engineering processes.
+This is where Feature Gates enhance this model by making each Cell operationally autonomous, requiring only periodic synchronization with the central global gates server and its independent database. This enables automatic, ring-by-ring feature rollouts, tightly isolates feature releases, and marries the familiar mental model of rings to both product and engineering processes.
 
-  | Project                             | Isolation level |
-  | ----------------------------------- | --------------- |
-  | Cells                               | Infrastructure  |
-  | ProtoCells (temporary solution)     | Code deployment |
-  | Feature Gates                       | Feature release | 
 
 ### Integration with GitLab SaaS
    
