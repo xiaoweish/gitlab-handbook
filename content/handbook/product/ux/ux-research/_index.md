@@ -213,7 +213,7 @@ Below is a full list of our UX Research team handbook content:
 
 - [Interview Carousel - Becoming a better interviewer 15 minutes at a time](/handbook/product/ux/ux-research/interview-carousel/)
 - [UX Research shadowing](/handbook/product/ux/ux-research/research-shadowing/)
-- [When to conduct UX Research training (internal LevelUp course)](https://university.gitlab.com/learn/course/when-to-conduct-ux-research)
+- [When to conduct UX Research training (internal LevelUp course)](https://levelup.csod.com/ui/lms-learning-details/app/course/2297b41c-3b7c-450a-913e-71f11f6da947)
 
 #### Resources for UX Researchers
 
