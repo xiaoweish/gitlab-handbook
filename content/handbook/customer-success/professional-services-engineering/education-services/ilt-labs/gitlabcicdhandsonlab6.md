@@ -203,4 +203,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the _Hands-On Guide for GitLab CI/CD_, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

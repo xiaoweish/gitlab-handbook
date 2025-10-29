@@ -90,3 +90,41 @@ Depending on the types of incidents:
 * For all other types of incidents, create a brand new issue or incident on GitLab [here](https://gitlab.com/gitlab-data/analytics/-/issues/new?type=ISSUE) with `incident` label. You can use `/type incident` to convert the issue to incident.
 
 Note: For cases when there is minimal impact on data and manual steps or correction is needed, please raise a bug rather than an incident.
+
+## II. Incident Resolution
+
+Immediate Response
+
+* All incidents require immediate attention upon detection.
+* Every incident must have a DRI assigned. The triager or creator serves as interim DRI until another team member actively engages in resolution.
+
+Resolution Approach
+
+* Prioritize implementing a fix, even a temporary workaround, before pursuing long-term solutions.
+* Managers review severity assessments (determined by the detection DRI) and prioritize work accordingly.
+
+Communication
+
+* DRIs must provide regular status updates in the incident channel, including expected resolution timelines once available.
+
+Closure
+
+* Close incidents promptly after verifying the fix is working as intended.
+* Conduct a retrospective for each incident to identify preventive measures and avoid future occurrences
+
+Incident SLOs
+
+| Severity | TTR (time to response) | TTM (time to mitigate) | TTR (time to resolve) |
+| :-- | :-- | :-- | :-- |
+| Sev1 | 2 hours | 1 day | 7 days |
+| Sev2 | 4 hours | 3 days | 30 days |
+| Sev3 | 24 hours | 7 days | 60 days |
+| Sev4 | 48 hours | 30 days | 90 days |
+
+* Mitigation: A temporary band-aid fix aimed at reducing further impact by quickly investigating and addressing the immediate cause
+* Resolution: A long-term, permanent solution that follows standard work processes to completely eliminate the root cause
+
+Resources
+
+* To find the right DRI for assigning the incident, you can refer to this [codeownerfile](https://gitlab.com/gitlab-data/analytics/-/blob/master/CODEOWNERS) for code ownership.
+* For members from Analytics Instrumentation org, you can check [monitoring and troubleshooting guide](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/) as a reference.

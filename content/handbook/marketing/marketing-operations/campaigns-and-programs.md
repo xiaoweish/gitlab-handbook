@@ -366,6 +366,7 @@ SFDC campaigns have a general set of required fields. This section describes the
 ### Updating SFDC fields
 
 - Now go to Salesforce.com and check the [All Campaigns by create date](https://gitlab.lightning.force.com/lightning/o/Campaign/list?filterName=00B4M000004oVF9) view. Sort by create date and your campaign should appear at the top. You may also search for your campaign tag in the search box. Select the campaign.
+  - If your event is being managed through Accelevents, you must update the name of the SFDC Campaign. This step only applies to Accelevents managed events because all other campaign types will have the correct naming format. Click the "Edit campaign name" icon next to the campaign name and update the name to reflect our naming convention: YYYYMMDD_OwnedEventName_RegionOrCity. Do not change the name in Marketo, only SFDC.
   - Change the `Campaign owner` to your name
   - Confirm that the `Active` box is checked
   - Status should be updated according to the [chart in this section](/handbook/marketing/marketing-operations/campaigns-and-programs/#important-notes). Typically you will use "In Progress"
@@ -489,6 +490,8 @@ The Marketo programs for the corresponding campaign types have been prebuilt to 
 For **LinkedIn Social Ads** follow the instructions documented in [the LinkedIn section](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-linkedin-lead-gen-form)
 
 For **virtual events**, there are additional set up details on this [page](/handbook/marketing/virtual-events).
+
+For **live events using Accelevents**, please follow the Marketo set-up instructions here.
 
 For all other campaign types, follows steps below. All steps are required.
 
@@ -1386,6 +1389,32 @@ LinkedIn Lead Gen forms can be used to drive event registration without adding a
 7) If your form is only targeting AMER responses, click on the "Flow" steps and at the bottom, add "Change Data Value". Add Choice. If LinkedIn Lead Gen Form name `contains` (name(s) of LI lead gen form). Attribute: Opt-in, New value: True
 8) Test your updates. Details for what to look for can be found in the [Test your Marketo program setup](/handbook/marketing/marketing-operations/campaigns-and-programs/#test-your-marketo-program-setup) - Note that when a person is added to the waitlist, they will not get an autoresponder, but you will see them added to the program.
 9) If you have any questions or just want your set-up checked over, please reach out to Marketing Ops before pushing your campaign live.
+
+## Steps to set-up Marketo programs for Accelevents
+
+1. Create your event in Accelevents using the instructions on the [Accelevents handbook page](/handbook/marketing/marketing-operations/accelevents/).
+1. Submit a test registration through Accelevents. This will create the program in Marketo. DO NOT CHANGE THE NAME OF THE PROGRAM IN MARKETO, this will break the sync.
+1. All Accelevents programs are created in the [Program_Events folder](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF29385A1). Locate your program (it will be named with the URL you used when you set-up the landing page) and click on it.
+1. On the Summary page of the program, select `Salesforce Campaign Sync` and select "Create New". This will create a salesforce.com campaign. You will come back to this later to update it.
+1. Complete the following Marketo tokens. Instructions for what to enter for each token are included in the program.
+     - All tokens that contain the word "event" (example: {{my.event name}}). It is important that all event details related tokens are completed as the “Interesting Moments” Smart Campaigns pushes information to Salesforce based on the tokens. Depending on the campaign, some auto-responders and emails rely on tokens as well. The token for Event Location should be filled in with the City for In-Person events and Virtually for virtual events.
+     - {{my.epic link}} - this can be a link to a GitLab epic or Asana project
+     - {{my.landingpageURL}}
+     - {{my.utm}} - Fill in the utm_campaign value (leave the rest of the utms as-is). You can use the [UTM Generator](/handbook/marketing/utm-strategy/#how-to-create-utms) to create the campaign UTM.
+     - {{my.reply email}} 
+     - Partner Campaigns: update the {{my.partner name}} and {{my.CRM Partner ID}}. This is used for Last Interesting Moment and partner lead processing.
+     - If your program qualifies for Action Streams (currently only available for Security), please update the {{my.Action Stream}} token with the relevant type here.
+1. Clone processing campaigns and emails into your program.
+     - Click on the [template](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/ME24226A1) and expand the drop-down.
+     - Select the appropriate processing campaign, right click, select Clone. In the popup, select: Clone to: Programs, Program: Select the program that Accelevents created (where you added the tokens above), Name: 01 Processing. Click Clone.
+     - Select Invitation Email, right click, select Clone. In the popup, Clone to: Different program, Name: Invite Email 1, Program: Select the program that Accelevents created (where you added the tokens above). Click Create.
+     - Select Target List, right click, select Clone Smart List. In the popup, Clone to Marketing Activities, Program: Select the program that Accelevents created (where you added the tokens above), Name: Target List. Click Clone.
+1. Go back to your new program that was created by Accelevents.
+1. Click on 01 Processing
+1. Under Smart List, change the program name to the name of your Marketo program in both filters. This must match exactly (you can select it from the dropdown).
+1. Under Flow, Change the Acquisition program NEW VALUE to the name of your Marketo program.
+1. Under Schedule, click `Activate`. If you have any questions on this program set-up, please contact MOps to review.
+1. Follow the instructions under the [SFDC Campaign section](/handbook/marketing/marketing-operations/campaigns-and-programs/#sfdc-campaign-instructions) to complete your set-up.
 
 ## Raffles
 

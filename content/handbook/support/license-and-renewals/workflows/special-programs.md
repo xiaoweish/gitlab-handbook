@@ -6,11 +6,11 @@ description: Instructions for redirecting community programs subscription inquir
 
 GitLab offers several programs to help introduce GitLab's most powerful features to communities who may not otherwise have the means to access them. These include:
 
-- [GitLab for Education](/handbook/marketing/developer-relations/community-programs/education-program/)
-- [GitLab for Open Source](/handbook/marketing/developer-relations/community-programs/open-source-program/)
-- [GitLab for Startups](/handbook/marketing/developer-relations/community-programs/startups-program/)
+- [GitLab for Education](/handbook/marketing/developer-relations/strategy-programs/education-program/)
+- [GitLab for Open Source](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
+- [GitLab for Startups](/handbook/marketing/developer-relations/strategy-programs/startups-program/)
 
-[The Community Programs team](/handbook/marketing/developer-relations/community-programs/) is the DRI for these programs.
+[The Strategy Programs team](/handbook/marketing/developer-relations/strategy-programs/) is the DRI for these programs.
 
 For registered non-profit organizations, GitLab also offers discounts. Contact GitLab's [Environmental, Social, and Governance (ESG) team](/handbook/legal/esg/#faq) for more information regarding this program.
 
@@ -24,61 +24,75 @@ Program members receive only limited support with subscriptions granted through 
 
 ### Applications and renewals
 
-#### GitLab for Education (EDU)
+When the requester seeks to apply for membership in a community program or to
+renew an existing membership, they will need to submit the program's
+application form. Use the appropriate Zendesk macro:
 
-When a customer seeks to apply or renew an existing subscription, send the [`General::EDU Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/EDU%20Response.yaml) macro.
+- GitLab for Education (EDU):
+  [`General::EDU Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/EDU%20Response.yaml)
+- GitLab for Open Source (OSS):
+  [`General::OSS Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/OSS%20Response.yaml)
+- GitLab for Startups:
+  [`General::Startup Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/Startup%20Response.yaml)
 
-#### GitLab for Open Source (OSS)
+If the requester is seeking to renew, also advise them:
 
-When a customer seeks to apply or renew an existing subscription, send the [`General::OSS Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/OSS%20Response.yaml) macro.
-
-#### GitLab for Startups
-
-When a customer seeks to apply or renew an existing subscription, send the [`General::Startup Response`](https://gitlab.com/gitlab-com/support/support-ops/zendesk-global/macros/-/blob/master/macros/active/General/Startup%20Response.yaml) macro.
+1. Use the same form as for new applications
+1. The person claiming the renewal for the subscription **must** be the one
+   who created the subscription in the GitLab Customer Portal for this institution
+1. If they need to have a different person claim the renewal, the existing owner
+   needs to
+   [transfer ownership of the Customers Portal account](https://support.gitlab.com/hc/en-us/articles/17767356437148-How-to-transfer-subscription-ownership).
 
 ### Product Transfer
 
-While redeeming a community program coupon customers may select the wrong product type by accident (SaaS instead of Self-Managed, or vice-versa).
-
-In this case, please direct customers to contact the appropriate inbox under the ['Program-specific contact inboxes' section](#program-specific-contact-inboxes)
-
-#### Example Tickets
-
-- [ZD#382970](https://gitlab.zendesk.com/agent/tickets/382970)
+While redeeming a community program coupon customers may select the wrong
+product type by accident (SaaS instead of Self-Managed, or vice-versa). Link
+and use [this KB article](https://support.gitlab.com/hc/en-us/articles/22725476432028-Making-changes-to-Community-programs-EDU-OSS-Non-profits-or-Startups-subscriptions).
+Also use the
+[Program-specific contact inboxes](#program-specific-contact-inboxes) workflow.
 
 ### Organisation not appearing in SheerID list
 
-Please direct customers to contact the appropriate inbox under the ['Program-specific contact inboxes' section](#program-specific-contact-inboxes).
-
-If after several days the customer reports they have not heard back from the Community Programs team, please reassure them and raise the ticket in `#community-programs` (ideally providing the email address the customer contacted the team with).
-
-#### Example Tickets
-
-- [ZD#375293](https://gitlab.zendesk.com/agent/tickets/375293)
+Use the
+[Program-specific contact inboxes](#program-specific-contact-inboxes) workflow.
 
 ### "This code has already been used." error when attempting to redeem coupon
 
 Please raise the ticket in `#community-programs` as the coupon may have been erroneously issued.
 
-#### Example Tickets
-
-- [ZD#379559](https://gitlab.zendesk.com/agent/tickets/379559)
-
 ### Customer is concerned by their seat usage or true-ups
 
-While applying, customers are asked to provide their desired seat count - during their subscription term they can exceed this and then upon renewal the true-up cost will be zero (and the overage seats will be added to the renewal term).
+While applying, customers are asked to provide their desired seat count -
+during their subscription term they can exceed this and then upon renewal the
+true-up cost will be zero (and the overage seats will be added to the renewal
+term). If the customer wants to make a change to the number of seats associated,
+link and use [this KB article](https://support.gitlab.com/hc/en-us/articles/22725476432028-Making-changes-to-Community-programs-EDU-OSS-Non-profits-or-Startups-subscriptions).
 
 ## Program-specific contact inboxes
 
-For enquiries relating to specific programs (that aren't otherwise handled by the workflows above), please direct customers to contact:
+For any enquiry relating to a specific program, whether described above or not,
+please follow this workflow:
 
- 1. EDU: `education@gitlab.com`
- 1. OSS: `opensource@gitlab.com`
- 1. Startups: `startups@gitlab.com`
+1. Advise the requester to contact the program using its direct email inbox:
+   1. EDU: `education@gitlab.com`
+   1. OSS: `opensource@gitlab.com`
+   1. Startups: `startups@gitlab.com`
+   1. Non-Profits: `nonprofits@gitlab.com`
+1. Ask the customer to update us as soon as they get a meaningful response, or
+   to let us know they have not received a meaningful response after waiting
+   for 2 business days, whichever comes first
+1. Put the ticket on hold
+1. If the customer reports back that they are being helped, close the ticket
+1. Otherwise, if the customer reports back that they are not being helped, let them know
+   that you will contact the program team yourself to ensure they get the help
+   they need, and then reach out in the `#community-programs` Slack channel. For non-profits, reach out in `#gitlab-for-nonprofits` channel.
+1. Otherwise, if the customer does **not** report back and the ticket returns
+   from being on hold, close the ticket with an appropriate message
 
 ## Troubleshooting
 
-GitLab's Community Programs team processess program applications according to [an automated workflow](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#automated-applications-workflow-overview). Review the handbook pages related to that workflow for additional details on how it works.
+GitLab's Community Programs team processess program applications according to [an automated workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview). Review the handbook pages related to that workflow for additional details on how it works.
 
 To troubleshoot errors during the registration process, follow the [Troubleshoot Errors While Making Purchases on CustomersDot document](/handbook/support/license-and-renewals/workflows/customersdot/troubleshoot_errors_while_making_purchases#getting-error-message-from-sentry).
 

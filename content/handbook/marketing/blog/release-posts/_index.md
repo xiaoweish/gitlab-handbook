@@ -706,11 +706,12 @@ The responsibilities of the Engineering Manager are documented in the
 
 ## Technical Advisors
 
-Each month, the Release Post Manager may need help with technical hurdles during the release post process. In order to provide the release post, which is a time-sensitive and highly visible asset for customers and users, with adequate technical advisement and support, we are piloting a partnership with the GitLab development team to leverage the [Dev Escalation process](/handbook/engineering/on-call/#development-team-on-call-rotation) via the Slack `#dev-escalation` channel as an extension. This ensures that at all times, if something breaks that the release post team can not resolve themselves, they have access to technical experts for resolution. It is recommended that technical advisors review the documented [technical aspects](/handbook/marketing/blog/release-posts/#technical-aspects) of the release post for reference, and the [escalation process](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process).
+Each month, the Release Post Manager may need help with technical hurdles during the release post process.
+It is recommended that technical advisors review the documented [technical aspects](#technical-aspects) of the release post for reference.
 
-Please note that unlike other monthly volunteers of the release post, the technical advisor is not expected to follow the release post process at all times. The Release Post Manager will reach out to the technical advisor on call via Slack in the `#dev-escalation` channel and then cross-post to the `#release-post` channel for transparency that issues are being worked on. It is then expected that the technical advisor will respond to the Release Post Manager or release post DRI as soon as possible, including evenings/weekends, as the release post asks are often time sensitive, **especially between the Monday of release week and the [release date](/handbook/engineering/releases/) of the month**. The technical advisor is responsible for determining if further dev escalation should proceed.
+Please note that unlike other monthly volunteers of the release post, the technical advisor is not expected to follow the release post process at all times. The Release Post Manager will reach out to the technical advisor via Slack. It is then expected that the technical advisor will respond to the Release Post Manager or release post DRI as soon as possible, including evenings/weekends, as the release post asks are often time sensitive, **especially between the Monday of release week and the [release date](/handbook/engineering/releases/) of the month**.
 
-The good news is that the release post technical hurdles are often reasonably easy to troubleshoot for technical experts, which is why we're excited about this partnership!
+The good news is that the release post technical hurdles are often reasonably easy to troubleshoot for technical experts!
 
 Below are the types of problems the Release Post Managers may need help with.
 
@@ -723,7 +724,7 @@ Below are the types of problems the Release Post Managers may need help with.
 
 ### Release Post Manager
 
-Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#dev-escalation` channel and cross-post in `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
+Post in the `#XX-X-release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -747,7 +748,7 @@ We have introduced [scheduled pipeline jobs](https://gitlab.com/gitlab-com/www-g
 
 ### Release Post Manager
 
-Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#dev-escalation` channel and cross-post in `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
+Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#XX-X-release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -757,38 +758,39 @@ The Release Post Deployment is a critical and time-sensitive operation. Please r
 Following your best judgement with the following:
 
 - For minor incidents that can be recovered from your intervention alone or in concert with the Release Post Manager, do so while recording your diagnosis and the steps taken to resolve the incident so that we can improve the process and our preparedness. Deposit this info in a new issue or as part of the current release post retrospective.
-- For major incidents that require immediate assistance from an SRE, developer on call, or other team members with increased access rights, create an issue and follow the [dev escalation procedure](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process). Record the diagnosis and the steps taken to resolve so that we can improve the process and our preparedness. Deposit this info in a new issue or as part of the current release post retrospective.
+- For major incidents that are affecting GitLab.com, check to see if an incident has already been declared, and if not, consider [reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
 
-## Incident Response
+## Help Response
 
-Release post content assembly on the Monday of release week and release post deployment on the [release date](/handbook/engineering/releases/) are time sensitive with multiple dependencies across various departments. GitLab team members often voluntarily go out of their way to assist with blockers found during these two time-sensitive procedures, but it can be confusing as to who is doing what to resolve an active blocking incident. Some procedural detail to our response efforts is shown below.
+Release post content assembly on the Monday of release week and release post deployment on the [release date](/handbook/engineering/releases/) are time sensitive with multiple dependencies across various departments. GitLab team members often voluntarily go out of their way to assist with blockers found during these two time-sensitive procedures, but it can be confusing as to who is doing what to resolve an active blocking issue. Some procedural detail to our response efforts is shown below.
 
 ### Response and Resolution SLOs
 
-Due to the time-sensitive nature of both key Release Post actions, assembly and deployment, the initial response time must be very quick, within 15 minutes. Incident resolution should also be as quick, within 60 minutes or less, if possible.
+Due to the time-sensitive nature of both key Release Post actions, assembly and deployment, the initial response time must be very quick, within 15 minutes. Issue resolution should also be as quick, within 60 minutes or less, if possible.
 
 ### The Role of the Technical Advisor
 
-The introduction of the technical advisor role is meant to be a coordinating role responding to blockers that occur along the way. They may work alone or in tandem with other volunteers to resolve the blocker as they see fit. They are also responsible for clearing the blocker, assembly of others, delegating response tasks including engaging in dev escalation.
+The technical advisor role is meant to be a coordinating role responding to blockers that occur along the way. They may work alone or in tandem with other volunteers to resolve the blocker as they see fit. They are also responsible for clearing the blocker, assembly of others, and delegating response tasks.
 
 ### Ownership, Positive Control, and Intent
 
-There should only be one owner of an incident at any given time. There must be clear understanding of who has control of actions to investigate and remedy the incident. Use positive exchange of control, that is pass control to another person who will now be in charge. The extreme example is from aviation where pilots exchange control in a manner like the following where you might hear "your airplane" to pass control followed by "my airplane" from the second pilot to accept control followed by the acknowledgement and release of control from the initiating pilot with "your airplane." This avoids multiple people working at cross purposes from each other. Pilots operating an airplane is an extreme example, but it shows how to use clear language in your efforts to resolve the incident as to who is doing what. Only one person should be have control at a time. Similarly, the person taking action should declare their intent, "I'm going to merge master into the 13.8 release post branch and resolve any conflicts."
+There should only be one owner of an issue at any given time. There must be clear understanding of who has control of actions to investigate and remedy the issue. Use positive exchange of control, that is pass control to another person who will now be in charge.
+Only one person should be have control at a time. Similarly, the person taking action should declare their intent, "I'm going to merge master into the 13.8 release post branch and resolve any conflicts."
 
 ### Timeline
 
 1. Release Post Manager is blocked. Their initial attempts to get unblocked fails.
-2. Release Post Manager joins `#dev-escalation`; mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
-3. Technical Advisor acknowledges that they have seen the message and responds.
-4. Technical Advisor creates a dedicated public Slack channel for communication around the incident like `release-post-13.8-deploy-failure`. That channel is then shared with `#release-post` for others to follow along.
-5. Begin a Zoom call. Post the invitation to the Zoom room in the newly created Slack channel.
-6. Technical Advisor assumes control from the Release Post Manager.
-7. Investigation begins. Be as visible as possible, share your screen. Consider recording the Zoom session.
-8. Action taken.
-9. Blocker is resolved.
-10. Close Zoom.
-11. Collect screenshots, recordings, terminal history, comments in Slack, or other evidence on the issue.
-12. Open a new issue to document the incident, deposit history, and add suggestions for corrective action or prevention. Link issue to the current release post retrospective.
+1. Release Post Manager posts in `#XX-X-release-post-prep` channel and mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
+1. Technical Advisor acknowledges that they have seen the message and responds.
+1. Technical Advisor optionally creates a dedicated public Slack channel for communication around the issue like `release-post-13.8-deploy-failure`. That channel is then shared with for others to follow along.
+1. If needed, begin a Zoom call. Post the invitation to the Zoom room in the newly created Slack channel.
+1. Technical Advisor assumes control from the Release Post Manager.
+1. Investigation begins. Be as visible as possible, share your screen. Consider recording the Zoom session.
+1. Action taken.
+1. Blocker is resolved.
+1. Close Zoom.
+1. Collect screenshots, recordings, terminal history, comments in Slack, or other evidence on the issue.
+1. Open a new issue to document the incident, deposit history, and add suggestions for corrective action or prevention. Link issue to the current release post retrospective.
 
 See also: [Google SRE Ch. 14](https://sre.google/sre-book/managing-incidents/)
 

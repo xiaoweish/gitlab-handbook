@@ -216,8 +216,9 @@ letter = unicode_letter | "_" .
 digit  = "0" … "9" .
 
 // String escape sequences
-escaped_single = `\` ( `\` | "'" ) .
-escaped_double = `\` ( "a" | "b" | "f" | "n" | "r" | "t" | "v" | `\` | `"` ) .
+escaped_single  = `\` ( `\` | "'" ) .
+escaped_double  = `\` ( "a" | "b" | "f" | "n" | "r" | "t" | "v" | `\` | "/" | `"` | "$" ) .
+escaped_unicode = "u" digit digit digit digit .
 
 // Template expressions
 template = "${{" Expression "}}" .
@@ -231,7 +232,7 @@ number     = int_lit | float_lit .
 
 string_lit     = single_quoted | double_quoted .
 single_quoted  = "'" { unicode_char | escaped_single } "'" .
-double_quoted  = `"` { unicode_char | escaped_double | template } `"` .
+double_quoted  = `"` { unicode_char | escaped_double | escaped_unicode | template } `"` .
 string         = string_lit .
 
 // Operators
@@ -418,15 +419,17 @@ Double-quoted strings support:
   - `\t` - horizontal tab
   - `\v` - vertical tab
   - `\\` - backslash
+  - `\/` - forward slash
   - `\"` - double quote
   - `\$` - single dollar sign
 
 ```ebnf
 string_lit         = single_quoted | double_quoted .
-single_quoted      = "'" { unicode_char | single_escape } "'" .
-double_quoted      = `"` { unicode_char | double_escape | template } `"` .
-single_escape      = `\` ( `\` | "'" ) .
-double_escape      = `\` ( "a" | "b" | "f" | "n" | "r" | "t" | "v" | `\` | `"` | "$" ) .
+single_quoted      = "'" { unicode_char | escaped_single } "'" .
+double_quoted      = `"` { unicode_char | escaped_double | escaped_unicode | template } `"` .
+escaped_single     = `\` ( `\` | "'" ) .
+escaped_double     = `\` ( "a" | "b" | "f" | "n" | "r" | "t" | "v" | `\` | "/" | `"` | "$" ) .
+escaped_unicode    = "u" digit digit digit digit .
 template           = "${{" Expression "}}" .
 ```
 

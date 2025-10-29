@@ -33,6 +33,70 @@ See [Goals, Glossary and Requirements](goals.md).
   replaces Cells 1.0, Cells 1.5, and Cells 2.0 with a new focus of permanently
   reducing load on the database.
 
+### Architecture overview
+
+```plantuml
+@startuml
+
+cloud "Cloudflare" as CF {
+  [Routing Service Worker] as CF_RSW
+}
+
+node "GitLab Inc. Infrastructure" {
+  node "Cell Services" as Cell_Services {
+    [Topology Service] as TS
+    [Cloud Spanner] as TS_CS
+
+    TS --> TS_CS
+  }
+
+  node "A Cell" as Cell {
+    frame "GitLab Rails" as Cell_Rails {
+      [Puma + Workhorse + LB] as Cell_Puma
+      [Sidekiq] as Cell_Sidekiq
+    }
+
+    [Container Registry] as Cell_Registry
+
+    database DB as Cell_DB {
+      frame "PostgreSQL Cluster" as Cell_PSQL {
+        package "ci" as Cell_PSQL_ci {
+          [gitlab_ci] as Cell_PSQL_gitlab_ci
+        }
+
+        package "main" as Cell_PSQL_main {
+          [gitlab_main_cell_local] as Cell_PSQL_gitlab_main_cell_local
+          [gitlab_main_org] as Cell_PSQL_gitlab_main_org
+        }
+
+        PC_PSQL_main -[hidden]-> Cell_PSQL_ci
+      }
+
+      frame "Redis Cluster" as Cell_Redis {
+        [Redis (many)] as Cell_Redis_many
+      }
+
+      frame "Gitaly Cluster" as Cell_Gitaly {
+        [Gitaly Nodes (many)] as Cell_Gitaly_many
+      }
+    }
+
+    Cell_Rails -[hidden]-> Cell_DB
+  }
+
+}
+
+CF_RSW --> Cell_Puma
+CF_RSW --> Cell_Registry
+CF_RSW --> Cell_Puma
+CF_RSW --> Cell_Registry
+CF_RSW --> TS
+Cell_Puma --> TS
+Cell_Sidekiq --> TS
+
+@enduml
+```
+
 ## Technical proposals
 
 The Cells architecture has long lasting implications to data processing, location, scalability and the GitLab architecture.
@@ -170,7 +234,16 @@ TBD
 
 TBD
 
-### How do I decide whether to move my feature to the cluster, Cell or Organization level?
+### How can I adapt a feature to be compatible with Cells?
+
+Review the [draft checklist](https://gitlab.com/gitlab-org/architecture/readiness/-/issues/57#note_2743953306).
+
+A more comprehensive guide is also available in this
+[merge request](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14596).
+
+Please do reach out to `#f_protocells`, or join a Protocells Office Hours session for any questions.
+
+### How can I decide if my feature can be cell-local, or clusterwide ?
 
 By default, features are required to be scoped to the Organization level. Any deviation from that rule should be validated and approved by Tenant Scale.
 

@@ -52,7 +52,7 @@ Critical experiences can be measured in two fundamentally different ways, depend
 
 ### UX Quality Metrics vs Service Level Indicators vs Business Outcomes
 
-Important Distinction: We track Critical Experiences by focusing on UX Quality Metrics, which are different from GitLab's established [SLI framework](/handbook/engineering/architecture/design-documents/covered_experience_slis/), and the business outcomes. UX Quality Metrics are the user-facing indicators of whether our product is delivering value, while SLIs measure whether our technical systems can support that delivery.
+Important Distinction: We track Critical Experiences by focusing on UX Quality Metrics, which are different from GitLab's established [User Experience SLI framework](/handbook/engineering/architecture/design-documents/user_experience_slis/), and the business outcomes. UX Quality Metrics are the user-facing indicators of whether our product is delivering value, while SLIs measure whether our technical systems can support that delivery.
 
 |  | **Business Outcomes (Ours)** | **Business Outcomes (Customers)** | **UX Quality Metrics** | **GitLab's Covered Experience Service Level Indicators (SLIs)** |
 |---|---|---|---|---|

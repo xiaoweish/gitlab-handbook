@@ -4,7 +4,7 @@ title: "Static Analysis Group Reaction Rotation"
 
 ## Reaction Rotation
 
-Each milestone, two engineers in the team are assigned the role of Reaction Rotation, one as Primary and the other as Secondary. The assignments are in the [rotation schedule](https://gitlab.com/groups/gitlab-org/-/epics/15743#rotation-schedule).
+Each milestone, two engineers in the team are assigned the role of Reaction Rotation, one as Primary and the other as Secondary. The assignments are in the [rotation schedule](https://gitlab.com/groups/gitlab-org/-/epics/17115#rotation-schedule).
 
 The Secondary role is to step-in when the Primary is unavailable or over capacity. In such instances, the Secondary assumes the same responsibilities as the Primary, but otherwise they work on tasks planned for the milestone.
 
@@ -37,6 +37,28 @@ The vulnerabilities for analyzers owned by Static Analysis need to be triaged an
 Issues are created in the [request-for-help](https://gitlab.com/gitlab-com/request-for-help) project. During Reaction Rotation, the assigned engineer must review the [open issues](https://gitlab.com/gitlab-com/request-for-help/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Astatic%20analysis&first_page_size=20) and engage with each issue.
 
 If a request for help highlights a bug or feature request, create an issue in the public tracker, link to it in the request for help issue, and close the latter.
+
+##### Creating Runbooks from Request for Help Patterns
+
+When resolving request for help issues, identify analyzer configuration patterns worth documenting as runbooks. This prevents customers from escalating the same problems repeatedly.
+
+**Criteria for runbook-worthy patterns:**
+
+- Analyzer configuration problems requiring multi-step diagnosis with specific commands or checks
+- Solutions involving non-obvious analyzer configuration combinations discovered through troubleshooting
+- Workarounds for known analyzer limitations that may not be obvious from existing documentation
+
+**Creating a runbook entry:**
+
+1. Add the runbook to the [Static Analysis Runbooks page](runbooks/)
+2. Structure the runbook with:
+   - Symptoms indicating the problem (alerts, error messages, user reports)
+   - Diagnostic steps to confirm the root cause (commands, queries, log analysis)
+   - Resolution procedure with specific analyzer configuration changes
+   - Link related request for help issues
+3. Use the runbook structure from existing entries on the page
+
+Document specific analyzer configuration solutions, not general troubleshooting advice.
 
 #### Slack Questions
 

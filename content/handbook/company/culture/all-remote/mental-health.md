@@ -367,12 +367,6 @@ The following tools and strategies are used by the GitLab team to manage burnout
 
 1. [UCSF Department of Psychiatry and Behavioral Sciences: Resources to support your mental health during the COVID-19 outbreak and climate crises](https://hr.ucsf.edu/wellbeing/coping-and-resiliency-program)
 
-## GitLab Knowledge Assessment: Combating burnout, isolation, and anxiety in the remote workplace
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
-
 ## Contribute your lessons
 
 Creating a healthy remote workplace is essential to business success. If you or your company has an experience that would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.

@@ -193,30 +193,19 @@ See [GitLab Notable Contributor Selection Process](/handbook/marketing/developer
 
 ## Contributor Thanks messages
 
-The Contributor Success team has been regularly thanking GitLab team members and Wider community members for active participation in Merge Requests. At the moment, this takes the form of:
+The Contributor Success team has been regularly thanking wider community members for active participation in merge requests.
+This takes the form of a weekly thanks message in:
 
-- A weekly thanks message in the `#thanks` channel in slack - Thanking GitLab team members for participation in `Community Contribution` Merge Requests.
-- A weekly thanks message in the `#thanks` channel in discord - Thanking wider community members for having MRs merged, as well as participating in other's MRs that were merged.
-- A monthly thread on the forum, with the weekly posts from discord crossposted.
+- The `#thanks` channel in discord.
+- The `community` area of the forum.
+ 
+Thanking wider community members for having MRs merged, as well as participating in other's MRs that were merged.
 
-These messages are generated with the help of a [script](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox) that is being maintained and iterated on by the Contributor Success Team. The script runs on a Monday morning, and injects the messages into the `#contributor-success` channel in slack.
+These messages are generated with the help of a [script](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox).
+The script runs on a Monday morning.
 
-### Weekly message posting
+Tracking issue:
 
-To post the messages:
-
-- Copy the appropriate message from the `#contributor-success` Slack channel into the appropriate `#thanks` channel. The `Scope: GitLab Team mode` message goes to Slack `#thanks` and the `Scope: Wider Community mode` message goes to Discord `#thanks`.
-- Verify the content is applicable to the audience (i.e. the internal message in slack, etc)
-- Validate any automated user handle expansions to verify the correct person and add missing user handles.
-- Send the message!
-- Post the wider community message on the forum, too, under the [Community](https://forum.gitlab.com/c/community/39) category, with the addition of a crosslink to the Discord post.
-  - If this is the first post since a release, open a new topic with the title: `GitLab x.xx Release Community Thanks` and use the tag `thanks`.
-  - Otherwise, add a new message on the existing thread.
-- Update the assignee of the tracking issues and due dates.
-
-Tracking issues:
-
-- [Internal Weekly message](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/85)
 - [Wider Community message](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/186)
 
 ### Manual execution
@@ -226,18 +215,6 @@ In the event you need to generate the message(s) manually, you will need to foll
 1. Check out the latest `main` branch of the toolbox project: `git clone git@gitlab.com:gitlab-org/developer-relations/contributor-success/toolbox.git`
 1. Change directory to the checked out project: `cd toolbox`
 1. Install the required gems: `bundle install`
-
-To generate the internal weekly message:
-
-1. Execute the script following the 'weekly' example [here](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox/#community-mr-participants)
-1. Paste the resulting message into `#thanks` in slack, taking care to note the keystrokes: `Paste this message into slack using Cmd-v, then apply formatting using Cmd-Shift-F`
-1. Double check the message that was pasted - making sure to edit `@` mentions where slack has 'helpfully' incorrectly linked the user.
-1. If exceptions were raised in the script for missing managers attempt to track down the acting manager or the next level up report and manually cc them in the message.
-1. Send the message and join in the celebrations!
-1. Record the PI numbers from the message in the [tracking issue](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/85) if necessary.
-1. Update the assignee of the tracking issue and due date.
-
-To generate the external community message:
 
 1. Execute the script following the 'wider' example [here](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox/#community-mr-participants)
 1. Make sure to check the duration for which you want to run the report.
@@ -404,15 +381,35 @@ Community contributors receive GitLab Duo once approved for [requesting access t
 
 This is an experiment that we run in FY25Q4 (November 2024 - January 2025).
 
-To highlight high-value contribution directions, the contributor success team might set up a dedicated budget that product managers (PM) can give out to contributors in their area in a given timeframe. The overall budget is shared equally across user-facing product stages where PMs can apply labels (`community-bonus::100`. `community-bonus::300`. `community-bonus::500`) to show how much value they give to the specific issue/epic. The bonus is accounted for when the issue is closed or in case of an epic, the contributor success team can give out part of the bonus for specific issues as discussed by the respective PM. PMs are expected to stay within their budgets when selecting issues.
+To highlight high-value contribution directions, the contributor success team might set up a dedicated budget that product managers (PM) can give out to contributors in their area in a given timeframe. The overall budget is shared equally across user-facing product stages where PMs can apply labels (`community-bonus::100`. `community-bonus::200`, `community-bonus::300`. `community-bonus::500`) to show how much value they give to the specific issue/epic. The bonus is accounted for when the issue is closed or in case of an epic, the contributor success team can give out part of the bonus for specific issues as discussed by the respective PM. PMs are expected to stay within their budgets when selecting issues.
 
 Bonuses can be granted after the contribution too.
 
 A bonus in this context is not a monetary grant. These bonus points can only be used to make purchases in the [contributor store](https://gitlab-contributor.brilliantmade.com/).
 
-Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960).
-The Contributor Success team will award the points using the [Contributor platform](https://contributors.gitlab.com),
-and add the `community-bonus-awarded` label.
+#### Process
+
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Contributor Success team member will:
+
+##### Verify the contribution
+
+- Visit the issue and check it is assigned to a wider community contributor.
+- Check the linked merge requests were authored by a wider community contributor.
+- If the above is clear, proceed to [award the bonus points](#award-the-bonus-points).
+- If the above is not true, remove the `community-bonus::` scoped label.
+- If there is any uncertainty, ping the relevant team on the issue to confirm.
+
+##### Award the bonus points
+
+- Go to https://contributors.gitlab.com/users/[GitLab username]
+- Scroll down to **Bonus Points**
+- Click **Add points**
+  - Use the issue link as the reason
+  - Enter the number of bonus points
+  - Select `Community bonus` as the activity type
+  - Select **Add points**
+- Verify that the points you awarded are displayed in the **Bonus Points** section
+- On GitLab, add the `community-bonus-awarded` label to the issue
 
 ### For contributors who don't own a credit card
 

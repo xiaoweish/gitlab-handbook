@@ -176,7 +176,6 @@ The following incentives are available for GitLab team members:
 
 - [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses)
 - [Referral Bonuses](/handbook/total-rewards/incentives/#referral-bonuses)
-- [Visiting Grant](/handbook/total-rewards/incentives/#visiting-grant)
 
 ## All-Remote
 

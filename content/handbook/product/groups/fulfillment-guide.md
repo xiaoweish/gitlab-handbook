@@ -241,7 +241,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 #### Other public docs
 
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
-- [Community programs renewal workflow](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#renewal)
+- [Community programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#renewal)
 
 #### Developer docs
 

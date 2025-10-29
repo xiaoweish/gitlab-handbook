@@ -164,9 +164,9 @@ If it's not in our docs, the first step before any customer uses it in productio
 
 #### Documentation
 
-By taking a [docs-first](https://docs.gitlab.com/development/documentation/styleguide/#docs-first-methodology) approach to answering, we can ensure that the documentation remains a highly useful [single source of truth](https://docs.gitlab.com/development/documentation/styleguide/#documentation-is-the-single-source-of-truth-ssot). By building up a corpus of documentation informed by real-world problems, we help GitLab customers find the answers or solutions they need before they come into the queues.
+By taking a [docs-first](https://docs.gitlab.com/development/documentation/styleguide/#docs-first-methodology) approach to answering, we can ensure that the documentation remains a highly useful [single source of truth](https://docs.gitlab.com/development/documentation/styleguide/#documentation-is-the-single-source-of-truth-ssot). By building up a corpus of documentation informed by real-world problems, we help GitLab customers find the answers or solutions they need before they come into the queues. Our **Knowledge base** is growing and thriving - with over 300 knowledge articles now published and consistently high viewership, we're seeing the real impact of documentation efforts. These articles are becoming the go-to resource for both customers and team members alike.
 
-**Always respond with a link to the docs. If docs content is missing, create it and link the customer to the MR. If you are working on a ticket that is about to breach, you can clear the breach with a response, and immediately follow up with the MR. Remember: go slow, to go fast.**
+**Always respond with a link to the docs or a relevant knowledge article. If docs content is missing, create it and provide the customer with a link to the MR. If knowledge articles could address common questions, create them. If you're working on a ticket about to breach, clear the breach with your response, then subsequently follow up with the MR or knowledge article. Remember: go slow to go fast.**
 
 #### Technical Excellence
 
@@ -176,9 +176,12 @@ You should also freely ask questions, pair with others and demonstrate a posture
 
 Whatever you learn, make sure that you're constantly bubbling it up and broadcasting it:
 
-- When learning: (re)write the docs.
-- When troubleshooting: use the docs.
-- If something is missing: update the docs.
+- When learning: (re)write the docs, and create knowledge articles
+- When troubleshooting: use the docs, as well as existing knowledge articles
+- If something is missing: update the docs, write or modify a knowledge article.
+- When you spot patterns: docuemnt them as a knowledge article for others to benefit from
+
+**Benefit:** By Adding knowledge as well as documentation, we bring awareness to both documentation and knoweldge being critical success factors for Gitlab.
 
 #### Highlighting docs and handbook links on our support portal
 

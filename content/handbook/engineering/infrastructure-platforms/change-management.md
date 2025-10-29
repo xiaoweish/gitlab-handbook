@@ -338,7 +338,7 @@ The following dates are currently scheduled PCLs. Times for the dates below begi
 
 | Dates                       | Type       | Reason                        |
 |-----------------------------|------------|-------------------------------|
-| Recurring: [Monthly release date](https://about.gitlab.com/releases/)      | Soft       | Release day                   |
+| Recurring: [Monthly release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)      | Soft       | Release day                   |
 | Recurring: [Scheduled Family and Friends Days](/handbook/company/family-and-friends-day/)         | Soft       | Family and Friends Days                   |
 | Recurring: Saturday 01:00 UTC -> Sunday 21:00 UTC | Soft       | Weekend                   |
 

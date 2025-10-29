@@ -1,7 +1,6 @@
 ---
 title: Security Risk Management, Security Policies
 description: "The Security Policies team at GitLab is responsible for creating solutions that enforce scans, and require security approvals once vulnerabilities are detected."
-layout: single
 ---
 
 ## Mission

@@ -248,7 +248,7 @@ Some hybrid-remote options allow employees to choose where they live. At any giv
 
 ### Hire talent across the globe
 
-Not only does hybrid remote allow organizations to hire the best talent on the planet, it also gives your employees the opportunity to network as they [meet and work with people from many locations around the world](/handbook/total-rewards/incentives/#visiting-grant), widening one's view of the world and creating opportunities to learn about new cultures.
+Not only does hybrid remote allow organizations to hire the best talent on the planet, it also gives your employees the opportunity to network as they meet and work with people from many locations around the world, widening one's view of the world and creating opportunities to learn about new cultures.
 
 ## Disadvantages to hybrid-remote
 

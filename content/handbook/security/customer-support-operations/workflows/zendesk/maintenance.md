@@ -29,7 +29,7 @@ To modify this, you would do the following:
     1. Ensure the previously used version number in the `if` block (from point 2) is updated
 - Update the version in the `data/theme/manifest.json` file
 
-This is done in a way to ensure it is enabled on the theme for at least a month prior to the GitLab major release. Refer to [GitLab releases](https://about.gitlab.com/releases/) for more info on upcoming releases. So if the release date is 2025-05-15, you would want to ensure it is done in time for the 2025-04-01 deployment.
+This is done in a way to ensure it is enabled on the theme for at least a month prior to the GitLab major release. Refer to [GitLab releases](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) for more info on upcoming releases. So if the release date is 2025-05-15, you would want to ensure it is done in time for the 2025-04-01 deployment.
 
 ## Disable upcoming version deprecation warning in the themes
 

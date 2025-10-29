@@ -21,7 +21,7 @@ is used for the entire major release cycle (for example 18.0 through 18.11). Com
 1. Use the [`notable_contributor_workflow_tracker.md` issue template](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/blob/main/.gitlab/issue_templates/notable_contributor_workflow_tracker.md?ref_type=heads) to create an issue with a checklist of steps to follow during the selection process.
 1. Select one or more [eligible Notable Contributors](/handbook/marketing/developer-relations/contributor-success/notable-contributor-process/#notable-contributor-eligibility) from the nomination issue.
    - Selections should be chosen based on contribution and community impact, nomination comments and emoji votes.
-   - Selections should be completed at least 10 calendar days before the [release date](https://about.gitlab.com/releases/).
+   - Selections should be completed at least 10 calendar days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule).
 1. If this is is a minor release version, use the existing thread in the nominations issue announcing the Notable Contributor winner.
    - Be sure to ping and thank the nominators and anyone who added supportive comments for the nominees.
    - Add the Notable Contributor to the table in the top level description of the issue.

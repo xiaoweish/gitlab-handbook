@@ -29,6 +29,7 @@ Marketing Operations supports the marketing organization to streamline processes
 | [Salina Tran](https://gitlab.com/stran5) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/) |
 | [Jameson Burton](https://gitlab.com/jburton) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Evan Mathis](https://gitlab.com/emathis) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
+| [Abhilash Mohanty](https://gitlab.com/abhilash_mohanty) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Bryce Weatherford](https://gitlab.com/bweatherford) | [Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#marketing-operations-manager-intermediate) |
 | [Esmira Khalilova](https://gitlab.com/ekhalilova) | [Associate Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#associate-marketing-operations-manager) |
 
@@ -345,7 +346,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Cognism](/handbook/marketing/marketing-operations/cognism/)
 - [Iterable](/handbook/marketing/marketing-operations/iterable/)
 - [Marketo](/handbook/marketing/marketing-operations/marketo)
-- [Groove](/handbook/marketing/marketing-operations/groove)
+- [Outreach](/handbook/marketing/marketing-operations/outreach/)
 - [Goldcast](/handbook/marketing/marketing-operations/goldcast/)
 - [PathFactory](/handbook/marketing/marketing-operations/pathfactory/)
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
@@ -358,7 +359,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
 - [Hightouch](/handbook/marketing/marketing-operations/hightouch/)
 - [LinkedIn Sales Navigator](/handbook/sales/training/social-selling/)
-- [OneTrust](/handbook/marketing/digital-experience/onetrust/) (DEX)
+- [OneTrust](/handbook/marketing/digital-experience/onetrust/)
 - [RingLead](/handbook/marketing/marketing-operations/ringlead/)
 - Integrate DAP (Digital Strategy - Campaigns)
 - [Mutiny](/handbook/marketing/marketing-operations/mutiny)
@@ -368,8 +369,9 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 - [Litmus](/handbook/marketing/marketing-operations/litmus)
 - [Brilliant Gifts](/handbook/marketing/marketing-operations/brilliant/)
-- Google Analytics (Search Discovery/Further) (DEX)
+- Google Analytics (Search Discovery/Further)
 - [Terminus Email Experiences](/handbook/marketing/marketing-operations/terminus-email-experiences)
+- [BeeFree](/handbook/marketing/marketing-operations/beefree/)
 
 #### Functional Technology - Tier 4
 
@@ -382,7 +384,6 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - Figma (UX)
 - [Launch Darkly](/handbook/marketing/digital-experience/engineering/engineering-ab-tests/)
 - [MeetUp](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- Quantum Metric (DEX)
 - [SEMRush](/handbook/marketing/inbound-marketing/search-marketing/seo-strategy/) (Search Marketing)
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
@@ -390,7 +391,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 ### Requesting access to an existing tool
 
-Most of our tools have been migrated to Lumos for provisioning, so follow that procedure first. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook.
+Most of our tools have been migrated to Lumos for provisioning. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook.
 
 If you are working with a contractor or consultant that requires access to a tool in our stack, [please follow the professional services access request process](/handbook/finance/procurement/) as outlined in the procurement handbook.
 
@@ -419,7 +420,7 @@ Click to see dropdown list of available status page URLs.
 - [Litmus](https://status.litmus.com/)
 - [OneTrust](https://status.onetrust.com/)
 - [Hightouch](https://status.hightouch.io/)
-- [Groove](https://status.groovehq.com/)
+- [Outreach](https://status.outreach.io/)
 - [Goldcast](https://status.goldcast.io/)
 
 </details>

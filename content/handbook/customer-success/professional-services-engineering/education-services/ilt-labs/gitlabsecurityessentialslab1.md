@@ -218,4 +218,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Security Essentials Hands-On Guide*, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

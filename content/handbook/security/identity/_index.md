@@ -1,5 +1,5 @@
 ---
-title: "Identity and Access Management v3"
+title: "Identity and Access Management (IAM) v3"
 description: "The Security Identity team is leading the technical strategy and automation implementation of next-generation identity and access management (IAM), role-based access control (RBAC), and administrative access controls for internal GitLab systems, cloud infrastructure, and tech stack applications."
 ---
 

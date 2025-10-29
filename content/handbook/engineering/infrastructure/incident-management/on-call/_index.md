@@ -75,6 +75,8 @@ If a rotation is 24x7, then coverage on weekends and public holidays is required
 
 ## Responsibilities for Rotation Leaders
 
+Slack Channel for Rotation Leaders: (#oncall-rotation-leaders](https://gitlab.enterprise.slack.com/archives/C09M62ECHHS)
+
 1. Define and maintain:
    1. Escalation rules
    1. Onboarding materials to help team members join the rotation
@@ -142,3 +144,16 @@ Options include:
 3. Creating a shared escalation schedule consisting of rotation leaders
 
 Escalations are rare, but it's still important to have a plan to respond to requests for help.
+
+### Slack Channels
+
+Recognizing that some teams may already have effective communication channels, setting up Slack channels for each rotation is optional.  It is up to the discretion of the rotation owner whether to use an existing channel, or create one channel for the whole schedule, or create one channel per region.
+
+The Slack channel that will be used should be added to the [Tier 2 handbook page](/handbook/engineering/infrastructure/incident-management/on-call/tier-2.md#active-tier-2-rotations).
+
+However, if Slack channels are created, ensure that they follow this format:
+
+- `tier-2-(team-name)-rotation-swaps`
+- `tier-2-(team-name)-rotatoin-swaps-apac`
+- `tier-2-(team-name)-rotatoin-swaps-emea`
+- `tier-2-(team-name)-rotatoin-swaps-amer`

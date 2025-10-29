@@ -23,7 +23,7 @@ Accelerator work encompasses two distinct dimensions, which are organized under 
 
 1. **Development of the Accelerator**:  
    Managed by the **Customer Success Architect (CSA)** team, this dimension focuses on creating structured frameworks, including content, processes, and supporting assets.
-   - The **Accelerator Repository** is maintained here to ensure all developed Accelerators are well-documented, scalable, and ready for deployment.
+   - The **Accelerator Repository** is maintained [here](https://gitlab.com/gitlab-com/customer-success/csmerm/cross-collaboration/customer-success-architect/csa/-/tree/main/Accelerators) to ensure all developed Accelerators are well-documented, scalable, and ready for deployment.
 
 2. **Delivery of the Accelerator**:  
    Managed by the **Customer Success Architect (CSA)** team, this dimension involves implementing the developed Accelerators for customers.

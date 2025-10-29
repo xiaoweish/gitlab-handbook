@@ -9,7 +9,7 @@ description: "Contributor Success Team"
 |-----|-----|
 | **GitLab Team Handle** | [`@gitlab-org/developer-relations/contributor-success`](https://gitlab.com/gitlab-org/developer-relations/contributor-success) |
 | **Slack Channel** | [`#contributor-success`](https://gitlab.slack.com/archives/C02R0NE6P6C) & [`#contributor-success-and-strategy-programs-confidential`](https://gitlab.slack.com/archives/C04KENT97K7) |
-| **Team Boards** | [`gitlab-org/-/boards/4296693`](https://gitlab.com/groups/gitlab-org/-/boards/4296693) |
+| **Team Boards** | N/A |
 | **Issue Tracker** | [`gitlab-org/developer-relations/contributor-success/team-task`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues) |
 
 ---
@@ -157,7 +157,7 @@ More details can be found in the [OCMA Developer Relations PI section](/handbook
   - Help take-on inactive customer contribution to completion & merge
   - Partner with CSMs to enlist and facilitate contribution from customers
   - Launch contribution materials targeting large enterprises
-  - Partner with Developer Relations team (David P)
+  - Partner with Developer Advocacy and Strategy teams
   - Maintain a list of known contributors with a mapping to their accounts and the accounts ARR contribution as input to this KPI
 
 Please see [Contributing Orgs tracker](contributing-org-tracker) for details how to onboard or offboard a GitLab

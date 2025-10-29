@@ -21,6 +21,42 @@ The following people are permanent members of the Verify:Runner Core group:
 
 ## Development Process
 
+### Planning and Tracking
+
+The issues in progress or scheduled for the current milestone can be tracked at [Milestone Board](https://gitlab.com/groups/gitlab-org/-/boards/9726167).
+
+This board contains all the necessary columns to track the workflow of the team, showing:
+
+- All issues in the current milestone
+- Issues organized by their GitLab status ("Ready for Development", "In dev", "In review", "Closed", etc.)
+
+Once a team member self-assigns an issue on the Milestone Board, the issue status should be updated according to GitLab's native issue statuses to reflect the current state of work.
+
+#### Upcoming Work
+
+Issues planned for upcoming releases can be viewed in:
+
+- [Upcoming Milestone](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_desc&state=opened&milestone_title=Upcoming&label_name%5B%5D=group%3A%3Arunner%20core&first_page_size=50)
+- [Next 1-3 releases](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_desc&state=opened&milestone_title=Next%201-3%20releases&label_name%5B%5D=group%3A%3Arunner%20core&first_page_size=50) - for issues of interest which haven't been scheduled yet
+
+#### Features We Maintain
+
+Runner Core maintains other feature categories apart from developing and advancing GitLab Runners.
+
+The following categories are in maintenance mode:
+
+- Auto DevOps
+- Deployment Management
+- Environment Management
+- Infrastructure as Code
+
+We does this mean? It means we typically only prioritize issues that met at least one criteria below:
+
+- All Security Vulnerabilities
+- S2+ Bugs, Availability/InfraDev and Scalability issues
+- Error Budget related issues
+- Customer Escalations prioritised by the Product Manager
+
 ### 🔍 Spike Issues for Complex Work
 
 If a task is too large, has too many unknowns, or requires proof of concept (POC),

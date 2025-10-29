@@ -305,9 +305,9 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
-|* Trial - Default | SaaS,<br>Subscription Portal   |    +20| 1/day    |
-|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed,<br>Subscription Portal   |    +10|1/day    |
-|* Trial | SaaS,<br>Self-Managed,<br>Subscription Portal   |    +30| 1/day    |
+|* Trial - Default | SaaS  |    +20| 1/day    |
+|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
+|* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
 
 ##### Interaction Boosters
 

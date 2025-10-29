@@ -123,7 +123,7 @@ GitLab's Learning and Development team hosted a [livestreamed Group Conversation
 **Quick Start Tips:**
 
 - *Individual:* Design and implement a personal plan for internal networking, such as participating in team member resource groups, scheduling coffee chats, attending local employee events, volunteering for cross-departmental working groups, or asking a mentor or sponsor for introductions.
-- *Team:* Create a field in your project management plan template for listing the project's stable counterparts from other departments. Be sure to include their contact information, time zone, and expected level of contributions. (We recommend the [RACI matrix](/handbook/people-group/directly-responsible-individuals/#dri-consulted-informed-dci).) Also include dates for Key Review Meetings.
+- *Team:* Create a field in your project management plan template for listing the project's stable counterparts from other departments. Be sure to include their contact information, time zone, and expected level of contributions. (We recommend the [RACI matrix](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci).) Also include dates for Key Review Meetings.
 - *Company:* Assign each department director to schedule an open-invitation "Ask Me Anything" meeting (Group Conversation) for every quarter this year.
 
 **Recommended TeamOps Partner:** [Lance Robbins](https://lancehrobbins.com/) (consultant)

@@ -350,7 +350,7 @@ This synchronous meeting is to discuss anything that is blocking, or notable fro
 
 #### Async Standups
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Monday, Wednesday, and Friday at 10am in the team members local time and will ask 3 questions:
+We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Tuesday and Friday at 10am in the team members local time and will ask 3 questions:
 
 1. What have you done since last update?
 2. What are you currently working on?

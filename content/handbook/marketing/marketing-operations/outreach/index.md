@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "Outreach"
 ---
 
@@ -326,3 +325,36 @@ The sync from Outreach to SFDC and vice versa will happen every 10 mins automati
 - LISN
   - The Sales Navigator for Outreach integration provides an enhanced experience by interacting with the rich professional data in Sales Navigator, right where you’re selling. With Outreach for Sales Navigator, you’ll gain access to LinkedIn Sales Navigator intelligence tiles: Lead information and Account, while being able to execute LinkedIn Sales Navigator tasks directly from the Outreach Platform.
   - [How to add LinkedIn Sales Navigator to an Outreach Profile](https://support.outreach.io/hc/en-us/articles/115003566233-How-To-Add-LinkedIn-Sales-Navigator-to-an-Outreach-Profile)
+
+## Triggers
+
+Triggers in Outreach automate actions and workflows based on specific prospect/account/task conditions. The following triggers are active in Outreach 
+
+| Trigger Name | Description  |
+| ------ | ------ |
+| Add Timezone to Prospect | Adds timezone to a prospect located outside of North America. |
+| Bad Data - Bad Phone Number/Bounced Email - Stop Sequence | Stops a prospect in sequence when a call is marked bad number and Bad Data Reason is Bounced Email. |
+| Bad Data - Email Bounced/Bad Phone number - Disqualified | Marks prospect status as Disqualified when an email bounces and Bad Data Reason is Bad Phone Number. |
+| Campaign - White Glove Sequence |Adds prospect to `SD IB HT Global EVT White Glove Task Step 1` when HP Reason is White Glove and HP is true and status is MQL. |
+| Campaign- Uncheck High Priority | Removes HP check when HP is true and Actively Being Sequenced is true. |
+| New Task - CC: Answered: Asked for Call Back | Creates a new task on the prospect when a call disposition is set to `CC: Answered: Asked for Call Back` |
+| New Task - CC:Answered: Using Competition | Creates a new task on the prospect when a call disposition is set to `CC: Answered: Using Competition` |
+| New Task - Incorrect Contact: Answered: Gave Referral | Creates a new task on the prospect when a call disposition is set to `Incorrect Contact: Gave Referral` |
+| New Task - PTP Score Updated | Creates a new task on the prospect when a PTP Score is updated to 4 or 5 and the prospect is Actively Being Sequenced. |
+| Operational - Attempting to Contact - Bounce - Bad Data | Sets Bad Data Reason as `Bounced Email` a mailing task is marked as Bounced. |
+| Operational - Bad Data - Stop Sequences | Stops all sequences when a prospect is Actively Being Sequenced and status is Disqualified and Disqualified reason is Bad Data. |
+| Operational - Ineligible - Support | Sets Ineligible Reason as `Support` when a prospect status is Ineligible and current sequence name contains `Support` or `Support/Technical Related` |
+| Operational - LinkedIn/Task 1st Step- Accepted | Sets status as `Accepted` after a LinkedIn step is completed as a first step in a sequence. |
+| Operational - Meeting Booked - Move to Qualifying | Sets status as `Qualifying` when a meeting is booked. |
+| Operational - Not Interested - Unsubscribe - Disqualified | Sets Disqualified Reason as `Unsubscribe` when status is Disqualified and Disqualified Reason is blank and Date opted out is not blank. |  
+| Operational - Recycle- Set No Response | Sets Recycle Reason to `No Response` when status is Recycle and Recycle Reason is empty. |
+| Operational - Remove Status Reason when updated |Removes all status reasons when status is `MQL`, `Inquiry`, `Accepted`, `Raw`, `Qualifying`, or `Qualified` |
+| Operational - Set qualifying stage when IQM set | Sets status to `Qualifying` when an IQM is booked. |
+| Operational- Bad Phone Number - Bad Data Reason | Sets Bad Data Reason to `Bad Phone Number` when call disposition is Bad Phone Number |
+| Set Disqualified Reason - Call Disposition: Incorrect Contact: Answered | Sets status to `Disqualified` when a call disposition is set to `Incorrect Contact: Answered` |
+| Set Disqualified Reason - Call Disposition: Personal Use | Sets status to `Disqualified` and Reason to `Personal Use` when a call disposition is set to `CC: Answered: Personal Use` |
+| Set Nurture Reason - Call Disposition: Competition | Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Answered: Using Competition` |
+|Set Nurture Reason - Call Disposition: Not Interested | Sets status to `Recycle` and Recycle Reason to `No Interest` when a call disposition is set to `CC: Answered: Not Interested` |
+| Set Nurture Reason - Call Disposition: Not Opp yet | Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Answered: Info Gathered: Not Opp yet` |
+| Set Recycle Reason - Call Disposition: Gave referral |Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Incorrect Contact: Answered: Gave Referral` |
+| Set to Qualifying - Call Disposition: Answered: Asked for Call Back | Sets status to `Qualifying` when a call disposition is set to `CC: Answered: Asked for Call Back` |

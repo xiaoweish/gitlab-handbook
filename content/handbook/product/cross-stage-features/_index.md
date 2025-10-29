@@ -93,12 +93,12 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | Elasticsearch integration | group Global Search | Search integration |
 | Zoekt integration | group Global Search | Search integration |
 
-#### Incubation Integrations
+#### Mobile DevOps Integrations
 
 | Integration | DRI Group | Rationale |
 |---|---|---|
-| Apple App Store Connect | group Incubation | Mobile app distribution integration |
-| Google Play | group Incubation | Mobile app distribution integration |
+| Apple App Store Connect | group Mobile DevOps | Mobile app distribution integration |
+| Google Play | group Mobile DevOps | Mobile app distribution integration |
 
 #### Notification Integrations
 

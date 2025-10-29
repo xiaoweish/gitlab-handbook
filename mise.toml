@@ -1,4 +1,0 @@
-[tools]
-# mise-compatible override of .tool-versions configuration.
-hugo = ""
-hugo-extended = "0.149.0"

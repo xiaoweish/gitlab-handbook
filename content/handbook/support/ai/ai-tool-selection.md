@@ -43,7 +43,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 **Ideal for:** Research across GitLab ecosystem, complex multi-step workflows
 
-**Data Classification:** [RED]/handbook/security/policies_and_standards/data-classification-standard/#red)
+**Data Classification:** [RED](/handbook/security/policies_and_standards/data-classification-standard/#red)
 
 **Strengths:**
 

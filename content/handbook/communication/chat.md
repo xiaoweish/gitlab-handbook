@@ -119,7 +119,7 @@ Group channels (prefixed with a `g_`) correspond to a [DevOps Stage group](/hand
 
 #### Location Channels (loc_)
 
-These channels are used to help GitLab team-members who are in the same general region of the world to talk about get-togethers and other location-specific items. They are also instrumental if you're going to be visiting somewhere else in the world - there might be a GitLab team-member or two nearby! Feel free to join the channel temporarily to chat with GitLab team-members who live there, and see if there is an opportunity to leverage the [visiting grant](/handbook/total-rewards/incentives/#visiting-grant) to add value to your trip.
+These channels are used to help GitLab team-members who are in the same general region of the world to talk about get-togethers and other location-specific items. They are also instrumental if you're going to be visiting somewhere else in the world - there might be a GitLab team-member or two nearby! Feel free to join the channel temporarily to chat with GitLab team-members who live there, and see if there is an opportunity to connect during your trip.
 
 If there's a channel not listed below, please add in alphabetical order with an MR.
 

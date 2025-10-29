@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/gitlab
 
 {{% alert title="Note" color="danger" %}}
 
-We all must follow this process to ensure our projects are setup properly in a secured and maintable way. If every you are questioning what to do, please reach out to your fellow team members.
+We all must follow this process to ensure our projects are setup properly in a secured and maintainable way. If every you are questioning what to do, please reach out to your fellow team members.
 
 {{% /alert %}}
 
@@ -22,15 +22,15 @@ The starting place to setup a project for Customer Support Operations is going t
 - [Forms](https://gitlab.com/gitlab-support-readiness/project-templates/forms)
 - [General](https://gitlab.com/gitlab-support-readiness/project-templates/general)
 
-The exact one you will use depends on what the project's purpose is. If you are ever unsure which to use, reach out to the other Customer Support Operations team members to determine which one is thhe ideal one ot use.
+The exact one you will use depends on what the project's purpose is. If you are ever unsure which to use, reach out to the other Customer Support Operations team members to determine which one is the ideal one to use.
 
 Knowing which template you will be using will then let you move to creating the project. To do this:
 
 1. Navigate to the correct group
    - The correct group will be somewhere under the [GitLab Support Readiness namespace](https://gitlab.com/groups/gitlab-support-readiness/).
-   - If you are ever unsure which to use, reach out to the other Customer Support Operations team members to determine which one is the ideal one ot use
+   - If you are ever unsure which to use, reach out to the other Customer Support Operations team members to determine which one is the ideal one to use
 1. Click `New project` at the top-right of the page
-   - If you do not see that button, please reach out to a Fullstack Engineer, Customer Support Operaitons for assistance.
+   - If you do not see that button, please reach out to a Fullstack Engineer, Customer Support Operations for assistance.
 1. Click `Create from template`
 1. Click the `Groups` tab
 1. Locate the project template you are to use and click `Use template` to the right of it
@@ -47,23 +47,23 @@ With the project created, we need to manually verify all the settings. While the
 - General
   - Visibility, project features, permissions
     - Project visibility: Private
-    - Additonal options
+    - Additional options
       - [x] Require authentication to view media files
     - Issues: disabled
     - Repository: enabled
       - Merge requests: enabled
       - Forks: disabled
-      - Git Large File Stroage (LFS): disabled
+      - Git Large File Storage (LFS): disabled
       - CI/CD: enabled
-    - Container registry
+    - Container registry: disabled
     - Analytics: disabled
     - Requirements: disabled
-    - Security and com: disabledpliance
+    - Security and com: disabled
     - Wiki: disabled
     - Snippets: enabled
     - Package registry: disabled
-    - Package registry: disabled
     - Model experiments: disabled
+    - Model registry: disabled
     - Pages: disabled
       - NOTE: This will be _enabled_ if making a form type project
     - Monitor: disabled
@@ -71,7 +71,6 @@ With the project created, we need to manually verify all the settings. While the
     - Feature flags: disabled
     - Infrastructure: disabled
     - Releases: disabled
-    - GitLab Duo: enabled
     - Email notifications
       - [x] Enable email notifications
         - [x] Include diff previews
@@ -80,16 +79,19 @@ With the project created, we need to manually verify all the settings. While the
     - CI/CD Catalog project: disabled
   - Badges
     - None
+  - GitLab Duo
+    - GitLab Duo: enabled
+    - Allow flow execution: enabled
   - Service Desk
     - Disabled
 - Integrations
   - None
 - Webhooks
   - None
-    - NOTE: You might be adding some later if needed, but initally there should not be any
+    - NOTE: You might be adding some later if needed, but initially there should not be any
 - Access tokens
   - None
-    - NOTE: You might be adding some later if needed, but initally there should not be any
+    - NOTE: You might be adding some later if needed, but initially there should not be any
 - Repository
   - Branch defaults
     - Default branch: master
@@ -117,7 +119,7 @@ With the project created, we need to manually verify all the settings. While the
     - Maximum file size (MB): 0
   - Mirroring repositories
     - None
-      - NOTE: You might be adding some later if needed, but initally there should not be any
+      - NOTE: You might be adding some later if needed, but initially there should not be any
   - Protected branches
     - master
       - Allowed to merge: Maintainers
@@ -132,14 +134,14 @@ With the project created, we need to manually verify all the settings. While the
     - None
 - Merge Requests
   - Merge requests
-    - M`erge method: Merge commit
+    - Merge method: Merge commit
     - Merge options
       - [ ] Enable merged results pipelines
         - NOTE: In rare situations this may be enabled, but never by default
       - [ ] Automatically resolve merge request diff threads when they become outdated
       - [x] Show link to create or view a merge request when pushing from the command line
       - [x] Enable "Delete source branch" option by default
-    - Squah commits when merging: Require
+    - Squash commits when merging: Require
     - Merge checks
       - [x] Pipelines must succeed
         - NOTE: This will vary based on project template type.
@@ -166,7 +168,7 @@ With the project created, we need to manually verify all the settings. While the
       %{title}
       ```
 
-    - Default description template for merge requests: blank`
+    - Default description template for merge requests: blank
   - Merge request approvals
     - Coverage-Check: disabled
     - Minimum required approvals: 0
@@ -197,7 +199,7 @@ With the project created, we need to manually verify all the settings. While the
     - None
   - Pipeline trigger tokens
     - None
-      - NOTE: You might be adding some later if needed, but initally there should not be any
+      - NOTE: You might be adding some later if needed, but initially there should not be any
   - Automatic deployment rollbacks
     - [ ] Enable automatic rollbacks
   - Deploy freezes
@@ -205,10 +207,10 @@ With the project created, we need to manually verify all the settings. While the
   - Job token permissions
     - Authorized groups and projects: Only this project and any groups and projects in the allowlist
     - CI/CD job token allowlist
-      - Only the the project itself should be present in the list
+      - Only the project itself should be present in the list
     - Limit access from this project (Deprecated): disabled
     - Add an existing project to the scope
-      - Only the the project itself should be present in the list
+      - Only the project itself should be present in the list
   - Secure files
     - None
   - Pipeline subscriptions
@@ -219,8 +221,8 @@ With the project created, we need to manually verify all the settings. While the
 - Monitor
   - Error tracking
     - Enable error tracking
-      [ ] Active
-    - Error tracking backend: gitLab
+      - [ ] Active
+    - Error tracking backend: GitLab
   - Alerts
     - None
   - Incidents
@@ -256,4 +258,4 @@ Here you will add your code. You should also do this in a way that creates a MR.
 
 ## Step 6  - Anything else
 
-Here you will do whatever else might be needed for the project. This could include setting up webhooks, [mirroring the code to a different project](./mirroring), etc.
+Here you will do whatever else might be needed for the project. This could include setting up webhooks, [mirroring the code to a different project](mirroring), etc.

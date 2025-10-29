@@ -19,7 +19,7 @@ Talent assessments happen [on a regular basis]https://theloop.gitlab.com/home.
 
 Here are the activities done by the engineering manager throughout the course of a milestone.
 
-The release is on the [3rd Thursday of every month](https://about.gitlab.com/releases/). We use a cutoff date of the Friday before that to get any work completed.
+The release is on the [3rd Thursday of every month](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule). We use a cutoff date of the Friday before that to get any work completed.
 You can see more about the [release process here](/handbook/engineering/releases/).
 
 On the first of the month a new [planning issue](https://gitlab.com/gitlab-org/create-stage/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Acode%20review&label_name%5B%5D=Planning%20Issue) is automatically created for the next milestone. Create threads for the various projects / topics (e.g. Rapid Diffs, CLI, Bugs) and tag the backend team to get ideas for issues to include in the upcoming milestone planning.

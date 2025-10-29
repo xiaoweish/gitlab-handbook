@@ -14,7 +14,7 @@ GitLab's Parental Leave is available for any active team member (regardless of g
 GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the child's first birthday or the first anniversary of the adoption. Team members are encouraged to decide for themselves how much time they’d like to take, but there are some parameters to keep in mind when planning your leave:
 
 - We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request.
-- You may take your Parental Leave all at once or split it into up to three segments.
+- You may take your Parental Leave all at once or split it into up to three segments. Read more [here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating--preparing-for-planned-time-away) about how you should communicate and prepare for planned time away.
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
@@ -32,7 +32,7 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 
 ### How to Initiate Your Leave
 
-1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
+1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning. Read more [here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating--preparing-for-planned-time-away) about how you should communicate and prepare for planned time away.
 1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
 - This request will route to the Absence Management team who will gather information and next steps relevant to your location. You can expect to receive an email within 48 hours of your submission (please keep in mind that this may vary depending on your timezone).

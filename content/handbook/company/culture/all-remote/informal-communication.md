@@ -437,10 +437,6 @@ In this section, we'll spotlight tips and advice from other experts and companie
 1. Asynchronous voice messaging for teams via [Yac](https://www.yac.com)
 1. Asynchronous video messaging for teams via [Loom](https://www.loom.com)
 
-## GitLab Knowledge Assessment: Informal Communication in an All-Remote Environment
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
 ---
 
 Return to the main [all-remote page](_index.md).

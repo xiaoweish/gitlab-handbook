@@ -49,13 +49,33 @@ Create a [webcast idea issue](https://gitlab.com/gitlab-com/marketing/demand-gen
 ### Creating a Global Campaigns Asana project
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* Info to be added about Asana project management
+### Marketing Campaigns Asana Project Template
+
+* [Asana project template](https://app.asana.com/0/project-templates/1209929892214077/list), you can choose between 'Global Webcasts' and 'Technical Demo Series'. Here are step-by-step guidelines:
+
+* Create Project from Template
+* Log in to your Asana account
+* Click the "+" button in the top navigation bar or use the project dropdown in the left sidebar
+* Select "New Project"
+* Choose "Use a template"
+* Search for and select "[Campaigns Template]" name the project as per template guidance
+* Delete Unnecessary Sections
+The template includes sections for different webcast types. Delete the ones you don't need:
+* If running a Global Webcast: Delete the Technical Demo Series section
+* If running a Technical Demo Series: Delete the Global Webcasts section
+* To delete a section click the three dots (⋯) next to the section name
+* Select "Delete section"
+* Customize Your Project
+* Update the project description with your webcast details
+* Adjust task due dates based on your timeline
+* Assign team members to tasks
+* Update any placeholder content
 
 ### Creating a Technical Demo Asana project
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* Info to be added about Asana project management
+* [Asana Project Template](https://app.asana.com/0/project-templates/1209929892214077/list)
 
 ## Virtual Workshops {#field-workshops}
 
@@ -117,8 +137,8 @@ Try to get a good sleep the night before, and, if the presentation is in the mor
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-Technical demos are aligned with the GTM Motions and cover a range of topics relevant to leads in consideration & purchase stages.
-Demo series run on a bi-weekly cadence as live or pre-recorded sessions on Goldcast Platform. Participants have the flexibility to engage in either written or live Q&A sessions.
+* Technical demos are aligned with the GTM Motions and cover a range of topics relevant to leads in consideration & purchase stages.
+* Demo series run on a bi-weekly cadence as live or pre-recorded sessions on Goldcast Platform. Participants have the flexibility to engage in either written or live Q&A sessions.
 
 **Key objectives:**
 
@@ -133,11 +153,11 @@ Technical Demo Series are managed by Marketing Campaign team, in collaboration w
 
 Global Campaign Managers are responsible for creating technical demo bundles as a pivotal element within the overarching Go-To-Market (GTM) Campaign strategy. Regional Campaign Managers are responsible for activation in the region as integral part of the regional demand generation plans.
 
-Regional Campaign Managers are responsible for updating the technical demo page through our CMS platform - Contentful:
+Regional Campaign Managers are responsible for updating the technical demo page through our Decap CMS:
 
 * [Global Technical Demo Page](https://about.gitlab.com/gitlab-technical-demo-series/)
 
-Instructions video on adding/removing the technical demos from landing page are available [here](https://youtu.be/yhPGuyRkTno).
+To add your event to the page or make any changes to existing events, please see the instructions [here](/handbook/marketing/digital-experience/decap-cms/#adding-an-event-to-the-events-landing-page).
 
 ## Logistical Setup {#logistical-setup}
 
@@ -191,7 +211,7 @@ Anyone desiring to reserve the zoom license for a webcast must submit a [Zoom li
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* [Goldcast rollout session slides](https://docs.google.com/presentation/d/1Iyw8XjrkmFpiLvehjqMr4TUSJ4qmjHBFGs0HZ0bZcRI/edit#slide=id.g139e148a631_0_188)
+* [Goldcast webcast set-up guidelines](https://docs.google.com/document/d/1p1z58JATM7JJ9fhy1amTcxSx0PYpSCP9ZVyyDyjARNw/edit?tab=t.0#heading=h.7hc0d27jv72c)
 * [Dedicated Goldcast handbook page](/handbook/marketing/marketing-operations/goldcast/)
 * [Goldcast Support Portal](https://Goldcastsupport.force.com/Support/s/article/Goldcast-Contact-Support)
 * [Goldcast Knowledge Center](https://Goldcastsupport.force.com/Support/s/knowledge)
@@ -200,55 +220,43 @@ Anyone desiring to reserve the zoom license for a webcast must submit a [Zoom li
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* **Live Audio and Video (with Screen Share)**: This option is known as the Video Presenter Bridge. Multiple presenters can present a live webcast event using Webcam, PC Microphone, or Dial-in. Live screen share is also available to presenters if they wish to share their screen during the presentation.
-* **Live Audio (no Screen Share)**: Multiple presenters can present a live event using the telephone. Presenters will dial into the Goldcast presenter phone bridge for the live webinar. Live screen share is not available with this event type.
-* **Broadcast Video**: Choose this option to incorporate broadcast quality video into your live events. This option requires video encoding gear external to Webcast Elite. The Broadcast Video option is available at an additional cost and will need to be enabled for your account.
-* **Simu-live**: Choose this option if you wish to pre-record your entire event and deliver it to a live audience at a designated date and time. You can interact with the live audience through written Q&A during playback of the pre-recorded presentation. The event will end immediately after the pre-recorded playback has ended.
-  * Simu-lives must be created in advance. No changes can be made two hours before the scheduled live time.
-* **Simu-live with Rollover to Live Audio**: Also known as Sim-2-live, provides presenters the opportunity to address comments and questions verbally with a live audience once the pre-recorded presentation is done playing. For this event type select, Simu-live then enable the Rollover to Video and Audio toggle under Main Details.
-* **Recurring Simu-live**: Provides an efficient option to create one event and run it multiple times for recurring presentations such as daily demos, weekly campaign presentations, etc.  Attendees can choose the date they wish to attend. All registrant and attendee data will roll up into a single report.
-* **On Demand**: Choose this option to create a pre-recorded On Demand event. There is no interaction with a live audience.
+1. Live Webinar - a real-time interactive webcast where speakers and attendees participate simultaneously. Best for product launches, live demos, and Q&A sessions. Use when:
 
----
-<!-- NOTE: THE DOCUMENTATION BELOW IS FOR ZOOM ONLY!!! Goldcast & WEBEX IS BELOW IN THIS HANDBOOK PAGE -->
----
-<!-- NOTE: THE REST OF THE DOCUMENTATION IS FOR Goldcast ONLY!!! -->
+   * You need real-time audience interaction
+   * Conducting live product demonstrations
+   * Hosting panel discussions or fireside chats
+   * Running interactive Q&A sessions
+
+2. Simulive Webinar - a pre-recorded presentation that plays at a scheduled time, appearing live to attendees. Speakers can join the chat to interact with the audience in real-time. Use when:
+
+   * You want to pre-record content for quality control
+   * Speakers are in different time zones
+   * You need a backup in case of technical issues
+   * You want to reuse content across multiple time zones
+
+3. On-Demand Webinar - a pre-recorded webcast available for viewing at any time. Attendees can watch whenever convenient. Use when:
+
+   * Creating evergreen educational content
+   * Building a content library
+   * Offering flexible viewing options
+   * Extending the life of a live or simulive webcast
+
+4. Webinar Series - multiple webcasts grouped together under a single registration, allowing attendees to sign up for all sessions at once. Use when:
+
+   * Running a multi-part educational series
+   * Hosting a virtual summit or conference
+   * Creating a structured learning path
 
 ## Goldcast Webcasts {#Goldcast}
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-### Quick Links {#0n24-quick-links}
+### Quick Links {#quick-links}
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-* [Goldcast Webcast Login Portal](https://wcc.Goldcast.com/webcast/login)
-* [Goldcast Knowledge Centre](https://Goldcastsupport.force.com/Support/s/knowledge)
-
-### Goldcast Event Types {#Goldcast-types}
-
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* **Live Video (Video and audio with screen share):** traditional live webinar with speakers and Q&A.
-  * Pre-event registration takes place
-  * The event automatically converts to on-demand upon completion
-* **Goldcast Live Audio (no Screen Share):** multiple presenters can present a live webcast using the telephone. Presenters will dial into the Goldcast presenter phone bridge for the live event. Live screen share is not available with this event type.
-  * Pre-event registration takes place
-  * The event automatically converts to on-demand upon completion
-* **Simu-live (written Q&A)**: choose this option if you wish to pre-record entire event and deliver it to a live audience at a designated date and time. **Note**: Simu-lives must be created in advance. No changes can be made two hours before the scheduled live time.
-  * Pre-event registration takes place
-  * At time of webcast, a recording is played.
-  * You can interact with the live audience through written Q&A during playback of the pre-recorded presentation.
-  * The event will end immediately after the pre-recorded playback has ended, therefore it is best to do a mock Q&A and inform attendees that any questions will be individually addressed after the webinar, allowing for seamless follow up by SDRs.
-  * The event automatically converts to on-demand upon completion
-* **Simu-live (with rollover to live Q&A)**: also known as Sim-2-live, provides presenters the opportunity to address comments and questions verbally with a live audience once the pre-recorded presentation is done playing. For this event type select, Simu-live then enable the Rollover to Video and Audio toggle under Main Details.
-  * Pre-event registration takes place
-  * At time of webcast, a recording is played.
-  * You can interact with the live audience through written Q&A during playback of the pre-recorded presentation and at the end of the webcast addressing questions live.
-  * The event automatically converts to on-demand upon completion.
-* **Recurring Simu-live**: this webcast type provides an efficient option to create one event and run it multiple times for recurring presentations such as daily demos, weekly campaign presentations, etc.  Attendees can choose the date they wish to attend. All registrant and attendee data will roll up into a single report.
-* **On Demand**: essentially an on-demand webcast, no interaction with a live audience.
-  * No pre-registration
+* [Goldcast Webcast Login Portal](https://admin.goldcast.io/events)
+* [Goldcast Help Centre](https://help.goldcast.io/)
 
 ## LIVE webcast registration and tracking - Goldcast
 
@@ -310,184 +318,133 @@ Anyone desiring to reserve the zoom license for a webcast must submit a [Zoom li
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-### Step 1: Configure Goldcast {#configure-Goldcast}
+### Event Creation in Goldcast (Preferred method)
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+#### Step 1: Initial Setup
 
-*Note: Goldcast Elite license is used for all field marketing and campaigns internally hosted webcasts. Therefore, when a webcast is requested please confirm there is not going to be a conflict between the pre-scheduled sessions - both live and dry-run - using that license by checking the [webcast gcal](https://calendar.google.com/calendar/u/0?cid=Y19xdTVqMzRsZ2ZrcmlybmM5aGx1MWRkams0MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t). Schedule no less than 30min between sessions (before & after) so there is less chance of conflict and allows for a buffer.*
+1. Click the + icon in the top right of Goldcast
+2. Select your event type from primary options (all options are available here > lined to the second above)
+3. For Auto-Marketo Program Creation: Choose the appropriate template for the event type
 
-**Setting-up a SEMU-live Goldcast Webcast**
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TPxiPsTNMzA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Note: All localized templates automatically create Marketo programs
 
-**Setting-up a LIVE Goldcast Webcast**
-<iframe width="560" height="315" src="https://www.youtube.com/embed/oJIFE9IKWpg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+#### Step 2: Basic Information
 
-1. **LOGIN**: log into [Goldcast Webcast Portal](https://wcc.Goldcast.com/webcast/login).
-2. **TEMPLATE**: search for a template based on the event type. In the right column under "Actions" select the copy icon to clone a template. When cloning an event, all media files will transfer to the new webcast.
-      * Live Event:
-         * [Template (A)](https://wcc.Goldcast.com/webcast/update/3812772) - Standard event template - Trial Banner
-         * [Template (B)](https://wcc.Goldcast.com/webcast/update/4008047) - Standard event template - Trial Tanuki
-      * Simu-Live Event:
-         * [Template (A)](https://wcc.Goldcast.com/webcast/update/3831579) - XL Media Player (no slide widget) - Trial Banner
-         * [Template (B)](https://wcc.Goldcast.com/webcast/update/4008048) - XL Media Player (no slide widget) - Trial Tanuki
-**Note**: all the templates are tagged with Template and that after cloning the cloned program should have that tag removed
-3. **KEY FIELDS**: update new program fields: Title, Date, Time, Duration, Timezone. Change event type if needed to Simu-live. Select "Create Event" to save and generate Event ID and Webcast URLs.
-4. **TIMEZONE**: select a drop-down timezone option with city/country instead of a generic GMT+ time zone. Generic time zones do not update with time changes, such as Daylight Savings Time.
-5. **MEDIA FILE**: Replace Media File with new event PPT in the Overview tab, or by following Presenter's URL and loging in as Producer. You can access this by clicking on the menu in the menu icon in the top right corner and choosing Setup).
-    * IMPORTANT! For the Semu-live webcast you'll need to upload and publish your mp4 recording no later then 2 hours before the scheduled start. Please login as producer using the Presenter's URL, click on the Setup at the bottom on the screen and choose Presenter Media, under the Media tab. Upload your video, go back to previous screen and click on Publish button.
-6. **PANELISTS**: panelists and presenters will share Presenters Link (can be found in the Event URLs list). By following this link they'll need to submit their name and email address and login as Presenters into Goldcast console.
-7. *Optional* **EMAILS**: If applicable, edit the confirmation and reminder emails under the email setting tab.
-    * Make sure the registration confirmation email and the reminder emails are set to send from Goldcast.
-8. *Optional* **POLLING**: If applicable, add polling questions to the webcast by following the instructions in the video below. Note there is a character limit on poll answer options of 40 characters.
-9. **ATTENDEE & PRESENTER MAX**: All live events and experiences are capped by default at 2,500 live attendees and max of 10 presenters.
+Fill in the following fields (most auto-populate into Marketo program tokens):
 
-   **Adding poll questions to a webcast**
-   <iframe width="560" height="315" src="https://www.youtube.com/embed/DIo88jv88tA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+* Title
+* Date
+* Start Time
+* End Time
+* Timezone
+* Type: Live or Pre-recorded
 
-10. **ADDING WEBCAST SURVEY**: In the tools manager located in the `Goldcast Console` choose `Take Survey` and add it to your event console. You can then set it to appear as post event survey, during the webcast, or both in the `Configuration` settings tab.
-    * Note. Although there is no standard survey template built into our templates currently, you can copy/paste from this [standard post-webcast survey](https://docs.google.com/document/d/1kBG_eXRLYRmgqH2DIpapOUbCkOxjSsRc_f6m8nXOxxE/edit) we are using for tech demos.
+#### Step 3: Template and Configuration
 
-### Step 2: Set up the webcast in Marketo/SFDC and connect to Goldcast {#Goldcast-mkto-setup}
+1. **Select Template**: Covers registration page, emails, stage design, and form format
+2. **Add Tags**: Region, topic, team, etc. for better reporting
+3. **Workspace**: Use GitLab Inc Team Workspace for standard events
+4. **Repeating Events**: Available but not fully tested with Marketo integration
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+#### Step 4: Event-Specific Options (New Event Only)
 
-#### Create program in Marketo - Goldcast {#Goldcast-marketo-program}
+Access additional customization in the Program menu:
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+* Agenda: Customize sessions for multi-session events + where you add your events assets (polls, surveys, docs, video, slides etc.)
+* [Rooms](https://help.goldcast.io/rooms-booths/16634717473179-how-to-create-rooms): Rooms are spaces attendees can have smaller group conversations and networking opportunities
+* [Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths): Booths are an opportunity for your attendees to directly engage with event sponsors, or consume content about your company, products, and more. Your event may include a maximum of two Booth tabs.
 
-1. Create the webcast program in Marketo by navigating to the [Templates - Goldcast](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF12119A1) and select between webcast and workshop.
-1. Right-click the appropriate template, and select "clone"
-1. Next to "Clone To", choose `A campaign folder`.
-1. (non-technical demos) For "Name", add the MKTO program name (this is also the SFDC campaign name). Use the following format: `YYYYMMDD_{Webcast Title}_[Region - only if applicable]`. For example, `20170418_MovingToGit`.
-1. (technical demos)  For "Name", add the MKTO program name (this is also the SFDC campaign name). Use the following format: `YYYYMMDD_{gtmcampaign}_{Webcast Title}_techdemo_[Region - only if applicable]`. For example, `20220324_devopsgtm_BuildingMLApps_techdemo_APAC`.
-1. Under "Folder", choose the appropriate quarter within the  `GitLab-Hosted Campaign Webcasts` or `GitLab-Hosted Workshops` folders.
-1. Click "Create" (note - you will create the SFDC campaign from Marketo in the next step!)
+*Note: Session names and times appear on external landing pages unless disabled.*
 
-#### Create campaign in Salesforce - Goldcast {#Goldcast-sfdc-campaign}
+#### Step 5: Test Event Toggle
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+* Toggle “Test event” should be ON if you have a test event, if it’s a live event, please ensure the toggle is OFF.
+* Test Event Limitations:
+  * Maximum 10 registrants
+  * No recording capability
+  * Cannot convert to on-demand viewing
 
-1. In the Marketo program Summary view, you will see `Salesforce Campaign Sync:` with a link that says "not set".
-1. Click on "not set"
-1. Where it says "None", click the drop-down and choose "Create New"
-1. The Marketo program name will auto-fill for the name (for consistency across both systems)
-1. In the "Description", add a link to the epic
-1. Click "Save"
-1. NOW you will navigate to the Campaign in SFDC to do a quick review - [Shortcut to Campaigns](https://gitlab.my.salesforce.com/701/o)
-1. Click into the SFDC campaign
-1. Change the campaign owner to the webcast DRI
-1. Change the status to `in progress`
-1. Edit the Budgeted Cost (required) to cost of webcast, or "1" if there is no cost associated
-1. Click save
+More about it [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12/).
 
-#### Connecting Goldcast Web Events to Marketo Programs {#Goldcast-marketo-connect}
+#### Step 6: Marketo Program Management
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo.
 
-*After completing the creation of an Goldcast web event, the next step is to connect the webinar to Marketo. Unlike other tools, the Goldcast room and Marketo program do not need to be connected via the Event Partner field on the Marketo program. All data transfer is done via the Event ID and smart campaigns.*
+The name given to the new Marketo program will match the Goldcast event, plus a timestamp.
 
-1. From the previous event set up, please be sure to have the `Event ID` and `Audience URL` handy.
-1. Navigate to the Marketo template folder `Templates - Goldcast`. Located in this folder are program templates Designed with triggers to work with Goldcast's Marketo custom object. Make a copy of the needed program type template in the appropriate folder.
-1. Next step will be to connect the Marketo program to the Goldcast webcast. In the Smart Campaigns folder of the newly cloned program, add the Goldcast Event ID to the following smart campaigns on the Added to Goldcast Attendee trigger filter:
-      * `04 Goldcast Processing - Attended`
-      * `04 Goldcast Processing - Follow Up Requested`
-      * `04 Goldcast Processing - No Show`
-      * `04 Goldcast Processing - On Demand`
-1. Next activate the following smart trigger campaigns:
-      * `01 Registration Flow (choose single or multi)`
-      * `00 Interesting Moments`
-      * `01a Registration flow (single timeslot)` or `01b Registration Flow (Multi-timeslot)`
-      * `04 Goldcast Processing - Attended`
-      * `04 Goldcast Processing - Follow Up Requested`
-      * `04 Goldcast Processing - On Demand`. Only activate this smart campaign if it is appropriate for the webinar, such as in the event the webinar will be left available for on-demand viewing.
-      * `04 Goldcast Processing - No Show`. No Show will not be activated as a trigger, but as a batch campaign scheduled to run 6 hours after the event has completed.
-1. Before continuing on, check if it seems appropriate to set any of the local assets to expire. Appropriate items to set an expiration would be, for example, smart campaigns like the `04 Goldcast Processing - Attended` campaign, which is no longer needed after the event ends.
-1. Update the program tokens as needed within the program. All email assets and landing pages are token dependent.
-1. **Important tokens to review**:
-      * `{{my.GoldcastURL}}`: This token needs to be updated as upon registration the registrant is sent an automatic email with the Audience URL attached to this token.
-      * `{{my.key}}`: This token needs to have the correct alphanumerical value taken from the Audience URL for the registration confirmation email to trigger.
-      * `{{my.webcastDate}}`, `{{my.webcastTitle}}` etc. are standard to update.
-      * `{{my.Goldcastpassword}}`: Update this with the webinar password. If no password was set up in the console, completely remove token from registration confirmation email as it is not necessary.
-1. Please note, the `Registration Flow` smart campaigns will send out the Audience URL for the event and have tokens arranged to share event passwords.
-1. Operational emails such as `Registration Confirmation` and `Reminder emails` will be sent from Goldcast, make sure these are activated in the Goldcast program (all template already have them activated).
+Rename the Marketo program to fit the regular naming convention (e.g., `YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo.
 
-### Step 3.A: Update all other standard Marketo Tokens {#Goldcast-marketo-tokens}
+*Note: Renaming doesn't affect sync or Goldcast event*
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+### Event Creation in Marketo
 
-* `{{my.bullet1}}`-`{{my.bullet4}}`- bullet copy with approved [character limits](https://docs.google.com/spreadsheets/d/1dKVIZGbbOLoR5BdCqXqCQ40qJlQNif9waTiHc8yWggQ/edit#gid=43971442)
-* `{{my.emailConfirmationButtonCopy}}`  - copy for the email confirmation (when on demand), leave as `Watch now`
-* `{{my.formButtonCopy}}` - copy for the form button, leave as `Register now` (when switching to on-demand, this will change to `Watch now`)
-* `{{my.formHeader}}` - copy for header of form, leave as `Save your spot today!` (when switching to on-demand, this will change to `View the webcast today!`)
-* `{{my.introParagraph}}` - intro paragraph to be used in landing page and nurture email, with approved [character limits](https://docs.google.com/spreadsheets/d/1dKVIZGbbOLoR5BdCqXqCQ40qJlQNif9waTiHc8yWggQ/edit#gid=43971442)
-* `{{my.ondemandUrl}}` - skip updating in initial registration page setup (update during on-demand switch), Pathfactory link WITHOUT the `https://` NOR the email tracking part (`lb_email=`)
-  * Example of correct link to include: `learn.gitlab.com/gartner-voc-aro/gartner-voc-aro` - the code in the Marketo template assets will create the URL `https://learn.gitlab.com/gartner-voc-aro/gartner-voc-aro?lb_email={{lead.email address}}&{{my.utm}}`
-  * Note that both parts of this url include custom URL slugs which should be incorporated into all pathfactory links for simplicity of tracking paramaeters
-* `{{my.socialImage}}` - image that would be presented in social, slack, etc. preview when the URL is shared, this image is provided by design/social, leave the default unless presented with webcast specific image.
-* `{{my.speaker1Company}}` token with speaker 1's company name
-* `{{my.speaker1ImageURL}}` token with speaker 1's image url in marketo design studio
-* `{{my.speaker1JobTitle}}` token with speaker 1's job title
-* `{{my.speaker1Name}}` token with speaker 1's full name
-* REPEAT this for speaker 2 and 3. If there are more or less speakers, follow the instructions below at the end of the general webcast setup.
-* `{{my.utm}}` - UTM to track traffic to the proper campaign in reporting dashboards (append integrated campaign utm or program name, if webcast is not part of an integrated campaign, to the utm campaign token)
-* `{{my.valueStatement}}` token with the short value statement on what the viewer gains from the webcast, this ties into the follow up emails and must meet the max/min requirements of the [character limit checker](https://docs.google.com/spreadsheets/d/1dKVIZGbbOLoR5BdCqXqCQ40qJlQNif9waTiHc8yWggQ/edit#gid=1471341556)
-@@ -883,66 +923,27 @@ PUBLISHING
-* `{{my.webcastTime}}` token with the webcast time in local timezone/UTC timezone.
-* `{{my.webcastTitle}}` token with the webcast title.
+#### Step 1: Program Setup
 
-### Step 3.B: Create the landing page {#Goldcast-marketo-lp}
+1. Duplicate the template labeled for the event type
+2. Move to appropriate quarter folder
+3. Follow standard naming convention
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+#### Step 2: Get Program ID
 
-* When you cloned the webcast template, and updated the Marketo tokens, your landing page is almost ready to go!
-  * Under "Assets" right-click on `Registration Page` and hover over `URL Tools` > `Edit URL Settings`
-  * Use the format `webcast-topic` (or `webcast-topic-region` if region is relevant) - ex. `webcast-mastering-cicd` or `webcast-mastering-cicd-italian`
-* Complete the same steps for the `Thank You Page`
-  * Use the format `webcast-topic-thank-you` (or `webcast-topic-region-thank-you` if region is relevant) - ex. `webcast-mastering-cicd-thank-you` or `webcast-mastering-cicd-italian-thank-you`
+1. Navigate to your program in Marketo
+2. Find Program ID in URL: classic/ME**00000**A1
+3. Copy the number between the letters (e.g., 24014)
 
-### Schedule your Goldcast practice session (Dry Run) {#Goldcast-practice-session}
+#### Step 3: Goldcast Event Creation
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+1. Create event in Goldcast
+2. Template Selection: Choose `Gitlab Primary Template (w/o Marketo program creation)`
 
-* Once an event is created, the presenter link becomes active until the live event. It's unnecessary to schedule an additional dry run event.
-* Share the Presenter URL (which can be found in your Event URLs list in Goldcast anfter event is created) to dry run participants.
-      * Roles:
-         - Producers have the ability to take the event live and have additional admin functionalities such as media player configuration and building poll questions.
-         - Presenters have limited admin abilities and can all advance slides during  the presentation. If screen sharing is part of the presentation, a driver is prompted the first time a user shares their screen. It's best to test this function in advance, especially for users who are required to VPN into their device. Some VPNs will limit this functionality.
-         - Q&A: this role is only available for simu-live events; simu-live events will auto-start at the webcast start time, speakers/SMEs can use this role to answer questions via chat.
+*Note: This option not available for localized templates*
 
-### Monitoring Simu-live Webcasts {#monitoring-simu-live-webcasts}
+With a Marketo program created before the Goldcast event, there is no need to have Goldcast create a new Marketo program.
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+#### Step 4: Connect Programs
 
-* Simu-live webcasts are entirely pre-recorded and will play to a live audience at your chosen date and time. While the presentation plays to the live audience, you may have Q&A moderators log in to monitor the event and answer questions in real-time via text using the Q&A tool. Up to 12 people can log in at a time as Q&A Moderators.
-* Moderators will use the Present URL to log in and have full access to the Q&A, Team Chat, and Attendee Chat and will be able to listen and watch the webcast in the live interface.
-* The webcast will start automatically at the chosen start time. A Simu-Live in Progress message will appear in the top corner of the live interface for your Q&A moderators so they know when the webcast has begun.
-* There is no dial-in number or phone bridge for the Q&A moderators while the webinar is live, but they can communicate using the Team Chat. Team Chat messages are not visible to the audience but are captured in the webinar reports.
-* The webcast will end automatically after the recorded portion has played out. The event archive will be available a few hours later for your audience to watch on-demand.
-* If you wish for the audience console to remain open after the presentation is complete to allow attendees additional time to submit questions or download certificates, consider extending the event by recording extra silence on the last slide so the console will remain open.
-      * Note: The Block Attendee option in the Attendee List tool WILL NOT be available during standard Simu-live events.
+1. In Goldcast, navigate to your event
+2. Go to: **Integrations** → **Marketo** → **Settings**
+3. Enter Program ID in `Connected Program ID field`
+4. Click **Connect**
 
-### Monitoring Sim-2-Live Webcasts {#monitoring-sim-2-live-webcasts}
+#### Step 5: Confirmation
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
+Once connected, Marketo program tokens will automatically populate, confirming successful integration.
 
-* Sim-2-live webcasts are Simu-live webcasts with the Rollover to Live box checked, providing live time at the end of the recording to address questions. Setup and recording will be the same for both, the differences come when the webcast is playing out live to the audience.
-* Sim-2-live webcasts also start automatically at the chosen start time. And after the pre-recorded portion of the webcast plays out, the system will automatically switch to a live webcast.
-* While the pre-recorded portion plays to the live audience, Q&A will be text only, but your presenters can address questions from the audience both verbally and via text once the rollover to live occurs.
-* Your presenting team will be able to log in for the webcast starting 45 minutes before the set start time, using the Present URL.
-* Up to 10 live presenters (a mix of Producers and Presenter roles) can log in at a time.
-      * Note: Every Sim-2-live event MUST have at least one presentation team member login as a Producer to stop the broadcast after the live portion is complete.
+### Different scenarios
 
-### Sim-2-Live Webcasts - roles {#sim-2-live-webcasts-roles}
+| Scenario | Recommended Method | Template Choice |
+| ------ | ------ | ------ |
+|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation)  |
+|   Need custom Marketo setup first |  Marketo First  | GitLab Primary Template (w/o Marketo) |
+| Localized event | Goldcast First | Localized Template |
+| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation) |
 
-* All three roles (listed below) will be available for Sim-2-live webcasts:
-      * Roles:
-         - **Producer.** Producers have all the same functionality presenters do, plus the ability to change the webcam layouts in the Media Player and stop the broadcast.
-         - **Presenter.** Can speak to the audience during the rollover to the live portion, use the Q&A, Team Chat, Attendee Chat, Whiteboarding Tools, Highlight/Center Engagement Tools, Screen Share, and Pulse Check.
-         - **Q&A Moderator.** Can use the Q&A, Team Chat, and Attendee Chat.
+### Important Notes
 
-### Goldcast Webcast Invitations {#0n24-email-invitations}
+* Program ID Changes: Renaming Marketo programs doesn't affect the Goldcast sync
+* Token Population: Occurs automatically once programs are connected
+* RTMP Feature: The RTMP type is a feature that allows embedding to or from external tools and there are currently no plans to use this feature. Please ping MktgOps if there is a request to try it
+* [Guide: Create your first single-session event](https://help.goldcast.io/en_US/virtual-events/24837157009947-guide-create-customize-your-first-single-session-event/)
+* [Guide: Create a multi-session virtual event](https://help.goldcast.io/en_US/virtual-events/25591292005915-guide-creating-a-multi-session-virtual-event/)
+* [Guide: Creating a repeating event](https://help.goldcast.io/en_US/virtual-events/24993708044187-create-a-repeating-event/)
+
+## Program Member Status Processing
+
+When the Goldcast event and Marketo program are connected, Goldcast will automatically change the program status for all members without the need for a smart campaign. However, processing smart campaigns are still needed for other data appending requirements:
+
+### Smart campaigns for Marketo landing page based registration
+
+* `01a Marketo Form Registration`: This smart campaign **must** be active for Marketo LP registrations. Without this smart campaign, registrants will not be added to the Goldcast event and will not receive a registration confirmation email. Once the event is over, turn this smart campaign off
+* `01c Marketo Form Fill Waitlist`: If registration has maxed out for the event, deactivate the `Registration` smart campaign and turn this one on to add regsitrants to the waitlist
+* `01e Waitlist to Registered`: If you plan to change registrants who are currently listed as `Waitlisted` to `Registered`, turn this smart campaign on first. It refreshes the `Interesting Moment` and calls the Goldcast webhook
+
+### Additional smart campaigns
+
+* `02 Goldcast Form Registration and Live`: Goldcast automatically changes program statuses when events and Marketo programs are connected. This smart campaign watches for program status changes for `Attended`, `No Show`, `Canceled`, `Rejected`, `Waitlisted` and `Registered`. If the event's registration is started on a Goldcast landing page, this smart campaign needs to be turned on immediately and before invite emails are sent out to invitees. This smart campaign needs to be active before the event, regardless of registration landing page location. The flow can safely be set to automatically expire 24 hours after the event ends
+* `03 Goldcast Processing - On Demand - Goldcast/Pathfactory`: This smart campaign is designed to process `on-demand` attendees based on either Goldcast post-event viewing, On-demand form fills or Pathfactory viewing. The flow needs to be turned on within 30 minutes of the webcast ending to work correctly for Goldcast on-demand attendees but is not required to be on prior to the event's end and likely should not be activated until then. Have Pathfactory keywords in-mind or ready so those filters can be added to the trigger and the flow can be activated before the 35 minute mark post-event. For the flow to work on landing pages for on-demand form fills, the Marketo landing page form needs to be switched to `FORM 2076: On-demand Webcast`
+* `04 Goldcast Processing - Follow Up Requested`: If an attendee clicks the CTA button -which by default is labeled as `Talk to an Expert`- in either an Event or in a Booth, this flow marks those leads as the `Follow Up Requested` program status. In order for this flow to work, it must be active and needs to have the event ID place in the trigger filter. Otherwise the CTA button will not MQL the lead for follow up. CTA click numbers are also available to reference in the Goldcast event analytics dashboard. Note that the CTA button simply links to the "talk to sales" page during `on demand` events and on the registration landing page - and this flow does not need to be activated for `on demand`. It is up to the discretion of the team member to turn off this functionality within the Goldcast event by hiding all `CTA` buttons. The Marketo smart campaign can safely be set to automatically expire 24 hours after the event ends
+
+### Goldcast Webcast Invitations {#goldcast-webcast-invitations}
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
@@ -497,21 +454,15 @@ Anyone desiring to reserve the zoom license for a webcast must submit a [Zoom li
 3. Go to the `List` folder and edit the `Target List` smart list and input the names of past similar programs and applicable program statuses to the `Member of program` filter. This will make sure people that have attended programs with similar topics in the past are included in the invite.
    * Note: We may uplevel this logic to include webcast invitations within active nurture programs to limit the overhead for invitation emails.
 
-### Add the webcast to the /events/ and /resources/ pages {#Goldcast-webpage-listings}
+### How to add webcast to `about.gitlab.com/events`
 
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* To add the webcast to the /events/ page follow this [step by step guide](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents).
-* To add the webcast to the /resources/ page follow this [step by step guide](/https://handbook.gitlab.com/handbook/marketing/demand-generation/campaigns/content-in-campaigns/#add-to-resources-page).
+In an effort to publicly share where people can find GitLab for virtual events and events in-person throughout the world, we have created [about.gitlab.com/events](https://about.gitlab.com/events/). This page is to be updated by the person responsible for the event. This page is now managed through [Decap CMS](/handbook/marketing/digital-experience/decap-cms/). To add your event to the page or make any changes to existing events, please see the instructions [here](/handbook/marketing/digital-experience/decap-cms/#adding-an-event-to-the-events-landing-page).
 
 ### Goldcast Webcast Testings / QA {#Goldcast-webcast-testing}
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 Submit a test lead using your GitLab email on the LIVE landing page to make sure the registration is tracked appropriately in the Marketo program and you get a confirmation email from Goldcast.
-
-**Doing a QA for your Goldcast Webcast Registration Page**
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3k4FUe6_LXw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### Switching Goldcast Webcasts to On-Demand {#Goldcast-ondemand-switch}
 

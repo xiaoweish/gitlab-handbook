@@ -293,6 +293,8 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 Submit NFR License Request Form on the [GitLab Partner Portal](https://partners.gitlab.com) Common Requests page. Allow two business days for provisioning.
 
+[This](https://www.youtube.com/watch?v=ViENUBUOndE) is the way to request.
+
 ---
 
 ### Partner Marketing Resources

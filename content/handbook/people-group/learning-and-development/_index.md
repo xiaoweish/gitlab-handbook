@@ -53,18 +53,16 @@ The Learning & Development team has a number of resources to help team members l
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="/handbook/people-group/learning-and-development/learning-initiatives/" class="btn btn-primary" style="width:200px;margin:5px;">Learning Initiatives</a>
     <a href="/handbook/people-group/learning-and-development/self-paced-learning/" class="btn btn-primary" style="width:200px;margin:5px;">Self Paced Learning</a>
     <a href="/handbook/people-group/learning-and-development/level-up/" class="btn btn-primary" style="width:200px;margin:5px;">Level Up</a>
-
+    <a href="/handbook/leadership/coaching/" class="btn btn-primary" style="width:200px;margin:5px;">Coaching</a>
   </div>
 </div>
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="width:200px;margin:5px;">Elevate Manager Training</a>
+    <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="width:200px;margin:5px;">Elevate Leadership Training</a>
     <a href="/handbook/people-group/learning-and-development/mentor/" class="btn btn-primary" style="width:200px;margin:5px;">Mentorship</a>
-    <a href="/handbook/leadership/coaching/" class="btn btn-primary" style="width:200px;margin:5px;">Coaching</a>
   </div>
 </div>
 
@@ -75,13 +73,27 @@ The Learning & Development team has a number of resources to help team members l
 
 ### Work With Us
 
-The [work with us](/handbook/people-group/learning-and-development/work-with-us/) page outlines issue templates and processes that are managed on our [Learning and Development issue board](https://gitlab.com/gitlab-com/people-group/learning-and-development/-/issues). We review and classify requests based on the scalability and possible organizational impact. Learning solutions that can be applied and used company-wide take priority. Our process includes:
+## Available Learning and Development Support
+
+The Learning and Development team is available to support GitLab teams in the following capacities. Requests will be evaluated as they come in based on team's capacity for support, business impact, correlation to company OKRs, and number of impacted users.
+
+| Support Model | When to use this process |
+| ----- | ----- |
+| Creating a new learning pathway | Create a new learning pathway or course for any audience |
+| Uploading to company learning platform | Add new or existing learning content to the LXP |
+| Integrating external content to learning platform | Add off-the-shelf learning from another provider |
+| Requesting content review | L&D review of your learning content for handbook first, adult learning theory, and bias for async alignment |
+| Requesting new content creation | You'd like the L&D team to **create** or **host** learning content for your team |
+
+We review and classify requests based on the scalability and possible organizational impact. Learning solutions that can be applied and used company-wide take priority. Our process includes:
 
 - Evaluate the strategic impact of the learning session
 - Determine the level of work associated with the learning requirement
 - Assess the impacted audience groups of the session
 - Identify measures of success
 - Assess dates of delivery with the course schedule and forecast a future date
+
+We're formalizing a more structured process to engage with the team going forward, but for now please get started by opening an issue the [lxp-contributions project](https://gitlab.com/gitlab-com/people-group/learning-development/lxp-contributions) and tagging a member of the L&D team to review. If you have any questions, you can always reach out to us in Slack via `#learninganddevelopment`.
 
 ## How we work
 
@@ -136,24 +148,6 @@ Adults learn differently in the workplace than in traditional learning environme
 1. **Experiential learning:** Adults learn through experiences and by doing. When designing a learning experience, apply activities to stimulate learning by doing through role-playing, simulations, virtual labs, case studies, etc.
 1. **Andragogy:** Design learning experiences with the assumption that your participants will come to the table with their own set of life experiences and motivations. Adults tend to direct their own learning, learn better by doing, and want to quickly apply their learning to concrete situations.
 
-### Developing Learning Objectives
-
-Add learning objectives to the beginning of the content to state a clear training outcome. A clear learning objective describes what the learner will do upon completion of a learning/training activity. Good learning objectives are what you want team members to learn or achieve.
-
-**Steps to creating learning objectives:**
-
-1. Identify the level of knowledge necessary to achieve the aim of the training. Use [Bloom's Taxonomy](https://tips.uark.edu/using-blooms-taxonomy/) to assist with writing practical learning objectives.
-1. Select an [action verb](https://www.bumc.bu.edu/cme/files/2012/07/13-Tips-for-writing-objectives.doc).
-1. Create your very own objective
-1. Check your objective. Make sure it includes these four pieces: audience, behavior, condition, and degree of mastery
-1. Repeat these steps for each objective
-
-**Sample learning objectives:**
-
-- By the end of the session, team members will be able to describe the steps taken to address underperformance
-- Team members will be able to apply the GROW coaching model framework to coaching sessions with members of their team
-- After learning about the high-performance team-building model, team members will be able to determine the steps needed to reach high performance.
-
 ### Learning Delivery Methods - Definitions
 
 | Term | Definition | Duration |
@@ -164,8 +158,6 @@ Add learning objectives to the beginning of the content to state a clear trainin
 | Blended Learning | Training that uses multiple methods to teach the new information to learners. It can include ILTs, self-paced materials, VILT sessions, etc. | Varies |
 | Webinar | A seminar conducted virtually to a large audience | 3+ hours |
 | Workshop | Hands-on or virtual demos, problem solving, tutorials where team members engage in discussion and activity on a particular subject | Varies |
-
-Please let us know how you would prefer to learn by [filling out this form](https://forms.gle/Hafkqygy6LfJxWFw6)!
 
 ### Leveraging Content Partner Resources
 

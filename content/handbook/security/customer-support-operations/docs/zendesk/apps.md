@@ -104,16 +104,14 @@ The current plugins are:
   > This lets you search gitlab.com for a namespace. It then displays information based on the results.
 - **Collaboration Project**
   > This checks the organization for a collaboration project ID. If one exists, it then provides a link to said project.
-- **2FA Helper**
-  > This creates a usable form to checking if a 2FA verification has passed. It calculates the Risk Factor from the Data Classification and modifies it to reflect the passed challenges.
 - **Email Suppressions**
   > This searches mailgun for suppressions from bounces (note it does not do it on complaints or unsubscribes). It will display the results (with the message for the suppression).
   >
   > It also gives the option of removing the suppression (if one if found). Doing so deletes it from mailgun and adds an intenral comment on the ticket with the results of the suppression deletion.
 - **Fieldnotes**
   > This app checks the [Fieldnotes project](https://gitlab.com/gitlab-com/support/fieldnotes/-/issues) for any existing Issues which reference the current Zendesk ticket ID. If no existing Issues are found, then agents are able to create a new Fieldnotes Issue from directly within the Zendesk ticket.
-- **2FA Validator**
-  > This app checks values entered by a support engineer and does a validation check. This effectively acts as the second layer of validation
+- **Account Verification Helper**
+  > This creates a usable form to check if an account verification has passed based on the type of verification selected. It calculates the Risk Factor from the challenges passed and modifies it to reflect the passed challenges. It also allows for posting an internal note of what the form reflects.
 
 App information:
 

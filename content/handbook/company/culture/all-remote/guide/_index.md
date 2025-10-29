@@ -319,10 +319,6 @@ Remote internships  are unique in one primary way: there is no physical office i
 
 Learn more about considerations for both employee and employer as it relates to [remote internships](../internship/) (also referred to as apprenticeships and co-ops).
 
-## All-remote Certification
-
-GitLab is a pioneer in the all-remote space. As one of the world's largest all-remote companies, we have developed a [custom certification program](../remote-certification/) to test and apply knowledge attained throughout the all-remote section of the handbook. Emerging leaders must quickly learn and deploy remote-first practices and skills while expanding their knowledge of remote management and overall remote fluency.
-
 ## Remote work guides for teams
 
 These remote work guides are written specifically for external parties who wish to learn how specific divisions/departments function in a remote environment.

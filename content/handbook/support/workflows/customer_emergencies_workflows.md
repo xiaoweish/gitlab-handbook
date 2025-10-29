@@ -184,8 +184,12 @@ As the CEOC you will work with the customer along with other Support Engineers t
 
 ### Stage 3: Engage
 
-1. Offer a [call](#taking-an-emergency-customer-call) to the customer if appropriate to the reported situation. A SaaS emergency related to a public incident published on the status page, for example, would not warrant a call.
-   - Example of self-managed emergency ticket which was resolved without a call: <https://gitlab.zendesk.com/agent/tickets/148028>
+1. Reach out to the customer on the ticket within the SLA to do one of these: 
+   1. Acknowledge the ticket, and let the customer know you are actively working on the emergency
+      - Be sure to let them know what you are doing
+      - Be sure to set a clear expectation that they will hear from you within a specific, short amount of time
+   1. Offer a [call](#taking-an-emergency-customer-call) to the customer if appropriate to the reported situation. A SaaS emergency related to a public incident published on the status page, for example, would not warrant a call.
+      - Example of self-managed emergency ticket which was resolved without a call: <https://gitlab.zendesk.com/agent/tickets/148028>
 1. Only Resolve the PagerDuty alert *after* you have contacted the customer. This means that you are actively handling the emergency now and will see it through.
 1. Use the PagerDuty message in `#support_self-managed` or `#support_gitlab-com` to start a Slack thread. This ensures that everyone coming into the ensuing discussion can easily identify the corresponding emergency ticket.
 1. Start taking notes in the Slack to help others follow along, and help you with your follow-ups after the call.
