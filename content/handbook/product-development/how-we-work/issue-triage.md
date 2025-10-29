@@ -39,7 +39,7 @@ An issue is considered completely triaged when all of the following criteria are
 
 - It is partially triaged.
 - It has a milestone set.
-- It has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied for `~"type::bug"`, `~"Deferred UX"`, and [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639).
+- Any issue with `~"type::bug"`, `~"Deferred UX"`, or [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) label has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied.
 
 ## Type Labels
 
