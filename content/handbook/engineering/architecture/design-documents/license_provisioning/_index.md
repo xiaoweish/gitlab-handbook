@@ -97,17 +97,6 @@ This document proposes integrating Duo Enterprise license provisioning directly 
 
 This integration will serve as a long-term solution that improves developer experience.
 
-When developing AI features for the GitLab product, the local development environment requires engineers to have a Duo Enterprise license.
-As of 2025-10-27, these licenses can only be provisioned by the Fulfillment team because there is no purchase flow integrated in CustomersDot (also known as CDot).
-The Subscription Management team mentioned the integration of Duo Enterprise Licenses into CustomersDot as blocked by the [bigger initiative](https://gitlab.com/groups/gitlab-org/-/epics/12199) to unify purchase flows.
-Therefore, adding Duo Enterprise licenses to the customer platform is estimated to be addressed after FY27-Q1.
-The temporary solution is, as mentioned, the Fulfillment team provisioning named licenses.
-As a result, waiting for the Fulfillment team creates a bottleneck during the setup process and increases the TTD (Time to Development/Deployment).
-This document aims to propose a way of removing this bottleneck as an important part in improving the developer experience for team members, not only developing, but also reviewing AI features.
-The current high friction on AI feature reviews drastically reduces the quality of the reviews, as new features are not tested locally.
-Reducing the friction of the local development environment setup by integrating Duo Enterprise licenses will enable engineers to ship faster and test more reliably.
-This will: speed up the development cycle by giving engineers more autonomy, reduce the load on the Fulfillment team, and ensure a higher quality of shipped features.
-
 ### Goals
 
 <!--
@@ -133,7 +122,7 @@ A successful implementation will demonstrate:
 
 - **DX survey improvement:** At least a 15-point increase in developer satisfaction scores for "local environment setup" within two quarters of deployment.
 - **Eliminated manual requests:** Reduction of Fulfillment team license provisioning requests by 90% or more within the first month.
-- **Faster onboarding:** Average TTD for AI feature development reduced from up to several days to under 1 hour for environment setup.
+- **Faster onboarding:** Average TTD for AI feature development reduced from several days to under 1 hour for environment setup.
 - **Higher code quality:** 25% reduction in production bugs for AI features within six months, attributed to increased local testing by reviewers.
 
 ### Non-Goals
@@ -160,17 +149,29 @@ You might want to consider including the pros and cons of the proposed solution 
 compared with the pros and cons of alternatives.
 -->
 
-Start by just having a purchase flow on customers.staging.gitlab.com and documenting the purchase flow in the handbook.
-The same as for [GitLab Enterprise Licenses](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members).
+During the setup of AI components in the GDK, developers will be prompted to provide their staging GitLab subscription ID, which the GDK will use to interact with the staging CustomersDot environment.
+In the background, the GDK will automatically provision a Duo Enterprise license with a default number of seats, enabling developers to test AI features locally without manual license configuration.
 
-Automate the license provisioning process to be able to control it by using the GDK and hiding it from developers
+The GDK will then:
 
-Questions:
+- Validate the subscription ID against staging CustomersDot
+- Automatically attach a Duo Enterprise license to the subscription
+- Provision the default or a specified number of seats
+- Configure the local GitLab instance to recognize and utilize these seats
 
-- Do we provide an option to submit an already existing license?
-- How are licenses rotated?
-- How are new licenses created?
-- How do we store licenses for when data is reset?
+This approach has the following advantages:
+
+- Licensing process hidden from developers
+- Reduction of manual steps for developers
+- Easy reproduction
+
+Some aspects of the proposal are still unclear and will need further clarification:
+
+- How will authentication from GDK to CustomersDot work? Is the GitLab account of team members sufficient?
+- What will be the behavior if CustomersDot is unavailable?
+- What happens if the subscription already has a Duo Enterprise license attached?
+
+Once complete, developers will have a configured local environment with a Duo Enterprise license enabled.
 
 ## Design and implementation details
 
@@ -198,9 +199,21 @@ Diagrams authored in GitLab flavored markdown are preferred. In cases where
 that is not feasible, images should be placed under `images/` in the same
 directory as the `index.md` for the proposal.
 -->
+
+The CustomersDot platform has an API where subscriptions can be managed: https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml:
+- It is recommended to use the GraphQL API instead: https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api
+- The GDK could make use of this API by users providing their subscription id
+- How would the Authentication work?
+
+- The GDK could make use of this API by users providing their subscription id
+  - This can be part of the current ai_services rake task
+
 - Use the GitLab account of the respective GDK user to authenticate and retrieve a GitLab license.
 - Store the license encrypted in the file system of the user.
 - Add the license automatically when seeding or resetting data for GitLab.
+
+CustomersDot API Integration
+Based on the CustomersDot API documentation, the integration will utilize the GraphQL API (as recommended over the REST API) for subscription management operations:
 
 ## Alternative Solutions
 
@@ -211,7 +224,17 @@ each alternative solution/path.
 "Do nothing" and its pros and cons could be included in the list too.
 -->
 
+As an alternative, have a purchase flow on CustomersDot and document the purchase flow in the handbook.
+The same as for [GitLab Enterprise Licenses](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members).
+
+API endpoint: Staging CustomersDot GraphQL API
+
 Have a single enterprise license shared across all engineers in the organisation
+
+- Do we provide an option to submit an already existing license?
+- How are licenses rotated?
+- How are new licenses created?
+- How do we store licenses for when data is reset?
 
 Questions:
 
