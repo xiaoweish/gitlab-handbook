@@ -22,11 +22,11 @@ toc_hide: true
 
 ## Summary
 
-Performance is both a prominant contributing factor to customer dissatisfaction, a significant contributing factor to the most time-consuming incidents at GitLab. We have tools and testing, but 
+Performance is both a prominant contributing factor to customer dissatisfaction, a significant contributing factor to the most time-consuming incidents at GitLab. We have tools and testing, but they often come too late in the release process to proactively identfy issues.
 
 Therefore, we will deliver a suite of industry standard performance tools and orchestrated workflows, tailored for use on GitLab components by GitLab Team Members, that can be integrated to all stages of development. With this platform, we will build a proactive, performance-minded engineering culture.
 
-This document lays out the broad vision and requirements of the platform, with sub-documents to describe the tools that are the building blocks of the platform.
+This document lays out the broad vision and requirements of the platform, with sub-documents to describe the tools that are needed as the building blocks of the platform.
 
 ## Motivation
 
@@ -56,19 +56,17 @@ optional.
 
 ## Proposal
 
-Performance Enablement will focus on providing toolkits with GitLab-specific additions to simplify use of the tool without limiting its flexibility. For example, a tool distributed with libraries of helper functions for test writing that simplifies interacting with GitLab, or a collection of frequently used configurations that teams can use outright or as a foundation for customization.
+Performance Enablement will focus on building toolkits with GitLab-specific additions to simplify use of the tool without limiting its flexibility, and then composing those building blocks into more complex workflows as Paved Roads.
 
-PE will also focus on providing Paved Roads, or usages/orchestrations using those toolkits, which can also be used outright or as a foundation for customization.
+For example, build tools distributed with libraries of helper functions for test writing that simplifies interacting with GitLab, or a collection of frequently used configurations that teams can use outright or as a foundation for customization. Then provide pre-configured Paved Roads for "GDK", "in an MR", etc. which can also be used outright or as a foundation for customization.
 
 We should expect a full gradient of experience levels, from a novice to a power user, to be using this platform. It needs to provide enough structure and pre-built options to enable a novice to complete basic testing scenarios, without restricting an experienced power user from using the same tools as PE to compose and contribute their own workflows/Paved Roads.
-
-
 
 ## Design and implementation details
 
 ### `k6` (Currently, GitLab Performance Tool)(GPT)
 
-[The sub-document specifically for `k6`](./k6.md)
+[The sub-document specifically for `k6`](./k6.md).
 
 ### SiteSpeed
 
