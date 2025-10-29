@@ -97,7 +97,7 @@ To be completed by a GitLab team member:
 
 #### Process
 
-- Access the GitLab support [form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). (Internal link for team members only)
+- Access the GitLab support [form](https://gitlab-internal.zendesk.com/hc). (Internal link for team members only)
 - Select "GitLab L&R request for global customers" as the initial option
 - Choose "Wider community license" from the subsequent dropdown
 - Fill out the required fields provided in the request issue.
@@ -413,7 +413,7 @@ Once an issue with a community bonus label is closed, it appears on [a triage re
 
 ### For contributors who don't own a credit card
 
-For contributors who don't own a credit card and need to be manually verified, a GitLab team member can open an [internal request](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `Other -> Other License and Renewals related issue` template. GitLab Support will follow the [Manual credit card validation process described in the handbook](/handbook/support/license-and-renewals/workflows/saas/ci_minutes/#manual-credit-card-validation-for-community-contributors) to complete the request.
+For contributors who don't own a credit card and need to be manually verified, a GitLab team member can open an [internal request](https://gitlab-internal.zendesk.com/hc) using the `Other -> Other License and Renewals related issue` template. GitLab Support will follow the [Manual credit card validation process described in the handbook](/handbook/support/license-and-renewals/workflows/saas/ci_minutes/#manual-credit-card-validation-for-community-contributors) to complete the request.
 
 ### For contributors who run out of compute minutes or other CI/CD resources
 
