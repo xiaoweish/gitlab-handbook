@@ -15,7 +15,11 @@ toc_hide: true
 
 Feature flags have been fundamental to GitLab's success, enabling us to safely and iteratively deliver features across our expanding product portfolio. However, our current solution has reached its operational limits, leading to increased time-to-market for new features, higher incident rates and competitive disadvantage in release management capabilities.
 
-This blueprint introduces feature gates, a broader framework that would transform feature management from a tactical development utility into a strategic business enabler with better control over rollouts and incident management.
+This blueprint introduces feature gates, a broader framework that would transform feature management from a tactical development utility into a strategic business enabler with better control over rollouts and incident management for GitLab SaaS platforms.
+
+### In Scope
+
+In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platforms which establishes the groundwork for expanding the framework to encompass all GitLab platforms, self-managed included.
 
 ## Out of Scope
 
@@ -37,13 +41,13 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ## Objectives
 
-Empower GitLab teams to deliver safe, controlled, and data-driven feature releases across all platforms by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
+Empower GitLab teams to deliver safe, controlled, and data-driven feature releases on GitLab SaaS platforms by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
 
 ## Requirements
 
 **Release Safety & Quality**
 
-- **Prevent incomplete features from reaching production** in monthly releases through robust automated gating controls and gradual rollouts.
+- **Guard monthly releases:** Prevent any leakage of incomplete features in monthly releases through robust automated gating controls and gradual rollouts.
 - **Support multi-cell deployment:** Enable package deployment to all cells with cell-by-cell feature activation.
 
 **Incident Response & Recovery**
@@ -68,7 +72,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 ## Proposal
 
-**Feature Gates** is a framework for feature rollout and access control across all GitLab platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
+**Feature Gates** is a framework for feature rollout and access control for GitLab SaaS platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
 
 The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, scalability, and compliance**. 
 
@@ -82,12 +86,10 @@ The framework is designed to meet modern software delivery needs-including multi
 - **Integrated Monitoring & Analytics:** Real-time dashboards and alerting to track feature health, adoption, and impact, enabling data-driven decision making and rapid incident response.
 - **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
 
-### Deployment Model
+### Deployment Overview
 
-**Centrialised-first Model** - A single global service (FGCS) managed by GitLab, acts as the authoritative control plane for all connected environments. Local proxies cache and evaluate gates, but all definitions, signing, and updates originate from the same central service.
-This applies to GitLab.com, Dedicated, connected Self-managed deployments.
-
-Air-gapped installations (where customers demand or require it) are out of scope in this model, those instances (e.g. air-gapped self-managed) will fall back to packaged/default gate values.
+The **Feature Gates Control Plane** operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants.
+Each instance/tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. While using **Local Gate Proxies** for caching and isolation, yet all gate definitions, signing, and updates originate from the same central service.
 
 ```mermaid
 flowchart TB
@@ -113,7 +115,7 @@ subgraph DedicatedComm["🔐 GitLab Dedicated - Commercial"]
     SW[(Switchboard<br/>Ops Control Layer)]:::infra
     ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
     SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
-    SW --> ProxyTenant --> SDKsComm
+    ProxyTenant --> SDKsComm
 end
 
 %% --- DEDICATED GOV (CONNECTED) ---
@@ -122,22 +124,6 @@ subgraph DedicatedGov["🏛️ GitLab Dedicated - Public Sector (Connected Mode)
     GovProxy[(Local Gate Proxy<br/>Controlled Connectivity)]:::infra
     SDKsGov[(Feature Gate SDKs)]:::client
     GovProxy --> SDKsGov
-end
-
-%% --- SELF-MANAGED (CONNECTED) ---
-subgraph SelfManaged["🏠 GitLab Self-managed (Connected)"]
-    direction TB
-    SMProxy[(Local FGCS / Proxy<br/>Connected Mode)]:::infra
-    SDKsSM[(Feature Gate SDKs)]:::client
-    SMProxy --> SDKsSM
-end
-
-%% --- AIR-GAPPED (OUT OF SCOPE) ---
-subgraph AirGapped["🚫 Air-gapped / Offline (Out of Scope)"]
-    direction TB
-    LocalFGCS[(Local FGCS Instance<br/>Manual Manifests / Packaged Configs)]:::core
-    SDKsAir[(Feature Gate SDKs)]:::client
-    LocalFGCS --> SDKsAir
 end
 
 %% --- DEVELOPMENT / GDK ---
@@ -153,9 +139,7 @@ FGCS -->|API Sync - Signed Configs| ProxyCell1
 FGCS -->|Signed Bundles via Switchboard| SW
 SW -->|Tenant Sync| ProxyTenant
 FGCS -->|Controlled Sync e.g. mTLS - Signed| GovProxy
-FGCS -->|Optional Sync e.g. mTLS - Signed| SMProxy
 FGCS -->|Sandbox Configs| LocalDevFGCS
-%% Note: Air-gapped FGCS instances operate offline with no sync
 
 %% --- STYLES ---
 classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
@@ -165,51 +149,29 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 ```
 
-| Deployment Type                      | Proposed Topology                                                                                                                                                        | Maintenance & Updates                                                                             |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| **GDK / Development**                | Local, ephemeral FGCS instance (containerized or namespace-scoped) running alongside the GDK installation for safe local testing.                                            | Maintained automatically by CI or developer environments; updated continuously from main branch.      |
-| **GitLab.com (SaaS)**                | Global FGCS deployed on independent GitLab-managed infrastructure. Local **Gate Proxies** per Cell cache and serve feature states for performance and fault tolerance.       | Managed and updated by GitLab Infrastructure through continuous delivery.        |
-| **GitLab Dedicated - Commercial**    | Central FGCS pushes **signed, tenant-scoped bundles** via **Switchboard** to each instance. Each tenant operates a **Local Gate Proxy** serving SDKs and collecting metrics. | FGCS maintained by GitLab Infra; Switchboard and tenant proxies managed by Dedicated Ops.             |
-| **GitLab Dedicated - Public Sector (non-air-gapped)** | **Connected Gov mode**: tenant allows tightly controlled outbound connectivity (mTLS, IP whitelist, SSO+approval). Central FGCS syncs signed bundles; local cache & policies apply.             | Central FGCS managed by GitLab Infra; tenant operators manage local policy, change control and caching.                                                               |
-| **Self-Managed (non-air-gapped)**                     | **Connected self-managed mode**: self-managed instances optionally connect to Central FGCS (+ mTLS, signed configs) for live gate updates. If connectivity unavailable, local fallback applies. | Central FGCS signs configs; updates shipped live when connected. Customer admins maintain instance and local overrides; release bundle still available for offline upgrades. |
+**Development**
 
-Supporting air-gapped installations would require each tenant/instance to run its own autonomous FGCS instance, federated through schema consistency and optional metadata exchange.
+- **Topology:** Each development environment runs a **local, ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions in isolation without impacting production data or environments.
 
-```mermaid
-flowchart TB
+- **Maintenance & Updates:** provisioned and updated through build pipelines (e.g. CNG) developer environments. Always reflects the latest state of the main branch.
 
-%% --- GLOBAL CONTROL PLANE ---
-subgraph Global["🧭 Global Control Plane (GitLab-managed)"]
-    FGCS[(🌐 Global FGCS<br/>Feature Gates Centralized Service)]:::core
-    FGObs[(📈 FGObs<br/>Observability Index & Metadata Correlation)]:::data
-    FGCS --> FGObs
-end
+**GitLab Multi-tenant SaaS (GitLab.com)**
 
-%% --- SELF-MANAGED ---
-subgraph SelfManaged["🏠 GitLab Self-managed"]
-    direction TB
-    EmbeddedFGCS[(Embedded FGCS<br/>Packaged in GitLab Release)]:::core
-    SDKsSM[(Feature Gate SDKs)]:::client
-    EmbeddedFGCS --> SDKsSM
-end
+- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** that caches and serves signed feature gate configurations to application SDKs (Rails, Workhorse, Gitaly, etc.) for performance and fault tolerance. Observability and gate metrics are reported to the global control plane.
 
+- **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
 
-%% --- CONNECTIONS ---
-FGCS -->|Packaged Configs| EmbeddedFGCS
+**GitLab Dedicated - Commercial**
 
-%% --- STYLES ---
-classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
-classDef infra fill:#fcd34d,stroke:#92400e,color:#000;
-classDef client fill:#fef9c3,stroke:#78350f,color:#000;
-classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
+- **Topology:** The central control plane pushes **signed, tenant-scoped configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard distributes these signed bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
 
-```
+- **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance.
+  
+**GitLab Dedicated - Public Sector**
 
-| Deployment Type                                   | Proposed Topology (centralised-first)                                                                                                                                                      | Maintenance & Updates                                                                                                                                                    |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                      
-| **Self-managed (air-gapped)**                     | **Embedded FGCS** packaged with GitLab releases (Omnibus / Helm). Runs locally and evaluates gates offline; no dependency on Global FGCS.                                    | Maintained by customer admins as part of normal GitLab upgrades; updated with each release.           |
+- **Topology:** Outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, SSO + approval workflows), allowing tenants to securely sync with the central control plane. Feature gate bundles are distributed as **signed configurations**, and each tenant maintains a **local cache and policy overlay** for resilience and audit control.
 
-A federated FGCS deployment requires joint evaluation by compliance, product, and engineering teams to balance ROI, operational overhead, and compliance obligations before implementation.
+- **Maintenance & Updates:** The central control plane remains GitLab infrastructure-managed, ensuring authoritative signing and configuration governance. **Tenant operators** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
 ## Framework Pillars
 
@@ -318,19 +280,16 @@ With the introduction of automated workflows, feature releases are now managed v
 
 ### Integrated Incident Response & Monitoring
 
-The framework establishes a feature-centric observability and incident response layer across all GitLab platforms.
-It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or components).
+The framework establishes a feature-centric observability and incident response layer for GitLab SaaS platforms. It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or backend services).
 
 **1. Observability Strategy**
 
 Each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
 
-| Platform                      | Observability Setup                                | Data Control                  |
-| ----------------------------- | -------------------------------------------------- | ----------------------------- |
-| **GitLab.com**                | Central multi-tenant stack                         | GitLab                        |
-| **Dedicated (Commercial)**    | One stack per tenant                               | Tenant-scoped, GitLab-managed |
-| **Dedicated (Public Sector)** | Local stack per tenant                             | Operator-controlled           |
-| **Self-Managed**              | Instance-local stack                               | Customer-controlled           |
+| Platform                      | Observability Setup                                | Data Control                     |
+| ----------------------------- | -------------------------------------------------- | -------------------------------- |
+| **GitLab.com**                | Central multi-tenant stack                         | GitLab                           |
+| **Dedicated**                 | Local stack per tenant                             | Tenant-scoped, GitLab-managed    |
 
 The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
 
@@ -342,19 +301,19 @@ The framework implements a federated observability model that relies on standard
  
 - **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
 
-- **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the Global Feature Gates Centralized Service (**FGCS**) for correlation.
+- **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the centralized control plane for correlation.
 
 **3. Intelligent Alerting & Correlation**
 
 - Alerts are **policy-driven** and **feature-aware**, triggered by anomalies after gate-state changes during rollout workflow.
 - Alert payloads include gate ID, rollout stage, platform, environment, and timestamp.
-- Local observability stacks retain raw alerts, while summarized metadata is exported to the global FGCS which serves as a global store of:
+- Local observability stacks retain raw alerts, while summarized metadata is exported to the centralized control plane which serves as a global store of:
 
   - Gate-level alert counts and severities
   - Version and rollout metadata
   - Correlation timestamps and anomaly scores
 
-Global FGCS runs a correlation engine that detects patterns such as multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows.
+The centralized control plane runs a correlation engine that detects patterns such as multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows.
 
 **4. Error Correlation & Diagnostics**
 
@@ -374,7 +333,7 @@ In case of an error, engineers (e.g. feature groups or on-call) would:
 - Inspect error logs and traces enriched with gate metadata.
 - Review recent gate-change and audit entries.
 - Compare configuration snapshots to verify correlation.
-- Roll back or adjust rollout policy via FGCS or local proxy.
+- Roll back or adjust rollout policy via centralized control plane or local proxy.
 
 **5. Federated Aggregation Model**
 
@@ -383,23 +342,23 @@ Feature-gate observability operates through local telemetry storage and global m
 | Layer                                   | What It Holds                                                                    | Who Owns It                                   | Purpose                                                                                   |
 | --------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | Local operators (GitLab SRE, tenant operator) | Fine-grained debugging and performance visibility                                        |
-| **Local Exporter / Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (local + GitLab Ops)                  | Produces sanitized summaries for FGCS ingestion                                          |
-| **FGCS (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product.                 | Enables trend detection, cross-environment correlation, and feature-level health scoring |
+| **Local Exporter / Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (local + GitLab Ops)                  | Produces sanitized summaries for the centralized control plane ingestion                                          |
+| **Centralized control plane (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product.                 | Enables trend detection, cross-environment correlation, and feature-level health scoring |
 
 **Secure Aggregation Path**
 
-- Data is pushed into global FGCS since it has no direct access to tenant telemetry stores.
-- Only signed, schema-validated summaries are accepted via the FGCS API.
+- Data is pushed into the centralized control plane since it has no direct access to tenant telemetry stores.
+- Only signed, schema-validated summaries are accepted via the centralized control plane.
 - All metadata is anonymized and auditable, containing no customer-identifying content.
 
 **6. Example Correlation Flow**
 
 - Local Prometheus in three Dedicated tenants detects rising latency on `ai_code_suggestions`.
 - Each tenant's Local Gate Proxy exports a JSON summary to FGObs.
-- FGCS aggregates summaries, detects a common pattern across tenants, and triggers:
+- Centralized control plane aggregates summaries, detects a common pattern across tenants, and triggers:
   - An alert to global incident management (incident.io, PagerDuty).
-  - A recommendation or automated rollback through FGCS, e.g., "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-rolled back."
-- FGCS logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
+  - A recommendation or automated rollback through centralized control plane, e.g., "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-rolled back."
+- centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
 
 > Only metadata is centralized - no raw logs or metrics leave tenant boundaries.
 
@@ -434,7 +393,7 @@ Cohorts allow for **gradual user exposure** to guide adoption strategically.
 **2. Conversion Impact (Optimized Journeys)**
 Cohorts allow Product Managers to test which combinations of features and user journeys lead to better business outcomes.
 
-- **Goal-oriented Cohorts** - Define cohorts around business objectives (e.g., free vs. trial users, .com vs dedicated vs self-managed, or industry-based).
+- **Goal-oriented Cohorts** - Define cohorts around business objectives (e.g., free vs. trial users v. premium, or industry-based).
 - **Feature Variation Testing** - Different cohorts could be exposed to different versions or workflows of a feature where early feedback helps teams refine features before a full launch.
 - **Isolation of Variables** - Isolated cohorts ensure that observed differences in conversion rates can be confidently attributed to the feature or journey under test.
 
@@ -488,7 +447,7 @@ The Feature Gates framework would simplify the testing process for features unde
 
 | Context                                                 | Gate name             | Stage                          | Default State | Key Goal                                                      |
 | ------------------------------------------------------- | --------------------- | ------------------------------ | ------------- | ------------------------------------------------------------- |
-| Cross-product feature (SaaS + Dedicated + Self-managed) | `ai_code_suggestions` | **Experiment → Beta → Public** | OFF           | Validate performance, compliance, and user adoption before GA |
+| Cross-product feature (.com + Dedicated)                | `ai_code_suggestions` | **Experiment → Beta → Public** | OFF           | Validate performance, compliance, and user adoption before GA |
 
 - **GitLab Multi-tenant SaaS (GitLab.com)**
 
@@ -635,11 +594,11 @@ This where Feature Gates enhance this model by making each Cell operationally au
   | ProtoCells (temporary solution)     | Code deployment |
   | Feature Gates                       | Feature release | 
 
-### Integration with GitLab platforms
+### Integration with GitLab SaaS
    
-- The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality to all of our platforms:
+- The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality on SaaS platforms:
 
-#### GitLab Multi-tenant SaaS
+#### GitLab Multi-tenant SaaS (GitLab.com)
 
 - All stages would be supported on multi-tenant SaaS.
   
@@ -710,15 +669,6 @@ This where Feature Gates enhance this model by making each Cell operationally au
 
 - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
 
-#### GitLab Self-managed
-
-- All stages would be supported except **Discovery**.
-
-- **Workflow:**
-  > Admin Panel → Feature Gates Section → Enable Feature Categories → Organisation Settings/ Group Settings /User Settings/Project Settings
-  - Same enablement model as with multi-tenant SaaS with the difference that Self-managed customers would control everything directly through their GitLab instance's admin panel.
-  - Users can opt-in for Experimental and/or Beta features, but they can be disabled by admins in case issues arise or incase of exceeding defined SLAs.
-
 #### GitLab Dedicated
 
 - All stages would be supported except **Discovery** and **Experimental**.
@@ -762,7 +712,6 @@ This where Feature Gates enhance this model by making each Cell operationally au
 - Operator driven Feature configuration: Dedicated Commercial & Gov.
 - Aligned rollout process with clear ownership.
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
-- Deploying Feature Gates on self-managed and Dedicated instances without external API calls with safe defaults.
 
 ### Feature Gates In Practice - Examples
 
@@ -839,7 +788,7 @@ The following are proposed success metrics to measure how effective the feature 
 
 **Release Safety & Quality**
 
-- **Prevent incomplete features from reaching production** in monthly releases: Mandatory gating and staged workflows ensure only completed, approved features enter production.
+- **Guard monthly releases:** Mandatory gating and staged workflows ensure only completed, approved features are released to customer.
 - **Support multi-cell deployment:** Gates can be managed independently for each cell, allowing controlled and gradual feature rollouts across multiple, distributed environments.
 
 **Incident Response & Recovery**
@@ -864,7 +813,7 @@ The following are proposed success metrics to measure how effective the feature 
 
 ## Conclusion
 
-Feature Gates empower GitLab to deliver features safely and efficiently at scale. By uniting automation, governonace, and monitoring, this framework supports rapid innovation, reduces risk, and ensures consistent, reliable releases across all environments.
+Feature Gates empower GitLab to deliver features safely and efficiently at scale. By uniting automation, governonace, and monitoring, this framework supports rapid innovation, reduces risk, and ensures consistent, reliable releases.
 
 ## References
 
