@@ -42,16 +42,19 @@ Our operational strategy is [documented in our internal handbook](https://intern
 Teams within Developer Relations are reachable in these Slack channels:
 
 - [#dev-advocacy-team](https://gitlab.slack.com/archives/CMELFQS4B): the [Developer Advocate](/handbook/marketing/developer-relations/developer-advocacy/) team shares content updates, thought leadership & product ideas, and support community responses, CFPs, etc.
-- [#community-programs](https://gitlab.slack.com/archives/C024ZBWK5KJ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) (EDU/OSS)
+- [#community-programs](https://gitlab.slack.com/archives/C024ZBWK5KJ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) 
 - [#contributor-success](https://gitlab.slack.com/archives/C02R0NE6P6C): for all inquiries regarding [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
 
 ### Email us
 
 - Please use the [e-mail address specific to each program](/handbook/marketing/developer-relations/program-resources/#contact-e-mails)
 
-### File an issue
+### Open an issue
 
-- File an issue to work with us: [See our project management section](/handbook/marketing/developer-relations/project-management/) to find program-specific workboards where you can file an issue
+We use GitLab to plan, collaborate and execute. More information about where and how you can open an issue can be found in our operational workflow pages.
+
+- [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/workflow/) 
+- [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/operational-guidelines/)
 
 ### Emergency contact
 
@@ -63,7 +66,6 @@ Teams within Developer Relations are reachable in these Slack channels:
 
 ### <i class="fas fa-map-signs fa-fw color-orange font-awesome"></i> Developer Relations Team resources
 
-- [Developer Relations project management](/handbook/marketing/developer-relations/project-management/)
 - [Common program resources](/handbook/marketing/developer-relations/program-resources/)
 - [Meetup checklist](/handbook/marketing/developer-relations/meetup-checklist)
 
@@ -72,10 +74,9 @@ Teams within Developer Relations are reachable in these Slack channels:
 - [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
   - [Contributors Program](/handbook/marketing/developer-relations/contributors-program/)
 - [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/)
-- [Community Programs](/handbook/marketing/developer-relations/strategy-programs/)
+- [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
   - [Open Source Program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
   - [Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/)
-  - [Startups Program](/handbook/marketing/developer-relations/strategy-programs/startups-program/)
 - [Leading Organizations](/handbook/marketing/developer-relations/leading-organizations/)
 
 ### <i class="far fa-clipboard fa-fw color-orange font-awesome"></i> Our workflows

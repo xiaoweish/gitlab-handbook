@@ -20,7 +20,7 @@ We manage **program support requests** in a dedicated internal project with its 
 
 We manage **program editorial work** with in the [open source partner  editorial queue](https://gitlab.com/gitlab-com/marketing/developer-relations/open-source-program/gitlab-open-source-partners/publications-and-presentations/-/boards/5105228).
 We track this work as part of the Developer Relations [team roadmap](https://go.gitlab.com/community-relations-team-roadmap).
-See the [Developer Relations project management page](/handbook/marketing/developer-relations/project-management/) for more detail.
+See the [Strategy Programs operational guidelines](/handbook/marketing/developer-relations/strategy-programs/operational-guidelines/) for more detail.
 
 ## GitLab for Open Source Program
 
