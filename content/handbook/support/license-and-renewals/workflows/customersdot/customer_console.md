@@ -16,7 +16,13 @@ Refer to the [CustomersDot documentation page about Teleport](https://gitlab.com
 
 ### Production
 
-All requests to *production* require approval of the SRE(s) on shift, and you can view your request(s) in `#teleport-requests` in slack.
+All requests to *production* require approval. You can view your request(s) in [#teleport-requests](https://gitlab.enterprise.slack.com/archives/C06Q2JK3YPM) in slack.
+
+Approvals:
+
+- Read only access can be approved by people managers in the engineering division.
+- Read/ write access (include rake requests) can be approved by any SRE or Infrastructure Manager.
+    - Seek approval for rake requests in [#s_production_engineering](https://gitlab.enterprise.slack.com/archives/C07U6SAKS4D).
 
 **Note** The production system will automatically invoke the support console wrapper script upon login
 
