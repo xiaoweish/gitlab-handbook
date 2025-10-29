@@ -70,7 +70,27 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
+> [!note]
+> This is an early draft. The contents and intent of this design document
+> might change fundamentally between iterations.
+
 ## Summary
+
+Today, team members, customers, and community contributors (contributors)
+use the GitLab Development Kit (GDK) to set up a GitLab development
+instance on their local computers.
+
+Since GDK was created in 2014, the GitLab application has grown massively
+in features and complexity. Production environments can use modern
+cloud-native tech to deploy GitLab in an isolated and reproducible way.
+Development environments, however, are still configured.
+
+By iterating towards adopting cloud-native standards in GDK, we solve
+critical problems like stability, service ownership, and resource sharing
+conflicts, ultimately making development more efficient and scalable.
+
+This proposal aligns development environments with the company's strategy
+regarding production environments.
 
 <!--
 This section is very important, because very often it is the only section that
@@ -84,6 +104,12 @@ A good summary is probably at least a paragraph in length.
 -->
 
 ## Motivation
+
+- TODO -
+
+A recurring problem source with development at GitLab has been
+platform-caused instabilities, such as missing or incomplete compilation
+dependencies that are managed globally on the user's system.
 
 <!--
 This section is for explicitly listing the motivation, goals and non-goals of
@@ -104,7 +130,13 @@ problem is not well-defined or design details not yet established.
 ### Goals
 
 - Make development setups more stable through reproducibility.
-- Allow GDK services to run in isolated runtimes.
+- Allow GDK services to run in isolated environments.
+- Enable remote development to benefit from cloud scalability.
+- Align with company-wide strategy of moving to cloud-native tech in production environments <https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/76>.
+
+(note from Mohga: isolate GDK and make it clear where GDK ends and where your component begins)
+
+(note from Manuel: goal is that if possible existing workflows should be kept available. if people have special configs e.g. for editors, we maybe shouldn't break it?)
 
 <!--
 List the specific goals / opportunities of the document.
@@ -126,6 +158,75 @@ optional.
 -->
 
 ## Proposal
+
+We propose a three-phase approach to future-proof development of the
+GitLab application using GDK:
+
+1. Modularization
+2. Isolation
+3. Production alignment
+
+### Modularization
+
+First, we modularize all GDK services into modular components and create
+a defined interface that service-owners can use to define service
+installation, configuration, and runtime metadata.
+
+By building a **GDK Core** engine that orchestrates components, we
+establish a clear border between the orchestration layer and component
+definition. This ensures the scalability of this approach and allows
+teams to own their components in development like they own them in
+production.
+
+| Category | GDK Core | GDK Components |
+| -------- | -------- | -------------- |
+| **Summary** | The core engine of GDK. It sets up the development environment and orchestrates all components. | Declarative definition of one or more services, such as Gitaly, Workhorse, or HTTP Router. |
+| **Kubernetes analog** | `kubectl` command | YAML configurations |
+| **Ownership** | Development Tooling team | The team that owns the component (such as `group::ai framework`). |
+
+Thanks to this separation, we could attribute stability of GDK
+installations to individual components, which would allow us to establish
+error budgets like we are already using for production environments.
+
+### Isolation
+
+Second, we incrementally migrate services from running natively on the
+machines of contributors to a cloud-native approach. A lot of complex
+stability-related problems are caused by system-level dependencies being
+installed incorrectly or resource (sharing) conflicts.
+
+If a service misbehaves, right now a user might have to reinstall system
+dependencies or change a system setting. By using an isolated environment
+per service, all steps needed to restore it to original is to delete the
+service instance and recreate it from the definition established in
+the previous phase.
+
+By using cloud-native tech, we're also aligning development environments
+with production environments that already use one or more containers for
+each individual service.
+
+### Production alignment
+
+Once all services have been containerized and run in isolated
+environments, this creates an opportunity to even further align with
+production environments. We could modify the [Cloud Native GitLab container images](https://gitlab.com/gitlab-org/build/CNG)
+to use GDK to create production environments.
+
+This point is contentious because across the software industry,
+production environments are typically optimized for performance at scale
+and stability. Development environments
+
+Instead of full production parity, we propose a middle ground, where we
+make a reasonable effort to not diverge from production too much without
+a benefit for development, which still allows us to obsess over developer
+experience.
+
+For example, we've widely adopted Vite in development for its performance
+benefits while production still uses Webpack. Instead of enforcing the
+use of Webpack in development, we've determined that differences are
+minimal. In case a developer needs to verify a change in an environment
+that has production parity, we should optimize the validation using
+CNG, such as by providing fast review apps.
 
 <!--
 This is where we get down to the specifics of what the proposal actually is,
