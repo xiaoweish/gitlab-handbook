@@ -258,6 +258,65 @@ The intent of [shifting left and testing at the right level](https://docs.gitlab
 
 {{% include "includes/engineering/software_supply_chain_security-shared-links.md" %}}
 
+### AI and Learning Resources
+
+- [New Auth Expert Claude Project](https://claude.ai/project/019a0ff4-0efe-7373-af96-82a23aaac734) - AI expert for getting answers and information about the New Auth and Code Purple initiative, design, and progress
+
+#### Example Prompts for New Auth Expert
+
+**Architecture & Design**
+
+- "What is the GATE architecture and its L0/L1/L2 layers?"
+- "Explain the difference between TS (Topology Service) and IAM services"
+- "What are the key architectural decisions made for Code Purple?"
+- "Show me the 3-level architecture design"
+
+**Timeline & Deliverables**
+
+- "What's the delivery timeline for Code Yellow vs Code Purple?"
+- "What are the Q2/Q3 FY27 deliverables?"
+- "When will GATE be in production?"
+- "What's the roadmap for token consolidation?"
+
+**Token & Permissions**
+
+- "What's the plan for granular Personal Access Token (PAT) permissions?"
+- "How will OAuth token permissions work?"
+- "Explain Workload Identity Federation timeline"
+- "What are the requirements for CI/CD job tokens?"
+
+**Implementation Status**
+
+- "What POCs are currently in progress?"
+- "Which features are in scope vs out of scope for Code Purple?"
+- "What are the current blockers?"
+- "Show me the latest weekly status notes"
+
+**Dependencies & Infrastructure**
+
+- "What infrastructure dependencies exist for GATE deployment?"
+- "How does this relate to the Cells architecture?"
+- "What database operations are needed?"
+- "What's required for self-managed vs GitLab.com deployment?"
+
+**Service Accounts & Machine Identity**
+
+- "How are service accounts being consolidated?"
+- "What's the plan for machine identities?"
+- "When will service accounts be available on Free tier?"
+
+**Specific Issues & Epics**
+
+- "Find GitLab issues related to granular PAT permissions"
+- "What epics are tracking Code Purple delivery?"
+- "Show me recent discussions about token scopes"
+
+**Quick Status Checks**
+
+- "What's the latest Code Purple status?"
+- "Are there any blockers this week?"
+- "What was decided in the most recent sync meeting?"
+
 ### Technical Documentation Links
 
 - [End-to-end tests](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/qa/specs/features/ee/browser_ui/10_govern)
