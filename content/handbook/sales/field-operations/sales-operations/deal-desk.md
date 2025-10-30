@@ -55,7 +55,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
 
 #### Out of Scope
 
-- Standard Quote Creation - Sales is expected to be able to create standard Quotes in Zuora CPQ without Deal Desk assistance. Please refer to the [Field Quote Studio](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49?lfrm=srp.0) for more information on quoting in Zuora CPQ
+- Standard Quote Creation: Sales is expected to be able to create standard Quotes in Zuora CPQ without Deal Desk assistance. Please refer to the [Field Quote Studio](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49?lfrm=srp.0) for more information on quoting in Zuora CPQ
 - Opportunity Creation
 - Facilitate forecast review cadences
 - SFDC & Clari tool support
