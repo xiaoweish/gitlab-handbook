@@ -1352,7 +1352,7 @@ Whatever behavior you reward will become your values. We reinforce our values by
 1. Our GitLab [Song Book](/handbook/company/culture/songbook/), the song lyrics often mention GitLab values.
 1. Regularly conduct a values exercise at the [e-group offsite](/handbook/company/offsite/).
 
-The most important moments to reinforce our values are decisions which affect individual team members most: hiring, promotions, and bonuses, which is why every promotion document at GitLab is shared with the entire company and uses the values as its core structure.
+The most important moments to reinforce our values are decisions which affect individual team members most: hiring, promotions, and bonuses, which is why we share promotion documents, congratulate team members, and assess candidates at GitLab by using the values as their core structure.
 
 In negative feedback, we should be specific about what the problem is. For example, saying someone is "[not living the values](https://hbr.org/2017/05/how-corporate-values-get-hijacked-and-misused)" isn't helpful.
 
