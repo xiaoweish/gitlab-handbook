@@ -27,7 +27,7 @@ This policy is applicable to all '*employees*' of GitLab, which for the purpose 
 
 Working remotely means that the majority of our interactions are by video call or written communication, such as email or shared documents, although there are exceptions to this, including customer meetings, company summits, attending conferences, and team meetups. This policy is applicable to all instances where individuals covered by this policy have occasion to interact on a work-related basis (e.g., in vehicles, third party premises, off-site meetings and public venues). GitLab will not tolerate any form of sexual harassment, if engaged in by its team members, customers or suppliers or any other business associates, if such conduct occurs whether in-person, or from any other place from which a team member may be working remotely.
 
-### 1.3	Sexual Harassment
+### 1.3    Sexual Harassment
 
 Sexual harassment may be one or a series of incidents involving unsolicited and unwelcome sexual advances, requests for sexual favours, or any other verbal or physical conduct of sexual nature (whether directly or by implication). 
 
