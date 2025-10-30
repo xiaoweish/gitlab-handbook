@@ -138,6 +138,7 @@ following guidelines as necessary:
     - Change the state of the report to "Duplicate".
     - If the issue was previously reported in H1, include the report id, as it can
         impact the reporter's reputation
+    - If the issue is internally known (and under active development), update the References to include the GitLab issue.
     - Fill in the `01 - Duplicate` common response. Include the link to the GitLab issue.
     - The team member may use their discretion if the reporter asks to be added as a contributor to the original H1 report;
         however, the default is to not add because the corresponding GitLab issue will
@@ -505,6 +506,12 @@ Our HackerOne policy states that:
 > The only appropriate place to inquire about a HackerOne report's status is on the report itself. Please refrain from submitting your report or inquiring about its status through additional channels including any other unrelated HackerOne report, as this unnecessarily binds resources in the security team.
 
 As such, if a reporter inquires uses a report to inquire about the status of a different report, respond using the `51 - Reminder for asking about other reports` template under "Common Responses".
+
+#### What should I do if a report is identified as a duplicate of a GitLab issue (reported internally)?
+
+If a GitLab issue was opened before the HackerOne report, and and the vulnerability is confirmed to be an exact match we close out the report as Duplicate and share the GitLab issue URL for their reference. Once a fix is released, the issue will be made public for them to review. 
+
+Refer to [Potential, non-bounty outcomes](https://handbook.gitlab.com/handbook/security/product-security/application-security/runbooks/hackerone-process/#gitlab-team) for handling Duplicate reports and response templates. 
 
 ### Awarding Ultimate Licenses
 
