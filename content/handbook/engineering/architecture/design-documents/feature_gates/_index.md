@@ -109,21 +109,13 @@ subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
     ProxyCell1 --> SDKsSaaS
 end
 
-%% --- DEDICATED COMMERCIAL ---
-subgraph DedicatedComm["🔐 GitLab Dedicated - Commercial"]
+%% --- DEDICATED ---
+subgraph DedicatedComm["🔐 GitLab Dedicated"]
     direction TB
     SW[(Switchboard<br/>Ops Control Layer)]:::infra
     ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
     SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
     ProxyTenant --> SDKsComm
-end
-
-%% --- DEDICATED GOV (CONNECTED) ---
-subgraph DedicatedGov["🏛️ GitLab Dedicated - Public Sector (Connected Mode)"]
-    direction TB
-    GovProxy[(Local Gate Proxy<br/>Controlled Connectivity)]:::infra
-    SDKsGov[(Feature Gate SDKs)]:::client
-    GovProxy --> SDKsGov
 end
 
 %% --- DEVELOPMENT / GDK ---
@@ -138,7 +130,6 @@ end
 FGCS -->|API Sync - Signed Configs| ProxyCell1
 FGCS -->|Signed Bundles via Switchboard| SW
 SW -->|Tenant Sync| ProxyTenant
-FGCS -->|Controlled Sync e.g. mTLS - Signed| GovProxy
 FGCS -->|Sandbox Configs| LocalDevFGCS
 
 %% --- STYLES ---
@@ -161,17 +152,41 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 - **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
 
-**GitLab Dedicated - Commercial**
+```mermaid
+sequenceDiagram
+  participant FGCS as Global Control Plane
+  participant CellProxy as Local Gate Proxy (per Cell)
+  participant CellSDK as SDKs in Cell (Rails, Gitaly, Workhorse)
+  FGCS ->> CellProxy: Signed config bundle / deltas (push or on-demand pull)
+  CellProxy ->> CellSDK: Serve gate evaluation (API/cache)
+  CellSDK ->> CellProxy: Query gate state
+  CellProxy -->> FGCS: Periodic heartbeat + aggregated metrics
+```
 
-- **Topology:** The central control plane pushes **signed, tenant-scoped configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard distributes these signed bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
+**GitLab Dedicated**
 
-- **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance.
-  
-**GitLab Dedicated - Public Sector**
+- **Topology:** The central control plane pushes feature gates as **signed, tenant-scoped configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility (e.g. opt-in for feature gates) and distributes bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+ 
 
-- **Topology:** Outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, SSO + approval workflows), allowing tenants to securely sync with the central control plane. Feature gate bundles are distributed as **signed configurations**, and each tenant maintains a **local cache and policy overlay** for resilience and audit control.
+- **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
-- **Maintenance & Updates:** The central control plane remains GitLab infrastructure-managed, ensuring authoritative signing and configuration governance. **Tenant operators** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
+```mermaid
+sequenceDiagram
+    participant FGCS as Central Feature Gates Control Plane
+    participant Switchboard as Switchboard (Ops Control Layer)
+    participant Proxy as Local Gate Proxy (Per Tenant)
+    participant SDK as GitLab Service SDKs (Rails, Gitaly, etc.)
+    participant Admin as Tenant Admin
+
+    FGCS->>Switchboard: Sync feature gate definitions (signed configs)
+    Switchboard->>Proxy: Push per-tenant configuration bundle (signed)
+    Proxy->>SDK: Serve gate states locally via API or cache
+    Admin->>Proxy: Override gate states via Admin UI/API (if allowed)
+    SDK->>Proxy: Query "is ai_code_suggestions enabled?"
+    Proxy-->>SDK: Return gate evaluation (ON/OFF/Rules)
+    SDK->>Proxy: Report metrics (optional)
+    Proxy->>Switchboard: Periodic metrics sync (aggregated)
+```
 
 **GitLab Self-managed** - Instances will fall back to packaged default values of the gates for non-GA features.
 
@@ -519,7 +534,6 @@ The Cells project introduces the concept of [Rings](/handbook/engineering/archit
 To control risk exposure, feature flags and staged feature rollouts would be key in -e.g. code changes can pause at a defined perimeter ring-protecting certain users from the latest updates (see [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)). While [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) solution reduces database load by reallocating large sets of users and incrementally migrating them through rings as more features become Cell-ready, yet the use of feature flags remain a challenge as the current implementation relies on a global shared database with the application, which complicates synchronization and consistency across distributed Cells. 
 
 This is where Feature Gates enhance this model by making each Cell operationally autonomous, requiring only periodic synchronization with the central global gates server and its independent database. This enables automatic, ring-by-ring feature rollouts, tightly isolates feature releases, and marries the familiar mental model of rings to both product and engineering processes.
-
 
 ### Integration with GitLab SaaS
    
