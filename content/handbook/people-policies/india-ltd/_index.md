@@ -51,7 +51,7 @@ It is unlawful to engage in sexual harassment, and sexual harassment in the work
 
 ### 1.4     Process of dealing with Sexual Harassment complaints
 
-_Complaint Procedure for Sexual Harassment:_
+Complaint Procedure for Sexual Harassment:
 
 #### 1 Internal Committee
 
@@ -63,13 +63,13 @@ GitLab **will** constitute a committee for redressal of sexual harassment compla
 
 GitLab is committed to providing a supportive environment to resolve concerns of sexual harassment.
 
-**2.1 	Complaints**
+**2.1 Complaints**
 
  Any individual who is a complainant of sexual harassment, may make a formal complaint by writing to the Internal Committee or by contacting the Presiding Officer or any member of the Internal Committee individually (contact details are set out in the Handbook). In certain special circumstances, where a complainant is unable to make the complaint, the Internal Committee may allow an authorized person to make the complaint in accordance with applicable law. The complaint must be in writing, and can be in the form of a letter or an email. The complainant is required to disclose their name and contact details, and where the complainant is a team member, the department and division they are working in, to enable the Internal Committee to contact the complainant and take the matter forward. Any supporting documents and the names and address of witnesses (if applicable) must also be submitted along with the complaint.
 
 The complaint should be made within 3 months from the date of occurrence of the alleged incident and in case of a series of incidents, within a period of 3 months from the date of the last incident. The Internal Committee may, at its sole discretion, extend this time limit by up to 3 more months if it is satisfied that the circumstances were such which prevented the complainant from filing of the complaint within the period of 3 months. 
 
-**2.2	Processing the Complaint**
+**2.2 Processing the Complaint**
 
  The Internal Committee will hold an initial meeting with the complainant, as soon as practicable, but not later than 10 working days from receipt of the complaint in any case. At this meeting, the Internal Committee shall hear the complainant, record their allegations and encourage them to submit any corroborative material with documentary proof, oral or written material etc. to substantiate the complaint. 
 
@@ -79,9 +79,9 @@ The respondent shall file their reply to the complaint along with their list of 
 
 In the event the Internal Committee concludes that prima facie the complaint does not fall within the purview of Sexual Harassment, the Internal Committee will forward the complaint to the relevant GitLab team or department, or adjudicating body, that can look into the complaint.
 
-**2.3 	Further action on the complaint**
+**2.3 Further action on the complaint**
 
-*(a)	Conciliation*
+*(a) Conciliation*
 
 The Internal Committee may, before initiating an inquiry and at the request of the complainant, take steps to settle the matter between the complainant and the respondent through conciliation, provided that no monetary settlement shall be made as a basis of conciliation.
 
@@ -89,7 +89,7 @@ Where a settlement has been arrived at under sub-clause (I) of this clause (a), 
 
 Where a settlement is arrived at, no further inquiry shall be conducted by the Internal Committee.
 
-*(b)	Inquiry into the Complaint*
+*(b) Inquiry into the Complaint*
 
 Where the complainant informs the Internal Committee that any term or condition of the settlement arrived at as part of the conciliatory proceedings has not been complied with by the respondent, or if the complainant does not request for conciliation, or if the conciliation process fails, and where the respondent is a team member, the Internal Committee would proceed to make an inquiry into the complaint in accordance with the provisions of this policy.
 
@@ -101,11 +101,11 @@ While conducting the inquiry, the Internal Committee shall call upon such witnes
 
 On completion of the inquiry, the Internal Committee will prepare a report of its findings and recommendation for action to be taken by GitLab and submit the same to the VP of Team Member Relations.
 
-**2.4 	Interim relief**
+**2.4 Interim relief**
 
 During the course of the inquiry, on a written request being made by the complainant, the Internal Committee may recommend to GitLab to: (a) transfer the complainant to another department/division as deemed appropriate, or (b) transfer the respondent to another department/division as deemed appropriate, or (c) grant leave to the complainant up to a period of three months, or (d) restrain the respondent from reporting on the work performance of the complainant or writing the complainant's appraisal/ confidential report(s). The Internal Committee may also recommend to GitLab to suspend the respondent during the pendency of the inquiry if the circumstances so merit. 
 
-**2.5		Internal Committee's Recommendation and Action by GitLab**
+**2.5 Internal Committee's Recommendation and Action by GitLab**
 
  In the event that the complaint is substantiated and the respondent is found to have engaged in sexual harassment, depending upon the gravity of the offence and without prejudice to any legal right(s), the Internal Committee may make any of the following recommendations of disciplinary action to be taken against the respondent:
 
@@ -124,11 +124,11 @@ In the event the Internal Committee comes to the conclusion that the complaint i
 
 If the complainant desires to take criminal action against the respondent, there shall be no objection by the Internal Committee and GitLab. In such an event, GitLab will attempt to provide all reasonable assistance to the complainant. GitLab may also choose to take criminal action against the respondent. 
 
-**2.6 	Punishment for false or malicious complaint and false evidence**
+**2.6 Punishment for false or malicious complaint and false evidence**
 
 Where the Internal Committee arrives at a conclusion that the allegation against the respondent is malicious, or the complainant has made the complaint knowing it to be false, or the complainant has produced any forged or misleading document, it may recommend to GitLab to take action against the complainant. The Internal Committee may also recommend to GitLab to take appropriate disciplinary action when it arrives at a conclusion that any witness has given false evidence or produced any forged or misleading document. These recommendations to be made by the Internal Committee will be similar to the recommendations of disciplinary action to be taken against the respondent if the complaint against them is substantiated, as discussed in clause 2.5(a) of this section 1.4.
 
-### 1.5      Confidentiality
+### 1.5 Confidentiality
 
 GitLab understands that it is difficult for a complainant to come forward with a complaint of sexual harassment and recognizes the complainant's interest in keeping the matter confidential.                                          
 
@@ -142,7 +142,7 @@ GitLab prohibits any form of retaliation against anyone who has raised a complai
 
 Any individual who believes that they are experiencing retaliation, by way of intimidation, pressure to withdraw the case or threats for reporting, testifying or otherwise participating in the proceedings, should report this to the Internal Committee or following the reporting procedure set out in the [GitLab Anti-Retaliation Policy](/handbook/legal/anti-retaliation-policy/#reporting-procedure). GitLab will then address the concerns raised. Any person who is found to be guilty of retaliation may be subject to appropriate disciplinary action up to and including termination. Anyone who abuses this procedure (for example, by maliciously putting an allegation knowing it to be untrue) would also be subject to disciplinary action up to and including termination.
 
-### 1.7 	Access to Reports and Documents
+### 1.7 Access to Reports and Documents
 
 All records of sexual harassment complaints, including contents of meetings, results of investigations and other relevant material will be kept confidential by GitLab, except where disclosure is required under disciplinary or other remedial processes.
 
