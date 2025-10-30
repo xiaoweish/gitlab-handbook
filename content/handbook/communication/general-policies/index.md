@@ -53,6 +53,25 @@ When working on problems:
 
 Remember: Everyone is a [manager of one](/handbook/values/#managers-of-one).
 
+## Transparent Communication
+
+While we default to transparency and public discussion, we recognize that effective decision-making requires balancing openness with operational efficiency. 
+Not every decision requires company-wide input, but all decisions should maintain visibility and clear rationale.
+
+| Change Type | Information Only | Possible Discussion |
+|-----------|-------------|---------|
+| **Organisation Changes** | Announcement of Organisational changes | tbd |
+| **People Policy Changes** | Final decision on policy change | Proposal of policy change (Explains the ‘why’ and ‘what) |
+| **IT Policy Changes** | New software approval (E.g. approval Raycast) | Request for new software approval. E.g. Raycast |
+
+OR 
+
+| Communication Type | Transparency Approach | Process | Example |
+|-----------|-------------|---------|---------|
+| Information sharing| High visibility, no input required | Clear announcement with context | Organizational changes |
+| Proposal Discussion | Open for feedback, collaborative | MR-first with feedback window | Process improvements |
+| Policy Communication | Structured communication with clear authority | Proposal -> Consultation -> Decision -> Communication | People policies, significant changes |
+
 ## Communicating Potentially Sensitive Topics
 
 ### Confidentiality Levels
