@@ -1,0 +1,58 @@
+{
+  "name": "GitLab Handbook",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-json",
+        "yzhang.markdown-all-in-one",
+        "DavidAnson.vscode-markdownlint",
+        "streetsidesoftware.code-spell-checker",
+        "redhat.vscode-yaml",
+        "golang.go",
+        "budparr.language-hugo-vscode",
+        "eliostruyf.vscode-hugo-themer",
+        "kaellarkin.hugo-shortcode-syntax",
+        "ms-vscode.live-server",
+        "GitLab.gitlab-workflow"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll.markdownlint": "explicit"
+        },
+        "markdownlint.config": {
+          "extends": ".markdownlint-cli2.jsonc"
+        },
+        "files.associations": {
+          "*.md": "markdown"
+        },
+        "hugo.server.renderToDisk": false,
+        "hugo.server.buildDrafts": true,
+        "hugo.server.buildFuture": true
+      }
+    }
+  },
+  "forwardPorts": [
+    1313
+  ],
+  "portsAttributes": {
+    "1313": {
+      "label": "Hugo Server",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": ".devcontainer/setup.sh",
+  "mounts": [
+    "source=${localWorkspaceFolder}/.devcontainer/cache/.cache,target=/home/vscode/.cache,type=bind,consistency=cached",
+    "source=${localWorkspaceFolder}/.devcontainer/cache/node_modules,target=/workspaces/handbook/node_modules,type=bind,consistency=cached"
+  ],
+  "remoteUser": "vscode",
+  "containerEnv": {
+    "HUGO_ENVIRONMENT": "development",
+    "HUGO_ENV": "development"
+  }
+}
