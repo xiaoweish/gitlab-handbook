@@ -21,7 +21,7 @@ Per the stated [Roles & Responsibilities](#roles-and-responsibilities), changes 
 
 GitLab India Private Limited (GitLab) is committed to providing a safe and healthy work environment for all its team members, and does not permit any form of sexual harassment in the workplace. GitLab and its team members have a shared responsibility in contributing to a respectful work environment. In accordance with the provisions of the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act 2013 (the ‘**SH Act**’), GitLab has provided a framework to specifically deal with acts of sexual harassment at work. 
 
-### 1.2	Scope
+### 1.2    Scope
 
 This policy is applicable to all '*employees*' of GitLab, which for the purpose of this policy shall include all permanent and temporary team members (including during any probation period), interns, and also contract workers or vendors/consultants providing services for GitLab and the policy applies to any allegations of sexual harassment made against an ‘employee’, if the conduct occurred during the course of their work for GitLab.
 
