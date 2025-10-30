@@ -511,7 +511,7 @@ As such, if a reporter inquires uses a report to inquire about the status of a d
 
 If a GitLab issue was opened before the HackerOne report, and the vulnerability is confirmed to be an exact match, we close out the report as Duplicate and share the GitLab issue URL for their reference. Once a fix is released, the issue will be made public for the reporter to review.
 
-Refer to [Potential, non-bounty outcomes](https://handbook.gitlab.com/handbook/security/product-security/application-security/runbooks/hackerone-process/#gitlab-team) for handling Duplicate reports and response templates. 
+Refer to [Potential, non-bounty outcomes](#gitlab-team) for handling Duplicate reports and response templates. 
 
 ### Awarding Ultimate Licenses
 
