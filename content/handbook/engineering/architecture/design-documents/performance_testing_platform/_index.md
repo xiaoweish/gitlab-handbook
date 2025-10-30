@@ -9,6 +9,7 @@ authors: [ "@bwilkerson13" ]
 coaches: [ "@username" ]
 dris: [ "@product-manager", "@engineering-manager" ]
 owning-stage: "~devops::developer experience"
+group: Performance Enablement
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
@@ -36,7 +37,6 @@ https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/39
 
 - To design performance tooling and a catalog of test orchestrations with a self-service approach, allowing Subject Matter Experts within GitLab to focus on testing and exercising their code, instead of selecting, learning, and configuring performance testing tools and how to implement them into their different workflows.
 
-- That teams can develop and maintain their own tests and strategies for their components or code, and easily contribute that back to the wider team and community because of the shared platform. For example, if someone wants to stress test Gitaly for some reason, they should be able to pull tests maintained by the Gitaly team (the experts) and run those using the platform-maintained toolkits, orchestrated into pre-built common Paved Roads/workflows (run in GDK, run in MR, etc.) or into custom workflows that could one day become Paved Roads.
 <!--
 List the specific goals / opportunities of the document.
 
@@ -47,20 +47,13 @@ List the specific goals / opportunities of the document.
 
 ### Non-Goals
 
-<!--
-Listing non-goals helps to focus discussion and make progress. This section is
-optional.
-
-- What is out of scope for this document?
--->
+- We aren't looking to develop a new tool from scratch. We want to make existing, industry-standard tools more accessible to GitLab Team Members at all stages of development.
 
 ## Proposal
 
-Performance Enablement will focus on building toolkits with GitLab-specific additions to simplify use of the tool without limiting its flexibility, and then composing those building blocks into more complex workflows as Paved Roads.
+Performance Enablement will create a **Performance Testing Platform**. This is the culmination of our work, the destination we're iterating towards. The **Platform** will allow us to simplify complex performance testing tasks for GitLab Team Members, like "how do I performance test in my local?" or "how do I stress test my component before GA?"
 
-For example, build tools distributed with libraries of helper functions for test writing that simplifies interacting with GitLab, or a collection of frequently used configurations that teams can use outright or as a foundation for customization. Then provide pre-configured Paved Roads for "GDK", "in an MR", etc. which can also be used outright or as a foundation for customization.
-
-We should expect a full gradient of experience levels, from a novice to a power user, to be using this platform. It needs to provide enough structure and pre-built options to enable a novice to complete basic testing scenarios, without restricting an experienced power user from using the same tools as PE to compose and contribute their own workflows/Paved Roads.
+We will accomplish this with well-encapsulated tools, which can be orchestrated together to solve these complex tasks. Performance Enablement can maintain common orchestrations as Paved Roads, but the composability of the tools will also allow teams to easily and quickly self-service via lightly customizing those Paved Roads, or contributing their own.
 
 ## Design and implementation details
 
@@ -71,7 +64,6 @@ We should expect a full gradient of experience levels, from a novice to a power 
 ### SiteSpeed
 
 ### Component Performance Testing (CPT)
-
 <!--
 This section should contain enough information that the specifics of your
 change are understandable. This may include API specs (though not always
