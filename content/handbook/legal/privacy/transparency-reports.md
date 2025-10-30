@@ -43,7 +43,7 @@ As of January 2025, GitLab has never received a National Security Letter or a re
 
 {{% /details %}}
 
-{{% details summary="EU Digital Services Act Transparency Report - This report is published by GitLab Inc. in relation to GitLab's services in accordance with Articles 15 and 24 of the EU Digital Services Act ("DSA") for the period February 17, 2024 to December 31, 2024."%}}
+{{% details summary="EU Digital Services Act Transparency Report - This report is published by GitLab Inc. in relation to GitLab's services in accordance with Articles 15 and 24 of the EU Digital Services Act ("DSA") for the period February 17, 2024 to December 31, 2024"%}}
 
 ## EU Digital Services Act Transparency Report
 
