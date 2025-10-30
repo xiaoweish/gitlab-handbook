@@ -79,11 +79,11 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 
 #### New Demo Experience 
 
-We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**—making it easy to find what you need.
+We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**.
 
 **[Explore the Demo Zone →](https://dap-demo-hub-dac14a.gitlab.io/#//)**
 
-![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)
+[![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)](https://dap-demo-hub-dac14a.gitlab.io/#//)
 
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
