@@ -175,13 +175,11 @@ sequenceDiagram
     participant Switchboard as Switchboard (Ops Control Layer)
     participant Proxy as Local Gate Proxy (Per Tenant)
     participant SDK as GitLab Service SDKs (Rails, Gitaly, etc.)
-    participant Admin as Tenant Admin
 
     FGCS->>Switchboard: Sync feature gate definitions (signed configs)
     Switchboard->>Proxy: Push per-tenant configuration bundle (signed)
     Proxy->>SDK: Serve gate states locally via API or cache
-    Admin->>Proxy: Override gate states via Admin UI/API (if allowed)
-    SDK->>Proxy: Query "is ai_code_suggestions enabled?"
+    SDK->>Proxy: Query gate state
     Proxy-->>SDK: Return gate evaluation (ON/OFF/Rules)
     SDK->>Proxy: Report metrics (optional)
     Proxy->>Switchboard: Periodic metrics sync (aggregated)
