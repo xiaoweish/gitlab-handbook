@@ -138,7 +138,7 @@ following guidelines as necessary:
     - Change the state of the report to "Duplicate".
     - If the issue was previously reported in H1, include the report id, as it can
         impact the reporter's reputation
-    - If the issue is internally known (and under active development), update the References to include the GitLab issue.
+    - If the issue is internally known, update the References to include the GitLab issue.
     - Fill in the `01 - Duplicate` common response. Include the link to the GitLab issue.
     - The team member may use their discretion if the reporter asks to be added as a contributor to the original H1 report;
         however, the default is to not add because the corresponding GitLab issue will
