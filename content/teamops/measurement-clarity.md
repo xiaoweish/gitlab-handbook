@@ -9,10 +9,6 @@ images:
 
 ![GitLab TeamOps teamwork illustration](/teamops/images/teamops-illustration_teamwork_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Measurement Clarity. To learn more about the other three Principles, return to the main TeamOps page for a [complete overview of TeamOps](https://about.gitlab.com/teamops/), or enroll in the free [TeamOps course](https://university.gitlab.com/learn/course/teamops).
-{{% /alert %}}
-
 *Outdated workforce supervision tactics often trigger bias and presenteeism. Evaluating productivity differently requires unique methods of recording and managing results.*
 
 Measurement is important in any organization. As Peter Drucker famously said, "If you can't measure it, you can't manage it." But in conventionally managed organizations, too often the model of "successful work" involves physical presence—a team member needs to be in a certain building in order to be "at work."
@@ -197,10 +193,6 @@ At the same time each quarter, executive leadership hosts [GitLab Assembly](/han
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>.
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Restart the TeamOps model by learning about <a href="/teamops/shared-reality/">TeamOps - Shared Reality</a>.

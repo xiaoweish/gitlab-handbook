@@ -8,10 +8,6 @@ images:
 
 ![GitLab TeamOps contribution illustration](/teamops/images/teamops-illustration_contribution_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Equal Contributions. To learn more about the other three Principles, return to the main TeamOps page for a [complete overview of TeamOps](/teamops/), or enroll in the free [TeamOps course](https://university.gitlab.com/learn/course/teamops).
-{{% /alert %}}
-
 *Instead of relying on hierarchical management, organizations must create systems and channels where everyone can equally consume and contribute information, regardless of level, function, or location.*
 
 If people don't have the opportunity to contribute because of their background, where they live, or their stage of life, we miss out not only on team members' valuable perspectives but also on the creative solutions and essential productivity each provides.
@@ -198,10 +194,6 @@ During employee onboarding, [Help Scout](https://www.helpscout.com) teaches new 
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>.
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Continue the learning experience by exploring [TeamOps - Decision Velocity](/teamops/decision-velocity/)
