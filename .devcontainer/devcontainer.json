@@ -45,10 +45,14 @@
       "onAutoForward": "notify"
     }
   },
+  "initializeCommand": {
+    "create .cache dir": "mkdir -p ${localWorkspaceFolder}/.devcontainer/cache/.cache",
+    "create node_modules dir": "mkdir -p ${localWorkspaceFolder}/.devcontainer/cache/node_modules",
+  },
   "postCreateCommand": ".devcontainer/setup.sh",
   "mounts": [
     "source=${localWorkspaceFolder}/.devcontainer/cache/.cache,target=/home/vscode/.cache,type=bind,consistency=cached",
-    "source=${localWorkspaceFolder}/.devcontainer/cache/node_modules,target=/workspaces/handbook/node_modules,type=bind,consistency=cached"
+    "source=${localWorkspaceFolder}/.devcontainer/cache/node_modules,target=${containerWorkspaceFolder}/node_modules,type=bind,consistency=cached"
   ],
   "remoteUser": "vscode",
   "containerEnv": {

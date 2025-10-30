@@ -186,7 +186,7 @@ while read -r path; do
   if [ -d "$path" ]; then
     # For directories, we need to check each component of the path
     # Skip root directories like "content" or "static" or `.devfile`
-    if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" || "$path" == ".devcontainer" || "$path" == ".devcontainer/cache/.cache" ]]; then
+    if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" || "$path" == ".devcontainer" ]]; then
       continue
     fi
     
