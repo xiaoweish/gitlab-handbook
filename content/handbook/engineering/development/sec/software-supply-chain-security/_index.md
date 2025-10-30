@@ -261,6 +261,7 @@ The intent of [shifting left and testing at the right level](https://docs.gitlab
 ### AI and Learning Resources
 
 - [New Auth Expert Claude Project](https://claude.ai/project/019a0ff4-0efe-7373-af96-82a23aaac734) - AI expert for getting answers and information about the New Auth and Code Purple initiative, design, and progress
+  - **Note:** Access to this project requires organizational Claude access. Team members need to be part of the GitLab organization in Claude to access this project.
 
 #### Example Prompts for New Auth Expert
 
