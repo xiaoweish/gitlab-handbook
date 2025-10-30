@@ -5,11 +5,11 @@ description: Planning PTO for Assigned Support Engineers
 
 ## ASE PTO planning
 
-As per the ASE contract, the customer expects to have a named engineer covering
-for their ASE when that person is unavailable. This means that when an ASE
-plans to take some time off, appropriate coverage needs to be found. This
-workflow describes the recommended steps an ASE should follow to arrange
-coverage for planned time off.
+As defined in the ASE contract, our customers expect to have a named engineer covering
+for their ASE when the ASE is unavailable. This means that when an ASE
+plans to take some time off, appropriate coverage needs to be identified. This
+workflow describes the recommended process an ASE must follow to arrange
+coverage for planned time off (PTO).
 
 ### Planning PTO
 
