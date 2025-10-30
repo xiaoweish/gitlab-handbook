@@ -77,7 +77,7 @@ This section provides examples from the many blog posts authored by the Develope
 
 Product tours are a self-guided journey emphasizing the 'What' of a feature, skipping the 'How-to' steps to directly showcase the value aspects.
 
-#### New Demo Experience 
+#### Centralized demo hub 
 
 We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**.
 
