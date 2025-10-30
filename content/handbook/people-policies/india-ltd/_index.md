@@ -23,7 +23,7 @@ GitLab India Private Limited (GitLab) is committed to providing a safe and healt
 
 ### 1.2    Scope
 
-This policy is applicable to all '*employees*' of GitLab, which for the purpose of this policy shall include all permanent and temporary team members (including during any probation period), interns, and also contract workers or vendors/consultants providing services for GitLab and the policy applies to any allegations of sexual harassment made against an ‘employee’, if the conduct occurred during the course of their work for GitLab.
+This policy is applicable to all '*employees*' of GitLab, which for the purpose of this policy shall include all permanent and temporary team members (including during any probation period), interns, and also contract workers or vendors/consultants providing services for GitLab and the policy applies to any allegations of sexual harassment made against an '*employee*', if the conduct occurred during the course of their work for GitLab.
 
 Working remotely means that the majority of our interactions are by video call or written communication, such as email or shared documents, although there are exceptions to this, including customer meetings, company summits, attending conferences, and team meetups. This policy is applicable to all instances where individuals covered by this policy have occasion to interact on a work-related basis (e.g., in vehicles, third party premises, off-site meetings and public venues). GitLab will not tolerate any form of sexual harassment, if engaged in by its team members, customers or suppliers or any other business associates, if such conduct occurs whether in-person, or from any other place from which a team member may be working remotely.
 
