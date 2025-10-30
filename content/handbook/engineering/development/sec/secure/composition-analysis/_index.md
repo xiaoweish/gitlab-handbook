@@ -412,6 +412,7 @@ Additional notes:
 
 - [container-scanning analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/container-scanning/)
 - [rhsa2ovaloracle](https://gitlab.com/gitlab-org/security-products/rhsa2ovaloracle): generates Oracle advisories used by the analyzer.
+- [multiple-container-scanner](https://gitlab.com/gitlab-org/security-products/analyzers/multiple-container-scanner)
 
 ### License-db
 
