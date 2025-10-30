@@ -78,7 +78,7 @@ The People Operations team will be your primary guide throughout onboarding and 
 
 At GitLab, everyone belongs and everyone can contribute. As a new team member, we want to ensure you have the tools, accommodations, and support you need to thrive from day one. We're here to remove barriers and create an environment where you can bring your best self to work.
 
-**[Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy)**
+**[Global Accessibility and Accommodations Policy](/handbook/people-policies/#global-accessibility-and-accommodations-policy)**
 
 ##### Technology & Equipment Setup
 
