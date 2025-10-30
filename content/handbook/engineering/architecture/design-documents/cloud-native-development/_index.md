@@ -226,7 +226,7 @@ benefits while production still uses Webpack. Instead of enforcing the
 use of Webpack in development, we've determined that differences are
 minimal. In case a developer needs to verify a change in an environment
 that has production parity, we should optimize the validation using
-CNG, such as by providing fast review apps.
+CNG, such as by providing fast review apps through GDK.
 
 <!--
 This is where we get down to the specifics of what the proposal actually is,
