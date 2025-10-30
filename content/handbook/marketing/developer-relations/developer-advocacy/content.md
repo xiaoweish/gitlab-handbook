@@ -85,7 +85,6 @@ We've created a centralized demo hub that brings together all our product tours 
 
 ![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)
 
-
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
