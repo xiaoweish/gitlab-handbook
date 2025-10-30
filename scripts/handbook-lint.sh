@@ -186,7 +186,7 @@ while read -r path; do
   if [ -d "$path" ]; then
     # For directories, we need to check each component of the path
     # Skip root directories like "content" or "static" or `.devfile`
-    if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" ]]; then
+    if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" || "$path" == ".devcontainer" || "$path" == ".devcontainer/cache/.cache" ]]; then
       continue
     fi
     
@@ -242,7 +242,7 @@ EOF
     filename=$(basename "$path")
 
     # Skip devfiles in the root and .devfile directory
-    if [[ "$filename" == ".devfile.yaml" || "$filename" == ".devfile.yml" || "$path" == .devfile/* ]]; then
+    if [[ "$filename" == ".devfile.yaml" || "$filename" == ".devfile.yml" || "$path" == .devfile/* || "$path" == .devcontainer/* ]]; then
       continue
     fi
 
