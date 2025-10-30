@@ -77,6 +77,15 @@ This section provides examples from the many blog posts authored by the Develope
 
 Product tours are a self-guided journey emphasizing the 'What' of a feature, skipping the 'How-to' steps to directly showcase the value aspects.
 
+#### New Demo Experience 
+
+We've created a new centralized demo experience that brings together all our product tour in one convenient location. This new site provides a comprehensive overview of all available demos, organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**. This makes it easier for users to discover and access the content they need based on their specific interests.
+
+**[Explore the Demo Zone →](https://dap-demo-hub-dac14a.gitlab.io/#//)**
+
+![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)
+
+
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
