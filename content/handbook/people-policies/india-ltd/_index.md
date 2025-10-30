@@ -13,7 +13,7 @@ Per the stated [Roles & Responsibilities](#roles-and-responsibilities), changes 
 |-----------|-----------|
 | GitLab India Private Ltd Team Members | Responsible for following the requirements in these policies |
 | People Ops | Responsible for implementing and executing these policies |
-| Legal & People Ops Management (Code Owners) | Responsible for approving significant changes and exceptions to these policies
+| Legal & People Ops Management (Code Owners) | Responsible for approving significant changes and exceptions to these policies |
 
 ## POLICY AGAINST SEXUAL HARASSMENT
 
