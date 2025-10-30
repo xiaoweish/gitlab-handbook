@@ -64,25 +64,6 @@ This document proposes a solution that integrates Duo Enterprise license provisi
 
 ## Motivation
 
-<!--
-This section is for explicitly listing the motivation, goals and non-goals of
-this document. Describe why the change is important, all the opportunities,
-and the benefits to users.
-
-The motivation section can optionally provide links to issues that demonstrate
-interest in a document within the wider GitLab community. Links to
-documentation for competing products and services is also encouraged in cases
-where they demonstrate clear gaps in the functionality GitLab provides.
-
-For concrete proposals we recommend laying out goals and non-goals explicitly,
-but this section may be framed in terms of problem statements, challenges, or
-opportunities. The latter may be a more suitable framework in cases where the
-problem is not well-defined or design details not yet established.
--->
-- Current pain points
-- Integration directly in the GDK to remove friction on setting up local environment
-- Add conducted investigations
-
 The current manual provisioning process creates several problems:
 
 - **Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
@@ -98,14 +79,6 @@ This document proposes integrating Duo Enterprise license provisioning directly 
 This integration will serve as a long-term solution that improves developer experience.
 
 ### Goals
-
-<!--
-List the specific goals / opportunities of the document.
-
-- What is it trying to achieve?
-- How will we know that this has succeeded?
-- What are other less tangible opportunities here?
--->
 
 This proposal seeks to:
 
@@ -127,14 +100,9 @@ A successful implementation will demonstrate:
 
 ### Non-Goals
 
-<!--
-Listing non-goals helps to focus discussion and make progress. This section is
-optional.
+This proposal is **not** seeking to:
 
-- What is out of scope for this document?
--->
-
-- streamline the purchase flow for customers
+- **Streamline** the purchase flow for customers
 
 ## Proposal
 
@@ -154,16 +122,20 @@ In the background, the GDK will automatically provision a Duo Enterprise license
 
 The GDK will then:
 
-- Validate the subscription ID against staging CustomersDot
-- Automatically attach a Duo Enterprise license to the subscription
-- Provision the default or a specified number of seats
-- Configure the local GitLab instance to recognize and utilize these seats
+- Validate the subscription ID against staging CustomersDot.
+- Automatically attach a Duo Enterprise license to the subscription.
+- Provision the default or a specified number of seats.
+- Configure the local GitLab instance to recognize and utilize these seats.
 
 This approach has the following advantages:
 
-- Licensing process hidden from developers
-- Reduction of manual steps for developers
-- Easy reproduction
+- Licensing process hidden from developers.
+- Reduction of manual steps for developers.
+- Easy reproduction.
+
+This approach has the following disadvantages:
+
+- New dependency with the CustomersDot platform.
 
 Some aspects of the proposal are still unclear and will need further clarification:
 
@@ -200,20 +172,27 @@ that is not feasible, images should be placed under `images/` in the same
 directory as the `index.md` for the proposal.
 -->
 
-The CustomersDot platform has an API where subscriptions can be managed: https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml:
-- It is recommended to use the GraphQL API instead: https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api
-- The GDK could make use of this API by users providing their subscription id
-- How would the Authentication work?
+The following steps describe the flow when installing a fresh GDK instance:
 
-- The GDK could make use of this API by users providing their subscription id
-  - This can be part of the current ai_services rake task
+- Use the GitLab account of the user to authenticate against the CustomersDot platform and create a new subscription while using default values for the number of seats.
+- This can be done using the [API](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml) or as [recommended](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api), the GraphQL API.
+- Store the new subscription in an encrypted file `.gitlab_license` which is ignored in `.gitignore`.
+- When seeding the database, use the new subscription and add it to the local GitLab instance.
+- This makes sure that users automatically have a GitLab Enterprise license when setting up their GDK.
+- When setting up the local AI development environment, use the subscription ID and the GitLab account of the user to add Duo Enterprise to the previously created subscription. This can happen inside the `lib/tasks/setup_ai_services.rake` task.
+- While adding the Duo Enterprise license, use default values for the number of seats.
+- Once the Duo Enterprise license is set, activate the Duo Agent Platform and potentially other settings needed for local AI development.
 
-- Use the GitLab account of the respective GDK user to authenticate and retrieve a GitLab license.
-- Store the license encrypted in the file system of the user.
-- Add the license automatically when seeding or resetting data for GitLab.
+To make sure that users already using the GDK also get a GitLab Enterprise license:
 
-CustomersDot API Integration
-Based on the CustomersDot API documentation, the integration will utilize the GraphQL API (as recommended over the REST API) for subscription management operations:
+- Add the creation of a subscription via the CustomersDot platform when updating the GDK and as a separate task.
+- If there is no license `.gitlab_license` available, connect to the CustomersDot platform and create a new one as described before.
+- Because there is a database already existing, the license needs to be added retrospectively.
+- If there is a license already in place, check if it is a cloud license `License.first.cloud?`.
+- If the present license is not a cloud license, we need to create a new one and swap them.
+- If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it or prompt the user with a warning to extract it.
+
+Once users have their GitLab Enterprise license set up, they can follow the steps to configure local AI services and get a Duo Enterprise license automatically provided as described when installing a fresh GDK instance.
 
 ## Alternative Solutions
 
