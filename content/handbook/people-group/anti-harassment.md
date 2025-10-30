@@ -240,62 +240,7 @@ In addition to the prohibitions listed above, team members are prohibited from a
 
 ### GitLab India Private Limited
 
-**Complaint Procedure**
-
-1. Written complaints must be submitted to [ICC](/handbook/people-policies/india-ltd/#internal-complaints-committee-icc) within 3 months of the incident. This period may be extended by another 3 months if ICC is satisfied that circumstances prevented filing.
-1. If the complainant cannot make a written complaint due to physical or mental incapacity, the ICC shall render reasonable assistance to file the complaint.
-1. Complaint should include details of incident(s), dates, places, witnesses if any, and any supporting evidence.
-
-**Inquiry Process**
-
-1. ICC sends copy of complaint to respondent within 7 working days.
-1. Respondent must file reply within 10 working days with supporting documents and witness list.
-1. ICC conducts inquiry per principles of natural justice, giving both parties opportunity to be heard.
-1. Either party may bring one witness to proceedings.
-1. Inquiry must be completed within 90 days of receiving complaint.
-1. For remote team members, proceedings may be conducted via secure video conferencing.
-
-**During Inquiry**
-
-1. At complainant's written request, ICC may recommend: transfer of complainant or respondent; grant leave to complainant up to 3 months; or other relief to prevent further harassment.
-1. Parties cannot bring legal practitioners to proceedings
-1. All proceedings are confidential
-
-**Inquiry Report**
-
-1. ICC submits report within 10 days of completing inquiry.
-1. If allegation proved: ICC recommends action per service rules, which may include warning, censure, withholding promotion/increment, termination, or deduction from salary as compensation.
-1. If allegation not proved: ICC may recommend no action or appropriate action if complaint was malicious.
-1. Employer must act on recommendations within 60 days.
-
-**Confidentiality**
-
-Contents of complaint, proceedings, and recommendations must not be published or communicated. Breach of confidentiality can result in penalty per service rules.
-
-**Other Harassment/Discrimination Complaints**
-
-For non-sexual harassment matters:
-
-1. Submit written complaint to teammemberrelations@gitlab.com with specific details and evidence.
-1. Team Member Relations acknowledges within 48 hours and initiates investigation.
-1. Both parties given opportunity to present their case.
-1. Investigation completed within reasonable timeframe (typically 30-45 days).
-1. Appropriate action taken based on findings.
-
-**Concurrent Remedies**
-
-Team members retain the right to file complaints with:
-
-- Criminal complaint with Police: 100
-- National Commission for Women: 011-26944880
-- State Women's Commission
-- Labour Commissioner for workplace disputes
-- Civil court for damages
-- Filing internal complaint does not preclude external legal remedies.
-
-**Appeals**
-
-For ICC decisions: May appeal to appropriate court/tribunal per POSH Act. For other matters: Internal appeal to Chief People Officer within 10 working days
+The process and procedure for managing complaints of sexual harassment is set out in the GitLab India Private Limited Policy Against Sexual Harassment.
 
 ### GitLab LTD (The UK)
 
