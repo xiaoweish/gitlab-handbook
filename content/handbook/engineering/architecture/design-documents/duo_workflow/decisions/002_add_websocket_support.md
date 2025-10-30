@@ -45,7 +45,7 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    participant C as Gitlab UI
+    participant C as GitLab UI
     participant S as Duo Workflow Service
     participant R as GitLab Rails
     

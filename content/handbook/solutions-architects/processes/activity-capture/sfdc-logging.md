@@ -29,7 +29,7 @@ To assist with the analysis of SA guided technical evaluations by our prospects 
 The SA Validated Tech Evaluation Start Date indicates the date the SA started engaging with a prospect or customer on an **explicit solution evaluation**.
 
 - Marks the date the Solutions Architect was meaningfully engaged on an **explicit solution evaluation** where we are working towards a technical win.
-- Should reflect when a customer seriously engages in an evaluation of value, not other initial activities such as discovery, initial demos, demand generation, education, etc. that do not directly relate to the serious evaluation of Gitlab addressing an agreed upon problem and / or drive a specific outcome
+- Should reflect when a customer seriously engages in an evaluation of value, not other initial activities such as discovery, initial demos, demand generation, education, etc. that do not directly relate to the serious evaluation of GitLab addressing an agreed upon problem and / or drive a specific outcome
 - Should typically align with **Stage 3 - Technical Evaluation** opportunities
 - Should be accompanied by the **SA Feasibility Rating**
 

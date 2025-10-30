@@ -222,7 +222,7 @@ This project creates a GitOps pipeline to perform init, validate, build, and dep
 
 - [External Scans with C++ Compliance](https://gitlab.com/gitlab-learn-labs/webinars/security/external-scans-with-c-compliance): This project provides a working example of C/C++ scanning utilizing a combination of GitLab scanners as well as external scanners. It was forked from the GitLab project providing an example for LibFuzzer scanner. As the LibFuzzer is pretty specific I felt this was a good launch point from where other scanners can be added.
 
-- [OWASP Juice Shop](https://gitlab.com/gitlab-learn-labs/webinars/security/juice-shop): OWASP security demo for gitlab. Practice before using as compeititors have added traps for our platform.
+- [OWASP Juice Shop](https://gitlab.com/gitlab-learn-labs/webinars/security/juice-shop): OWASP security demo for GitLab. Practice before using as competitors have added traps for our platform.
 
 - [Security Dashboard Project](https://gitlab.com/gitlab-learn-labs/webinars/security/security-dashboard-project): Static project that your can use look through the end results of a security scan
 

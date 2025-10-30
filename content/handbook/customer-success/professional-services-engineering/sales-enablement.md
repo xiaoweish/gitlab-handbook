@@ -24,7 +24,7 @@ This [sales enablement](/handbook/sales/training/sales-enablement-sessions/) pag
 
 ### What
 
-So you've won a customer's business with a subscription deal to use Gitlab, congratulations! Now you can focus on establishing a foundation of trust to grow the relationship. In order for your customer to get the most out of GitLab consider engaging them with Professional Services.
+So you've won a customer's business with a subscription deal to use GitLab, congratulations! Now you can focus on establishing a foundation of trust to grow the relationship. In order for your customer to get the most out of GitLab consider engaging them with Professional Services.
 
 Our team can help your customer accelerate their GitLab Adoption journey from Onboarding to Source Code Management Consolidation, CI/CD Modernization, DevSecOps Transformation, and Value Stream Management by delivering services to improve operational efficiency, accelerate time to market and reduce risk through GitLab product adoption.
 

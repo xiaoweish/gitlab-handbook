@@ -30,7 +30,7 @@ GitLab's contractual framework relevant for DORA compliance purposes, consists o
 
 - **Financial Services Addendum** -- includes additional terms to address specific regulatory requirements applicable to our financial sector customers. Please contact your Account Executive if this regulatory addendum is relevant for your organisation.
 
-All of the above listed documents are referenced in this DORA Mapping document where relevant. Further to the information included in the below informative chart, Gitlab had also engaged a reputable third party firm specialising in IT compliance attestation to perform a DORA related review and assessment of GitLab's Dedicated services - the summary of this report is available to view on [GitLab's Trust Center](https://trust.gitlab.com/).
+All of the above listed documents are referenced in this DORA Mapping document where relevant. Further to the information included in the below informative chart, GitLab had also engaged a reputable third party firm specialising in IT compliance attestation to perform a DORA related review and assessment of GitLab's Dedicated services - the summary of this report is available to view on [GitLab's Trust Center](https://trust.gitlab.com/).
 
 The information in this document was current as of January 2025.
 

@@ -44,7 +44,7 @@ Verifiable Outcomes (VOs) are a framework designed enhance the objectivity and v
 
 #### *Why* Verifiable Outcomes?
 
-Much like buying a treadmill, the purchase of enterprise software only creates meaningful return on investment through careful planning, and dedicated effort over a sustained period of time. To avoid the trap of the metaphorical "treadmill" becoming a disused ornament where laundry is hung— it's crucial that Gitlab's account teams partner with customers to:
+Much like buying a treadmill, the purchase of enterprise software only creates meaningful return on investment through careful planning, and dedicated effort over a sustained period of time. To avoid the trap of the metaphorical "treadmill" becoming a disused ornament where laundry is hung— it's crucial that GitLab's account teams partner with customers to:
 
 - Capture the customer's desired outcomes
 - Measure and communicate the value of these outcomes in language relevant to the customer

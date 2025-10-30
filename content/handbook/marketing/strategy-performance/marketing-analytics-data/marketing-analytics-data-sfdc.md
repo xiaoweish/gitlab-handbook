@@ -29,7 +29,7 @@ The Attribution Touchpoint mart is the consolidated repository of Marketo Measur
    1. At least 2 unique marketing channel touchpoints for First Order and 3 unique marketing channel touchpoints for Growth opportunities, within a window of 365 days before Pipeline Created Date
 1. Is MGP Opportunity
    1. Is MGP Channel Based = TRUE and Sales Qualified Source = SDR
-1. Gitlab Model Weight
+1. GitLab Model Weight
 1. Time Decay Model Weight
 1. Data Driven Model Weight
 1. Touchpoint Sales Stage

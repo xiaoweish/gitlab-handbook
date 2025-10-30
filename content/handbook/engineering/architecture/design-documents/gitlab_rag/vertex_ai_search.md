@@ -50,7 +50,7 @@ flowchart LR
 
   DuoFeatureA -- Semantic search --- VertexAIClient
   DuoFeatureB -- Semantic search --- VertexAIClient
-  VertexAIClient -- Search from Gitlab Docs --- SearchApp1
+  VertexAIClient -- Search from GitLab Docs --- SearchApp1
   VertexAIClient -- Search from other data store --- SearchApp2
 ```
 

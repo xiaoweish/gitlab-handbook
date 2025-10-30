@@ -71,10 +71,10 @@ aggregate the query data and persist it to a bucket.
 ```mermaid
 flowchart TD
     subgraph DataPlane1["Data Plane"]
-        subgraph GitlabProd["gitlab-production"]
-            GitlabRails1["Gitlab Rails"]
-            GitlabRails2["Gitlab Rails"]
-            GitlabRails3["Gitlab Rails"]
+        subgraph GitLabProd["gitlab-production"]
+            GitLabRails1["GitLab Rails"]
+            GitLabRails2["GitLab Rails"]
+            GitLabRails3["GitLab Rails"]
         end
 
         subgraph PubSub["PubSub"]
@@ -99,9 +99,9 @@ flowchart TD
     end
 
     %% Define connections
-    GitlabRails1 -->|"Queries"| Topic
-    GitlabRails2 -->|"Queries"| Topic
-    GitlabRails3 -->|"Queries"| Topic
+    GitLabRails1 -->|"Queries"| Topic
+    GitLabRails2 -->|"Queries"| Topic
+    GitLabRails3 -->|"Queries"| Topic
     Topic --> PS
     PS --> Subscriber
     Subscriber --> CurrentFolder
@@ -193,7 +193,7 @@ We will retain capture data for only 14 days, before it will be deleted by a lif
 The traffic-capture bucket will inherit most of its permissions from gitlab-production gcp project rules or gitlab.com gcp organization rules. However it will also be accessible by a traffic-capture service account which will have the roles/storage.objectUser permission necessary to perform traffic capture, and a traffic-replay service account which will have the roles/storage.objectUser permission necessary to perform traffic replay.
 
 We are using GCP's native PubSub, so message encryption is handled by default, and service accounts are used for authentication.
-A service account representing Gitlabs rails nodes will recieve the role roles/pubsub.publisher on the traffic capture pub/sub topic to allow it to add messages to the pubsub queue.
+A service account representing GitLabs rails nodes will recieve the role roles/pubsub.publisher on the traffic capture pub/sub topic to allow it to add messages to the pubsub queue.
 
 The traffic-capture service account will receive the roles
 

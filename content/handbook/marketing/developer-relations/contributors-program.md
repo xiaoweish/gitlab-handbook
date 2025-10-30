@@ -64,7 +64,7 @@ We supplement this with targeted outreach to learners and hackathon participants
 
 * **Strategic hackathon collaborations**
   * Funnel experienced open source contributors and existing GitLab users through partnerships
-  * Collaborate with Gitlab groups to run currated hackathons that bring value to Product teams
+  * Collaborate with GitLab groups to run currated hackathons that bring value to Product teams
 
 * **Platform Improvements**
   * Study and deepen the usage of the Contributors platform to enhance the contributor journey

@@ -41,7 +41,7 @@ Duo Chat can help categorize and prioritize open ToDos.
 1. Go to Duo Chat and use this prompt:
 
 ```markdown
-Here are my open todos in gitlab. Help me prioritize them. Categorize them by theme and highlight the more urgent ones.
+Here are my open todos in GitLab. Help me prioritize them. Categorize them by theme and highlight the more urgent ones.
 
 <paste raw JSON from step 2>
 ```

@@ -12,7 +12,7 @@ Understanding when to create a knowledge article versus updating documentation c
 **Knowledge Articles** are for problem solving and troubleshooting! These are for specific issues that our customers have.  Knowledge articles are *reactive*, created from support tickets that provide immediate solutions to the customer issue.
 The audience is for customers that are having issues,  support engineers that are resolving tickets and anyone searching for fixes to specific error messages or problems.
 
-**Documentation** is for learning and implementing.  Documentation helps users learn Gitlab features from the start. Docs are *proactive*, and strategic content that explains how things should work.   The audience is more for new users learning GItLab, Administrators, developing features and some capabilities. Use Guidance.  
+**Documentation** is for learning and implementing.  Documentation helps users learn GitLab features from the start. Docs are *proactive*, and strategic content that explains how things should work.   The audience is more for new users learning GitLab, Administrators, developing features and some capabilities. Use Guidance.  
 
 ### Create a knowledge article when
 

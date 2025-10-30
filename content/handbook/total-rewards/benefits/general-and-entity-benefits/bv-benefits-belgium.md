@@ -13,7 +13,7 @@ GitLab does not plan on offering pension benefits at this time due to the govern
 
 GitLab will continue to review budgetary availability with respect to adding a Life Insurance policy for team members in Belgium.
 
-Mandatory Indexation: Belgian GitLab team members fall under Joint Industrial Committee 227 (JIC 227). Under JIC 227 regulations, wages are automatically adjusted by increasing or decreasing them by 2% when the smoothed health index reaches or is brought back to one of the pivot index numbers. This indexation aims to maintain purchasing power as living costs change. Gitlab may process these mandated increases as part of the Annual Compensation Review. An email will be sent to affected team members that will state their salary increase is an advance payment (partly) on the given year indexation, aiming at compensating (partly) for the increased costs of living and will ask for an acknowledgment of receipt of said email to each employee.
+Mandatory Indexation: Belgian GitLab team members fall under Joint Industrial Committee 227 (JIC 227). Under JIC 227 regulations, wages are automatically adjusted by increasing or decreasing them by 2% when the smoothed health index reaches or is brought back to one of the pivot index numbers. This indexation aims to maintain purchasing power as living costs change. GitLab may process these mandated increases as part of the Annual Compensation Review. An email will be sent to affected team members that will state their salary increase is an advance payment (partly) on the given year indexation, aiming at compensating (partly) for the increased costs of living and will ask for an acknowledgment of receipt of said email to each employee.
 
 ## Healthcare Allowance
 

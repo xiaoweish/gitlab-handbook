@@ -40,7 +40,7 @@ sequenceDiagram
     Note over Gitaly, Rails: invokes /internal/allowed endpoint
     Rails->>+Rails: GitLab::GitAccess
     Rails->>+Rails: EE::GitLab::Checks::ChangesAccess
-    Note over Rails: runs Gitlab::Checks::SecretsCheck
+    Note over Rails: runs GitLab::Checks::SecretsCheck
     break when special commit message flag is found
         Rails->>+Gitaly: push check skipped
         Gitaly->>+Workhorse/GitLab Shell: outcome of push
@@ -123,7 +123,7 @@ The dashboard itself is split into 4 rows (or sections), with each containing a 
 
 #### GitLab Shell (Git over SSH)
 
-This section monitors the stability of certain operations related to the feature within `Gitlab Shell`, which is a set of executables created to handle Git SSH sessions. The tool itself does not handle SSH directly, but instead the SSH server/daemon [`gitlab-sshd`](https://docs.gitlab.com/ee/development/gitlab_shell/gitlab_sshd.html) maintain all connections with clients and calls up Rails via GitLab Shell to perform authorization or access checks. Please check [this diagram](https://docs.gitlab.com/ee/development/gitlab_shell/index.html#git-push-over-ssh) and [this description of a request cycle](https://docs.gitlab.com/ee/development/architecture.html#ssh-request-22) for more information on how that works.
+This section monitors the stability of certain operations related to the feature within `GitLab Shell`, which is a set of executables created to handle Git SSH sessions. The tool itself does not handle SSH directly, but instead the SSH server/daemon [`gitlab-sshd`](https://docs.gitlab.com/ee/development/gitlab_shell/gitlab_sshd.html) maintain all connections with clients and calls up Rails via GitLab Shell to perform authorization or access checks. Please check [this diagram](https://docs.gitlab.com/ee/development/gitlab_shell/index.html#git-push-over-ssh) and [this description of a request cycle](https://docs.gitlab.com/ee/development/architecture.html#ssh-request-22) for more information on how that works.
 
 The section can be used to ensure there are no performance degradations related to `git-receive-pack` operations when a `git push` operation is carried out over SSH. It is dividend into two rows/sections as follows.
 

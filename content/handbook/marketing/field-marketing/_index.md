@@ -566,7 +566,7 @@ It is the FMM's responsibility to not only ship assets to events, but to also en
 
 #### Warehouse Address
 
-Brilliant Team, c/o Gitlab  
+Brilliant Team, c/o GitLab  
 1605 S Waukegan Rd  
 Waukegan, IL 60085  
 415-980-4600  

@@ -22,7 +22,7 @@ The two systems managed by the Data team are:
 ```mermaid
 flowchart LR
     subgraph ainst[Analytics Instrumentation Responsibility]
-        subgraph instances[Gitlab Instances]
+        subgraph instances[GitLab Instances]
             sm[Self-Managed]
             ded[Dedicated]
             com[Gitlab.com]

@@ -141,7 +141,7 @@ Your manager will be there to support you during your onboarding journey and bey
 - Decide on a regular cadence for 1:1 calls beyond onboarding
 - If not already complete, discuss plan for taking over assigned customers / accounts
 - Consider shadowing some customer calls and provide feedback as needed
-- Confirm that new hire has completed all mandatory and necessary onboarding activities including SQS, role-based learning path and embedded required tasks, and GiLab core certifications
+- Confirm that new hire has completed all mandatory and necessary onboarding activities including SQS, role-based learning path and embedded required tasks, and GitLab core certifications
 - Discuss how their performance will be formally evaluated in the future
 
 **Beyond 3 Months**
