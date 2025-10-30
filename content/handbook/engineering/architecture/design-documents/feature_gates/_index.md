@@ -546,25 +546,6 @@ This is where Feature Gates enhance this model by making each Cell operationally
   - Workflow 2:
     > GitLab Controls Instance Features → Organization Owners Enable → Users Opt-in
   - GitLab would control which features to be available via a **tiered enablement model**, example:
-    - **Platform Level (Admin Panel):**
-      - New section: "Admin Area > Settings > Feature Availability" with subsections for:
-        - Experimental Features (disabled by default)
-        - Beta Features (disabled by default)
-        - Stable/GA Features (existing production features)
-      - Example:
-
-          ```bash
-          Admin Area > Settings > General
-          ├── Feature Availability (NEW)
-          │   ├──[ ] Experimental (NEW)
-          |       ├── [ ] Feature A (Beta)
-          │       └── [ ] Feature B (Beta)
-          │   ├── [ ] Beta (NEW)
-          │   └── [ ] Generarally Available
-          └── Monitoring
-              └── Feature Health Dashboard (NEW)
-          ```
-
     - **Group Level:**
       - Group owners can enable specific features for their projects, example:       
 
