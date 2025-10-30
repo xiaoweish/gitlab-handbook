@@ -22,9 +22,7 @@ The question here is whether it is a greater benefit to refactor GPT to get it w
 
 ### New Project
 
-
 ## Decision
-
 
 ## Consequences
 
