@@ -14,35 +14,6 @@ participating-stages: []
 toc_hide: true
 ---
 
-<!--
-- Remove comment blocks for sections you've filled in.
-  When your document ready for review, all of these comment blocks should be
-  removed.
-
-- **Fill out this file as best you can.** At minimum, you should fill in the
-  "Summary", and "Motivation" sections.  These can be brief and may be a copy
-  of issue or epic descriptions if the initiative is already on Product's
-  roadmap.
-- **Create a MR for this document.** Assign it to an Architecture Evolution
-  Coach (i.e. a Principal+ engineer).
-- **Merge early and iterate.** Avoid getting hung up on specific details and
-  instead aim to get the goals of the document clarified and merged quickly.
-  The best way to do this is to just start with the high-level sections and fill
-  out details incrementally in subsequent MRs.
-
-When editing documents, aim for tightly-scoped, single-topic MRs to keep
-discussions focused. If you disagree with what is already in a document, open a
-new MR with suggested changes.
-
-If there are new details that belong in the document, edit the document. Once
-a feature has become "implemented", major changes should get new blueprints.
-
-The canonical place for the latest set of instructions (and the likely source
-of this file) is
-[content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
-
--->
-
 <!-- Design Documents often contain forward-looking statements -->
 <!-- vale gitlab.FutureTense = NO -->
 
@@ -106,17 +77,6 @@ This proposal is **not** seeking to:
 
 ## Proposal
 
-<!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
-
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
--->
-
 During the setup of AI components in the GDK, developers will be prompted to provide their staging GitLab subscription ID, which the GDK will use to interact with the staging CustomersDot environment.
 In the background, the GDK will automatically provision a Duo Enterprise license with a default number of seats, enabling developers to test AI features locally without manual license configuration.
 
@@ -147,77 +107,92 @@ Once complete, developers will have a configured local environment with a Duo En
 
 ## Design and implementation details
 
-<!--
-This section should contain enough information that the specifics of your
-change are understandable. This may include API specs (though not always
-required) or even code snippets. If there's any ambiguity about HOW your
-proposal will be implemented, this is the place to discuss them.
-
-If you are not sure how many implementation details you should include in the
-document, the rule of thumb here is to provide enough context for people to
-understand the proposal. As you move forward with the implementation, you may
-need to add more implementation details to the document, as those may become
-valuable context for important technical decisions made along the way. A
-document is also a register of such technical decisions. If a technical
-decision requires additional context before it can be made, you probably should
-document this context in a document. If it is a small technical decision that
-can be made in a merge request by an author and a maintainer, you probably do
-not need to document it here. The impact a technical decision will have is
-another helpful information - if a technical decision is very impactful,
-documenting it, along with associated implementation details, is advisable.
-
-If it's helpful to include workflow diagrams or any other related images.
-Diagrams authored in GitLab flavored markdown are preferred. In cases where
-that is not feasible, images should be placed under `images/` in the same
-directory as the `index.md` for the proposal.
--->
-
 The following steps describe the flow when installing a fresh GDK instance:
 
-- Use the GitLab account of the user to authenticate against the CustomersDot platform and create a new subscription while using default values for the number of seats.
-- This can be done using the [API](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml) or as [recommended](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api), the GraphQL API.
-- Store the new subscription in an encrypted file `.gitlab_license` which is ignored in `.gitignore`.
-- When seeding the database, use the new subscription and add it to the local GitLab instance.
-- This makes sure that users automatically have a GitLab Enterprise license when setting up their GDK.
-- When setting up the local AI development environment, use the subscription ID and the GitLab account of the user to add Duo Enterprise to the previously created subscription. This can happen inside the `lib/tasks/setup_ai_services.rake` task.
-- While adding the Duo Enterprise license, use default values for the number of seats.
-- Once the Duo Enterprise license is set, activate the Duo Agent Platform and potentially other settings needed for local AI development.
+1. Use the GitLab account of the user to authenticate against the CustomersDot platform and create a new subscription while using default values for the number of seats.
+1. This can be done using the [REST API](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml) or as [recommended](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api), the GraphQL API:
+  ```shell
+    curl --location --request PUT 'https://customers.staging.gitlab.com/subscriptions' \
+    --header 'X-Customer-Email: updateme@email.com' \
+    --header 'X-Customer-Token: updateMeTokenHere' \
+    --header 'Content-Type: application/json' \
+    --header 'Accept: application/json'
+  ```
+1. Store the new subscription in an encrypted file like `.gitlab_license`, which is ignored in `.gitignore`.
+1. When seeding the database, use the new subscription and add it to the local GitLab instance.
+1. This makes sure that users automatically have a GitLab Enterprise license when setting up their GDK.
+
+```mermaid
+graph TD
+    accTitle: Fresh install flow
+    accDescr: Flowchart showing the steps involved to provide staging GitLab Enterprise licenses when installing the GDK.
+
+  A[GDK install/update] -- `.gitlab_license` present? --> DONE;
+  A[GDK install/update] -- `.gitlab_license` missing? --> B[Authenticate to CustomersDot];
+  B[Authenticate to CustomersDot] -- Subscription present? --> C[Create and populate `.gitlab_license`;]
+  C[Create and populate `.gitlab_license'] -- cloud license? --> D[Check the license on the local instance];
+  D[Check the license on the local instance] -- license active? --> DONE;
+  D[Check the license on the local instance] -- license not active? --> E[Activate the license on the local instance];
+  C[Create and populate `.gitlab_license`] -- legacy license? --> F[Create a new license];
+  E[Activate the license on the local instance] --> DONE;
+  B[Authenticate to CustomersDot] -- Subscription missing? --> F[Create a new license];
+  F[Create a new license] --> G[Populate `.gitlab_license` & activate the license on the local instance];
+  G[Populate `.gitlab_license` & activate the license on the local instance] --> DONE;
+```
+
+When setting up the local AI development environment:
+
+1. Use the subscription ID and the GitLab account of the user to add Duo Enterprise to the previously created subscription. This can happen inside the `lib/tasks/setup_ai_services.rake` task.
+1. While adding the Duo Enterprise license, use default values for the number of seats.
+1. Once the Duo Enterprise license is set, activate the Duo Agent Platform and potentially other settings needed for local AI development.
+
+```mermaid
+graph TD
+    accTitle: Duo Enterprise provision flow
+    accDescr: Flowchart showing the steps involved to provision staging Duo Enterprise licenses when setting up local AI development with the GDK.
+
+  A[setup_ai_services.rake] -- `.gitlab_license` present? --> B[Authenticate to CustomersDot];
+  A[setup_ai_services.rake] -- `.gitlab_license` missing? --> C[Follow install/update approach];
+  C[Follow install/update approach] -- restart --> A[setup_ai_services.rake];
+  B[Authenticate to CustomersDot] -- Duo Enterprise not assigned? --> D[Assign Duo Enterprise to current subscription];
+  B[Authenticate to CustomersDot] -- Duo Enterprise assigned? --> E[Activate Duo Agent Platform in current instance];
+  D[Assign Duo Enterprise to current subscription] --> E[Activate Duo Agent Platform in current instance];
+```
 
 To make sure that users already using the GDK also get a GitLab Enterprise license:
 
-- Add the creation of a subscription via the CustomersDot platform when updating the GDK and as a separate task.
-- If there is no license `.gitlab_license` available, connect to the CustomersDot platform and create a new one as described before.
-- Because there is a database already existing, the license needs to be added retrospectively.
-- If there is a license already in place, check if it is a cloud license `License.first.cloud?`.
-- If the present license is not a cloud license, we need to create a new one and swap them.
-- If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it or prompt the user with a warning to extract it.
+1. Add the creation of a subscription through the CustomersDot platform when updating the GDK and as a separate task.
+1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform and create a new one as described before.
+1. Because there is a database already existing, the license needs to be added retrospectively.
+1. If there is a license already in place, check if it is a cloud license `License.first.cloud?`.
+1. If the present license is not a cloud license, we need to create a new one and swap them.
+1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it or prompt the user with a warning to extract it.
 
-Once users have their GitLab Enterprise license set up, they can follow the steps to configure local AI services and get a Duo Enterprise license automatically provided as described when installing a fresh GDK instance.
+Once users have their GitLab Enterprise license set up, they can follow the steps to configure local AI services and get a Duo Enterprise license automatically provided as described before.
 
 ## Alternative Solutions
 
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
+### Purchase Flow on CustomersDot
 
-"Do nothing" and its pros and cons could be included in the list too.
--->
+The easiest alternative will be possible once there is a purchase flow on CustomersDot.
+Engineers can follow manual steps to add a Duo Enterprise license to their GitLab Enterprise license.
+A similar approach is already documented in the handbook for obtaining [GitLab Enterprise Licenses](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members).
+This requires the least work to implement, but still involves a significant amount of manual steps for engineers.
 
-As an alternative, have a purchase flow on CustomersDot and document the purchase flow in the handbook.
-The same as for [GitLab Enterprise Licenses](/handbook/support/internal-support/#gitlab-plan-or-license-for-team-members).
+### Share a single GitLab Enterprise license
 
-API endpoint: Staging CustomersDot GraphQL API
+Have a single GitLab Enterprise license that is shared across all engineers in the organization using a password vault.
 
-Have a single enterprise license shared across all engineers in the organisation
+With the password vault in place there are several options to implement:
+- Engineers can manually copy the GitLab Enterprise license and add it to their local GDK instance.
+- Create a small Auth service hosting the GitLab Enterprise license that can be reached by the GDK.
+- Use the 1Password CLI tool in the GDK to retrieve the GitLab Enterprise license from the vault.
 
-- Do we provide an option to submit an already existing license?
-- How are licenses rotated?
-- How are new licenses created?
-- How do we store licenses for when data is reset?
+Once the GitLab Enterprise license is available in the GDK, follow the steps defined in the main proposal to rotate or directly activate local GitLab Enterprise licenses.
 
-Questions:
+Some aspects of this alternative proposal are still unclear and will need further clarification:
 
-- Who owns the license?
-- How is the access to a license granted?
-- Is the license generated through the so far established path?
+- Who will own the license?
+- How will the license be generated? Is the established path going to be used for that?
 - How do we guarantee a smooth license rotation?
+- Are there concerns with sharing a single license between multiple users?
