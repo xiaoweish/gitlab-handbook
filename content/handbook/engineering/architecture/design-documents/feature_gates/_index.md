@@ -620,17 +620,16 @@ This is where Feature Gates enhance this model by making each Cell operationally
   - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
         
     - **Tier 1 - Instance Level (via Switchboard):**
-      - GitLab Dedicated operators would enable feature availability categories in Switchboard. 
+      - Customer Instance Admin would enable feature availability categories in Switchboard. 
       - New section: "Admin Area > Settings > Feature Availability" with the following options:
         - Production features only (default)
         - Production + Beta features (New)
-        - Production + Beta + Experimental features (New)
       - This acts as a "master switch" for what appears in the GitLab admin panel
 
     - **Tier 2 - Feature Level (via GitLab Admin Panel):**
       - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
       - Instance admins could then selectively enable specific features.
-      - Features would be clearly marked with badges: Experimental, Beta, or GA.
+      - Features would be clearly marked with badges: Beta, or GA.
 
     - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
 
