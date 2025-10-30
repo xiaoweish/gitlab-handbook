@@ -44,3 +44,14 @@ behalf. And notify your customers and account teams of your return.
 Add any lessons learned from this process to the issue that you created in the
 [Assigned Support Engineer project](https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/issues),
 and then close the issue. Consider improving this Handbook page, too.
+
+## The PTO regional coverage pilot
+
+Following discussion in
+[RFC - Discuss options for PTO planning workflow update](https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/issues/92#two-option-2-regional-coverage-pod-clustered-pool),
+starting **2025-11-15**, ASEs will run a pilot program to test out a new format for handling PTO
+coverage using a regional coverage pod. Pods will be composed of 3 ASEs aligned by region who will
+work to cover each other during PTO.
+
+When a single ASE is on PTO, the remaining two ASEs will cover **only high-priority accounts**. On
+average, covering ASEs should expect to spend around 8 hours each week on coverage duties.
