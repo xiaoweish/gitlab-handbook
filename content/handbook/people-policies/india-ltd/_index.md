@@ -49,7 +49,7 @@ The following circumstances, among other circumstances, if they occur or are pre
 
 It is unlawful to engage in sexual harassment, and sexual harassment in the workplace is prohibited whether it involves co-worker harassment, harassment by a manager, applicants for employment, temporary agency personnel and contractors, customers or vendors, or harassment by or of persons doing business with or for GitLab.
 
-### 1.4 	Process of dealing with Sexual Harassment complaints
+### 1.4     Process of dealing with Sexual Harassment complaints
 
 _Complaint Procedure for Sexual Harassment:_
 
