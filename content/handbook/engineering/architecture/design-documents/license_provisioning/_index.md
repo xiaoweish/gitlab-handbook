@@ -62,7 +62,6 @@ DX survey results in developer satisfaction scores for AI feature setup will imp
 Further, we expect a significant drop in the provisioning time for Duo Enterprise licenses: from hours to a few minutes on average.
 This will also lead to more manual testing of AI feature changes, reducing the number of defects reaching production by 25% within six months.
 
-
 ### Non-Goals
 
 - Streamline the purchase flow for customers
@@ -179,7 +178,8 @@ This requires the least work to implement, but still involves a significant amou
 
 Have a single GitLab Enterprise license that is shared across all engineers in the organization using a password vault.
 
-With the password vault in place there are several options to implement:
+With the password vault in place, there are several options to implement:
+
 - Engineers can manually copy the GitLab Enterprise license and add it to their local GDK instance.
 - Create a small Auth service hosting the GitLab Enterprise license that can be reached by GDK.
 - Use the 1Password CLI tool in GDK to retrieve the GitLab Enterprise license from the vault.
