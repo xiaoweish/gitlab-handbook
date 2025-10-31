@@ -393,7 +393,7 @@ Rename the Marketo program to fit the regular naming convention (e.g., `YYYYMMDD
 #### Step 3: Goldcast Event Creation
 
 1. Create event in Goldcast
-2. Template Selection: Choose `Gitlab Primary Template (w/o Marketo program creation)`
+2. Template Selection: Choose `GitLab Primary Template (w/o Marketo program creation)`
 
 *Note: This option not available for localized templates*
 

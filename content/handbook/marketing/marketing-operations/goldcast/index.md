@@ -439,7 +439,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 #### Step 3: Goldcast Event Creation
 
 1. Create event in Goldcast
-2. Template Selection: Choose `Gitlab Primary Template (w/o Marketo program creation)`
+2. Template Selection: Choose `GitLab Primary Template (w/o Marketo program creation)`
 
  _Note: This option not available for localized templates_
  With a Marketo program created before the Goldcast event, there is no need to have Goldcast create a new Marketo program.
