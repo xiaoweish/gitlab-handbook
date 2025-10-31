@@ -244,9 +244,16 @@ The steps our People Operations Team member team uses to support relocations to 
 
 #### India
 
-##### Relocating **from** India
+##### Relocating **to** India
 
-Our PEO in India can only process terminations on working days (typically Monday to Friday), please take this into account when deciding on the relocation effective date.
+1. The People Operations Specialist asks the relocating team member to confirm their [Provident Fund contribution](https://handbook.gitlab.com/handbook/entity/india-pvt-ltd/#provident-fund-and-national-pension-scheme) election:
+
+- Uncapped percentage-based: 12% of basic salary per month
+OR
+- Capped amount: 1800 INR per month
+
+1. Once this has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1dMn6AFmOGPlblIaoe6xh6tkofd5wV1RpPmntvCEx9HY/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
+1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) [the provident fund allowance](https://docs.google.com/document/d/1udloho6hDH10zCFPt_lj0glVbAUWYlwCpcWzvIWsyFc/edit?tab=t.0) will need to get updated in addition to the usual process.
 
 #### Germany
 
