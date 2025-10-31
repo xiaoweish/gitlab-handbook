@@ -38,54 +38,46 @@ This document proposes a solution that integrates Duo Enterprise license provisi
 The current manual provisioning process creates several problems:
 
 - **Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
-- **Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environment to test changes, they rely more heavily on code review alone, which reduces the quality of shipped features.
+- **Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environments to test changes, they rely more on code review alone, increasing the likelihood of missed defects.
 - **Team load:** The Fulfillment team bears the operational burden of processing individual license requests, creating inefficiency for both requesters and provisioners.
 
 This document proposes integrating Duo Enterprise license provisioning directly into the GitLab Development Kit (GDK) setup process. By enabling self-service license provisioning for internal development purposes, we can:
 
 - **Increase development speed** by giving engineers immediate access to required licenses.
-- **Improve code quality** by removing barriers to local testing for both developers and reviewers.
+- **Reduce the likelihood** of missing defects by simplifying the testing of AI features locally.
 - **Reduce operational overhead** by eliminating the Fulfillment team bottleneck for internal development licenses.
 
 This integration will serve as a long-term solution that improves developer experience.
 
 ### Goals
 
-This proposal seeks to:
-
-- **Streamline license provisioning** by replacing manual requests with automated or self-service license assignment.
-- **Reduce Time to Development (TTD)** by eliminating delays in obtaining required licenses.
-- **Improve shipped code quality** by enabling reviewers to test AI features locally.
-- **Enhance developer experience** by removing setup friction and external team dependencies.
-- **Reduce operational burden** on the Fulfillment team by automating internal license requests.
-- **Integrate seamlessly with GDK** by embedding license provisioning into the standard setup workflow.
+- Create an automated self-service process to provision Duo Enterprise licenses for team members.
+- Reduce time to set up AI features in GDK for review and development.
+- Reduce operational burden on the Fulfillment team.
 
 The ultimate outcome is a development environment where engineers can contribute to AI features immediately, without manual intervention or waiting periods.
 
-A successful implementation will demonstrate:
+We expect that this proposal will eliminate the need for routine manual provisioning by the Fulfillment team as soon as the self-service process is available to team members.
+DX survey results in developer satisfaction scores for AI feature setup will improve by at least 10 points.
+Further, we expect a significant drop in the provisioning time for Duo Enterprise licenses: from hours to a few minutes on average.
+This will also lead to more manual testing of AI feature changes, reducing the number of defects reaching production by 25% within six months.
 
-- **DX survey improvement:** At least a 15-point increase in developer satisfaction scores for "local environment setup" within two quarters of deployment.
-- **Eliminated manual requests:** Reduction of Fulfillment team license provisioning requests by 90% or more within the first month.
-- **Faster onboarding:** Average TTD for AI feature development reduced from several days to under 1 hour for environment setup.
-- **Higher code quality:** 25% reduction in production bugs for AI features within six months, attributed to increased local testing by reviewers.
 
 ### Non-Goals
 
-This proposal is **not** seeking to:
-
-- **Streamline** the purchase flow for customers
+- Streamline the purchase flow for customers
 
 ## Proposal
 
-During the setup of AI components in the GDK, developers will be prompted to provide their staging GitLab subscription ID, which the GDK will use to interact with the staging CustomersDot environment.
-In the background, the GDK will automatically provision a Duo Enterprise license with a default number of seats, enabling developers to test AI features locally without manual license configuration.
+During the setup of AI components in GDK, developers will be prompted to provide their staging GitLab subscription ID, which GDK will use to interact with the staging CustomersDot environment.
+In the background, GDK will automatically provision a Duo Enterprise license with a default number of seats, enabling developers to test AI features locally without manual license configuration.
 
-The GDK will then:
+GDK will then:
 
 - Validate the subscription ID against staging CustomersDot.
 - Automatically attach a Duo Enterprise license to the subscription.
 - Provision the default or a specified number of seats.
-- Configure the local GitLab instance to recognize and utilize these seats.
+- Assign the previously purchased seats to the root user.
 
 This approach has the following advantages:
 
@@ -103,6 +95,8 @@ Some aspects of the proposal are still unclear and will need further clarificati
 - What will be the behavior if CustomersDot is unavailable?
 - What happens if the subscription already has a Duo Enterprise license attached?
 
+To successfully measure the impact of this proposal, track the time of the steps performed by GDK.
+
 Once complete, developers will have a configured local environment with a Duo Enterprise license enabled.
 
 ## Design and implementation details
@@ -111,6 +105,7 @@ The following steps describe the flow when installing a fresh GDK instance:
 
 1. Use the GitLab account of the user to authenticate against the CustomersDot platform and create a new subscription while using default values for the number of seats.
 1. This can be done using the [REST API](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml) or as [recommended](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api), the GraphQL API:
+
   ```shell
     curl --location --request PUT 'https://customers.staging.gitlab.com/subscriptions' \
     --header 'X-Customer-Email: updateme@email.com' \
@@ -118,6 +113,7 @@ The following steps describe the flow when installing a fresh GDK instance:
     --header 'Content-Type: application/json' \
     --header 'Accept: application/json'
   ```
+
 1. Store the new subscription in an encrypted file like `.gitlab_license`, which is ignored in `.gitignore`.
 1. When seeding the database, use the new subscription and add it to the local GitLab instance.
 1. This makes sure that users automatically have a GitLab Enterprise license when setting up their GDK.
@@ -125,7 +121,7 @@ The following steps describe the flow when installing a fresh GDK instance:
 ```mermaid
 graph TD
     accTitle: Fresh install flow
-    accDescr: Flowchart showing the steps involved to provide staging GitLab Enterprise licenses when installing the GDK.
+    accDescr: Flowchart showing the steps involved to provide staging GitLab Enterprise licenses when installing GDK.
 
   A[GDK install/update] -- `.gitlab_license` present? --> DONE;
   A[GDK install/update] -- `.gitlab_license` missing? --> B[Authenticate to CustomersDot];
@@ -149,7 +145,7 @@ When setting up the local AI development environment:
 ```mermaid
 graph TD
     accTitle: Duo Enterprise provision flow
-    accDescr: Flowchart showing the steps involved to provision staging Duo Enterprise licenses when setting up local AI development with the GDK.
+    accDescr: Flowchart showing the steps involved to provision staging Duo Enterprise licenses when setting up local AI development with GDK.
 
   A[setup_ai_services.rake] -- `.gitlab_license` present? --> B[Authenticate to CustomersDot];
   A[setup_ai_services.rake] -- `.gitlab_license` missing? --> C[Follow install/update approach];
@@ -159,9 +155,9 @@ graph TD
   D[Assign Duo Enterprise to current subscription] --> E[Activate Duo Agent Platform in current instance];
 ```
 
-To make sure that users already using the GDK also get a GitLab Enterprise license:
+To make sure that users already using GDK also get a GitLab Enterprise license:
 
-1. Add the creation of a subscription through the CustomersDot platform when updating the GDK and as a separate task.
+1. Add the creation of a subscription through the CustomersDot platform when updating GDK and as a separate task.
 1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform and create a new one as described before.
 1. Because there is a database already existing, the license needs to be added retrospectively.
 1. If there is a license already in place, check if it is a cloud license `License.first.cloud?`.
@@ -185,10 +181,10 @@ Have a single GitLab Enterprise license that is shared across all engineers in t
 
 With the password vault in place there are several options to implement:
 - Engineers can manually copy the GitLab Enterprise license and add it to their local GDK instance.
-- Create a small Auth service hosting the GitLab Enterprise license that can be reached by the GDK.
-- Use the 1Password CLI tool in the GDK to retrieve the GitLab Enterprise license from the vault.
+- Create a small Auth service hosting the GitLab Enterprise license that can be reached by GDK.
+- Use the 1Password CLI tool in GDK to retrieve the GitLab Enterprise license from the vault.
 
-Once the GitLab Enterprise license is available in the GDK, follow the steps defined in the main proposal to rotate or directly activate local GitLab Enterprise licenses.
+Once the GitLab Enterprise license is available in GDK, follow the steps defined in the main proposal to rotate or directly activate local GitLab Enterprise licenses.
 
 Some aspects of this alternative proposal are still unclear and will need further clarification:
 
