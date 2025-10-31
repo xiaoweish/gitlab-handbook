@@ -82,23 +82,25 @@ We follow the AST stage [Planning](/handbook/engineering/development/sec/secure/
 
 #### Weights
 
-Weights are used as a *rough* order of magnitude to help signal to the rest of the team how much work is involved.
-Weights should be considered an output of the refinement process rather than its purpose.
+Weights represent projected days of end to end execution time. This allows for straightforward capacity planning and epic-level estimates by summing weights across issues.
 
 ##### Possible Values
 
-It is perfectly acceptable if items take longer than the initial weight. We do not want to inflate weights,
-as [velocity](/handbook/engineering/development/principles/#velocity) is more important than predictability and weight inflation over-emphasizes predictability.
+Weights use fibonacci-inspired values mapped to days. If uncertainty exists due to complexity, account for it in the weight or break the work into smaller issues.
 
-| Weight | Description | Reference issues |
-| ------ | ----------- | ---------------- |
-| 1 | Trivial task | [Update Bandit analyzer to v1.6.2](https://gitlab.com/gitlab-org/gitlab/-/issues/12926) |
-| 2 | Small task | [Security Dashboard should show dismissal details on issues](https://gitlab.com/gitlab-org/gitlab/-/issues/9715) |
-| 3 | Medium task | [Dependency Scanning Fails: "engine 'node' is incompatible with this module"](https://gitlab.com/gitlab-org/gitlab/-/issues/12471), [Dependency List contains duplicates (npm project)](https://gitlab.com/gitlab-org/gitlab/-/issues/12162), [Support setup.py in Dependency Scanning](https://gitlab.com/gitlab-org/gitlab/issues/11244), [Make vulnerability-details receive a vulnerability as a prop](https://gitlab.com/gitlab-org/gitlab/-/issues/14006) |
-| 5 | Large task | [Engineering Discovery: reconsider Gemnasium client/server architecture](https://gitlab.com/gitlab-org/gitlab/issues/12930) |
-| 8 | Extra-large task | [SAST for Apex](https://gitlab.com/gitlab-org/gitlab/-/issues/10680), [Add License information to the Dependency List - add license info backend](https://gitlab.com/gitlab-org/gitlab/issues/13084), [WAF statistics reporting](https://gitlab.com/gitlab-org/gitlab/-/issues/14707) |
-| 13 | Extra-extra-large task | [Add support for REST API scans to DAST](https://gitlab.com/gitlab-org/gitlab/-/issues/10928) |
-| Bigger | Epic in disguise |  |
+| Weight | Days | Reference issues |
+| ------ | ---- | ---------------- |
+| 0.5 | Half day | |
+| 1 | 1 day | [Update Bandit analyzer to v1.6.2](https://gitlab.com/gitlab-org/gitlab/-/issues/12926) |
+| 2 | 2 days | [Security Dashboard should show dismissal details on issues](https://gitlab.com/gitlab-org/gitlab/-/issues/9715) |
+| 3 | 3 days | [Dependency Scanning Fails: "engine 'node' is incompatible with this module"](https://gitlab.com/gitlab-org/gitlab/-/issues/12471), [Dependency List contains duplicates (npm project)](https://gitlab.com/gitlab-org/gitlab/-/issues/12162), [Make vulnerability-details receive a vulnerability as a prop](https://gitlab.com/gitlab-org/gitlab/-/issues/14006) |
+| 5 | 5 days | [Engineering Discovery: reconsider Gemnasium client/server architecture](https://gitlab.com/gitlab-org/gitlab/issues/12930), [Support setup.py in Dependency Scanning](https://gitlab.com/gitlab-org/gitlab/issues/11244) |
+| 8 | 8 days | [SAST for Apex](https://gitlab.com/gitlab-org/gitlab/-/issues/10680), [Add License information to the Dependency List - add license info backend](https://gitlab.com/gitlab-org/gitlab/issues/13084) |
+| 13 | 13 days | [WAF statistics reporting](https://gitlab.com/gitlab-org/gitlab/-/issues/14707), [Add support for REST API scans to DAST](https://gitlab.com/gitlab-org/gitlab/-/issues/10928) |
+| 21 | 21 days | |
+| Larger | Epic in disguise | |
+
+Items may take longer than the initial weight. We do not inflate weights as [velocity](/handbook/engineering/development/principles/#velocity) is more important than predictability.
 
 #### How we commit to delivering work in a milestone
 
