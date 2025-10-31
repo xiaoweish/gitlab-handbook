@@ -31,7 +31,12 @@ This document lays out the broad vision and requirements of the platform, with s
 
 ## Motivation
 
-https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3954
+[We know that "Performance Issues" are a contributing factor the amount of Work Minutes spent on Incidents](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3954).
+
+We also know that the current state of self-service for Performance Testing is not ideal. [Performance Enablement still receives Requests for Help (RFH) from teams](https://gitlab.com/groups/gitlab-org/quality/-/epics/201) to advise on and participate in performance testing. These teams usually have an idea of what they need to do, and a plan, but need assistance in provisioning an environment, configuring the test tool, and sometimes executing or analyzing the data.
+
+Needing to engage the team directly represents a self-service failure.
+
 
 ### Goals
 
@@ -57,6 +62,55 @@ We will accomplish this with well-encapsulated tools, which can be orchestrated 
 
 ## Design and implementation details
 
+
+
+```mermaid
+
+timeline
+title The Options Available For Performance Testing
+Environment 
+  : Provision an isolated lab environment with GitLab Environment Toolkit (GET)
+  : Provide the connection information for an existing GitLab Dedicated environment
+  : Provide the connection information for GitLab.com
+  : GDK
+Write/Run Tests 
+  : `sh` scripts
+  : k6
+  : Sitespeed
+Data Storage 
+  : Warehouse in Clickhouse
+  : Warehouse in Prometheus
+  : Output to file
+Analysis
+  : Manual
+  : Trend Analysis with Duo
+Report
+  : Manual
+  : Grafana charts
+  : MR Comment
+  : Slack Report
+```
+
+Things should be easy to add to each of these categories. A user of the Platform should be able to orchestrate a workflow using any combination from these categories.
+
+For example:
+
+```mermaid
+
+timeline
+title Pre-GA Stress Testing
+Environment 
+  : Provision an isolated lab environment with GitLab Environment Toolkit (GET)
+Write/Run Tests
+  : k6
+Data Storage
+  : Warehouse in Prometheus
+Analysis
+  : Manual
+Report 
+  : Manual
+```
+
 ### `k6` (Currently, GitLab Performance Tool)(GPT)
 
 [The sub-document specifically for `k6`](./k6.md).
@@ -64,6 +118,8 @@ We will accomplish this with well-encapsulated tools, which can be orchestrated 
 ### SiteSpeed
 
 ### Component Performance Testing (CPT)
+
+
 <!--
 This section should contain enough information that the specifics of your
 change are understandable. This may include API specs (though not always
