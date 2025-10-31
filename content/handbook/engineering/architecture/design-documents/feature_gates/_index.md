@@ -79,7 +79,7 @@ The framework is designed to meet modern software delivery needs-including multi
 ### Key Characteristics
 
 - **Centralized Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
-- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments.
+- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments as well as fault tolerance via local caching.
 - **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
 - **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
 - **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
@@ -89,7 +89,7 @@ The framework is designed to meet modern software delivery needs-including multi
 ### Deployment Overview
 
 The **Feature Gates Control Plane** operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants.
-Each instance/tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. While using **Local Gate Proxies** for caching and isolation, yet all gate definitions, signing, and updates originate from the same central service.
+Each instance/tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. While using **Local Gate Proxies** for caching and isolation, yet all gate definitions, signing, and updates originate from the same central service. The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
 
 ```mermaid
 flowchart TB
@@ -666,10 +666,10 @@ This is where Feature Gates enhance this model by making each Cell operationally
   2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
   3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
   4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Beta stage.
-  5. Operator enables feature category in Switchboard.
+  5. The Customer's instance Admin enables feature category in Switchboard (e.g. Opt-in action).
   6. Configuration deploys to tenant (immediate or maintenance window).
-  7. The customer's GitLab admin sees new features in Admin Panel (Feature Preview).
-  8. Admin selectively enables desired features.
+  7. The customer's instance admin sees new features in Admin Panel (Feature Preview).
+  8. The Customer's instance admin selectively enables desired features.
   9. Features become available to end users with appropriate non-GA warnings.
 
 ## Success Metrics
