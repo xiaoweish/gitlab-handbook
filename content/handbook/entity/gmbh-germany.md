@@ -166,8 +166,8 @@ Automatic enrollment for all team members.
 
 <summary>Coverage & Key Features</summary>
 
-* Death benefit: 1x annual salary (max ‚Ç¨500,000)  
-* Dismemberment benefit: 2x annual salary for 100% claim (max ‚Ç¨1,000,000)  
+* Death benefit: 1x annual salary (max EUR 500,000)  
+* Dismemberment benefit: 2x annual salary for 100% claim (max EUR 1,000,000)  
 * Global coverage for work and personal accidents  
 * Tax-efficient structure (premiums taxed only on claims)  
 * Review the Group Personal Accident Flier ([German](https://drive.google.com/file/d/19bK96bs9L1fXJORqjeFQNZ5I2sTmIQG_/view?usp=sharing) | [English](https://drive.google.com/file/d/1k0DhHjTjEIpharDYeXuM-HPVnTn2iY5J/view?usp=sharing)) for additional details
