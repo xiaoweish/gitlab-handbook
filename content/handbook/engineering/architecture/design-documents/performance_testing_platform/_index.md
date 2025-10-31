@@ -33,10 +33,9 @@ This document lays out the broad vision and requirements of the platform, with s
 
 [We know that "Performance Issues" are a contributing factor the amount of Work Minutes spent on Incidents](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3954).
 
-We also know that the current state of self-service for Performance Testing is not ideal. [Performance Enablement still receives Requests for Help (RFH) from teams](https://gitlab.com/groups/gitlab-org/quality/-/epics/201) to advise on and participate in performance testing. These teams usually have an idea of what they need to do, and a plan, but need assistance in provisioning an environment, configuring the test tool, and sometimes executing or analyzing the data.
+We also know that the current state of self-service for Performance Testing is not ideal. [Performance Enablement still receives Requests for Help (RFH) from teams](https://gitlab.com/groups/gitlab-org/quality/-/epics/201) to advise on and participate in performance testing. 
 
-Needing to engage the team directly represents a self-service failure.
-
+These teams usually have an idea of what they need to do, and a plan, but need assistance in provisioning an environment, configuring the test tool, and sometimes executing or analyzing the data. Needing to engage the team directly for guidance or direct work, represents a failure to provide adequate self-service options, and creates a bottleneck in forward progress.
 
 ### Goals
 
@@ -58,11 +57,9 @@ List the specific goals / opportunities of the document.
 
 Performance Enablement will create a **Performance Testing Platform**. This is the culmination of our work, the destination we're iterating towards. The **Platform** will allow us to simplify complex performance testing tasks for GitLab Team Members, like "how do I performance test in my local?" or "how do I stress test my component before GA?"
 
-We will accomplish this with well-encapsulated tools, which can be orchestrated together to solve these complex tasks. Performance Enablement can maintain common orchestrations as Paved Roads, but the composability of the tools will also allow teams to easily and quickly self-service via lightly customizing those Paved Roads, or contributing their own.
+When we [analyzed areas of improvement for Performance Enablement Requests For Help (RFH)](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3801), we identified some key repeated themes in the requests and the work required from Performance Enablement to execute the RFH. 
 
-## Design and implementation details
-
-
+The following is non-exhaustive:
 
 ```mermaid
 
@@ -91,6 +88,19 @@ Report
   : Slack Report
 ```
 
+Developers intuit the need for each individual category, but often need additional assistance with the implementation of one or more of them. Most commonly:
+
+- Provisioning and configuring a lab environment to prepare it for testing.
+- Assistance with, or offloading of, the cognitive load of selecting, configuring, and writing tests for a specific test tool to accomplish the team's use case ("stress testing", "replicate a performance issue for deeper analysis", "benchmarking").
+
+Both of these categories require interfacing with complex and specialized tools, and while documentation is provided, that approach proves to be an inadequate layer of abstraction to mitigate the cognitive load.
+
+We must provide them more active and effective abstraction in the form of tooling, without constraining their ability to bypass that abstraction when necessary.
+
+We will accomplish this with well-encapsulated components, which can be orchestrated together to solve these complex tasks. Performance Enablement can maintain common orchestrations as Paved Roads, but the composability of the components will also allow teams to easily and quickly self-service via lightly customizing those Paved Roads, or contributing their own.
+
+## Design and implementation details
+
 Things should be easy to add to each of these categories. A user of the Platform should be able to orchestrate a workflow using any combination from these categories.
 
 For example:
@@ -110,6 +120,10 @@ Analysis
 Report 
   : Manual
 ```
+
+TODO/Questions:
+- Some of the tools that we would want to incorporate are not owned by this team (e.g. GET), discuss that fact. Complexities of GET and challenges with the cognitive load of environment provisioning are not unique to us, this is a topic where we may be a stakeholder to another project.
+- Leveraging a model at the platform level (like how Dedicated has the tenant model) and the ability to translate generic model level needs into implementations by the tool. (ex: GPT accepts a Platform Test Model from the Platform that requests ".com level traffic", translates that into a k6-specific configuration that is curated and maintained to reflect current .com level traffic. User could also copy that profile and modify it and use that, or build their own entirely from scratch and provide it.)
 
 ### `k6` (Currently, GitLab Performance Tool)(GPT)
 
