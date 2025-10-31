@@ -17,7 +17,7 @@ The following people are [stable counterparts](/handbook/leadership/#stable-coun
 
 ## Vision
 
-The Duo CLI group is focused on developing GitLab Duo CLI as an agentic command-line interface that enables developers to interact with GitLab's DevSecOps platform using natural language. Our goal is to streamline developer workflows by bringing AI-powered assistance directly to the terminal, where developers spend much of their time.
+The Duo CLI group is focused on developing GitLab Duo CLI as an AI-powered command-line interface that enables developers to interact with GitLab's DevSecOps platform using natural language. Our goal is to streamline developer workflows by bringing AI-powered assistance directly to the terminal, where developers spend much of their time.
 
 ## Internal Processes
 
@@ -45,43 +45,63 @@ The Duo CLI will provide the following core capabilities:
 - **Repository Operations**: Git operations enhanced with AI assistance -->
 
 
+## Active Work, Resources & Links
+
+Find all the information, active work, and communication channels for the Duo CLI project:
+
+
+### Development Resources
+
+- **Repository**: [GitLab Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/tree/main/packages/cli?ref_type=heads)
+- **Issue Tracker**: [Duo CLI Active Work](https://gitlab.com/groups/gitlab-org/-/boards/9839597?epic_id=3743089)
+- **Epic**: [Duo CLI Development Epic](https://gitlab.com/groups/gitlab-org/-/epics/19070)
+
+
 ### Communication Channels
 
 - **Slack**: `#f_duo_cli` 
-- **Project Epic**: [Duo CLI Project](https://gitlab.com/groups/gitlab-org/-/epics/19070)
-
+- **Leave us feedback in an issue**: [Duo CLI Feedback Epic](https://gitlab.com/groups/gitlab-org/-/epics/19806)
 ## Dogfooding
 
 The Duo CLI is currently in the dogfooding phase, where GitLab team members are using and testing the tool internally to validate functionality and gather feedback before broader release.
 
-### Getting Started with Dogfooding
+#### [Dogfooding Duo CLI Epic](https://gitlab.com/groups/gitlab-org/-/epics/19806)
 
-<!-- TODO: Add step-by-step setup instructions -->
+#### Getting Started
 
-### Providing Feedback
+Install the latest version of Duo CLI with npm and run it using your GitLab personal access token:
 
-During the dogfooding phase, we encourage all participants to:
+**Note:** You'll need to generate an API-scope Personal Access Token:
 
-- Report bugs and issues in our issue tracker
-- Share feedback on user experience and workflow integration
-- Suggest new features or improvements
-- Document use cases and success stories
+1. Click your GitLab profile
+2. Click **Preferences**
+3. Click **Personal Access Tokens** in the navigation
+4. Create a new Personal Access Token with `api` scope
 
-Your feedback is crucial for shaping the final product and ensuring it meets developer needs.
 
-## Useful Links
+#### Installation
 
-### Documentation and Resources
+**Run the following in any terminal:**
+```bash
+npm i -g @gitlab/duo-cli
+GITLAB_TOKEN="<PAT token with API scope>" 
+duo
+```
 
-- [GitLab CLI Documentation](https://docs.gitlab.com/ee/editor_extensions/gitlab_cli/) (existing GitLab CLI)
+### Help us shape Duo CLI by Providing Feedback
 
-### Development Resources
+We're collecting feedback to make the CLI effective for GitLab team members. Please test core development workflows like:
 
-- **Repository**: [gitlab-org/editor-extensions/duo-cli](https://gitlab.com/gitlab-org/editor-extensions/duo-cli) (planned)
-- **Issue Tracker**: [Duo CLI Issues](https://gitlab.com/gitlab-org/editor-extensions/duo-cli/-/issues) (planned)
-- **Epic**: [Duo CLI Development Epic](https://gitlab.com/groups/gitlab-org/-/epics/TBD) (planned)
+- **Code tasks**: Generation, explanation, refactoring, debugging, test writing
+- **GitLab workflows**: MR reviews, issue analysis, CI/CD debugging, security reviews  
+- **Advanced scenarios**: Multi-file changes, architecture planning, large codebases
+
+**Feedback Categories:**
+- **Bugs**: Use bug template for crashes, errors, performance issues
+- **Features**: Use feature template for missing capabilities or enhancements
+- **Usability**: Report confusing workflows, unclear errors, documentation gaps
+- **Success Stories**: Share what works well and productivity wins
 
 
 ---
-
 *Note: This page documents the Duo CLI initiative which is currently in early development phases. Information will be updated as the project progresses.*
