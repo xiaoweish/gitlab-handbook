@@ -12,7 +12,7 @@ For more details about the vision for this area of the product, see the
 
 ### Team members
 
-{{< team-by-manager-role role = "Engineering Manager(.*)Plan:Project Management" team = "Project Management">}}
+{{< team-by-manager-slug manager="midhir">}}
 
 ### Stable counterparts
 
