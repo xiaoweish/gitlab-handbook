@@ -63,7 +63,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
 - SFDC Reports/Dashboards
 - Regional Sales Support
 - GTM Rules of Engagement
-- Quarterly Bokking Reviews
+- Quarterly Booking Reviews
 - Account & Territory Segmentation
 - Territory launch
 - Policies/Guidelines
