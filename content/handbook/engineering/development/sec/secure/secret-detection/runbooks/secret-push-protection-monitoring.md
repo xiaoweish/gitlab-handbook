@@ -38,9 +38,9 @@ sequenceDiagram
     Gitaly->>+Gitaly: PreReceiveHook
     Gitaly->>+Rails: grpc
     Note over Gitaly, Rails: invokes /internal/allowed endpoint
-    Rails->>+Rails: GitLab::GitAccess
-    Rails->>+Rails: EE::GitLab::Checks::ChangesAccess
-    Note over Rails: runs Gitlab::Checks::SecretsCheck
+    Rails->>+Rails: Gitlab::GitAccess
+    Rails->>+Rails: EE::Gitlab::Checks::ChangesAccess
+    Note over Rails: runs Gitlab::Checks::SecretPushProtection::SecretsCheck
     break when special commit message flag is found
         Rails->>+Gitaly: push check skipped
         Gitaly->>+Workhorse/GitLab Shell: outcome of push
