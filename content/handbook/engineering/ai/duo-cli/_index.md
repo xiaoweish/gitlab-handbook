@@ -7,13 +7,13 @@ description: "We are building an intelligent command-line interface that brings 
 
 ### Group members
 
-{{< group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas >}}
+{{&lt; group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas &gt;}}
 
 ### Stable counterparts
 
 The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Duo CLI group:
 
-{{< group-by-slugs mcorren sam_reiss >}}
+{{&lt; group-by-slugs mcorren sam_reiss &gt;}}
 
 ## Vision
 
@@ -33,22 +33,9 @@ The Duo CLI is currently in the Dogfooding phase. Our development approach follo
 | Beta | Beta Release | 📋 Planned |
 | GA | General Availability | 📋 Planned |
 
-<!-- ### Core Capabilities (Planned)
-
-The Duo CLI will provide the following core capabilities:
-
-- **Project Management**: Create, manage, and navigate GitLab projects and repositories
-- **Issue Management**: Create, update, and track issues using natural language
-- **Merge Request Workflows**: Streamline MR creation, review, and management
-- **CI/CD Operations**: Monitor pipelines, trigger builds, and manage deployments
-- **Code Analysis**: Perform code reviews, security scans, and quality checks
-- **Repository Operations**: Git operations enhanced with AI assistance -->
-
-
 ## Active Work, Resources & Links
 
 Find all the information, active work, and communication channels for the Duo CLI project:
-
 
 ### Development Resources
 
@@ -56,18 +43,21 @@ Find all the information, active work, and communication channels for the Duo CL
 - **Issue Tracker**: [Duo CLI Active Work](https://gitlab.com/groups/gitlab-org/-/boards/9839597?epic_id=3743089)
 - **Epic**: [Duo CLI Development Epic](https://gitlab.com/groups/gitlab-org/-/epics/19070)
 
-
 ### Communication Channels
 
-- **Slack**: `#f_duo_cli` 
+- **Slack**: `#f_duo_cli`
+
 - **Leave us feedback in an issue**: [Duo CLI Feedback Epic](https://gitlab.com/groups/gitlab-org/-/epics/19806)
+
 ## Dogfooding
 
 The Duo CLI is currently in the dogfooding phase, where GitLab team members are using and testing the tool internally to validate functionality and gather feedback before broader release.
 
-#### [Dogfooding Duo CLI Epic](https://gitlab.com/groups/gitlab-org/-/epics/19806)
+### Dogfooding Duo CLI Epic
 
-#### Getting Started
+[Dogfooding Duo CLI Epic](https://gitlab.com/groups/gitlab-org/-/epics/19806)
+
+### Getting Started
 
 Install the latest version of Duo CLI with npm and run it using your GitLab personal access token:
 
@@ -78,13 +68,13 @@ Install the latest version of Duo CLI with npm and run it using your GitLab pers
 3. Click **Personal Access Tokens** in the navigation
 4. Create a new Personal Access Token with `api` scope
 
-
-#### Installation
+### Installation
 
 **Run the following in any terminal:**
+
 ```bash
 npm i -g @gitlab/duo-cli
-GITLAB_TOKEN="<PAT token with API scope>" 
+GITLAB_TOKEN="&lt;PAT token with API scope&gt;" 
 duo
 ```
 
@@ -93,15 +83,16 @@ duo
 We're collecting feedback to make the CLI effective for GitLab team members. Please test core development workflows like:
 
 - **Code tasks**: Generation, explanation, refactoring, debugging, test writing
-- **GitLab workflows**: MR reviews, issue analysis, CI/CD debugging, security reviews  
+- **GitLab workflows**: MR reviews, issue analysis, CI/CD debugging, security reviews
 - **Advanced scenarios**: Multi-file changes, architecture planning, large codebases
 
 **Feedback Categories:**
+
 - **Bugs**: Use bug template for crashes, errors, performance issues
 - **Features**: Use feature template for missing capabilities or enhancements
 - **Usability**: Report confusing workflows, unclear errors, documentation gaps
 - **Success Stories**: Share what works well and productivity wins
 
-
 ---
+
 *Note: This page documents the Duo CLI initiative which is currently in early development phases. Information will be updated as the project progresses.*
