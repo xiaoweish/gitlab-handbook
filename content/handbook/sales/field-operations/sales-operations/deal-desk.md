@@ -35,15 +35,29 @@ The Deal Desk team's mission is to streamline the opportunity management process
 
 ### What We Do
 
-- Sales Support
-- Troubleshooting Quote Configuration
-- Complex/Non-standard Deal Structure
-- Deal Structure Approval Guidance
-- Month End / Quarter End Reconciliation
+**Quoting**
+
+- Ensure deal structure aligns with booking policies and compliance requirements
+- Build and validate complex quotes within SFDC/Zuora
+- Review and process standard quotes for accuracy
+- Audit quote approvals and workflow routing
+- Support Private Offer creation in AWS and GCP
+
+**Bookings**
+
+- Review and approve opportunities in Stage 7 based on Quote data and Booking Requirements
+- Validate or override Opportunity Booking metrics (ARR, Amount/TCV, Recurring Amount, ProServ Amount)
+- Ensure booking information accurately reflects final deal terms and system updates
+- Month-end close duties
+
+**Field Sales Support**
+
+- Provide pre- and post-sales system support related to quotes, contracts, opportunities, and bookings
+- Collaborate with cross-functional teams (Billing & AR, Legal, Ecosystems, Fulfillment) to resolve quote or booking discrepancies
 
 #### Out of Scope
 
-- Standard Quote Creation
+- Standard Quote Creation: Sales is expected to be able to create standard Quotes in Zuora CPQ without Deal Desk assistance. Please refer to the [Field Quote Studio](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49?lfrm=srp.0) for more information on quoting in Zuora CPQ.
 - Opportunity Creation
 - Forecast Management
 - RFP/Vendor Form Responses
@@ -51,7 +65,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
 
 ### Who and Where We Are
 
-#### Regional Support
+#### Regional Deal Desk Support
 
 The Deal Desk team is located around the world and will be available during standard business hours within most regions. We operate under a Regional Support Model, meaning, each region (EMEA/APAC/AMER) will receive support from a dedicated regional team of Deal Desk Specialists and Analysts.
 
@@ -102,7 +116,7 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 - **Deal Desk Strategist:** Shane Winnyk
 - **Deal Desk Analyst:** Casey Jordan
 - **Deal Desk Analyst:** Sam Tang
-- **Deal Desk Specialist:** A'Jah Watts
+- **Deal Desk Analyst:** A'Jah Watts
 
 ---
 
@@ -115,7 +129,7 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 - **Deal Desk Analyst:** Ariele Scheffel
 - **Deal Desk Analyst:** Dominik Škofić
 - **Deal Desk Analyst:** Holly Yeomans
-- **Deal Desk Specialist:** Olga Kwiatek
+- **Deal Desk Analyst:** Olga Kwiatek
 
 ---
 
@@ -901,21 +915,23 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 - Scoped/Custom Services must always be quoted on a standalone opportunity, separately from any subscription products SKUs. (i.e.; You may NOT sell a 12 month SaaS Ultimate SKU on the same quote/ opportunity as Scoped/Custom Services).
 - Create a New Business Opportunity and select "Professional Services Only" under "Opportunity Record Type."
 - Create a new subscription quote under the Professional Services opportunity by following the steps above under "new Subscription Quote."
-  - **If the SOW contains purely Professional Services**, select the "GitLab Service Package" SKU. Update the price to reflect the total price on the SOW. **DISREGARD DISCOUNT APPROVALS**.
+  - **If the SOW contains purely Professional Services**, select the applicable Gitlab Custom Service SKU:
+    - **Custom Service Package - Fixed Fee ($330 per hour)**: This SKU is to be used when we plan to invoice a customer upfront for a Fixed Fee price that has been scoped with a Services Engagement Manager, based on a set $330/hour bill rate. As a best practice, any negotiated and approved discounts on this SKU should be structured in a way that supports discounting the full List Price of the SOW to a maximum of two (2) decimal places. 
+    - **Custom Service Package - Hourly T&M**: This SKU is to be used when we plan to invoice a customer monthly for the hours consumed on a project that has been scoped with a Services Engagement Manager - Time & Materials. This is not the same as our Fixed Fee structure, which is when we invoice a customer for a fixed price up front based on predetermined scope & hours. 
   - **If the SOW contains purely Education Services**, select the matching training and/or certification SKUs. Update the price to reflect the total price on the SOW. If you cannot find a match, use the `Custom PS Education Services` SKU.
   - **If the SOW contains a mixture of Professional Services and Education Services**, two separate quotes should be created under the same opportunity.
-    - Create one quote using the `GitLab Service Package` SKU and reflect the Time and Materials value from the SOW.
-    - Create a second quote using the matching training/certification SKU(s).
+    - Create one quote using the correct Gitlab Custom Service SKU (Custom Service Package - Fixed Fee ($330 per hour) or Custom Service Package - Hourly T&M) and reflect the List Price and any approved Discounts for this portion of the Services in the SOW.
+    - Create a second quote using the matching Training/Certification/Education Services SKU(s).
     - The sum of the values from these two quotes should equal to the total price on the SOW. **Note: Once this second quote is added, it is likley to overwrite the "Professional Services Value" field against the opportunity. Please ensure that this field continues to reflect the sum of both quotes, in line with the overall SOW.**
   - To determine which portion of the SOW is for Professional Services vs. Education Services, note the following: Education and Services are split out on the SOW in separate sections. The Education portion would display standard SKU names such as "CI/CD Training" and "Admin Training" and will contain a total cost for the full Education portion. The Services portion would be custom, but would often denote "Time and Materials" or "PS Hours" and will contain a total cost for the full Services Portion.
 
-**Note: You do not need to submit the quote for Custom services for approval.** Approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y). The SAE/AE remains responsible for obtaining any approvals required. As well as discounts in price, this also includes increased payment terms. Once approved, the SOW will be sent to the customer for signature, not the quote/order form.
+**Note:** Please set up any custom services SKUs on a Quote in SFDC **before** sending a Statement of Work for signature. This will help alleviate issues on the backend when incorrect SKUs are set up or discounts are negotiated in a manner that is difficult for us to include in Zuora CPQ. For example, Zuora CPQ discounts are limited to 2 decimal points at the Quote level. This means discounts should be included in a SOW that aligns with how our Quoting system operates. Approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y). The SAE/AE remains responsible for obtaining any approvals required. As well as discounts in price, this also includes increased payment terms. Once approved, the SOW will be sent to the customer for signature, not the quote/order form.
 
 - To gain support from the Professional Services team with a Custom SOW, initiate a scoping issue using the [Services Calculator](https://services-calculator.gitlab.io/) and work with a Professional Services [Engagement Manager](/handbook/customer-success/professional-services-engineering/engagement-mgmt/).
 
 ##### Before submitting a Scoped/Custom Education or Professional Services Opportunity for Closure
 
-- Ensure that a supporting Quote object has been created with the amount matching the SOW amount (as per above)
+- Ensure that a supporting Quote object has been created with the correct SKU and the amount matching the SOW amount (as per above).
 - Please note that the following items must be attached to the opportunity before it can be Closed Won:
   - SOW signed by **both the customer and GitLab's VP, Revenue Accounting**
   - Cost Estimate (COGS) spreadsheet (Link provided by the PS team)
@@ -1264,7 +1280,7 @@ Deal Desk manages AWS and GCP Private Offer creation and acceptance.
 - **All Private Offer requests must be made by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.** All Private Offer requests must include the following information:
   - Customer's AWS or GCP Billing ID
   - Customer Contact name and email address
-  - Alliance margin
+  - For MCPO/CPPO Add-On Opportunities on the Legacy Standard Product Catalog Only: Because these Quotes have yet to migrate to the new Ecosystem Product Catalog with a separate Partner Margin identified on the Quote, please confirm the Partner Margin in the Private Offer Case request. Failure to do so may delay processing.
   - For GCP deals Mode of payment(Prepay or Postpay) should be confirmed when making a private offer request
     - Note: This contact must have the necessary permissions to accept the Private Offer in the marketplace
 - After a Private Offer request is made, Deal Desk will review the request and confirm the quote is tagged appropriately for AWS/GCP and confirm the Order Form acceptance section also includes AWS or GCP marketplace language.
