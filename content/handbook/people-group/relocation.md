@@ -252,7 +252,7 @@ The steps our People Operations Team member team uses to support relocations to 
 OR
 - Capped amount: 1800 INR per month
 
-1. Once this has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1dMn6AFmOGPlblIaoe6xh6tkofd5wV1RpPmntvCEx9HY/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
+1. Once this has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1XQP4egCO2nn9Pj0_ssnbhIPozwRcqOLTljdiBcJcC8o/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
 1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) [the provident fund allowance](https://docs.google.com/document/d/1udloho6hDH10zCFPt_lj0glVbAUWYlwCpcWzvIWsyFc/edit?tab=t.0) will need to get updated in addition to the usual process.
 
 #### Germany
