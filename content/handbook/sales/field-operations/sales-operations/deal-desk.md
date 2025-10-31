@@ -55,7 +55,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
 - Provide pre- and post-sales system support related to quotes, contracts, opportunities, and bookings
 - Collaborate with cross-functional teams (Billing & AR, Legal, Ecosystems, Fulfillment) to resolve quote or booking discrepancies
 
-#### Out of Scope
+**Out of Scope**
 
 - Standard Quote Creation: Sales is expected to be able to create standard Quotes in Zuora CPQ without Deal Desk assistance. Please refer to the [Field Quote Studio](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49?lfrm=srp.0) for more information on quoting in Zuora CPQ.
 - Opportunity Creation
@@ -63,9 +63,9 @@ The Deal Desk team's mission is to streamline the opportunity management process
 - RFP/Vendor Form Responses
 - Customer / Partner facing communication
 
-### Who and Where We Are
+### Regional Availability
 
-#### Regional Deal Desk Support
+**Regional Deal Desk Support**
 
 The Deal Desk team is located around the world and will be available during standard business hours within most regions. We operate under a Regional Support Model, meaning, each region (EMEA/APAC/AMER) will receive support from a dedicated regional team of Deal Desk Specialists and Analysts.
 
@@ -81,7 +81,7 @@ Support will be provided based on the following business hours in the respective
 | EMEA          | 8:00AM to 5:00PM (GMT)   |
 | AMER / LATAM  | 7:00AM to 5:00PM (PT)    |
 
-##### Support Model - Public Holidays, Friends & Family Days
+**Support Model - Public Holidays, Friends & Family Days**
 
 Our regional teams do not operate on a 24/7 support model. If your request is submitted after 4:30PM local time, or outside of standard support hours, it may not be reviewed until the following business day. The only exceptions for this are End of Month/End of Quarter. Support hours and availability will be shared in advance of high volume periods through #field-fyi.
 
@@ -89,26 +89,26 @@ Regional Teams observe all local Public/Federal Holidays. There will be no cover
 
 The team also participates in Family & Friends day - there will be very limited coverage on these days.
 
-It is the responsiblity of the Sales team to plan ahead and submit requests prior to regional holidays.
+It is the responsibility of the Sales team to plan ahead and submit requests prior to regional holidays.
 
-#### Regional Structure
+### Regional Structure
 
-As of 2025-08-15, the Deal Desk team is structured as follows:
+As of 2025-10-31, the Deal Desk team is structured as follows:
 
-## Global Leadership
+#### Global Leadership
 
 - **Sr Director, Deal Desk:** Carli Nodari
 
 ---
 
-## Global Process Owners (GPO)
+#### Global Process Owners (GPO)
 
 - **Manager, Deal Desk GPO:** Chris Hannigan
 - **Manager, Deal Desk GPO:** Megan Sykes
 
 ---
 
-## AMER & Public Sector
+#### AMER & Public Sector
 
 - **Manager, Deal Desk:** Haley Nolan
 - **Deal Desk Strategist:** Prathyusha Lakshmipuram
@@ -120,7 +120,7 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 
 ---
 
-## EMEA
+#### EMEA
 
 - **Manager, Deal Desk:** Alessandra Pianti
 - **Deal Desk Strategist:** Tomke Costello
@@ -133,7 +133,7 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 
 ---
 
-## APAC & Japan
+#### APAC & Japan
 
 - **Senior Manager, Deal Desk:** Guru Kannan
 - **Deal Desk Strategist:** Kriti D'Souza
@@ -173,7 +173,7 @@ In case of a specific opportunity or quote related question please Request Suppo
 
 Deal Desk process updates and announcements will be communicated via #field-fyi, #sales and #sales-support Slack channels.
 
-## Deal Desk Office Hours
+### Deal Desk Office Hours
 
 **Weekly Deal Desk Office Hours are scheduled as follows:**
 
@@ -528,12 +528,11 @@ H.  **Order Form Generation**
 
 - If no discounts or special terms are requested, click "Generate PDF."
 - If the deal contains discounts that require approval, please submit the quote for approval using the button on the quote. The quote must be approved before the PDF can be generated.
-- **Order Form Manual Edits**
-  - Please note that Sales reps may only generate PDF versions of the Order Form. If you require special wording or other manual edits, please make the request by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.
+- Order Form Modifications: Please note that Sales reps may only generate PDF versions of the Order Form. If you require any changes to the standard Order Form language, please make the request by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
-H.  **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
+#### **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
 
 - Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
@@ -774,7 +773,7 @@ Customers and partners may wish to transact an add-on opportunity ahead of their
 
 When creating a reseller-direct (i.e., one-tier reseller) quote, the `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). There are a few additional requirements specific to reseller-direct quotes:
 
-- **Resale Partner** = Reseller's SFDC account
+- **Resale Partner** = Reseller's SFDC account (Note for AWS or GCP transactions, this Field should include AWS or GCP as the Marketplace hyperscaler. For CPPO or MCPO deals through AWS or GCP, the reseller is added to the MCPO,CPPO, or DSOR Partner Field)
 - **Distributor** = Blank (do not populate)
 - **Quote Template** = Authorized Reseller Quote Template
 - **Invoice Owner** = Reseller's billing account
@@ -790,7 +789,7 @@ Learn more by reviewing the [Ecosystems Program & Quoting Guide](https://gitlab.
 
 - AWS, GCP, and OEM Partner quotes are built similarly to reseller-direct quotes in that the Resale Partner must be populated with the Hyperscaler Cloud Partner's SFDC account and the Invoice Owner/Invoice Owner Contact reflect the Hyperscaler Cloud Partner's billing account/contact. However, these deals do NOT require use of the "(Ecosystem)" SKUs, and the quote template used should be the standard template.
 
-Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
+Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/67c8781694b3e7f4cf88794a?lfrm=srp.0#1) for further information.
 
 ##### Distributor Quotes
 
@@ -897,21 +896,21 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 
 ##### Creating a Professional Services Quote for Standard Services
 
-- Standard services are those for which a SKU exists in Zuora CPQ.
-- Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12 month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor led training offering(s).)
-- For Standard Services, a signed Order Form is sufficient to book the deal. (Note, some customers may also require issuance of a PO)
-- Effective 2025-08-06, if you are selling services through a Channel Partner, you must use the service SKU with "(Ecosystem)" in the SKU name (i.e. "GitLab CI/CD Training - Onsite (Ecosystem)").
-- More information on [Professional Services SKUs](https://about.gitlab.com/services/catalog/)
+- If you are selling a standard PS SKU, this is a templated package with a set scope and number of hours associated to the deliverables that informs off-the-shelf pricing. This does not require any custom scoping or additional SOW terms. The SKU should be added to the Quote in Zuora and included on the Order Form. 
+- Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12-month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor-led training offering(s)).
+- For Standard Services, a signed Order Form is sufficient to book the deal. Note: Some customers may also require the issuance of a PO. 
+- Effective August 06, 2025, if you are selling services through a Channel Partner, you must use the service SKU with “(Ecosystem)” in the SKU name (i.e., “GitLab CI/CD Training - Onsite (Ecosystem)”).
+- For more information on Professional Services SKUs please see the [GitLab Services Catalog](https://about.gitlab.com/services/catalog/)
 
 ##### Before submitting a Standard Services Opportunity for Closure
 
-- For standard professional services SKUs, only a signed order form is required.
+- For standard professional services SKUs, only a signed Order Form is required.
 
 ##### Creating a Professional Services Quote for Scoped/Custom Education or Services
 
 **General Quoting Instructions**
 
-- Scoped/Custom Education or Services are those that require consultation with the Professional Services team, and require a custom SOW to be drafted and signed by the customer. This includes any Professional Services or Education Services that are not fully prepaid, and any cases where a combination of standard SKU offerings and custom-scoped services are being sold together in a single opportunity.
+- Scoped/Custom Education or Professional Services are those that require consultation with the Professional Services team, and require a custom SOW to be drafted and signed by the customer. This includes any Professional Services or Education Services that are not fully prepaid, and any cases where a combination of standard SKU offerings and custom-scoped services are being sold together in a single opportunity.
 - Scoped/Custom Services must always be quoted on a standalone opportunity, separately from any subscription products SKUs. (i.e.; You may NOT sell a 12 month SaaS Ultimate SKU on the same quote/ opportunity as Scoped/Custom Services).
 - Create a New Business Opportunity and select "Professional Services Only" under "Opportunity Record Type."
 - Create a new subscription quote under the Professional Services opportunity by following the steps above under "new Subscription Quote."
