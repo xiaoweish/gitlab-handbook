@@ -142,9 +142,9 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 **Development**
 
-- **Topology:** Each development environment runs a **local, ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions in isolation without impacting production data or environments.
+- **Topology:** Each development environment runs a **local, ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
 
-- **Maintenance & Updates:** provisioned and updated through build pipelines (e.g. CNG) developer environments. Always reflects the latest state of the main branch.
+- **Maintenance & Updates:** provisioned and updated through build pipelines (e.g. CNG).
 
 **GitLab Multi-tenant SaaS (GitLab.com)**
 
@@ -165,7 +165,7 @@ sequenceDiagram
 
 **GitLab Dedicated**
 
-- **Topology:** The central control plane pushes feature gates as **signed, tenant-scoped configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility (e.g. opt-in for feature gates) and distributes bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
  
 - **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
@@ -181,8 +181,9 @@ sequenceDiagram
     Proxy->>SDK: Serve gate states locally via API or cache
     SDK->>Proxy: Query gate state
     Proxy-->>SDK: Return gate evaluation (ON/OFF/Rules)
-    SDK->>Proxy: Report metrics (optional)
+    SDK->>Proxy: Report metrics
     Proxy->>Switchboard: Periodic metrics sync (aggregated)
+    Switchboard->>FGCS: Periodic meta data sync (aggregated)
 ```
 
 **GitLab Self-managed** - Instances will fall back to packaged default values of the gates for non-GA features.
