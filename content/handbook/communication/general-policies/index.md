@@ -20,11 +20,10 @@ description: "Core policies and guidelines for effective communication at GitLab
 
 #### ❌ Don't:
 - **Use ALL CAPS** - It feels like shouting
-- **Create Private Groups** - For discussions without clear justification
+- **Create Private Groups** - Private Slack groups create noisy pings for everyone in the chat and make discoverability impossible for those not in the chat.
 - **Leave Decisions Undocumented** - Everything important should be written down
 - **Announce Without "Why"** - Always explain the reasoning
 - **Skip Feedback Windows** - Without explanation
-- **Underestimate 1:1s** - Sometimes synchronous communication is most effective
 
 ## Everyone is a Moderator
 
@@ -104,7 +103,7 @@ All information at GitLab falls into one of these categories:
 | Forum | When to Use | Examples |
 |-------|-------------|----------|
 | **Internal Handbook** | Internal-only documentation | Team processes |
-| **External MR/Issue** | No risk, public discussion | Feature proposals |
+| **External MR/Issue** | No risk, public discussion | Feature proposals and company policy that can be public |
 | **Internal MR/Confidential Issue** | Internal discussion needed | Policy changes |
 | **Direct to Manager/Legal** | Risk suspected | Compliance issues |
 | **People Group** | Policy violations, private matters | Performance issues |
