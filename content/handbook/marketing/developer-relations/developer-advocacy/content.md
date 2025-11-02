@@ -83,7 +83,7 @@ We've created a centralized demo hub that brings together all our product tours 
 
 **[Explore the Demo Zone →](https://dap-demo-hub-dac14a.gitlab.io/)**
 
-[![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)](https://dap-demo-hub-dac14a.gitlab.io/#//)
+[![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)](https://dap-demo-hub-dac14a.gitlab.io/)
 
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
