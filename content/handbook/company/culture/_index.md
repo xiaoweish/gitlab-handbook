@@ -73,7 +73,7 @@ Exec Connect events are 60-minute, in-person gatherings held in locations where 
 
 ## How It Works
 - **Coordination:** EBAs (or other designated DRI) manage logistics; the DIB team provides templates, context, and tracking support.
-- **Timing:** November 2025 – January 2026  
+- **Timing:** "Q4 2025 – Q1 2026"  
 - **Format:** 10 min arrival  |  40 min conversation  |  5 min wrap-up  
 - **Budget:** Funded through sponsoring leader and/or DIB (if needed)    
 - **Attendance:** Open to all team members in the area  
@@ -111,7 +111,7 @@ To join, RSVP in the Slack thread and come ready to connect and share.
 ---
 
 ## Questions
-For event coordination or questions, contact your ** EBAs or other designated DRIs**, or the [DIB team] (mailto:dib-team@gitlab.com).
+For event coordination or questions, contact your **EBAs or other designated DRIs**, or the [DIB team] (mailto:dib-team@gitlab.com).
 
 
 ## Other pages related to culture
