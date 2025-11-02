@@ -25,6 +25,7 @@ In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platform
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
 - Existing feature flags in the codebase will not be migrated automatically to the new Feature Gates solution. They will be assessed by the owners and either be removed entirely if expired or not used, converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426) or be replaced by gates as per the guidelines in this document.
+- The proposed solution does not cover Self-Managed or JiHu rollouts. 
 
 ## Motivation
 
@@ -32,16 +33,20 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ### The existing Feature Flag solution
 
-- **Market Limitations**: The GitLab Dedicated product lacks access to progressive delivery, creating inconsistent experiences across our product portfolio.
+GitLab.com currently uses a flipper-based, feature flag solution. Flags are manually controlled via Slack, with GitLab issues used to track the flag through its lifecycle. 
+
+This solution has the following limitations: 
+
+- **Rollout Strategy Limitation**: Without progressive delivery support in GitLab Dedicated, we cannot de-risk feature releases through gradual rollouts, potentially impacting customer experience and our ability to iterate quickly.
 - **Product Limitations**: The lack of integration between technical and business metrics undermines confident, data-driven rollout decisions, ultimately impacting product quality, and business performance.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
-- **Compliance**: Improved user management  and audit logs to simplify compliance workflows.
-- **Technical Lock-in**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling blocks expansion to new architectures.
+- **Compliance**: Limited user management and audit logs adds complexity for Compliance teams.
+- **Language gaps**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling prevents feature flags from being used on new architectures.
 - **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as .com users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
 
 ## Objectives
 
-Empower GitLab teams to deliver safe, controlled, and data-driven feature releases on GitLab SaaS platforms by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
+Empower GitLab teams to deliver safe, controlled, and data-driven feature rollouts on GitLab SaaS platforms by eliminating operational bottlenecks, strengthening security and compliance, and supporting innovation at scale.
 
 ## Requirements
 
@@ -52,7 +57,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 
 **Incident Response & Recovery**
 
-- **Accelerate incident resolution:** Integrate with monitoring tools to correlate errors with feature states and provide instant visibility during incidents.
+- **Accelerate incident resolution:** Integrate with existing observability and monitoring tools to correlate errors with feature states and provide visibility during incidents.
 - **Ensure system resilience:** Enable external control of feature gates independent of the GitLab monolith, ensuring features can be disabled even during system failures.
 
 **Compliance & Governance**
