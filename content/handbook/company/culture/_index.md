@@ -119,7 +119,6 @@ To join, RSVP in the Slack thread and come ready to connect and share.
 
 For event coordination or questions, contact your **EBAs or other designated DRIs**, or the [DIB team] (mailto:dib-team@gitlab.com).
 
-
 ## Other pages related to culture
 
 1. [Diversity, Inclusion and Belonging](inclusion/)
