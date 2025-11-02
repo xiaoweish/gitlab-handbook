@@ -297,76 +297,107 @@ With the introduction of automated workflows, feature releases are now managed v
 
 The framework establishes a feature-centric observability and incident response layer for GitLab SaaS platforms. It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or backend services).
 
-**1. Observability Strategy**
+**Observability Strategy** - Each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
 
-Each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
+  | Platform                      | Observability Setup                                | Data Control                     |
+  | ----------------------------- | -------------------------------------------------- | -------------------------------- |
+  | **GitLab.com**                | Central multi-tenant stack                         | GitLab-managed                        |
+  | **Dedicated**                 | Local stack per tenant                             | Tenant-scoped, GitLab-managed    |
 
-| Platform                      | Observability Setup                                | Data Control                     |
-| ----------------------------- | -------------------------------------------------- | -------------------------------- |
-| **GitLab.com**                | Central multi-tenant stack                         | GitLab                           |
-| **Dedicated**                 | Local stack per tenant                             | Tenant-scoped, GitLab-managed    |
+  The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
 
-The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
+**Federated Aggregation Model** - Feature gate operates through local telemetry storage and global metadata aggregation:
 
-**2. Core Capabilities**
+  | Layer                                   | What It Holds                                                                    | Who Owns It                                   | Purpose                                                                                   |
+  | --------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
+  | **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | Local operators (GitLab SRE, tenant operator) | Fine-grained debugging and performance visibility                                        |
+  | **Local Gate Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (Customer + GitLab Ops)                  | Produces lightweight summaries for the centralized control plane ingestion                                          |
+  | **Centralized control plane (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product                 | Enables trend detection, cross-tenant/cell correlation, and feature-level health scoring |
 
-- **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key operational logs. This dynamic tagging ensures critical context is available for diagnosis:
+To ensure a **secure aggregation path**:
+
+- Only metadata is stored into the centralized control plane - no raw logs or metrics leave tenant boundaries.
+- The centralized control plane has no access to raw telemtry data since it has no access to tenant telemetry stores.
+- Only signed, schema-validated metadata summaries are accepted via the centralized control plane.
+- All metadata is anonymized and auditable, containing no customer-identifying content (e.g. no PII).
+
+**Core Capabilities**
+
+- **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
+
+- **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key rollout changes. This dynamic tagging ensures critical context is available for diagnosis:
   - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
   - For global incidents, states of predefined **high-impact, recently changed, or potentially problematic gates** are captured.
- 
-- **Guarded Rollouts & Kill Switches** - Rollouts are bound to health metrics and alert thresholds. Auto-rollback and kill switches can instantly disable problematic gates without redeploying code.
 
 - **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the centralized control plane for correlation.
 
-**3. Intelligent Alerting & Correlation**
+  The implementation of automatically **generated dashboards and alert templates** relies on the centralized control plane, the single source of truth for all active feature gates. The existing runbook-based dashboard/alert generation processes will query this service at the appropriate configuration compilation point for each platform:
 
-- Alerts are **policy-driven** and **feature-aware**, triggered by anomalies after gate-state changes during rollout workflow.
-- Alert payloads include gate ID, rollout stage, platform, environment, and timestamp.
-- Local observability stacks retain raw alerts, while summarized metadata is exported to the centralized control plane which serves as a global store of:
+  ```mermaid
+  sequenceDiagram
+      autonumber
+
+      participant PM as 🧑‍💼 Product Manager / Engineer
+      participant FGCS as 🌐 Global Control Plane
+      participant SW as 🔐 Switchboard<br/>(Dedicated Policy Layer)
+      participant Proxy as 🏗️ Local Gate Proxy<br/>(Per Tenant)
+      participant RunbooksCI as ☁️ Runbooks CI/CD<br/>(GitLab.com)
+      participant RunbooksRuntime as ⚙️ Runbooks Generator<br/>(Dedicated Tenant)
+      participant Mon as 📊 Grafana / AlertManager<br/>(.com & Dedicated Stacks)
+
+      %% --- Feature Gate Definition ---
+      PM->>FGCS: Define or Update Feature Gate
+      FGCS->>FGCS: Update metadata (stage, owner, metrics, rollout rules)
+      FGCS->>SW: Push signed tenant-scoped bundles
+
+      %% --- .COM Static Path ---
+      RunbooksCI->>FGCS: Pull gate list via control plane Metadata API (compile-time)
+      RunbooksCI->>RunbooksCI: Generate dashboards & alert templates
+      RunbooksCI->>Mon: Deploy dashboards & alert rules (.com)
+      Mon-->>FGCS: Emit telemetry summaries (health, adoption)
+
+      %% --- Dedicated Runtime Path ---
+      SW->>Proxy: Deliver tenant-scoped signed bundle
+      Proxy->>RunbooksRuntime: Expose gate metadata for runtime compilation
+      RunbooksRuntime->>RunbooksRuntime: Generate dashboards & alerts (per tenant)
+      RunbooksRuntime->>Mon: Deploy to tenant-local observability stack
+      Mon-->>Proxy: Send metrics + alert summaries
+      Proxy-->>SW: Aggregate telemetry summaries
+      SW-->>FGCS: Forward anonymized metadata to FGObs
+
+      %% --- Gate Retirement ---
+      FGCS->>RunbooksCI: Mark retired gates in metadata API
+      RunbooksCI->>Mon: Trigger cleanup (remove old dashboards/alerts)
+      FGCS->>SW: Push "retired" bundle updates to tenants
+      RunbooksRuntime->>Mon: Cleanup dashboards & alerts for retired gates
+  ```
+
+- **Intelligent Alerting & Correlation** - Alerts are **policy-driven** and **feature-aware**, triggered by anomalies after gate-state changes during rollout workflow and alert payloads include gate ID, rollout stage, platform, environment, and timestamp. 
+
+  Local observability stacks retain raw alerts, while summarized metadata is exported to the centralized control plane which serves as a global store of:
 
   - Gate-level alert counts and severities
   - Version and rollout metadata
   - Correlation timestamps and anomaly scores
 
-The centralized control plane runs a correlation engine that detects patterns such as multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows.
+  The centralized control plane runs a correlation engine that detects patterns across multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows (e.g. incident.io).
 
-**4. Error Correlation & Diagnostics**
+- **Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisnms to establish consistent, lightweight correlation primitives across all telemetry types:
 
-Feature gates establish consistent, lightweight correlation primitives across all telemetry types:
+  | Mechanism                   | Description                                                                                              |
+  | --------------------------- | -------------------------------------------------------------------------------------------------------- |
+  | **Auto-Annotations**        | Gate toggles automatically create Grafana/Kibana annotations for temporal correlation                    |
+  | **Configuration Snapshots** | Records complete gate configurations at each deployment or significant changes (e.g., GA, rollback)       |
+  | **Audit Logs**              | Immutable records of all gate changes (who, what, when, where) for compliance                            |
 
-| Mechanism                   | Description                                                                                              |
-| --------------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Contextual Gate Tags**    | Embeds gate state into logs, traces, and metrics upon significant change                                 |
-| **Auto-Annotations**        | Gate toggles automatically create Grafana/Kibana annotations for temporal correlation                    |
-| **Configuration Snapshots** | Records complete gate configurations at each deployment or significant change (e.g., GA, rollback)       |
-| **Audit Logs**              | Immutable records of all gate changes (who, what, when, where) for compliance                            |
+  In an **error triage workflow**, engineers (e.g. feature groups or on-call) would:
 
-**Triage Workflow**
+  - Inspect error logs and traces enriched with gate metadata.
+  - Review recent gate-change and audit entries.
+  - Compare configuration snapshots to verify correlation.
+  - Roll back or adjust rollout policy via centralized control plane or local proxy.
 
-In case of an error, engineers (e.g. feature groups or on-call) would:
-
-- Inspect error logs and traces enriched with gate metadata.
-- Review recent gate-change and audit entries.
-- Compare configuration snapshots to verify correlation.
-- Roll back or adjust rollout policy via centralized control plane or local proxy.
-
-**5. Federated Aggregation Model**
-
-Feature-gate observability operates through local telemetry storage and global metadata aggregation:
-
-| Layer                                   | What It Holds                                                                    | Who Owns It                                   | Purpose                                                                                   |
-| --------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | Local operators (GitLab SRE, tenant operator) | Fine-grained debugging and performance visibility                                        |
-| **Local Exporter / Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (local + GitLab Ops)                  | Produces sanitized summaries for the centralized control plane ingestion                                          |
-| **Centralized control plane (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product.                 | Enables trend detection, cross-environment correlation, and feature-level health scoring |
-
-**Secure Aggregation Path**
-
-- Data is pushed into the centralized control plane since it has no direct access to tenant telemetry stores.
-- Only signed, schema-validated summaries are accepted via the centralized control plane.
-- All metadata is anonymized and auditable, containing no customer-identifying content.
-
-**6. Example Correlation Flow**
+**Example Correlation Flow**
 
 - Local Prometheus in three Dedicated tenants detects rising latency on `ai_code_suggestions`.
 - Each tenant's Local Gate Proxy exports a JSON summary to FGObs.
@@ -374,8 +405,6 @@ Feature-gate observability operates through local telemetry storage and global m
   - An alert to global incident management (incident.io, PagerDuty).
   - A recommendation or automated rollback through centralized control plane, e.g., "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-rolled back."
 - centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
-
-> Only metadata is centralized - no raw logs or metrics leave tenant boundaries.
 
 #### Dependencies
 
