@@ -67,7 +67,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature releas
 **Development Productivity & Analytics**
 
 - **Simplify feature testing:** Enable comprehensive testing across different gate configurations, manage inter-feature dependencies, and provide full observability of feature behavior.
-- **Empower Dedicated operations:** Enable controlled access to beta features and give Dedicated operators kill-switch capabilities for rapid response to customer-impacting issues without requiring code deployments.
+- **Empower Dedicated operations:** Enable controlled access to beta features and give Dedicated operators kill switch capabilities for rapid response to customer-impacting issues without requiring code deployments.
 - **Enable data-driven rollouts:** Track user engagement, conversion rates, and custom metrics for better decision making.
 
 ## Proposal
@@ -148,7 +148,7 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 **GitLab Multi-tenant SaaS (GitLab.com)**
 
-- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** that caches and serves signed feature gate configurations to application SDKs (Rails, Workhorse, Gitaly, etc.) for performance and fault tolerance. Observability and gate metrics are reported to the global control plane.
+- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the SDKs (Rails, Gitaly, Workhorse, etc.) for performance and fault tolerance. Observability and gate metrics are reported to the global control plane.
 
 - **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
 
@@ -165,7 +165,7 @@ sequenceDiagram
 
 **GitLab Dedicated**
 
-- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy**, which handles runtime evaluation and caching. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the SDKs for performance and fault tolerance. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
  
 - **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
@@ -272,7 +272,7 @@ With the introduction of automated workflows, feature releases are now managed v
 
 - **Cohort-Based Rollout** - A cohort is a specific, isolated group of users who are exposed to a feature based on a defined rule (e.g., all internal staff, all users in Cell X, or users who have explicitly opted into a Beta program). Each stage of the rollout workflow includes one or more cohorts. The framework uses targeting rules to advance rollout between cohorts until the feature has made it to all cohorts.
 - **Incremental Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
-- **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back or scale down exposure, and notify the appropriate teams.
+- **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back (e.g. Kill switches) or scale down exposure, and notify the appropriate teams.
 
 #### Who Sets the Thresholds?
 
@@ -663,7 +663,7 @@ This is where Feature Gates enhance this model by making each Cell operationally
 
 ### Feature Gates In Practice - Examples
 
-#### Scenario 1: A new feature without any preview stage
+#### Scenario 1: A new feature without any preview stage - Multi-tenant SaaS
 
 - If we have a feature that will not require a preview stage (Experiment or Beta), it will begin in the Discovery stage with an assigned feature gate.
 
@@ -676,7 +676,7 @@ This is where Feature Gates enhance this model by making each Cell operationally
     4. The feature may or may not require adjustments. When ready, they will enable a gradual rollout that will safely increase the functionality exposure to our users.
     5. When the feature hits a full rollout and is stable for a while, it can be defaulted to ON and later the gate is removed from the codebase. Effectively moving the feature to the Public Availability stage.
 
-#### Scenario 2: A new feature with Experiment and Beta - multi-tenant SaaS
+#### Scenario 2: A new feature with Experiment and Beta - Multi-tenant SaaS
 
 - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
 
@@ -756,7 +756,7 @@ The following are proposed success metrics to measure how effective the feature 
 **Development Productivity & Analytics**
 
 - **Simplify feature testing:** Gates support environment simulation and parallel test isolation for efficient, comprehensive testing.
-- **Empower Dedicated operations:** Dedicated operators gain direct control over feature management, including access to beta features and emergency kill-switch capabilities.
+- **Empower Dedicated operations:** Dedicated operators gain direct control over feature management, including access to beta features and emergency kill switch capabilities.
 - **Enable data-driven rollouts:** Built-in analytics and dashboards track feature adoption, engagement, and impact.
 
 ## Conclusion
