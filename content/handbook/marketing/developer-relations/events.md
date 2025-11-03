@@ -225,11 +225,9 @@ the booth staff before the event. This training and guidance entails:
 - Providing a list of commonly asked questions for the event
 - Addressing booth staff questions
 
-### How to deliver a demo
+### How to deliver a demo using GitLab.com project
 
-In many instances, an event attendee wishes to see GitLab in action and understand the value that GitLab
-could bring to their organization. The following steps provide insight into how live demos can be delivered
-successfully and how they can highlight the value GitLab could provide their organization.
+Sometimes an event attendee wishes to see GitLab in action and flow beyond the gudied flows in the click-through demos. The following steps provide insight into how live demos can be delivered successfully and how they can highlight the value GitLab could provide their organization.
 
 **Note**: This guide assumes that you are using the [Simple Notes - The Complete DevSecOps Platform Demo](https://gitlab.com/gitlab-da/tutorials/security-and-governance/devsecops/simply-vulnerable-notes) however,
 you can easily tune another project to apply a similar delivery.
