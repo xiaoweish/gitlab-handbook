@@ -88,8 +88,8 @@ Some questions to consider:
 
 ## What can be / should be part of a Knowledge Article?
 
-- Overview
-- Workarounds, Root Cause, Issue
+- Overview 
+- Workarounds, Root Cause, Issue 
 - Videos (Link to video)
 - Screenshots (Be careful to not add screenshots of Personal Identifiable information)
 - References (be careful of internal links if the article is external)
