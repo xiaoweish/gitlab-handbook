@@ -316,8 +316,8 @@ The framework establishes a feature-centric observability and incident response 
 
   | Layer                                   | What It Holds                                                                    | Who Owns It                                   | Purpose                                                                                   |
   | --------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
-  | **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | Local operators (GitLab SRE, tenant operator) | Fine-grained debugging and performance visibility                                        |
-  | **Local Gate Proxy**              | Aggregated gate metrics and alert events (no PII)                               | Shared (Customer + GitLab Ops)                  | Produces lightweight summaries for the centralized control plane ingestion                                          |
+  | **Local Observability (Cell / Tenant)** | Full metrics, logs, traces                  | GitLab SRE | Fine-grained debugging and performance visibility                                        |
+  | **Local Gate Proxy**              | Aggregated gate metrics and alert events (no PII)                               | GitLab SRE                  | Produces lightweight summaries for the centralized control plane ingestion                                          |
   | **Centralized control plane (Global Observability)**  | Aggregated metadata: gate ID, environment, severity, config snapshot, timestamp | GitLab Engineering / Product                 | Enables trend detection, cross-tenant/cell correlation, and feature-level health scoring |
 
 To ensure a **secure aggregation path**:
