@@ -303,14 +303,14 @@ With the introduction of automated workflows, feature releases are now managed v
 
 The framework establishes a feature-centric observability and incident response layer for GitLab SaaS platforms. It links feature behaviour, configuration, and system health, allowing incident detection, triage, and rollback to be driven by *feature context* rather than fragmented metrics (e.g. infrastructure or backend services).
 
-**Observability Strategy** - Each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
+**Observability Strategy** - Currenlty each GitLab platform operates an independent observability stack to meet privacy, compliance, and scalability requirements:
 
   | Platform                      | Observability Setup                                | Data Control                     |
   | ----------------------------- | -------------------------------------------------- | -------------------------------- |
-  | **GitLab.com**                | Central multi-tenant stack                         | GitLab-managed                        |
+  | **GitLab.com**                | Central multi-tenant stack                         | GitLab-managed                   |
   | **Dedicated**                 | Local stack per tenant                             | Tenant-scoped, GitLab-managed    |
 
-  The framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
+  Hence, the framework implements a federated observability model that relies on standardized feature metadata, lightweight summaries, and secure aggregation to provide cross-platform insight while respecting platform boundaries.
 
 **Federated Aggregation Model** - Feature gate operates through local telemetry storage and global metadata aggregation:
 
@@ -483,9 +483,18 @@ The Feature Gates framework would simplify the testing process for features unde
 
 - **Testing on Staging** - For shared staging environments, the framework would use cohort-based and user-specific segmentation to allow multiple tests to run concurrently without interference.
 
-  - **Cohort-Based Testing:** Apply the same cohort logic used in production. Feature teams would assign Staging users to specific staging-exclusive cohorts (e.g., staging-team-A-exp1). Feature gates are then configured to enable features only for users within these specific cohorts, isolating their experience from other staging users.
+  - **Cohort-Based Testing:** This strategy relies on **user identity/cohort membership** to achieve both reliable isolation and comprehensive test coverage:
+  
+  - **Test Isolation and Reliability** - Instead of setting a feature flag (e.g. code toggles) globally (which impacts all tests), the framework enables the feature based on the identity of the user running the test:
 
-  - **User/Session-Specific Toggles:** Staging users can override feature flags (e.g. code toggles) for their individual user ID or current browser session in staging (e.g. Staging admin UI or developer menu on staging only), ensuring no impact on other concurrent tests. Flags would reset to default states configured for staging after specific time (e.g. session timeout).
+    - **Test User:** During test setup, the automated test would be configured to use a **test user** that is explicitly tagged in the Feature Gate system with a unique, staging-exclusive cohort ID (e.g., `staging-team-A-exp1`).
+    - **Targeted Activation:** When the test runs, the Feature Gate SDK resolves the gate state by querying the system to find out if the user running this test part of the desginated cohort e.g. (e.g., `staging-team-A-exp1`).
+    - **Result:** The feature is active **only for that test user**. This allows multiple teams to run parallel E2E tests for different in-development features simultaneously on the same Staging environment without interference.
+
+  - **Simulation and Coverage** - This mechanism ensures we can fully test the required code paths:
+
+    - **Positive Test Case:** The test is run with a staging user **in the cohort** to verify the new feature's functionality is correct.
+    - **Negative/Legacy Test Case:** The test is run with a staging user **outside the cohort** to verify the legacy code path remains correct and that the new feature is not inadvertently leaking.
 
 ### Lifecycle Automation & Accountability
 
