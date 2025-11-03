@@ -25,6 +25,7 @@ setup when it comes to field names used across services.
 ## Terminology/Glossary
 
 - MTTR - Mean Time To Recovery - the mean time it takes to recover to a healthy state once an issue has been identified.
+- SSOT - Single Source of Truth
 
 ## Motivation
 
@@ -47,6 +48,7 @@ all of the problems identified by engineers in that survey, it should tackle one
 
 - Define a simple pattern that helps to improve consistency between all runtimes and services being developed internally
 - Provide automated enforcement of usage for previously defined fields
+- Provide guidance around migration strategies and ensuring we maintain backwards compatability
 
 #### Secondary Goals
 
@@ -87,6 +89,33 @@ as well as additional toil and overhead when performing business-as-usual tasks,
 
 The overhead should also reduce over time as the schema becomes more established.
 
+### Example
+
+What we'd like to avoid, is the amount of free-text field names that are used to represent well-defined objects within our system.
+
+Let's take for example this line:
+
+```ruby
+Gitlab::AppLogger.info(message: "Pipeline #{log_message}", user_id: current_user.id)
+```
+
+It features 3 plaintext field names that are translated into:
+
+```json
+{"message": "Pipeline #{success}", "user_id": 2345}
+```
+
+This is error-prone and can lead to discrepancies between those that instrument different parts of the system.
+
+An improvement on this to ensure we're emitting the user ID in a consistent way would be:
+
+```ruby
+Gitlab::AppLogger.info(message: "Pipeline #{log_message}", Labkit::Fields::GL_USER_ID: current_user.id)
+```
+
+> Note: When making these changes, you should validate if these fields are already present in the logs.
+Removing duplication will help reduce the demands on our observability infrastructure.
+
 ### Labkit
 
 The Ruby and Go LabKit changes have already been published:
@@ -95,6 +124,32 @@ The Ruby and Go LabKit changes have already been published:
 - https://gitlab.com/gitlab-org/labkit/-/tree/master/fields?ref_type=heads
 
 These are explicitly separated out from any existing log packages as they're intended to be used across logging, metrics, and tracing.
+
+## Maintaining Consistency
+
+One of the raised challenges with this approach is the question of "how do we maintain consistency across all of the language runtimes?".
+
+The idea of implementing a generator is one that has been raised to tackle this, however, it's possible that this would an
+over-engineered solution.
+
+The alternative is delegating the Go Labkit variant to be the SSOT for these fields and the other variants would be derived from
+this one.
+
+Engineers are asked to raise a single MR into Go variant and to iterate on the MR there. Once accepted, subsequent MRs will be raised
+by either the requesting team, or maintainers of the Labkit packages in order to ensure the other variants are aligned.
+
+## Safe Migrations
+
+It's recommended to validate that the fields being emitted aren't being utilised in downstream systems. Feature teams will have the
+strongest understanding of whether or not this is the case, so please ensure that there has been some consultation with the owning teams
+prior to rolling out changes.
+
+For higher-risk migrations, it will be worthwhile utilising feature flags in order to retain the ability to switch back to
+older field-names quickly and minimise the potential for impact.
+
+Please see - https://gitlab.com/gitlab-org/gitlab/-/merge_requests/207458/diffs - as a reference of how one can do this.
+
+In some situations, you may need to emit both field names simultaneously in order to facilitate a straightforward migration.
 
 ## Alternative Solutions
 
