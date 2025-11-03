@@ -189,10 +189,8 @@ Click-through demos, also known as product tours, are self-guided interactive wa
 
 The home page includes a QR code. Feel free to suggest that audience scan it to easily share all demos with their teams.
 
-##### Demo Features
+Tip: Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups, navigate using the arrow keys (→/←) instead of the interactive popups.
 
-- Navigate using the arrow keys (→/←)
-- Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups.
 
 ##### Available short versions
 
