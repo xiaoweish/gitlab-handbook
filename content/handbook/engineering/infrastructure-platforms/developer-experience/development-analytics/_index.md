@@ -24,7 +24,7 @@ Support the establishment and enforcement of the Platforms department KPIs. The 
 
 - Enable data visualisation from every test suite, job, and pipeline.
 - Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
-- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified at each stage of the SDLC, customer-reported bugs, incidents, and other Production-data to guide engineering teams 
+- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified by engineers and customers, incidents, and other Production-data to guide engineering teams 
 - Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
 
 ## FY26-FY27 Roadmap
