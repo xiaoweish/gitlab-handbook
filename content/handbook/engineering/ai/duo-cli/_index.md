@@ -70,11 +70,12 @@ Install the latest version of Duo CLI with npm and run it using your GitLab pers
 
 ### Installation
 
+[Installation Guide](https://gitlab.com/groups/gitlab-org/-/epics/19806#installation)
+
 **Run the following in any terminal:**
 
 ```bash
 npm i -g @gitlab/duo-cli
-GITLAB_TOKEN="&lt;PAT token with API scope&gt;" 
 duo
 ```
 
