@@ -179,7 +179,21 @@ Previous planning issues can be seen in this [epic](https://gitlab.com/groups/gi
 
 ### EMEA
 
-EMEA TEAM PLEASE DOCUMENT YOUR PROCESS HERE
+The EMEA Support Team plans coverage for several high-impact holiday periods throughout the year, with the two primary planning periods being Easter and the End of year Holiday season.
+
+For each of these periods, EMEA Support Managers will create planning issues such as:
+
+- [EMEA Year End Coverage 2025 - 2026](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7194) -  planning usually begins 6-8 weeks in advance
+- [EMEA Coverage Planning - Easter Long Weekend and the surrounding 2 weeks](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5806) - planning usually begins in October
+
+These planning issues include an associated spreadsheet where Support Engineers can share their holiday plans and coordinate coverage. This approach ensures:
+
+- Adequate coverage across all EMEA time zones during holiday periods
+- Visibility of team availability well in advance
+- Fair distribution of holiday time off
+- Sufficient expertise coverage (L&R, CEOC, CMOC, and on-call roles)
+
+Team members are encouraged to add their plans to the spreadsheet as early as possible to facilitate better coordination. While the team aims to accommodate all requested time off, Support Engineers should avoid making firm commitments (such as purchasing nonrefundable travel) until coverage has been confirmed by the management team.
 
 ### AMER
 
