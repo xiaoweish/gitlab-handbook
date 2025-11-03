@@ -149,6 +149,7 @@ List the specific goals / opportunities of the document.
 ### Non-Goals
 
 - Create parity with production environments.
+- Create review environments with GDK.
 
 <!--
 Listing non-goals helps to focus discussion and make progress. This section is
