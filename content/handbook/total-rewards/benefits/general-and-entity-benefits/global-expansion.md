@@ -74,6 +74,11 @@ Support your health and environmental goals with our bike leasing program throug
 
 **How to Apply** Submit parental leave requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before starting leave. Review [GitLab's Parental Leave policy for complete details.](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
+**Sick Leave**
+
+- **Reporting Requirements:** Team members must notify their employer immediately in the case of a sick leave. Doctor’s certificates are required for absences that lasts 3 days or more.
+- **Pay:** Team members continue to receive full salary for a specified period, which is based on tenure. After the employer-paid period, employees can receive benefits from health insurance.
+
 </details>
 
 <details markdown="1">
