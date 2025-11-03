@@ -176,11 +176,29 @@ The Developer Advocate team is responsible for building demos
 for the booth staff to leverage when showcasing GitLab features to customers. The demo
 environments consist of:
 
+
+- Click-through Demos (primary method)
 - GitLab.com Demo Projects
-- Click-through Demos
 
 **Note**: If you feel more comfortable with leveraging your demos over the ones we provide,
 that is completely okay. We provide and maintain these demos for your consumption.
+
+#### Click-through Demos
+
+Click-through demos, also known as product tours, are self-guided interactive walkthroughs designed to showcase key features and workflows. Access the demos [here](https://dap-demo-hub-dac14a.gitlab.io/). 
+
+The home page includes a QR code—feel free to suggest that audience members scan it to easily share all demos with their teams.
+
+##### Demo Features
+
+- Navigate using the arrow keys (→/←)
+- Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups.
+
+##### Available short versions
+
+- [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short)
+- [Compliance Frameworks](https://gitlab.navattic.com/compliance-short)
+- [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short)
 
 #### GitLab.com Demos
 
@@ -205,21 +223,6 @@ Conference-specific demos are maintained in the [gitlab-da/conferences](https://
 
 **Note**: Before demoing using these projects you should familiarize yourself with the project and its instructions provided in
 their README. The projects are meant to be cloned and used within your own space.
-
-#### Click-through Demos
-
-Click-through demos, also known as product tours, are self-guided walkthroughs designed to showcase key features and workflows. The full list of available product tours can be found in the [Developer Advocacy content library](/handbook/marketing/developer-relations/developer-advocacy/content/#product-tours). We also provide shorter versions for booth demonstrations.
-
-##### Demo Features
-
-- Navigate using the arrow keys (→/←)
-- Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups.
-
-##### Available short versions
-
-- [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short)
-- [Compliance Frameworks](https://gitlab.navattic.com/compliance-short)
-- [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short)
 
 ## Event Booth Training
 
