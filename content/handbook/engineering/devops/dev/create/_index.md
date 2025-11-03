@@ -82,6 +82,33 @@ Each team work in the manner that best meets the needs of their product and thei
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.
 
+## How we define the Definition of Done with Product
+
+During the [Build track](handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
+
+## Create Stage Operational Dashboard
+
+This [dashboard](https://gitlab.com/groups/gitlab-org/-/wikis/CXO-Operational-Dashboards/-Core-DevOps-Executive-Dashboard/Create-Stage-Operational-Dashboard) serves as our central command center for maintaining quality and reliability across the Create stage. In alignment with our Quality First mindset, we use this wiki to track, monitor, and act on the operational health of our systems and customer experience.
+
+### Our Commitment
+
+Quality and reliability are not negotiable. By tracking key metrics on this wiki and setting clear targets, we ensure that quality and reliability concerns take priority over non-interlock feature work when trends move in the wrong direction.
+
+### How It Works
+
+When we see infradev issues, bugs, error budgets, incidents, or customer escalations trending negatively or missing targets, we immediately shift team capacity away from non-interlock features to address quality and reliability issues. This creates an operational discipline where quality and reliability problems are prioritized.
+
+- Wiki shows weekly trends for infradev issues and bugs (opened vs. closed)
+- We monitor error budget status (🟢🔴) as a reliability indicator
+- We track past due S1-S4 infradev issues and bugs against targets
+- We track active incidents and customer escalations as measures of system reliability and customer impact
+- When metrics decline or targets are missed, we pause or slow non-essential feature work and redirect team member capacity to quality and reliability remediation
+
+### The Outcome 
+
+- Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. (per [Product process](/handbook/product/product-processes/#prioritization))
+- Interlock commitments (including dedicated reliability initiatives) continue, but discretionary features yield to quality and reliability needs, ensuring we never accumulate technical debt that compromises system stability, product integrity, or customer experience.
+
 ## How we work across teams
 
 The Create Stage teams work together and play together. We are fortunate to be able to rely on each other to support and complement our features. Some examples of Cross Team Collaboration:
