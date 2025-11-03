@@ -19,7 +19,7 @@ This blueprint introduces feature gates, a broader framework that would transfor
 
 ### In Scope
 
-In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platforms which establishes the groundwork for expanding the framework to encompass all GitLab platforms, self-managed included.
+In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platforms which establishes the groundwork for expanding the framework to encompass all GitLab platforms, Self-managed included.
 
 ## Out of Scope
 
@@ -39,7 +39,7 @@ This solution has the following limitations:
 
 - **Rollout Strategy Limitation**: Without progressive delivery support in GitLab Dedicated, we cannot de-risk feature releases through gradual rollouts, potentially impacting customer experience and our ability to iterate quickly.
 - **Product Limitations**: The lack of integration between technical and business metrics undermines confident, data-driven rollout decisions, ultimately impacting product quality, and business performance.
-- **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned features accumulate as technical debt without clear ownership.
+- **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned flags accumulate as technical debt without clear ownership.
 - **Compliance**: Limited user management and audit logs adds complexity for Compliance teams.
 - **Language gaps**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling prevents feature flags from being used on new architectures.
 - **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as .com users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
@@ -93,8 +93,12 @@ The framework is designed to meet modern software delivery needs-including multi
 
 ### Deployment Overview
 
-The **Feature Gates Control Plane** operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants.
-Each instance/tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. While using **Local Gate Proxies** for caching and isolation, yet all gate definitions, signing, and updates originate from the same central service. The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
+The **Feature Gates Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
+
+Each tenant/instance has a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
+These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the same central service. 
+
+The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
 
 ```mermaid
 flowchart TB
@@ -147,13 +151,13 @@ classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
 
 **Development**
 
-- **Topology:** Each development environment runs a **local, ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
+- **Topology:** Each development environment runs an **ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
 
-- **Maintenance & Updates:** provisioned and updated through build pipelines (e.g. CNG).
+- **Maintenance & Updates:** Containerised images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting lastest updates from main branch.
 
 **GitLab Multi-tenant SaaS (GitLab.com)**
 
-- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the SDKs (Rails, Gitaly, Workhorse, etc.) for performance and fault tolerance. Observability and gate metrics are reported to the global control plane.
+- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** service. Cell's SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
 
 - **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
 
@@ -170,7 +174,7 @@ sequenceDiagram
 
 **GitLab Dedicated**
 
-- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the SDKs for performance and fault tolerance. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
  
 - **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
@@ -190,8 +194,6 @@ sequenceDiagram
     Proxy->>Switchboard: Periodic metrics sync (aggregated)
     Switchboard->>FGCS: Periodic meta data sync (aggregated)
 ```
-
-**GitLab Self-managed** - Instances will fall back to packaged default values of the gates for non-GA features.
 
 ## Framework Pillars
 
@@ -262,9 +264,9 @@ Let's recap the process:
 
 #### Interaction between Application and Feature Gates
 
-1. A Developer uses the **Gate Management UI** to configure the gate of their feature. 
+1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature. 
 2. These settings are stored in the **Centralized Feature Gate Service**.
-3. The merged code for the gated feature is deployed as per release pipelines to designated environments.
+3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
 4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Centralized Feature Gate Service**, fetching the state of the gate given the platform and environment context.
 5. The **Feature Gate SDK** uses the information received from  the **Centralized Feature Gate Service** to evaluate the gate state locally and cache it.
 6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
@@ -281,16 +283,15 @@ With the introduction of automated workflows, feature releases are now managed v
 
 #### Who Sets the Thresholds?
 
-- **Product Managers and Engineers** set business and technical success criteria for each feature (e.g., "error rate must not exceed 1%," "latency increase must remain under 100ms") in collaboration with SRE and DevOps teams.
-- **Thresholds and rollback rules** are configured directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis.
-- **SRE/DevOps Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
+- **Thresholds and rollback rules** are configured by feature engineers directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis.
+- **SRE Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
 
 #### Automated Workflow Example
 
 1. A new feature is deployed to 5% of users.
 2. Predefined thresholds are set for critical metrics (e.g., error rate \< 1%, latency increase \< 100ms).
 3. Monitoring tools continuously track these metrics in real time.
-4. If a threshold is breached (e.g., error rate spikes to 1.5%), the feature gate system triggers an immediate rollback for all or affected cohorts, and sends alerts to engineering.
+4. If a threshold is breached (e.g., error rate spikes to 1.5%), the feature gate system triggers an immediate rollback for all or affected cohorts on affected platforms, and sends alerts to engineering.
 5. All rollout actions, threshold breaches, and rollbacks are logged for audit and future analysis.
 6. Once the issue is addressed, the rollout can safely resume.
 
@@ -420,14 +421,12 @@ To ensure a **secure aggregation path**:
 
 Our goal is to move beyond simple activation metrics to understanding the **long-term business value** of new features. Feature Gates would achieve this by tightly integrating **cohort-based rollouts** with built-in analytics, transforming the rollout process into a structured, measurable experiment.
 
-By using cohorts, Feature Gates would enable **A/B/N testing** and controlled progressive delivery, while providing the necessary isolation to reliably measure impact without contaminating the results of the control group.
-
-#### Impact on GitLab and Users
+#### Impact on GitLab's internal teams and Customers
 
 | Audience         | Impact of Cohort-Based Analytics |
 | :--------------- | :------------------------------- |
 | **GitLab Teams** | **Enables Data-Driven Rollouts** - Provides reliable, isolated data on feature performance, user engagement, and conversion rates, so teams can confidently stop, adjust, or accelerate a rollout based on real-world impact metrics, reducing time-to-market. |
-| **End Users**    | **Consistent Experience** - Users assigned to a cohort are not subjected to the current traffic-based toggling, which can cause features to appear and disappear on page refresh throughout their session. |
+| **Customers**    | **Consistent Experience** - Users assigned to a cohort are not subjected to the current traffic-based toggling, which can cause features to appear and disappear on page refresh throughout their session. |
 
 #### How Cohorts Function Within Feature Gates
 
@@ -436,14 +435,12 @@ The framework would leverage cohorts to achieve both **engagement** and **conver
 **1. Engagement Impact (Increased Adoption)**
 Cohorts allow for **gradual user exposure** to guide adoption strategically.
 
-- **Targeted Exposure** - Different cohorts can receive varied onboarding journeys, messaging, or notification strategies of feature updates to identify what drives discovery and adoption.
 - **Strategic Guidance** - Features can be enabled first for users who are most likely to benefit, allowing Product Managers to measure discovery time and onboarding completion for that specific cohort.
 
 **2. Conversion Impact (Optimized Journeys)**
 Cohorts allow Product Managers to test which combinations of features and user journeys lead to better business outcomes.
 
 - **Goal-oriented Cohorts** - Define cohorts around business objectives (e.g., free vs. trial users v. premium, or industry-based).
-- **Feature Variation Testing** - Different cohorts could be exposed to different versions or workflows of a feature where early feedback helps teams refine features before a full launch.
 - **Isolation of Variables** - Isolated cohorts ensure that observed differences in conversion rates can be confidently attributed to the feature or journey under test.
 
 #### Measuring Success with Cohort Data
