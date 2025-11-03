@@ -180,7 +180,7 @@ environments consist of:
 - Click-through Demos (primary method)
 - GitLab.com Demo Projects
 
-**Note**: If you feel more comfortable with leveraging your demos over the ones we provide,
+**Note**: If you feel more comfortable with leveraging your own demos over the ones we provide,
 that is completely okay. We provide and maintain these demos for your consumption.
 
 #### Click-through Demos
@@ -190,13 +190,6 @@ Click-through demos, also known as product tours, are self-guided interactive wa
 The home page includes a QR code. Feel free to suggest that audience scan it to easily share all demos with their teams.
 
 Tip: Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups, navigate using the arrow keys (→/←) instead of the interactive popups.
-
-
-##### Available short versions
-
-- [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short)
-- [Compliance Frameworks](https://gitlab.navattic.com/compliance-short)
-- [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short)
 
 #### GitLab.com Demos
 
