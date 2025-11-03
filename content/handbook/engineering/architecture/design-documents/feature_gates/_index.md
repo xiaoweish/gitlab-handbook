@@ -288,7 +288,7 @@ The rollout is managed independently of the code deployment schedule, treating e
 - **Interaction with Deployment Pipeline Tests:** - The gate rollout is contingent on the underlying code being stable:
 
   - **Tests Must Know Gate State:** - Automated tests must be explicitly aware of the feature gate states to verify application behavior under various gate states (on, off, fallback).
-  
+
   - **Gate Waits for Tests:** - The gate rollout is a subsequent step in the overall workflow and must wait for the deployment pipeline's tests to succeed:
     - The Automated Workflows that control the progressive rollout are conditional on the CI/CD integration. This ensures the underlying code package has passed all basic environmental and functional tests before the feature gate begins its guarded rollout in the new environment.
     - Once tests pass and the code is deployed, the guarded rollouts phase begins. At this point, the gate is enabled for a small cohort, and the focus shifts from pipeline tests to live monitoring for guarded rollbacks based on health metrics.
@@ -480,32 +480,31 @@ The Feature Gates framework would simplify the testing process for features unde
   
   During the test run, only the specific test runner or CI process has access to its ephemeral namespace, ensuring that gate state changes are scoped exclusively to that test and invisible to others. After the test completes, the namespace and its gate state are automatically cleaned up, preventing state leakage or cross-test contamination.
 
-#### How to test features with Feature Gates
+#### Integration with GitLab's Testing Approach
 
-- **Testing in Development Environments** - Integrated Feature Gates SDKs would grant the developers the following modes to test features during active development:
+The Feature Gates testing methodology is designed to fit seamlessly into and improve GitLab's existing testing tiers and across all development stages.
 
-  - **Offline:** Engineers could use mock configuration files or objects to simulate gate states for unit tests. No external dependencies required.
-  - **Online:** Engineers would connect to the actual feature gates service in a sandboxed environment for integration tests, directly setting and verifying gate states. 
+- **Development** - This aligns with **Unit and Local Integration Testing** by providing developers with immediate, isolated feedback:
 
-  ##### Fallback & Validation
+  - **Offline Mode:** Developers can use **mock configuration files** to simulate gate states for unit tests, requiring no external dependencies and ensuring rapid local development.
+  - **Online Mode:** For integration tests, developers connect to a **sandboxed environment** to set and verify actual gate states, ensuring the interaction with the control plane is correct before merging code.
+  - **Fallback Validation:** The system mandates explicit testing of **fallback scenarios** (e.g., if the gate server is unreachable) and all possible gate states (enabled, disabled, custom percentages), promoting robust code.
 
-  Fallback scenarios should be explicitly tested, such as what happens if the gate server is unreachable or returns unexpected data, as well as behavior for all possible gate states: enabled, disabled, and any custom rollout percentages or audience targeting.
+- **Continuous Integration** - This significantly enhances the **CI Test Pipeline** by enabling parallel execution and eliminating state leakage:
 
-- **Testing on CI** - In CI pipelines, environment scoping and adhoc environment namspacing would enable safe, parallel execution of multiple tests-each with its own isolated feature gate configuration. Engineers can comprehensively verify application behavior under various gate states, simulate edge conditions, and test fallback scenarios, all without risk of conflict or unintended impact on other environments or users, preventing cross-test contamination. 
+  - **Parallel Test Isolation:** The framework uses **environment scoping** and **ad-hoc test environment namespaces** to isolate tests. Each test or test suite gets a unique, temporary namespace in the feature gate service, allowing it to define and manipulate its gate state **without impacting other parallel tests**.
+  - **Comprehensive Verification:** Engineers can verify application behavior under various gate states, simulate edge conditions, and test fallback scenarios during the pipeline run.
+  - **Traceability:** Test reports capture the exact feature gate configuration and environment context used for each test, which is critical for debugging failures by connecting them to specific gate states.
 
-  - **Test Reporting** - Test reports would capture the exact feature gate configuration and environment context used for each test. This would aid in debugging by connecting test failures to specific gate states.
-
-- **Testing on Staging** - For shared staging environments, the framework would use cohort-based and user-specific segmentation to allow multiple tests to run concurrently without interference.
-
-  - **Cohort-Based Testing:** This strategy relies on **user identity/cohort membership** to achieve both reliable isolation and comprehensive test coverage:
+- **Staging** - The framework resolves the long-standing problem of contamination in shared environments like Staging, which is crucial for **End-to-End (E2E) testing** using **Cohort-Based Testing**. This method relies on **user identity/cohort membership** to achieve both reliable isolation and comprehensive test coverage.
   
-  - **Test Isolation and Reliability** - Instead of setting a feature flag (e.g. code toggles) globally (which impacts all tests), the framework enables the feature based on the identity of the user running the test:
+  - **Test Isolation and Reliability** - The framework enables the feature based on the identity of the user running the test:
 
     - **Test User:** During test setup, the automated test would be configured to use a **test user** that is explicitly tagged in the Feature Gate system with a unique, staging-exclusive cohort ID (e.g., `staging-team-A-exp1`).
     - **Targeted Activation:** When the test runs, the Feature Gate SDK resolves the gate state by querying the system to find out if the user running this test part of the desginated cohort e.g. (e.g., `staging-team-A-exp1`).
     - **Result:** The feature is active **only for that test user**. This allows multiple teams to run parallel E2E tests for different in-development features simultaneously on the same Staging environment without interference.
 
-  - **Simulation and Coverage** - This mechanism ensures we can fully test the required code paths:
+  - **Simulation and Coverage** - This method ensures we can fully test the required code paths:
 
     - **Positive Test Case:** The test is run with a staging user **in the cohort** to verify the new feature's functionality is correct.
     - **Negative/Legacy Test Case:** The test is run with a staging user **outside the cohort** to verify the legacy code path remains correct and that the new feature is not inadvertently leaking.
