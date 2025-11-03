@@ -104,7 +104,7 @@ Use [Component Performance Testing Tool](https://gitlab.com/gitlab-org/quality/c
 
 Use GitLab Browser Performance Testing - [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/) to measure how fast your pages load for users, including metrics like Time to First Byte, Largest Contentful Paint, and other Core Web Vitals.
 
-For more details on different tools available for [Browser Performance Testing](content/handbook/engineering/testing/browser-performance-testing.md)
+For more details on different tools available for [Browser Performance Testing](/handbook/engineering/testing/browser-performance-testing.md)
 
 **When to use:**
 

@@ -40,7 +40,7 @@ A GitLab where every engineer confidently owns performance, catches issues befor
 
 | Name | Description |
 | :---: | :--- |
-| [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/)| Web-based tool for ad-hoc performance testing which is an implementation of [Sitespeedio Online](https://github.com/sitespeedio/onlinetest). |
+| [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/)| Web-based tool for ad-hoc performance testing which is an implementation of [Sitespeed.io Online](https://github.com/sitespeedio/onlinetest). |
 | [GitLab Browser Performance Tool](https://gitlab.com/gitlab-org/quality/performance-sitespeed)| Tool that is a [SiteSpeed](https://www.sitespeed.io/) wrapper which measures frontend performance in browsers, providing insights into web page performance across GitLab environments. |
 | [GitLab Component Performance Tool](https://gitlab.com/gitlab-org/quality/component-performance-testing)| Tool which leverages containerization and automated testing to provide insights on individual component performance. |
 | [GitLab Performance Tool](https://gitlab.com/gitlab-org/quality/performance)| Tool to provide performance testing of any GitLab instance. |
@@ -115,7 +115,7 @@ Resource allocation: Allocate 80% of team capacity to platform building, enhance
 **Shift performance ownership to development teams**
 Performance becomes a fundamental part of each team's responsibility throughout the SDLC, from local development, through MRs, CI/CD pipelines, and production monitoring. Development teams will leverage our tooling, platform, and general guidance to test, interpret, and remediate issues.
 
-Tradeoffs: Development teams take on additional responsibilities for performance testing and monitoring, but gain faster feedback loops, catch issues early, and prevent leaked performance issues to customers. They gain autonomy, but accept accountability for performance outcomes. 
+Tradeoffs: Development teams take on additional responsibilities for performance testing and monitoring, but gain faster feedback loops, catch issues early, and prevent leaked performance issues to customers. They gain autonomy, but accept accountability for performance outcomes.
 
 How performance decisions are made: Teams choose their performance thresholds. This includes input from their PM or other representatives close to customers. Teams are welcome to escalate Performance Enablement platform and tooling issues, as well as add or request additional functionality from the Performance Enablement team. The Performance Enablement team will prioritize work with the largest potential customer impact.
 

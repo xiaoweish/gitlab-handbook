@@ -25,22 +25,17 @@ A web-based performance testing tool deployed on GitLab's Runway platform, provi
 **Repository:** https://gitlab.com/gitlab-org/quality/sitespeed-runway/
 
 **Key Features:**
+
 - Web UI for creating and viewing tests
 - API for automated testing
 - Cloud Run deployment with VM-based test execution
 - Secure Docker-in-Docker functionality using Sysbox runtime
 
 **Best for:**
+
 - Ad-hoc performance testing
 - Quick performance checks
 - Teams needing immediate results without CI/CD setup
-
-**Architecture:**
-- Web UI/API Server on Cloud Run
-- Redis for message passing
-- PostgreSQL for test metadata
-- Google Cloud Storage for results
-- VM-based testrunner with Sysbox runtime
 
 ### 2. GitLab Browser Performance Tool (GBPT)
 
@@ -49,18 +44,21 @@ A [SiteSpeed](https://www.sitespeed.io/) wrapper focused on comprehensive fronte
 **Repository:** https://gitlab.com/gitlab-org/quality/performance-sitespeed
 
 **Key Features:**
+
 - URL generation tool for systematic testing
 - Custom SiteSpeed plugin for enhanced reporting
 - Integrated budget thresholds
 - Automated wiki and Slack reporting
 
 **Best for:**
+
 - Automated CI/CD performance testing
 - Comprehensive environment testing
 - Performance regression detection
 - Detailed performance analysis and reporting
 
 **Measured Metrics:**
+
 - **FCP** - First Contentful Paint
 - **LCP** - Largest Contentful Paint (target: 2500ms)
 - **TBT** - Total Blocking Time (target: 300ms)
@@ -74,17 +72,20 @@ A [SiteSpeed](https://www.sitespeed.io/) wrapper focused on comprehensive fronte
 Continuous monitoring solution that provides ongoing performance visibility through Grafana dashboards.
 
 **Key Features:**
+
 - Continuous performance monitoring
 - Grafana dashboard integration
 - Configurable URL testing sets
 
 **Best for:**
+
 - Continuous performance monitoring
 - Historical performance trending
 - Production environment monitoring
 - Performance alerting and observability
 
 **Monitoring Capabilities:**
+
 - Desktop and mobile performance metrics
 - Integration with existing monitoring infrastructure
 - Historical performance data retention
@@ -112,13 +113,16 @@ Test results are available through multiple channels:
 ## Getting Started
 
 ### For Ad-hoc Testing
+
 Use Sitespeed.io Online at https://sitespeed.runway.gitlab.net/ with credentials from 1Password.
 
 ### For CI/CD Integration
+
 Implement GBPT following the [documentation](https://gitlab.com/gitlab-org/quality/performance-sitespeed/).
 
 ### For Continuous Monitoring
-Implement continous monitoring against any gitlab url following the [documentation](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup).
+
+Implement continous monitoring against any Gitlab url following the [documentation](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup).
 
 ## Support and Maintenance
 

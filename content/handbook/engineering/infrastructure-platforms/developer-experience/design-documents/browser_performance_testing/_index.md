@@ -105,7 +105,7 @@ graph TD
 
 ### Track 2: Shift-Right (Production Monitoring)
 
-Deploy the Sitespeed.io Online setup via Runway on GCP VMs to enable regular performance testing against production environments (gitlab.com and staging.gitlab.com). This establishes performance baselines and monitors long-term trends, satisfying the Frontend team's requirements while providing valuable comparative data.
+Deploy the Sitespeed.io Online setup using Runway on GCP VMs to enable regular performance testing against production environments (gitlab.com and staging.gitlab.com). This establishes performance baselines and monitors long-term trends, satisfying the Frontend team's requirements while providing valuable comparative data.
 
 ### Data Flow Architecture for Production Monitoring
 
@@ -154,8 +154,8 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
    * Set up the following components as defined in the Runway architecture:
      * KeyDB for caching and job queuing
      * PostgreSQL for test metadata and configuration storage
-     * Minio (or equivalent S3 storage) for result storage
-     * Sitespeed.io test runners (version 36.4.1)
+     * S3 Buckets for result storage
+     * Sitespeed.io test runners
      * Online GUI and API components
    * Implement security best practices:
      * Change all default passwords
@@ -214,7 +214,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 
 1. **User Journey Support**
    * Implement framework for defining custom user journeys
-   * Support feature flag testing via URL parameters
+   * Support feature flag testing through URL parameters
    * Allow teams to create specialized workflows
 2. **Documentation & Self-Service**
    * Create operational guides for teams
