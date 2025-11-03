@@ -84,7 +84,7 @@ We use templates in order to make our processes more transparent and efficient. 
 
 ## How we define the Definition of Done with Product
 
-During the [Build track](handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
+During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
 
 ## Create Stage Operational Dashboard
 
