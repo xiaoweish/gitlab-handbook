@@ -78,13 +78,24 @@ Each team work in the manner that best meets the needs of their product and thei
 - [Code Review Team](/handbook/engineering/devops/dev/create/code-review/#work)
 - Source Code Team [Backend](/handbook/engineering/devops/dev/create/source-code/backend/#workflow), [Frontend](/handbook/engineering/devops/dev/create/code-review/frontend/#work)
 
+### Working with product and design
+
+We follow the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow) when possible.
+
+Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
+
+The monthly milestone planning issue is triggered to be created the week before the next milestone starts. The PM, EM, and PD will work together to plan the milestone. Product Designers are responsible for:
+
+- **Triaging UX bugs on a bi-weekly basis:** The Product Design Manager for Create will ping the PD for that group to look through the unscheduled list of bugs every 2 weeks. We recommend you timebox this exercise to 30 minutes max and start by scanning through the list and see if anything jumps out rather than opening each issue 1 by 1. The Designer will assign a `severity` and `bug::ux` labels to triaged issues. Any additional work, like adding design proposals, is out of scope of this process.
+- **Recommending up to 5 UX bugs and/or UX enhancements for each milestone:** In addition to reviewing the regular issue backlog, consider using this GLQL [Wiki page](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/Create-UX-Bugs-Dashboards) to review UX bugs and issue enhancements. During the week leading up to the milestone, the PD should add a list of up to 5 bugs and/or UX enhancements to the planning issue that are most impactful and important to prioritize. The PD should advocate for these items and collaborate on getting them prioritized, but the final decision is still subject to the team's capacity and other priorities (High severity bugs and Interlock items).
+
+### Defining the Definition of Done with Product
+
+During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
+
 ## Templates
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.
-
-## How we define the Definition of Done with Product
-
-During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
 
 ## Create Stage Operational Dashboard
 
