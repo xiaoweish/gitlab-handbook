@@ -3,6 +3,8 @@ title: Global Knowledge Base
 description: GitLab Global  Knowledge Base
 ---
 
+! [Knowledge-Management](/handbook/support/knowledge-base/km-graphic.jpeg)
+
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
 The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
 
