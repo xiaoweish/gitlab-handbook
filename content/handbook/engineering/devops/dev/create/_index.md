@@ -84,7 +84,7 @@ We use templates in order to make our processes more transparent and efficient. 
 
 ## How we define the Definition of Done with Product
 
-When a new feature or changes to an existing feature are proposed, we use the Feature issue template, and ensure the "How is success measured?" section includes a description of quantitative or qualitative success metrics. This should be worked on...
+During the [Build track](handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
 
 ## Create Stage Operational Dashboard
 
