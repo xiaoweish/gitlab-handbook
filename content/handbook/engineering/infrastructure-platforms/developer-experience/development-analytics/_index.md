@@ -20,7 +20,7 @@ Our mission is to enhance developer efficiency by delivering actionable insights
 
 ## Vision
 
-Support the establishment and enforcement of the Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
+Support the establishment and enforcement of the Infrastructure Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
 
 - Enable data visualisation from every test suite, job, and pipeline.
 - Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
