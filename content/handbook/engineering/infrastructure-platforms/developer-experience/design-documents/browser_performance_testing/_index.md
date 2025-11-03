@@ -1,5 +1,5 @@
 ---
-title: "Browser Performance Testing"
+title: "Blueprint for Browser Performance Testing"
 status: accepted
 creation-date: "2025-04-23"
 authors: [ "@nprabakaran" ]
@@ -174,7 +174,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 3. **Set Up Monitoring and Visualization**
    * Configure Grafana dashboards for viewing performance metrics
    * Integrate with the Performance Results Datastore for centralized analytics
-   * Configure InfluxDB storage bucket for time-series performance data
+   * Configure Graphite storage for time-series performance data
    * Set up alert thresholds for critical performance degradations
 4. **Production Test Configuration**
    * Configure tests for gitlab.com environments
@@ -195,7 +195,6 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 
 1. **Leverage Existing CI/CD Resources**
    * Utilize existing CI/CD review apps or CNG instances rather than spinning up new environments
-   * Execute Sitespeed tests after E2E tests complete on the same environment
    * Consider building dedicated environments with CNG orchestrator if sharing with E2E tests introduces result variability
 2. **Baseline Establishment**
    * Create master branch baselines for each key page/workflow

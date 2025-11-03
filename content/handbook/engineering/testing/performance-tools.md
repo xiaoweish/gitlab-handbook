@@ -13,7 +13,7 @@ flowchart LR
   subgraph PTK["Performance Testing Kit"]
     GPT[[GitLab Performance Tool]]
     CPT[["Component Performance Testing (alpha)"]]
-    GBPT[[GitLab Browser Performance Tool]]
+    GBPT[[GitLab Browser Performance Testing]]
   end
 
   START((Start))
@@ -46,7 +46,7 @@ flowchart LR
 
   %% Tool links
   click GPT "https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md"
-  click GBPT "https://gitlab.com/gitlab-org/quality/performance-sitespeed#running-tests"
+  click GBPT "https://gitlab.com/gitlab-org/quality/sitespeed-runway/-/blob/main/docs/self-service.md"
   click CPT "https://gitlab.com/gitlab-org/quality/component-performance-testing"
 
   %% Decision node links
@@ -102,7 +102,9 @@ Use [Component Performance Testing Tool](https://gitlab.com/gitlab-org/quality/c
 
 ### Testing Page Load Performance
 
-Use [GitLab Browser Performance Tool](https://gitlab.com/gitlab-org/quality/performance-sitespeed) to measure how fast your pages load for users, including metrics like Time to First Byte, Largest Contentful Paint, and other Core Web Vitals.
+Use GitLab Browser Performance Testing - [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/) to measure how fast your pages load for users, including metrics like Time to First Byte, Largest Contentful Paint, and other Core Web Vitals.
+
+For more details on different tools available for [Browser Performance Testing](content/handbook/engineering/testing/browser-performance-testing.md)
 
 **When to use:**
 
@@ -287,9 +289,10 @@ Some approaches to using these tools are detailed on the [profiling page](https:
 | Project | Description |
 | ---- | ----------- |
 | [GPT](https://gitlab.com/gitlab-org/quality/performance) | The GitLab Performance Tool (GPT) provides load testing for GitLab instances |
-| [GBPT](https://gitlab.com/gitlab-org/quality/performance-sitespeed) | SiteSpeed CI pipelines for browser performance testing |
 | [CPT (Alpha)](https://gitlab.com/gitlab-org/quality/component-performance-testing) | Component-level performance testing for individual services (currently in alpha trials) |
-| [sitespeed-measurement-setup](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup) | Setup to measure performance on GitLab websites through sitespeed.io |
+| [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/) | SiteSpeed Online for browser performance testing |
+| [GBPT](https://gitlab.com/gitlab-org/quality/performance-sitespeed) | SiteSpeed CI pipelines for browser performance testing |
+| [sitespeed-production-monitoring](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup) | Setup to measure performance on GitLab websites through sitespeed runway implementation |
 
 #### Documentation pages
 
