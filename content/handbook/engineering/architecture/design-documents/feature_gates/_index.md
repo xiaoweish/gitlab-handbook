@@ -281,6 +281,20 @@ With the introduction of automated workflows, feature releases are now managed v
 - **Incremental Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
 - **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back (e.g. Kill switches) or scale down exposure, and notify the appropriate teams.
 
+#### Rollout Across Deployment Environments
+
+The rollout is managed independently of the code deployment schedule, treating each environment (e.g., staging-canary, production-canary, staging, production) as a distinct stage for a controlled feature rollout. This approach ensures the code is deployed first (e.g. gate off by default), and the feature is enabled later in a staged manner.
+
+- **Interaction with Deployment Pipeline Tests:** - The gate rollout is contingent on the underlying code being stable:
+
+  - **Tests Must Know Gate State:** - Automated tests must be explicitly aware of the feature gate states to verify application behavior under various gate states (on, off, fallback).
+  
+  - **Gate Waits for Tests:** - The gate rollout is a subsequent step in the overall workflow and must wait for the deployment pipeline's tests to succeed:
+    - The Automated Workflows that control the progressive rollout are conditional on the CI/CD integration. This ensures the underlying code package has passed all basic environmental and functional tests before the feature gate begins its guarded rollout in the new environment.
+    - Once tests pass and the code is deployed, the guarded rollouts phase begins. At this point, the gate is enabled for a small cohort, and the focus shifts from pipeline tests to live monitoring for guarded rollbacks based on health metrics.
+
+  - **Triggering the Next Rollout Stage:** - The Centralized Control Plane monitors aggregated metrics (error rate, latency, etc.) coming from the current environment (e.g., staging-canary). Once these metrics are stable and meet all predefined success criteria for a set time, the gate's rollout for that environment is considered validated. This validation acts as the "gate has completed rollout" signal. The Automated Workflows then trigger the promotion of the feature gate's enablement policy to the next target environment (e.g., production-canary).
+
 #### Who Sets the Thresholds?
 
 - **Thresholds and rollback rules** are configured by feature engineers directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis.
@@ -337,13 +351,13 @@ To ensure a **secure aggregation path**:
 
 - **Standard Dashboards & Alerts** - Each gate includes generated dashboards and alert templates for health, performance, environment comparisons, and business impact. Dashboards remain local to each observability stack; summarized metadata feeds back into the centralized control plane for correlation.
 
-  The implementation of automatically **generated dashboards and alert templates** relies on the centralized control plane, the single source of truth for all active feature gates. The existing runbook-based dashboard/alert generation processes will query this service at the appropriate configuration compilation point for each platform:
+  The implementation of automatically **generated dashboards and alert templates** relies on the centralized control plane, the single source of truth for all active feature gates. The existing runbook-based dashboard/alert generation processes will query this service at the appropriate configuration compilation point for each platform:
 
   ```mermaid
   sequenceDiagram
       autonumber
 
-      participant PM as 🧑‍💼 Product Manager / Engineer
+      participant PM as 🧑💼 Product Manager / Engineer
       participant FGCS as 🌐 Global Control Plane
       participant SW as 🔐 Switchboard<br/>(Dedicated Policy Layer)
       participant Proxy as 🏗️ Local Gate Proxy<br/>(Per Tenant)
