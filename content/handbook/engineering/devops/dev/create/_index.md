@@ -82,6 +82,10 @@ Each team work in the manner that best meets the needs of their product and thei
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.
 
+### How we define the Definition of Done with Product
+
+When a new feature or changes to an existing feature are proposed, we use the Feature issue template, and ensure the "How is success measured?" section includes a description of quantitative or qualitative success metrics. This should be worked on...
+
 ## How we work across teams
 
 The Create Stage teams work together and play together. We are fortunate to be able to rely on each other to support and complement our features. Some examples of Cross Team Collaboration:
