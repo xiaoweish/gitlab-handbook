@@ -88,17 +88,15 @@ During the [Build track](handbook/product-development/how-we-work/product-develo
 
 ## Create Stage Operational Dashboard
 
-This dashboard serves as our central command center for maintaining quality and reliability across the Create stage. In alignment with our Quality First mindset, we use this wiki to track, monitor, and act on the operational health of our systems and customer experience.
+This [dashboard](https://gitlab.com/groups/gitlab-org/-/wikis/CXO-Operational-Dashboards/-Core-DevOps-Executive-Dashboard/Create-Stage-Operational-Dashboard) serves as our central command center for maintaining quality and reliability across the Create stage. In alignment with our Quality First mindset, we use this wiki to track, monitor, and act on the operational health of our systems and customer experience.
 
 ### Our Commitment
 
 Quality and reliability are not negotiable. By tracking key metrics on this wiki and setting clear targets, we ensure that quality and reliability concerns take priority over non-interlock feature work when trends move in the wrong direction.
 
-### The Outcome
+### How It Works
 
 When we see infradev issues, bugs, error budgets, incidents, or customer escalations trending negatively or missing targets, we immediately shift team capacity away from non-interlock features to address quality and reliability issues. This creates an operational discipline where quality and reliability problems are prioritized.
-
-### How It Works:
 
 - Wiki shows weekly trends for infradev issues and bugs (opened vs. closed)
 - We monitor error budget status (🟢🟡🔴) as a reliability indicator
