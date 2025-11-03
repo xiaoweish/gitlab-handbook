@@ -323,7 +323,7 @@ The framework establishes a feature-centric observability and incident response 
 To ensure a **secure aggregation path**:
 
 - Only metadata is stored into the centralized control plane - no raw logs or metrics leave tenant boundaries.
-- The centralized control plane has no access to raw telemtry data since it has no access to tenant telemetry stores.
+- The centralized control plane has no access to raw telemetry data since it has no access to tenant telemetry stores.
 - Only signed, schema-validated metadata summaries are accepted via the centralized control plane.
 - All metadata is anonymized and auditable, containing no customer-identifying content (e.g. no PII).
 
@@ -388,7 +388,7 @@ To ensure a **secure aggregation path**:
 
   The centralized control plane runs a correlation engine that detects patterns across multiple tenants or cells showing degradation for the same gate version, then triggers global incident workflows (e.g. incident.io).
 
-- **Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisnms to establish consistent, lightweight correlation primitives across all telemetry types:
+- **Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisms to establish consistent, lightweight correlation primitives across all telemetry types:
 
   | Mechanism                   | Description                                                                                              |
   | --------------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -410,7 +410,7 @@ To ensure a **secure aggregation path**:
 - Centralized control plane aggregates summaries, detects a common pattern across tenants, and triggers:
   - An alert to global incident management (incident.io, PagerDuty).
   - A recommendation or automated rollback through centralized control plane, e.g., "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-rolled back."
-- centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
+- Centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
 
 #### Dependencies
 
