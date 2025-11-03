@@ -91,6 +91,8 @@ This approach has the following disadvantages:
 Some aspects of the proposal are still unclear and will need further clarification:
 
 - How will authentication from GDK to CustomersDot work? Is the GitLab account of team members sufficient?
+  - As per the Fulfillment Provision team, only the GitLab account of team members won't suffice.
+  To authenticate team members, we could make use of OAuth by redirecting users to the browser where they can use their GitLab account. Similar to the flow of setting up `gclod`.
 - What will be the behavior if CustomersDot is unavailable?
 - What happens if the subscription already has a Duo Enterprise license attached?
 
@@ -190,5 +192,8 @@ Some aspects of this alternative proposal are still unclear and will need furthe
 
 - Who will own the license?
 - How will the license be generated? Is the established path going to be used for that?
+  - To start with, we can use the established manual path to store the license in a vault.
 - How do we guarantee a smooth license rotation?
 - Are there concerns with sharing a single license between multiple users?
+  - As per the Fulfillment Provision team, sharing a single license should work. We only need to consider that changes to that license will impact all the instances using it.
+- Are the seats of cloud subscriptions used for Duo Enterprise licenses shared between instances?
