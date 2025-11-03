@@ -21,8 +21,8 @@ All requests to *production* require approval. You can view your request(s) in [
 Approvals:
 
 - Read only access can be approved by people managers in the engineering division.
-- Read/ write access (including rake requests) can be approved by any SRE or Infrastructure Manager.
-  - Seek approval for rake requests in [#s_production_engineering](https://gitlab.enterprise.slack.com/archives/C07U6SAKS4D).
+- Rake requests can be approved by people managers in the Monetization group (Fulfillment and Growth).
+- Write access requires following the [change management process](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/change-management/) to open a change request.
 
 **Note** The production system will automatically invoke the support console wrapper script upon login
 
