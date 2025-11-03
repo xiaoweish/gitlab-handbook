@@ -187,7 +187,7 @@ that is completely okay. We provide and maintain these demos for your consumptio
 
 Click-through demos, also known as product tours, are self-guided interactive walkthroughs designed to showcase key features and workflows. Access the demos [here](https://dap-demo-hub-dac14a.gitlab.io/). 
 
-The home page includes a QR code. Feel free to suggest that audience scan it to easily share all demos with their teams.
+The home page includes a QR code. Feel free to suggest that the audience scan it to easily share all demos with their teams.
 
 Tip: Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups, navigate using the arrow keys (→/←) instead of the interactive popups.
 
