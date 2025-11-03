@@ -99,14 +99,14 @@ Quality and reliability are not negotiable. By tracking key metrics on this wiki
 When we see infradev issues, bugs, error budgets, incidents, or customer escalations trending negatively or missing targets, we immediately shift team capacity away from non-interlock features to address quality and reliability issues. This creates an operational discipline where quality and reliability problems are prioritized.
 
 - Wiki shows weekly trends for infradev issues and bugs (opened vs. closed)
-- We monitor error budget status (🟢🟡🔴) as a reliability indicator
+- We monitor error budget status (🟢🔴) as a reliability indicator
 - We track past due S1-S4 infradev issues and bugs against targets
 - We track active incidents and customer escalations as measures of system reliability and customer impact
 - When metrics decline or targets are missed, we pause or slow non-essential feature work and redirect team member capacity to quality and reliability remediation
 
 ### The Outcome 
 
-- Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. 
+- Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. (per [Product process](/handbook/product/product-processes/#prioritization))
 - Interlock commitments (including dedicated reliability initiatives) continue, but discretionary features yield to quality and reliability needs, ensuring we never accumulate technical debt that compromises system stability, product integrity, or customer experience.
 
 ## How we work across teams
