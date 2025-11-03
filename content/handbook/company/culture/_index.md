@@ -104,7 +104,7 @@ Leaders often open with a brief reflection or update, then spend the majority of
 2. Partner with your EBA to coordinate a local event (venue, invites, timing).  
 3. Review a short context brief about the team members attending.  
 4. Show up — no slides or prep required.  
-5. Share reflections or insights afterward with your EBA or the DIB team.  
+5. Take lots of pictures & share reflections or insights afterward through our feedback form.  
 
 ---
 
@@ -118,6 +118,8 @@ To join, RSVP in the Slack thread and come ready to connect and share.
 ## Questions
 
 For event coordination or questions, contact your **EBAs or other designated DRIs**, or the [DIB team](mailto:dib-team@gitlab.com).
+
+## Future Locations, Dates and DRIs
 
 ## Other pages related to culture
 
