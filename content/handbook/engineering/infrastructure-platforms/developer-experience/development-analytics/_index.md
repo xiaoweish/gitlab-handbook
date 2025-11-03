@@ -34,8 +34,8 @@ Support the establishment and enforcement of the Platforms department KPIs. The 
 **Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
 
 - Create test health dashboards and alerting for teams to enable them to improve CI stability.
-- Enable SaaS availability call with dashboards
 - Provide data to support auto-quarantine system with Test Governance, to drive CI stability.
+- Enable SaaS availability call with dashboards
 - Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability
 - Support consolidation of Devex dashboards and data to Grafana/ClickHouse
 - Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support)
