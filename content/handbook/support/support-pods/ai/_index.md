@@ -32,12 +32,13 @@ Initiatives to improve Support workflows via AI (preferably by dogfooding Duo) w
 
 ## Support Pod members
 
-- Lead: {{< member-by-name "John Gaughan" >}} (`@jgaughan`)
+- Lead: {{< member-by-name "Łukasz Korbasiewicz" >}} (`@lkorbasiewicz`)
 - {{< member-by-name "Duncan Harris" >}} (`@duncan_harris`)
 - {{< member-by-name "Edward Hilgendorf IV" >}} (`@edward`)
 - {{< member-by-name "Luminus Alabi" >}} (`@lalabi`)
 - {{< member-by-name "Simon Howlett" >}} (`@showlett1`)
-- {{< member-by-name "Łukasz Korbasiewicz" >}} (`@lkorbasiewicz`)
+- {{< member-by-name "John Gaughan" >}} (`@jgaughan`)
+
 
 ## How to get involved
 
