@@ -556,7 +556,6 @@ In case feature groups change function or get dissolved, feature gates in posess
   | Dev         | All devs can create & toggle          |
   | Staging     | Anyone can toggle                     |
   | Production  | Feature groups can toggle             |
-  | Cell (X/Y)  | Role-based per cell                   |
 
 - Example of operational workflows and the different roles:
 
@@ -579,12 +578,37 @@ In case feature groups change function or get dissolved, feature gates in posess
 - Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. Slack).
 
 ### Cell-architecture Support
-  
-The Cells project introduces the concept of [Rings](/handbook/engineering/architecture/design-documents/cells/infrastructure/#rings) partitioning our infrastructure into isolated segments called Cells. Each ring consists of a set of Cells, and successive rings incrementally expand coverage across the user base. Each organization and its users are assigned to a specific Cell and, by extension, a ring. All users within a ring share the same risk profile for changes. 
 
-To control risk exposure, feature flags and staged feature rollouts would be key in -e.g. code changes can pause at a defined perimeter ring-protecting certain users from the latest updates (see [application deployment blueprint](/handbook/engineering/architecture/design-documents/cells/infrastructure/deployments/)). While [ProtoCells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616) solution reduces database load by reallocating large sets of users and incrementally migrating them through rings as more features become Cell-ready, yet the use of feature flags remain a challenge as the current implementation relies on a global shared database with the application, which complicates synchronization and consistency across distributed Cells. 
+The Feature Gates framework fundamentally resolves the synchronization and consistency issues faced by the current feature flag system in a Cell architecture by **decoupling feature state from the application's database, and tightly integrating version-awareness into the rollout logic.**
 
-This is where Feature Gates enhance this model by making each Cell operationally autonomous, requiring only periodic synchronization with the central global gates server and its independent database. This enables automatic, ring-by-ring feature rollouts, tightly isolates feature releases, and marries the familiar mental model of rings to both product and engineering processes.
+#### Decoupling and Resilience
+
+The architecture utilizes a decentralized enforcement model to ensure each Cell is operationally autonomous for feature evaluation:
+
+- **Centralized Control Plane** - The service is the single, global source of truth for all gate definitions, policies, and rollout rules, and is **decoupled from the main application monolith**.
+- **Local Gate Proxy** - Each **Cell** hosts its own dedicated **Local Gate Proxy**. This proxy caches the signed feature gate configurations locally, allowing the Cell's SDKs to interact **only with their local proxy** for high-performance, fault-tolerant gate lookups. This eliminates the need to constantly query a global shared database, addressing the existing synchronization and consistency problems.
+
+#### Rollout Granularity and Automated Inclusion
+
+Rollout control is targeted at the **Ring** level, preventing the need for engineers to micromanage individual Cells:
+
+- **Ring as the Unit of Customization** - The **Automated Workflows** and gradual rollouts primarily target the **Ring ID** (or user cohorts within that Ring). This abstracts the growing number of individual Cells away from the engineer, ensuring that policies are enforced consistently across all identical Cells within a given Ring.
+- **Automated Inclusion** - When a new Cell is created and added to an existing Ring, it automatically inherits that Ring's current feature gate policy and rollout stage.
+- **Drift Handling** - A Cell only receives specific, individual gate management if an incident forces it into a dedicated maintenance Ring. This process manages the temporary, necessary deviation from the standard Ring policy for stabilization:
+
+  - **Incident Detection and Isolation** - The process begins with incident detection via the local observability stack. SRE intervenes by making a change in the central infrastructure configuration to move the problematic Cell into a Maintenance Ring, isolating its configuration state.
+  - **Context Update** - The Centralized Control Plane is notified of this Ring change via an event or a configuration poll from the infrastructure source of truth. The service processes this event, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to the restrictive Maintenance Ring.
+  - **Override Configuration Push** - The Centralized Control Plane activates its highly restrictive policies for the Maintenance Ring (e.g., setting non-essential features to OFF). It generates a temporary, unique, Cell-specific configuration bundle containing these overrides.
+  - **Policy Enforcement and Stabilization** - This unique bundle is pushed to the affected Cell's Local Gate Proxy. The Cell's application immediately enforces this override upon the next gate lookup (e.g., enabling Kill Switches), stabilizing the service without requiring a code deploy. Once the Cell is stable, moving it back to its standard Ring automatically causes the Local Gate Proxy to revert to the standard Ring policy.
+
+#### Version Discrepancy Control
+
+Given that Cells in Rings could vary in GitLab versions, the system must treat the **GitLab Application Version** as a core dimension for both targeting and incident correlation:
+
+- **Version Reporting as Context** - The Local Gate Proxy within each Cell must include the Cell's current application version in all aggregated metrics and metadata pushed to the control plane.
+- **Regression Safety** - The **Correlation Engine** within the control plane uses this version tag to enforce safety and prevent regressions:
+  - If a feature regression is detected in a Cell running version `V1`, the control plance can automatically enforce the gate state as `OFF` for the entire `V1` version segment globally. This ensures no other Cell running that vulnerable version receives the problematic feature.
+  - Rollout policies can be defined using version predicates (e.g., "Enable feature X for Ring B only if app version is `> V1.0`"), tying feature enablement to proven code stability.
 
 ### Integration with GitLab SaaS
    
