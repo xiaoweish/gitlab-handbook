@@ -226,20 +226,11 @@ Accounts and Subscriptions excluded from auto-renewal:
 
 There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAutoRenew__c` to `No` for the use cases listed above.
 
-#### GitLab Docs for SaaS (public)
+#### GitLab Docs (public)
 
-- [Preparing for renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/subscriptions/gitlab_com/#renew-or-change-a-gitlab-saas-subscription)
-- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#automatic-subscription-renewal)
-
-#### GitLab Docs for Self-managed (public)
-
-- [Preparing for renewal](https://docs.gitlab.com/subscriptions/self_managed/#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/subscriptions/self_managed/#renew-subscription-manually)
-- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/self_managed/#automatic-subscription-renewal)
-
-#### Other public docs
-
+- [Preparing for renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#review-your-account)
+- [Renewing a subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
+- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-automatically)
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
 - [Community programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#renewal)
 
@@ -254,10 +245,10 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 
 #### Related terminology
 
-- [QSR](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
-- [True-up](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
-- [Seat usage](https://docs.gitlab.com/subscriptions/gitlab_com/#how-seat-usage-is-determined)
-- [Seats owed](https://docs.gitlab.com/subscriptions/gitlab_com/#seats-owed)
+- [QSR](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-reconciliation)
+- [Annual True-up](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#annual-true-up)
+- [Seat usage](https://docs.gitlab.com/subscriptions/manage_users_and_seats/#billable-users)
+- [Seats owed](https://docs.gitlab.com/subscriptions/manage_users_and_seats/#users-over-subscription-limit)
 
 #### Quarterly Subscription Reconciliation (QSR)
 
@@ -265,7 +256,7 @@ See [public QSR documentation](https://docs.gitlab.com/subscriptions/quarterly_r
 
 ##### QSR eligibility
 
-In addition to [documented elibiligy cases](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-reconciliation-eligibility), we exclude from QSRs any subscription where the Account has any of the following settings in Zuora:
+In addition to [documented elibiligy cases](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#eligibility), we exclude from QSRs any subscription where the Account has any of the following settings in Zuora:
 
 1. `Account.PO Required = Yes` (customer notifies GitLab they have a "no PO, no Pay policy", booking requirement and pre-billing).
 2. `Account.Portal Required = Yes` (customer notifies GitLab that they require invoices to be manually uploaded to a billing portal, and includes non-PO, PO, contract, or SOW).
@@ -281,7 +272,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnSeat
    2. `Subscription.ContractSeatReconciliation__c` variable is set to Yes.
 2. Usage data is gathered daily via Cloud Licensing (SM/Dedicated) of the namespace API (gitlab.com)
 
-Other details available in [QSR invoicing and payment docs](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-invoicing-and-payment).
+Other details available in [QSR invoicing and payment docs](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#invoicing-and-payment).
 
 **How individual automated reconciliation works:**
 
