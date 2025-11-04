@@ -195,7 +195,7 @@ Visitors often request to share demos they saw at the booth with their team. To 
 
 #### Customer facing deck
 
-Use the latest customer facing deck [here](tbd)
+Use the latest customer facing deck [here](https://drive.google.com/drive/u/0/folders/1rq5W5c3-OAuh5_ZX9Hoyv9-AzAxn8Uhy)
 
 #### GitLab.com demo projects 
 
