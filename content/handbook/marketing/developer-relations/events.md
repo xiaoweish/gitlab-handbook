@@ -170,13 +170,13 @@ The content of the lightning talks should be related to the theme of the event (
 should revolve around GitLab Security and Governance Solutions). [Here](https://drive.google.com/drive/folders/11mOU2Hun539IRYi9ORGPe1U5U8elKx5y) are
 some examples of lightning talks given at [KubeCon EU 2023](https://events.linuxfoundation.org/archive/2023/kubecon-cloudnativecon-europe/).
 
-### Demos assets
+### Demos booth assets
 
-The Developer Advocate team is responsible for providing demo assets
+The Developer Advocate team is responsible for providing demo booth assets
 for the booth staff to leverage when showcasing GitLab features to customers. The assets consist of:
 
 - Interactive Walkthroughs
-- Customer facing deck
+- Customer facing decks
 - GitLab.com Demo Projects
 
 **Note**: If you feel more comfortable with leveraging your own demos/deck over the ones we provide,
@@ -192,9 +192,9 @@ Visitors often request to share demos they saw at the booth with their team. To 
 
 **Tip:** Use `Ctrl + P` to toggle dialogs for a smoother demonstration flow. Navigate using arrow keys (→/←) instead of relying on interactive popups.
 
-#### Customer facing deck
+#### Customer facing decks
 
-Use the latest customer facing deck [here](https://drive.google.com/drive/u/0/folders/1rq5W5c3-OAuh5_ZX9Hoyv9-AzAxn8Uhy)
+Use the latest customer facing decks [here](https://drive.google.com/drive/u/0/folders/1rq5W5c3-OAuh5_ZX9Hoyv9-AzAxn8Uhy)
 
 #### GitLab.com demo projects 
 
