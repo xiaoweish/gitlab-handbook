@@ -356,42 +356,24 @@ An Organization is the umbrella for one or multiple top-level Groups. Organizati
 
 ![Term Organization](/images/engineering/architecture/design-documents/cells/diagrams/term-organization.drawio.png)
 
-See the [Organization blueprint](../organization/).
+For detailed information about Organizations, see the [Organization design document](../organization/).
 
-Organizations are a known concept, present for example in [AWS](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/core-concepts.html) and [GCP](https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy#organizations).
+In the context of Cells:
 
-Organizations work under the following assumptions:
-
-1. Users care about what happens within their Organization.
-1. Features need to work within an Organization.
-1. Only few features need to work across Organizations.
-1. Users understand that the majority of pages they view are only scoped to a single Organization at a time.
-1. Organizations are located on a single Cell. An organization will not span across Cells.
-1. A Cell will be multi-tenant. For efficiency, and cost reasons, a Cell will accommodate multiple Organizations.
-1. An Organization is the intended top-level entity for a customer. We will not build features to support aggregation of functionality across multiple Organizations for a single customer. In other words, only one Organization is provisioned for one customer.
-
-Properties:
-
-- Top-level Groups belong to Organizations.
-- Organizations are isolated from each other by default, meaning that cross-Group features will only work for Groups that exist within a single Organization.
-- Personal namespaces must not belong to an Organization.
+- Organizations are located on a single Cell. An organization will not span across Cells.
+- A Cell will be multi-tenant. For efficiency, and cost reasons, a Cell will accommodate multiple Organizations.
 
 Discouraged synonyms: Billable entities, customers
 
 ### Top-level Group
 
-Example:
+Top-level Group is the name given to the topmost Group of all other Groups. Groups and Projects are nested underneath the top-level Group.
 
-`https://gitlab.com/gitlab-org/gitlab/`:
-
-- `gitlab-org` is a `top-level group`; the root for all Groups and Projects of an Organization
-- `gitlab` is a `project`; a Project of the Organization.
-
-The top-level Group has served as the de facto Organization entity. With the creation of Organizations, top-level Groups will be [nested underneath Organizations](https://gitlab.com/gitlab-org/gitlab/-/issues/394796).
-
-Over time, there won't be a distinction between a top-level Group and a Group. All features that make top-level Groups different from Groups will move to the Organization.
+For detailed information about Top-level Groups, see the [Organization design document](../organization/).
 
 ![Term Top-level Group](/images/engineering/architecture/design-documents/cells/diagrams/term-top-level-group.drawio.png)
+
+In the context of Cells:
 
 - Top-level Groups belonging to the same Organization are located on the same Cell.
 - Top-level Groups can interact with other top-level Groups that belong to the same Organization.
@@ -400,13 +382,6 @@ Discouraged synonyms: Root-level namespace
 
 ### Users
 
-Users are available globally and not restricted to a single Cell. Users belong to a single Organization, but can participate in many Organizations through Group and Project membership with varying permissions. Inside Organizations, users can create multiple top-level Groups. User activity is not limited to a single Organization but their contributions (for example To-Dos) are only aggregated within an Organization. This avoids the need for aggregating across Cells.
+Users are globally unique across all Cells and not restricted to a single Cell.
 
-- Users are shared globally across all Cells.
-- Users can create multiple top-level Groups.
-- Users can be members of multiple top-level Groups.
-- Users belong to one Organization. See [!395736](https://gitlab.com/gitlab-org/gitlab/-/issues/395736).
-- Users can be members of Groups and Projects in different Organizations.
-- Users can administer Organizations.
-- User activity is aggregated in an Organization.
-- Every user has one personal namespace.
+For detailed information about Users and Organizations, see the [Organization Users design document](../organization/users.md).
