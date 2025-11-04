@@ -145,8 +145,9 @@ To measure our success, we need to set meaningful metrics. These metrics should 
 ---
 <sup>1</sup>: [The Performance Inequality Gap, 2023](https://infrequently.org/2022/12/performance-baseline-2023/)
 
+#### Fully Loaded improvement formula
 <details>
-<summary>Fully Loaded improvement formula</summary>
+<summary>Click to expand</summary>
 
 The expected progression of the improvements based on the diff lines can be calculated using:
 
