@@ -35,7 +35,7 @@ As with years past, team members in roles that require them to work on a date de
 - In the comments section, please note: "In lieu of Family and Friends Day on XXX".
 - This will route to your manager for approval.
 
-Contact the Absence Management team via HelpLab (People > Absence menu) if you need further assistance or have questions.
+This [article](https://theloop.gitlab.com/site/5ea8f77b-a0c3-4983-ba40-1463a96d8e21/page/2fbb65ba-70f8-4cfa-bca3-6232846bb408) on the Loop answers FAQs about FY'26 F&F days. If you have questions not covered, please submit a [HelpLab case](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=9f8ce254eb84e210725cf4f2bad0cd1d) to the Absence Management team and we will assist you.
 
 ## FY'25 Family and Friends Days
 
