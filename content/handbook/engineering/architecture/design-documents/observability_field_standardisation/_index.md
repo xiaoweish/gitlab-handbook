@@ -102,7 +102,7 @@ Gitlab::AppLogger.info(message: "Pipeline #{log_message}", user_id: current_user
 It features 3 plaintext field names that are translated into:
 
 ```json
-{"message": "Pipeline #{success}", "user_id": 2345}
+{"message": "Pipeline #{log_message}", "user_id": 2345}
 ```
 
 This is error-prone and can lead to discrepancies between those that instrument different parts of the system.
