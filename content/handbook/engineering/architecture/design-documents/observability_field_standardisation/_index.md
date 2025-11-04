@@ -110,7 +110,7 @@ This is error-prone and can lead to discrepancies between those that instrument 
 An improvement on this to ensure we're emitting the user ID in a consistent way would be:
 
 ```ruby
-Gitlab::AppLogger.info(message: "Pipeline #{log_message}", Labkit::Fields::GL_USER_ID: current_user.id)
+Gitlab::AppLogger.info(message: "Pipeline #{log_message}", Labkit::Fields::GL_USER_ID => current_user.id)
 ```
 
 > Note: When making these changes, you should validate if these fields are already present in the logs.
