@@ -130,7 +130,8 @@ To measure our success, we need to set meaningful metrics. These metrics should 
 1. Meets or exceeds [ATAG 2.0 AA](https://www.w3.org/TR/ATAG20/).
 1. The RRD app loads less than or equal to 300 KiB of JavaScript (compressed / "across-the-wire")<sup>1</sup>.
 1. The RRD app loads less than or equal to 150 KiB of markup, images, styles, fonts, etc. (compressed / "across-the-wire")<sup>1</sup>.
-1. The Time to First Diff (`mr-diffs-mark-first-diff-file-shown`) happens before 3 seconds mark.
+1. The Time to First Diff (`mr-diffs-mark-first-diff-file-shown`) happens before 1.5 seconds mark for diffs below 1000 lines. 2 seconds above 1000 lines.
+1. The metric for Fully Loaded (all diffs rendered) registers 25-40% improvement for diffs up to 20 files and 700 lines changed.
 1. The RRD app can execute in total isolation from the rest of the GitLab product:
    1. "Execute" means the app can load, display data, and allows user interaction ("read-only").
    1. If a part of the application is only used in merge requests or diffs, it is considered part of the Diffs application.
