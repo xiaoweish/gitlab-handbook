@@ -129,7 +129,7 @@ These are explicitly separated out from any existing log packages as they're int
 
 One of the raised challenges with this approach is the question of "how do we maintain consistency across all of the language runtimes?".
 
-The idea of implementing a generator is one that has been raised to tackle this, however, it's possible that this would an
+The idea of implementing a generator is one that has been raised to tackle this, however, it's possible that this would be an
 over-engineered solution.
 
 The alternative is delegating the Go Labkit variant to be the SSOT for these fields and the other variants would be derived from
