@@ -152,7 +152,7 @@ graph TD
 
   A[setup_ai_services.rake] -- `.gitlab_license` present? --> B[Authenticate to CustomersDot];
   A[setup_ai_services.rake] -- `.gitlab_license` missing? --> C[Follow install/reconfigure approach];
-  C[Follow install/update approach] -- restart --> A[setup_ai_services.rake];
+  C[Follow install/reconfigure approach] -- restart --> A[setup_ai_services.rake];
   B[Authenticate to CustomersDot] -- Duo Enterprise not assigned? --> D[Assign Duo Enterprise to current subscription];
   B[Authenticate to CustomersDot] -- Duo Enterprise assigned? --> E[Activate Duo Agent Platform in current instance];
   D[Assign Duo Enterprise to current subscription] --> E[Activate Duo Agent Platform in current instance];
