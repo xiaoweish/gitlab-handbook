@@ -79,7 +79,7 @@ The final two will be picked up once they're unblocked.
 | Member             | Andrei Zubov        | Frontend Engineer, Deploy:Environments                |
 | Member             | Artur Fedorov       | Senior Frontend Engineer, Govern:Security Policies    |
 | Member             | Frédéric Caplette   | Senior Frontend Engineer, Verify:Pipeline Authoring   |
-| Member             | Lukas Eipert        | Staff Frontend Engineer, Foundations:Design System    |
+| Member             | Alexander Turinske  | Staff Frontend Engineer, Govern:Security Policies     |
 | Member             | Marina Mosti        | Senior Frontend Engineer, Switchboard                 |
 | Member             | Nathan Dubord       | Senior Frontend Engineer, about.gitlab.com            |
 | Member             | Vanessa Otto        | Senior Frontend Engineer, AI-Powered:Workflow Catalog |
