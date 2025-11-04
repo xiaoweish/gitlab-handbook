@@ -190,7 +190,7 @@ If you're attending an event as a booth staffer, please make sure you're familia
 
 Visitors often request to share demos they saw at the booth with their team. To facilitate this, they can scan the QR code available in the demo hub to easily access the link and share it later.
 
-**Tip:** Use `Ctrl + P` to toggle dialogs for a smoother demonstration flow. This allows you to navigate using arrow keys (→/←) instead of relying on interactive popups.
+**Tip:** Use `Ctrl + P` to toggle dialogs for a smoother demonstration flow. Navigate using arrow keys (→/←) instead of relying on interactive popups.
 
 #### Customer facing deck
 
@@ -222,7 +222,7 @@ their README. The projects are meant to be cloned and used within your own space
 
 #### Demo Setup
 
-The Developer Advocate team ensures that each demo station has the product tours link saved in the Chrome toolbar, as well as the other related booth assets. Simply arrive for your shift and start demoing immediately. No credentials or setup required.
+The Developer Advocate team ensures that each demo station has the product tours link saved in the Chrome toolbar, as well as the other related booth assets. Simply arrive for your shift and start demoing immediately.
 
 ## Event Booth Training
 
