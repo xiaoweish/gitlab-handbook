@@ -42,7 +42,7 @@ This solution has the following limitations:
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned flags accumulate as technical debt without clear ownership.
 - **Compliance**: Limited user management and audit logs adds complexity for Compliance teams.
 - **Language gaps**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling prevents feature flags from being used on new architectures.
-- **Business Impact**: Manual flag coordination consumes engineering time, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as .com users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
+- **Business Impact**: Manual flag coordination consumes engineering time, compromises deployments' success, product teams lack usage data for decisions, and Dedicated customers don't have the same capabilities as .com users. As we scale, we need better tooling to manage features efficiently and meet compliance requirements.
 
 ## Objectives
 
@@ -79,7 +79,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature rollou
 
 **Feature Gates** is a framework for feature rollout and access control for GitLab SaaS platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
 
-The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, scalability, and compliance**. 
+The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, operability, scalability, and compliance**. 
 
 ### Key Characteristics
 
@@ -515,7 +515,7 @@ The Feature Gates testing methodology is designed to fit seamlessly into and imp
 
 Feature Gates would be created early in the development process (e.g. discovery phase) by engineers through the UI or API. Automated bots may also suggest or pre-populate gate configurations based on new merge requests such as:
 
-- Name, description, owner (e.g. feature group or stage), and expiry date
+- Name, description, feature category, and expiry date
 - Dependencies between gates (e.g. to be shown in a dependency graph)
 - New gates start disabled by default
 
@@ -535,7 +535,7 @@ Once MR approved and merged, the gate gets deleted from the system.
   
 #### Gate Ownership
 
-In case feature groups change function or get dissolved, feature gates in posession should be handed over to a new owner. If none is available or known, groups can still continue to own the gates on interim basis, else gates would get assigned to the respective stage.
+Using feature category, feature gate ownership (e.g. group & stage) can be deducted using the handbook as a SSoT . In case feature groups change function or get dissolved, groups need to take a deliberate action on what to do with a feature category and respective gates accordingly: transition it to another group, put it in maintenance mode (with a new group owning), or remove it entirely.
 
 ### Security & Governonace
 
