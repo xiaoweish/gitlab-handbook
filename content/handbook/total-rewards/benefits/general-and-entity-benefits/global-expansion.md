@@ -76,8 +76,8 @@ Support your health and environmental goals with our bike leasing program throug
 
 **Sick Leave**
 
-- **Reporting Requirements:** Team members must notify their employer immediately in the case of sick leave. Doctor's certificates are required for absences that last 3 days or more.
-- **Pay:** Team members continue to receive full salary for a specified period, which is based on tenure. After the employer-paid period, team members can receive benefits from health insurance.
+- **Reporting Requirements:** Team members must notify their employer immediately if they are unable to work due to illness or injury. If the absence lasts longer than three consecutive calendar days, a medical certificate (Krankenstandsbestätigung) from a doctor must be provided.
+- **Pay:** Team members continue to receive full salary for a specified period, which is based on tenure. After the employer-paid period, team members can receive statutory sick pay benefits the Austrian Health Insurance Fund (ÖGK).
 
 </details>
 
