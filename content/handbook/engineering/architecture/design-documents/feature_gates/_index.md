@@ -279,7 +279,7 @@ With the introduction of automated workflows, feature releases are now managed v
 
 - **Cohort-Based Rollout** - A cohort is a specific, isolated group of users who are exposed to a feature based on a defined rule (e.g., all internal staff, all users in Cell X, or users who have explicitly opted into a Beta program). Each stage of the rollout workflow includes one or more cohorts. The framework uses targeting rules to advance rollout between cohorts until the feature has made it to all cohorts.
 - **Incremental Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
-- **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back (e.g. Kill switches) or scale down exposure, and notify the appropriate teams.
+- **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back (e.g. Kill switches) or scale down exposure, and notify the appropriate teams. **Thresholds and rollback rules** are configured by feature engineers directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis. **SRE Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
 
 #### Rollout Across Deployment Environments
 
@@ -294,11 +294,6 @@ The rollout is managed independently of the code deployment schedule, treating e
     - Once tests pass and the code is deployed, the guarded rollouts phase begins. At this point, the gate is enabled for a small cohort, and the focus shifts from pipeline tests to live monitoring for guarded rollbacks based on health metrics.
 
   - **Triggering the Next Rollout Stage:** - The Centralized Control Plane monitors aggregated metrics (error rate, latency, etc.) coming from the current environment (e.g., staging-canary). Once these metrics are stable and meet all predefined success criteria for a set time, the gate's rollout for that environment is considered validated. This validation acts as the "gate has completed rollout" signal. The Automated Workflows then trigger the promotion of the feature gate's enablement policy to the next target environment (e.g., production-canary).
-
-#### Who Sets the Thresholds?
-
-- **Thresholds and rollback rules** are configured by feature engineers directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis.
-- **SRE Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
 
 #### Automated Workflow Example
 
