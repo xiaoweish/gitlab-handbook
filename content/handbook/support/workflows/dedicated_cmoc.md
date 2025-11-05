@@ -40,12 +40,12 @@ Follow these steps to communicate directly with the customer during an incident.
     1. `Incident investigation update` is the first update to show we are working on the incident and share information
     1. `Incident escalated response` is used to show we are giving the incident maximum priority
     1. `Incident mitigation in progress` is used to show we are actively working on mitigating the incident
-    1. `Incident resolved` is sent when the incident if fixed or mitigated
+    1. `Incident resolved` is sent when the incident is fixed or mitigated
 1. If known select a focus area and / or affected components
-1. If you wish to include customer reported impact check the box and include this text
+1. If you wish to include customer reported impact, check the box and include this text
 1. Preview the notification to ensure it is as expected
 1. Click Send
-1. Notifications are sent to all users included in Operational Email Addresses list and Tenant Users with notifications enabled
+1. Notifications are sent to all users included in the Operational Email Addresses list and Tenant Users with notifications enabled
 1. To view the notification and recipients navigate to the `Customer notifications` page and click on the relevant notification
 1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 
