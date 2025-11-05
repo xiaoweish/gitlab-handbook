@@ -219,9 +219,12 @@ If the customer is reporting an availability or performance issue:
 
 When raising a GitLab Dedicated incident, you must complete all three steps:
 
-1. Follow the [Dedicated On-Call runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/incident-management.md#how-to-raise-an-incident).
+1. [Declare a Dedicated incident through Slack](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
+     - Provide the `internal_reference` and `tenant_id` (also known as identifier) by referencing the [customer's Switchboard](./dedicated_switchboard.md#accessing-switchboard)
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
-1. Escalate to the Dedicated Engineer On-Call by following [the escalation process](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-to-an-on-call-person)
+1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents created do not automatically page EOCs for any incident severities, unlike for GitLab.com.
+    - By typing `/inc escalate` into the Slack channel, or 
+    - By clicking on the bottom **📟 Escalate to someone** and selecting **dedicated EOC** as the **On-Call Teams**.
 
 You are now done raising the incident!
 
