@@ -267,7 +267,7 @@ Let's recap the process:
 1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature. 
 2. These settings are stored in the **Centralized Feature Gate Service**.
 3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
-4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Centralized Feature Gate Service**, fetching the state of the gate given the platform and environment context.
+4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Centralized Feature Gate Service** as required. Note that self-managed instances will fallback to defaults instead.
 5. The **Feature Gate SDK** uses the information received from  the **Centralized Feature Gate Service** to evaluate the gate state locally and cache it.
 6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
 
