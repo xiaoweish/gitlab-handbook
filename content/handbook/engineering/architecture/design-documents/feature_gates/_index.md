@@ -348,23 +348,27 @@ To ensure a **secure aggregation path** the framework enforces the following:
   - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
   - For global incidents, states of predefined **high-impact, recently changed, or potentially problematic gates** are captured.
 
-**Standard Dashboards & Alerts** - Each feature gate registers **standardized dashboard panels and alert templates** for:
+**Standard Dashboards & Alerts** - The framework registers **standardized dashboard panels and alerts** for the following dimensions:
 
-- Health (enablement state, rollout status)
-- Performance (latency, error rate, resource usage)
-- Environment comparison (staging vs. production, canary vs. main)
-- Business impact (adoption, usage analytics)
+- **Health:** enablement state, rollout progress, configuration freshness
+- **Performance:** latency, error rate, resource consumption, Apdex
+- **Environment comparison:** staging vs. production, canary vs. main
+- **Business impact:** adoption, activation rate, usage analytics
 
-Dashboards and alerts are generated automatically through the **runbooks automation process**, driven by the **control plane**:
+  **How does it work?** - Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack now leverages **metric-driven visibility** — allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
 
-- **GitLab.com:** Dashboards and alert rules are generated at compile-time from the global gate registry and deployed via CI/CD pipelines.
-- **Dedicated:** Dashboards are generated dynamically at runtime inside each tenant from signed metadata bundles provided by the control plane.
+  - **Templates Deployment** - Templates stored in runbooks as centralized assets — version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
 
-All alerts follow existing **Alertmanager routing**:
+  - **Metric Emission (Application Layer)** - Each application service emits metrics containing feature gate metadata:
+    - metadata in labels (feature gate name, feature category, rollout stage)
+    - thresholds (alert & rollback thresholds)
+    - Throuput, error and apdex metrics with the relevant information
 
-- **Feature category → Slack channel** (product or SRE team)
-- **Severity → PagerDuty escalation** (on-call)
-- **Metadata → Control Plane webhook** (global correlation and mitigation logic)
+  - **Dynamic Dashboards (Visualization Layer)** - Dashboards reference these emitted metrics using label filters. Panels automatically populate with live data for any gate — no need for compile-time configuration or redeployment.
+
+  - **Reusable Alert Templates (Alerting Layer)** - Alert rules are label-aware, evaluating thresholds from metric labels or the control plane metadata.
+
+  This appoarch enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
 
 **Intelligent Alerting & Correlation** - Alertmanager serves as the **primary alert transport**, while the **Correlation Engine** in the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
 
@@ -377,12 +381,15 @@ All alerts follow existing **Alertmanager routing**:
    severity="critical"
    ```
 
-- **Alert routing** - Alertmanager delivers alerts to Slack, PagerDuty, and control plane via a webhook.
+- **Alert routing** - Alertmanager delivers alerts to Slack, PagerDuty, and control plane (via a webhook).
+
 - **Global correlation** - The control plane **Correlation Engine** deduplicates, normalizes, and correlates alerts:
 
   - Identifies matching gate IDs and versions across multiple tenants.
   - Detects correlated degradation patterns.
   - Decides whether to freeze rollout, trigger rollback, or escalate.
+  - This enables real-time, feature-centric monitoring without centralizing raw metrics.
+
 - **Action & visibility** - When an error is detected locally and alert is routed to control plane, the following takes place:
 
   - Control plane updates global gate state and logs event context.
