@@ -97,10 +97,10 @@ To be completed by a GitLab team member:
 
 #### Process
 
-- Access the GitLab support [form](https://gitlab-internal.zendesk.com/hc). (Internal link for team members only)
-- Select "GitLab L&R Internal Requests" as the initial option
+- Login to Zendesk via Okta
+- Acess the [GitLab L&R Internal Requests form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)
 - Choose from `Other` > `Wider community license` from the subsequent dropdown
-- Fill out the required fields provided in the request issue.
+- Fill out the required fields provided in the request issue
   - Contact information: Use the requesting contributor's information
 - Other required fields:
   - True-up: 0
@@ -110,9 +110,9 @@ To be completed by a GitLab team member:
     - 90 days for new contributors
     - 1 year for renewals
   - Use Nick's email as approving manager if it is a 1 year renewal
-- In "What is the reason for the license being issued?" specify `Wider community contributor EE license request` and add a link to the license request issue.
+- In "What is the reason for the license being issued?" specify `Wider community contributor EE license request` and add a link to the license request issue
 - Add a public comment to the request issue indicating the request has been submitted
-- The support form, when submitted, gives the user a link to the pipeline that "creates" the request in Zendesk. Save the link to this pipeline in an internal comment in case there are any issues that need investigating later.
+- The support form, when submitted, gives the user a link to the pipeline that "creates" the request in Zendesk. Save the link to this pipeline in an internal comment in case there are any issues that need investigating later
 
 The Support team will respond following [this workflow](/handbook/support/license-and-renewals/workflows/self-managed/creating-wider-community-license) within 24 hours.
 
@@ -413,7 +413,9 @@ Once an issue with a community bonus label is closed, it appears on [a triage re
 
 ### For contributors who don't own a credit card
 
-For contributors who don't own a credit card and need to be manually verified, a GitLab team member can open an [internal request](https://gitlab-internal.zendesk.com/hc) using the `Other -> Other License and Renewals related issue` template. GitLab Support will follow the [Manual credit card validation process described in the handbook](/handbook/support/license-and-renewals/workflows/saas/ci_minutes/#manual-credit-card-validation-for-community-contributors) to complete the request.
+For contributors who don't own a credit card and need to be manually verified,
+ask them to register and raise a [support request](https://support.gitlab.com/hc/en-us/requests/new)
+using the **Gitlab.com user accounts and login issues** reason.
 
 ### For contributors who run out of compute minutes or other CI/CD resources
 
