@@ -64,15 +64,15 @@ We take ownership of the things we build, with a focus on stability and availabi
 
 ## Who we are
 
-The Verify stage is made up of 5 groups:
+The Verify stage encompasses the Pipeline Teams and the Runner Teams:
 
 1. [Verify:Pipeline Authoring](/handbook/engineering/devops/ops/verify/pipeline-authoring/)
 
 1. [Verify:Pipeline Execution](/handbook/engineering/devops/ops/verify/pipeline-execution/)
 
-1. [Verify:Runner](/handbook/engineering/devops/ops/verify/runner/)
-
 1. [Verify:CI Platform](/handbook/engineering/devops/ops/verify/ci-platform/)
+
+1. [Verify:Runner](/handbook/engineering/devops/ops/verify/runner/)
 
 ### Verify:Pipeline Authoring
 
@@ -82,21 +82,28 @@ The Verify stage is made up of 5 groups:
 
 {{< team-by-manager-role "Engineering Manager(.+)Pipeline Execution" >}}
 
-### Verify:Runner
-
-{{< team-by-manager-role "Engineering Manager(.+)Runner" >}}
-
 ### Verify:CI Platform
 
 {{< team-by-manager-role role="Engineering Manager(.+)CI Platform" >}}
 
-### Verify Engineering Leaders
+### Verify:Runner
 
-{{< team-by-manager-role role="Senior(.+)Manager(.+)(Verify)" team="(Principal|Pipeline)">}}
+{{< team-by-manager-role "Engineering Manager(.+)Runner" >}}
+
+### Engineering Leaders
+
+#### Pipeline teams
+
+{{< team-by-manager-role "Senior(.+)Manager(.+)(Verify)" >}}
+
+#### Runner teams
+
+{{< team-by-manager-role "Senior(.+)Manager(.+)(Runner)" >}}
+
 
 ### Stable Counterparts
 
-{{< engineering/stable-counterparts role="Verify" other-manager-roles="Engineering Manager(.+)(Pipeline Authoring|Pipeline Execution|Runners)|Senior Manager(.+)Verify" >}}
+{{< engineering/stable-counterparts role="Verify" other-manager-roles="Engineering Manager(.+)(Pipeline Authoring|Pipeline Execution|Runner)|Senior Manager(.+)(Verify|Runner)" >}}
 
 ## How we work
 
