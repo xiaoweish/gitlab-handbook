@@ -276,7 +276,7 @@ With the introduction of automated workflows, feature releases are now managed v
 #### How It Works
 
 - **Cohort-Based Rollout** - A cohort is a specific, isolated group of users who are exposed to a feature based on a defined rule (e.g., all internal staff, all users in Cell X, or users who have explicitly opted into a Beta program). Each stage of the rollout workflow includes one or more cohorts. The framework uses targeting rules to advance rollout between cohorts until the feature has made it to all cohorts.
-- **Incremental Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
+- **Incremental/Progressive Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
 - **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor key health metrics-such as error rate, latency, and resource utilization-using integrations with monitoring and alerting platforms (e.g., Grafana). If any metric were to exceed a pre-defined threshold, the feature gate system would automatically roll back (e.g. Kill switches) or scale down exposure, and notify the appropriate teams. **Thresholds and rollback rules** are configured by feature engineers directly in the feature gate management UI or configuration files. These can be static values or dynamic, based on historical baselines or statistical analysis. **SRE Teams** assist in defining, tuning, and enforcing these thresholds, leveraging their expertise in system health and reliability.
 
 #### Rollout Across Deployment Environments
@@ -399,6 +399,8 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
     > "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-paused globally."
 
+- **Metadata Export Governonace** - For tenants that operate under strict privacy controls and therefore, can restrict or disable outbound metadata export, the progressive rollout would be suspended. In such cases, the control plane continues to deliver signed configuration bundles but does not automatically promote or roll back feature gates without telemetry confirmation. Instead, rollout advancement requires explicit human approval through Switchboard where customer tenant admins review and authorize configuration changes. These manual approvals are versioned, signed, and fully auditable within the control plane, ensuring traceable and compliant feature changes. This guarantees operational safety and regulatory adherence while maintaining full tenant control over rollout timing and exposure in telemetry-silent environments.
+
 #### Dependencies
 
 - Supporting controls (e.g. observability, metrics, and usage instrumentation).
@@ -511,8 +513,6 @@ Using feature category, feature gate ownership (e.g. group & stage) can be deduc
   
 - Logging feature gate state change would eliminate the need for rollout issues.  
 
-- Gate state change notifications would be sent to owning and relevant groups and stakeholders (e.g. release managers, SRE, etc) in configured channels (e.g. Slack).
-
 ### Cell-architecture Support
 
 The Feature Gates framework fundamentally resolves the synchronization and consistency issues faced by the current feature flag system in a Cell architecture by **decoupling feature state from the application's database, and tightly integrating version-awareness into the rollout logic.**
@@ -615,7 +615,7 @@ Given that Cells in Rings could vary in GitLab versions, the system must treat t
 - **Workflow:**
   > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Organisation Settings/ Group Settings/ User Settings/Project Settings
       
-  - Since **Switchboard** serves as the primary connection between internal tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
+  - Since **Switchboard** serves as the primary connection between GitLab tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
         
     - **Tier 1 - Instance Level (via Switchboard):**
       - Customer Instance Admin would enable feature availability categories in Switchboard. 
