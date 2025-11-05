@@ -365,7 +365,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   This appoarch enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
 
-**Intelligent Alerting & Correlation** - Alertmanager serves as the **primary alert transport**, while the **Correlation Engine** in the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
+**Intelligent Alerting & Correlation** - Local alertmanager serves as the **primary alert transport**, while the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
 
 - **Local detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata:
 
@@ -376,20 +376,13 @@ To ensure a **secure aggregation path** the framework enforces the following:
    severity="critical"
    ```
 
-- **Alert routing** - Alertmanager delivers alerts to Slack, PagerDuty, and control plane (via a webhook).
+- **Alert routing** - Alertmanager delivers alerts routes to thecontrol plane (via a webhook).
 
-- **Global correlation** - The control plane **Correlation Engine** deduplicates, normalizes, and correlates alerts:
+- **Global correlation** - The control plane keeps the state of these alerts across tenants, and decide to manipulate feature gate state if needed and therefore these alert are the primary input for the Guarded Rollback logic and the trigger to incident management workflow based on the existing routing logic:
 
-  - Identifies matching gate IDs and versions across multiple tenants.
-  - Detects correlated degradation patterns.
-  - Decides whether to freeze rollout, trigger rollback, or escalate.
+  - using feature categories to route to the correct slack channel for an owning team.
+  - using severities to possibly page the SRE oncall.
   - This enables real-time, feature-centric monitoring without centralizing raw metrics.
-
-- **Action & visibility** - When an error is detected locally and alert is routed to control plane, the following takes place:
-
-  - Control plane updates global gate state and logs event context.
-  - Global incident tooling (incident.io) receives a correlated incident.
-  - Audit logs capture the alert trigger, decision, and resulting action.
 
 **Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisms to establish consistent, lightweight correlation primitives across all telemetry types:
 
@@ -409,13 +402,11 @@ In an **typical triage flow**, an engineer would do the following:
 **Example Correlation Flow**
 
 - Local Prometheus in three Dedicated tenants fires alerts for `ai_code_suggestions` latency.
-- Each tenant’s **Alertmanager** routes those alerts to:
-
-  - Slack (feature team notification)
-  - PagerDuty (on-call escalation)
-  - Control Plane webhook (alert metadata)
-- The **Correlation Engine** in the control plane detects a repeated pattern (same gate + version across tenants) and auto-pauses rollout.
-- Control Plane updates with correlated trend and incident context.
+- Each tenant’s **Alertmanager** routes those alerts to the Control Plane webhook (alert metadata)
+- The control plane detects a repeated pattern (same gate + version across tenants) and triggers:
+  - An alert to global incident management (incident.io, PagerDuty).
+  - A recommendation or automated rollback
+- Centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
 - Incident tooling posts:
 
   > “Correlated error trend across Dedicated tenants – gate `ai_code_suggestions` v1.4 auto-paused globally.”
@@ -600,7 +591,7 @@ Rollout control is targeted at the **Ring** level, preventing the need for engin
 Given that Cells in Rings could vary in GitLab versions, the system must treat the **GitLab Application Version** as a core dimension for both targeting and incident correlation:
 
 - **Version Reporting as Context** - The Local Gate Proxy within each Cell must include the Cell's current application version in all aggregated metrics and metadata pushed to the control plane.
-- **Regression Safety** - The **Correlation Engine** within the control plane uses this version tag to enforce safety and prevent regressions:
+- **Regression Safety** - The control plane uses this version tag to enforce safety and prevent regressions:
   - If a feature regression is detected in a Cell running version `V1`, the control plance can automatically enforce the gate state as `OFF` for the entire `V1` version segment globally. This ensures no other Cell running that vulnerable version receives the problematic feature.
   - Rollout policies can be defined using version predicates (e.g., "Enable feature X for Ring B only if app version is `> V1.0`"), tying feature enablement to proven code stability.
 
