@@ -279,6 +279,47 @@ In addition to the country-specific benefits outlined above, all GitLab team mem
 
 ### Health & Safety
 
-For Travel Safety & Security, please refer to this [Handbook Section](/handbook/finance/travel/#when-to-use-international-sos).
+For People Safety and Security, please refer to the [People Safety and Security](https://internal.gitlab.com/handbook/people-group/safety-and-security/) handbook page. For Travel Safety & Security, please refer to this [Handbook Section](/handbook/finance/travel/#when-to-use-international-sos).
 
-IF there are any country-specific requirements, these details will be added in due course.
+### Emergency Procedures
+
+- **Fire**: Evacuate immediately, call 101
+- **Medical**: Call 102/108, inform manager
+- **Security threat**: Contact local police (100), inform company security
+
+#### Safety Guidelines & Policies
+
+- [Remote Work Health and Safety Policy](https://docs.google.com/document/d/1UgSq8oCTktGEX8NrE1aGJ8XekPXYdc3RYtIPNzfPH-k/edit?usp=sharing)
+- [Fire Safety Guidelines](https://docs.google.com/document/d/1_rlUNJDNKQTMMdSl-YoR18T-FP5k_eWUdNxNFgn3b1o/edit?usp=sharing)
+- [Workplace Risk Assessment Checklist TEMPLATE](https://docs.google.com/spreadsheets/d/1s4z69Dza0Yqhi61DN3mwCRzJR-ouPtjPAJHELnVZGh4/edit?usp=sharing)
+
+#### Accident Reporting Procedures
+
+**What Constitutes a Reportable Incident?**
+
+- Any injury requiring medical attention
+- Near-miss incidents (could have caused injury)
+- Equipment failure or damage
+- Ergonomic injuries (RSI, back pain from work)
+- Electrical shocks or fire
+- Mental health crises related to work
+- Any work-related illness
+
+**IMMEDIATE ACTIONS (Within 2 Hours)**
+
+Step 1: Ensure Safety
+
+- If medical emergency, call 102/108 first
+- Remove yourself from danger
+- Administer first aid if trained
+
+Step 2: Notify Manager
+
+- Call/message your direct manager immediately
+- Don't wait for an email/Slack response
+
+Step 3: Report to the Leaves team
+
+- Email leaves@gitlab.com to describe and relay the incident in detail.
+
+IF there are any other country-specific requirements, these details will be added in due course.
