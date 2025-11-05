@@ -91,7 +91,7 @@ The framework is designed to meet modern software delivery needs-including multi
 
 ### Deployment Overview
 
-The **Feature Gates' Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
+The **Feature Gates' Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
 
 Each tenant/instance has a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
 These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the same central service. 
@@ -526,16 +526,22 @@ The architecture utilizes a decentralized enforcement model to ensure each Cell 
 
 #### Rollout Granularity and Automated Inclusion
 
-Rollout control is targeted at the **Ring** level, preventing the need for engineers to micromanage individual Cells:
+Rollout control operates at the **Ring** level, ensuring consistent feature exposure across identical Cells while reducing operational overhead for engineers.
 
-- **Ring as the Unit of Customization** - The **Automated Workflows** and gradual rollouts primarily target the **Ring ID** (or user cohorts within that Ring). This abstracts the growing number of individual Cells away from the engineer, ensuring that policies are enforced consistently across all identical Cells within a given Ring.
-- **Automated Inclusion** - When a new Cell is created and added to an existing Ring, it automatically inherits that Ring's current feature gate policy and rollout stage.
-- **Drift Handling** - A Cell only receives specific, individual gate management if an incident forces it into a dedicated maintenance Ring. This process manages the temporary, necessary deviation from the standard Ring policy for stabilization:
+- **Ring as the Unit of Customization** - Rollouts are applied per **Ring ID**, not per Cell. The **Automated Workflows** and progressive rollout logic target the Ring as a single configuration domain, abstracting away the growing number of Cells. This guarantees that all Cells in a Ring share identical gate policies, rollout stages, and configurations.
 
-  - **Incident Detection and Isolation** - The process begins with incident detection via the local observability stack. SRE intervenes by making a change in the central infrastructure configuration to move the problematic Cell into a Maintenance Ring, isolating its configuration state.
-  - **Context Update** - The Centralized Control Plane is notified of this Ring change via an event or a configuration poll from the infrastructure source of truth. The service processes this event, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to the restrictive Maintenance Ring.
-  - **Override Configuration Push** - The Centralized Control Plane activates its highly restrictive policies for the Maintenance Ring (e.g., setting non-essential features to OFF). It generates a temporary, unique, Cell-specific configuration bundle containing these overrides.
-  - **Policy Enforcement and Stabilization** - This unique bundle is pushed to the affected Cell's Local Gate Proxy. The Cell's application immediately enforces this override upon the next gate lookup (e.g., enabling Kill Switches), stabilizing the service without requiring a code deploy. Once the Cell is stable, moving it back to its standard Ring automatically causes the Local Gate Proxy to revert to the standard Ring policy.
+- **Automated Inclusion** - When a new Cell is provisioned and attached to an existing Ring, it automatically inherits the Ring's current feature gate configuration and rollout stage. This ensures that feature exposure remains deterministic and drift-free without additional operator intervention.
+
+- **Drift Handling and Incident Isolation** -
+  Drift handling occurs only when a Cell must be temporarily isolated due to an incident. This ensures stability without disrupting broader rollout consistency.
+
+  1. The observability stack detects SLA or error-rate breaches correlated with specific feature gates. The SRE triggers isolation by marking the affected Cell as "Maintenance" in the **Cell registry** (the source of truth for Ring membership).
+  2. The Control Plane consumes this update via an event stream, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to a **Maintenance Ring**.
+  3. The Control Plane generates a temporary, signed, versioned override bundle enforcing restrictive policies (e.g., enabling kill switches or halting progressive rollouts).
+  4. The affected Cell's **Local Gate Proxy** applies the override immediately, stabilizing the environment without code deployment.
+  5. While in Maintenance mode, all emitted metrics are tagged (e.g. `ring_context=maintenance`) and excluded from normal rollout telemtry. Once the Cell returns to a healthy state and rejoins its parent Ring, the Local Gate Proxy automatically reverts to the baseline policy.
+
+This pattern isolates incidents cleanly, maintains strict configuration consistency across Rings, and allows feature rollouts to continue safely without manual reconfiguration or code redeployment.
 
 #### Version Discrepancy Control
 
