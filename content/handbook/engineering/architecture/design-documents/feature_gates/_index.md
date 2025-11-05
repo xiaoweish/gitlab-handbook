@@ -38,7 +38,6 @@ GitLab.com currently uses a flipper-based, feature flag solution. Flags are manu
 This solution has the following limitations: 
 
 - **Rollout Strategy Limitation**: Without progressive delivery support in GitLab Dedicated, we cannot de-risk feature releases through gradual rollouts, potentially impacting customer experience and our ability to iterate quickly.
-- **Product Limitations**: The lack of integration between technical and business metrics undermines confident, data-driven rollout decisions, ultimately impacting product quality, and business performance.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned flags accumulate as technical debt without clear ownership.
 - **Compliance**: Limited user management and audit logs adds complexity for Compliance teams.
 - **Language gaps**: Ruby-only implementation excludes Go/Python/JS services, and monolithic coupling prevents feature flags from being used on new architectures.
@@ -69,15 +68,14 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature rollou
 - **Automate at scale:** Support GitLab's auto-deployments with automated workflows that trigger gate state changes based on predefined success criteria.
 - **Democratize feature management:** Provide intuitive self-service tools allowing any team to create, configure, and retire feature gates independently.
 
-**Development Productivity & Analytics**
+**Development Productivity**
 
 - **Simplify feature testing:** Enable comprehensive testing across different gate configurations, manage inter-feature dependencies, and provide full observability of feature behavior.
 - **Empower Dedicated operations:** Enable controlled access to beta features and give Dedicated operators kill switch capabilities for rapid response to customer-impacting issues without requiring code deployments.
-- **Enable data-driven rollouts:** Track user engagement, conversion rates, and custom metrics for better decision making.
 
 ## Proposal
 
-**Feature Gates** is a framework for feature rollout and access control for GitLab SaaS platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, monitoring, and analytics**.
+**Feature Gates** is a framework for feature rollout and access control for GitLab SaaS platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, and monitoring**.
 
 The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, operability, scalability, and compliance**. 
 
@@ -88,12 +86,12 @@ The framework is designed to meet modern software delivery needs-including multi
 - **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
 - **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
 - **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
-- **Integrated Monitoring & Analytics:** Real-time dashboards and alerting to track feature health, adoption, and impact, enabling data-driven decision making and rapid incident response.
+- **Integrated Monitoring:** Real-time dashboards and alerting to track feature health and performance, enabling data-driven decision making and rapid incident response.
 - **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
 
 ### Deployment Overview
 
-The **Feature Gates Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
+The **Feature Gates' Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a single, globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
 
 Each tenant/instance has a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
 These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the same central service. 
@@ -267,7 +265,7 @@ Let's recap the process:
 1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature. 
 2. These settings are stored in the **Centralized Feature Gate Service**.
 3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
-4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Centralized Feature Gate Service** as required. Note that self-managed instances will fallback to defaults instead.
+4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Centralized Feature Gate Service** as required. Note that self-managed instances will fallback to packaged defaults instead.
 5. The **Feature Gate SDK** uses the information received from  the **Centralized Feature Gate Service** to evaluate the gate state locally and cache it.
 6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
 
@@ -325,14 +323,14 @@ The Feature Gates framework establishes a **feature-centric observability and in
 | ---------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------------------------------------------------- |
 | **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected on a tenant/Cell-level                               | GitLab SRE         | Deep debugging and performance insight                                     |
 | **Alertmanager Routing**                 | Structured, rule-based alerts enriched with feature-gate metadata (ID, version, stage, severity)    | GitLab SRE       | Primary signal channel for real-time health and incident detection         |
-| **Local Gate Proxy**                     | Lightweight feature analytics (activation counts, adoption metrics) + configuration health metadata | GitLab SRE  | Provides periodic summaries for product-level insight and long-term trends |
+| **Local Gate Proxy**                     | configuration health metadata | GitLab SRE  | Provides periodic summaries for long-term trends |
 | **Central Control Plane** | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
 
 To ensure a **secure aggregation path** the framework enforces the following:
 
-- **No raw telemetry leaves tenant boundaries** - Tenant/Cell's telemetry remains local; only structured feature analytics summaries are exported.
+- **No raw telemetry leaves tenant boundaries** - Tenant/Cell's telemetry remains local; only structured metadata are exported.
 - **Standardized alert ingestion** - Feature-related alerts are routed to the control plane through **Alertmanager webhooks**, following the same routing tree used for `.com` and Dedicated.
-- **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated feature analytics summaries and alerts metadata.
+- **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated metadata.
 - **Anonymized and auditable** - All metadata excludes PII and customer identifiers; events are logged in control plane with audit trail continuity.
 
 **Core Capabilities**
@@ -348,7 +346,6 @@ To ensure a **secure aggregation path** the framework enforces the following:
   - **Health:** enablement state, rollout progress, configuration freshness
   - **Performance:** latency, error rate, resource consumption, Apdex
   - **Environment comparison:** staging vs. production, canary vs. main
-  - **Business impact:** adoption, activation rate, usage analytics
 
   Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack can leverage **metric-driven visibility** - allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
 
@@ -357,7 +354,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
   - **Metric Emission (Application Layer)** - Each application service emits metrics containing feature gate metadata:
     - metadata in labels (feature gate name, feature category, rollout stage)
     - thresholds (alert & rollback thresholds)
-    - Throuput, error and apdex metrics with the relevant information
+    - Throuhput, error and apdex metrics with the relevant information
 
   - **Dynamic Dashboards (Visualization Layer)** - Dashboards reference these emitted metrics using label filters. Panels automatically populate with live data for any gate - no need for compile-time configuration or redeployment.
 
@@ -406,43 +403,6 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
 - Supporting controls (e.g. observability, metrics, and usage instrumentation).
 - Integration APIs with incident management solutions.
-
-### Built-in Product Analytics
-
-Our goal is to move beyond simple activation metrics to understanding the **long-term business value** of new features. Feature Gates would achieve this by tightly integrating **cohort-based rollouts** with built-in analytics, transforming the rollout process into a structured, measurable experiment.
-
-#### Impact on GitLab's internal teams and Customers
-
-| Audience         | Impact of Cohort-Based Analytics |
-| :--------------- | :------------------------------- |
-| **GitLab Teams** | **Enables Data-Driven Rollouts** - Provides reliable, isolated data on feature performance, user engagement, and conversion rates, so teams can confidently stop, adjust, or accelerate a rollout based on real-world impact metrics, reducing time-to-market. |
-| **Customers**    | **Consistent Experience** - Users assigned to a cohort are not subjected to the current traffic-based toggling, which can cause features to appear and disappear on page refresh throughout their session. |
-
-#### How Cohorts Function Within Feature Gates
-
-The framework would leverage cohorts to achieve both **engagement** and **conversion** goals:
-
-**1. Engagement Impact (Increased Adoption)**
-Cohorts allow for **gradual user exposure** to guide adoption strategically.
-
-- **Strategic Guidance** - Features can be enabled first for users who are most likely to benefit, allowing Product Managers to measure discovery time and onboarding completion for that specific cohort.
-
-**2. Conversion Impact (Optimized Journeys)**
-Cohorts allow Product Managers to test which combinations of features and user journeys lead to better business outcomes.
-
-- **Goal-oriented Cohorts** - Define cohorts around business objectives (e.g., free vs. trial users v. premium, or industry-based).
-- **Isolation of Variables** - Isolated cohorts ensure that observed differences in conversion rates can be confidently attributed to the feature or journey under test.
-
-#### Measuring Success with Cohort Data
-
-Feature Gates would provide **auto-generated dashboards** with customized metrics that are tracked against each cohort, eliminating the need for separate instrumentation setup.
-
-| Metric Category     | Key Cohort Metrics Tracked |
-| :------------------ | :------------------------- |
-| **Adoption**        | Percentage of users *in the target cohort* trying the new feature. |
-| **Engagement**      | DAU/WAU/MAU, session duration, and discovery time within the exposed cohort. |
-| **Conversion**      | Feature-specific conversion rates and funnel drop-offs (e.g., "Users in Cohort A complete the setup wizard 15% faster than Cohort B"). |
-| **Retention/Churn** | Long-term weekly/monthly retention rates, showing the permanent impact of the feature on the exposed user group. |
 
 ### Streamlined Testing
 
@@ -777,11 +737,10 @@ The following are proposed success metrics to measure how effective the feature 
 - **Automate deployments at scale:** Automated workflows and CI/CD integration streamline safe, large-scale rollouts.
 - **Democratize feature management:** Intuitive UI and permissions let teams independently manage gates without engineering bottlenecks.
 
-**Development Productivity & Analytics**
+**Development Productivity**
 
 - **Simplify feature testing:** Gates support environment simulation and parallel test isolation for efficient, comprehensive testing.
 - **Empower Dedicated operations:** Dedicated operators gain direct control over feature management, including access to beta features and emergency kill switch capabilities.
-- **Enable data-driven rollouts:** Built-in analytics and dashboards track feature adoption, engagement, and impact.
 
 ## Conclusion
 
