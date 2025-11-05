@@ -63,7 +63,6 @@ The ultimate outcome is a development environment where engineers can contribute
 ### Expected outcomes
 
 We expect that this proposal will eliminate the need for routine manual provisioning by the Fulfillment team as soon as the self-service process is available to team members.
-DX survey results in developer satisfaction scores for AI feature setup will improve by at least 10 points.
 Further, we expect a significant drop in the provisioning time for Duo Enterprise licenses: from hours to a few minutes on average.
 This will also lead to more manual testing of AI feature changes, reducing the number of defects reaching production by 25% within six months.
 
