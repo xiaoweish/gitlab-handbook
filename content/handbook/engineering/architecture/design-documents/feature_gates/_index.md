@@ -352,7 +352,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack can leverage **metric-driven visibility** - allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
 
-  - **Templates Deployment** - Templates stored in runbooks as centralized assets - version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
+  - **Templates Deployment** - Templates (e.g. [Aggregation Sets and alerts](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133)) are stored in runbooks as centralized assets - version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
 
   - **Metric Emission (Application Layer)** - Each application service emits metrics containing feature gate metadata:
     - metadata in labels (feature gate name, feature category, rollout stage)
