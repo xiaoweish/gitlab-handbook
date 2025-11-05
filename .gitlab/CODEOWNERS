@@ -185,8 +185,8 @@
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
 /content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @glopezfernandez
-/content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
-/content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/ @jcaigitlab
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams

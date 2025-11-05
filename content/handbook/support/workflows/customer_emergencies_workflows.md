@@ -184,7 +184,7 @@ As the CEOC you will work with the customer along with other Support Engineers t
 
 ### Stage 3: Engage
 
-1. Reach out to the customer on the ticket within the SLA to do one of these: 
+1. Reach out to the customer on the ticket within the SLA to do one of these:
    1. Acknowledge the ticket, and let the customer know you are actively working on the emergency
       - Be sure to let them know what you are doing
       - Be sure to set a clear expectation that they will hear from you within a specific, short amount of time
@@ -478,7 +478,7 @@ When initiating developer escalations ([including Gitaly EOCs](#for-gitaly-speci
 
 #### For Gitaly specific emergencies
 
-If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/data-access/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
+If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/tenant-scale/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
 
 ## Other forms of Emergencies
 

@@ -71,7 +71,7 @@ This on-call layer contains many different rotations for specialist areas of the
 
 The active rotations are:
 
-1. Gitaly - ([details](/handbook/engineering/infrastructure-platforms/data-access/gitaly/#on-call-rotation))
+1. Gitaly - ([details](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#on-call-rotation))
 2. Database Operations - ([details](/handbook/engineering/infrastructure-platforms/data-access/database-operations/dbre-escalation-process))
 
 ### Development Team On-Call Rotation

@@ -82,7 +82,7 @@ engine for GitLab.com.
 
 ### Gitaly
 
-The [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/)
+The [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/)
 team builds and maintains systems to ensure Git data of GitLab instances, and
 *GitLab.com in particular*, is reliable, secure and fast.
 
@@ -90,7 +90,7 @@ team builds and maintains systems to ensure Git data of GitLab instances, and
 
 ### Git
 
-The [Git](/handbook/engineering/infrastructure-platforms/data-access/git/) team
+The [Git](/handbook/engineering/infrastructure-platforms/tenant-scale/git/) team
 develops Git in accordance with the goals of the community and GitLab, and
 integrate it into our products.
 
