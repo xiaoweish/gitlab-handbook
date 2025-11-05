@@ -312,104 +312,95 @@ The rollout is managed independently of the code deployment schedule, treating e
 
 The Feature Gates framework establishes a **feature-centric observability and incident response layer** across GitLab SaaS platforms. It connects **feature behaviour**, **configuration**, and **system health**, allowing incidents, triage, and rollbacks to be driven by *feature context* rather than isolated system metrics.
 
-**Observability Strategy** - Currently each GitLab platform operates an independent observability stack to meet **privacy**, **compliance**, and **scalability** requirements. The framework layers on top of these existing stacks rather, implementing a **federated observability model** that connects feature-level insight through **standardized metadata** and **alert routing**, not raw telemetry.
+**Observability Strategy** - Currently each GitLab SaaS platform operates an independent observability stack to meet the platform's **privacy**, **compliance**, and **scalability** requirements. The framework layers on top of these existing stacks, implementing a **federated observability model** that connects feature-level insight across cells/tenants through **standardized metadata** and **alert routing**, not raw telemetry.
 
 | Platform                      | Observability Setup                                                | Data Control                  |
 | ----------------------------- | ------------------------------------------------------------------ | ----------------------------- |
 | **GitLab.com**                | Central multi-tenant observability stack                           | GitLab-managed        |
 | **Dedicated (Commercial)**    | One observability stack per tenant                                 | GitLab-managed |
 
-**Federated Aggregation Model** - Feature gate operates through local telemetry storage and global metadata aggregation::
+**Federated Aggregation Model** - Feature gate operates through local telemetry storage per tenant/cell and aggregates metadata on a control plane level:
 
 | Layer                                    | What It Holds                                                                                       | Who Owns It                    | Purpose                                                                    |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------------------------------------------------- |
-| **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected by Prometheus, Grafana, and Loki                               | GitLab SRE         | Deep debugging and performance insight                                     |
+| **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected on a tenant/Cell-level                               | GitLab SRE         | Deep debugging and performance insight                                     |
 | **Alertmanager Routing**                 | Structured, rule-based alerts enriched with feature-gate metadata (ID, version, stage, severity)    | GitLab SRE       | Primary signal channel for real-time health and incident detection         |
 | **Local Gate Proxy**                     | Lightweight feature analytics (activation counts, adoption metrics) + configuration health metadata | GitLab SRE  | Provides periodic summaries for product-level insight and long-term trends |
 | **Central Control Plane** | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
 
 To ensure a **secure aggregation path** the framework enforces the following:
 
-- **No raw telemetry leaves tenant boundaries** - Tenant/Cell's telemetry remains local; only structured alert metadata and feature analytics summaries are exported.
+- **No raw telemetry leaves tenant boundaries** - Tenant/Cell's telemetry remains local; only structured feature analytics summaries are exported.
 - **Standardized alert ingestion** - Feature-related alerts are routed to the control plane through **Alertmanager webhooks**, following the same routing tree used for `.com` and Dedicated.
-- **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated metadata (e.g., gate ID, environment, version, severity).
+- **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated feature analytics summaries and alerts metadata.
 - **Anonymized and auditable** - All metadata excludes PII and customer identifiers; events are logged in control plane with audit trail continuity.
 
 **Core Capabilities**
 
-- **Guarded Rollouts & Kill Switches** - Rollouts are bound to **alert thresholds** and **feature health**. Auto-rollbacks and kill switches allow instant disablement of problematic gates, without redeployment. Operational controls (e.g., disabling a Sidekiq worker) can also use the same gate model — simply as **ops gates** with no rollout rules.
+- **Guarded Rollouts & Kill Switches** - Rollouts are bound to **alert thresholds** and **feature health**. Auto-rollbacks and kill switches allow instant disablement of problematic gates, without redeployment. Operational controls (e.g., disabling a Sidekiq worker) can also use the same gate model - simply as **ops gates** with no rollout rules.
 
 - **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key rollout changes. This dynamic tagging ensures critical context is available for diagnosis:
   - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
   - For global incidents, states of predefined **high-impact, recently changed, or potentially problematic gates** are captured.
 
-**Standard Dashboards & Alerts** - The framework registers **standardized dashboard panels and alerts** for the following dimensions:
+- **Standard Dashboards & Alerts** - The framework registers **standardized dashboard panels and alerts** for the following dimensions:
 
-- **Health:** enablement state, rollout progress, configuration freshness
-- **Performance:** latency, error rate, resource consumption, Apdex
-- **Environment comparison:** staging vs. production, canary vs. main
-- **Business impact:** adoption, activation rate, usage analytics
+  - **Health:** enablement state, rollout progress, configuration freshness
+  - **Performance:** latency, error rate, resource consumption, Apdex
+  - **Environment comparison:** staging vs. production, canary vs. main
+  - **Business impact:** adoption, activation rate, usage analytics
 
-  **How does it work?** - Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack now leverages **metric-driven visibility** — allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
+  Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack can leverage **metric-driven visibility** - allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
 
-  - **Templates Deployment** - Templates stored in runbooks as centralized assets — version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
+  - **Templates Deployment** - Templates stored in runbooks as centralized assets - version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
 
   - **Metric Emission (Application Layer)** - Each application service emits metrics containing feature gate metadata:
     - metadata in labels (feature gate name, feature category, rollout stage)
     - thresholds (alert & rollback thresholds)
     - Throuput, error and apdex metrics with the relevant information
 
-  - **Dynamic Dashboards (Visualization Layer)** - Dashboards reference these emitted metrics using label filters. Panels automatically populate with live data for any gate — no need for compile-time configuration or redeployment.
+  - **Dynamic Dashboards (Visualization Layer)** - Dashboards reference these emitted metrics using label filters. Panels automatically populate with live data for any gate - no need for compile-time configuration or redeployment.
 
   - **Reusable Alert Templates (Alerting Layer)** - Alert rules are label-aware, evaluating thresholds from metric labels or the control plane metadata.
 
   This appoarch enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
 
-**Intelligent Alerting & Correlation** - Local alertmanager serves as the **primary alert transport**, while the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
+- **Intelligent Alerting & Correlation** - Local alertmanager serves as the **primary alert transport**, while the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
 
-- **Local detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata:
+  - **Local detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata.
+  - **Alert routing** - Alertmanager delivers alerts routes to the control plane (via a webhook).
+  - **Global correlation** - The control plane keeps the state of these alerts across tenants, and decide to manipulate feature gate state if needed and therefore these alert are the primary input for the Guarded Rollback logic and the trigger to incident management workflow based on the existing routing logic:
 
-   ``` bash
-   feature_gate_id="ai_code_suggestions"
-   rollout_stage="beta"
-   environment="production"
-   severity="critical"
-   ```
+    - using feature categories to route to the correct slack channel for an owning team.
+    - using severities to possibly page the SRE oncall.
+    - This enables real-time, feature-centric monitoring without centralizing raw metrics.
 
-- **Alert routing** - Alertmanager delivers alerts routes to thecontrol plane (via a webhook).
+- **Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisms to establish consistent, lightweight correlation primitives across all telemetry types:
 
-- **Global correlation** - The control plane keeps the state of these alerts across tenants, and decide to manipulate feature gate state if needed and therefore these alert are the primary input for the Guarded Rollback logic and the trigger to incident management workflow based on the existing routing logic:
+  | Mechanism                   | Description                                                                                  |
+  | --------------------------- | -------------------------------------------------------------------------------------------- |
+  | **Auto-Annotations**        | Gate toggles automatically create Grafana/Kibana annotations for temporal correlation.       |
+  | **Configuration Snapshots** | Control plane records complete gate configurations at each rollout or change (GA, rollback). |
+  | **Audit Logs**              | Immutable records of all gate changes (who, what, when, where).                              |
 
-  - using feature categories to route to the correct slack channel for an owning team.
-  - using severities to possibly page the SRE oncall.
-  - This enables real-time, feature-centric monitoring without centralizing raw metrics.
+  In an **typical triage flow**, an engineer would do the following:
 
-**Error Correlation & Diagnostics** - In addition to **contextual gate state tags**, Feature gates uses the following mechanisms to establish consistent, lightweight correlation primitives across all telemetry types:
+  - Inspect error logs enriched with gate metadata.
+  - Review recent gate change events and audit trail.
+  - Compare configuration snapshots to confirm correlation.
+  - Roll back or adjust rollout in the control plane or local proxy.
 
-| Mechanism                   | Description                                                                                  |
-| --------------------------- | -------------------------------------------------------------------------------------------- |
-| **Auto-Annotations**        | Gate toggles automatically create Grafana/Kibana annotations for temporal correlation.       |
-| **Configuration Snapshots** | Control plane records complete gate configurations at each rollout or change (GA, rollback). |
-| **Audit Logs**              | Immutable records of all gate changes (who, what, when, where).                              |
+  **Example Correlation Flow**
 
-In an **typical triage flow**, an engineer would do the following:
+  - Local Prometheus in three Dedicated tenants fires alerts for `ai_code_suggestions` latency.
+  - Each tenant's **Alertmanager** routes those alerts to the Control Plane webhook (alert metadata)
+  - The control plane detects a repeated pattern (same gate + version across tenants) and triggers:
+    - An alert to global incident management (incident.io, PagerDuty).
+    - A recommendation or automated rollback
+  - Centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
+  - Incident tooling posts:
 
-- Inspect error logs enriched with gate metadata.
-- Review recent gate change events and audit trail.
-- Compare configuration snapshots to confirm correlation.
-- Roll back or adjust rollout in the control plane or local proxy.
-
-**Example Correlation Flow**
-
-- Local Prometheus in three Dedicated tenants fires alerts for `ai_code_suggestions` latency.
-- Each tenant’s **Alertmanager** routes those alerts to the Control Plane webhook (alert metadata)
-- The control plane detects a repeated pattern (same gate + version across tenants) and triggers:
-  - An alert to global incident management (incident.io, PagerDuty).
-  - A recommendation or automated rollback
-- Centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
-- Incident tooling posts:
-
-  > “Correlated error trend across Dedicated tenants – gate `ai_code_suggestions` v1.4 auto-paused globally.”
+    > "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-paused globally."
 
 #### Dependencies
 
