@@ -45,7 +45,7 @@ Add any lessons learned from this process to the issue that you created in the
 [Assigned Support Engineer project](https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/issues),
 and then close the issue. Consider improving this Handbook page, too.
 
-## The PTO regional coverage pod pilot
+## The PTO regional coverage pod pilot (AMER)
 
 Following discussion in
 [RFC - Discuss options for PTO planning workflow update](https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/issues/92#two-option-2-regional-coverage-pod-clustered-pool),
