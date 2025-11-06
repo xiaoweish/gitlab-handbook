@@ -105,7 +105,7 @@ There are several ways to view current and future schedules:
 ### Schedule creation and publication
 
 Support Managers in each region create the on-call schedules for Support and
-enter them into PagerDuty one fiscal quarter at a time. Each region uses its
+enter them into PagerDuty. The schedules are updated every fiscal quarter. Each region uses its
 own process for setting and recording the schedules, since each region's
 staffing structure is unique.
 
