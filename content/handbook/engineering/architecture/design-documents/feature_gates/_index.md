@@ -264,7 +264,7 @@ sequenceDiagram
 
 ### Integrated Incident Response & Monitoring
 
-The Feature Gates framework establishes a **feature-centric observability and incident response layer** across GitLab SaaS platforms. It connects **feature behaviour**, **configuration**, and **system health**, allowing incidents, triage, and rollbacks to be driven by *feature context* rather than isolated system metrics.
+The Feature Gates framework establishes a **feature-centric observability and incident response layer** across GitLab SaaS platforms. It connects **feature behavior**, **configuration**, and **system health**, allowing incidents, triage, and rollbacks to be driven by *feature context* rather than isolated system metrics.
 
 **Observability Strategy** - Currently each GitLab SaaS platform operates an independent observability stack to meet the platform's **privacy**, **compliance**, and **scalability** requirements. The framework layers on top of these existing stacks, implementing a **federated observability model** that connects feature-level insight across cells/tenants through **standardized metadata** and **alert routing**, not raw telemetry.
 
@@ -284,7 +284,7 @@ The Feature Gates framework establishes a **feature-centric observability and in
 
 To ensure a **secure aggregation path** the framework enforces the following:
 
-- **No raw telemetry leaves tenant boundaries** - Tenant/Cell's telemetry remains local; only structured metadata are exported.
+- **No telemetry leaves tenant boundaries with sensitive information** - Tenant/Cell's telemetry remains local; only structured metadata are exported.
 - **Standardized alert ingestion** - Feature-related alerts are routed to the control plane through **Alertmanager webhooks**, following the same routing tree used for `.com` and Dedicated.
 - **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated metadata.
 - **Anonymized and auditable** - All metadata excludes PII and customer identifiers; events are logged in control plane with audit trail continuity.
@@ -303,7 +303,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
   - **Performance:** latency, error rate, resource consumption, Apdex
   - **Environment comparison:** staging vs. production, canary vs. main
 
-  Each feature gate automatically emits **self-describing telemetry** through standardized metrics including gate metadata and thresholds. Observability stack can leverage **metric-driven visibility** - allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
+  **self-describing telemetry** is automatically emitted for each feature gate through standardized metrics including gate metadata and thresholds. Observability stack can leverage **metric-driven visibility** - allowing dashboards and alerts to adapt dynamically to the live state of feature gates across environments:
 
   - **Templates Deployment** - Templates (e.g. [Aggregation Sets and alerts](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133)) are stored in runbooks as centralized assets - version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
 
@@ -318,9 +318,9 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   This appoarch enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
 
-- **Intelligent Alerting & Correlation** - Local alertmanager serves as the **primary alert transport**, while the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
+- **Intelligent Alerting & Correlation** - alertmanager serves as the **primary alert transport**, while the control plane acts as the **reasoning layer** that interprets structured alerts from across tenants, rings, and environments.
 
-  - **Local detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata.
+  - **Problem detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata.
   - **Alert routing** - Alertmanager delivers alerts routes to the control plane (via a webhook).
   - **Global correlation** - The control plane keeps the state of these alerts across tenants, and decide to manipulate feature gate state if needed and therefore these alert are the primary input for the Guarded Rollback logic and the trigger to incident management workflow based on the existing routing logic:
 
