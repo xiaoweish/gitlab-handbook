@@ -274,8 +274,7 @@ Once data has been exported from the source instance, the user will be able to i
   end
   ```
 
-  The main difference between this new API is this endpoint accepts params for an object storage storage bucket instead of source instance configuration. It may also call a new service to handle creating the `BulkImport` record for offline imports if it's substantially different from `BulkImports::CreateService`.
-- `BulkImports::Configuration` is updated to store credentials for the object storage bucket and store a hash of mappings to tie `source_full_path` to `object_storage_file_prefix`. These mappings are stored in a metadata file
+The main difference between this new API is this endpoint accepts params for an object storage storage bucket instead of source instance configuration. It may also call a new service to handle creating the `BulkImport` record for offline imports if it's substantially different from `BulkImports::CreateService`.
 
 #### Import metadata file structure
 
@@ -336,9 +335,11 @@ In direct transfer, the destination instance periodically queries the status of 
 
 #### New offline transfer models and relationships
 
-The only new model is `Import::Offline::Export` in order to connect all related `BulkImports::Export` records and determine an overall export status. `Import::Offline::Export` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
+`Import::Offline::Export` connects all related `BulkImports::Export` records and determines an overall export status. `Import::Offline::Export` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
 
-`BulkImports::Configuration` attributes needed for offline transfer imports will be reused for `Import::Offline::Export` to store object storage export credentials on the source. `BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `BulkImports::Configuration`.
+`Import::Offline::Configuration` stores object storage credentials and a hash of mappings to tie `source_full_path` to `object_storage_file_prefix`. These mappings are stored in a metadata file.
+
+`BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `Import::Offline::Configuration`.
 
 ```mermaid
 ---
@@ -352,6 +353,7 @@ classDiagram
       +Enum status(created, started, finished, timed out, failed, canceled)
       +Boolean batched
       +Boolean has_failures
+      +String source_hostname
       +update_has_failures
     }
 
@@ -359,11 +361,10 @@ classDiagram
       +Enum status
     }
 
-    class BulkImportsConfiguration["BulkImports::Configuration"] {
-      +Boolean offline
+    class OfflineExportConfiguration["Import::Offline::Configuration"] {
       +String export_prefix
       +String bucket
-      +String source_hostname
+      +String provider
       +Hash offline_entities_mapping
       +AttrEncrypted<Hash> object_storage_credentials
     }
@@ -375,7 +376,7 @@ classDiagram
     %% Relationships
     OfflineExport "*" -- "1" User
     OfflineExport "0..1" -- "*" BulkImportsExport
-    OfflineExport "0..1" -- "1" BulkImportsConfiguration
+    OfflineExport "0..1" -- "1" OfflineExportConfiguration
 
     BulkImportsExport "1" -- "0..1" BulkImportsExportUpload
     BulkImportsExport "1" -- "*" BulkImportsExportBatch
@@ -392,7 +393,7 @@ The process for exporting relations will be nearly identical to the export proce
 1. When validations pass, `Import::Offline::Export::CreateService` creates a new `Import::Offline::Export`. It begins the export using a new async worker, `Import::Offline::ExportWorker`, and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
 1. `Import::Offline::ExportWorker` executes a new service, `Import::Offline::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
 1. `BulkImports::Export` is created and exported like in direct transfer. However, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
-1. When the exports are complete, `Import::Offline::Export::ProcessService` writes `metadata.json` based on `Import::Offline::Export` attributes, its `BulkImports::Export`, instance metadata, and `BulkImport::Configuration`. A new service might be the best approach for writing `metadata.json` files.
+1. When the exports are complete, `Import::Offline::Export::ProcessService` writes `metadata.json` based on `Import::Offline::Export` attributes, its `BulkImports::Export`, instance metadata, and `Import::Offline::Configuration`. A new service might be the best approach for writing `metadata.json` files.
 1. `Import::Offline::Export::ProcessService` sets the status of `Import::Offline::Export` to `complete` and sends a notification email to the exporting user.
 
 The offline export process supports canceling and stopping exports that have unexpectedly failed or timed out. Direct transfer has established patterns for these actions, which should be followed for consistency when possible:
