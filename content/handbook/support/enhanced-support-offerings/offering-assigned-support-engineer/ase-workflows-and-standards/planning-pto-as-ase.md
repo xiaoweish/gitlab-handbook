@@ -103,7 +103,7 @@ hours (for emergency PTO), the ASE manager will assign coverage.
 
 #### Pod beta
 
-- Pod lead: **Keelan** - 4 accounts - United States
+- Pod lead: **{{< member-by-gitlab @klang >}}** - 4 accounts - United States
 - **Adam L** - 4 accounts - Canada
 - **Manny** - 0 accounts - United States
 
