@@ -50,8 +50,65 @@ and then close the issue. Consider improving this Handbook page, too.
 Following discussion in
 [RFC - Discuss options for PTO planning workflow update](https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/issues/92#two-option-2-regional-coverage-pod-clustered-pool),
 starting **2025-11-15**, ASEs will run a pilot program to test out a new format for handling PTO
-coverage using regional coverage pods. Pods will be composed of 3 ASEs aligned by region who will
-work to cover each other during planned PTO.
+coverage using regional coverage pods.
 
 When a single ASE is on PTO, the remaining two ASEs will cover **only high-priority accounts**. On
 average, covering ASEs should expect to spend around 8 hours each week on coverage duties.
+
+The current pod assignments are detailed in the [current pod assignments](#current-pod-assignments)
+section below.
+
+### Overview
+
+- Status: Pilot program
+- Start date: `2025-11-15`
+- Check-in: `2025-12-15`
+
+The ASE team experienced burnout from inability to enjoy PTO, unclear coverage creating stress,
+micromanagement of every absence, and lack of structured processes. This pilot aims to address these
+issues by restructuring how ASEs plan their time off.
+
+The AMER ASEs are organized into coverage pods of 3 engineers each. Each group covers for their
+members during PTO. When a pod can't handle coverage within their group for any reason, they will
+use the guidance defined in [when your pod can't cover](#when-your-group-cant-cover).
+
+Pods are loosely aligned by time zone to maintain consistent coverage for accounts.
+
+### How it works
+
+Each coverage pod has 3 ASEs, with 1 ASE acting as the pod lead. Pods rotate membership twice a
+year. ASEs will plan their PTO based on how many people are already out during the same timeframe:
+
+- **1 person out**: Enter in Workday, coordinate with your coverage group
+- **2 people out**: Enter in Workday, post in `#support_assigned-support-eng` for visibility
+- **3+ people out**: Post in `#support_assigned-support-eng` and tag the ASE manager before entering
+in Workday. The manager will evaluate if coverage is feasible and work with the ASE on next steps.
+
+For now, use the guidance in the [planning PTO](#planning-pto) section to document work and prepare
+for your time off.
+
+### When your pod can't cover
+
+Post in `#support_assigned-support-eng` to request coverage from another pod. Other ASEs should
+volunteer to take 1-2 accounts. If there are no volunteers within 48 hours (for planned PTO) or 4
+hours (for emergency PTO), the ASE manager will assign coverage.
+
+### Current pod assignments
+
+#### Pod alpha
+
+- Pod lead: **Harish** - 4 accounts - United States
+- **Don** - pod member - 0 accounts - Canada
+- **Andrew S** - pod member - 2 accounts - United States
+
+#### Pod beta
+
+- Pod lead: **Keelan** - 4 accounts - United States
+- **Adam L** - 4 accounts - Canada
+- **Manny** - 0 accounts - United States
+
+#### Pod gamma
+
+- Pod lead: **Andrew C** - 4 accounts - United States
+- Michelle A - 4 accounts - United States
+- Michael W - 0 accounts - United States
