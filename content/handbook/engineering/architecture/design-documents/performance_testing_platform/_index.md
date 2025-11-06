@@ -77,7 +77,6 @@ We will grow the platform by incorporating new tools via this plugin approach, f
 
 - **Tools** - The specific tools that we use to accomplish a Task.
 
-
 ### Tasks
 
 When we [analyzed areas of improvement for Performance Enablement Requests For Help (RFH)](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3801), we identified a pattern in what's requested by a team, and in the work required from Performance Enablement to execute the RFH.
@@ -191,7 +190,7 @@ These users should be able to provide a full, detailed, tool-specific override t
 
 #### Browser Performance Testing
 
-[Browser Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/design-documents/browser_performance_testing/)
+[Browser Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../infrastructure-platforms/developer-experience/design-documents/browser_performance_testing/_index.md)
 
 ### A Schema to Define Workflow
 
@@ -203,7 +202,7 @@ TODO/Questions:
 
 ### Component Performance Testing (CPT)
 
-[Component Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/design-documents/component_performance_testing/)
+[Component Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../infrastructure-platforms/developer-experience/design-documents/component_performance_testing/_index.md)
 
 Migrating them to this section is a possible future effort.
 

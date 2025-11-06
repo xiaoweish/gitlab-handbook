@@ -14,7 +14,7 @@ The question here is whether it is a greater benefit to refactor GPT to get it w
 
 **Pros**
 
-+ Quicker delivery of iterative value, because we have existing users and don't have to wait for tool adoption.
+- Quicker delivery of iterative value, because we have existing users and don't have to wait for tool adoption.
 
 **Cons**
 
@@ -24,7 +24,7 @@ The question here is whether it is a greater benefit to refactor GPT to get it w
 
 **Pros**
 
-+ No risk of breaking existing users with new changes.
+- No risk of breaking existing users with new changes.
 
 **Cons**
 
