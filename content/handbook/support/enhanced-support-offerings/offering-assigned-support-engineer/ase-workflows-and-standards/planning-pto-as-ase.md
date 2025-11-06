@@ -97,18 +97,18 @@ hours (for emergency PTO), the ASE manager will assign coverage.
 
 #### Pod alpha
 
-- Pod lead: **Harish** - 4 accounts - United States
-- **Don** - pod member - 0 accounts - Canada
-- **Andrew S** - pod member - 2 accounts - United States
+- Pod lead: {{< member-by-gitlab "harishsr" >}} - 4 accounts - United States
+- {{< member-by-gitlab "dbass90" >}} - pod member - 0 accounts - Canada
+- {{< member-by-gitlab "andsmith3" >}} - pod member - 2 accounts - United States
 
 #### Pod beta
 
-- Pod lead: **{{< member-by-gitlab "klang" >}}** - 4 accounts - United States
-- **Adam L** - 4 accounts - Canada
-- **Manny** - 0 accounts - United States
+- Pod lead: {{< member-by-gitlab "klang" >}} - 4 accounts - United States
+- {{< member-by-gitlab "adamlauzon" >}} - 4 accounts - Canada
+- {{< member-by-gitlab "magomez3" >}} - 0 accounts - United States
 
 #### Pod gamma
 
-- Pod lead: **Andrew C** - 4 accounts - United States
-- Michelle A - 4 accounts - United States
-- Michael W - 0 accounts - United States
+- Pod lead: {{< member-by-gitlab "a.conrad" >}} - 4 accounts - United States
+- {{< member-by-gitlab "malmendarze" >}} - 4 accounts - United States
+- {{< member-by-gitlab "michwalker" >}} - 0 accounts - United States
