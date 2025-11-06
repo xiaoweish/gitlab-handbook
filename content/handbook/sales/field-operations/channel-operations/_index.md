@@ -1074,7 +1074,7 @@ See [IBM (OEM) Partner Requests & QTC Process](https://docs.google.com/document/
 
 ### Channel Partner Private Offers (CPPO and MCPO)
 
-- For more information on our AWS CPPO program and process, please reference the following [program guide](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit) and [process guide](https://docs.google.com/document/d/1kYGi4Nj7m0Ej_YlZwUQUasLtamJhW2vRv8-QyTTXh18/edit?tab=t.0#heading=h.wkx7iaqr4vzy).
+- For more information on our AWS CPPO program and process, please reference the following [program guide](https://docs.google.com/document/d/1j4bYyki0k9SR5uMT8zkSrreMCnDE17ZxRe1MYcxcAo0/edit?tab=t.0#heading=h.wkx7iaqr4vzy) and [process guide](https://docs.google.com/document/d/1kYGi4Nj7m0Ej_YlZwUQUasLtamJhW2vRv8-QyTTXh18/edit?tab=t.0).
 - For more information on our GCP MCPO program and process, please reference the following [program and process guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
 
 ### Registering Opportunities with Marketplace Providers
