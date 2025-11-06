@@ -579,12 +579,18 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 - All stages would be supported except **Discovery** and **Experimental**.
 
 - **Workflow:**
-  > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Organisation Settings/ Group Settings/ User Settings/Project Settings
-      
+  Feature enablement will follow one of two paths, determined by the primary **actor** or scope of the feature (Project/Group-scoped vs. User-scoped):
+
+  - **Path 1: Hierarchical (for Project/Group-Scoped Features)**
+    > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Organisation Settings → Group Settings / Project Settings
+
+  - **Path 2: User-Driven (for Global/User-Scoped Features)**
+    > Switchboard (Instance Admin) → Feature Availability → GitLab Instance → Admin Panel (Feature Gates) → Organisation Settings / User Settings
+
   - Since **Switchboard** serves as the primary connection between GitLab tenant operators and GitLab Dedicated tenant instances, it would be the logical place to manage feature availability at the instance level using a **two-tier enablement model**:
-        
+
     - **Tier 1 - Instance Level (via Switchboard):**
-      - Customer Instance Admin would enable feature availability categories in Switchboard. 
+      - Customer Instance Admin would enable feature availability categories in Switchboard.
       - New section: "Admin Area > Settings > Feature Availability" with the following options:
         - Production features only (default)
         - Production + Beta features (New)
@@ -597,7 +603,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 
     - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
 
-  - Customers can opt-in for Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
+- Customers can opt-in for Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
 
 #### General Development Guidelines
 
