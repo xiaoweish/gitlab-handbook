@@ -45,9 +45,12 @@ To engage with the Switchboard team:
 
 - Create an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) specifying
   - the specific environment ( Test / Beta / Production )
-  - level of access required (Readonly, Support, Provisioner, Operator)
+  - level of access required (Readonly, Support, Provisioner, Operator, Migration Operator)
+    - Environment Automation team members should apply for the Operator role
+    - Migration team members should apply for the Migration Operator role
   - justification for the access
 - Access & Provision Details for the application can be found in the `Switchboard - GitLab Dedicated` section of the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml)
+- Further documentation describing these roles and permissions can be found [here](https://about.gitlab.com/direction/platforms/switchboard/internal-user-roles)
 
 ## How we work
 
