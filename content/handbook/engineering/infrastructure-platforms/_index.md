@@ -52,8 +52,8 @@ flowchart LR
     click Observability "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
     PRODENG --> Runway
     click Runway "/handbook/engineering/infrastructure/team/runway/"
-    PRODENG --> FO[FinOps]
-    click FO "/handbook/engineering/infrastructure/team/finops/"
+    PRODENG --> CCU[Cloud Cost Utilization]
+    click CCU "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/"
 
     DE --> DevA[Development Analytics]
     click DevA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/"
