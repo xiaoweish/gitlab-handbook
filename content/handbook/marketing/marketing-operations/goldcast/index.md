@@ -539,7 +539,7 @@ _Content Viewing_
 
 #### Regional Marketing team [Event settings]
 
-| Setting | Status | 
+| Settings | Status | 
 | ------ | ------ | 
 |  Video Q&A | OFF |
 |  Text Q&A  |  ON | 
