@@ -8,11 +8,11 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 
 1. Request a license using [this form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to `Request a team member license` with Ultimate and at least 100 seats (this would avoid removing the ~50 users allready added to the gdk at install)
 1. If you plan to replace an existing local install of a GDK or do the setup for [geo](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/geo.md), first run in the existing gdk folder `gdk kill`. This will stop the processes and release the ports used by different services.
-1. General information about the gdk install steops can be found at [gitlab-development-kit](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md)
+1. General information about the gdk install steps can be found at [gitlab-development-kit](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md)
    - Start the [one line install](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md#one-line-installation ) with `curl "https://gitlab.com/gitlab-org/gitlab-development-kit/-/raw/main/support/install" | bash`
    - install in gdk, or choose the folder name
    - install with `mise`
-   - once the install finihed do a `gdk restart` to make sure all services started
+   - once the install finished do a `gdk restart` to make sure all services started
 1. Once the install is done login with `root` / `5iveL!fe` and change the default password
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
 1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
@@ -23,7 +23,7 @@ Prerequisites:
 
 - Working GDK intall
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
-- gcloud CLI is installed. Run `glcoud init` to setup the default configuration
+- gcloud CLI is installed. Run `glcoud init` to setup the default configuration and choose the `ai-enablement-dev-69497ba7` as the cloud project to use . Instructions on how to install gcloud CLI can be found [here](https://docs.cloud.google.com/sdk/docs/install-sdk).
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
 - Search for Fireworks license key from 1password.
 
@@ -31,7 +31,7 @@ Prerequisites:
 
 Following is a summary from the how to configure the [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
 
-- In the gdk folder run `gdk rake setup_ai_gateway`
+- In the gdk folder run `gdk rake setup_ai_services`
 
 The prompts are:
 
