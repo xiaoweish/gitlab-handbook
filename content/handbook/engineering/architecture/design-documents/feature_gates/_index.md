@@ -226,7 +226,7 @@ The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested
 
 - **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** service. Cell's SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
 
-- **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
+- **Maintenance & Updates:** Co-managed by the **GitLab Infrastructure and DevEx teams**, with continuous delivery of configuration, schema, and rollout updates. 
 
 ```mermaid
 sequenceDiagram
@@ -270,17 +270,17 @@ The Feature Gates framework establishes a **feature-centric observability and in
 
 | Platform                      | Observability Setup                                                | Data Control                  |
 | ----------------------------- | ------------------------------------------------------------------ | ----------------------------- |
-| **GitLab.com**                | Central multi-tenant observability stack                           | GitLab-managed        |
-| **Dedicated**                 | One observability stack per tenant                                 | GitLab-managed |
+| **GitLab.com**                | Central multi-tenant observability stack                           | GitLab-managed                |
+| **Dedicated**                 | One observability stack per tenant                                 | GitLab-managed                |
 
 **Federated Aggregation Model** - Feature gate operates through local telemetry storage per tenant/cell and aggregates metadata on a control plane level:
 
-| Layer                                    | What It Holds                                                                                       | Who Owns It                    | Purpose                                                                    |
+| Layer                                    | What It Holds                                                                                       | Who Uses It                    | Purpose                                                                    |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------------------------------------------------- |
-| **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected on a tenant/Cell-level                               | GitLab SRE         | Deep debugging and performance insight                                     |
-| **Alertmanager Routing**                 | Structured, rule-based alerts enriched with feature-gate metadata (ID, version, stage, severity)    | GitLab SRE       | Primary signal channel for real-time health and incident detection         |
-| **Local Gate Proxy**                     | configuration health metadata | GitLab SRE  | Provides periodic summaries for long-term trends |
-| **Control Plane** | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
+| **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected on a tenant/Cell-level                                         | GitLab SRE & Feature Engineers       | Deep debugging and performance insight                                     |
+| **Alertmanager Routing**                 | Structured, rule-based alerts enriched with feature-gate metadata (ID, version, stage, severity)    | GitLab GitLab SRE & Feature Engineers       | Primary signal channel for real-time health and incident detection         |
+| **Local Gate Proxy**                     | configuration health metadata                                                                       | GitLab Engineering  / Product  | Provides periodic summaries for long-term trends                           |
+| **Control Plane**                        | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
 
 To ensure a **secure aggregation path** the framework enforces the following:
 
