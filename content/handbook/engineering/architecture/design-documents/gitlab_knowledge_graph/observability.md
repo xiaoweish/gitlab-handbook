@@ -14,22 +14,20 @@ toc_hide: true
 
 ## Summary
 
-This document details the observability strategy for Knowledge Graph services (Indexer and Web Service). It outlines the current architecture, plans for self-managed instances, deployment considerations, and logging standards. The goal is to ensure robust, scalable, and actionable monitoring and logging across all deployment environments.
-
-This approach is designed to provide deep visibility into the services, enabling proactive performance management, rapid troubleshooting, and a clear understanding of system health.
+This document details the observability strategy for Knowledge Graph services (Indexer and Web Service). It outlines the current architecture, plans for self-managed instances, deployment considerations and logging standards. The goal is to ensure robust and actionable monitoring across all deployment environments.
 
 ## How Observability Works Today (GitLab.com)
 
-On GitLab.com, the Knowledge Graph services will integrate with our existing, mature observability stack. Our stack is composed of the following technologies:
+On GitLab.com, the Knowledge Graph services will integrate with our existing observability stack. Our stack is composed of the following technologies:
 
 - **Metrics and Visualization**: [Grafana](https://grafana.com/) and [Grafana Mimir](https://grafana.com/oss/mimir/)
 - **Log Aggregation and Analysis**: [Elasticsearch](https://www.elastic.co/elasticsearch/) and [Logstash](https://www.elastic.co/logstash/)
 
-This provides a comprehensive view of the services' health and performance. The architecture is built on the following pillars:
+These services provide a comprehensive view of the services' health and performance which is built on the following pillars:
 
 ### Metrics
 
-The Knowledge Graph will expose a Prometheus `/metrics` endpoint. This aligns with our standards for metrics collection, which is moving towards an OpenTelemetry-compliant model. This allows for the collection of detailed time-series data about the services' operations.
+The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows for the collection of detailed time-series data about the services' operations.
 
 **KG HTTP Server (Indexer and Web Service):**
 
@@ -45,22 +43,18 @@ The Knowledge Graph will expose a Prometheus `/metrics` endpoint. This aligns wi
 
 **KG Web Service:**
 
-- Query execution time (p50, p95, p99) and throughput
-- Query success rate by operation type (read, ddl, copy, etc.)
-- Ongoing database operations to monitor real time database usage
-- MCP Tools success rate
+- MCP Tools latency (p50, p95, p99), usage and success rate
 
 **Shared Infrastructure Metrics:**
 
-- Disk usage for graph databases
-- Memory usage per container
+- Disk and Memory usage per container
 - Network traffic between services
 
 These metrics are collected by our central Prometheus infrastructure, stored in Grafana Mimir, and are used to populate Grafana dashboards, providing visualizations and insights into the services' behavior.
 
 ### Logging
 
-We use structured logging, with all logs formatted as JSON. This allows for efficient parsing, searching, and analysis in our log aggregation platform, powered by Logstash and Elasticsearch. Each log entry is to include a correlation ID, which is fundamental to our observability strategy as it enables tracing of a request across multiple services.
+We use structured logging, with all logs formatted as JSON. This allows for efficient parsing, searching, and analysis in our log aggregation platform powered by Logstash and Elasticsearch. Each log entry is to include a correlation ID, which is fundamental to our observability strategy as it enables tracing of a request across multiple services.
 
 ## Logging Structure and Format
 
@@ -88,11 +82,9 @@ A consistent and structured logging format is essential for effective observabil
 }
 ```
 
-This standardized format ensures that logs are machine-readable and can be easily ingested, parsed, and queried in any modern log management system.
-
 ### Tracing
 
-We will support distributed tracing with an OpenTelemetry integration. This allows us to follow a single request as it passes through the various components of the Knowledge Graph services and other GitLab services. This is invaluable for debugging complex interactions and identifying performance bottlenecks.
+We will support distributed tracing with an OpenTelemetry integration. This allows us to follow a single request as it passes through the various components of the Knowledge Graph services and other GitLab services. This is usefull for debugging complex interactions and identifying performance bottlenecks.
 
 ### Health Checks
 
@@ -100,7 +92,7 @@ The services expose a `/health` endpoint, which  be used by our infrastructure t
 
 ## Self-Managed Instances
 
-For self-managed deployments, we expose a stable integration surface so operators can route telemetry into their existing observability stacks.
+For self-managed deployments, we expose a stable integration surface so operators can integrate our metrics, logs and tracing into their existing observability stacks.
 
 Interface contracts (what we provide):
 
@@ -117,28 +109,10 @@ Operator responsibilities:
 - Provide and operate an OpenTelemetry collector or tracing backend if traces are required.
 - Secure endpoints and govern egress in accordance with your environment.
 
-We will provide:
+## Deployment to Omnibus-adjacent Kubernetes Environment
 
-- Sample Prometheus configurations (ServiceMonitor for Kubernetes; static scrape for non-Kubernetes).
-- Reference Grafana dashboards aligned to exported metrics alongside baseline alerts.
-- Health check endpoint semantics and usage guidelines.
-
-## Deployment Scenarios
-
-The observability strategy is designed to be adaptable to different deployment environments.
-
-### Kubernetes Environment
-
-In a Kubernetes environment (such as our reference architectures), observability is highly automated:
+In a Kubernetes environment observability is highly automated:
 
 - **Metrics**: The Prometheus Operator will automatically discover and scrape the metrics endpoints of the Knowledge Graph services. Cluster exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) should provide CPU, memory, and disk utilization metrics.
 - **Logging**: Logs written to `stdout` and `stderr` by the service containers will be automatically collected by the cluster's logging agent (e.g., Fluentd, Vector) and shipped to a central log aggregator.
 - **Health Checks**: Kubernetes will use the liveness and readiness probes to manage pod health, automatically restarting unhealthy pods and managing traffic during deployments.
-
-### Non-Kubernetes Environment (e.g., Omnibus)
-
-For Omnibus GitLab or other non-Kubernetes deployments, the setup will be more manual but well-documented:
-
-- **Metrics**: The services will still expose a Prometheus metrics endpoint. Administrators will be responsible for configuring a Prometheus server (either bundled with Omnibus or their own) to scrape this endpoint. Additionally, install and scrape node_exporter and process exporters to capture CPU, memory, and disk utilization.
-- **Logging**: Services write structured JSON to `stdout`/`stderr` and systemd/journald or your log agent collects and forwards logs. Alternatively, if file-based logging is required (e.g., compliance, air-gapped), configure the Knowledge Graph to use rotating log files and then ship via Fluentd/Vector/syslog-ng.
-- **Health Checks**: The services will run as systemd units. While they will still expose health check endpoints, it will be the administrator's responsibility to use these for any custom health monitoring or automated recovery actions.
