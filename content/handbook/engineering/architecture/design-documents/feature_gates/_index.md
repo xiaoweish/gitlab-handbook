@@ -271,7 +271,7 @@ The Feature Gates framework establishes a **feature-centric observability and in
 | Platform                      | Observability Setup                                                | Data Control                  |
 | ----------------------------- | ------------------------------------------------------------------ | ----------------------------- |
 | **GitLab.com**                | Central multi-tenant observability stack                           | GitLab-managed        |
-| **Dedicated (Commercial)**    | One observability stack per tenant                                 | GitLab-managed |
+| **Dedicated**                 | One observability stack per tenant                                 | GitLab-managed |
 
 **Federated Aggregation Model** - Feature gate operates through local telemetry storage per tenant/cell and aggregates metadata on a control plane level:
 
