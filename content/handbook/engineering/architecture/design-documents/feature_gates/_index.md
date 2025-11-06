@@ -81,117 +81,14 @@ The framework is designed to meet modern software delivery needs-including multi
 
 ### Key Characteristics
 
-- **Centralized Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
-- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments as well as fault tolerance via local caching.
+- **Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
+- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments.
+- **Gate Proxies:** a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance.
 - **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
 - **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
 - **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
 - **Integrated Monitoring:** Real-time dashboards and alerting to track feature health and performance, enabling data-driven decision making and rapid incident response.
 - **Cell and Ring Awareness:** Native support for multi-cell deployments and ring-based rollouts, minimizing blast radius and enabling progressive delivery within complex distributed architectures.
-
-### Deployment Overview
-
-The **Feature Gates' Control Plane** is not part of the monolith and operates under a **centralised-first architecture**, where a globally managed service instance governs all SaaS instances/tenants. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
-
-Each tenant/instance has a **Local Gate Proxy**, a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
-These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the same central service. 
-
-The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
-
-```mermaid
-flowchart TB
-
-%% --- GLOBAL CONTROL PLANE ---
-subgraph Global["🧭 Global Control Plane (GitLab-managed)"]
-    FGCS[(🌐 Global FGCS<br/>Feature Gates Centralized Service)]:::core
-    FGObs[(📈 FGObs<br/>Observability Index & Metadata Correlation)]:::data
-    FGCS --> FGObs
-end
-
-%% --- GITLAB.COM / CELLS ---
-subgraph SaaS["☁️ GitLab.com / Cells (Multi-tenant SaaS)"]
-    direction TB
-    ProxyCell1[(Local Gate Proxy<br/>per Cell)]:::infra
-    SDKsSaaS[(Feature Gate SDKs<br/>Rails, Gitaly, Workhorse)]:::client
-    ProxyCell1 --> SDKsSaaS
-end
-
-%% --- DEDICATED ---
-subgraph DedicatedComm["🔐 GitLab Dedicated"]
-    direction TB
-    SW[(Switchboard<br/>Ops Control Layer)]:::infra
-    ProxyTenant[(Local Gate Proxy<br/>per Tenant)]:::infra
-    SDKsComm[(Feature Gate SDKs<br/>Tenant Services)]:::client
-    ProxyTenant --> SDKsComm
-end
-
-%% --- DEVELOPMENT / GDK ---
-subgraph Dev["🧩 GDK / Development & Testing"]
-    direction TB
-    LocalDevFGCS[(Ephemeral FGCS<br/>Containerized / Namespace)]:::core
-    SDKsDev[(Feature Gate SDKs<br/>Dev / CI)]:::client
-    LocalDevFGCS --> SDKsDev
-end
-
-%% --- CONNECTIONS ---
-FGCS -->|API Sync - Signed Configs| ProxyCell1
-FGCS -->|Signed Bundles via Switchboard| SW
-SW -->|Tenant Sync| ProxyTenant
-FGCS -->|Sandbox Configs| LocalDevFGCS
-
-%% --- STYLES ---
-classDef core fill:#2563eb,stroke:#1e3a8a,color:#fff,stroke-width:2px;
-classDef infra fill:#fcd34d,stroke:#92400e,color:#000;
-classDef client fill:#fef9c3,stroke:#78350f,color:#000;
-classDef data fill:#a5b4fc,stroke:#312e81,color:#000;
-
-```
-
-**Development**
-
-- **Topology:** Each development environment runs an **ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
-
-- **Maintenance & Updates:** Containerised images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting lastest updates from main branch.
-
-**GitLab Multi-tenant SaaS (GitLab.com)**
-
-- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** service. Cell's SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
-
-- **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
-
-```mermaid
-sequenceDiagram
-  participant FGCS as Global Control Plane
-  participant CellProxy as Local Gate Proxy (per Cell)
-  participant CellSDK as SDKs in Cell (Rails, Gitaly, Workhorse)
-  FGCS ->> CellProxy: Signed config bundle / deltas (push or on-demand pull)
-  CellProxy ->> CellSDK: Serve gate evaluation (API/cache)
-  CellSDK ->> CellProxy: Query gate state
-  CellProxy -->> FGCS: Periodic heartbeat + aggregated metrics
-```
-
-**GitLab Dedicated**
-
-- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
- 
-- **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
-
-```mermaid
-sequenceDiagram
-    participant FGCS as Central Feature Gates Control Plane
-    participant Switchboard as Switchboard (Ops Control Layer)
-    participant Proxy as Local Gate Proxy (Per Tenant)
-    participant SDK as GitLab Service SDKs (Rails, Gitaly, etc.)
-
-    FGCS->>Switchboard: Sync feature gate definitions (signed configs)
-    Switchboard->>Proxy: Push per-tenant configuration bundle (signed)
-    Proxy->>SDK: Serve gate states locally via API or cache
-    SDK->>Proxy: Query gate state
-    Proxy-->>SDK: Return gate evaluation (ON/OFF/Rules)
-    SDK->>Proxy: Report metrics
-    Proxy->>Switchboard: Periodic metrics sync (aggregated)
-    Switchboard->>FGCS: Periodic meta data sync (aggregated)
-```
 
 ## Framework Pillars
 
@@ -263,10 +160,10 @@ Let's recap the process:
 #### Interaction between Application and Feature Gates
 
 1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature. 
-2. These settings are stored in the **Centralized Feature Gate Service**.
+2. These settings are stored in the **control plane**.
 3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
-4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Centralized Feature Gate Service** as required. Note that self-managed instances will fallback to packaged defaults instead.
-5. The **Feature Gate SDK** uses the information received from  the **Centralized Feature Gate Service** to evaluate the gate state locally and cache it.
+4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Control Plane** as required. Note that self-managed instances will fallback to packaged defaults instead.
+5. The **Feature Gate SDK** uses the information received from  the **Control Plane** to evaluate the gate state locally and cache it.
 6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
 
 ### Progressive & Guarded Rollouts
@@ -291,7 +188,7 @@ The rollout is managed independently of the code deployment schedule, treating e
     - The Automated Workflows that control the progressive rollout are conditional on the CI/CD integration. This ensures the underlying code package has passed all basic environmental and functional tests before the feature gate begins its guarded rollout in the new environment.
     - Once tests pass and the code is deployed, the guarded rollouts phase begins. At this point, the gate is enabled for a small cohort, and the focus shifts from pipeline tests to live monitoring for guarded rollbacks based on health metrics.
 
-  - **Triggering the Next Rollout Stage:** - The Centralized Control Plane monitors aggregated metrics (error rate, latency, etc.) coming from the current environment (e.g., staging-canary). Once these metrics are stable and meet all predefined success criteria for a set time, the gate's rollout for that environment is considered validated. This validation acts as the "gate has completed rollout" signal. The Automated Workflows then trigger the promotion of the feature gate's enablement policy to the next target environment (e.g., production-canary).
+  - **Triggering the Next Rollout Stage:** - The control plane monitors aggregated metrics (error rate, latency, etc.) coming from the current environment (e.g., staging-canary). Once these metrics are stable and meet all predefined success criteria for a set time, the gate's rollout for that environment is considered validated. This validation acts as the "gate has completed rollout" signal. The Automated Workflows then trigger the promotion of the feature gate's enablement policy to the next target environment (e.g., production-canary).
 
 #### Automated Workflow Example
 
@@ -305,6 +202,65 @@ The rollout is managed independently of the code deployment schedule, treating e
 #### Dependencies
 
 - Supporting controls (e.g. Observability, Metrics & usage instrumentation).
+
+### Federated Deployment Topologies
+
+The Feature Gates framework operates through a federated but centrally governed topology, ensuring consistent control, visibility, and resilience across all GitLab environments.
+
+The **Control Plane** service is not part of the monolith and operates a seperate Database from the application's under the hood. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
+
+Each tenant/instance/Cell has a **Local Gate Proxy**. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
+These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the control plane. 
+
+The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
+
+#### Deployment Models by Environment
+
+**Development**
+
+- **Topology:** Each development environment runs an **ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
+
+- **Maintenance & Updates:** Containerised images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting lastest updates from main branch.
+
+**GitLab Multi-tenant SaaS (GitLab.com)**
+
+- **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** service. Cell's SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
+
+- **Maintenance & Updates:** Fully managed by the **GitLab Infrastructure team**, with continuous delivery of configuration, schema, and rollout updates. 
+
+```mermaid
+sequenceDiagram
+  participant FGCS as Control Plane
+  participant CellProxy as Local Gate Proxy (per Cell)
+  participant CellSDK as SDKs in Cell (Rails, Gitaly, Workhorse)
+  FGCS ->> CellProxy: Signed config bundle / deltas (push or on-demand pull)
+  CellProxy ->> CellSDK: Serve gate evaluation (API/cache)
+  CellSDK ->> CellProxy: Query gate state
+  CellProxy -->> FGCS: Periodic heartbeat + aggregated metrics
+```
+
+**GitLab Dedicated**
+
+- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+ 
+- **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
+
+```mermaid
+sequenceDiagram
+    participant FGCS as Control Plane
+    participant Switchboard as Switchboard (Ops Control Layer)
+    participant Proxy as Local Gate Proxy (Per Tenant)
+    participant SDK as GitLab Service SDKs (Rails, Gitaly, etc.)
+
+    FGCS->>Switchboard: Sync feature gate definitions (signed configs)
+    Switchboard->>Proxy: Push per-tenant configuration bundle (signed)
+    Proxy->>SDK: Serve gate states locally via API or cache
+    SDK->>Proxy: Query gate state
+    Proxy-->>SDK: Return gate evaluation (ON/OFF/Rules)
+    SDK->>Proxy: Report metrics
+    Proxy->>Switchboard: Periodic metrics sync (aggregated)
+    Switchboard->>FGCS: Periodic meta data sync (aggregated)
+```
 
 ### Integrated Incident Response & Monitoring
 
@@ -324,7 +280,7 @@ The Feature Gates framework establishes a **feature-centric observability and in
 | **Local Observability (Cell / Tenant)**  | Full metrics, traces, logs collected on a tenant/Cell-level                               | GitLab SRE         | Deep debugging and performance insight                                     |
 | **Alertmanager Routing**                 | Structured, rule-based alerts enriched with feature-gate metadata (ID, version, stage, severity)    | GitLab SRE       | Primary signal channel for real-time health and incident detection         |
 | **Local Gate Proxy**                     | configuration health metadata | GitLab SRE  | Provides periodic summaries for long-term trends |
-| **Central Control Plane** | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
+| **Control Plane** | Aggregated alert metadata, gate configurations, version history, correlation summaries              | GitLab Engineering / Product   | Global visibility, automated rollback, and cross-environment correlation   |
 
 To ensure a **secure aggregation path** the framework enforces the following:
 
@@ -390,7 +346,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
   **Example Correlation Flow**
 
   - Local Prometheus in three Dedicated tenants fires alerts for `ai_code_suggestions` latency.
-  - Each tenant's **Alertmanager** routes those alerts to the Control Plane webhook (alert metadata)
+  - Each tenant's **Alertmanager** routes those alerts to the control plane webhook (alert metadata)
   - The control plane detects a repeated pattern (same gate + version across tenants) and triggers:
     - An alert to global incident management (incident.io, PagerDuty).
     - A recommendation or automated rollback
@@ -536,8 +492,8 @@ Rollout control operates at the **Ring** level, ensuring consistent feature expo
   Drift handling occurs only when a Cell must be temporarily isolated due to an incident. This ensures stability without disrupting broader rollout consistency.
 
   1. The observability stack detects SLA or error-rate breaches correlated with specific feature gates. The SRE triggers isolation by marking the affected Cell as "Maintenance" in the **Cell registry** (the source of truth for Ring membership).
-  2. The Control Plane consumes this update via an event stream, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to a **Maintenance Ring**.
-  3. The Control Plane generates a temporary, signed, versioned override bundle enforcing restrictive policies (e.g., enabling kill switches or halting progressive rollouts).
+  2. The control plane consumes this update via an event stream, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to a **Maintenance Ring**.
+  3. The control plane generates a temporary, signed, versioned override bundle enforcing restrictive policies (e.g., enabling kill switches or halting progressive rollouts).
   4. The affected Cell's **Local Gate Proxy** applies the override immediately, stabilizing the environment without code deployment.
   5. While in Maintenance mode, all emitted metrics are tagged (e.g. `ring_context=maintenance`) and excluded from normal rollout telemtry. Once the Cell returns to a healthy state and rejoins its parent Ring, the Local Gate Proxy automatically reverts to the baseline policy.
 
