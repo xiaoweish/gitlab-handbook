@@ -65,7 +65,7 @@ Please find pages for potential and active applicants below.
 
 ### Candidate Experience Specialist Processes
 
-- [Candidate Experience Specialist Playbook](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.q80b354hqvvz)
+- [Candidate Experience Specialist Playbook](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.q80b354hqvvz) (*Internal only*)
 - [How to Complete a Contract - CES Process](/handbook/hiring/)
 
 ### Recruiter Processes
