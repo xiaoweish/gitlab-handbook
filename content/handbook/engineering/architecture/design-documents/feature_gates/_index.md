@@ -82,7 +82,7 @@ The framework is designed to meet modern software delivery needs-including multi
 ### Key Characteristics
 
 - **Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
-- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments.
+- **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, Rust, and more, ensuring consistent gate evaluation across diverse services and environments.
 - **Gate Proxy:** a lightweight service on a cell/tenant level that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance.
 - **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
 - **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
@@ -220,7 +220,7 @@ The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested
 
 - **Topology:** Each development environment runs an **ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
 
-- **Maintenance & Updates:** Containerised images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting lastest updates from main branch.
+- **Maintenance & Updates:** Containerized images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting latest updates from main branch.
 
 **GitLab Multi-tenant SaaS (GitLab.com)**
 
