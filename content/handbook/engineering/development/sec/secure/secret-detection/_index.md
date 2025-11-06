@@ -220,3 +220,17 @@ The process to add metrics to our projects is documented in our
 #### Runbooks
 
 The process for monitoring, responding to, and mitigating incidents is documented within our [Secret Detection Runbooks](runbooks/) page.
+
+### Rule Development
+
+Secret Detection(SD) analyzers use [GitLab-managed ruleset](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules) when running Secret Detection scans. To increase the rule coverage of our analyzers, we collaborate with [Vulnerability Research](../vulnerability-research/_index.md) team members to develop rules supporting secret credential types of various vendors (companies). Though our analyzers already [support](https://docs.gitlab.com/user/application_security/secret_detection/detected_secrets/) 200+ popular credential types, we aim to cover more to expand rule coverage.
+
+#### Expanding Rule Coverage
+
+There are countless secret credential types exist across different companies that we could potentially support. We've been adding new rules based on customer demand, but to scale our ruleset coverage more systematically, we're planning to introduce a rotation process where each team member from Secret Detection group develop and release new rules on a regular basis.
+
+#### Release Process
+
+* We release rules based on development milestones rather than a fixed schedule. Rules are bundled and released either when a milestone completes or when the task is complete, whichever happens first.
+
+* Rule releases are done through a [dedicated MR](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/merge_requests) containing all the new rules ready to be released.
