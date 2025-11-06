@@ -510,57 +510,67 @@ Given that Cells in Rings could vary in GitLab versions, the system must treat t
 
 ### Integration with GitLab SaaS
    
-- The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality on SaaS platforms:
+The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality on SaaS platforms:
 
 #### GitLab Multi-tenant SaaS (GitLab.com)
 
 - All stages would be supported on multi-tenant SaaS.
-  
+
 - **Workflow:**
-  - Workflow 1:
-    > GitLab Controls Instance Features → Group Owners Enable → Project Maintainers Configure → Users Opt-in
-  - Workflow 2:
+  Feature enablement will follow one of two paths, determined by the primary **actor** or scope of the feature (e.g., a project/group feature vs. a user interface feature).
+
+  - **Path 1: Hierarchical (for Project/Group-Scoped Features)**
+
+    > GitLab Controls Instance Features → Organization Owners Enable → Group Owners Enable → Project Maintainers Configure
+
+  - **Path 2: User-Driven (for Global/User-Scoped Features)**
+
     > GitLab Controls Instance Features → Organization Owners Enable → Users Opt-in
-  - GitLab would control which features to be available via a **tiered enablement model**, example:
-    - **Group Level:**
-      - Group owners can enable specific features for their projects, example:       
 
-        ```bash
-        Group > Settings > General > Advanced Features (NEW)
-        ├── Beta Features Program
-        │   ├── [ ] Enable beta features for this group
-        │   └── Select specific beta features:
-        │       ├── [ ] Feature A (Beta)
-        │       └── [ ] Feature B (Beta)
-        └── Experimental Features Program
-            ├── [ ] Enable experimental features (Ultimate only)
-            ├── Warning: Experimental features may change or be removed
-            └── Select specific experimental features:
-                └── [ ] Feature C (experimental)
-        ```
+- GitLab would control which features to be available via a **tiered enablement model**, example:
 
-    - **Project Level:**
-      - Project owners can enable specific features for their projects, example:       
+  - **Group Level:**
 
-          ```bash
-          Project > Settings > General > Feature Programs
-          ├── Inherit from group: [Group Name] ✓
-          └── Override settings:
-              ├── [ ] Disable beta features for this project
-              └── [ ] Disable experimental features
-          ```      
-    
-    - **User Level:**
-      - Users can opt-in to specific features in their preferences, example: 
+    - Group owners can enable specific features for their projects, example:
 
-          ```bash
-          User > Preferences > Feature Preferences
-          ├── Beta Features (if enabled by group/project)
-          │   ├── [ ] New merge request UI (Beta)
-          │   └── [ ] Advanced code search (Beta)
-          └── Experimental Features (if enabled)
-              └── [ ] AI code suggestions (Experimental)
-          ```
+      ```bash
+      Group > Settings > General > Advanced Features (NEW)
+      ├── Beta Features Program
+      │   ├── [ ] Enable beta features for this group
+      │   └── Select specific beta features:
+      │       ├── [ ] Feature A (Beta)
+      │       └── [ ] Feature B (Beta)
+      └── Experimental Features Program
+          ├── [ ] Enable experimental features (Ultimate only)
+          ├── Warning: Experimental features may change or be removed
+          └── Select specific experimental features:
+              └── [ ] Feature C (experimental)
+      ```
+
+  - **Project Level:**
+
+    - Project owners can enable specific features for their projects, example:
+
+      ```bash
+      Project > Settings > General > Feature Programs
+      ├── Inherit from group: [Group Name] ✓
+      └── Override settings:
+          ├── [ ] Disable beta features for this project
+          └── [ ] Disable experimental features
+      ```
+
+  - **User Level:**
+
+    - Users can opt-in to specific features in their preferences, example:
+
+      ```bash
+      User > Preferences > Feature Preferences
+      ├── Beta Features (if enabled by group/project)
+      │   ├── [ ] New merge request UI (Beta)
+      │   └── [ ] Advanced code search (Beta)
+      └── Experimental Features (if enabled)
+          └── [ ] AI code suggestions (Experimental)
+      ```
 
 - Users can opt-in for Experimental and/or Beta features, but they can be disabled globally in case issues arise or incase of exceeding defined SLAs.
 
