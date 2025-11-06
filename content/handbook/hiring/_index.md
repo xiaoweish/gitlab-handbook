@@ -42,6 +42,7 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 - [Recruiter Playbook](https://docs.google.com/document/d/17T9HUZTFPVz2-UqISHUQIM1jWbtvLPHaWSdN1_yZyPc/edit?tab=t.0#heading=h.q80b354hqvvz) (*Internal only*)
 - [Hiring Manager Playbook](https://internal.gitlab.com/handbook/people-group/talent-acquisition/hiring-manager-playbook/) (*Internal only*)
+- [Candidate Experience Specialist Playbook](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.q80b354hqvvz) (*Internal only*)
 - Interviewer Playbook (coming soon)
 
 ### Candidate Handbook Pages
@@ -64,7 +65,7 @@ Please find pages for potential and active applicants below.
 
 ### Candidate Experience Specialist Processes
 
-- [Candidate Experience Specialist Responsibilities](/handbook/hiring/talent-acquisition-framework/coordinator/)
+- [Candidate Experience Specialist Playbook](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.q80b354hqvvz)
 - [How to Complete a Contract - CES Process](/handbook/hiring/)
 
 ### Recruiter Processes
