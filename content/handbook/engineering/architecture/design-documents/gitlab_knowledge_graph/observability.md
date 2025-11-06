@@ -31,18 +31,19 @@ The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows fo
 
 **KG HTTP Server (Indexer and Web Service):**
 
-- HTTP error and success rate by method and path
-- HTTP latency (p50, p95, p99) by method and path
+- HTTP error and success rate by HTTP method and path
+- HTTP latency (p50, p95, p99) by HTTP method and path
 
 **KG Indexer Service:**
 
 - Indexing success rate and duration (p50, p95, p99)
-- Per-phase (parsing, analysis, writing, database creation) durations
+- Code indexing per-phase (parsing, analysis, writing) durations
 - Ongoing indexing operations
 - Language specific parsing metrics
 
 **KG Web Service:**
 
+- Query execution time based on its type (aggregation, traversal, etc.)
 - MCP Tools latency (p50, p95, p99), usage and success rate
 
 **Shared Infrastructure Metrics:**
@@ -103,7 +104,7 @@ Interface contracts (what we provide):
 
 Operator responsibilities:
 
-- Scrape `/metrics` with your Prometheus (or compatible) and manage storage, alerting, and retention.
+- Scrape `/metrics` with your Prometheus (or compatible) and manage storage, alerting and retention.
 - Collect node/container resource metrics (CPU, memory, disk I/O and usage) via standard exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) and correlate with service metrics.
 - Collect and ship JSON logs (e.g., Fluentd/Vector/Filebeat) to your aggregator (e.g., Elasticsearch/Loki/Splunk) and manage parsing/retention.
 - Provide and operate an OpenTelemetry collector or tracing backend if traces are required.
