@@ -133,7 +133,8 @@ Any engineer can trigger this process.
 In these cases, consider:
 
 - Creating a dedicated, `#support-escalation-<org>` Slack channel that will be used for collaboration.
-- Consider adding the Support Engineers involved so far to help focus on the emergency round-the-clock on weekdays.
+- Using Pairify to summarize previous customer emergency Slack thread conversations, and add the summaries to the new, dedicated Slack channel.
+- Adding the Support Engineers involved so far to help focus on the emergency round-the-clock on weekdays.
 - If the emergency is still ongoing on Friday, give a heads-up to the weekend on-call engineers across all regions to familiarize with the summary.
 - Add engineering team members if they have been involved in the emergency.
 - Consider leaving ticket or Slack summaries at the end of your day, and perform a warm handover.
