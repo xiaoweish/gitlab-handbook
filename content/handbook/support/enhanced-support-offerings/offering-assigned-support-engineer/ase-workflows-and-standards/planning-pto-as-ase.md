@@ -70,7 +70,7 @@ issues by restructuring how ASEs plan their time off.
 
 The AMER ASEs are organized into coverage pods of 3 engineers each. Each group covers for their
 members during PTO. When a pod can't handle coverage within their group for any reason, they will
-use the guidance defined in [when your pod can't cover](#when-your-group-cant-cover).
+use the guidance defined in [when your pod can't cover](#when-your-pod-cant-cover).
 
 Pods are loosely aligned by time zone to maintain consistent coverage for accounts.
 
