@@ -235,3 +235,7 @@
 
 /handbook/engineering/infrastructure-platforms/data-access/durability /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services 301
 /handbook/engineering/infrastructure-platforms/data-access/durability/* /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/:splat 301
+
+# Add FinOps -> Cloud Cost Utilization redirects
+/handbook/engineering/infrastructure/team/finops/ /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/ 301
+/handbook/engineering/infrastructure/team/finops/* /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/:splat 301
