@@ -15,9 +15,9 @@ participating-stages: ["~devops::analytics"]
 
 Modern software development operates across a complex web of repositories, issues, merge requests, CI/CD pipelines, deployment environments, infrastructure, and assets. Both code data and SDLC platform metadata are inherently interconnected network graphs. While GitLab is a single vehicle to deliver these features in a cohesive way, our ability to consume and analyze this data is fragmented, forcing developers and AI agents to piece together context through dozens of API, GraphQL, and Agent-tool calls.
 
-Additionally, our analytic platform should empower customers with data-driven answers to critical business questions, not just showcase GitLab features. While anlytical databases like ClickHouse are well-suited for timeseries and aggregation use cases, they are not well-suited for complex queries over interconnected data graphs.
+Additionally, our analytic platform should empower customers with data-driven answers to critical business questions, not just showcase GitLab features. Anlytical databases like ClickHouse provide strong capabilities for fast queries and aggregation use cases, which can be leveraged for queries over interconnected data graphs.
 
-GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agents need to be able to reason the data in a way that is not practical with traditional database queries. 
+GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agents need to be able to reason the data in a way that is not practical using traditional database queries directlty.
 
 ### Solution Proposal
 
@@ -130,7 +130,7 @@ The Knowledge Graph can be best thought of as an **OLAP application** over an OL
 
 The Knowledge Graph problem to solve is a **data engineering** problem at heart. The Knowledge Graph service will leverage the prior work of the Data Insights Platform as the primary backbone for indexing both code and SDLC metadata at scale. For an end-to-end overview of that backbone (ingesters, logical replication, NATS JetStream, Delta Lake writers, and querying services), see the [Data Insights Platform design doc](/handbook/engineering/architecture/design-documents/data_insights_platform/).
 
-We will then build a secure query layer on top of the Data Insights Platform to allow developers and AI agents to query the graph for various product use cases. Siphon acts as the CDC bridge that streams PostgreSQL logical replication events into NATS, compressing them with zstd, encoding protobuf payloads, and fanning topics per table so that downstream Knowledge Graph services can materialize Lake tables through either ClickHouse or Delta Lake. We then will build namespace graphs, and project-level indexes without touching production databases directly.
+We will then build a secure query layer on top of the Data Insights Platform to allow developers and AI agents to query the graph for various product use cases. Siphon acts as the CDC bridge that streams PostgreSQL logical replication events into NATS, compressing them with zstd, encoding protobuf payloads, and fanning topics per table so that downstream Knowledge Graph services can materialize Lake tables through either ClickHouse. We then will build namespace graphs, and project-level indexes without touching production databases directly.
 
 ```mermaid
 graph TD
@@ -265,7 +265,7 @@ For how we will achieve this, please see the following design documents:
 
 - Aim for **independent upgrade & security patch ability** without Rails as a dependency to enable continuous delivery to both .com and self-managed customers.
 - The design of the Platform should also **allow deploying cluster-instances** for [Cells](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) as applicable.
-- Build a **Data model configuration layer** for SDLC metadata sources to enable Rails database migrations, schema changes, and ability to add new data sources across teams and topics. 
+- Build a **Data model configuration layer** for SDLC metadata sources to enable Rails database migrations, schema changes, and ability to add new data sources across teams and topics.
 - Package service components and dependencies in a way for a **"one-click install" experience** for self-managed customers. Avoid requiring customers to run any scripts (rake tasks) to fix data state issues.
 
 To get an overview of how we set out to understand how this would look like in a deployed environment, please see the [Hybrid Architecture Experiment](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/hybrid_architecture/) design document.
