@@ -101,22 +101,35 @@ There are several ways to view current and future schedules:
 1. In PagerDuty: View the [Customer Emergencies schedule (CEOC)](https://gitlab.pagerduty.com/schedules) and the [escalation policy](https://gitlab.pagerduty.com/escalation_policies#PKV6GCH)
 1. In Google Calendar, [subscribe to your on-call schedule](https://support.pagerduty.com/main/docs/schedules-in-apps#export-only-your-on-call-shifts)
 1. In the [`#spt_leaders-daily`](https://gitlab.enterprise.slack.com/archives/C03LL7Z2291) Slack channel, you can see who is on-call for the different schedules today
-1. In the [Support Pagerduty Worksheet](https://drive.google.com/drive/u/0/search?q=Support%20Pagerduty%20Worksheet), you may be able to see who will be on-call for future quarters.
 
-#### Scheduling PagerDuty rotations
+### Schedule creation and publication
 
-PagerDuty schedules for Support should be filled in by the Directly Responsible Individuals (DRIs) (such as readiness, support managers, etc.) directly on the [Support PagerDuty Worksheet](https://docs.google.com/spreadsheets/d/1FdUzVXCZleopfteC2QxW7LJwyylGWGl9hwXHMPkRHbQ/edit?usp=sharing).
-The Readiness Team uses this sheet's contents to populate the following quarter's PagerDuty schedules during the first week of the final month of the quarter (Jan., Apr., Jul., Oct.). On the first Monday of the second month of a quarter the Readiness Team will post in the Slack [#support_leadership channel](https://gitlab.enterprise.slack.com/archives/C01F9S37AKT) a reminder  to the DRIs of the upcoming implementation due date.
+Support Managers in each region create the on-call schedules for Support and
+enter them into PagerDuty one fiscal quarter at a time. Each region uses its
+own process for setting and recording the schedules, since each region's
+staffing structure is unique.
 
-Once the Readiness Team has implemented the next quarter's schedule they remove the scheduled rows from the sheet and PagerDuty becomes the SSOT for the next quarter. For dates that exceed the next quarter, the spreadsheet is the SSOT.
+#### APAC schedule creation and publication
 
-##### Availability
+[APAC Managers, please update this section]
 
-DRIs are free to use the spreadsheet to create the schedule in advance for up to one year from the current quarter. The schedule is **not** automatically populated and must be completely filled in for each quarter. If, at the time of Readiness implementation, there are blank spaces in one of the schedules, then the most relevant regional support director will be responsible for that shift until they find coverage and make an override in PagerDuty.
+#### EMEA schedule creation and publication
+
+[EMEA Managers, please update this section]
+
+#### AMER schedule creation and publication
+
+[Gerardo - All you!]
 
 ##### Schedule Changes
 
-To make changes to the PagerDuty schedule, create a support team meta issue to discuss the changes with the affected participants. Once you decide on what changes to make, mention the support operations team in the issue to request that they implement those changes.
+[GERARDO AND RONNIE - DOES ANYBODY ACTUALLY DO ANYTHING LIKE THIS? OR
+ DO PEOPLE JUST PUT IN OVERRIDES?]
+
+To make changes to the PagerDuty schedule, create a support team meta issue to
+discuss the changes with the affected participants. Once you decide on what
+changes to make, mention the manager in your region who is the DRI so that they
+can put the changes into PagerDuty.
 
 #### Your first on-call shift
 
@@ -154,9 +167,9 @@ on-call. See the latest discussion in this [Support Team Meta issue](https://git
 ##### Support Engineer shifts are 4-hour long shifts
 
 APAC spans many timezones. Using an 8-hour shift to cover APAC business hours
-results in an on-call shift that can finish as late 9pm local time for APAC east
-based team members, and that starts as early as 04:30 local time for APAC west
-team members.  Consequently the support engineer shifts are split into 2 groups,
+results in an on-call shift that can finish as late as 9:00 p.m. local time for
+APAC east team members, and that starts as early as 4:30 a.m. local time for
+APAC west team members. Consequently the support engineer shifts are split into 2 groups,
 APAC 1 and APAC 2, allowing each team member to cover hours within their normal
 working hours.
 
