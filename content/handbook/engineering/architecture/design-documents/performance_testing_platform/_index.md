@@ -70,21 +70,21 @@ We will grow the platform by incorporating new tools via this plugin approach, f
 ### Definitions
 
 **Platform** - The umbrella project that Team Members will interact directly with in order to accomplish complex Performance Testing workflows. The Platform itself is responsible for helping to reduce the cognitive load of planning these complex tasks, identifying the correct tools, and orchestrating the configuration/execution of those tools to accomplish the overall goal. It is comprised of abstractions, which interact with many plugins to accomplish specific tasks.
-**Workflow** - A user's objective when performance testing, usually a compound of many Tasks that need to be accomplished with different Tools. This is the goal that a user has in mind when coming to the Platform looking for a solution. Examples: "I need to stress test my new component.", "I need to replicate a performance issue for deeper analysis.", "I need to provide scaling guidance for my component and how it fits into Reference Architectures."
+**Workflow** (Maybe a "Test Plan?") - A user's objective when performance testing, usually a compound of many Tasks that need to be accomplished with different Tools. This is the goal that a user has in mind when coming to the Platform looking for a solution. Examples: "I need to stress test my new component.", "I need to replicate a performance issue for deeper analysis.", "I need to provide scaling guidance for my component and how it fits into Reference Architectures."
 **Tasks** - A generic step within a bigger Workflow. 
 **Tools** - The specific tools that we use to accomplish a Task.
 
 
 ### Tasks
 
-When we [analyzed areas of improvement for Performance Enablement Requests For Help (RFH)](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3801), we identified some key repeated themes in the requests, and in the work required from Performance Enablement to execute the RFH. 
+When we [analyzed areas of improvement for Performance Enablement Requests For Help (RFH)](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3801), we identified a pattern in what's requested by a team, and in the work required from Performance Enablement to execute the RFH.
 
-The following is non-exhaustive:
+There are five generic tasks involved in a Performance Testing-related RFH, with multiple options available for how we may satisfy each individual task:
 
 ```mermaid
 
 timeline
-title The Options Available For Performance Testing
+title General Overview of a Performance-Related RFH, and Options For Fulfilling It
 Environment 
   : Provision an isolated lab environment with GitLab Environment Toolkit (GET)
   : Provide the connection information for an existing GitLab Dedicated environment
@@ -98,44 +98,93 @@ Data Storage
   : Warehouse in Clickhouse
   : Warehouse in Prometheus
   : Output to file
-Analysis
-  : Manual
-  : Trend Analysis with Duo
 Report
   : Manual
   : Grafana charts
   : MR Comment
   : Slack Report
+Analysis
+  : Manual
+  : Trend Analysis with Duo
 ```
 
-
-For example:
+The first step of an RFH is usually to help the requesting team narrow down those options into a Test Plan, and decide what Tools will be used to fulfill each Task in that Plan (or Workflow):
 
 ```mermaid
 
 timeline
-title Pre-GA Stress Testing
+title Pre-GA DAP Stress Testing
 Environment 
   : Provision an isolated lab environment with GitLab Environment Toolkit (GET)
 Write/Run Tests
   : k6
 Data Storage
   : Warehouse in Prometheus
+Report 
+  : Grafana charts
 Analysis
   : Manual
-Report 
-  : Manual
+
 ```
 
 ### Tools are Plugins for the Platform
 
 Encapsulate tool-specific concerns, provide additions such as libraries or pre-built configurations that ease the cognitive load for GitLab Team members to use it for testing GitLab.
 
+### Flexible Levels of Control
+
+Ideally, the Paved Roads in the platform suit the users' needs, and they are able to rely on simply using the defaults offered by those Paved Roads for a full workflow.
+
+An example default may be:
+
+```mermaid
+
+timeline
+title Pre-GA Stress Testing
+Environment 
+  : GET-provisioned 3k Reference Architecture lab environment
+Write/Run Tests
+  : k6 (using 60 RPS/3k Users traffic profile)
+Data Storage
+  : Output to file
+Report 
+  : Manual
+Analysis
+  : Manual
+
+```
+
+They would make no further selections, the platform would provision a 3k RA lab environment, run tests using the default 60 RPS profile, and output that data to a file that it would then return to the user. 
+
+In some cases, users may want to make small customizations to those Paved Roads, but only from a high-level perspective -- perhaps they want to run a more intense traffic profile than the Paved Road's default, so they choose "100 RPS/5k Users" instead of the default "60 RPS/3k Users".
+
+```mermaid
+
+timeline
+title Pre-GA Stress Testing
+Environment 
+  : GET-provisioned 3k Reference Architecture lab environment
+Write/Run Tests
+  : Use 100 RPS/5K Users traffic profile (override)
+  : k6 (using 60 RPS/3k Users traffic profile)
+Data Storage
+  : Output to file
+Analysis
+  : Manual
+Report 
+  : Manual
+  
+```
+
+The User makes that small selection and then the Platform uses its own definition of 100 RPS traffic in place of the usual 60 RPS profile to run tests.
+
+In other circumstances however, users may have need for very specific and fine-grained control of a tool that bypasses the convenient abstractions of the platform. This may be Team Members who are developing new Paved Roads, or maybe developers trying to reproduce a performance bug under _very_ specific conditions that the default configurations do not meet.
+
+These users should be able to provide a full, detailed, tool-specific override to the platform for a task, and the platform should pass it through. In this circumstance we can't guarantee that everything will work as expected, but that is the risk that an Advanced User is taking.
+
 #### `k6` (Currently, GitLab Performance Tool)(GPT)
 
 [The sub-document specifically for `k6`](./k6.md).
-
-
 
 #### Browser Performance Testing
 
@@ -148,9 +197,6 @@ We will probably need this at a Platform level to help define a full workflow, b
 TODO/Questions:
 
 - Some of the tools that we would want to incorporate are not owned by this team (e.g. GET), discuss that fact. Complexities of GET and challenges with the cognitive load of environment provisioning are not unique to us, this is a topic where we may be a stakeholder to another project.
-
-
-
 
 ### Component Performance Testing (CPT)
 
