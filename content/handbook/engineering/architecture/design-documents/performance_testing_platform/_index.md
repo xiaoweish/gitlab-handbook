@@ -69,10 +69,13 @@ We will grow the platform by incorporating new tools via this plugin approach, f
 
 ### Definitions
 
-**Platform** - The umbrella project that Team Members will interact directly with in order to accomplish complex Performance Testing workflows. The Platform itself is responsible for helping to reduce the cognitive load of planning these complex tasks, identifying the correct tools, and orchestrating the configuration/execution of those tools to accomplish the overall goal. It is comprised of abstractions, which interact with many plugins to accomplish specific tasks.
-**Workflow** (Maybe a "Test Plan?") - A user's objective when performance testing, usually a compound of many Tasks that need to be accomplished with different Tools. This is the goal that a user has in mind when coming to the Platform looking for a solution. Examples: "I need to stress test my new component.", "I need to replicate a performance issue for deeper analysis.", "I need to provide scaling guidance for my component and how it fits into Reference Architectures."
-**Tasks** - A generic step within a bigger Workflow. 
-**Tools** - The specific tools that we use to accomplish a Task.
+- **Platform** - The umbrella project that Team Members will interact directly with in order to accomplish complex Performance Testing workflows. The Platform itself is responsible for helping to reduce the cognitive load of planning these complex tasks, identifying the correct tools, and orchestrating the configuration/execution of those tools to accomplish the overall goal. It is comprised of abstractions, which interact with many plugins to accomplish specific tasks.
+
+- **Workflow** (Maybe a "Test Plan?") - A user's objective when performance testing, usually a compound of many Tasks that need to be accomplished with different Tools. This is the goal that a user has in mind when coming to the Platform looking for a solution. Examples: "I need to stress test my new component.", "I need to replicate a performance issue for deeper analysis.", "I need to provide scaling guidance for my component and how it fits into Reference Architectures."
+
+- **Tasks** - A generic step within a bigger Workflow. 
+
+- **Tools** - The specific tools that we use to accomplish a Task.
 
 
 ### Tasks
