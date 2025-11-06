@@ -350,7 +350,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
   - The control plane detects a repeated pattern (same gate + version across tenants) and triggers:
     - An alert to global incident management (incident.io, PagerDuty).
     - A recommendation or automated rollback
-  - Centralized control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
+  - Control plane logs the incident correlation, updates the gate configuration, and syncs rollback instructions downstream to affected environments.
   - Incident tooling posts:
 
     > "Correlated error trend across Dedicated tenants - gate `ai_code_suggestions` v1.4 auto-paused globally."
@@ -368,7 +368,7 @@ The Feature Gates framework would simplify the testing process for features unde
 
 - **Configurable Features** - Feature teams should rely on using settings to represent configurations needed to customise a feature's behavior instead of using code toggles/flags, simply because flags are short-lived meanwhile settings are permanent and unique per user allowing different feature behaviours to be tested in isolation.
 
-- **Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to-either through configuration files, environment variables, or centralized management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
+- **Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, preproduction), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to-either through configuration files, environment variables, or management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
 
 - **Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure. 
   
@@ -477,7 +477,7 @@ The Feature Gates framework fundamentally resolves the synchronization and consi
 
 The architecture utilizes a decentralized enforcement model to ensure each Cell is operationally autonomous for feature evaluation:
 
-- **Centralized Control Plane** - The service is the single, global source of truth for all gate definitions, policies, and rollout rules, and is **decoupled from the main application monolith**.
+- **Control Plane** - The service is the single, global source of truth for all gate definitions, policies, and rollout rules, and is **decoupled from the main application monolith**.
 - **Local Gate Proxy** - Each **Cell** hosts its own dedicated **Local Gate Proxy**. This proxy caches the signed feature gate configurations locally, allowing the Cell's SDKs to interact **only with their local proxy** for high-performance, fault-tolerant gate lookups. This eliminates the need to constantly query a global shared database, addressing the existing synchronization and consistency problems.
 
 #### Rollout Granularity and Automated Inclusion
