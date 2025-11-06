@@ -29,7 +29,7 @@ Support the establishment and enforcement of the Infrastructure Platforms depart
 
 ## FY26-FY27 Roadmap
 
-### Now
+### Now FY26-Q4
 
 **Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
 
@@ -42,7 +42,7 @@ Support the establishment and enforcement of the Infrastructure Platforms depart
 
 See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
 
-### Next
+### Next FY27-Q1/Q2
 
 **Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
 
@@ -52,9 +52,9 @@ See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team
 - Dogfood Data Insight Platform Dashboarding capabilities (if ready)
 - Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
 
-### Later
+### Later FY27-Q3 and beyond
 
-**Focus: Move from custom tooling to product features** (FY27-Q3 and beyond)
+**Focus: Move from custom tooling to product features**
 
 - Prioritise custom tooling owned by the team to build into the product. 
 
