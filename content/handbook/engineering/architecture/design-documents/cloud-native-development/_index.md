@@ -129,9 +129,9 @@ problem is not well-defined or design details not yet established.
 
 ### Goals
 
+- Establish clear component ownership and stability attribution.
 - Make development setups more stable through reproducibility.
 - Allow GDK services to run in isolated environments.
-- Enable remote development to benefit from cloud scalability.
 - Align with company-wide strategy of moving to cloud-native tech in production environments <https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/76>.
 
 (note from Mohga: isolate GDK and make it clear where GDK ends and where your component begins)
@@ -150,6 +150,7 @@ List the specific goals / opportunities of the document.
 
 - Create parity with production environments.
 - Create review environments with GDK.
+- Allow GDK to manage a Kubernetes cluster for development.
 
 <!--
 Listing non-goals helps to focus discussion and make progress. This section is
@@ -166,6 +167,10 @@ GitLab application using GDK:
 1. Modularization
 2. Isolation
 3. Production alignment
+
+Each phase is discussed in its own sub-blueprint. We are including a
+high-level, minimally technical summary of each sub-blueprint in this
+blueprint.
 
 ### Modularization
 
@@ -242,30 +247,8 @@ compared with the pros and cons of alternatives.
 
 ## Design and implementation details
 
-<!--
-This section should contain enough information that the specifics of your
-change are understandable. This may include API specs (though not always
-required) or even code snippets. If there's any ambiguity about HOW your
-proposal will be implemented, this is the place to discuss them.
-
-If you are not sure how many implementation details you should include in the
-document, the rule of thumb here is to provide enough context for people to
-understand the proposal. As you move forward with the implementation, you may
-need to add more implementation details to the document, as those may become
-valuable context for important technical decisions made along the way. A
-document is also a register of such technical decisions. If a technical
-decision requires additional context before it can be made, you probably should
-document this context in a document. If it is a small technical decision that
-can be made in a merge request by an author and a maintainer, you probably do
-not need to document it here. The impact a technical decision will have is
-another helpful information - if a technical decision is very impactful,
-documenting it, along with associated implementation details, is advisable.
-
-If it's helpful to include workflow diagrams or any other related images.
-Diagrams authored in GitLab flavored markdown are preferred. In cases where
-that is not feasible, images should be placed under `images/` in the same
-directory as the `index.md` for the proposal.
--->
+Design and implementation details are discussed separately in each
+sub-blueprint.
 
 ## Alternative Solutions
 
