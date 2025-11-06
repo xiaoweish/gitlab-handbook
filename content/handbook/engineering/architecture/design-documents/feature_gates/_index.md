@@ -193,9 +193,9 @@ The rollout is managed independently of the code deployment schedule, treating e
 #### Automated Workflow Example
 
 1. A new feature is deployed to 5% of users.
-2. Predefined thresholds are set for critical metrics (e.g., error rate \< 1%, latency increase \< 100ms).
+2. Predefined thresholds are set for critical SLIs, and feature gate metrics.
 3. Monitoring tools continuously track these metrics in real time.
-4. If a threshold is breached (e.g., error rate spikes to 1.5%), the feature gate system triggers an immediate rollback for all or affected cohorts on affected platforms, and sends alerts to engineering.
+4. If a threshold is breached, the feature gate system triggers an immediate rollback for all or affected cohorts on affected platforms, and sends alerts to feature gate owners.
 5. All rollout actions, threshold breaches, and rollbacks are logged for audit and future analysis.
 6. Once the issue is addressed, the rollout can safely resume.
 
@@ -307,10 +307,10 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   - **Templates Deployment** - Templates (e.g. [Aggregation Sets and alerts](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133)) are stored in runbooks as centralized assets - version-controlled, reviewed, and are part of the observability infrastructure deployment pipeline that already manages observability stack configuration.
 
-  - **Metric Emission (Application Layer)** - Each application service emits metrics containing feature gate metadata:
+  - **Metric Emission** - Each service and the control plane emit metrics about the feature gates:
     - metadata in labels (feature gate name, feature category, rollout stage)
     - thresholds (alert & rollback thresholds)
-    - Throuhput, error and apdex metrics with the relevant information
+    - Throughput, error and apdex metrics with the relevant information
 
   - **Dynamic Dashboards (Visualization Layer)** - Dashboards reference these emitted metrics using label filters. Panels automatically populate with live data for any gate - no need for compile-time configuration or redeployment.
 
