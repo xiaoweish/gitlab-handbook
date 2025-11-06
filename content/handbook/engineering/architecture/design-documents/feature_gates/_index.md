@@ -491,8 +491,8 @@ Rollout control operates at the **Ring** level, ensuring consistent feature expo
 - **Drift Handling and Incident Isolation** -
   Drift handling occurs only when a Cell must be temporarily isolated due to an incident. This ensures stability without disrupting broader rollout consistency.
 
-  1. The observability stack detects SLA or error-rate breaches correlated with specific feature gates. The SRE triggers isolation by marking the affected Cell as "Maintenance" in the **Cell registry** (the source of truth for Ring membership).
-  2. The control plane consumes this update via an event stream, recognizing the Cell's environment context has shifted from its standard Ring (e.g., Ring C) to a **Maintenance Ring**.
+  1. The observability stack detects SLA or error-rate breaches correlated with specific feature gates. The SRE triggers isolation by marking the affected Cell as "Maintenance" in [tissue](https://gitlab.com/gitlab-com/gl-infra/cells/tissue/-/tree/main/rings), our **Cell registry**.
+  2. The control plane receives this update, recognizing the Cell's environment context has shifted from its standard Ring to a **Maintenance Ring** (e.g. Ring - 1).
   3. The control plane generates a temporary, signed, versioned override bundle enforcing restrictive policies (e.g., enabling kill switches or halting progressive rollouts).
   4. The affected Cell's **Local Gate Proxy** applies the override immediately, stabilizing the environment without code deployment.
   5. While in Maintenance mode, all emitted metrics are tagged (e.g. `ring_context=maintenance`) and excluded from normal rollout telemtry. Once the Cell returns to a healthy state and rejoins its parent Ring, the Local Gate Proxy automatically reverts to the baseline policy.
