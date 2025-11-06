@@ -19,7 +19,7 @@ toc_hide: true
 <!-- vale gitlab.FutureTense = NO -->
 
 <!-- This renders the design document header on the detail page, so don't remove it-->
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 ## Summary
 
@@ -190,7 +190,7 @@ These users should be able to provide a full, detailed, tool-specific override t
 
 #### Browser Performance Testing
 
-[Browser Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../infrastructure-platforms/developer-experience/design-documents/browser_performance_testing/_index.md)
+[Browser Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../../infrastructure-platforms/developer-experience/design-documents/browser_performance_testing/_index.md)
 
 ### A Schema to Define Workflow
 
@@ -202,7 +202,7 @@ TODO/Questions:
 
 ### Component Performance Testing (CPT)
 
-[Component Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../infrastructure-platforms/developer-experience/design-documents/component_performance_testing/_index.md)
+[Component Performance Testing has design documents, but they have not yet been updated to reflect the way that it would fit into the larger Performance Platform.](../../../infrastructure-platforms/developer-experience/design-documents/component_performance_testing/_index.md)
 
 Migrating them to this section is a possible future effort.
 
