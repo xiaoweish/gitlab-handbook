@@ -110,5 +110,5 @@ hours (for emergency PTO), the ASE manager will assign coverage.
 #### Pod gamma
 
 - Pod lead: {{< member-by-gitlab "a.conrad" >}} - 4 accounts - United States
-- {{< member-by-gitlab "malmendarze" >}} - 4 accounts - United States
+- {{< member-by-gitlab "malmendarez" >}} - 4 accounts - United States
 - {{< member-by-gitlab "michwalker" >}} - 0 accounts - United States
