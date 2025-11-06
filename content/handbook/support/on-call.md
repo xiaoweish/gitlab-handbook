@@ -119,7 +119,12 @@ staffing structure is unique.
 
 #### AMER schedule creation and publication
 
-[Gerardo - All you!]
+AMER schedule creation and planning is done through the [AMER on-call planning](https://docs.google.com/spreadsheets/d/10hih7a5m0tNhi69VtG6pu8fUQ1owvw01qAfziFIa0U4/edit?gid=1438538669) spreadsheet.
+Managers use the spreadsheet to update schedules through PagerDuty. For any suggestions or changes, please reach out to an AMER manager. 
+
+Schedules are published a couple of weeks before the end of the current quarter and announced on the team call and in Slack channels. 
+
+Unplanned changes can occur and will be updated as needed. Announcements are made the same way, and affected team members will be contacted to inform them of these changes.
 
 ##### Schedule Changes
 
