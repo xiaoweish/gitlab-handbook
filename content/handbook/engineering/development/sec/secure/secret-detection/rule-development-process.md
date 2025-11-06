@@ -88,7 +88,7 @@ This is the most crucial step in the entire process. A well-crafted regex patter
 #### Tools for Regex Generation and Testing
 
 1. **Regex101**: A popular online regex tester that provides detailed explanations of your regex, highlights matches, and allows you to test against sample text. It supports various regex flavors.
-2. **Public Repositories **: As mentioned in the overview, you could use [Grep App](https://grep.app) to search for regex patterns. Alternatively, you could use other source code management systems that offer regex-based search to run the code search.
+2. **Regex-based Code Search**:  Use [Grep App](https://grep.app) or other source code management systems with regex-based search capabilities to find patterns across repositories.
 
 #### Assignment-Like Regex Pattern
 
