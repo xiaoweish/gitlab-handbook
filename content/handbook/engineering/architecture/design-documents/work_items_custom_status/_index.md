@@ -4,7 +4,7 @@ status: ongoing
 creation-date: "2025-02-25"
 authors: [ "@msaleiko" ]
 coaches: ["@ntepluhina"]
-dris: [ "@donaldcook", "@gweaver" ]
+dris: [ "@acroitor", "@gweaver" ]
 owning-stage: "~devops::plan"
 participating-stages: []
 toc_hide: true
@@ -585,7 +585,7 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 
 For MVC1, we used the feature flag `work_item_status_feature_flag`, which was enabled by default in `18.2` and removed in `18.4`.
 
-For MVC2, we use the feature flag `work_item_status_mvc2`, which is currently disabled by default and planned to be enabled by default in `18.5`.
+For MVC2, we used the feature flag `work_item_status_mvc2`, which was enabled by default in `18.5` and removed in `18.6`.
 
 The actor always needs to be the root group.
 
@@ -631,23 +631,23 @@ We had a short dogfooding period in our internal `gitlab-org` and `gitlab-com` t
 
 #### MVC2
 
-The target milestone for this release is `18.5`.
+We released MVC2 in `18.5` as ["Configure status lifecycles for issues and tasks"](https://about.gitlab.com/releases/2025/10/16/gitlab-18-5-released/#configure-status-lifecycles-for-issues-and-tasks).
 
-1. [Iteration 3 (work item list, advanced search an QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
+1. [Iteration 3 (work item list, QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
    - Support status on work item lists, including status badges, filtering, and bulk edit
    - Autocomplete for `/status` quick action
-   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling.
-   - Display status in global search, milestone detail, and iteration detail pages.
 
 2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
    - Lifecycle management (create, update, assign work item types, delete)
-   - Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
 
 #### Future iterations
 
 This is a selection of topics we identified for future iterations.
 [See the epic for all attached issues](https://gitlab.com/groups/gitlab-org/-/epics/16448).
 
+- Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling
+- Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
+- Display status in global search, milestone detail, and iteration detail pages
 - Advanced search support for faster filtering on work item list
 - Global search filtering by status
 - Expand support to epics: epic detail view, epic list view, legacy epic board view.
@@ -672,6 +672,7 @@ The following internal events are available to track changes to statuses, either
 - `create_custom_lifecycle`
 - `update_custom_lifecycle`
 - `delete_custom_lifecycle`
+- `attach_work_item_type_to_custom_lifecycle`
 
 [Here's the work item statuses dashboard](https://app.snowflake.com/ys68254/gitlab/#/custom-statuses-d8Wd9wmn7) in Snowflake.
 
@@ -746,7 +747,7 @@ Please mention the current team in all MRs related to this document to keep ever
 We don't expect everyone to approve changes.
 
 ```text
-@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @cngo
+@gweaver @nickleonard @acroitor @ntepluhina @msaleiko @aslota @deepika.guliani @cngo
 ```
 
 Feel free to mention the following people to spread the word:

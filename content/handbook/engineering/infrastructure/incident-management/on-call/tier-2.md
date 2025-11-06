@@ -39,6 +39,14 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
   - `#tier-2-devops-rotation-swaps-emea`
   - `#tier-2-devops-rotation-swaps-amer`
 
+### Runners Platform
+
+- Rotation Leader: Kam Kyrala
+- Coverage: Best Effort - 24x5 (Monday-Friday)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K7HSQ433CMD61V4RNS70BJ47)
+- Primary Slack Channel: #g_runners_platform
+
 ### Pilot Program
 
 The Pilot Program aims to cover ordinary working hours with 24x5 coverage. The Pilot was viewed as an acceptable first iteration towards full coverage because 90% of S1 and S2 incidents take place during ordinary working hours.

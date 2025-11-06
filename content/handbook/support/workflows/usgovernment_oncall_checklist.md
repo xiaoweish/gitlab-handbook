@@ -14,15 +14,16 @@ During the work week before your On-Call shift begins:
 - Log in to the PagerDuty app on your phone
 - Test Page yourself using the Manually Trigger an Incident instructions
 
-### Manually triggering a PagerDuty notification
+### Testing PagerDuty notifications
 
-You can manually trigger a PagerDuty notification through PagerDuty itself.
+Ask another SE to manually trigger an incident in PagerDuty.
 
 Login to [gitlab.pagerduty.com](https://gitlab.pagerduty.com) and select **+ New Incident** from the upper right corner. Then fill out the form as follows:
 
-- **Impacted Service**: Customer Support
-- **Assign to**: Yourself
-- **Title**: Test Page for $self
+- **Title**: Test Page for $you
+- **Impacted Service**: Customer Support Operations
+- **Urgency**: High
+- **Assignee**: $you
 
 No other fields need to be filled out, therefore you may then click **Create Incident**
 

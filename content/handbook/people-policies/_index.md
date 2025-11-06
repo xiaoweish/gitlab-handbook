@@ -414,7 +414,7 @@ To ensure the physical and mental health and safety of our team members in Austr
 
 **Right to Disconnect**
 
-- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#gitlab-pty-australia-right-to-disconnect)
+- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#right-to-disconnect)
 {{% /details %}}
 
 {{% details summary="GitLab PTY (New Zealand)" %}}

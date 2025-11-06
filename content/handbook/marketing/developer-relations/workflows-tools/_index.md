@@ -53,14 +53,14 @@ Please use the [automatically-generated table instead](#tool-stack-overview)
 
 These are the tools the Developer Relations team is the DRI for:
 
-| Tool Name | Description | How We Use |
-|-------------|-------------|-----------|
-| Crowdin | [Crowdin](https://translate.gitlab.com/) is the platform for the wider community to collaboratively contribute translations for GitLab | [How we use Crowdin](https://docs.gitlab.com/ee/development/i18n/translation.html) |
-| Discourse | [Discourse](https://www.discourse.org) is the platform on which the [GitLab forum](https://forum.gitlab.com) is run. | [How we use Discourse](/handbook/marketing/developer-relations/workflows-tools/forum/#administration)|
-| Discord | [Discord](https://discord.gg/gitlab) is the instant messaging platform the GitLab community communicates on (in addition to GitLab.com itself) | popular channels are #contribute, #general and the support channels |
-| SheerId | [SheerId](https://www.sheerid.com/) is the platform we use to automatically qualify applications to our community programs | |
-| Zapier | [Zapier](https://zapier.com) is an automation tool used to identify mentions and to route them into Zendesk as tickets, and also to Slack in some cases | [How we use Zapier](/handbook/marketing/developer-relations/workflows-tools/zapier) |
-| Zendesk | [Zendesk](https://www.zendesk.com/support/) is the tool Community Ops, EDU & OSS work their program cases and applications | [How we use Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)|
+| Tool Name | Description                                                                                                                                             | How We Use |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| Crowdin   | [Crowdin](https://translate.gitlab.com/) is the platform for the wider community to collaboratively contribute translations for GitLab                  | [How we use Crowdin](https://docs.gitlab.com/ee/development/i18n/translation.html) |
+| Discourse | [Discourse](https://www.discourse.org) is the platform on which the [GitLab forum](https://forum.gitlab.com) is run.                                    | [How we use Discourse](/handbook/marketing/developer-relations/workflows-tools/forum/#administration)|
+| Discord   | [Discord](https://discord.gg/gitlab) is the instant messaging platform the GitLab community communicates on (in addition to GitLab.com itself)          | popular channels are #contribute, #general and the support channels |
+| Proxi.id  | [Proxi.id](https://www.proxi.id/) is the platform we use to automatically qualify applications for our community programs                               | |
+| Zapier    | [Zapier](https://zapier.com) is an automation tool used to identify mentions and to route them into Zendesk as tickets, and also to Slack in some cases | [How we use Zapier](/handbook/marketing/developer-relations/workflows-tools/zapier) |
+| Zendesk   | [Zendesk](https://www.zendesk.com/support/) is the tool Community Ops, EDU & OSS work their program cases and applications                              | [How we use Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)|
 
 </details>
 
@@ -68,9 +68,9 @@ These are the tools the Developer Relations team is the DRI for:
 
 The Developer Relations team is also the DRI for these tools which are [pending addition to the tech stack](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack):
 
-| Tool | Description | How we use it |
-|---|---|---|
-| SheerId | [SheerId](https://www.sheerid.com/) is the platform we use to automatically qualify applications to our community programs | |
+| Tool | Description                                                                                                               | How we use it |
+|---|---------------------------------------------------------------------------------------------------------------------------|---|
+| Proxi.id | [Proxi.id](https://www.proxi.id/) is the platform we use to automatically qualify applications for our community programs | |
 
 ### Other tools we rely on
 

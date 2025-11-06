@@ -164,7 +164,7 @@ An IP can become rate-limited if a customer attempts to export or download proje
 
 ### Email verification process
 
-In certain cases, when the customer is using a shared user account to run pipelines, a signing sign in from a new IP address will trigger [Account email verifiation](https://docs.gitlab.com/security/email_verification/). this will block the account, and all tokens, until the signing is verify. This could cause enough `401` errors to trigger an [IP block](https://docs.gitlab.com/user/gitlab_com/#ip-blocks).
+In certain cases, when the customer is using a shared user account to run pipelines, a signing sign in from a new IP address will trigger [Account email verification](https://docs.gitlab.com/security/email_verification/). this will block the account, and all tokens, until the signing is verify. This could cause enough `401` errors to trigger an [IP block](https://docs.gitlab.com/user/gitlab_com/#ip-blocks).
 
 #### Useful Fields
 

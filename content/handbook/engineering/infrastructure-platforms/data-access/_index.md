@@ -80,16 +80,6 @@ engine for GitLab.com.
 
 {{< team-by-manager-slug manager="rmar1" >}}
 
-### Durability
-
-The [Durability](/handbook/engineering/infrastructure-platforms/data-access/durability/)
-team is dedicated to safeguarding and securing customer data that is stored by
-the GitLab application and set guidelines for data access. We strive to build
-and maintain resilient infrastructure and improve the management of Redis,
-Sidekiq, and Gitaly.
-
-{{< team-by-manager-slug manager="jarv" >}}
-
 ### Gitaly
 
 The [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/)

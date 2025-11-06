@@ -181,7 +181,7 @@ Whatever you learn, make sure that you're constantly bubbling it up and broadcas
 - If something is missing: update the docs, write or modify a knowledge article.
 - When you spot patterns: docuemnt them as a knowledge article for others to benefit from
 
-**Benefit:** By Adding knowledge as well as documentation, we bring awareness to both documentation and knoweldge being critical success factors for Gitlab.
+**Benefit:** By Adding knowledge as well as documentation, we bring awareness to both documentation and knoweldge being critical success factors for GitLab.
 
 #### Highlighting docs and handbook links on our support portal
 

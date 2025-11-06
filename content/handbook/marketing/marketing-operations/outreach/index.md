@@ -270,25 +270,25 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 
 ## Call Dispositions
 
-| Call Dispostion Name | Description  | Signal |
-| ------ | ------ | -------|
-|    CC:Answered: Info Gathered: Potential Opp    |Some qualification questions were answered but more follow up is needed before an IQM is set| Positive signal|
-|   CC: Answered: Info Gathered: Not Opp yet |Some qualification questions were answered but no current use case or not the right time| Positive signal |
-| CC: Answered: Not Interested |Have stated on the call they are not interested| Negative signal |
-| CC: Answered: Personal Use |They are using GitLab for personal reasons| Negative signal |
-| CC: Answered: Asked for Call Back | Caught them at a bad moment and they asked for a call back OR they are still evaluating tool, call back in a few weeks. A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Call Back Sequence | Positive signal |
-| CC: Answered: Using Competition |They are using competition. A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Competition Objection Follow Up Sequence|Negative signal |
-| Automated Switchboard |You reached the automated switchboard and there was no option forward |Neutral signal |
-| Main Company Line - Can't Transfer Line |There's no way to contact your prospect through this company number | Neutral signal |
-| IQM Set | You were able to schedule an IQM while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected| Positive signal |
-| Correct Contact: Left Message |You were able to reach the voicemail for the correct contact and you left a message on their machine or with their Personal Assistant | Neutral signal |
-| Correct Contact: Not Answered/Other |You were able to reach the correct contact through a company directory but it kept ringing. You reached the contacts voicemail but their voicemail was not set up so you could not leave a message|Neutral signal |
-| Incorrect Contact: Answered |The wrong person answered the phone number that you had for this contact and it is the wrong persons phone number (They were not a personal assistant) A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Referal Sequence. They didn’t take a message for the correct person or give helpful information |  Neutral signal |
-| Incorrect Contact: Left Message |The wrong person answered the phone and it is the wrong persons phone number (They were not a personal assistant). They took a message for the correct person/gave you the correct number for the contact| Neutral signal |
-| Incorrect Contact: Not Answered/Other |You got through to the voicemail but the voicemail was for someone other than the person who you were trying to contact. Or the person was not listed in the company directory and you were calling the companies main number |Neutral signal |
-| Incorrect Contact: Answered: Gave Referral | It was the wrong person but they gave a referral to speak to. Please record in notes who the referral is. | Positive signal |
-| Incorrect Contact: No Authority | The person who answered the phone number has no authority nor decision to move forward with a purchase.| Negative signal |
-|Correct Contact: Discovery Call Set  | You were able to schedule a discovery call while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected | Positive Signal |
+| Call Dispostion Name | Description  | Signal | Sequence Status | Lead/Contact Status |
+| ------ | ------ | -------| -------| -------|
+| CC: Answered: Info Gathered: Create Stage 0 Opp    |Some qualification questioned were answered and a Stage 0 opp should be created| Positive signal| Ends Sequence | Qualifying |
+| CC: Answered: Create follow up task |Needs follow up in order to gain qualification/no current use case/not the right time| Positive signal | Ends Sequence | Recycle |
+| CC: Answered: Not Interested |Have stated on the call they are not interested| Negative signal | Ends Sequence | Recycle |
+| CC: Answered: Personal Use |They are using GitLab for personal reasons| Negative signal | Ends Sequence | Recycle |
+| CC: Answered: Asked for Call Back | Caught them at a bad moment and they asked for a call back OR they are still evaluating tool, call back in a few weeks. A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Call Back Sequence | Positive signal | Ends Sequence | Qualifying |
+| CC: Answered: Using Competition |They are using competition. A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Competition Objection Follow Up Sequence|Negative signal | Ends Sequence | Qualifying |
+| Automated Switchboard |You reached the automated switchboard and there was no option forward |Neutral signal | Sequence Continues | Stays Accepted |
+| Main Company Line - Can't Transfer Line |There's no way to contact your prospect through this company number | Neutral signal | Sequence Continues | Stays Accepted |
+| IQM Set | You were able to schedule an IQM while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected| Positive signal | Ends Sequence | Qualifying |
+| Correct Contact: Left Message |You were able to reach the voicemail for the correct contact and you left a message on their machine or with their Personal Assistant | Neutral signal | Sequence Continues | Stays Accepted |
+| Correct Contact: Not Answered/Other |You were able to reach the correct contact through a company directory but it kept ringing. You reached the contacts voicemail but their voicemail was not set up so you could not leave a message|Neutral signal | Sequence Continues | Stays Accepted |
+| Incorrect Contact: Answered |The wrong person answered the phone number that you had for this contact and it is the wrong persons phone number (They were not a personal assistant) A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Referal Sequence. They didn’t take a message for the correct person or give helpful information |  Neutral signal | Ends Sequence | Stays Accepted |
+| Incorrect Contact: Left Message |The wrong person answered the phone and it is the wrong persons phone number (They were not a personal assistant). They took a message for the correct person/gave you the correct number for the contact| Neutral signal | Ends Sequence | Stays Accepted |
+| Incorrect Contact: Not Answered/Other |You got through to the voicemail but the voicemail was for someone other than the person who you were trying to contact. Or the person was not listed in the company directory and you were calling the companies main number |Neutral signal | Ends Sequence | Stays Accepted |
+| Incorrect Contact: Answered: Gave Referral | It was the wrong person but they gave a referral to speak to. Please record in notes who the referral is. | Positive signal | Ends Sequence | Qualifying |
+| Incorrect Contact: No Authority | The person who answered the phone number has no authority nor decision to move forward with a purchase.| Negative signal | Ends Sequence | Stays Accepted |
+|Correct Contact: Discovery Call Set  | You were able to schedule a discovery call while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected | Positive Signal | Ends Sequence | Qualifying |
 
 ## Call Troubleshooting
 

@@ -57,12 +57,12 @@ The Solutions Architecture promotion process augments the [People Group Promotio
 ##### Principal Reccomendations and Presentation
 
 1. For Principal level promtions, the Principal candidate will collect letters of recommendations from GitLab and external stakeholders.
-1. For Principal level promotions, the Principal candidates will prepare and present their accomplishments and their vision for improving GitLab and the SA organization to a panel of SA leaders, Staff/Principal level SAs, and other GitLab stakeholders after the review with SA leadership (2 quarters prior to the promotion cycle).  This happens before the standard promotion cycle calibrations. The candidates will be assessed based on their professionalism, alignment to GitLab values,the [SA mission](/handbook/solutions-architects/),the expectations of Staff/PrincipalSA, and their vision for driving future impact.
+1. For Principal level promotions, the Principal candidates will prepare and present their accomplishments and their vision for improving GitLab and the SA organization to a panel of SA leaders, Staff/Principal level SAs, and other GitLab stakeholders after the review with SA leadership (2 quarters prior to the promotion cycle).  This happens before the standard promotion cycle calibrations. The candidates will be assessed based on their professionalism, alignment to GitLab values, the [SA mission](/handbook/solutions-architects/), the expectations of Staff/Principal SA, and their vision for driving future impact.
 1. The Principal promotion panel will then meet to discuss the candidate's suitability for the Principal SA role.
 
 ### Associate Solution Architecture Program
 
-In FY23, GitLab kicked off its first ever Associate Program across Customer Success with the aim to:
+In FY23, GitLab launched its inaugural Associate SA program, now an annual initiative designed to achieve multiple goals, including:
 
 - Build the next generation of highly-diverse, well-prepared GitLab Solutions Architects
 - Grow pre-sales engineering skill sets that are focused on GitLab's product offering, business model and aligned to customer needs
@@ -74,62 +74,6 @@ to providing team members earlier in their careers content that instills a passi
 The program helps build technical, trusted advisory muscle memory, places team members in a role serving the SMB segment, and in a function where there is
 high awareness of priorities that are aligned to visible results.
 
-#### Supplemental Onboarding Content
-
-The Associate SA Program aims to embody as many GitLab values as possible as it aims to instill a passion for DevOps, Open-Source Software, and GitLab.  Key values and sub-values include:
-
-- [Dogfooding](/handbook/values/#dogfooding) (Results Sub-value)
-- [Self-service and self-learning](/handbook/values/#self-service-and-self-learning) (Efficiency Sub-value)
-- [Be a mentor](/handbook/values/#be-a-mentor) (Diversity, Inclusion & Belonging Sub-Value)
-- [Iteration](/handbook/values/#iteration)
-- [Transparency](/handbook/values/#transparency)
-
-The content is supplemental to the [onboarding](/handbook/solutions-architects/sa-onboarding/) that all SAs go through.
-
-| Activity / Content                       | Timeline / Frequency            | Description                             |
-|------------------------------------------|---------------------------------|-----------------------------------------|
-| **End of Week Debrief**         |  Weekly from Week 1         |  The SA Manager overseeing the Associate SA Cohort will setup an end of week debrief for 30 minutes where the cohort can ask questions and provide feedback on the week thus far. This time is also used to review and provide synchronous feedback on any assignments that were due throughout the week.  Please note that any synchronous feedback should be secondary as the preferred way of relating feedback to individuals us [asynchronous](/handbook/values/#bias-towards-asynchronous-communication) |
-| **[Call Review](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/associate-program/training/-/issues/new?issuable_template=Bi-Weekly%20Call%20Review)**                |  Bi-Weekly, first 3 months        | Upon receiving access to Chorus, the cohort ought to review a single call at least every other week |
-| **[Getting Good with Troops](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/associate-program/training/-/issues/new?issuable_template=Getting%20Good%20With%20Troops)** | For 4 weeks at the 3-4 months mark | Associate SAs should plan to attend at least 3 calls per week and record these calls via Troops |
-|**[GitLab Exercise](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/associate-program/training/-/issues/new?issuable_template=GitLab%20Exercise)**||The goal of this activity is to become comfortable with GitLab mechanisms for educating oneself about the wider GitLab initiatives throughout the organization|
-|**[Capability Deep Dives](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/associate-program/training/-/issues/new?issuable_template=Weekly%20Capability%20Deep%20Dive)**|Weekly upon Completion of Demo2Win|These weekly capability deep dives aim to solidify good Tell-Show-Tell practices. These ought to continue until SAs begin doing demos with customers.|
-|**[SA-to-AE Coffee Chats](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/associate-program/training/-/issues/new?issuable_template=SA-to-AE%20Coffee%20Chats)**||As the cohort becomes comfortable with demoing and taking the lead on calls, it is important to begin establishing relationships with the Account Executives they will support. |
-|**[Associate SA Reference Materials](https://drive.google.com/drive/folders/1NRp-a8WHdaY3nq_lLb6ejJt4Am0JEyG2)**||Associate SAs can refer to examples of demos leveraging Demo2win strategies along with the slide deck, as well as other supplemental materials. |
-
-#### Cohort Coaches
-
-Coaches meet with the entire cohort for either a specific session or multiple sessions.
-
-##### Americas May Cohort
-
-| Coaches        | Frequency     | Description                                                 |
-|----------------|---------------|-------------------------------------------------------------|
-| Taylor Medlin  | Weekly        |                                                             |
-| Joe Randazzo   |               |                                                             |
-| Noah Ing       |  One-time     |  Kubernetes                                                 |
-| Jan Kunzmann   |               |  Observability 101                                          |
-
-#### Cohort Mentors
-
-Coaches meet with the entire cohort for either a specific session or multiple sessions.
-
-##### Americas May Mentors
-
-| Mentor            | Associate SA     |
-|-------------------|------------------|
-| Taylor Medlin     | Jerez Solis      |
-| Sarah Bailey      | Sophia Manicor   |
-| Corina Patachia   | Christian Nnachi |
-
-#### How to Get Engaged with the Program
-
-**If you are looking to coach or mentor Associate SAs** that are going through the program you can do so by helping the Associate SAs understand
-the value of different [GitLab categories within our stages](/handbook/product/categories/#hierarchy). Upon completion of Demo2Win, every week, the team is assigned a new Category to learn about and
-show the value of that category through the tell-show-tell methodology. Sign up for updates by including your GitLab username as a CC recipient to the
-[Weekly Capability Deep Dive](https://gitlab.com/-/ide/project/gitlab-com/customer-success/solutions-architecture/associate-program/training/tree/main/-/.gitlab/issue_templates/Weekly%20Capability%20Deep%20Dive.md/) issue template which is used to determine the weekly category.
-
-Additionally, the team is finalizing a mentoring program that is slated to begin in Q3 of FY23.
-
 **If you are looking to be considered for the Associate SA Program**, look at our Job Board for any Associate SA postings.
 
 ## Recognition
@@ -140,15 +84,16 @@ Recognizing the hard work that the Solutions Architects bring to the sales proce
 
 Recognizing (and being recognized) by your peers is extremely fulfilling.  If an SA is recognized by a peer, it may appear in one or more of these places:
 
-- The #thanks Slack Channel (Used by the entire organization for all manner of appreciation.)
-- The #deal-gratitude Slack Channel (Used primarily by the Field Organization for recognizing work on sales deals.)
+- The #thanks Slack Channel (Used by the entire company for all manner of appreciation.)
+- The #team-member-updates Slack Channel (Used by the entire company for promotion recognition.)
+- The #win-wire Slack Channel (Used primarily by the Field Organization for recognizing work on sales deals.)
 - The #wins-key-deals Slack Channel (When an SA is associated with a high profile win, they are automatically added to the details of the win within this channel. SA Leadership is working with Sales Ops to bring more attention to this notification.)
 - Various team meetings (At the start of most SA calls, there is a devoted section for expressing gratitude and appreciation.)
 - [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses-for-individuals) (If an SA has gone above and beyond and truly lived up to GitLab's CREDIT values, a discretionary bonus of $1000 US can be awarded. These nominations can come from anyone in the company and at any time.)
 
 ### Management Recognition
 
-At various points of the year, SA's have the opportunity to be recognized by their managers and/or Customer Success leadership.
+At various points of the year, SA's have the opportunity to be recognized by their managers and/or SA leadership.
 
 - [Field Organization Quarterly Achievers](/handbook/sales/field-operations/field-enablement/field-team-recognition/) (12 various winners from accross the Field Organization for outstanding performance in the Quarter. A designated chat with the CEO, CRO and the other winners as well as a $250 US expensed dinner are included)
 - [President's Club](https://internal.gitlab.com/handbook/sales/presidents-club/) (13 members of the SA organization (and their optional guests) from across the globe are selected based on contributions throughout the year. More on the selection criteria can be found in the internal link)

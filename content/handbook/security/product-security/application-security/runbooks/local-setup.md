@@ -17,7 +17,7 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
 1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
 
-## Enable Gitlab Duo in GDK
+## Enable GitLab Duo in GDK
 
 Prerequisites:
 
@@ -27,9 +27,9 @@ Prerequisites:
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
 - Search for Fireworks license key from 1password.
 
-## Setting up the Gitlab AI Gateway
+## Setting up the GitLab AI Gateway
 
-Following is a summary from the how to configure the [Gitlab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
+Following is a summary from the how to configure the [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
 
 - In the gdk folder run `gdk rake setup_ai_gateway`
 
@@ -58,10 +58,10 @@ Once the install is done you can confirm it is working by looking into `http://<
 
 1. With a user that has access to the AI features, create a PAT with API access
 1. Download and install [VS code](https://code.visualstudio.com/)
-1. From Extensions install Gitlab Workflow
+1. From Extensions install GitLab Workflow
 1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK go to Code > Settings > Profiles > New Profile
 1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
-1. Gitlab Agent should be added on left tool bar
+1. GitLab Agent should be added on left tool bar
 
 ## Link the VS Code Duo extension to Language Server
 

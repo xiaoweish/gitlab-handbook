@@ -73,10 +73,6 @@ menu:
       name: GitLab
       url: https://about.gitlab.com/
       pre: '<i class="fab fa-gitlab"></i>'
-    - weight: 2
-      name: TeamOps
-      url: https://about.gitlab.com/teamops
-      pre: '<i class="fa-solid fa-arrows-spin"></i>'
 
 mediaTypes:
   text/netlify:

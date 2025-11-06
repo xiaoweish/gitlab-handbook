@@ -9,7 +9,7 @@ The [Cloud Cost Utilization function](../../../../../job-families/engineering/in
 | Team | EM: @lmcandrew, SRE: @tonyganga, @irotman |
 | Issue Tracker | [Cloud Cost Utilization Issue Tracker](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/boards/5046766) |
 | Framework Board | [Cloud Cost Utilization Framework Activities](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/boards/5046766?group_by=epic) |
-| Slack | [#g_finops](https://gitlab.enterprise.slack.com/archives/C05KWUER6SV) |
+| Slack | [#g_cloud-cost-utilization](https://gitlab.enterprise.slack.com/archives/C09MUMXRECC) |
 
 ## Our Core Responsibilities
 

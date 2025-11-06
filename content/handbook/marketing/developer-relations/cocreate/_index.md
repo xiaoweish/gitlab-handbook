@@ -1,103 +1,469 @@
 ---
-title: "GitLab Co-Create Initiative"
+title: "Co-Create Program"
+description: "Enable enterprise customers to contribute directly to GitLab through guided collaboration"
 ---
 
-## Goal
+## Overview
 
-The Co-Create Program is designed to provide our customers with the necessary support and resources to drive innovation together. This could involve developing new features, enhancing existing ones, or fixing bugs.
+The Co-Create Program transforms enterprise customers into active GitLab contributors by providing the necessary support to develop new features, enhance existing ones, or fix bugs. Through workshops, pair programming, and ongoing guidance, customers work directly with GitLab engineers to contribute meaningful improvements that benefit the entire GitLab community.
 
-## Offer
+### What We Offer
 
-To ensure effective use of this collaborative period, GitLab will **co-locate 1 engineer for 1 week** to kick off the co-development efforts. Before the onsite engagement, Developer Relations will conduct an interactive workshop to identify collaboration opportunities, ensure their engineers are adequately enabled to contribute to GitLab, and ensure all required legal requirements are met between our customer, and GitLab.
+1. **Technical Enablement Workshop**: Interactive session to help customers set up GitLab Development Kit (GDK) and understand GitLab's architecture
+1. **On-Site Engineering Support**: One GitLab engineer co-located for one week to kick off co-creation through pair programming, with the goal of completing at least one merge request
+1. **Legal Support**: Assistance with Corporate Contributor Agreements and open source policies
+1. **Ongoing Mentorship**: Dedicated support from the Contributor Success team for long-term contribution success
 
-## Customer Benefits
+## Program goals
 
-- Develop a deeper understanding of GitLab's platform beyond its use, understanding how to develop new features, product enhancements, or custom integrations on GitLab.
-- Deeper relationship with GitLab product engineers and insights into GitLab's codebase and GitLab's own development and contributions processes.
-- Dedicated support for contributions made by their organizations through the Contributor Success team.
+1. **Product Development Acceleration**: Community contributions deliver customer-validated features at speed and scale beyond internal development alone
+1. **Customer Retention & Expansion**: Deep technical engagement opens relationships with new personas within customer organizations, revealing additional use cases and growth opportunities while increasing retention through their investment in the platform
+1. **Competitive Differentiation**: Nurtures enterprise advocates who boost GitLab's share of voice in competitive evaluations, demonstrating our unique collaborative model versus traditional vendor relationships
+1. **Marketing Amplification**: Generates authentic and referenceable customer testimonials and success stories for customer advocacy campaigns
 
-## GitLab Benefits
+### OKRs
 
-- Increased trust and ownership from participating customers
-- Improved customer empathy for the participating engineer.
-- Continuous contributions to fuel our dual fly-wheel approach
+This program contributes to the "Win the hearts and minds of enterprise developers through strategic program growth" Contributor Success Objective by:
 
-## Getting Started
+1. Growing Co-Create program members by x% each quarter
+1. Creating x referenceable materials through onboarding & retention activities
 
-GitLab has [a list of smaller issues](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=quick%20win&label_name%5B%5D=Seeking%20community%20contributions&first_page_size=100) ready to work on. Identifying and resolving a common problem together while learning the process is the quickest way to get started.
-Identify areas that are of high priority to the customer together with the Solutions Architect & Contributor Success. Alignment with Product & Engineering is a required prerequisite.
+### Program Health Metrics
 
-1. Identify the opportunity and create a Slack channel with the following pattern `#cocreate-initiative-CUSTOMERNAME`.
-1. Determine the level of willingness and ability of the customer to [contribute to GitLab](https://docs.gitlab.com/ee/development/contributing/).
-1. Invite the CSM, SA, AE, Nick Veenhof & Raimund Hook.
-1. Share your understanding of what we could work on with the customer. Contributor Success will qualify that the opportunity meets the requirements of the co-create program.
-1. Contributor Success will lead the triage process and partner with the appropriate PMs. We will invite the PMs and other stakeholders of the problem-space to get their buy-in. This will result in 3 pathways:
-    1. The opportunity is not aligned with our roadmap or product strategy.
-    1. The opportunity is considered a 'minor' contribution and can entirely be handled by contributor success like any other community contribution.
-    1. The co-create opportunity is considered a major/relevant contribution, aligned with our roadmap and product strategy.
-1. CSM and Contributor Success present the co-create program and identified pathway & align with the customer. Don't make any commitments to the customer until engineering & contributor success has aligned and allocated.
-1. Involve Contributor Success (Raimund Hook) to schedule an onboarding session with the customer's engineers.
-1. Only in case of a major/relevant contribution: as outlined above, we will proceed with going on-site. Invite Shekhar Patnaik into the channel & collaborate with engineering to find the right engineer we can send on-site to co-create together.
-1. Only in case of a major/relevant contribution: Have the on-site with the GitLab engineer & the customer's engineer(s) to work on the identified problem together.
+Program success is tracked through multiple metrics across the customer journey. See [Co-Create Success Metrics](/handbook/marketing/developer-relations/cocreate/success-metrics/) for detailed tracking methodology and current performance.
+
+## Target Audience and Criteria
+
+### Eligibility requirements
+
+1. Premium or Ultimate tier customers (CSM-led accounts)
+
+### Ideal Customer Profile
+
+#### Organizational Characteristics
+
+1. Premium or Ultimate tier customers (CSM-led accounts required)
+1. Engineering teams with capacity to dedicate time to contributions
+1. Organizations with open source experience or OSPO (preferred but not required)
+1. Companies seeking specific platform enhancements aligned with GitLab roadmap
+
+#### Engineering Team Attributes
+
+1. Curiosity-driven engineers eager to learn and develop technical skills
+1. Passion for open source and collaborative development
+1. Willingness to learn Ruby, Go, or Vue.js (prior experience not required)
+1. Commitment to pair programming and code review processes
+
+### Application Process
+
+Customers can apply through our [Co-Create landing page](https://about.gitlab.com/community/co-create/#form). Applications are evaluated based on:
+
+1. Alignment of contribution goals with GitLab product direction
+2. Customer team readiness and availability
+3. Current GitLab usage and engagement level
+4. Potential for long-term contribution relationship
+
+## Structure and Components
+
+### Program Benefits
+
+**For customers:**
+
+1. **Zero Maintenance Burden**: GitLab maintains all contributions, freeing teams from ongoing upkeep
+1. **Accelerated Feature Delivery**: Direct contribution is faster than traditional feature requests
+1. **Enhanced Platform Knowledge**: Deep understanding of GitLab architecture improves internal usage
+1. **Community Recognition**: Contributors acknowledged in release notes and community
+
+**For GitLab:**
+
+1. **Product Development Acceleration**: Customer-validated features beyond internal capacity
+1. **Customer Retention**: Deep technical engagement and increased platform investment
+1. **Competitive Differentiation**: Unique collaborative model versus traditional vendors
+1. **Marketing Amplification**: Authentic customer testimonials and success stories
+
+### Phase 1: Qualification & Planning (2-4 weeks)
+
+#### Activities
+
+1. Application review and customer qualification
+1. Initial discovery call with account team and customer stakeholders
+1. Identification of contribution opportunities
+1. Product Manager alignment on contribution scope
+1. Legal documentation review and execution
+
+#### Deliverables
+
+1. Signed Corporate Contributor Agreement
+1. Defined contribution scope and objectives
+1. Scheduled technical enablement workshop and on-site week dates
+1. Assigned GitLab engineer
+
+### Phase 2: Technical Enablement (1-2 weeks before on-site)
+
+#### Activities
+
+1. GDK setup workshop (virtual)
+1. GitLab architecture overview relevant to contribution area
+1. Introduction to contribution workflow and testing frameworks
+1. Environment validation and troubleshooting
+
+#### Deliverables
+
+1. Functional GDK installations for participating engineers
+1. Access to GitLab development resources and documentation
+1. Slack channel for ongoing communication
+
+### Phase 3: On-Site Collaboration (1 week)
+
+#### Activities
+
+1. Daily pair programming sessions with GitLab engineer
+1. Code development, testing, and documentation
+1. Real-time code review and feedback
+1. Merge request submission
+
+#### Deliverables
+
+1. Complete merge request(s) submitted with tests and documentation
+
+### Phase 4: Follow-Up & Long-Term Success (ongoing)
+
+#### Activities
+
+1. Merge request reviews and iterations
+1. Ongoing mentorship from Contributor Success team - [details](/handbook/marketing/developer-relations/cocreate/on-site-engineer-guide/#building-long-term-success)
+1. Connection to broader GitLab community
+
+#### Deliverables
+
+1. Merged contributions
+1. Customer testimonial and success story
+1. Case study development (optional)
+1. Recognition in release notes
 
 ## Roles & Responsibilities
 
-1. **Opportunity Identification**: Solution Architects (SAs) and Customer Success Managers (CSMs) will collaborate with their technical counterparts within the customer's organization to introduce the program and identify opportunities for collaboration. They will also work with internal stakeholders such as Product managers.
-1. **Enablement**: Upon identifying a viable opportunity and the right stakeholders, Developer Relations will conduct an interactive workshop to identify specific co-create opportunities and enable technically the customer's engineers to contribute to GitLab.
-1. **Collaborative Development**: GitLab's engineering team will take the lead in pairing engineers with the customer's team to support the development effort.
+### Co-Create Program Manager
 
-## Nominate an Issue for Co-Create
+1. End-to-end program coordination and execution
+1. Customer communication and expectation management
+1. Progress tracking and reporting
+1. Continuous program improvement
+1. Issue resolution and escalation management
 
-Is there an issue that should be considered for the curated Co-Create [issue list](https://cocreate.gitlab.com/?label=co-create)? Reach out to the [appropriate PM](/handbook/product/categories/features) and ask for their approval to add the ~co-create label to the issue. You can refer the PM to the assessment criteria below to help with their evaluation.
+**DRI**: Wesley De Vrient @wdevrient-ext
 
-### Assessing Issue Compatibility with Co-Create
+### Account Team (AE/SA/CSM/As)
 
-#### Purpose
+1. Identify potential Co-Create candidates within customer base
+1. Introduce program and facilitate initial conversations
+1. Support legal documentation process
+1. Maintain customer relationship throughout engagement
+1. Identify opportunities for expanded Co-Create participation (additional teams, follow-on contributions)
+1. Identify business expansion opportunities (additional use cases, feature adoption, seat growth)
 
-The Co-Create program aims to create long-term contributors by enabling customers to work directly on GitLab. Both simple and complex issues are welcome - simple issues provide great learning opportunities, while complex issues can be broken down into smaller chunks for sustained contribution.
+### Contributor Success
 
-#### Assessment Criteria
+1. Conduct technical enablement workshops (GDK setup, architecture overview)
+1. Ongoing mentorship for contributors
+1. Connect contributors to GitLab Community Discord and relevant community channels
+1. Develop Co-Create-specific enablement materials (workshop guides, GDK setup documentation)
 
-##### Product Alignment
+**Technical Lead**: Raimund Hook @stingrayza
 
-- Aligns with GitLab's product vision and roadmap
-- Benefits the broader GitLab community
-- Has Product Manager awareness and approval
+### GitLab Engineering
 
-##### Red Flags
+1. Identify appropriate engineers for on-site assignments
+1. Provide deep technical expertise during on-site week
+1. Conduct code reviews and provide feedback
+1. Ensure contributions meet quality standards
+1. Knowledge transfer and mentorship
+1. Maintain curated issue lists for Co-Create program
 
-- Conflicts with planned GitLab features or architectural decisions
-- Changes to core security or performance-critical systems (requires extra caution and assessment)
+**Coordinator**: Shekhar Patnaik @shekharpatnaik
 
-#### Decision Framework
+### Product Management
 
-**Primary Question**: Will working on this issue help the customer become a long-term GitLab contributor?
+1. Validate contribution alignment with product roadmap
+1. Provide strategic context for contributions
+1. Curate suitable issues for Co-Create program
+1. Approve final contribution scope
 
-**Secondary Questions**:
+## Resources & Support
 
-- Does this align with our product direction?
-- Is there a GitLab engineer available with domain expertise?
+### For Account Teams
 
-## Resources
+1. [Co-Create Landing Page](https://about.gitlab.com/community/co-create/)
+1. [Application Form](https://about.gitlab.com/community/co-create/#form)
+1. [Customer Success Stories](https://docs.google.com/document/d/1Za0GqLumhgvNCjhk8Jtv0pm_eIrk-cZitlZsiiwOR3w/edit)
+1. [Co-Create Pitch Deck](https://docs.google.com/presentation/d/1B6DuuqPdBbFiwJuWhbJxBe-1nhw7rbVKPeUaRivJUr0)
+1. [Customer-Facing Doc](https://docs.google.com/document/d/1-abN7qF2Gd_XX9oaigNbFlEvvua1_YdZCXdrJ_6RFcM)
+1. [Program Training Recording](https://gitlab.zoom.us/rec/share/300tNBVE4R72losqQjoPAReWF5jc2NGLK_p2AswfmxHprPqdWqdY3WR4ywYsyYWl.s3Gw-ExF4sMa5EZa?startTime=1738092078000&pwd=kqmKPNHsLP5k4TB2FeQK3ReIY6ybyD1l) (Internal only)
+1. [Internal Training Deck](https://docs.google.com/presentation/d/13x7xZA_3L7EVpMb5t3hwdr1090mnBIOP5zhHUNSexEg/edit#slide=id.g273d5139f36_0_0) (Internal only)
+1. Slack: `#cocreate-initiative`
 
-- [Contribute to GitLab](https://about.gitlab.com/community/contribute/) - this webpage provides a high-level overview of the benefits related to contributing to GitLab's open-source community, as well as contribution guidelines and tutorials aimed at helping you better understand and visualize the process.
-- [Our stewardship of open source](/handbook/company/stewardship/#promises) - this webpage discusses GitLab's open-core business model and promises related to open-source stewardship.
-- [Navigating Project License Requirements](/handbook/marketing/developer-relations/cocreate/license-compatibility-guide) - A Compatibility Guide for Corporate Contributors.
-- [GitLab's Corporate Contributor Agreement](https://docs.google.com/document/d/1JZ495wMxsnUPIzZoBvAVtvnfbWiMNS4VYC_S2Er4K0s/edit) - this Agreement covers all contributions made on behalf of a corporate contributor by the corporation's authorized contributors. Please email [cla_managers@gitlab.com](mailto:cla_managers@gitlab.com) to start the process of signing this agreement.
+### For Customers
 
-## Internal Slack Channel
+1. [Contribute to GitLab](https://about.gitlab.com/community/contribute/)
+1. [Tutorial: Make a GitLab contribution](https://docs.gitlab.com/ee/development/contributing/)
+1. [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
+1. [Curated Co-Create Issues](https://cocreate.gitlab.com/?label=co-create)
+1. [GitLab's Corporate Contributor Agreement](https://docs.google.com/document/d/1JZ495wMxsnUPIzZoBvAVtvnfbWiMNS4VYC_S2Er4K0s/edit)
+1. [Contribution FAQ](https://about.gitlab.com/community/contribute/dco-cla/#frequently-asked-questions)
+1. [GitLab Community Discord](https://discord.gg/gitlab)
 
-- `#cocreate-initiative`
+### Contacts
 
-## DRI
+#### Support Channels
 
-- Nick Veenhof
+**For program-related questions and GitLab internal inquiries:**
 
-### Other stakeholders & people who were involved during the creation phase
+- **Slack**: `#cocreate-initiative` - General channel for program questions, candidate identification, and internal coordination
 
-- Alex Cohen
-- Emilio Salvador
-- Sabrina Farmer
-- Sid Sijbrandij
-- David Tuan
-- Ashley Kramer
+**For active customer engagements:**
+
+- **Dedicated Slack Channel**: Created for each engagement with format `#cocreate-initiative-CUSTOMERNAME`
+- Includes: Customer team, Account team (CSM, SA, AE), Program Manager, Technical Lead, and GitLab Engineer
+
+**For customers and community:**
+
+- **Email**: contributors@gitlab.com
+- **Community**: [GitLab Community Discord](https://discord.gg/gitlab)
+
+#### Team Contacts
+
+1. **Program Manager**: Wesley De Vrient - @wdevrient-ext
+1. **Technical Lead**: Raimund Hook - @stingrayza
+1. **Manager, Developer Relations Programs**: Isa Huerga Ayza - @ihuerga
+1. **Director, Contributor Success**: Nick Veenhof - @nick_vh
+1. **Engineering Coordinator**: Shekhar Patnaik - @shekharpatnaik
+1. **General Inquiries**: contributors@gitlab.com
+
+## Playbook
+
+### For Program Manager
+
+#### Project Management & Tracking
+
+All Co-Create customers are managed through our [Co-Create GitLab project](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/contributor/co-create-program).
+
+##### Project Structure
+
+1. **Epics**: One epic per customer to group all related work
+1. **Issues**: Individual issues track each phase of the Co-Create journey:
+   - Qualification & Planning
+   - Technical Enablement
+   - On-Site Collaboration
+   - Follow-Up & Long-Term Success
+
+##### Maintaining Status
+
+The GitLab project serves as the single source of truth for engagement status. Program Managers must:
+
+1. Create an epic when a new customer enters the program
+1. Create phase-specific issues and link them to the customer's epic
+1. Update issue status as the engagement progresses through each phase
+1. Document blockers, decisions, and key milestones in issue comments
+1. Close issues as phases complete
+1. Keep epic description updated with high-level engagement summary
+
+Note: Always update the GitLab project before weekly syncs and OKR reporting to ensure accurate program status.
+
+#### Engagement Execution
+
+##### Discovery Call Agenda
+
+1. Co-Create overview and customer benefits
+1. Customer objectives and desired contributions
+1. Technical team readiness assessment
+1. Legal requirements overview
+1. Next steps and timeline
+
+##### Project Planning Checklist
+
+1. Product Manager approval on contribution scope
+1. Corporate Contributor Agreement initiated if needed
+1. GitLab engineer identified and scheduled
+1. Customer engineers confirmed and available
+1. On-site week dates confirmed
+1. Travel and logistics arranged
+1. GDK enablement workshop scheduled
+1. Success criteria defined
+1. Communication plan established
+
+##### During On-Site Week
+
+1. Daily sync with GitLab engineer via Slack
+1. Monitor progress in Slack channel
+1. Address blockers immediately
+1. Document learnings and wins
+1. Capture quotes and feedback for testimonials
+1. Plan post-onsite follow-up
+
+##### Post-Engagement
+
+1. Schedule testimonial interview within 2 weeks
+1. Connect customer to Contributor Success for ongoing support
+1. Work with Product Marketing on case study
+1. Document lessons learned
+1. Plan quarterly follow-up
+1. Update customer record in SFDC
+
+#### OKR Update Process
+
+The Co-Create program tracks quarterly OKRs that require regular updates. This process allows any PM to generate reports without deep program familiarity.
+
+##### Data Location
+
+OKR data is maintained in the [Co-Create Metrics Spreadsheet](https://docs.google.com/spreadsheets/d/1JqhcR2PSpKG3lQRU3Y8llo0K71aWWTrJNFjsjzGQiM4/edit?gid=1447987221#gid=1447987221). This data is updated via an automated pipeline.
+
+##### Running the Update Pipeline
+
+1. Navigate to [Contributor Success Toolbox Pipelines](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox/-/pipelines/new)
+1. Click "Run pipeline"
+1. Add the following variables:
+   - `CO_CREATE_TRACKER = 1`
+   - `PERIOD_START_DATE = YYYY-MM-DD` (start of the quarter)
+   - `PERIOD_END_DATE = YYYY-MM-DD` (end of the current week or end of quarter)
+   - `DRY_RUN = 0`
+   - `CI_PIPELINE_SOURCE = schedule`
+   - `CO_CREATE_REPORT_SHEET_ID = 1JqhcR2PSpKG3lQRU3Y8llo0K71aWWTrJNFjsjzGQiM4`
+1. Click "Run pipeline" and wait for completion (typically a few minutes)
+1. Monitor status until it shows "job succeeded" or "job failed"
+
+##### Troubleshooting Pipeline Failures
+
+1. Access the "Jobs" tab of the pipeline
+1. Open the failed job to review error details
+1. Address issues and re-run pipeline
+
+##### Using the Results
+
+1. Open or refresh the [Co-Create results file](https://docs.google.com/spreadsheets/d/1JqhcR2PSpKG3lQRU3Y8llo0K71aWWTrJNFjsjzGQiM4)
+1. Navigate to the "Calculator" tab
+1. Update the Source sheet field with the dates used in your pipeline (corresponds to sheet name)
+1. Use the calculated results to update:
+   - Quarterly OKR progress
+   - End of Week reports
+
+##### Update Frequency
+
+Run this pipeline weekly during the quarter or as needed for reporting. Note: Automatic scheduling is pending implementation; currently requires manual execution.
+
+### For Account Teams: Identifying Candidates
+
+#### Step 1: Assess Customer Fit
+
+Look for these signals:
+
+1. Customer has created multiple issues or feature requests
+1. Engineering team actively uses GitLab's advanced features
+1. Organization has open source participation history
+1. Technical leaders express interest in deeper GitLab knowledge
+1. Recent GitLab usage growth or expansion discussions
+
+#### Step 2: Initial Introduction
+
+Use this conversation framework:
+
+1. Introduce Co-Create as unique GitLab partnership opportunity
+2. Share relevant success story (Thales, Scania, Kitware etc.)
+3. Explain value: "Your engineers contribute the feature, GitLab maintains it forever"
+4. Highlight accelerated delivery compared to feature request process
+5. Gauge interest and identify technical stakeholders
+
+#### Step 3: Facilitate Connection
+
+1. Direct customer to [application form](https://about.gitlab.com/community/co-create/#form)
+1. Create Slack channel: `#cocreate-initiative-CUSTOMERNAME`
+1. Invite: CSM, SA, AE, @wdevrient-ext, @stingrayza
+1. Schedule discovery call with customer stakeholders
+
+### For Engineering: On-Site Best Practices
+
+Please refer to [Co-Create On-Site Engineer Guide](/handbook/marketing/developer-relations/cocreate/on-site-engineer-guide)
+
+## FAQ
+
+### For Account Teams
+
+**Q: Which customers are eligible?**
+
+A: Premium or Ultimate tier customers with CSM support. Ideal candidates have engineering capacity, technical curiosity, and interest in platform enhancements. Prior open source experience is beneficial but not required.
+
+**Q: What if my customer wants to contribute but isn't Premium/Ultimate?**
+
+A: They can still contribute through our standard community contribution path. The Co-Create Program's white-glove service (on-site engineer, dedicated workshops) is reserved for Premium/Ultimate customers.
+
+**Q: How do I convince my customer this is worth their time?**
+
+A: Share these points:
+
+1. Research shows contributing firms achieve up to 2x productivity gains
+1. GitLab maintains their contributions forever—zero ongoing maintenance burden
+1. Faster than traditional feature request process
+1. Builds deep platform expertise that improves their internal GitLab usage
+
+**Q: What's the time commitment for my customer?**
+
+A: Typically 1-3 engineers for 1 week on-site, plus 2-3 hours for GDK setup workshop beforehand. Post-engagement time varies based on merge request feedback cycles.
+
+**Q: Can customers work on any issue they want?**
+
+A: Contributions must align with GitLab's product direction. We maintain a [curated list](https://cocreate.gitlab.com/?label=co-create) of pre-approved issues. Custom issues require Product Manager approval.
+
+**Q: What if legal is concerned about contributions?**
+
+A: We have a [Compatibility Guide for Corporate Contributors](/handbook/marketing/developer-relations/cocreate/license-compatibility-guide) and can arrange consultation with our legal experts. The Corporate Contributor Agreement is standard across tech companies with open source contributions.
+
+**Q: How is this different from a feature request?**
+
+A: Feature requests enter product prioritization process with uncertain timelines. Co-Create allows customers to develop what they need immediately, with GitLab maintaining it long-term.
+
+### For Customers
+
+**Q: Do we need Ruby or Go experience?**
+
+A: Not required. GitLab engineers provide pair programming support and teach as you code. Prior experience with any programming language is sufficient.
+
+**Q: Who owns the code we contribute?**
+
+A: Please refer to https://about.gitlab.com/community/contribute/dco-cla/#do-i-retain-rights-in-my-contributions
+
+**Q: What happens if our contribution isn't accepted?**
+
+A: Product Manager approval occurs before the on-site week to ensure alignment. During development, GitLab engineers guide you to meet quality standards. Rejection is extremely rare with this level of support.
+
+**Q: Can we contribute to multiple areas?**
+
+A: Yes! Returning customers often expand their contributions. Initial engagements typically focus on one area to build confidence and establish processes.
+
+**Q: What if we need specific network configurations or can't run GDK locally?**
+
+A: We work with you to find solutions. GitLab Workspaces can help overcome network restrictions. The enablement workshop addresses environment challenges before the on-site week.
+
+**Q: How quickly will our contribution be in a GitLab release?**
+
+A: Timeline varies by contribution complexity and review cycles. Contributions always ship in the next release following merge request approval.
+
+**Q: Can we publicize our participation?**
+
+A: Yes! We encourage it. We can support joint announcements, blog posts, and conference presentations. Many customers use Co-Create as part of their open source programs office initiatives.
+
+### For GitLab Team Members
+
+**Q: How are on-site engineers selected?**
+
+A: Engineering leadership identifies engineers with expertise in relevant codebase areas, availability, and interest in mentorship. Engineers typically volunteer for these engagements.
+
+**Q: What if a contribution requires significant architectural changes?**
+
+A: These should be identified during the qualification phase. Product Managers assess scope and may recommend breaking large contributions into smaller iterations or starting with a simpler related issue.
+
+**Q: How do we handle contributions that conflict with planned work?**
+
+A: Product Manager alignment happens before commitment. If conflicts arise, we work with the customer to find alternative contribution opportunities that don't create conflicts.
+
+**Q: What if the customer wants to continue contributing after the on-site week?**
+
+A: Excellent! Connect them with Contributor Success team for ongoing mentorship. Many customers become long-term contributors.

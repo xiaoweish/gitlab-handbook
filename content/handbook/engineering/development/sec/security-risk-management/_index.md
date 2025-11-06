@@ -29,9 +29,9 @@ EM: {{< member-by-gitlab "ryaanwells" >}}
 
 PM: {{< member-by-gitlab "mclausen35" >}}
 
-EM: {{< member-by-gitlab "nmccorrison" >}}
+EM: {{< member-by-gitlab "ajbiton" >}}
 
-{{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "wandering_person" "sming-gitlab" "subashis" >}}
+{{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "sming-gitlab" "subashis" "hptrs" "uokeadu" >}}
 
 ### Security Platform Management
 

@@ -1089,7 +1089,7 @@ Kindly note the following when filling in this section:
 | Switzerland | None |
 | Sweden | None |
 
-1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil).
+1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-).
 If there are any questions, these should be directed to help@remote.com.
 1. Click on the benefits acknowledgement and continue
 1. You be will be on the 'billing cycle' page.

@@ -5,11 +5,11 @@ description: "Learn more about working with Yao Chew, VP of Investor Relations"
 
 ## Why I'm at GitLab
 
-I’ve been an investor, observer and advisor to some of the world’s coolest tech companies and have had the privilege of having a front-row seat to the action in the capital markets. Gitlab is an incredible business that stands at the confluence of many megatrends - AI proliferation, DevSecOps maturation, and a Point-to-Platform transition that should fuel profitable growth for many years to come. It’s a company in rabid pursuit of the next act - with an aligned team incented and striving for the right outcomes
+I’ve been an investor, observer and advisor to some of the world’s coolest tech companies and have had the privilege of having a front-row seat to the action in the capital markets. GitLab is an incredible business that stands at the confluence of many megatrends - AI proliferation, DevSecOps maturation, and a Point-to-Platform transition that should fuel profitable growth for many years to come. It’s a company in rabid pursuit of the next act - with an aligned team incented and striving for the right outcomes
 
 The running joke in Silicon Valley is that Tech Companies are built to be sold. Through the many tech cycles I’ve seen, there are few opportunities to build generational companies - this is a unique chance to be part of a team that wants to create one. Some of the most outsized returns in equity investing have come from this transition, as there is a huge dislocation between current valuations and future growth if you get it right
 
-In investing terms, I view this career stop as a levered long-only bet on Gitlab equity with asymmetric outcomes to the upside. I hope you do too
+In investing terms, I view this career stop as a levered long-only bet on GitLab equity with asymmetric outcomes to the upside. I hope you do too
 
 ## My Personal Values
 
@@ -37,14 +37,14 @@ In investing terms, I view this career stop as a levered long-only bet on Gitlab
 
 ## My Role
 
-1. I head up Investor Relations. I am the primary point of contact for public investors, craft and manage Gitlab’s Equity Narrative, and handle a lot of our quarterly earnings and post earnings process
+1. I head up Investor Relations. I am the primary point of contact for public investors, craft and manage GitLab’s Equity Narrative, and handle a lot of our quarterly earnings and post earnings process
 
 1. My job is threefold - I have to:
-    - **Build Awareness** - There are more than 100 public software stocks. Why should anyone buy Gitlab over Snowflake, Salesforce, Shopify, etc? What is compelling about our market position, our management team, our product, our competitive position in AI that people don’t understand? Why should the generalist investor who looks at every type of business be interested in this particular software stock?
+    - **Build Awareness** - There are more than 100 public software stocks. Why should anyone buy GitLab over Snowflake, Salesforce, Shopify, etc? What is compelling about our market position, our management team, our product, our competitive position in AI that people don’t understand? Why should the generalist investor who looks at every type of business be interested in this particular software stock?
     - **Build Trust and Clarity** - What do we choose to disclose the financial and non financial metrics we disclose and what do they mean quarter to quarter? How do we operate as a business? What does the latest launch of Claude Sonnet mean for our product roadmap? The tech world is changing fast, competition is fierce, and everyone has an opinion. How do we codify our management  behaviors, set the benchmarks internally and externally by which we want people to judge our success, and deliver (beat and raise) against them?
-    - **Be a Feedback Loop for Gitlab** - Investors have a great birds eye view as they look at thousands of businesses and have perspectives on what’s changing, what’s good, and what’s bad. They are as wrong as often as they are right - but feedback is a gift. What lessons can I distill from the peanut gallery to help Gitlab Do Better?
+    - **Be a Feedback Loop for GitLab** - Investors have a great birds eye view as they look at thousands of businesses and have perspectives on what’s changing, what’s good, and what’s bad. They are as wrong as often as they are right - but feedback is a gift. What lessons can I distill from the peanut gallery to help GitLab Do Better?
 
-1. In financial terms, if I do my job well, I will succeed in reducing Gitlab’s cost of capital. Public and trusted is an amazing place to be for a business - it helps to attract talent, provides a currency from which to incent people and aid morale, and serves as a flywheel from which to  compound business value
+1. In financial terms, if I do my job well, I will succeed in reducing GitLab’s cost of capital. Public and trusted is an amazing place to be for a business - it helps to attract talent, provides a currency from which to incent people and aid morale, and serves as a flywheel from which to  compound business value
 
 ## Communication Preferences
 

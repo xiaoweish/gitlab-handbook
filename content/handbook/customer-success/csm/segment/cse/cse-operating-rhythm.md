@@ -94,6 +94,8 @@ The other mandatory information is a detailed description of what is expected fr
 
 The following screenshots should help you navigate the Help Request process in Salesforce:
 
+![sfdc-opp-view-w_request_help_button](/images/customer-success/csm/segment/cse/sfdc-opp-view-w_request_help_button.png)
+
 ![sfdc-request-help-dropdown](/images/customer-success/csm/segment/cse/sfdc-request-help-dropdown.png)
 ![sfdc-cse-help-vs-esc](/images/customer-success/csm/segment/cse/sfdc-cse-help-vs-esc.png)
 ![sfdc-cse-case-creation-view](/images/customer-success/csm/segment/cse/sfdc-cse-case-creation-view.png)

@@ -78,9 +78,47 @@ Each team work in the manner that best meets the needs of their product and thei
 - [Code Review Team](/handbook/engineering/devops/dev/create/code-review/#work)
 - Source Code Team [Backend](/handbook/engineering/devops/dev/create/source-code/backend/#workflow), [Frontend](/handbook/engineering/devops/dev/create/code-review/frontend/#work)
 
+### Working with product and design
+
+We follow the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow) when possible.
+
+Weekly calls between the product manager and engineering managers are listed in the respective group's shared calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group.
+
+The monthly milestone planning issue is triggered to be created the week before the next milestone starts. The PM (Product Manager), EM (Engineering Manager), and PD (Product Designer) will work together to plan the milestone. Product Designers are responsible for:
+
+- **Triaging UX bugs on a bi-weekly basis:** The Product Design Manager for Create will ping the PD fo each team to look through the unscheduled list of bugs every 2 weeks. We recommend you timebox this exercise to 30 minutes max and start by scanning through the list and see if anything jumps out rather than opening each issue 1 by 1. The Designer will assign a `severity` and `bug::ux` labels to triaged issues. Any additional work, like adding design proposals, is out of scope of this process.
+- **Recommending at least 5 UX bugs and/or UX enhancements for each milestone:** In addition to reviewing the regular issue backlog, consider using this GLQL [Wiki page](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/Create-UX-Bugs-Dashboards) to review UX bugs and issue enhancements. During the week leading up to the milestone, the PD should add a list of at least 5 bugs and/or UX enhancements to the planning issue that are most impactful and important to prioritize. The PD should advocate for these items and collaborate on getting them prioritized, but the final decision is still subject to the team's capacity, feasibility/blocked status and other priorities (High severity bugs and Interlock items).
+
+### Defining the Definition of Done with Product
+
+During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
+
 ## Templates
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.
+
+## Create Stage Operational Dashboard
+
+This [dashboard](https://gitlab.com/groups/gitlab-org/-/wikis/CXO-Operational-Dashboards/-Core-DevOps-Executive-Dashboard/Create-Stage-Operational-Dashboard) serves as our central command center for maintaining quality and reliability across the Create stage. In alignment with our Quality First mindset, we use this wiki to track, monitor, and act on the operational health of our systems and customer experience.
+
+### Our Commitment
+
+Quality and reliability are not negotiable. By tracking key metrics on this wiki and setting clear targets, we ensure that quality and reliability concerns take priority over non-interlock feature work when trends move in the wrong direction.
+
+### How It Works
+
+When we see infradev issues, bugs, error budgets, incidents, or customer escalations trending negatively or missing targets, we immediately shift team capacity away from non-interlock features to address quality and reliability issues. This creates an operational discipline where quality and reliability problems are prioritized.
+
+- Wiki shows weekly trends for infradev issues and bugs (opened vs. closed)
+- We monitor error budget status (🟢🔴) as a reliability indicator
+- We track past due S1-S4 infradev issues and bugs against targets
+- We track active incidents and customer escalations as measures of system reliability and customer impact
+- When metrics decline or targets are missed, we pause or slow non-essential feature work and redirect team member capacity to quality and reliability remediation
+
+### The Outcome 
+
+- Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. (per [Product process](/handbook/product/product-processes/#prioritization))
+- Interlock commitments (including dedicated reliability initiatives) continue, but discretionary features yield to quality and reliability needs, ensuring we never accumulate technical debt that compromises system stability, product integrity, or customer experience.
 
 ## How we work across teams
 

@@ -238,6 +238,10 @@ Team members are prohibited from any activities that are damaging to the work en
 
 In addition to the prohibitions listed above, team members are prohibited from any other forms of harassment at the workplace that are damaging to the work environment of other team members such as by way of speech or behaviours related to sexual orientation or gender identification.
 
+### GitLab India Private Limited
+
+The process and procedure for managing complaints of sexual harassment is set out in the [GitLab India Private Limited Policy Against Sexual Harassment](/handbook/people-policies/india-ltd/).
+
 ### GitLab LTD (The UK)
 
 **Complaint Procedure**
@@ -292,7 +296,7 @@ The Company is aware of and recognises the effect that bullying, harassment and 
 
 ### GitLab Inc and GitLab Federal LLC
 
-In addition to [EthicsPoint](https://secure.ethicspoint.com/domain/media/en/gui/74686/index.html) and [Lighthouse](/handbook/people-group/#how-to-report-violations), please review the [Team Member Relations Specialist](/handbook/people-group/#team-member-relations-specialist) section. GitLab also offers a [Harassment Complaint Form](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing) that any team member may use to document any instance of any type of workplace harassment. Simply copy the form, fill it out with your information and send it to our Team Member Relations Specialist at teammemberrelations@gitlab.com.
+In addition to [EthicsPoint](https://secure.ethicspoint.com/domain/media/en/gui/74686/index.html) and [Lighthouse](/handbook/people-group/#how-to-report-violations), please review the [Team Member Relations](/handbook/people-group/team-member-relations) handbook page. GitLab also offers a [Harassment Complaint Form](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing) that any team member may use to document any instance of any type of workplace harassment. Simply copy the form, fill it out with your information and send it to our Team Member Relations Specialist at teammemberrelations@gitlab.com.
 
 ### California Law Requirements
 

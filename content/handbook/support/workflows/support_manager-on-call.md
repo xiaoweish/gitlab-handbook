@@ -120,7 +120,7 @@ When a STAR is resolved:
 
 ## Finding a Support Manager DRI for an Account Escalation
 
-In case an Account Escalation opens where support involvement is needed, it is the responsibility of the support manager on-call to find a Lead Support Manager. In case this is an ASE account (you can find this in the org notes) please ping Mike Dunninger (AMER), Ilia Kosenko (EMEA) or Wei Meng Lee (APAC).
+In case an Account Escalation opens where support involvement is needed, it is the responsibility of the support manager on-call to find a Lead Support Manager. In case this is an ASE account (you can find this in the org notes) please ping Lissa Roberts (AMER), Ilia Kosenko (EMEA) or Wei Meng Lee (APAC).
 
 ## Handling mid ticket feedback requesting manager contact during business hours
 

@@ -21,7 +21,7 @@ graph LR
 
 ### Automated reporting for the most flaky tests
 
-Automated reporting process for the most flaky tests is described in [Automated Reporting of the most flaky tests](/handbook/engineering/testing/flaky-tests/automated-reporting-of-the-most-flaky-tests).
+Automated reporting process for the most flaky tests is described in [Automated Reporting of the most flaky specs](/handbook/engineering/testing/flaky-tests/automated-reporting-of-the-most-flaky-specs).
 
 ## Why is flaky tests management important?
 

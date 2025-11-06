@@ -30,11 +30,3 @@ These are the expected competencies of the Quality Software Engineer in Test tea
 1. [Senior](/handbook/engineering/careers/matrix/quality/software-engineer-in-test/senior/)
 1. [Staff](/handbook/engineering/careers/matrix/quality/software-engineer-in-test/staff/)
 1. [Principal](/handbook/engineering/careers/matrix/quality/software-engineer-in-test/principal/)
-
-### Backend Engineer, Engineering Productivity
-
-These are the expected competencies of the Quality Backend Engineer, Engineering Productivity role by career level.
-
-1. [Intermediate](/handbook/engineering/careers/matrix/quality/engineering-productivity/intermediate/)
-1. [Senior](/handbook/engineering/careers/matrix/quality/engineering-productivity/senior/)
-1. [Staff](/handbook/engineering/careers/matrix/quality/engineering-productivity/staff/)

@@ -5,7 +5,7 @@ description: This section will provide reporting and metrics for knowledge manag
 
 ### Why do we measure knowledge (and KCS)?  
 
-Reporting and Measurement is important because it helps us understand how our efforts are driving value for Gitlab Customers and internal Support . By having knowledge we know it helps improve support efficiency. We have faster resolution times, reduced tickets, and increase customer self service.  We drive consistency with answers and it helps us identify gaps and risks.
+Reporting and Measurement is important because it helps us understand how our efforts are driving value for GitLab Customers and internal Support . By having knowledge we know it helps improve support efficiency. We have faster resolution times, reduced tickets, and increase customer self service.  We drive consistency with answers and it helps us identify gaps and risks.
 
 With a Knowledge Dashboard, We will show trends over time.
     Are we creating knowledge, is that knowledge being consumed?  

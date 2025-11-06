@@ -11,7 +11,6 @@ The goal of this lab is to explore the different ways that we can configure test
 
 - Stop a pipeline after failure
 - Unit test reporting
-- Parallelization
 
 In this lab, we will explore the different ways that we can configure testing in an application. Currently, we have the following testing setup for our project:
 

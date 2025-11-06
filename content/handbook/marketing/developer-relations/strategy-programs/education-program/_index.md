@@ -1,153 +1,195 @@
 ---
-title: "Education Program"
-description: "Learn about the GitLab for Education Program and other education-related programs from GitLab's Developer Relations team"
+title: "GitLab for Education Program"
+description: "Learn about the GitLab for Education program from GitLab's Strategy Programs team"
 ---
 
-## About
+## Overview
 
-GitLab's Education program is part of the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs) team.
+The GitLab for Education program provides complimentary GitLab Ultimate licenses with unlimited seats to qualifying educational institutions around the globe.
+This program enables institutions to equip their educators, researchers, and students with GitLab's best offering to teach, learn, and research using modern industry-standard DevSecOps practices.
 
-On this page, you'll find information about the GitLab for Education Program Team, our vision, our methods, our initiatives, and our program requirements.
+## Program goals
 
-The primary mission of the GitLab for Education Program is to facilitate and drive the adoption of GitLab at educational institutions around the globe and build an engaged community of GitLab evangelists and contributors in the next generation of the workforce.
+1. Market penetration and competitive blocking - Build long-term institutional relationships early
+1. Drive upsells and influence ARR - Support institutional growth with discounted add-ons
+1. Increase adoption and advocacy - Build institutional GitLab advocacy that persists beyond individual educator or student lifecycles
 
-Additionally, the Education Program seeks to evangelize the benefits of an all-remote operating model and GitLab's associated [company values](/handbook/values/) with students.
+### OKRs
 
-## How to reach us
+This program contributes to the "Win the hearts & minds of developers through education program growth and developer engagement" Contributor Success Objective by:
 
-* DRI: [@janasenap](https://gitlab.com/janasenap)
+1. Increasing monthly active education institutions by x% each quarter
+1. Growing monthly active education users by x% each quarter
+
+### Program health metrics (KPIs)
+
+The Strategy Programs team tracks the health of the GitLab for Education program through these metrics:
+
+1. Monthly active education institutions (active = 1 active user)
+1. Monthly active education users (active = ping received) 
+1. Website visits
+1. YoY trends
+
+## Target audience and criteria
+
+The GitLab for Education program is open to all academic institutions that meet our eligibility guidelines.
+Our current priority is institutions most likely to adopt and scale GitLab usage.
+This may include targeted outreach to events and groups focused on technology, security, DevOps and AI, as well as to decision makers within established technology programs, computer science departments, and software developer circles.
+
+GitLab for Education program licenses are not authorized to run, administer, or operate an institution.
+Users on GitLab.com (SaaS) must be over the age of thirteen (13) years of age.
+
+### Eligibility requirements
+
+Qualifying institutions must be:
+
+* Accredited by an authorized agency
+* Not-for-profit
+* Grant degrees, diplomas, or certificates
+* Primary purpose of teaching
+
+Note: We approve exceptions for notable educational programs on a case-by-case basis. Contact us at education@gitlab.com.
+
+### Applicant criteria
+
+* Faculty or Staff: only employed faculty or staff members of an Educational Institution can apply. Students can use their institution's license or request a free trial.
+* Email domain: applicants must apply with the email domain of their representative institution. Personal email domains will not be accepted.
+* Program agreement: all members must accept the [GitLab for Education Program Agreement](/handbook/legal/education-agreement/).
+
+### Authorized use
+
+GitLab for Education program licenses support:
+
+* Instructional activities, teaching, and learning
+* Non-commercial academic research
+
+GitLab for Education program licenses do not support:
+
+* IT operations or campus administration
+* Commercial research or revenue generation
+
+### Geographic restrictions
+
+GitLab does not issue licenses to institutions in China. Contact [JiHu](https://about.gitlab.com/pricing/faq-jihu/) for education licenses in China.
+
+## Structure and components
+
+### Program benefits
+
+**Program members receive:**
+
+* Unlimited seats of GitLab Ultimate (GitLab.com SaaS or self-managed)
+  * 1 year duration with annual renewal
+  * 50,000 compute minutes per month
+  * AI Chat and AI Code Suggestions in the IDE
+* Discounts on add-ons for GitLab Duo Pro/Enterprise and Support functionality
+* Community support on the GitLab Community Discord
+
+### How to join
+
+* Apply at [about.gitlab.com/solutions/education/join](https://about.gitlab.com/solutions/education/join/)
+* Most applicants receive instant approval. Applicants are verified through Proxi.id.
+
+## Roles and responsibilities
+
+### Team
+
+Strategy Programs team led by [@ihuerga](https://gitlab.com/ihuerga)
+
+GitLab for Education program DRI: [@daniel-murphy](https://gitlab.com/daniel-murphy)
+
+### Program manager responsibilities
+
+* Promote awareness and expand reach with outreach campaigns
+* Nurture program members through onboarding, engagement, and feedback collection
+* Direct sales-assisted inquiries
+* Pipeline members into other Strategy Programs
+* Create compelling case studies with universities and GitLab advocates
+* Collaborate cross-functionally with GitLab teams and dependencies to ensure program operations and growth efforts
+* Program operations
+  * Review unverified applications
+  * Process support requests through Service Desk
+  * Maintain program documentation and resources
+  * Track program metrics and report on performance
+
+### Cross-functional relationships
+
+* **Sales**
+  * [PubSec](/handbook/sales/public-sector/): Public sector sales opportunities
+  * [High Velocity Sales and First Orders Team](/handbook/sales/high-velocity-sales-fo-team/): Additional first-order sales support
+  * [Renewals Managers](/handbook/customer-success/renewals-managers/what/): Renewal support
+
+* **Customer Success**
+  * [Customer Success](/handbook/customer-success/): Customer adoption, engagement support, and GitLab University platform
+  * [Digital Success](/job-families/sales/digital-success/): Digital customer programs and onboarding
+  * [Educational Services](/handbook/customer-success/education-services/gitlab-education-services-support/): GitLab University course content
+
+* **Support & Compliance**
+  * [GitLab Support](/handbook/support/): License subscription support and Zendesk responses
+  * [Legal](/handbook/legal/): Compliance and program agreement terms
+
+* **Engineering & Technical Support**
+  * [Contributor Success](/handbook/marketing/developer-relations/contributor-success/): Engineering support
+  * [Fulfillment](https://about.gitlab.com/direction/fulfillment/subscription-management/): Customer application, renewal and claims process through customers.gitlab.com
+  * [Enterprise Data Team](/handbook/enterprise-data/): Data and analytics support
+
+## Resources and support
+
+### Getting help
+
+**For program-related questions** (eligibility, application status, program policies):
+
 * Email: `education@gitlab.com`
+  * Automatically opens a new confidential issue via GitLab Service Desk
+  * Issues are triaged by the Strategy Programs team
+  * Response time SLO: 3 business days
 
-Additionally, see the following Slack channels.
+**For technical support** (license activation, setup, platform issues):
 
-| Channel | Purpose |
-|---------|---------|
-|[#community-programs](https://gitlab.slack.com/messages/community-programs)| Communication regarding the GitLab for Education,GitLab for Open Source, and GitLab for Startups Programs.|
-|[#gitlab-for-campuses](https://gitlab.slack.com/messages/gitlab-for-campuses)| This channel is for discussing [the GitLab for Campuses](/handbook/sales/public-sector#gitlab-for-campuses) (paid) offering |
+* Open a [GitLab Support ticket](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000071293)
 
-## Vision and goals
+**For GitLab internal inquiries** (supporting GitLab for Education program customers and program work):
 
-The vision of the GitLab for Education Program is to enable educational institutions to be successful in teaching, learning, conducting research with GitLab.
-We seek to build an engaged community of GitLab users around the world who actively contribute to GitLab and each other's success, and ultimately become evangelists of GitLab in the workplace and beyond.
+* Slack: `#community-programs`
+* GitLab: [GitLab for Education Program project](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/education/gitlab-for-education-program) on `gitlab-org`
 
-Our goals are:
+### Links
 
-* Align the program structure and license offerings with the needs and operating models of educational institutions while providing the best GitLab has to offer to students, faculty, and staff.
-* Grow the base of educational institutions, students, faculty, and staff using GitLab.
-* Build a robust and engaged educational community full of members who collaborate, contribute, and enable each other to be successful with GitLab.
-* Build meaningful relationships with the Education Program member institutions.
-* Provide a wealth of resources for adopting GitLab in an educational setting including course materials, case studies, code examples, syllabi, and presentations.
-* Evangelize the benefits of DevOps as a discipline and GitLab as the leading single application for the DevOps lifecycle.
-* Bring DevOps into the classroom in related disciplines such as computer science and infrastructure technology.
-* Be a thought leader in the discipline of DevOps by engaging with related academic disciplines, academic organizations, and associations.
-* Evangelize the benefits of an all-remote operating model and GitLab's associated company values to the next generation of the workforce.
+* [Education Program Agreement](/handbook/legal/education-agreement/)
+* [Application page](https://about.gitlab.com/solutions/education/join/)
+* [Support issue triage](https://gitlab.com/gitlab-com/marketing/developer-relations/meta/-/issues/61)
 
-## What we're working on
+**Dashboard metrics:**
 
-GitLab for Education Program issues typically exist in the [Education Program subgroup](https://gitlab.com/gitlab-com/marketing/developer-relations/education-program) of the [Developer Relations Group](https://gitlab.com/gitlab-com/marketing/developer-relations).
-But they may also reside in [Field Marketing](https://gitlab.com/gitlab-com/marketing/field-marketing), [Corporate Marketing](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing), or other [marketing subgroups](https://gitlab.com/gitlab-com/marketing).
+* [Monthly active usage](https://10az.online.tableau.com/#/site/gitlab/views/CommunityEDUAndOSSDashboard/CommunityEDUAndOSSProgramDashboard?:iid=1)
+* [Influenced First Order dashboard](https://10az.online.tableau.com/#/site/gitlab/views/FOCommunityAccountDashboard/CommunityEDUOSSInfluencedFirstOrderDashboard?:iid=1)
+* [New accounts dashboard](https://10az.online.tableau.com/#/site/gitlab/views/CommunityEDUAndOSSDashboard/CommunityEDUandOSSNewVsReturnAccounts?:iid=2)
 
-### Work labels
+## Playbook
 
-We use the following labels to track our work across these spaces.
+### General workflows
 
-| Label  | Use  |
-|--------|------|
-|`Education Program`| General label for all issues related to program management|
-|`edu-feedback`| Marks issues that contain feedback from program and community members|
-|`OKR` | Related to OKRs for the quarter   |
-|`Education:: EAB`| Related to the Education Advisory Board |
-|`edu-conference`| Related to conferences the education team is involved with|
-|`edu-evangelism`| Related to the education Evangelist|
-|`edu-stakeholder-mtng`| Used for meetings with members of the outside education community|
+[Link to general workflows of Strategy Programs for things like outreach, emails, social media, etc. - page TBD]
 
-### OKRS and KPIs
+### Support
 
-We track progress on OKRs using the `Education Program` and `OKR` labels.
+The Strategy Programs team uses GitLab issues and labels to manage all education programs support:
 
-The GitLab for Education Program has quarterly OKR in order to measure impact and drive program improvement.
+* Issues are [triaged on GitLab](https://gitlab.com/gitlab-com/marketing/developer-relations/meta/-/issues/61) using GLQL views
+* All GitLab for Education Program issues are labeled and tracked with new inquiries and updated replies
+* Comment templates are available for common responses
+* Closed issues automatically reopen if the member responds
+* Escalations are handled by the program DRI
 
-See the [FY25-Q4 Developer Relation & Strategy OKRs](https://gitlab.com/gitlab-com/gitlab-OKRs/-/work_items/10245) for more details.
+**Note:** When GitLab team members email `education@gitlab.com` to open issue tickets on behalf of members, replies to the issue will go to the team member and not to the program member.
 
-## How to help
+### Add-ons and upsells
 
-Alumni are an important part of every school's community.
-You can assist the GitLab for Education team by connecting GitLab to your alma mater.
-To get started:
+* Inquiries on add-ons (including GitLab Duo and Support) are handled by the program DRI
+* Program DRI searches SFDC for an existing Sales team member on the customer account or connects with the PubSec team
+* All discounts and add-ons are sales-assisted and are at the discretion of the Sales team
+* Once a purchased add-on is attached to the customer account their next renewal must be a manual quote. The customer cannot self-service their renewal with a GitLab for Education program coupon code.
 
-* Email former professor you really liked and share information about our GitLab for Education Program. Email template coming soon.
-* Contact your alumni association about "Alumni updates" and share what you do at GitLab.
-* Contact student organizations you were part of, especially if as realted to software or digital technology in some way.
-* Offer to visit your alma mater virtually to give an "Introduction to DevOps guest lecture"
+## FAQ
 
-## GitLab for Education Program
-
-In order to qualify for the [GitLab for Education Program](https://about.gitlab.com/solutions/education/join/), applicants must meet the [GitLab for Education Program Requirements](https://about.gitlab.com/solutions/education/join/#requirements).
-Once accepted in the program, institutions must agree to and are subject to the [GitLab for Education Program Agreement](/handbook/legal/education-agreement/).
-
-### GitLab for Education Program requirements
-
-In order to qualify for the GitLab for Education Program, applicants must:
-
-* **Be a qualified educational institution**: A qualified educational institution is one that has been accredited by an authorized agency within its applicable local, state, provincial, federal, or national government and has the primary purpose of teaching its enrolled students. Qualified educational institutions can be public or private and must be non-profit/non-commercial. For reasons relating to trade controls, we are unable to accept applicants from Cuba, Iran, Syria, North Korea, Russia, Belarus, or Ukraine.
-* **Meet the use case requirements**: The GitLab educational license can be used solely for the purposes of **instructional use** or **non-commercial academic research**. Instructional use includes activities related to learning, training, research and development. Non-commercial academic means conducting not-for-profit research projects conducted by the program member, and not at the request of a third party, which are not intended to, or in fact, produce results, works, services, or data for commercial use by anyone to generate revenue, or for the benefit of a third party. The GitLab educational license cannot be used for commercial, professional, or any other for-profit purposes. **Specifically, it is not authorized for use to run, administer, or operate an institution.**
-* **Be a full-time faculty or staff member at the qualified educational institution**: We can only issue licenses to full-time faculty or staff who are directly employed full-time at the educational institution. Students who may also be employed in a staff role cannot apply.
-
-**Please note:** the decision to issue a GitLab license via the GitLab for Education Program is always at the discretion of GitLab.
-If you have questions on the application and decision making process, please contact education@gitlab.com.
-
-### Examples of educational institutions that qualify
-
-* K-12 institutions include Elementary, Middle, and High Schools, which may include both publicly and privately funded institutions (**Note:** GitLab.com (SaaS software) is not available to K-12 institutions. However, K-12 institutions may apply for GitLab self-managed instances.)
-* Junior Colleges, Community Colleges, and Technical Schools
-* Universities
-* Research Institutes or Centers directly *owned and operated by* a University
-
-### Examples of entities that do not qualify
-
-* Training centers
-* Churches and libraries
-* Medical research centers or institutions associated with a hospital or health care system
-* Independent research laboratories
-* Re-training programs
-* Military schools, institutes, or training centers within a branch of the military
-* Research institutes or National Laboratories that are owned by a Federal Government
-* eLearning platforms not directly affiliated with or operated by an accredited academic University
-* Coding academies, bootcamps, or independent learning platforms
-
-### Examples of acceptable use cases
-
-* Classroom use: All activities related to the instruction of students in the classroom
-* Non-commercial academic research: Activity related to not-for-profit research projects at an educational institution that are not conducted for the benefit of a third party.
-* Organizational use: Activity related to a club or organization at an educational institution as related to the development of students; this could include open source student clubs, robotic clubs, engineering clubs or the like. Note that the non-acceptable use cases still apply to clubs and organizations.
-
-### Examples of non-acceptable use cases
-
-* Information technology/professional use: Use for maintaining or running the infrastructure, technology or otherwise, of the institution
-* Administrative use: Use for any administrative functions of the institution including program management, planning, marketing, and service delivery
-* Commercial research: Research conducted by any commercial programs or entities operated by or affiliated with the educational institution for a commercial purpose.
-* Third party directed research: For example, the US Government may open a request for proposals for a specific project with a well-defined results. Research laboratories, owned and operated by a University such as an Advanced Research Laboratory (ARL), may apply and be awarded the project in the form of a contract. This type of work, with the goal of benefitting a third party through producing a given outcome, rather contributing to the general body of scientific research itself, does not qualify. An Advanced Research Laboratory or entity of the like, can still hold and apply for a GitLab for Education license but any work completed for the benefit of a third party, or under contract for example, cannot occur on the free license.
-* Services: Any activities conducted by a consulting center, super computer laboratory, or entity that provides services for the benefit of a third party are not acceptable under the free license.
-
-### Issuing licenses to students
-
-At this time, GitLab does not issue licenses directly to students as part of the GitLab for Education Program.
-Students are welcome to encourage their educational institution to apply to the program directly.
-Students can access a free subscription for GitLab.com or a free download of our core self-managed offering.
-Students can also apply for a 30-day trial if they would like to test more advanced features of GitLab.
-Children under the age of 13 are not permitted to use GitLab.com (SaaS Software).
-
-### Requests for support
-
-When we are reviewing opportunities or requests for support, we must be able to answer yes to each of these questions to move forward with the work:
-
-1. Will this work support, grow, and/or engage the GitLab for Education community?
-1. Can it grow the skills and abilities of the education evangelist to ultimately make them a better resource to our community?
-1. Is there a measurable impact on the GitLab for Education community? This can include influence on a GitLab KPI, progress on an OKR, or completion of responsibilities that are defined in the GitLab handbook.
-1. Has an issue been created with the appropriate labels to define the work and assign a DRI?
-
-If the answer to any of the above questions is "no", our team will collaborate with each other and the requestor to do one of the following actions:
-
-1. Make adjustments so we can take on the work.
-1. Find another team that is better suited to deliver the work.
-1. Come to an agreement that the work should not be done.
+See application page for [frequently asked questions on the GitLab for Education program](https://about.gitlab.com/solutions/education/join/#frequently-asked-questions).

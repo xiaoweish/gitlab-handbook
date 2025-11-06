@@ -187,7 +187,7 @@ possibilities:
       they can take 1.25x time-off.
    1. When an Incident Manager is in call-back mode (e.g. being paged) during the weekend
       shift, they can take double the time-off.
-   1. For those who reside in Australia, please refer to these [guidelines of time in lieu](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only) in the handbook.
+   1. For those who reside in Australia, please refer to these [guidelines of time in lieu](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-support-engineering-only) in the handbook.
 1. Other alternatives that promote work-life balance and have the least impact to
    your personal schedule.
 

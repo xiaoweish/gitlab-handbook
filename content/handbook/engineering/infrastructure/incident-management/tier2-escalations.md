@@ -108,6 +108,26 @@ Please do not escalate for general Rails concerns.
 
 ---
 
+### Runners Platform
+
+**Expertise Areas:**
+
+- Runner platform infrastructure and SaaS runner managers
+- Job execution issues related to runners (provisioning, startup, teardown)
+- Runner registration, capacity, and scheduling concerns
+- Runner manager service performance and connectivity
+
+**When to Escalate:**
+
+- Incidents impacting job execution attributable to runners or runner managers
+- Widespread runner provisioning failures, hangs, or unexpected timeouts
+- Capacity shortfalls or saturation in runner managers affecting customers
+- Repeated job failures suspected to be caused by runner platform issues
+
+**Coverage:** Best Effort - 24x5 (Monday-Friday)
+
+---
+
 ## Coverage Expectations
 
 - **24x5 Coverage**: Monday 00:00 UTC through Friday 23:59 UTC

@@ -85,17 +85,16 @@ Please find pages for potential and active applicants below.
 <details>
 <summary>Global hiring links</summary>
 
-- The ["country hiring status"](https://comp-calculator.gitlab.net/hiring_status/index) section within the compensation calculator is the best place to look for a list of current countries available for hiring.
-- [This country list](https://docs.google.com/spreadsheets/d/1SLsLHcUaDqRUM0w0rWkISfA9NiZ3X6XRq--7IthqSYQ/edit#gid=1223524307), maintained by and accessible to recruiters, details specific information about each country that can help you answer candidate questions and prepare for potential hiring delays.
-- For general questions about specific policies or whether we support certain types of visas or sponsorship, message #people-group-confidential. If the request is more involved, or requires a conversation, you can slack Harley Devlin.
+- [This country list](https://docs.google.com/spreadsheets/d/1SLsLHcUaDqRUM0w0rWkISfA9NiZ3X6XRq--7IthqSYQ/edit#gid=1223524307), maintained by and accessible to recruiters, details specific information about each country that can help you answer candidate questions and align with the business on available locations for hiring.
+- For general questions about specific policies or whether we support certain types of visas or sponsorship, discuss with TA leadership to advise on best next steps.
 
 </details>
 
 <details>
-<summary>PEO information and timelines</summary>
+<summary>PEO Onboarding Timelines</summary>
 
 - For candidates who are located in Countries where we do not have an entity, we use a PEO (Professional Employment Organization).  The actual employment contracts will be sent and issued by the PEO who also handles the processing and payment of payroll and associated taxes and compliance in each of the countries on behalf of GitLab. The contracts themselves are between the individual and the PEO.
-- The following timelines to onboarding are advised:
+- Additional time is needed in these locations for successful onboarding. They are as follows:
 
 **Remote.com:** [remote.com onboarding timeline](https://support.remote.com/hc/en-us/articles/4411262104589-Employee-Onboarding-Timeline)
 

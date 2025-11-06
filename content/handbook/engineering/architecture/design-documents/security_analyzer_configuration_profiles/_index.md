@@ -15,7 +15,7 @@ toc_hide: true
 ## Summary
 
 We need a scalable way of storing and injecting analyzer configuration between security analyzers
-and Gitlab Rails. By introducing persisted configuration profiles we can provide an explicit and injectable
+and GitLab Rails. By introducing persisted configuration profiles we can provide an explicit and injectable
 list of configuration options to be used when executing a security scan.
 
 ## Motivation
@@ -268,7 +268,7 @@ Example schema:
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "",
   "title": "Security Scan Configuration Options",
-  "description": "Mapping of all possible configuration options for Gitlab security scans",
+  "description": "Mapping of all possible configuration options for GitLab security scans",
   "type": "object",
   "properties": {
     "additional_ca_cert_bundle": {

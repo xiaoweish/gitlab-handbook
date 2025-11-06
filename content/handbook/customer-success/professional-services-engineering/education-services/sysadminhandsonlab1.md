@@ -36,7 +36,7 @@ Before you get started, complete the following:
 1. Use your assigned IP address and SSH key file to log in to the server that will host your GitLab Omnibus install:
 
     ```bash
-    ssh -i <keyfile_name> root@<vm_ip_address>
+    ssh -i <keyfile_name> student-user@<vm_ip_address>
     ```
 
     >If you encounter an error like: `WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`, you may need to reset your SSH known hosts. To do this, run the command `ssh-keygen -R <vm_ip_address>`

@@ -19,7 +19,9 @@ We aim to respond to your request within 24 hours. If you raise your request on 
 
 #### Teleport Requests
 
-Requests for access via teleport should go exclusively in the #teleport-requests channel. This type of request is responded to with best effort, but without a formal SLA. Please avoid using any other channel to escalate these requests, and do not directly ping the sre-oncall as they will not respond to these requests.
+Teleport is owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/) for further details.
+
+Requests will appear in the #teleport-requests channel. Engineering division managers approve all read-only teleport requests for team members. SRE or infrastructure managers are responsible for approving any write requests.
 
 #### Observability
 
@@ -95,22 +97,6 @@ Open a request for help in the [Request For Help Tracker](https://gitlab.com/git
 1. Backports
 
 Our Slack channel is: [#g_delivery](https://gitlab.enterprise.slack.com/archives/CCFV016SV)
-
-### Data Access
-
-#### Durability
-
-Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Durability.md))
-
-We can help with:
-
-1. Sidekiq
-1. Redis
-1. Gitaly Infrastructure
-1. Backup / Restore
-1. Disaster Recovery
-
-Our Slack channel is: [#g_durability](https://gitlab.enterprise.slack.com/archives/C07U8G0LHEH)
 
 ## Dedicated
 

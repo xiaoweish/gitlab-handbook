@@ -305,9 +305,9 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
-|* Trial - Default | SaaS,<br>Subscription Portal   |    +20| 1/day    |
-|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed,<br>Subscription Portal   |    +10|1/day    |
-|* Trial | SaaS,<br>Self-Managed,<br>Subscription Portal   |    +30| 1/day    |
+|* Trial - Default | SaaS  |    +20| 1/day    |
+|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
+|* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
 
 ##### Interaction Boosters
 
@@ -350,7 +350,6 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
-
 | **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|

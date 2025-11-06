@@ -3,6 +3,12 @@ title: Troubleshooting
 description: "Information about monitoring and logging tools of Flows."
 ---
 
+## Video Tutorial
+
+Watch this comprehensive walkthrough of troubleshooting GitLab Duo workflows:
+
+{{< youtube "T1KWz_xthEY" >}}
+
 ## Tools
 
 Duo Flows uses the following logging and monitoring tools:

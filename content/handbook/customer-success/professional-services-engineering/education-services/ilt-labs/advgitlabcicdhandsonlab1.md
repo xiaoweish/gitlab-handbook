@@ -291,7 +291,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
 
 1. For the filename, type `Dockerfile`. Add the following content:
 
-      ```Docker
+      ```Dockerfile
       FROM node:latest
 
       WORKDIR /app

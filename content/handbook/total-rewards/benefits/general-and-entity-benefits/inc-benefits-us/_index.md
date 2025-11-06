@@ -13,6 +13,27 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 **In addition to the benefits below, all team members have access to the [company-wide](/handbook/total-rewards/benefits/general-and-entity-benefits/) benefits.**
 
+## 2026 Plan year
+
+As the costs of healthcare increase, GitLab strives to offer a competitive benefits program and maintain low costs for Team Members. For 2026, GitLab will continue to cover the majority of costs for your total benefits package.
+
+### 2026 Open Enrollment
+
+GitLab’s US Benefit Open Enrollment for Calendar Year 2026 will take place from 2025-11-03 through 2025-11-14.
+
+This year is a **passive enrollment**, meaning your current benefits will automatically continue into 2026. However, **FSA elections do not roll over - you must actively enroll in Flexible Spending Accounts (FSAs) and Dependent Care FSAs each year**, even if you are not making other changes.
+
+To enroll in an FSA or make changes, [log in to PlanSource](https://www.myworkday.com/gitlab/d/inst/13102!CK5mGhIKBggDEMenAhIICgYI1A0QjAI~*wFIjauxgbeY~/cacheable-task/2997$2151.htmld) between Monday, November 3, and Friday, November 14.
+
+Please see additional information on the 2026 US Benefit Plans
+
+- Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs. 
+- Review the [2026 Benefits Memo](https://theloop.gitlab.com/site/cdd5f8a8-3cb0-4d48-a561-721e360418c2/page/6179981b-f2de-4afc-a474-051ae1f26d3c) for highlights and updates
+- See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
+- See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)
+- See our 2026 [Annual Rights Notices](https://drive.google.com/file/d/1YK79mgmrv3qwkD-7DqWF8ZfBlOTFsEoq/view)
+- See the [Transparency in Coverage](https://www.cigna.com/legal/compliance/machine-readable-files). These machine readable files are made available in response to the federal Transparency in Coverage Rule and include negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.
+
 ## 2025 Plan Year Information
 
 ### Quick Start Resources
@@ -105,7 +126,7 @@ GitLab provides medical insurance through Cigna nationwide, with Kaiser options 
 
 ### Medical Waiver Allowance
 
-Already have group medical coverage? You can opt out and receive a $300 monthly benefit allowance while still enrolling in dental, vision, and other benefits. You must actively waive medical coverage in PlanSource to receive this allowance. *If you do not enroll in a plan within your benefits election period, you will automatically be enrolled in the Medical Waiver Allowance.*
+Already have group medical coverage? You can opt out and receive a **$150** *(in 2025 $300)* monthly benefit allowance while still enrolling in dental, vision, and other benefits. You must actively waive medical coverage in PlanSource to receive this allowance. *If you do not enroll in a plan within your benefits election period, you will automatically be enrolled in the Medical Waiver Allowance.*
 
 ### Cigna Medical Plans
 
@@ -195,7 +216,7 @@ Comprehensive dental care through Cigna offers two coverage levels. See the [**U
 
 **Plan Summaries:**
 
-- [DPPO Base Plan](https://drive.google.com/file/d/1nQ6a8ew4o5Kh7fG4x4wZVJxEvczPLmgV/view)
+- [DPPO 2025 Base Plan](https://drive.google.com/file/d/1nQ6a8ew4o5Kh7fG4x4wZVJxEvczPLmgV/view)
 - [DPPO 2025 Buy Up](https://drive.google.com/file/d/1wFpHm0mHX1vqbIxun59DjhvNhi3RxRc4/view?usp=sharing)
 
 ### Vision Coverage

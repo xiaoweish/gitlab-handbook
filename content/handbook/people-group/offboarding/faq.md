@@ -153,11 +153,15 @@ Please see the [Offboarding HSA Section](/handbook/total-rewards/benefits/genera
 
 ## Canada
 
-If you are a Canada-based team member, your benefits will cease on your last day of work.  There may be options to convert elements of your benefit plan to individual coverage, without medical questions. Please see the [Offboarding Section](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/#offboarding-and-manulife-cover) of the Canada Benefits Handbook page for more information.
+If you are a Canada-based team member, your benefits will cease on your last day of work.  There may be options to convert elements of your benefit plan to individual coverage, without medical questions. Please see the [Canada Benefits Handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) page for more information.
 
 ## Spain
 
 See the [Spain Benefits page of the Handbook](/handbook/entity/iberia-srl-spain/#medical-plans) for details on the possibility of converting your benefits to individual coverage.
+
+## India
+
+If you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the [ProCloz Employee Self Service portal](https://gitlab-india.greythr.com/).
 
 ## Other
 

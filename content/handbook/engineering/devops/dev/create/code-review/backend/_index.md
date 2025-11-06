@@ -179,6 +179,14 @@ We use the following dashboards to monitor and identify issues impacting our err
 - [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
 - [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
 
+For root cause analysis, we explore if site-wide / infrastructure instability may be causing issues, by:
+
+- Checking if other stage groups experience the same apdex/error patterns: [stage groups](https://dashboards.gitlab.net/dashboards/f/stage-groups/stage-groups)
+- Checking system-specific dashboards for impact:
+  - [sidekiq: Overview](https://dashboards.gitlab.net/d/sidekiq-main/sidekiq3a-overview)
+  - [sidekiq: Shard detail](https://dashboards.gitlab.net/d/sidekiq-shard-detail/sidekiq3a-shard-detail)
+- Searching through recent incidents in [gitlab-com/gl-infra/production/-/issues](https://gitlab.com/gitlab-com/gl-infra/production/-/issues?sort=created_date&state=opened&first_page_size=100)
+
 #### Monitoring automation
 
 Alerts for events impacting our feature category are posted to the [#g_create_code-review_alerts](https://gitlab.enterprise.slack.com/archives/C082E78PJJK) Slack channel:

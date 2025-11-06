@@ -862,9 +862,17 @@ Your profile will need to be updated in a few places to reflect your new title c
 
 - [GitLab profile](https://gitlab.com/-/user_settings/profile)
 - [GitLab Team Page](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)
-- [Zoom profile](https://zoom.us/profile)
-- Slack profile (updated within Slack)
+- [Zoom profile](https://zoom.us/profile) (updated in Zoom web)
+- [Slack profile](/handbook/tools-and-tips/slack/#profile) (updated within Slack)
 - Gmail signature (updated within Gmail), see [guidelines](/handbook/tools-and-tips/#email-signature)
 - [Guide profile](https://app.guide.co/account/profile), if you take part in hiring
+- Handbook: Your README, and other static title entries, if existing.
+
+For field teams:
+
+- [Business cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards), if needed.
+- GitLab community platforms: [Forum](/handbook/marketing/developer-relations/workflows-tools/forum/), [Discord](/handbook/marketing/developer-relations/workflows-tools/discord/)
+- Biography/CV for speaking engagements (Sessionize, etc.)
+- Social media platforms (LinkedIn, X, Fediverse, Reddit, etc.)
 
 ## Footnotes

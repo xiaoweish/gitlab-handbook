@@ -121,15 +121,17 @@ but there are some differences worth noting.
 
 A PCL is manually enforced once the following requirements are met:
 
-1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/3946) describing the PCL period is created.
+1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/10237) describing the PCL period is created.
 2. An MR updating the scheduled PCLs table is approved by the Infrastructure Platforms Engineering Director
 3. Customer changes using Switchboard are prevented for the duration of the PCL.
 
 The following dates are currently scheduled PCLs.
 
-| Dates                                        | Type   | Reason                                            |
-|----------------------------------------------|--------|---------------------------------------------------|
-| 2024-12-23 03:00 UTC -> 2025-01-06 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Platform          | Dates                                        | Type   | Reason                                            |
+|-------------------|----------------------------------------------|--------|---------------------------------------------------|
+| Dedicated for Gov | 2025-11-26 14:00 UTC -> 2025-12-01 14:00 UTC | Hard   | USA Thanksgiving (Low team member availability)   |
+| Dedicated for Gov | 2025-12-22 14:00 UTC -> 2026-01-12 14:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Dedicated Commercial | 2025-12-22 03:00 UTC -> 2026-01-12 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
 
 Times for the dates without a time specified begin at 09:00 UTC and end the next day at 09:00 UTC.
 
@@ -673,6 +675,8 @@ as a high priority task that is second only to active incidents:
         or if we will need to add capabilities to handle the particular saturation problem.
         Err on the side of raising an issue for further discussion;
         we can always close it and return to monitoring status.
+      - Any permanent change to a Tenant's environment requires approval
+        from the PM. The remediation issue template has further details.
    - If it's in `capacity-planning::in-progress` check on the remediation issue and ensure it is making progress,
      and update the due-date to be 1 week in the future.
      If remediation has completed,

@@ -1,5 +1,5 @@
 ---
-title: Analytics Instrumentation - Technical Blueprint
+title: Technical Blueprint
 description: "The Technical Blueprint for the Analytics Instrumentation team"
 ---
 

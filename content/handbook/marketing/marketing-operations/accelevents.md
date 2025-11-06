@@ -97,9 +97,16 @@ Official Accelevents documentation can be found [here](https://support.acceleven
 
 ## Stripe Integration
 
-The Stripe integration has been set up to run platform-wide, so implementing on any form is possible.
+The Stripe integration has been set up to run platform-wide, so implementing on any event form is possible as long as the event was created after the integration was completed. Stripe cannot be retroactively added to created events. 
 
-More info to come as integration is completed.
+To add Stripe functionality to your event, first create the event. Then follow these steps:
+
+- Create a new ticket with the designated price and the correct quantity for the event. To do this, select `Paid Ticket` in the `Create Ticket` menu
+- Set the correct timeframe for when the paid tickets are to go on sale and when they are to go off sale. Determine if GitLab will pay the transaction fee and set the option for the desired outcome
+- If desired, input a ticket description and choose if that description will appear on the event's landing page
+- Select the confirmation email that will be sent to purchasers
+- There are several options to submit for what the ticket will allow, e.g. access to certain sessions, access to lounges and including a PDF ticket as an attachment to the confirmation email. Set these options as desired
+- To place a tracking code on Stripe payments and make them easily identifiable within Stripe, within the individual Accelevent event's side bar menu proceed with `Settings` -> `Payment Processing` -> `Event Billing ID`. For incoming Stripe payments to be associated with a specific event, place an identification code unique to the event into this field
 
 ## Frequently Asked Questions
 

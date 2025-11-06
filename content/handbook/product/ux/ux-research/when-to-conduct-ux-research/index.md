@@ -7,7 +7,7 @@ UX Research plays an important role when it comes to developing products that ar
 
 When is it **ideal** to conduct UX Research? Quick answer: UX Research can and should be applied whenever possible within the product development process.
 
-The content in the following sections is covered in more depth in a 20 minute, self paced [LevelUp course (internal link)](https://university.gitlab.com/learn/course/when-to-conduct-ux-research).
+The content in the following sections is covered in more depth in a 20 minute, self paced [LevelUp course (internal link)](https://levelup.csod.com/ui/lms-learning-details/app/course/2297b41c-3b7c-450a-913e-71f11f6da947).
 
 ## Where UX Research fits into the product life cycle
 

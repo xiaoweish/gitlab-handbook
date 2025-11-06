@@ -63,17 +63,15 @@ Below are details on the application process most pertinent to Sales team member
 
 ### Application
 
-The Community Programs team uses a third party vendor, [SheerID](https://www.sheerid.com/), to host the application forms for its programs. More details are in the [Application](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Community Programs handbook page.
+The Community Programs team uses a third party vendor, [Proxi.id](https://www.proxi.id/), to host the application forms for its programs. More details are in the [Application](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Community Programs handbook page.
 
-Important points:
+NOTE:
 
-- If a community member's educational institution or country is not listed in the SheerID form, they should email education@gitlab.com and let us know.
-
-- If a community member applying to the GitLab for Education Program believes they've been falsely rejected, they should contact SheerID per the instructions in the rejection email.
+If a customer applying to the GitLab for Education Program is having problems being verified they should contact GitLab at education@gitlab.com for support.
 
 ### Verification
 
-SheerID provides automated verification for applications to the GitLab for Education Program, while the Community Programs Associate Program Manager manually reviews applications for the open source and startups programs. Additional details are in the [Verification](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Community Programs handbook page.
+Proxi.id provides automated verification for applications to the GitLab for Education Program. The Strategy Programs team reviews applications for the GitLab for Education and GitLab for Open Source programs. Additional details are in the [Verification](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Strategy Programs handbook page.
 
 Important points:
 
@@ -119,7 +117,7 @@ Important points:
 
 - Program members do not receive Ultimate support with subscriptions granted through community programs. They are able to open a support ticket via the [GitLab Support Portal](https://about.gitlab.com/support/#issues-with-billing-purchasing-subscriptions-or-licenses) with errors involving the Community Self-checkout Portal on CustomersDOT or any errors relating to their subscription.
 
-- If GitLab for Education applicants are having issues during the application or verification stages, they first contact SheerID as indicated in the [Support table](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview).
+- If GitLab for Education applicants are having issues during the application or verification stages, they should contact the corresponding team as indicated in the [Support table](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview).
 
 ## 🤝 Engaging with the Community Programs team
 
