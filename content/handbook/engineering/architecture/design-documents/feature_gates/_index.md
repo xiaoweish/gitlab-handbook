@@ -83,7 +83,7 @@ The framework is designed to meet modern software delivery needs-including multi
 
 - **Control Plane:** A resilient, standalone service manages all gate definitions, rollout rules, and access controls, decoupled from the main application.
 - **Multi-language SDKs:** Lightweight clients for Ruby, Go, Python, JavaScript, and more, ensuring consistent gate evaluation across diverse services and environments.
-- **Gate Proxies:** a lightweight service that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance.
+- **Gate Proxy:** a lightweight service on a cell/tenant level that caches and serves signed feature gate configurations to the feature gates SDKs for performance and fault tolerance.
 - **Comprehensive APIs & UI:** Rich management interfaces for self-service gate creation, configuration, and monitoring, supporting both automated and manual workflows.
 - **Automated Workflows:** Standardized development and release workflows with built-in safety checks, staged rollouts, and lifecycle automation.
 - **Advanced Governance:** Role-based permissions, audit trails, and ownership tracking for all gates, supporting regulatory compliance and operational excellence.
@@ -205,11 +205,11 @@ The rollout is managed independently of the code deployment schedule, treating e
 
 ### Federated Deployment Topologies
 
-The Feature Gates framework operates through a federated but centrally governed topology, ensuring consistent control, visibility, and resilience across all GitLab environments.
+The Feature Gates framework operates through a federated but centrally governed topology, ensuring consistent control, visibility, and resilience across GitLab SaaS platforms.
 
 The **Control Plane** service is not part of the monolith and operates a seperate Database from the application's under the hood. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
 
-Each tenant/instance/Cell has a **Local Gate Proxy**. These proxies are included in base deployment templates (Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (Cell, tenant, or instance) is created, the proxy is automatically deployed.
+Each tenant/instance/Cell has a **Local Gate Proxy**. These proxies are included in base deployment templates (e.g. Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (e.g. Cell, tenant, or instance) is created, the proxy is automatically deployed.
 These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the control plane. 
 
 The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
