@@ -111,6 +111,10 @@ A recurring problem source with development at GitLab has been
 platform-caused instabilities, such as missing or incomplete compilation
 dependencies that are managed globally on the user's system.
 
+- GDK update stability in Grafana. It's improved after work in Q2, but there is no stability attribution.
+- Lack of ownership by teams, causing reactive work for development tooling. As if SREs owned parts of the Rails code because the responsible teams don't have a clear abstraction.
+- DX survey about Dev Environments.
+
 <!--
 This section is for explicitly listing the motivation, goals and non-goals of
 this document. Describe why the change is important, all the opportunities,
