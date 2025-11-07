@@ -15,7 +15,9 @@ Working inline with our [values](/handbook/values/), we focus on [iteration](/ha
 
 We work on the issues prioritized by our product teams including running [experiments](/handbook/engineering/development/growth/experimentation/) on GitLab.com. Growth stage teams have Fullstack Engineers. The reason for this is that the Growth stage has a need for both Frontend and Backend skill-sets, but as a small team, has optimized for team member efficiency to adopt the Fullstack role.
 
-## Teams
+## Teams & Team Members
+
+{{< team="Growth:(.*)" >}}
 
 The Growth stage consists of the following development teams:
 
@@ -43,13 +45,6 @@ Our teams collaborate using shared processes and tools:
 ## Experimentation
 
 Growth teams contribute to GitLab [experimentation](/handbook/engineering/development/growth/experimentation/) to make it easier to run experiments and make data driven product decisions on GitLab.com.
-
-## Roadmap
-
-Our current roadmap can be accessed through our quarterly OKR planning issues:
-
-- [FY24 Q3](https://gitlab.com/gitlab-org/gitlab/-/issues/420650)
-- [FY24 Q4](https://gitlab.com/gitlab-org/gitlab/-/issues/428640)
 
 ## Resources
 
