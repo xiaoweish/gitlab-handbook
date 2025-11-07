@@ -15,7 +15,6 @@ Working inline with our [values](/handbook/values/), we focus on [iteration](/ha
 
 We work on the issues prioritized by our product teams including running [experiments](/handbook/engineering/development/growth/experimentation/) on GitLab.com. Growth stage teams have Fullstack Engineers. The reason for this is that the Growth stage has a need for both Frontend and Backend skill-sets, but as a small team, has optimized for team member efficiency to adopt the Fullstack role.
 
-
 ## Growth Leadership & Teams
 
 Sstage Handles
