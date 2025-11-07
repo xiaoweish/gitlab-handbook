@@ -14,13 +14,6 @@ This program enables institutions to equip their educators, researchers, and stu
 1. Drive upsells and influence ARR - Support institutional growth with discounted add-ons
 1. Increase adoption and advocacy - Build institutional GitLab advocacy that persists beyond individual educator or student lifecycles
 
-### OKRs
-
-This program contributes to the "Win the hearts & minds of developers through education program growth and developer engagement" Contributor Success Objective by:
-
-1. Increasing monthly active education institutions by x% each quarter
-1. Growing monthly active education users by x% each quarter
-
 ### Program health metrics (KPIs)
 
 The Strategy Programs team tracks the health of the GitLab for Education program through these metrics:

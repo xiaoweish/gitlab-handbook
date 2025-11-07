@@ -21,13 +21,6 @@ The Co-Create Program transforms enterprise customers into active GitLab contrib
 1. **Competitive Differentiation**: Nurtures enterprise advocates who boost GitLab's share of voice in competitive evaluations, demonstrating our unique collaborative model versus traditional vendor relationships
 1. **Marketing Amplification**: Generates authentic and referenceable customer testimonials and success stories for customer advocacy campaigns
 
-### OKRs
-
-This program contributes to the "Win the hearts and minds of enterprise developers through strategic program growth" Contributor Success Objective by:
-
-1. Growing Co-Create program members by x% each quarter
-1. Creating x referenceable materials through onboarding & retention activities
-
 ### Program Health Metrics
 
 Program success is tracked through multiple metrics across the customer journey. See [Co-Create Success Metrics](/handbook/marketing/developer-relations/cocreate/success-metrics/) for detailed tracking methodology and current performance.
