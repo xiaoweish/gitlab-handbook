@@ -53,8 +53,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 | 8 | 8-13 days | A complex change, that will involve much of the codebase or will require lots of input from others to determine the requirements. |
 | 13 | 13-18 days | A significant change that may have dependencies (other teams or third-parties) and we likely still don't understand all of the requirements. It's unlikely we would commit to this in a milestone, and the preference would be to further clarify requirements and/or break into smaller issues. |
 
-* LoE => Level of Effort represents the total number of business days spent across both `workflow::in dev` and `workflow::review` phases.
-
+- LoE => Level of Effort represents the total number of business days spent across both `workflow::in dev` and `workflow::review` phases.
 
 In planning and estimation, we value [velocity over predictability](/handbook/engineering/development/principles/#velocity). The main goal of our planning and estimation is to focus on the [MVC](/handbook/values/#minimal-valuable-change-mvc), uncover blind spots, and help us achieve a baseline level of predictability without over optimizing. We aim for 70% predictability instead of 90%. We believe that optimizing for velocity (merge request rate) enables our Growth teams to achieve a [weekly experimentation cadence](/handbook/product/groups/growth/#weekly-growth-meeting).
 

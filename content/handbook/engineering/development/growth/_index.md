@@ -47,10 +47,10 @@ Sstage Handles
 
 Our teams collaborate using shared processes and tools:
 
-- [Issue Refinement and Estimation](issue-refinement-estimation/) - continuous refinement process and estimation guidelines
-- [Engineering DRI for Large-Scale Initiatives](engineering-dri/) - managing complex workstreams and epics
-- [Technical Exploration Guidelines](technical-spikes/) - guidelines for research and spike work
-- [Labels and Workflow](labels-workflow/) - workflow boards and issue tracking
+- [Issue Refinement and Estimation](issue_refinement_estimation) - continuous refinement process and estimation guidelines
+- [Engineering DRI for Large-Scale Initiatives](engineering_dri) - managing complex workstreams and epics
+- [Technical Exploration Guidelines](technical_spikes) - guidelines for research and spike work
+- [Labels and Workflow](labels_workflow) - workflow boards and issue tracking
 
 ## Experimentation
 
