@@ -365,10 +365,10 @@ This works even though the `/duo-workflow` directory doesn't exist in the Japane
 
 #### Important Edge Case
 
-If a Japanese file already exists at the redirect source (e.g., `/doc-locale/ja-jp/old_path/_index.md`), it takes precedence—users see that content instead of being redirected. In this case:
+If a Japanese file already exists at the redirect source (for example, `/doc-locale/ja-jp/old_path/_index.md`), it takes precedence—users see that content instead of being redirected. In this case:
 
-* English side: redirects users to the new page
-* Japanese side: shows the old page content
+- English side: redirects users to the new page
+- Japanese side: shows the old page content
 
 English redirects only come into play on the Japanese site if there is no Japanese file at all (English fallback).
 
