@@ -1,6 +1,6 @@
 ---
 title: "GitLab Product Documentation Localization"
-description: 
+description: Overview of how GitLab's documentation localization infrastructure enables docs.gitlab.com to be available in multiple languages through AI-powered translation and automated workflows.
 ---
 # GitLab Product Documentation Localization Overview
 
@@ -102,7 +102,7 @@ Here's the epic for its implementation: [https://gitlab.com/groups/gitlab-com/lo
 [What is argo_translation.yml and its configurability and ownership](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/159#top) issue.
 
 #### Branch Strategy
-- `main-translation` branch**: Special branch on production forks where translations are first merged
+- `main-translation` branch: Special branch on production forks where translations are first merged
 - From `main-translation`, upstream MRs are created targeting main/master branches in production repositories
 - This isolation prevents incomplete translations from affecting production while enabling parallel work. It also allows for more freedom of experimentation and quick turnaround.
 
@@ -132,7 +132,7 @@ The following table contains a list of the labels that are either automatically 
 
 There are two primary types of Translation MRs created automatically in the localization workflow:
 
-**AI Translation MR**
+**[AI Translation MR](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=translationMR-status%3A%3AAI%20Complete&first_page_size=20)**
 
 - When: it's created immediately after the QA'ed AI translation is completed in Phrase TMS
 - Where: it's created on the production fork project and it targets the main-translation branch
@@ -140,7 +140,7 @@ There are two primary types of Translation MRs created automatically in the loca
 - Why: the purpose of these are to enable a fast deployment of initial translations to keep JA site as up to date with production as possible
 - Label: translation-MR-status:: AI complete indicates that it's an MR that contains QA'ed AI translations
 
-**Human-Reviewed Translation MR**
+**[Human-Reviewed Translation MR](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=translationMR-status%3A%3AComplete&first_page_size=20)**
 
 - When: it's created after a linguist completes a linguistic review of the AI translation in Phrase
 - Where: it's created on the production fork project and it targets the main-translation branch
