@@ -38,7 +38,7 @@ Sstage Handles
 | Activation | [#g_activation](https://gitlab.slack.com/channels/g_activation) |
 | Engagement | [#g_engagement](https://gitlab.slack.com/channels/g_activation) |
 
-## Team Members
+## All Team Members
 
 {{< team="Growth:(.*)" >}}
 
