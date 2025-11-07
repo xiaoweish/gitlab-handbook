@@ -419,7 +419,7 @@ Dashboards and reports in the management UI would provide visibility into gate s
     
 #### Gate Cleanup
 
-Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired or fully rolledout, removing code references and tag the owning group.
+Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired or fully rolled-out, removing code references and tag the owning group.
 
 ##### Process
 
@@ -497,7 +497,7 @@ Rollout control operates at the **Ring** level, ensuring consistent feature expo
   2. The control plane receives this update, recognizing the Cell's environment context has shifted from its standard Ring to a **Maintenance Ring** (e.g. Ring - 1).
   3. The control plane generates a temporary, signed, versioned override bundle enforcing restrictive policies (e.g., enabling kill switches or halting progressive rollouts).
   4. The affected Cell's **Local Gate Proxy** applies the override immediately, stabilizing the environment without code deployment.
-  5. While in Maintenance mode, all emitted metrics are tagged (e.g. `ring_context=maintenance`) and excluded from normal rollout telemtry. Once the Cell returns to a healthy state and rejoins its parent Ring, the Local Gate Proxy automatically reverts to the baseline policy.
+  5. While in Maintenance mode, all emitted metrics are tagged (e.g. `ring_context=maintenance`) and excluded from normal rollout telemetry. Once the Cell returns to a healthy state and rejoins its parent Ring, the Local Gate Proxy automatically reverts to the baseline policy.
 
 This pattern isolates incidents cleanly, maintains strict configuration consistency across Rings, and allows feature rollouts to continue safely without manual reconfiguration or code redeployment.
 
@@ -507,7 +507,7 @@ Given that Cells in Rings could vary in GitLab versions, the system must treat t
 
 - **Version Reporting as Context** - The Local Gate Proxy within each Cell must include the Cell's current application version in all aggregated metrics and metadata pushed to the control plane.
 - **Regression Safety** - The control plane uses this version tag to enforce safety and prevent regressions:
-  - If a feature regression is detected in a Cell running version `V1`, the control plance can automatically enforce the gate state as `OFF` for the entire `V1` version segment globally. This ensures no other Cell running that vulnerable version receives the problematic feature.
+  - If a feature regression is detected in a Cell running version `V1`, the control plane can automatically enforce the gate state as `OFF` for the entire `V1` version segment globally. This ensures no other Cell running that vulnerable version receives the problematic feature.
   - Rollout policies can be defined using version predicates (e.g., "Enable feature X for Ring B only if app version is `> V1.0`"), tying feature enablement to proven code stability.
 
 ### Integration with GitLab SaaS
@@ -567,10 +567,10 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 
       ```bash
       User > Preferences > Feature Preferences
-      ├── Beta Features (if enabled by group/project)
+      ├── Beta Features (if enabled by Instance/Organization)
       │   ├── [ ] New merge request UI (Beta)
       │   └── [ ] Advanced code search (Beta)
-      └── Experimental Features (if enabled)
+      └── Experimental Features (if enabled by Instance/Organization)
           └── [ ] AI code suggestions (Experimental)
       ```
 
@@ -596,7 +596,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
       - New section: "Admin Area > Settings > Feature Availability" with the following options:
         - Production features only (default)
         - Production + Beta features (New)
-      - This acts as a "master switch" for what appears in the GitLab admin panel
+      - This acts as a "main switch" for what appears in the GitLab admin panel
 
     - **Tier 2 - Feature Level (via GitLab Admin Panel):**
       - Once enabled in Switchboard, individual features would appear in the GitLab instance's admin panel.
@@ -609,7 +609,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 
 #### General Development Guidelines
 
-- Flags belonging to Feature gates will be removed after 100 % rollout and pre-defined stability period to accomodate for adoption period per platform.
+- Flags belonging to Feature gates will be removed after 100 % rollout and pre-defined stability period to accommodate for adoption period per platform.
   
 - It's up to the development team to define what is the correct actor for each feature, it could be a user, a project, a group, an organization, or the whole instance. This will enable us to develop a set of cascading controls where from the instance admin, down to the single user, a given feature preview could be enabled or not.
   
@@ -724,7 +724,7 @@ The following are proposed success metrics to measure how effective the feature 
 
 ## Conclusion
 
-Feature Gates empower GitLab to deliver features safely and efficiently at scale. By uniting automation, governonace, and monitoring, this framework supports rapid innovation, reduces risk, and ensures consistent, reliable releases.
+Feature Gates empower GitLab to deliver features safely and efficiently at scale. By uniting automation, governance, and monitoring, this framework supports rapid innovation, reduces risk, and ensures consistent, reliable releases.
 
 ## References
 
