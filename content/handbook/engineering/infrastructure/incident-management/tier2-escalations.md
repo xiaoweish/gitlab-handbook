@@ -135,7 +135,7 @@ Please do not escalate for general Rails concerns.
 - Authentication (SAML, LDAP, OAuth login, Access tokens such as PATs/PrAT/GrATs/CI_JOB_TOKENS)
 - Authentication (Enterprise users, Service accounts and Cloud Connector authentication)
 - Authorization (Custom roles, Granular permissions on CI_JOB_TOKENS/PATs, ProjectAuthorizationWorker)
-- Pipeline Security (OIDC with ID tokens, Secrets manager and Vault integration)
+- Pipeline Security (OIDC with ID tokens, Secrets manager, External Secrets integrations, Build attestations and Cosign integration)
 
 **When to Escalate:**
 
