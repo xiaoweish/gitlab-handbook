@@ -178,7 +178,7 @@ The following incentives are available for GitLab team members:
 
 ## All-Remote
 
-GitLab is an [all-remote](https://about.gitlab.com/blog/2018/10/18/the-case-for-all-remote-companies/) company; you are welcome to [read our stories](/handbook/company/culture/all-remote/stories/) about how working remotely has changed our lives for the better.
+GitLab is an [all-remote](https://about.gitlab.com/blog/2018/10/18/the-case-for-all-remote-companies/) company; you are welcome to [read our stories](/handbook/company/culture/all-remote/) about how working remotely has changed our lives for the better.
 
 You can find more details on the [All Remote](/handbook/company/culture/all-remote/) page of our handbook.
 
@@ -273,7 +273,7 @@ Seth's recommendation ties to an operating principle of Diversity, Inclusion & B
 
 Jonathan's recommendation adds a layer of nuance to [Have Ownership & Accountability](/handbook/values/#have-ownership--accountability), an operating principle of [Results](/handbook/values/#results). It also touches on [Give agency](/handbook/values/#give-agency), an operating principle of [Collaboration](/handbook/values/#collaboration), which empowers team members to focus on what they think is most beneficial.
 
-> Take advantage of GitLab's bias towards [asynchronous communication](/handbook/company/culture/all-remote/management/#asynchronous). A child's schedule shifts rapidly, and I've found it useful to structure my days around my son's routine rather than force him to operate on a rigid timeline. Being a part of a [100% remote team](/handbook/company/culture/all-remote/) empowers team members to [embrace work/life harmony](/handbook/company/culture/all-remote/people/#worklife-harmony) in whatever way suits them. Moreover, it's liberating to be able to shift when and where I work depending on the needs of my family.
+> Take advantage of GitLab's bias towards [asynchronous communication](/handbook/company/culture/all-remote/). A child's schedule shifts rapidly, and I've found it useful to structure my days around my son's routine rather than force him to operate on a rigid timeline. Being a part of a [100% remote team](/handbook/company/culture/all-remote/) empowers team members to [embrace work/life harmony](/handbook/company/culture/all-remote/) in whatever way suits them. Moreover, it's liberating to be able to shift when and where I work depending on the needs of my family.
 >
 > It's important to talk about family. For a company to sustain a culture that embraces parents and empathizes with the associated needs, these realities must be shared in the open and not allowed to become taboo. — [*Darren M.*](https://gitlab.com/dmurph)
 

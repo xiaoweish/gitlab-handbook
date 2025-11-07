@@ -16,14 +16,14 @@ In an all-remote organization, we want each team member to be a [manager of one]
 1. Behavior should be consistent inside and outside the company. We do the right thing outside the company, too.
 1. GitLab respects your judgment of what is best for you, since you know yourself best. If you have a better opportunity somewhere else don't stay at GitLab out of a sense of loyalty to the company.
 1. In tough times people will put in their best effort when they are doing it for each other.
-1. We work [asynchronously](/handbook/company/culture/all-remote/management/#asynchronous). Lead by example and make sure people understand that [things need to be written down in issues as they happen](/handbook/company/culture/all-remote/self-service/#paying-it-forward). Hold your team accountable with documentation.
+1. We work [asynchronously](/handbook/company/culture/all-remote/). Lead by example and make sure people understand that [things need to be written down in issues as they happen](/handbook/company/culture/all-remote/). Hold your team accountable with documentation.
 1. We are not a democratic or consensus driven company. People are encouraged to give their comments and opinions, but in the end [one person decides](/handbook/people-group/directly-responsible-individuals/) the matter after they have listened to all the feedback.
 1. It is encouraged to disagree and have constructive debates but please [argue intelligently](https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/).
 1. We value truth seeking over cohesion.
 1. We avoid [meetings](/handbook/company/culture/all-remote/meetings/), when possible, because they don't support the asynchronous work flow and are hard to conduct due to timezone differences.
 1. Start meetings on time, be on time yourself, don't ask if everyone is there, and don't punish people that have shown up on time by waiting for people or repeating things for those that come late. When a meeting unblocks a process or decision, don't celebrate that but instead address the question: How can we unblock in the future without needing a meeting?
 1. Be intentional in how you prepare for and participate in meetings. Async communication works best when folks [review their calendars and prepare in advance of meetings](/handbook/company/culture/all-remote/meetings/#how-can-i-prepare-for-a-remote-meeting).
-1. We give [feedback](/handbook/company/culture/all-remote/effective-communication/#feedback-is-a-gift), lots of it. Don't hold back on suggestions for improvements, this helps us grow. Take pride in helping others through feedback.
+1. We give [feedback](/handbook/company/culture/all-remote/), lots of it. Don't hold back on suggestions for improvements, this helps us grow. Take pride in helping others through feedback.
 1. [Focus on improvement](/handbook/values/#focus-on-improvement). If you meet external people, always ask what they think we should improve.
 1. Following from [Paul Graham's advice](https://twitter.com/paulg/status/802102152319606784): Strive to make the organization simpler.
 1. Saying something to the effect of "as you might have heard", "unless you've been living in a cage you know", "as everyone knows", or "as you might know" is toxic. The people that know don't need it to be said. The people that don't know feel like they missed something and might be afraid to ask about the context.
@@ -68,9 +68,9 @@ This is a more [efficient](/handbook/values/#efficiency), [transparent](/handboo
 
 ## Giving Feedback
 
-Giving regular [feedback](/handbook/company/culture/all-remote/effective-communication/#feedback-is-a-gift) is extremely important for both managers and team members. Feedback can take the form of coaching sessions, separate from [1-to-1 meetings](/handbook/leadership/1-1/). Giving feedback is also about being prepared and, depending on the situation, you should create separate agendas and structure them as follows:
+Giving regular [feedback](/handbook/company/culture/all-remote/) is extremely important for both managers and team members. Feedback can take the form of coaching sessions, separate from [1-to-1 meetings](/handbook/leadership/1-1/). Giving feedback is also about being prepared and, depending on the situation, you should create separate agendas and structure them as follows:
 
-1. Provide [context](/handbook/company/culture/all-remote/effective-communication/#understanding-low-context-communication).
+1. Provide [context](/handbook/company/culture/all-remote/).
 1. Ask yourself, is this:
     - Actionable
     - Specific
@@ -84,7 +84,7 @@ Sometimes when performance dips, the best way to tackle it is to try to determin
 
 ## Responding to Negative Feedback
 
-As a leader, the way you respond to negative [feedback](/handbook/company/culture/all-remote/effective-communication/#feedback-is-a-gift) makes a significant impact
+As a leader, the way you respond to negative [feedback](/handbook/company/culture/all-remote/) makes a significant impact
 on your team. Remember that it can be difficult for people to approach someone
 in authority with concerns and respond with sensitivity and appreciation. In particular, we
 recommend that you keep the following in mind:

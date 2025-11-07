@@ -239,3 +239,33 @@
 # Add FinOps -> Cloud Cost Utilization redirects
 /handbook/engineering/infrastructure/team/finops/ /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/ 301
 /handbook/engineering/infrastructure/team/finops/* /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/:splat 301
+
+# Team Members Page Deletes Round 2 - 2025-11-07
+/handbook/company/culture/all-remote/self-service/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/jobs/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/all-remote-vs-hybrid-remote-comparison/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/remote-compensation/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/hiring/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/learning-and-development/ /handbook/company/culture/all-remote/ 301
+handbook/company/culture/all-remote/management /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/pick-your-brain/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/effective-communication/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/in-person/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/transition/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/gitlab-for-remote/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/head-of-remote/ /handbook/hiring/ 301
+/handbook/company/culture/all-remote/remote-history/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/interviews/ /handbook/hiring/ 301
+/handbook/company/culture/all-remote/tips/ /handbook/hiring/ 301
+/handbook/company/culture/all-remote/contributions/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/evaluate/ /handbook/hiring/ 301
+/handbook/company/culture/all-remote/how-to-work-remote-first/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/repurposing-office-space/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/remote-values/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/hybrid-remote/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/out-of-the-office/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/people/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/events/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/remote-work-glossary/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/stories/ /handbook/company/culture/all-remote/ 301
+/handbook/company/culture/all-remote/resources/ /handbook/company/culture/all-remote/ 301
