@@ -252,9 +252,53 @@ sub-blueprint.
 
 ## Alternative Solutions
 
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
+### Do nothing
 
-"Do nothing" and its pros and cons could be included in the list too.
--->
+Retaining the status quo or only eliminating minor technical debt, such
+as the component instructions being defined in boilerplate-ridden
+Makefiles, increases the risk for the maintenance cost of managing
+development environments, ultimately causing more instability and
+engineering hours wasted.
+
+Today, product engineering teams are already hesitant to own their
+components in GDK, as was recently demonstrated by the strenuous state of
+setting up the AI components in GDK, which prompted a [reactive effort](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/86)
+to remdiate this.
+
+- **Pros**: immediate reduced investment in development environements, freeing resources for other development initiatives, such as Feature Gates and LabKit.
+- **Cons**: long-term increased cost of GDK maintenance and engineering inefficiency.
+
+### Adopt CNG Helm charts and images for development
+
+We've considered using the CNG Helm charts and container images for
+development. A key problem with these images is that they are
+fundamentally optimized for production usage by customers. Overcoming
+this design challenge would require us to add development libraries to
+these images and development-related settings to the Helm charts, which
+will notably complicate the CNG image project. Further, doing so could
+encourage customers to run unsupported setups or risk security
+vulnerabilities from development libraries and settings impacting
+production environments.
+
+Using CNG (or UBI) images for development might still be feasible for the
+production mode suggested in the second or third sub-blueprint. That
+would represent a compromise that.
+
+- **Pros**: a single source of truth for environment setups.
+- **Cons**: split ownership of CNG between distribution and development tooling, potential security risk to customer installations, and highly complex development setups.
+
+### Develop directly using CNG or Omnibus instances
+
+To facilitate the largest possible production parity, we could force
+development development environments to run solely on a production
+instance powered by CNG or Omnibus. This would, however, have a huge
+negative impact on the velocity of engineers because developer experience
+features like hot moudule/class reload or incremental compilation of
+frontend assets and Go services aren't available in production.
+
+Engineering time is among the most expensive time across the whole SDLC,
+so we should optimize for developer experience and find other, cheaper
+safeguards that prevent defects from escaping into production.
+
+- **Pros**: a single source of truth for environemnt setups and most optimal production parity.
+- **Cons**: inefficient development due to physical limitations of production environments.
