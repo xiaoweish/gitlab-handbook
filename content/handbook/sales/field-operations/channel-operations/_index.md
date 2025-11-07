@@ -197,6 +197,7 @@ Refer to the [Quote Studio Highspot page](https://gitlab.highspot.com/items/63c0
 
 - [Quoting Reseller and Distributor Deals](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a)
 - [Quoting MSP Deals](https://gitlab.highspot.com/items/641241c62d511fd525a390e1)
+- [Ecosystem Customer Discount Calculator](https://docs.google.com/spreadsheets/d/1rKzjef6WcWThZ37qE46wMAMMTX_EkXtlxNWwmAtUyFw/edit?gid=0#gid=0)
 
 Refer to the [partner billing information](/handbook/sales/field-operations/channel-operations/#billing-account-and-billing-account-contact-on-partner-account-record) section of this handbook for guidance on how to create or find partner billing records in SFDC and then use them for quoting.
 
