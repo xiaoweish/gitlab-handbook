@@ -68,12 +68,13 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 *** Import
 ** Ops
 *** Deploy
+**** Environments
 *** Package
 *** Verify:Runner
-*** Verify:CI Platform
-*** Verify:Pipelines
+*** Verify - Pipeline Teams
 **** Pipeline Authoring
 **** Pipeline Execution
+**** CI Platform
 ** Plan
 *** Product Planning
 *** Project Management
