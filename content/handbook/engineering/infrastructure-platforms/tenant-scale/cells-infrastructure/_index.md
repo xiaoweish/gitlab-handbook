@@ -9,7 +9,9 @@ The Cells Infrastructure team is responsible for developing key services and com
 
 ## Team Members
 
-{{< team-by-manager-slug manager="daveyleach" team="Cells Infrastructure" >}}
+### Acting Manager: David Leach
+
+{{< team-by-manager-slug manager="nick-nguyen" team="Cells Infrastructure" >}}
 
 ## How We Work
 
