@@ -27,15 +27,15 @@ We aim to build the *"Knowledge Graph as a service"*, which will as a separate c
 
 The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with our existing Code Graph indexing technology. We aim for this service to transform how teams understand, navigate, and automate their software ecosystem.
 
-## Why a Graph Database?
+## Modelling data as a graph
 
-### Graph DBs vs Relational DBs
+### A Graph Query Engine on a Columnar Store
 
-Graph storage optimizes for adjacency lookups, making variable-length path searches, cycle detection, and neighborhood expansion operations near constant with respect to hop count. Relational databases store rows and rely on indexing strategies for traversal, which makes recursive joins or transitive closure computation slower and often impractical for large hierarchies.
+While dedicated graph databases offer optimized traversal performance, the team has opted to build a Graph Query Engine on top of ClickHouse, a columnar store already in use at GitLab. This decision was made after validating various database options and concluding that the Property Graph data model can be effectively implemented on a columnar store, decoupling the model from the database technology. This approach provides significant operational efficiencies by leveraging our existing ClickHouse and PostgreSQL expertise, thereby avoiding the SRE and DBRE overhead of a new database system. Performance benchmarks have confirmed that high-speed graph traversals are a viable option in ClickHouse. Building on a familiar stack also accelerates our time-to-market and our architecture will allow the data pipeline to be repurposed for a dedicated graph database in the future if needed, making it a two-way door decision. This strategy also sidesteps the legal, procurement, and security hurdles of introducing a new database technology.
 
-Graph query languages (`Cypher`, `openCypher`) expose pattern matching, weighted path scoring, and graph algorithms that unlock impact analysis, dependency discovery, and traversal features that are awkward or impossible to express in SQL without custom procedures.
+As a first iteration, the team will build a query engine that translates basic Cypher queries into SQL-compatible graph traversals on ClickHouse.
 
-Graph schemas tolerate frequent evolution because new node and edge labels can be introduced without back-filling wide relational tables. This agility lets us incorporate new SDLC artifacts quickly while still enforcing constraints through the graph API layer.
+### GitLab Graph Structure example
 
 Here is an example of GitLab's Graph Structure:
 
