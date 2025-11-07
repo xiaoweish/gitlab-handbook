@@ -11,3 +11,7 @@ Production Engineering consists of:
 1. [Observability](./observability/)
 1. [Runners Platform](./runners-platform/)
 1. [Runway](/handbook/engineering/infrastructure/team/runway)
+
+## Additional Resources
+
+- [Production Engineering History](./history/) - Historical context and organizational evolution of Production Engineering teams

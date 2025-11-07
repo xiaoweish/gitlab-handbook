@@ -242,3 +242,7 @@
 
 # Moving DIB pages to a new structure - remove 2026-02-14
 /handbook/company/culture/inclusion/erg-guide/ /handbook/company/culture/inclusion/tmrg-tmag/ 301
+
+# Scalability team disbanded, redirect to history page
+/handbook/engineering/infrastructure/team/scalability/ /handbook/engineering/infrastructure-platforms/production-engineering/history/#scalability-group-2019-2024 301
+/handbook/engineering/infrastructure/team/scalability/* /handbook/engineering/infrastructure-platforms/production-engineering/history/#scalability-group-2019-2024 301
