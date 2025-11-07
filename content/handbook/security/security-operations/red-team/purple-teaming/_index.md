@@ -32,4 +32,12 @@ These are very short (1-2 weeks) and start with the identification of a relevant
 
 [Atomic Testing](atomic-testing.md) is our first long-term Purple Team collaboration, enabling the easy re-run of these TTPs, much like unit tests do.
 
+## Requesting a Purple Team Exercise
+
+If you're another team within GitLab and have a Purple Team scenario you'd like us to work through, you can open an issue in our [Internal Issue Tracker](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-internal/red-team-operations/-/issues). We have an issue template that will have all of the information that you need to fill out so we can help, named `purple-01-request-for-purple-team`. Once you open that issue, the Red Team will review your request, ask follow-up questions as needed, and when we have available capacity to work on it, we will promote that issue to an Epic. Our work on the exercise will all take place in that Epic so you can see what's happening in real-time.
+
+The Red Team tends to plan our operational load on a quarterly basis, so we'll need to weigh Purple Team requests against other ongoing initiatives, but our goal is to be able to ultimately satisfy external Purple Team requests as often as possible. If your request is particularly time-sensitive, be sure to include that in the issue, and feel free to ping us in #security-help in Slack if you need our attention immediately.
+
+## Additional Resources
+
 See also [Red Team Resources](../_index.md#additional-resourcesfurther-reading)
