@@ -23,7 +23,7 @@ On GitLab.com, the Knowledge Graph services will integrate with our existing obs
 - **Metrics and Visualization**: [Grafana](https://grafana.com/) and [Grafana Mimir](https://grafana.com/oss/mimir/)
 - **Log Aggregation and Analysis**: [Elasticsearch](https://www.elastic.co/elasticsearch/) and [Logstash](https://www.elastic.co/logstash/)
 
-These services provide a comprehensive view of the services' health and performance which is built on the following pillars:
+These services provide a comprehensive view of the services' health and performance, which is built on the following pillars:
 
 ### SLIs, SLOs, and Metrics
 
@@ -32,7 +32,7 @@ To ensure the reliability and performance of the Knowledge Graph services, we wi
 - **Availability SLO**: We will adopt the Dedicated reference of ≥99.5% monthly SLO for the GKG API plane (excluding planned maintenance).
 - **Availability SLIs**: We will use error-rate and Apdex SLIs on request latency.
 
-The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows for the collection of detailed time-series data about the services' operations. These metrics serve as our primary reliability signals. We will use LabKit where possible for instrumentation.
+The Knowledge Graph will expose a Prometheus `/metrics` endpoint, which allows for the collection of detailed time-series data about the services' operations. These metrics serve as our primary reliability signals. We will use LabKit where possible for instrumentation.
 
 **Reliability Signals:**
 
@@ -49,12 +49,12 @@ The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows fo
 - Indexing success rate and duration (p50, p95, p99)
 - Code indexing per-phase (parsing, analysis, writing) durations
 - Ongoing indexing operations
-- Language specific parsing metrics
+- Language-specific parsing metrics
 
 **KG Web Service:**
 
 - **Query Health**: p50/p95 latency by tool (`find_nodes`, `traverse`, `explore`, `aggregate`), memory spikes, and rows/bytes read per query.
-- MCP Tools latency (p50, p95, p99), usage and success rate
+- MCP tools latency (p50, p95, p99), usage and success rate
 
 **Shared Infrastructure Metrics:**
 
@@ -95,34 +95,34 @@ A consistent and structured logging format is essential for effective observabil
 
 ### Tracing
 
-We will support distributed tracing with an OpenTelemetry integration. This allows us to follow a single request as it passes through the various components of the Knowledge Graph services and other GitLab services. This is usefull for debugging complex interactions and identifying performance bottlenecks.
+We will support distributed tracing with an OpenTelemetry integration. This allows us to follow a single request as it passes through the various components of the Knowledge Graph services and other GitLab services. This is useful for debugging complex interactions and identifying performance bottlenecks.
 
 ### Health Checks
 
-The services expose a `/health` endpoint, which  be used by our infrastructure to manage the service lifecycle, ensuring that traffic is only routed to healthy instances.
+The services expose a `/health` endpoint, which will be used by our infrastructure to manage the service lifecycle, ensuring that traffic is only routed to healthy instances.
 
 ## Self-Managed Instances
 
-For self-managed deployments, we expose a stable integration surface so operators can integrate our metrics, logs and tracing into their existing observability stacks.
+For self-managed deployments, we expose a stable integration surface so operators can integrate our metrics, logs, and tracing into their existing observability stacks.
 
 Interface contracts (what we provide):
 
 - **Metrics**: Each service exposes a Prometheus-compatible `/metrics` endpoint for service-level KPIs; we also expose gauges for graph database disk usage where applicable. CPU and host/container resource utilization are expected to be collected via standard exporters alongside our service metrics.
 - **Logs**: All services emit structured JSON to `stdout`/`stderr` using the schema defined in [Logging Structure and Format](#logging-structure-and-format) (including `correlation_id`).
-- **Tracing**: Services are instrumented with OpenTelemetry, which operators can configure an OTLP exporter (gRPC/HTTP) to a customer-managed collector or backend.
+- **Tracing**: Services are instrumented with OpenTelemetry, allowing operators to configure an OTLP exporter (gRPC/HTTP) to a customer-managed collector or backend.
 - **Health**: Liveness and readiness `/health` endpoints for orchestration and local SLOs.
 
 Operator responsibilities:
 
-- Scrape `/metrics` with your Prometheus (or compatible) and manage storage, alerting and retention.
-- Collect node/container resource metrics (CPU, memory, disk I/O and usage) via standard exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) and correlate with service metrics.
+- Scrape `/metrics` with your Prometheus (or compatible) and manage storage, alerting, and retention.
+- Collect node/container resource metrics (CPU, memory, disk I/O, and usage) via standard exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) and correlate with service metrics.
 - Collect and ship JSON logs (e.g., Fluentd/Vector/Filebeat) to your aggregator (e.g., Elasticsearch/Loki/Splunk) and manage parsing/retention.
 - Provide and operate an OpenTelemetry collector or tracing backend if traces are required.
 - Secure endpoints and govern egress in accordance with your environment.
 
 ## Deployment to Omnibus-adjacent Kubernetes Environment
 
-In a Kubernetes environment observability is highly automated:
+In a Kubernetes environment, observability is highly automated:
 
 - **Metrics**: The Prometheus Operator will automatically discover and scrape the metrics endpoints of the Knowledge Graph services. Cluster exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) should provide CPU, memory, and disk utilization metrics.
 - **Logging**: Logs written to `stdout` and `stderr` by the service containers will be automatically collected by the cluster's logging agent (e.g., Fluentd, Vector) and shipped to a central log aggregator.
@@ -154,7 +154,7 @@ This section outlines initial runbook procedures for operating the Knowledge Gra
 ### Siphon
 
 - **Monitoring**: Regularly verify replication slots and monitor producer throughput and lag.
-- **Snapshots**: Be aware that snapshots can temporarily inflate JetStream storage. Plan for sufficient headroom per table and use work-queue/limits retention settings during bulk loads.
+- **Snapshots**: Be aware that snapshots can temporarily inflate JetStream storage. Plan for sufficient headroom per table, and use work-queue/limits retention settings during bulk loads.
 
 ### NATS JetStream
 

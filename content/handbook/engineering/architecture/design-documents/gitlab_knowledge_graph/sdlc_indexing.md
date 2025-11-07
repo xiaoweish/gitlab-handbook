@@ -11,7 +11,7 @@ This document outlines the architecture of the indexing process, which functions
 
 ## The SDLC Indexer as ETL
 
-The indexing process is fundamentally an ETL pipeline that takes data from GitLab's primary PostgreSQL database and loads it into a graph database (Kùzu) after processing and transformation in a data lake.
+The indexing process is fundamentally an ETL pipeline that takes data from GitLab's primary PostgreSQL database and loads it into our OLAP database (like ClickHouse) after processing and transformation in a data lake.
 
 ```mermaid
 flowchart TD
@@ -21,20 +21,17 @@ flowchart TD
     end
 
     subgraph Transform
-        C -- Streams --> D{Data Lake}
-        D -- Option 1 --> E[ClickHouse]
-        D -- Option 2 --> F[Delta Lake]
-        E -- SQL Queries / Materialized Views --> G[DataFusion]
-        F -- SQL Queries --> G
-        G -- Parquet Files --> H[Graph Builder]
+        C -- Streams --> CL{ClickHouse}
+        CL -- SQL Queries / Materialized Views --> H[Graph Builder]
     end
 
     subgraph Load
-        H -- Nodes & Edges --> I[Kùzu Graph Database]
+        H -- Nodes & Edges --> I[ClickHouse]
     end
 
     subgraph Query
-        I -- Cypher Queries --> J[Query Service / MCP]
+        J[Query Service / MCP]  -- Cypher Queries --> QE[Query Engine]
+        QE -- Cypher Queries --> I
     end
 ```
 
@@ -93,38 +90,68 @@ By using Siphon, the Knowledge Graph's indexing pipeline is cleanly decoupled fr
 
 ### 2. Transform: Shaping Data in the Lake
 
-The raw CDC events from NATS are consumed and written into a data lake. This intermediate storage allows for batch processing, historical analysis, and schema evolution. We have two primary options for the data lake technology.
+The CDC events from NATS are consumed and written into ClickHouse, which allows for batch processing, historical analysis, and schema evolution.
 
-#### Option 1: ClickHouse (Primary)
+#### ClickHouse as the Data Lake
 
 **ClickHouse** is GitLab's standard OLAP (Online Analytical Processing) database, chosen for its high performance on large-scale analytical queries.
 
 - **Ingestion**: A dedicated consumer reads the NATS streams and writes the data into corresponding tables in ClickHouse. To handle the high volume of writes, events are batched before being inserted. This is crucial for ClickHouse's `MergeTree` engine family, which performs best with fewer, larger inserts rather than many small ones.
 - **Streaming Data Handling**: The batching mechanism is key to handling the stream of events without overwhelming memory or the database. Data is accumulated in memory or a local buffer by the consumer, and flushed to ClickHouse periodically or when a certain batch size is reached.
-- **Denormalization**: Once in ClickHouse, we use **Materialized Views** to transform and denormalize the raw, row-based data into a more analytics-friendly schema. For example, a materialized view might join `issues` with `project_authorizations` to pre-calculate visibility information, making queries much faster.
-- **Querying the Lake**: **DataFusion** is then used to query these (potentially materialized) ClickHouse tables. It executes SQL queries to select, join, and aggregate the data needed to build the graph nodes and relationships.
+- **Raw Data Tables**: The initial landing zone in ClickHouse consists of raw tables that mirror the structure of the PostgreSQL source tables. These raw tables store the CDC events in their original form.
 
-#### Option 2: Delta Lake
+#### Graph Schema Design
 
-**Delta Lake** is an alternative storage layer that brings ACID transactions to data lakes.
+We are going to transform the data from ClickHouse to a graph-like format by designing a set of tables:
 
-- **Ingestion**: Similar to the ClickHouse approach, a consumer writes NATS events into Delta Lake tables stored in object storage (e.g., GCS or S3).
-- **Querying**: DataFusion can directly query the Delta Lake tables to perform the necessary transformations for the graph-building stage.
+* **Nodes**: We will define a table schema for each node type. For example, `namespaces`, `projects`, `issues`, `merge_requests`, `pipelines`, `runners`, `vulnerabilities`, etc. Each node table will contain:
+  - The tenant ID
+  - A unique identifier (typically the primary key from the source table)
+  - Core attributes relevant to that entity type
+  - Metadata fields (created_at, updated_at, deleted_at for soft deletes)
 
-### 3. Load: Building and Storing the Graph
+* **Edges**: We will define a table schema for each edge type. For example, `namespaces_projects`, `projects_issues`, `issues_merge_requests`, `merge_requests_pipelines`, `pipelines_runners`, `vulnerabilities_projects`, etc. Each edge table will contain:
+  - The tenant ID
+  - Source node identifier
+  - Target node identifier
+  - Edge type or relationship metadata
 
-The final stage of the pipeline loads the transformed data into Kùzu, our embedded graph database.
+#### SQL-Based Transformation Logic
 
-- **Graph Builder**: A dedicated service (`namespace_graph/builder.rs`) orchestrates this step. It uses DataFusion to query the data lake (ClickHouse or Delta Lake) and constructs the graph entities.
-- **Parquet as Intermediate Format**: The results of the DataFusion queries are written to Parquet files. This is an efficient, columnar storage format that Kùzu can ingest very quickly. There are separate Parquet files for each node type (e.g., `namespaces.parquet`, `projects.parquet`, `issues.parquet`) and each relationship type.
-- **Loading into Kùzu**: The `SchemaManager` (from `crates/database`) takes these Parquet files and performs a bulk load into a Kùzu database file. This process is highly optimized and creates a self-contained graph file (e.g., `namespace_graph_v<timestamp>.kz`) for each top-level namespace.
-- **Hot Reloading**: The use of versioned database files allows for hot reloading. When a new version of the graph is built, the query service can atomically swap its pointer to the new file, ensuring zero-downtime updates.
+The transformation from CDC data to the graph schema is handled by the indexer.
 
-## How Streaming Data is Handled
+- **Transformation Rules**: The indexer maintains SQL transformation logic that defines how raw CDC events map to nodes and edges. These transformations handle:
+  - Extracting entity attributes from raw tables
+  - Inferring relationships between entities when necessary
+  - Computing derived attributes and metadata
+  - Deduplication and conflict resolution for late-arriving events
 
-A challenge is processing a high-throughput stream of database events without consuming excessive memory. The intended architecture addresses this in several ways:
+- **Incremental Processing Logic**: The indexer defines version-based queries to identify only new or modified records since the last processing run, ensuring efficiency and avoiding redundant computation.
 
-1. **NATS as a Buffer**: NATS JetStream provides a persistent, replayable buffer. If a consumer fails, it can resume processing from where it left off, preventing data loss. It absorbs spikes in traffic, allowing consumers to process events at a steady pace.
-2. **Batch Inserts**: As described above, consumers writing to the data lake (especially ClickHouse) do not perform one write per event. They collect events into batches, which is a memory-efficient way to handle high-volume streams and is optimal for the underlying storage engine.
-3. **Processing in the Lake**: Complex transformations, joins, and aggregations are not performed in the memory of the streaming consumer. Instead, they are offloaded to the powerful query engines of ClickHouse and DataFusion, which are designed to operate on large datasets that far exceed available RAM. The streaming component's only job is to get the data into the lake efficiently.
-4. **Streaming Indexer**: The indexer will read from the lake in a streaming fashion, resolving only the data that is needed to build the graph just in time. To avoid loading this data into the graph entirely in memory, the indexer will stream processed rows to an intermediate on-disk buffer, which will be then loaded into the graph in a several transcations (via bulk insert). 
+### 3. Load: Populating the Graph Database
+
+With the transformation logic defined, the Load phase populates the graph-structured data within ClickHouse and makes it queryable.
+
+#### Loading Process
+
+The actual loading into the graph tables follows this pattern:
+
+1. **Read Checkpoint**: The indexer retrieves the last processed version from a metadata table.
+
+2. **Execute Transformation Queries**: SQL queries extract and transform data from raw tables, filtering for records newer than the version.
+
+3. **Write to Graph Tables**: Transformed data is inserted into the appropriate node and edge tables using ClickHouse's `MergeTree` engine. The engine handles:
+   - Efficient bulk inserts
+   - Background merging and optimization
+
+4. **Update Checkpoint**: Upon successful completion, the indexer advances the version to mark this batch as processed.
+
+#### Data Integrity and Recovery
+
+- **Idempotency**: All transformation and load operations are designed to be idempotent, allowing safe retries in case of failures.
+
+- **Schema Evolution and Backfilling**: By keeping raw data separate from the transformed graph schema, we maintain flexibility to modify the graph structure without losing historical CDC data. If the graph schema changes, we can replay transformations from the raw data to backfill the entire graph from scratch.
+
+- **Monitoring**: The indexer tracks metrics such as processing lag, batch sizes, error rates, and data freshness to ensure the graph database remains current and healthy.
+
+This SQL-based transformation and loading approach leverages ClickHouse's powerful query engine while maintaining the simplicity and debuggability of declarative data transformations. The resulting graph-structured data in ClickHouse serves as the optimized, queryable source for the Knowledge Graph's analysis and insight capabilities.

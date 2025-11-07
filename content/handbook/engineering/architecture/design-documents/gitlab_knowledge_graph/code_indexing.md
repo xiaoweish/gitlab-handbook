@@ -81,7 +81,7 @@ graph LR
 ## Core Concepts and Vocabulary
 
 * **Workspace**: collection of repositories discovered through `workspace-manager`; a single indexing run can cover one or many projects.
-* **File Sources**: adapters that provide file lists and contents (`PathFileSource`, `GitaliskFileSource`, `ChangesFileSource`). All of them honour `IndexingConfig` for worker count, file size limit (5 MB default), and `.gitignore` behaviour.
+* **File Sources**: adapters that provide file lists and contents (`PathFileSource`, `GitaliskFileSource`, `ChangesFileSource`). All of them honor `IndexingConfig` for worker count, file size limit (5 MB default), and `.gitignore` behaviour.
 * **Graph Data Model**:
   * *DirectoryNode* and *FileNode* capture the physical layout of a repository.
   * *DefinitionNode* represents exported symbols (classes, modules, structs, functions) with language-specific metadata and source ranges.
@@ -103,7 +103,7 @@ graph LR
 ### Transform (Call Graph Construction)
 
 * `parsing::processor::FileProcessor` chooses a language parser by extension and feeds the content through the analyzers in `parser_core`. Supported languages include Ruby, Python, Kotlin, Java, C#, TypeScript/JavaScript, and Rust.
-* The parser output is normalised into `FileProcessingResult` objects that contain definitions, imports, and references with precise byte offsets.
+* The parser output is normalized into `FileProcessingResult` objects that contain definitions, imports, and references with precise byte offsets.
 * `analysis::AnalysisService` turns those results into a graph:
   * `FileSystemAnalyzer` builds directory and file nodes plus containment edges.
   * Language-specific analyzers emit definition and import nodes using consistent structs.
@@ -159,7 +159,7 @@ The indexing service subscribes to these NATS subjects and correlate events acro
 ### Indexing Trigger
 When a branch push is detected:
 1. **Validate**: Confirm it's a branch push (not tag) with action "pushed".
-1. **Coordinate**: Coordinates the indexing with NATS KV store of the project branc.
+2. **Coordinate**: Coordinates the indexing with NATS KV store of the project branch.
 
 ## NATS
 
@@ -173,7 +173,7 @@ NATS KV provides distributed coordination to prevent multiple indexer workers fr
 * **NAMESPACE_GRAPH_BUCKET**: Global state management
 
 ### Lock Mechanism
-Each lock contains project ID, branch name, worker ID, acquisition timestamp and a TTL (30 minutes by default). Locks use NATS revision numbers for optimistic concurrency control. Only the lock owner with the correct revision can release it.
+Each lock contains project ID, branch name, worker ID, acquisition timestamp, and a TTL (30 minutes by default). Locks use NATS revision numbers for optimistic concurrency control. Only the lock owner with the correct revision can release it.
 
 ### Coordination Workflow
 

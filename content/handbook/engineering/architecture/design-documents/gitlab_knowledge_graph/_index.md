@@ -302,14 +302,14 @@ Please see the [Code Indexing](/handbook/engineering/architecture/design-documen
 
 ### Phase 1 - Project Level Code Graph Indexing and SDLC Metadata Indexing
 
-For the first phase, we will keep code graphs and SDLC metadata graphs separate (as separate databases), but they will share the same architecture and codebase and API layer.
+For the first phase, we will keep code graphs and SDLC metadata graphs separate, but they will share the same architecture and codebase and API layer.
 
 ### Phase 2 - Multi-Project Code Graphs
 
-For the second phase, we will allow users to query across multiple projects in a single graph. This a particularly hard engineering problem as we will need to handle the scale of the graph and the performance of the queries from the number of nodes and relationships.
+For the second phase, we will allow users to query across multiple projects at once. This is a particularly hard engineering problem as we will need to handle the scale of the graph and the performance of the queries from the number of nodes and relationships.
 
 We need to assess the benefits of cross graph analysis before analyzing where MCP tools can handle most cases, or if there are ways to create unified graphs but in a federated manner. See Neo4j's [Federated Graphs](https://neo4j.com/blog/master-data-management/graph-database-data-federation/) as an example of what this could look like.
 
 ### Phase 3 - Unified Code and SDLC Metadata Graphs
 
-Phase 3 has similar engineering challenges as Phase 2, but with the added complexity of handling both code and SDLC metadata in a single graph.
+Phase 3 has similar engineering challenges as Phase 2, but with the added complexity of handling both code and SDLC metadata in unified queries.
