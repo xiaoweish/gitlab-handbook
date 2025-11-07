@@ -55,7 +55,13 @@ Many issues templates already apply these labels.
 
 ### Recurring Task Delegation
 
-The team manages several recurring tasks that require regular attention with a small time commitment (typically around an hour per week). Individual team members own these tasks and are responsible for finding coverage when they are unavailable.
+The team manages several recurring tasks that require regular attention with a small time commitment (typically around an hour per week). Individual team members own these tasks and are responsible for finding coverage when they are unavailable:
+
+- Cloudflare access requests - Shreya
+- Post incident task reminders - Alex
+- Monthly reliability reports - Devin / Sarah
+- Issue triage - Steve
+- Incident followup triage - Steve
 
 #### Current Recurring Tasks
 
