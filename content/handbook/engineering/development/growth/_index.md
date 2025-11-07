@@ -15,23 +15,33 @@ Working inline with our [values](/handbook/values/), we focus on [iteration](/ha
 
 We work on the issues prioritized by our product teams including running [experiments](/handbook/engineering/development/growth/experimentation/) on GitLab.com. Growth stage teams have Fullstack Engineers. The reason for this is that the Growth stage has a need for both Frontend and Backend skill-sets, but as a small team, has optimized for team member efficiency to adopt the Fullstack role.
 
-## Teams & Team Members
+
+## Growth Leadership & Teams
+
+Sstage Handles
+|----|---|
+| Slack | [#s_growth](https://gitlab.slack.com/channels/s_growth) |
+| Gitlab Handle (all) | `@gitlab-org/growth`|
+| GitLab Handle (Engineering)| `@gitlab-org/growth/engineers` |
+|Growth Direction | [Direction](/handbook/marketing/growth/)|
+
+| Role | Name |
+| ---- | ---- |
+| Product Director | @pearlshu |
+| Engineering Director | @jeromezng |
+| Engineering Manager | @ghosh-abhinaba |
+| Design Counterpart | @jessedmyoung, @katiemacoy |
+| Product Manager(s) | @gdoud, @jtucker_gl, @efergen|
+
+| Team Name | Slack Channel |
+| --------- | ------------- |
+| Acquisition | [#g_acquisition](https://gitlab.slack.com/channels/g_acquisition) |
+| Activation | [#g_activation](https://gitlab.slack.com/channels/g_activation) |
+| Engagement | [#g_engagement](https://gitlab.slack.com/channels/g_activation) |
+
+## Team Members
 
 {{< team="Growth:(.*)" >}}
-
-The Growth stage consists of the following development teams:
-
-### [Acquisition](/handbook/engineering/development/growth/acquisition/)
-
-The Acquisition team focuses on connecting new users with GitLab's product value through the signup and onboarding experience.
-
-### [Activation](/handbook/engineering/development/growth/activation/)
-
-The Activation team works on helping users discover and experience GitLab's core value through initial product interactions and continuous onboarding.
-
-### [Engagement](/handbook/engineering/development/growth/engagement/)
-
-The Engagement team focuses on personalization and user engagement features to help users get more value from GitLab over time.
 
 ## Shared Processes
 
