@@ -149,14 +149,14 @@ We use the following scoped labels to track Argo engineering work performed by S
 
 Argo serves as GitLab's centralized localization technology and management infrastructure, encompassing:
 
-* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic via integrations
+* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic through integrations
 * **Translation Management System integrations**: automated connections between GitLab systems and commercial TMS platforms (Phrase, TranslationOS, Contentful, etc.)
-* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystenm for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
+* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystem for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
 * **[Argo-GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) aka [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/)**: direct integrations with GitLab projects, merge request workflows, and CI/CD pipelines
 
 ### Argo engineering board
 
-The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) board displays all issues with `Argo-Engineering` labels and provides visibility into:
+The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) displays all issues with `Argo-Engineering` labels and provides visibility into:
 
 * Current development work in progress by Spartan Software
 * Completed enhancements ready for deployment by using relevant [milestones](https://gitlab.com/groups/gitlab-com/localization/-/milestones)

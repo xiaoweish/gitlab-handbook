@@ -358,8 +358,8 @@ When a redirect exists in `/doc/old_path/` pointing to `/new_path/`:
 
 You can see this behavior in our [upstream QA environment](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/1371):
 
-* **Original URL:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_workflow/risks`
-* **Redirects to:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_agent_platform/flows/software_development/`
+- **Original URL:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_workflow/risks`
+- **Redirects to:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_agent_platform/flows/software_development/`
 
 This works even though the `/duo-workflow` directory doesn't exist in the Japanese locale folder (`/doc-locale/ja-jp/user`) on master. The system uses the redirect defined in the English documentation at `/doc/user/duo_workflow/risks.md`.
 
