@@ -128,8 +128,10 @@ Unplanned changes can occur and will be updated as needed. Announcements are mad
 
 ##### Schedule Changes
 
-[GERARDO AND RONNIE - DOES ANYBODY ACTUALLY DO ANYTHING LIKE THIS? OR
- DO PEOPLE JUST PUT IN OVERRIDES?]
+If there's a need to change the PagerDuty schedule mid-quarter, such as to add or
+remove a person from the schedule, please explain the need to the manager in your
+region who is the DRI. They will work with the other managers and the on-call SEs
+to come up with an appropriate change and to put that into PagerDuty.
 
 To make changes to the PagerDuty schedule, create a support team meta issue to
 discuss the changes with the affected participants. Once you decide on what
