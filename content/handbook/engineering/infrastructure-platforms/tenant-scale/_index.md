@@ -27,7 +27,19 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ### Cells Infrastructure
 
-{{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
+{{< team-by-manager-slug manager="daveyleach" team="Cells Infrastructure" >}}
+
+### Tenant Services
+
+{{< team-by-manager-slug manager="jarv" team="Tenant Services" >}}
+
+### Gitaly
+
+{{< team-by-manager-slug manager="jcaigitlab" team="Gitaly" >}}
+
+### Git
+
+{{< team-by-manager-slug manager="pks-gitlab" team="Git" >}}
 
 ## Resources
 
