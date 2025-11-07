@@ -25,9 +25,19 @@ On GitLab.com, the Knowledge Graph services will integrate with our existing obs
 
 These services provide a comprehensive view of the services' health and performance which is built on the following pillars:
 
-### Metrics
+### SLIs, SLOs, and Metrics
 
-The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows for the collection of detailed time-series data about the services' operations.
+To ensure the reliability and performance of the Knowledge Graph services, we will establish clear Service Level Objectives (SLOs) and Service Level Indicators (SLIs). Our alerting strategy will be based on these.
+
+- **Availability SLO**: We will adopt the Dedicated reference of ≥99.5% monthly SLO for the GKG API plane (excluding planned maintenance).
+- **Availability SLIs**: We will use error-rate and Apdex SLIs on request latency.
+
+The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows for the collection of detailed time-series data about the services' operations. These metrics serve as our primary reliability signals. We will use LabKit where possible for instrumentation.
+
+**Reliability Signals:**
+
+- **Ingest Lag**: The delay between data being written to the Postgres WAL, processed by Siphon, sent through NATS, and ingested.
+- **Consumer Health**: Monitoring NATS JetStream delivery/ack rates, dead-letter counts, and stream retention headroom.
 
 **KG HTTP Server (Indexer and Web Service):**
 
@@ -43,7 +53,7 @@ The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows fo
 
 **KG Web Service:**
 
-- Query execution time based on its type (aggregation, traversal, etc.)
+- **Query Health**: p50/p95 latency by tool (`find_nodes`, `traverse`, `explore`, `aggregate`), memory spikes, and rows/bytes read per query.
 - MCP Tools latency (p50, p95, p99), usage and success rate
 
 **Shared Infrastructure Metrics:**
@@ -51,7 +61,7 @@ The Knowledge Graph will expose a Prometheus `/metrics` endpoint which allows fo
 - Disk and Memory usage per container
 - Network traffic between services
 
-These metrics are collected by our central Prometheus infrastructure, stored in Grafana Mimir, and are used to populate Grafana dashboards, providing visualizations and insights into the services' behavior.
+These metrics are collected by our central Prometheus infrastructure, stored in Grafana Mimir, and are used to populate Grafana dashboards. We will also maintain specific dashboards for our database layer (e.g., ClickHouse queries, merges, background tasks).
 
 ### Logging
 
@@ -117,3 +127,45 @@ In a Kubernetes environment observability is highly automated:
 - **Metrics**: The Prometheus Operator will automatically discover and scrape the metrics endpoints of the Knowledge Graph services. Cluster exporters (e.g., cAdvisor, kube-state-metrics, node_exporter) should provide CPU, memory, and disk utilization metrics.
 - **Logging**: Logs written to `stdout` and `stderr` by the service containers will be automatically collected by the cluster's logging agent (e.g., Fluentd, Vector) and shipped to a central log aggregator.
 - **Health Checks**: Kubernetes will use the liveness and readiness probes to manage pod health, automatically restarting unhealthy pods and managing traffic during deployments.
+
+## Ownership, On-call & Escalation
+
+Clear ownership and on-call responsibilities are crucial for maintaining service health.
+
+### Service/Component Ownership
+
+- **Siphon & NATS (development/bug fixes)**: Analytics stage (primarily Platform Insights), with collaboration from the Knowledge Graph team.
+- **GKG Service (Indexer + API/MCP)**: Knowledge Graph team.
+
+### On-call
+
+- **Tier 1**: Production Engineering SRE (existing on-call rotation).
+- **Tier 2**: Analytics / Platform Insights.
+- **Knowledge Graph Services**: A dedicated on-call plan for the Knowledge Graph team will be established. During the initial launch phase, the Knowledge Graph team can help provide active monitoring of the service.
+
+### Long-term Stewardship
+
+Future ownership will be evaluated, for example, NATS may move under the Durability team, while Siphon is likely to remain with Data Engineering (Analytics).
+
+## Runbooks
+
+This section outlines initial runbook procedures for operating the Knowledge Graph on GitLab.com. These will be expanded and adapted for self-managed instances based on our operational experience.
+
+### Siphon
+
+- **Monitoring**: Regularly verify replication slots and monitor producer throughput and lag.
+- **Snapshots**: Be aware that snapshots can temporarily inflate JetStream storage. Plan for sufficient headroom per table and use work-queue/limits retention settings during bulk loads.
+
+### NATS JetStream
+
+- **Stream Policies**: Enforce `LimitsPolicy` (size, age, and message caps) on streams.
+- **Alerting**: Configure alerts to trigger at 70%, 85%, and 95% of usage limits.
+
+### Database (ClickHouse)
+
+- **Ingestion**: Monitor background merge operations, as this is where data deduplication occurs.
+- **ETL and Graph Ingestion**: Establish a clear set of metrics for these processes.
+- **Workload Isolation**: Run GKG queries on a separate Warehouse to isolate them from ingestion workloads. Pin agent reads to read-only compute nodes.
+- **Query Safety**:
+    - **Limits**: Set per-user quotas for `max_memory_usage`, `max_rows_to_read`, `max_bytes_to_read`, and timeouts on the GKG role.
+    - **Join & Scan Budgets**: Enforce linting rules in the query planner to block unbounded joins, text-search filters in aggregates, or multi-hop traversals (>3) unless pre-materialized.
