@@ -2,24 +2,25 @@
 title: "Selling GitLab Professional Services"
 ---
 
-You can also [watch the sales enablement session](/handbook/customer-success/professional-services-engineering/sales-enablement) about how to sell services.
+You can also [read up on the sales enablement page](/handbook/customer-success/professional-services-engineering/sales-enablement) about how to sell services.
 
 ## A Note on Partner Professional Services
 
-Please remember to follow the [Rules of Engagement for Selling Professional Services](/handbook/sales/selling-professional-services) with the following highlights:
+Please remember the following:
 
 - Always start by finding out if your customer/prospect has a qualified and preferred professional services partner and start by engaging with that partner to explore a solution for your customer/prospect
-- **SMB** clients are welcome to purchase [SKU offerings](https://about.gitlab.com/services/catalog/). Please route all custom **SMB** needs through professional services Channel Partners as outlined in the [ROE](/handbook/sales/selling-professional-services). Please see additional detail in the FAQ below.
+- **SMB** clients are welcome to purchase [SKU offerings](https://about.gitlab.com/services/catalog/). Please route all custom **SMB** needs through professional services Channel Partner.
 - Remember to update the SFDC Professional Services Opportunity to **"closed lost"** if for any reason after you have created a GitLab Professional Services Opportunity in SFDC the work is transitioned to being sold and delivered by a partner.  Then make sure that any Services Attach Registration that the partner registers for that work is attached to the relevant Licensing Opportunity in SFDC.  Please work with the Channel Account Manager for the partner (found in SFDC account for the partner) if you have any questions about this process.
 
 ## Workflow for GitLab selling Professional Services
 
-There are 4 main steps for selling GitLab Professional Services:
+There are 5 main steps for selling GitLab Professional Services:
 
 1. Identify the right services needed.
 1. Create the GitLab Professional Services opportunity in SFDC (for non-SKUs).
-1. Generate the SOW / Service Description Docs
-1. Close the opportunity
+1. Upload the finalized the Statement of Work.
+1. Ensure the Zuora quotes align with the finalized SOW.
+1. Close the opportunity.
 
 ```mermaid
 graph LR;
@@ -33,15 +34,23 @@ graph LR;
 
 ### Step 1: Identify the right service
 
-The SAE/ISR can find the general services the PS team offers on the [full catalog](https://about.gitlab.com/professional-services/catalog/). The SAE/ISR can pull the SA/CSM in for help selecting services needed based on customer requirements.
+The SAE/ISR can find the general services the PS team offers on the [full catalog](https://about.gitlab.com/professional-services/catalog/). The SAE/ISR can pull the SA/CSM in for help selecting services needed based on customer requirements, but should **definitely involve a PS Engagement Manager** as early as possible in the deal cycle.
 
 ### Step 2: Create the opportunity in SFDC
 
-The SAE/ISR [creates a Professional Services Only opportunity](/handbook/sales/field-operations/gtm-resources/).
+If the account team (SAE/ISR/SA/CSM) determines that the customer requires additional services outside of the SKUs listed in the [full catalog](https://about.gitlab.com/services/catalog/), they should initiate the creation of a PS epic and associated scoping issue by using the `Create Services Opportunity` button from a standard parent license or subscription opportunity to create a child PS Opportunity. This will add an issue to [your assigned PS Engagement Manager's](https://docs.google.com/document/d/1bdVOf3jL6aJF79qRMFLQsmMxIgQh5ZQ-WiLuNgsWB08/edit?tab=t.0#heading=h.qzgxpwqxme5) queue to follow up with you on next steps. Check out the [detailed steps below](#custom-scoped-services-detailed-workflow) for custom-scoped engagements for more details. The SAE/ISR [creates a Professional Services Only opportunity](/handbook/sales/field-operations/gtm-resources/).
 
-### Standard Services Only
+For standard PS SKUs, a child PS Opportunity does not need to be created. Those can be added onto the quote of a standard license opp.
 
-If the customer only needs standard services from the service catalog, the SAE/ISR can generate the quote from within the newly created SFDC PS opportunity by:
+### Step 3: Create and add the SOW
+
+For standard SKUs, using the standard license parent opportunity, the Order Form is generated directly from SFDC via the quote object. Upload the signed version of this document when you receive it from the customer.
+
+For custom scoped SOWs, once you receive the SOW from your assigned Engagement Manager and have gotten it back from the customer with signature, attach it to the SOW doc to the SFDC P Schild opportunity.
+
+### Step 4: Instructions for creating a Professional Services Quote
+
+If the customer only needs standard services (SKUs) from the service catalog, the SAE/ISR can generate the quote from within the newly created SFDC PS opportunity by:
 
 1. Click `New Quote`.
 1. Choose the proper billing account. In the _Quote Type_ section Select `New Subscription`. Click `Next`.
@@ -51,19 +60,9 @@ If the customer only needs standard services from the service catalog, the SAE/I
 
 After following the above process steps, click `Generate PDF` to obtain an Order Form to share with the customer for signature.  The AE should meet with the customer to review the service deliverables, duration, and pricing and should confirm no customizations are needed. Again, they can pull in the EM for assistance if needed.
 
-### Custom-Scoped Services
+For Custom SOWs, the `Custom Service Package - Fixed Fee` option should be selected to reflect the Fixed Fee portion(s) of the SOW and the `Custom Service Package - Hourly Consulting` should be selected to reflect the T&M portions of the SOW. 
 
-If the account team (SAE/ISR/SA/CSM) determines that the customer requires additional services outside of those listed in the [full catalog](https://about.gitlab.com/services/catalog/), they should initiate the creation of a PS epic and associated scoping issue by using the `Create Services Opportunity` button from a standard parent license or subscription opportunity to create a child PS Opportunity. This will add an issue to [your assigned PS Engagement Manager's](https://docs.google.com/document/d/1bdVOf3jL6aJF79qRMFLQsmMxIgQh5ZQ-WiLuNgsWB08/edit?tab=t.0#heading=h.qzgxpwqxme5) queue to follow up with you on next steps. Check out the [detailed steps below](#custom-scoped-services-detailed-workflow) for custom-scoped engagements for more details.
-
-### Instructions for creating a Professional Services Quote
-
-Deal Desk with require a quote for either Service option above.  How to create a quote can be found [here](/handbook/sales/field-operations/sales-operations/deal-desk/#professional-services-quote).
-
-### Step 3: Create and add the SOW
-
-For standard SKUs, the Order Form is generated directly from SFDC via the quote object [here](/handbook/sales/field-operations/sales-operations/deal-desk/#professional-services-quote). Upload the signed version of this document when you receive it from the customer.
-
-For custom scoped SOWs, once you receive the SOW from your assigned Engagement Manager and have gotten it back from the customer with signature, attach it to the SOW doc to the SFDC PS opportunity.
+Deal Desk will require a quote for either Service option above.  More details about how to create a quote can be found [here](/handbook/sales/field-operations/sales-operations/deal-desk/#professional-services-quote#a--add-on-quote-creation).
 
 ### Step 4: Close the opportunity
 
