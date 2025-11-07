@@ -2,7 +2,6 @@
 title: "GitLab Product Documentation Localization"
 description: Overview of how GitLab's documentation localization infrastructure enables docs.gitlab.com to be available in multiple languages through AI-powered translation and automated workflows.
 ---
-# GitLab Product Documentation Localization Overview
 
 ## Table of contents
 
@@ -30,7 +29,8 @@ description: Overview of how GitLab's documentation localization infrastructure 
 - [Known Limitations and Future Work](#known-limitations-and-future-work)
 
 ## Overview
-The GitLab Localization team has built an enterprise-grade, AI-powered localization infrastructure that enables [docs.gitlab.com](http://docs.gitlab.com) to be available in multiple languages. We are launching with Japanese (ja-JP) support, with all product documentation content translated and accessible via a language toggle in the top navigation bar or via direct link [docs.gitlab.com/ja-jp](http://docs.gitlab.com/ja-jp).
+
+The GitLab Localization team has built an enterprise-grade, AI-powered localization infrastructure that enables [docs.gitlab.com](http://docs.gitlab.com) to be available in multiple languages. We are launching with Japanese (ja-JP) support, with all product documentation content translated and accessible on a language toggle in the top navigation bar or through this link [docs.gitlab.com/ja-jp](http://docs.gitlab.com/ja-jp).
 
 This documentation provides a comprehensive overview of the technical architecture, workflows, tooling, and processes that power GitLab's multilingual documentation site.
 
@@ -43,7 +43,9 @@ The Localization team owns the localization and internationalization infrastruct
 - Coordination with linguists and reviewers
 
 ### Key terms for localized documentation
+
 To understand the localization infrastructure, familiarize yourself with these key terms:
+
 | Term | Definition |
 |------|------------|
 | Source language | The language that a translation originates from. For docs it's always English. |
@@ -56,6 +58,7 @@ To understand the localization infrastructure, familiarize yourself with these k
 ### Translation scope and exclusions
 
 #### What gets translated
+
 All content available on docs.gitlab.com is translated, including:
 
 - Product documentation across all five GitLab documentation repositories:
@@ -69,16 +72,20 @@ All content available on docs.gitlab.com is translated, including:
 #### Content excluded from translation
 
 ##### Contribute section
+
 The content under the "Contribute" section ([https://docs.gitlab.com/development/](https://docs.gitlab.com/development/)) is not translated and it's available in English on the localized site. This section serves as internal engineering documentation primarily for GitLab engineers. It contains code guidelines and contribution information rather than product documentation. The Technical Writing team only ensures linting compliance for this section but doesn't manage the content.
 
 ##### Visual Assets
+
 - Images: Not localized in the initial launch
 - Diagrams: Not localized in the initial launch
 
 ##### Previous versions of docs.gitlab.com site
+
 Initially, the localized tech docs site will feature only the latest documentation version. The rollout of additional localized versions will require separate scoping and engineering work, following the same versioning cutoff policy applied to the English site. [Epic work here](https://gitlab.com/groups/gitlab-com/localization/-/epics/21).
 
 ## Forked localization architecture
+
 To create a safe testing environment for localization work without affecting production or sending notifications to large groups, we established a forked repository structure.
 
 The forked architecture consists of both [Prod](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) and [Test](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/test) fork(s). The test forks were created for initial testing of localization workflows, experimenting with new features, and validating tooling changes. It's monitored by the "Argo GitLab Clone" integration.
@@ -86,6 +93,7 @@ The forked architecture consists of both [Prod](https://gitlab.com/gitlab-com/lo
 The Prod fork receives Translation MRs directly from Argo, conducting actual translation work. This one is monitored by the "Argo GitLab Production" integration.
 
 ### Argo-GitLab Integration
+
 **Argo** is our centralized localization request management system. It serves as the orchestration layer between GitLab repositories and the translation workflow. It creates and manages translation requests, pulls source files from forked production repositories, packages files for translation workflows, tracks status of each file through the translation lifecycle. [Argo-GitLab project link](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration).
 
 Integration points:
@@ -95,6 +103,7 @@ Integration points:
 - Dashboard: Provides real-time visibility into translation status
 
 #### `argo_translation.yml` configuration file
+
 The [`argo_translation.yml` configuration file](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/blob/main/doc/en-US/argo_translation_yaml.md) is added at the root of every Project containing translatable files. It's configured to translate the English contents of the doc directory and place their translations in the doc-locale directory.
 
 Here's the epic for its implementation: [https://gitlab.com/groups/gitlab-com/localization/-/epics/111](https://gitlab.com/groups/gitlab-com/localization/-/epics/111)
@@ -102,6 +111,7 @@ Here's the epic for its implementation: [https://gitlab.com/groups/gitlab-com/lo
 [What is argo_translation.yml and its configurability and ownership](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/159#top) issue.
 
 #### Branch Strategy
+
 - `main-translation` branch: Special branch on production forks where translations are first merged
 - From `main-translation`, upstream MRs are created targeting main/master branches in production repositories
 - This isolation prevents incomplete translations from affecting production while enabling parallel work. It also allows for more freedom of experimentation and quick turnaround.
@@ -109,9 +119,11 @@ Here's the epic for its implementation: [https://gitlab.com/groups/gitlab-com/lo
 Related issue: [https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/112](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/112)
 
 ### Translation MRs
+
 A [Translation MR](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/blob/main/doc/en-US/merge_requests.md) only carries translated files. These translations are based off of a source commit of the corresponding EN file they're translated from. [This epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/114) contains all the work pre-launch in regards to this localization feature.
 
 #### Translation MR labels
+
 The following table contains a list of the labels that are either automatically added to a Translation MR by our Argo-GitLab integration or manually by the Localization team.
 
 | Label | Usage |
@@ -119,7 +131,7 @@ The following table contains a list of the labels that are either automatically 
 | [~"translation-MR-status:: AI complete"](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=translationMR-status%3A%3AAI%20Complete&first_page_size=20) | Label added by Argo to indicate that all AI Translations have been committed to this MR, or previous Translation MRs. |
 | [~"translation-MR-status:: in progress"](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=translationMR-status%3A%3AIn%20Progress&first_page_size=20) | Label added by Argo to indicate that there are still files undergoing translation, and will be committed to this MR when translations are done. |
 | [~translation-MR-status:: complete"](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=translationMR-status%3A%3AComplete&first_page_size=20) | Label added by Argo to indicate that all linguistic reviewed files carried out by linguists have been committed to this MR, or previous Translation MRs. |
-| [~"gitlab-translation-service"](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=gitlab-translation-service&first_page_size=20) | Label added by Argo to indicate changes generated automatically by the [GitLab Translation Service](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/gitlab_translation_service/). |
+| [~"gitlab-translation-service"](https://gitlab.com/groups/gitlab-com/localization/-/merge_requests/?sort=updated_desc&state=opened&label_name%5B%5D=gitlab-translation-service&first_page_size=20) | Label added by Argo to indicate changes generated automatically by the [GitLab Translation Service](handbook/engineering/architecture/design-documents/gitlab_translation_service/). |
 | [~"L10n-target-update:: New"](https://gitlab.com/groups/gitlab-com/-/merge_requests/?sort=updated_desc&state=merged&label_name%5B%5D=L10n-target-update%3A%3A%20New&first_page_size=20) | To indicate that an edit to a localized file has been made outside of the localization workflow. |
 | [~"L10n-target-update: Applied in TMS"](https://gitlab.com/groups/gitlab-com/-/merge_requests/?sort=updated_desc&state=merged&label_name%5B%5D=L10n-target-update%3A%3A%20Applied&first_page_size=20) | Label to be used when an edit to a localized file on GitLab is now accounted for in the localization workflow. |
 | [~"translation-upstream:: pending"](https://gitlab.com/groups/gitlab-com/localization/tech-docs-forked-projects/prod/-/merge_requests/?label_name%5B%5D=translation-upstream%3A%3A%20pending) | Label added by Argo on the localization fork to indicate that the translated files in that MR are not part of any upstream MR targeting master or main yet. |
@@ -187,7 +199,7 @@ graph TD
     
     H --> L{Human-Reviewed File<br/>Complete on Phrase?}
     K --> L
-    L -->|Yes| M[Step 8: Human-Reviewed File<br/>Sent from Phrase to GitLab via Argo]
+    L -->|Yes| M[Step 8: Human-Reviewed File<br/>Sent from Phrase to GitLab through Argo]
     M --> N[Human-Reviewed Translation MR<br/>Created on Fork]
     N --> O[Step 9: Translation MR<br/>Merged on Fork]
     O --> P[Human-Reviewed File added to<br/>Upstream MR targeting main/master]
@@ -206,7 +218,7 @@ graph TD
 
 ### AI Translation Generation
 
-To deliver efficient, scalable translations that maintain the technical precision required for GitLab's product documentation, we developed an AI-powered system that integrates Phrase TMS with Google's Vertex AI Gemini model. The workflow authenticates with both platforms, downloads MXLIFF files from Phrase TMS projects, and routes segments through either full translation or post-editing based on translation memory match scores. The system then applies automated quality fixes before uploading completed translations back to Phrase TMS. Translation quality is enhanced through prompt enrichment with style guides, original file context, UI label translations, and terminology extracted via [spaCy NLP](https://spacy.io/).
+To deliver efficient, scalable translations that maintain the technical precision required for GitLab's product documentation, we developed an AI-powered system that integrates Phrase TMS with Google's Vertex AI Gemini model. The workflow authenticates with both platforms, downloads MXLIFF files from Phrase TMS projects, and routes segments through either full translation or post-editing based on translation memory match scores. The system then applies automated quality fixes before uploading completed translations back to Phrase TMS. Translation quality is enhanced through prompt enrichment with style guides, original file context, UI label translations, and terminology extracted with [spaCy NLP](https://spacy.io/).
 
 Built in Python, the translation script features sophisticated tag handling that preserves XLIFF structure through up to 5 iterative correction cycles, ensuring XLIFF 1.2 standards compliance even when tags are missing or corrupted. The system processes content in batches of 500 segments by default, leverages parallel processing for optimal performance, and includes retry logic to gracefully handle API rate limits and errors.
 
@@ -228,8 +240,11 @@ Argos Multilingual's solutions team developed comprehensive parser configuration
 - GitHub-flavored markdown formatting
 
 [More information can be found in this epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/93).
+
 #### Docs Markdown filter
+
 All standard markdown files, except https://gitlab.com/gitlab-org/gitlab/-/blob/master/doc/user/markdown.md. Key settings enabled for this filter:
+
 - Flavor: GitHub Flavored Markdown is the closest variant of markdown supported by Phrase TMS
 - Preserve whitespaces: Disabled, otherwise Phrase is going to try to replicate the structure of the English markdown file (including line breaks), leading to sentences being split in the middle.
 - Process YAML header: This setting enables processing YAML headers in markdown files.
@@ -271,7 +286,7 @@ Key settings:
 
 After the AI translations are uploaded to Phrase TMS, we run [our custom Tech Docs MR QA checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) (currently checks only Markdown files) which produces a list of errors that human linguists go through and fix. The second set QA checks are happening directly in Phrase TMS, thanks to its [list of QA checks](https://support.phrase.com/hc/en-us/articles/5709703799324-Quality-Assurance-QA-TMS#list-of-qa-checks-0-4). The issues listed by our Tech Docs MR QA checker and the Phrase TMS QA are fixed before the QA-ed Markdown file gets pushed into fork as part of AI Translation MR. These custom checks were built out of this [investigation in this issue](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/372#note_2861022087).
 
-When the translation file is parsed via Phrase TMS, it splits the translatable contents of source files into segments. The QA inside Phrase TMS can be performed only on the segment-level, this means we can't take advantage of segments before or after a specific segment to perform some specific checks.
+When the translation file is parsed through Phrase TMS, it splits the translatable contents of source files into segments. The QA inside Phrase TMS can be performed only on the segment-level, this means we can't take advantage of segments before or after a specific segment to perform some specific checks.
 
 That's why we created our custom Tech Docs MR QA checker. This QA checker digests the whole source and target Markdown files and performs [all of these checks](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker#tech-docs-mr-qa-checker), some of them are not implementable using Phrase TMS QA.
 
@@ -293,6 +308,7 @@ For each request, Argo exports the selected files from a localization fork at a 
 The Translation MRs are reviewed by automated quality checks and merged by the Localization Team on the localization fork. The team then creates upstream MRs to integrate the latest translations into the upstream repository. Finally, the Technical Writing team reviews these upstream MRs and merges them into the master branch.
 
 Argo is designed to function as a command center for localization requests. It tracks translation status and progress throughout the workflow, providing pertinent information such as links to the source commit and Translation MRs within a request. Additionally, Argo retains copies of all exported source and translated files and records the execution time and responses of all automated steps in each request for record-keeping and troubleshooting. Finally, Argo offers a GitLab-issues-like feature called Comments, enabling all users involved in a request to communicate directly within the system.
+
 ## Tech Docs internationalization (i18n) architecture
 
 ### Locale folder structure
@@ -351,8 +367,8 @@ When users access Japanese URLs, they're automatically redirected to the target 
 
 When a redirect exists in `/doc/old_path/` pointing to `/new_path/`:
 
-* Japanese users accessing `/doc-locale/ja-jp/old_path/` will be redirected to `/doc-locale/ja-jp/new_path/`
-* They'll see translated content if it exists, or English fallback if it doesn't
+- Japanese users accessing `/doc-locale/ja-jp/old_path/` will be redirected to `/doc-locale/ja-jp/new_path/`
+- They'll see translated content if it exists, or English fallback if it doesn't
 
 #### Testing redirects in QA Environment
 
@@ -454,6 +470,6 @@ The issue has been partially resolved for GitLab's product interface through [MR
 
 ### Offline help pages
 
-The GitLab application has a page that can be accessed via /help ([https://gitlab.com/help](https://gitlab.com/help) for example). In a default GitLab installation, the links on the /help page will redirect the user to [GitLab Docs](https://docs.gitlab.com). But an installation can be configured to render the /help pages within the GitLab application, allowing them to be read offline.
+The GitLab application has a page that can be accessed on /help ([https://gitlab.com/help](https://gitlab.com/help) for example). In a default GitLab installation, the links on the /help page will redirect the user to [GitLab Docs](https://docs.gitlab.com). But an installation can be configured to render the /help pages within the GitLab application, allowing them to be read offline.
 
 For this initial localized tech docs site launch, the [/help pages will remain unchanged](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5), so there are [no modifications to code or functionality](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5#note_2461165933). Non-English users accessing /help will see a partially translated interface, but documentation content will display in English. Any clicks on documentation links will redirect users to the English docs at [docs.gitlab.com](http://docs.gitlab.com).
