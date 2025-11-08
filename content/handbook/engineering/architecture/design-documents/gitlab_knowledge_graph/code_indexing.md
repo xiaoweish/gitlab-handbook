@@ -96,8 +96,8 @@ graph LR
 
 * `IndexingExecutor` registers the workspace, lists projects, and selects the right file source.
 * Files are read asynchronously with size and UTF-8 checks. Skipped files keep the run moving while leaving an audit trail.
-    * Locally, the files are read from the filesystem using [Gitalisk](https://gitlab.com/gitlab-org/rust/gitalisk).
-    * Server-side, the files are read from Git using [Gitaly](https://gitlab.com/gitlab-org/gitaly).
+  * Locally, the files are read from the filesystem using [Gitalisk](https://gitlab.com/gitlab-org/rust/gitalisk).
+  * Server-side, the files are read from Git using [Gitaly](https://gitlab.com/gitlab-org/gitaly).
 * Progress logging reports processed/skipped/error counts roughly every 10 % so operators can see large runs advance.
 
 ### Transform (Call Graph Construction)
@@ -149,15 +149,20 @@ The code indexer service runs on the server and is responsible for indexing remo
 ## Siphon
 
 ### Event Streaming
+
 Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like `gkg_siphon_stream.events` and `gkg_siphon_stream.push_event_payloads`.
 
 ### Event Processing
+
 The indexing service subscribes to these NATS subjects and correlate events across tables:
-- **Events table**: Contains `event_id`, `project_id`, `author_id` and push action.
-- **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
+
+* **Events table**: Contains `event_id`, `project_id`, `author_id` and push action.
+* **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
 
 ### Indexing Trigger
+
 When a branch push is detected:
+
 1. **Validate**: Confirm it's a branch push (not tag) with action "pushed".
 2. **Coordinate**: Coordinates the indexing with NATS KV store of the project branch.
 
@@ -166,6 +171,7 @@ When a branch push is detected:
 NATS KV provides distributed coordination to prevent multiple indexer workers from simultaneously processing the same repository branch. The system uses atomic operations and TTL-based expiration to ensure safe, scalable multi-worker indexing.
 
 ### Lock Buckets
+
 * **LOCK_BUCKET**: Active locks with worker ownership
 * **PENDING_BUCKET**: Job queue for branches awaiting indexing
 * **STATE_BUCKET**: Completion state tracking
@@ -173,6 +179,7 @@ NATS KV provides distributed coordination to prevent multiple indexer workers fr
 * **NAMESPACE_GRAPH_BUCKET**: Global state management
 
 ### Lock Mechanism
+
 Each lock contains project ID, branch name, worker ID, acquisition timestamp, and a TTL (30 minutes by default). Locks use NATS revision numbers for optimistic concurrency control. Only the lock owner with the correct revision can release it.
 
 ### Coordination Workflow

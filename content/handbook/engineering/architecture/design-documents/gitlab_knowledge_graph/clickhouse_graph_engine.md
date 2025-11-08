@@ -74,7 +74,3 @@ The indexer writes denormalized, typed node and edge tables in ClickHouse. For r
 
 - graphhouse experiments and benchmarks (multi‑table schema, adjacency ordering, recursive CTEs)
 - ClickGraph engine (Cypher → ClickHouse SQL, recursive CTEs, path functions, Bolt/HTTP front ends)
-
-
-
-

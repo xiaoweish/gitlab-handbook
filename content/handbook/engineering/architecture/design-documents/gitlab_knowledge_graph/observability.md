@@ -167,5 +167,5 @@ This section outlines initial runbook procedures for operating the Knowledge Gra
 - **ETL and Graph Ingestion**: Establish a clear set of metrics for these processes.
 - **Workload Isolation**: Run GKG queries on a separate Warehouse to isolate them from ingestion workloads. Pin agent reads to read-only compute nodes.
 - **Query Safety**:
-    - **Limits**: Set per-user quotas for `max_memory_usage`, `max_rows_to_read`, `max_bytes_to_read`, and timeouts on the GKG role.
-    - **Join & Scan Budgets**: Enforce linting rules in the query planner to block unbounded joins, text-search filters in aggregates, or multi-hop traversals (>3) unless pre-materialized.
+  - **Limits**: Set per-user quotas for `max_memory_usage`, `max_rows_to_read`, `max_bytes_to_read`, and timeouts on the GKG role.
+  - **Join & Scan Budgets**: Enforce linting rules in the query planner to block unbounded joins, text-search filters in aggregates, or multi-hop traversals (>3) unless pre-materialized.
