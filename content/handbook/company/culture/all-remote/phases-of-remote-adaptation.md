@@ -7,7 +7,7 @@ twitter_site: "@gitlab"
 twitter_creator: "@gitlab"
 ---
 
-As teams grapple with [transitioning](transition/) from a colocated environment to a remote one, it's common to see differing levels of [adaptability](remote-work-emergency-plan/). For some, the transition is fairly smooth, as a [remote-first infrastructure](how-to-work-remote-first/) was already established. For others, the shift is thoroughly disruptive.
+As teams grapple with [transitioning](/handbook/company/culture/all-remote/) from a colocated environment to a remote one, it's common to see differing levels of [adaptability](remote-work-emergency-plan/). For some, the transition is fairly smooth, as a [remote-first infrastructure](/handbook/company/culture/all-remote/) was already established. For others, the shift is thoroughly disruptive.
 
 The amount of disruption is generally tied to two maturity factors: [culture](building-culture/) and tools.
 
@@ -92,17 +92,17 @@ Maximally efficient remote environments will do as little *work* as possible syn
 Synchronous actions aren't seen as bad or necessarily inferior, they simply are not the default. Instead, team members in a Phase 3 environment will do the following:
 
 - Hatch an idea or ask for input in an issue tracker rather than a chat tool, meeting, email, or other private forum where information is immediately siloed and fragmented.
-- Work [handbook-first](handbook-first/), thereby documenting protocols, updates, solutions, or guidance in a single source of truth *first*. Only after documentation occurs should dissemination occur, creating a culture where [answering with a link](self-service/#answer-with-a-link) is expected.
+- Work [handbook-first](handbook-first/), thereby documenting protocols, updates, solutions, or guidance in a single source of truth *first*. Only after documentation occurs should dissemination occur, creating a culture where [answering with a link](/handbook/company/culture/all-remote/) is expected.
 - Instead of simply having stacks of unsorted issues, you categorize in a systematic way using roadmaps and milestones.
-- Expire your chat (Slack or Teams) messages [after 90 days](how-to-work-remote-first/#expire-your-slack-or-teams-messages-after-90-days), creating a forcing function to only use Slack for informal communication, thereby creating a saner and [healthier](mental-health/) atmosphere.
+- Expire your chat (Slack or Teams) messages [after 90 days](/handbook/company/culture/all-remote/), creating a forcing function to only use Slack for informal communication, thereby creating a saner and [healthier](mental-health/) atmosphere.
 
-Learn more in GitLab's guide to using [forcing functions to work remote-first](how-to-work-remote-first/).
+Learn more in GitLab's guide to using [forcing functions to work remote-first](/handbook/company/culture/all-remote/).
 
 {{< youtube "CZ4nBzxPjNc?start=329" >}}
 
 *In the [GitLab Unfiltered](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq7QUX-Ux5fOunQotqJbECc) video above, GitLab's Head of Remote discusses the topic of reenvisioning Slack's potential as an informal communication tool, and forcing functions to create a more asynchronous work environment. A portion of the discussion is transcribed below.*
 
-> We [expire](how-to-work-remote-first/#expire-your-slack-or-teams-messages-after-90-days) all of our Slack messages after 90 days. So, nothing on Slack can be queried after 90 days. This serves as a [forcing function](how-to-work-remote-first/) for all work to begin where it needs to end up, which is in GitLab.
+> We [expire](/handbook/company/culture/all-remote/) all of our Slack messages after 90 days. So, nothing on Slack can be queried after 90 days. This serves as a [forcing function](/handbook/company/culture/all-remote/) for all work to begin where it needs to end up, which is in GitLab.
 >
 > Everyone understands that if you were to start a project in Slack, it wouldn't work out well for you, as you won't be able to search for any context or prior conversation after 90 days.
 >
@@ -112,11 +112,11 @@ Learn more in GitLab's guide to using [forcing functions to work remote-first](h
 
 ### Using GitLab for remote collaboration
 
-Leadership can create a more humane atmosphere by leaning on a tool (or tools) that enable asynchronous workflows, thereby [reducing meetings](meetings/) and creating more time for focused, deep work. [GitLab uses GitLab](gitlab-for-remote/) to accomplish this.
+Leadership can create a more humane atmosphere by leaning on a tool (or tools) that enable asynchronous workflows, thereby [reducing meetings](meetings/) and creating more time for focused, deep work. [GitLab uses GitLab](/handbook/company/culture/all-remote/) to accomplish this.
 
 GitLab is a collaboration tool designed to help people work better together whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 ## Phase 4: Intentionality
 
@@ -153,7 +153,7 @@ An organization's ability to transition quickly from Phase 1 to Phase 3 is depen
 - Do team members have a preexisting understanding of [digital communication tools](/handbook/communication/)?
 - Do team members have preexisting methods of accessing sensitive information (e.g. established VPN protocols)?
 - Does a company's [business operations](/handbook/business-technology) or IT department have preexisting protocols for enabling team members from locales outside of the office?
-- Does a company have preexisting documentation for core company processes ([communication](/handbook/communication/), client service expectations, socializing and relationship building, onboarding, [in-person interactions](in-person/), [expensing](/handbook/finance/spending-company-money/), working hours, [metrics and goals](/handbook/company/kpis/), owners/[DRIs](/handbook/people-group/directly-responsible-individuals/), etc.)
+- Does a company have preexisting documentation for core company processes ([communication](/handbook/communication/), client service expectations, socializing and relationship building, onboarding, [in-person interactions](/handbook/company/culture/all-remote/), [expensing](/handbook/finance/spending-company-money/), working hours, [metrics and goals](/handbook/company/kpis/), owners/[DRIs](/handbook/people-group/directly-responsible-individuals/), etc.)
 
 ## Contribute your lessons
 

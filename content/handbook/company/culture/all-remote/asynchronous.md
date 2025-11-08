@@ -28,13 +28,13 @@ We love [Preston W.'s](https://twitter.com/PrestonWick) explanation from the [Re
 
 In an asynchronous company, team members are given [agency](/handbook/values/#give-agency) to move projects forward on a schedule that suits them. At GitLab, we [measure impact not activity](/handbook/values/#measure-impact-not-activity). This means that people are free to achieve results when it best suits them.
 
-If someone is [traveling](people/#travelers) to a new time zone each month, or chooses to spend a beautiful afternoon [with family](people/#worklife-harmony), that's their [prerogative](https://about.gitlab.com/blog/2019/12/10/how-to-build-a-more-productive-remote-team/).
+If someone is [traveling](/handbook/company/culture/all-remote/) to a new time zone each month, or chooses to spend a beautiful afternoon [with family](/handbook/company/culture/all-remote/), that's their [prerogative](https://about.gitlab.com/blog/2019/12/10/how-to-build-a-more-productive-remote-team/).
 
 Unsurprisingly, providing those who are capable of being [managers of one](/handbook/values/#managers-of-one) with this type of autonomy leads to extraordinary [loyalty](remote-benefits/#benefits-for-all-remote-organizations), [retention](/handbook/people-group/people-success-performance-indicators/#executive-summary), and quality of work.
 
 To further optimize this approach, consider adding a "[flexible time off policy](/handbook/people-group/time-off-and-absence/time-off-types/)", which means team members do not need to ask permission to step away from work.
 
-All-remote settings empower team members to [live and work where they're most fulfilled](people/). Increasingly, operating asynchronously is necessary even in colocated companies which have team members on various floors or offices, especially when multiple time zones are involved.
+All-remote settings empower team members to [live and work where they're most fulfilled](/handbook/company/culture/all-remote/). Increasingly, operating asynchronously is necessary even in colocated companies which have team members on various floors or offices, especially when multiple time zones are involved.
 
 *In this [GitLab Unfiltered video](https://youtu.be/cy6WGuzArgY), Emna G., founder and CEO at Veamly, speaks with GitLab's [Darren M.](https://twitter.com/darrenmurph) about the impact of defaulting to asynchronous as it applies to stress, anxiety, mental health, and overall well-being.*
 
@@ -98,9 +98,9 @@ From [their X (Twitter) thread](https://twitter.com/shl/status/12225452124775997
 
 ### 6. Asynchronous work bridges the knowledge gap
 
-Asynchronous companies should implement a [low-context culture](effective-communication/#understanding-low-context-communication). This means that communication is precise and direct. Team members forecast what questions may be asked about a communique and add in as much context as possible in its delivery. By assuming that the recipient is asleep, or perhaps doesn't even work at the company yet, this added context removes ambiguity and decreases the likelihood of misinterpretation.
+Asynchronous companies should implement a [low-context culture](/handbook/company/culture/all-remote/). This means that communication is precise and direct. Team members forecast what questions may be asked about a communique and add in as much context as possible in its delivery. By assuming that the recipient is asleep, or perhaps doesn't even work at the company yet, this added context removes ambiguity and decreases the likelihood of misinterpretation.
 
-This may feel inefficient, as crafting a message may take longer to compose and edit. However, the long-term benefits are remarkable. At GitLab, we have years of documented decisions — such as [this example of availability over velocity](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/30046) — loaded with context. This enables new hires to [self-learn](self-service/) as they sift through archives to discover the context that influenced a given decision.
+This may feel inefficient, as crafting a message may take longer to compose and edit. However, the long-term benefits are remarkable. At GitLab, we have years of documented decisions — such as [this example of availability over velocity](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/30046) — loaded with context. This enables new hires to [self-learn](/handbook/company/culture/all-remote/) as they sift through archives to discover the context that influenced a given decision.
 
 Synchronous organizations often make decisions in a series of meetings, documenting little to nothing along the way, such that those who come into the process mid-stream are constantly wasting cycles on fact-finding missions. Plus, those hired after a significant decision is made cannot understand the context of something that was changed before their arrival, creating cavernous knowledge gaps that eat away at a company's efficiency.
 
@@ -114,7 +114,7 @@ Synchronous organizations often make decisions in a series of meetings, document
 
 As companies scale, people will come and go. By utilizing asynchronous communication, an organization is able to retain knowledge throughout these natural cycles.
 
-For example, the [Git blame history](https://gitlab.com/gitlab-com/content-sites/handbook/blob/main/content/handbook/values/_index.md?blame=1) of GitLab's [Values](/handbook/values/) page shows a complete list of who made what change, and what the context was for each of them. This insight is invaluable, as some contributors no longer work at GitLab. Those seeking information can [find it asynchronously](self-service/) without bothering anyone else, nor do they have to wait for anyone else to wake up or come online.
+For example, the [Git blame history](https://gitlab.com/gitlab-com/content-sites/handbook/blob/main/content/handbook/values/_index.md?blame=1) of GitLab's [Values](/handbook/values/) page shows a complete list of who made what change, and what the context was for each of them. This insight is invaluable, as some contributors no longer work at GitLab. Those seeking information can [find it asynchronously](/handbook/company/culture/all-remote/) without bothering anyone else, nor do they have to wait for anyone else to wake up or come online.
 
 ## Guide to asynchronous communication
 
@@ -155,7 +155,7 @@ GitLab's entire team uses GitLab to collaborate asynchronously on all of our wor
 
 Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 ### When to use asynchronous instead of synchronous communication
 
@@ -203,7 +203,7 @@ This allows colleagues to see the direction you're heading and relieves pressure
 
 ### Celebrate incremental improvements
 
-Asynchronous workflows require a culture where [incremental improvements](/handbook/values/#focus-on-improvement) are celebrated equally, if not more, than massive launches. If leadership casts shame on unfinished or unpolished work, workers will be reluctant to work asynchronously. Rather, they will delay work for the sake of consensus. [Consensus](management/#separating-decision-gathering-from-decision-making) feels good, but can easily mask inefficiency, progress, and innovation.
+Asynchronous workflows require a culture where [incremental improvements](/handbook/values/#focus-on-improvement) are celebrated equally, if not more, than massive launches. If leadership casts shame on unfinished or unpolished work, workers will be reluctant to work asynchronously. Rather, they will delay work for the sake of consensus. [Consensus](/handbook/company/culture/all-remote/) feels good, but can easily mask inefficiency, progress, and innovation.
 
 ### Document accurately
 
@@ -217,7 +217,7 @@ Asynchronous communication works best when there is company-wide alignment on ho
 
 A common frustration in large organizations — regardless of what [stage of remote](stages/) they're in — is the chaotic splintering of communication. Projects frequently end up strewn across email, chat, text messages, unrecorded meetings, design tools, Google Docs, and more. It's best to choose a single system for communicating project progress.
 
-At GitLab ([the company](/handbook/company/)), that destination is GitLab ([the product](https://about.gitlab.com/stages-devops-lifecycle/)). Any side conversation that occurs in a meeting is [documented](/handbook/communication/#internal-communication) in an agenda, and the useful elements are [contextualized](effective-communication/) and ported to relevant GitLab issues and/or merge requests. The same goes for side conversations that happen in Slack or email. Relevant portions are ported over into GitLab (the product), which is the [single source of truth](/handbook/values/#single-source-of-truth) for any ongoing work.
+At GitLab ([the company](/handbook/company/)), that destination is GitLab ([the product](https://about.gitlab.com/stages-devops-lifecycle/)). Any side conversation that occurs in a meeting is [documented](/handbook/communication/#internal-communication) in an agenda, and the useful elements are [contextualized](/handbook/company/culture/all-remote/) and ported to relevant GitLab issues and/or merge requests. The same goes for side conversations that happen in Slack or email. Relevant portions are ported over into GitLab (the product), which is the [single source of truth](/handbook/values/#single-source-of-truth) for any ongoing work.
 
 **If it's not in a GitLab epic, issue, or merge request, it doesn't exist**. This [mentality](/handbook/communication/#start-with-a-merge-request) is essential to reaping the benefits of asynchronous communication.
 
@@ -264,7 +264,7 @@ Slack refers to this as `Mark all messages as read`, which is easily toggled by 
 
 Create a rudimentary README that clarifies how you work. Ideally, it's working from a GitLab Issue board, tagging system, or To-Do list which can be understood and used company-wide. You can then post the link to your README in your Slack profile, pointing others to it. Showing others how to deliberately choose asynchronous over synchronous is vital to reinforcing our operating principle of [Bias towards asynchronous communication](/handbook/values/#bias-towards-asynchronous-communication).
 
-This is an extension of another remote-first forcing function: [Always answer with a link](self-service/#answer-with-a-link).
+This is an extension of another remote-first forcing function: [Always answer with a link](/handbook/company/culture/all-remote/).
 
 ### Communicating your async work days
 
@@ -284,7 +284,7 @@ Thus, it's important to leverage Slack statuses to broadcast information on your
 
 ### Remind people that async is more inclusive
 
-While GitLab's approach to [self-service and self-learning](self-service/) is reinforced during onboarding, continual reinforcement may be necessary. It is acceptable to ask someone if they are exercising a bias towards asynchronous communication, regardless of their position on the org chart.
+While GitLab's approach to [self-service and self-learning](/handbook/company/culture/all-remote/) is reinforced during onboarding, continual reinforcement may be necessary. It is acceptable to ask someone if they are exercising a bias towards asynchronous communication, regardless of their position on the org chart.
 
 Just as we would hope that all GitLab team members would be quick to ask if something is inclusive, it's important to remember that asynchronous communications *is* [another way](/handbook/values/#bias-towards-asynchronous-communication) for GitLab to be more inclusive.
 
@@ -365,7 +365,7 @@ Meeting attendance becomes optional when each team member has access to an [agen
 
 The person who called the meeting is responsible for contextualizing the outcomes and porting relevant snippets to relevant GitLab issues and/or merge requests.
 
-The organizer is responsible for informing the entire company, via post-meeting documentation, of the outcomes should team members [go searching](self-service/). That's a big responsibility, which keeps the quantity of meetings in check and acts as a filter for whether or not a meeting is truly necessary.
+The organizer is responsible for informing the entire company, via post-meeting documentation, of the outcomes should team members [go searching](/handbook/company/culture/all-remote/). That's a big responsibility, which keeps the quantity of meetings in check and acts as a filter for whether or not a meeting is truly necessary.
 
 ### Set KPI targets to track improvements due to asynchronous work
 
@@ -497,7 +497,7 @@ If the team decides to go ahead with a meeting you can't make, consider assignin
 
 Asynchronous working is a feature set that supports and streamlines the variety of communication approaches, emphasizing comprehension and consideration, rather than prescribing a one-size-fits-all approach.
 
-Teams should embrace a [self-service mentality](self-service/), [single source of truth (SSoT)](/handbook/values/#single-source-of-truth) to fully understand the capabilities of asynchronous workflows, how GitLab (the product) [facilitates asynchronous communication](https://about.gitlab.com/blog/2019/08/02/gitlab-for-the-non-technical/), and how to leverage [existing tools](/handbook/tools-and-tips) (e.g. Google Docs) in an asynchronous manner.
+Teams should embrace a [self-service mentality](/handbook/company/culture/all-remote/), [single source of truth (SSoT)](/handbook/values/#single-source-of-truth) to fully understand the capabilities of asynchronous workflows, how GitLab (the product) [facilitates asynchronous communication](https://about.gitlab.com/blog/2019/08/02/gitlab-for-the-non-technical/), and how to leverage [existing tools](/handbook/tools-and-tips) (e.g. Google Docs) in an asynchronous manner.
 
 GitLab team members may question meetings, suggesting an asynchronous alternative (e.g. discussing in a GitLab epic, issue, or merge request) to cover the topic of the meeting.
 

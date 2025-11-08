@@ -11,7 +11,7 @@ On this page, we're detailing considerations and tips for getting started in a n
 
 ## What exactly is a remote job?
 
-In an [all-remote](hybrid-remote/#all-remote-upgrade) organization, each individual is empowered to [work and live](people/) where they are most fulfilled. A remote job allows you to work from wherever you're most comfortable. That could be a coffee shop, your basement office, a coworking space, or even a different place every month!
+In an [all-remote](/handbook/company/culture/all-remote/) organization, each individual is empowered to [work and live](/handbook/company/culture/all-remote/) where they are most fulfilled. A remote job allows you to work from wherever you're most comfortable. That could be a coffee shop, your basement office, a coworking space, or even a different place every month!
 
 ## During the interview phase, get an understanding of how the company defines remote work
 
@@ -19,7 +19,7 @@ Different companies will have [different approaches to remote work](phases-of-re
 
 Remote work is not for everyone. To be a great remote worker, make sure you understand this GitLab operating principle on being a [manager of one](/handbook/values/#managers-of-one).
 
-Another element to flesh out during an interview is remote communication. GitLab is an [asynchronous](asynchronous/) company. Much of what we do is [communicated through text](effective-communication/). For people used to working in-office and default to verbal communication, it may take some time to transition to communicating information via text.
+Another element to flesh out during an interview is remote communication. GitLab is an [asynchronous](asynchronous/) company. Much of what we do is [communicated through text](/handbook/company/culture/all-remote/). For people used to working in-office and default to verbal communication, it may take some time to transition to communicating information via text.
 
 ## Prepare for a different type of onboarding
 
@@ -63,7 +63,7 @@ GitLab's [100% remote culture](_index.md) and our workplace methodologies are hi
 
 So differently, in fact, that many of GitLab's most effective processes would be discouraged or forbidden in conventional corporations. It's not a trap. It's the future of work.
 
-Explore the resources in our [all-remote handbook section](self-service/), as well as our collection of [relevant blog posts](https://about.gitlab.com/blog/categories/culture/), for a deeper understanding of [life at GitLab](/handbook/company/culture/#life-at-gitlab).
+Explore the resources in our [all-remote handbook section](/handbook/company/culture/all-remote/), as well as our collection of [relevant blog posts](https://about.gitlab.com/blog/categories/culture/), for a deeper understanding of [life at GitLab](/handbook/company/culture/#life-at-gitlab).
 
 ## Focus your workspace
 
@@ -106,7 +106,7 @@ Preferences vary from person to person, and even from season to season. For exam
 
 Or, you may find that [working with other nomads in a foreign location](https://about.gitlab.com/blog/2019/09/04/not-all-remote-is-created-equal/) provides added clarity and creativity.
 
-People [adopt a remote lifestyle](people/) for many reasons. It's important to consider unique work environments if you're new to a remote role. If you've been forced into an office for your entire career, you may not instinctively know which work environment is best for you. By experimenting and asking for advice from others who have worked remotely before, you may discover a side of yourself that's finally able to flourish due to newfound flexibility.
+People [adopt a remote lifestyle](/handbook/company/culture/all-remote/) for many reasons. It's important to consider unique work environments if you're new to a remote role. If you've been forced into an office for your entire career, you may not instinctively know which work environment is best for you. By experimenting and asking for advice from others who have worked remotely before, you may discover a side of yourself that's finally able to flourish due to newfound flexibility.
 
 At GitLab, team members are allowed to [expense costs](/handbook/finance/spending-company-money/) associated with coworking spaces or external offices, as we recognize that working out of one's home is not always ideal or desired. If you're new to a remote role, ask your manager if external office space is reimbursable.
 
@@ -194,7 +194,7 @@ Here are a few suggestions to avoid isolation.
 1. Experiment with working in a shared setting (e.g. a local coworking venue, [WiFi Tribe](https://about.gitlab.com/blog/2019/09/04/not-all-remote-is-created-equal/), etc.).
 1. Leverage [video calls](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/) whenever practical, both at work and outside of work.
 1. Engage with colleagues on [non-work topics](/handbook/communication/chat#social-groups), via Slack, ad hoc video calls, or other communication tools.
-1. Prioritize work events where travel and physical interaction is involved (e.g. [company summits](/handbook/company/culture/summit/), meetups, [events](events/), conferences, etc.).
+1. Prioritize work events where travel and physical interaction is involved (e.g. [company summits](/handbook/company/culture/summit/), meetups, [events](/handbook/company/culture/all-remote/), conferences, etc.).
 
 For GitLab team members, be sure to join the `#mental_health_aware` Slack channel and read our [guide](mental-health/) on combating burnout, isolation, and anxiety in the remote workplace.
 
@@ -222,7 +222,7 @@ Perhaps the most inspiring and thrilling aspect of embracing a remote role is [t
 
 While traveling the globe or working from a beachside cafe may not appeal to everyone, remote work enables a dramatically different lifestyle for all. By removing one's commute and ditching the requirement to be seen in a physical office, you're able to **structure your work around your life** as opposed to the other way around.
 
-This is a [profound shift](people/), and it may not be entirely obvious how to maximize one's new reality.
+This is a [profound shift](/handbook/company/culture/all-remote/), and it may not be entirely obvious how to maximize one's new reality.
 
 Consider starting a document listing things that working within a colocated environment prevents you from doing. Items such as dropping children off for school, participating in midday community service functions, visiting friends and family outside of peak holiday seasons, learning a new language by living in a foreign locale, relocating to care for an ill relative, moving to a more satisfying environment, working in a more comfortable wardrobe, etc.
 
@@ -252,7 +252,7 @@ There is more benefit to working remotely than simply losing the commute. Those 
 
 ## What are the best resources for remote working?
 
-We've created this [extensive list of resources for remote professionals, teams, and organizations](resources/).
+We've created this [extensive list of resources for remote professionals, teams, and organizations](/handbook/company/culture/all-remote/).
 
 [GitLab's library of guides to working remotely](guide/) is another great resource.
 

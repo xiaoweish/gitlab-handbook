@@ -109,11 +109,11 @@ GitLab hosted John Fitch for 2 Live Speaker Series during the month of May 2021.
 
 There are [many mental health benefits](remote-benefits/#benefits-for-all-remote-employees) to remote work, but some that top the list are:
 
-1. Increased [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](people/#those-who-value-flexibility-and-autonomy) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
+1. Increased [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](/handbook/company/culture/all-remote/) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
 1. Less time and [stress](https://www.forbes.com/sites/markeghrari/2016/01/21/a-long-commute-could-be-the-last-thing-your-marriage-needs/), and money wasted on a [commute](https://www.inc.com/business-insider/study-reveals-commute-time-impacts-job-satisfaction.html) (subway and bus fees, gas, car maintenance, tolls, etc.).
 1. Reduced [interruption stress](https://about.gitlab.com/blog/2018/05/17/eliminating-distractions-and-getting-things-done/) and increased [productivity](https://www.inc.com/brian-de-haaff/3-ways-remote-workers-outperform-office-workers.html).
 1. Less exposure to germs from sick coworkers.
-1. You can [choose your working hours](people/#worklife-harmony) based on when you're [most productive](asynchronous/).
+1. You can [choose your working hours](/handbook/company/culture/all-remote/) based on when you're [most productive](asynchronous/).
 
 ## What are the challenges of remote work for mental health?
 
@@ -138,13 +138,13 @@ Burnout, isolation, and anxiety are issues that impact team members across all c
 
 In a colocated setting, it's entirely possible for a team member to *appear* well, but struggle with these issues internally. That said, it tends to be easier for those in an office to reach out to a team member they trust (or their [people department](/handbook/people-group)) if burnout, isolation, or anxiety is impacting their ability to thrive in the workplace.
 
-In a remote setting, where [in-person interactions](in-person/) are less common, it's easier to fall victim to [isolation](drawbacks/). This is particularly true for those who are not well acclimated to remote work, or have [just started their first remote role](getting-started/).
+In a remote setting, where [in-person interactions](/handbook/company/culture/all-remote/) are less common, it's easier to fall victim to [isolation](drawbacks/). This is particularly true for those who are not well acclimated to remote work, or have [just started their first remote role](getting-started/).
 
 Because you are likely to work alone most times, it's more difficult to remember that you **do** have colleagues to call on — especially if you're already overwhelmed, burned out, or suffering from anxiety/depression.
 
 #### Create clarity through documentation
 
-The aforementioned reality makes it all the more important for any company hiring remote workers to place a great deal of focus on [documenting processes](/handbook/total-rewards/benefits/modern-health/#mental-wellness-support) for team members who face these difficulties. Along with offering professional assistance (see [GitLab Modern Health](/handbook/total-rewards/benefits/modern-health/) as an example), be sure to showcase documented resources of where to turn during [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), and reinforce this in ongoing [learning and development](learning-and-development/) sessions.
+The aforementioned reality makes it all the more important for any company hiring remote workers to place a great deal of focus on [documenting processes](/handbook/total-rewards/benefits/modern-health/#mental-wellness-support) for team members who face these difficulties. Along with offering professional assistance (see [GitLab Modern Health](/handbook/total-rewards/benefits/modern-health/) as an example), be sure to showcase documented resources of where to turn during [onboarding](/handbook/company/culture/all-remote/), and reinforce this in ongoing [learning and development](/handbook/company/culture/all-remote/) sessions.
 
 Remote team members may feel less comfortable reaching out to a person when experiencing mental duress, so it's vital to ensure that answers and resources are easily discoverable within a company's handbook.
 
@@ -168,11 +168,11 @@ This approach enables managers and leaders to experience less anxiety and worry 
 
 Working entirely or primarily in a chat tool such as Microsoft Teams or Slack is a pathway to burnout. Humans were not designed to have hundreds or thousands of people demanding things from them with red bubbles. There is a reason your phone can only allow one conversation at a time.
 
-Leadership can create a more humane atmosphere by leaning on a tool (or tools) that enable asynchronous workflows, thereby [reducing meetings](meetings/) and creating more time for focused, deep work. [GitLab uses GitLab](gitlab-for-remote/) to accomplish this.
+Leadership can create a more humane atmosphere by leaning on a tool (or tools) that enable asynchronous workflows, thereby [reducing meetings](meetings/) and creating more time for focused, deep work. [GitLab uses GitLab](/handbook/company/culture/all-remote/) to accomplish this.
 
 GitLab is a collaboration tool designed to help people work better together, whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 ### Create a non-judgemental culture
 
@@ -273,7 +273,7 @@ GitLab team members are welcome to join the `#daily-gratitude` Slack channel (an
 
 Whether you're communicating with a coworker or someone external to the company, it's helpful to be transparent about the boundaries you've set for your mental health, well-being, and life outside of work. This is especially impactful for managers and leaders, because it normalizes the conversation around mental health and sets an example for others on the team.
 
-If you're invited to a sync meeting that you can [contribute to asynchronously](asynchronous/#how-to-decline-meetings-in-favor-of-async), this can be as simple as one line added to an email response. Here's an example from [Darren M.](https://gitlab.com/dmurph), GitLab's [Head of Remote](head-of-remote/):
+If you're invited to a sync meeting that you can [contribute to asynchronously](asynchronous/#how-to-decline-meetings-in-favor-of-async), this can be as simple as one line added to an email response. Here's an example from [Darren M.](https://gitlab.com/dmurph), GitLab's [Head of Remote](/handbook/company/culture/all-remote/):
 
 > "I'm intentionally limiting my sync sessions in 2021 to [prioritize well-being and family](/handbook/values/#family-and-friends-first-work-second). Thanks for understanding."
 
@@ -281,7 +281,7 @@ This is also something you can discuss live with your manager or team during reg
 
 ### Set realistic expectations
 
-Leadership must be sensible about expectations. If a company's [OKRs](/handbook/company/okrs) (objectives and key results) and [KPIs](/handbook/company/kpis/) (key performance indicators) are unattainable without compromising company [values](remote-values/), this incongruence is a recipe for fostering burnout, isolation, and anxiety across a team.
+Leadership must be sensible about expectations. If a company's [OKRs](/handbook/company/okrs) (objectives and key results) and [KPIs](/handbook/company/kpis/) (key performance indicators) are unattainable without compromising company [values](/handbook/company/culture/all-remote/), this incongruence is a recipe for fostering burnout, isolation, and anxiety across a team.
 
 It is foolish to expect a team member to maintain excellent mental health when their workload requires a sustained amount of sacrifice. There is a fine line between collaborating with a team member on an ambitious goal and assigning a task that will be perceived as impossible.
 
