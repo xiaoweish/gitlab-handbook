@@ -134,7 +134,7 @@ Most sections will be blank to begin with, and that's OK. Apply the spirit of [i
 
 ## Make handbook-first a value
 
-The trick to ensuring a handbook grows continually is to instill it as a value. Team members should recognize that any answer or solution that isn't yet documented, *should* be documented [immediately](self-service#paying-it-forward).
+The trick to ensuring a handbook grows continually is to instill it as a value. Team members should recognize that any answer or solution that isn't yet documented, *should* be documented [immediately](/handbook/company/culture/all-remote/).
 
 {{< youtube "3HHyjAV3hYE?start=581" >}}
 

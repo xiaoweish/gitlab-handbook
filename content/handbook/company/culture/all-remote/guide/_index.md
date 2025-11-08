@@ -271,11 +271,11 @@ Learn more about [balancing remote work and parenting](../parenting/).
 
 ## Stories
 
-Read the [stories](../stories/) of some of our team members and hear how remote work has impacted their lives.
+Read the [stories](/handbook/company/culture/all-remote/) of some of our team members and hear how remote work has impacted their lives.
 
 ## Interviews
 
-Read and listen to [interviews](../interviews/) on the topic of working remotely, hosted by GitLab team members.
+Read and listen to [interviews](/handbook/company/culture/all-remote/) on the topic of working remotely, hosted by GitLab team members.
 
 ## History
 
@@ -311,7 +311,7 @@ Learn more about [optimizing comfort and efficiency when taking your office with
 
 Particularly for those who are seeking a new role with an all-remote or remote-first company, events can be a great place to meet others who have experience and connections in the space.
 
-Learn more about [remote work conferences and summits, the power of networking, and the unique elements of experiencing a virtual event](../events/).
+Learn more about [remote work conferences and summits, the power of networking, and the unique elements of experiencing a virtual event](/handbook/company/culture/all-remote/).
 
 ## Remote internships
 
@@ -337,7 +337,7 @@ These remote work guides are written specifically for external parties who wish 
 
 ## All-remote Pick Your Brain interviews
 
-If people want advice on structuring or managing an all-remote organization, we'd love to connect. Learn more about [requesting a Pick Your Brain interview on all-remote](../pick-your-brain/).
+If people want advice on structuring or managing an all-remote organization, we'd love to connect. Learn more about [requesting a Pick Your Brain interview on all-remote](/handbook/company/culture/all-remote/).
 
 ## Contribute to this page
 
