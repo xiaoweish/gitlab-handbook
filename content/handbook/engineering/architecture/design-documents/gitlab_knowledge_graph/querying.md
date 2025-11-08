@@ -5,10 +5,10 @@ description: How Knowledge Graph queries run end-to-end across MCP and deployed 
 
 ## Overview
 
-The deployed HTTP server (`http-server-deployed`) exposes a REST + MCP surface so agents can run graph queries without having to understand Kùzu or Cypher directly. The stack adds two capabilities:
+The deployed HTTP server (`http-server-deployed`) exposes a REST + MCP surface so agents can run graph queries without having to write Cypher or SQL directly. The stack adds two capabilities:
 
-- An intermediate query language expressed as JSON schemas that LLMs or UI clients can fill in deterministically. These schemas translate into parameterized Cypher statements executed by the Rust query engine.
-- A dedicated web server (`gkg-webserver`) that serves queries by mounting namespace graph Kùzu files in read-only mode and enriching responses with Gitaly-backed file slices when needed.
+- An intermediate query language expressed as JSON schemas that LLMs or UI clients can fill in deterministically. These schemas translate into parameterized ClickHouse SQL executed by the Rust query engine.
+- A dedicated web server (`gkg-webserver`) that serves queries by connecting to ClickHouse and enriching responses with Gitaly-backed file slices when needed.
 
 ## Intermediate Query Language
 
@@ -52,9 +52,9 @@ During runtime the MCP adapter (`namespace_graph/mcp_adapter.rs`) publishes thes
 
 1. Validates the JSON arguments against the schema.
 2. Converts the JSON payload into a strongly typed `GraphToolCall` (labels, filters, relationship selectors).
-3. Uses the namespace querying service (`namespace_graph/querying`) to compile a Cypher query and parameter map.
-4. Executes the Cypher against the active Kùzu database and returns:
-   - The generated Cypher string (for observability / debugging).
+3. Uses the namespace querying service (`namespace_graph/querying`) to compile ClickHouse SQL and a parameter map.
+4. Executes the SQL against ClickHouse and returns:
+   - The generated SQL string (for observability / debugging).
    - Tabular results (rows + properties) as JSON.
 
 ```mermaid
@@ -62,18 +62,18 @@ sequenceDiagram
     participant Agent as MCP Client / LLM
     participant Adapter as NamespaceGraphMcpAdapter
     participant Compiler as Querying Service
-    participant Cypher as Generated Cypher + Params
-    participant Kuzu as Kùzu DB (read-only)
+    participant SQL as Generated SQL + Params
+    participant CH as ClickHouse (read-only)
 
     Agent->>Adapter: JSON tool call
     Adapter->>Adapter: Validate against schema
     Adapter->>Adapter: Build GraphToolCall
     Adapter->>Compiler: Execute tool call
     Compiler->>Compiler: Translate to Cypher + parameters
-    Compiler->>Cypher: Emit Cypher text + bound params
-    Compiler->>Kuzu: Run read-only query
-    Kuzu-->>Compiler: Result rows
-    Cypher-->>Adapter: Cypher string for audit
+    Compiler->>SQL: Emit SQL text + bound params
+    Compiler->>CH: Run read-only query
+    CH-->>Compiler: Result rows
+    SQL-->>Adapter: SQL string for audit
     Compiler-->>Adapter: Tabular results
     Adapter-->>Agent: Response (Cypher + rows)
 ```
@@ -86,35 +86,34 @@ For code graphs, the MCP tools in `crates/mcp/src/tools` follow the same pattern
 
 The deployed server supports “always-on” namespace graphs. The flow is:
 
-1. **Indexer** (`namespace_graph` indexer workers) writes Delta Lake tables, builds a new Kùzu file, and publishes a `NamespaceGraphState` entry into NATS JetStream KV via `CodeIndexKv::put_namespace_graph_state`.
+1. **Indexer** (`namespace_graph` indexer workers) writes node/edge tables in ClickHouse and publishes a `NamespaceGraphState` entry containing the active `version` into NATS JetStream KV via `CodeIndexKv::put_namespace_graph_state`.
 2. **Web server** starts a `ReloadService` subscriber (`namespace_graph/reload.rs`). The service watches the KV bucket for the `namespace_graph` key.
-3. When a new state arrives the reload service drains in-flight requests, drops cached database handles from (`database::kuzu::KuzuDatabase`), and swaps the on-disk path (versioned filenames like `namespace_graph_v<timestamp>.kz`).
-4. Subsequent queries automatically open the fresh database. Health checks remain green because request draining and reload are atomic.
+3. When a new state arrives, the reload service drains in‑flight requests, updates the in‑memory active `version` for that namespace, and clears any short‑lived caches.
+4. Subsequent queries automatically use the fresh `version` when binding parameters. Health checks remain green because request draining and reload are atomic.
 
-This NATS pub/sub loop lets us swap namespace graphs as frequently as the indexer can produce them without downtime or manual restarts.
+This NATS pub/sub loop lets us switch namespace snapshots as frequently as the indexer can produce them without downtime or manual restarts.
 
 ```mermaid
 sequenceDiagram
     participant Indexer
     participant JetStream
     participant WebServer
-    participant Kuzu as Kùzu Cache
+    participant CH as ClickHouse
 
     Indexer->>JetStream: Publish NamespaceGraphState
     JetStream-->>WebServer: KV update notification
     WebServer->>WebServer: Drain in-flight queries
-    WebServer->>Kuzu: Drop cached database instances
-    WebServer->>WebServer: Swap namespace graph path
+    WebServer->>WebServer: Update active version for namespace
     WebServer-->JetStream: Ack state applied
     WebServer->>Kuzu: Lazy-open new read-only database on next query
 ```
 
 ## Request Routing and Query Execution
 
-- **REST endpoints** under `/api/graph/*` and `/api/v1/*` serve code graph workflows (symbols, references, dependencies) and namespace graph analytics. Each handler resolves the project database path, constructs a `DatabaseQueryingService`, executes parameterized Cypher, and optionally enriches results with Gitaly content.
-- **MCP interface** mounts under `/mcp`. The adapter shares the same query services, exposing the intermediate JSON language so agents receive both the generated Cypher (for transparency) and the actual query results.
-- **Project discovery** uses either NATS KV state (server mode) or local workspace metadata (desktop mode) to choose the correct database path. This keeps the query layer agnostic to where the graph file lives.
-- **Web server process** (`gkg-webserver`) runs as the query front end in deployed environments. It opens namespace graph Kùzu files in read-only mode, ensuring the query tier cannot mutate graph state while still serving low-latency requests across multiple replicas.
+- **REST endpoints** under `/api/graph/*` and `/api/v1/*` serve code graph workflows (symbols, references, dependencies) and namespace graph analytics. Each handler resolves the target scope (tenant/namespace/project), constructs a `DatabaseQueryingService`, executes parameterized SQL, and optionally enriches results with Gitaly content.
+- **MCP interface** mounts under `/mcp`. The adapter shares the same query services, exposing the intermediate JSON language so agents receive both the generated SQL (for transparency) and the actual query results.
+- **Project discovery** uses either NATS KV state (server mode) or local workspace metadata (desktop mode) to choose the correct `version`/snapshot. This keeps the query layer agnostic to where the data lives.
+- **Web server process** (`gkg-webserver`) runs as the query front end in deployed environments. It connects to ClickHouse in read‑only mode, ensuring the query tier cannot mutate graph state while still serving low‑latency requests across multiple replicas.
 
 ```mermaid
 flowchart LR
@@ -125,7 +124,7 @@ flowchart LR
     subgraph HTTP Server Deployed
         B[MCP Adapter]
         C[Querying Service]
-        D[Kùzu Database]
+        D[ClickHouse]
     end
 
     subgraph GitLab Services
@@ -140,7 +139,7 @@ flowchart LR
 
     A --> B --> C
     C --> D
-    C -->|Fetch schema / data| D
+    C -->|Execute SQL / fetch data| D
     C -->|Fetch file slices| F
     B -->|Resolve project| E
     H -->|Publish new graph state| G -->|Reload events| C
@@ -149,7 +148,7 @@ flowchart LR
 ## Additional Observations
 
 - All query paths reuse the shared schema and query helpers in `crates/database`, so code and namespace graphs adhere to the same table/relationship definitions.
-- Cypher generation is guard-railed: hop limits (max three for namespace traversals), explicit relationship lists, and schema-driven validation prevent runaway queries.
-- The response format is predictable: rows of JSON objects plus the Cypher string. That allows callers to audit what executed, retry manually, or feed the statement into alternative tools.
+- SQL generation is guard-railed: hop limits (max three for namespace traversals), explicit relationship lists, and schema-driven validation prevent runaway queries.
+- The response format is predictable: rows of JSON objects plus the SQL string. That allows callers to audit what executed, retry manually, or feed the statement into alternative tools.
 
 This architecture lets us expose rich graph operations to both human users and LLM-backed agents while keeping the backend safe, maintainable, and reloadable.

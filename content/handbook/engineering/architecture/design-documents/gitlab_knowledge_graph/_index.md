@@ -1,10 +1,10 @@
 ---
-title: GitLab Knowledge Graph (DRAFT)
-status: proposed
+title: GitLab Knowledge Graph 
+status: ongoing
 creation-date: "2025-10-12"
 authors: ["@michaelangelo", "@dgruzd", "@michaelusa", "@OmarQunsulGitlab", "@jgdoyon1", "@bohdanpk"]
-coaches: [ "@ahegyi", "@shekharpatnaik" ]
-dris: [ "@michaelangelo", "@bvenker", "@mnohr" ]
+coaches: [ "@ahegyi", "@shekharpatnaik", "@andrewn" ]
+dris: [ "@michaelangelo", "@mnohr" ]
 owning-stage: "~devops::create"
 participating-stages: ["~devops::analytics"]
 ---
@@ -13,23 +13,21 @@ participating-stages: ["~devops::analytics"]
 
 ### Problem Statement
 
-Modern software development operates across a complex web of repositories, issues, merge requests, CI/CD pipelines, deployment environments, infrastructure, and assets. Both code data and SDLC platform metadata are inherently interconnected network graphs. While GitLab is a single vehicle to deliver these features in a cohesive way, our ability to consume and analyze this data is fragmented, forcing developers and AI agents to piece together context through dozens of API, GraphQL, and Agent-tool calls.
+Modern software development operates across a complex web of repositories, issues, merge requests, CI/CD pipelines, deployment environments, infrastructure, and assets. Both code data and SDLC platform metadata are inherently interconnected network graphs. While GitLab is a single vehicle to deliver these collective features, our ability to consume and analyze this data is fragmented, forcing developers and AI agents to piece together context through dozens of API, GraphQL, and Agent-tool calls.
 
-Additionally, our analytic platform should empower customers with data-driven answers to critical business questions, not just showcase GitLab features. Anlytical databases like ClickHouse provide strong capabilities for fast queries and aggregation use cases, which can be leveraged for queries over interconnected data graphs.
-
-GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agents need to be able to reason the data in a way that is not practical using traditional database queries directlty.
+GitLab has hundreds of REST APIs and GraphQL Schema Elements. Users and AI agents need to be able to reason the data in a way that is not practical using traditional database queries directly.
 
 ### Solution Proposal
 
-Graph technology empowers both developers and AI agents to reason over a *large corpus of data types*.
-
 We aim to build the *"Knowledge Graph as a service"*, which will as a separate component and service outside of GitLab Rails to index both Code and SDLC metadata. This service will expose an **API layer** that enables developers and AI agents to efficiently query over the entire software development lifecycle.
+
+Graph technology empowers both developers and AI agents to reason over a *large corpus of data types*.
 
 The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with our existing Code Graph indexing technology. We aim for this service to transform how teams understand, navigate, and automate their software ecosystem.
 
-## Why a Graph Database?
+## Why a Knowledge Graph?
 
-### Graph DBs vs Relational DBs
+### Property Graphs vs Relational Databases
 
 Graph storage optimizes for adjacency lookups, making variable-length path searches, cycle detection, and neighborhood expansion operations near constant with respect to hop count. Relational databases store rows and rely on indexing strategies for traversal, which makes recursive joins or transitive closure computation slower and often impractical for large hierarchies.
 
