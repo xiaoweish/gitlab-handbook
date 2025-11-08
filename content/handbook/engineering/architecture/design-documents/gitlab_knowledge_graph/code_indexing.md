@@ -7,9 +7,9 @@ description: High-level guide to the GitLab Knowledge Graph code ETL pipeline an
 
 The code indexer is a Rust service that turns code repositories into a graph database the rest of the Knowledge Graph platform can query.
 
-It behaves like an ETL pipeline: we **Extract** files from Git, **Transform** them into a call graph plus filesystem hierarchy, then **Load** the result into the database.
+It behaves like an ETL pipeline: we **extract** files from Git, **transform** them into a call graph and a filesystem hierarchy, then **load** the result into the database.
 
-For example, here is a simple example of a call graph between two files:
+What is a call graph? Here is a simple example of a call graph between two files:
 
 ```typescript
 // fileA.ts
@@ -78,29 +78,35 @@ graph LR
 
 ```
 
-## Core Concepts and Vocabulary
+## Concepts and Vocabulary
 
-* **Workspace**: collection of repositories discovered through `workspace-manager`; a single indexing run can cover one or many projects.
-* **File Sources**: adapters that provide file lists and contents (`PathFileSource`, `GitaliskFileSource`, `ChangesFileSource`). All of them honor `IndexingConfig` for worker count, file size limit (5 MB default), and `.gitignore` behaviour.
-* **Graph Data Model**:
-  * *DirectoryNode* and *FileNode* capture the physical layout of a repository.
-  * *DefinitionNode* represents exported symbols (classes, modules, structs, functions) with language-specific metadata and source ranges.
-  * *ImportedSymbolNode* represents usage sites that reach across files or packages.
-  * Relationships wire everything into a call graph: file → definition, definition → definition (calls, inheritance), definition → imported symbol, and directory containment edges.
-* **Shared Database Services**: `crates/database` provides schema definitions, Arrow/Parquet converters, and `SchemaManager`. Code and SDLC pipelines plug into the same functions so their outputs look and behave the same once they hit the database.
-* **Eventing and Stats**: `IndexingExecutor` publishes lifecycle events to the NATS event bus and produces per-project and per-workspace statistics that surface in telemetry dashboards or the desktop UI.
+We model code nodes and edges in a property graph format, which is *generalized* across languages, with language-specific properties and metadata as needed: 
 
-## The Code Indexer as ETL
+* ***DirectoryNode*** and ***FileNode*** capture the physical layout of a repository.
+* ***DefinitionNode*** represents exported symbols (classes, modules, structs, functions) with language-specific metadata and source ranges.
+* ***ImportedSymbolNode*** represents usage sites that reach across files or packages.
+* **Relationships** wire everything into a call graph: file → definition, definition → definition (calls, inheritance), definition → imported symbol, and directory containment edges.
+
+## The Code Indexer Service ETL Pipeline
 
 ### Extract
 
-* `IndexingExecutor` registers the workspace, lists projects, and selects the right file source.
-* Files are read asynchronously with size and UTF-8 checks. Skipped files keep the run moving while leaving an audit trail.
-  * Locally, the files are read from the filesystem using [Gitalisk](https://gitlab.com/gitlab-org/rust/gitalisk).
-  * Server-side, the files are read from Git using [Gitaly](https://gitlab.com/gitlab-org/gitaly).
-* Progress logging reports processed/skipped/error counts roughly every 10 % so operators can see large runs advance.
+The extract phase will involve, at a high level, listening to events from the Data Insights Platform NATS component and leveraging ClickHouse as both the data store and the mechanism for deriving project hierarchies and full paths. 
+
+1. Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like `gkg_siphon_stream.events` and `gkg_siphon_stream.push_event_payloads`.
+2. The indexing service subscribes to these NATS subjects and correlates events across tables:
+ * **Events table**: Contains `event_id`, `project_id`, `author_id`, and push action.
+ * **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
+3. When a branch push is detected, we will:
+ 1. **Validate**: Confirm it's a branch push (not tag) with action "pushed".
+ 2. **Coordinate**: Coordinates the indexing with the NATS KV store of the project branch.
+4. If the above conditions are met and the worker can acquire the lock, we will then make a direct RPC call from the Knowledge Graph service to Gitaly to download the files temporarily to disk. 
+5. The service will query ClickHouse as needed to build the namespace hierarchy and gather additional metadata to enrich both the project's code graph and NATS locking. 
+6. As the indexing process kicks off for a particular queue item (project + branch + ref), we will use NATS to "lock" said event so that other pods do not overlap in jobs. 
 
 ### Transform (Call Graph Construction)
+
+The next phase is documented at https://gitlab.com/gitlab-org/rust/knowledge-graph, however, some points to know:
 
 * `parsing::processor::FileProcessor` chooses a language parser by extension and feeds the content through the analyzers in `parser_core`. Supported languages include Ruby, Python, Kotlin, Java, C#, TypeScript/JavaScript, and Rust.
 * The parser output is normalized into `FileProcessingResult` objects that contain definitions, imports, and references with precise byte offsets.
@@ -108,63 +114,17 @@ graph LR
   * `FileSystemAnalyzer` builds directory and file nodes plus containment edges.
   * Language-specific analyzers emit definition and import nodes using consistent structs.
   * References are stitched into call-graph edges (definition → definition) and dependency edges (definition → imported symbol, imported symbol → definition/file). Python-specific helpers resolve module-style imports through `OptimizedFileTree`.
-* `NodeIdGenerator` and `GraphMapper` assign stable numeric IDs to every node and relationship so later runs can upsert data without re-numbering everything.
+* `NodeIdGenerator` and `GraphMapper` assign stable numeric IDs to every node and relationship so later runs can upsert data without renumbering everything.
 
 ### Load
 
 * `WriterService` converts nodes and edges into Arrow batches and writes Snappy-compressed Parquet files (`directory.parquet`, `file.parquet`, `definition.parquet`, `imported_symbol.parquet`, plus one Parquet file per relationship table defined in `RELATIONSHIP_TABLES`).
-* `RepositoryIndexer::load_into_database` builds or replaces the database file using `DatabaseConfig` (buffer sizes, compression toggles). `SchemaManager::initialize_schema` and `SchemaManager::import_graph_data` load the Parquet data and emit schema statistics for observability.
+* `RepositoryIndexer::load_into_database` will then leverage the ClickHouse client to stream the parquet data into the appropriate node and edge tables.
 * The finished database is ready for query services, MCP adapters, and AI tooling.
 
-```mermaid
-flowchart LR
-    subgraph Extract
-        WM[workspace-manager] --> ID[Indexing Executor]
-        GF[gitalisk / git iterators] --> FD[File Discovery]
-        FS[filesystem walks] --> FD
-        ID --> FD --> IO[Async file reads]
-    end
+## The Code Indexer service High Availability
 
-    subgraph Transform
-        IO --> FP[Language Parsers<br/>parser_core]
-        FP --> AS[Analysis Service]
-        AS --> CG[Call Graph & File Graph]
-        CG --> NI[NodeIdGenerator & GraphMapper]
-    end
-
-    subgraph Load
-        NI --> PW[Parquet Writer]
-        PW --> DBS[crates/database schema]
-        DBS --> SM[SchemaManager]
-        SM --> DB[Database]
-    end
-
-    ID -->|events + stats| EB[NATS Event Bus]
-```
-
-## The Code Indexer service
-
-The code indexer service runs on the server and is responsible for indexing remote code repositories. To ensure high efficiency and scalability, we leverage [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) and [NATS JetStream](https://nats.io/) to receive events and distribute the workload across multiple workers.
-
-## Siphon
-
-### Event Streaming
-
-Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like `gkg_siphon_stream.events` and `gkg_siphon_stream.push_event_payloads`.
-
-### Event Processing
-
-The indexing service subscribes to these NATS subjects and correlate events across tables:
-
-* **Events table**: Contains `event_id`, `project_id`, `author_id` and push action.
-* **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
-
-### Indexing Trigger
-
-When a branch push is detected:
-
-1. **Validate**: Confirm it's a branch push (not tag) with action "pushed".
-2. **Coordinate**: Coordinates the indexing with NATS KV store of the project branch.
+The code indexer service runs on the server and indexes remote code repositories. To ensure high efficiency and scalability, we leverage [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) and [NATS JetStream](https://nats.io/) to receive events and distribute the workload across multiple workers.
 
 ## NATS
 
@@ -176,18 +136,18 @@ NATS KV provides distributed coordination to prevent multiple indexer workers fr
 * **PENDING_BUCKET**: Job queue for branches awaiting indexing
 * **STATE_BUCKET**: Completion state tracking
 * **PATH_STATE_BUCKET**: Path-based lookups
-* **NAMESPACE_GRAPH_BUCKET**: Global state management
+* **NAMESPACE_GRAPH_BUCKET**: Global state management for assigning project full paths to `project_id`s
 
 ### Lock Mechanism
 
-Each lock contains project ID, branch name, worker ID, acquisition timestamp, and a TTL (30 minutes by default). Locks use NATS revision numbers for optimistic concurrency control. Only the lock owner with the correct revision can release it.
+Each lock contains a project ID, a branch name, a worker ID, an acquisition timestamp, and a TTL (30 minutes by default). Locks use NATS revision numbers for optimistic concurrency control. Only the lock owner with the correct revision can release it.
 
 ### Coordination Workflow
 
 1. **Event Detection**: GitLab push events check if a branch for a project (`project_id/branch`) is already locked before queuing.
-1. **Lock Acquisition**: Workers attempt atomic lock creation via `create_with_ttl()` which either succeeds or returns `AlreadyLocked`.
-1. **Processing**: Lock holder indexes the branch exclusively.
-1. **Cleanup**: Worker records completion state, removes pending entry, and releases lock.
+2. **Lock Acquisition**: Workers attempt atomic lock creation via `create_with_ttl()` which either succeeds or returns `AlreadyLocked`.
+3. **Processing**: Lock holder indexes the branch exclusively.
+4. **Cleanup**: Worker records completion state, removes pending entry, and releases lock.
 
 ### Distributed Coordination
 
@@ -195,11 +155,87 @@ Multiple workers poll the pending queue independently. Lock acquisition is atomi
 
 Transient errors (network issues, delta tables unavailable) release locks but keep jobs queued. Permanent errors (malformed data) release locks and remove jobs from the queue.
 
-## How Code Querying Works
+Here is a diagram of the complete flow:
+
+```mermaid
+flowchart TD
+  %% === Sources & Messaging ===
+  subgraph SOURCES["GitLab Events & Messaging"]
+    PG["PostgreSQL (GitLab)"]
+    SYP["Siphon (CDC)"]
+    JS["NATS JetStream (gkg_siphon_stream.events, push_event_payloads)"]
+    KV["NATS KV (LOCK, PENDING, STATE, PATH_STATE, NAMESPACE_GRAPH)"]
+  end
+
+  %% === Indexer Workers (Rust) ===
+  subgraph INDEXER["Indexer Workers (Rust)"]
+    W["Worker"]
+    ACQ["Acquire Lock (create_with_ttl)"]
+    GIT["Gitaly RPC (fetch refs & blobs)"]
+    CHQ["ClickHouse lookups (namespace hierarchy, full paths)"]
+    FP["FileProcessor (choose parser)"]
+    ANA["Analyzers (lang-specific)"]
+    AS["AnalysisService (FS, Defs, Imports, Refs)"]
+    ID["NodeIdGenerator + GraphMapper"]
+    PAR["WriterService → Arrow/Parquet (snappy)"]
+  end
+
+  %% === Storage & Query Surfaces ===
+  subgraph SERVE["Storage & Query Surfaces"]
+    CH["ClickHouse (node & edge tables)"]
+    SCHEMA["Shared Schema Metadata"]
+    QL["QueryLibrary"]
+    MCP["MCP Tools"]
+    API["HTTP / GraphQL surfaces"]
+  end
+
+  %% --- Event → Job Flow ---
+  PG -->|logical replication| SYP
+  SYP -->|publish| JS
+  JS -->|enqueue job| KV
+  KV -->|poll pending| W
+  W --> ACQ
+  ACQ -->|lock ok| GIT
+  ACQ -->|lock ok| CHQ
+
+  %% --- Indexing / Transform ---
+  GIT --> FP
+  FP --> ANA
+  ANA --> AS
+  AS --> ID
+  ID --> PAR
+
+  %% --- Load ---
+  PAR -->|stream inserts| CH
+
+  %% --- Query ---
+  CH --> QL
+  SCHEMA --> QL
+  QL --> MCP
+  QL --> API
+
+  %% --- Coordination / State ---
+  W -.->|state updates| KV
+  PAR -.->|release lock / complete| KV
+
+  %% === Styling ===
+  classDef svc fill:#1e3a8a,stroke:#93c5fd,color:#fff,rx:12,ry:12;
+  classDef msg fill:#1e40af,stroke:#60a5fa,color:#fff,rx:10,ry:10;
+  classDef data fill:#065f46,stroke:#34d399,color:#fff,rx:10,ry:10;
+  classDef proc fill:#374151,stroke:#9ca3af,color:#fff,rx:12,ry:12;
+
+  class SYP,GIT svc
+  class JS,KV msg
+  class PG,CH,SCHEMA,CHQ,PAR data
+  class W,ACQ,FP,ANA,AS,ID proc
+  class QL,MCP,API svc
+```
+
+## How Code Querying Works Today
 
 * **Purpose-built MCP tools**
-  * The Knowledge Graph MCP service surfaces code-specific tools implemented under `crates/mcp/tools`. Each tool wraps a focused workflow on top of the indexed call graph. Reference documentation lives at [`docs/mcp/tools`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/).
-* **What the tools do**
+  * The Knowledge Graph team originally built dedicated MCP tools, which include code-specific tools implemented under `crates/mcp/tools`. Each tool wraps a focused workflow on top of the indexed call graph. Reference documentation lives at [`docs/mcp/tools`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/).
+* **What the tools currently do**
   * [`list_projects`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#list_projects) enumerates indexed repositories for agent discovery.
   * [`search_codebase_definitions`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#search_codebase_definitions) searches Definition nodes by name, FQN, or partial match and streams back signatures plus context.
   * [`get_definition`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#get_definition) resolves a usage line to its Definition or ImportedSymbol node by leveraging call graph edges such as `CALLS` and `AMBIGUOUSLY_CALLS`.
@@ -212,3 +248,5 @@ Transient errors (network issues, delta tables unavailable) release locks but ke
   * Many tools supplement database hits with filesystem reads (see `file_reader_utils`) so responses include code snippets, respecting byte offsets captured in the graph.
 * **Other consumers**
   * The HTTP/GQL surfaces continue to use the shared schema metadata published at [`docs/reference/schema`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/reference/schema/); the MCP tools simply package the most common graph traversals for AI agents and IDE features while reusing the same underlying query service.
+
+> **Important Note:** We intend to replace the above tools, where it makes sense, with the Graph Query Engine technology to enable agents and analytics to traverse the graph, which will be shared with SDLC querying. 

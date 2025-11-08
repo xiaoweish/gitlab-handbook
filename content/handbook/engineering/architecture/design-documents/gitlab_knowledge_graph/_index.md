@@ -140,7 +140,7 @@ By contrast:
     LLMs struggle to reason about variable-depth recursion or dynamic joins inside those structures.
 - Cypher exposes explicit graph patterns and bounded hop limits (*1..3) that match the mental model of “neighbor exploration.”    
 
-#### 2. We Need Arbitrary Neighbor Exploration (N-Hop Queries)
+#### 2. We Need Arbitrary Neighbor Exploration and Path Finding (N-Hop Queries)
 
 Many Knowledge Graph workloads involve **exploring neighbors** and **path finding** up to N levels deep—for example, finding “all pipelines triggered by MRs that close issues linked to epics under a group.”  
 Neither REST nor GraphQL provides a clean or efficient way to express variable-length traversal:
@@ -163,7 +163,7 @@ RETURN p.name, count(i) AS issue_count ORDER BY issue_count DESC;
 
 Implementing equivalent groupings via GraphQL or REST would either require bespoke endpoints or push heavy joins into the application layer. GitLab postgres times out on these queries today. 
 
-Cypher allows server-side execution with optimized graph planners, leveraging adjacency lists and columnar execution.
+Cypher allows server-side execution with optimized graph planners, leveraging adjacency lists and columnar execution with ClickHouse.
 
 #### 4. Schema Flexibility and Evolution are Essential
 

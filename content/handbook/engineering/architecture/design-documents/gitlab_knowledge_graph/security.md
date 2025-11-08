@@ -5,11 +5,11 @@ description: How the Knowledge Graph enforces GitLab's permission model through 
 
 ## Overview
 
-The Knowledge Graph unlocks querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is rigorously enforced on every query. This document outlines the three layers of defense that work together to protect user data:
+The Knowledge Graph unlocks querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is enforced on every query. This document outlines the three layers of defense that work together to protect user data:
 
-- segregation and tenant isolation at the storage layer
-- filtering at the query layer
-- final redaction at the application layer
+- Segregation and tenant isolation at the storage layer.
+- Filtering at the query layer.
+- Final redaction at the application layer.
 
 All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader Auth Architecture program, these controls will evolve to integrate with GitLab future auth services. Until we have a finalized auth service, Rails remains the enforcement point and source of truth.
 
@@ -28,7 +28,7 @@ sequenceDiagram
     Rails->>+AuthZ: 2. Get user's accessible traversal IDs
     AuthZ-->>-Rails: [[9970], [1234, 5678], ...]
 
-    Rails->>+GKG: 3. Forward query + traversal_ids
+    Rails->>+GKG: 3. Forward query + traversal_ids in JWT
     Note over GKG: 4. Layer 2: Pre-filter query<br/>using traversal IDs
     GKG-->>-Rails: 5. Return coarse-grained results
 
@@ -41,12 +41,11 @@ sequenceDiagram
 
 ## Layer 1: Data Segregation by Namespace
 
-The first and most fundamental security boundary is the physical segregation of data at the storage layer. All SDLC data (issues, merge requests, pipelines, etc.) is indexed into data structures that are partitioned by the top-level namespace.
+The first and most fundamental security boundary is the physical segregation of data at the storage layer. All SDLC data (issues, merge requests, pipelines, etc.) is indexed into data structures that are indexed by the top-level namespace.
 
-- **At the Data Lake**: When Siphon streams data from PostgreSQL, it is written into Delta Lake or ClickHouse tables that are partitioned by `top_level_namespace_id`.
-- **At the Graph Database**: The namespace indexer builds a completely separate Kùzu graph database file for each top-level namespace (e.g., `namespace_9970.kz` for GitLab.org).
+- **At the ClickHouse Storage Layer**: When Siphon streams data from PostgreSQL, it is written into ClickHouse tables that are indexed by `tenant_id` that resembles the to level namespace.
 
-This architecture creates a hard tenant boundary. A query executed against one namespace's graph database can never access or leak data belonging to another. This is our strongest guarantee against cross-tenant data exposure.
+This pattern creates a hard tenant boundary. A query executed against one namespace's data can never access or leak data belonging to another as all conditions must meet the user's top level namespace permissions. This is our strongest guarantee against cross-tenant data exposure.
 
 ```mermaid
 graph TD
@@ -85,7 +84,7 @@ While Layer 1 isolates top-level namespaces, it does not handle permissions with
 
 As documented in the [GitLab Namespace documentation](https://docs.gitlab.com/development/namespaces/#querying-namespaces), the `traversal_ids` array represents the full ancestor hierarchy for any given namespace. For example, a project with ID `300` inside a subgroup with ID `200` under a top-level group with ID `100` would have `traversal_ids` of `[100, 200, 300]`.
 
-During indexing, we enrich every entity (Issue, MR, Pipeline, etc.) with the `traversal_ids` of its parent project or group. When a user initiates a query, GitLab Rails computes the set of all namespace `traversal_ids` they have access to and passes this list to the Knowledge Graph service.
+During indexing, we enrich every entity (Issue, MR, Pipeline, etc.) with the `traversal_ids` of its parent project or group. When a user initiates a query, GitLab Rails computes the set of all namespace `traversal_ids` they have access to and passes this list to the Knowledge Graph service in a JWT.
 
 The query engine then uses this list to pre-filter the query, ensuring that only nodes belonging to accessible namespaces are considered.
 
@@ -119,7 +118,7 @@ graph TD
     Q -.-> C
 ```
 
-This serves as an efficient first pass of authorization and reduces the result set. However, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
+While this serves as an efficient first pass of authorization and reduces the result set, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
 
 ## Layer 3: Final Redaction Layer in Rails (via GKG)
 
@@ -147,3 +146,7 @@ sequenceDiagram
 ```
 
 This final check guarantees that no matter what the graph query returns, the user only ever sees data they are explicitly authorized to view, closing any gaps left by the `traversal_ids` filtering and providing defense-in-depth for the entire system.
+
+## Handling Aggregations
+
+This is WIP by the Knowledge Graph and Analytics teams. A follow-up merge request will be created to address this.

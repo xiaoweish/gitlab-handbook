@@ -5,15 +5,16 @@ description: Plan for using ClickHouse as the primary database for graph queries
 
 ## Overview
 
-We will use ClickHouse as the primary backend for graph queries in deployed environments. The query tier compiles high‑level graph operations into ClickHouse SQL and executes them directly on adjacency‑ordered edge tables and typed node tables. This pairs OLAP throughput with property‑graph semantics (paths, traversals, pattern matching) without introducing another datastore. The local desktop tooling can continue to embed Kùzu for single‑binary workflows; the deployed service will route graph reads to ClickHouse.
+We will use ClickHouse as the primary database for graph queries in deployed environments. The query tier compiles high‑level graph operations into ClickHouse SQL and executes them directly on adjacency‑ordered edge tables and typed node tables. This pairs OLAP throughput with property‑graph semantics (paths, traversals, pattern matching) without introducing another datastore.
 
-This plan draws on the graphhouse work and the ClickGraph engine (a Brahmand fork) to validate performance and query coverage at scale. The approach keeps the service stateless and focuses on schema design, SQL generation, and guardrails.
+This plan draws on the [team's research](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/issues/267). The approach keeps the service stateless and focuses on schema design, SQL generation, and guardrails.
 
 ## Storage Model in ClickHouse
 
-- Nodes by type: separate MergeTree tables per entity (e.g., `groups`, `projects`, `issues`, `merge_requests`, `files`, `symbols`).
-  - Primary key and ORDER BY include `tenant_id` and, when applicable, `version` (snapshot/commit) followed by the local identifier; e.g. `(tenant_id, version, symbol_id)`.
-  - Strong typing for properties; avoid catch‑all JSON except for sparse attributes.
+The storage model aims to replicate the CSR (Compressed Sparse Row) adjacency list index concepts from [KuzuDB’s whitepaper](https://www.cidrdb.org/cidr2023/papers/p48-jin.pdf).
+
+- Nodes by type: separate ReplacingMergeTree tables per entity (e.g., `groups`, `projects`, `issues`, `merge_requests`, `files`, `symbols`).
+  - Primary key and ORDER BY include `tenant_id` and, when applicable, `version` (snapshot/commit for code) followed by the local identifier; e.g. `(tenant_id, version, symbol_id)`.
 
 - Edges by relationship: separate MergeTree tables per relationship (e.g., `has_subgroup`, `has_project`, `mr_closes_issue`, `imports`, `calls`).
   - ORDER BY `(tenant_id[, version], src_id, dst_id)` to create contiguous adjacency lists per source. This is the on‑disk adjacency index the query engine exploits for fast neighbor scans.
@@ -24,12 +25,12 @@ This plan draws on the graphhouse work and the ClickGraph engine (a Brahmand for
 
 ## Query Engine Design
 
-Two complementary front ends share a common planning core:
+There will be two ways to interact with the graph engine:
 
-1. Intermediate JSON tools (MCP/HTTP): existing JSON schemas describe graph intents (find nodes, neighbors, paths, aggregates). The server validates input and compiles to parameterized SQL.
+1. Intermediate JSON tools (MCP/HTTP): existing JSON schemas describe graph intents (`find_nodes`, `neighbors`, `paths`, `aggregate_nodes`). The server validates input and compiles to parameterized SQL.
 2. Cypher reader (optional): Cypher to SQL translation à la ClickGraph for teams that prefer property‑graph syntax or need Neo4j driver compatibility.
 
-The planner emits ClickHouse SQL using these patterns:
+The planner emits ClickHouse SQL similar to these patterns:
 
 - One‑hop neighbors: equality filter on the edge table’s leading keys, `WHERE tenant_id = ? AND version = ? AND src_id IN (...)`, producing O(degree) scans per source.
 - Multi‑hop fixed depth (2–3): chained JOINs/CTEs with DISTINCT frontiers between hops to avoid blow‑ups.
@@ -53,6 +54,7 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 
 - Hard filters in SQL: every query carries `tenant_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects) when possible.
 - Redaction layer: final pass to drop rows the upstream filters could not precisely exclude (e.g., confidential flags). Avoid redaction for aggregates; either pre‑filter or block the query shape.
+- All queries will be parameterized.
 - Depth caps and relationship allow‑lists to prevent runaway traversals; row and time limits per request.
 
 ## Observability
@@ -64,11 +66,6 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 ## Integration with Indexing
 
 The indexer writes denormalized, typed node and edge tables in ClickHouse. For reverse access paths, projections are built per table. Where needed, materialized views precompute stable summaries (e.g., group closure) that change infrequently.
-
-## Local vs Deployed
-
-- Local/desktop (`gkg` CLI): Kùzu remains embedded for single‑binary, file‑backed graphs and rapid iteration.
-- Deployed service: ClickHouse is the source of truth for graph queries; the web tier is stateless.
 
 ## References
 
