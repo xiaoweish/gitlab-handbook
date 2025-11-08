@@ -46,7 +46,7 @@ It also happens to be a great remote whiteboarding tool.
 1. Multiple people can write at the same time, allowing purer trains of thought to reach canvas versus waiting your turn
 1. Can see what people are looking at in real-time via cursor indicators
 1. Can make suggestions
-1. Can make [low-context comments](../effective-communication#understanding-low-context-communication) that are time-stamped
+1. Can make [low-context comments](/handbook/company/culture/all-remote/) that are time-stamped
 1. Can change hierarchy with indentation
 1. Can copy and paste
 1. Doesn't run out of space
@@ -118,7 +118,7 @@ Collaborative whiteboarding has positive impacts to diversity, inclusion and bel
 
 ### Collaborating through text
 
-The most important aspect of collaboration meetings is to [have an agenda](../management/#docs-instead-of-whiteboards). Creating an agenda helps to cover everything and sets a plan for the scheduled discussion. It also makes it easier for those who didn't attend to feel included by having a document they can review after the meeting. Not everyone will always be in the meeting, but they can stay up-to-date as long as the meeting is documented, [encouraging clear communication](https://about.gitlab.com/blog/2019/12/23/six-key-practices-that-improve-communication/). Google Docs is a collaborative, real-time tool to take notes, share decisions, and keep all stakeholders informed.
+The most important aspect of collaboration meetings is to [have an agenda](/handbook/company/culture/all-remote/). Creating an agenda helps to cover everything and sets a plan for the scheduled discussion. It also makes it easier for those who didn't attend to feel included by having a document they can review after the meeting. Not everyone will always be in the meeting, but they can stay up-to-date as long as the meeting is documented, [encouraging clear communication](https://about.gitlab.com/blog/2019/12/23/six-key-practices-that-improve-communication/). Google Docs is a collaborative, real-time tool to take notes, share decisions, and keep all stakeholders informed.
 
 Most design discussions and decisions at GitLab are created and worked in [GitLab Issues](../gitlab-for-remote/). Recently, [Design Management](https://docs.gitlab.com/ee/user/project/issues/design_management.html) was released in order for designers to upload images and make comments in the same platform that Product Managers and Developers use.
 
@@ -140,7 +140,7 @@ Any meeting at GitLab happens over a [Zoom call](/handbook/communication/zoom). 
 
 ### Pinging on Slack
 
-Slack is generally accepted as an [informal method of communication](../how-to-work-remote-first/#expire-your-slack-or-teams-messages-after-90-days). Slack channels can be created easily for various groups or individuals. If there are questions or comments that require a quick response, Slack is the best way to get in touch with a co-worker. Slack is a fast way to collaborate on a topic without having to schedule a meeting in advance.
+Slack is generally accepted as an [informal method of communication](/handbook/company/culture/all-remote/). Slack channels can be created easily for various groups or individuals. If there are questions or comments that require a quick response, Slack is the best way to get in touch with a co-worker. Slack is a fast way to collaborate on a topic without having to schedule a meeting in advance.
 
 > "Pinging someone on slack is like bumping into them in the hallway," — *Alexis Ginsberg, Senior Product Designer at GitLab*
 
