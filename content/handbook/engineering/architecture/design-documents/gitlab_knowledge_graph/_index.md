@@ -25,15 +25,15 @@ Graph technology empowers both developers and AI agents to reason over a *large 
 
 The Knowledge Graph as a Service also aims to unify GitLab's SDLC metadata with our existing Code Graph indexing technology. We aim for this service to transform how teams understand, navigate, and automate their software ecosystem.
 
-## Why a Knowledge Graph?
+## Modelling data as a graph
 
-### Property Graphs vs Relational Databases
+### A Graph Query Engine on a Columnar Store
 
-Graph storage optimizes for adjacency lookups, making variable-length path searches, cycle detection, and neighborhood expansion operations near constant with respect to hop count. Relational databases store rows and rely on indexing strategies for traversal, which makes recursive joins or transitive closure computation slower and often impractical for large hierarchies.
+While dedicated graph databases offer optimized traversal performance, the team has opted to build a Graph Query Engine on top of ClickHouse, a columnar store already in use at GitLab. This decision was made after validating various database options and concluding that the Property Graph data model can be effectively implemented on a columnar store, decoupling the model from the database technology. This approach provides significant operational efficiencies by leveraging our existing ClickHouse and PostgreSQL expertise, thereby avoiding the SRE and DBRE overhead of a new database system. Performance benchmarks have confirmed that high-speed graph traversals are a viable option in ClickHouse. Building on a familiar stack also accelerates our time-to-market and our architecture will allow the data pipeline to be repurposed for a dedicated graph database in the future if needed, making it a two-way door decision. This strategy also sidesteps the legal, procurement, and security hurdles of introducing a new database technology.
 
-Graph query languages (`Cypher`, `openCypher`) expose pattern matching, weighted path scoring, and graph algorithms that unlock impact analysis, dependency discovery, and traversal features that are awkward or impossible to express in SQL without custom procedures.
+As a first iteration, the team will build a query engine that translates basic Cypher queries into SQL-compatible graph traversals on ClickHouse.
 
-Graph schemas tolerate frequent evolution because new node and edge labels can be introduced without back-filling wide relational tables. This agility lets us incorporate new SDLC artifacts quickly while still enforcing constraints through the graph API layer.
+### GitLab Graph Structure example
 
 Here is an example of GitLab's Graph Structure:
 
@@ -300,14 +300,14 @@ Please see the [Code Indexing](/handbook/engineering/architecture/design-documen
 
 ### Phase 1 - Project Level Code Graph Indexing and SDLC Metadata Indexing
 
-For the first phase, we will keep code graphs and SDLC metadata graphs separate (as separate databases), but they will share the same architecture and codebase and API layer.
+For the first phase, we will keep code graphs and SDLC metadata graphs separate, but they will share the same architecture and codebase and API layer.
 
 ### Phase 2 - Multi-Project Code Graphs
 
-For the second phase, we will allow users to query across multiple projects in a single graph. This a particularly hard engineering problem as we will need to handle the scale of the graph and the performance of the queries from the number of nodes and relationships.
+For the second phase, we will allow users to query across multiple projects at once. This is a particularly hard engineering problem as we will need to handle the scale of the graph and the performance of the queries from the number of nodes and relationships.
 
 We need to assess the benefits of cross graph analysis before analyzing where MCP tools can handle most cases, or if there are ways to create unified graphs but in a federated manner. See Neo4j's [Federated Graphs](https://neo4j.com/blog/master-data-management/graph-database-data-federation/) as an example of what this could look like.
 
 ### Phase 3 - Unified Code and SDLC Metadata Graphs
 
-Phase 3 has similar engineering challenges as Phase 2, but with the added complexity of handling both code and SDLC metadata in a single graph.
+Phase 3 has similar engineering challenges as Phase 2, but with the added complexity of handling both code and SDLC metadata in unified queries.
