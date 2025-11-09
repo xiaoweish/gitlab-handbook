@@ -17,26 +17,30 @@ We work on the issues prioritized by our product teams including running [experi
 
 ## Growth Leadership & Teams
 
-Sstage Handles
-|----|---|
-| Slack | [#s_growth](https://gitlab.slack.com/channels/s_growth) |
-| Gitlab Handle (all) | `@gitlab-org/growth`|
-| GitLab Handle (Engineering)| `@gitlab-org/growth/engineers` |
-|Growth Direction | [Direction](/handbook/marketing/growth/)|
+### Leadership
 
-| Role | Name |
-| ---- | ---- |
-| Product Director | @pearlshu |
-| Engineering Director | @jeromezng |
-| Engineering Manager | @ghosh-abhinaba |
-| Design Counterpart | @jessedmyoung, @katiemacoy |
-| Product Manager(s) | @gdoud, @jtucker_gl, @efergen|
+| Role | Person |
+|------|--------|
+| Product Director | {{< member-by-name "Pearl Shu" >}} |
+| Engineering Director | {{< member-by-name "Jerome Ng" >}} |
+| Engineering Manager | {{< member-by-name "Abhinaba Ghosh" >}} |
 
-| Team Name | Slack Channel |
-| --------- | ------------- |
-| Acquisition | [#g_acquisition](https://gitlab.slack.com/channels/g_acquisition) |
-| Activation | [#g_activation](https://gitlab.slack.com/channels/g_activation) |
-| Engagement | [#g_engagement](https://gitlab.slack.com/channels/g_activation) |
+### Product & Design
+
+| Role | Person |
+|------|--------|
+| Product Managers | {{< member-by-name "Gayle Doud" >}}, {{< member-by-name "Justin Tucker" >}}, {{< member-by-name "Erin Fergen" >}} |
+| Design Counterparts | {{< member-by-name "Jesse Young" >}}, {{< member-by-name "Katie Macoy" >}} |
+
+### Teams & Communication
+
+| Team | Slack Channel | GitLab Handle |
+|------|---------------|---------------|
+| Growth (All) | [#s_growth](https://gitlab.slack.com/channels/s_growth) | `@gitlab-org/growth` |
+| Growth Engineering | - | `@gitlab-org/growth/engineers` |
+| Acquisition | [#g_acquisition](https://gitlab.slack.com/channels/g_acquisition) | `@gitlab-org/growth/acquisition` |
+| Activation | [#g_activation](https://gitlab.slack.com/channels/g_activation) | `@gitlab-org/growth/activation` |
+| Engagement | [#g_engagement](https://gitlab.slack.com/channels/g_engagement) | `@gitlab-org/growth/engagement` |
 
 ## All Team Members
 
