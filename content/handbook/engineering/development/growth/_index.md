@@ -40,7 +40,7 @@ Sstage Handles
 
 ## All Team Members
 
-{{< team="Growth:(.*)" >}}
+{{< members-by-role role="Growth" >}}
 
 ## Shared Processes
 
