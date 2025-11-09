@@ -29,28 +29,28 @@ We work on the issues prioritized by our product teams including running [experi
 
 | Role | Person |
 |------|--------|
-| Product Managers | {{< member-by-name "Gayle Doud" >}}, {{< member-by-name "Justin Tucker" >}}, {{< member-by-name "Erin Fergen" >}} |
+| Product Managers | {{< member-by-name "Gayle Doud" >}}, {{< member-by-name "Jeff Tucker" >}}, {{< member-by-name "Emma Fergen" >}} |
 | Design Counterparts | {{< member-by-name "Jesse Young" >}}, {{< member-by-name "Katie Macoy" >}} |
 
 ### Teams & Communication
 
 | Team | Slack Channel | GitLab Handle |
 |------|---------------|---------------|
-| Growth (All) | [#s_growth](https://gitlab.slack.com/channels/s_growth) | `@gitlab-org/growth` |
-| Growth Engineering | - | `@gitlab-org/growth/engineers` |
+| Growth (All) | [#s_growth](https://gitlab.slack.com/channels/s_growth) | `@gitlab-org/growth` , `@gitlab-org/growth/engineers` |
 | Acquisition | [#g_acquisition](https://gitlab.slack.com/channels/g_acquisition) | `@gitlab-org/growth/acquisition` |
 | Activation | [#g_activation](https://gitlab.slack.com/channels/g_activation) | `@gitlab-org/growth/activation` |
 | Engagement | [#g_engagement](https://gitlab.slack.com/channels/g_engagement) | `@gitlab-org/growth/engagement` |
 
-## All Team Members
+### All Team Members
 
-{{< members-by-role role="Growth" >}}
+{{< team-by-manager-slug manager="ghosh-abhinaba" >}}
 
 ## Shared Processes
 
 Our teams collaborate using shared processes and tools:
 
-- [Issue Refinement and Estimation](issue_refinement_estimation) - continuous refinement process and estimation guidelines
+- [Operating Model](operating_model_growth.md) - operting rythm for growth
+- [Initiative Refinement and Estimation](initiative_refinement_estimation) - continuous refinement process and estimation guidelines
 - [Engineering DRI for Large-Scale Initiatives](engineering_dri) - managing complex workstreams and epics
 - [Technical Exploration Guidelines](technical_spikes) - guidelines for research and spike work
 - [Labels and Workflow](labels_workflow) - workflow boards and issue tracking
