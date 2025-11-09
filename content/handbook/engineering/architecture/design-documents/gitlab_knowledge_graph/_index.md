@@ -223,6 +223,16 @@ graph TD
     classDef internal fill:#eef2ff,stroke:#4338ca,color:#111827;
 ```
 
+### Design Documents
+
+Please see the following design documents for more details on the Knowledge Graph architecture:
+
+- [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/)
+- [Knowledge Graph Indexing Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/)
+- [Knowledge Graph Querying Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/)
+- [Knowledge Graph Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/)
+- [Knowledge Graph Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/)
+
 ## Binary Breakdown
 
 Below is a breakdown of the components, their respective binaries, and their roles in the system.
@@ -291,7 +301,7 @@ flowchart TD
 
 ### Database & Database Ops 
 
-As a first iteration, the team aims to build **a Graph Query Engine on ClickHouse** that translates basic Cypher (aka GQL) queries into SQL-compatible multi-hop graph traversals.
+As a first iteration, the team aims to build **a [Graph Query Engine](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/graph_engine/) on ClickHouse** that translates basic Cypher (aka GQL) queries into SQL-compatible multi-hop graph traversals.
 
 In October 2025, KuzuDB [was archived](https://www.theregister.com/2025/10/14/kuzudb_abandoned/) by maintainers. The Knowledge Graph Team spent time validating various database options against both Code Indexing and SDLC indexing, using the SLDC [dataset generator](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/merge_requests/292) and pre-existing Code Index parquet files ([Database Selection Epic](https://gitlab.com/groups/gitlab-org/rust/-/epics/31)). We explored both new databases (Neo4J, FalkorBD, Memgraph, etc.) and already-deployed, approved GitLab databases (PostgreSQL and ClickHouse). 
 
@@ -308,6 +318,8 @@ Kùzu is a columnar system similar to modern read-optimized analytical DBMSs, li
 - **Faster Time to Market** with this query layer. 
 - **Two-Way Door**: If we find that the Database does not suit our needs, we can still leverage the components we deploy (Siphon, NATS, ClickHouse) as the foundation for the data pipeline to a new graph database (e.g., Neo4j, Falkor, Memgraph)
 - **Legal and Procurement Barriers**: Because of the unfriendly licenses, any new database will have to go through both legal and ZIP. See the legal section. 
+
+View the [Graph Query Engine](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/graph_engine/) design document for more details.
 
 ### Legal and Procurement Barriers with Graph Native Databases
 
@@ -336,7 +348,7 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 - Implement a **thorough review process** and **security tests** for SDLC metadata indexing algorithms to ensure customer data is not indexed incorrectly.
 - **Sanitization, redaction, and validation** of all input queries to prevent injection and DDoS attacks.
 
-Please see the [Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/) design document for more details.
+Please see the [Security Design Document](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/) for more details.
 
 ### Operational Observability
 
@@ -344,22 +356,30 @@ Please see the [Security](/handbook/engineering/architecture/design-documents/gi
 - Add **logging** and **tracing** best practices (LabKit integration) to the service.
 - Provide observability to both **self-managed** and **.com** customers.
 
-Please see the [Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/) design document for more details.
+Please see the [Observability Design Document](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/) for more details.
 
 ### Distributed Scalability & Reliability
 
-- Build a **multi-node architecture** to provide high availability and redundancy for the web service and indexing services. 
-- Use the correct **database technology (ClickHouse)** to store and query up to 25GB of data in the graph database.
+- Build a **multi worker deployment architecture** to provide high availability and redundancy for the web service and indexing services. 
+- Leverage the same architecture and codebase for both Code Indexing and SDLC Metadata Indexing.
 
 For how we will achieve this, please see the following design documents:
 
-- See the [SDLC Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/sdlc_indexing/) for how SDLC metadata will be indexed.
-- See the [Querying](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/llm_querying/) for how queries will be served.
+- See the [Indexing Service Design Document](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/) for how the indexing service will index SDLC metadata and code.
+- See the [Web Service Design Document](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/) for how the web service will serve queries.
+- (Follow up MR) ClickHouse Cloud Clustering for scalability and reliability.
 
-### FinOps & Cost-Effectiveness
+### FinOps & Maintainability
 
 - Aim for **cost-effective storage and compute resource requirements** for self-managed customers with resource and budget constraints.
 - For .com, aim to **scale up and down** based on demand.
+- Build a flexible data model configuration layer for:
+  - Handling Rails database migrations and schema changes.
+  - Adding new data source entities to the graph.
+
+Please see the [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/) design document for more details on the data model.
+
+Follow up MR: New section/page on deployment resource requirements, and plan for operations past day 30.
 
 ### Maintainability & Delivery
 
@@ -367,8 +387,6 @@ For how we will achieve this, please see the following design documents:
 - The design of the service should incorporate [Cells](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) architectural implications where applicable.
 - Build a **data model configuration layer** for SDLC metadata sources to support Rails database migrations and schema changes, and to add new data source entities. 
 - Avoid requiring customers to run any scripts (rake tasks) to fix data state issues.
-
-To get an overview of how we set out to understand how this would look like in a deployed environment, please see the [Hybrid Architecture Experiment](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/hybrid_architecture/) design document.
 
 ## Code Indexing vs SDLC Metadata Indexing
 
