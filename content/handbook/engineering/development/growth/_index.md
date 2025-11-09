@@ -49,7 +49,7 @@ We work on the issues prioritized by our product teams including running [experi
 
 Our teams collaborate using shared processes and tools:
 
-- [Operating Model](operating_model_growth.md) - operting rythm for growth
+- [Operating Model](operating_model_growth.md) - operating rhythm for growth
 - [Initiative Refinement and Estimation](initiative_refinement_estimation) - continuous refinement process and estimation guidelines
 - [Engineering DRI for Large-Scale Initiatives](engineering_dri) - managing complex workstreams and epics
 - [Technical Exploration Guidelines](technical_spikes) - guidelines for research and spike work
