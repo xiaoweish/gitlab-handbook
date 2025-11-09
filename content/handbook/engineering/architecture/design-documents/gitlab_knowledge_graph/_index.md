@@ -227,9 +227,9 @@ graph TD
 
 Please see the following design documents for more details on the Knowledge Graph architecture:
 
-- [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/)
 - [Knowledge Graph Indexing Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/)
 - [Knowledge Graph Querying Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/)
+- [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/)
 - [Knowledge Graph Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/)
 - [Knowledge Graph Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/)
 

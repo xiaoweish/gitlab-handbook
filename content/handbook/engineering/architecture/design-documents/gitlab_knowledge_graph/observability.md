@@ -1,13 +1,6 @@
 ---
 title: "Knowledge Graph: Observability"
-status: proposed
-creation-date: "2025-10-10"
-authors: [ "@jgdoyon1", "@bohdanpk" ]
-coach: ""
-owning-stage: "~devops::create"
-participating-stages: []
-# Hides this page in the left sidebar. Recommended so we don't pollute it.
-toc_hide: true
+description: How the Knowledge Graph services will be monitored and observed.
 ---
 
 {{< engineering/design-document-header >}}
