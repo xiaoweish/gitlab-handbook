@@ -120,6 +120,8 @@ graph TD
 
 While this serves as an efficient first pass of authorization and reduces the result set, it does not account for resource-specific permissions like confidential issues, which is why a final redaction layer is required.
 
+In addition to authorization filtering, the query engine implements further safeguards to protect against resource exhaustion. These include depth caps on graph traversals, allow-lists for relationship types, limits on the number of rows returned and query timeouts. These mechanisms prevent potential malicious or accidental runaway queries from impacting system stability.
+
 ## Layer 3: Final Redaction Layer in Rails (via GKG)
 
 The final and most authoritative security layer is executed by the Knowledge Graph service, which calls back to GitLab Rails for permissions. After receiving the pre-filtered data, the Knowledge Graph batches the results, queries Rails for authorization decisions (for example, `Ability.allowed?(user, :read_issue, issue)`), removes any disallowed resources, and only then returns the sanitized response to Rails for delivery to the client. This keeps Rails as the source of truth while offloading the response parsing from the application layer.

@@ -57,49 +57,12 @@ flowchart LR
         F[Gitaly]
     end
 
-    subgraph Data Plane
-        G[NATS JetStream]
-        H[Namespace Indexer]
-    end
-
     A --> B --> C
     C --> D
     C -->|Execute SQL / fetch data| D
     C -->|Fetch file slices| F
     B -->|Resolve project| E
-    H -->|Publish new graph state| G -->|Reload events| C
 ```
-
-### Hot Reloading with NATS JetStream
-
-The deployed server supports “always-on” namespace and code graphs. The flow will be:
-
-1. **Indexing Service** (`namespace_graph` indexer workers) writes node/edge tables in ClickHouse and publishes a `NamespaceGraphState` entry containing the active `version` into NATS JetStream KV via `CodeIndexKv::put_namespace_graph_state`.
-2. **Web Server** starts a `ReloadService` subscriber (`namespace_graph/reload.rs`). The service watches the KV bucket for the `namespace_graph` key.
-3. When a new state arrives, the reload service drains in‑flight requests, updates the in‑memory active `version` for that namespace, and clears any short‑lived caches.
-4. Subsequent queries automatically use the fresh `version` when binding parameters. Health checks remain green because request draining and reload are atomic.
-
-This NATS pub/sub loop lets us switch namespace snapshots as frequently as the indexer can produce them without downtime or manual restarts.
-
-```mermaid
-sequenceDiagram
-    participant Indexer
-    participant JetStream
-    participant WebServer
-    participant CH as ClickHouse
-
-    Indexer->>JetStream: Publish NamespaceGraphState
-    JetStream-->>WebServer: KV update notification
-    WebServer->>WebServer: Drain in-flight queries
-    WebServer->>WebServer: Update active version for namespace
-    WebServer-->JetStream: Ack state applied
-    WebServer->>Kuzu: Lazy-open new read-only database on next query
-```
-
-This architecture will enable us to:
-
-- Perform migrations of the graph schema without downtime.
-- Perform hot reloads of code graph snapshots without downtime.
 
 ## Additional Notes
 
