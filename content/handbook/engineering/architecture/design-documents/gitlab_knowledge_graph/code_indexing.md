@@ -87,22 +87,24 @@ We model code nodes and edges in a property graph format, which is *generalized*
 * ***ImportedSymbolNode*** represents usage sites that reach across files or packages.
 * **Relationships** wire everything into a call graph: file → definition, definition → definition (calls, inheritance), definition → imported symbol, and directory containment edges.
 
-## The Code Indexer Service ETL Pipeline
+## The Code Indexing Service ETL Pipeline
 
 ### Extract
 
 The extract phase will involve, at a high level, listening to events from the Data Insights Platform NATS component and leveraging ClickHouse as both the data store and the mechanism for deriving project hierarchies and full paths. 
 
-1. Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like `gkg_siphon_stream.events` and `gkg_siphon_stream.push_event_payloads`.
-2. The indexing service subscribes to these NATS subjects and correlates events across tables:
- * **Events table**: Contains `event_id`, `project_id`, `author_id`, and push action.
- * **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
-3. When a branch push is detected, we will:
- 1. **Validate**: Confirm it's a branch push (not tag) with action "pushed".
- 2. **Coordinate**: Coordinates the indexing with the NATS KV store of the project branch.
-4. If the above conditions are met and the worker can acquire the lock, we will then make a direct RPC call from the Knowledge Graph service to Gitaly to download the files temporarily to disk. 
-5. The service will query ClickHouse as needed to build the namespace hierarchy and gather additional metadata to enrich both the project's code graph and NATS locking. 
-6. As the indexing process kicks off for a particular queue item (project + branch + ref), we will use NATS to "lock" said event so that other pods do not overlap in jobs. 
+* Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like `gkg_siphon_stream.events` and `gkg_siphon_stream.push_event_payloads`.
+* The indexing service subscribes to these NATS subjects and correlates events across tables:
+  * **Events table**: Contains `event_id`, `project_id`, `author_id`, and push action.
+  * **Push payloads table**: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
+
+* When a branch push is detected, we will:
+  * **Validate**: Confirm it's a branch push (not tag) with action "pushed".
+  * **Coordinate**: Coordinates the indexing with the NATS KV store of the project branch.
+
+* If the above conditions are met and the worker can acquire the lock, we will then make a direct RPC call from the Knowledge Graph service to Gitaly to download the files temporarily to disk. 
+* The service will query ClickHouse as needed to build the namespace hierarchy and gather additional metadata to enrich both the project's code graph and NATS locking. 
+* As the indexing process kicks off for a particular queue item (project + branch + ref), we will use NATS to "lock" said event so that other pods do not overlap in jobs. 
 
 ### Transform (Call Graph Construction)
 

@@ -19,7 +19,7 @@ GitLab has hundreds of REST APIs and GraphQL Schema Elements. AI agents and data
 
 ### Solution
 
-We aim to build the ***"Knowledge Graph as a service"***, which will be a separate set of components outside of GitLab Rails to index and query metadata. This service will expose a **unified** **data** **API layer** that enables developers and AI agents to query across the entire software development lifecycle.
+We aim to build the ***"Knowledge Graph as a service"***, which will be a separate service outside of GitLab Rails to index and query metadata. This service will expose a **unified** **data** **API layer** that enables developers and AI agents to query across the entire software development lifecycle.
 
 What underlying technology will power this unified data layer? Graph technology empowers analytics, users, and AI agents to reason across a **wide range of data types**. We will model GitLab's data in a [**Property Graph**](https://pg-format.github.io/) format, which will be queried via a high-performance Graph Query Engine built on ClickHouse that we are calling **GitLab GraphHouse**. 
 
@@ -301,13 +301,13 @@ Kùzu is a columnar system similar to modern read-optimized analytical DBMSs, li
 
 #### Why a Graph Query Engine on ClickHouse? 
 
-- The Data Model (Property Graphs with arbitrary nodes and edges) is the most critical aspect of this product and enables the “Knowledge Graph” capabilities, irrespective of the underlying database.
-- GitLab has significantly more operational experience with ClickHouse and Postgres than with graph databases (Neo4j, FalkorDB). 
-- By leveraging our existing stack, we have one less database to deploy and maintain, reducing SRE and DBRE costs. 
-- More engineering investment goes into ClickHouse over building an ETL pipeline from ClickHouse -> Graph Database, meaning the GKG team can help with Siphon & NATS.
-- Faster Time to Market with this query layer. 
-- Two-Way Door: If we find that the Database does not suit our needs, we can still leverage the components we deploy (Siphon, NATS, ClickHouse) as the foundation for the data pipeline to a new graph database (e.g., Neo4j, Falkor, Memgraph)
-- Legal and Procurement Barriers: Because of the unfriendly licenses, any new database will have to go through both legal and ZIP. See the legal section. 
+- The **Data Model** (Property Graphs with arbitrary nodes and edges) is the most critical aspect of this product and enables the “Knowledge Graph” capabilities, irrespective of the underlying database.
+- GitLab has significantly **more operational experience** with ClickHouse and Postgres than with graph databases (Neo4j, FalkorDB). 
+- By leveraging our existing stack, we have **one less database to deploy and maintain**, reducing SRE and DBRE costs. 
+- More **engineering investment goes into ClickHouse** over building an ETL pipeline from ClickHouse -> Graph Database, meaning the GKG team can help with Siphon & NATS.
+- **Faster Time to Market** with this query layer. 
+- **Two-Way Door**: If we find that the Database does not suit our needs, we can still leverage the components we deploy (Siphon, NATS, ClickHouse) as the foundation for the data pipeline to a new graph database (e.g., Neo4j, Falkor, Memgraph)
+- **Legal and Procurement Barriers**: Because of the unfriendly licenses, any new database will have to go through both legal and ZIP. See the legal section. 
 
 ### Legal and Procurement Barriers with Graph Native Databases
 
@@ -323,13 +323,13 @@ After meeting with legal and procurement teams, we found that to proceed with an
 
 #### Why not fork Kuzu?
 
-The team evaluated and considered this, but we found the risk from a security and maintenance perspective to be too high. We will keep an eye on [LadyBug](https://github.com/LadybugDB/ladybug), its most popular fork.**
+The team evaluated and considered this, but we found the risk from a security and maintenance perspective to be too high. We will keep an eye on [LadyBug](https://github.com/LadybugDB/ladybug), its most popular fork.
 
 ## Architecture Goals
 
 We aim to build the Knowledge Graph service with the following goals in mind:
 
-#### Security
+### Security
 
 - Build a **multi-tenant architecture** so that customer data is completely isolated from each other.
 - Add **authorization layers** and **query filtering** throughout the service to restrict access to graph nodes to only the necessary data based on the user's permissions.
@@ -338,7 +338,7 @@ We aim to build the Knowledge Graph service with the following goals in mind:
 
 Please see the [Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/) design document for more details.
 
-#### Operational Observability
+### Operational Observability
 
 - Integrate **observability metrics** into the service to monitor the service and database health and performance.
 - Add **logging** and **tracing** best practices (LabKit integration) to the service.
@@ -346,7 +346,7 @@ Please see the [Security](/handbook/engineering/architecture/design-documents/gi
 
 Please see the [Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/) design document for more details.
 
-#### Distributed Scalability & Reliability
+### Distributed Scalability & Reliability
 
 - Build a **multi-node architecture** to provide high availability and redundancy for the web service and indexing services. 
 - Use the correct **database technology (ClickHouse)** to store and query up to 25GB of data in the graph database.
@@ -356,12 +356,12 @@ For how we will achieve this, please see the following design documents:
 - See the [SDLC Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/sdlc_indexing/) for how SDLC metadata will be indexed.
 - See the [Querying](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/llm_querying/) for how queries will be served.
 
-#### FinOps & Cost-Effectiveness
+### FinOps & Cost-Effectiveness
 
 - Aim for **cost-effective storage and compute resource requirements** for self-managed customers with resource and budget constraints.
 - For .com, aim to **scale up and down** based on demand.
 
-#### Maintainability & Delivery
+### Maintainability & Delivery
 
 - Aim for independent upgrade & security patching without Rails as a dependency to enable continuous delivery for both .com and self-managed customers.
 - The design of the service should incorporate [Cells](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) architectural implications where applicable.

@@ -9,7 +9,7 @@ The SDLC (Software Development Life Cycle) Graph, also known as the Namespace Gr
 
 This document outlines the architecture of the indexing process, which functions as a large-scale ETL (Extract, Transform, Load) pipeline. This pipeline is designed to process a continuous stream of events from GitLab's production environment and transform them into a graph structure that can be efficiently queried by AI agents and other services.
 
-## The SDLC Indexer as ETL
+## The SDLC Indexing Service ETL Pipeline
 
 The indexing process is fundamentally an ETL pipeline that takes data from GitLab's primary PostgreSQL database and loads it into our OLAP database (like ClickHouse) after processing and transformation in a data lake.
 
