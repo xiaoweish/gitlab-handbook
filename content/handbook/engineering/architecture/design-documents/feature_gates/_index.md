@@ -322,7 +322,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   - **Problem detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata.
   - **Alert routing** - Alertmanager delivers alerts routes to the control plane (via a webhook).
-  - **Global correlation** - The control plane keeps the state of these alerts across tenants/cells, and decide to manipulate feature gate state if needed and therefore these alerts are the primary input for the Guarded Rollback logic (e.g. rather than querying raw metrics per request) and the trigger to incident management workflow based on the existing routing logic:
+  - **Global correlation** - The control plane keeps the state of these alerts across tenants/rings, and decide to manipulate feature gate state if needed and therefore these alerts are the primary input for the Guarded Rollback logic (e.g. rather than querying raw metrics per request) and the trigger to incident management workflow based on the existing routing logic:
 
     - using feature categories to route to the correct slack channel for an owning team.
     - using severities to possibly page the SRE oncall.
@@ -357,7 +357,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
    This new automated path does not burden the oncall, but shifts the responsibility left.
 
-- **Metadata Export Governonace** - For tenants that operate under strict privacy controls and therefore, can restrict or disable outbound metadata export, the progressive rollout would be suspended. In such cases, the control plane continues to deliver signed configuration bundles but does not automatically promote or roll back feature gates without telemetry confirmation. Instead, rollout advancement requires explicit human approval through Switchboard where customer tenant admins review and authorize configuration changes. These manual approvals are versioned, signed, and fully auditable within the control plane, ensuring traceable and compliant feature changes. This guarantees operational safety and regulatory adherence while maintaining full tenant control over rollout timing and exposure in telemetry-silent environments.
+- **Metadata Export Governonace** - For Dedicated tenants that operate under strict privacy controls and therefore, can restrict or disable outbound metadata export, the progressive rollout would be suspended. In such cases, the control plane continues to deliver signed configuration bundles but does not automatically promote or roll back feature gates without telemetry confirmation. Instead, rollout advancement requires explicit human approval through Switchboard where customer tenant admins review and authorize configuration changes. These manual approvals are versioned, signed, and fully auditable within the control plane, ensuring traceable and compliant feature changes. This guarantees operational safety and regulatory adherence while maintaining full tenant control over rollout timing and exposure in telemetry-silent environments.
 
 #### Dependencies
 
