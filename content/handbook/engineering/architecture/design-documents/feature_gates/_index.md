@@ -19,13 +19,13 @@ This blueprint introduces feature gates, a broader framework that would transfor
 
 ### In Scope
 
-In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platforms which establishes the groundwork for expanding the framework to encompass all GitLab platforms, Self-managed included.
+In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platforms only, yet the work done paves the way for expanding the framework to encompass all GitLab platforms in future iterations.
 
 ## Out of Scope
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
 - Existing feature flags in the codebase will not be migrated automatically to the new Feature Gates solution. They will be assessed by the owners and either be removed entirely if expired or not used, converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426) or be replaced by gates as per the guidelines in this document.
-- The proposed solution does not cover Self-Managed or JiHu rollouts. 
+- This blueprint doesn't cover Self-Managed or JiHu rollouts.
 
 ## Motivation
 
