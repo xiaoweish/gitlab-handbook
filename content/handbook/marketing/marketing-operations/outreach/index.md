@@ -359,7 +359,7 @@ Triggers in Outreach automate actions and workflows based on specific prospect/a
 | Set Recycle Reason - Call Disposition: Gave referral |Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Incorrect Contact: Answered: Gave Referral` |
 | Set to Qualifying - Call Disposition: Answered: Asked for Call Back | Sets status to `Qualifying` when a call disposition is set to `CC: Answered: Asked for Call Back` |
 
-## Sales Development Resources
+## Training Resources
 
 ### Call Coaching Best Practices
 
