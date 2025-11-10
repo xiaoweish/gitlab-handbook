@@ -1,7 +1,4 @@
 ---
-# This is the title of your design document. Keep it short, simple, and descriptive. A
-# good title can help communicate what the design document is and should be considered
-# as part of any review.
 title: Cloud-native development
 status: proposed
 creation-date: "yyyy-mm-dd"
@@ -13,49 +10,6 @@ participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
-
-<!--
-To get started with a document you can use this template to inform you about
-what you may want to document in it at the beginning. This content will change
-/ evolve as you move forward with the proposal.  You are not constrained by the
-content in this template. If you have a good idea about what should be in your
-document, you can ignore the template, but if you don't know yet what should
-be in it, this template might be handy.
-
-- **Fill out this file as best you can.** At minimum, you should fill in the
-  "Summary", and "Motivation" sections.  These can be brief and may be a copy
-  of issue or epic descriptions if the initiative is already on Product's
-  roadmap.
-- **Create a MR for this document.** Assign it to an Architecture Evolution
-  Coach (i.e. a Principal+ engineer).
-- **Merge early and iterate.** Avoid getting hung up on specific details and
-  instead aim to get the goals of the document clarified and merged quickly.
-  The best way to do this is to just start with the high-level sections and fill
-  out details incrementally in subsequent MRs.
-
-Just because a document is merged does not mean it is complete or approved.
-Any document is a working document and subject to change at any time.
-
-When editing documents, aim for tightly-scoped, single-topic MRs to keep
-discussions focused. If you disagree with what is already in a document, open a
-new MR with suggested changes.
-
-If there are new details that belong in the document, edit the document. Once
-a feature has become "implemented", major changes should get new blueprints.
-
-The canonical place for the latest set of instructions (and the likely source
-of this file) is
-[content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
-
-Document statuses you can use:
-
-- "proposed"
-- "accepted"
-- "ongoing"
-- "implemented"
-- "postponed"
-- "rejected"
--->
 
 <!-- Design Documents often contain forward-looking statements -->
 <!-- vale gitlab.FutureTense = NO -->
@@ -163,42 +117,45 @@ problem is not well-defined or design details not yet established.
 We propose a three-phase approach to future-proof development of the
 GitLab application using GDK:
 
-1. Modularization
-2. Isolation
+1. Modularization (logical isolation)
+2. Isolation (physical isolation)
 3. Production alignment
 
 Each phase is discussed in its own sub-blueprint. We are including a
 high-level, minimally technical summary of each sub-blueprint in this
 blueprint.
 
+A major advantage of this phased approach is that we could pause our
+efforts after each phase and observe a tangible improvement for GDK
+users.
+
 ### Modularization
 
-First, we modularize all GDK services into modular components and create
-a defined interface that service-owners can use to define service
+First, we modularize all GDK services into logical components and create
+a declarative interface that component owners can use to define
 installation, configuration, and runtime metadata.
 
-By building a **GDK Core** engine that orchestrates components, we
-establish a clear border between the orchestration layer and component
-definition. This ensures the scalability of this approach and allows
-teams to own their components in development like they own them in
-production.
+By separating the **GDK core** engine from the **GDK components** that it
+orchestrates, we establish a clear border between the orchestration layer
+and component definition. This ensures the scalability of this approach
+and allows teams to own their components in development like they own
+them in production.
 
-| Category | GDK Core | GDK Components |
-| -------- | -------- | -------------- |
-| **Summary** | The core engine of GDK. It sets up the development environment and orchestrates all components. | Declarative definition of one or more services, such as Gitaly, Workhorse, or HTTP Router. |
-| **Kubernetes analog** | `kubectl` command | YAML configurations |
-| **Ownership** | Development Tooling team | The team that owns the component (such as `group::ai framework`). |
+Our vision is that GDK core feels like a GitLab-specific, supercharged
+`kubectl` command that orchestrates your development environments but
+also helps you with troubleshooting and guides you through
+configurations.
 
-Thanks to this separation, we could attribute stability of GDK
-installations to individual components, which would allow us to establish
-error budgets like we are already using for production environments.
+Thanks to this separation, we can attribute stability of GDK to
+individual components, which allows us to establish error budgets like we
+are already using for production environments.
 
 ### Isolation
 
 Second, we incrementally migrate services from running natively on the
-machines of contributors to a cloud-native approach. A lot of complex
-stability-related problems are caused by system-level dependencies being
-installed incorrectly or resource (sharing) conflicts.
+machines of contributors to a cloud-native approach by default. A lot of
+complex stability-related problems are caused by system-level
+dependencies being installed incorrectly or resource (sharing) conflicts.
 
 If a service misbehaves, right now a user might have to reinstall system
 dependencies or change a system setting. By using an isolated environment
@@ -206,20 +163,40 @@ per service, all steps needed to restore it to original is to delete the
 service instance and recreate it from the definition established in
 the previous phase.
 
-By using cloud-native tech, we're also aligning development environments
-with production environments that already use one or more containers for
-each individual service.
+By using cloud-native tech by default for all service runtimes, this
+simplifies the setup for essential components like the GitLab Runner,
+which can currently not be enabled by default because not every user has
+their device configured to run containers. Moreover, we're also aligning
+development environments with production environments that already use
+one or more containers for each individual service.
+
+To ensure that we're not degrading the developer experience due to the
+complexity challenges of cloud-native setups, we will not be using
+Kubernetes in local development. To make changing code and debugging
+service as easy as possible, this phase requires components to provide
+an _edit mode_ that installs dependencies directly on the system.
 
 ### Production alignment
 
 Once all services have been containerized and run in isolated
 environments, this creates an opportunity to even further align with
-production environments. We could modify the [Cloud Native GitLab container images](https://gitlab.com/gitlab-org/build/CNG)
-to use GDK to create production environments.
+production environments. At time of writing, however, the exact
+differences between development and production environments that cause
+defects from being missed in development are unclear.
 
-This point is contentious because across the software industry,
-production environments are typically optimized for performance at scale
-and stability. Development environments
+While implementing the previous two phases, we propose to analyze the
+vectors that cause defects to be missed in development or only surfance
+in production environments. It is likely to turn out that some defects
+are physically impossible to be caught in development environments
+because production loads are (near) impossible to be reproduced in
+non-production environments.
+
+The point of production parity is also contentious because across
+software industry, production environments are typically optimized for
+performance at scale and stability. Developing in a production
+environment must necessarily be slower than in a development environment
+because production environments lack tools like hot reloading that make
+development significantly more efficient.
 
 Instead of full production parity, we propose a middle ground, where we
 make a reasonable effort to not diverge from production too much without
@@ -229,20 +206,11 @@ experience.
 For example, we've widely adopted Vite in development for its performance
 benefits while production still uses Webpack. Instead of enforcing the
 use of Webpack in development, we've determined that differences are
-minimal. In case a developer needs to verify a change in an environment
-that has production parity, we should optimize the validation using
-CNG, such as by providing fast review apps through GDK.
+minimal.
 
-<!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
-
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
--->
+In case a developer needs to verify a change in an environment that has
+production parity, we should optimize the validation using CNG or other
+tools, such as by providing fast review apps through GDK.
 
 ## Design and implementation details
 
