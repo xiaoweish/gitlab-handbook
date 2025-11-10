@@ -31,7 +31,9 @@ While [general guidance is provided](/handbook/engineering/infrastructure/incide
 **To publish, manage, or view the schedule which includes AMER, EMEA, and APAC DevOps Rotations within it:**
 
 - Use Incident.io as your single source of truth for all scheduling
+  - [See all team members on a rotation here](https://app.incident.io/gitlab/catalog/Schedule/01K611MG8T5CW874Q5JZER3H0Z)
   - [Access the on-call schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
+  - [See all management included in escalations here](https://app.incident.io/gitlab/catalog/Schedule/01K611ZT9YX2PSA8WAMEP6A66G)
   - [Access the escalation schedule here](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G)
 - Create overrides when someone needs coverage swapped
 - Communicate schedule changes promptly to affected team members
@@ -79,6 +81,7 @@ Ensure new team members have access to and understand:
 - [On-Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
 - [Team-specific runbooks and playbooks](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#resource-locations)
 - [Incident.io training and setup](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)
+- [Walk-throughs and FAQs](https://docs.google.com/document/d/1shCf1FuskKrzrTMb60hq0YP0ftbiqvqvHytJK-GlYnA/edit?tab=t.0)
 - Critical dashboards and monitoring platforms
 - Communication protocols and [Slack channels](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#devops)
 
