@@ -42,7 +42,9 @@ Follow these steps to communicate directly with the customer during an incident.
     1. `Incident mitigation in progress` is used to show we are actively working on mitigating the incident
     1. `Incident resolved` is sent when the incident is fixed or mitigated
 1. If known select a focus area and / or affected components
-1. If you wish to include customer reported impact, check the box and include this text
+1. If you wish to include customer reported impact, check the box and include this text.
+This freetext box should only be used for customer reported impact.
+The goal is to confirm with the customer that we are aligned by sharing the details of the impact that they have shared with us.
 1. Preview the notification to ensure it is as expected
 1. Click Send
 1. Notifications are sent to all users included in the Operational Email Addresses list and Tenant Users with notifications enabled
