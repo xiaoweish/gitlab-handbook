@@ -225,7 +225,7 @@ graph TD
     class Postgres postgres;
     class DataInsights,KGService services;
     class Omnibus,KGS clusters;
-    
+
     classDef rails fill:#FCA32,stroke:#E24329,stroke-width:3px,color:#ffffff,rx:15,ry:15;
     classDef postgres fill:#6E49CB,stroke:#5C3CAB,stroke-width:3px,color:#ffffff,rx:15,ry:15;
     classDef services fill:#FC6D26,stroke:#E24329,stroke-width:2px,color:#ffffff,rx:15,ry:15;
@@ -239,6 +239,7 @@ Please see the following design documents for more details on the Knowledge Grap
 - [Knowledge Graph Indexing Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/)
 - [Knowledge Graph Querying Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/)
 - [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/)
+- [Knowledge Graph Schema Management](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/schema_management/)
 - [Knowledge Graph Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/)
 - [Knowledge Graph Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/)
 
