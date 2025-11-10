@@ -107,8 +107,10 @@ Enterprise users [cannot modify their primary email address to an email with a n
 Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) is implemented, top level group owners are not able to change their enterprise users primary email address. They can request support to change the primary email of one or more enterprise user(s).
 
 1. Check the [Account Verification Matrix for eligibility](/handbook/support/workflows/account_verification#account-verification-matrix).
-1. Ask manager approval to proceed
 1. Use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
+1. Check whether the new email domain is verfied by another group using the [Pages Domain API](https://docs.gitlab.com/api/pages_domains/#list-all-pages-domains) from an admin account.
+1. _If the domain is verified by another group_, inform the customer of this **without sharing details as to who owns the verified domain**. Explain that it is possible for user(s) to be claimed as an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/) of the other organisation after the email change is made. **Request the customer's explicit confirmation that they still wish to make the change.**
+1. Ask manager approval to proceed
 1. If successful:
 
 > Greetings,
@@ -126,14 +128,25 @@ Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) i
 
 Enterprise users have user accounts that are administered by an organization that has purchased a GitLab subscription. This means Support is not taking action without the explicit permission of one of the top level group owners.
 
-1. Send the snippet below as an initial answer:
+1. Check whether the new email domain is verfied by another group using the [Pages Domain API](https://docs.gitlab.com/api/pages_domains/#list-all-pages-domains) from an admin account.
+1. Send a first response to the user:   
+   - _If the domain **is verified** by another group_, send the snippet below as an initial answer:
 
-> Greetings,
->
-> Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
-> Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group.
->
-> If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
+   > Greetings,
+   >
+   > Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
+   > Updating your primary email address to an email with a domain that is verified by another organization will automatically disassociate you from your enterprise group. If your account meets the [criteria](https://docs.gitlab.com/user/enterprise_user/#automatic-claims-of-enterprise-users) after the email change, it will be claimed as an enterprise user of the orgaization that owns the new domain.
+   >
+   > If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
+   
+   - _If the domain **is not verified** by another group_, send the snippet below as an initial answer:
+
+   > Greetings,
+   >
+   > Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
+   > Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group.
+   >
+   > If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
 
 1. If they answer that they wish to proceed, use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
 
@@ -143,13 +156,27 @@ Enterprise users have user accounts that are administered by an organization tha
 
 - Create a new Zendesk ticket with the top level group owner's email address as the requester (found in admin) by following [this specific workflow to create ticket and user](/handbook/support/workflows/sending_notices#how-to-send-notices)
 - Apply the macro `General::Outbound Contact Request` that ensure the new ticket routes properly and the end-user we wish to contact receives the correct notification.
-- Copy the snippet below and mark the ticket as `On-hold`:
+- _If the domain **is verified** by another group_, copy the snippet below and mark the ticket as `On-hold`:
 
-> Hi,
->
-> We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a non-verified domain. This will disassociate the user from your organization: the user will no longer be an enterprise user.
->
-> As you will lose any current and future administration of the user account following this change, we are asking for your permission. Replying in this ticket stating you provide permission will be sufficient.
+   > Hi,
+   >
+   > We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a domain that is verified by another organization. This will disassociate the user from your organization. 
+   >
+   > As this domain is verified by another organization, it is possible this user will be [claimed as an enterprise user](https://docs.gitlab.com/user/enterprise_user/#automatic-claims-of-enterprise-users) of the other organization.
+   >
+   > As you will lose any current and future administration of the user account following this change, we are asking for your permission. 
+   >
+   >Replying in this ticket stating you provide permission will be sufficient.
+
+- _If the domain **is not verified** by another group_, copy the snippet below and mark the ticket as `On-hold`:
+
+   > Hi,
+   >
+   > We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a non-verified domain. This will disassociate the user from your organization: the user will no longer be an enterprise user.
+   >
+   > As you will lose any current and future administration of the user account following this change, we are asking for your permission. 
+   >
+   >Replying in this ticket stating you provide permission will be sufficient.
 
 - Make an internal comment providing a link to the requester's ticket.
 - If the group contains multiples owners, choose one owner (preferably an existing support contact) as the requester and CC the others. Limit to 5 owners if more (you can pick the owners that have the most recent Last activity in the page `https://gitlab.com/groups/<group_name>/-/group_members` or/and the owner(s) that is(are) listed as Source).
