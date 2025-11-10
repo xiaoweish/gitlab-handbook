@@ -104,7 +104,7 @@ problem is not well-defined or design details not yet established.
 - Establish clear component ownership and stability attribution.
 - Make development setups more stable through reproducibility.
 - Allow GDK services to run in isolated environments.
-- Align with company-wide strategy of moving to cloud-native tech in production environments <https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/76>.
+- Adopt cloud-native tech that is already being used in production environments.
 
 ### Non-Goals
 
