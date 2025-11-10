@@ -13,12 +13,13 @@ Make sure you have everything installed and configured:
 - **Incident.io** Install on your phone (iOS or Android), test that pages come through, ensure phone number is current, working, and reachable
 - **Email** Make sure your work email works and you can receive incident notifications.
 - **Slack** You should already have this, but make sure you are in the following Slack channels and have notifications on so you can see mentions:
-    - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
-    - [#tier-2-devops-rotation-swaps-amer](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
-    - [#tier-2-devops-rotation-swaps-apac](https://gitlab.enterprise.slack.com/archives/C09M1GU888Z)
-    - [#tier-2-devops-rotation-swaps-emea](https://gitlab.enterprise.slack.com/archives/C09MGTAAXQQ)
+  - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
+  - [#tier-2-devops-rotation-swaps-amer](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
+  - [#tier-2-devops-rotation-swaps-apac](https://gitlab.enterprise.slack.com/archives/C09M1GU888Z)
+  - [#tier-2-devops-rotation-swaps-emea](https://gitlab.enterprise.slack.com/archives/C09MGTAAXQQ)
 
 ### 2. Know Where to Look
+
 - **Grafana** — [Dashboards and metrics](/handbook/engineering/monitoring/#monitoring-infrastructure)
 - **Logs** — [Logs](/handbook/engineering/monitoring/#logs)
 - **Sentry** — [Error Tracking](/handbook/engineering/monitoring/#sentry)
@@ -94,5 +95,4 @@ When you get paged, don't panic. Here's what to do:
 ### Related Pages
 
 - [Understanding the Basics](/handbook/engineering/devops/oncall/understanding-the-basics) — Start here if you're new to on-call
-- [Tools and Access](/handbook/engineering/devops/oncall/tools-and-access) — Get your tools set up before your shift
 - [Communication and Culture](/handbook/engineering/devops/oncall/communication-and-culture) — Know how to communicate when paged

@@ -155,5 +155,4 @@ If you notice:
 ### Related Pages
 
 - [Coverage and Scheduling](/handbook/engineering/devops/oncall/coverage-and-scheduling) — Understand your rotation frequency
-- [Time Off and Holidays](/handbook/engineering/devops/oncall/time-off-and-holidays) — Plan PTO within your rotation
 - [DevOps Rotation Leader](/handbook/engineering/devops/oncall/rotation-leader) — Contact your rotation leader for add/removal
