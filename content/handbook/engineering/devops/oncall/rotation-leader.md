@@ -65,25 +65,11 @@ Every quarter, conduct a review of:
 
 ### Adding Someone to the Rotation
 
-When adding a new person to your rotation:
-
-1. Work with the team member and their manager to confirm readiness
-2. Add them to Incident.io with their contact information (phone number, email)
-3. Ensure they complete the [Tier 2 first shift preparation](/handbook/engineering/devops/oncall/your-first-shift) checklist
-4. Provide them with access to all necessary tools and documentation
-5. Schedule their first shift and communicate it clearly
-6. Be available to support them during their initial shifts
+[See: Getting added to a rotation.](/handbook/engineering/devops/oncall/joining-and-leaving-rotation/#how-do-i-get-added-to-the-rotation)
 
 ### Required Onboarding Resources
 
-Ensure new team members have access to and understand:
-
-- [On-Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
-- [Team-specific runbooks and playbooks](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#resource-locations)
-- [Incident.io training and setup](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)
-- [Walk-throughs and FAQs](https://docs.google.com/document/d/1shCf1FuskKrzrTMb60hq0YP0ftbiqvqvHytJK-GlYnA/edit?tab=t.0)
-- Critical dashboards and monitoring platforms
-- Communication protocols and [Slack channels](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#devops)
+[Ensure new team members have access to and understand the 1st shift information](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#resource-locations).
 
 ## Iterate
 
