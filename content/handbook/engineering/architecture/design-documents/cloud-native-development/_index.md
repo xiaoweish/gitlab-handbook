@@ -3,8 +3,8 @@ title: Cloud-native development
 status: proposed
 creation-date: "yyyy-mm-dd"
 authors: ["@gitlab.mschoenlaub", "@kkloss"]
-coaches: [@splattael]
-dris: [@mgamea]
+coaches: ["@splattael"]
+dris: ["@mgamea"]
 owning-stage: "~devops::developer experience"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
