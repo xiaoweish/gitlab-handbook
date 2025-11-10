@@ -150,7 +150,7 @@ Let's recap the process:
 - Feature gates control which features are visible or active:
   - Gates for new/incomplete features are OFF by default in the shipped release.
 
-  - Only features that have completed the gating workflow ("Public Availability" or "GA") are enabled by default in releases - product decides on GA features.
+  - Only features that have completed the gating workflow ("Public Availability" or "GA") are enabled by default in releases - Product decides on feature status using https://docs.gitlab.com/policy/development_stages_support/as a guide.
 
   - Features in "Experiment" or "Beta" stages are only enabled to respective cohorts (e.g. internal staff, beta users) yet remain disabled by default for remaining cohorts in the release package unless promoted.
 
