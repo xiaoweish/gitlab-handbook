@@ -102,17 +102,6 @@ conflicts, ultimately making development more efficient and scalable.
 This proposal also aligns development environments with the company's
 strategy regarding production environments.
 
-<!--
-This section is very important, because very often it is the only section that
-will be read by team members. We sometimes call it an "Executive summary",
-because executives usually don't have time to read entire documents like this.
-Focus on writing this section in a way that anyone can understand what it says,
-the audience here is everyone: executives, product managers, engineers, wider
-community members.
-
-A good summary is probably at least a paragraph in length.
--->
-
 ## Motivation
 
 A recurring problem source with development at GitLab has been
@@ -163,26 +152,11 @@ problem is not well-defined or design details not yet established.
 - Allow GDK services to run in isolated environments.
 - Align with company-wide strategy of moving to cloud-native tech in production environments <https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/76>.
 
-<!--
-List the specific goals / opportunities of the document.
-
-- What is it trying to achieve?
-- How will we know that this has succeeded?
-- What are other less tangible opportunities here?
--->
-
 ### Non-Goals
 
 - Create parity with production environments.
 - Create review environments with GDK.
 - Allow GDK to manage a Kubernetes cluster for development.
-
-<!--
-Listing non-goals helps to focus discussion and make progress. This section is
-optional.
-
-- What is out of scope for this document?
--->
 
 ## Proposal
 
