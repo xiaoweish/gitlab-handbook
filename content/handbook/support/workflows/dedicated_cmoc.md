@@ -32,7 +32,7 @@ The description in the PagerDuty alert should contain details about an issue, or
 Follow these steps to communicate directly with the customer during an incident.
 
 1. Find the `Switchboard (production)` tile in Okta and login to Switchboard.
-1. Select `Customer notifications` from the top-right drop down menu
+1. Select `Customer notifications` from the top-right drop down menu where you see your email address displayed.
 1. Click `+ New notification`
 1. Select the impacted tenant(s)
 1. Select the relevant template:
