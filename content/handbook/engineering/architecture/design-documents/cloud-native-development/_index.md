@@ -24,10 +24,6 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
-> [!note]
-> This is an early draft. The contents and intent of this design document
-> might change fundamentally between iterations.
-
 ## Summary
 
 Today, team members, customers, and community contributors (contributors)
@@ -53,8 +49,11 @@ towards adopting cloud-native standards in GDK. This would solve critical
 problems like service ownership, stability, and resource sharing
 conflicts, ultimately making development more efficient and scalable.
 
-This proposal also aligns development environments with the company's
-strategy regarding production environments.
+This proposal also better aligns development environments with production
+environments that already use [Cloud Native GitLab](https://gitlab.com/gitlab-org/build/CNG)
+and other initiatives like the [Component Ownership Model](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/component-ownership-model/),
+[self-managed segmentation](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/),
+and [self-managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/413).
 
 ## Motivation
 
@@ -70,34 +69,19 @@ team encountering at least one GDK update error on a weekly basis.
 Despite that, 20% of GDK-using team members still encounter an error on a
 weekly basis.
 
-Likewise, stability is still wholly owned by the Development Tooling
-group, even though GDK is orchestrating components owned by multiple other
-teams. Due to architectural constraints in GDK, we cannot attribute
-instabilities to certain components or component owners. This causes
-reactive work for the Development Tooling group to remediate
-instabilities, even though they are not experts in these components.
+Likewise, stability of development environments is still wholly owned by
+the Development Tooling group, even though GDK is orchestrating
+components owned by multiple other teams. Due to architectural
+constraints in GDK, we cannot attribute instabilities to certain
+components or component owners. This causes reactive work for the
+Development Tooling group to remediate instabilities, even though they
+are not experts in these components.
 
 Both the architectural contraints and this lack of ownership already
 causes teams to not engage with us to improve long-standing challanges,
 such as the strenuous state of setting up the AI components in GDK.
 
 - DX survey about Dev Environments.
-
-<!--
-This section is for explicitly listing the motivation, goals and non-goals of
-this document. Describe why the change is important, all the opportunities,
-and the benefits to users.
-
-The motivation section can optionally provide links to issues that demonstrate
-interest in a document within the wider GitLab community. Links to
-documentation for competing products and services is also encouraged in cases
-where they demonstrate clear gaps in the functionality GitLab provides.
-
-For concrete proposals we recommend laying out goals and non-goals explicitly,
-but this section may be framed in terms of problem statements, challenges, or
-opportunities. The latter may be a more suitable framework in cases where the
-problem is not well-defined or design details not yet established.
--->
 
 ### Goals
 
