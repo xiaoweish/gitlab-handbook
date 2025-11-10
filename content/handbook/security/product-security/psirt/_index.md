@@ -23,7 +23,7 @@ We provide vulnerability lifecycle management (triage, coordination, disclosure,
 
 - **Vulnerability Management / Tech Debt:** We handle (Coordinated Vulnerability Disclosure) external reports for vulnerabilities within the native code of GitLab software and services received via our bug bounty program as well as publicly known exploitable open source vulnerabilities that are reported via HackerOne or are in the press (Heartbleed, Log4J, etc.).
 
-- **Security Response:** We triage and technically assess critical and exploitable vulnerabilities in GA features in production and in the in the supply chain (e.g., Log4J), determine company and customer risk, communicate and work with Engineering during remediation.
+- **Security Response:** We triage and technically assess critical and exploitable vulnerabilities in GA features in production and in the supply chain (for example, Log4J), determine company and customer risk, communicate and work with Engineering during remediation.
 
 - **Security Release:** We coordinate external communications regarding vulnerabilities affecting GitLab features with defined release processes during regular patch releases.
 
@@ -31,7 +31,7 @@ We provide vulnerability lifecycle management (triage, coordination, disclosure,
 
 ### Interface Points
 
-Our accountability is to triage and technically assesses critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues. PSIRT has several partners across the company including:
+Our accountability is to triage and technically assess critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues. PSIRT has several partners across the company including:
 
 - **Security Team Interlock**
   - **AppSec team**
