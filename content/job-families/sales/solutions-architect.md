@@ -10,6 +10,8 @@ This role provides technical guidance and support throughout the entire sales cy
 
 To learn more, see the [Solutions Architect handbook](/handbook/solutions-architects/)
 
+<Updates here>
+
 ## Responsibilities and Requirements
 
 Level role responsibilities and requirements may be extended or overlaid by [Specialty SA Roles](#specialties) when they also apply to a team member.
