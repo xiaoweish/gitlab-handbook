@@ -77,8 +77,8 @@ components or component owners. This causes reactive work for the
 Development Tooling group to remediate instabilities, even though they
 are not experts in these components.
 
-Both the architectural contraints and this lack of ownership already
-causes teams to not engage with us to improve long-standing challanges,
+Both the architectural constraints and this lack of ownership already
+causes teams to not engage with us to improve long-standing challenges,
 such as the strenuous state of setting up the AI components in GDK.
 
 - DX survey about Dev Environments.
@@ -169,7 +169,7 @@ differences between development and production environments that cause
 defects from being missed in development are unclear.
 
 While implementing the previous two phases, we propose to analyze the
-vectors that cause defects to be missed in development or only surfance
+vectors that cause defects to be missed in development or only surface
 in production environments. It is likely to turn out that some defects
 are physically impossible to be caught in development environments
 because production loads are (near) impossible to be reproduced in
@@ -216,9 +216,9 @@ engineering hours wasted.
 Today, product engineering teams are already hesitant to own their
 components in GDK, as was recently demonstrated by the strenuous state of
 setting up the AI components in GDK, which prompted a [reactive effort](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/86)
-to remdiate this.
+to remediate this.
 
-- **Pros**: immediate reduced investment in development environements, freeing resources for other development initiatives, such as Feature Gates and LabKit.
+- **Pros**: immediate reduced investment in development environments, freeing resources for other development initiatives, such as Feature Gates and LabKit.
 - **Cons**: long-term increased cost of GDK maintenance and engineering inefficiency.
 
 ### Adopt CNG Helm charts and images for development
@@ -243,15 +243,15 @@ would represent a compromise that.
 ### Develop directly using CNG or Omnibus instances
 
 To facilitate the largest possible production parity, we could force
-development development environments to run solely on a production
-instance powered by CNG or Omnibus. This would, however, have a huge
-negative impact on the velocity of engineers because developer experience
-features like hot moudule/class reload or incremental compilation of
-frontend assets and Go services aren't available in production.
+development environments to run solely on a production instance powered
+by CNG or Omnibus. This would, however, have a huge negative impact on
+the velocity of engineers because developer experience features like hot
+moudule/class reload or incremental compilation of frontend assets and Go
+services aren't available in production.
 
 Engineering time is among the most expensive time across the whole SDLC,
 so we should optimize for developer experience and find other, cheaper
 safeguards that prevent defects from escaping into production.
 
-- **Pros**: a single source of truth for environemnt setups and most optimal production parity.
+- **Pros**: a single source of truth for environment setups and most optimal production parity.
 - **Cons**: inefficient development due to physical limitations of production environments.
