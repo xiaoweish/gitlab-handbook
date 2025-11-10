@@ -606,6 +606,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
     - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
 
 - Customers can opt-in for Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
+- Feature Rollout will be a collaborative decision between the Feature PM/EM, driving what to experiment with and why, and the Dedicated PM/EM, governing who and how many Dedicated customers are involved, and manage the "opt-in" process. That's because The Dedicated PM/EM have more context regarding customer engagement, risk tolerance, and the overall operational capacity for beta experiments within the Dedicated fleet. 
 
 #### General Development Guidelines
 
@@ -656,15 +657,16 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 #### Scenario 3: A new feature with Beta - Dedicated
 
 - **Workflow:**
-  1. In the first rollout, the gate will be OFF.
+  1. In the first rollout, the gate will be **OFF**.
   2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
-  3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
-  4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Beta stage.
-  5. The Customer's instance Admin enables feature category in Switchboard (e.g. Opt-in action).
-  6. Configuration deploys to tenant (immediate or maintenance window).
-  7. The customer's instance admin sees new features in Admin Panel (Feature Preview).
-  8. The Customer's instance admin selectively enables desired features.
-  9. Features become available to end users with appropriate non-GA warnings.
+  3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members.
+  4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the **Beta stage**.
+  5. **Dedicated Product and/or Operations Team** reviews and approves the feature gate availability for customers.
+  6. The Customer's instance Admin enables feature category in **Switchboard** (e.g. Opt-in action).
+  7. Configuration deploys to tenant (immediate or maintenance window).
+  8. The customer's instance admin sees new features in **Admin Panel (Feature Preview)**.
+  9. The Customer's instance admin selectively enables desired features.
+  10. Features become available to end users with appropriate non-GA warnings.
 
 ## Success Metrics
 
