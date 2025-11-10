@@ -753,11 +753,11 @@ Some tips:
 
 ### Paid time off
 
-Team members are encouraged to take PTO in line with GitLab's wider [PTO policy](handbook/people-group/paid-time-off/).
+Team members are encouraged to take PTO in line with GitLab's wider [PTO policy](/handbook/people-group/paid-time-off/).
 
 #### Preparing for time off
 
-To ensure the team can continue to work effectively in your absense please create a [coverage issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new?description_template=pto_coverage) if your PTO will be over 3 days in duration.
+To ensure the team can continue to work effectively in your absence please create a [coverage issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new?description_template=pto_coverage) if your PTO will be over 3 days in duration.
 
 ### Resources
 
