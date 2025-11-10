@@ -61,6 +61,14 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
+### Announcement issues
+
+To facilitate the distribution of information across the team and increase transparency, we use announcement issues instead of Slack to share team-wide messages. These issues are sent whenever needed rather than on a fixed cadence.
+
+Announcement issues are labeled with `~Announcements` and typically target backend engineers plus the Engineering Manager. The [announcement issue template](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement) provides options to also notify the Product Manager and/or stable counterparts.
+
+Anyone on the team can share announcements using this format. Minor or repetitive announcements may still be sent via Slack (e.g., milestone reminders for PTO).
+
 ### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
@@ -178,6 +186,14 @@ We use the following dashboards to monitor and identify issues impacting our err
 
 - [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
 - [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
+
+For root cause analysis, we explore if site-wide / infrastructure instability may be causing issues, by:
+
+- Checking if other stage groups experience the same apdex/error patterns: [stage groups](https://dashboards.gitlab.net/dashboards/f/stage-groups/stage-groups)
+- Checking system-specific dashboards for impact:
+  - [sidekiq: Overview](https://dashboards.gitlab.net/d/sidekiq-main/sidekiq3a-overview)
+  - [sidekiq: Shard detail](https://dashboards.gitlab.net/d/sidekiq-shard-detail/sidekiq3a-shard-detail)
+- Searching through recent incidents in [gitlab-com/gl-infra/production/-/issues](https://gitlab.com/gitlab-com/gl-infra/production/-/issues?sort=created_date&state=opened&first_page_size=100)
 
 #### Monitoring automation
 

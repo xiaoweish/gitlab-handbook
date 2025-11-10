@@ -272,8 +272,8 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 
 | Call Dispostion Name | Description  | Signal | Sequence Status | Lead/Contact Status |
 | ------ | ------ | -------| -------| -------|
-|    CC:Answered: Info Gathered: Potential Opp    |Some qualification questions were answered but more follow up is needed before an IQM is set| Positive signal| Ends Sequence | Qualifying |
-|   CC: Answered: Info Gathered: Not Opp yet |Some qualification questions were answered but no current use case or not the right time| Positive signal | Ends Sequence | Recycle |
+| CC: Answered: Info Gathered: Create Stage 0 Opp    |Some qualification questioned were answered and a Stage 0 opp should be created| Positive signal| Ends Sequence | Qualifying |
+| CC: Answered: Create follow up task |Needs follow up in order to gain qualification/no current use case/not the right time| Positive signal | Ends Sequence | Recycle |
 | CC: Answered: Not Interested |Have stated on the call they are not interested| Negative signal | Ends Sequence | Recycle |
 | CC: Answered: Personal Use |They are using GitLab for personal reasons| Negative signal | Ends Sequence | Recycle |
 | CC: Answered: Asked for Call Back | Caught them at a bad moment and they asked for a call back OR they are still evaluating tool, call back in a few weeks. A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Call Back Sequence | Positive signal | Ends Sequence | Qualifying |

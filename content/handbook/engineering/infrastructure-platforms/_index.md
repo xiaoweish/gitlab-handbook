@@ -52,8 +52,8 @@ flowchart LR
     click Observability "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
     PRODENG --> Runway
     click Runway "/handbook/engineering/infrastructure/team/runway/"
-    PRODENG --> FO[FinOps]
-    click FO "/handbook/engineering/infrastructure/team/finops/"
+    PRODENG --> CCU[Cloud Cost Utilization]
+    click CCU "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/"
 
     DE --> DevA[Development Analytics]
     click DevA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/"
@@ -91,9 +91,9 @@ flowchart LR
     DA --> Durability
     click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
     DA --> Git
-    click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
+    click Git "/handbook/engineering/infrastructure-platforms/tenant-scale/git/"
     DA --> Gitaly
-    click Gitaly "/handbook/engineering/infrastructure-platforms/data-access/gitaly/"
+    click Gitaly "/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"
 
     TS --> RT[Runtime]
     click RT "/handbook/engineering/infrastructure-platforms/tenant-scale/"

@@ -161,7 +161,7 @@ See the [Spain Benefits page of the Handbook](/handbook/entity/iberia-srl-spain/
 
 ## India
 
-If you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the ProCloz Employee Self Service portal.
+If you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the [ProCloz Employee Self Service portal](https://gitlab-india.greythr.com/).
 
 ## Other
 

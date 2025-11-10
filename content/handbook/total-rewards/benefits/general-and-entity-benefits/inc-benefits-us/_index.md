@@ -30,6 +30,7 @@ Please see additional information on the 2026 US Benefit Plans
 - Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs. 
 - Review the [2026 Benefits Memo](https://theloop.gitlab.com/site/cdd5f8a8-3cb0-4d48-a561-721e360418c2/page/6179981b-f2de-4afc-a474-051ae1f26d3c) for highlights and updates
 - See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
+- See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)
 - See our 2026 [Annual Rights Notices](https://drive.google.com/file/d/1YK79mgmrv3qwkD-7DqWF8ZfBlOTFsEoq/view)
 - See the [Transparency in Coverage](https://www.cigna.com/legal/compliance/machine-readable-files). These machine readable files are made available in response to the federal Transparency in Coverage Rule and include negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.
 

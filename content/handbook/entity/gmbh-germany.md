@@ -35,7 +35,7 @@ Join the [#gitlab-germany channel](https://gitlab.slack.com/archives/CCLBN72TW) 
 
 ### Eye Exam and Glasses Reimbursement
 
-Under The Occupational Health and Saftey Act, employers must provide computer glasses when medically necessary to perform the job. If an eye exam determines that a team member needs glasses solely and exclusively for VDU (visual display unit i.e. computer screen) use, GitLab will reimburse towards the cost of a basic pair of frames and lenses (i.e. not designer frames) up to 150 Euro.
+Under The Occupational Health and Safety Act, employers must provide computer glasses when medically necessary to perform the job. If an eye exam determines that a team member needs glasses solely and exclusively for VDU (visual display unit i.e. computer screen) use, GitLab will reimburse towards the cost of a basic pair of frames and lenses (i.e. not designer frames) up to 150 Euro.
 
 The team member needs to provide documentation (a prescription) from the optician that confirms if the lenses are specifically required for reading a display screen only and not required for general day to day use.
 
@@ -98,7 +98,7 @@ The team member will receive a new version of the contract (may take up to 8 wee
 
 #### Options for existing direct insurance contracts with prior employer
 
-There are two different options on how to handle existng direct insurance contracts:
+There are two different options on how to handle existing direct insurance contracts:
 
 - There is a legal claim to the transfer of the value of the existing insurance (transfer of actuarial reserve) if, for example, it is a direct insurance that was concluded as a new commitment as of 01.01.2005. However, the transfer is only possible within 15 months of leaving the previous employer In this case, a new insurance policy is taken out on the basis of current legal principles. This may change the existing insurance cover. The value of the existing insurance will be included in the new insurance to be taken out
 - Optionally, the existing contract can be continued privately contributory or non-contributory (in this case, GitLab will not take over the existing contract) and the employee takes out a new contract within the group contract with GitLab.
@@ -372,12 +372,12 @@ The [Infection Protection Act](https://www.gesetze-im-internet.de/ifsg/index.htm
 
 **Claims Reporting**
 
-1. Once a Team Member files a claim, the compensation paymnet is transferred to the employer. In addition the insurer will inform the Total Rewards team that a payment has been made.
+1. Once a Team Member files a claim, the compensation payment is transferred to the employer. In addition the insurer will inform the Total Rewards team that a payment has been made.
 1. Total Rewards will notify non-US Payroll and Payroll will payout the claim accordingly and withhold taxes as applicable.
 
 ## Pay slip provider
 
-[Cloudpay](https://self-service.cloudpay.net/) is the current pay slip provider. It is recommended to regularly download the pay slip pdf documents (German / English) and store them in a safe place. The provider also allows to access important tax documents:
+[Papaya Global](https://gitlab.papayaglobal.com) is the current pay slip provider. It is recommended to regularly download the pay slip pdf documents (German / English) and store them in a safe place. The provider also allows to access important tax documents:
 
 - Meldebescheinigung zur Sozialversicherung (this is an important document to keep because in this is proof that you paid into the pension funds).
 - Ausdruck der elektronischen Lohnsteuerbescheinigung (yearly tax certificate)

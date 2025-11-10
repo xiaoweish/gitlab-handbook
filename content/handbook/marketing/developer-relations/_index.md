@@ -47,7 +47,7 @@ Teams within Developer Relations are reachable in these Slack channels:
 
 ### Email us
 
-- Please use the [e-mail address specific to each program](/handbook/marketing/developer-relations/program-resources/#contact-e-mails)
+- Please use the [e-mail address specific to each program](/handbook/marketing/developer-relations/strategy-programs/)
 
 ### Open an issue
 
@@ -66,7 +66,7 @@ We use GitLab to plan, collaborate and execute. More information about where and
 
 ### <i class="fas fa-map-signs fa-fw color-orange font-awesome"></i> Developer Relations Team resources
 
-- [Common program resources](/handbook/marketing/developer-relations/program-resources/)
+- [Programs resources](/handbook/marketing/developer-relations/strategy-programs/program-resources/)
 - [Meetup checklist](/handbook/marketing/developer-relations/meetup-checklist)
 
 ### <i class="far fa-edit fa-fw color-orange font-awesome"></i> Our handbooks
