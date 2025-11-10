@@ -80,13 +80,23 @@ Today, team members, customers, and community contributors (contributors)
 use the GitLab Development Kit (GDK) to set up a GitLab development
 instance on their local computers.
 
-Since GDK was created in 2014, the GitLab application has grown massively
-in features and complexity. Production environments can use modern
-cloud-native tech to deploy GitLab in an isolated and reproducible way.
-Development environments, however, are still configured.
+GDK was created as a side-project in 2014, meant to reduce the manual
+labor involved with configuring GitLab development instances. Since then,
+the GitLab application has grown massively in features in complexity.
+Production environments have kept up and employ modern, cloud-native tech
+to deploy GitLab in an isolated and reproducible way.
 
-By iterating towards adopting cloud-native standards in GDK, we solve
-critical problems like stability, service ownership, and resource sharing
+However, development environments have not kept up because GDK has been
+a side-project maintained by volunteers until the formation of the
+Development Tooling team in 2024. This significant under-investment in
+development environments now poses scalability and stability risks when
+the GitLab application keeps scaling in complexity at the current rate.
+
+To address this, we have improved stability reactively during Q2 but this
+doesn't prevent or delegate future instabilities in development
+environments. Therefore, we still see a major opportunity to iterate
+towards adopting cloud-native standards in GDK. This would solve critical
+problems like service ownership, stability, and resource sharing
 conflicts, ultimately making development more efficient and scalable.
 
 This proposal aligns development environments with the company's strategy
@@ -105,14 +115,29 @@ A good summary is probably at least a paragraph in length.
 
 ## Motivation
 
-- TODO -
-
 A recurring problem source with development at GitLab has been
 platform-caused instabilities, such as missing or incomplete compilation
-dependencies that are managed globally on the user's system.
+dependencies that are managed globally on the user's system. Furthermore,
+a lot of services are compiled from source and run without any form of
+isolation, causing resource sharing conflicts and making
 
-- GDK update stability in Grafana. It's improved after work in Q2, but there is no stability attribution.
-- Lack of ownership by teams, causing reactive work for development tooling. As if SREs owned parts of the Rails code because the responsible teams don't have a clear abstraction.
+Following our efforts to improve stability during Q2—where we've seen a
+reduction of affected GDK-using team members by 60%, down to only 20% of
+team encountering at least one GDK update error on a weekly basis.
+Despite that, 20% of GDK-using team members still encounter an error on a
+weekly basis.
+
+Likewise, stability is still wholly owned by the Development Tooling
+group, even though GDK is orchestrating components owned by multiple other
+teams. Due to architectural constraints in GDK, we cannot attribute
+instabilities to certain components or component owners. This causes
+reactive work for the Development Tooling group to remediate
+instabilities, even though they are not experts in these components.
+
+Both the architectural contraints and this lack of ownership already
+causes teams to not engage with us to improve long-standing challanges,
+such as the strenuous state of setting up the AI components in GDK.
+
 - DX survey about Dev Environments.
 
 <!--
