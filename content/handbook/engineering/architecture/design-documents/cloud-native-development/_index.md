@@ -51,8 +51,8 @@ conflicts, ultimately making development more efficient and scalable.
 
 This proposal also better aligns development environments with production
 environments that already use [Cloud Native GitLab](https://gitlab.com/gitlab-org/build/CNG)
-and other initiatives like the [Component Ownership Model](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/component-ownership-model/),
-[self-managed segmentation](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/),
+and other initiatives like the [Component Ownership Model](../../../infrastructure/production/component-ownership-model.md),
+[self-managed segmentation](../selfmanaged_segmentation/_index.md),
 and [self-managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/413).
 
 ## Motivation
