@@ -14,7 +14,7 @@ New to the program? Start [here](/handbook/engineering/devops/oncall/your-first-
 
 ## Program Management
 
-Understanding how the rotation works is essential. Learn how team members are [added, removed, and tracked in the system](/handbook/engineering/devops/oncall/coverage-and-scheduling). We distribute shifts fairly across the team, and you can easily view your schedule. We also have clear processes for managing [PTO, overrides, and public holidays](/handbook/engineering/devops/oncall/time-off-and-holidays) to ensure adequate coverage.
+Understanding how the rotation works is essential. Learn how team members are [added, removed, and tracked in the system](/handbook/engineering/devops/oncall/coverage-and-scheduling). We distribute shifts fairly across the team, and you can easily view your schedule. We also have clear processes for managing [the schedule](/handbook/engineering/devops/oncall/rotation-leader/#the-schedule) to ensure adequate coverage.
 
 ## During Your Shift
 
@@ -22,7 +22,7 @@ When you're actually on-call, you'll need to know what to do when you're paged a
 
 ## Tools and Documentation
 
-You'll need access to specific [tools](/handbook/engineering/devops/oncall/tools-and-access) to be effective on-call. Our monitoring and dashboards are essential for investigating issues when they arise. We provide comprehensive onboarding and learning resources to get you up to speed quickly.
+You'll need access to specific tools for your [first shift](/handbook/engineering/devops/oncall/your-first-shift) to be effective on-call. Our monitoring and dashboards are essential for investigating issues when they arise. We provide comprehensive onboarding and learning resources to get you up to speed quickly.
 
 ## Integration and Coordination
 
@@ -38,4 +38,3 @@ Questions? Ask your [rotation leader](/handbook/engineering/devops/oncall/rotati
 
 - [Your First Shift](/handbook/engineering/devops/oncall/your-first-shift) — Get started as a new on-call engineer
 - [Coverage and Scheduling](/handbook/engineering/devops/oncall/coverage-and-scheduling) — View your on-call schedule
-- [Tools and Access](/handbook/engineering/devops/oncall/tools-and-access) — Set up required tools and access
