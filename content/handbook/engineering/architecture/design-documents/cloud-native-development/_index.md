@@ -163,10 +163,6 @@ problem is not well-defined or design details not yet established.
 - Allow GDK services to run in isolated environments.
 - Align with company-wide strategy of moving to cloud-native tech in production environments <https://gitlab.com/gitlab-com/engineering-division/engineering/-/issues/76>.
 
-(note from Mohga: isolate GDK and make it clear where GDK ends and where your component begins)
-
-(note from Manuel: goal is that if possible existing workflows should be kept available. if people have special configs e.g. for editors, we maybe shouldn't break it?)
-
 <!--
 List the specific goals / opportunities of the document.
 
