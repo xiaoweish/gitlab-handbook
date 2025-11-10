@@ -706,7 +706,7 @@ The following are proposed success metrics to measure how effective the feature 
 **Incident Response & Recovery**
 
 - **Accelerate incident resolution:** Instant gate toggling (e.g. Kill switches) and monitoring integrations enable rapid issue isolation and rollback.
-- **Ensure system resilience:** Decoupled control plane and SDK caching allow gates to function even during outages.
+- **Ensure system resilience:** Decoupling feature control from the application runtime and local tenant/Cell caching of gate definitions and rollout rules enable features gates to be remain functional even during partial or full outages.
 
 **Compliance & Governance**
 
