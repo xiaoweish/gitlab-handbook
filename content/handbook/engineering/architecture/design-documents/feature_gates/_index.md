@@ -146,7 +146,8 @@ The following chart explains the Feature Gates development workflow:
 
 Let's recap the process:
 
-- When the monthly release is cut, the code for all gated merged features is included in the release, regardless of rollout stage.
+- When the monthly release is cut, the Control Plane automatically generates configuration snapshots. These snapshots are versioned and stored centrally in the Control Plane, exported as artifacts into the release pipeline, and embedded into the deployment bundles. This ensures all environments run against a tested, validated, and signed set of gate defaults for that monthly release. Any failures are automatically routed to the owning feature team. Teams can either remediate the underlying issue or adjust the gate defaults before the snapshot is regenerated.
+
 - Feature gates control which features are visible or active:
   - Gates for new/incomplete features are OFF by default in the shipped release.
 
