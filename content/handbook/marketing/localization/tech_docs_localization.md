@@ -99,7 +99,7 @@ The Prod fork receives Translation MRs directly from Argo, conducting actual tra
 Integration points:
 
 - The [Argo-GitLab integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) monitors forked repositories and creates MRs automatically
-- [Argo-Phrase integration]((https://gitlab.com/groups/gitlab-com/localization/-/epics/95)) sends files to Phrase for translation and retrieves translated files
+- [Argo-Phrase integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95) sends files to Phrase for translation and retrieves translated files
 - [The Argo Asset dashboard](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) helps us track translation assets and their status. It enables us to track the translation history and identify new our updated English assets for translation by comparing update dates between the GitLab docs projects and the and Argo.
 
 #### `argo_translation.yml` configuration file
