@@ -86,5 +86,4 @@ If you are currently in the IMOC rotation and you have been selected for Tier 2 
 ### Related Pages
 
 - [Joining and Leaving the Rotation](/handbook/engineering/devops/oncall/joining-and-leaving-rotation) — Understand rotation frequency by region
-- [Time Off and Holidays](/handbook/engineering/devops/oncall/time-off-and-holidays) — Manage your scheduled time off
 - [DevOps Rotation Leader](/handbook/engineering/devops/oncall/rotation-leader) — Contact your rotation leader about schedule changes

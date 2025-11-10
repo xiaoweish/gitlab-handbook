@@ -131,6 +131,5 @@ For S1/S2 incidents (or significant S3/S4 incidents):
 
 - [Joining and Leaving the Rotation](/handbook/engineering/devops/oncall/joining-and-leaving-rotation) — Manage team member add/removal
 - [Coverage and Scheduling](/handbook/engineering/devops/oncall/coverage-and-scheduling) — Manage and publish schedules
-- [Time Off and Holidays](/handbook/engineering/devops/oncall/time-off-and-holidays) — Manage holiday coverage for your team
 - [Measuring Success of the Tier 2 On-Call Program](/handbook/engineering/devops/oncall/measuring-success) — Track rotation health metrics
 - [Communication and Culture](/handbook/engineering/devops/oncall/communication-and-culture) — Foster blameless culture in your rotation
