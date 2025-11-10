@@ -182,7 +182,7 @@ The rollout is managed independently of the code deployment schedule, treating e
 
 - **Interaction with Deployment Pipeline Tests:** - The gate rollout is contingent on the underlying code being stable:
 
-  - **Tests Must Know Gate State:** - Automated tests must be explicitly aware of the feature gate states to verify application behavior under various gate states (on, off, fallback).
+  - **Tests Must Know Gate State:** - Automated tests must be explicitly aware of the feature gate states to verify application behavior under various gate states (on, off, fallback). In practice, this means that tests must verify all three code paths (e.g. GA -> ON, experimental -> OFF, and Failure/Fallback mode). The testing focus shifts from individual-gate to full integration when moving from CI (Unit/Integration) to Staging (E2E) to ensure multiple active features work together.
 
   - **Gate Waits for Tests:** - The gate rollout is a subsequent step in the overall workflow and must wait for the deployment pipeline's tests to succeed:
     - The Automated Workflows that control the progressive rollout are conditional on the CI/CD integration. This ensures the underlying code package has passed all basic environmental and functional tests before the feature gate begins its guarded rollout in the new environment.
@@ -322,7 +322,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   - **Problem detection** - Observability stack triggers alerts (e.g., `ai_code_suggestions_error_rate > 1%`) enriched with gate metadata.
   - **Alert routing** - Alertmanager delivers alerts routes to the control plane (via a webhook).
-  - **Global correlation** - The control plane keeps the state of these alerts across tenants, and decide to manipulate feature gate state if needed and therefore these alert are the primary input for the Guarded Rollback logic and the trigger to incident management workflow based on the existing routing logic:
+  - **Global correlation** - The control plane keeps the state of these alerts across tenants/cells, and decide to manipulate feature gate state if needed and therefore these alerts are the primary input for the Guarded Rollback logic (e.g. rather than querying raw metrics per request) and the trigger to incident management workflow based on the existing routing logic:
 
     - using feature categories to route to the correct slack channel for an owning team.
     - using severities to possibly page the SRE oncall.
