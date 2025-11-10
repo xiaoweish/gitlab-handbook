@@ -14,9 +14,7 @@ Make sure you have everything installed and configured:
 - **Email** Make sure your work email works and you can receive incident notifications.
 - **Slack** You should already have this, but make sure you are in the following Slack channels and have notifications on so you can see mentions:
   - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
-  - [#tier-2-devops-rotation-swaps-amer](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
-  - [#tier-2-devops-rotation-swaps-apac](https://gitlab.enterprise.slack.com/archives/C09M1GU888Z)
-  - [#tier-2-devops-rotation-swaps-emea](https://gitlab.enterprise.slack.com/archives/C09MGTAAXQQ)
+  - [#tier-2-devops-rotation-swaps](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
 
 ### 2. Know Where to Look
 

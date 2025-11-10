@@ -52,7 +52,7 @@ You can typically see your on-call schedule:
 
 ### Using Overrides
 
-An **override** is a way to reassign a shift when someone can't make it. If you need assistance finding someone to take over your shift, ask for swaps in the swaps slack channels ( [#tier-2-devops-rotation-swaps-amer](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0), [#tier-2-devops-rotation-swaps-apac](https://gitlab.enterprise.slack.com/archives/C09M1GU888Z),[#tier-2-devops-rotation-swaps-emea](https://gitlab.enterprise.slack.com/archives/C09MGTAAXQQ))
+An **override** is a way to reassign a shift when someone can't make it. If you need assistance finding someone to take over your shift, ask for swaps in the swaps slack channels ( [#tier-2-devops-rotation-swaps](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0) )
 
 **You can:**
 
