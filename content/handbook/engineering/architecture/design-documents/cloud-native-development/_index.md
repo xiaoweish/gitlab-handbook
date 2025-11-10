@@ -99,8 +99,8 @@ towards adopting cloud-native standards in GDK. This would solve critical
 problems like service ownership, stability, and resource sharing
 conflicts, ultimately making development more efficient and scalable.
 
-This proposal aligns development environments with the company's strategy
-regarding production environments.
+This proposal also aligns development environments with the company's
+strategy regarding production environments.
 
 <!--
 This section is very important, because very often it is the only section that
