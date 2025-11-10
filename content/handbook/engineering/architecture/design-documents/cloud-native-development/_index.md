@@ -191,7 +191,7 @@ are physically impossible to be caught in development environments
 because production loads are (near) impossible to be reproduced in
 non-production environments.
 
-The point of production parity is also contentious because across
+The idea of production parity is also contentious because across
 software industry, production environments are typically optimized for
 performance at scale and stability. Developing in a production
 environment must necessarily be slower than in a development environment
@@ -210,7 +210,9 @@ minimal.
 
 In case a developer needs to verify a change in an environment that has
 production parity, we should optimize the validation using CNG or other
-tools, such as by providing fast review apps through GDK.
+tools, such as by providing fast review apps through GDK. These tools
+already accurately reflect production environments and adopting them for
+feature validation requires little changes to GDK.
 
 ## Design and implementation details
 
