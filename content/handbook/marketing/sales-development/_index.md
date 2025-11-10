@@ -919,12 +919,6 @@ This complementary table can help structure your thinking around what outbound a
 | - Good Fit Industry / Vertical (High Growth, Technology, Financial, Healthcare, Regulated Business) |
 | - Early Adopters / Innovative IT Shops (Identifiers & Keywords): Kubernetes / Containers, Microservices, Multi-cloud, DevOps, DevSecOps, CICD (and open-source + proprietary tools), SAST / DAST, Digital Transformation |
 | - Current DevOps Adoption (multiple DevOps roles on staff or hiring for multiple DevOps positions) |
-| **Outbound Prospecting Framework** |
-
-| **Priority Level** | **Account Strategy Includes** | **Next Step Date** | **Next Step Notes** |
-| Priority 1 | Priority #, Any Details | Future based next steps | Hyper-personalized, simultaneous outreach, creative, direct mail, ads, groundswell, events |
-| Priority 2 | Priority #, Weekly Plan or Length of Outreach Sequence | Future based next steps depending on account strategy | Include the weeks outreach and overall strategy |
-| Priority 3 | Priority # | Update Next Step Date to next months outreach | BDR Next Step, What kind of nurture (Product Updates, Events, Ect) |
 
 ### Growth Strategies, Ranking and RoE
 
