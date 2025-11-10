@@ -203,10 +203,14 @@ graph TD
     RailsAPI["GitLab Rails API Server"]
     Postgres["PostgreSQL"]
     DataInsights["Data Insights Platform"]
-    KGService["Knowledge Graph Service<br/><span style='font-size:12px'>Single Binary</span>"]
+    KGService["Knowledge Graph Service"]
 
-    subgraph KGS["Knowledge Graph as a Service"]
+    subgraph Omnibus["Omnibus VM"]
+        RailsAPI
         Postgres
+    end
+
+    subgraph KGS["Omnibus Adjacent - K8s"]
         DataInsights
         KGService
     end
@@ -214,13 +218,18 @@ graph TD
     RailsAPI -->|Transactions| Postgres
     Postgres -->|Logical replication stream| DataInsights
     DataInsights <-->|Snapshots & change feeds| KGService
-    RailsAPI -.->|Analytics queries| KGService
-    KGService -.->|Authorization checks, Redaction| RailsAPI
+    RailsAPI -.->|queries| KGService
+    KGService <-.->|Authorization checks, Redaction| RailsAPI
 
-    class RailsAPI external;
-    class Postgres,DataInsights,KGService internal;
-    classDef external fill:#f6f6f6,stroke:#8b5cf6,color:#1f2937;
-    classDef internal fill:#eef2ff,stroke:#4338ca,color:#111827;
+    class RailsAPI rails;
+    class Postgres postgres;
+    class DataInsights,KGService services;
+    class Omnibus,KGS clusters;
+    
+    classDef rails fill:#FCA32,stroke:#E24329,stroke-width:3px,color:#ffffff,rx:15,ry:15;
+    classDef postgres fill:#6E49CB,stroke:#5C3CAB,stroke-width:3px,color:#ffffff,rx:15,ry:15;
+    classDef services fill:#FC6D26,stroke:#E24329,stroke-width:2px,color:#ffffff,rx:15,ry:15;
+    classDef clusters fill:none,stroke:#6E49CB,stroke-width:2px,rx:10,ry:10;
 ```
 
 ### Design Documents
@@ -426,14 +435,14 @@ For the first phase, we will keep code graphs and SDLC metadata graphs separate,
 
 The first release of the Knowledge Graph will be delivered through three parallel workstreams. The successful deployment of these components is primarily dependent on aligning cross-team resourcing, as the core technical components are largely complete.
 
-* **Producer-Only Siphon Production Deployment**: The goal is to deploy a producer-only Siphon to GitLab.com to validate end-to-end logical replication from PostgreSQL. This stream is currently blocked on DBRE and Infrastructure resourcing.
-    * **Target**: Staging by December 2025 - January 2026, followed by production validation.
+- **Producer-Only Siphon Production Deployment**: The goal is to deploy a producer-only Siphon to GitLab.com to validate end-to-end logical replication from PostgreSQL. This stream is currently blocked on DBRE and Infrastructure resourcing.
+  - **Target**: Staging by December 2025 - January 2026, followed by production validation.
 
-* **NATS Unit-Level Production Deployment**: Deploy NATS at the cell level for localized event distribution. NATS is already underway for global usage billing event tracking but further progress is blocked on engineering resources.
-    * **Target**: Production validation by the end of January 2026 or early February 2026.
+- **NATS Unit-Level Production Deployment**: Deploy NATS at the cell level for localized event distribution. NATS is already underway for global usage billing event tracking but further progress is blocked on engineering resources.
+  - **Target**: Production validation by the end of January 2026 or early February 2026.
 
-* **ClickHouse Work (Consumers + Data Modeling)**: This involves deploying consumers to ingest data from NATS, operationalizing ClickHouse as the data lake and extending the schema to cover SDLC and CI/CD data. This work is blocked by the NATS unit-level deployment.
-    * **Target**: Schema expansion and consumer deployment by the end of January 2026 or early February 2026.
+- **ClickHouse Work (Consumers + Data Modeling)**: This involves deploying consumers to ingest data from NATS, operationalizing ClickHouse as the data lake and extending the schema to cover SDLC and CI/CD data. This work is blocked by the NATS unit-level deployment.
+  - **Target**: Schema expansion and consumer deployment by the end of January 2026 or early February 2026.
 
 #### Dedicated & Self-Managed
 
