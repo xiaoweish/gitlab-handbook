@@ -53,7 +53,7 @@ Every quarter, conduct a review of:
 
 - [Do we need more Subject Matter Experts?](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#how-to-determine-if-we-need-a-specific-set-of-subject-matter-experts-to-form-a-tier-2-rotation)
 - How many times was each person on-call? Was anyone on-call more than once every 4 weeks? How fairly were shifts distributed?
-- How many times are team members paged during a shift?
+- [How many times are team members paged during a shift?](https://app.incident.io/gitlab/insights/dashboards/core/pager_load_native?schedule%5Bone_of%5D=01K611MG8T5CW874Q5JZER3H0Z&schedule%5Bone_of%5D=01K611ZT9YX2PSA8WAMEP6A66G&date_range=date_range%5Bmode%5D%3Dquick_select%26date_range%5Bquick_select%5D%3Dlast_3_months&date_aggregation=months)
 - Did anyone burn out or report unsustainable load?
 - Did you meet your [coverage and response time goals](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#metrics-that-can-be-reviewed-to-assist-in-this-decision) for each region?
 - Are there services generating too few pages (potential coverage gaps) or exessively (alert fatigue)?
