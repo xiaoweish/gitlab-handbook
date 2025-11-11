@@ -140,13 +140,17 @@ After triaging failed tests, possible follow up actions are:
 
 ### Report the failure
 
+For scheduled pipelines, test failures will be crated and updated in the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues) project.
+
 Your priority is to make sure we have an issue for each failure, and to communicate the status of its investigation and resolution. When there are multiple failures to report, consider their impact when deciding which to report first. See the [pipeline triage responsibilities](/handbook/engineering/testing/oncall-rotation/#responsibility) for further guidance.
 
 If there are multiple failures we recommend that you identify whether each one is new or old (and therefore already has an issue open for it). For each new failure, open an issue that includes only the required information. Once you have opened an issue for each new failure you can investigate each more thoroughly and act on them appropriately, as described in later sections.
 
 The reason for reporting all new failures first is to allow faster discovery by engineers who might find the test failing in their own merge request test pipeline. If there is no open issue about that failure, the engineer will have to spend time trying to figure out if their changes caused it.
 
-Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues). However, issues can be opened by anyone and are not linked automatically, so be sure to confirm there is no existing issue before creating one.
+Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues). This can be performed by the [DRI](https://gitlab.com/gitlab-org/ruby/gems/dri) gem by labelling with your profile emoji.
+
+However, be aware that issues can be opened by anyone and are not created automatically.
 
 1. Search for existing issues that have already been created with the `failure::*` label. By order of likelihood:
     1. [`failure::investigating`](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name%5B%5D=failure%3A%3Ainvestigating)
