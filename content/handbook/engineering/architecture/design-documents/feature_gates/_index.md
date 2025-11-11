@@ -673,13 +673,13 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 - Some features require a longer development time and benefit from early feedback from interested users without affecting the stability of customers not interested in these features.
 
 - **Workflow:**
-    1. In the first rollout, the gate will be OFF.
+    1. In the first rollout, the gate will be **OFF**.
     2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
     3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
-    4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the Experimental stage.
-    5. When the feature is set to Experimental, it will show up in the feature preview panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
+    4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the **Experimental stage**.
+    5. When the feature is set to **Experimental**, it will show up in the **Feature Preview** panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
     6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
-    7. As the team keeps working on the feature and the feedback, it will move to Beta and later to Public Availability.
+    7. As the team keeps working on the feature and the feedback, it will move to **Beta** and later to **Public Availability**.
 
 #### Scenario 3: A new feature with Beta - Dedicated
 
