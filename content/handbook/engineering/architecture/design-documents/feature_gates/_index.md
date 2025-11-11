@@ -449,15 +449,14 @@ Dashboards and reports in the management UI would provide visibility into gate s
     
 #### Gate Cleanup
 
-Gates would be checked every release cycle for expiration. Cleanup MRs would be automatically created for ones that expired or fully rolled-out, removing code references and tag the owning group.
+Gates are automatically checked every release cycle for expiration. In the initial implementation, the system will not attempt automated code removal, as automatic cleanup MRs are high-risk and require significant engineering investment. Instead, the system will generate cleanup issues for the owning groups with due dates and best-effort code reference lists. This ensures sustainable hygiene without operational risk. As patterns become more consistent and the Control Plane matures, we can explore assisted cleanup tooling and, eventually, automated cleanup MRs in later iterations.
 
 ##### Process
 
-- Teams have 2 weeks to review and merge cleanup MRs
+- Feature teams have 2 weeks to clean up expired gates. 
+- Once MR is approved and merged, the team can delete gate from the system.
 - Escalation: leadership of the stage → department → VP
 - Department leadership can approve extensions due to priority changes or incidents
-
-Once MR approved and merged, the gate gets deleted from the system.
   
 #### Gate Ownership
 
