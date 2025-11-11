@@ -677,6 +677,63 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
   9. The Customer's instance admin selectively enables desired features.
   10. Features become available to end users with appropriate non-GA warnings.
 
+#### Scenario 4: Full SDLC: Beta -> GA on GitLab.com, then available for Dedicated (Step-by-Step)
+
+##### Part 1: GitLab.com SDLC (Feature Team Ownership)
+
+The following steps are primarily owned by the **Feature Development Team** and **Product Manager**.
+
+1.**Development: Feature Inception (Discovery Stage)**
+
+- The new feature is initiated in the **Discovery** stage, and a mandatory feature gate is created.
+- The gate's default state is set to **OFF** in the codebase.
+- The **Feature Gate SDK** is integrated into the code to check the gate state before executing the new feature logic.
+
+2.**Testing: Unit, Integration, and Isolation**
+
+- **Unit & Integration Tests** run, explicitly testing all three code paths: **Feature ON**, **Feature OFF**, and the **Fallback/Failure mode**.
+- Tests use **ad-hoc test environment namespaces** to isolate gate states, ensuring parallel tests do not interfere with each other.
+
+3.**Deployment: Internal Validation (Dogfooding)**
+
+- The feature code is deployed to Staging and Production (Canary/Main) as per CI/CD pipelines. The gate remains OFF for all external users.
+- The feature team and their PM enable the gate for themselves for validation
+- Once the feature matches the team's dogfooding criteria, the team enables it for all **GitLab team members**  and start dogfooding and improving feature based on received feedback.
+
+4.**Releasing: Beta Launch (Cohort Rollout)**
+
+- Once the feature is stable, The feature team and PM approve the feature to move to the **Beta stage** and define the beta cohort.
+- The gate is configured to begin a **progressive rollout** to the beta cohort.
+
+5.**Releasing: GA Transition and Full Rollout**
+
+- Once the feature is stable and validated by the beta cohort, it is approved to move to the **Public Availability** (GA) stage.
+- **Automated Workflows** manage a **progressive rollout** to 100% of GitLab.com users, continuously monitored by health metrics.
+- After the feature is at 100% rollout and remains stable for a defined period, the gate is defaulted to **ON** in the codebase for .com users.
+
+##### Part 2: GitLab Dedicated Availability (Dedicated Team Ownership)
+
+These steps remain the same, as they are decoupled from the GitLab.com rollout method.
+
+1.**Dedicated Governance Review (Gatekeeping)**
+
+- The **Dedicated PM/EM** reviews the now-GA feature for operational capacity, customer engagement, and risk tolerance.
+- **Approval** from this team is required before the gate is made available for customer enablement.
+
+2.**Deployment: Configuration Sync**
+
+- Once approved, Dedicated teams activate the rollout rules for Dedicated, the central **Control Plane** pushes the final, signed configuration bundle (gate is ON) to **Switchboard**.
+- The configuration is then deployed to the customer tenant's **Local Gate Proxy**.
+
+3.**Releasing: Customer Instance Enablement (Tier 1)**
+
+- The customer's **Instance Admin** takes the first enablement action by toggling the feature category in **Switchboard**. This acts as the "main switch" for what appears on their instance.
+
+4.**Releasing: Feature-Level Enablement (Tier 2)**
+
+- The GA feature appears in the GitLab instance's **Admin Panel (Feature Preview)**.
+- The Instance Admin can then **selectively enable** the feature for their organization, groups, or users, completing the full rollout to the Dedicated customer.
+
 ## Success Metrics
 
 The following are proposed success metrics to measure how effective the feature gates framework is:
