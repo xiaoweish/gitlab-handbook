@@ -58,7 +58,7 @@ and [self-managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway
 ## Motivation
 
 A recurring problem source with development at GitLab has been
-platform-caused instabilities, such as missing or incomplete compilation
+platform-related instabilities, such as missing or incomplete compilation
 dependencies that are managed globally on the user's system. Furthermore,
 a lot of services are compiled from source and run without any form of
 isolation, causing resource sharing conflicts and making
