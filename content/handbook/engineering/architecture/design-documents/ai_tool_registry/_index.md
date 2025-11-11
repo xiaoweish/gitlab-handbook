@@ -14,9 +14,13 @@ toc_hide: true
 
 ## Summary
 
-This proposal introduces a centralized Tool Registry repository to manage tool schemas for GitLab's AI agent platform. Currently, tool development lacks standardization, leading to inconsistent quality and poor LLM compatibility. The Tool Registry will serve as a single source of truth for all tool schemas, enforce quality standards through expert review, include automated routing evaluation, and generate versioned clients for multiple programming languages. This approach will enable scalable, high-quality tool development while maintaining backward compatibility and supporting both GitLab.com and self-managed deployments.
+This proposal introduces a centralized Tool Registry for managing tool schemas in GitLab's AI agent platform. Currently, tool development lacks standardization, resulting in inconsistent quality and poor LLM compatibility.
 
-**Ideal State**: A centralized system where AI experts review and approve all tool schemas, automated tests validate routing performance, and versioned client packages are automatically generated for implementation across MCP servers, Duo Workflow Service (DWS), and Node Executor. The Registry will maintain multiple versions of each tool simultaneously, allowing services to adopt schema changes at their own pace while ensuring backward compatibility.
+The Tool Registry will serve as the single source of truth for all tool schemas, enabling high-quality tool development at scale through:
+
+- **Quality enforcement**: Automated schema validation tests, routing performance evaluations, and AI expert review for all changes
+- **Flexible architecture**: Decoupled schema design from implementation, allowing integration across different repositories
+- **Version management**: Native support for multiple tool versions, enabling agentic solutions to adopt new versions at their own pace without breaking changes
 
 ## Current State and Limitations
 
@@ -53,153 +57,43 @@ Reference: Issues identified in [gitlab-org/modelops/applied-ml/code-suggestions
 
 ### Overview
 
-The Tool Registry is a centralized repository that hosts tool schemas (not implementations) with the following core features:
+The Tool Registry is a centralized solution that hosts tool schemas (not implementations) with the following core features:
 
-- **Schema-only repository**: Stores only tool definitions; implementations remain in relevant services
+- **Schema-only storage**: Stores only tool definitions; implementations remain in relevant services
 - **Expert review process**: AI experts committee reviews all schema changes
-- **Integrated evaluation**: Day-one tool routing evaluation for schema changes
-- **Tool versions support**: Support multiple versions of each tool simultaneously, allowing services to adopt schema changes at their own pace.
-- **Multi-language support**: Generates versioned packages in Python, Ruby, and Node.js
+- **Integrated evaluation**: Required routing evaluation tests for all schema changes to validate agent performance
+- **Tool versions support**: Support multiple versions of each tool simultaneously, allowing services to adopt schema changes at their own pace
+- **Multi-language integration**: Provides integration options for Python, Ruby, and Node.js services (specific approach under evaluation)
 - **Comprehensive documentation**: Guidelines for creating effective tools
 
 ### Key Benefits
 
-**Centralized Management**
-- Single repo for all tool schemas
-- Simple to add tools (just a YAML file)
-- Auto-generates interfaces for multiple languages/registries
+**Quality at Scale**
+- Built-in routing evaluation and automated testing for data-driven schema decisions
+- Centralized guidelines and expert review ensure consistent quality
+- Easy adoption of industry standards (Structured Output and so on)
 
-**Enable Quality at Scale**
-- Built-in routing evaluation for data-driven decisions
-- Easy adoption of industry standards (e.g., Structured Output)
-- Centralized guidelines and quality control
+**Efficient Collaboration**
+- Single source of truth for all tool schemas eliminates fragmentation
+- Schema and implementation decoupling enables parallel development and faster iteration
+- Streamlined tool addition with automated interface generation
 
-**Streamline Collaboration**
-- Decouples schema design from implementation
-- AI experts review all changes in one place
-- Backend engineers focus on implementation (their expertise)
+**Strategic Flexibility**
+- Rapid adoption of industry evolution in tool design
+- Version support enables safe migrations and experimentation
+- Maintains GitLab's competitive edge in AI tooling
 
-**Maintain Competitive Advantage**
-- Flexibility to rapidly adopt industry evolution in tool design
-- Version support for safe migrations and custom flow building
-- Keep GitLab AI solution ahead of competitors
-
-
-### Architecture
-
-![Tool Registry Architecture](./tool-registry-architecture.png)
-
-The tool Registry acts as a central hub that:
-1. Stores all tool schemas with multiple version supports
-2. Enforces quality through automated tests and expert review
-3. Generates client packages with tool interfaces for runtime implementation in various languages
-4. Validates routing performance continuously
-5. Support customizable structure tool output schema
-
-## Repository Structure
-
-```
-├── clients
-│   ├── node
-│   ├── python
-│   │   ├── pyproject.toml
-│   │   ├── README.md
-│   │   ├── src
-│   │   │   └── tool_registry
-│   │   │       ├── __init__.py
-│   │   │       ├── get_gitlab_issue
-│   │   │       │   └── __init__.py
-│   │   │       ├── read_file
-│   │   │       │   ├── __init__.py
-│   │   │       │   ├── v0_0_1.py
-│   │   │       │   └── v0_0_2.py
-│   │   │       └── schema.py
-│   │   └── tests
-│   │       ├── __init__.py
-│   │       └── test_main.py
-│   └── ruby
-├── docs
-│   ├── 01-introduction.md
-│   ├── 02-tool-basics.md
-│   ├── 03-defining-your-tool.md
-│   ├── 04-implementation-guide.md
-│   ├── 05-best-practices.md
-│   └── 06-testing-and-debugging.md
-├── eval
-│   ├── configs
-│   │   ├── get_gitlab_issue
-│   │   │   └── v0_0_1.yaml
-│   │   └── read_file
-│   │       ├── v0_0_1.yaml
-│   │       └── v0_0_2.yaml
-│   └── main.py
-├── generators
-│   ├── gen_node.py
-│   ├── gen_python.py
-│   └── gen_ruby.py
-├── pyproject.toml
-├── README.md
-├── tests
-├── tools
-│   ├── __init__.py
-│   ├── schema.py
-│   ├── specs
-│   │   ├── get_gitlab_issue
-│   │   │   └── v0_0_1.yaml
-│   │   └── read_file
-│   │       ├── v0_0_1.yaml
-│   │       └── v0_0_2.yaml
-│   └── tool_factory.py
-└── uv.lock
-```
 
 ### Schema Definitions
 
 #### Tool Schema
 
-As yaml is widely used in GitLab, tool-Registry will use yaml as the schema format and using python pydantic BaseModel for schema validation. Every tool yaml will be loaded as a `ToolSpec` instance for validation check.
+As YAML is widely used in GitLab, tool-registry will use YAML as the schema format and using python `pydantic` BaseModel for schema validation.
 
-```python
-from __future__ import annotations
-
-from enum import Enum
-from typing import Any
-
-from pydantic import BaseModel, ConfigDict, Field
-
-
-class ToolHost(str, Enum):
-    DWS = 'duo_workflow_service'
-    GITLAB_MCP = 'gitlab_official_mcp'
-
-
-class InputParameter(BaseModel):
-    name: str
-    description: str
-    type: str
-    required: bool
-    default: Any | None = None
-
-
-class InputSchema(BaseModel):
-    parameters: list[InputParameter]
-
-
-class ToolSpec(BaseModel):
-    model_config = ConfigDict(populate_by_name=True)
-
-    version: str
-    name: str
-    title: str
-    description: str
-    host: ToolHost
-    input_schema: InputSchema = Field(alias='inputSchema')
-```
-
-An example tool schema is just a simple yaml file as follows.
+An example tool schema is just a simple YAML file as follows.
 
 ```yaml
-version: 0.0.2
+version: 0.1
 title: Read File
 name: read_file
 description: A tool to read the partial content of a given file path based on the offset and limit setting
@@ -220,438 +114,312 @@ inputSchema:
       type: integer
       required: false
       default: 2000
+outputSchema:
+  parameters:
+    - name: result
+      description: The tool execution result
+      type: string
+      required: true
+    - name: metadata
+      description: The metadata to describe the tool result
+      type: object
+      required: false
+      default: 1
+    - name: instruction
+      description: Instructuion to guide llm better use the tool
+      type: string
+      required: false
 ```
 
 ## Tool Versioning Strategy
 
-### Semantic Versioning
+As tool schemas are included in agent LLM calls, schema changes can unexpectedly affect routing performance. To mitigate this, the registry supports multiple tool versions, allowing agentic solutions to migrate at their own pace without breaking changes.
 
-Tools will follow semantic versioning (MAJOR.MINOR.PATCH):
+### Version Change Policy
 
-- **MAJOR**: Breaking changes to input/output schemas
-- **MINOR**: Backward-compatible functionality additions
-- **PATCH**: Backward-compatible bug fixes or documentation updates
+Tool versions follow a simple incremental model (v1, v2, v3...) with clear criteria for when to bump versions.
+
+**Requires New Version:**
+- Schema changes that cause routing evaluation to fail with existing configurations
+- Changes to tool name, description, or purpose
+- Adding, removing, or renaming input/output parameters
+- Modifying parameter types, constraints, or requirements (for example, optional → required)
+
+**When a new version is created, a new routing config must be provided** to establish the baseline for that version.
+
+**No Version Bump Required:**
+- Fixing typos or grammar in descriptions without changing semantic meaning
+- Adding clarifying comments or internal documentation
+- Reformatting schema structure without changing content
+- Updates to non-functional metadata (author, tags, etc.)
+
+**Consideration of Semantic Versioning:**
+While semantic versioning (MAJOR.MINOR.PATCH) is widely adopted in software development, it is not suitable for tool schemas because:
+- Semantic versioning relies on package managers to handle dependency resolution and upgrades
+- Tool schemas lack this infrastructure - agentic solutions explicitly select versions
+- The key concern is routing performance impact, not backward compatibility in the traditional sense
+- A "minor" change in semantic terms could significantly impact routing, while a "major" structural change might not
+
+Therefore, we adopt a simpler, evaluation-driven approach.
 
 ### Version Management Approach
 
-The Tool Registry will maintain multiple versions of tools simultaneously:
+**Evaluation as Regression Testing:**
+When a new tool is created, routing evaluation configurations are required and validated. These configurations serve as a regression test suite for all future schema changes:
 
-```
-Tool: gitlab_issue_create
-├── v1.0.0
-├── v1.1.0
-├── v2.0.0
-└── v2.1.0
-```
+1. **Baseline establishment**: Routing configurations are validated at tool creation with known user prompts and expected parameter values
+2. **Change validation**: All schema modifications must pass routing evaluation with existing configurations
+3. **Version decision**: If schema changes cause routing evaluation to fail with existing configurations, a new version is mandatory along with new routing configurations
 
-### Client Package Generation
+This approach ensures that validated routing behavior remains intact unless explicitly versioned, providing confidence that agentic solutions won't break unexpectedly.
+
+**Migration Support:**
+- Multiple versions coexist in the registry
+- Agentic solutions explicitly specify tool versions in their configurations
+- Deprecation timeline communicated clearly (for example, 6-month notice)
+
+### Tool Implementation Integration
+
+Three architectural options are under consideration for integrating the Tool Registry with implementation hosts:
+
+#### Option 1: Standalone Repository with Package Generation
+
+**Approach:** Dedicated repository hosts tool schemas and generates versioned packages (Python, Ruby, Node.js) for consumption by implementation services.
+
+**Pros:**
+- Centralized schema management with single source of truth
+- Flexible to add support for new languages/clients
+- No service deployment required for schema changes
+- Clear separation of concerns
+
+**Cons:**
+- Requires coordinated MRs across repositories when adding new tools
+- Package dependencies have historically been problematic at GitLab
+- Additional repository adds maintenance overhead
+- Version synchronization complexity between registry and consumers
+
+#### Option 2: Distributed Schemas with Per-Repo Generation
+
+**Approach:** Tool schemas live alongside implementations in respective service repositories, each generating its own validation and evaluation packages.
+
+**Pros:**
+- Co-located schemas and implementations simplify development workflow
+- Single MR for tool creation (schema + implementation)
+- No additional repository needed
+
+**Cons:**
+- Schemas scattered across multiple repositories reduce discoverability
+- High risk of tool duplication without centralized oversight
+- Pipeline setup required for every repository containing tools
+- Difficult to enforce consistent quality standards
+- No single source of truth for available tools
+
+#### Option 3: Centralized Schema Storage with Consumer-Side Conversion (Recommended)
+
+**Approach:** Tool schemas (YAML) hosted in AI Gateway repository (Duo Workflow Service). Implementation hosts fetch schemas and convert them to language-specific implementations locally.
+
+**Pros:**
+- Centralized schema management without introducing a new repository
+- Eliminates package dependency issues
+- Implementation hosts control conversion logic, leveraging their language expertise
+- Natural fit with implementation details and best practices per service
+- Clear ownership: AI Gateway owns schemas, services own implementations
+- Simpler versioning model (fetch specific schema versions as needed)
+
+**Cons:**
+- Each implementation host must build schema-to-implementation conversion
+- Initial setup overhead for conversion tooling
+
+### Recommendation
+
+**Option 3 is the preferred approach** because it balances centralization benefits with practical implementation concerns:
+
+1. **Avoids historical pain points**: No package dependencies that have failed in past attempts
+2. **Leverages expertise**: Implementation teams have full control over conversion logic suited to their language and architecture
+3. **Scales efficiently**: Adding new implementation hosts doesn't require registry changes
+4. **Maintains quality**: Centralized schema review and routing evaluation remain intact
+5. **Minimizes overhead**: No new repository, single MR for most changes
+
+The conversion tooling investment by each implementation host is offset by the flexibility and control they gain, making this a sustainable long-term solution.
 
 
-
-## Process Workflows
+## Tool Development Process
 
 ### 1. Introducing a New Tool
 
-**Developer Process:**
+**Prerequisites:**
+- Clear understanding of the tool's purpose and use cases
+- Defined input/output parameters
+
+**Steps:**
 
 1. **Create Tool Schema**
-   - Fork tool-registry repository
-   - Create new folder with the tool name `your_tool_name` under `tools/specs`
-   - Create new YAML file follows naming convention: `{MAJOR}_{MINOR}_{PATCH}.yaml`, e.g. `0_1_0.yaml`
-   - Define clear tool schemas
+   - Add new YAML schema file in AI Gateway repository
+   - Include tool name, description, parameters, and usage examples
+   - Follow schema guidelines and best practices documentation
 
-1. **Add Routing Evaluation Config**
-   - Create corresponding YAML file under `evals/configs/`
-   - Define routing evaluation cases with example user prompts
-   - Specify expected routing validation rules
+2. **Create Routing Config**
+   - Define routing evaluation configurations with representative user prompts
+   - Specify expected parameter values for each test case
+   - Ensure comprehensive coverage of tool use cases
 
-1. **Local Test**
-   - Pytest:
-     - Schema validation
-     - Sanity check
-   - Routing evaluation
+3. **Run Routing Evaluation**
+   - Execute automated routing evaluation with the new configurations
+   - Verify correct tool selection and parameter extraction
+   - Iterate on `schema/configs` until evaluation passes
 
-1. **Submit Merge Request and Review**
-   - Automated tests will run:
-     - Schema validation
-     - Routing evaluation baseline
-   - Request review from AI Tools Committee
+4. **Submit for Review**
+   - Create MR with schema and routing configurations
+   - AI experts committee reviews for quality and consistency
+   - Address feedback and update schema as needed
 
-1. **Approval and Merge**
-   - Once approved, MR is merged
-   - CI/CD automatically generates client packages
-   - New version published to package registries
+5. **Implement Tool Logic**
+   - Implementation host fetches approved schema from AI Gateway
+   - Convert schema to language-specific implementation
+   - Implement actual tool execution logic in service repository
 
-7. **Implementation**
-   - Install updated client package in target service
-   - Implement tool logic using generated types/classes
-   - Tool automatically becomes available in agent platform
+6. **Deploy**
+   - Schema becomes available in Tool Registry (v1)
+   - Implementation deployed in respective service
+   - Tool ready for use by agentic solutions
 
-### 2. Minor Tool Updates (Non-Breaking)
+### 2. Updating a Tool Schema
 
-**Use Cases**: Adding optional parameters, improving descriptions, adding examples
+**Steps:**
 
-**Developer Process:**
+1. **Modify Schema**
+   - Update tool schema YAML in AI Gateway repository
+   - Document the changes and rationale
 
-1. **Update Schema**
-   - Increment MINOR or PATCH version
-   - Make changes to schema file
-   - Ensure backward compatibility
+2. **Run Routing Evaluation**
+   - Execute routing evaluation with **existing configurations** (unchanged)
+   - Check if evaluation still passes with the modified schema
 
-2. **Update Tests**
-   - Add new routing test cases if behavior changes
-   - Update existing tests as needed
+3. **Determine Versioning**
+   - **If evaluation passes:** No version bump required
+     - Update schema in place
+     - Skip to step 5
+   - **If evaluation fails:** New version required
+     - Proceed to step 4
 
-3. **Submit MR**
-   - Automated tests verify:
-     - No breaking changes detected
-     - Routing performance not degraded
-   - Expedited review process for minor changes
+4. **Create New Version** (if required)
+   - Increment version number (for example, v1 → v2)
+   - Create new routing configurations for the new version
+   - Run routing evaluation with new configurations to establish baseline
 
-4. **Merge and Deploy**
-   - Auto-generate and publish new package version
-   - Services can upgrade at their convenience
-   - Old versions remain functional
+5. **Submit for Review**
+   - Create MR with schema changes (and new routing configurations if versioned)
+   - AI experts committee reviews changes
+   - Address feedback as needed
 
-**Timeline**: 1-2 days for minor updates
+6. **Update Implementation** (if needed)
+   - Implementation host fetches updated schema
+   - Update conversion logic or tool implementation if necessary
+   - Deploy updated implementation
 
-### 3. Breaking Changes (Major Version Bump)
+7. **Deploy**
+   - New/updated schema available in Tool Registry
+   - For new versions: both versions coexist, agentic solutions can migrate at their own pace
+   - For in-place updates: changes immediately available to all consumers
 
-**Use Cases**: Removing parameters, changing parameter types, renaming tools
+**Migration Path for New Versions:**
+- Old version remains available with deprecation timeline (for example, 6 months)
+- Agentic solutions update their configuration to use new version when ready
+- Implementation hosts support both versions during migration period
 
-**Developer Process:**
-
-1. **Deprecation Notice**
-   - Add deprecation warning to current version
-   - Document migration path in tool description
-   - Set deprecation timeline (minimum 3 months)
-
-2. **Create New Major Version**
-   - Create new schema file with incremented MAJOR version
-   - Update `evals/routing/` configuration
-   - Document breaking changes in changelog
-
-3. **Parallel Testing**
-   - Both versions evaluated simultaneously
-   - Ensure routing correctly handles version selection
-   - Verify migration documentation is clear
-
-4. **Extended Review**
-   - AI Tools Committee performs thorough review
-   - Impact assessment on existing integrations
-   - Migration support planning
-
-5. **Gradual Rollout**
-   - New version marked as "beta" initially
-   - Existing integrations continue using old version
-   - Services migrate on their schedule
-   - After deprecation period, old version removed
-
-**Timeline**: 2-4 weeks for major changes, plus deprecation period
 
 ## Automated Testing and Evaluation
 
-### Schema Validation Tests
+### Tool Schema and Routing Config Validation Tests
 
-Located in `tests/schemas/`, these tests verify:
-- Schema conforms to meta-schema
-- Required fields are present
-- Versions follow semantic versioning
-- No duplicate tool names within same version
-- Host service is valid
+**Schema Validation:**
+- Validates YAML syntax and structure
+- Ensures required fields are present (tool name, description, parameters)
+- Verifies parameter definitions include correct types and constraints
+- Checks for naming consistency and adherence to schema guidelines
+
+**Routing Config Validation:**
+- Validates routing config YAML structure
+- Ensures each config entry has required fields (`user_prompt`, `input_rules`)
+- Verifies `input_rules` reference valid parameters from the tool schema
+- Checks operator validity (equals, contains, etc.)
+- Confirms value types match parameter definitions
+
+These validation tests run automatically on every MR to catch structural issues before routing evaluation.
 
 ### Routing Evaluation Tests
 
-Located in `tests/routing/`, these tests:
-- Run against predefined test queries
-- Measure routing accuracy for each tool
-- Compare performance against baseline
-- Flag significant performance regressions
-- Generate routing quality reports
+Routing evaluation validates that the LLM can correctly select tools and extract parameters based on natural language prompts.
 
-**Example Routing Config (`evals/routing/gitlab_issue_create.yml`):**
+**Test Structure:**
+
+Each tool requires routing configurations with test cases that specify:
+- `user_prompt`: Natural language query a user might ask
+- `input_rules`: Expected parameter values the LLM should extract
+
+**Example Routing Config:**
 ```yaml
-tool: gitlab_issue_create
-version: 1.0.0
-test_cases:
-  - query: "Create an issue in project ABC titled 'Bug fix needed'"
-    should_route: true
-    confidence_threshold: 0.8
-  
-  - query: "Show me the latest issues"
-    should_route: false
-    reason: "This is a read operation, not create"
-  
-  - query: "File a bug report about the login page"
-    should_route: true
-    confidence_threshold: 0.7
+tool_name: gitlab_blob_search
+configs:
+  - user_prompt: |
+      Find all spec files for the UserController in remote repos under project 520
+    input_rules:
+      - arg_name: id
+        operator: equals
+        value: "520"
+      - arg_name: search
+        operator: contains
+        value: UserController filename:spec
+  - user_prompt: |
+      Find all the python files that contains 'redis' in the develop branch of project 77
+    input_rules:
+      - arg_name: id
+        operator: equals
+        value: "77"
+      - arg_name: search
+        operator: equals
+        value: redis extension:py
+      - arg_name: search_type
+        operator: equals
+        value: projects
+      - arg_name: ref
+        operator: equals
+        value: develop
 ```
 
-### CI/CD Pipeline
+**Evaluation Process:**
 
-On every merge request:
-1. Validate all schemas against meta-schema
-2. Run routing evaluation tests
-3. Generate client packages for all languages
-4. Run integration tests with generated packages
-5. Publish performance comparison report
+1. **Tool Selection Validation**
+   - LLM receives `user_prompt` and available tool schemas
+   - Evaluation verifies correct tool is selected
 
-## Deployment Strategy for Self-Managed
+2. **Parameter Extraction Validation**
+   - LLM extracts parameters from `user_prompt` based on tool schema
+   - Each `input_rule` is validated using specified operator:
+     - `equals`: Extracted value must exactly match expected value
+     - `contains`: Extracted value must contain expected substring
+     - Other operators as needed (for example, `greater_than`, `matches_regex`)
 
-### Key Considerations
+3. **Pass/Fail Criteria**
+   - Test passes if correct tool is selected AND all `input_rules` are satisfied
+   - Test fails if wrong tool selected OR any `input_rule` validation fails
 
-Self-managed GitLab instances have unique requirements:
-- May be air-gapped or have limited internet access
-- Need predictable, tested versions
-- Require clear upgrade paths
-- Must maintain security and stability
+**When Tests Run:**
 
-### Bundling Strategy
+- **New tool creation**: All routing configurations must pass before schema approval
+- **Schema updates**: Existing routing configurations run as regression tests
+  - If all pass: Schema update approved without version bump
+  - If any fail: New version required with new routing configurations
+- **Continuous validation**: Periodic re-evaluation to detect LLM behavior drift
 
-**With GitLab Releases:**
-- Tool schemas bundled as part of GitLab omnibus package
-- Client packages pre-installed with relevant services
-- No additional deployment required
-- Version tied to GitLab version (e.g., GitLab 17.5 includes tool-schemas 2025.03.0)
+**Benefits:**
 
-**Version Pinning:**
-```ruby
-# In GitLab Rails Gemfile.lock
-gitlab-tool-schemas (2025.03.0)
-```
+- **Data-driven versioning**: Objective criteria for when to bump versions
+- **Regression protection**: Ensures schema changes don't break existing functionality
+- **Quality assurance**: Validates LLM can effectively use tools before deployment
+- **Documentation**: Routing configurations serve as executable examples of tool usage
 
-### Update Mechanism
-
-1. **Regular Updates**: Tool schemas updated with GitLab minor/patch releases
-2. **Security Updates**: Critical fixes backported to supported versions
-3. **Major Changes**: Only in major GitLab versions to avoid surprises
-
-### Safety Guarantees
-
-- **No External Service Dependencies**: All tool schemas embedded locally
-- **Backward Compatibility**: Old tool versions maintained within supported GitLab versions
-- **Tested Combinations**: Each GitLab release tested with specific tool-schema version
-- **Offline Operation**: No runtime dependencies on external registries
-
-### Migration Path for Self-Managed
-
-When GitLab updates tool schemas:
-1. New GitLab version includes updated tool-schemas package
-2. Existing tools continue working (backward compatibility)
-3. New tools/versions become available automatically
-4. Admin can review changes in release notes
-5. No manual intervention required
-
-**Example Upgrade Flow:**
-```
-GitLab 17.4 → GitLab 17.5
-└── tool-schemas 2025.02.0 → tool-schemas 2025.03.0
-    ├── gitlab_issue_create v1.0.0 → v1.1.0 (backward compatible)
-    ├── gitlab_mr_create v2.0.0 (new tool added)
-    └── gitlab_project_search v1.0.0 (unchanged)
-```
-
-## AI Tools Committee
-
-### Composition
-
-- 3-5 AI/ML engineers with LLM expertise
-- 1-2 representatives from MCP server team
-- 1 representative from DWS team
-- Rotating members to prevent bottlenecks
-
-### Responsibilities
-
-- Review all new tool schemas
-- Evaluate changes to existing tools
-- Maintain tool design guidelines
-- Approve breaking changes
-- Monitor routing performance trends
-- Curate best practices documentation
-
-### Review SLA
-
-- New tools: 3 business days for initial review
-- Minor updates: 1 business day
-- Breaking changes: 5 business days
-- Critical fixes: Same day
-
-## Risk Assessment
-
-### Technical Risks
-
-| Risk | Impact | Likelihood | Mitigation |
-|------|--------|------------|------------|
-| **Schema Changes Break Implementations** | High | Medium | - Strict semantic versioning<br>- Automated compatibility tests<br>- Deprecation periods |
-| **Routing Performance Regression** | Medium | Medium | - Mandatory routing evaluation<br>- Performance baselines<br>- Automated alerts |
-| **Client Generation Failures** | Medium | Low | - Comprehensive generator tests<br>- Manual testing in CI<br>- Rollback capability |
-| **Version Conflicts Across Services** | Medium | Medium | - Clear version pinning strategy<br>- Compatibility matrix<br>- Integration tests |
-| **Bottleneck in Review Process** | Medium | Medium | - Dedicated committee<br>- Clear SLAs<br>- Automated preliminary checks |
-
-### Organizational Risks
-
-| Risk | Impact | Likelihood | Mitigation |
-|------|--------|------------|------------|
-| **Low Adoption by Developers** | High | Medium | - Comprehensive documentation<br>- Training sessions<br>- Clear value proposition |
-| **Committee Availability** | Medium | Medium | - Multiple committee members<br>- Rotating responsibilities<br>- Escalation path |
-| **Resistance to Process Overhead** | Medium | Medium | - Streamlined workflows<br>- Automation where possible<br>- Show quality improvements |
-| **Knowledge Silos** | Medium | Low | - Documentation<br>- Onboarding materials<br>- Regular knowledge sharing |
-
-### Self-Managed Deployment Risks
-
-| Risk | Impact | Likelihood | Mitigation |
-|------|--------|------------|------------|
-| **Version Mismatch Issues** | High | Low | - Bundle with GitLab releases<br>- Tested combinations<br>- Clear upgrade docs |
-| **Offline Environment Challenges** | Medium | Low | - No external dependencies<br>- Embedded schemas<br>- Local package registry |
-| **Breaking Changes in Updates** | High | Low | - Strict backward compatibility<br>- Only in major versions<br>- Migration guides |
-
-## Open Questions
-
-### Language-Specific Considerations
-
-**Question**: How should we handle language-specific features in generated clients?
-
-**Options**:
-1. Lowest common denominator approach (features available in all languages only)
-2. Language-specific extensions with feature flags
-3. Separate schema extensions for language-specific features
-
-**Recommendation**: Start with option 1, evaluate need for extensions based on developer feedback.
-
----
-
-**Question**: Should we generate type definitions (TypeScript, Python type hints, etc.) separately from runtime validation?
-
-**Considerations**:
-- Type definitions improve IDE support
-- Adds complexity to generators
-- May need language-specific configuration
-
----
-
-### Evaluation Framework
-
-**Question**: What metrics should we use to evaluate routing performance?
-
-**Proposed Metrics**:
-- Routing accuracy (correct tool selected)
-- Confidence scores
-- Latency impact
-- False positive/negative rates
-
-**Question**: Should routing evaluation be blocking or advisory in CI?
-
-**Recommendation**: Start as advisory, move to blocking once baselines are stable.
-
----
-
-### Schema Evolution
-
-**Question**: Should we support schema transformations/migrations automatically?
-
-**Use Case**: Renaming a parameter from `project_path` to `project_id`
-
-**Options**:
-1. Breaking change only (force major version)
-2. Support both with transformation layer
-3. Automatic parameter aliasing in specific cases
-
----
-
-**Question**: How do we handle tools that need to be deprecated but are heavily used?
-
-**Considerations**:
-- Extended deprecation periods (12+ months)
-- Migration tooling
-- Usage analytics to understand impact
-
----
-
-### Multi-Tenancy and Customization
-
-**Question**: Should GitLab.com and self-managed be able to have different tool Registrys?
-
-**Considerations**:
-- Self-managed may need custom tools
-- Security/compliance requirements may differ
-- How to maintain core compatibility?
-
-**Recommendation**: Single canonical Registry, with extension mechanism for custom tools (future work).
-
----
-
-### Performance and Scale
-
-**Question**: How many tool versions should we maintain simultaneously?
-
-**Current Proposal**: Last 3 major versions per tool, all minor versions within those majors
-
-**Question**: What's the maximum acceptable tool count before routing becomes problematic?
-
-**Action Required**: Benchmark routing performance with varying tool Registry sizes
-
----
-
-## Success Metrics
-
-To evaluate the success of the Tool Registry implementation:
-
-### Quality Metrics
-- **Tool Routing Accuracy**: >90% correct tool selection on evaluation set
-- **Schema Validation Pass Rate**: 100% of schemas pass validation before merge
-- **Breaking Change Incidents**: <1 per quarter after stabilization
-
-### Adoption Metrics
-- **New Tool Creation Rate**: Track tools added per month
-- **Schema Update Frequency**: Monitor iteration velocity
-- **Developer Satisfaction**: Quarterly survey of tool developers (target: >4/5)
-
-### Process Metrics
-- **Review Turnaround Time**: <3 days median for new tools
-- **CI Pipeline Success Rate**: >95% of MRs pass automated tests
-- **Documentation Completeness**: 100% of tools have usage examples
-
-### Impact Metrics
-- **Reduced Tool Design Issues**: 80% reduction in tool-related bugs
-- **Time to Production**: Measure tool development cycle time
-- **Agent Performance**: Improved task completion rates using new tools
-
-## Implementation Roadmap
-
-### Phase 1: Foundation (Weeks 1-4)
-- Set up tool-Registry repository structure
-- Implement meta-schema and validation tests
-- Create initial documentation framework
-- Form AI Tools Committee
-
-### Phase 2: Core Functionality (Weeks 5-8)
-- Build client generators for Python, Ruby, Node.js
-- Implement routing evaluation framework
-- Set up CI/CD pipeline
-- Migrate 5-10 existing tools as pilots
-
-### Phase 3: Integration (Weeks 9-12)
-- Integrate with GitLab Rails (MCP server)
-- Integrate with AI Gateway
-- Integrate with DWS
-- Publish initial client packages
-
-### Phase 4: Scaling (Weeks 13-16)
-- Migrate remaining existing tools
-- Onboard development teams
-- Refine processes based on feedback
-- Establish ongoing maintenance rhythm
-
-### Phase 5: Self-Managed Support (Weeks 17-20)
-- Bundle tool schemas with GitLab release
-- Test upgrade scenarios
-- Create self-managed documentation
-- Validate offline operation
 
 ## Conclusion
 
-The Tool Registry represents a strategic investment in the quality and scalability of GitLab's AI agent platform. By centralizing tool schemas, enforcing quality standards, and providing automated testing and generation capabilities, we can ensure that tools are consistently well-designed for LLM consumption while maintaining flexibility for implementation teams.
-
-The proposed architecture balances control (through expert review and automated testing) with developer velocity (through automation and clear processes). For self-managed deployments, the bundled approach ensures predictability and safety without introducing new operational complexity.
-
-Success will require commitment from multiple teams, clear communication of benefits, and ongoing iteration based on developer feedback. The phased implementation approach allows us to validate assumptions early and adjust course as needed.
+The Tool Registry represents a strategic investment in the quality and scalability of GitLab's AI agent platform. By centralizing tool schemas, enforcing quality standards, and providing automated testing and evaluation capabilities, we can ensure that tools are consistently well-designed for LLM consumption while maintaining flexibility for implementation teams.
