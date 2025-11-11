@@ -33,10 +33,12 @@ Support the establishment and enforcement of the Infrastructure Platforms depart
 
 **Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
 
-- Create test health dashboards and alerting for teams to enable them to improve CI stability.
-- Provide data to support auto-quarantine system with Test Governance, to drive CI stability.
-- Enable SaaS availability call with dashboards
-- Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability
+- Complete from Q3, add failure categories and signatures to ClickHouse [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)
+- Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed. [Epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)
+- Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability.
+- Create and share Test health dashboards for teams to enable them to improve CI stability. [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)
+- Refine plans to support SaaS availability call with dashboards
+- Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)
 - Support consolidation of Devex dashboards and data to Grafana/ClickHouse
 - Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support)
 
@@ -46,6 +48,7 @@ See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team
 
 **Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
 
+- Deliver SaaS availability dashboard (subject to refinement in Q4)
 - Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
 - Build scalable CI job telemetry reporting (into product, via runners)
 - Improved master branch broken detection process to improve time to recovery.
