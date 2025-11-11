@@ -107,16 +107,16 @@ of quarantined tests.
 ##### Examples
 
 ```ruby
-it 'is flaky', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/issues/12345', type: :flaky }
+it 'is flaky', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky }
 
 it 'is due to a bug', quarantine: {
-  issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/issues/12345',
+  issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345',
   type: :bug
 }
 
 context 'when these tests rely on another MR', quarantine: {
   type: :waiting_on,
-  issue: 'https://gitlab.com/gitlab-org/gitlab/merge_requests/12345'
+  issue: 'https://gitlab.com/gitlab-org/gitlab/-/merge_requests/12345'
 }
 ```
 
@@ -127,7 +127,7 @@ relevant to the test being quarantined.
 
 ```ruby
 # Good
-RSpec.describe 'Plan', :smoke, quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/issues/12345', type: :flaky } do
+RSpec.describe 'Plan', :smoke, quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky } do
   describe 'Feature' do
     before(:context) do
       # This before(:context) block is only executed in smoke quarantine jobs
@@ -137,7 +137,7 @@ end
 
 # Bad
 RSpec.describe 'Plan', :smoke do
-  describe 'Feature', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/issues/12345', type: :flaky } do
+  describe 'Feature', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky } do
     before(:context) do
       # This before(:context) block could be mistakenly executed in quarantine jobs that don't have the smoke tag
     end
