@@ -35,12 +35,12 @@ Support the establishment and enforcement of the Infrastructure Platforms depart
 
 - Complete from Q3, add failure categories and signatures to ClickHouse [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)
 - Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed. [Epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)
-- Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability.
+- Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. **Epic TBD**
 - Create and share Test health dashboards for teams to enable them to improve CI stability. [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)
-- Refine plans to support SaaS availability call with dashboards
+- Refine plans to support SaaS availability call with dashboards **Epic TBD**
 - Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)
-- Support consolidation of Devex dashboards and data to Grafana/ClickHouse
-- Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support)
+- Support consolidation of Devex dashboards and data to Grafana/ClickHouse [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)
+- Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support) **Epic TBD**
 
 See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
 
