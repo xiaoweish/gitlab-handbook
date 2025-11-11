@@ -71,7 +71,8 @@ A recurring problem source with development at GitLab has been
 platform-related instabilities, such as missing or incomplete compilation
 dependencies that are managed globally on the user's system. Furthermore,
 a lot of services are compiled from source and run without any form of
-isolation, causing resource sharing conflicts and making
+isolation, causing resource sharing conflicts, which makes services less
+stable.
 
 Following our efforts to improve stability during Q2—where we've seen a
 reduction of affected GDK-using team members by 60%, down to only 20% of
