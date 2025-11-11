@@ -125,6 +125,21 @@ NOTE: 💡Solving emergency tickets will count towards your AQC
 - If you had to leave something for later while on-call — do it now
 - Ramp up as quickly as you reasonably can to normal AQC
 
+### Handling repeat, long-running emergencies
+
+Use your best judgment to determine if an emergency falls under this category. Examples are emergencies from the same customer, that have been triggered repeatedly across the three main regions and span over multiple days. This process encourages collaboration to reduce repetitive work and improve coordination.
+
+Any engineer can trigger this process.
+In these cases, consider:
+
+- Creating a dedicated, `#support-escalation-<org>` Slack channel that will be used for collaboration.
+- Using Pairify to summarize previous customer emergency Slack thread conversations, and add the summaries to the new, dedicated Slack channel.
+- Adding the Support Engineers involved so far to help focus on the emergency round-the-clock on weekdays.
+- If the emergency is still ongoing on Friday, give a heads-up to the weekend on-call engineers across all regions to familiarize with the summary.
+- Add engineering team members if they have been involved in the emergency.
+- Leave detailed ticket updates and Slack summaries at the end of your shift, and perform warm handovers to the next region's team
+- Continue to update the primary customer ticket with key developments to ensure a single source of truth.
+
 ## Quick Links
 
 ### CEOC Handover Schedules
@@ -184,7 +199,7 @@ As the CEOC you will work with the customer along with other Support Engineers t
 
 ### Stage 3: Engage
 
-1. Reach out to the customer on the ticket within the SLA to do one of these: 
+1. Reach out to the customer on the ticket within the SLA to do one of these:
    1. Acknowledge the ticket, and let the customer know you are actively working on the emergency
       - Be sure to let them know what you are doing
       - Be sure to set a clear expectation that they will hear from you within a specific, short amount of time
@@ -478,7 +493,7 @@ When initiating developer escalations ([including Gitaly EOCs](#for-gitaly-speci
 
 #### For Gitaly specific emergencies
 
-If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/data-access/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
+If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/tenant-scale/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
 
 ## Other forms of Emergencies
 

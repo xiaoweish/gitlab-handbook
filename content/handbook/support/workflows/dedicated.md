@@ -206,9 +206,8 @@ as regular customer emergencies.
 
 If the customer is reporting an availability or performance issue:
 
-1. Check the [GitLab Dedicated incident management tracker](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/issues/?type%5B%5D=incident)
-   for relevant open incidents.
-1. If there is an open incident:
+1. Look up the customer on [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard). In the **Overview** tab, check if there are any **Active incidents**.
+1. If there is a relevant open incident:
    - Inform the customer that the GitLab Dedicated infrastructure team is actively investigating.
    - Get in touch with the Dedicated SRE on-call and determine if the customer needs to be involved
      with troubleshooting.
@@ -219,9 +218,12 @@ If the customer is reporting an availability or performance issue:
 
 When raising a GitLab Dedicated incident, you must complete all three steps:
 
-1. Follow the [Dedicated On-Call runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/incident-management.md#how-to-raise-an-incident).
+1. [Declare a Dedicated incident through Slack](../../engineering/infrastructure/incident-management/_index.md#reporting-an-incident).
+   - Provide the `internal_reference` and `tenant_id` (also known as identifier) of the customer by referring to [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard).
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
-1. Escalate to the Dedicated Engineer On-Call by following [the escalation process](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-to-an-on-call-person)
+1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you: 
+   - Click on the botton **📟 Escalate to someone** in the Slack channel, or 
+   - Type `/inc escalate` into the Slack channel. 
 
 You are now done raising the incident!
 

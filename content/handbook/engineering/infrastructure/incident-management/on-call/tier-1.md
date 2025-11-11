@@ -10,7 +10,7 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 - Rotation Leader: Sarah Walker
 - Coverage: 24x7
-- Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/sre_locals.tf?ref_type=heads)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)
 - Slack: [#eoc-general](https://gitlab.enterprise.slack.com/archives/C07G9CP5XRR)
 
 ### GitLab Dedicated Platform
@@ -29,4 +29,4 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 - Rotation Leader: Devin Sylva
 - Coverage: 24x7
-- Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/im_locals.tf?ref_type=heads)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF)

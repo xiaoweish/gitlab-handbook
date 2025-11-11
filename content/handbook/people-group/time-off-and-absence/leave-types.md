@@ -5,7 +5,7 @@ description: On this page you will find GitLab's leave policies, including GitLa
 
 ## GitLab Parental Leave
 
-*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your [country/state](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
+*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your [country/state](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
 
 ### Eligibility, Entitlement and Planning Your Leave
 
@@ -32,8 +32,8 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 
 ### How to Initiate Your Leave
 
-1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning. Read more [here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating--preparing-for-planned-time-away) about how you should communicate and prepare for planned time away.
-1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
+1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
+1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
 - This request will route to the Absence Management team who will gather information and next steps relevant to your location. You can expect to receive an email within 48 hours of your submission (please keep in mind that this may vary depending on your timezone).
 - **We understand that babies arrive on their own schedule!** If you need to change your leave dates, please contact the Absence Management team to make those edits, as team members cannot edit dates themselves once the request has been approved in Workday.
@@ -55,7 +55,7 @@ It’s important to acknowledge that returning to work after Parental Leave can 
 
 About a week before your expected return, the Absence Management team will send you a welcome back email which will share resources and ask you to confirm your return to work date. **Please respond by confirming the date you will return.**
 
-More Return-to-work Resources shared [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources).
+More Return-to-work Resources shared [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 ### Returning to Work at 50% Capacity
 
@@ -107,7 +107,7 @@ GitLab is committed to protecting the rights of team members absent from work du
 
 - If any team member believes that they have been subjected to discrimination or retaliation in violation of this policy, immediately contact Team Member Relations for assistance.
 
-Team Members may be eligible for statutory leave under their own country’s [Military Leave policies](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits). GitLab’s Military Leave policy is intended to supplement statutory military leave entitlements provided by the country where team members work.
+Team Members may be eligible for statutory leave under their own country’s [Military Leave policies](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits). GitLab’s Military Leave policy is intended to supplement statutory military leave entitlements provided by the country where team members work.
 
 ### For leaves 31 days or less
 

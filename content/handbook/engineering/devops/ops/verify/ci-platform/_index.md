@@ -131,6 +131,39 @@ Follow these steps:
 /cc @gitlab-com/ci-platform-group
 ```
 
+You can also leverage Duo Agent inside the issue to pre-fill the template for you with the following prompt:
+
+````markdown
+Succinctly fill the weekly status template below using the state of this issue and related MRs, and output it as markdown. Follow these guidelines:
+- When outputting GitLab user names, wrap them in backticks, so that they are not mentioned.
+- When writing feature flag names or about epics, try to link to the respective issue/epic.
+- Do not remove items from the list in the Confidence section.
+
+```
+## Status Update
+
+**Progress this week:**
+<!-- What got done? Any wins or learnings? --->
+-
+
+**What's next:**
+<!-- Planned work for next week -->
+- ...
+
+**Blockers:**
+<!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
+
+**Confidence for current milestone:**
+- [ ] :red_circle: At risk - may not make it
+- [ ] :yellow_circle: Some concerns - watching closely
+- [ ] :green_circle: On track - confident we'll deliver
+
+/health_status <on_track|needs_attention|at_risk>
+/cc @gitlab-com/ci-platform-group
+```
+````
+
 ### Async Collaboration
 
 #### Duo Agentic Chat Prompts

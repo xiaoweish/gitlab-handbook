@@ -39,6 +39,13 @@ We are currently using Jamf as our endpoint management solution for Mac laptops.
 
 Linux users must install [SentinelOne](https://internal.gitlab.com/handbook/it/endpoint-tools/sentinelone/#how-do-i-install-the-sentinelone-agent-on-linux) and [DriveStrike](https://internal.gitlab.com/handbook/it/it-self-service/it-guides/drivestrike/) as part of their onboarding process during their first week.
 
+GitLab issued assets are company property and must be treated with care and respect. If applying stickers to company assets:
+
+- Ensure all content is professional and appropriate for a workplace environment
+- Do not apply stickers that could damage the device or interfere with its operation
+- Do not cover ventilation ports, fans, or other functional elements
+- Do not apply anything to the screen or areas that could obstruct the screen when closed
+
 ### Security and Proprietary Information
 
 All GitLab data is categorized and must be handled in accordance with the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/). All computing assets that connect to any part of the GitLab network, or 3rd party services that are used by GitLab, must comply with the applicable standards.

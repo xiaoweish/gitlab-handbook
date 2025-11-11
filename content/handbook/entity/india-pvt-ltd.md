@@ -275,7 +275,7 @@ Please refer to the [GitLab Paid Time Off policies](/handbook/people-group/time-
 
 ### GitLab Global Benefits
 
-In addition to the country-specific benefits outlined above, all GitLab team members enjoy additional benefits and this is [set out in the Handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#introduction).
+In addition to the country-specific benefits outlined above, all GitLab team members enjoy additional benefits and this is [set out in the Handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/).
 
 ### Health & Safety
 

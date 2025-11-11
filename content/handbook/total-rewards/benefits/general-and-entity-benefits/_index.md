@@ -3,193 +3,273 @@ title: General & Entity Specific Benefits & Information
 description: A list of the General & Entity Specific Benefits that GitLab offers as well as other entity-specific information.
 ---
 
-## Introduction
 
-For the avoidance of doubt, the benefits listed below in the General Benefits section are available to all team members, unless otherwise stated. Other benefits are listed by countries where GitLab has established an entity or uses a PEO and therefore are applicable to team members in those countries only via our benefits specific to that country. GitLab has also made provisions for Parental Leave which may apply to team members but this may vary depending on local country laws. If you are unsure please reach out to the Absence Management team.
+## How Our Benefits Work
 
-## Contact Total Rewards
+**Company-Wide Benefits** are available to all GitLab team members worldwide, regardless of location (unless otherwise stated).
 
-For any questions relating to benefits, please reach out to [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382).
+**Entity-Specific Benefits** are additional benefits available to team members in countries where GitLab has established entities or uses Professional Employer Organizations (PEOs).
 
-## Entity Benefits
+**Questions?** Contact our team at [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b677b7c9474c069067429ee0026d43d1) for any benefits-related questions.
 
-- [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/)
-- [GitLab BV (Belgium)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/)
-- [GitLab BV (Finland)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/)
-- [GitLab Inc (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/)
-- [GitLab Israel LTD](/handbook/entity/israel-ltd/)
-- [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/)
-- [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/)
-- [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/)
-- [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/)
-- [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/)
-- [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/)
-- [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/)
-- [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/)
-- [GitLab Singapore Pte Ltd](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/)
-- [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/)
-- [GitLab India Private Ltd](/handbook/entity/india-pvt-ltd/)
-- [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/)
-- [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/)
+## Entity-Specific Benefits
 
-### Benefits Available to Contractors
+Additional benefits are available based on your employment location. Select your entity below for detailed information:
 
-Contractors of GitLab IT BV are eligible for the [general benefits](/handbook/total-rewards/benefits/), but are not eligible for entity specific benefits. A contractor may bear the costs of their own health insurance, social security taxes, payroll administration, or tax details.
+| EMEA  | Americas | APAC | Global Partners |
+|------|-----------|----------|----------|
+| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/) |
+| [GitLab BV (Belgium)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/) | [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) | [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/) | [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/) |
+| [GitLab BV (Finland)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/) |  | [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/) | [Global Upside (India)](/handbook/entity/india-pvt-ltd/) |
+| [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/) |  | [GitLab Singapore Pte Ltd](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/) | |
+| [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/) |  |  | |
+| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  |  | |
+| [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/) |  |  | |
+| [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/) |  |  | |
+| [Gitlab Israel LTD](/handbook/entity/israel-ltd/) |  |  | |
 
-Our contractor agreements and employment contracts are all on the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/) page in the internal handbook.
+## Company Wide Benefits - Available to All Team Members
 
-## Spending Company Money
+### Health & Wellness
 
-GitLab will [pay for the items you need to get your job done](/handbook/finance/spending-company-money/).
+#### Modern Health - Mental Health Support
 
-## Equity Compensation
+Mental health support that's there when you need it most. Our comprehensive program offers therapy sessions with licensed professionals, career and personal coaching, and wellness resources designed to support your wellbeing through all of life's ups and downs.
+
+<details markdown="1">
+<summary>Modern Health Details</summary>
+
+**Coverage:** Available to all team members and their dependents worldwide
+
+**Key Features:**
+
+- See everything Modern Health offers on the [Modern Health Handbook page](/handbook/total-rewards/benefits/modern-health/)
+- One-on-one therapy sessions with licensed therapists
+- Professional coaching for personal and career development
+- Self-guided courses and wellness resources
+- Family support including dependent coverage
+- Available in multiple languages
+
+**How to Access:** Register using the [step-by-step instructions](/handbook/total-rewards/benefits/modern-health/) on the Modern Health handbook page
+
+</details>
+
+#### HealthKick Well-being Platform
+
+Wellness support that fits your lifestyle and budget. Our [global wellness platform](https://drive.google.com/file/d/1AitsrkUDA66UV5xZsv5ooqxmr7BpxlLh/view) connects you with discounts and resources across fitness, nutrition, and wellness services, making it easier to prioritize your health no matter where life takes you.
+
+<details markdown="1">
+<summary>Healthkick Well-Being Platform Details</summary>
+
+**Coverage:** Available to all team members worldwide
+
+**Key Features:**
+
+- Access to 250+ brands and expert resources
+- Fitness classes and personalized workout plans
+- Nutrition workshops and mental health resources
+- No cost to team members
+
+**How to Access:** Use the GitLab [self-registration link](https://www.health-kick.com/companies/1004/registration) and review the [HealthKick Welcome Packet](https://drive.google.com/file/d/1_vdASrSSzztvEwM7NOx_szEPYMkPBiiA/view?usp=sharing)
+
+**Questions?** Contact HealthKick support at [concierge@health-kick.com](mailto:concierge@health-kick.com)
+
+</details>
+
+### Family Benefits
+
+#### Vivvi Caregiving Benefits
+
+Reliable backup care and tutoring services designed to support your family when you need it most. Whether it's unexpected childcare needs, educational support for your kids, or elder care assistance, these benefits help reduce stress and keep your family covered.
+
+<details markdown="1">
+<summary>Vivvi Caregiving Benefit Key Details</summary>
+
+**Benefit Options:**
+
+- Care Cash: Reimbursement for backup care
+- Virtual Tutoring: Weekly 1-hour sessions for ages 5-18
+- Center-based and in-home backup childcare (US, Canada, UK)
+- In-home backup adult and elder care (US, Canada, UK)
+
+More information on the program can be found on the [Vivvi FAQ](https://drive.google.com/file/d/1_AcfteDGUB9L6ZocdUsG3PuNaTGKbD-Y/view) and in the [Vivvi webinar recording.](https://drive.google.com/file/d/1g7SugxmyV4kggCuVomtdfjRFZyliiCCO/view)
+
+**How to Enroll:** [Click here](https://share.hsforms.com/1gj0LdnKCQ1-GXyLsGmFDjg47d19) to sign up and activate your benefits
+
+**Important:** This benefit is considered taxable income. To ensure compliance, any usage of the benefit will be reported, and applicable taxes will be deducted through payroll.
+
+</details>
+
+#### Parental Leave
+
+Comprehensive parental leave to support you during one of life's most important transitions. Whether you're welcoming a child through birth or adoption, you'll have 16 weeks of paid leave to bond with your new family member, adjust to your new role as a parent, and focus on what matters most during this time.
+
+<details markdown="1">
+<summary>Parental Leave Key Details</summary>
+
+**Key Features:**
+
+- Available from your first day of work
+- Use within child's first birthday or first anniversary of adoption
+- Flexible scheduling - take all at once or split into up to three segments
+- Runs concurrently with statutory benefits where applicable
+
+**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com
+
+**Returning to Work:**
+
+- 50% capacity option available for 2-4 weeks (discuss with your manager)
+- Access to Your 4th Trimester coaching program
+- Support through #intheparenthood Slack channel
+
+For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+
+</details>
+
+#### Return to Work Coaching Program: Your 4th Trimester
+
+Returning to work after welcoming a new child is a major life transition, and you don't have to navigate it alone. [Your 4th Trimester](https://drive.google.com/file/d/1NOkpt1oBruKunt3IdR6bQuvR0P2ht6Tg/view) is a thoughtful 90-day coaching program designed to support you as you balance your new role as a parent with your professional responsibilities, helping you feel confident and prepared for this important chapter.
+
+<details markdown="1">
+<summary>4th Trimester program details</summary>
+
+**Program Details:**
+
+- Open to all team members taking parental leave, regardless of gender
+- Participants should sign up before starting their parental leave (though you can also join while already on leave)
+- Barbara from Your 4th Trimester begins working with participants before their leave starts and continues through 30 days before their return
+- The program cost is funded under your [Growth and Development](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund) benefit
+
+**How to Apply:** To participate in this coaching program, email growth-development@gitlab.com and let Total Rewards know you'd like to join.
+
+</details>
+
+#### Fertility & Family Planning
+
+Team Members can refer to their [entity-specific](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) medical plans to understand the fertility and family planning benefits available to them, as applicable. Please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) should you have any questions.
+
+GitLab plans to continue to iterate on fertility benefits as we evaluate and enhance our overall benefit plans. In a future state, GitLab aims to expand fertility and family planning services (including adoption support) in order to help our team members grow their families.
+
+### Financial Security & Professional Growth
+
+#### Equity Compensation
 
 [Equity Compensation](/handbook/total-rewards/stock-options/) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
 
-## Life Insurance
+#### Incentives: Discretionary Performance & Referral Bonuses
 
-In the unfortunate event that a GitLab team member passes away, GitLab will provide a [$20,000](/handbook/total-rewards/compensation/#exchange-rates) lump sum to anyone of their choosing. This can be a spouse, partner, family member, friend, or charity.
-
-- This benefit is not applicable if there is a separate life insurance policy as part of the [Entity Specific Benefits](#entity-benefits) package.
-- For all other GitLab team members, the following conditions apply:
-  - The team member must be either an employee or direct contractor.
-  - The team member must have indicated in writing to whom the money should be transferred. To do this you must complete the [Expression of Wishes](https://docs.google.com/forms/d/e/1FAIpQLSdNSKQeWXrhG5hhYveF45wW-VmLz2a_Z7eNsk6XRQaAGtjZHQ/viewform?usp=preview) form. To do this:
-    - Complete the relevant fields in the Google form
-    - Once complete, a PDF version will be emailed to the team member
-    - Proceed with signing the document. To sign the document, you can use one of the following methods:
-      - Print it, sign and digitize.
-      - In macOS, use the native Preview app.
-      - In Linux, use the Xournal app's pen tool to draw the signature.
-      - Use a free document signing program like [smallpdf](https://smallpdf.com/sign-pdf); Please beware that there are always security concerns with tools that require uploading personal data. So, you may want to do this as a last resort only.
-    - Upload to your Documents folder `Document Category: Benefit Documents and Forms` in Workday - [here](https://docs.google.com/document/d/1lb7KCF3FAfaXggl6CM1actpZ_yJWjizgamSeMLl_vN0/edit?tab=t.0) is the job aid for quick reference.
-  - For part-time GitLab team members, the lump sum is calculated pro-rata, so for example for a team member that works for GitLab 50% of the time, the lump sum would be [$10,000](/handbook/total-rewards/compensation/#exchange-rates).
-
-## HealthKick Well-being Platform & Discounts
-
-Starting 2024, GitLab has partnered with HealthKick, a global well-being platform providing Team Members discounts across well-being, fitness, & overall lifestyle offerings/services.
-
-- *This program is offered at no cost for team members.
-
-We know that whole-person wellness is important for feeling good. That's why we are offering all employees access to HealthKick (at no-cost), a personal wellness membership dedicated to helping you feel your best. When you enroll you'll gain access to an array of 250+ brands, content and expert resources that will help you optimize your well-being. From fitness classes and personalized workout plans to nutrition workshops and mental health resources.
-
-Please review HealthKick's member resources and the self-registration link/instructions to enroll with anytime throughout the year.
-[GitLab self-registration link](https://www.health-kick.com/companies/1004/registration)
-[HealthKick Overview](https://drive.google.com/file/d/1AitsrkUDA66UV5xZsv5ooqxmr7BpxlLh/view)
-[HealthKick Welcome Packet](https://drive.google.com/file/d/1_vdASrSSzztvEwM7NOx_szEPYMkPBiiA/view?usp=sharing)
-
-If team members have any questions about this service or would like to cancel this service, please reach out to the HealthKick support team via `concierge@health-kick.com`.
-
-## Financial Wellness
-
-GitLab offers resources related to [Financial Wellness](/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness/) to support team members in their financial journey.
-
-## Paid Time Off
-
-GitLab has a "Flexible PTO policy" [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) applicable to vacations up to 25 consecutive calendar days off.
-
-## Growth and Development Fund
-
-GitLab supports team members who wish to continue their education and growth within their professional career. GitLab team-members are eligible for a reimbursement of up to $10,000 USD per calendar year (January 1st - December 31st) depending on tenure, performance, company need for the learned skill, and available budget. A course/program is considered to be included in the calendar year in which the course/program is paid/reimbursed. If a course/program ends in December, team members have a grace period until the end of January to claim for Growth & Development reimbursements from the previous calendar year.
-
-Budget estimations for the Growth & Development Fund are based on utilization rates from past years, adjusted for the size of the company. The budget is managed on a company-wide scale, not division-specific. For example, approving reimbursement for a team member in Engineering does not "take away" budget from other engineers. Eligibility is managed on an individual basis. Eligibility for this benefit is part of each GitLab team member's Total Rewards package.
-
-The [Growth and Development](/handbook/people-group/learning-and-development/growth-and-development/) handbook page covers information on the application process and the different types of expenses that are eligible for reimbursement.
-
-## Modern Health - Mental Health Benefit
-
-GitLab offers Mental Health Support through therapy and coaching sessions to all team members via [Modern Health](/handbook/total-rewards/benefits/modern-health/).
-
-## Vivvi Caregiving Benefits
-
-GitLab recognizes the challenges that balancing caregiving responsibilities at home can bring, and we strive to support our team members with comprehensive benefits. GitLab team members are eligible to access **Backup Care & Tutoring Benefits** through Vivvi.
-
-GitLab team members receive credits to use for backup care and learning benefits through Vivvi. [Click here](https://share.hsforms.com/1gj0LdnKCQ1-GXyLsGmFDjg47d19) to sign up and activate your benefits.
-
-If you missed the live webinar session, please find the recording [here](https://drive.google.com/file/d/1g7SugxmyV4kggCuVomtdfjRFZyliiCCO/view). Please see the [slide deck](https://www.google.com/url?q=https://drive.google.com/file/d/1KFpjdUWxFziXFOFwxCgmnc8TIUmk5Ijk/view?usp%3Dsharing&sa=D&source=calendar&ust=1737910504735459&usg=AOvVaw2Crosn8YD6vHjB4_Vb31Wg) from the presentation.
-
-### Benefit Options & Taxability
-
-- **Care Cash:** Use your preferred backup care provider and get reimbursed up to 100 USD per day for the cost.
-- **Virtual Tutoring:** Weekly, 1-hour sessions for students (ages 5-18) in subjects like math, SAT prep, or executive functioning skills.
-- **Center-Based Backup Child Care:** Available at Vivvi’s NY campuses or network daycare centers in the US and UK.
-- **In-Home Backup Child Care** For children ages 0–12 in the US, Canada, and UK.
-- **In-Home Backup Adult & Elder Care** For adults of all ages in the US, Canada, and UK.
-
-More information on the program can be found on the [Vivvi FAQ.](https://drive.google.com/file/d/1_AcfteDGUB9L6ZocdUsG3PuNaTGKbD-Y/view)
-
-Please note that this benefit is considered **taxable income**. To ensure compliance, any usage of the benefit will be reported, and applicable taxes will be deducted through payroll.
-
-## GitLab Summit
-
-GitLab Summit (formerly known as Contribute) is our annual GitLab team event where we get together to interact with one another and cultivate our community. Since our team is scattered all over the globe, we try to plan a different location each year. Summit is an optional event, so team members should not feel pressured to attend.
-
-From our first Summit in Serbia to our virtual event in 2020, team members from around the world have built friendships and experienced the values in person.
-For more information and compilations of our past events check out our [previous Contributes](/handbook/company/culture/summit/previous/).
-
-## Business Travel Emergency Assistance Program
-
-In an emergency, International SOS (ISOS) can provide quick medical, safety, and security assistance and services to team members on business travel around the globe.
-
-Your coverage as a GitLab team member is automatic and is year-round. There are several ways to interact with ISOS, depending on your preference:
-
-- Team members can download the [ISOS emergency app](https://my.internationalsos.com/LP=8890) — it's the best way to get medical, safety, and security assistance abroad. Before traveling, open the App and register using your GitLab email address.
-  - Please use a unique password and not the same as your existing GitLab credentials.
-  - Note that this is not a GitLab application and is managed by ISOS. You can read more about the app [here](https://www.internationalsos.com/subscriber/assistance-app).
-  - If you have medical, safety, or security questions before or during travel, open the ISOS app and press the Need Assistance button. You will be directed to ISOS's closest emergency alarm center, where a nurse, doctor, safety, or security expert will assist you.
-  - If team members prefer not to download the app, we encourage you to follow this [link](https://www.internationalsos.com/Private/NET_StandardMembershipCards/comprehensive.aspx?CustomerNumber=401GDA935395IT&CompanyID=GitLab%2c+Inc.&ProgramName=Assignee+%26+International+Traveler+Assistance&PhoneNum1=Philadelphia+++%2b1+215+942+8226&PhoneNum2=Sydney+++%2b61+2+9372+2468&PhoneNum3=London+++%2b44+(0)20+8762+8008&PhoneNum4=Singapore+++%2b65+6338+7800&Language=en-US) and print or take a picture of the membership card with the emergency contact details. You can save the number in your phone for easy access.
-  - Note that International SOS is an optional resource for team members and is only one of the ways you can receive care.
-
-If you have questions, reach out to the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d).
-
-## Business Travel Accident Policy
-
-[This policy](https://drive.google.com/file/d/1XRxpv2kGOQ4Ap03tW6sfk36CZoDVFkTQ/view?usp=sharing) provides coverage for team members who travel domestic and internationally for business purposes. This policy will provide Emergency Medical and Life Insurance coverage should an emergency happen while you are traveling. In accompaniment, there is coverage for security evacuations, as well a travel assistance line which helps with pre-trip planning and finding contracted facilities worldwide.
-
-- Coverage:
-  - Accidental Death [enhanced coverage]: 5 times Annual Salary up to USD 500,000.
-  - The treatment of Covid is covered like any other illness under the Out-of-Country Medical Expense coverage, however there are no covid quarantine benefits covered under our policy.
-  - Out of Country Emergency Medical: Coverage up to $250,000 per occurrence. If there is an injury or sickness while outside of his or her own country that requires treatment by a physician.
-  - Security Evacuation with Natural Disaster: If an occurrence takes place outside of his or her home country and Security Evacuation is required, you will be transported to the nearest place of safety.
-  - Personal Deviation: Coverage above is extended if personal travel is added on to a business trip. Coverage will be provided for 25% of length of the business trip.
-  - Trip Duration: Coverage provided for trips less than 180 days.
-  - Baggage & Personal Effects Benefit: $500 lost bag coverage up to 5 bags.
-- For any assistance with claims, please reference the [claims guide (internal only)](https://drive.google.com/file/d/1vmLjhebsf81N8oSxqlCihYg5q1WT8Efw/view?usp=sharing).
-- This policy will not work in conjunction with another personal accident policy as the Business Travel Accident Policy will be viewed as primary and will pay first.
-
-- If you need a confirmation of coverage letter, please reference the [visa letter generation document (internal only)](https://drive.google.com/file/d/1fFdzQ5BpHYabi7tjTHeTmKnJWavM0Zm2/view?usp=sharing).
-- For any additional questions, please contact the Total Rewards
-
-### AIG travel Assistance app
-
-Under this policy, team members also have access to the [AIG travel Assistance App](https://drive.google.com/file/d/1npuraFOKjlHWNYD6xBnH8YYQKKJloapv/view?usp=sharing), we encourage you download prior to your travels, as it is a resource to connect you to emergency travel assistance.
-
-See the [AIG assistance website and app user guide](https://drive.google.com/file/d/1XPvawtYXEIAk8UBx83ZyWFGUM2Rlp_9G/view?usp=sharing) for more details
-
-## Immigration
-
-GitLab offers benefits in relation to [obtaining visas and work permits](/handbook/people-group/visas/) for eligible team members.
-
-## Incentives
-
-The following incentives are available for GitLab team members:
+Performance and referral incentive programs that recognize your contributions and help us build our team together.
 
 - [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses)
 - [Referral Bonuses](/handbook/total-rewards/incentives/#referral-bonuses)
 
-## All-Remote
+#### Life Insurance Coverage
 
-GitLab is an [all-remote](https://about.gitlab.com/blog/2018/10/18/the-case-for-all-remote-companies/) company; you are welcome to [read our stories](/handbook/company/culture/all-remote/stories/) about how working remotely has changed our lives for the better.
+We want you to have peace of mind knowing your loved ones are protected. Where local life insurance benefits aren't available, GitLab provides $20,000 in life insurance coverage that you can direct to any beneficiary you choose.
 
-You can find more details on the [All Remote](/handbook/company/culture/all-remote/) page of our handbook.
+<details markdown="1">
+<summary>Life Insurance Key Details</summary>
 
-*If you are already a GitLab employee and would like to share your story, simply add a `remote_story:` element to your entry in `team.yml` and it will appear
-on that page.*
+**Key Details:**
 
-## Meal Train
+- Not applicable where separate entity-specific life insurance exists
+- Available to all other employees and direct contractors
+- You must choose the beneficiary (spouse, family, friend, or charity) via the instructions below
+- Part-time team members receive pro-rated coverage
 
-In order to foster a sense of community and support fellow GitLab team members, if a team member is in need or experiencing a life disruption, they have the option of having a Meal Train started for them. A Meal Train is when a community comes together to support someone experiencing a difficult or disrupting event in their life who would benefit from having a meal provided to them during this time.
+**How to Enroll:**
 
-Examples of when someone may request a meal train (this list isn't exhaustive):
+- Follow [these Instructions](https://docs.google.com/document/d/1GWNaOwFJWKyoSA0ntQF5pCE9CJNaabFKO1UMZH25ifE/edit?tab=t.0) to fill out and upload your [Expression of Wishes form](https://docs.google.com/forms/d/e/1FAIpQLSdNSKQeWXrhG5hhYveF45wW-VmLz2a_Z7eNsk6XRQaAGtjZHQ/viewform?usp=preview) to Workday
+
+</details>
+
+#### Growth and Development Fund
+
+Your professional growth matters to us and strengthens our entire team. That's why we provide up to $10,000 each year specifically for your career development.
+
+Whether you want to upskill with new certifications, attend industry conferences, or explore courses to enhance your expertise, this fund is designed to help you shape your career at GitLab while contributing to [High Performing Teams](https://internal.gitlab.com/handbook/company/high-performing-teams/) across the company.
+
+<details markdown="1">
+<summary>Growth and Development Fund details</summary>
+
+**Eligibility:** All team members, subject to tenure, performance, and available budget
+
+**Coverage Period:** January 1st - December 31st (with grace period until end of January for December courses)
+
+**How to Apply:** Visit the [Growth and Development handbook](/handbook/people-group/learning-and-development/growth-and-development/) page for application process and eligible expenses.
+
+</details>
+
+<details markdown="1">
+<summary>Financial Wellness Resources</summary>
+
+Resources and guidance to support your financial wellbeing and help you work toward your financial goals.
+
+**How to Access:** Review available resources on the [Financial Wellness handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness/)
+
+</details>
+
+### Time Off & Flexibility
+
+#### Flexible Paid Time Off
+
+Flexible time off designed to support your overall well-being, with the option to take up to 25 consecutive calendar days for vacation. We understand that everyone needs different amounts of time to truly disconnect and recharge - whether for travel, family moments, personal growth, or simply rest. Review the [full policy details here.](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto)
+
+#### All-Remote Work Environment
+
+GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
+
+[Read stories](/handbook/company/culture/all-remote/stories/) from your colleagues and access detailed guidance on our [All Remote handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote-work-environment) page.
+
+Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
+
+### Travel, Community & Support
+
+#### Business Travel Emergency Assistance & Accident Policy
+
+We've got you covered from departure to return. Our 24/7 medical, safety, and security assistance through International SOS keeps you safe during business travel, while our comprehensive travel insurance provides emergency medical coverage, baggage protection, and accident coverage for domestic and international trips. Focus on your work while we handle your safety and security.
+
+<details markdown="1">
+<summary>Business Travel Emergency Assistance Details</summary>
+
+**Coverage:** Automatic year-round coverage for all team members
+
+**How to Access:**
+
+- Download the [ISOS emergency app](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy) using your GitLab email
+- Note that this is not a GitLab application and is managed by ISOS. You can read more about the app [here](https://www.internationalsos.com/subscriber/assistance-app).
+- Press "Need Assistance" for immediate support
+- Alternative: Use [membership card](https://www.internationalsos.com/Private/NET_StandardMembershipCards/comprehensive.aspx?CustomerNumber=401GDA935395IT&CompanyID=GitLab%2c+Inc.&ProgramName=Assignee+%26+International+Traveler+Assistance&PhoneNum1=Philadelphia+++%2b1+215+942+8226&PhoneNum2=Sydney+++%2b61+2+9372+2468&PhoneNum3=London+++%2b44+%280%2920+8762+8008&PhoneNum4=Singapore+++%2b65+6338+7800&Language=en-US) with emergency contact details
+
+</details>
+
+<details markdown="1">
+<summary>Business Travel Accident Policy Details</summary>
+
+Team Members can review the [full policy here.](https://drive.google.com/file/d/1XRxpv2kGOQ4Ap03tW6sfk36CZoDVFkTQ/view?usp=sharing)
+
+**Coverage Includes:**
+
+- Accidental Death: 5x annual salary up to $500,000
+- Emergency Medical: Up to $250,000 per occurrence
+- Security evacuation with natural disaster coverage
+- Personal deviation coverage (25% of business trip length)
+- Baggage protection: $500 per bag, up to 5 bags
+
+**Trip Duration:** Coverage for trips under 180 days
+
+**Additional Resource:** AIG Travel Assistance App for emergency travel support
+
+</details>
+
+#### Meal Train
+
+Life's unexpected moments are easier to navigate when you know your community has your back. Our Meal Train program allows team members to support colleagues going through difficult times or major life transitions by organizing meal deliveries - a simple but meaningful way to show care and provide practical help when someone needs it most.
+
+<details markdown="1">
+<summary>Meal Train Details and Instructions</summary>
+
+**Examples of when someone may request a meal train (this list isn't exhaustive):**
 
 - Arrival of a new baby
 - Injuries/Surgeries
@@ -197,98 +277,37 @@ Examples of when someone may request a meal train (this list isn't exhaustive):
 - Extended illnesses
 - Condolences
 
-<details markdown="1">
-
-<summary>Instructions for starting a Meal Train</summary>
-
-1. You may create a Meal Train for yourself or for a fellow team member. If you are not the recipient of the Meal Train, please receive approval from the team member first and forward this to the Total Rewards team. We highly encourage managers to reach out to their team member to see if they would like a Meal Train if the manager informs them of a life disruption.
-1. When creating a Meal Train, please create this in GitLab using the [Meal Train issue template](https://gitlab.com/gitlab-com/people-group/total-rewards/-/blob/master/.gitlab/issue_templates/meal_train.md).
-    - Steps for completing the form are included in the issue template.
-    - If you are completing this for someone else, please reach out to them to ensure the form is being completed accurately.
-    - The Total Rewards team is also happy to create the issue on your behalf if you send the form details to total-rewards@ domain.
-1. The issue template has 5 pre-populated entries to add a date to, but the Meal Train can be longer or shorter than this. Please add as many dates that are needed and if at the end, you feel more are needed, please add the additional dates and notify the Total Rewards Analyst assigned to the issue that you have added dates so they can help gather support.
+See the [GitLab Meal Train Guide](https://docs.google.com/document/d/1JP0xnjKIxcIC2hN2gVR07ksj_j14B90QLZkd-7k-9O4/edit?tab=t.0) for details on how to Start a Meal Train and Participation Instructions
 
 </details>
 
+#### GitLab Cares - Disaster Relief Program
+
+When natural disasters or unexpected emergencies create financial hardship, GitLab's Team Member Relief Program is here to help. Managed through our partnership with E4E Relief, this program provides short-term financial assistance to team members and their families during times of extreme need.
+
 <details markdown="1">
+<summary>Disaster Relief Program Details</summary>
 
-<summary>Instructions for participating in a Meal Train</summary>
+**How It Works:** Whether you're affected by fires, earthquakes, floods, or other emergencies, visit the GitLab Cares Portal to check your eligibility and apply for assistance. The process is designed to be straightforward when you're already dealing with difficult circumstances.
 
-1. All Meal Trains are posted by a member of the Total Rewards team in the #whats-happening-at-gitlab slack channel. You can also check the [Total Rewards issue tracker](https://gitlab.com/gitlab-com/people-group/total-rewards/-/issues) where all Meal Trains will be designated as such.
-1. If there is a Meal Train occuring, please read through the entire issue. If you are interested in participating, please edit the issue and add your name to the date you would like to contribute to. There is also a field to add the meal you will be providing or the meal delivery service you intend to gift. More instructions for how to proceed as a team member will be located in the issue.
-    - Please note, it is typically only possible to gift a gift card from within the same country. The Total Rewards team is researching possible ways to participate from a different country than the recipient, but until we have a solution, we don't advise participating in this from a different country and can not help facilitate this.
-1. Ensure you can follow through on the date you sign up for or please help coordinate a replacement as soon as you know you can no longer participate.
-1. Participation is voluntary and is **NOT** reimbursable by GitLab. Any expense incurred would be your responsibility.
+**Community Support:** GitLab established this fund with an initial contribution, and team members can choose to support their colleagues by making tax-deductible donations through the portal. Your contributions help ensure this safety net is available when fellow team members need it most.
+
+**Get Help or Contribute:**
+
+- **Need assistance?** Visit the [GitLab Cares Portal](/handbook/total-rewards/benefits/general-and-entity-benefits/#gitlab-cares---disaster-relief-program) to check eligibility and apply
+- **Want to contribute?** Select 'Contribute to the Fund' on the portal
+- **Tax Benefits:** Donations are tax-deductible (country-specific tax laws apply)
 
 </details>
 
-## Fertility & Family Planning
+## Contractor Benefits
 
-Team Members can refer to their [entity-specific](#entity-benefits) medical plans to understand the fertility and family planning benefits available to them, as applicable. Please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) should you have any questions.
+GitLab IT BV contractors are eligible for company-wide benefits but not entity-specific benefits. Contractors are responsible for their own health insurance, social security taxes, and payroll administration.
 
-GitLab plans to continue to iterate on fertility benefits as we evaluate and enhance our overall benefit plans. In a future state, GitLab aims to expand fertility and family planning services (including adoption support) in order to help our team members grow their families.
+## Important Notes
 
-## Parental Leave
+**Benefits Information:** This summary provides key information about your benefits. Complete terms and conditions are outlined in official policy documents and entity-specific materials.
 
-[GitLab's paid Parental Leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. This benefit is available to all team members on their first day of work, as long as their child was born or newly adopted during their employment at GitLab.
+**Changes and Updates:** GitLab continues to evaluate and enhance benefit offerings. We'll communicate any changes through official channels.
 
-### Return-to-work Resources
-
-#### Team member connections
-
-It can be helpful to connect with other team members who are parents or caregivers as you return to work. Consider:
-
-- Joining the `#intheparenthood` Slack channel to share tips, photos, and stories.
-- Attending a [Caregivers Team Member Resource Group (TMRG)](/handbook/company/culture/inclusion/tmrg-caregivers/) event or participating in the group.
-- Making a merge request to add contributions to this page.
-
-#### Your 4th Trimester
-
-**This benefit is currently on hold. We are transitioning to a new vendor and will share more soon!**
-
-[Your 4th Trimester](https://drive.google.com/file/d/1NOkpt1oBruKunt3IdR6bQuvR0P2ht6Tg/view) is a 90-day coaching program to help parents transition back to work.
-
-#### Tips for a smoother transition
-
-GitLab team members compiled tips in a four-part blog series, linked below, looking at an array of issues surrounding working remotely with children. These shed light on parental leave policies worldwide, provide an inside view of working at GitLab with a newborn, and highlight strategies for working remotely with older children.
-
-1. [Parental/maternity leave around the world – how does your country stack up?](https://about.gitlab.com/blog/2019/07/18/how-is-it-being-a-new-mom-working-for-gitlab/)
-1. [How I balance a baby, a career at GitLab, and cultural expectations of motherhood](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/)
-1. [How to make your home a space that works with kids](https://about.gitlab.com/blog/2019/08/01/working-remotely-with-children-at-home/)
-1. [5 Things to keep in mind while working remotely with kids](https://about.gitlab.com/blog/2019/08/08/remote-kids-part-four/)
-
-Tips from GitLab team members are the greater community are below, as well as how each aligns with at least one of [GitLab's values](/handbook/values/).
-
-> What has worked for me is to integrate GitLab into my life, and not the other way around. I set very clear boundaries in my calendar of when is work time and when is family time. Per GitLab's [recommendation](/handbook/communication/#google-calendar), my calendar is viewable by anyone and clearly has time for: `kids test prep`, `visual therapy for one`, `judo pick-up` and other appointments I have outside of work. This prevents team members from scheduling over these instances.
->
-> If someone *does* schedule over family time or personal time, I feel confident to decline, unless it is very urgent and I'm blocking it (I always suggest a new time first, before using family time for a meeting). I am also inclined to say that if folks keep scheduling outside of your work time, to make sure you [respond back and highlight that](/handbook/values/#transparency), and check if you can find an alternative time that works for both of you. — [*Nadia V.*](https://gitlab.com/Vatalidis)
-
-Nadia's recommendation leans on [Transparency](/handbook/values/#transparency), as well as an important operating principle of [Efficiency](/handbook/values/#efficiency): [Be respectful of others' time](/handbook/values/#be-respectful-of-others-time).
-
-> When I joined GitLab, it was great to see things in people's calendars like `baby time`, `homework with kids`, `date night`, etc. Part of [onboarding](/handbook/company/culture/all-remote/getting-started/) was [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) so I saw these "meetings" on calendars as I tried to schedule chats. It reinforced our [family first operating principle](/handbook/values/#family-and-friends-first-work-second), and also normalized these activities. It helped me understand that I could set up similar boundaries and not sacrifice bed time or something similar just to have an empty hour on my calendar. — [*Seth B.*](https://gitlab.com/sethgitlab)
-
-Seth's recommendation ties to an operating principle of Diversity, Inclusion & Belonging : [Family and friends first, work second](/handbook/values/#family-and-friends-first-work-second).
-
-> The hardest part of coming back from parental leave has been getting caught up/reintegrating with the GitLab team while sleep deprived. I recommend taking to heart the `don't worry` portion of GitLab's guide to paid time off, which states: "You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team **knows** and someone can pick up the tasks (assuming you're able to communicate)." — [*Jonathan S.*](https://gitlab.com/jschafer)
-
-Jonathan's recommendation adds a layer of nuance to [Have Ownership & Accountability](/handbook/values/#have-ownership--accountability), an operating principle of [Results](/handbook/values/#results). It also touches on [Give agency](/handbook/values/#give-agency), an operating principle of [Collaboration](/handbook/values/#collaboration), which empowers team members to focus on what they think is most beneficial.
-
-> Take advantage of GitLab's bias towards [asynchronous communication](/handbook/company/culture/all-remote/management/#asynchronous). A child's schedule shifts rapidly, and I've found it useful to structure my days around my son's routine rather than force him to operate on a rigid timeline. Being a part of a [100% remote team](/handbook/company/culture/all-remote/) empowers team members to [embrace work/life harmony](/handbook/company/culture/all-remote/people/#worklife-harmony) in whatever way suits them. Moreover, it's liberating to be able to shift when and where I work depending on the needs of my family.
->
-> It's important to talk about family. For a company to sustain a culture that embraces parents and empathizes with the associated needs, these realities must be shared in the open and not allowed to become taboo. — [*Darren M.*](https://gitlab.com/dmurph)
-
-### Team Member Toolkit
-
-Parents at GitLab who are reentering work following parental leave are encouraged to read the [Team Member Tool Kit](/handbook/total-rewards/benefits/parental-leave-toolkit/#team-member-tool-kit) and to reach out to team members who self-designate as a [Parental Leave Reentry Buddy](/handbook/total-rewards/benefits/parental-leave-toolkit/#parental-leave-reentry-buddies).
-
-Managers of soon to be parents should check out this [Manager Tool Kit](https://theloop.gitlab.com/site/5ea8f77b-a0c3-4983-ba40-1463a96d8e21/page/772afb15-974d-4798-a383-fd7b49ca724d) for best practices in supporting your team members as they prepare for and return from Parental Leave.
-
-If you're interested in learning about how other GitLab team members approach parenthood, take a look at [the parenting resources wiki page](https://gitlab.com/gitlab-com/gitlab-team-member-resources/wikis/parenting) and [#intheparenthood](https://gitlab.slack.com/messages/CHADS8G12/) on Slack.
-
-## GitLab Cares - Team Member Disaster Relief Program
-
-When Team Members are affected by natural disasters such as fires, earthquakes, floods, etc..., GitLab has established a Team Member Relief Program to assist with financial hardship from these disasters or other emergencies. This program is managed in partnership with E4E Relief, a non-profit that helps businesses establish global disaster relief programs for their Team Members.
-
-This program provides Team Members and their families with short-term, need-based assistance in times of extreme need. If you experience a difficult situation, please visit the [GitLab Cares Portal](https://gitlab.e4erelief.org/) to easily determine if you're eligible for program assistance and to apply for assistance.
-
-GitLab started the fund with an initial contribution to support team members. Team Members may also choose to make donations to the fund as part of their annual giving and donation efforts. If you wish to make a donation, please visit the Portal and select 'Contribute to the Fund'. Donations are tax-deductable (country-specific tax laws apply).
+**Questions?** Contact [HelpLab](https://helplab.gitlab.systems/esc) for any benefits-related questions or support.

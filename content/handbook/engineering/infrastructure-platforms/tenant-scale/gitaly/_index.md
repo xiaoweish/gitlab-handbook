@@ -135,7 +135,7 @@ and/or PM polling [these dashboards](#useful-links).
 #### Training material
 
 - https://handbook.gitlab.com/handbook/engineering/on-call/#expectations-for-on-call
-- [Debugging Gitaly](debug.md)
+- [Debugging Gitaly](debug/)
 - [Production Training](https://gitlab.com/gitlab-org/gitaly/-/issues/new?issuable_template=Production%20Training) issues
 
 #### Roster management
@@ -359,7 +359,7 @@ Gitaly also offers many non-customer facing features, which are used by GitLab a
 
 ### Useful links
 
-- [Debugging Gitaly](debug.md)
+- [Debugging Gitaly](debug/)
 - [Error budget](https://dashboards.gitlab.net/d/stage-groups-detail-gitaly/stage-groups-gitaly-group-error-budget-detail?orgId=1&from=now-28d%2Fm&to=now)
 - [MR review workload](https://gitlab-org.gitlab.io/gitlab-roulette/?currentProject=gitaly)
 

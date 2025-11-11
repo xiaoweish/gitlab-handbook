@@ -35,7 +35,7 @@ Working in a new location for more than 183 days will qualify as a long term rel
 
 If you are not changing your permanent location (where you maintain permanent residency), but instead are traveling to different locations over a period of time, you are responsible for maintaining your health insurance, visas, and any other item directly relating to your travel. Consider discussing your travel plans with your medical providers so that you can be aware of the resouces available to you, should you need them.
 
-Since any short-term stay is your decision and not required by GitLab as part of your role, you will not be eligible to use the [Business Accident Travel Policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-accident-policy) or submit any expenses related to your travel. If you are hired in a role requiring a time zone alignment, you must still be able to fulfill that requirement.
+Since any short-term stay is your decision and not required by GitLab as part of your role, you will not be eligible to use the [Business Accident Travel Policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy) or submit any expenses related to your travel. If you are hired in a role requiring a time zone alignment, you must still be able to fulfill that requirement.
 
 If your short-term stay is for less than 6 months in a new location, there should be no need to update your address in Workday.
 

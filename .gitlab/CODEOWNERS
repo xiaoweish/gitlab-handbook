@@ -185,8 +185,8 @@
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
 /content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @glopezfernandez
-/content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
-/content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/ @jcaigitlab
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams
@@ -329,7 +329,6 @@
 /content/handbook/marketing/developer-relations/contributor-success/ @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 /content/handbook/marketing/developer-relations/developer-advocacy/ @dnsmichi @johncoghlan @sugaroverflow @waarias @csaavedra1 @fjdiaz @iganbaruch @dhelfand @clavin1
 /content/handbook/marketing/developer-relations/leading-organizations/ @nick_vh
-/content/handbook/marketing/developer-relations/program-resources.md @esalvadorp @johncoghlan @ihuerga
 /content/handbook/marketing/developer-relations/strategic-plans/contributor-program-unification.md @nick_vh @johncoghlan
 /content/handbook/marketing/developer-relations/technical-marketing/ @johncoghlan @csaavedra1 @fjdiaz @iganbaruch
 /content/handbook/marketing/developer-relations/workflows-tools/ @dnsmichi @johncoghlan @sugaroverflow @waarias

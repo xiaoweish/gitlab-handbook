@@ -16,7 +16,7 @@ If you're a GitLab team member looking for help with a security problem, please 
 
 ## Expectations for On-Call
 
-- If you are on call, then you are expected to be available and ready to respond to PagerDuty pages as soon as possible, and within any response times set by our [Service Level Agreements](https://about.gitlab.com/support/#priority-support) in the case of Customer Emergencies. If you have plans outside of your workspace during your on-call shift, this may require that you bring a laptop and reliable internet connection with you.
+- If you are on call, then you are expected to be available and ready to respond to PagerDuty pages or incident.io Escalations as soon as possible, and within any response times set by our [Service Level Agreements](https://about.gitlab.com/support/#priority-support) in the case of Customer Emergencies. If you have plans outside of your workspace during your on-call shift, this may require that you bring a laptop and reliable internet connection with you.
 - We take on-call seriously. There are escalation policies in place so that if a first responder does not respond in time, another team member is alerted. Such policies are not expected to be triggered under normal operations, and are intended to cover extreme and unforeseeable circumstances.
 - Because GitLab is an asynchronous workflow company, @mentions of On-Call individuals in Slack will be treated like normal messages, and no SLA for response will be associated with them.
 - Provide support to the release managers in the release process.
@@ -71,7 +71,7 @@ This on-call layer contains many different rotations for specialist areas of the
 
 The active rotations are:
 
-1. Gitaly - ([details](/handbook/engineering/infrastructure-platforms/data-access/gitaly/#on-call-rotation))
+1. Gitaly - ([details](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#on-call-rotation))
 2. Database Operations - ([details](/handbook/engineering/infrastructure-platforms/data-access/database-operations/dbre-escalation-process))
 
 ### Development Team On-Call Rotation
@@ -112,14 +112,14 @@ The active rotations are:
 - The list of pipelines which are monitored are defined on our [pipeline](/handbook/engineering/testing/end-to-end-pipeline-monitoring/) page.
 - The schedule and roster is defined on our [schedule](https://gitlab.com/gitlab-org/quality/pipeline-triage#dri-weekly-rotation-schedule) page.
 
-## PagerDuty
+## incident.io
 
-We use [PagerDuty](https://gitlab.pagerduty.com/) to set the on-call
+We use [incident.io](https://app.incident.io/) to set the on-call
 schedules, and to route notifications to the appropriate individual(s).
 
 ### Swapping On-Call Duty
 
-Team members covering a shift for someone else are responsible for adding the override in PagerDuty. This can be arranged in the [#eoc-general](https://gitlab.enterprise.slack.com/archives/C07G9CP5XRR) Slack channel. They can delegate this task back to the requestor, but only after explicitly confirming they will cover the requested shift(s). To set an override, click the "Schedule an Override" button from the side navigation on the Schedule page or after selecting the relevant block of time on the calendar or timeline view. This action defaults the person in the override to *you* &mdash; PagerDuty assumes that you're the person volunteering an override. If you're processing this for another team member, you'll need to select their name from the drop-down list. Also see [this article](https://support.pagerduty.com/main/docs/edit-schedules#create-overrides) for reference.
+Team members covering a shift for someone else are responsible for adding the override in incident.io. This can be arranged in the [#eoc-general](https://gitlab.enterprise.slack.com/archives/C07G9CP5XRR) Slack channel or via the Request Coverage feature of incident.io. They can delegate this task back to the requestor, but only after explicitly confirming they will cover the requested shift(s). To set an override, click the "Create Override" button in the upper right of the page, or click the relevant block of time on the schedule view. This action defaults the person in the override to *you* &mdash; incident.io assumes that you're the person volunteering an override. If you're processing this for another team member, you'll need to select their name from the drop-down list. Also see [this article](https://help.incident.io/articles/2815264840-cover-me%2C-overrides-and-schedules#overrides-38) for reference.
 
 ### Adding and removing people from the roster
 

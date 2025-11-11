@@ -29,7 +29,7 @@ The following sequence diagram shows how Internal Events data flows from feature
 ```mermaid
 sequenceDiagram
     participant Monolith as GitLab Monolith
-    participant Gateway as AWS Internet Gateway
+    participant Gateway as AWS Load Balancer
     participant Collector as Snowplow Collector
     participant Kinesis as AWS Kinesis
     participant Enricher as Snowplow Enricher
@@ -66,15 +66,15 @@ Internal events tracking requires GitLab 18.0+ and customer opt-in for self-mana
 
 **Event Generation**: User interactions with instrumented features trigger `track_internal_event()` calls in Ruby or `trackEvent()` calls in JavaScript (which wrap the Ruby method via API).
 
-**Collection**: Events are sent as JSON payloads to the Snowplow collector at `snowplowprd.trx.gitlab.net`. The endpoint is configured as an AWS Internet Gateway that routes traffic to an autoscaling group running Snowplow collector VMs.
+**Collection**: Events are sent as JSON payloads to the Snowplow collector at `snowplowprd.trx.gitlab.net`. The endpoint is an AWS Load Balancer that routes traffic to Snowplow collector VMs running in an autoscaling group.
 
 **Validation & Routing**: The collector validates JSON structure and routes events to AWS Kinesis streams - "good events" for valid data and "bad events" for invalid data.
 
 **Enrichment**: A second autoscaling group running Snowplow enricher VMs consumes good events from Kinesis, references the GitLab Iglu schema repository for validation and enrichment, then sends processed events back to Kinesis.
 
-**Storage Pipeline**: AWS Firehose consumes enriched events, Lambda functions process them, and data is stored in S3 buckets.
+**Storage Pipeline**: AWS Firehose consumes the enriched Kinesis events, Lambda functions process them, and finally, Firehose writes the transformed data to S3 buckets.
 
-**Data Warehouse**: Amazon SQS notifications trigger Snowpipe when new files arrive in S3, which then loads the data into Snowflake for analytics.
+**Data Warehouse**: S3 file arrivals generate event notifications sent to Amazon SQS, which triggers Snowpipe to automatically load the data into Snowflake for analytics.
 
 ### Failure Path Data Flow
 
@@ -83,7 +83,7 @@ The following diagram shows the two validation failure paths that can occur duri
 ```mermaid
 sequenceDiagram
     participant Monolith as GitLab Monolith
-    participant Gateway as AWS Internet Gateway
+    participant Gateway as AWS Load Balancer
     participant Collector as Snowplow Collector
     participant BadKinesis as Bad Events Kinesis
     participant BadFirehose as Bad Events Firehose

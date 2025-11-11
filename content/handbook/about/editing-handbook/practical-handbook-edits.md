@@ -35,7 +35,7 @@ brew install gnu-sed
 
 ## Find files
 
-One of the shell tools provided with macOS/Linux GNU is `find`. Open a terminal an run the following command in the main directory of the `www-gitlab-com` repository to get a list of all `*.md` files. This matches `.md` as suffix.
+One of the shell tools provided with macOS/Linux GNU is `find`. Open a terminal and run the following command in the main directory of the `www-gitlab-com` repository to get a list of all `*.md` files. This matches `.md` as suffix.
 
 ```shell
 find . -type f -name '*.md'

@@ -537,6 +537,22 @@ _Content Viewing_
 
 - AI Content: Generated content appears after event conclusion and recording processing (Content Lab)
 
+#### Regional Marketing team [Event settings]
+
+| Settings | Status | 
+| ------ | ------ | 
+|  Video Q&A | OFF |
+|  Text Q&A  |  ON | 
+|   Moderate Text Q&A |  ON | 
+|   Assign Questions from Q&A  |  OFF | 
+|   Anonymous Text Q&A |  ON | 
+|   Show Answerers' Identity |  OFF | 
+|   Audience Count for Speakers & Organizers |  ON |
+|   Audience Count for Attendees |  OFF |
+|   Public Chat  |  ON | 
+|   GIFs  |  OFF | 
+|   Direct Message |  OFF | 
+
 ### Event
 
 Within a Goldcast event, the menu arrangement differs in placement but carries much of the same information and options. Key differences are placement of the menu options and access to menus for `Agenda`, `Rooms` and `Booths` management differ. See below for more detail

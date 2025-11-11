@@ -27,32 +27,31 @@ Prerequisites:
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
 - Search for Fireworks license key from 1password.
 
-## Setting up the GitLab AI Gateway
+## Setting up GitLab AI development environment
 
-Following is a summary from the how to configure the [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
+Following is a summary of how to configure [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md) and [Duo Agent Platform](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/duo_agent_platform.md):
 
-- In the gdk folder run `gdk rake setup_ai_gateway`
+- In the GDK folder, run `gdk rake setup_ai_development`
 
 The prompts are:
 
-1. Enter your Anthropic API key: The key you enter will be used to authenticate requests to Anthropic's AI services. It's essential for accessing their API and using their AI models.
-1. Enter your Fireworks API key: The key you enter will be used to authenticate requests to Fireworks's API services. This key is currently available on 1Password, in the Engineering or the Security Folder, under the name (Fireworks development key)
-1. Set additional environment variables for debugging: It will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
-1. Enable AI Gateway in SaaS: Option to enable the AI Gateway in a SaaS configuration. Answer with (`Y`) it needs to run SASS mode. If you answer no (N), the GDK runs in self-managed mode.
-1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
+1. **Enter your Anthropic API key**: The key will be used to authenticate requests to Anthropic's AI services and is essential for accessing their API and AI models.
+1. **Enter your Fireworks API key**: The key will be used to authenticate requests to Fireworks's API services. The key is available in 1Password, in the Engineering or Security folder, under the name (Fireworks development key).
+1. **Set additional environment variables for debugging**: This will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
+1. **Enable hot reload**: This will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart.
 
-Once the install is done move to the `gdk/gitlab` and run the following commands:
+After setup completes, services will be automatically restarted.
 
-- `gdk config set duo_workflow.enabled true`
-- `gdk reconfigure`
-- `gdk restart duo-workflow-service rails`
+**Verification:**
 
-- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
-- Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
+- Login with the admin user and you should see a new group named `gitlab-duo` at `http://localhost:3000/gitlab-duo`.
+- Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
+
+**Note**: For testing with multiple users, after inviting a user to the GitLab Duo group, go to **Settings > GitLab Duo > Assign seats** and enable "GitLab Duo Enterprise" for that user
 
 ![seat_utilization](/images/security/product-security/appsec/1_seat_utilization.png)
 
-Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+Confirm it's working by navigating to `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and looking for `AI Gateway URL: http://127.0.0.1:5052`. For debugging, use `gdk tail gitlab-ai-gateway` to view debug messages and AI responses.
 
 ## Enable Duo with VS code
 
@@ -65,7 +64,7 @@ Once the install is done you can confirm it is working by looking into `http://<
 
 ## Link the VS Code Duo extension to Language Server
 
-The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Workflow Service.
+The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Agent Platform.
 
 ```mermaid
 sequenceDiagram
@@ -73,7 +72,7 @@ sequenceDiagram
     participant lsp as GitLab Language Server
     participant sm as GitLab
     participant aigw as AI Gateway (GitLab-hosted)
-    participant dws as Duo Workflow Service (GitLab-hosted)
+    participant dws as Duo Agent Platform (GitLab-hosted)
 
     ext-->>lsp: Send workspace configuration
     par Fetch Personal Access Token info
@@ -91,7 +90,7 @@ sequenceDiagram
         Note right of dws: duo_workflow_service/server.py generates a signed JWT through the Cloud Connector library code.
         dws->>-sm: ServiceResponse.success
         sm->>-lsp: 200 OK {...}
-        Note right of lsp:  Store direct access details for Duo Workflow Service for ~120 minutes
+        Note right of lsp:  Store direct access details for Duo Agent Platform for ~120 minutes
     end
 ```
 

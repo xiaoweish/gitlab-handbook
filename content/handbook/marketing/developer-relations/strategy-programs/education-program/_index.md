@@ -10,16 +10,8 @@ This program enables institutions to equip their educators, researchers, and stu
 
 ## Program goals
 
-1. Market penetration and competitive blocking - Build long-term institutional relationships early
-1. Drive upsells and influence ARR - Support institutional growth with discounted add-ons
-1. Increase adoption and advocacy - Build institutional GitLab advocacy that persists beyond individual educator or student lifecycles
-
-### OKRs
-
-This program contributes to the "Win the hearts & minds of developers through education program growth and developer engagement" Contributor Success Objective by:
-
-1. Increasing monthly active education institutions by x% each quarter
-1. Growing monthly active education users by x% each quarter
+1. Win the hearts and minds of academic institutions - Build long-term institutional relationships early, and advocacy that persists beyond individual educator or student lifecycles
+1. Generate pipeline and expansion - Support institutional growth with discounted add-ons
 
 ### Program health metrics (KPIs)
 
