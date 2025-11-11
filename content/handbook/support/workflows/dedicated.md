@@ -222,7 +222,7 @@ When raising a GitLab Dedicated incident, you must complete all three steps:
    - Provide the `internal_reference` and `tenant_id` (also known as identifier) of the customer by referring to [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard).
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
 1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you: 
-   - Click on the botton **📟 Escalate to someone** in the Slack channel, or 
+   - Click on the button **📟 Escalate to someone** in the Slack channel, or 
    - Type `/inc escalate` into the Slack channel. 
 
 You are now done raising the incident!
