@@ -707,25 +707,25 @@ The following steps are primarily owned by the **Feature Development Team** and 
 - The gate's default state is set to **OFF** in the codebase.
 - The **Feature Gate SDK** is integrated into the code to check the gate state before executing the new feature logic.
 
-2.**Testing: Unit, Integration, and Isolation**
+2.**Testing: MR Review**
 
-- **Unit & Integration Tests** run, explicitly testing all three code paths: **Feature ON**, **Feature OFF**, and the **Fallback/Failure mode**.
-- Tests use **ad-hoc test environment namespaces** to isolate gate states, ensuring parallel tests do not interfere with each other.
+- **Unit & Integration Tests** run on CI during MR Review, explicitly testing all three code paths: **Feature ON**, **Feature OFF**, and the **Fallback/Failure mode**.
 
 3.**Deployment: Internal Validation (Dogfooding)**
 
-- The feature code is deployed to Staging and Production (Canary/Main) as per CI/CD pipelines. The gate remains OFF for all external users.
-- The feature team and their PM enable the gate for themselves for validation
-- Once the feature matches the team's dogfooding criteria, the team enables it for all **GitLab team members**  and start dogfooding and improving feature based on received feedback.
+- When MR is merged, The feature code is deployed to Staging and Production (Canary/Main). The gate remains OFF for all external users.
+- End-to-End tests run as part of the auto-deploy pipelines and against the deployed code (typically on Staging) validating the complete application flow.
+- If feature team and their PM are satisfied, they enable the gate for themselves for validation on Production.
+- Once the feature matches the team's dogfooding criteria, the feature team enables it for all **GitLab team members**  and start dogfooding and improving feature based on received feedback.
 
-4.**Releasing: Beta Launch (Cohort Rollout)**
+4.**Releasing: Beta Launch**
 
-- Once the feature is stable, The feature team and PM approve the feature to move to the **Beta stage** and define the beta cohort.
-- The gate is configured to begin a **progressive rollout** to the beta cohort.
+- Once the feature is stable, The feature team and PM approve the feature to move to the **Beta stage**.
+- The feature is configured to appear in the User > Preferences > Feature Preferences panel (if enabled by Instance/Organization). Customers **opt-in** to the feature via the UI to provide feedback.
 
 5.**Releasing: GA Transition and Full Rollout**
 
-- Once the feature is stable and validated by the beta cohort, it is approved to move to the **Public Availability** (GA) stage.
+- Once the feature is stable and validated by the beta users, it is approved by PM to move to the **Public Availability** (GA) stage.
 - **Automated Workflows** manage a **progressive rollout** to 100% of GitLab.com users, continuously monitored by health metrics.
 - After the feature is at 100% rollout and remains stable for a defined period, the gate is defaulted to **ON** in the codebase for .com users.
 
