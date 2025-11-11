@@ -74,7 +74,7 @@ For the initial iterations, new types behave like the system-defined `issue` typ
 With custom types, a work item can either have a system-defined type or a custom type. We cannot store both in the existing `issues.work_item_type_id` column because of ID collisions and
 foreign key constraints.
 
-This means we will need two columns (`type_identifier`, `custom_type_id`) to store the type information with a constraint that only one value is not null.
+This means we will need two columns (`work_item_type_id`, `custom_type_id`) to store the type information with a constraint that only one value is not null.
 
 ## Decision registry
 
