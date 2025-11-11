@@ -24,6 +24,16 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
+## Glossary
+
+| Term | Meaning |
+| ---- | ------ |
+| GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
+| Component | A component is a top-level project, such as Postgres, Gitaly, or Workhorse. It can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...) and is associated with zero or one repositories. |
+| Service | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
+| Runtime | The service process managed by GDK. We usually refer to a runtime as a running service. |
+| GDK core | The proposed core framework of GDK. A development orchestrator, similar to `kubectl` for Kubernetes but much more powerful and GitLab-specific. |
+
 ## Summary
 
 Today, team members, customers, and community contributors (contributors)
