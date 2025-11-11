@@ -313,7 +313,7 @@ The Feature Gates framework establishes a **feature-centric observability and in
 To ensure a **secure aggregation path** the framework enforces the following:
 
 - **No telemetry leaves tenant boundaries with sensitive information** - Tenant/Cell's telemetry remains local; only structured metadata are exported.
-- **Standardized alert ingestion** - Feature-related alerts are routed to the control plane through **Alertmanager webhooks**, following the same routing tree used for `.com` and Dedicated.
+- **Standardized alert ingestion** - Feature-related alerts are routed to the control plane through **Alertmanager webhooks**, following the same [routing tree](https://gitlab.com/gitlab-com/runbooks/-/blob/master/alertmanager/routing-tests.jsonnet) used for `.com` and Dedicated.
 - **Controlled, schema-validated data exchange** - The control plane accepts only signed, schema-validated metadata.
 - **Anonymized and auditable** - All metadata excludes PII and customer identifiers; events are logged in control plane with audit trail continuity.
 
