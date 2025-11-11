@@ -246,7 +246,7 @@ This multi-layered caching and fallback strategy ensures **system resilience**â€
 
 **Development**
 
-- **Topology:** Each development environment runs an **ephemeral instance** of control plane, typically containerized, alongside the GDK installation. This allows engineers to test new feature gates and lifecycle transitions as they develop their features.
+- **Topology:** Each development environment would have the ability to run an **ephemeral instance** of control plane and Local Gate Proxy, typically containerized, alongside the GDK installation. This is handy for running end-to-end tests, but not required for routine development or acceptance testing. For the later, engineers should default to lightweight, in-memory test doubles (e.g. local config files) and use the SDK to define gate states, cohort membership, and caching behavior on a per-test basis, ensuring fast, deterministic, and isolated test execution. This prevents global shared state across tests, eliminates caching-related nondeterminism, and significantly reduces CI setup time.
 
 - **Maintenance & Updates:** Containerized images will be provisioned and updated by **GitLab infrastructure** through universal build toolchain (UBT), reflecting latest updates from main branch.
 
