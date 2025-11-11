@@ -236,12 +236,12 @@ graph TD
 
 Please see the following design documents for more details on the Knowledge Graph architecture:
 
-- [Knowledge Graph Indexing Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/)
-- [Knowledge Graph Querying Service](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/)
-- [Knowledge Graph Data Model](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model/)
-- [Knowledge Graph Schema Management](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/schema_management/)
-- [Knowledge Graph Security](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security/)
-- [Knowledge Graph Observability](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability/)
+- [Knowledge Graph Indexing Service](/content/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/indexing/)
+- [Knowledge Graph Querying Service](/content//handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/)
+- [Knowledge Graph Data Model](/content//handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/data_model.md)
+- [Knowledge Graph Schema Management](/content/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/schema_management.md)
+- [Knowledge Graph Security](/content/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/security.md)
+- [Knowledge Graph Observability](/content/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/observability.md)
 
 ## Binary Breakdown
 

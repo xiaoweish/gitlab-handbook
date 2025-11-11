@@ -13,6 +13,13 @@ The data model follows a [Property Graph](https://neo4j.com/blog/knowledge-graph
 
 > We can enable custom node and relationship expansion in the future by following the Property Graph approach and building the correct schema management capabilities.
 
+## Data Storage Location
+
+The Knowledge Graph data will be stored in tables that are separate from the existing tables used for analytics.
+
+- For GitLab.com, the Knowledge Graph tables will be stored in a dedicated ClickHouse instance.
+- For dedicated or self-managed instances, the Knowledge Graph tables can be stored in a separate database or instance. This will be left to the discretion of the instance owner.
+
 ## Concepts to Know
 
 - **Unified Schema**: Both the Code Graph and the SDLC Graph are built on the same foundational schema provided by `crates/database`. This allows for linking between the two graphs (e.g., a `Project` node from the SDLC graph can be linked to a `File` node from the Code Graph).

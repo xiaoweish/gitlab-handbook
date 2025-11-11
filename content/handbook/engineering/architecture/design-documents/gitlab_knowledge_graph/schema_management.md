@@ -16,7 +16,11 @@ This document covers four key areas:
 
 The schema is defined by the node and relationship types detailed in the [Data Model](./data_model.md) document. However, the Graph Query Engine (`gkg-webserver`) needs an efficient way to understand the available node types (e.g., `File`, `Issue`, `MergeRequest`) and their corresponding table names in ClickHouse without querying database metadata on every request.
 
-To solve this, schema updates will be managed through a **KG migration CLI tool**. This tool can be used manually during development or integrated into a deployment pipeline for automated updates. Once a migration is complete, the CLI tool updates the schema in the **NATS Key-Value Store**.
+To solve this, we are considering two approaches for managing and propagating schema updates:
+
+### Approach 1: GKG Migration CLI Tool
+
+This approach relies on a **KG migration CLI tool**. This tool can be used manually during development or integrated into a deployment pipeline for automated updates. Once a migration is complete, the CLI tool updates the schema in the **NATS Key-Value Store**.
 
 The `gkg-webserver` instances subscribe to this KV store and maintain an in-memory cache of the schema. This allows the web-server to refresh its schema cache for dynamic updates, avoiding a static configuration.
 
@@ -27,6 +31,21 @@ The process would be as follows:
 4.  When a query arrives, the web server uses this up-to-date cache to construct the appropriate SQL to execute against ClickHouse.
 
 This approach provides a scalable and decoupled way for the query layer to be aware of all available graph entities and to handle schema evolution gracefully.
+
+### Approach 2: GKG Service-Managed Schema
+
+An alternative approach is to build this logic into the GKG service itself. For example, `gkg-indexer` pods triggers the schema update once all pods have been upgraded to the same version. Migration scripts would be packaged with the application, and coordination would be handled through NATS KV during deployment.
+
+Each pod checks the current database schema version on startup against its required version. If a migration is needed, pods compete for a NATS-based lock. The winner performs the migration while others wait for completion. A `schema_migrations` table in the database or NATS KV tracks the current version.
+
+The process would be as follows:
+1. During a rolling update, the first new pod to start detects a schema version mismatch.
+2. This pod acquires a distributed lock via NATS, preventing concurrent migration attempts.
+3. The pod executes the migration scripts in a transaction, updates the `schema_migrations` table and releases the lock.
+4. Subsequent pods detect the schema is already current and start serving traffic immediately.
+5. NATS can optionally broadcast completion events to accelerate pod startup coordination.
+
+This approach centralizes schema management within the service itself, eliminating external migration jobs while ensuring safe, coordinated updates during deployments. Migrations must be backward-compatible to allow old pods to continue operating during the rollout window.
 
 ## Schema Evolution and Migrations
 
