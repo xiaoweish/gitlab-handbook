@@ -135,9 +135,8 @@ The general triage steps are:
 After triaging failed tests, possible follow up actions are:
 
 - [Fixing tests](#fixing-the-test)
-- [Quarantining tests](#quarantining-tests)
-- [Dequarantining tests](#dequarantining-tests)
-- [Re-evaluating tests](#re-evaluating-tests)
+- [Quarantining tests](quarantine-process.md)
+- [Dequarantining tests](quarantine-process.md#dequarantine-a-test)
 
 ### Report the failure
 
@@ -368,7 +367,7 @@ Please see the [Quarantine Process](quarantine-process.md)
 
 ### Dequarantining Tests
 
-Please see the Dequarantine section in [Quarantine Process](quarantine-process.md)
+Please see the Dequarantine section in [Quarantine Process](quarantine-process.md#dequarantine-a-test)
 
 ## Training videos
 

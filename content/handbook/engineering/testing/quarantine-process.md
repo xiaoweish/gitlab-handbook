@@ -3,7 +3,7 @@ title: Quarantine Process
 description: Overview of GitLab's test quarantine process
 ---
 
-# Test quarantine process
+## Overview
 
 The quarantine process helps maintain pipeline stability by temporarily removing flaky or broken tests
 from CI execution while preserving them for future fixing. Quarantine is intended to be a temporary state,
