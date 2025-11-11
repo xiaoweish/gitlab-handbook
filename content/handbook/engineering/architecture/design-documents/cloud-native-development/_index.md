@@ -129,9 +129,9 @@ designate error budgets similar to how we approach this for production
 environments.
 
 Our vision is that GDK core feels like a GitLab-specific, supercharged
-`kubectl` command that orchestrates your development environments but
-also helps you with troubleshooting and guides you through
-configurations.
+`kubectl` command that doesn't just orchestrates your development
+environment but also helps you with troubleshooting and guides you
+through configurations.
 
 ### Isolation
 
