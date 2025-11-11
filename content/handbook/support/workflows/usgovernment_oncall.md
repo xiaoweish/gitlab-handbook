@@ -85,17 +85,17 @@ We use PagerDuty to keep track of emergencies raised by GitLab customers. For an
 
 **Note:** "Resolved" in PagerDuty does not mean the underlying issue has been resolved.
 
-## Key Responsibilities for Customer Emergency On-Call
+## Key Responsibilities for US Gov On-Call
 
-When serving as the Customer Emergency On-Call (CEOC) engineer, follow these key principles to ensure clear ownership and accountability:
+When serving as the US Gov On-Call engineer, follow these key principles to ensure clear ownership and accountability:
 
-1. **Take Assignment**: Zendesk will assign any emergency ticket send a response on. This establishes you as the Directly Responsible Individual (DRI) and ensures clear ownership throughout the emergency response process.
+1. **Take Assignment**: Zendesk will assign any emergency ticket to the first agent that makes an update to the ticket. This establishes you as the Directly Responsible Individual (DRI) and ensures clear ownership throughout the emergency response process.
 
 2. **Document Everything**: Keep thorough notes in both Slack threads and the ticket to maintain transparency, reproducibility, and enable asynchronous collaboration.
 
 3. **Communicate Status**: Keep stakeholders informed of progress and any handoffs required at the end of your shift.
 
-4. **Follow Through**: Remain the DRI until the emergency is resolved or properly handed off to the next CEOC.
+4. **Follow Through**: Remain the DRI until the emergency is resolved or properly handed off to the next on-call engineer.
 
 These principles help maintain efficiency while ensuring every emergency has clear ownership and accountability. Being the DRI means you are the single person accountable for driving the emergency to resolution. While you may collaborate with others or need to hand off the ticket during shift changes, there should never be ambiguity about who is currently responsible for an emergency ticket.
 
