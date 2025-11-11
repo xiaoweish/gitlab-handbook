@@ -16,7 +16,11 @@ Before getting started, consider reviewing the following sections or to get stra
 
 ### US Government On-call
 
-US Government on-call support is provided 7 days a week between the hours of 0500 and 1700 Pacific Time for [severity one](https://about.gitlab.com/support/definitions/#severity-1) issues that arise with premium and ultimate customers who have purchased 12x5 US Gov support. Customers who have opted for the 24x7 ultimate for high and emergency coverage can page at any time.
+All customers that have purchased US Gov support receive "12x5 Emergency Support". Customers may purchase a "24x7 Emergency Support" add-on.
+
+"12x5" Customers can page for [severity one](https://about.gitlab.com/support) issues on their Production instances 7 days a week between the hours of 0500 and 1700 Pacific Time.
+
+"24x7" customers can page for severity one or two issues on their Production instances at any time.
 
 The current on-call schedule can be viewed in [PagerDuty](https://gitlab.pagerduty.com/schedules#P89ZYHZ)(Internal Link). The schedule is currently split into two 12 hour shifts: 5a-5p / 5p-5a (Pacific):
 
