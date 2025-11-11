@@ -87,7 +87,7 @@ Quarantine is a **temporary measure** for:
 2. **Follow up with a [long-term quarantine](quarantine-process.md#long-term-quarantine)**
 3. Tag this issue with `~quarantine` and `~automation:prevent-auto-close`
 
-[Quarantining-tests full guide](quarantine-process.md#dequarantine-a-test)
+[Quarantining-tests full guide](quarantine-process.md)
 
 ### Need further assistance?
 
