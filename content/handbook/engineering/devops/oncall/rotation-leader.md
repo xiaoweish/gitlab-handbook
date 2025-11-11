@@ -2,7 +2,7 @@
 title: Rotation Leaders
 ---
 
-If you are an Engineering Manager responsible for an area of the product which requires Tier 2 coverage (therefore you have engineers in the rotation), you will be eligible to become a Rotation Leader. 
+Welcome to the Rotation Leader role for the DevOps Tier 2 On-Call program. As a Rotation Leader, you are responsible for the health, fairness, and effectiveness of your team's on-call rotation. This guide outlines your core responsibilities and how to execute them.
 
 ## Your Role and Responsibilities
 
