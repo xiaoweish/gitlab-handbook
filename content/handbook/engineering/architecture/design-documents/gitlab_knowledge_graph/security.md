@@ -82,7 +82,7 @@ graph TD
 
 While Layer 1 isolates top-level namespaces, it does not handle permissions within a namespace (e.g., a user who only has access to a subset of projects). To solve this, we inject `traversal_ids` into every node of the graph.
 
-As documented in the [GitLab Namespace documentation](https://docs.gitlab.com/development/namespaces/#querying-namespaces), the `traversal_ids` array represents the full ancestor hierarchy for any given namespace. For example, a project with ID `300` inside a subgroup with ID `200` under a top-level group with ID `100` would have `traversal_ids` of `[100, 200, 300]`.
+As documented in the [GitLab Namespace documentation](https://docs.gitlab.com/development/namespaces/#querying-namespaces), the `traversal_ids` array represents the full ancestor hierarchy for any given namespace. For example, a project namespace with ID `300` inside a subgroup with ID `200` under a top-level group with ID `100` would have `traversal_ids` of `[100, 200, 300]`.
 
 During indexing, we enrich every entity (Issue, MR, Pipeline, etc.) with the `traversal_ids` of its parent project or group. When a user initiates a query, GitLab Rails computes the set of all namespace `traversal_ids` they have access to and passes this list to the Knowledge Graph service in a JWT.
 
