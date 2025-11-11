@@ -26,11 +26,11 @@ We welcome applications from any existing GitLab partner, whether on the Open or
 
 ## Requirement Examples
 
-Partner X has two certified trainers. Trainer #1 is certified to deliver the GitLab Fundamentals course. Trainer #2 is certified to deliver the GitLab CI/CD, Security Essentials and Advanced CI/CD course. This does meet the requirements for CTP, as there are 2 certified trainers who can run 4 different courses between them.
+Partner X has two certified trainers. Trainer #1 is certified to deliver the GitLab Fundamentals course. Trainer #2 is certified to deliver the GitLab CI/CD, Security Essentials and Advanced CI/CD course. This **does** meet the requirements for CTP, as there are 2 certified trainers who can run 4 different courses between them.
 
-Partner Y has four certified trainers. Trainer #1 is certified to deliver the CI/CD course. Trainer #2 is certified to deliver the Advanced CI/CD course. Trainer #3 is certified to deliver the Security Essentials course. Trainer #4 is certified to deliver the Compliance course. This does meet the requirements for CTP, as there are 4 certified trainers who can run 4 different courses between them. 
+Partner Y has four certified trainers. Trainer #1 is certified to deliver the CI/CD course. Trainer #2 is certified to deliver the Advanced CI/CD course. Trainer #3 is certified to deliver the Security Essentials course. Trainer #4 is certified to deliver the Compliance course. This **does** meet the requirements for CTP, as there are 4 certified trainers who can run 4 different courses between them. 
 
-Partner Z has three certified trainers. Trainer #1 is certified to deliver the GitLab Fundamentals course. Trainer #2 is certified to deliver the CI/CD course and the Security Essentials course. Trainer #3 is also certified to deliver the GitLab Fundamentals course and Security Essentials course. This does not meet the requirements for CTP, as collectively the training team is only certified to deliver 3 of the standard courses. 
+Partner Z has three certified trainers. Trainer #1 is certified to deliver the GitLab Fundamentals course. Trainer #2 is certified to deliver the CI/CD course and the Security Essentials course. Trainer #3 is also certified to deliver the GitLab Fundamentals course and Security Essentials course. This **does not** meet the requirements for CTP, as collectively the training team is only certified to deliver 3 of the standard courses. 
 
 ## How To Apply
 
