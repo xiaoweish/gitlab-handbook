@@ -572,10 +572,10 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
       │       ├── [ ] Feature A (Beta)
       │       └── [ ] Feature B (Beta)
       └── Experimental Features Program
-          ├── [ ] Enable experimental features (Ultimate only)
+          ├── [ ] Enable Experimental features (Ultimate only)
           ├── Warning: Experimental features may change or be removed
           └── Select specific experimental features:
-              └── [ ] Feature C (experimental)
+              └── [ ] Feature C (Experimental)
       ```
 
   - **Project Level:**
