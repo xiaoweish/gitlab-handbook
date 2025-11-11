@@ -226,7 +226,7 @@ For more information about how the AI-powered translation script works, see the 
 
 ### Markdown processing for translation
 
-GitLab's documentation employs specialized Markdown syntax (GLFM) with custom elements like `%{placeholder}` variables, `> [!alert]` blocks, `::include` directives, and GitLab-specific references that aren't supported by standard translation system filters or parsers. Additionally, the docs.gitlab.com website uses Hugo shortcodes like `{{< alert >}}` and `{{< tabs >}}`. These elements required protection from modification by human and machine translators, necessitating custom regular expression patterns and parser configurations in Phrase TMS.
+GitLab's documentation employs specialized Markdown syntax (GLFM) with custom elements like `%{placeholder}` variables, `[!alert]` blocks, `::include` directives, and GitLab-specific references that aren't supported by standard translation system filters or parsers. Additionally, the docs.gitlab.com website uses [documented Hugo shortcodes](hhttps://docs.gitlab.com/development/documentation/styleguide/#shortcodes). These elements required protection from modification by human and machine translators, necessitating custom regular expression patterns and parser configurations in Phrase TMS.
 
 Argos Multilingual's solutions team developed comprehensive parser configuration settings across three project templates in Phrase TMS to handle GitLab's diverse documentation elements, including:
 
