@@ -164,7 +164,7 @@ Let's recap the process:
 2. These settings are stored in the **control plane**.
 3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
 4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Control Plane** as required. Note that self-managed instances will fallback to packaged defaults instead.
-5. The **Feature Gate SDK** uses the information received from  the **Control Plane** to evaluate the gate state locally and cache it.
+5. The **Feature Gate SDK** uses the information received from  the **Local Gate Proxy** to evaluate the gate state locally and cache it.
 6. The application instance then decides whether to show the feature to that specific user using the **Feature Gate SDK**.
 
 ### Progressive & Guarded Rollouts
@@ -223,6 +223,24 @@ Each tenant/instance/Cell has a **Local Gate Proxy**. These proxies are included
 These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the control plane. 
 
 The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
+
+#### Resilience and Sad Path Handling (Graceful Degradation)
+
+The federated architecture is specifically designed for resilience, ensuring that failure in the control layers does not impact the application's core feature evaluation and availability.
+
+- **Control Plane Failure:**
+  - The **Local Gate Proxies** serve as the primary resilience layer.
+  - If the central Control Plane fails, all Proxies continue serving the **last successfully cached and signed configuration bundle** to the local application SDKs.
+  - Feature evaluation continues based on the last known good state, and updates/rollout promotions are simply paused until the Control Plane recovers.
+
+- **Local Gate Proxy Failure:**
+  - If the Local Gate Proxy (per Cell/Tenant) fails or becomes unreachable, the application **SDK will NOT attempt to query the Control Plane directly**, as this would violate the isolation model and could introduce complex communication dependencies.
+  - Instead, the **Feature Gate SDK** first checks its own **in-memory cache** of the last successful gate evaluation.
+  - If the cache is unavailable or expired, the SDK will apply the principle of **Fail Closed**, defaulting all queried feature gates to **OFF (Disabled)** for safety. This prevents exposure of potentially buggy or incomplete features during a critical infrastructure failure.
+
+- **Application SDK Fallback:** The SDK includes a defined fallback mechanism for all environments. For SaaS, the ultimate sad path is to default the gate to OFF, ensuring system stability.
+
+This multi-layered caching and fallback strategy ensures **system resilience**—the requirement that features can be disabled even during system failures—is met, providing a robust graceful degradation path.
 
 #### Deployment Models by Environment
 
