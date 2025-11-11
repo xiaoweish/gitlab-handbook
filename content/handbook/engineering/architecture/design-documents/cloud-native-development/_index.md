@@ -123,16 +123,15 @@ By separating the **GDK core** engine from the **GDK components** that it
 orchestrates, we establish a clear border between the orchestration layer
 and component definition. This ensures the scalability of this approach
 and allows teams to own their components in development like they own
-them in production.
+them in production. Additionally, this approach also allows us to
+attribute stability of GDK to individual components, which helps us to
+designate error budgets similar to how we approach this for production
+environments.
 
 Our vision is that GDK core feels like a GitLab-specific, supercharged
 `kubectl` command that orchestrates your development environments but
 also helps you with troubleshooting and guides you through
 configurations.
-
-Thanks to this separation, we can attribute stability of GDK to
-individual components, which allows us to establish error budgets like we
-are already using for production environments.
 
 ### Isolation
 
