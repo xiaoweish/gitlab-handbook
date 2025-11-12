@@ -69,6 +69,8 @@ This is a mistake. Here's what to do:
 2. Contact your [rotation leader](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G?startTime=2025-10-13T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline) or manager
 3. They'll create an override ASAP
 
+For engineers in The Netherlands, we have aligned with Works Councils that you must proactively check your on-call schedule and inform your manager of duties overlapping with PTO so that they can arrange coverage on your behalf. 
+
 ## Multiple Rotations
 
 There are multiple types of rotations:
