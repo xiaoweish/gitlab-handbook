@@ -18,6 +18,7 @@ This page introduces the **NeuroInclusion in Practice** learning series and conn
 ## About NeuroInclusion in Practice
 
 ### Purpose
+
 NeuroInclusion in Practice helps build confidence, shared language, and practical skills so every GitLab team member can work effectively in our async-first, global environment.  
 The programme combines lived experience, research, and practical guidance for everyday collaboration and leadership.
 
@@ -34,6 +35,7 @@ Each course is short, practical, and self-paced.
 ➡️ **[Visit the NeuroInclusion Loop Site (Internal Only)](https://theloop.gitlab.com/site/d902ad5c-87fb-403b-a0ef-73fdccb01cde/dashboard)** for videos, templates, conversation guides, and manager tools.
 
 ---
+
 ## Key Principles
 
 These principles align with GitLab’s [CREDIT values](https://handbook.gitlab.com/handbook/values/) — especially Collaboration, Diversity, Inclusion & Belonging, and Results.
@@ -54,6 +56,7 @@ These principles align with GitLab’s [CREDIT values](https://handbook.gitlab.c
 ## Community & Support
 
 ### Disability & Neurodivergence TMRG
+
 A community for connection, lived-experience sharing, and influencing inclusive practice.  
 
 - Slack: [#disability-and-neurodivergence-TMRG](https://gitlab.enterprise.slack.com/archives/CP6GYPS15)
@@ -62,6 +65,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 - [Disability & Neurodivergence Loop Page](https://theloop.gitlab.com/site/bf832402-54d4-40c1-8bc7-652f40efdd36/dashboard)
 
 ### Mental Health TMAG
+
 Focused on emotional, social, and psychological wellbeing.  
 
 - Slack: [#mental-health-tmag](https://gitlab.enterprise.slack.com/archives/C834CM4HW)
@@ -69,6 +73,7 @@ Focused on emotional, social, and psychological wellbeing.
 - [Mental Health TMAG Loop Page](https://theloop.gitlab.com/site/cdb71a41-98e1-4b5e-b96e-18170d2d40fa/dashboard)
 
 ### Access & Accommodations
+
 Team members can explore available adjustments, assistive tools, and country-specific processes through the following resources:  
 
 - [Accessibility & Accommodations Handbook](https://internal.gitlab.com/handbook/people-group/diversity-inclusion-belonging/accessibility-and-accommodations/)  
