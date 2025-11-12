@@ -174,17 +174,19 @@ With the introduction of automated workflows, feature releases are now managed v
 #### How It Works
 
 - **Cohort-Based Rollout** - A cohort is a specific, isolated group of users who are exposed to a feature based on a defined rule (e.g., all internal staff, all users in Cell X, or users who have explicitly opted into a Beta program). Each stage of the rollout workflow includes one or more cohorts. The framework uses targeting rules to advance rollout between cohorts until the feature has made it to all cohorts.
-- **Incremental/Progressive Rollout** - Rollouts begin with minimal exposure such as 1% of users, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
-The following section is expanded to emphasize the rigorous tuning and layered metrics required to ensure that automated rollbacks are highly reliable, noise-free, and account for platform-wide impact (side-effect regressions).
+
+- **Incremental/Progressive Rollout** - Rollouts begin with minimal exposure, and are gradually ramped up in stages. The increase in exposure is governed by predefined rules and automated checks, allowing the team to quickly halt or reverse the rollout if issues arise.
 
 - **Automated Safeguards and Immediate Rollback** - Feature Gates would continuously monitor a **composite set of key health metrics** using integrations with monitoring and alerting platforms (e.g., Grafana). This is used to generate **High-Fidelity Rollback Signals (HFRS)** that minimize false positives and alert noise. If an HFRS signal were to exceed its defined threshold, the feature gate system would automatically perform a targeted recovery action, and notify the appropriate teams.
 
   - **Composite Rollback Metrics:** To prevent side-effect regressions (e.g., a feature with low error rate causing a massive CPU spike elsewhere), the HFRS are formed by combining:
 
     - **Tier 1: Feature SLOs:** Metrics directly measuring the feature's health (e.g., latency and error rate).
-    - **Tier 2: Platform Guardrails:** Global, resource-based metrics (e.g., **CPU Utilization, Memory, Queue Depth**) that measure the feature's impact on the overall platform integrity.
+    - **Tier 2: Platform Guardrails (Normalized):** **Cell-scoped, resource-based metrics** (e.g., **CPU Utilization, Memory, Queue Depth**) that measure the feature's impact on platform integrity. These guardrails are **normalized against the local cell's historical baseline** (not a raw global average) to ensure sensitivity to localized performance spikes while avoiding the masking effects of global normalization. The Control Plane uses correlation to detect a systemic problem if multiple cells trigger localized HFRS concurrently.
+
   - **Thresholds and Rollback Rules:** Rules are calibrated to prevent false positives by requiring **sustained breaches** across the composite metrics. These rules are configured by feature engineers in the management UI, but are subject to review and tuning. The system's action is granular: it will automatically **scale down exposure** (e.g., fall back to the last known stable configuration snapshot) or trigger a targeted **Kill Switch** on the specific problematic feature.
-  - **SRE Governance:** **SRE Teams** play a critical role in defining, tuning, and enforcing the **Platform Guardrails** (Tier 2 HFRS), leveraging their expertise to ensure these non-negotiable thresholds protect system health and reliability against resource-intensive rollouts.
+
+  - **SRE Governance:** **SRE Teams** play a critical role in defining, tuning, and enforcing the **Platform Guardrails** (Tier 2 HFRS), leveraging their expertise to ensure these non-negotiable thresholds protect system health and reliability against resource-intensive rollouts. The method for normalizing and aggregating these per-cell HFRS signals for global rollback decisions will be a critical area of investigation and monitoring during the implementation phase.
 
 #### Rollout Across Deployment Environments
 
@@ -350,7 +352,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   - **Problem Detection (High-Fidelity Signal):** The local Observability stack triggers **High-Fidelity Rollback Signals (HFRS)** for breached composite SLOs. These HFRS prevent false positives by requiring a **sustained breach** across two tiers of metrics:
     - **Tier 1: Feature SLOs** (e.g., specific error rates).
-    - **Tier 2: Platform Guardrails** (e.g., sustained CPU saturation).
+    - **Tier 2: Platform Guardrails(Normalised)** (e.g., sustained CPU saturation of Cell A).
     The signals are enriched with gate metadata for confident attribution.
 
   - **Alert Routing:** Alertmanager delivers these highly-filtered alerts to the **Control Plane** (via a webhook). The system **avoids querying raw metrics per request**, ensuring the entire incident response mechanism is fast and does not overload the central stack.
