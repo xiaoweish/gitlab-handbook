@@ -8,7 +8,7 @@ page_type: handbook
 
 ## Design for every way of thinking
 
-At GitLab, neuroinclusion is part of how we live our [CREDIT values](/handbook.gitlab.com/handbook/values/).  
+At GitLab, neuroinclusion is part of how we live our [CREDIT values](/handbook/values/).  
 When we design our systems and communication for every way of thinking, everyone benefits — collaboration improves, innovation strengthens, and all team members can thrive.
 
 This page introduces the **NeuroInclusion in Practice** learning series and connects you to related resources, community spaces, and support.
@@ -50,6 +50,7 @@ These principles align with GitLab’s [CREDIT values](/handbook/values/) — es
   Clear expectations combined with adaptable approaches help people work effectively in a global, async environment.
 
 - **Different thinking styles are strengths**  
+
   Cognitive diversity drives creative problem-solving, innovation, and better outcomes for both teams and customers.
 ---
 
