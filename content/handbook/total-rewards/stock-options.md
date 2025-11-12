@@ -205,6 +205,11 @@ Equity 101: What You Need to Know About Your GitLab Restricted Stock Units (RSUs
 - Buying and selling securities in your brokerage account
 - Questions on the portal
 
+### Equity Policies
+
+- [Equity Leave of Absence Policy](https://drive.google.com/file/d/1F56wgopkP-JU15dvlX8-rO3jEIewE_GM/view?usp=drive_link)
+- [Equity Death & Disability Policy](https://drive.google.com/file/d/18CPWDU9brmG3mglJ0OjKaLqdN7gsdnYH/view?usp=drive_link)
+
 ### Option Expiration
 
 If you leave GitLab, you will generally be able to exercise your options that are vested (as of the last day of service).

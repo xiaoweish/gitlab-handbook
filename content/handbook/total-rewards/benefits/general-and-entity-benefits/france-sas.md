@@ -3,71 +3,82 @@ title: "GitLab France S.A.S."
 description: "GitLab France S.A.S. benefits specific to France-based team members."
 ---
 
-Can't find what you're looking for? Try the main [People Operations page](/handbook/people-group/).
+## We've Got You Covered
 
-## Medical
+**Clear benefits, real support**
 
-- GitLab offers Supplementary Medical insurance through AXA Health Insurance which covers 100% of team member contributions and 66% for spouse & kids of premiums for medical, vision, dental and maternity coverage.
-- For specific information on how your benefits operate, please read the following documents:
-  - [Policy detail-1](https://drive.google.com/file/d/1xfkzQXwiITrhJ0HJk9K-eTtSjLEONiNB/view?usp=sharing)
-  - [Policy detail-2](https://drive.google.com/file/d/1lKcSkHJKpOaJwVFUgCQDWgOHyFRkSib8/view?usp=sharing)
-  - [Enrollment process](https://drive.google.com/file/d/11JmUP7lVhzyqO0QJGfEr4YpYLH7vbMb6/view?usp=sharing)
-  - [Unilateral Employer Decision Medical Document](https://drive.google.com/file/d/1qPpQqg9WZsDaF8lxhXIc4tPEt5GbJc8R/view?usp=sharing) for Cost Sharing, Scheme Conditions & Waiver Voucher information
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all France team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
-### Enrollment
+## Health & Wellbeing
 
-New team members should expect an email from no-reply@axa.fr with instructions on how to enroll in to the Medical Scheme. Team members should expect this email within thier first two weeks from their hire date. Please be sure to action upon the email to complete your enrollment in to the Medical Plan.
+### Supplementary Medical Insurance
 
-## Pension
+GitLab provides comprehensive supplementary medical insurance through AXA Health Insurance to enhance your healthcare coverage beyond the French social security system. This valuable coverage includes medical, vision, dental, and maternity benefits designed to support your health and wellness needs.
 
-GitLab does not plan to offer pension benefit at this time as team members registered to the France's Social Security Program are also registered with the National Pension Scheme.
+<details markdown="1">
+<summary>Eligibility Requirements</summary> 
 
-## Life Insurance and Disability
+- All GitLab France S.A.S. team members
+- Coverage begins from your hire date
+- Spouse and children eligible for dependent coverage
 
-GitLab offers company paid [Group Life and Disability Plans](https://docs.google.com/document/d/1MBz0k5KkXC2GeITvh2uXNXjMJE07TU3_9MTp8N9MlwM/edit?tab=t.0#heading=h.uewazgm9e8qx) through Generali effective 1 January 2025. This covers Life Insurance, Accidental Death & Accidental Dismemberment, Short Term Disability and Long Term Disability.
+</details>
 
-Team Members can designate their beneficiaries in the case of death with [Generali here](https://designation-beneficiaires.generali.fr/). You’ll find step-by-step instructions in both [French](https://drive.google.com/file/d/11iFBV6PkA7phsXXgtIyHa79DlKwrY0Oh/view?usp=sharing) and [English](https://docs.google.com/presentation/d/1VzjaQYxnDrAQ8Ax5I6Z4y0XytxjPHNKi/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true). You will need the scheme/contract number to update your beneficiaries, which can be found [here](https://docs.google.com/document/d/12muwdp-9XvQGO8B2cCGoEfZ7-dU2BeMY8GivNcbJCDM/edit?tab=t.0).
+<details markdown="1">
+<summary>Coverage & Key Features</summary> 
 
-For more details on the plan see these [policy documents](https://drive.google.com/file/d/1jNFYcn2CLWHpPolvGTEz21FCQKIYBsbq/view?usp=sharing)
+- 100% employer-paid coverage for team members
+- 66% employer contribution for dependent premiums
+- Comprehensive medical, vision, and dental coverage
+- Maternity and preventive care benefits
+- [View full policy details](https://drive.google.com/file/d/1xfkzQXwiITrhJ0HJk9K-eTtSjLEONiNB/view?usp=sharing) and [additional coverage information](https://drive.google.com/file/d/1lKcSkHJKpOaJwVFUgCQDWgOHyFRkSib8/view?usp=sharing)
 
-## France Holiday Bonus
+</details>
 
-Eligible France Team Members will receive an Holiday Bonus annually. The Holiday Bonus is paid once a year during the June Payroll.
+<details markdown="1">
+<summary>How to Enroll/Access</summary>
 
-The bonus is 1% of Total Gross Compensation that was paid through the prior 12 month period (June 1st to May 31st). Variable compensation such as bonus, commission, and overtime are included in the total compensation calculation.
-The Holiday Bonus is taxable, and subject to social charges and income tax. Team Members must be employed in the month of June to receive the annual bonus.
+- Watch for enrollment email from no-reply@axa.fr within your first two weeks
+- Follow the instructions in the email to complete enrollment
+- Review the [enrollment process guide](https://drive.google.com/file/d/11JmUP7lVhzyqO0QJGfEr4YpYLH7vbMb6/view?usp=sharing) for step-by-step assistance
+- Access the [Unilateral Employer Decision Document](https://drive.google.com/file/d/1qPpQqg9WZsDaF8lxhXIc4tPEt5GbJc8R/view?usp=sharing) for cost sharing details
 
-## GitLab France S.A.S. Parental Leave
+</details>
 
-### Statutory Parental Leave
+<details markdown="1">
+<summary>Important Dates & Details</summary> 
 
-**Maternity Leave:** Team members are entitled to
+- Enrollment window: First two weeks from hire date
+- Coverage effective: Date of hire
 
-- 16 weeks maternity leave for first child and second child (6 weeks before and 10 weeks after birth)
-- 26 weeks maternity leave for third child (8 weeks before and 18 weeks after birth)
-- 34 weeks maternity leave for twins (12 weeks before and 22 weeks after birth)
-- 46 weeks maternity leave in case of triplets or more (24 weeks before and 22 weeks after birth)
+</details>
 
-**Paternity Leave:** Team members are entitled to 28 days of paternity leave and 35 days in case of multiple births (twins, triplets, etc.). Team members are eligible for paternity and childcare leave after the birth of your child or that of your spouse, common-law partner or PACS partner.
+### Life Insurance and Disability
 
-- This consists of the following:
-  - Three days of mandatory leave to begin, at the team member's choice, on the date of birth or the first working day following the date of birth.
-  - Four days mandatory leave immediately following the initial 3-day birth leave.
-  - A final period of 21 days. The team member may choose to split this period into two parts of at least five days.
+GitLab provides company-paid Group Life and Disability Plans through Generali to protect you and your loved ones during unexpected life events. This comprehensive coverage ensures financial security when you need it most.
 
-#### Maternity Leave Payment
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-- [Eligible team members](https://www.ameli.fr/assure/remboursements/indemnites-journalieres/conge-maternite-salariee) may apply for maternity allowance through social security. Statutory maternity leave runs concurrently with GitLab Parental Leave. If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) for GitLab Parental Leave and you receive a maternity leave allowance, GitLab will supplement your pay so that you receive 100% of your salary for the first 16 weeks of leave.
+- All GitLab France S.A.S. team members
+- Coverage effective from your hire date (90-day waiting period)
 
-#### Paternity Leave Payment
+</details>
 
-- Team members are entitled to be paid by their employer for the first 3 days of paternity leave. [Eligible](https://www.ameli.fr/assure/remboursements/indemnites-journalieres/conge-paternite-accueil-enfant) team members may apply for paternity benefits through social security. Statutory paternity leave runs concurrently with GitLab Parental Leave. If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) for GitLab Parental Leave and you receive a paternity leave allowance, GitLab will supplement your pay so that you receive 100% of yor salary for the first 16 weeks of leave.
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
 
-#### Applying for Parental Leave in France
+- Life Insurance coverage
+- Accidental Death & Dismemberment (AD&D) benefits
+- Short-term and Long-term Disability protection
+- 100% employer-paid premiums
+- [View complete plan details](https://docs.google.com/document/d/1MBz0k5KkXC2GeITvh2uXNXjMJE07TU3_9MTp8N9MlwM/edit?tab=t.0#heading=h.uewazgm9e8qx) and [policy documents](https://drive.google.com/file/d/1jNFYcn2CLWHpPolvGTEz21FCQKIYBsbq/view?usp=sharing)
 
-To initiate your parental leave, submit your time off by selecting `Parental Leave` in Workday at least 30 days before your leave starts. Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+</details>
 
-## GitLab France S.A.S. Paid Time Off (Vacation)
+<details markdown="1">
+<summary>How to Enroll/Access</summary>
 
 - GitLab France S.A.S. team members can review [statutory requirements for paid time off in relation to vacation](/handbook/people-group/time-off-and-absence/time-off-types/).
 - GitLab France S.A.S. team members should be aware of their applicable leave categories and can review [the requirements for logging time away from work and the suggested order for using leave balances](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/#logging-time-away). (*_internally accessible only_)
@@ -75,42 +86,286 @@ To initiate your parental leave, submit your time off by selecting `Parental Lea
 For any support or inquiries relating to Workday absence management or leave balances please open a [HelpLab ticket](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=2d2194a6475b7d1067429ee0026d4307) with the People Operations team, who will support or direct the query as needed.
 - GitLab team members are also entitled to [RTT time](/handbook/people-group/time-off-and-absence/time-off-types/) and we recognise this is different from PTO. Team members are responsible for ensuring that they are tracking and categorising their time accurately in Workday. When entering RTT time, team members should select the RTT time off category in Workday.
 
-## Sick Time
+**To elect beneficiaries**:
 
-Team members in France are eligible for up to 6 months of sick leave if on the day they stop working they meet the following conditions:
+1. Visit the [Generali beneficiary designation portal](https://designation-beneficiaires.generali.fr/)
+2. Use the [scheme/contract number](https://docs.google.com/document/d/12muwdp-9XvQGO8B2cCGoEfZ7-dU2BeMY8GivNcbJCDM/edit?tab=t.0) to access your account
+3. Follow step-by-step instructions available in [French](https://drive.google.com/file/d/11iFBV6PkA7phsXXgtIyHa79DlKwrY0Oh/view?usp=sharing) or [English](https://docs.google.com/presentation/d/1VzjaQYxnDrAQ8Ax5I6Z4y0XytxjPHNKi/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)
+4. Designate and update beneficiaries as needed
 
-- having worked for at least 150 hours over the 3 calendar months or 90 days before stopping work;
+</details>
 
-or
+## Financial Security
 
-- having received a salary totalling at least 1,015 times the amount of the hourly Smic over the 6 calendar months before stopping work.
+### Holiday Bonus
 
-After the 6th month of sick leave team members have to satisfy the following conditions:
+GitLab provides an annual Holiday Bonus to recognize your contributions and support your financial wellbeing. This valuable benefit adds meaningful value to your total compensation package.
 
-- on the date that work was stopped, prove 12 months payments into the sickness benefits scheme;
-- and have worked for at least 600 hours during the 12 calendar months or the 365 days before the date of stopping work;
-- or have received an income totalling at least 2,030 times the hourly Smic over the 12 calendar months (or 365 days) prior to stopping work.
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-### Sick Leave Pay
+- All GitLab France S.A.S. team members
+- Must be employed during June to receive bonus
+- Based on prior 12 months of employment (June 1 - May 31)
 
-The daily allowance is equal to 50% of the daily basic wage.  The gross reference wage is limited to €3,076.70 gross per month. Therefore, the daily allowance paid cannot exceed €50.58 (check [sick time policies and procedures in France](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/your-rights-country-country/france_en) webpage for latest up-to-date information).
+</details>
 
-GitLab's Sick Time policy will run concurrently with this benefit for the first 25 working days, "topping up" the team members salary to 100%.  After that, the sick leave will become unpaid by GitLab.
+<details markdown="1">
+<summary>Key Features</summary>
 
-### Reporting Requirements
+- 1% of total gross compensation from previous 12 months
+- Includes base salary, bonuses, commissions, and overtime
+- Subject to social charges and income tax
+- Paid automatically - no enrollment required
 
-Team members who fall ill are required to inform GitLab as soon as possible (but no later than 48 hrs) by selecting `Out Sick` in Workday AND entering the time away into the Mihi platform. You must provide proof by sending the Absence Management Team (leaves@gitlab.com) the sheet no. 3 of the medical sheet drawn up by your physician specifying the dates and reasons for being unable to work. Sheet no. 1 & 2 should be sent to your social security organization.
+</details>
 
-If an extension is needed, team members must notify GitLab as soon as possible (but no later than 48hrs) and send an updated sheet no. 3.
+<details markdown="1">
+<summary>Payment Details</summary>
 
-For more information, read about the [sick time policies and procedures in France](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/your-rights-country-country/france_en).
+- Payment date: June payroll each year
+- Calculation period: June 1 through May 31
 
-## Additional Leave Types
+</details>
+
+### Retirement Planning
+
+While GitLab doesn't currently offer supplementary pension benefits, all team members are automatically enrolled in France's comprehensive Social Security Program, including the National Pension Scheme, providing retirement security aligned with French standards.
+
+## Growing Family Leaves
+
+GitLab France offers comprehensive parental leave benefits that meet or exceed statutory requirements. Whether you're welcoming your first child or growing your family, we provide the time and financial support you need during this important life transition.
+
+### Maternity Leave
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+- All pregnant team members
+- Coverage begins from hire date
+- Must submit leave request 30 days in advance
+
+</details>
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- First or second child: 16 weeks (6 weeks before birth, 10 weeks after)
+- Third child: 26 weeks (8 weeks before birth, 18 weeks after)
+- Twins: 34 weeks (12 weeks before birth, 22 weeks after)
+- Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)
+- GitLab supplements social security benefits to provide 100% salary for first 16 weeks
+- [Review eligibility for social security benefits](https://www.ameli.fr/assure/remboursements/indemnites-journalieres/conge-maternite-salariee)
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
+2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+3. Apply for social security benefits as applicable
+4. Provide required documentation to leaves@gitlab.com 
+
+</details>
+
+### Paternity Leave
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+- All team members after birth of child
+- Includes births to spouse, common-law partner, or PACS partner
+- Must submit leave request 30 days in advance
+
+</details>
+
+<details markdown="1">
+<summary>Leave Entilement</summary>
+
+- Total leave: 28 days (35 days for multiple births)
+- Structure: 3 days mandatory at birth + 4 days immediately following + 21 additional days
+- 21-day period can be split into two segments (minimum 5 days each)
+- GitLab pays 100% salary for first 3 days
+- GitLab supplements social security benefits to provide 100% salary for first 16 weeks
+- [Review eligibility for social security benefits](https://www.ameli.fr/assure/remboursements/indemnites-journalieres/conge-paternite-accueil-enfant)
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
+2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+3. Apply for social security benefits as applicable
+4. Provide required documentation to leaves@gitlab.com 
+
+</details>
 
 ### Family Care Leave
 
-Team members in France are entitled to take up to 3 days of family care leave each year, or 5 days if the child is under 12 months old. These days are generally considered unpaid unless the team member is eligible for GitLab's Sick Time policy; which will run concurrently. If you would like to request Family Care Leave please contact the Absence Management Team (leaves@domain). Team members must include a medical certificate, regardless of the leave duration, along with their request.
+When your family needs you, GitLab provides time to care for ill family members, ensuring you can be there during challenging times.
 
-## Tracking Working Hours
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
 
-- Team members located in France are required to track their working hours and time away from work in Mihi as applicable and the working time policies and processes at GitLab France are set out in detail [here](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/) for our team members (*_accessible internally only_).
+All GitLab France S.A.S. team members
+Medical certificate required
+
+</details>
+
+<details markdown="1">
+<summary>Key Features</summary>
+
+3 days per year for family care
+5 days if child is under 12 months old
+Generally unpaid unless eligible for GitLab Sick Time policy
+
+</details>
+
+<details markdown="1">
+<summary>How to Request</summary>
+
+- Contact Absence Management Team at leaves@gitlab.com 
+- Submit medical certificate with your request
+- Specify dates needed
+
+</details>
+
+## Time Off Policies
+
+### Paid Time Off (Vacation)
+
+GitLab France provides generous paid time off in accordance with French statutory requirements, plus additional RTT (Reduction of Working Time) days. This comprehensive approach ensures you have time to rest, recharge, and maintain work-life balance.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+All GitLab France S.A.S. team members
+Entitlement based on French labor law
+Must track time in both Workday and Mihi
+
+</details>
+
+<details markdown="1">
+<summary>Key Features</summary>
+
+- Statutory vacation days per French requirements
+- Additional RTT days for work-life balance. Team members are responsible for ensuring that they are tracking their time accurately, both in Mihi and in Workday.
+- Flexible time off through GitLab's PTO policy
+- Team members can review [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/) in relation to vacation
+- Team members should be aware of their applicable leave categories and can [review logging requirements](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/#logging-time-away) for logging time away from work and the suggested order for using leave balances (internal access only)
+
+</details>
+
+<details markdown="1">
+<summary>How to Request Time Off</summary>
+
+- Submit request in Workday via Slack
+- Log time away in [Mihi Platform](https://2.mihi.info/Account/Login?ReturnUrl=%2F)
+- For RTT: Select "RTT" in Mihi and "PTO" in Workday with comment noting "RTT"
+- Ensure accurate tracking in both systems
+
+</details>
+
+<details markdown="1">
+<summary>Important Details</summary>
+
+- Both Mihi and Workday entries required
+- RTT tracked separately from standard PTO
+
+</details>
+
+<details markdown="1">
+<summary>Contact Information</summary>
+
+- Technical support (Mihi): support@mihi.info 
+- Policy questions: leaves@gitlab.com 
+
+</details>
+
+### Sick Leave Policy
+
+When illness strikes, GitLab provides comprehensive sick leave support through a combination of French social security benefits and company salary supplementation, ensuring financial stability during health challenges.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary>
+
+First 6 months of sick leave:
+
+- 150 hours worked in prior 3 months, OR
+- Salary of 1,015 times hourly SMIC in prior 6 months
+
+Beyond 6 months:
+
+- 12 months of social security contributions
+- 600 hours worked in prior 12 months, OR
+- Income of 2,030 times hourly SMIC in prior 12 months
+
+</details>
+
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
+
+- Up to 6 months sick leave (extendable based on eligibility)
+- GitLab supplements social security to provide 100% salary for first 25 working days
+- After 25 days: Social security benefit of 50% daily wage (max €50.58/day)
+- [Review current sick time policies](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/your-rights-country-country/france_en)
+
+</details>
+
+<details markdown="1">
+<summary>How to Report Sick Leave</summary>
+
+1. Notify GitLab within 48 hours via "Out Sick" in Workday
+2. Enter sick time in Mihi platform
+3. Send sheet no. 3 from physician to leaves@gitlab.com 
+4. Submit sheets no. 1 & 2 to social security organization
+5. For extensions: Notify within 48 hours with updated sheet no. 3
+
+</details>
+
+<details markdown="1">
+<summary>Important Details</summary>
+
+- Notification deadline: 48 hours
+- Medical documentation required
+- GitLab salary supplement: First 25 working days
+
+</details>
+
+<details markdown="1">
+<summary>Contact Information</summary>
+
+Sick leave reporting and policy questions: leaves@gitlab.com 
+
+</details>
+
+## Working Hours Tracking
+
+All France team members must track working hours and time away to comply with French labor regulations.
+
+<details markdown="1">
+<summary>Requirements</summary>
+
+- Track all working hours in Mihi
+- Log all time away from work
+- [Review detailed timekeeping policies](https://internal.gitlab.com/handbook/finance/payroll/timekeeping/france/) (internal access)
+
+</details>
+
+<details markdown="1">
+<summary>Contact Information</summary>
+
+- Technical support: support@mihi.info 
+- Policy questions: leaves@gitlab.com
+
+</details>
+
+## Questions?
+
+For any questions, reach out to our support teams:
+
+- **Benefits**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+- **Leave and absence**: leaves@gitlab.com 
+- **Additional resources**: [People Operations page](/handbook/people-group/)

@@ -26,7 +26,7 @@ Each year in the fall, the project lead recruits GitLab Team Member [volunteers]
 
 At the start of the spring semester (usually in January), the participating students vote on which proposal they would like to work on.
 
-The volunteer team begins meeting weekly with the students once they have decided on a proposal. Weekly meetings continue throughout the spring semester (In 2025, the students' spring semester is **January 15, 2025 through May 9, 2025**).
+The volunteer team begins meeting weekly with the students once they have decided on a proposal. Weekly meetings continue throughout the spring semester (In 2025, the students' spring semester was January 15, 2025 through May 9, 2025. Dates are expected to be similar in 2026).
 
 At the end of the semester, the students present their results to an internal audience at GitLab (which is open to the entire org). They also present their final project to their professor.
 
@@ -34,10 +34,10 @@ Following the end of the semester, the project lead solicits feedback from volun
 
 ## How to volunteer
 
-If you're interested in volunteering for the Spring 2025 semester:
+If you're interested in volunteering for the Spring 2026 semester:
 
 1. Reach out to your manager for awareness and to discuss how participation might impact your capacity.
-1. Add yourself to the [list of volunteers](https://gitlab.com/gitlab-com/Product/-/issues/13669#raised_back_of_hand-volunteers).
+1. Add yourself to the [list of volunteers](https://gitlab.com/gitlab-com/Product/-/issues/14421#raised_back_of_hand-volunteers).
 
 1. (Optional but highly encouraged!) [Brainstorm projects](#project-proposals) that would be a good fit for the students.
 
@@ -58,7 +58,7 @@ Each project proposal should include a summary with:
 - **A title:** A concise and catchy name for the project. This is one of the first things the students will see when choosing their project for the semester.
 - **Description:** A summary of the problem, including a problem statement and general background about the concepts that would make sense to beginner, non-GitLab users.
 
-You can propose project ideas for the Spring 2025 semester in the comments in our [volunteer recruitment issue](https://gitlab.com/gitlab-com/Product/-/issues/13669).
+You can propose project ideas for the Spring 2026 semester in the comments in our [volunteer recruitment issue](https://gitlab.com/gitlab-com/Product/-/issues/14421).
 
 ### Project ideas
 
@@ -102,7 +102,8 @@ The project lead for the Tufts University Capstone Course project is a rotating 
 | 2023 | Gina Doyle |
 | 2024 | Gina Doyle |
 | 2025 | Chad Lavimoniere |
-| 2026 | TBD |
+| 2026 | Chad Lavimoniere |
+| 2027 | TBD |
 
 {{% /details %}}
 

@@ -3,232 +3,531 @@ title: "GitLab BV (Netherlands) Benefits"
 description: "GitLab BV (Netherlands) benefits specific to Netherlands based team members."
 ---
 
-Can't find what you're looking for? Try the main [People Operations page](/handbook/people-group/).
+## We've Got You Covered
 
-## Specific to Netherlands based team members
+**Clear benefits, real support**
 
-### Answering Queries
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-| Team | How | For|
-|-----|-----|-----|
-| People Operations | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e2367f49474c069067429ee0026d43fa) | All general people related inquiries including time off policies, Bike to work/tax saver commuter scheme, Regeling internet thuis, and visa/sponsorship |
-| Non-US Payroll | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352) | All general payroll-related inquiries, 30% tax ruling inquiries  |
-| Absence Management | leaves@gitlab.com | Leave of absence or sick leave questions and requests |
+In addition to the local benefits listed below, all Netherlands team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
-## Vacation Money
+## Getting Support When You Need It
 
-Dutch team members get the customary month of vacation money (Vakantiegeld) in the month of May, as defined [by the government](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld).
-Note that Vakantiegeld is built into offers as well as our [Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/).
+Can't find what you're looking for? Visit the main [People Operations page](/handbook/people-group/).
 
-## Medical
+### Resources Available to You
+
+| Team | Contact | For |
+| :---- | :---- | :---- |
+| People Connect | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) | General Benefits Questions |
+| Absence Management | [leaves@gitlab.com](mailto:leaves@gitlab.com)  | Leave and Sick Time |
+| HR Savvy | [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu)  | Payroll and tax questions |
+| Non-US Payroll | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352) | All general payroll-related inquiries  |
+
+## Health & Wellbeing
 
 ### Medical Allowance
 
-Effective 2025-07-01, Full-Time Netherlands team members will be paid a gross monthly allowance of 150 Euros to subsidize healthcare costs.
+Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.
 
-Team Members will still need to purchase their own health insurance package (basisverzekering) with a health insurance company, as required by the Netherland's statutory healthcare system. If you do not have health insurance, you can be fined by the Sociale Verzekeringsbank.
+<details markdown="1"\>
 
-Team Members will automatically receive the allowance via payroll. No documentation is needed to receive the allowance. The allowance is subject to taxes, which payroll will withhold on a monthly basis.
+<summary>Eligibility Requirements</summary>
 
-The allowance will be prorated for New Hires that start in the middle of the month and terminations that are effective in the middle of the month. Team members on sick pay or unpaid parental leave will still receive the monthly allowance. Team members who are on other unpaid leaves will not receive the stipend during their leave.
+* Full-time employment status
+* Based in the Netherlands
 
-### Medical Collective Healthcare Policy
+</details>
 
-GitLab has partnered with [CZ](https://www.cz.nl/zorgverzekering/collectieve-zorgverzekering?015418634) to offer GitLab Team Members a collective healthcare policy in the Netherlands, effective 2023-10-01
-The collective policy offers discounted rates for team members towards their supplementary insurance policies.
+<details markdown="1"\>
 
-Instructions on enrolling on the policy, the policy number, and ID can be found on the [Netherlands CZ Collective Policy Enrollment Instructions](https://docs.google.com/document/d/1waw2rNECdmsinqqmtj4XNuL0zMQvFeyI17-0YBvKURM/edit).
-The policy number is also listed on the [CZ Insurance document](https://docs.google.com/document/d/1waw2rNECdmsinqqmtj4XNuL0zMQvFeyI17-0YBvKURM/edit).
+<summary>Coverage & Key Features</summary>
 
-Team Members can include their dependents on the collective agreement as well.
-Team members who join the plan will be able to pay CZ directly through their own bank account through invoice or direct debit. For more details on the policy please see the [GitLab CZ page](https://www.cz.nl/zorgverzekering/collectieve-zorgverzekering?015418634)
+* EUR 150 gross monthly payment via payroll
+* No documentation required
+* Continues during sick pay or unpaid parental leave
+* Prorated for mid-month starts/terminations
+* Subject to standard tax withholding
 
-Team Members can enroll in the plans during the enrollment period at the end of each year. Team members must cancel their old insurance before January 1 and take out new insurance before February 1, you will be insured with a retroactive effective from January 1. For more details on transferring insurance, please see the ["Changing Health Insurance"](https://www.government.nl/topics/health-insurance/standard-health-insurance/changing-your-health-insurance) page on the Government of the Netherlands website.
+</details>
 
-Team Members can contact CZ directly if they have any questions at 088 555 7777
+<details markdown="1"\>
 
-GitLab Team Members are not obligated to join CZ collective health policy. If they choose not to join the plan, they still must purchase their own health insurance package with another approved provider, as required by the Netherlands statutory healthcare system.
+<summary>Important Details</summary>
 
-### Occupational Safety and Health
+* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law
+* Not having health insurance can result in fines from the Sociale Verzekeringsbank
 
-Due to the [Working Conditions Act](https://www.arboned.nl/en/compliance-law/dutch-working-conditions-act), GitLab contracts an occupational safety and health service. The OSH-service can assist employees who are not able to work because of illness. The contact information for GitLab's designated Occupational Health Service provider is:
+</details>
 
-**Leuk Personeel, Dorresteinweg 72-08, 3763 LL, Soest, the Netherlands
+### CZ Collective Healthcare Policy
 
-Tel: +0355436137
+GitLab partners with [CZ](https://www.cz.nl/zorgverzekering/collectieve-zorgverzekering?015418634) to offer discounted supplementary insurance rates through our collective policy.
 
-## Computer Glasses Reimbursement
+<details markdown="1"\>
 
-Team Members experiencing eye problems due to work could be entitled to a reimbursement of corrective eye wear.
-The Team Member must be seen by an optician and must provide proof that lenses are specifically required for reading a display screen only and not required for general day to day use.
+<summary>Eligibility Requirements</summary>
 
-Team Members should send their documentation (prescription) from the optician to total-rewards@gitlab.com for approval. The Team Member can request to be reimbursed for the frame, lenses, and eye test for a maximum reimbursement of 250 Euros.
+* All GitLab Netherlands team members
+* Can include dependents
 
-Once Total Rewards approves, the team member should submit their reimbursement through [Navan](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/). For the Navan entry under "Expense Type" select "Other" and under "GL" select "Benefits Medical & Other".
+</details>
 
-## Pension
+<details markdown="1"\>
 
-State pension (AOW) is standard and will be paid out at retirement age. Starting January 1, 2021, GitLab will offer a private pension plan through [ASR](https://www.asr.nl/zakelijk/inkomen-en-pensioen/doenpensioen)(formerly Brand New Day) for all team members over the age of 21 employed via a GitLab BV Netherlands employment contract. The pension plan will be a Defined Contribution Agreement with a flat rate of 5.00% of the pension base. The GitLab team member will contribute 2%, with the employer (GitLab) contributing 3%. The pension base equals the pensionable salary less the state pension offset. For additional training, ASR has provided [video](https://drive.google.com/drive/folders/1qjCicb0JxnCmG5i4l3Hv5CEs5q8mOuXX?usp=sharing) explanations on how the pension plan works. The pension plan is managed by our Netherlands benefits partner and team members are automatically enrolled upon hire.
+<summary>Coverage & Key Features</summary>
 
-**Pension Plan Summary:**
+* Discounted rates on supplementary insurance
+* Direct payment to CZ via bank account
+* Annual enrollment period (end of year)
+* Not obligatory \- you can choose any approved provider
 
-- Pension: The Pension plan is designed for team members to build up an invested pension fund that they cash in to purchase a retirement
-pension and a partner's pension that pays benefits upon their death after their retirement via monthly contributions.
-- Death Benefits: If a team member dies while in service and before the retirement date, the partner and/or children will receive death benefits. This is a life-long partner's pension for the spouse and a temporary dependant's pension for their children which pays benefits on the death of the team member. For more information on this please review section 8 of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+</details>
 
-The beneficiary is also entitled to additional lifelong partner's pension that is bough by the invested pension capital upon death. See article 18of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+<details markdown="1"\>
 
-- Incapacity for Work: This is a waiver of premium for incapacity for work. If a team member becomes partially or fully incapacitated for
-work, this portion of the plan continues to pay part or all of the pension contributions for team members to keep building up their pension fund and remain covered for the elected benefits.
+<summary>How to Enroll/Access</summary>
 
-**Voluntary Pension Plan Summary:**
+* Review enrollment instructions in the [Netherlands CZ Collective Policy document](https://docs.google.com/document/d/1waw2rNECdmsinqqmtj4XNuL0zMQvFeyI17-0YBvKURM/edit)
+* Visit the [GitLab CZ page](https://www.cz.nl/zorgverzekering/collectieve-zorgverzekering?015418634)
+* Contact CZ directly at 088 555 7777 for questions
 
-- Extra Pension: Team members can make additional voluntary contributions to have extra funds to purchase a retirement pension and a partner's pension that pays benefits upon their death after retirement.
-- Extra Death Benefits: Team members with a partner have the option of insuring an extra partner's pension upon their death prior to the retirement date. The following [2024 doc](https://docs.google.com/document/d/1vHUp7koRsOMVZk87uMGIpU8QJ0NhRE7x/edit) outlines additional information on how the voluntary ANW-gap pension works.
+</details>
 
-**Individual value transfer:**
+<details markdown="1"\>
 
-A team member can have the pension value accrued at a former employer transferred to ASR. An individual value transfer must be requested from ASR within six months of joining the scheme. Once this is complete, the years of service at any former employers count towards Death Benefits.
+<summary>Important Dates</summary>
 
-**Investment Profile:**
+* Team members can enroll in the plans during the enrollment period at the end of each year
+* Team members must cancel their old insurance before January 1 and enroll in new insurance before February 1\. The coverage will be retroactive to January 1
+* For more details, review the [Changing Health Insurance](https://www.government.nl/topics/health-insurance/standard-health-insurance/changing-your-health-insurance) page on the Netherlands Government Website
 
-Team members choose their own investment profile: neutral, defensive or offensive or their own mix of equities and bonds, within the limits set by ASR. Furthermore, you can choose to put all the contributions in a savings fund.
+</details>
 
-## Accident Policy
+### Computer Glass Reimbursement
 
-Effective November 1, 2022, all team members in the Netherlands will be enrolled in GitLab's Group Accident Insurance Policy with Hienfeld.
+Team members experiencing eye problems from display screen work can receive up to EUR 250 reimbursement for corrective eyewear.
 
-This cover provides peace of mind in the event of an accident. All team members are automatically enrolled at no cost to you.  The insured benefit per person is 2x annual salary in case of death or permanent disability due to an accident (maximum annual salary 250,000 euro per person.) You can find the General Terms and Conditions in [English](https://drive.google.com/file/d/10zMEoicyznarbiT_sJbwdKoQOdJb2rNK/view?usp=sharing) & [Dutch](https://drive.google.com/file/d/11dIBfZoIEIavIBYg-gWu7iZUbSxrnPJd/view?usp=sharing).
+<details markdown="1"\>
 
-Because the insurance also pays out in case you pass away due to an accident, we urge you to inform your spouse about this benefit as well.
+<summary>Eligibility Requirements</summary>
 
-In the unfortunate event of an accident, please fill in the claim form and send it to total-rewards@gitlab.com as soon as possible. In case of death at least 36 hours before the funeral or cremation. The form is available both in [English](https://drive.google.com/file/d/1btOAO8HaIndD3rNyy2ZGM2v6pOqd5qet/view?usp=sharing) and [Dutch](https://drive.google.com/file/d/1TXDy9-OHgifVUtBht_vWoQ8Vdnr59pMe/view?usp=sharing)
+* Must have optician documentation showing lenses are specifically for display screen work
+* Not for general daily use prescriptions
 
-Intern Coverage is a flat coverage amount: 50,000 Euro upon accidental death and 50,000 Euro in case of permanent disability.
+</details>
 
-## Life Insurance
+<details markdown="1"\>
 
-GitLab offers Death Benefits via the Pension scheme:
+<summary>How to Access</summary>
 
-- Death Benefits: If a team member dies while in service and before the retirement date, the partner and/or children will receive death benefits. This is a life-long partner's pension for the spouse and a temporary dependant's pension for their children which pays benefits on the death of the team member. For more information on this please review section 8 of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+1. Get examined by an optician
+2. Send prescription to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) for approval
+3. Once approved, submit reimbursement through Navan
+4. Select "Other" under Expense Type and "Benefits Medical & Other" under GL
 
-The beneficiary is also entitled to an additional lifelong partner's pension that is bought by the invested pension capital upon death. See article 18 of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+</details>
 
-## 30% Tax Ruling
+### Occupational Health Support
 
-Eligible team members may apply for the 30% Tax Ruling. More information can be found on our [Visas](/handbook/people-group/visas/#30-ruling-in-the-netherlands) page. Kindly note, this can also be [expensed](/handbook/people-group/visas/#expensing).
+As required by the Working Conditions Act, GitLab provides occupational safety and health services to support team members unable to work due to illness.
 
-## Bike to Work/Tax Saver Commuter Scheme
+<details markdown="1"\>
 
-GitLab uses HR Savvy to assist with the administration of [the bike to work/tax saver commuter scheme](https://business.gov.nl/running-your-business/environmental-impact/making-your-business-sustainable/buy-or-lease-a-company-bicycle/).
+<summary>Contact Information</summary>
 
-Effective 2024-02-15, The Cycle to work plan's maximum purchase limit will increase to 2000 EUR for a bike. The team members can avail this benefit every 2 years. This duration will be calculated based on the start date of the previously availed bike scheme benefit.
+* Leuk Personeel
+* Dorresteinweg 72-08, 3763 LL, Soest, the Netherlands
+* Tel: \+0355436137
 
-*Bike Applications:*
+</details>
 
-1. Send an email to HR Savvy (`payroll@savvy-group.eu`) to request participation in the scheme. In the email, mention the bike of your choice and accessories (if required).
-1. HR Savvy will stage an addendum to the employment contract. Once signed by GitLab and the team member, HR Savvy will send a copy to Payroll and Total Rewards.
-1. HR Savvy will purchase the bike on behalf of GitLab and send the invoice to Payroll.
-1. Payroll will reduce the team member's gross salary by the cost of the bike as per the addendum.
+## Financial Security
 
-If a team member would want to purchase a bike more expensive than the 2000 EUR maximum the process is as follows:
+### Vacation Money (Vakantiegeld)
 
-- HR Savvy will invoice the seller for the entirety of the bike.
-- The difference between the cost of the bike and 2000 EUR will be deducted from the team member's net salary.
-- This means the team member will only have a tax benefit over the first 2000 euro.
+Netherlands team members receive the customary vacation money payment each May, as defined by the government.
 
-## Regeling Internet
+<details markdown="1"\>
 
-See the relevant information in our [Global Travel and Expense Policy - Internet section](/handbook/finance/expenses/#internet).
+<summary>Key Features</summary>
 
-## GitLab B.V. Netherlands Leave Policy
+* Paid annually in May
+* Amount determined by [government regulations](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld)
+* Built into your offer and reflected in the [Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/)
 
-- Statutory Sick Leave
-  - Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). Team members will receive 100% of their salary for the first 25 days of illness.
-  - GitLab complies with [Dutch local Laws](https://business.gov.nl/regulation/reporting-employee-illness-recovery/) regarding sick leave. Local laws override any leave policy we have in the benefit of the team members.
-  - Team members must select `Out Sick` in Workday to ensure that all sick time is properly tracked. For complete reporting procedures, please review [the sick time procedure for The Netherlands here](/handbook/people-group/time-off-and-absence/time-off-types/).
-- Statutory Vacation Leave
-  - Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.
+* Statutory Sick Leave
+  * Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). Team members will receive 100% of their salary for the first 25 days of illness.
+  * GitLab complies with [Dutch local Laws](https://business.gov.nl/regulation/reporting-employee-illness-recovery/) regarding sick leave. Local laws override any leave policy we have in the benefit of the team members.
+  * Team members must select `Out Sick` in Workday to ensure that all sick time is properly tracked. For complete reporting procedures, please review [the sick time procedure for The Netherlands here](/handbook/people-group/time-off-and-absence/time-off-types/).
+* Statutory Vacation Leave
+  * Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.
 
-We ask that team members submit any queries related to leave of absence or sick leave to the Absence Management team at leaves@gitlab.com. The Absence Management Team will consult with HR Savvy to ensure that the statute is met.
+### Retirement Plan
 
-## Work and Care Act *(Wet arbeid en zorg)*
+Starting January 1, 2021, all team members over 21 receive a private pension plan through [ASR](https://www.asr.nl/zakelijk/pensioen/doenpensioen) (formerly Brand New Day) to supplement the standard state pension (AOW).
 
-Team members are eligible for leaves as included in the Work and Care Act. Please find an overview below.
+<details markdown="1"\>
 
-### Statutory Maternity leave Policy
+<summary>Eligibility Requirements</summary>
 
-- The team member is entitled to a maximum six weeks' leave prior to the estimated date of childbirth and for ten weeks after that date; therefore totaling sixteen weeks.
-- The team member can reduce the leave period prior to the estimated date of childbirth to at least four weeks. In that case, the number of days not taken prior to the estimated date of childbirth is added to the leave period following the estimated date of childbirth.
-- In the event of incapacity for work from six weeks prior to the estimated date of childbirth, the sixteen-week period for pregnancy and childbirth leave commences at that time, regardless of which agreements have been made.
-- Besides this, you're also entitled to continuous wage during your leave which will still be paid out by GitLab. However, the [UWV](https://www.uwv.nl/en/about-uwv/executive-board) offers GitLab a WAZO (Work and Care Act) settlement which is designed to cover your salary while on leave. The UWV ensures expert and efficient implementation of team member insurance and the WAZO settlement is one of these insurances. This maternity benefit (WAZO) lasts at least 16 weeks and covers 100% of the [daily wage](https://www.uwv.nl/nl/zwangerschapsverlof-bevallingsverlof/zwangerschapsverlof-bevallingsverlof-berekenen) (GitLab will top this up to 100% of your normal base salary). In order for GitLab to receive this settlement HR Savvy will inform the UWV about your pregnancy via an application form. To apply, please inform the Absence Management Team (leaves@gitlab.com) when you'd wish for your maternity leave to start. The exact start date is up to you to decide. Please note that your leave can start 6 weeks prior to, but no later than, 4 weeks before your due date. HR Savvy will then work with GitLab directly to apply and keep leaves@domain.com in cc.
-- If the team member is eligible for GitLab parental leave, the statutory leave will run concurrently with GitLab parental leave.
-- Please do not communicate with HR Savvy directly, we ask that team members submit any queries related to leave to our Absence Management team by emailing leaves@gitlab.com.
+* Must be over 21 years old
+* Employed via GitLab BV Netherlands contract
+* Automatic enrollment upon hire
 
-### Statutory Paternity/Partner Leave Policy
+</details>
 
-- After your partner has given birth, you are entitled to up to five days of paid parental leave.
-- Within 6 months of the birth you are also entitled to 5 weeks of additional paid leave (["Aanvullend geboorteverlof"](https://www.rijksoverheid.nl/onderwerpen/geboorteverlof-en-partnerverlof/geboorteverlof-voor-partners)) at a maximum of [70% of the maximum day wage](https://www.uwv.nl/nl/premies-bedragen/maximum-dagloon). If you have a compensation that is higher than the maximum day wage you will receive the 70% of the maximum day wage as set by the UWV.
-- Please also refer to [the company policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits.
+<details markdown="1"\>
 
-### Adoption and Foster Leave
+<summary>Key Features</summary>
 
-Team members who have adopted or taken in a foster child are entitled to 6 weeks of leave and [adoption or foster care allowance](https://www.uwv.nl/nl/adoptie-pleegzorg/voorwaarden-adoptie-pleegzorguitkering#hoe-hoog-is-mijn-adoptie-of-pleegzorguitkering).
+* Defined Contribution Agreement with 5% flat rate of pension base
+* You contribute 2%, GitLab contributes 3%
+* Build invested pension fund for retirement income
+* Death benefits for partner and children during service
+* Incapacity coverage continues contributions if you're unable to work
+* Option for voluntary additional contributions
+* Choice of investment profiles: neutral, defensive, offensive, or custom mix
 
-- This leave runs concurrently with GitLab Parental Leave. GitLab will supplement adoption or foster care allowance for [eligible team members](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) so that they receive 100% of their pay for the first 16 weeks of leave.
-- Team members must notify the Absence Management team at `leaves@gitlab.com` of their intent to take adoption or foster leave at least three weeks in advance, and must designate this time off as `Parental Leave` in Workday to ensure that statutory entitlements are properly tracked.
+</details>
 
-#### Effective 2022-08-02
+<details markdown="1"\>
 
-Adoptive and foster parents of children under 8 years old will be eligible for up to [9 weeks of partial payment through the UWV](https://www.rijksoverheid.nl/onderwerpen/ouderschapsverlof/invoering-van-2-maanden-betaald-ouderschapsverlof).  Parents are eligible for paid leave within the child's first year after the date of adoption or placement.
+<summary>How to Enroll/Access</summary>
 
-*Eligibility:*  Parents must be working (be employed) at the time and not yet have taken the full right of parental leave (26 times the weekly work hours).
+* Automatically enrolled through our Netherlands benefits partner
+* Contact ASR for questions or changes
+* Access training videos in the [ASR resource folder](https://drive.google.com/drive/folders/1qjCicb0JxnCmG5i4l3Hv5CEs5q8mOuXX?usp=sharing)
 
-- Employees working for GitLab that have a child under the age of 1 at the start of this new law, will also be eligible for this benefit.
+</details>
 
-*Pay Calculations:* The UWV will pay 70% of the daily wage (up to 70% of the maximum daily wage).  GitLab will to apply for the benefit with the UWV.  (More information to come)
+<details markdown="1"\>
 
-### Statutory Parental Leave
+<summary>Important Details</summary>
 
-- Team members who have a child 8 years old or younger and are qualified for parental leave, are entitled to take [unpaid parental leave](https://www.rijksoverheid.nl/onderwerpen/ouderschapsverlof/vraag-en-antwoord/recht-op-ouderschapsverlof). The amount of leave may not exceed 26 times the number of hours the team member works in one week.
+* Team members can transfer pension value from former employer within 6 months
+* Review the [Pension Scheme document](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing) for complete details
+* Learn about voluntary contributions in the [2024 ANW-gap pension guide](https://docs.google.com/document/d/1vHUp7koRsOMVZk87uMGIpU8QJ0NhRE7x/edit)
 
-#### Effective 2022-08-02
+</details>
 
-Parents will be eligible for up to [9 weeks of partial payment through the UWV](https://www.rijksoverheid.nl/onderwerpen/ouderschapsverlof/invoering-van-2-maanden-betaald-ouderschapsverlof).  Parents are eligible for paid leave within the child's first year after birth.*
+## Family & Life Transitions
 
-*Eligibility:*  Parents must be working (be employed) at the time and not yet have taken the full right of parental leave (26 times the weekly work hours).
+### Group Accident Insurance
 
-- Employees working for GitLab that have a child under the age of 1 at the start of this new law, will also be eligible for this benefit.
+All Netherlands team members receive automatic accident insurance coverage at no cost, providing financial protection for you and your family.
 
-*Pay Calculations:* The UWV will pay 70% of the daily wage (up to 70% of the maximum daily wage).  GitLab will to apply for the benefit with the UWV.  (More information to come)
+<details markdown="1"\>
 
-### Other Leave Types
+<summary>Coverage & Key Features</summary>
 
-- Short-term Care Leave
-  - Short-term care leave is available to team members who must provide essential care to a person who is ill or otherwise in real need. Please find the definition of 'person' as it pertains to this policy below. In order to be eligible, the team member must be the only person who can look after the person in need during that period of time.
-  - 'Person' means the following individuals: the team member's (grand)children, the team member's foster children living at his or her home, the spouse, registered partner or person with who the team member cohabits unmarried, a child living at home with the spouse, registered partner or person with who the team member cohabits unmarried, the team member's (grand)parents or brother/sister, others with who the team member has a social relationship (e.g. boyfriend, girlfriend, good neighbour) and persons who are part of the team member's household but are not a parent, child or partner (and not roommates with who there is a commercial or employment relationship).
-  - Team members are entitled to a maximum of twice the number of their normal weekly hours agreed upon in their employment contract, per 12-month period. For example, if a team member's contract states that they have a 40-hour work week, then that team member may take 80 hours of short-term care leave in one 12-month period.
-  - Team members are entitled to 70% of their salary to be paid by the employer. This leave runs concurrently with GitLab PTO. GitLab team members will receive 100% of their pay for the first 25 days of short-term care leave.
-  - Team members must notify their manager and the Absence Management team at `leaves@gitlab.com` of their intent to take short-term care leave as soon as possible.
-- Long-term Care Leave
-  - Team members are entitled to long-term care in the event that their child, partner, or parent has a serious, life-threatening illness or in the event they have to provide necessary care to these persons due to illness or being in need of help. For all persons that fall under the scope of long-term care leave, GitLab refers to the definition of 'person' as included in the short-term care leave section above.
-  - Team members are entitled to a maximum of 6 times the number of their normal weekly hours agreed upon in their employment contract, per 12-month period of time. For example, if a team member's contract states that they have a 40-hour work week, then that team member may take 240 hours of long-term care leave in one 12-month period.
-  - There is no entitlement to pay during long-term care leave; however, this leave runs concurrently with GitLab PTO, so team members will receive 100% of their pay for the first 25 days of leave.
-  - Team members should notify their manager and the Absence Management team at `leaves@gitlab.com` of their intention to take long-term care leave as soon as possible.
+* 2x annual salary for death or permanent disability due to accident  
+* Maximum annual salary coverage: EUR 250,000  
+* Flat EUR 50,000 coverage for interns  
+* No enrollment required \- automatic coverage
 
-### Applying for Leave in the Netherlands
+</details>
 
-HR Savvy will assist GitLab in applying for maternity leave covered by social security. In this application GitLab can decide whether the benefit is paid to the team member directly, or the employer continues paying the salary and receives the benefit. The last option is done in most of the cases. Please do not communicate with HR Savvy directly, we ask that team members submit any queries related to leave to our Absence Management team by email at leaves@gitlab.com.
+<details markdown="1"\>
 
-### Administration for Group Accident Policy
+<summary>How to File a Claim</summary>
 
-The Group Accident Policy is based on calculation in arrears. At the end of the insurance year, Hienfeld will send by post (in dutch) a letter with information requesting details to perform the premium payment in arrears. Once this letter is received, Total Rewards will send the letter to our HR Savvy contact, agnes@savvy-group.eu. HR Savvy will use the payroll data to share the updated Employee details with Heinfeld to calculate the final premium of previous years and a supplementary premium is invoiced.
+* Complete claim form ([English](https://drive.google.com/file/d/1btOAO8HaIndD3rNyy2ZGM2v6pOqd5qet/view?usp=sharing) or [Dutch](https://drive.google.com/file/d/1TXDy9-OHgifVUtBht_vWoQ8Vdnr59pMe/view?usp=sharing))  
+* Send to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) immediately  
+* For death claims: submit at least 36 hours before funeral/cremation
 
-On the invoice, a bank account number will be provided to pay the annual premium. Total Rewards will send the invoice to Accounts Payable for payment.
+</details>
 
-### Administration for Medical Allowance
+<details markdown="1"\>
 
-All Full-Time team members and New Hires will automatically receive a medical allowance that will be taxed.
-Payroll will add the allowance to New Hires' pay.
-Payroll will continue to pay out the allowance during sick pay or unpaid parental leave
-Payroll will cease payment of the allowance when team members are on other unpaid leave
+<summary>Important Details</summary>
+
+* Review policy terms ([English](https://drive.google.com/file/d/10zMEoicyznarbiT_sJbwdKoQOdJb2rNK/view?usp=sharing) or [Dutch](https://drive.google.com/file/d/11dIBfZoIEIavIBYg-gWu7iZUbSxrnPJd/view?usp=sharing))  
+* Inform your spouse about this benefit
+
+</details>
+
+### Life Insurance Through Pension
+
+Death benefits are included in your pension scheme to protect your loved ones.
+
+<details markdown="1"\>
+
+<summary>Coverage & Key Features</summary>
+
+* Lifelong partner's pension for spouse \- see section 8 of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+* Temporary dependent's pension for children
+* The beneficiary is also entitled to an additional partner's pension that is bought by the invested pension capital upon death \- see section 18 of the [Pension Scheme](https://drive.google.com/file/d/1FaC8sHe-r_PHz4xrXbNYlH2zCHAU972h/view?usp=sharing)
+
+</details>
+
+## Additional Benefits and Programs
+
+### 30% Tax Ruling
+
+Eligible team members may apply for tax advantages under the 30% ruling.
+
+<details markdown="1"\>
+
+<summary>How to Access</summary> 
+
+* Review eligibility on our [Visas page](/handbook/people-group/visas/#30-ruling-in-the-netherlands)
+* [Expense reimbursement available](/handbook/people-group/visas/#expensing)
+* Contact: [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu) (copy [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com))
+
+</details>
+
+### Bike to Work Scheme
+
+Tax-advantaged bicycle purchase program to support sustainable commuting.
+
+<details markdown="1"\>
+
+<summary>Key Features</summary> 
+
+* Up to EUR 2,000 for bike purchase
+* Available every 2 years
+* Tax benefit on purchase
+* Can include accessories
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Access</summary> 
+
+1. Email [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu) with bike choice
+2. HR Savvy prepares contract addendum
+3. Cost deducted from gross salary for tax benefit
+
+</details>
+
+<details markdown="1"\>
+
+<summary>Important Details</summary> 
+
+* For bikes over EUR 2,000, difference deducted from net salary
+* Tax benefit only applies to first EUR 2,000
+
+</details>
+
+### Internet Support
+
+Support for your home internet costs as part of our remote work setup.
+
+<details markdown="1"\>
+
+<summary>How to Access</summary> 
+
+* See [Global Travel and Expense Policy \- Internet section](/handbook/finance/expenses/#internet)
+
+</details>
+
+## Growing Families Leaves
+
+### Statutory Maternity Leave
+
+16 weeks of fully paid leave to welcome your new child, with flexibility in how you use it.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* Up to 6 weeks before estimated birth date
+* 10 weeks after birth
+* Can reduce pre-birth leave to minimum 4 weeks and add unused days after birth
+* 100% salary continuation (GitLab tops up [UWV benefit](https://www.uwv.nl/en/about-uwv/executive-board))
+* The statutory leave will run concurrently with [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Access</summary>
+
+* Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with your desired start date
+* Can start 6 weeks before, but no later than 4 weeks before due date
+* HR Savvy handles UWV application on your behalf
+* The benefit is always directly paid to Gitlab so that there is once source of pay”
+
+</details>
+
+<details markdown="1"\>
+
+<summary>Important Details</summary>
+
+* If unable to work from 6 weeks before due date, leave automatically begins
+* Runs concurrently with GitLab parental leave if eligible
+
+</details>
+
+### Statutory Partner/Paternity Leave
+
+Time to bond with your new child and support your partner.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* 5 days paid leave immediately after birth
+* Additional 5 weeks paid leave within 6 months (at 70% of maximum day wage)
+* Review [company policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) as when more beneficial they supersede the statutory leave benefits
+
+</details>
+
+### Adoption and Foster Care Leave
+
+6 weeks of leave with adoption/foster care allowance for welcoming a child into your family.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* GitLab supplements allowance to ensure 100% pay for first 16 weeks
+* Additional 9 weeks partial payment available for children under 8 (effective 2022-08-02)
+* Must be within child's first year after adoption/placement
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Access</summary>
+
+* Notify [leaves@gitlab.com](mailto:leaves@gitlab.com) at least 3 weeks in advance 
+* Designate as "Parental Leave" in Workday
+
+</details>
+
+### Parental Leave Options
+
+Extended unpaid leave available for parents of children 8 years or younger.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* Up to 26 times your weekly work hours
+* Partial payment (70% of daily wage) for up to 9 weeks within child's first year
+* Must be used before the child turns 8 years old
+* The parental leave entitlement is per child
+* GitLab applies for UWV benefit on your behalf
+
+</details>
+
+### Short-Term Care Leave
+
+Time off when family members or others close to you need essential care.
+
+<details markdown="1"\>
+
+<summary>Eligibility</summary>
+
+* Must be only person available to provide care
+* Covers: children, foster children, spouse/partner, parents, grandparents, siblings, others with social relationship
+
+</details>
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* Up to 2x your weekly hours per year (e.g., 80 hours for full-time)
+* 100% pay for first 25 days (then 70% statutory rate)
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Access</summary>
+
+* Notify manager and [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible
+
+</details>
+
+### Long-Term Care Leave
+
+Extended leave for serious, life-threatening illness of child, partner, or parent.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* Up to 6x your weekly hours per year (e.g., 240 hours for full-time)
+* Unpaid, but runs concurrently with PTO (100% pay for first 25 days)
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Access</summary>
+
+* Notify manager and [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible
+
+</details>
+
+## Time Off Policies
+
+### Sick Leave Support
+
+Comprehensive coverage when you're unable to work due to illness.
+
+<details markdown="1"\>
+
+<summary\>Leave Entitlement</summary> 
+
+* 100% salary for first 25 days
+* 70% salary continuation for up to 104 weeks total
+* GitLab complies with [Dutch local laws](https://business.gov.nl/regulation/reporting-employee-illness-recovery/) regarding sick leave. Local laws override any leave policy we have in the benefit of the team members
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Report</summary> 
+
+* Select "Out Sick" in Workday
+
+Employees of GitLab B.V. have further rights and responsibilities regarding sick time based on Dutch law, as written into their employment [contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/):
+
+* Team members must notify their manager of any sick leave needed.
+* Team members must then enter the sick time via Workday as aligned above.
+* If the sick leave extends 8 days it should be reported to the Absence Management team via leaves@gitlab.com by the Manager and team member (if able).
+* If team members are reporting multiple instances of sick leave in a 28 day timeframe, if this happens, it will be considered the same sickness. Please reach out to the Absence Management team.
+* Once the Absence Management team has been notified of the sick time they will inform HRSavvy.
+* HRSavvy will be registering the sick time in their HR portal from the first day of absence (retrospectively).
+* GitLab has engaged with an occupational health and safety centre, called Leuk Personeel, to assist employees of GitLab B.V. who may need support while being on long-term sick leave.
+* If the team members is on long-term sick leave (8 days of more), the Absence Management team will instruct HRSavvy to register the team member at the occupational health and safety service, depending on the situation and agreement with the team member.
+* Team members are expected to be available and follow the applicable Act (Gatekeeper Act) and internal policy. 
+
+</details>
+
+### Vacation Time
+
+Guaranteed time to rest and recharge throughout the year.
+
+<details markdown="1"\>
+
+<summary>Leave Entitlement</summary>
+
+* Minimum 20 vacation days annually as per the [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/)  
+* Accrue at 1.67 days/month from start date
+* Unused days carry over to the next calendar year but expire July 1st
+* Pro-rated for partial years
+
+</details>
+
+<details markdown="1"\>
+
+<summary>How to Track</summary>
+
+Designate all vacation as "Paid Time Off" in Workday
+
+</details>
+
+## Questions?
+
+For any questions about your benefits, reach out to our support teams:
+
+* Benefits: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
+* Leave of absence: [leaves@gitlab.com](mailto:leaves@gitlab.com)
+* Payroll and administrative questions: [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu)

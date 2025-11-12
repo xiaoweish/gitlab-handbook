@@ -19,12 +19,24 @@ Attending the weekly Field Enablement Spotlight session is mandatory, with two o
 
 To see what training is coming soon, view the [Field Enablement Spotlight issue list](https://gitlab.com/groups/gitlab-com/sales-team/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=sales%20enablement%20sessions).
 
-**Summer 2025 Lineup**
+**Winter 2025 Lineup**
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Oct 23 |  *No session during the last two weeks of the quarter*   |    |
-| Oct 30 |  *No session during the last two weeks of the quarter*   |    |
+| Nov 6  |  WW Field Sales Meeting   |    |
+| Nov 13  |  **No Session**   |    |
+| Nov 17/18 |  DAP Monetization Enablement: Understanding Usage-Based Pricing   |  Product Marketing  |
+| Nov 20  |  DAP Monetization Enablement: Putting Usage Pricing into Practice  |  Product Marketing  |
+| Nov 27  |  **No Session**   |    |
+| Dec 4 |   GitLab 18.6 Release  |  Product Marketing   |
+| Dec 11 |  (Available)   |    |
+| Dec 18/19 |  GitLab 18.7 Release   |  Product Marketing   |
+| Dec 25  |  **No Session**    |    |
+| Jan 1 |   **No Session**   |    |
+| Jan 8 |  (Available)   |    |
+| Jan 19/20 |  GitLab 18.8 Release   |    |
+| Jan 22 |  *No session during the last two weeks of the quarter*   |    |
+| Jan 29 |  *No session during the last two weeks of the quarter*   |    |
 
 ## Past Sessions
 

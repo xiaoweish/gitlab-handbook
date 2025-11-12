@@ -93,6 +93,10 @@ The monthly milestone planning issue is triggered to be created the week before 
 
 During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
 
+## Decision-making process
+
+See [Decision-making process](/handbook/engineering/devops/dev/create/decision-making-process) for details on the workflows the teams in Create follow to ensure a clear and dependable process for decision-making.
+
 ## Templates
 
 We use templates in order to make our processes more transparent and efficient.  Documenting practices once and reusing them often provides guidance and support throughout the stage.

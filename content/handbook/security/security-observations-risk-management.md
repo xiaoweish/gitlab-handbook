@@ -96,6 +96,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Department**|`Department:[department-name]`| To identify department that owns the risk |
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
+| **Risk Treatment** | `risk-treatment::remediate`, `risk-treatment::accept` | Indicates whether risk will be remediated or formally accepted |
 | **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting |
 | **Finding Coordinator** | `FindingCoordinator:@team member` | To identify the coordinator responsible for monitoring the finding through the USRM process |
 
@@ -107,6 +108,19 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
 | **Product Group** | `group::authorization` | For action owning group |
+
+#### Issue Status & Alert Labels
+
+These labels are applied either automatically by triage bot or manually by the Finding Coordinator to track issues requiring attention:
+
+| Label | When Applied | Applied By | When to Remove |
+|-------|--------------|------------|----------------|
+| `stale` | No updates for 30 days | Triage Bot (automatic) | When issue is updated with progress |
+| `overdue` | Issue is past its due date | Triage Bot (automatic) | When due date is extended or work completed |
+| `Blocked` | Progress cannot continue due to external dependencies, resource constraints, or technical obstacles beyond team's control | Finding Coordinator (manual) | When blockers are removed |
+| `Missing_Labels` | Required labels are missing from the issue | Triage Bot (automatic) | When all required labels are applied |
+| `Missing_Assignee` | Issue has no assignee after 48 hours of creation | Triage Bot (automatic) | When assignee is added |
+| `missing_duedate` | Issue older than 7 days without a due date | Triage Bot (automatic) | When due date is set |
 
 ### Risk Rating
 
@@ -324,8 +338,9 @@ This runbook provides instructions for Finding Coordinators to manage finding is
 
    - `stale` label (no updates for 30 days)
    - `overdue` label (past due date)
-   - `needs-assignee` label
-   - `missing-label` label
+   - `Missing_Assignee` label
+   - `missing_duedate` label
+   - `Missing_Labels` label
 5. Address triage bot alerts promptly with assignees
 6. Update STORM Risk issue with progress as needed
 

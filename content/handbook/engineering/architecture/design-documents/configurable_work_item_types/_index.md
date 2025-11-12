@@ -55,6 +55,9 @@ erDiagram
 
 When a user customizes a system-defined type, we create a new `work_item_custom_types` record and store the system-defined ID in the `converted_from_system_defined_identifier` column. [Similar to custom statuses](../work_items_custom_status/#converting-system-defined-lifecycles-and-statuses-to-custom-ones), this allows us to make the customization take effect immediately on all existing work items.
 
+This conversion is abstracted from the user and we continue to return Global IDs in the format: `gid://gitlab/WorkItems::Type/<system defined identifier>` to avoid breaking customer automations. Our APIs
+also accept Global IDs in this format when passing in system defined types that have been customized.
+
 When fetching a work item's type and hierarchy restrictions, we will need to take these conversions into account. The same applies when filtering lists by work item type.
 
 When listing the available types for a namespace or project, we also need to take these into account. We need to fetch all the system-defined and custom types, and then exclude system-defined
@@ -66,6 +69,7 @@ When `ticket` is customized, Service Desk will create work items based on the cu
 ### Creating a new work item type
 
 A new custom work item type is represented by a `work_item_custom_types` record with a null `converted_from_system_defined_identifier` value.
+Global IDs for these custom types are in the format: `gid://gitlab/WorkItems::Custom::Type/<id>`.
 
 For the initial iterations, new types behave like the system-defined `issue` type. They will only be allowed at the project-level and their widgets and hierarchy restrictions will be the same with the `issue` type.
 
@@ -88,6 +92,7 @@ This means we will need two columns (`type_identifier`, `custom_type_id`) to sto
 
 2. System-defined types will be stored [in-memory as `ActiveRecord::FixedItemsModel` objects](https://gitlab.com/gitlab-org/gitlab/-/issues/519894) to avoid cluster-wide tables and unblock Cells and sharding work.
 3. Special features like Service Desk and incident management will be [mapped 1:1 to a system defined type](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2857326975).
+4. To avoid breaking changes, we will [keep the existing Global ID format for system-defined types](https://gitlab.com/gitlab-org/gitlab/-/issues/579238). The same format is also retained even when the system-defined type is customized.
 
 ## Team
 
