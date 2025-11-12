@@ -295,7 +295,14 @@ In addition to all of the restrictions in the Soft PCL, Hard PCLs include code d
 
 In case of an active S1/S2 incident, the EOC should interact with the Incident Manager On Call prior to making any decision. It is at EOC and Incident Manager On Call discretion to make a decision on whether a change should be approved and executed. If the change is approved, Incident Manager On Call should inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
 
-During some multi-day PCL periods it will be preferred to exempt specific changes from the PCL.  Each of these must have an associated issue providing clear justification for the exemption and have the approval of the Sr. Director of Infrastructure Platforms or their designee.
+#### Exceptions
+
+If you need something deployed during a PCL:
+
+1. Create an issue in the [Production issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new) that includes clear justification for why this change should be exempt.
+2. Reference your work and project in this issue, and link the new issue to the relevant PCL issue. Include the estimated nARR impact.
+3. Ensure that the new issue has approval from the VP Infrastructure Platforms (or their delegate) documented in a comment.
+4. Coordinate with the EOC and release managers to have this change shipped. 
 
 ### Declaring a PCL
 

@@ -35,7 +35,7 @@ The Localization team uses the following scope labels to categorize documentatio
 
 Board: https://gitlab.com/groups/gitlab-com/localization/-/boards/9140637
 
-Displays all issues with ~"L10n::engineering" label assigned to current [Localization engineering iterations](https://gitlab.com/groups/gitlab-com/localization/-/cadences/)  
+Displays all issues with ~"L10n::engineering" label assigned to current [Localization engineering iterations](https://gitlab.com/groups/gitlab-com/localization/-/cadences/)
 
 #### Docs Engineering (Stream) Boards #7828627
 
@@ -54,8 +54,8 @@ Translated content for https://docs.gitlab.com is pulled from separate `/doc-loc
 
 * [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/)
 * [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/)
-* [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)  
-* Runner  
+* [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)
+* [Runner] (https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/docs-locale)
 * [Charts](https://gitlab.com/gitlab-org/charts/gitlab/-/tree/master/doc-locale/)
 
 ### Translation environments
@@ -77,17 +77,17 @@ Our [production fork](https://gitlab.com/gitlab-com/localization/tech-docs-forke
 
 `main-development` – Our i18n feature development environment that:
 
-* Builds localized documentation routes  
-* Enables review apps using translations from production forks' `main-translation` branches  
+* Builds localized documentation routes
+* Enables review apps using translations from production forks' `main-translation` branches
 * Allows the team to review translations before upstream deployment
 
 The setup is documented in this merge request: [https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs/-/merge_requests/31](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs/-/merge_requests/31)
 
 The review app provides a comprehensive testing environment that:
 
-* Consolidates translated content from all five documentation repositories (GitLab, Operator, Omnibus, Runner, Charts)  
-* Maintains production-identical build pipelines  
-* Leverages Hugo's built-in i18n features  
+* Consolidates translated content from all five documentation repositories (GitLab, Operator, Omnibus, Runner, Charts)
+* Maintains production-identical build pipelines
+* Leverages Hugo's built-in i18n features
 * Enables pre-production review of internationalized documentation and feature development
 
 **Note**: The preview doesn't automatically sync with `main-translation` fork updates. To incorporate the latest translation changes, manually trigger a new pipeline.
@@ -96,7 +96,7 @@ The review app provides a comprehensive testing environment that:
 
 The i18n features are now deployed to production. To toggle the translated site:
 
-1. Edit `config/_default/hugo.yaml`  
+1. Edit `config/_default/hugo.yaml`
 2. Change the language setting:
 
 ```yaml
@@ -149,14 +149,14 @@ We use the following scoped labels to track Argo engineering work performed by S
 
 Argo serves as GitLab's centralized localization technology and management infrastructure, encompassing:
 
-* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic via integrations
+* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic through integrations
 * **Translation Management System integrations**: automated connections between GitLab systems and commercial TMS platforms (Phrase, TranslationOS, Contentful, etc.)
-* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystenm for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
+* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystem for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
 * **[Argo-GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) aka [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/)**: direct integrations with GitLab projects, merge request workflows, and CI/CD pipelines
 
 ### Argo engineering board
 
-The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) board displays all issues with `Argo-Engineering` labels and provides visibility into:
+The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) displays all issues with `Argo-Engineering` labels and provides visibility into:
 
 * Current development work in progress by Spartan Software
 * Completed enhancements ready for deployment by using relevant [milestones](https://gitlab.com/groups/gitlab-com/localization/-/milestones)

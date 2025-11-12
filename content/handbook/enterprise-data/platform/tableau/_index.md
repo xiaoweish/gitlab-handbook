@@ -669,7 +669,7 @@ GitLab team members who realize the full potential of analytical insights can do
 
 ### Training Resources
 
-- [GitLab Tableau Explorer Training](https://drive.google.com/file/d/1Zkk8_xz4CeH7tSHVW4KlMWHzFYN3VZlK/view?usp=drive_link): This video training covers the Gitlab Environment and how to update Tableau dashboards and even publish your own. This video access does require you to be a GitLab team member for access.  
+- [GitLab Tableau Explorer Training](https://drive.google.com/file/d/1Zkk8_xz4CeH7tSHVW4KlMWHzFYN3VZlK/view?usp=drive_link): This video training covers the GitLab Environment and how to update Tableau dashboards and even publish your own. This video access does require you to be a GitLab team member for access.  
 - [Free Tableau Training](https://www.tableau.com/learn/training)
 - [Tableau eLearning - Training Portal](https://elearning.tableau.com/): eLearning from Tableau is available for users with the Creator or Explorer license type
   - Tableau eLearning access steps

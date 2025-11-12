@@ -34,7 +34,7 @@ Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?
 | Oct 8 2025 | 12:00p ET | 12:20p ET | Operational Excellence: Intro to GitLab Legal | Legal Team |
 | Oct 9, 2025 | 10:00a ET | 10:50a ET | Solution Focus: Intro to Competition | Product Marketing |
 | Oct 9, 2025 | 12:00p ET | 12:50p ET | Customer Focus: Customer Success Overview | Customer Success Team |
-| Oct 13, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to Gitlab Field Security | Field Security Team|
+| Oct 13, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to GitLab Field Security | Field Security Team|
 | Oct 13, 2025 | 11:00a ET | 11:50a ET | Solution Focus: Intro to GitLab Pitch & Market Overview | Product Marketing |
 | Oct 14, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | RevOps Team |
 | Oct 14, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
@@ -50,7 +50,7 @@ Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?
 
 | DATE | START TIME | END TIME | ACTIVITY | SME ASSIGNED |
 |------|------------|----------|----------|--------------|
-| Nov 10, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to Gitlab Field Security | Field Security |
+| Nov 10, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to GitLab Field Security | Field Security |
 | Nov 11, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | Deal Desk Team |
 | Nov 11, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
 | Nov 12, 2025 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystems Team |
@@ -77,7 +77,7 @@ Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?
 | Dec 3, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Value Drivers / Cards | Field Enablement |
 | Dec 4, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Discover Questions | Field Enablement |
 | Dec 5, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Differentiators | Field Enablement |
-| Dec 8, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to Gitlab Field Security | Field Security |
+| Dec 8, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to GitLab Field Security | Field Security |
 | Dec 9, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | Deal Desk Team |
 | Dec 9, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
 | Dec 10, 2025 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystems Team |

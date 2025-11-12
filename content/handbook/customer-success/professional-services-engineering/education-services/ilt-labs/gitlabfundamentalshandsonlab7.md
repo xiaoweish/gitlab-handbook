@@ -1,5 +1,5 @@
 ---
-title: "GitLab Fundamentals - Hands-On Lab: Analytics"
+title: "GitLab Fundamentals - Hands-On Lab: Handling Analytics"
 description: "This Hands-On Guide walks you through the process of handling analytics in GitLab."
 ---
 

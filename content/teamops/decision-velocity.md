@@ -9,10 +9,6 @@ images:
 
 ![GitLab TeamOps contribution illustration](/teamops/images/teamops-illustration_contribution_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Decision Velocity. To learn more about the other three Principles, return to the main TeamOps page for a [complete overview of TeamOps](https://about.gitlab.com/teamops/), or enroll in the free [TeamOps course](https://university.gitlab.com/learn/course/teamops).
-{{% /alert %}}
-
 *Achieving faster, better results depends on decision-making velocity – a team's ability to increase the quality and quantity of decisions made in a particular stretch of time through behavioral and logistical agreements.*
 
 Decisions are the fuel for high-performance teams, and represent a key success metric in the future of work. The more decisions are made, the more results can come from them. Conventional management philosophies often strive for consensus to avoid risk instead of developing a bias for action, which can result in delays, confusion, or unnecessary conflict.
@@ -204,10 +200,6 @@ By being transparent in your virtual work, your team can easily prove productivi
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>.
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Continue the learning experience by exploring <a href="/teamops/measurement-clarity/">TeamOps - Measurement Clarity</a>

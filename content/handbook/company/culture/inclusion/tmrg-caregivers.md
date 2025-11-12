@@ -52,9 +52,9 @@ Please see [the Caregivers TMRG page on the Loop](https://theloop.gitlab.com/sit
 
 ### Caregiver Resources at GitLab
 
-1. [Flexible PTO](/handbook/total-rewards/benefits/general-and-entity-benefits/#paid-time-off)
-1. [Financial Wellness](/handbook/total-rewards/benefits/general-and-entity-benefits/#financial-wellness)
-1. [Care Concierge Pilot](/handbook/total-rewards/benefits/general-and-entity-benefits/#financial-wellness)
+1. [Flexible PTO](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto)
+1. [Financial Wellness](/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness)
+1. [Care Concierge Pilot](/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness)
 1. [Family Planning](/handbook/total-rewards/benefits/general-and-entity-benefits/#fertility--family-planning)
 1. [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 1. #caregivers-tmrg Slack channel

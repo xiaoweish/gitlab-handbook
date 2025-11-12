@@ -350,7 +350,6 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
-
 | **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|

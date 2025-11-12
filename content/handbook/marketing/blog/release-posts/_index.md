@@ -209,7 +209,7 @@ If you have not been assigned to a Release Post X.Y MR by the end of the day on 
 
 ### Communication
 
-The Release Post Manager, the Technical Advisor, the Technical Writer, and PMM Lead will need to communicate about topics that are related to the release post but not relevant to the broader team, these chats should occur in Slack `#X-Y-release-post-prep` channel in Slack, to minimize distractions and unnecessary notifications for the broader team in Slack #release-post.
+The Release Post Manager, the Technical Advisor, the Technical Writer, and PMM Lead will need to communicate about topics that are related to the release post but not relevant to the broader team, these chats should occur in Slack `#release-post-prep` channel in Slack, to minimize distractions and unnecessary notifications for the broader team in Slack #release-post.
 
 The Release Post Manager posts in Slack channels most frequently with reminders. As such, if the Release Post Manager is seeking guidance on how to phrase certain posts, it's recommended to scroll to the approximate date that post would have been made by the previous Release Post Manager in the relevant Slack channel. However, here are some best practices and an example:
 
@@ -219,7 +219,7 @@ The Release Post Manager posts in Slack channels most frequently with reminders.
 - If there are known issues they need to be aware of, list them out
 - Always cc your release post team for big announcements so everyone is in the loop
 
-When communicating in either Slack `#release-post` or `#X-Y-release-post-prep`, organize your announcements and requests via unique discussions threads to make it easier to track conversations. For example, avoid combining various reminders just because they fall on the same date when they address different topics. As a general rule, if there's is a unique task list item for the reminder in the MR template, that reminder should get its own separate post whether it is in Slack or the MR itself. Also, review GitLab's [effective slack communication](/handbook/communication/#slack) guidance.
+When communicating in either Slack `#release-post` or `#release-post-prep`, organize your announcements and requests via unique discussions threads to make it easier to track conversations. For example, avoid combining various reminders just because they fall on the same date when they address different topics. As a general rule, if there's is a unique task list item for the reminder in the MR template, that reminder should get its own separate post whether it is in Slack or the MR itself. Also, review GitLab's [effective slack communication](/handbook/communication/#slack) guidance.
 
 Sample post to executive stakeholders for review is below.
 The name of the PLT member who is reviewing this month can be found on the [release post scheduling page](/handbook/marketing/blog/release-posts/managers/)
@@ -724,7 +724,7 @@ Below are the types of problems the Release Post Managers may need help with.
 
 ### Release Post Manager
 
-Post in the `#XX-X-release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
+Post in the `#release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -748,7 +748,7 @@ We have introduced [scheduled pipeline jobs](https://gitlab.com/gitlab-com/www-g
 
 ### Release Post Manager
 
-Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#XX-X-release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
+Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -780,7 +780,7 @@ Only one person should be have control at a time. Similarly, the person taking a
 ### Timeline
 
 1. Release Post Manager is blocked. Their initial attempts to get unblocked fails.
-1. Release Post Manager posts in `#XX-X-release-post-prep` channel and mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
+1. Release Post Manager posts in `#release-post-prep` channel and mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
 1. Technical Advisor acknowledges that they have seen the message and responds.
 1. Technical Advisor optionally creates a dedicated public Slack channel for communication around the issue like `release-post-13.8-deploy-failure`. That channel is then shared with for others to follow along.
 1. If needed, begin a Zoom call. Post the invitation to the Zoom room in the newly created Slack channel.

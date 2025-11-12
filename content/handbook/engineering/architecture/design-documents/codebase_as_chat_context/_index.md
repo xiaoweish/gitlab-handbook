@@ -117,7 +117,7 @@ This is a vector representation of files in the Codebase. We will introduce an i
 
 **Indexing the Code Embeddings**
 
-- The changes are done on both the [Gitlab Elasticsearch Indexer](https://gitlab.com/gitlab-org/gitlab-elasticsearch-indexer) and [GitLab Rails](https://gitlab.com/gitlab-org/gitlab).
+- The changes are done on both the [GitLab Elasticsearch Indexer](https://gitlab.com/gitlab-org/gitlab-elasticsearch-indexer) and [GitLab Rails](https://gitlab.com/gitlab-org/gitlab).
 - On Rails, we will make use of the [AI Context Abstraction Layer](../ai_context_abstraction_layer/).
 - We will make use of a new **Code Parser** library to parse the code files into logical chunks before generating embeddings on those chunks.
   - The Code Parser lives in its own repository so that it can be used in different projects.

@@ -66,8 +66,6 @@ graph TD
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
     DE --> DT[Development Tooling]
     click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling"
-    DE --> FR[Feature Readiness]
-    click FR "/handbook/engineering/infrastructure-platforms/developer-experience/feature-readiness"
     DE --> PE[Performance Enablement]
     click PE "/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement"
     DE --> TG[Test Governance]
@@ -99,12 +97,6 @@ The following people are members of the [Development Analytics group](developmen
 The following people are members of the [Development Tooling group](development-tooling):
 
 {{< team-by-manager-slug "mgamea" >}}
-
-#### Feature Readiness
-
-The following people are members of the [Feature Readiness group](feature-readiness):
-
-{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 #### Performance Enablement
 

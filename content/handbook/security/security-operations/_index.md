@@ -19,6 +19,7 @@ Our department consists of:
 - [Red Team](/job-families/security/red-team/) - Adversary emulation
 - [Threat Intelligence](/handbook/security/security-operations/threat-intelligence/) - Actionable insights on real-world threats
 - [Signals Engineering](/handbook/security/security-operations/signals-engineering/) - Detection Engineering
+- [Security Logging](/handbook/security/security-operations/security-logging/) - SIEM and logging management
 
 ## Contacting Security Operations
 

@@ -1241,7 +1241,7 @@ When your deal has met [all opportunity booking requirements](/handbook/sales/fi
 
 1. After the above steps have been completed, no further action is required from the Account Team. You will be notified by the Order Management team if further information is needed or if the opportunity is missing required information.
 
-**NOTE** - Orders will be processed as long as the Quote Start Date is within 15 calendar days from date of submission. If the Quote Start Date is more than 15 days in the future, Order Management will approve and update the close date to the earliest date that the opportunity can be booked. Only on or after that date will the Billing team review the opportunity for final booking. For more information, review the [Bookings Policy](/handbook/sales/field-operations/order-processing/#bookings-policy).
+**NOTE** - Orders will be processed as long as the Quote Start Date is within 30 calendar days from date of submission. If the Quote Start Date is more than 30 days in the future, Order Management will approve and update the close date to the earliest date that the opportunity can be booked. Only on or after that date will the Billing team review the opportunity for final booking. For more information, review the [Bookings Policy](/handbook/sales/field-operations/order-processing/#bookings-policy).
 
 #### What happens when you Submit an Opportunity for approval?
 
@@ -1300,7 +1300,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
 
 ##### New Business/Add-On Opportunities
 
-- <ins>New Business and Add-On opportunities</ins> will be Closed Won *no more than 15 days prior to the Quote Start Date* as reflected on the opportunity.
+- <ins>New Business and Add-On opportunities</ins> will be Closed Won *no more than 30 days prior to the Quote Start Date* as reflected on the opportunity.
   - New Business and Add-On opportunities submitted for approval after the Quote Start Date will be Closed Won on the date of approval submission.
     - *New Business Example: A customer would like to purchase a new subscription starting on May 1, 2021. The deal is worked out early, and all necessary booking documents are received on March 1, 2021. Sales submits the opportunity for approval on March 2, 2021. The deal is then reviewed by Deal Desk, but the close date is updated to April 16, 2021 upon Deal Desk approval. The opportunity is held in stage 7-Closing until April 16, 2021, when Billing approves the opportunity and sends an invoice to the customer.*
   - Ramp Deals: All future-year ramp opportunities will be Closed Won at the same time as the first-year ramp opportunity. Post-closure, any out-year ramp opportunity close dates will updated to match the start date of the ramp. See: [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/)
@@ -1308,7 +1308,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
 
 ##### Renewal Opportunities
 
-- <ins>Renewal opportunities</ins> will be Closed Won *no more than 15 days prior to the Quote Start Date* (i.e. the Renewal Date) as reflected on the opportunity.
+- <ins>Renewal opportunities</ins> will be Closed Won *no more than 30 days prior to the Quote Start Date* (i.e. the Renewal Date) as reflected on the opportunity.
   - Renewal opportunities submitted for approval after the Quote Start Date (i.e. Renewal Date) will be Closed Won on the date of approval submission.
     - *Renewal Example: A customer's subscription has a renewal date of May 1, 2021. The renewal is worked out early, and all necessary booking documents are received on March 1, 2021. Sales submits the opportunity for approval on March 2, 2021. The deal is then reviewed by Deal Desk, but the close date is updated to April 16, 2021 upon Deal Desk approval. The opportunity is held in stage 7-Closing until April 16, 2021, when Billing approves the opportunity and sends an invoice to the customer.*
   - Ramp Deals: All future-year ramp opportunities will be Closed Won on the same date as the first-year ramp opportunity, but the close date will be updated after closure to match the Quote Start Date. See: [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/)
@@ -1337,7 +1337,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
 
 - See the [Late Renewal Notification & Auto Close Processes](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#steps-to-request-an-exception) section of the handbook for details on how the system automatidally supports late renewal exceptions.
 
-- Any exceptions to the **15-day booking policy** must be **documented in SFDC Chatter and include the following details**:
+- Any exceptions to the **booking policy** must be **documented in SFDC Chatter and include the following details**:
   - Relevant details about the account/opp seeking early booking
   - Why an exception is needed (justification)
   - Impact to the business (Net ARR or Renewal ARR loss)
@@ -1345,7 +1345,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
   - Anticipated (revised) Renewal Close Date
   - Request internal support to create a case for Deal Desk and tag the Sr. Dir., Deal Desk for visibility
 
-- Note: Opportunities approved for invoicing outside of the 15-day booking policy will be booked and invoiced as approved, but the booking will then be moved so that the close date falls within the 15-day bookings policy. For clarity, quota credit and commission will align to the 15 day booking policy even if approvals are obtained to invoice the transaction earlier than 15 days prior to the Quote Start Date.
+- Note: Opportunities approved for invoicing outside of the booking policy will be booked and invoiced as approved, but the booking will then be moved so that the close date falls within the bookings policy. For clarity, quota credit and commission will align to the booking policy even if approvals are obtained to invoice the transaction earlier than 30 days prior to the Quote Start Date.
 
 **Do I have to wait to submit my opportunity for approval?**
 

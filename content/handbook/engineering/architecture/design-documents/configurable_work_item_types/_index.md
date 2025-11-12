@@ -1,0 +1,98 @@
+---
+title: "Configurable Work Item Types"
+status: ongoing
+creation-date: "2025-10-28"
+authors: ["@engwan"]
+coaches: []
+dris: ["@acroitor", "@gweaver"]
+owning-stage: "~devops::plan"
+participating-stages: []
+toc_hide: true
+---
+
+<!-- Design Documents often contain forward-looking statements -->
+<!-- vale gitlab.FutureTense = NO -->
+
+<!-- This renders the design document header on the detail page, so don't remove it-->
+
+{{< engineering/design-document-header >}}
+
+## Summary
+
+This document outlines our approach to implementing [configurable work item types](https://gitlab.com/groups/gitlab-org/-/epics/9365) for work items in GitLab.
+
+This allows Premium and Ultimate customers to customize the system-defined work item types and create new work item types to match their planning workflows. The
+widgets and fields available on these types are also customizable.
+
+To balance customer requirements for top-down control and autonomous teams, users are allowed to customize work item types and their hierarchy restrictions
+at the highest possible level only. And if allowed by the organization, descendant namespaces or projects can customize the types further by disabling types they
+don't want to use or changing the widgets and fields available on the types.
+
+## Customizing work item types
+
+We allow configuration of work item types at the highest possible level. This allows customers to configure types for all the groups and projects that they own.
+This will be the root namespace level for SaaS instances and the [organization level](https://docs.gitlab.com/user/organization/) for self-managed instances.
+
+System-defined types will be stored in-memory and shared across all groups and projects while customizations will be stored in the PostgreSQL database and
+sharded by `organization_id` and `namespace_id`.
+
+```mermaid
+erDiagram
+    namespaces ||--o{ work_item_custom_types : ""
+    organizations o|--o{ work_item_custom_types : ""
+
+    work_item_custom_types {
+      int id
+      int organization_id
+      int namespace_id
+      string name
+      string icon
+      int converted_from_system_defined_identifier
+    }
+```
+
+### Customizing a system-defined type
+
+When a user customizes a system-defined type, we create a new `work_item_custom_types` record and store the system-defined ID in the `converted_from_system_defined_identifier` column. [Similar to custom statuses](../work_items_custom_status/#converting-system-defined-lifecycles-and-statuses-to-custom-ones), this allows us to make the customization take effect immediately on all existing work items.
+
+When fetching a work item's type and hierarchy restrictions, we will need to take these conversions into account. The same applies when filtering lists by work item type.
+
+When listing the available types for a namespace or project, we also need to take these into account. We need to fetch all the system-defined and custom types, and then exclude system-defined
+types that have a mapped custom type record.
+
+The `converted_from_system_defined_identifier` column will also be used to map special features that are available on certain system-defined types. For example, Service Desk creates work items of type `ticket`.
+When `ticket` is customized, Service Desk will create work items based on the custom type that has `converted_from_system_defined_identifier` equal to the system-defined `ticket` identifier.
+
+### Creating a new work item type
+
+A new custom work item type is represented by a `work_item_custom_types` record with a null `converted_from_system_defined_identifier` value.
+
+For the initial iterations, new types behave like the system-defined `issue` type. They will only be allowed at the project-level and their widgets and hierarchy restrictions will be the same with the `issue` type.
+
+### Storing a work item's type
+
+With custom types, a work item can either have a system-defined type or a custom type. We cannot store both in the existing `issues.work_item_type_id` column because of ID collisions and
+foreign key constraints.
+
+This means we will need two columns (`type_identifier`, `custom_type_id`) to store the type information with a constraint that only one value is not null.
+
+## Decision registry
+
+1. [Configure types at the root namespace-level for SaaS instances and at the organization-level for self-managed instances](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2795232631).
+
+   We are not ready to move every customer to separate organizations on GitLab.com so we have to configure types at the root namespace level for now. Self-managed instances on the other hand
+   will always have a single organization so we can configure at the organization level.
+
+   Self-managed customers typically work across multiple root namespaces on their instances so we want them to be able to configure at a higher level so that they will be able to standardize
+   their types and workflows.
+
+2. System-defined types will be stored [in-memory as `ActiveRecord::FixedItemsModel` objects](https://gitlab.com/gitlab-org/gitlab/-/issues/519894) to avoid cluster-wide tables and unblock Cells and sharding work.
+3. Special features like Service Desk and incident management will be [mapped 1:1 to a system defined type](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2857326975).
+
+## Team
+
+Please mention the current team in all MRs related to this document to keep everyone updated. We don't expect everyone to approve changes.
+
+```text
+@gweaver @acroitor @nickleonard @gitlab-org/plan-stage/project-management-group/engineers
+```

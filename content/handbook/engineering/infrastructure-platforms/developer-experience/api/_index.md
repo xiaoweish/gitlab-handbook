@@ -57,11 +57,13 @@ As a lean team, we balance high confidence in our "Now" commitments while keepin
 
 ### Now
 
-**Focus: Documentation - Make APIs discoverable** (FY26-Q3 to FY26-Q4)
+**Focus: Documentation - API strategy and discoverability** (FY26-Q3 to FY26-Q4)
 
 - Autogenerate OpenAPI v3.0 specification for REST API
+- Automate style guide enforcement using linters for REST API consistency
 - Deploy interactive documentation for OpenAPI v3.0 specification
-- Add lifecycle annotations (e.g. experimental/beta/GA) to enable predictable evolution for REST API
+- Improve frontend GraphQL query observability by extending endpoint product category attribution
+- Set the strategic direction for GitLab APIs, including planning for feature parity across GraphQL and REST, and introducing lifecycle management (e.g. experimental/beta/GA)
 
 For more information on current projects, refer to our [top-level epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/218).
 

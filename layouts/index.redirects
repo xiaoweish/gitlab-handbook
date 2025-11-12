@@ -227,6 +227,15 @@
 /handbook/engineering/infrastructure/team/gitlab-dedicated/ /handbook/engineering/infrastructure-platforms/gitlab-dedicated/ 301
 /handbook/engineering/infrastructure/team/gitlab-dedicated/* /handbook/engineering/infrastructure-platforms/gitlab-dedicated/:splat 301
 
-# Moving Programs pages to new tree - remove 2026-01-27
-/handbook/marketing/developer-relations/community-programs/ /handbook/marketing/developer-relations/strategy-programs/ 301
-/handbook/marketing/developer-relations/community-programs/* /handbook/marketing/developer-relations/strategy-programs/:splat 301
+# Removing Papaya Group page per Benefits team - remove 2025-10-20
+/handbook/total-rewards/benefits/general-and-entity-benefits/papaya-global/ /handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/#united-arab-emirates 301
+/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/total-rewards-processes/ /handbook/total-rewards/benefits/ 301
+
+# Moving Durability team to Tenant Services - remove 2026-01-31
+
+/handbook/engineering/infrastructure-platforms/data-access/durability /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services 301
+/handbook/engineering/infrastructure-platforms/data-access/durability/* /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/:splat 301
+
+# Add FinOps -> Cloud Cost Utilization redirects
+/handbook/engineering/infrastructure/team/finops/ /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/ 301
+/handbook/engineering/infrastructure/team/finops/* /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/:splat 301

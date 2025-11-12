@@ -56,7 +56,7 @@ Important Distinction: We track Critical Experiences by focusing on UX Quality M
 
 |  | **Business Outcomes (Ours)** | **Business Outcomes (Customers)** | **UX Quality Metrics** | **GitLab's Covered Experience Service Level Indicators (SLIs)** |
 |---|---|---|---|---|
-| **Purpose** | Measure Gitlab's commercial success | Measure customer value achievement | Measure user experience success and journey completion | Measure technical service performance and reliability |
+| **Purpose** | Measure GitLab's commercial success | Measure customer value achievement | Measure user experience success and journey completion | Measure technical service performance and reliability |
 | **Scope** | Company-level revenue and growth metrics | Customer-level value and outcome metrics | User-level metrics (task completion, satisfaction, journey success) | System-level metrics (response times, uptime, error rates) |
 | **Audience** | Executive leadership, Sales, Marketing | Customer Success, Account Management | Product, UX, Design teams | Engineering, Infrastructure, Site Reliability teams |
 | **Example** | "$120M Ultimate ARR", "40% Ultimate adoption" | "50% reduction in security vulnerabilities", "30% faster incident response" | "95% of users successfully complete merge request creation" | "Web service responds within 200ms for 99.9% of requests" |

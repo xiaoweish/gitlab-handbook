@@ -13,7 +13,7 @@ canonical_path: "/company/culture/inclusion/neurodiversity-resources/"
 
 - GitLab's Employee Assistance Program, [Modern Health](/handbook/total-rewards/benefits/modern-health/), offers resources to support team members that identify as neurodivergent:
   - **Digital Content**: Modern Health offers [digital resources](https://my.joinmodernhealth.com/resources) that may be helpful, such as meditations for sensory mindfulness and programs that offer strategies for focus.
-  - **Coaching & Therapy**: GitLab Team Members have access to [coaching and therapy sessions](/handbook/total-rewards/benefits/modern-health/#care). Modern Health has counselors and therapist who specialize in working with people across the spectrum of neurodiversity. Any member can write into help@joinmodernhealth.com and ask for a provider with this kind of specialization (the more specific, the better).
+  - **Coaching & Therapy**: GitLab Team Members have access to [coaching and therapy sessions](/handbook/total-rewards/benefits/modern-health/#understanding-your-options). Modern Health has counselors and therapist who specialize in working with people across the spectrum of neurodiversity. Any member can write into help@joinmodernhealth.com and ask for a provider with this kind of specialization (the more specific, the better).
 - [Neurodiversity as a competitive advantage](https://hbr.org/2017/05/neurodiversity-as-a-competitive-advantage)
 - [ADHD in the workplace](https://www.webmd.com/add-adhd/adhd-in-the-workplace)
 - [Youtube channel with significant amounts of information, interviews, and personal experiences relating to ADHD](https://www.youtube.com/c/HowtoADHD)

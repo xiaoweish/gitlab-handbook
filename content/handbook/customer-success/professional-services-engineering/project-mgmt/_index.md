@@ -170,7 +170,7 @@ Project scope for Professional Services is the outline of the work required to d
 
 1. **Project Closure/Retrospective Meeting**
 
-   Schedule a 30-minute meeting with the customer's point of contact (POC) to review the external project retrospective. It's recommended the team leverages the retrospective issue template within the Customer Project (CP) within Gitlab, and act as living issue throughout the project, allowing both teams to collaborate and update it regularly. During the closure meeting, this retrospective will serve as the primary agenda and a reliable source for capturing customer feedback. The meeting should cover key successes, challenges, and areas for improvement.
+   Schedule a 30-minute meeting with the customer's point of contact (POC) to review the external project retrospective. It's recommended the team leverages the retrospective issue template within the Customer Project (CP) within GitLab, and act as living issue throughout the project, allowing both teams to collaborate and update it regularly. During the closure meeting, this retrospective will serve as the primary agenda and a reliable source for capturing customer feedback. The meeting should cover key successes, challenges, and areas for improvement.
 
 2. **CSAT Survey**
 

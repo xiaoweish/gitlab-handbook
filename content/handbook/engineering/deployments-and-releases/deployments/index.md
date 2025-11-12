@@ -71,8 +71,9 @@ involved in the process that their change is going through environments
 ### Post-deploy migration (PDM) execution
 
 To make GitLab.com packages rollbackable, the [post-deploy migrations](https://docs.gitlab.com/ee/development/database/post_deployment_migrations.html) are independent from the GitLab.com deployment process. These migrations
-are run in staging and production environments through the post-deploy migration pipeline that is triggered on a daily basis at the discretion of
-the release managers.
+are run in staging and production environments through the post-deploy migration (PDM) pipeline. The PDM is executed manually by release managers as part of standard operational procedures. To minimize the risk of production incidents while ensuring minimal organic traffic, release managers schedule PDM execution during the transition period between APAC end-of-business and EMEA start-of-business hours (between approximately 06:00 UTC and 09:00 UTC).
+
+While the standard cadence targets daily execution, the actual PDM execution depends on GitLab.com availability and may be deferred to accommodate critical release management processes.
 
 ![Post deploy migration pipeline](/images/engineering/deployments-and-releases/deployments/post-deploy-migration-pipeline.png)
 
@@ -87,7 +88,6 @@ When a release manager executes the post-deploy migration pipeline:
 Details of this pipeline can be found in the [post-deploy migration pipeline documentation](https://gitlab.com/gitlab-org/release/docs/-/tree/master/general/post_deploy_migration).
 
 To determine if a post-deploy migration has been executed [please see this guide](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/post_deploy_migration/readme.md) for more information.
-If, after 48 hours from the merge of your MR, you already have determined with the guide above that your Post-deploy migration has not yet run, and you have questions, please reach out to Release Managers on the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
 
 ### Deployment Rollbacks
 

@@ -96,7 +96,7 @@
 /content/handbook/engineering/cross-functional-prioritization.md @sabrinafarmer @bill_staples
 /content/handbook/engineering/developer-onboarding.md @jeromezng @timzallmann
 /content/handbook/engineering/open-source/ @rymai @sabrinafarmer @nick_vh
-/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos
+/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos @rnienaber
 /content/handbook/engineering/performance.md @timzallmann
 /content/job-families/engineering/ @sabrinafarmer @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
@@ -135,7 +135,7 @@
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
-/content/handbook/engineering/development/growth/ @kniechajewicz
+/content/handbook/engineering/development/growth/ @jeromezng
 /content/handbook/engineering/devops/ops/ @sgoldstein @cheryl.li @nicolewilliams @crystalpoole
 /content/handbook/engineering/devops/ops/deploy/ @cheryl.li
 /content/handbook/engineering/devops/ops/package/ @crystalpoole
@@ -180,13 +180,13 @@
 
 ^[Eng-Infrastructure-department]
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
-/content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
-/content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
-/content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
-/content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/ @glopezfernandez @nhxnguyen
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
+/content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
+/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @glopezfernandez
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/ @jcaigitlab
+/content/handbook/engineering/infrastructure-platforms/tenant-scale/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams
@@ -223,7 +223,7 @@
 /content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ @amyphillips
 
 ^[Engineering-READMEs]
-/content/handbook/engineering/readmes/andras-horvath.md @andrashorvath
+/content/handbook/engineering/readmes/andras-horvath.md @glopezfernandez
 /content/handbook/engineering/readmes/ben-king.md @benjaminking
 /content/handbook/engineering/readmes/craig-miskell.md @cmiskell
 /content/handbook/engineering/readmes/emily-chang.md @emchang
@@ -329,8 +329,6 @@
 /content/handbook/marketing/developer-relations/contributor-success/ @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 /content/handbook/marketing/developer-relations/developer-advocacy/ @dnsmichi @johncoghlan @sugaroverflow @waarias @csaavedra1 @fjdiaz @iganbaruch @dhelfand @clavin1
 /content/handbook/marketing/developer-relations/leading-organizations/ @nick_vh
-/content/handbook/marketing/developer-relations/program-resources.md @esalvadorp @johncoghlan @ihuerga
-/content/handbook/marketing/developer-relations/project-management.md @esalvadorp @johncoghlan @ihuerga
 /content/handbook/marketing/developer-relations/strategic-plans/contributor-program-unification.md @nick_vh @johncoghlan
 /content/handbook/marketing/developer-relations/technical-marketing/ @johncoghlan @csaavedra1 @fjdiaz @iganbaruch
 /content/handbook/marketing/developer-relations/workflows-tools/ @dnsmichi @johncoghlan @sugaroverflow @waarias
@@ -577,6 +575,9 @@
 /content/handbook/support/ @gitlab-com/support
 /content/handbook/support/support-idk.md @irisb @jgianoutsos @klang
 /content/handbook/support/browser-extensions/_index.md @anton
+/layouts/_shortcodes/engineering/support-skill-areas.html @tloughlin @mnagle2
+/data/support_skill_areas.yml @tloughlin @mnagle2
+/content/handbook/support/training/support_team_skill_areas.md @tloughlin @mnagle2
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [support-required-approvals]
@@ -598,7 +599,7 @@
 /content/handbook/support/support-pods/authentication-and-authorization @asmaa.hassan @gerardo @j.castillo @alejguer
 /content/handbook/support/support-pods/ci-cd @manuelgrabowski
 /content/handbook/support/support-pods/code-contributions @anton @manuelgrabowski
-/content/handbook/support/support-pods/database @bprescott_
+/content/handbook/support/support-pods/database @glopezfernandez
 /content/handbook/support/support-pods/docs @klang @malmendarez @mgibsongl
 /content/handbook/support/support-pods/geo @rvzon @anton
 /content/handbook/support/support-pods/get @lwbrown
@@ -619,7 +620,6 @@
 ^[teamops]
 /content/teamops/ @nshah19
 /content/handbook/teamops/ @nshah19
-/content/handbook/teamops/partners.md @jmoverley @nshah19
 
 ^[Technical-Writing]
 /content/handbook/product/ux/technical-writing/ @dianalogan @michael.belton @rjlandry @uchandran @bill_staples
@@ -642,7 +642,7 @@
 /content/handbook/company/working-groups/clickhouse-datastore.md @sgoldstein @nhxnguyen @nicolewilliams
 /content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @manav-gl
 /content/handbook/company/working-groups/demo-test-data.md @grantyoung @poffey21 @sabrinafarmer @marin
-/content/handbook/company/working-groups/disaster-recovery.md  @mjwood @andrashorvath
+/content/handbook/company/working-groups/disaster-recovery.md @mjwood @glopezfernandez
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
 /content/handbook/company/working-groups/multi-large.md @marin @mbursi
 /content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
@@ -700,11 +700,11 @@
 ## Please do not add or remove documents from the Controlled Documents section without checking with Security Governance. The Controlled Documents program is only for documents that are in-scope for Security Compliance's external audits. You can contact Security Governance in the #sec-assurance Slack channel.
 [Controlled-Documents]
 /content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @james.shen @mnarayan-gl @ccurato @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/gitlab-com/policies/backup/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/gitlab-com/policies/backup/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
+/content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik

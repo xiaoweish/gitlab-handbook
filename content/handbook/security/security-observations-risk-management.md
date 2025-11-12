@@ -12,24 +12,24 @@ The program is designed to support any Security Division recommendations, findin
 
 Coverage includes identified sources:
 
-| # | Project | Team | USRM Phase |
-|:-:| :------ | :--: |-----------|
-| 1 | [Compliance Observations](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/observation-management/-/issues) | Sec Compliance | Phase 1 |
-| 2 | [Security Policy Exceptions](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/exceptions/-/issues/?sort=created_asc&state=opened&first_page_size=100) | Sec Compliance | Phase 1 |
-| 3 | [Product Risk Register](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=100) | ProdSec | TBD |
-| 4 | [TPRM Security Notices](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/issues/?sort=created_date&state=opened&label_name%5B%5D=TPRM%3ASecurity%20Notice&first_page_size=100) | Sec Risk | Phase 1 |
-| 5 | [Vulnerabilities](https://gitlab.com/groups/gitlab-com/gl-security/product-security/vulnerability-management/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | Vuln Mgmt. | TBD |
-| 6 | Incidents | SIRT | TBD |
-| 7 | Red Team Recommendations (~RTRec::) | Red Team | Phase 1 |
-| 8 | [Inventory findings](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) | Sec Architecture | Phase 1 |
-| 9 | [Wiz Findings](https://app.wiz.io/p/production) | InfraSec | TBD |
-| 10 | Threat Intel Recommendations (~TIRec::) | Threat Intel | TBD |
-| 11 | Signals Engineering (~SET::Signals-Improvement, SET::Detection-New, SET::Signal-Gap) | Signals Engineering | TBD |
-| 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple | TBD |
-| 13 | Data Security Recommendations (~DataSec::consult) | DataSec | TBD |
-| 14 | Corp Sec Recommendations (~corpsec-metric::consult and ~corpsys-gitlab-com) | CorpSec | TBD |
-| 15 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S | TBD |
-| 16 | [Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D) | InfraSec | TBD |
+| # | Project | Team | USRM Phase | Finding Coordinator |
+|:-:| :------ | :--: |-----------| :--: |
+| 1 | [Compliance Observations](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/observation-management/-/issues) | Sec Compliance | Phase 1 | Observation Manager |
+| 2 | [Security Policy Exceptions](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/exceptions/-/issues/?sort=created_asc&state=opened&first_page_size=100) | Sec Compliance | Phase 1 | @davoudtu |
+| 3 | [Product Risk Register](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=100) | ProdSec | TBD |  | 
+| 4 | [TPRM Security Notices](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/issues/?sort=created_date&state=opened&label_name%5B%5D=TPRM%3ASecurity%20Notice&first_page_size=100) | Sec Risk | Phase 1 | Risk Manager |
+| 5 | [Vulnerabilities](https://gitlab.com/groups/gitlab-com/gl-security/product-security/vulnerability-management/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | Vuln Mgmt. | TBD | |
+| 6 | Incidents | SIRT | TBD | |
+| 7 | [Red Team Recommendations (~RTRec::)](https://gitlab.com/gitlab-com/gl-security/security-operations/leadership/-/wikis/OffSec-Recommendations-Dashboard) | Red Team | Phase 1 | @madlake |
+| 8 | [Inventory findings](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) | Sec Architecture | Phase 1 | @kylesmith2 |
+| 9 | [Wiz Findings](https://app.wiz.io/p/production) | InfraSec | TBD |  |
+| 10 | Threat Intel Recommendations (~TIRec::) | Threat Intel | TBD |  |
+| 11 | Signals Engineering (~SET::Signals-Improvement, SET::Detection-New, SET::Signal-Gap) | Signals Engineering | TBD |  |
+| 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple | TBD |  |
+| 13 | Data Security Recommendations (~DataSec::consult) | DataSec | TBD |  |
+| 14 | Corp Sec Recommendations (~corpsec-metric::consult and ~corpsys-gitlab-com) | CorpSec | TBD |  |
+| 15 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S | TBD |  |
+| 16 | [Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D) | InfraSec | TBD |  |
 
 ## Roles and Responsibilities
 
@@ -92,14 +92,12 @@ Required labels need to be applied to enable prioritization and reporting and me
 
 | Label Category | Options | Usage |
 |----------------|---------|-------|
-| **Workflow Status** | Use [GitLab work item status](https://docs.gitlab.com/user/work_items/status/) | Process tracking |
-| **Department**|`Department:[department-name]`| To identify interested department or where the issue originated from |
-| **Division**| `Division:Security`| To identify the security division issues|
+| **Workflow Status** | `USRM workflow:Finding Identified`, `USRM workflow:Remediation Plan`, `USRM workflow:Monitoring`, `USRM workflow:Closed` | Process tracking |
+| **Department**|`Department:[department-name]`| To identify department that owns the risk |
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
-| **Team** | `team:[team-name]` | `team:sec-compliance`, `team:prodsec` |
-| **Finding Type** | `finding-type:vulnerability`, `finding-type:compliance`, `finding-type:policy`, `finding-type:configuration`, `finding-type:process` | Risk categorization |
-| **STORM Risk** | `STORM RISK:#` | To enable risk reporting |
+| **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting |
+| **Finding Coordinator** | `FindingCoordinator:@team member` | To identify the coordinator responsible for monitoring the finding through the USRM process |
 
 #### Optional Labels
 
@@ -109,19 +107,6 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
 | **Product Group** | `group::authorization` | For action owning group |
-
-#### Team-Specific Labels (preserve existing conventions)
-
-| Team | Label Format | Examples |
-|------|-------------|----------|
-| **Red Team** | `~RTRec::` | `~RTRec::findings` |
-| **Threat Intel** | `~TIRec::` | `~TIRec::recommendations` |
-| **Data Security** | `~DataSec::consult` | `~DataSec::consult` |
-| **Signals Engineering** | `~SET::` | `~SET::Signals-Improvement`, `~SET::DetectionNew`, `~SET::Signal-Gap` |
-| **Corp Sec** | `~corpsec-metric::consult`, `~corpsys-gitlab-com` | Team conventions |
-| **Trust and Safety** | `~"Trust and Safety contribution"` | Team conventions |
-| **Observations** | `Observation Workflow::` | `Observation Workflow::Identified`, `Observation Workflow::Validated` |
-| **Risk Management** | `RiskRating::` | `RiskRating::Critical`, `RiskRating::High` |
 
 ### Risk Rating
 
@@ -262,7 +247,166 @@ The Finding Coordinator is responsible for ensuring findings remain active, curr
 <details>
   <summary>Finding Coordinator Responsibilities</summary>
 
-TBD—This section will be populated with more details in the next iteration.
+#### Overview
+
+This runbook provides instructions for Finding Coordinators to manage finding issues through the USRM lifecycle. Follow these procedures to ensure findings progress through each phase and meet service level commitments.
+
+#### Phase 1: Finding Identified (USRM workflow:Finding Identified)
+
+**When:** A new security finding (issue) is created 
+
+**Actions:**
+
+1. Verify the issue has been created with the finding template
+2. Confirm the Finding Identifier has completed all required fields in the issue template:
+
+   - Issue title providing high level overview of finding
+   - Description of finding (using 4Cs model)
+   - Risk of not remediating
+   - RACI Stakeholders table with specific team members
+   - Recommendation
+   - Priority & Severity checkboxes selected
+3. Apply initial workflow label and verify all [required labels](#required-labels) are present:
+
+   - `USRM workflow:Finding Identified`
+   - `Division:Security`
+   - `Department:[department-name]`
+   - `priority::1-4`
+   - `severity::1-4`
+   - `STORM RISK:#`
+   - `FindingCoordinator:@team member`
+4. Verify all RACI stakeholders are tagged in the issue
+5. Confirm issue is linked to appropriate STORM Risk issue
+6. Verify exit criteria Step 1 is complete
+
+**Escalation triggers:**
+
+- Issue is incomplete or missing critical information after 1 business day
+- Finding Identifier is unresponsive to requests for clarification
+
+---
+
+#### Phase 2: Remediation Plan Documentation (USRM workflow:Remediation Plan)
+
+**When:** Finding has been identified with complete information and stakeholders tagged
+
+**Actions:**
+
+1. Verify Remediation Manager has been assigned (from RACI table)
+2. Monitor for completion of detailed remediation plan (SLC: 4 business days from issue creation)
+3. Verify the remediation plan includes:
+
+   - Remediation step table with owners, due dates, and status OR
+   - Linked epic/issue for tracking remediation elsewhere
+   - Issue due date is set and aligns with priority-based SLOs
+4. Update workflow label to `USRM workflow:Remediation Plan`
+5. Verify exit criteria Step 2 is complete
+
+**Escalation triggers:**
+
+- Remediation plan not documented after 4 business days
+- Remediation Manager not assigned after 2 business days
+- Due date not set or doesn't align with priority SLOs
+- Remediation plan lacks sufficient detail or clear ownership
+
+---
+
+#### Phase 3: Monitoring (USRM workflow:Monitoring)
+
+**When:** Remediation plan is approved and work has begun
+
+**Actions:**
+
+1. Update workflow label to `USRM workflow:Monitoring`
+2. Monitor issue for regular progress updates (at minimum monthly)
+3. Track against due date and priority-based SLOs
+4. Watch for triage bot alerts:
+
+   - `stale` label (no updates for 30 days)
+   - `overdue` label (past due date)
+   - `needs-assignee` label
+   - `missing-label` label
+5. Address triage bot alerts promptly with assignees
+6. Update STORM Risk issue with progress as needed
+
+**Escalation triggers:**
+
+- Issue becomes stale (30+ days without updates)
+- Issue is overdue without extension approval
+- Remediation blocked with no clear path forward
+- Assignee becomes unresponsive
+- Due date will be missed and no communication from Remediation Manager
+
+---
+
+#### Phase 4: Remediation Complete & Closure
+
+**When:** Remediation Manager indicates work is complete
+
+**Actions:**
+
+1. Tag Finding Identifier for validation
+2. Verify Finding Identifier has:
+
+   - Validated remediation is complete
+   - Confirmed remediation mitigates the original finding
+   - Documented remediation evidence in the issue
+3. Confirm all required labels are present
+4. Close the issue
+5. Update related STORM Risk issue to reflect closure
+6. Remove any temporary labels (`stale`, `overdue`, etc.)
+
+**Escalation triggers:**
+
+- Finding Identifier cannot validate remediation
+- Remediation evidence is insufficient
+- Finding Identifier is unresponsive to validation request
+
+---
+
+#### Risk Acceptance Path - Monitoring
+
+**When:** Issue has `risk-acceptance::active` label
+
+**Actions:**
+
+1. Schedule periodic reviews based on priority:
+
+   - Critical: Every 6 months
+   - High: Every 12 months
+   - Medium: Every 18 months
+   - Low: Every 24 months
+2. At each review period:
+
+   - Create comment in issue requesting review
+   - Tag Business Risk Owner and Security Risk Owner
+   - Verify risk conditions, compensating controls still valid
+   - Update risk acceptance documentation
+   - Assess if remediation is now feasible
+3. Issue remains open until remediated or risk no longer exists
+
+**Escalation triggers:**
+
+- Risk conditions have changed significantly
+- Compensating controls are no longer effective
+- Regulatory/compliance requirements now mandate remediation
+- Risk acceptance period exceeds maximum duration (24 months for lowest priority)
+
+---
+
+#### USRM Label Reference
+
+| Label | When to Apply | When to Remove |
+|-------|---------------|----------------|
+| `USRM workflow:Finding Identified` | Security finding has been discovered and documented with all required fields complete (description, recommendation, RACI, priority/severity) | When Remediation Manager begins documenting detailed remediation plan (apply `Remediation Plan` label) |
+| `USRM workflow:Remediation Plan` | Remediation Manager is documenting detailed remediation plan with steps, owners, and due dates | When remediation work begins and issue enters active monitoring (apply `Monitoring Active` label) |
+| `USRM workflow:Monitoring Active` | Remediation work is underway with active progress monitoring - awaiting completion and validation | When Finding Identifier validates remediation complete (apply `Closed` label) |
+| `USRM workflow:Closed` | Security finding has been fully remediated and validated as resolved | N/A - Terminal state |
+| `USRM status:risk-accepted` | Formal business decision made to accept the risk without remediation after following the risk acceptance process | When risk is later remediated or risk condition no longer exists |
+| `USRM status:stalled` | Progress has stopped due to lack of response, resource allocation issues, or other internal factors requiring intervention | When issue resumes progress (remove label) |
+| `USRM status:blocked` | Progress cannot continue due to external dependencies, resource constraints, or technical obstacles beyond the team's control | When blockers are removed (remove label) |
+
+---
 
 </details>
 

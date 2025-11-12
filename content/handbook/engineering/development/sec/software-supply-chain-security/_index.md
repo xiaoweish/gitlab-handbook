@@ -8,21 +8,162 @@ The Software Supply Chain Security sub-department teams are the engineering team
 
 To support GitLab's product vision through alignment with the [Software Supply Chain Security stage](https://about.gitlab.com/direction/software_supply_chain_security/) product direction.
 
+## SSCS Charter
+
+**Software Supply Chain Security (SSCS) Stage Team Charter**
+
+### Our Mission
+
+Protect GitLab customers from supply chain attacks while maintaining developer velocity.
+
+We secure the entire software development lifecycle - from code commit to production deployment - by ensuring every artifact is verified, every access is authorized, and every risk is visible.
+
+### What We Do
+
+SSCS secures three critical surfaces:
+
+#### 1. Build & Pipeline Security
+
+- Ensuring artifacts are verifiably built from trusted source code
+- SLSA compliance and artifact attestation
+- Runner security and isolation
+- Secrets management
+- Pipeline integrity
+
+#### 2. Identity & Access Management
+
+- Controlling who can do what across the platform
+- Authentication (how users prove identity)
+- Authorization (what authenticated users can do)
+- Zero-trust architecture
+
+#### 3. Compliance & Policy
+
+- Making security measurable and auditable
+- Security policies as code
+- Compliance evidence generation
+- Audit trails and visibility
+
+### How Our Priorities Align with GitLab Executive Priorities
+
+We maintain a 30% capacity buffer for unplanned cross-functional work that supports company-level priorities. This allows us to respond to company-level priorities such as:
+
+- **GitLab Duo & AI** - Anything blocking DAP or AI security
+- **Protocells** - Authentication/authorization foundations for Cells architecture
+
+### Our Top 3 Priorities
+
+#### Priority 1: Build a strong security foundation for AuthN/AuthZ
+
+**Objective:** Reduce security incidents
+**Why it matters:** Every incident erodes customer trust and drains engineering capacity.
+
+**What we're doing:**
+
+- Authentication consolidation (CYCP)
+- Token security improvements
+- Critical auditing gaps
+
+#### Priority 2: Engineering Excellence
+
+**Objective:** Become a high-performing, predictable engineering organization
+**Why it matters:** We can't deliver strategic value if we're drowning in firefighting and support escalations.
+
+**What we're doing:**
+
+- Reduce support escalation rate from 30% to <15%
+- Improve delivery confidence (currently 60-70% → 85%+)
+
+#### Priority 3: Supply Chain Leadership
+
+**Objective:** Establish GitLab as the most trusted supply chain security platform
+**Why it matters:** Supply chain attacks are increasing YoY. Customers like GovTech and enterprises demand verifiable security.
+
+**What we're doing:**
+
+- SLSA Level 3 compliance
+- Runner identity and verification
+- End-to-end artifacts and containers attestation
+- Supply chain visibility dashboard
+
+### How Our Top 3 Priorities Enable Strategic Cross-Functional Work
+
+Our priorities aren't just about internal SSCS goals—they're designed to enable the strategic cross-functional work that supports company objectives.
+
+#### Priority 1: Build a strong foundation → Enables Platform Capabilities
+
+Code Yellow/Purple (CYCP) authentication consolidation and security architecture enables:
+
+- Workload Identity federation
+- OAuth for ProtoCells - Authentication foundation that ProtoCells depends on
+- Fine grained access controls for customers
+- Agentic authentication built on secure machine identities
+
+#### Priority 2: Engineering Excellence → Creates Capacity for Unplanned Work
+
+Reducing support burden, improving delivery confidence, protecting capacity for quality enables:
+
+- Faster response time - Can pivot to urgent requests without breaking commitments
+- Higher quality - Strategic work doesn't create technical debt that haunts us
+- Better estimation - Know true capacity available for unplanned work
+- Sustainable pace - Team doesn't burn out from constant context switching
+
+#### Priority 3: Supply Chain Leadership → Differentiates in Enterprise Deals
+
+SLSA compliance, runner security, artifacts attestation, threat analysis, advanced compliance features enables:
+
+- Enterprise credibility - SLSA certification enables deals that fund strategic work
+- Compliance foundation - Security architecture that DAP and ProtoCells inherit
+
+### AI Security: Our Newest Frontier
+
+#### Why AI Security Matters
+
+AI features (GitLab Duo, AI agents, code generation) are fundamentally changing our security model:
+
+- AI agents act on behalf of users - requiring composite identity
+- AI generates code and modifies repositories - requiring attribution and auditability
+- AI accesses customer data - requiring privacy and compliance controls
+- AI crosses organizational boundaries - requiring robust authorization
+
+The challenge: We're securing AI features while simultaneously building the platform capabilities they need. This creates unavoidable dependencies and unplanned work.
+
+### How We Work
+
+#### Resource Allocation Model
+
+- **70%** - Planned work
+- **30%** - Unplanned work
+
+Unplanned work is not the exception—it's part of the job. Cross-functional dependencies, urgent customer needs, security issues, and tech debt from re-orgs consume 30% of capacity in typical milestones. We budget for this reality rather than pretending it doesn't exist.
+
+#### Managing Unplanned Work
+
+The 30% unplanned budget includes:
+
+- Cross-functional dependencies (Protocells, Dedicated, DAP, etc.)
+- Security incidents and vulnerability fixes
+- Customer escalations and support
+- Tech debt from re-orgs and domain transfers
+- Infrastructure issues requiring urgent attention
+
+#### Visibility & Accountability
+
+**Unplanned Work Log** (updated weekly):
+
+- What unplanned work arrived
+- Capacity consumed (eng-weeks)
+- What got delayed as a result
+- Link to the relevant request
+
+This visibility creates accountability and helps justify pushback on future requests.
+
 ## Groups
 
 - [Authentication](authentication/)
 - [Authorization](authorization/)
 - [Compliance](compliance/)
 - [Pipeline Security](pipeline-security/)
-
-## Priorities
-
-Group priorities are reviewed collaboratively with product counterparts and published on the Software Supply Chain Security direction pages
-
-- [Authentication](https://about.gitlab.com/direction/software_supply_chain_security/authentication/#priorities)
-- [Authorization](https://about.gitlab.com/direction/software_supply_chain_security/authorization/#priorities)
-- [Compliance](https://about.gitlab.com/direction/software_supply_chain_security/compliance/tactical-priorities.html#priorities)
-- [Pipeline Security](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/#priorities)
 
 ### Product Documentation Links
 
@@ -76,23 +217,6 @@ We aim to foster collaboration and communication between engineering managers in
 
 Quarterly review update template can be found [here](https://gitlab.com/gitlab-com/software_supply_chain_security-sub-department/-/blob/main/.gitlab/issue_templates/sscs_stage_quarterly_review.md)).
 
-### OKR planning
-
-Our OKRs are a mixture of top down, aligned with Company-wide, Product, or Engineering Division OKRs, and bottom up engineering-led initiatives driven by our team members in Software Supply Chain Security. Any team member can propose an OKR for Software Supply Chain Security by creating a [proposal issue](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/) in our internal OKR project. The issue can be used to collaborate and discuss the proposal. When we are ready to commit, we can create or align to an existing Objective, and add specific key results to track through the quarter.
-
-Labels:
-
-- `Sub-Department::software supply chain security` - for top-level sub-department Objectives.
-- `devops::software supply chain security` - for Objectives and key results for the stage, and stage groups
-- `group::` - for Objectives and key results for a specific group
-
-Each Objective and Key Result should have an assignee who is DRI for providing status updates throughout the quarter. Regular updates are preferred. At a minimum these should be updated
-
-- By end of day, the second Friday of every month
-- Ay the end of the quarter
-
-OKRs can be changed or closed during the quarter if they are completed, or as our goals change. This ensures we are focusing on areas that are revelant to our current and future priorities.
-
 ### PTO
 
 We follow the [Engineering process for taking time off](/handbook/engineering/#taking-time-off) and [GitLab team members Guide to Time Off](/handbook/people-group/time-off-and-absence/time-off-types/).
@@ -115,12 +239,12 @@ Because we have a wide range of domains to cover, it requires a lot of different
 | GraphQL           | *Various*            |
 | SQL (PostgreSQL)  | *Various*            |
 | Docker/Kubernetes | Threat Detection     |
+| [New Auth Architecture (GATE) Learning Hub](https://levelup.gitlab.com/courses/new-auth-architecture-learning-hub) | New Auth/CYCP |
+| [New Auth Claude Expert](https://claude.ai/project/019a0ff4-0efe-7373-af96-82a23aaac734) | New Auth Design |
 
 ## Everyone can contribute
 
 At GitLab our goal is that [everyone can contribute](/handbook/company/mission/#contribute-to-gitlab-application). This applies to GitLab team members and the wider community through community contributions. We welcome contributions to any and all features, but recognize that first time contributors may prefer to start with smaller features. To support this we maintain a list of `quick wins` that may be more suitable for first time contributors, and contributors new to the domains in Software Supply Chain Security.
-
-- [Quick wins](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=quick%20win&label_name%5B%5D=devops%3A%3Asoftware%20supply%20chain%20security&first_page_size=20)
 
 If the contributor needs an EE license, we can point towards the [Contributing to the GitLab Enterprise Edition (EE)](/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee) section on the Community contributors workflows page.
 
@@ -130,11 +254,69 @@ During the planning phase of a milestone, the EM for each group will create a ne
 
 The intent of [shifting left and testing at the right level](https://docs.gitlab.com/ee/development/testing_guide/testing_levels.html#how-to-test-at-the-correct-level) is that teams are responsible for testing and to have engineers doing the feature coverage reviews and adding specs or E2E test as needed. The reason for including the SET is to give oversight across the groups and provide guidance/support. If the SET has capacity then they can contribute as needed, using the priority labels, but this is not the expectation.
 
-## AI Prompts
-
 ## Links and resources
 
 {{% include "includes/engineering/software_supply_chain_security-shared-links.md" %}}
+
+### AI and Learning Resources
+
+- [New Auth Expert Claude Project](https://claude.ai/project/019a0ff4-0efe-7373-af96-82a23aaac734) - AI expert for getting answers and information about the New Auth and Code Purple initiative, design, and progress
+  - **Note:** Access to this project requires organizational Claude access. Team members need to be part of the GitLab organization in Claude to access this project.
+
+#### Example Prompts for New Auth Expert
+
+**Architecture & Design**
+
+- "What is the GATE architecture and its L0/L1/L2 layers?"
+- "Explain the difference between TS (Topology Service) and IAM services"
+- "What are the key architectural decisions made for Code Purple?"
+- "Show me the 3-level architecture design"
+
+**Timeline & Deliverables**
+
+- "What's the delivery timeline for Code Yellow vs Code Purple?"
+- "What are the Q2/Q3 FY27 deliverables?"
+- "When will GATE be in production?"
+- "What's the roadmap for token consolidation?"
+
+**Token & Permissions**
+
+- "What's the plan for granular Personal Access Token (PAT) permissions?"
+- "How will OAuth token permissions work?"
+- "Explain Workload Identity Federation timeline"
+- "What are the requirements for CI/CD job tokens?"
+
+**Implementation Status**
+
+- "What POCs are currently in progress?"
+- "Which features are in scope vs out of scope for Code Purple?"
+- "What are the current blockers?"
+- "Show me the latest weekly status notes"
+
+**Dependencies & Infrastructure**
+
+- "What infrastructure dependencies exist for GATE deployment?"
+- "How does this relate to the Cells architecture?"
+- "What database operations are needed?"
+- "What's required for self-managed vs GitLab.com deployment?"
+
+**Service Accounts & Machine Identity**
+
+- "How are service accounts being consolidated?"
+- "What's the plan for machine identities?"
+- "When will service accounts be available on Free tier?"
+
+**Specific Issues & Epics**
+
+- "Find GitLab issues related to granular PAT permissions"
+- "What epics are tracking Code Purple delivery?"
+- "Show me recent discussions about token scopes"
+
+**Quick Status Checks**
+
+- "What's the latest Code Purple status?"
+- "Are there any blockers this week?"
+- "What was decided in the most recent sync meeting?"
 
 ### Technical Documentation Links
 

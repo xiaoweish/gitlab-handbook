@@ -32,13 +32,12 @@ Initiatives to improve Support workflows via AI (preferably by dogfooding Duo) w
 
 ## Support Pod members
 
-- Lead: {{< member-by-name "John Gaughan" >}} (`@jgaughan`)
+- Lead: {{< member-by-name "Łukasz Korbasiewicz" >}} (`@lkorbasiewicz`)
 - {{< member-by-name "Duncan Harris" >}} (`@duncan_harris`)
 - {{< member-by-name "Edward Hilgendorf IV" >}} (`@edward`)
 - {{< member-by-name "Luminus Alabi" >}} (`@lalabi`)
 - {{< member-by-name "Simon Howlett" >}} (`@showlett1`)
-- {{< member-by-name "Brie Carranza" >}} (`@bcarranza`)
-- {{< member-by-name "Łukasz Korbasiewicz" >}} (`@lkorbasiewicz`)
+- {{< member-by-name "John Gaughan" >}} (`@jgaughan`)
 
 ## How to get involved
 
@@ -54,6 +53,8 @@ Initiatives to improve Support workflows via AI (preferably by dogfooding Duo) w
 - AI Pod pairing sessions:
   - EMEA & AMER friendly: Tuesday, 13:00 / 14:00 UTC depending on DST (check the GitLab Support calendar)
   - AMER & APAC friendly: Thursday, 22:00 / 23:00 UTC depending on DST (check the GitLab Support calendar)
+- Duo Powered Pairing
+  - EMEA friendly: Friday, 11:00 / 12:00 UTC depending on DST (check the GitLab Support calendar)
 
 ## Slack Channels
 

@@ -257,9 +257,15 @@ If you have questions, reach out to the Brand Creative and Brand Strategy teams 
 
 ## Canva best practices
 
-Canva enables team members to self-service their design needs and create on-brand assets. Canva is a great tool for items that need a quick-turnaround or that have ever-changing content (like A/B ad testing). Canva supports print and digital designs, as well as video and animation; team members most frequently use it for digital ads and promotional items. For larger projects that require greater detail or concepting, we recommend you submit a design request instead.
+Canva enables team members to self-service design needs and create on-brand assets quickly by leveraging branded design templates. Canva also supports internal brand approvals for team-member submitted designs directly in the platform. Canva is ideal for digital ads and promotional assets, rather than content-heavy or print collateral. For materials that need content frequently updated, alternate versions for A/B testing, or are quick-turn requests that use our core branding, please refer to the steps below and our template library in Canva.
 
-**To get started in Canva, please complete the checklist below:**
+For larger projects requiring print work, detailed concepting, or custom design beyond our core branding, please [submit a design request](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates) instead. This is applicable for the following:
+
+- `GitLab-hosted events:` Events that we host or sponsor that require greater quality
+- `Multi-location events:` Events occurring in multiple cities that require visual consistency
+- `Custom or event-specific branding:` Assets that use a specific look and feel beyond what is provided in the available Canva templates
+
+### To get started in Canva, please complete the checklist below
 
 1. [Request access](/handbook/marketing/brand-and-product-marketing/design/#gitlab-enterprise-access) to the GitLab Enterprise account.
 1. Explore Canva's [help center](https://www.canva.com/help/) and [YouTube channel](https://www.youtube.com/c/canva) for detailed tutorials (their [Canva Pro playlist](https://www.youtube.com/watch?v=50x1QczKuB4&list=PLATYfhN6gQz9kEbAk2d1--dY9ca8vZy1b) is a good place to start).
@@ -274,15 +280,21 @@ We have a limited number of seats available, so we encourage teams to consolidat
 
 **Benefits of working in the GitLab Enterprise account:**
 
-- **Full-functionality:** working within our account gives you access to all of Canva's Pro features.
-- **Visibility:** having all our assets organized in one account offers greater transparency and iteration.
-- **Workflow:** collaborating is made easy with quick access to our brand assets, templates, and design team approvals.
+- **Full-functionality:** working within our account gives you access to all of Canva's Pro features and our branded templates.
+- **Visibility:** having all our assets organized in one account offers greater transparency and streamlines design iteration.
+- **Workflow:** collaborating is made easy with quick access to our brand assets, templates, and Brand team approvals.
 
 **Extra tips:**
 
 - Make sure you are logged in to your GitLab Enterprise account when in Canva, as it is easy to be logged into the wrong one if you have pre-existing logins.
 - You can toggle between your designs (`Projects`) and the team's designs (`GitLab Enterprise`) on the left navigation menu.
 - [Contact the Brand Design team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) if you need to change your [permissions](https://www.canva.com/help/roles-and-permissions/) in Canva. Team members who join the account are automatically set to `member` status, which allows editing and sharing of files.
+
+### Canva Brand review process
+
+All self-service assets require brand review before use. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) at the top right of the file; this will automatically submit the design to our Brand team for review. If you do not see this option, please open a [Brand Review issue](/handbook/marketing/brand-and-product-marketing/design/#1-brand-review-requests) and link your Canva file.
+
+See our [Service Level Agreement (SLA)](/handbook/marketing/brand-and-product-marketing/design/#service-level-agreement-sla-for-requests) for review turnaround times. For expedited requests, please reach out in the `#brand` channel on Slack with a link to the issue or file.
 
 ### Files and folders
 
@@ -352,10 +364,6 @@ Folders can contain Canva design files, sub-folders, and assets you upload from 
 To export your design, select `Share` in the upper right corner > `Download` > select your file type > and click `Download` to have the assets downloaded to your device.
 From the `Share` menu, you can also invite others to collaborate in the file with you.
 Depending on your Canva permissions, you may be able to share the file as a template by selecting `Template` > `Publish Template`.
-
-### Requesting design approval
-
-Always share your work for review. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) in the top right of the file. If you are creating your own design, you can open a Brand Review issue and link your file. For expedited requests, please reach out in the `#marketing-design` channel on Slack with a link to the issue or file.
 
 ## How we work
 

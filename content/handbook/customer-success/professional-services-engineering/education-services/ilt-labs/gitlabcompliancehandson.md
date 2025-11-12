@@ -20,7 +20,7 @@ description: "This Hands-On Guide walks you through the lab exercises in the Git
 
 Here are some quick links that may be useful when reviewing this Hands-On Guide.
 
-* GitLab Compliance Course Page
+* [GitLab Compliance Course Page](https://university.gitlab.com/pages/compliance-training)
 
 ## Suggestions?
 

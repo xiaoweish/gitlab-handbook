@@ -12,6 +12,7 @@ More details on definitions of outage, and degradation are on the [incident-mana
 
 | **Year Month** | **Availability** | **Comments** |
 | ---- | ----------- | ---- |
+| 2025 October | 99.95% |  |
 | 2025 September | 100.00% |  |
 | 2025 August | 100.00% |  |
 | 2025 July | 99.91% |  |

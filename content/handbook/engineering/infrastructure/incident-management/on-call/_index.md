@@ -71,7 +71,7 @@ If a rotation is 24x7, then coverage on weekends and public holidays is required
 
 ##### Country specific requirements
 
-1. New Zealand - Public holiday shifts are voluntary, if a team member chooses to work a shift on a public holiday, this requires manager approval because responding to pages on a public holiday requires compensation. It is the team member's responsibility to arrange cover or approval for public holidays. [Please see the New Zealand guide for full details](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
+1. New Zealand - Public holiday shifts are voluntary, if a team member chooses to work a shift on a public holiday, this requires manager approval because responding to pages on a public holiday requires compensation. It is the team member's responsibility to arrange cover or approval for public holidays. [Please see the New Zealand guide for full details](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-support-engineering-only).
 
 ## Responsibilities for Rotation Leaders
 
