@@ -145,7 +145,7 @@ A **bug burn-down cycle** is an intensive, focused period where the team priorit
 
 3. **Consistent Weekly Throughput**
 
-   - Define and commit to a minimum threshold per milestone (either minimum weight or minimum number of bugs ) determined by the Engineering Manager based on team capacity and historical throughput.
+   - Define and commit to a minimum threshold per milestone (either minimum weight or minimum number of bugs) determined by the Engineering Manager based on team capacity and historical throughput.
    - Maintain this threshold consistently to demonstrate sustainable pace
 
 4. **Post-Exit Review**
