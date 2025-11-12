@@ -4,7 +4,7 @@ description: Learn about GitLab’s NeuroInclusion in Practice programme — sup
 page_type: handbook
 ---
 
-# NeuroInclusion in Practice
+## NeuroInclusion in Practice
 
 ## Design for every way of thinking
 
