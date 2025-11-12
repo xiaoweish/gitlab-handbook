@@ -159,7 +159,7 @@ Succinctly fill the weekly status template below using the state of this issue a
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
-/cc @gitlab-com/ci-platform-group
+/cc @golnazs
 ```
 ````
 
