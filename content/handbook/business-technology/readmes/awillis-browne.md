@@ -10,7 +10,7 @@ Hello! My name is Arif Willis-Browne. I'm a IT Enterprise Engineer" with the [IT
 
 ### About me
 
-I currently reside in UK, London with my wife and kids, and have lived here my whole life. When I am not busy, I am usually watching a Netflix show with my family or outdoors in the soft play park running around with my children. On the work front, I come from a software engineer background and have worked for multiple organisations over the past 15+ years before having a pleasure to joining my amazing team at Gitlab.
+I currently reside in UK, London with my wife and kids, and have lived here my whole life. When I am not busy, I am usually watching a Netflix show with my family or outdoors in the soft play park running around with my children. On the work front, I come from a software engineer background and have worked for multiple organisations over the past 15+ years before having a pleasure to joining my amazing team at GitLab.
 
 ### How I work
 

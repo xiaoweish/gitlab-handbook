@@ -22,4 +22,4 @@ Here are some quick links that may be useful when reviewing this Hands On Guide.
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Agile Portfolio Management Hands-on Guide*, please submit them via merge request.
+If you wish to make a change to the labs, please submit your changes via Merge Request.

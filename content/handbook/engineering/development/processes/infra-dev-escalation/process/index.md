@@ -108,7 +108,7 @@ NOTE: these people generally do not carry pagers and are only likely available d
 
 Use the [product sections](/handbook/product/categories/) handbook page to determine whom to contact.
 
-- [Get attention from Gitaly team](/handbook/engineering/infrastructure-platforms/data-access/gitaly/#how-to-contact-the-team): issues related to Git and Git repositories, Gitaly Cluster, including data recovery.
+- [Get attention from Gitaly team](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#how-to-contact-the-team): issues related to Git and Git repositories, Gitaly Cluster, including data recovery.
 - [Get attention from Fulfillment team](/handbook/engineering/development/fulfillment/#escalation-process-for-incidents-or-outages): issues related to CustomersDot (customers.gitlab.com).
 
 ### First response time SLOs
@@ -186,7 +186,7 @@ Other general exceptions: (i.e. exempted from on-call duty)
   - There are countries with laws governing hours that can be worked.
   - This would not be an issue in the U.S.
   - At this point we would only be looking into countries where 1) we have legal entities, as those team members are employees or 2) countries where team members are hired as employees through one of our PEO providers. For everyone else, team members are contracted as independent contractors so general employment law would not apply.
-- Team members participating in another on-call rotation. 
+- Team members participating in another on-call rotation.
 
 The eligibility is maintained in this [Development Team BE spreadsheet](#development-team-be-spreadsheet) and part of the spreadsheet is refreshed automatically by our [automation script](https://gitlab.com/gitlab-com/people-group/peopleops-eng/employment-automation/-/blob/main/lib/syncing/on_call_scheduling_spreadsheet.rb).
 
@@ -334,7 +334,7 @@ For those eligible engineers, everyone is encouraged to explore options that wor
 1. Take up to double the time off for any time worked during the weekend when the above two options don't work with your personal schedule.
    1. When an engineer is in standby mode (e.g. not paged) during the weekend shift, they can take 1.25x time-off.
    1. When an engineer is in call-back mode (e.g. being paged) during the weekend shift, they can take double the time-off.
-   1. For those who reside in Australia, please refer to these [guidelines of time in lieu](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only) in the handbook.
+   1. For those who reside in Australia, please refer to these [guidelines of time in lieu](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-support-engineering-only) in the handbook.
    1. Please create an OOO event in Workday and choose **On-Call Time in Lieu**.
 1. Other alternatives that promote work-life balance and have the least impact to your personal schedule.
 

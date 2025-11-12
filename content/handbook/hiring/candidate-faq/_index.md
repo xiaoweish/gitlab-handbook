@@ -174,10 +174,6 @@ Please note that not every member of the team will be observing that holiday, so
 1. If you need to reschedule, follow the special instructions in your confirmation email if the interview is within 24 hours. You can also email ces@gitlab.com anytime.
 {{% /details %}}
 
-### GitLab's interview recording policy
-
-As part of our commitment to creating an open and comfortable interview environment, interviews may not be recorded in any format. This policy helps ensure authentic conversations and protects the privacy of all participants.
-
 ## References
 
 ### How references are conducted
@@ -192,48 +188,9 @@ Depending on your location, a [background screen](/handbook/people-group/contrac
 
 ## Where does GitLab hire people?
 
-At GitLab, we hire people from all over the world and all walks of life. Diversity, Inclusion & Belonging  is one of our [core values](/handbook/values/). As an [all-remote company](/handbook/company/culture/all-remote/) we do face challenges with hiring in certain countries. Each country has unique and complex rules, laws, and regulations, that can affect our ability to conduct business, as well as the employability of the citizens and residents of those countries. It unfortunately affects the employability of the citizens and residents of those countries. We are growing and continuously exploring our hiring capabilities in a variety of geographies. At present we are focusing our hiring in countries where we have entities & PEO's (Professional Employer Organization).
-
-{{% details summary="Take a look at the countries where we currently hire below." %}}
+GitLab is a fully remote, global workforce with team members in over 50 countries. Diversity, Inclusion & Belonging  is one of our [core values](/handbook/values/) and our global footprint is one of the many ways this shows up in our workforce. We have employment infrastructure in the [following countries](/handbook/people-group/employment-solutions/#team-member-types-by-country) that supports GitLab's global footprint.
 
 Please refer to a specific job listing to see if the position is hiring in the country where you are located. You check our [handbook](/handbook/people-group/employment-solutions#country-hiring-guidelines) for more in-depth information
-
-| Country                                                        | Employed through an Entity or PEO  |
-| -------------------------------------------------------------- | ---------------------------------- |
-| Australia                                                      | Entity                             |
-| Belgium *                                                      | Entity                             |
-| Canada                                                         | Entity                             |
-| Finland *                                                      | Entity                             |
-| France *                                                       | Entity                             |
-| Germany                                                        | Entity                             |
-| Ireland                                                        | Entity                             |
-| Italy *                                                        | Entity                             |
-| Japan                                                          | Entity                             |
-| South Korea                                                    | Entity                             |
-| Netherlands                                                    | Entity                             |
-| New Zealand *                                                  | Entity                             |
-| Singapore                                                      | Entity                             |
-| United Kingdom (England, Scotland, Wales, Northern Ireland)    | Entity                             |
-| United States                                                  | Entity                             |
-| United States (Public Sector)                                  | Entity                             |
-| Austria *                                                      | PEO                                |
-| Brazil *                                                       | PEO                                |
-| Chile *                                                        | PEO                                |
-| Costa Rica *                                                   | PEO                                |
-| Denmark *                                                      | PEO                                |
-| India *                                                        | PEO                                |
-| Kenya *                                                        | PEO                                |
-| Latvia *                                                       | PEO                                |
-| Luxembourg *                                                   | PEO                                |
-| Mexico *                                                       | PEO                                |
-| Philippines *                                                  | PEO                                |
-| South Africa *                                                 | PEO                                |
-| Switzerland *                                                  | PEO                                |
-| Sweden *                                                       | PEO                                |
-| UAE *                                                          | PEO                                |
-
-Note: In countries with a star (*) hiring is limited to only certain roles
-{{% /details %}}
 
 ## What's it like to work at GitLab?
 

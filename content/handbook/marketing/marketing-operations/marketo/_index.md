@@ -254,13 +254,13 @@ A slide deck of the "why" we use a scoring model, along with a few pointers, can
 
 #### Scoring Model Updates
 
-Working with the Sales Development and Marketing Analytics teams, Marketing Operations updates our lead scoring model during Q4 each fiscal year. Restricting the time we update our model allows us to compare our MQL year-over-year volume fairly. Instead of needing to account for changes throughout the year, we condense them to a smaller timeframe that we can note in our reporting. 
+Working with the Sales Development and Marketing Analytics teams, Marketing Operations updates our lead scoring model during Q4 each fiscal year. Restricting the time we update our model allows us to compare our MQL year-over-year volume fairly. Instead of needing to account for changes throughout the year, we condense them to a smaller timeframe that we can note in our reporting.
 
 To share feedback on our Lead Scoring model during the year, please leave a comment in [this epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/5621), or link an existing issue to that epic. We review this issue often and consider each item when updating our Lead Scoring model, if we consider the change to be a bug fix, we will consider to update it before the Q4 timeframe.
 
 When leaving feedback, it is important to provide effective details regarding why the change is being requested. Without those details, changes will take longer to research and may over time lose the needed context behind their validity. At the minimum, please include:
 
-- A link to an affected SFDC lead - OR for multiple leads a Google sheet including columns useful for analysis OR a SFDC report 
+- A link to an affected SFDC lead - OR for multiple leads a Google sheet including columns useful for analysis OR a SFDC report
 - A summary of the perceived problem and how it is influencing workflows
 - If applicable, list a recent campaign that should have scored more/less
 
@@ -305,9 +305,9 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
-|* Trial - Default | SaaS,<br>Subscription Portal   |    +20| 1/day    |
-|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed,<br>Subscription Portal   |    +10|1/day    |
-|* Trial | SaaS,<br>Self-Managed,<br>Subscription Portal   |    +30| 1/day    |
+|* Trial - Default | SaaS  |    +20| 1/day    |
+|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
+|* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
 
 ##### Interaction Boosters
 
@@ -350,7 +350,6 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
-
 | **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|
@@ -368,7 +367,7 @@ The Lead Classification Matrix and the Lead Classification Definitions Table [ex
 
 The lead classification score --and its visual companion matrix-- is designed to help prioritize lead follow-up based on both profile fit and engagement levels. The `demographic fit` of a lead is associated with letters/columns `A`, `B`, `C` and `D`. The `behavior level` of a lead is associated with rows `1`, `2`, `3` and `4`. Both `A` and  `1` are the highest designations while `D` and `4` are the lowest. When looking at the matrix, the lowest classification is the bottom left, `D4`, and the highest classification is the top right, `A1`.
 
-In order to best utilize the lead score classification, read the definition provided on the matrix or via the definitions table below and act appropriately. For instance, a lead classified as `B2` or `A2` is more likely to produce a closed-won opportunity than a lead classified as `D2` because attributes within categories `A` and `B` fit the ideal buyer profile defined by GitLab. A `D2` lead can still lead to a closed-won opporunity due to interest being shown, but with a low `demographic` fit it's likely missing the ideal buyer attributes that often lead to higher conversion and opportunities. As pointed out in [the Lead Scoring educational slide deck](https://docs.google.com/presentation/d/1Xl1xcrOeFsDar2B9kTmMH1Hrw5WKsNx7mDL9xtVeBMs/edit#slide=id.g2b1545a7631_0_1), classification squares green in color signify the _range_ in which a person with ideal buyer persona attributes will `MQL`, with `A1` signifying a definitive `MQL`. 
+In order to best utilize the lead score classification, read the definition provided on the matrix or via the definitions table below and act appropriately. For instance, a lead classified as `B2` or `A2` is more likely to produce a closed-won opportunity than a lead classified as `D2` because attributes within categories `A` and `B` fit the ideal buyer profile defined by GitLab. A `D2` lead can still lead to a closed-won opporunity due to interest being shown, but with a low `demographic` fit it's likely missing the ideal buyer attributes that often lead to higher conversion and opportunities. As pointed out in [the Lead Scoring educational slide deck](https://docs.google.com/presentation/d/1Xl1xcrOeFsDar2B9kTmMH1Hrw5WKsNx7mDL9xtVeBMs/edit#slide=id.g2b1545a7631_0_1), classification squares green in color signify the _range_ in which a person with ideal buyer persona attributes will `MQL`, with `A1` signifying a definitive `MQL`.
 
 |  | D <br> (Demographic - Low) | C | B | A <br> (Demographic - High) |
 | ------ | ------ | ------ | ------ | ------ |

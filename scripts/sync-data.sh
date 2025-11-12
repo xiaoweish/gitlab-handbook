@@ -41,6 +41,7 @@ jobs_to_be_done.yml \
 pricing_themes.yml \
 projects.yml \
 release_post_managers.yml \
+releases.yml \
 sections.yml \
 service_maturity.yml \
 services.yml \
@@ -55,7 +56,7 @@ for file in $data_files; do
   url="https://gitlab.com/gitlab-com/www-gitlab-com/-/raw/${WWW_GITLAB_COM_REF}/data/${file}"
 
   download "$url" "$PUBLIC_DATA_DIR/$outfile"
-  
+
   # Only show detailed verification if DEBUG_DOWNSTREAM_SYNC is true
   if [[ -n "${DEBUG_DOWNSTREAM_SYNC:-}" ]]; then
     echo "=== FILE SOURCE VERIFICATION: $outfile ==="

@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "Enable Semver Dialect Errors in Sentry"
 ---
 

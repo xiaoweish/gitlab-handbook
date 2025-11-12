@@ -51,9 +51,9 @@ Modifications to Zendesk organizations can be made through the use of the [Suppo
 
 - The Support Super Form will walk you through making your modification. If an option does not appear in the list of available choices, it cannot currently be modified.
 
-To make changes to a Global organization's note you would use [the Zendesk Global Organizations project](https://gitlab.com/gitlab-com/support/zendesk-global/organizations) to modify an organizations notes. 
+To make changes to a Global organization's note you would use [the Zendesk Global Organizations project](https://gitlab.com/gitlab-com/support/zendesk-global/organizations) to modify an organizations notes.
 
-For US Government Organizations, all organization notes are managed manually by the Customer Support Operations team. Due to the sensitive nature of the organizations, please reach out to Support operations via slack to make changes. 
+For US Government Organizations, all organization notes are managed manually by the Customer Support Operations team. Due to the sensitive nature of the organizations, please reach out to Support operations via slack to make changes.
 
 ## Previewing variable replacement
 

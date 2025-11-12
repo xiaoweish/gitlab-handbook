@@ -70,5 +70,5 @@ Core platform development (Runners Platform team), product features, direct vend
 ---
 
 **DRI**: @nitinduttsharma  
-**Team**: {{< team-by-manager-slug "nitinduttsharma" >}} 
+**Team**: {{< team-by-manager-slug "nitinduttsharma" >}}
 **Approval**: @fviegas - Director, Dedicated Infrastructure

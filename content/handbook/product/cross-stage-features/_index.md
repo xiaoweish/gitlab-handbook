@@ -52,7 +52,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Pivotal Tracker](https://docs.gitlab.com/ee/user/project/integrations/pivotal_tracker.html) | group Plan:Project Management | Agile project management integration |
 | [Redmine](https://docs.gitlab.com/ee/user/project/integrations/redmine.html) | group Plan:Project Management | Issue tracking and project management |
 | [YouTrack](https://docs.gitlab.com/ee/user/project/integrations/youtrack.html) | group Plan:Project Management | Issue tracking integration |
-| [ZenTao integration](https://docs.gitlab.com/user/project/integrations/zentao/) | JiHu Engineering team | External issue tracking integration |
+| [ZenTao integration](https://docs.gitlab.com/user/project/integrations/zentao/) | group Plan:Project Management | External issue tracking integration |
 
 #### Source Code Integrations
 
@@ -93,12 +93,12 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | Elasticsearch integration | group Global Search | Search integration |
 | Zoekt integration | group Global Search | Search integration |
 
-#### Incubation Integrations
+#### Mobile DevOps Integrations
 
 | Integration | DRI Group | Rationale |
 |---|---|---|
-| Apple App Store Connect | group Incubation | Mobile app distribution integration |
-| Google Play | group Incubation | Mobile app distribution integration |
+| Apple App Store Connect | group Mobile DevOps | Mobile app distribution integration |
+| Google Play | group Mobile DevOps | Mobile app distribution integration |
 
 #### Notification Integrations
 

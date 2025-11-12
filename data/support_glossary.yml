@@ -248,3 +248,43 @@
   term: Batched Background Migrations
   info: |
     See [Batched Background Migration docs page](https://docs.gitlab.com/development/database/batched_background_migrations/).
+
+- acronym: DAP
+  term: Duo Agent Platform
+  info: |
+    See [Duo GitLab Agent Platform docs page](https://docs.gitlab.com/user/duo_agent_platform/).
+
+- acronym: SHM
+  term: Self-Hosted Models
+  info: |
+    See [GitLab Duo Self-Hosted docs page](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/).
+
+- acronym: MCP
+  term: Model Context Protocol
+  info: |
+    See [Model Context Protocol docs page](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/).
+
+- acronym: AIGW
+  term: AI gateway
+  info: |
+    See [AI gateway docs page](https://docs.gitlab.com/administration/gitlab_duo/gateway/).
+
+- acronym: LSP
+  term: Language Server Protocol
+  info: |
+    See [GitLab Language Server docs page](https://docs.gitlab.com/editor_extensions/language_server/).
+
+- acronym: GKG
+  term: GitLab Knowledge Graph
+  info: |
+    See [GitLab Knowledge Graph docs page](https://docs.gitlab.com/user/project/repository/knowledge_graph/).
+
+- acronym: RAG
+  term: Retrieval-Augmented Generation
+  info: |
+    See [RAG in GitLab Duo Glossary](https://docs.gitlab.com/development/ai_features/glossary/#rag-retrieval-augmented-generation).
+
+- acronym: LLM
+  term: Large Language Model
+  info: |
+    See [LLM in GitLab Duo Glossary](https://docs.gitlab.com/development/ai_features/glossary/#llm).

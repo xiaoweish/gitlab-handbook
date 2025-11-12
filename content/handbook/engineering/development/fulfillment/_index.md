@@ -514,7 +514,7 @@ See this handbook page for more information on [GitLab Monitoring](/handbook/eng
 
 #### Escalation process for incidents or outages
 
-Temporarily, while [pagerslack](https://gitlab.com/jameslopez/pagerslack) or [pagerduty](/handbook/engineering/on-call/#pagerduty) is not adopted in Fulfillment, the following process is in place:
+Temporarily, while [pagerslack](https://gitlab.com/jameslopez/pagerslack) or [incident.io](/handbook/engineering/on-call/#incidentio) is not adopted in Fulfillment, the following process is in place:
 
 1. When an outage occurs, the [SRE on-call](/handbook/engineering/on-call/) is notified automatically. Incidents can also be [reported manually](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
 1. Simultaneously to an outage, `#s_fulfillment_status` on Slack is notified and [James Lopez](https://gitlab.com/jameslopez) and [Vitaly Slobodin](https://gitlab.com/vitallium) are paged on the phone

@@ -233,6 +233,12 @@ all interactions with GitLab.
 
 ![Workflow Self managed mixed](/images/engineering/architecture/design-documents/duo_workflow/diagrams/duo-workflow-architecture-self-managed-mixed.png)
 
+### Dedicated architecture
+
+Similar to self-managed mode, Dedicated customers can connect to cloud workflow service.
+
+![Workflow Self managed mixed](/images/engineering/architecture/design-documents/duo_workflow/diagrams/duo-workflow-architecture-dedicated-cloud.png)
+
 ### CI pipeline architecture
 
 CI pipelines have been chosen as the hosted runtime option for the Workflow

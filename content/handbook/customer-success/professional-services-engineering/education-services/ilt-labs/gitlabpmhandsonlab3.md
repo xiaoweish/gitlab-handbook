@@ -75,7 +75,7 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Click the **Create issue** button.
 
-1. Open the issue you just created by clicking on its name. 
+1. Open the issue you just created by clicking on its name.
 
 1. In the issue metadata pane, click **Edit** next to the **Labels** field.
 
@@ -131,4 +131,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Agile Portfolio Management Hands-on Guide*, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

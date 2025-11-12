@@ -68,8 +68,8 @@ Rate limits should be enabled by default. If this is not the case, then this pro
 In cases of incident remediation, see [Rate Limiting Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/rate-limiting).
 {{% /alert %}}
 
-1. Determine if a rate limit already exists 
-   - Is there an Application limit for this already? What about Cloudflare? 
+1. Determine if a rate limit already exists
+   - Is there an Application limit for this already? What about Cloudflare?
    - Is it possible an existing limit could be adjusted (higher or lower)?
    - See [Rate Limiting: Limits](/handbook/engineering/infrastructure/rate-limiting/#limits) for where these limits are configured.
 1. Compare proposed limit with existing limits

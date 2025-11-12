@@ -295,7 +295,14 @@ In addition to all of the restrictions in the Soft PCL, Hard PCLs include code d
 
 In case of an active S1/S2 incident, the EOC should interact with the Incident Manager On Call prior to making any decision. It is at EOC and Incident Manager On Call discretion to make a decision on whether a change should be approved and executed. If the change is approved, Incident Manager On Call should inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
 
-During some multi-day PCL periods it will be preferred to exempt specific changes from the PCL.  Each of these must have an associated issue providing clear justification for the exemption and have the approval of the Sr. Director of Infrastructure Platforms or their designee.
+#### Exceptions
+
+If you need something deployed during a PCL:
+
+1. Create an issue in the [Production issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new) that includes clear justification for why this change should be exempt.
+2. Reference your work and project in this issue, and link the new issue to the relevant PCL issue. Include the estimated nARR impact.
+3. Ensure that the new issue has approval from the VP Infrastructure Platforms (or their delegate) documented in a comment.
+4. Coordinate with the EOC and release managers to have this change shipped.
 
 ### Declaring a PCL
 
@@ -338,9 +345,10 @@ The following dates are currently scheduled PCLs. Times for the dates below begi
 
 | Dates                       | Type       | Reason                        |
 |-----------------------------|------------|-------------------------------|
-| Recurring: [Monthly release date](https://about.gitlab.com/releases/)      | Soft       | Release day                   |
+| Recurring: [Monthly release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)      | Soft       | Release day                   |
 | Recurring: [Scheduled Family and Friends Days](/handbook/company/family-and-friends-day/)         | Soft       | Family and Friends Days                   |
 | Recurring: Saturday 01:00 UTC -> Sunday 21:00 UTC | Soft       | Weekend                   |
+| 2025-11-26 22:00 UTC to 2025-12-01 02:00 UTC | Hard | Black Friday and Cyber Monday [issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27732) |
 
 ## Feature Flags and the Change Management Process
 

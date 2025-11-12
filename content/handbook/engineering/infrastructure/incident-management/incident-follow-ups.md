@@ -54,7 +54,7 @@ Incident Leads have the following responsibilities for managing follow-up items:
 4. Apply appropriate group/team labels:
    - Engineering team issues should include the group label (e.g. `group::database`)
    - Infrastructure team issues should include the team label (e.g. `team::database`)
-   
+
 5. When moving an issue, ensure the `infradev` label is maintained on the issue
 
 ### For Dedicated Incidents

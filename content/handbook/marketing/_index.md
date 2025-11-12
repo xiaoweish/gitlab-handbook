@@ -324,9 +324,9 @@ Handbook Links
 
 - [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
 - [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/)
-- [Community Programs](/handbook/marketing/developer-relations/community-programs/)
-  - [Education Program](/handbook/marketing/developer-relations/community-programs/education-program/)
-  - [Open Source Program](/handbook/marketing/developer-relations/community-programs/open-source-program/)
+- [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
+  - [Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/)
+  - [Open Source Program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
 
 ### Corporate Communications
 

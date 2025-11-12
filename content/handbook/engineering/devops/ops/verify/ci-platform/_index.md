@@ -6,7 +6,6 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 ## Vision
 
 To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
-
 Our team is responsible for the following categories:
 
 - [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
@@ -76,13 +75,13 @@ We use the issue status field to note the current state of the issue.
 
 #### Issue Weighting Guidelines
 
-| Weight | Description | Confidence Level | Days Estimate |
-| ------ | ----------- | -----------------| ------------- | 
-| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% | 0.5 days |
-| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% | 1-2 days |
-| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% | 3-5 days |
-| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% | 5-10 days (Break down recommended)|
-| Larger | Should be broken down into smaller issues | ≥40% | Break down required |
+| Weight | Description | Confidence Level |
+| ------ | ----------- | -----------------|
+| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
+| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
+| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
+| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
+| Larger | Should be broken down into smaller issues | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
 
@@ -104,33 +103,65 @@ Follow these steps:
 
 **Why we do this:** In our globally distributed team, async updates are our superpower - they help teammates across timezones stay connected to your work, prepare for handoffs, and jump in to help when needed.
 
-**When:** Please update your assigned issues by Friday midday your local time each week (or more frequently when significant changes occur). This ensures everyone has visibility and sufficient time to adjust plans for next week if necessary
+**When:** Please update your assigned issues by Friday midday GMT each week at the latest (or more frequently when significant changes occur). This ensures everyone has visibility and sufficient time to adjust plans for next week if necessary
 
 **Where:** Add updates directly in the issue comments rather than merge requests - this keeps the full story in one place.
 
-**Update Template**
+##### Update Template
 
 ```markdown
-## Status Update yyyy-mm-dd
+## Status Update
 
-**Progress this week:**
-- [What got done? Any wins or learnings?]
+**Progress this week:** <!-- What got done? Any wins or learnings? -->
+- ... 
 
-**What's next:**
-- [Planned work for next week]
+**What's next:** <!-- Planned work for next week -->
+- ...
 
-**Blockers:**
-- [Any blockers or questions? Tag specific people if needed]
-- None *(if no blockers)*
+**Blockers:** <!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
 
 **Confidence for current milestone:**
 - [ ] :red_circle: At risk - may not make it
-- [ ] :yellow_circle: Some concerns - watching closely  
+- [ ] :yellow_circle: Some concerns - watching closely
+- [ ] :green_circle: On track - confident we'll deliver
+
+/health_status <on_track|needs_attention|at_risk>
+/cc @golnazs
+```
+
+You can also leverage Duo Agent inside the issue to pre-fill the template for you with the following prompt:
+
+````markdown
+Succinctly fill the weekly status template below using the state of this issue and related MRs, and output it as markdown. Follow these guidelines:
+- When outputting GitLab user names, wrap them in backticks, so that they are not mentioned.
+- When writing feature flag names or about epics, try to link to the respective issue/epic.
+- Do not remove items from the list in the Confidence section.
+
+```
+## Status Update
+
+**Progress this week:**
+<!-- What got done? Any wins or learnings? --->
+-
+
+**What's next:**
+<!-- Planned work for next week -->
+- ...
+
+**Blockers:**
+<!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
+
+**Confidence for current milestone:**
+- [ ] :red_circle: At risk - may not make it
+- [ ] :yellow_circle: Some concerns - watching closely
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
 /cc @gitlab-com/ci-platform-group
 ```
+````
 
 ### Async Collaboration
 
@@ -153,6 +184,13 @@ We use a GitLab issue in [the (internal) async retrospectives project](https://g
 
 We encourage team members to add retrospective feedback throughout the month rather than waiting until milestone end. Issue due dates, tags, and Slack reminders prompt ongoing contributions before closure.
 
+### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+
 ### Labels
 
 #### Category Labels
@@ -162,13 +200,6 @@ The CI Scaling group supports the feature categories described below:
 | Label                 | |  | | |
 | ----------------------| -------| ----|------------| ---|
 | `Category:Continuous Integration (CI) Scaling` | [Issues](https://gitlab.com/groups/gitlab-org/-/issues?sort=created_date&state=opened&label_name[]=Category:Continuous+Integration+%28CI%29+Scaling) | [MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=Category%3AContinuous%20Integration%20%28CI%29%20Scaling) | [Direction](https://about.gitlab.com/direction/verify/#continuous-integration-ci-scaling) | Documentation - TBD |
-
-### Duo Agentic Chat Prompts
-
-We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
-This list contains prompts we use in our day-to-day activities.
-
-1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
 
 ## Developer Onboarding
 

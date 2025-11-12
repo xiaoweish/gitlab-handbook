@@ -18,6 +18,7 @@ People are the foundation of organizational success and the most fascinating asp
 - **Candor**: High-fidelity information drives decision-making. I encourage open dialogue and positive intent, believing that even difficult issues become solvable when discussed openly.
 - **Integrity**: Maintain rigorous accountability standards and act in good faith, regardless of circumstances or audience. Reputation and trust is currency in the security community.
 - **Ownership**: Success multiplies when people feel true ownership of objectives. I believe in pushing decisions to those closest to the problems.
+- **Mission Matters**: A mission-driven person, staying focused on what matters to the outcomes helps drive clarity and focus.
 
 ### My Super Powers
 
@@ -25,12 +26,13 @@ People are the foundation of organizational success and the most fascinating asp
 - **Building High-Performing Teams**: Complex systems require collaborative effort. I value acknowledging both strengths and growth areas in building high-performing teams. I create environments where team members can do their best work, a place where they make their career highlight reel.
 - **Persistence & Grit**: My achievements come through determination and resilience rather than natural talent. I'm willing to fail and learn repeatedly on the path to success.
 - **Humor**: While I take our security mission seriously, I believe in maintaining perspective through appropriate levity, especially following high-pressure situations once threats are mitigated.
+- **Hiring Well**: The greatest determinant of long-term outcomes. Companies are dynamic ecosystems, and effective hiring requires a strong alignment with the mission, shared organizational values, and a systems-thinking approach.
 
 ### My Weaknesses
 
 - **Malcontent**: My drive for improvement can sometimes overshadow celebrating progress. Please remind me to acknowledge wins.
-- **Impatience**: When biasing for action I may at times move too quickly to solutions in areas of expertise. Feel free to encourage more discussion time.
-- **Complacency**: I have limited patience for learned helplessness, I expect others to share my drive for seeking better solutions. Don't stay blocked.
+- **Impatience**: When biasing for action I may at times move too quickly to solutions in areas of expertise. Feel free to encourage more discussion time. I have limited patience for learned helplessness, I expect others to share my drive for seeking better solutions. Don't stay blocked
+- **Focus**: My brain has the ability to focus intesnely on issues that I find interesting or matter deeply to the 
 
 ## Working Together
 

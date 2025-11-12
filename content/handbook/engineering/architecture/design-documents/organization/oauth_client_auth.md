@@ -44,53 +44,53 @@ supports a lot more providers, both using [OmniAuth](https://github.com/omniauth
 sequenceDiagram
     participant User
     participant Browser
-    participant Gitlab as Gitlab Rails
-    participant DB as Gitlab Postgres Database
+    participant GitLab as GitLab Rails
+    participant DB as GitLab Postgres Database
     participant Google as Google OAuth Provider
 
     Note over User, Google: OpenID Connect Authorization Code Flow with Google as the OpenID provider
 
-    User->>Browser: Navigate to Gitlab Login page
-    Browser->>Gitlab: Request Gitlab Login Page
-    Gitlab->>Browser: Present Gitlab Login page
-    Browser->>User: Display Gitlab Login page
+    User->>Browser: Navigate to GitLab Login page
+    Browser->>GitLab: Request GitLab Login Page
+    GitLab->>Browser: Present GitLab Login page
+    Browser->>User: Display GitLab Login page
 
     Note over User, Google: User chooses Login with Google
     User->>Browser: Click on Login with Google
-    Browser->>Gitlab: Request Login with Google
+    Browser->>GitLab: Request Login with Google
     note right of Browser: POST https://gitlab.com/users/auth/google_oauth2
-    Gitlab->>Gitlab: Generate OAuth authorization request
-    Note right of Gitlab: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=/auth/google_oauth2/callback<br/>• state (CSRF protection)<br/>• access_type=offline (for refresh token)
-    Gitlab->>Browser: Redirect to Google authorization endpoint
-    Note right of Gitlab: HTTP 302 to Google OAuth URL<br/>https://accounts.google.com/oauth/authorize<br/>?client_id=...&scope=profile+email&response_type=code<br/>&redirect_uri=...&state=...&access_type=offline
+    GitLab->>GitLab: Generate OAuth authorization request
+    Note right of GitLab: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=/auth/google_oauth2/callback<br/>• state (CSRF protection)<br/>• access_type=offline (for refresh token)
+    GitLab->>Browser: Redirect to Google authorization endpoint
+    Note right of GitLab: HTTP 302 to Google OAuth URL<br/>https://accounts.google.com/oauth/authorize<br/>?client_id=...&scope=profile+email&response_type=code<br/>&redirect_uri=...&state=...&access_type=offline
     Browser->>Google: Request Google authorization endpoint
     Google->>Google: Validate authorization request
     Note left of Google: • Verify client_id<br/>• Validate redirect_uri against registered URIs<br/>• Check requested scopes<br/>• Validate state parameter format
     Google->>Google: Authenticate user, check for Consent
-    Google->>Browser: Redirect to Gitlab with authorization code
-    Browser->>Gitlab: Submit authorization code to Gitlab
+    Google->>Browser: Redirect to GitLab with authorization code
+    Browser->>GitLab: Submit authorization code to GitLab
     Note right of Browser: GET /auth/google_oauth2/callback<br/>?code=AUTH_CODE&state=STATE_VALUE<br/>(NO user data available yet)
-    Gitlab->>Gitlab: Validate request
-    Gitlab->>Google: Exchange code for access token
-    Google->>Gitlab: Return access token
-    Gitlab->>Google: Get user profile information
-    Google->>Gitlab: Validate access token and return user profile data
+    GitLab->>GitLab: Validate request
+    GitLab->>Google: Exchange code for access token
+    Google->>GitLab: Return access token
+    GitLab->>Google: Get user profile information
+    Google->>GitLab: Validate access token and return user profile data
 
-    Note over Gitlab, DB: User Provisioning & Session Creation
+    Note over GitLab, DB: User Provisioning & Session Creation
 
-    Gitlab->>Gitlab: Create Omniauth auth hash
-    Note right of Gitlab: Build standardized auth hash:<br/>• provider: "google_oauth2"<br/>• uid: "google-user-id-123"<br/>• info: {name, email, image}<br/>• credentials: {token, expires_at}<br/>• extra: {raw_info} - handled by OmniAuth
-    Gitlab->>DB: Lookup user by email or identity in the `identities` table
+    GitLab->>GitLab: Create Omniauth auth hash
+    Note right of GitLab: Build standardized auth hash:<br/>• provider: "google_oauth2"<br/>• uid: "google-user-id-123"<br/>• info: {name, email, image}<br/>• credentials: {token, expires_at}<br/>• extra: {raw_info} - handled by OmniAuth
+    GitLab->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
-        Gitlab->>DB: Get user from the users table
-        Gitlab->>DB: Link user to Google indentity - Insert into identities
+        GitLab->>DB: Get user from the users table
+        GitLab->>DB: Link user to Google indentity - Insert into identities
     else User does not exist
-        Gitlab->>DB: Insert into users
-        Gitlab->>DB: Insert into identities
+        GitLab->>DB: Insert into users
+        GitLab->>DB: Insert into identities
     end
-    Gitlab->>Gitlab: Create Rails session
-    Gitlab->>Browser: Redirect to intended destination
-    Note right of Gitlab: HTTP 302 to originally requested resource<br/>or default dashboard
+    GitLab->>GitLab: Create Rails session
+    GitLab->>Browser: Redirect to intended destination
+    Note right of GitLab: HTTP 302 to originally requested resource<br/>or default dashboard
 ~~~
 
 </details>
@@ -103,7 +103,7 @@ a slightly degraded user experience, when compared to other providers such as Sl
 
 ### Key Changes
 
-- Gitlab's "Step 1" Login page only displays an email input field
+- GitLab's "Step 1" Login page only displays an email input field
 - User is redirected to the org-specific Login page after they provide the email, where they can select `Login with` a provider
 - The user owning cell handles the entire OAuth flow
 - The organization id is embedded in the `state` parameter as a part of the OAuth authorization request
@@ -122,33 +122,33 @@ sequenceDiagram
     participant Cell0 as Legacy Cell
     participant TS as Topology Service
     participant Cell1 as User Owning Cell
-    participant DB as Gitlab Postgres Database
+    participant DB as GitLab Postgres Database
     participant Google as Google OAuth Provider
 
     Note over Browser, Google: OpenID Connect Authorization Code Flow with Google as the OpenID provider
-    Note over Browser, TS: User navigates to global Gitlab Login page
+    Note over Browser, TS: User navigates to global GitLab Login page
 
-    Browser->>Router: Request Gitlab Login page
-    Router->>Cell0: Request Gitlab Login page
+    Browser->>Router: Request GitLab Login page
+    Router->>Cell0: Request GitLab Login page
     Cell0->>Router: Present email input page without OAuth login options
     Router->>Browser: Display email input page
     Browser->>Router: Enter email
     Router->>Cell0: Submit email
     Cell0->>TS: Classify email
     TS->>Cell0: Org info for email
-    Cell0->>Router: Redirect to org-specific Gitlab Login page
+    Cell0->>Router: Redirect to org-specific GitLab Login page
     note right of Router: Pass email as query param in URL
-    Router->>Browser: Redirect to org-specific Gitlab Login page
+    Router->>Browser: Redirect to org-specific GitLab Login page
 
-    Note over Browser, Google: User navigates to org-specific Gitlab Login page
+    Note over Browser, Google: User navigates to org-specific GitLab Login page
 
-    Browser->>Router: Request org-specific Gitlab Login page
-    Router->>Cell1: Request org-specific Gitlab Login page
+    Browser->>Router: Request org-specific GitLab Login page
+    Router->>Cell1: Request org-specific GitLab Login page
     rect rgb(255, 255, 153)
       note right of Router: Routing based on org-path in URL
     end
-    Cell1->>Router: Present org-specific Gitlab Login page with email pre-filled
-    Router->>Browser: Display org-specific Gitlab Login page with email pre-filled
+    Cell1->>Router: Present org-specific GitLab Login page with email pre-filled
+    Router->>Browser: Display org-specific GitLab Login page with email pre-filled
 
     Note over Browser, Google: User chooses Login with Google
     Browser->>Browser: Click on Login with Google
@@ -167,10 +167,10 @@ sequenceDiagram
     Google->>Google: Validate authorization request
     Note left of Google: • Verify client_id<br/>• Validate redirect_uri against registered URIs<br/>• Check requested scopes
     Google->>Google: Authenticate user, check for Consent
-    Google->>Browser: Redirect to Gitlab with authorization code
-    Browser->>Router: Submit authorization code to Gitlab
+    Google->>Browser: Redirect to GitLab with authorization code
+    Browser->>Router: Submit authorization code to GitLab
     Note right of Browser: GET o/org-path/auth/google_oauth2/callback<br/>?code=AUTH_CODE&state=STATE_VALUE<br/>(NO user data available yet)
-    Router->>Cell1: Submit authorization code to Gitlab
+    Router->>Cell1: Submit authorization code to GitLab
     rect rgb(255, 255, 153)
       note right of Router: Routing based on org-id in state parameter
     end
@@ -213,7 +213,7 @@ as the SAML SP.
 
 ### Key Changes - Alternative Flow
 
-- Gitlab's "Step 1" Login page displays the `Login with ...` options
+- GitLab's "Step 1" Login page displays the `Login with ...` options
 - The legacy cell handles the entire OAuth flow
 - Once the user information is available, the legacy cell invokes the Topology service to identify the user owning cell
 - The legacy cell initiates an IDP initiated SAML login flow with user owning cell
@@ -239,8 +239,8 @@ sequenceDiagram
 
     Note over Browser, DB: OpenID Connect Authorization Code Flow with Google as the OpenID provider
 
-    Browser->>Router: Request Gitlab Login page
-    Router->>Cell0: Request Gitlab Login page
+    Browser->>Router: Request GitLab Login page
+    Router->>Cell0: Request GitLab Login page
     Cell0->>Router: Present email input page with OAuth login options
     Router->>Browser: Display email input page with OAuth login options
     Browser->>Browser: Click on Login with Google
@@ -255,10 +255,10 @@ sequenceDiagram
     Google->>Google: Validate authorization request
     Note left of Google: • Verify client_id<br/>• Validate redirect_uri against registered URIs<br/>• Check requested scopes
     Google->>Google: Authenticate user, check for Consent
-    Google->>Browser: Redirect to Gitlab with authorization code
-    Browser->>Router: Submit authorization code to Gitlab
+    Google->>Browser: Redirect to GitLab with authorization code
+    Browser->>Router: Submit authorization code to GitLab
     Note right of Browser: GET /auth/google_oauth2/callback<br/>?code=AUTH_CODE&state=STATE_VALUE<br/>(NO user data available yet)
-    Router->>Cell0: Submit authorization code to Gitlab
+    Router->>Cell0: Submit authorization code to GitLab
     Cell0->>Cell0: Validate request
     Cell0->>Google: Exchange code for access token
     Google->>Cell0: Return access token

@@ -7,15 +7,15 @@ description: "Goldcast is a digital events platform that helps B2B marketers cre
 
 ## About Goldcast
 
-[Goldcast](https://www.goldcast.io/) is one of the official hosts of GitLab's ongoing webcast series. See upcoming and on-demand webcasts [here](https://webcasts.gitlab.com/). 
+[Goldcast](https://www.goldcast.io/) is one of the official hosts of GitLab's ongoing webcast series. See upcoming and on-demand webcasts [here](https://webcasts.gitlab.com/).
 
 For questions about Goldcast, reach out to mktgops via our Slack channel
 
 ## Link to the original implementation training with Goldcast
 
-All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA) 
+All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA)
 
-## Goldcast Video Tutorials 
+## Goldcast Video Tutorials
 
 Please consider the lessons below as additional resources. As a starting point, please refer to the implementation training videos performed by Goldcast staff for the GitLab team.
 
@@ -65,9 +65,9 @@ Please consider the lessons below as additional resources. As a starting point, 
 
 ## Important Notes
 
-### Registration Requirements 
+### Registration Requirements
 
-#### Registration Policy 
+#### Registration Policy
 
 - Registrations must ONLY occur via Marketo forms/landing pages
 - **Do NOT use Goldcast landing pages/forms for registration**
@@ -82,7 +82,7 @@ Please consider the lessons below as additional resources. As a starting point, 
 
 ### Event Type Selection Guide
 
-#### Live vs Pre-recorded 
+#### Live vs Pre-recorded
 
 - Live: Required when speakers appear live on camera
 - Pre-recorded: Suitable when no live speakers on camera (Staff can only interact via text with audience)
@@ -91,11 +91,11 @@ Please consider the lessons below as additional resources. As a starting point, 
 
 #### New Event (Recommended for Mixed Content)
 
-- New Event will give more flexibility for presenters due to the multi-session functionality, which allows for a pre-recorded session and then a live session - but relies on the Session Redirection Strategy setting to determine how to change the sessions over. 
+- New Event will give more flexibility for presenters due to the multi-session functionality, which allows for a pre-recorded session and then a live session - but relies on the Session Redirection Strategy setting to determine how to change the sessions over.
 
 #### New Webinar (Simpler Setup)
 
-- New Webinar offers a simpler setup, less flexibility and automotive content creation via Content Lab - but will require Backstage or Speakers to manually control video and other displayed content during live presentations. 
+- New Webinar offers a simpler setup, less flexibility and automotive content creation via Content Lab - but will require Backstage or Speakers to manually control video and other displayed content during live presentations.
 
 Reference: To learn more, please read the Goldcast documentation on [which event type to use](https://help.goldcast.io/en_US/QA-event-setup/which-event-type-to-use/) and [webinars vs events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/).
 
@@ -106,7 +106,7 @@ Reference: To learn more, please read the Goldcast documentation on [which event
 - Automatic: Allows registrants in at event start, but doesn't force presenters on-stage immediately
 - Manual: Requires staff input to move attendees between sessions
 
-More about Session Redirection Strategy [here](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio/). 
+More about Session Redirection Strategy [here](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio/).
 
 The GitLab team has found the Automatic session redirection feature on multi-session Events can be slow, so it is best to familiarize how the feature works and if it would be better to use the manual setting at least an hour before the event starts (when this setting becomes locked).
 
@@ -150,7 +150,7 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 #### Landing Page Management
 
 - **Enter Event Button**: the Enter Event button on the registration landing page is recommended to be disabled, if it is not already. If enabled, registrants can enter the event earlier than 1 hour prior to event start. Instructions on disabling the button [here](https://help.goldcast.io/en_US/event-settings/4583663517211-disabling-the-enter-event-button#how-to-turn-off-the-enter-event-button-1/).
-- **Goldcast LPs**: Activated by default, cannot be deactivated. We continue using Marketo form and landing pages until further notice. 
+- **Goldcast LPs**: Activated by default, cannot be deactivated. We continue using Marketo form and landing pages until further notice.
 - **Auto-deactivation**: Goldcast LPs deactivate shortly after event ends.
 
 #### Platform Limitations
@@ -163,7 +163,7 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 #### Performance Optimization
 
 - Connection Testing: Guests prompted for connection test before joining (default)
-- Lite Mode: May improve performance for users with video/audio issues (see Q4 FAQ for [Lite Mode](https://help.goldcast.io/en_US/for-attendees/9152654198427-goldcast-attendee-faqs/) details) 
+- Lite Mode: May improve performance for users with video/audio issues (see Q4 FAQ for [Lite Mode](https://help.goldcast.io/en_US/for-attendees/9152654198427-goldcast-attendee-faqs/) details)
 
 #### Live Support Access
 
@@ -173,7 +173,7 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 
 ## Fields syncing between Marketo and Goldcast
 
-List of sync fields in draft currently. Let MOps know of any more fields to consider. 
+List of sync fields in draft currently. Let MOps know of any more fields to consider.
 
 The definition of a `Standard` field vs a `Custom` field is based on what fields are out of the box within Goldcast. Fields labeled as `Standard` have been synced at the instance level, but `Custom` fields are synced on the form object. This means any new forms created that exist outside of the form library will need to have their `Custom` fields synced to Marketo by MOps.
 
@@ -223,7 +223,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Automated Software Delivery
 - CI
 - CD
-- Duo 
+- Duo
 
 #### Language Tags
 
@@ -278,7 +278,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 
 ## Marketo Program Cloning and Tokens
 
-There are twmultiple Marketo program templates to use between event types to accommodate for attribution: 
+There are twmultiple Marketo program templates to use between event types to accommodate for attribution:
 
 - For webcasts, the template is named `YYYYMMDD_EventName_Webcast_Goldcast_template`
 - For workshops it is `YYYYMMDD_EventName_Workshop_Goldcast_template`
@@ -291,7 +291,7 @@ When working correctly, the Marketo program's tokens will auto-populate - either
 - {{my.goldcast_eventEndDate}}
 - {{my.goldcast_eventEndTime}}
 - {{my.goldcast_eventId}}
-- {{my.goldcast_eventSeriesID}} 
+- {{my.goldcast_eventSeriesID}}
 - {{my.goldcast_eventSeriesName}}
 - {{my.goldcast_eventStartDate}}
 - {{my.goldcast_eventStartTime}}
@@ -370,7 +370,7 @@ Users can start event creation in either Goldcast or Marketo. Choose based on yo
 
 1. Click the + icon in the top right of Goldcast
 2. Select your event type from primary options (all options are available here > lined to the second above)
-3. For Auto-Marketo Program Creation: Choose the appropriate template for the event type 
+3. For Auto-Marketo Program Creation: Choose the appropriate template for the event type
 
 Note: All localized templates automatically create Marketo programs
 
@@ -404,7 +404,7 @@ Note: Session names and times appear on external landing pages unless disabled.
 
 #### Step 5: Test Event Toggle
 
-- Toggle “Test event” should be ON if you have a test event, if it’s a live event, please ensure the toggle is OFF. 
+- Toggle “Test event” should be ON if you have a test event, if it’s a live event, please ensure the toggle is OFF.
 - Test Event Limitations:
   - Maximum 10 registrants
   - No recording capability
@@ -414,11 +414,11 @@ More about it [here](https://help.goldcast.io/en_US/virtual-events/1661631140431
 
 #### Step 6: Marketo Program Management
 
-If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo. 
+If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo.
 
-The name given to the new Marketo program will match the Goldcast event, plus a timestamp. 
+The name given to the new Marketo program will match the Goldcast event, plus a timestamp.
 
-Rename the Marketo program to fit the regular naming convention (e.g., `YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. 
+Rename the Marketo program to fit the regular naming convention (e.g., `YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo.
 
 _Note: Renaming doesn't affect sync or Goldcast event_
 
@@ -439,7 +439,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 #### Step 3: Goldcast Event Creation
 
 1. Create event in Goldcast
-2. Template Selection: Choose `Gitlab Primary Template (w/o Marketo program creation)`
+2. Template Selection: Choose `GitLab Primary Template (w/o Marketo program creation)`
 
  _Note: This option not available for localized templates_
  With a Marketo program created before the Goldcast event, there is no need to have Goldcast create a new Marketo program.
@@ -455,13 +455,13 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 Once connected, Marketo program tokens will automatically populate, confirming successful integration.
 
-### Different scenarios 
+### Different scenarios
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
 |   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation)  |
 |   Need custom Marketo setup first |  Marketo First  | GitLab Primary Template (w/o Marketo) |
-| Localized event | Goldcast First | Localized Template | 
+| Localized event | Goldcast First | Localized Template |
 | Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation) |
 
 ### Important Notes
@@ -481,19 +481,19 @@ When the Goldcast event and Marketo program are connected, Goldcast will automat
 
 - `01a Marketo Form Registration`: This smart campaign **must** be active for Marketo LP registrations. Without this smart campaign, registrants will not be added to the Goldcast event and will not receive a registration confirmation email. Once the event is over, turn this smart campaign off
 - `01c Marketo Form Fill Waitlist`: If registration has maxed out for the event, deactivate the `Registration` smart campaign and turn this one on to add regsitrants to the waitlist
-- `01e Waitlist to Registered`: If you plan to change registrants who are currently listed as `Waitlisted` to `Registered`, turn this smart campaign on first. It refreshes the `Interesting Moment` and calls the Goldcast webhook 
+- `01e Waitlist to Registered`: If you plan to change registrants who are currently listed as `Waitlisted` to `Registered`, turn this smart campaign on first. It refreshes the `Interesting Moment` and calls the Goldcast webhook
 
 ### Additional smart campaigns
 
-- `02 Goldcast Form Registration and Live`: Goldcast automatically changes program statuses when events and Marketo programs are connected. This smart campaign watches for program status changes for `Attended`, `No Show`, `Canceled`, `Rejected`, `Waitlisted` and `Registered`. If the event's registration is started on a Goldcast landing page, this smart campaign needs to be turned on immediately and before invite emails are sent out to invitees. This smart campaign needs to be active before the event, regardless of registration landing page location. The flow can safely be set to automatically expire 24 hours after the event ends 
+- `02 Goldcast Form Registration and Live`: Goldcast automatically changes program statuses when events and Marketo programs are connected. This smart campaign watches for program status changes for `Attended`, `No Show`, `Canceled`, `Rejected`, `Waitlisted` and `Registered`. If the event's registration is started on a Goldcast landing page, this smart campaign needs to be turned on immediately and before invite emails are sent out to invitees. This smart campaign needs to be active before the event, regardless of registration landing page location. The flow can safely be set to automatically expire 24 hours after the event ends
 - `03 Goldcast Processing - On Demand - Goldcast/Pathfactory`: This smart campaign is designed to process `on-demand` attendees based on either Goldcast post-event viewing, On-demand form fills or Pathfactory viewing. The flow needs to be turned on within 30 minutes of the webcast ending to work correctly for Goldcast on-demand attendees but is not required to be on prior to the event's end and likely should not be activated until then. Have Pathfactory keywords in-mind or ready so those filters can be added to the trigger and the flow can be activated before the 35 minute mark post-event. For the flow to work on landing pages for on-demand form fills, the Marketo landing page form needs to be switched to `FORM 2076: On-demand Webcast`
-- `04 Goldcast Processing - Follow Up Requested`: If an attendee clicks the CTA button -which by default is labeled as `Talk to an Expert`- in either an Event or in a Booth, this flow marks those leads as the `Follow Up Requested` program status. In order for this flow to work, it must be active and needs to have the event ID place in the trigger filter. Otherwise the CTA button will not MQL the lead for follow up. CTA click numbers are also available to reference in the Goldcast event analytics dashboard. Note that the CTA button simply links to the "talk to sales" page during `on demand` events and on the registration landing page - and this flow does not need to be activated for `on demand`. It is up to the discretion of the team member to turn off this functionality within the Goldcast event by hiding all `CTA` buttons. The Marketo smart campaign can safely be set to automatically expire 24 hours after the event ends 
+- `04 Goldcast Processing - Follow Up Requested`: If an attendee clicks the CTA button -which by default is labeled as `Talk to an Expert`- in either an Event or in a Booth, this flow marks those leads as the `Follow Up Requested` program status. In order for this flow to work, it must be active and needs to have the event ID place in the trigger filter. Otherwise the CTA button will not MQL the lead for follow up. CTA click numbers are also available to reference in the Goldcast event analytics dashboard. Note that the CTA button simply links to the "talk to sales" page during `on demand` events and on the registration landing page - and this flow does not need to be activated for `on demand`. It is up to the discretion of the team member to turn off this functionality within the Goldcast event by hiding all `CTA` buttons. The Marketo smart campaign can safely be set to automatically expire 24 hours after the event ends
 
 ## Navigating Inside a Goldcast Webinar and Event, pre-live
 
 ### Webinar
 
-#### Webinar Navigation Tabs 
+#### Webinar Navigation Tabs
 
 - **Event** - Core event management and settings
 - **Registration** - Registrant management (custom Magic links)
@@ -505,11 +505,11 @@ When the Goldcast event and Marketo program are connected, Goldcast will automat
 
 ![Webinar Tabs](/images/marketing/marketing-operations/goldcast/goldcast_webinartabs.png)
 
-#### Webinar Primary Menu 
+#### Webinar Primary Menu
 
 _Speaker and Staff Management_
 
-- Invitations: Automatically sends invite emails when adding speakers/staff (with custom Magic links) 
+- Invitations: Automatically sends invite emails when adding speakers/staff (with custom Magic links)
  Note: If the speaker has been added to Goldcast before, once you add an email address all other information will be autopopulated.
 - Profile Setup: Upload name, title, and photo
 
@@ -529,7 +529,7 @@ _Design and Branding_
 
 _Call to Action (CTA)_
 
-- By default, we have added a CTA button “Talk to an Expert” to all our templates that are synced to Marketo. The button is available on the stage. Once attendees click on the button, they will see a pop-up message confirming their click. We have a custom trigger in place to notify relevant team members about CTA button clicks. More about CTA button [here](https://help.goldcast.io/en_US/engagement-tools/how-to-customize-the-call-to-action-cta-button). 
+- By default, we have added a CTA button “Talk to an Expert” to all our templates that are synced to Marketo. The button is available on the stage. Once attendees click on the button, they will see a pop-up message confirming their click. We have a custom trigger in place to notify relevant team members about CTA button clicks. More about CTA button [here](https://help.goldcast.io/en_US/engagement-tools/how-to-customize-the-call-to-action-cta-button).
 
 ![CTA Button](/images/marketing/marketing-operations/goldcast/goldcast_ctabutton.png)
 
@@ -537,12 +537,28 @@ _Content Viewing_
 
 - AI Content: Generated content appears after event conclusion and recording processing (Content Lab)
 
+#### Regional Marketing team [Event settings]
+
+| Settings | Status | 
+| ------ | ------ | 
+|  Video Q&A | OFF |
+|  Text Q&A  |  ON | 
+|   Moderate Text Q&A |  ON | 
+|   Assign Questions from Q&A  |  OFF | 
+|   Anonymous Text Q&A |  ON | 
+|   Show Answerers' Identity |  OFF | 
+|   Audience Count for Speakers & Organizers |  ON |
+|   Audience Count for Attendees |  OFF |
+|   Public Chat  |  ON | 
+|   GIFs  |  OFF | 
+|   Direct Message |  OFF | 
+
 ### Event
 
 Within a Goldcast event, the menu arrangement differs in placement but carries much of the same information and options. Key differences are placement of the menu options and access to menus for `Agenda`, `Rooms` and `Booths` management differ. See below for more detail
 
-#### Event Navigation Tabs 
- 
+#### Event Navigation Tabs
+
 - **Event Dashboard** - Contains the look and feel information along with features enabled on the event, such as captions, on demand or whether the event is in test mode
 - **Registration** - Registrant management (custom Magic links)
 - **Program** - Program management (Agenda, Speakers, Staff, Rooms, Booths)
@@ -555,7 +571,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 
 ![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
-More about Goldcast Event Tabs [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event). 
+More about Goldcast Event Tabs [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event).
 
 _Edit Event Menu (Event Dashboard)_
 
@@ -568,7 +584,7 @@ _Edit Event Menu (Event Dashboard)_
 **Asset Management are done in Program > Agenda > Edit Session Details**
 
 - Upload [slides](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#slides-8), [polls](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#polls-11), [videos](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#video-9) and surveys
-- Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab 
+- Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab
 - Buffer video configuration
 
 ![Goldcast Edit Event1](/images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
@@ -581,17 +597,17 @@ _Edit Event Menu (Event Dashboard)_
 
 Under the Program menu, the `Agenda` controls the event's session times. When adding or removing sessions, the times and dates must adhere to the original window given during event creation. If the window needs to be changed, that can be done in the `Edit Event` menu. For events that require a `pre-recorded` video to be played followed by a `live` broadcast, such as a Q&A, it's recommended to include 2 sessions for each broadcast, appropriately labeled for the broadcast type. Notice the `Settings` button on the right: Keep `Session Redirection Strategy` set to `Automatic` for the easiest transitions between sessions.
 
-More about setting up Agenda [here](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda). 
+More about setting up Agenda [here](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda).
 
 _Breaks_
 
-It's also possible to add [breaks](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#breaks-18) between sessions. During the breaks between session times or when nothing is playing on the stage, the audience will see the asset loaded in as the buffer video. Note the template comes pre-made with a 3 second buffer video but this can be swapped out. 
+It's also possible to add [breaks](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#breaks-18) between sessions. During the breaks between session times or when nothing is playing on the stage, the audience will see the asset loaded in as the buffer video. Note the template comes pre-made with a 3 second buffer video but this can be swapped out.
 
-**Speakers** 
+**Speakers**
 
 To add a new speaker, click on `New Speaker` button on the right side and paste an email address.
 
-**Staff (Producers and Coordinators)** 
+**Staff (Producers and Coordinators)**
 
 To add a new staff member, click on `New Staff` button on the right side and paste an email address.
 
@@ -599,13 +615,13 @@ To add a new staff member, click on `New Staff` button on the right side and pas
 
 Enable `Rooms` to allow the audience to socialize across rooms during the event. Enable appropriate settings for your audience Rooms.
 
-More about Rooms [here](https://help.goldcast.io/en_US/rooms-booths). 
+More about Rooms [here](https://help.goldcast.io/en_US/rooms-booths).
 
 **Booths**
 
-Enable `Booths` to let the audience explore themed GitLab content or sponsored content. 
+Enable `Booths` to let the audience explore themed GitLab content or sponsored content.
 
-More about Booths [here](https://help.goldcast.io/en_US/rooms-booths). 
+More about Booths [here](https://help.goldcast.io/en_US/rooms-booths).
 
 #### Registration Menu
 
@@ -620,13 +636,13 @@ More about Booths [here](https://help.goldcast.io/en_US/rooms-booths).
 
 _Heads up: Manually changing registrants to "Waitlisted" may cause Marketo errors._
 
-More about managing registrants [here](https://help.goldcast.io/en_US/managing-registrants). 
+More about managing registrants [here](https://help.goldcast.io/en_US/managing-registrants).
 
 **Tracking Pixels and Tags**
 
 - Tracking [Pixels and Tags](https://help.goldcast.io/registration-page-form/21919602121755?from_search=198551411&swifty_search_highlight=pixels) applied via template (do not modify without Marketing Ops approval)
 
-**Form** 
+**Form**
 
 - [Field Management](https://help.goldcast.io/en_US/registration-page-form/16630571612443-creating-and-editing-registration-forms): Add/remove registration fields
 - [Custom Fields](https://help.goldcast.io/general-integrations/26870942552603-custom-field-mapping?from_search=198551432&swifty_search_highlight=custom+fields): Consult Marketing Ops before adding Marketo custom fields
@@ -635,7 +651,7 @@ More about managing registrants [here](https://help.goldcast.io/en_US/managing-r
 
 #### Analytics
 
-_Available Data_ 
+_Available Data_
 
 - Email Metrics: : Send rates and delivery statistics
 - Engagement: Poll/survey results and participation stats
@@ -648,12 +664,12 @@ _Available Data_
 _Magic Links_
 
 - Purpose: Direct access links emailed to registrants
-- Troubleshooting: Use Analytics tab to find individual attendee access links and share their custom link with them 
-- Access: Available in Analytics 
+- Troubleshooting: Use Analytics tab to find individual attendee access links and share their custom link with them
+- Access: Available in Analytics
 
  _Note: Not all Goldcast data syncs to Marketo at launch. Export capabilities for additional data planned for future releases._
 
-More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login). 
+More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login).
 
 #### Troubleshooting
 
@@ -687,7 +703,7 @@ More about System Check for Attendees [here](https://help.goldcast.io/troublesho
 
 From the Producer view during an event, you'll find key controls organized into several functional areas:
 
-### Content Controls 
+### Content Controls
 
 **A. Slides**
 
@@ -725,7 +741,7 @@ From the Producer view during an event, you'll find key controls organized into 
 - If moderation is enabled, Backstage must approve questions before audience sees them
 - Backstage can ask anonymous questions when "Hide Names" is selected
 - Supports live video Q&A where attendees can be brought on-stage to ask questions directly
-- Questions can be assigned to specific speakers 
+- Questions can be assigned to specific speakers
 
 **F. Overlay**
 
@@ -797,7 +813,7 @@ From the Producer view during an event, you'll find key controls organized into 
 
 **Q. Audience Interaction Controls**
 
-- Tools for engaging with attendees: chat, messages, react with emojis and share GIFs (if enabled), you can share chats on stage directly 
+- Tools for engaging with attendees: chat, messages, react with emojis and share GIFs (if enabled), you can share chats on stage directly
 
 **S. Night Mode**
 
@@ -827,7 +843,7 @@ _Dry Run Tips_
 
 - Each speaker needs different magic link for a dry run event (please do not use real event magic links)
 - Meet in Zoom first, then enter your Goldcast DRY RUN event, but shut down Zoom once in Goldcast
-- Practice going on/off stage, muting/unmuting, screen sharing 
+- Practice going on/off stage, muting/unmuting, screen sharing
 - Test slide sharing, video sharing, polls, surveys
 - Practice stage layout changes, chat messages, Q&A tabs
 
@@ -843,7 +859,7 @@ _During the Event_
 - Ensure stable, fast internet connection
 - Remember that speakers must join the live stage - audiences won't see them automatically
 - Always click `Leave Stage` when finished - attendees can see speakers even after session ends
-- Keep an eye on Backstage Chat messages for internal updates/questions 
+- Keep an eye on Backstage Chat messages for internal updates/questions
 
 ## How to quickly set up a [DRY RUN] Goldcast event
 
@@ -853,7 +869,7 @@ _Note:_ This process is only applicable if your actual Goldcast event is already
 
 ### Step-by-Step Process
 
-Step 1: Complete your real event set up 
+Step 1: Complete your real event set up
 
 - Finish all event configuration (speakers, assets, slides, settings)
 - Verify all uploads and integrations are working
@@ -861,17 +877,17 @@ Step 1: Complete your real event set up
 
 Step 2: Duplicate your Event
 
-_Event_ 
+_Event_
 
-In the Events list, click the event you’d like to duplicate. This brings you to the Event dashboard > `Edit Event` > Scroll down and click the `Duplicate Event` button. 
+In the Events list, click the event you’d like to duplicate. This brings you to the Event dashboard > `Edit Event` > Scroll down and click the `Duplicate Event` button.
 
 ![Goldcast Duplicate Button](/images/marketing/marketing-operations/goldcast/goldcast_duplicate_event.png)
 
-_Webinar_ 
+_Webinar_
 
-In the Events list, click the webinar you’d like to duplicate. This brings you to the Webinar Dashboard > Edit Event` > Scroll down and click the `Duplicate Event` button. 
+In the Events list, click the webinar you’d like to duplicate. This brings you to the Webinar Dashboard > Edit Event` > Scroll down and click the `Duplicate Event` button.
 
-Step 3: Modify for Dry Run 
+Step 3: Modify for Dry Run
 
 - Choose Workspace, enter your Event Title, Select the start time, date, and timezone of the event.
 
@@ -883,7 +899,7 @@ _Heads up:_ use the checkboxes to select if you want to copy speakers, send invi
 
 **Note: To differentiate your DRY RUN from real events in Goldcast, please add a [DRY RUN] prefix to the event title.**
 
-- Date/Time: Update to your dry run date and time 
+- Date/Time: Update to your dry run date and time
 - Event Type: Toggle "Test event" ON
 - Registration Limit: Test event becomes non-test event at **10 registrants**. [More info](https://help.goldcast.io/en_US/event-settings/what-is-a-test-event-how-to-create-one/).
 
@@ -893,9 +909,9 @@ Step 4: Verification Checklist
 - Magic links generated for dry run event
 - You do not have more than 9 users in your DRY RUN event
 
-More about duplicating events or webinars [here](https://help.goldcast.io/en_US/event-settings/16634914050203-duplicating-events). 
+More about duplicating events or webinars [here](https://help.goldcast.io/en_US/event-settings/16634914050203-duplicating-events).
 
-#### Important notes 
+#### Important notes
 
 Please note that when you duplicate your event, some information is NOT duplicated
 
@@ -904,7 +920,7 @@ Please note that when you duplicate your event, some information is NOT duplicat
 - By default, the session redirection strategy is set to Automatic for all duplicated events
 - Settings and Activities (like Marketo integration - meaning when you create a duplicated event, it will not create a Marketo program automatically)
 
-What will be duplicated? 
+What will be duplicated?
 
 - Agenda
 - Speakers (Please note that you can choose not to copy speakers over by disabling the Copy Speakers checkbox in the Duplicate Event pop up message.)
@@ -920,7 +936,7 @@ An on-demand Stage template is pre-made and included on all webcast events. Chec
 
 ## Webcasts Subdomain
 
-Goldcast hosts a list of its hosted webcasts under the subdomain https://webcasts.gitlab.com/. Future iterations will add to this functionality 
+Goldcast hosts a list of its hosted webcasts under the subdomain https://webcasts.gitlab.com/. Future iterations will add to this functionality
 
 ## Rescheduling and Canceling Events
 
@@ -980,7 +996,7 @@ Goldcast hosts a list of its hosted webcasts under the subdomain https://webcast
 
 ## Localized Event Templates
 
-To simplify the process of creating new events, we have created 9 branded templates that are available to everyone with Goldcast Teams access. 8 of the 9 templates will auto-create a Marketo program, while 1 template "GitLab Primary Template (w/o Marketo program creation)" will not create a Marketo program and must be used for tests or dry runs only. 
+To simplify the process of creating new events, we have created 9 branded templates that are available to everyone with Goldcast Teams access. 8 of the 9 templates will auto-create a Marketo program, while 1 template "GitLab Primary Template (w/o Marketo program creation)" will not create a Marketo program and must be used for tests or dry runs only.
 
 ### How to access templates in Goldcast
 
@@ -1001,7 +1017,7 @@ Goldcast has been outfitted with localized and branded event templates for 7 add
 - Japanese
 - Korean
 
-Note that each of these localized templates will auto-create a Marketo program, bringing the total number of templates available in Goldcast to 9. 
+Note that each of these localized templates will auto-create a Marketo program, bringing the total number of templates available in Goldcast to 9.
 
 ### Template Configuration
 
@@ -1133,7 +1149,7 @@ _Series Limitations_
 - Recommended approach: Continue using Marketo or About.GitLab marketing landing pages until Goldcast and Bizible are correctly connected
 - Contact MktgOps to set up single form registration within Marketo for series
 
-#### Emails 
+#### Emails
 
 - Registration confirmation and reminder emails come from individual events/webinars
 - It is possible for Series to send Registration confirmation and Waitlist emails
@@ -1168,7 +1184,7 @@ Content Lab is an AI-powered feature that allows users to generate creative asse
 Goldcast can generate several types of content, including:
 
 - [Video Clips](https://help.goldcast.io/en_US/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips)
-- [Social Media Posts](https://help.goldcast.io/en_US/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video) 
+- [Social Media Posts](https://help.goldcast.io/en_US/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video)
 - [Blog Posts](https://help.goldcast.io/en_US/repurpose-videos/23455350664731-Content-Lab-Create-Blogs-From-Your-Video)
 - [Emails](https://help.goldcast.io/en_US/repurpose-videos/25819815879067-content-lab-create-emails-from-your-video)
 - [Bullet-pointed "Takeaways"](https://help.goldcast.io/en_US/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video)

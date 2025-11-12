@@ -168,7 +168,7 @@ Team members employed by GitLab PTY Ltd *must* take time off in lieu within two
 weeks of completing their on-call shift. Time in lieu should be requested via
 Time Off by Deel, selecting the `On-Call Time in Lieu` option.
 
-For more details, see the [GitLab PTY Australia Specific Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only)
+For more details, see the [GitLab PTY Australia Specific Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-support-engineering-only)
 page.
 
 ##### New Zealand (Employees of GitLab PTY Ltd NZ)
@@ -177,7 +177,7 @@ Team members employed by GitLab PTY Ltd NZ must avoid taking an on-call shift
 which falls on a New Zealand public holiday. If this cannot be avoided, your
 manager must be informed.
 
-For more details, see the [GitLab PTY Ltd NZ Specific Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1) page.
+For more details, see the [GitLab PTY Ltd NZ Specific Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-support-engineering-only) page.
 
 ### Starting on-call
 
@@ -322,9 +322,9 @@ By the end of each month, we will populate PD one more month into the future. Ex
 
 Create an issue under the [EMEA On-call Tracking Epic](https://gitlab.com/groups/gitlab-com/support/-/epics/344) using the [EMEA PagerDuty Rotation Change](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?description_template=EMEA%20PagerDuty%20Rotation%20Change) template. Issues for changes can be submitted every month.
 
-- Changes to shadow rotations can happen immediately. 
-- Changes to any other rotations will go into effect after 3 months + current month. 
-  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used. 
+- Changes to shadow rotations can happen immediately.
+- Changes to any other rotations will go into effect after 3 months + current month.
+  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used.
   - Manager approval is not needed, but managers will be mentioned in the change issue.
 - Support Manager On Call (SMOC) schedule only needs issues for adding and removing team members. The monthly update is coordinated between the DRIs listed below.
 

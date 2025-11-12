@@ -155,12 +155,6 @@ An organization's ability to transition quickly from Phase 1 to Phase 3 is depen
 - Does a company's [business operations](/handbook/business-technology) or IT department have preexisting protocols for enabling team members from locales outside of the office?
 - Does a company have preexisting documentation for core company processes ([communication](/handbook/communication/), client service expectations, socializing and relationship building, onboarding, [in-person interactions](in-person/), [expensing](/handbook/finance/spending-company-money/), working hours, [metrics and goals](/handbook/company/kpis/), owners/[DRIs](/handbook/people-group/directly-responsible-individuals/), etc.)
 
-## GitLab Knowledge Assessment: Phases of Remote Adaptation
-
-Anyone can test their knowledge on the phases of remote adaptation by completing the [knowledge assessment](https://docs.google.com/forms/d/e/1FAIpQLSdeD_swNPsT_5YUaaLNFhpNmLGIajYaswkC9vdHxwO4c4QiAQ/viewform). Earn at least an 80% or higher on the assessment to receive a passing score. Once the quiz has been passed, you will receive an email acknowledging the completion from GitLab. We are in the process of designing a GitLab Remote Certification and completion of the assessment will be one requirement in obtaining the [certification](https://university.gitlab.com/certifications/public). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
-
 ## Contribute your lessons
 
 GitLab believes that all-remote is the [future of work](remote-vision/), and remote companies have a shared responsibility to show the way for other organizations who are embracing it. If you or your company has an experience that would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.

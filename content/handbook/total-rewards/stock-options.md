@@ -77,7 +77,7 @@ In September 2021, the Company's board of directors and its stockholders approve
    - GitLab UK Limited (United Kingdom)
    - GITLAB PTY LTD (Australia/New Zealand)
    - GITLAB IRELAND LIMITED (Ireland)
-   - Gitlab France S.A.S. (France)  - as of 2025-06-01
+   - GitLab France S.A.S. (France)  - as of 2025-06-01
 
 ### Changing Contribution Amounts
 
@@ -203,7 +203,7 @@ Equity 101: What You Need to Know About Your GitLab Restricted Stock Units (RSUs
 - Finding tax information
 - Disbursing cash from and depositing cash to your brokerage account
 - Buying and selling securities in your brokerage account
-- Questions on the portal 
+- Questions on the portal
 
 ### Option Expiration
 

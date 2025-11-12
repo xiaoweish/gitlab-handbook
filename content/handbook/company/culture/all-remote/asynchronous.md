@@ -556,10 +556,6 @@ Responses are open to interpretation, though the data provide key insights that 
 1. "I work with very technical concepts that are hard and time consuming (for me as a designer) to understand via async communication (especially written). It is more efficient to meet with a more technical colleague who can explain the tech details and purpose of a feature and who can answer questions on the spot. After I have a good understanding of the technical details I am more comfortable working async."
 1. "During async communication, there's often a lot of context-switching that happens as you wait for someone to respond. It's sometimes necessary to have synchronous communication to make sure that you can move forward quickly."
 
-## GitLab Knowledge Assessment: Embracing Asynchronous Communication
-
-Complete all knowledge assessments in the [Remote Work Foundation course](remote-certification/) . If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development/) at `learning@gitlab.com`.
-
 ![GitLab all-remote team illustration](/images/all-remote/gitlab-com-all-remote-1280x270.png)
 {style="max-width: 50%;"}
 

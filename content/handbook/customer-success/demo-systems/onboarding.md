@@ -193,7 +193,7 @@ At this point you should have your own group on GitLab.com SaaS as well as a GCP
 
    ![Correct Auto DevOps Pipeline](/images/customer-success/demo-systems/ADO.png)
 
-1. It is out of scope for onboarding but you could continue to modify the agent, configure [user impersonations](https://docs.gitlab.com/user/clusters/agent/ci_cd_workflow/#impersonate-the-agent) using Kubernetes API as you add more and more projects to this group. The below example is what your manifest definition might look like if you started adding multiple projects: 
+1. It is out of scope for onboarding but you could continue to modify the agent, configure [user impersonations](https://docs.gitlab.com/user/clusters/agent/ci_cd_workflow/#impersonate-the-agent) using Kubernetes API as you add more and more projects to this group. The below example is what your manifest definition might look like if you started adding multiple projects:
 
   ```yaml
     ci_access:

@@ -296,7 +296,7 @@ Once MC is aware of the feature definitions that Feast has created, we can lever
 
 To make this connection possible we have created a script in the Feast repository, [create_views](https://gitlab.com/gitlab-data/data-science-projects/feast-feature-store/-/tree/main/create_views?ref_type=heads). This works by taking all the feature definitions stored in Feast (both Feature views and services) and creating views out of them in the `PROD.LINEAGE_TRACKING` schema. Since all these feature definitions reference snowflake tables, MC can then use its lineage tracking to achieve the above.
 
-This script is automated and runs in Gitlab CI every time a new branch is merged into the `main` branch.
+This script is automated and runs in GitLab CI every time a new branch is merged into the `main` branch.
 
 An example of part of the PtC table lineage can be seen here:
 

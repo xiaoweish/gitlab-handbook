@@ -11,16 +11,15 @@ Read more about what the goals of Switchboard are on the [Category Direction pag
 
 ## Accessing Switchboard
 
-GitLab Support Engineers can access the [Switchboard](https://about.gitlab.com/direction/platforms/switchboard/) application via [Okta](/handbook/security/corporate/end-user-services/okta/).
+GitLab Support Engineers can access the [Switchboard](https://about.gitlab.com/direction/platforms/switchboard/) application by searching for **Switchboard (production)** in the [Okta](/handbook/security/corporate/end-user-services/okta/) homepage.
 
-1. Log in to Okta at `https://gitlab.okta.com`
-1. Search for and click on the **Switchboard (production)** app
-1. Click **Sign in**
-1. Under **Sign in with your corporate ID**, select **Okta**
+You can also access directly:
 
-You should now be in **Switchboard**.
+1. Navigate to https://console.gitlab-dedicated.com
+1. Enter your GitLab email and click **Continue**
+1. You should be signed in to Switchboard through Okta
 
-During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding-to-gitlab-dedicated-using-switchboard), GitLab Dedicated customers get access to Switchboard. Temporary credentials are sent to these customers via email. If these credentials expire, customers may open a Support ticket. Support Engineers should open a [request for help](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) with Switchboard.
+During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding-to-gitlab-dedicated-using-switchboard), GitLab Dedicated customers get access to Switchboard. Temporary credentials are sent to these customers through email. If these credentials expire, customers may open a Support ticket. Support Engineers should open a [request for help](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) with Switchboard.
 
 ### Customers with Dedicated Preprod deployments
 

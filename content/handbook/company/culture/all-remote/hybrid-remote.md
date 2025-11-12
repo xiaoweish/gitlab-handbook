@@ -248,7 +248,7 @@ Some hybrid-remote options allow employees to choose where they live. At any giv
 
 ### Hire talent across the globe
 
-Not only does hybrid remote allow organizations to hire the best talent on the planet, it also gives your employees the opportunity to network as they [meet and work with people from many locations around the world](/handbook/total-rewards/incentives/#visiting-grant), widening one's view of the world and creating opportunities to learn about new cultures.
+Not only does hybrid remote allow organizations to hire the best talent on the planet, it also gives your employees the opportunity to network as they meet and work with people from many locations around the world, widening one's view of the world and creating opportunities to learn about new cultures.
 
 ## Disadvantages to hybrid-remote
 
@@ -324,12 +324,6 @@ If you're considering working for a remote-first company, consider asking the fo
 1. What procedures are in place to ensure that remote employees are granted [learning and development](learning-and-development/) and promotion opportunities?
 
 It is possible to find remote-first companies with a healthy, understanding culture that works to support both colocated and remote colleagues. Prospective employees should do their own due diligence to make sure the requisite values are established and lived out.
-
-## GitLab Knowledge Assessment: Understanding a Hybrid-Remote Environment
-
-Anyone can test their knowledge on Understanding a Hybrid-Remote Environment by completing the [knowledge assessment](https://docs.google.com/forms/d/e/1FAIpQLSc-aKsS7Yu1-wwlpHsfEtHt8CkKK5n5UhnnU6ixTlM00Dz9cw/viewform). Earn at least an 80% or higher on the assessment to receive a passing score. Once the quiz has been passed, you will receive an email acknowledging the completion from GitLab. We are in the process of designing a GitLab Remote Certification and completion of the assessment will be one requirement in obtaining the [certification](https://university.gitlab.com/certifications/public). If you have questions, please reach out to our [Learning & Development](/handbook/people-group/learning-and-development) team at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
 
 ## Contribute your lessons
 

@@ -38,7 +38,7 @@ This page outlines the DBO team's incident escalation policy.
 
 1. **GitLab.com** S1 and S2 production incidents raised by the **Incident Manager On Call**, **Engineer On Call** and **Security** teams.
 
-   * NB1: **Gitlab Dedicated** support is consultative at this point.  DBO team currently not equipped, i.e. lacking access and and training on how to support Dedicated databases.  This may change in the future; check back here for updates on this topic.
+   * NB1: **GitLab Dedicated** support is consultative at this point.  DBO team currently not equipped, i.e. lacking access and and training on how to support Dedicated databases.  This may change in the future; check back here for updates on this topic.
 
    * NB2: **Self Managed** support is discrtionary and will be evaluated on a case-by-case basis.
 

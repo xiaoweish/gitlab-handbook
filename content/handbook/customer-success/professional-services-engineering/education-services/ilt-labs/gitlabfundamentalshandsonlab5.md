@@ -15,7 +15,7 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
 
 1. In your project, select **+ > New file**.
 
-1. In the **Filename** field, write `main.go`. 
+1. In the **Filename** field, write `main.go`.
 
 1. Inside of `main.go`, add the following code:
 
@@ -44,7 +44,7 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
 
 1. In the left sidebar, select **Code > Branches**.
 
-1. Select `initial-code`. 
+1. Select `initial-code`.
 
 1. Select **+ > New file**.
 
@@ -58,7 +58,7 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
     go 1.22.2
     ```
 
-1. Select **Commit changes**. 
+1. Select **Commit changes**.
 
 1. Ensure that **Commit to current `initial-code` branch** is selected. Select **Commit changes**.
 
@@ -72,7 +72,7 @@ Let's create a CI/CD process for the code we just wrote. Our goal is to create a
 
 1. Select **+ > New file**
 
-1. In the **Filename**, input `.gitlab-ci.yml`. 
+1. In the **Filename**, input `.gitlab-ci.yml`.
 
 1. Copy the following code into your `.gitlab-ci.yml` file:
 
@@ -202,4 +202,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the lab, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

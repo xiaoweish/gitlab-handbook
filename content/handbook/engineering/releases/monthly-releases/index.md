@@ -1,12 +1,16 @@
 ---
 title: "Monthly releases"
---- 
+---
 
 ## Monthly release overview
 
 The monthly release is a [semver](https://semver.org) versioned package containing changes from many successful [deployments on GitLab.com](/handbook/engineering/deployments-and-releases/deployments/). Users on GitLab.com, therefore, receive features and bug fixes earlier than users of self-managed installations.
 
 The [deployments and releases page](/handbook/engineering/deployments-and-releases/) details how the two processes work together.
+
+## Monthly release schedule
+
+{{< release-schedule >}}
 
 ### Monthly release process
 
@@ -118,7 +122,7 @@ GitLab team members can view the [internal Grafana dashboard "Release Informatio
 
 The due date for merge requests to be included in the upcoming monthly release is set to the date when the initial release candidate and the stable branches are created. Past that point, no more features will be included in the monthly release.
 
-The monthly release dashboard also contains a panel that describes the current status whether it is open and accepting deployed merge requests or if it's already closed and no new features can be added. 
+The monthly release dashboard also contains a panel that describes the current status whether it is open and accepting deployed merge requests or if it's already closed and no new features can be added.
 
 The metrics used to display this information are updated automatically throughout the [monthly releases process](#monthly-release-process).
 
@@ -176,9 +180,9 @@ The earlier in the monthly cycle your MR is merged, the higher the chances are f
 There is no guaranteed "cut-off", "freeze" or any other date defined under which the MR will be included.
 
 Availability, security and performance of GitLab.com is a pre-requisite for any monthly release.
-When GitLab.com was not experiencing any issues, MRs merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
+When GitLab.com was not experiencing any issues, MRs merged as late as 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) were included in the release.
 
-On the opposite side, when GitLab.com stability was lower, MRs merged as early as one week before the [release date](https://about.gitlab.com/releases/) of the month were not included.
+On the opposite side, when GitLab.com stability was lower, MRs merged as early as one week before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) of the month were not included.
 
 In other words:
 
@@ -199,4 +203,4 @@ Depending on the bug details, follow one of the following processes:
 * For [high severity bugs affecting self-managed users](/handbook/engineering/releases/patch-releases/#patch-release-types). If the bug has been found close to the [release date](/handbook/engineering/releases/) of the month, please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
 * For [high severity bugs affecting GitLab.com](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-pick-label)
 * For [high severity bugs affecting security merge requests](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/bugs_introduced_by_security_merge_request.md)
-* For [high severity bugs affecting Dedicated](/handbook/engineering/releases/internal-releases/) 
+* For [high severity bugs affecting Dedicated](/handbook/engineering/releases/internal-releases/)

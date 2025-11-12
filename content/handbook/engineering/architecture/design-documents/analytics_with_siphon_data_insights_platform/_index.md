@@ -107,7 +107,7 @@ Note that consumers will ignore the columns from the events that they don't know
 
 ##### How to enable replication with Siphon and enable querying from DIP/ClickHouse
 
-Steps for including respective Gitlab tables for replication with Siphon and available for querying:
+Steps for including respective GitLab tables for replication with Siphon and available for querying:
 
 0. Recognize the tables that should be optimized for analytical use cases (example [issue](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/52))
 1. Define corresponding schema for the tables in ClickHouse (example [merge request](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/196808))
@@ -356,7 +356,7 @@ We will not go into details of the specifics of the query API as there is a sepa
 
 The API is the recommended way to interact with the data as it allows us to be consistent and unified in way we query the data.
 It is implemented as a [gRPC service](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/blob/dc60c9ab85b112fde114dcd5b15bd0a82c506ed6/pkg/proto/gitlab/platform/query/v1/service.proto) included in DIP and is designed to have each RPC method specific to the schema pertaining to it.
-However, directly accessing ClickHouse inside Gitlab application using existing tooling remains available if a corresponding API method is not yet designed or implemented. See this [design decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/008_allow_ch_connectiviy.md) for more details.
+However, directly accessing ClickHouse inside GitLab application using existing tooling remains available if a corresponding API method is not yet designed or implemented. See this [design decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/008_allow_ch_connectiviy.md) for more details.
 
 Below is an example of how the query API call will looks like:
 

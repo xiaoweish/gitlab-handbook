@@ -18,7 +18,7 @@ This guide serves as a toolkit for fostering a supportive work culture where tea
 
 #### Resource
 
-🏁 Modern Health provides an interactive walkthrough centered on burnout prevention and designed for people managers. [Preventing Burnout in Team Members](https://my.joinmodernhealth.com/program/preventing-burnout-in-team-members) (10 min) is included for all GitLab team members. If this is your first time using GitLab's Modern Health benefit, you can follow guidance for [team member registration](/handbook/total-rewards/benefits/modern-health/#team-member--family-registration).
+🏁 Modern Health provides an interactive walkthrough centered on burnout prevention and designed for people managers. [Preventing Burnout in Team Members](https://my.joinmodernhealth.com/program/preventing-burnout-in-team-members) (10 min) is included for all GitLab team members. If this is your first time using GitLab's Modern Health benefit, you can follow guidance for [team member registration](/handbook/total-rewards/benefits/modern-health/#how-to-get-started).
 
 - Reflect: What are other ways "burnout" might show up beyond "fatigue"?
 
@@ -79,4 +79,4 @@ Below, you can access all the referenced in this guide:
 
 #### Additional Resources
 
-[Modern Health](/handbook/total-rewards/benefits/modern-health/#mental-wellness-services): Burnout at work can also be influenced by a multitude of experiences happening inside and outside of work. EAP offers benefits the serve a variety of needs.
+[Modern Health](/handbook/total-rewards/benefits/modern-health/#crisis-support): Burnout at work can also be influenced by a multitude of experiences happening inside and outside of work. EAP offers benefits the serve a variety of needs.

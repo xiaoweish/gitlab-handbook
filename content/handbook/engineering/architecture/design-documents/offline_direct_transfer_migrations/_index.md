@@ -28,7 +28,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them. 
+This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them.
 
 Currently, direct transfer requires a network connection between the source and destination GitLab instances throughout the migration process. This change would allow GitLab data to be exported on an isolated GitLab instance and manually moved and imported into a destination instance, regardless of the network policies on either end. This change also maintains the functionality and efficiency of direct transfer migrations for those who can take advantage of it.
 
@@ -239,7 +239,7 @@ sequenceDiagram
 Once data has been exported from the source instance, the user will be able to input the credentials of the object storage instance that contains their exported data.
 
 - Object storage providers must be one that's currently supported in [GitLab's configuration](https://docs.gitlab.com/administration/object_storage/) because GitLab already has the gems necessary to interface with those. In future iterations, additional [`Fog`](https://fog.github.io/) providers may be added if needed.
-- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves. 
+- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves.
 - When the user begins an offline import on the destination, they query a new API endpoint to begin an offline export with the following params:
 
   ```ruby

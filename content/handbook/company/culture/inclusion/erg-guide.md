@@ -1,21 +1,23 @@
 ---
-title: "TMRG - Team Member and Advocacy Resource Group Guide"
+title: "TMRG - Team Member Resource and Advocacy Group Guide"
 description: "An overview of what is needed to start and sustain a Team Member Resource Group or a Team Member Advocacy Group"
 ---
 
 On this page you will be provided an overview of what is needed to start and sustain a GitLab TMRG (Team Member **Resource** Group) or a Team Member **Advocacy** Group.
 
+We have two types of groups.  Some are community based groups that support both their communities and their allies, and cause-based groups that bring our team members together around topics like mental health that matter to everyone.  They are voluntary, team member-led groups focused on fostering diversity, inclusion and belonging within GitLab. They help build stronger internal and external connections; offer social, educational, and outreach activities; create development opportunities for future leaders; and increase engagement among team members. Each is supported by Executive Sponsors who provide visibility support and amplify the communities voice across GitLab.
+
 ## Definition of the TMRG - Team Member Resource Groups
 
-TMRGs are voluntary, team member-led groups focused on fostering diversity, inclusion and belonging within GitLab. These groups help team members build stronger internal and external connections; offer social, educational, and outreach activities; create development opportunities for future leaders; and increase engagement among team members.
+Team Member **Resource Group** provide support and elevate underrepresented communities and their allies. 
 
-Team Member **Resource Group** provide support for an underrepresented group
+- They provide a safe space for members and allies, ampliy voices, and create opportunities for connection and leadership.
+- The goal is to strengthen belonging and representation across the company.
 
-- The purpose for this type of TMRG is to develop and elevate that underrepresented group within GitLab. To provide a voice and a safe space for people who identify as a part of that group and their allies. With aim of increasing and developing the sense of belonging.
+Team Member **Advocacy Group** are caused based groups that bring team members together around inclusion topics (e.g. mental health)
 
-Team Member **Advocacy Group**
-
-- Team Member Advocacy Groups focus on Inclusion & Belonging of a social issue that sits outside of URGs and does not focus on team member representation.
+- They provide awareness, education, and advocacy that benefits the whole company.
+- The goal is to strengthen inclusion and belonging across all communities 
 
 ### What is not an TMRG at GitLab
 
@@ -26,7 +28,7 @@ There are many types of groups and not all of them meet the criteria of being a 
 - Groups formed around strictly social activities
 - Groups of passion such as those formed around a passion for coffee, exercise, book reading, photography, etc.
 
-**NOTE:** "GitLab supported TMRG" means the group is formally recognized by the company as a GitLab TMRG.
+**NOTE:** "GitLab supported TMRG or TMAG" means the group is formally recognized by the company as a GitLab TMRG or TMAG.
 
 ## How to Join Current TMRGs and TMAGs Slack Channels
 
@@ -56,14 +58,14 @@ An Executive Sponsor can be any leader at GitLab who is an E-Group, Functional L
 - An executive sponsor does not have to be a member of the community but must have the capacity to be an ally to the group
 - Be able to offer a 1-2 hour per quarter time commitment to the TMRG or TMAG - sync and/or async as agreed upon
 - Have the capacity to learn more about the community if they are unfamiliar with the needs of the group
-- Minimum 12-month commitment with annual renewal recommitment 
+- Minimum 12-month commitment with annual renewal recommitment
 - Establish communication rhythm with quarterly meetings scheduled (recommended)
 - Complete 90 day check in with the DIB team for feedback and adjustment (can be fulfilled via Chief of Staff/EBA)
 
 **Diversity Inclusion & Belonging Team Support:**
 
-- Guidance around executive communication in #company-fyi in support of Cultural competency guidance 
-- Quarterly strategy consultations with Executive Sponsor Chief of Staff and/or EBA 
+- Guidance around executive communication in #company-fyi in support of Cultural competency guidance
+- Quarterly strategy consultations with Executive Sponsor Chief of Staff and/or EBA
 - Event planning and logistics coordination (pending in person events)
 - Data analysis and impact reporting (Division + latest TMRG/AG lead & Member/Ally survey data)
 - Training around community engagement with team members, if applicable
@@ -93,9 +95,9 @@ Provide visibility to lead with E-Group/Functional leaders
 
 **Choosing an Executive Sponsor:**
 
-- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor. 
+- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor.
 - If an E-Group or Functional Leader is not available for executive sponsorship, TMRG/TMAG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMRG must be approved by the E-Group in the E-Group weekly meeting.
-- Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor. 
+- Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor.
 - The Chief of Staff and/or Executive Business Administrator will assist in .
 
 ### The Importance of Executive Sponsorship
@@ -199,7 +201,7 @@ All names, because they are visible externally and could compete with other proj
 
 ### Defining your TMRGs or TMAG mission statement
 
-A mission statement is the simplest and clearest way to explain the purpose of your group and how it will achieve its goals. Keep your mission statement short, and use simple terms that everyone understands. Finally, make sure the mission is flexible enough to allow for goals and activities to change over time. 
+A mission statement is the simplest and clearest way to explain the purpose of your group and how it will achieve its goals. Keep your mission statement short, and use simple terms that everyone understands. Finally, make sure the mission is flexible enough to allow for goals and activities to change over time.
 
 ### Create a project
 

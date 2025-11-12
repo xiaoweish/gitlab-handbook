@@ -451,7 +451,7 @@ The Security Risk team facilitates multiple functions to maintain accuracy of Te
 
 #### Annual High-Risk Vendor Assessments
 
-GitLab places particular reliance on a subset of vendors that either have access to Red data or are in scope for compliance activities. With this in mind, Security Risk follows an annual assessment cadence for these vendors to ensure ongoing coverage and identification of potential security risks. This is scheduled to take place between late-Q3 and Q4 of each Fiscal Year.
+GitLab places particular reliance on a subset of vendors that either have access to Red data or are in scope for compliance activities. With this in mind, Security Risk follows an annual assessment cadence for these vendors to ensure ongoing coverage and identification of potential security risks. These assessments take place during Q4 of each Fiscal Year.
 
 Scoping for this activity is based on the below populations, and is finalized in coordination with various teams within GitLab to ensure accuracy in our scoping:
 

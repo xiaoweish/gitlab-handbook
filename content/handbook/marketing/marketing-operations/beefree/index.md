@@ -61,10 +61,9 @@ When building emails in BeeFree for Marketo, add tokens using the format `{{my.t
      * View as web page links `{{system.viewAsWebpageLink}}` for Marketo or `{{viewInBrowserUrl}}`
    * Ensure subject line and preheader text are reflected
      * For Marketo, ensure these details are filled out:
-       
+
        ![Marketo email settings](/handbook/marketing/marketing*operations/beefree/Screenshot_2025*10*07_at_2.10.59_PM.png "Marketo email settings showing subject line and preheader configuration")
-       
+
      * For Iterable: ensure these details are filled out:
-       
+
        ![Iterable email settings](/handbook/marketing/marketing*operations/beefree/Screenshot_2025*10*07_at_2.12.59_PM.png "Iterable email settings showing subject line and preheader configuration")
-       

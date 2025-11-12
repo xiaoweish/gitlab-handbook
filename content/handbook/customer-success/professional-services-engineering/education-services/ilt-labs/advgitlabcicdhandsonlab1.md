@@ -291,7 +291,7 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
 
 1. For the filename, type `Dockerfile`. Add the following content:
 
-      ```Docker
+      ```Dockerfile
       FROM node:latest
 
       WORKDIR /app
@@ -353,4 +353,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

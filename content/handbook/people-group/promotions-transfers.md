@@ -491,7 +491,7 @@ This section describes the approval chain after the People Business Partner subm
     - For all other changes, the effective date should be the first of the current month if processed on or before the 8th of the month and the first of the next month if processed after the 8th of the month.
     - For example, if a GitLab Ltd team member has a change being processed on June 7, this would be effective June 1.
     - If the change was instead being processed on June 15, this would be effective July 1.
-1. Equity compensation should not be included in job change letters for anyone outside of the US. Please ensure that a separate letter with the RSU information is included with the job change letter. 
+1. Equity compensation should not be included in job change letters for anyone outside of the US. Please ensure that a separate letter with the RSU information is included with the job change letter.
 1. If the team member is employed in France please share the Job Change Letter with the Legal Employment team so they can confirm the classification in the letter.
 1. If only the company stamp is required the letter should get emailed to the team member's manager to communicate the change
 1. If e-signatures are required stage the letter in DocuSign and add the following team members to sign via their GitLab email addresses:
@@ -862,9 +862,17 @@ Your profile will need to be updated in a few places to reflect your new title c
 
 - [GitLab profile](https://gitlab.com/-/user_settings/profile)
 - [GitLab Team Page](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)
-- [Zoom profile](https://zoom.us/profile)
-- Slack profile (updated within Slack)
+- [Zoom profile](https://zoom.us/profile) (updated in Zoom web)
+- [Slack profile](/handbook/tools-and-tips/slack/#profile) (updated within Slack)
 - Gmail signature (updated within Gmail), see [guidelines](/handbook/tools-and-tips/#email-signature)
 - [Guide profile](https://app.guide.co/account/profile), if you take part in hiring
+- Handbook: Your README, and other static title entries, if existing.
+
+For field teams:
+
+- [Business cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards), if needed.
+- GitLab community platforms: [Forum](/handbook/marketing/developer-relations/workflows-tools/forum/), [Discord](/handbook/marketing/developer-relations/workflows-tools/discord/)
+- Biography/CV for speaking engagements (Sessionize, etc.)
+- Social media platforms (LinkedIn, X, Fediverse, Reddit, etc.)
 
 ## Footnotes

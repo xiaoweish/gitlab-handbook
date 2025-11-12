@@ -41,7 +41,7 @@ Occasionally, a customer might mis-file a ticket and send a request for support 
 
 ### Asking general questions
 
-For general questions and assistance, reach out via the [support_operations Slack channel](https://gitlab.slack.com/archives/C018ZGZAMPD). From there, a member of the Customer Support Operations team will respond and work with you to help address the question. 
+For general questions and assistance, reach out via the [support_operations Slack channel](https://gitlab.slack.com/archives/C018ZGZAMPD). From there, a member of the Customer Support Operations team will respond and work with you to help address the question.
 
 ### Basic Issue Flows
 
@@ -103,7 +103,7 @@ First, check the [Customer Support Operations System Criticality Sheet](https://
 
 1. Start by posting in the [#support-operations](https://gitlab.slack.com/archives/C018ZGZAMPD) Slack channel (during [Global Support Hours](https://about.gitlab.com/support/#hours-of-operation))
 2. Wait for a response. Continue down this list if you get no response for:
-   - 24 hours for issues with Administrative systems 
+   - 24 hours for issues with Administrative systems
    - 8 hours for issues with Business Operational systems
    - 30 minutes for issues with Business Critical Systems
    - 10 minutes for issues with Mission Critical Systems
@@ -122,7 +122,7 @@ More about [how Customer Support Operations handles incidents](/handbook/securit
 ## General tips
 
 1. **Start early** - if you are the DRI for a key strategic item on the Support Roadmap, start working with Ops early. Create a tracking issue so a plan can be formed and blockers discovered early.
-1. **Don't "save up" work** - if items are important to the business, they should be tracked. If they're not tracked, they won't get prioritized. 
+1. **Don't "save up" work** - if items are important to the business, they should be tracked. If they're not tracked, they won't get prioritized.
 1. **Have strong opinions on outcomes** - avoid strong opinions on technical implementation.
 1. **Don't be quiet** - as a DRI, if a technical implementation isn't looking like it's going to meet the criteria, speak up whether it's in the Validation stage or not. It's better to ship the right thing a bit late than the wrong thing quickly.
 

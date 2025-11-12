@@ -53,7 +53,7 @@ Please reach out in the #brand Slack channel if you have questions.
 
 ### Naming process
 
-Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process. 
+Our [naming handbook page](/handbook/marketing/brand-and-product-marketing/brand/naming/) contains everything you need to know about naming products, features, events, and other initiatives at GitLab. The Brand & Creative team is here to guide and facilitate this process.
 
 ### Vendor reference requests
 
@@ -70,11 +70,11 @@ For public relations requests or support, please reference the [Corporate Commun
 
 #### Vendor reference evaluation criteria
 
-Before starting the approval process, please ensure that the vendor meets all the criteria outlined in [this issue template](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?description_template=vendor-reference-request). 
+Before starting the approval process, please ensure that the vendor meets all the criteria outlined in [this issue template](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?description_template=vendor-reference-request).
 
 If you have any questions about the evaluation criteria, reach out to us in the #brand Slack channel.
 
-#### Stakeholder reviewers 
+#### Stakeholder reviewers
 
 The following teams will review the request as part of this process:
 

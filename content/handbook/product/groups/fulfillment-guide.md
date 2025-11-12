@@ -49,9 +49,9 @@ Not all Fulfillment features are available at the time for all types of customer
 
 | Base plan | Add on | Deployment and license type | Duration | Restrictions | Extensions | provisioning workflow |
 | ---------- | -------- | --------------- | -------- | ------------ | ---------- | --------- |
-| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA | 
+| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate (excluding Duo Core)| None | SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote | User fills the form and marketo issues the legacy license that is generated from CDot |
-| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license | 
+| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license |
 | Premium | Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
@@ -63,7 +63,7 @@ Not all Fulfillment features are available at the time for all types of customer
 
 **Eligibility criteria for Self serve trials:**
 
-- Self-serve trials are restricted to one trial per customer 
+- Self-serve trials are restricted to one trial per customer
 - For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
 - Duration varies between 30 or 60 days with limited seat count during the trial period
 - Dedicated customers can self-serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self-managed customers (we don't restrict dedicated commercial customers)
@@ -88,7 +88,7 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Premium with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers | 
+| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo with Amazon Q | SM (online cloud license) | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
 | Ultimate with Duo with Amazon Q | Dedicated | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
 | Ultimate (including Duo Core) | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
@@ -108,7 +108,9 @@ The [team member license process](/handbook/security/customer-support-operations
 
 ## Temporary renewal extensions
 
-Sales Rep can generate a temporary extension via SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
+*On 2025-08-14, GitLab removed external references to the 14-day grace period from Docs, website, renewal banners and emails. However, the grace period still exists in our applications and systems. [Read about it here](https://gitlab.com/groups/gitlab-org/-/epics/18050).*
+
+Sales Rep can generate a temporary extension in SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
 
 Please note for Self Managed extensions:
 
@@ -226,22 +228,13 @@ Accounts and Subscriptions excluded from auto-renewal:
 
 There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAutoRenew__c` to `No` for the use cases listed above.
 
-#### GitLab Docs for SaaS (public)
+#### GitLab Docs (public)
 
-- [Preparing for renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/subscriptions/gitlab_com/#renew-or-change-a-gitlab-saas-subscription)
-- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#automatic-subscription-renewal)
-
-#### GitLab Docs for Self-managed (public)
-
-- [Preparing for renewal](https://docs.gitlab.com/subscriptions/self_managed/#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/subscriptions/self_managed/#renew-subscription-manually)
-- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/self_managed/#automatic-subscription-renewal)
-
-#### Other public docs
-
+- [Preparing for renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#review-your-account)
+- [Renewing a subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
+- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-automatically)
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
-- [Community programs renewal workflow](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#renewal)
+- [Community programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#renewal)
 
 #### Developer docs
 
@@ -254,10 +247,10 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 
 #### Related terminology
 
-- [QSR](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
-- [True-up](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
-- [Seat usage](https://docs.gitlab.com/subscriptions/gitlab_com/#how-seat-usage-is-determined)
-- [Seats owed](https://docs.gitlab.com/subscriptions/gitlab_com/#seats-owed)
+- [QSR](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-reconciliation)
+- [Annual True-up](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#annual-true-up)
+- [Seat usage](https://docs.gitlab.com/subscriptions/manage_users_and_seats/#billable-users)
+- [Seats owed](https://docs.gitlab.com/subscriptions/manage_users_and_seats/#users-over-subscription-limit)
 
 #### Quarterly Subscription Reconciliation (QSR)
 
@@ -265,7 +258,7 @@ See [public QSR documentation](https://docs.gitlab.com/subscriptions/quarterly_r
 
 ##### QSR eligibility
 
-In addition to [documented elibiligy cases](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-reconciliation-eligibility), we exclude from QSRs any subscription where the Account has any of the following settings in Zuora:
+In addition to [documented elibiligy cases](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#eligibility), we exclude from QSRs any subscription where the Account has any of the following settings in Zuora:
 
 1. `Account.PO Required = Yes` (customer notifies GitLab they have a "no PO, no Pay policy", booking requirement and pre-billing).
 2. `Account.Portal Required = Yes` (customer notifies GitLab that they require invoices to be manually uploaded to a billing portal, and includes non-PO, PO, contract, or SOW).
@@ -281,7 +274,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnSeat
    2. `Subscription.ContractSeatReconciliation__c` variable is set to Yes.
 2. Usage data is gathered daily via Cloud Licensing (SM/Dedicated) of the namespace API (gitlab.com)
 
-Other details available in [QSR invoicing and payment docs](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-invoicing-and-payment).
+Other details available in [QSR invoicing and payment docs](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#invoicing-and-payment).
 
 **How individual automated reconciliation works:**
 

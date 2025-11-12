@@ -70,7 +70,6 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="product-security/security-platforms-architecture/">Security Platforms and Architecture</a></li>
             <li><a href="product-security/vulnerability-management/">Vulnerability Management</a></li>
             <li><a href="product-security/data-security/">Data Security</a></li>
-            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>
@@ -80,6 +79,7 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="security-operations/red-team/">Red Team</a></li>
             <li><a href="security-operations/threat-intelligence/">Threat Intelligence</a></li>
             <li><a href="security-operations/signals-engineering/">Signals Engineering</a></li>
+            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>

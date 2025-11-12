@@ -101,7 +101,7 @@ Partner Account
 
 Opportunities
 
-- Channel Partner Quote Request 
+- Channel Partner Quote Request
 - Quote to Order/Discounts
 - SQS/Opp Splits Questions
 - CPPO, MCPO, or DSOR
@@ -202,7 +202,7 @@ Refer to the [partner billing information](/handbook/sales/field-operations/chan
 
 #### Channel Partner Quote Requests
 
-Take the following steps to request a channel quote for Open or Select Partners in APJ. 
+Take the following steps to request a channel quote for Open or Select Partners in APJ.
 
 ##### Internal Requests
 
@@ -210,7 +210,7 @@ Take the following steps to request a channel quote for Open or Select Partners 
 2. Complete the quote request form
 3. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
 
-##### Partner Requests 
+##### Partner Requests
 
 1. Log into the [partner portal](https://auth.partner-experience.io/p/aab84690f55fc2cde49aaca564cf555b/Account/Login?ReturnUrl=%2Fp%2Faab84690f55fc2cde49aaca564cf555b%2Fconnect%2Fauthorize%2Fcallback%3Frequest%3DeyJhbGciOiJSUzI1NiIsImtpZCI6IkVGRDFDRDAwODkwNDg3NkM3RjVDNjQxMzE5QTk2MzRGIiwidHlwIjoiSldUIn0.eyJjbGllbnRfaWQiOiJweGJmZl9xbGVtODJpand5IiwicmVkaXJlY3RfdXJpIjoiaHR0cHM6Ly9wYXJ0bmVycy5naXRsYWIuY29tL3NpZ25pbi1vaWRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJzY29wZSI6Im9wZW5pZCBwcm9maWxlIG9mZmxpbmVfYWNjZXNzIHBybTpiZmYgcHJtOmFsbF9hcGkiLCJjb2RlX2NoYWxsZW5nZSI6InlfdDQ5LUtIN1ZXM2s0d0dqY0J3RjhIbVRwUTVPci1HRFdWWEdxZndHVTgiLCJjb2RlX2NoYWxsZW5nZV9tZXRob2QiOiJTMjU2Iiwibm9uY2UiOiI2Mzg5MjQ0MDEyOTk2OTc3MDQuWlRjMllXSmtaakF0T0RRM1pDMDBNekl4TFdFeE1qY3RNbUl5TkRBME9XWTFNMlF5WmpJelltUmhOVFF0WmpCaE5pMDBPV1F4TFdFME5UQXRObU5pWVdKaVpUSmxaVEV5IiwidGlkIjoiYWFiODQ2OTBmNTVmYzJjZGU0OWFhY2E1NjRjZjU1NWIiLCJuYmYiOjE3NTY4NDMzMjksImV4cCI6MTc1Njg0MzkyOSwiaXNzIjoicHhiZmZfcWxlbTgyaWp3eSIsImF1ZCI6Imh0dHBzOi8vYXV0aC5wYXJ0bmVyLWV4cGVyaWVuY2UuaW8vcC9hYWI4NDY5MGY1NWZjMmNkZTQ5YWFjYTU2NGNmNTU1YiJ9.Of_g61v6feeFhqmMZYC65gfXzV0q9TAcLs4fcFXXwVjzKg92TMjV8zLQ1lOra5Ym5jWCnH2ApXRcMZACqmTNXDOhLdZKmiHuFMllZspbz5OUeseL1QrxXe6fAWeexoQaIKaRqNnwh19NVJdSH9l-HjZlaXzagMJjXSW_axK4sBfUd4x049YncYWUgAo8iowBKNWPNCShLvNTIXusXTSdcK3J1gpCHHozB8ePookZkng1Z4GF3DhLnN7jkU5DGsfFqZ_ENTKHJXrAnGRNfB90Z5olOLqdi9mSr5pZE3h1m7Y78OOx3gJ4D37VTeVvjA9VqHZ7yHNNx-0Io_dyTMbpeQ%26state%3DCfDJ8EYpDB9wNVVKuGMtCCmPHIg2MwhGNLgKTkRku3AHcsVOw9tuASlqdG9JQTPpzS3yLx7ntLVXMlIZVyiiRjNalqjGZrDy_k9pym6q3RiFs8N19zzX5kGAoz3tOdtYRguTG1n_G5DghKFj8YxdDnecvQ1xl-v-vYX2Zva2yX4UMeaiO6H-fWha9j7qgu88YiEM4TI5-g7penozUFrYOfvl9rPMCbS18pHdVdW8Vdmox8dkEN7Y5Zml8irJ8zGVZKaE-oOmeOc0Rl0uCo8Ne6fSH479uJSsvWGgVgRj5vcIHSJfgLZ2p3AUZ1FG9uBDQV1sbpFYgbVi_hzdcY2XE4ZQXH_TUKMSemrWBnbnbVGGoyGMPODXMsnTIwT2cSfxs0-ntwOoKYdT1gGPQySzdlIuWLRvIXTtBG35cDwSnMCSsDH63PBwf2Xu9CuXx2_9wJSaU_8G7f1yxxJQJHcz2HLww-Y%26x-client-SKU%3DID_NET8_0%26x-client-ver%3D8.0.1.0%26client_id%3Dpxbff_qlem82ijwy%26response_type%3Dcode).
 2. Click on the `Common Requests` page
@@ -696,7 +696,7 @@ _The deal registration form is not a quoting tool and will not have all the info
 
 ### Service Attached Registration
 
-GitLab incentivizes Select partners and Designated Professional Services Partners (PSP) that sell their own professional services into a customer environment. The partner must submit service opportunities via a Service Attached Registration on the [Partner Portal](https://partners.gitlab.com/English). Service Attached qualifications do not require license purchases through a services partner. Customers can obtain licenses directly from GitLab, through a services partner, or from other partners. 
+GitLab incentivizes Select partners and Designated Professional Services Partners (PSP) that sell their own professional services into a customer environment. The partner must submit service opportunities via a Service Attached Registration on the [Partner Portal](https://partners.gitlab.com/English). Service Attached qualifications do not require license purchases through a services partner. Customers can obtain licenses directly from GitLab, through a services partner, or from other partners.
 
 Refer to the [program guidelines](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) for Service Attached Registration approval requirements. Select partners and PSPs with approved Service Attached Registrations qualify for quarterly back-end rebates. GitLab sellers qualify for partners services compensation upon approval of Service Attached Registration from a Designated Professional Services Partner (PSP). Refer to the [GitLab Sales Commissions Internal Handbook](https://internal.gitlab.com/handbook/sales/sales-commission/) for further details.
 
@@ -725,7 +725,7 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
     - **`Pending Opportunity Closure`**: The partner's SOW (i) has been submitted and (ii) meets [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work), but the related software opportunity is not yet closed-won
     - **`Approved`**: (i) The SOW has been submitted and approved, (ii) the opportunity has been closed-won, and (iii) all other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) have been met
     - **`Accepted`**: Qualifies for PSP, but not for rebate. Paid service engagement with a SOW signed and submitted within 12 months of registration submission and closed-won Net ARR opportunity.
-    - **`Unqualified`**: The registration and/or SOW do not qualify for Service Attached program as defined by the [GitLab Partner Program](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) 
+    - **`Unqualified`**: The registration and/or SOW do not qualify for Service Attached program as defined by the [GitLab Partner Program](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work)
     - **`Closed`**: If the opportunity has moved to Closed-Lost or if the partner or ESM communicates the partner did not win the services business
 
 2. Ecosystem Operations adds the `Service Attach Approval Date` when the registration is moved to `Approved`. `Service Reg Approval Date` will be set when both requirements below are fulfilled:
@@ -737,7 +737,7 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
 
 - [Service Attached Enablement Deck](https://docs.google.com/presentation/d/1YoUHfwDjbF3RIP1egevv7RR_51nak71C016eqHs-jzU/edit?slide=id.g307c5f4f022_0_0#slide=id.g307c5f4f022_0_0)
 - [Service Attached Enablement Recording](https://gitlab.zoom.us/rec/share/1kFNfk2cmtcKRy5okjAGPakmOHlUuYactEUvhnZ8L1SZp3X0ezHUkLf_RaMuvRw0.5PJTjKkjq414Bjyv)
-- [Frequently Asked Questions](https://docs.google.com/document/d/1QwQnN4tjGKV9H3ntnHcC_kucSgP_zVXKPueb8kgzT3Y/edit?tab=t.0) 
+- [Frequently Asked Questions](https://docs.google.com/document/d/1QwQnN4tjGKV9H3ntnHcC_kucSgP_zVXKPueb8kgzT3Y/edit?tab=t.0)
 
 ### Additional Information
 
@@ -894,15 +894,15 @@ Dashboard Features:
 - The `PSE Vouchers Used` tab lists partner PSE voucher codes and expiration dates
 - The `PSP Eligibility` tab provides visibility into each partners PSP and compliance status
 
-## Partner Account Mapping 
+## Partner Account Mapping
 
 Our Cloud and Resale partner reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
 
 1. ESM or Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Account Name and Domain (Columns A-B) are required for the account mapping tool to render results.
 
-2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run. 
+2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run.
 
-3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
+3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements.
 
 4. Ecosystem Specialist will copy the results onto two docs:
 

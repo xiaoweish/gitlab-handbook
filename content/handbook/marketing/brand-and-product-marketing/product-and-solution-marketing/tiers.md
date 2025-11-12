@@ -121,7 +121,7 @@ We offer a [free trial for self-managed GitLab](https://about.gitlab.com/free-tr
 
 ### Why offer a free trial when we already have free tiers?
 
-The trial allows users to have access to all of the features of GitLab Ultimate. Users on the Free plans (self-managed and SaaS) plans get access to a limited set of features for an unlimited amount of time. Trial users get access to a full set of features for a limited amount of time (30-days).
+The trial allows users to have access to all of the features of GitLab Ultimate. Users on the Free plans (self-managed and SaaS) get access to a limited set of features for an unlimited amount of time. Trial users get access to a full set of features for a limited amount of time (30-days).
 
 | License type | Features | Time Period |
 | ------------ | -------- | ----------- |

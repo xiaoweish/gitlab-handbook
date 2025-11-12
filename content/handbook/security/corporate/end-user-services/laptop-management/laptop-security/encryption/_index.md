@@ -25,7 +25,7 @@ You need to enable FileVault to ensure that your laptop hard drive is encrypted.
 
 ### Linux
 
-You need to enable Disk Encryption when you first set up the OS. Enabling the feature later is not recommended as it can lead to instability. 
+You need to enable Disk Encryption when you first set up the OS. Enabling the feature later is not recommended as it can lead to instability.
 
 ## Proof of Encryption
 

@@ -31,7 +31,7 @@ This simplifies the ability to support customers which may impose restrictions o
 #### Logistics needs
 
 To be able to use a laptop vendor, we have to be able to purchase and ship hardware to our team members, regardless of where they live.
-Therefore the vendors should be able to handle most, if not all shipping requirements globally. 
+Therefore the vendors should be able to handle most, if not all shipping requirements globally.
 
 Our current hardware vendors are: CDW for US requests. Presidio for EMEA requests. Sycomp for most other regions.
 

@@ -1,6 +1,5 @@
 ---
 title: Embody Team
-layout: single
 ---
 
 The Embody Team is a small team focused on experimental functionality.

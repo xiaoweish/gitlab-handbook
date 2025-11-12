@@ -70,7 +70,7 @@ Be intentional about replacing your recovered commute time. Whether it's fitness
 1. It can be [easier to communicate](informal-communication/) with difficult colleagues remotely, [reducing distractions](https://about.gitlab.com/blog/2018/03/15/working-at-gitlab-affects-my-life/) from interpersonal drama or office politics.
 1. You can [set up and decorate your office or workspace](https://community.thriveglobal.com/how-remote-work-can-reduce-stress-and-revitalize-your-mindset/) in whatever way [works best for you](https://about.gitlab.com/blog/2019/08/01/working-remotely-with-children-at-home/).
 1. You can [choose your working hours](people/#worklife-harmony) based on when you're [most productive](asynchronous/).
-1. You have the opportunity to [meet and work with people from many locations around the world](/handbook/total-rewards/incentives/#visiting-grant), widening one's view of the world and creating opportunities to learn about new cultures.
+1. You have the opportunity to meet and work with people from many locations around the world, widening one's view of the world and creating opportunities to learn about new cultures.
 1. [Onboarding may be less stressful socially](learning-and-development/#how-do-you-onboard-new-team-members).
 1. Eating at home is better (sometimes) and cheaper.
 1. Taxes can be cheaper in some countries.

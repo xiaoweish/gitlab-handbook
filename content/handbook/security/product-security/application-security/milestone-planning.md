@@ -130,7 +130,7 @@ Updating the issue milestone is required:
 The GLQL query checks for:
 
 1. One of the following labels: "Application Security Team", "AppSecPriority::1", "AppSecPriority::2" or "AppSecPriority::3".
-2. The milestone is appropriately set 
+2. The milestone is appropriately set
 
 If both conditions are satisfied, then it's displayed.
 

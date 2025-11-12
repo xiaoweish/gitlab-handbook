@@ -48,7 +48,7 @@ The charter of the Global Ecosystem Team is to develop a partner ecosystem that 
 #### Strategic Partner Activation
 
 Partner Activation Plans (PAP) in place to drive mutual partner technical relationship goals against an agreed timeline.  Leverage the PAP to track partner capabilities, champions, people resources, and Activation Outcomes.
- 
+
 **Q3 Requirements:**
 
  1. Ensure that 80% of your top partners as agreed with your manager are represented in Partner Activation Plans.
@@ -58,7 +58,7 @@ Partner Activation Plans (PAP) in place to drive mutual partner technical relati
 
 Elevate partner technical presales capabilities through a structured readiness program defined in the PAP that generates qualified pipeline and revenue contribution
 
-**Q3 Requirements** 
+**Q3 Requirements**
 
  1. Account in Rattle your support of at least 2 Partner Sourced new First Order (FO) opportunities
  1. Document in PAP, conduct, and account in Rattle, at least 8 Partner Activation sessions that build partner “Demo Ready” presales skills, marketing / tech evangelism events, or tech enablement to drive partner sourced business
@@ -66,12 +66,12 @@ Elevate partner technical presales capabilities through a structured readiness p
 #### Ecosystem Services Capability
 
 Accelerate customer onboarding and adoption through integration of services offerings in customer account relationships
- 
+
 **Q3 Requirements**
 
 1. Ensure that 80% of your top partners (as agreed with your manager) have a PAP documented plan for compliance with program certifications
 1. Support and account in Rattle at least 4 opportunities advising field teams where a partner can propose services
- 
+
 #### Commitment and Advocacy
 
 Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources

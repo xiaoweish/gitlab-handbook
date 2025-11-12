@@ -80,7 +80,7 @@ Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b586
 
 ---
 
-## 🏗️ How we work
+## 📚 How we work
 
 Something about how we take this as an iterative approach
 
@@ -114,40 +114,62 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 - [By assignee](https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions)
 - [By Status](https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions)
 
-### Issues' refinement
+### Weekly Issues' refinement
 
 - **Purpose:** Keep our backlog focused and up-to-date
   - We re-prioritize and adapt to the changing requirements
   - Create clarity about what customer support issues we need to implement
   - Give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt)
 - **Format:** 3 stage process described in the "Flow" section below
-- **Cadence:** Every 2 weeks
+- **Cadence:** Every week
+- **Output:** Up-to-date [Rolling Backlog](#rolling-backlog-wiki-page) + possible weekly updates to the [milestone planning issue](#milestone-planning-issues)
 
 {{% details summary="Expand for more details"%}}
 
-#### Rolling Backlog Issue
+#### Rolling Backlog Wiki Page
 
-This [rolling issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/248) is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
+This [rolling backlog page](https://gitlab.com/gitlab-org/editor-extensions/meta/-/wikis/Editor-Extensions:-Multi-Platform-Rolling-Backlog) is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own (could be the next 1-2 months of work).
 
 **Note:** We also take into account most thumbed up issues to make sure we also capture community feedback.
 
 ---
 
-#### How to Participate (for team members)
+#### Flow
 
-To contribute or push a issue forward:
+1. **EM & PM async weekly pre-pass**: prepare for the next 2 steps
+   1. Some issues sources to consider
+      - [Rolling Backlog](#rolling-backlog-wiki-page)
+      - Slack pings, team discussions
+      - Recent [triage-reports](https://gitlab.com/gitlab-org/quality/triage-reports) issues, for example, [Bugs Prioritization](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues/26385), [Triage Report](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues/26506), [Feature flags requiring attention](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues/26361)
+   2. Add the label [workflow::scheduling](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_asc&state=opened&first_page_size=100&label_name%5B%5D=workflow%3A%3Ascheduling&label_name%5B%5D=group%3A%3Aeditor+extensions) to the issues to discuss in step #3 (EM + PM Sync call)
+   3. Update issues as needed to make sure [Rolling Backlog](#rolling-backlog-wiki-page) is up-to-date.
 
-- Add one of these labels:
-  - [`group::editor extensions`](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues?label_name%5B%5D=group%3A%3Aeditor%20extensions)
-  - [`Category:Editor Extensions`](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues?label=Category%3AEditor%20Extensions)
-- Set the status to one of (see [Issues' state](#issues-state)):
-  - `Planning breakdown`
-  - `Ready for development`
-- Comment as needed
-  - Comment in the relevant issue itself or in the rolling backlog issue if your comment is more relevant there, for example more about order of issues than about a particular issue.
-  - Tag EM + PM in your comment
-  - Link to [references](https://docs.gitlab.com/user/markdown/#gitlab-specific-references) to specific GitLab resources to improve discoverability.
-  - For example, comment why this issue is not longer needed, should not be prioritize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc.
+2. **Team async bi-weekly review (timebox ~1 hour)**:
+   - EM will create an **issue to trigger** this review and assign all engineers, [example issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/257), please unassign yourself when you finish review
+   - Occurs **every 2 weeks**, to avoid taking too much of the team’s focus each week.
+   - **Goals**:
+      - Ensure everyone on the team weighs in on the priorities.
+      - Advance tech improvements or tech debt issues.
+      - Flag issues that should be given higher importance.
+      - Identify issues that are no longer needed or should be de-prioritized.
+   - **How to Participate:**
+     1. Review the current priorities in [Rolling Backlog](#rolling-backlog-wiki-page)
+     2. Weigh in: Add/Change the following as needed (including for new issues you want to push):
+        1. Status: `Planning breakdown`: Should be on our radar, within the next 2-3 milestones or so
+        2. Status: `Ready for development`: Ideally should done this milestone
+        3. Label: [workflow::schedulingt](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_asc&state=opened&first_page_size=100&label_name%5B%5D=workflow%3A%3Ascheduling&label_name%5B%5D=group%3A%3Aeditor+extensions): Immediate priority, should be picked up next (or at least should be discussed this week)
+        4. ~"workflow::scheduling"
+     3. Comment & tag EM + PM if you change any of the above with reasoning
+   - **Notes**:
+     1. Don't spend time deep investigating any issue at this point, just high level overview of the priorities is enough
+     2. Comment in the relevant issue itself or in the rolling backlog issue if your comment is more relevant there
+     3. Link to [references](https://docs.gitlab.com/user/markdown/#gitlab-specific-references) to specific GitLab resources to improve discoverability.
+3. **EM + PM weekly sync call:**  Focus on the label [workflow::scheduling](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_asc&state=opened&first_page_size=100&label_name%5B%5D=workflow%3A%3Ascheduling&label_name%5B%5D=group%3A%3Aeditor+extensions), read team comments, confirm ranking, make trade-offs, and pick target deliverables for the next 1-2 weeks.
+      - Meeting should be scheduled on the [shared team calendar](#shared-calendar) and recorded, we will also use zoom transcript so team can have transparency on the reasoning and arguments behind changing an issue priority or order and add it to the planning issue.
+      - Once every month use this call will be used to create a milestone planning issue that can be subject to change with the next refinement)
+      - EM is responsible for assigning the agreed on & updated deliverables
+      - **Output:** Update the milestone planning issue weekly + EM to assign updated priority issues
+        - Once a month, before the start of the milestone, the discussion will span a bigger number of tickets in preparation for creating a new [milestone planning issue](#milestone-planning-issues)
 
 ---
 
@@ -155,25 +177,17 @@ To contribute or push a issue forward:
 
 If you want to bring an issue to the attention of the team, please create an issue, if no issue exist yet, then reach out on [#g_editor-extensions](https://gitlab.enterprise.slack.com/archives/C058YCHP17C)
 
----
-
-#### Flow
-
-1. **EM + PM async pre-pass**: Review the backlog, slack pings, re-order, de-duplicate, link and move issues as needed to prepare the initial draft update of the [Rolling Backlog Issue](#rolling-backlog-issue)
-
-2. **Team async review (timebox ~30 min)**: Review the [Rolling Backlog Issue](#rolling-backlog-issue), include any issues you want to push forward, and validate the current priorities if they make sense, and comment as needed
-   - EM will create a ticket to trigger this review and assign all engineers, please unassign yourself when you finish review
-   - Feel free to move issues directly, just please comment your reasoning and tag EM + PM
-   - Please bring your own tech improvement issue you want to include
-   - Don't spend time deep investigating any issue at this point, just high level overview of the priorities is enough
-3. **EM + PM Sync call:**  Read team comments, confirm ranking, make trade-offs, and pick target deliverables for the next two weeks. (and once every month use this output to create a milestone planning issue that can be subject to change with the next refinement)
-   - Record and use zoom transcript so team can have transparency on the reasoning and arguments behind changing an issue priority or order, also consider adding those reasons directly in the issue when appropriate.
-
 {{% /details %}}
 
-### Planning
+### Monthly Planning
 
-Following the issue refinement and getting our priorities in order, below is our planning process
+- **Purpose:** Define and scope what we’ll deliver in the current milestone
+  - Plan monthly to shape product priorities, but revisit weekly to stay adaptive to fast-changing AI requirements, quality focus, and urgent user needs
+- **Format:** 2 stage process described in the "Flow" section below
+- **Cadence:** Every month + possible weekly updates
+- **Output:**
+  - Up-to-date [milestone planning issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue)
+  - Updated issues fields: `status`, `milestone`, and labels to include `deliverable`
 
 {{% details summary="Expand for more details"%}}
 
@@ -186,36 +200,26 @@ The planning issues are [created automatically](https://gitlab.com/gitlab-org/ed
 
 ---
 
-#### Estimates
+#### Flow
 
-We use three weights to give a rough estimate of the issue's complexity. The weight is made out of two parts:
-
-- `1` - day or two of effort
-- `2` - week of effort
-- `3` - week and a half of effort
-
-**Notes:**
-
-1. Everything with a base weight above `3` should be a spike that will result in one or more issues with estimated weight.
-2. These are estimates for someone familiar with the codebase/system, you can add extra weight `1` or `2` to the base weight if you are new to the team/codebase/system.
-
----
-
-#### Flexibility & assigning deliverables
-
-While the monthly milestone issue shape our product priority every month including both [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) & [Stretch](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Stretch) requirements, due to the very dynamic environment of AI engineering, the quickly changing requirements, and the focus on quality and resolving user issues ASAP, we need to plan on shorter periods to be able to adopt as needed and re-focus our attention quickly.
-
-For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) to the issues we prioritize and expect to ship every 2 weeks:
-
-- At the start of the milestone, following the [issue refinement process](#issues-refinement) then creating the [milestone planning issue](#milestone-planning-issues)
-- Mid-milestone following the second [issue refinement process](#issues-refinement)
+1. **Fill Initial milestone planning issue**
+   - PM drives the goals of the milestone, in alignment with EM
+   - All the output of the previous [issues refinement](#weekly-issues-refinement) is taken into consideration
+   - Should be done before the [milestone starts](https://mnohr.gitlab.io/milestone-dates/)
+2. **Weekly updates** after the weekly [issues refinement](#weekly-issues-refinement)
+   - EM + PM update the [milestone planning issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue), if needed, reflecting latest changes, that could include for example:
+     - Urgent bugs that came up
+     - Needing to adopt another AI engineering team work into the IDEs
+     - Flagged tech debt
+   - EM aligns with the team to assign [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) & [Stretch](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Stretch) labels and ensure issues status, [weight](#issues-weight) & milestone are assigned reflecting the latest priorities
+     - Possibly in weekly 1:1 or async
 
 {{% /details %}}
 
-### Difference between Milestone Planning Issue & Rolling Backlog Issue
+### Difference between Milestone Planning Issue & Rolling Backlog Wiki Page
 
-- [Rolling backlog issue](#rolling-backlog-issue): a list of all prioritized issues, providing visibility into the top of our backlog, which can span several months of work.
-- [Milestone planning issue](#milestone-planning-issues): a subset from the rolling backlog backlog, the issues we prioritized from the backlog to implement in the current milestone as [deliverable or stretch](#flexibility--assigning-deliverables)
+- [Rolling backlog](#rolling-backlog-wiki-page): a list of all prioritized issues, providing visibility into the top of our backlog, which can span several months of work.
+- [Milestone planning issue](#milestone-planning-issues): a subset from the rolling backlog backlog, the issues we prioritized from the backlog to implement in the current milestone.
 
 ### Team sync meetings
 
@@ -231,6 +235,8 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 
 ### Issues' labels
 
+Some of the labels we use to track our work across different projects
+
 | Label | Description |
 |---|---|
 | [`Editor Extensions::JetBrains`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AJetBrains) | JetBrains IDE plugin features, and maintenance. |
@@ -241,9 +247,23 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 | [`Editor Extensions::All`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AAll) | Cross-cutting items impacting multiple editor extensions. |
 | [`Deliverable`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) | Committed items for the milestone / must-ship work. |
 
+### Issues' weight
+
+We use three weights to give a rough estimate of the issue's complexity. The weight is made out of two parts:
+
+- `1` - day or two of effort
+- `2` - week of effort
+- `3` - week and a half of effort
+
+**Notes:**
+
+1. Everything with a base weight above `3` should be a spike that will result in one or more issues with estimated weight.
+2. These are estimates for someone familiar with the codebase/system, you can add extra weight `1` or `2` to the base weight if you are new to the team/codebase/system.
+3. Weights are assigned in [planning flow, step #2](#flow-1)
+
 ---
 
-## Useful Links
+## 🔗 Useful Links
 
 - **Planning**
   - <a href="https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions" target="_blank">Issues Board By Assignee</a>

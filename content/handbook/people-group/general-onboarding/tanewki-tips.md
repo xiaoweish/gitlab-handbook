@@ -74,6 +74,49 @@ The People Operations team will be your primary guide throughout onboarding and 
 - If your laptop hasn't arrived near your start date, email `it-help@gitlab.com` (cc: `people_operations@gitlab.com`)
 - New to Mac? Check our [handbook page](/handbook/tools-and-tips/mac/) for helpful tips or explore [YouTube tutorials](https://www.youtube.com/watch?v=Ag3NWYr5CD8)
 
+#### Accessibility & Accommodations Support
+
+At GitLab, everyone belongs and everyone can contribute. As a new team member, we want to ensure you have the tools, accommodations, and support you need to thrive from day one. We're here to remove barriers and create an environment where you can bring your best self to work.
+
+**[Global Accessibility and Accommodations Policy](/handbook/people-policies/#global-accessibility-and-accommodations-policy)**
+
+**Note: To ensure proper support and avoid declined requests, any equipment beyond our standard offerings requires approval before purchasing.**
+
+##### Technology & Equipment Setup
+
+- **Standard Equipment**: All GitLab team members can access ergonomic equipment through an office budget stipend, and technology through our regular IT processes.
+- **Accommodations & Adjustments**: Assistive technology or specialized equipment beyond standard offerings can be requested through our Team Member Relations (TMR) team (`teammemberrelations@gitlab.com`).
+- **Device Configuration**: Our IT team can configure your laptop with standard accessibility settings, or work with TMR for specialized software setup.
+
+**[Accessibility Tech Stack - Accessibility Technologies](/handbook/business-technology/entapps-documentation/application-accessibility/)**
+
+##### Remote Work Environment
+
+- **Standard Home Office Budget**: We provide a budget for standard ergonomic equipment available to all team members - work with your manager and IT for these standard items.
+- **Individualized Accommodations**: Need specific environmental modifications or specialized equipment beyond standard offerings? Connect with the Team Member Relations team for individualized assessment, support, and pre-approval.
+
+##### Accessible Communication
+
+- **Meeting Accessibility**: Request live captioning, interpreters, or alternative formats through your manager or IT team
+- **Documentation Access**: All materials follow our Learning Content Accessibility Guidelines - contact Diversity, Inclusion and Belonging (DIB) team if you need specific document formats. They can be contacted via the `#diversity_inclusion_and_belonging` Slack channel once you have started with us.
+
+##### Your First Steps
+
+- **Before Day 1**: If you need workplace accommodations or adjustments beyond standard equipment, connect with our Team Member Relations team (teammemberrelations@gitlab.com) for assistance.
+- **Day 1-3**: Explore accessibility features in your GitLab tools (Slack, Zoom, Google Workspace).
+- **First Week**: For standard ergonomic equipment, discuss with your manager and IT. For specialized accommodations, submit a request in HelpLab (internal system) for the Team Member Relations team.
+- **Ongoing**: Use standard IT processes for standard equipment needs, and reach out to the Team Member Relations (TMR) team via HelpLab (internal system) to request ongoing accommodations and/or adjustments.
+
+##### Support Network
+
+- **IT & HelpLab**: Standard equipment requests and technical support are available to all team members.
+- **Team Member Relations**: Individualized workplace accommodations, adjustments, and individualized support beyond standard offerings.
+- **Diversity, Inclusion & Belonging (DIB) Team**: Policy questions and accessibility consultation via Slack.
+
+##### Our Commitment
+
+Accessing accommodations is part of creating an inclusive environment where everyone can contribute. We're committed to continuous improvement and removing barriers - reach out whenever you need support.
+
 ### New Hire FAQ: Everything You Need to Know
 
 #### Equipment and Expenses

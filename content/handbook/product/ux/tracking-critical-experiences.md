@@ -52,11 +52,11 @@ Critical experiences can be measured in two fundamentally different ways, depend
 
 ### UX Quality Metrics vs Service Level Indicators vs Business Outcomes
 
-Important Distinction: We track Critical Experiences by focusing on UX Quality Metrics, which are different from GitLab's established [SLI framework](/handbook/engineering/architecture/design-documents/covered_experience_slis/), and the business outcomes. UX Quality Metrics are the user-facing indicators of whether our product is delivering value, while SLIs measure whether our technical systems can support that delivery.
+Important Distinction: We track Critical Experiences by focusing on UX Quality Metrics, which are different from GitLab's established [User Experience SLI framework](/handbook/engineering/architecture/design-documents/user_experience_slis/), and the business outcomes. UX Quality Metrics are the user-facing indicators of whether our product is delivering value, while SLIs measure whether our technical systems can support that delivery.
 
 |  | **Business Outcomes (Ours)** | **Business Outcomes (Customers)** | **UX Quality Metrics** | **GitLab's Covered Experience Service Level Indicators (SLIs)** |
 |---|---|---|---|---|
-| **Purpose** | Measure Gitlab's commercial success | Measure customer value achievement | Measure user experience success and journey completion | Measure technical service performance and reliability |
+| **Purpose** | Measure GitLab's commercial success | Measure customer value achievement | Measure user experience success and journey completion | Measure technical service performance and reliability |
 | **Scope** | Company-level revenue and growth metrics | Customer-level value and outcome metrics | User-level metrics (task completion, satisfaction, journey success) | System-level metrics (response times, uptime, error rates) |
 | **Audience** | Executive leadership, Sales, Marketing | Customer Success, Account Management | Product, UX, Design teams | Engineering, Infrastructure, Site Reliability teams |
 | **Example** | "$120M Ultimate ARR", "40% Ultimate adoption" | "50% reduction in security vulnerabilities", "30% faster incident response" | "95% of users successfully complete merge request creation" | "Web service responds within 200ms for 99.9% of requests" |
@@ -79,7 +79,7 @@ Owner: UX, Support: Product
 
 #### Proposed Process
 
-Brainstorm possible critical experience candidates, and assign them into one of two categories: 
+Brainstorm possible critical experience candidates, and assign them into one of two categories:
 
 - User Journeys: Experiences in which users follow a relatively predictable sequence of steps to achieve a goal, and failure at any step prevents goal achievement
   - Key product capabilities: Experiences where users derive value through feature adoption, and the success is about accessing and utilizing capabilities effectively.
@@ -188,16 +188,16 @@ Owner: Product Data Insights
 - Recommended Dashboard Requirements:
   - For Critical User Journeys:
     - Journey Overview: High-level success rates for each CUJ
-    - Step Breakdown: Detailed metrics for each critical step within journeys 
+    - Step Breakdown: Detailed metrics for each critical step within journeys
     - Funnel Analysis: Drop-off points and conversion rates between steps
   - For Critical Features:
     - Feature Adoption: Percentage of eligible users actively using each feature
-    - Capability Utilization: How extensively users explore feature capabilities 
-    - Engagement Patterns: Usage frequency, session depth, and interaction sequences 
+    - Capability Utilization: How extensively users explore feature capabilities
+    - Engagement Patterns: Usage frequency, session depth, and interaction sequences
   - For All Critical Experiences:
-    - Trend Analysis: Performance over time with comparative periods 
+    - Trend Analysis: Performance over time with comparative periods
     - Segmentation: Performance by user type, experience level, feature flags, etc.
-    - Alert Thresholds: Visual indicators for metric degradation and escalation triggers 
+    - Alert Thresholds: Visual indicators for metric degradation and escalation triggers
     - Drill-down Capabilities: Detailed views for root cause analysis when issues arise
 - Recommended Dashboard Design Principles:
   - Keep the most critical metrics prominent and easy to find

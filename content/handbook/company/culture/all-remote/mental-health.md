@@ -144,7 +144,7 @@ Because you are likely to work alone most times, it's more difficult to remember
 
 #### Create clarity through documentation
 
-The aforementioned reality makes it all the more important for any company hiring remote workers to place a great deal of focus on [documenting processes](/handbook/total-rewards/benefits/modern-health/#what-does-modern-health-offer) for team members who face these difficulties. Along with offering professional assistance (see [GitLab Modern Health](/handbook/total-rewards/benefits/modern-health/) as an example), be sure to showcase documented resources of where to turn during [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), and reinforce this in ongoing [learning and development](learning-and-development/) sessions.
+The aforementioned reality makes it all the more important for any company hiring remote workers to place a great deal of focus on [documenting processes](/handbook/total-rewards/benefits/modern-health/#mental-wellness-support) for team members who face these difficulties. Along with offering professional assistance (see [GitLab Modern Health](/handbook/total-rewards/benefits/modern-health/) as an example), be sure to showcase documented resources of where to turn during [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), and reinforce this in ongoing [learning and development](learning-and-development/) sessions.
 
 Remote team members may feel less comfortable reaching out to a person when experiencing mental duress, so it's vital to ensure that answers and resources are easily discoverable within a company's handbook.
 
@@ -366,12 +366,6 @@ The following tools and strategies are used by the GitLab team to manage burnout
 ## How can remote workers connect with mental health professionals?
 
 1. [UCSF Department of Psychiatry and Behavioral Sciences: Resources to support your mental health during the COVID-19 outbreak and climate crises](https://hr.ucsf.edu/wellbeing/coping-and-resiliency-program)
-
-## GitLab Knowledge Assessment: Combating burnout, isolation, and anxiety in the remote workplace
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
 
 ## Contribute your lessons
 

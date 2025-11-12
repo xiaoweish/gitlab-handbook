@@ -179,7 +179,7 @@ The proposed approach includes:
 2. **Improved querying capabilities** - Increase the query language power by adding support for:
 
    - OR operators ( currently only AND supported )
-   - Mathematical operators 
+   - Mathematical operators
    - Aggregating functions
    - Sorting
 
@@ -333,7 +333,7 @@ directory as the `index.md` for the proposal.
    - Cons: Binds GLQL to the limitations of GraphQL for more advanced queries (OR, subqueries, aggregations, math expressions). We could also face a roadblock if the current limitations of GLQL prove difficult to work with.
 
 2. **Build a data explorer without GLQL, relying on a visual query builder**
-   
+
    We can reuse some of the current implementation of data explorer, or even what was built for the observability metrics query builder, and extend it to work with multiple data sources, filters, and queries. It might require ad-hoc frontend datasource adapters to process queries for each data type.
 
    - Pros: No dependency on GLQL, no major architecture changes needed.
@@ -345,4 +345,3 @@ directory as the `index.md` for the proposal.
 
    - Pros: No dependency on GLQL, no major architecture changes needed, no need to build a query builder that fits all cases.
    - Cons: Less freedom for users to explore their data. Each feature team will need to decide on a set of predefined queries for users.
-   

@@ -69,7 +69,7 @@ Color coding (such as red/yellow/green status indicators) creates barriers for p
 
 - **Text labels**: "Complete", "In Progress", "Not Started" instead of green/yellow/red dots
 - **Shapes with meaning**: ✓ (checkmark) for complete, ⟳ (circular arrow) for in progress, ○ (empty circle) for not started
-- **Icons and symbols**: 
+- **Icons and symbols**:
   - ✅ for approved/complete
   - ⚡ for urgent/attention needed  
   - ⏸️ for paused/blocked
@@ -322,7 +322,7 @@ For context, Sid joined the Zoom call from San Francisco, while the researchers 
 
 ### Who should be invited to meetings?
 
-We can use our [DRI framework](/handbook/people-group/directly-responsible-individuals/#dri-consulted-informed-dci) to inform who should participate in a meeting. The **DRIs and consulted folks will play key roles within meetings**. A meeting DRI or facilitator owns the meeting. Other DRIs may own specific activities in support of an initiative. Consulted people are those whose opinions are sought, typically subject-matter experts; and with whom there is two-way communication. **Most informed people should not be invited** if there is a more efficient way to engage or cascade information. When informed folks are invited due to needs for immediate alignment or limitations around effectively cascading asynchronously, they should not be added as a recurring participant in a sequence of meetings.
+We can use our [DRI framework](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) to inform who should participate in a meeting. The **DRIs and consulted folks will play key roles within meetings**. A meeting DRI or facilitator owns the meeting. Other DRIs may own specific activities in support of an initiative. Consulted people are those whose opinions are sought, typically subject-matter experts; and with whom there is two-way communication. **Most informed people should not be invited** if there is a more efficient way to engage or cascade information. When informed folks are invited due to needs for immediate alignment or limitations around effectively cascading asynchronously, they should not be added as a recurring participant in a sequence of meetings.
 
 ### How do you enable folks who don't attend meetings in-person to effectively participate?
 
@@ -351,10 +351,6 @@ While GitLab uses Zoom as the primary video platform for communications, others 
 - WebEx
 - MS Teams
 - Skype
-
-## GitLab Knowledge Assessment: All-Remote Meetings
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
 
 ---
 

@@ -68,7 +68,6 @@ There are a few basics to keep in mind. They are as follows:
 - Content for training can consist of numerous items, including handbook entries (obviously), videos on GitLab Unfiltered, blog posts, runbooks, projects, and so on. By creating content in any of those forms, you can create the building blocks for a potential training course.
 - Gathering those individual content building blocks and arranging them together creates a training course.
 - Whenever possible, try to make training courses handbook first.
-- Dealing with GitLab Learn via LevelUp. By taking the [LevelUp Scavenger Hunt](https://university.gitlab.com/learn/course/level-up-scavenger-hunt/main/welcome-to-level-up?client=internal-team-members) course you will learn a lot about the entire process and creating content.
 
 ### Specific to Security
 

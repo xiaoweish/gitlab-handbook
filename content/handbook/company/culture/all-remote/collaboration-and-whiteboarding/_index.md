@@ -202,12 +202,6 @@ GitLab's policy is to [dogfood everything](https://about.gitlab.com/blog/2020/01
 
 > "I really enjoy reviewing MRs and being able to check out branches on my own instead of relying on others to walk me through things at their desk or sending me to an app like I may have had to do in the past. I can be reviewing something for someone while they sleep...it feels like we are better able to support and collaborate with each other and work on efforts together." — *[Alexis Ginsberg](https://gitlab.com/uhlexsis), Senior Product Designer, GitLab*
 
-## GitLab Knowledge Assessment: Remote collaboration and whiteboarding
-
-Complete all knowledge assessments in the [Remote Work Foundation certification](../remote-certification/) to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge). If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
-
 ## Contribute your lessons
 
 GitLab believes that all-remote is the future of work, and remote companies have a shared responsibility to show the way for other organizations who are embracing it. If you or your company has an experience that would benefit the greater world, consider creating a merge request and adding a contribution to this page.

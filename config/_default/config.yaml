@@ -37,7 +37,7 @@ params:
     sidebar_menu_compact: false
     sidebar_menu_foldable: true
     sidebar_cache_limit: 1000
-    sidebar_menu_truncate: 120
+    sidebar_menu_truncate: 125
     navbar_logo: true
     footer_about_disable: true
     showLightDarkModeMenu: true
@@ -73,10 +73,6 @@ menu:
       name: GitLab
       url: https://about.gitlab.com/
       pre: '<i class="fab fa-gitlab"></i>'
-    - weight: 2
-      name: TeamOps
-      url: https://about.gitlab.com/teamops
-      pre: '<i class="fa-solid fa-arrows-spin"></i>'
 
 mediaTypes:
   text/netlify:
@@ -96,7 +92,7 @@ markup:
   goldmark:
     renderHooks:
       link:
-        enableDefault: true
+        useEmbedded: fallback
     parser:
       attribute:
         block: true
@@ -117,10 +113,6 @@ security:
 canonifyURLs: true
 pluralizeListTitles: false
 enableEmoji: true
-
-theme:
-- gitlab.com/gitlab-com/content-sites/docsy-gitlab
-- github.com/google/docsy
 
 module:
   proxy: https://proxy.golang.org

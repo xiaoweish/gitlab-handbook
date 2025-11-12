@@ -9,7 +9,7 @@ decsription: "This page outlines resources for managers who organize in person t
 
 *noun*
 
-Dedicated time for team members to come together in person to accomplish work that cannot be easily done remotely. This largely involves bringing team members together in service of company objectives or to address challenges/achieve alignment that can be best accomplished in-person. 
+Dedicated time for team members to come together in person to accomplish work that cannot be easily done remotely. This largely involves bringing team members together in service of company objectives or to address challenges/achieve alignment that can be best accomplished in-person.
 
 This page is an onsite planning resource for people managers at GitLab. Use these suggestions to guide the way you plan in-person time for your team.
 
@@ -24,18 +24,18 @@ The People Group has created a number of resources to support you in planning yo
 1. [People Safety & Security guidance](https://docs.google.com/presentation/d/1kuTqZ5YjF1fFMYvRArDQC-ub-SFjeE8SF1lOJm9KzGk/edit?usp=sharing)  
 1. [Diversity, Inclusion, and Belonging considerations for events](https://docs.google.com/document/d/19gEA7sYmDZt7I6hIy2VTPvqrCC4IVJH2xvPJfraebEM/edit?tab=t.0\#heading=h.w5uwrnc7jpx5)  
 1. [Event Planning Templates](/handbook/leadership/in-person/#ready-to-get-planning)  
- 
+
 ## Prepare
 
 Consider the following as you start planning your onsite:
 
 ### Set a goal
 
-An onsite requires an investment in time and money. You should have a clear business case for why you are having one. And, this business case should have a clear, outcome-oriented goal. This goal should be communicated to and understood by your E-Group Leader, direct manager, and all participants. There should be agreement that this goal is the right goal and that this meeting is needed. 
+An onsite requires an investment in time and money. You should have a clear business case for why you are having one. And, this business case should have a clear, outcome-oriented goal. This goal should be communicated to and understood by your E-Group Leader, direct manager, and all participants. There should be agreement that this goal is the right goal and that this meeting is needed.
 
 Sample goals:
 
-1. Achieve interlock across leaders on a top company objective.   
+1. Achieve interlock across leaders on a top company objective.
 1. Develop a 3 year vision and clarify individual opportunities for contribution and growth within that vision.  
 1. Collaborate on a solution for a challenging and persistent issue our team faces.  
 1. Build trust and get to know each other when a team has expanded or hired a number of new team members and greater alignment is needed.
@@ -58,7 +58,7 @@ Spending time during a team meeting to set norms for your onsite will begin to d
 
 ### Integrate sustainability
 
-GitLab is committed to minimizing our environmental impact. When planning team onsites, you have an opportunity to contribute directly to this commitment by incorporating sustainability considerations into your planning process, while creating meaningful experiences for your team. 
+GitLab is committed to minimizing our environmental impact. When planning team onsites, you have an opportunity to contribute directly to this commitment by incorporating sustainability considerations into your planning process, while creating meaningful experiences for your team.
 
 The following guidelines will help you integrate environmental responsibility into your onsite planning:
 
@@ -70,7 +70,7 @@ The following guidelines will help you integrate environmental responsibility in
 
 ### Close the loop
 
-After a meeting, key decisions and outcomes should be communicated to all key stakeholders, including folks who were not directly in the meeting. At a minimum, plan a Slack post that highlights the onsite goal, what was achieved, and next steps. 
+After a meeting, key decisions and outcomes should be communicated to all key stakeholders, including folks who were not directly in the meeting. At a minimum, plan a Slack post that highlights the onsite goal, what was achieved, and next steps.
 
 ## Activity Planning
 

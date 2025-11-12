@@ -72,6 +72,66 @@ The groups cover the following use-cases:
 
 Do note that the transition between `reviewers` and `maintainers` groups is still not fully defined, and this will be defined as the team continues to grow. Currently, the founding team-members with a significant early contribution to the specific codebase and specific topic knowledge have been granted `maintainers` rights.
 
+### Collaboration Guide
+
+Our teams collaborate using two official issue trackers to track our work in GitLab US Public Sector Services.
+
+### 1. CompSecGov (Secure Tenant)
+
+**Link:** https://compsecgov.gitlab-dedicated.us/gitlab-dedicated-us-public-sector/
+**Label:** `group::US PubSec`
+
+| Attribute | Details |
+|-----------|---------|
+| **Purpose** | Customer-sensitive data and FedRAMP-compliant information |
+| **Access** | US PubSec eng team, US PubSec Product Management, Security Compliance, Security Teams, Support, Public Sector field team members (no customer access) |
+| **Access Requirement** | [FedRAMP onboarding and Citizen Validation](https://gitlab.com/gitlab-com/gl-security/security-assurance/fedramp/fedramp-certification/-/blob/main/.gitlab/issue_templates/FedRAMP_Onboarding-Current_Employees.md) |
+| **Owner** | Engineering / Product Management |
+| **Response SLA** | 24 hours (excluding holidays/weekends) to respond to account team on issues/comments (excluding incidents or RFHs) |
+
+**Use Cases:**
+
+- Security-sensitive customer information
+- Compliance documentation
+- Internal planning with customer-specific details
+- RFH (Requests for Help)
+- Incidents
+- Trials
+- Customer Onboarding
+- Self-service access point for account teams
+
+### 2. Dedicated Team Tracker
+
+**Link:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues  
+**Label:** `group::US PubSec`
+
+| Attribute | Details |
+|-----------|---------|
+| **Purpose** | Internal planning and feature development |
+| **Access** | GitLab internal team only (no customer access). Shared with other Dedicated teams |
+| **Owner** | Product Management / Engineering |
+
+**Use Cases:**
+
+- Sprint planning and roadmaps
+- Feature development (using codenames where needed)
+- Grand Review items
+- Self-service access point for account teams
+- Feature requests
+- Migration planning
+
+> NOTE: Additional collaboration issue trackers for specific customers may be owned and operated by field teams (CSMs/SAs). Only the two official issue trackers serve as the SSOT for US Pubsec PM/Engineering teams
+
+### Channels
+
+We collaborate over slack. Here is a guide to understand the purpose of each channel
+
+| Channel Name | Purpose |
+|--------------|---------|
+| **dedicated-for-gov-field** | Private channel to discuss dedicated for gov. This channel is private to protect public sector information of our customers. Membership is restricted to US Pubsec members of the Field, Dedicated for Gov R&D staff, Security, Compliance & Support among others to answer product questions |
+| **g_dedicated-us-pubsec** | Public channel. Use this for any general engineering discussions. |
+| **dedicated-for-gov-stable** | Private channel. For members of the dedicated for gov stable working group. |
+
 ### Project Management
 
 We use [epics](https://docs.gitlab.com/ee/user/group/epics/), [issues](https://docs.gitlab.com/ee/user/project/issues/), and [issue boards](https://docs.gitlab.com/ee/user/project/issue_board.html) to organize our work, as they complement each other.

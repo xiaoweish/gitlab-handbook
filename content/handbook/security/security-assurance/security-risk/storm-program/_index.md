@@ -71,16 +71,7 @@ Our risk appetite is translated to a tolerance which defines a range in which a 
 |:---------:|:---------:|:---------:|:---------:|
 |1-5|1-10|11-15|16-20|
 
-Risk scores above 20 (High or Critical risk rating) are considered too risky to be considered within tolerance. In other words, risks that are rated High and Critical must be treated.
-
-#### Historical and Current Record of GitLab's Security Risk Appetite
-
-|Fiscal Year|Departments|Risk Appetite|
-|:-----:|----------|:-----:|
-|FY24|All Departments|Risk Neutral|
-|FY23|Engineering, Finance, and Legal|Risk Neutral|
-|FY22|E-group, Engineering, Finance, and Legal|Risk Neutral|
-|FY21|Engineering, Finance, and Legal|Risk Neutral|
+Risk scores above 20 (High or Critical risk rating) are considered too risky to be considered within tolerance. In other words, risks that are rated High and Critical must be treated. Current and past risk appetites by year can be found in our [internal handbook](https://internal.gitlab.com/handbook/security/security-assurance/#historical-and-current-record-of-gitlabs-security-risk-appetite).
 
 ### Risk Identification
 

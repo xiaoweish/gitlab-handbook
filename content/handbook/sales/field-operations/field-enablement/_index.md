@@ -35,7 +35,7 @@ We envision a Field organization that has easy and intuitive access to the infor
 
 ### Org Chart
 
-![Enablement Org Chart](static/images/sales/field-operations/enablement_team_org_chart.png)
+![Enablement Org Chart](/images/sales/field-operations/enablement_team_org_chart.png)
 
 ### How We Measure Success
 

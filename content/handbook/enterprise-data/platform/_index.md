@@ -102,7 +102,7 @@ Changes are implemented via merge requests, including changes to our pipelines, 
 
 ## <i class="fas fa-exchange-alt fa-fw -text-purple"></i>Extract and Load
 
-We currently use [Stitch](https://www.stitchdata.com) and [Fivetran](https://www.fivetran.com/) for some of our data sources. These are off-the-shelf ELT tools that remove the responsibility of building, maintaining, or orchestrating the movement of data from some data sources into our Snowflake data warehouse. We run a full-refresh of all of our Stitch/Fivetran data sources at the same time that we rotate our security credentials (approx every 90 days). Prior to running a full refresh we will drop all of the tables.
+We currently use [Stitch](https://www.stitchdata.com) and [Fivetran](https://www.fivetran.com/) for some of our data sources. These are off-the-shelf ELT tools that remove the responsibility of building, maintaining, or orchestrating the movement of data from some data sources into our Snowflake data warehouse.
 
 Stitch and Fivetran handle the start of the data pipeline themselves. This means that Airflow does not play a role in the orchestration of the Stitch- and Fivetran schedules.
 
@@ -171,6 +171,29 @@ Sensitive data is locked down through the security paradigms listed below;
 ### Snowplow Infrastructure
 
 Refer to the [Snowplow Infrastructure page](/handbook/enterprise-data/platform/snowplow) for more information on our setup.
+
+## <i class="fas fa-robot fa-fw -text-blue"></i>AI
+
+We use AI to develop data products and we use AI in our data products.
+
+### Using AI to Develop Data Products
+
+We leverage AI to enhance our data development process by connecting GitLab Duo Agentic Platform (more details in the [internal handbook page](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/gitlab_duo_snowflake_mcp/)), Tableau data sources, and Claude to our Snowflake data warehouse via a Model Context Protocol (MCP) connection. This integration enables us to accelerate development workflows and improve data product quality.
+
+### Building AI Products
+
+Our AI product development is categorized into two main areas:
+
+#### 1. Snowflake Cortex AI
+
+We utilize [Snowflake Cortex AI](https://www.snowflake.com/en/product/features/cortex/) within our Data Platform for native AI capabilities directly in our data warehouse. For detailed implementation guidance and best practices, refer to our [internal handbook page on AI to Data](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/).
+
+#### 2. Federated AI Tools
+
+We implement federated AI tools including:
+
+1. **[Weaviate](https://weaviate.io/)**: A vector database that enables semantic search and AI-powered data retrieval by storing and querying high-dimensional vector representations of our data
+2. **External AI Integration**: We connect external Large Language Models (LLMs) to our vector database infrastructure to enable advanced AI capabilities across our data products
 
 ## <i class="fas fa-clock fa-fw -text-orange"></i>Orchestration
 
@@ -861,7 +884,7 @@ No dbt models exist for this data and so it may be the case that the data needs 
 
 ##### Snowflake Data Share
 
-Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at Gitlab, is for accessing third-party data sources like  Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
+Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at GitLab, is for accessing third-party data sources like  Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
 Outbound sharing is when we want to share our data with a third party. This involves creating an outbound share of a snowflake object in their account and granting access to the snowflake object (table, view, database, etc.) that needs to be shared to an external account using either a web interface or SQL.
 
 Snowflake Data Shares can be seen as an extension of the `raw` layer, but sharded (and) in different accounts. We don't see Snowflake Data Shares as a source from which data needs to be copied, but rather we connect directly to Snowflake Data Shares as we do to the `raw` layer (i.e., with dbt). This approach helps avoid creating extra processes and makes the pipeline more efficient.

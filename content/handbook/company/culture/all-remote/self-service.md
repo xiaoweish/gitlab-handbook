@@ -120,12 +120,6 @@ Success is also determined by your ambition to find and document answers that do
 
 Said another way, success is less about specific outcomes and more about the way you approach work. It's impossible to know what will come your way on a day-to-day basis, but you *can* control the methodologies that drive your actions.
 
-## GitLab Knowledge Assessment: Adopting a Self-Service and Self-Learning Mentality
-
-Complete all knowledge assessments in the [Remote Work Foundation](remote-certification/), to receive the [Remote Foundations Badge in GitLab Learn](https://gitlab.edcast.com/pathways/copy-of-remote-foundations-badge) If you have questions, please reach out to our [Learning & Development team](/handbook/people-group/learning-and-development) at `learning@gitlab.com`.
-
-{{% include "includes/is_this_advice_any_good_remote.md" %}}
-
 ## Contribute your lessons
 
 Effective onboarding and positively influencing workflow habits is a challenge for all companies. If you or your organization has an experience that would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.

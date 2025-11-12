@@ -6,7 +6,7 @@ title: "Zendesk for GitLab Developer Relations"
 
 ![Mentions in Zendesk](/images/handbook/marketing/developer-relations/zendesk.jpg)
 
-The Developer Relations team uses a [dedicated Zendesk instance](https://gitlab-community.zendesk.com/) to centralize the management of relevant community mentions, and to process Education Program, Open Source Program, and Startup Program applications and requests. This instance is separate from other Zendesk instances GitLab uses.
+The Developer Relations team uses a [dedicated Zendesk instance](https://gitlab-community.zendesk.com/) to centralize the management of relevant community mentions. This instance is separate from other Zendesk instances GitLab uses.
 
 The majority of cases in Zendesk are routed there via [Zapier automation](/handbook/marketing/developer-relations/workflows-tools/zapier/), or a native Zendesk integration.
 
@@ -210,22 +210,6 @@ There is an option to view a description of a macro, and preview the update it w
 - [Send Quote via Email](https://gitlab-community.zendesk.com/agent/admin/macros/360176681533)
 - [Ultimate license download instructions](https://gitlab-community.zendesk.com/agent/admin/macros/360166084033)
 
-#### EDU
-
-- [EDU new application approval Zendesk notification](https://gitlab-community.zendesk.com/agent/admin/macros/360153975673)
-- [EDU Renewal quote sent Zendesk notification](https://gitlab-community.zendesk.com/agent/admin/macros/360200857954)
-- [Basic info on EDU program](https://gitlab-community.zendesk.com/agent/admin/macros/360154595694)
-- [Collecting EDU qualification info](https://gitlab-community.zendesk.com/agent/admin/macros/360153974973)
-- [EDU Announcement](https://gitlab-community.zendesk.com/agent/admin/macros/360153769634)
-- [EDU General Rejection](https://gitlab-community.zendesk.com/agent/admin/macros/360163532973)
-- [EDU Rejecting Students](https://gitlab-community.zendesk.com/agent/admin/macros/1500000261901)
-- [EDU Renewal Thank You](https://gitlab-community.zendesk.com/agent/admin/macros/360172552854)
-- [EDU Requesting Email Domain](https://gitlab-community.zendesk.com/agent/admin/macros/360163532713)
-- [EDU Requesting Non-Profit Verification](https://gitlab-community.zendesk.com/agent/admin/macros/360164059254)
-- [EDU Requesting Renewal Information](https://gitlab-community.zendesk.com/agent/admin/macros/360153991853)
-- [EDU Welcome](https://gitlab-community.zendesk.com/agent/admin/macros/360172071893)
-- [Second email asking for participants data](https://gitlab-community.zendesk.com/agent/admin/macros/1500000272041)
-
 #### NP
 
 - [Non-Profit Application](https://gitlab-community.zendesk.com/agent/admin/macros/360136464914)
@@ -237,30 +221,6 @@ There is an option to view a description of a macro, and preview the update it w
 - [Email::Meetups](https://gitlab-community.zendesk.com/agent/admin/macros/360153984113)
 - [Free CI/CD Update](https://gitlab-community.zendesk.com/agent/admin/macros/360179554213)
 
-#### OSS
-
-- [Clarifying "not-seeking-profit" req and Qualification Examples](https://gitlab-community.zendesk.com/agent/admin/macros/360195925454)
-- [OSI-approved license](https://gitlab-community.zendesk.com/agent/admin/macros/1500000420222)
-- [OSS Announcement](https://gitlab-community.zendesk.com/agent/admin/macros/360158992874)
-- [OSS Basic Program Information](https://gitlab-community.zendesk.com/agent/admin/macros/360164061114)
-- [OSS new app need more info](https://gitlab-community.zendesk.com/agent/admin/macros/360185569093)
-- [OSS new application approval (Zendesk notification)](https://gitlab-community.zendesk.com/agent/admin/macros/360165039654)
-- [OSS Rejection](https://gitlab-community.zendesk.com/agent/admin/macros/360163534313)
-- [OSS Renewal quote sent (Zendesk notification)](https://gitlab-community.zendesk.com/agent/admin/macros/360185821293)
-- [OSS Renewal Reminder and Request for Info](https://gitlab-community.zendesk.com/agent/admin/macros/360163533093)
-- [OSS Welcome (new applicants)](https://gitlab-community.zendesk.com/agent/admin/macros/360172553434)
-- [OSS Welcome (Renewals)](https://gitlab-community.zendesk.com/agent/admin/macros/360186979653)
-- [Qualification error, OSS federal exception rejection, and sales intro](https://gitlab-community.zendesk.com/agent/admin/macros/360187559453)
-
-#### Startups
-
-- [Need info about product and seats](https://gitlab-community.zendesk.com/agent/admin/macros/360188513974)
-- [Providing basic program information](https://gitlab-community.zendesk.com/agent/admin/macros/360200720594)
-- [Qualification for program](https://gitlab-community.zendesk.com/agent/admin/macros/360198446694)
-- [Renewal request sales handoff](https://gitlab-community.zendesk.com/agent/admin/macros/360196880374)
-- [Startup Rejection](https://gitlab-community.zendesk.com/agent/admin/macros/360179559553)
-- [Startups Welcome](https://gitlab-community.zendesk.com/agent/admin/macros/360185360393)
-
 #### Swag
 
 - [Ask Customer to Contact Printfection](https://gitlab-community.zendesk.com/agent/admin/macros/360171861874)
@@ -269,7 +229,7 @@ There is an option to view a description of a macro, and preview the update it w
 
 ## Sending emails through Zendesk
 
-Emails sent to [our list of contact emails](/handbook/marketing/developer-relations/program-resources/#contact-e-mails) create a new ticket in Zendesk, and public comments in Zendesk are sent as an email from that contact email back to the recipient.
+Zendesk can be configured to create a new ticket in Zendesk on email receipt, and to send an email to the recipient when a public comments is added to the Zendesk ticket.
 
 There are instances where it is necessary to change the email address of the recipient, the sender, or both, which can be done through Zendesk.
 
@@ -301,7 +261,7 @@ There are instances where it is necessary to change the email address of the rec
    [Change sender step 2](/images/handbook/marketing/developer-relations/zendesk-emails/sender-2.png)
 3. The app panel on the right-hand side will open up. Click the dropdown next to `Select an Email`
    ![Change sender step 3](/images/handbook/marketing/developer-relations/zendesk-emails/sender-3.png)
-4. Select the email address you want to send the email from via the drop-down [list of email addresses](/handbook/marketing/developer-relations/program-resources/#contact-e-mails).
+4. Select the email address you want to send the email from via the drop-down.
    ![Change sender step 4](/images/handbook/marketing/developer-relations/zendesk-emails/sender-4.png)
 5. If the sender address has been successfully changed, a notification saying `This ticket will be sent from {email address}` will pop up by the `Apps` tab, and the field at the top of the ticket will change.
    ![Change sender step 5](/images/handbook/marketing/developer-relations/zendesk-emails/sender-5.png)

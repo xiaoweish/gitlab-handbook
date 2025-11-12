@@ -96,7 +96,7 @@ Let's create a component to use in our GitLab project.
 
 1. Wait for the pipeline to complete.
 
-1. To verify that the release has successfully completed, navigate to **Deploy > Releases** to see the released version of your component. 
+1. To verify that the release has successfully completed, navigate to **Deploy > Releases** to see the released version of your component.
 
 ## Task C. Adding the Created Component to our Project
 
@@ -121,7 +121,7 @@ Let's create a component to use in our GitLab project.
 
 1. Select **Edit > Edit in Pipeline Editor**.
 
-1. At the top of your file, below the image, add in the custom component we created earlier. 
+1. At the top of your file, below the image, add in the custom component we created earlier.
 
       The top of the `.gitlab-ci.yml` file should look like this:
 
@@ -160,4 +160,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

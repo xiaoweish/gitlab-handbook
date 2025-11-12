@@ -56,7 +56,7 @@ We provide proactive risk assessments, architectural security solutions and stan
 
 Routine communications with the SPA team happen through the following:
 
-- Slack: Use #security_help or #security-discuss and/or tag `@security-platforms-architecture` 
+- Slack: Use #security_help or #security-discuss and/or tag `@security-platforms-architecture`
 - GitLab Tags for Issue/MR discussion: `@gitlab-com/gl-security/security-research` and `@gitlab-com/gl-security/product-security/security-architecture`
 
 In the event of an emergency, GitLab Team Members should page the Security Incident Response Team in any channel using the command `/security`.

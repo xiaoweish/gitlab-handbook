@@ -41,7 +41,7 @@ Senior leadership representative (Snr. Dir +) from each Department and a person 
 - Legal & Corporate Affairs
   - Stacy Cline
 - Security
-  - Joaquin Fuentes
+  - TBC
 - People
   - People Business Partners
 - Representative from DIB Influencer Group

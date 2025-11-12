@@ -22,13 +22,13 @@ To drive alignment around this customer focused approach, GitLab offers the GitL
 
 ### The Opportunity of Partnering with GitLab
 
-The most successful GitLab partners take a consultative, outcome-based approach with their customer and prospect engagements. Quite often, new GitLab partners are adding DevSecOps to their existing/adjacent app modernization, digital transformation, and/or hyperscaler practices. 
+The most successful GitLab partners take a consultative, outcome-based approach with their customer and prospect engagements. Quite often, new GitLab partners are adding DevSecOps to their existing/adjacent app modernization, digital transformation, and/or hyperscaler practices.
 
 #### Why DevSecOps?
 
 DevSecOps is a large market with significant favorable trends. The DevSecOps Total Available Market (TAM) is estimated to be $40b, based on a GitLab internal assessment of market data.  This represents both the software and services opportunity that partners can pursue together with GitLab.
 
-_“By 2027, 75% of organizations will have switched from multiple point solutions to DevOps platforms to streamline application delivery, up from 25% 
+_“By 2027, 75% of organizations will have switched from multiple point solutions to DevOps platforms to streamline application delivery, up from 25%
 in 2023.”_ Source: Gartner®, Optimize Your Selection of DevOps Toolchains and Platforms, Hassan Ennaciri, Chris Saunderson, Manjunath Bhat, Daniel
 Betts, March 2024. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally and is
 used herein with permission. All rights reserved.

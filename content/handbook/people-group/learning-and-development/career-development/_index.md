@@ -21,7 +21,6 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/career-development/#tracking-your-progress" class="btn btn-primary" style="margin:5px;">Goal Tracking Resources</a>
     <a href="/handbook/people-group/learning-and-development/career-development/#having-career-conversations" class="btn btn-primary" style="margin:5px;">Career Development Conversations </a>
     <a href="/handbook/company/structure/#job-frameworks" class="btn btn-primary" style="margin:5px;">Job Frameworks</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">How to use the IGP</a>
   </div>
 </div>
 
@@ -41,8 +40,6 @@ Navigate to career development resources located throughout the GitLab handbook:
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#conferences-and-live-workshops" class="btn btn-primary" style="margin:5px;">Attend a Workshop/Conference</a>
     <a href="/handbook/people-group/learning-and-development/growth-and-development/#academic-study" class="btn btn-primary" style="margin:5px;">Academic Study</a>
     <a href="/job-families/expert/merge-request-coach" class="btn btn-primary" style="margin:5px;">MR Coaching</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/teamops" class="btn btn-primary" style="margin:5px;">TeamOps Certification</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Individual Growth Plan Course</a>
   </div>
 </div>
 
@@ -51,11 +48,9 @@ Navigate to career development resources located throughout the GitLab handbook:
 <div class="flex-row" markdown="0">
   <div>
     <a href="/handbook/people-group/learning-and-development/elevate-programs/" class="btn btn-primary" style="margin:5px;">Elevate</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
+    <a href="https://levelup.csod.com/ui/lms-learning-details/app/course/9ca2cbac-f6cb-4dd2-9462-94c899f64b7d" class="btn btn-primary" style="margin:5px;">Support your Team with Career Conversations Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M Groups</a>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/mitigating-risk" class="btn btn-primary" style="margin:5px;">Mitigating Risk Course</a>
     <a href="https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/13409" class="btn btn-primary" style="margin:5px;">Manager M-Team Groups</a>
-    <a href="https://university.gitlab.com/learn/course/getting-to-know-yourself-and-your-team" class="btn btn-primary" style="margin:5px;">Get to Know Yourself and your Team Course</a>
   </div>
 </div>
 
@@ -80,16 +75,6 @@ Navigate to career development resources located throughout the GitLab handbook:
 | Manager Facilitated| - Take time with team members to discuss their career aspirations <br/> - Listen and provide feedback, ideas and contacts <br/> - Make choices to support their development |
 | GitLab Supported | - Communicate future direction and skills requirements <br/> - Provide information and tools when applicable <br/> - Communicate internal opportunities |
 
-### Self authorship and your career development
-
-A live speaker series hosted in March 2022 with [Lavinia Mehedintu](https://www.linkedin.com/in/laviniamehedintu/) gets to the 'why' of career development. Embrace your own self-authorship while using the following tools to fit your goals. In the session, Lavinia spoke about:
-
-1. The impact of growth mindset on career development, and tips for shifting out of a fixed mindset
-1. Trust building in an all remote space and the role that people managers play in building this trust
-1. Learning and building out loud, sharing career development externally, and the power of social learning
-
-{{< youtube "UsGlTOmM2DM" >}}
-
 ### 70-20-10 Rule for Development
 
 <div style="width: 100%;"><div style="position: relative; padding-bottom: 75.93%; padding-top: 0; height: 0;"><iframe frameborder="0" width="400" height="350" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://view.genially.com/62fd2aa9021efd0018b7c8eb" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
@@ -100,20 +85,14 @@ A live speaker series hosted in March 2022 with [Lavinia Mehedintu](https://www.
 
 ### Career Development versus Career Mobility
 
-GitLab team members [should not feel pressure to climb the career ladder](/handbook/leadership/1-1/#key-points). Skill development and promotion are not mutually exclusive. [Unique experience influences problem solving](/handbook/company/culture/inclusion/) and views of success.
+GitLab team members should not feel pressure to climb the career ladder. Skill development and promotion are not mutually exclusive. Unique experience influences problem solving and views of success.
 
-You are encouraged to learn and develop skills without pressure to in turn seek promotion. Team members will not be thought less of or penalized if they don't view promotion as a success measure. If you feel you are not being supported in this way, please [reach out to People Operations or your People Business Partner](/handbook/people-group/people-connect#-connect-with-us).
+You are encouraged to learn and develop skills without pressure to in turn seek promotion. Team members will not be thought less of or penalized if they don't view promotion as a success measure. If you feel you are not being supported in this way, please reach out to People Operations or your People Business Partner.
 
 | Topic | Definition | Examples |
 | ----- | ----- | ----- |
 | Development | Choosing and building a career path that accelerates professional growth. | Learn new skills, complete a course, be a mentee. |
 | Mobility | Career mobility involves both lateral (promotions) and horizontal (transfers) movement along a career path. Mobility involves applying experience and skills as leverage for a new role. | Mentor to learn leadership skills with the intention of applying for a manager role; Complete a job shadow or internship and upskill to transfer to a new team. |
-
-### Career Development and Well-being
-
-Watch this live speaker series where we talk to Leah Weiss of Skylyte about the connection between well-being, purpose, and our career growth.
-
-{{< youtube "2XmmGYlsEP8" >}}
 
 ## Document your Career Development
 
@@ -132,7 +111,6 @@ Looking for a step-by-step guide on filling out the IGP? Use the resources below
 
 <div class="flex-row" markdown="0">
   <div>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/how-to-use-the-gitlab-individual-growth-plan-igp" class="btn btn-primary" style="margin:5px;">Short Course: How to use the IGP</a>
     <a href="/handbook/people-group/learning-and-development/career-development/igp-guide/" class="btn btn-primary" style="margin:5px;"> Handbook: The GitLab IGP Guide </a>
     <a href="https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#" class="btn btn-primary" style="margin:5px;">Workday User Guide: Individual Growth Plans</a>
   </div>
@@ -148,7 +126,7 @@ Watch: interview with a GitLab team member who's used the Individual Growth Plan
 1. Fill out the IGP in Workday. Refer to the [job frameworks](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?usp=sharing) and your [job family](/job-families/) to determine a skill and behavior focus. Give yourself time to think, plan, and fill out your IGP. Set learning blocks over the next 1-2 weeks rather than completing the IGP in one sitting.
 1. Submit your IGP to your manager. Schedule a career conversation with your manager and review your IGP in your next 1:1 or at a separate time.
 1. Make a plan that integrates working on your IGP during the flow of work by setting aside weekly or monthly time dedicated to learning. Block these times on your calendar.
-1. Update progress against your development goals. The IGP and [development goals in Workday](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) itself might work well for you, but if you need more structure, consider using [GitLab Epics + Issues](/handbook/people-group/learning-and-development/career-development/#use-gitlab-epics-to-track-your-career-development) or a [health tracker in Google Sheets](/handbook/people-group/learning-and-development/career-development/#health-tracker-growth-plan).
+1. Update progress against your development goals. The IGP and [development goals in Workday](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) itself might work well for you, but if you need more structure, consider using [GitLab Epics + Issues](/handbook/people-group/learning-and-development/career-development/#use-gitlab-epics-to-track-your-career-development) or a health tracker in Google Sheets.
 
 ### Tracking your Progress
 
@@ -174,42 +152,23 @@ Epics are a great way to [transparently](/handbook/values/#transparency) and [ef
 1. Use the description to highlight your learning goals, ideal programs or resources you want to review, considerations when planning, etc.
 1. Open issues to track actions you'll take as a result from things learned and resources used
 1. Mark issues as related to your epic. Use a thread in the epic to link issues from different projects.
-1. Refer to [Example 1](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/43) and [Example 2](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/47) for inspiration
 
 ## Having Career Conversations
-
-### Compassionate and Results Oriented Career Conversations
-
-{{< youtube "mpgqa4SHbVI" >}}
-
-*Watch the full conversation with Camilla Boyer at GitLab [here](https://youtu.be/3pZoNORrDjU)*
 
 ### CREDIT and Career Conversations
 
 | Value | Career Conversations Application |
 | ----- | --------------- |
 | Collaboration | Growth is led by individuals and supported by managers.  |
-| Results | Growth increases engagement with work which drives greater results. |
+| Results for Customers | Growth increases engagement with work which drives greater results. |
 | Efficiency | Growth happens in the flow of work. |
 | Diversity, Inclusion, and Belonging | Our experiences influence career motivations and the support we need. |
 | Iteration | Motivation changes and promotes growth that is meaningful, interesting, and relevant. |
 | Transparency | Trust enables vulnerability and support in reaching true career goals. |
 
-### Having Career Conversations with your Manager
-
-The video below is a recording of the Live Learning that took place in August 2021 as part of our Career Development Skill of the Month.
-
-{{< youtube "JA3NNTGoELU" >}}
-
 ### Having Career Development Conversations with your Team
 
-Team Members: Take the [Support your team with Career Conversations course in Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations) to review the material below!
-
-<div class="flex-row" markdown="0">
-  <div>
-    <a href="https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/support-your-team-with-career-conversations" class="btn btn-primary" style="width:200px;margin:5px;">Take the Course</a>
-  </div>
-</div>
+Take the [Support your team with Career Conversations course in Level Up](https://levelup.csod.com/ui/lms-learning-details/app/course/9ca2cbac-f6cb-4dd2-9462-94c899f64b7d).
 
 #### Manager responsibilities
 
@@ -310,41 +269,3 @@ What do managers ask about when it comes to having career conversations with the
     <td>{{< youtube "oHlrlAlRB7Y" >}}</td>
   </tr>
 </table>
-
-## Career Development Conversation Acknowledgements
-
-*Career Conversation Acknowledgements happen at a division basis. Check with your People Business Partner if your division is doing this.*
-
-### Cadence
-
-This process is just an acknowledgement by the team member that they have had career conversations. Aligned with the Performance/Potential [matrix cadence](/handbook/people-group/talent-assessment), formal career conversations will ideally happen twice per year:
-
-- Once in Q2
-- Once in Q4
-
-The bi-annual cadence is not required, but recommended. Some team members may prefer annual career conversations, other team members may prefer more informal check-ins quarterly. This is a personal decision that should be made between team member and manager. The minimal recommended cadence for career development conversations is annually, the most frequency recommended cadence is quarterly.
-
-### Process
-
-*Please note that while managers can facilitate career development conversations with team members and help guide growth plans by using our [internal resources](/handbook/people-group/learning-and-development/career-development/#career-mapping-and-development),  managers cannot complete the acknowledgement process for team members.*
-
-- This is not mandatory, however we highly encourage all team members to discuss their career goals with their manager.
-- There is not one right way to document a career development conversation. Some team members may use their 1:1 document to capture the conversation and actions, others may use the [tools provided above](/handbook/people-group/learning-and-development/career-development/#career-mapping-and-development) to help guide the conversation, or a team member may use their own personal template or process to have a career development conversation.
-- If you have not had a career conversation yet it is up to you to schedule a time to review and discuss with your manager.
-- If you are new to GitLab the recommendation is that you start career conversations after your first 90 days.
-- Career conversations should not be confused with promotion conversations. Team members who do not want to increase their scope of work or be promoted, but are performing, should not feel pressured to move up or out. Career conversations can also focus on helping team members identify projects or other activities that keep the team member engaged and learning new skills. *Please note that development can also include lateral moves, or moving to another specialty within the same job family and job level.*
-
-{{< youtube "xUNupnJyTNY" >}}
-
-## E-Group Performance Enablement Review
-
-Each member of the E-Group will have a performance conversation with their direct manager, the [CEO](/handbook/company/team/#sytses), at the beginning of the new fiscal year. These conversations will assess alignment to each of our [credit values](/handbook/values/#credit), performance and personal development.
-
-The E-Group will follow a similar process to our GitLab team member process with the additional requirement of a [self review](https://docs.google.com/document/d/1pi-nv6NtMejosVOXlr1O4rZGxmGUzuN01OMnXn5dxKU/edit#).
-
-**Compensation Reviews**
-
-When conducting compensation reviews for the E-Group, GitLab will review two items:
-
-1. Alignment to market rates
-1. Performance factors
