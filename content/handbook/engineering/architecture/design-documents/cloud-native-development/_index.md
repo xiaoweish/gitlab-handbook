@@ -29,7 +29,7 @@ For long pages, consider creating a table of contents.
 | Term | Meaning |
 | ---- | ------ |
 | GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
-| Component | A component is a top-level project, such as Postgres, Gitaly, or Workhorse. It can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...) and is associated with zero or one repositories. |
+| Component | Top-level project, such as Postgres, Gitaly, or Workhorse. It can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...) and is associated with zero or one repositories. |
 | Service | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
 | Runtime | The service process managed by GDK. We usually refer to a runtime as a running service. |
 | GDK core | The proposed core framework of GDK. A development orchestrator, similar to `kubectl` for Kubernetes but much more powerful and GitLab-specific. |
@@ -42,7 +42,7 @@ instance on their local computers.
 
 GDK was created as a side-project in 2014, meant to reduce the manual
 labor involved with configuring GitLab development instances. Since then,
-the GitLab application has grown massively in features in complexity.
+the GitLab application has grown massively in features and complexity.
 Production environments have kept up and employ modern, cloud-native tech
 to deploy GitLab in an isolated and reproducible way.
 
@@ -52,7 +52,7 @@ Development Tooling team in 2024. This significant under-investment in
 development environments now poses scalability and stability risks when
 the GitLab application keeps scaling in complexity at the current rate.
 
-To address this, we have improved stability reactively during Q2 but this
+To address this, we have improved stability reactively during FY26 Q2 but this
 doesn't prevent or delegate future instabilities in development
 environments. Therefore, we still see a major opportunity to iterate
 towards adopting cloud-native standards in GDK. This would solve critical
@@ -74,7 +74,7 @@ a lot of services are compiled from source and run without any form of
 isolation, causing resource sharing conflicts, which makes services less
 stable.
 
-Following our efforts to improve stability during Q2—where we've seen a
+Following our efforts to improve stability during FY26 Q2, where we've seen a
 reduction of affected GDK-using team members by 60%, down to only 20% of
 team encountering at least one GDK update error on a weekly basis.
 Despite that, 20% of GDK-using team members still encounter an error on a
@@ -82,7 +82,7 @@ weekly basis.
 
 Likewise, stability of development environments is still wholly owned by
 the Development Tooling group, even though GDK is orchestrating
-components owned by multiple other teams. Due to architectural
+services owned by multiple other teams. Due to architectural
 constraints in GDK, we cannot attribute instabilities to certain
 components or component owners. This causes reactive work for the
 Development Tooling group to remediate instabilities, even though they
@@ -90,7 +90,7 @@ are not experts in these components.
 
 Both the architectural constraints and this lack of ownership already
 causes teams to not engage with us to improve long-standing challenges,
-such as the strenuous state of setting up the AI components in GDK.
+such as the difficult state of setting up the AI components in GDK.
 
 - DX survey about Dev Environments.
 
@@ -100,6 +100,7 @@ such as the strenuous state of setting up the AI components in GDK.
 - Make development setups more stable through reproducibility.
 - Allow GDK services to run in isolated environments.
 - Adopt cloud-native tech that is already being used in production environments.
+- Preserve developer experience with an edit mode for efficient code changes and debugging.
 
 ### Non-Goals
 
@@ -243,7 +244,7 @@ encourage customers to run unsupported setups or risk security
 vulnerabilities from development libraries and settings impacting
 production environments.
 
-Using CNG (or UBI) images for development might still be feasible for the
+Using CNG (or [UBI](https://docs.gitlab.com/charts/advanced/ubi/)) images for development might still be feasible for the
 production mode suggested in the second or third sub-blueprint. That
 would represent a compromise that balances production parity with development efficiency.
 
