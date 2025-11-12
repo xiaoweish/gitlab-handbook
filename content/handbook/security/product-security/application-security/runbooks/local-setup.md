@@ -59,7 +59,7 @@ Confirm it's working by navigating to `http://<your-gdk-url>/help/instance_confi
 1. Download and install [VS code](https://code.visualstudio.com/)
 1. From Extensions install GitLab Workflow
 1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK go to Code > Settings > Profiles > New Profile
-1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
+1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Validate account" to switch to your GDK account. PAT should be added here
 1. GitLab Agent should be added on left tool bar
 
 ## Link the VS Code Duo extension to Language Server
@@ -182,5 +182,6 @@ Making your local machine accessible from the internet is [not permitted](/handb
 - `gdk tail` Tail logs for all services
 - `gdk tail gitlab-ai-gateway` Tail logs for AI services
 - `gdk doctor` Run diagnostics on GDK
+- in the gitlab folder run: `bundle exec rake gitlab:duo:verify_self_hosted_setup` [to verify the local setup](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/troubleshooting/#verify-gitlab-setup)
 - `gdk kill` Forcibly kills services - usefull when a service hangs a port or when to upgrade
 - [Feature flags](https://docs.gitlab.com/operations/feature_flags/) can be enabled via `http://127.0.0.1:3000/rails/features`
