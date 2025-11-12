@@ -346,7 +346,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
   - **Reusable Alert Templates (Alerting Layer)** - Alert rules are label-aware, evaluating thresholds from metric labels or the control plane metadata.
 
-  This appoarch enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
+  This approach enables us to create [aggregation sets](https://gitlab.com/gitlab-com/runbooks/-/blob/81250cbf55d6461578cbd769bee6a1cb55d062df/metrics-catalog/README.md?plain=1#L133) to receive these metrics, add alerts based on the thresholds, and provide dashboards with configurable feature gate filters to display this information without having to deploy dashboards every time.
 
 - **Intelligent Alerting & Correlation** - Alertmanager serves as the **primary alert transport**, while the Control Plane acts as the **reasoning layer** that interprets highly-filtered, structured alerts from across tenants, rings, and environments.
 
