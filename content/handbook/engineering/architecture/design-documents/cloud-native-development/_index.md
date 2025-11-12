@@ -97,7 +97,7 @@ such as the difficult state of setting up the AI components in GDK.
 ### Goals
 
 - Establish clear component ownership and stability attribution.
-- Make development setups more stable through reproducibility.
+- Make development setups more stable through modularization and containerization.
 - Allow GDK services to run in isolated environments.
 - Adopt cloud-native tech that is already being used in production environments.
 - Preserve developer experience with an edit mode for efficient code changes and debugging.
