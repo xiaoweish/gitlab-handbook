@@ -114,7 +114,7 @@ Growth's mission to streamline delivery of that value to users. For example:
 management. This stage maintains a long-term vision on how users are created and maintained in GitLab, with a roadmap that
 includes other categories and priorities.
 - Growth may identify user registration as an opportunity to further the group's [priorities](#growth-ideation-and-prioritization). Growth's
-engineering team may ship smaller improvements independently of Manage's direct involvement during implementation (such as [soft email confirmation](https://gitlab.com/gitlab-org/growth/product/issues/7)), but may need to partner with Manage on larger efforts like a completely [new onboarding](https://gitlab.com/gitlab-org/gitlab-ce/issues/57832) experience.
+engineering team may ship smaller improvements independently of Manage's direct involvement during implementation (such as [soft email confirmation](https://gitlab.com/gitlab-org/growth/product/issues/7)), but may need to partner with Manage on larger efforts like a completely [new onboarding](https://gitlab.com/gitlab-org/gitlab-foss/issues/57832) experience.
 - The group ultimately owning the change - in this case, Manage - would review Growth's contributions into their area of the product
 and - like a contribution coming from the wider community - ultimately own the final result.
 

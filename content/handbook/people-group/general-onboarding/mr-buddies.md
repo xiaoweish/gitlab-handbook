@@ -8,7 +8,7 @@ Merge Request buddies are available to help other team members who need help wit
 For more serious problems, especially ones that are time sensitive or prohibiting access to important information, there is an [escalation process](/handbook/about/escalation/) to reach out to team members who are able to help resolve the problem.
 
 Note: This role should not be confused with [Merge Request Coach](/job-families/expert/merge-request-coach). The main goal of a Merge Request Coach is to help
-[merge requests from the community](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests?label_name[]=Community%20contribution)
+[merge requests from the community](https://gitlab.com/gitlab-org/gitlab-foss/merge_requests?label_name[]=Community%20contribution)
 get merged into GitLab.
 
 ## Find a Merge Request Buddy

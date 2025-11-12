@@ -432,7 +432,7 @@ any owner of that group for access.
 
 ## Notes
 
-The original issue about these policies is [#17693](https://gitlab.com/gitlab-org/gitlab-ce/issues/17693). We'll be working to improve the situation from within GitLab itself as time goes on.
+The original issue about these policies is [#17693](https://gitlab.com/gitlab-org/gitlab-foss/issues/17693). We'll be working to improve the situation from within GitLab itself as time goes on.
 
 The following projects, resources, and blog posts were very helpful in crafting these policies:
 

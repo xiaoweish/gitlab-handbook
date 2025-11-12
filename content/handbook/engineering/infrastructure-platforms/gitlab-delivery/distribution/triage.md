@@ -19,7 +19,7 @@ Note: An issue that has been assigned to a user, but has no milestone, is not tr
 
 #### Issue severity
 
-See the [CE documentation](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/CONTRIBUTING.md#severity-labels) for an explanation of the severity labels.
+See the [CE documentation](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/CONTRIBUTING.md#severity-labels) for an explanation of the severity labels.
 
 #### Label glossary
 

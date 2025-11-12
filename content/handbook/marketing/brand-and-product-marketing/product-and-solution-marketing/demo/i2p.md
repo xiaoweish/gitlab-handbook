@@ -23,7 +23,7 @@ monitor, through issues, planning, merge request, CI, CD, and monitoring.
 
 If you encounter issues replicating this demo on GKE or on your own Kubernetes
 cluster please [open an issue](https://gitlab.com/gitlab-com/marketing/product-marketing/-/issues/new). We're still
-working to improve this demo further, please see [all open idea-to-production issues](https://gitlab.com/gitlab-org/gitlab-ce/boards/814228?label_name[]=idea-to-production).
+working to improve this demo further, please see [all open idea-to-production issues](https://gitlab.com/gitlab-org/gitlab-foss/boards/814228?label_name[]=idea-to-production).
 
 ## Preparation
 
