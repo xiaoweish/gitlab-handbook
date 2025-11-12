@@ -50,8 +50,8 @@ These principles align with GitLab’s [CREDIT values](/handbook/values/) — es
   Clear expectations combined with adaptable approaches help people work effectively in a global, async environment.
 
 - **Different thinking styles are strengths**  
-
   Cognitive diversity drives creative problem-solving, innovation, and better outcomes for both teams and customers.
+
 ---
 
 ## Community & Support
