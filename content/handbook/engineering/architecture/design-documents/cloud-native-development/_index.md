@@ -245,7 +245,7 @@ production environments.
 
 Using CNG (or UBI) images for development might still be feasible for the
 production mode suggested in the second or third sub-blueprint. That
-would represent a compromise that.
+would represent a compromise that balances production parity with development efficiency.
 
 - **Pros**: a single source of truth for environment setups.
 - **Cons**: split ownership of CNG between distribution and development tooling, potential security risk to customer installations, and highly complex development setups.
