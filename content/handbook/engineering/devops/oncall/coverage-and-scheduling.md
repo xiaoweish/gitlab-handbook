@@ -54,10 +54,12 @@ You can typically see your on-call schedule:
 
 An **override** is a way to reassign a shift when someone can't make it. If you need assistance finding someone to take over your shift, ask for swaps in the swaps slack channels ( [#tier-2-devops-rotation-swaps](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0) )
 
-**You can:**
+**To remove yourself from the shift and add someone else:**
 
-- Remove yourself from your shift
-- Assign it to someone else
+1. [Access our schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z?startTime=2025-11-10T00%3A00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline) (or the schedule you are interested in) from incident.io
+1. Click the Create override button in the top right corner. It will auto-populate assuming you are adding yourself as an override starting "right now." You can Adjust the details in the bottom section or type a descriptive example at the top for the specific override and it will update automatically. Once you’re happy with the override, click the Save override button.
+1. You can also create an override for a specific existing shift by finding the shift in the calendar view and clicking on it. If you click someone else’s shift, the override view will pop up adding you as the override. If you click your own shift, it will pop up with a Request cover view. Click the Create an override link at the bottom of the view.
+1. Remove yourself and add the person who is going to be covering for you. Then click the Save override button. NOTE: Requesting cover **does not** create an override, it just requests coverage! It is still up to you to ensure coverage has been secured and an override has been added.
 
 ## What Happens If You're Assigned During PTO?
 
