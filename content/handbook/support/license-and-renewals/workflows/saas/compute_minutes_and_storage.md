@@ -56,10 +56,11 @@ the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel
 - Document the issue or incident ID in the ticket
 - Request from the customer a list of impacted projects, and:
   1. Post an internal note on the ticket denoting the number of compute minutes to be applied, using the following formula:
-  - `Total compute minutes = Their current compute minutes + (2 x sum of compute minutes for all failed jobs)`
-  1. Request Manager Approval to `Restore Compute Minutes as an act of goodwill` to the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel in Slack
+
+     `Total compute minutes = Their current compute minutes + (2 x sum of compute minutes for all failed jobs)`
+  1. If adding 5000 or fewer computer minutes, proceed to restore compute minutes without requiring explicit manager approval. Otherwise, request Manager Approval to `Restore Compute Minutes as an act of goodwill` to the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel in Slack
   1. MANAGERS: Acknowledge in Slack and post approval via internal note in the ticket.
-  1. After Approval is provided in ticket, restore the compute minutes using the [CustomersDot Support Admin Tools / Set extra CI minutes](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#set-extra-ci-minutes)
+  1. Restore the compute minutes using the [CustomersDot Support Admin Tools / Set extra CI minutes](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#set-extra-ci-minutes)
 - This will provide recovery of the compute minutes lost, with an additional amount in recognition of the inconvenience caused to the customer.
 
 - ([Example Ticket 1](https://gitlab.zendesk.com/agent/tickets/294974)
