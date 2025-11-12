@@ -116,35 +116,12 @@ We are going to transform the data from ClickHouse to a graph-like format by des
   - Target node identifier
   - Edge type or relationship metadata
 
-#### SQL-Based Transformation Logic
+#### Transformation and Loading Logic
 
-The transformation from CDC data to the graph schema is handled by the indexer.
+The transformation from CDC data to the graph schema will be handled by one of the following approaches:
 
-- **Transformation Rules**: The indexer maintains SQL transformation logic that defines how raw CDC events map to nodes and edges. These transformations handle:
-  - Extracting entity attributes from raw tables
-  - Inferring relationships between entities when necessary
-  - Computing derived attributes and metadata
-  - Deduplication and conflict resolution for late-arriving events
-
-- **Incremental Processing Logic**: The indexer defines version-based queries to identify only new or modified records since the last processing run, ensuring efficiency and avoiding redundant computation.
-
-### 3. Load: Populating the Graph Database
-
-With the transformation logic defined, the Load phase populates the graph-structured data within ClickHouse and makes it queryable.
-
-#### Loading Process
-
-The actual loading into the graph tables follows this pattern:
-
-1. **Read Checkpoint**: The indexer retrieves the last processed version from a metadata table.
-
-2. **Execute Transformation Queries**: SQL queries extract and transform data from raw tables, filtering for records newer than the version.
-
-3. **Write to Graph Tables**: Transformed data is inserted into the appropriate node and edge tables using ClickHouse's `MergeTree` engine. The engine handles:
-   - Efficient bulk inserts
-   - Background merging and optimization
-
-4. **Update Checkpoint**: Upon successful completion, the indexer advances the version to mark this batch as processed.
+- [ETL as SQL](./etl-as-sql.md), an approach that leverages ClickHouse materialized views and SQL queries to transform the data into the desired format.
+- [ETL as Rust](./etl-indexer.md), an approach that uses a Rust pipeline to transform the data into the desired format.
 
 #### Data Integrity and Recovery
 
@@ -154,4 +131,4 @@ The actual loading into the graph tables follows this pattern:
 
 - **Monitoring**: The indexer tracks metrics such as processing lag, batch sizes, error rates, and data freshness to ensure the graph database remains current and healthy.
 
-This SQL-based transformation and loading approach leverages ClickHouse's powerful query engine while maintaining the simplicity and debuggability of declarative data transformations. The resulting graph-structured data in ClickHouse serves as the optimized, queryable source for the Knowledge Graph's analysis and insight capabilities.
+Both strategies leverage ClickHouse's powerful query engine while maintaining the simplicity and debuggability of declarative data transformations. The resulting graph-structured data in ClickHouse serves as the optimized, queryable source for the Knowledge Graph's analysis and insight capabilities.
