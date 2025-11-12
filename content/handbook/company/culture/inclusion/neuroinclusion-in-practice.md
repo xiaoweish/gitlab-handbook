@@ -8,7 +8,7 @@ page_type: handbook
 
 ## Design for every way of thinking
 
-At GitLab, neuroinclusion is part of how we live our [CREDIT values](https://handbook.gitlab.com/handbook/values/).  
+At GitLab, neuroinclusion is part of how we live our [CREDIT values](/handbook.gitlab.com/handbook/values/).  
 When we design our systems and communication for every way of thinking, everyone benefits — collaboration improves, innovation strengthens, and all team members can thrive.
 
 This page introduces the **NeuroInclusion in Practice** learning series and connects you to related resources, community spaces, and support.
@@ -38,7 +38,7 @@ Each course is short, practical, and self-paced.
 
 ## Key Principles
 
-These principles align with GitLab’s [CREDIT values](https://handbook.gitlab.com/handbook/values/) — especially Collaboration, Diversity, Inclusion & Belonging, and Results.
+These principles align with GitLab’s [CREDIT values](/handbook/values/) — especially Collaboration, Diversity, Inclusion & Belonging, and Results.
 
 - **Design for every brain — everyone benefits**  
   Designing systems and processes that consider different ways of thinking supports collaboration and innovation across all teams.
@@ -61,7 +61,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 
 - Slack: [#disability-and-neurodivergence-TMRG](https://gitlab.enterprise.slack.com/archives/CP6GYPS15)
 - Executive Sponsor: **Rob Allen**, VP People  
-- [Disability & Neurodivergence TMRG Handbook Page](https://handbook.gitlab.com/handbook/company/culture/inclusion/erg-gitlab-diversability/)
+- [Disability & Neurodivergence TMRG Handbook Page](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
 - [Disability & Neurodivergence Loop Page](https://theloop.gitlab.com/site/bf832402-54d4-40c1-8bc7-652f40efdd36/dashboard)
 
 ### Mental Health TMAG
@@ -69,7 +69,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 Focused on emotional, social, and psychological wellbeing.  
 
 - Slack: [#mental-health-tmag](https://gitlab.enterprise.slack.com/archives/C834CM4HW)
-- [Mental Health TMAG Handbook Page](https://handbook.gitlab.com/handbook/company/culture/inclusion/tmag-mental-health/)
+- [Mental Health TMAG Handbook Page](/handbook/company/culture/inclusion/tmag-mental-health/)
 - [Mental Health TMAG Loop Page](https://theloop.gitlab.com/site/cdb71a41-98e1-4b5e-b96e-18170d2d40fa/dashboard)
 
 ### Access & Accommodations
@@ -77,15 +77,15 @@ Focused on emotional, social, and psychological wellbeing.
 Team members can explore available adjustments, assistive tools, and country-specific processes through the following resources:  
 
 - [Accessibility & Accommodations Handbook](https://internal.gitlab.com/handbook/people-group/diversity-inclusion-belonging/accessibility-and-accommodations/)  
-- [Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/)  
+- [Global Accessibility and Accommodations Policy](/handbook/people-policies/)  
 - Contact **Team Member Relations** via HelpLab 
 
 ---
 
 ## Further Resources
 
-- [All TMRGs at GitLab](link)  
-- [Diversity, Inclusion & Belonging Overview](link)
+- [All TMRGs at GitLab](/handbook/company/culture/inclusion/erg-guide/)  
+- [Diversity, Inclusion & Belonging Overview](/handbook/company/culture/inclusion/)
 
 ---
 
