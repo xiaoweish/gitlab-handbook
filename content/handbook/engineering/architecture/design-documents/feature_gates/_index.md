@@ -698,60 +698,60 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 
 #### Scenario 4: Full SDLC: Beta -> GA on GitLab.com, then available for Dedicated (Step-by-Step)
 
-##### Part 1: GitLab.com SDLC (Feature Team Ownership)
+**Part 1: GitLab.com SDLC (Feature Team Ownership)**
 
 The following steps are primarily owned by the **Feature Development Team** and **Product Manager**.
 
-1.**Development: Feature Inception (Discovery Stage)**
+- **Development: Feature Inception (Discovery Stage)**
 
-- The new feature is initiated in the **Discovery** stage, and a mandatory feature gate is created.
-- The gate's default state is set to **OFF** in the codebase.
-- The **Feature Gate SDK** is integrated into the code to check the gate state before executing the new feature logic.
+  - The new feature is initiated in the **Discovery** stage, and a mandatory feature gate is created.
+  - The gate's default state is set to **OFF** in the codebase.
+  - The **Feature Gate SDK** is integrated into the code to check the gate state before executing the new feature logic.
 
-2.**Testing: MR Review**
+- **Testing: MR Review**
 
-- **Unit & Integration Tests** run on CI during MR Review, explicitly testing all three code paths: **Feature ON**, **Feature OFF**, and the **Fallback/Failure mode**.
+  - **Unit & Integration Tests** run on CI during MR Review, explicitly testing all three code paths: **Feature ON**, **Feature OFF**, and the **Fallback/Failure mode**.
 
-3.**Deployment: Internal Validation (Dogfooding)**
+- **Deployment: Internal Validation (Dogfooding)**
 
-- When MR is merged, The feature code is deployed to Staging and Production (Canary/Main). The gate remains OFF for all external users.
-- End-to-End tests run as part of the auto-deploy pipelines and against the deployed code (typically on Staging) validating the complete application flow.
-- If feature team and their PM are satisfied, they enable the gate for themselves for validation on Production.
-- Once the feature matches the team's dogfooding criteria, the feature team enables it for all **GitLab team members**  and start dogfooding and improving feature based on received feedback.
+  - When MR is merged, The feature code is deployed to Staging and Production (Canary/Main). The gate remains OFF for all external users.
+  - End-to-End tests run as part of the auto-deploy pipelines and against the deployed code (typically on Staging) validating the complete application flow.
+  - If feature team and their PM are satisfied, they enable the gate for themselves for validation on Production.
+  - Once the feature matches the team's dogfooding criteria, the feature team enables it for all **GitLab team members**  and start dogfooding and improving feature based on received feedback.
 
-4.**Releasing: Beta Launch**
+- **Releasing: Beta Launch**
 
-- Once the feature is stable, The feature team and PM approve the feature to move to the **Beta stage**.
-- The feature is configured to appear in the User > Preferences > Feature Preferences panel (if enabled by Instance/Organization). Customers **opt-in** to the feature via the UI to provide feedback.
+  - Once the feature is stable, The feature team and PM approve the feature to move to the **Beta stage**.
+  - The feature is configured to appear in the User > Preferences > Feature Preferences panel (if enabled by Instance/Organization). Customers **opt-in** to the feature via the UI to provide feedback.
 
-5.**Releasing: GA Transition and Full Rollout**
+- **Releasing: GA Transition and Full Rollout**
 
-- Once the feature is stable and validated by the beta users, it is approved by PM to move to the **Public Availability** (GA) stage.
-- **Automated Workflows** manage a **progressive rollout** to 100% of GitLab.com users, continuously monitored by health metrics.
-- After the feature is at 100% rollout and remains stable for a defined period, the gate is defaulted to **ON** in the codebase for .com users.
+  - Once the feature is stable and validated by the beta users, it is approved by PM to move to the **Public Availability** (GA) stage.
+  - **Automated Workflows** manage a **progressive rollout** to 100% of GitLab.com users, continuously monitored by health metrics.
+  - After the feature is at 100% rollout and remains stable for a defined period, the gate is defaulted to **ON** in the codebase for .com users.
 
-##### Part 2: GitLab Dedicated Availability (Dedicated Team Ownership)
+**Part 2: GitLab Dedicated Availability (Dedicated Team Ownership)**
 
 These steps remain the same, as they are decoupled from the GitLab.com rollout method.
 
-1.**Dedicated Governance Review (Gatekeeping)**
+- **Dedicated Governance Review (Gatekeeping)**
 
-- The **Dedicated PM/EM** reviews the now-GA feature for operational capacity, customer engagement, and risk tolerance.
-- **Approval** from this team is required before the gate is made available for customer enablement.
+  - The **Dedicated PM/EM** reviews the now-GA feature for operational capacity, customer engagement, and risk tolerance.
+  - **Approval** from this team is required before the gate is made available for customer enablement.
 
-2.**Deployment: Configuration Sync**
+- **Deployment: Configuration Sync**
 
-- Once approved, Dedicated teams activate the rollout rules for Dedicated, the central **Control Plane** pushes the final, signed configuration bundle (gate is ON) to **Switchboard**.
-- The configuration is then deployed to the customer tenant's **Local Gate Proxy**.
+  - Once approved, Dedicated teams activate the rollout rules for Dedicated, the central **Control Plane** pushes the final, signed configuration bundle (gate is ON) to **Switchboard**.
+  - The configuration is then deployed to the customer tenant's **Local Gate Proxy**.
 
-3.**Releasing: Customer Instance Enablement (Tier 1)**
+- **Releasing: Customer Instance Enablement (Tier 1)**
 
-- The customer's **Instance Admin** takes the first enablement action by toggling the feature category in **Switchboard**. This acts as the "main switch" for what appears on their instance.
+  - The customer's **Instance Admin** takes the first enablement action by toggling the feature category in **Switchboard**. This acts as the "main switch" for what appears on their instance.
 
-4.**Releasing: Feature-Level Enablement (Tier 2)**
+- **Releasing: Feature-Level Enablement (Tier 2)**
 
-- The GA feature appears in the GitLab instance's **Admin Panel (Feature Preview)**.
-- The Instance Admin can then **selectively enable** the feature for their organization, groups, or users, completing the full rollout to the Dedicated customer.
+  - The GA feature appears in the GitLab instance's **Admin Panel (Feature Preview)**.
+  - The Instance Admin can then **selectively enable** the feature for their organization, groups, or users, completing the full rollout to the Dedicated customer.
 
 ## Success Metrics
 
