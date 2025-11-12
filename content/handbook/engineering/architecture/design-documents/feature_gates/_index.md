@@ -464,7 +464,7 @@ Gates are automatically checked every release cycle for expiration. In the initi
 
 Using feature category, feature gate ownership (e.g. group & stage) can be deducted using the handbook as a SSoT . In case feature groups change function or get dissolved, groups need to take a deliberate action on what to do with a feature category and respective gates accordingly: transition it to another group, put it in maintenance mode (with a new group owning), or remove it entirely.
 
-### Security & Governonace
+### Security & Governance
 
 - Using feature gates' role-based permissions, we'd be able to govern who can do what in which environments.
 
