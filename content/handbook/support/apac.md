@@ -186,6 +186,10 @@ each financial quarter.
        - `jane_gianoutsos`
        - `ket_slaats`
        - `wei-meng_lee`
+    - Updater name - Excluded:
+       - `Jane Gianoutsos`
+       - `Ket Slaats`
+       - `Anton Smith`
      - Comment type - Selected:
        - Internal
        - Public

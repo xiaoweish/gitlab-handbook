@@ -1,5 +1,5 @@
 ---
-title: Ops Sub-department
+title: Ops
 description: >-
   The Ops Sub-department is composed of development teams working on Verify,
   Package, Deploy, and Monitor features of GitLab DevOps Platform.

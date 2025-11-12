@@ -28,8 +28,8 @@ If you're a GitLab team member looking for help with a security problem, please 
 ## Customer Emergency On-Call Rotation
 
 - We do 7 days of 8-hour shifts in a follow-the-sun style, based on your location.
-- After 10 minutes, if the alert has not been acknowledged, support management is alerted. After a further 5 minutes, *everyone* on the customer on-call rotation is alerted.
-- All tickets that are raised as emergencies will receive [the emergency SLA](https://about.gitlab.com/support/#priority-support). The on-call engineer's first action will be to [determine if the situation qualifies as an emergency](/handbook/support/workflows/customer_emergencies_workflows#determine-if-the-situation-qualifies-as-an-emergency) and work with the customer to find the best path forward.
+- After 10 minutes, if the alert has not been acknowledged, the support manager on call will be alerted. After a further 5 minutes, senior support leadership from all 3 regions will be alerted.
+- All tickets that are raised as emergencies will receive [the emergency SLA](https://about.gitlab.com/support/#priority-support). The on-call engineer's first action will be to [triage the emergency request](/handbook/support/workflows/customer_emergencies_workflows/#triage-the-emergency-request) and work with the customer to find the best path forward.
 - After 30 minutes, if the customer has not responded to our initial contact with them, let them know that the emergency ticket will be closed and that you are opening a normal priority ticket on their behalf. Also let them know that they are welcome to open a new emergency ticket if necessary.
 - You can view the [schedule](https://gitlab.pagerduty.com/schedules#PIQ317K) and the [escalation policy](https://gitlab.pagerduty.com/escalation_policies#PKV6GCH) on PagerDuty. You can also opt to [subscribe to your on-call schedule](https://support.pagerduty.com/main/docs/schedules-in-apps#export-only-your-on-call-shifts), which is updated daily.
 - After each shift, *if* there was an alert / incident, the on call person will send a hand off email to the next on call explaining what happened and what's ongoing, pointing at the right issues with the progress.
@@ -37,53 +37,19 @@ If you're a GitLab team member looking for help with a security problem, please 
 - See the [GitLab Support On-Call Guide](/handbook/support/on-call) for a more
   comprehensive guide to handling customer emergencies.
 
-## GitLab.com Reliability On-Call Rotation
+## GitLab.com On-Call Rotations
 
-### Infrastructure Engineer On-Call (Tier 1)
+### Tier 1 Rotations
 
-The Infrastructure department's SREs provide 24x7 on-call coverage for the production environment. For details, please see [incident-management](/handbook/engineering/infrastructure/incident-management/).
+Tier 1 rotations include SRE EOC for GitLab.com and the Incident Manager rotations.
 
-In addition to incident management responsibilities, the EOC also is responsible for time sensitive interrupt work required to support the production environment that is not owned by another team. This includes:
+More details can be found in the [Tier 1 section of the on-call handbook pages](./infrastructure/incident-management/on-call/tier-1.md).
 
-1. Fulfilling Security Incident Response Team (SIRT) requests
-1. Fulfilling Legal Preservation requests
-1. Reviewing and handling certain change requests (CRs). This includes:
-    1. Reviewing CRs to ensure they do not conflict with any ongoing incidents or investigations
-    1. Executing the CR directly if the author does no thave the required permissions to make the change themselves (such as admin-level changes)
-    1. Support during C1 CRs, such as database upgrades, that may occur on weekends
-1. Handling urgent teleport access requests for incident remediation.
-1. Approving an exception for running ChatOps commands when they fail their safety checks
-1. Investigating and fixing buggy/flapping alerts
-1. Removing alerts that are no longer relevant
-1. Collecting production information when requested
-1. Responding to `@sre-oncall` Slack mentions
-1. Assisting Release Managers with deployment problems
-1. Being the DRI for incident reviews
-
-### Engineering Incident Manager (Tier 1)
-
-- Incident manager rotation is staffed by certain [team members in the Engineering Group](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/).
-- More information regarding the Incident Manager role, including shift schedules, responsibilities can be found in the [Incident Manager on-boarding page](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/).
-
-### Engineering Subject-Matter-Expert (SME) On-Call (Tier 2)
+### Tier 2 Subject-Matter-Expert (SME) On-Call
 
 This on-call layer contains many different rotations for specialist areas of the product.
 
-The active rotations are:
-
-1. Gitaly - ([details](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#on-call-rotation))
-2. Database Operations - ([details](/handbook/engineering/infrastructure-platforms/data-access/database-operations/dbre-escalation-process))
-
-### Development Team On-Call Rotation
-
-- This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.
-- Development team currently does NOT use PagerDuty for scheduling and paging. On-call schedule is maintained in this [schedule sheet](https://docs.google.com/spreadsheets/d/10uI2GzqSvITdxC5djBo3RN34p8zFfxNASVnFlSh8faU/edit#gid=0).
-- Issues are escalated in the Slack channel [#dev-escalation](https://gitlab.slack.com/messages/CLKLMSUR4) by the Infrastructure team.
-- First response SLO is 15 minutes. If no response within the first 5 minutes, the infrastructure team will call the engineer's phone number on the schedule sheet.
-- Development engineers do 4-hour shifts.
-- Engineering managers do monthly shifts as scheduling coordinators.
-- Check out [process description and on-call workflow](/handbook/engineering/development/processes/infra-dev-escalation/process/) when escalating GitLab.com operational issue(s).
-- Check out more detail for [general information](/handbook/engineering/development/processes/infra-dev-escalation/) of the escalation process.
+More details can be found in the [Tier 2 section of the on-call handbook pages](./infrastructure/incident-management/on-call/tier-2.md)
 
 ## Security Team On-Call Rotation
 

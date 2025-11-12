@@ -105,50 +105,6 @@ languages.ja-jp.disabled: false
 
 This single configuration change activates/deactivates the entire translated documentation site.
 
-### Redirect Behavior in Internationalized Documentation
-
-A redirect automatically sends users from one URL to another when content has been moved, renamed, or reorganized. For our globalized documentation site, redirects are critical because they ensure users can access content regardless of language while maintaining a consistent experience across all locales.
-
-When users access Japanese URLs, they're automatically redirected to the target page using an English content fallback mechanism to fill in missing translations. The redirect happens seamlessly without any notification to the user.
-
-#### How Redirects Work
-
-When a redirect exists in `/doc/old_path/` pointing to `/new_path/`:
-
-* Japanese users accessing `/doc-locale/ja-jp/old_path/` will be redirected to `/doc-locale/ja-jp/new_path/`
-* They'll see translated content if it exists, or English fallback if it doesn't
-
-#### Testing in QA Environment
-
-You can see this behavior in our [upstream QA environment](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/1371):
-
-* **Original URL:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_workflow/risks`
-* **Redirects to:** `https://docs.gitlab.com/review-mr-1371/ja-jp/user/duo_agent_platform/flows/software_development/`
-
-This works even though the `/duo-workflow` directory doesn't exist in the Japanese locale folder (`/doc-locale/ja-jp/user`) on master. The system uses the redirect defined in the English documentation at `/doc/user/duo_workflow/risks.md`.
-
-#### Important Edge Case
-
-If a Japanese file already exists at the redirect source (e.g., `/doc-locale/ja-jp/old_path/_index.md`), it takes precedence—users see that content instead of being redirected. In this case:
-
-* English side: redirects users to the new page
-* Japanese side: shows the old page content
-
-English redirects only come into play on the Japanese site if there is no Japanese file at all (English fallback).
-
-#### Post-Launch Considerations
-
-For continuous localization post-launch, we'll need to either:
-
-1. Create matching redirect files in Japanese locales when content moves
-2. Remove outdated Japanese files to let English redirects take effect
-
-We can defer handling redirects until launch since we don't have users bookmarking links yet, but we'll need a process ready for when we go live.
-
-#### Monthly Maintenance - Redirects
-
-The Redirects component in `argo_translation.yml` contains a list of all the Redirects files. Each project using Argo for translation has this file at its root. This allows the GitLab Localization team to distinguish those files in Argo when deciding which ones to translate in the Asset Dashboard. The list of Redirects changes, so this list of files must be updated routinely as defined in the monthly maintenance issue template.
-
 ## Review workflow
 
 The process of reviewing merge requests by the Localization Engineering team aligns with the GitLab [Code Review Guidelines](https://docs.gitlab.com/development/code_review/).
@@ -193,14 +149,14 @@ We use the following scoped labels to track Argo engineering work performed by S
 
 Argo serves as GitLab's centralized localization technology and management infrastructure, encompassing:
 
-* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic via integrations
+* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic through integrations
 * **Translation Management System integrations**: automated connections between GitLab systems and commercial TMS platforms (Phrase, TranslationOS, Contentful, etc.)
-* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystenm for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
+* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystem for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
 * **[Argo-GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) aka [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/)**: direct integrations with GitLab projects, merge request workflows, and CI/CD pipelines
 
 ### Argo engineering board
 
-The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) board displays all issues with `Argo-Engineering` labels and provides visibility into:
+The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) displays all issues with `Argo-Engineering` labels and provides visibility into:
 
 * Current development work in progress by Spartan Software
 * Completed enhancements ready for deployment by using relevant [milestones](https://gitlab.com/groups/gitlab-com/localization/-/milestones)

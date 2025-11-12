@@ -126,7 +126,7 @@ Our internal reviewers are volunteer GitLab employees. We completely appreciate 
 
 ## Localization of GitLab product documentation site (docs.gitlab.com)
 
-We are working on localizing GitLab product documentation. To learn more, see the [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization) and follow the [Localization of GitLab Product Documentation epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/14).
+We are working on localizing GitLab product documentation. To learn more, go to the [Localization of GitLab Product Documentation](tech_docs_localization.md) Handbook page, see the [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization) and follow the [Localization of GitLab Product Documentation epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/14).
 
 ## Marketing Localization
 

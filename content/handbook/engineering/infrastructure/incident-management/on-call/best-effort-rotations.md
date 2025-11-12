@@ -24,12 +24,18 @@ If you want to use a Best Effort Rotation, you need to [create an issue for trac
 
 ## Active Best Effort Rotations
 
-### Dev-escalation 
-
-(coming soon)
-
 ### Release Managers
 
 - Rotation Leader: Michele Bursi
 - Coverage: best-effort
 - Schedule: [schedule](https://gitlab.pagerduty.com/schedules#PY12KEX)
+
+### Database Operations
+
+- Rotation Leader:
+- Coverage: best-effort
+- Schedule: schedule
+
+#### More information
+
+Database Operations - ([details](/handbook/engineering/infrastructure-platforms/data-access/database-operations/dbre-escalation-process))

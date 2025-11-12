@@ -120,6 +120,53 @@ When we see infradev issues, bugs, error budgets, incidents, or customer escalat
 - Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. (per [Product process](/handbook/product/product-processes/#prioritization))
 - Interlock commitments (including dedicated reliability initiatives) continue, but discretionary features yield to quality and reliability needs, ensuring we never accumulate technical debt that compromises system stability, product integrity, or customer experience.
 
+## Bug Resolution Strategy
+
+We follow a sustainable bug management process that ensures timely resolution, prevents backlog accumulation, and maintains predictable team capacity through defined bug burn-down cycles.
+
+### Bug Burn-down Cycle Overview
+
+A **bug burn-down cycle** is an intensive, focused period where the team prioritizes resolving existing bugs to restore system health and meet quality standards. Teams enter this cycle when bug debt reaches critical thresholds.
+
+### Exit Criteria: Leaving the Bug Burn-down Cycle
+
+#### Requirements to Exit (Applies to All Severity Levels)
+
+1. **SLO Compliance**
+
+   - Achieve zero bugs with missed Service Level Objectives (SLOs)
+   - Successfully complete one full milestone without any missed SLO bugs
+
+2. **Milestone Assignment**
+
+   - Assign 100% of bugs to specific release milestones
+   - Eliminate all bugs in "Backlog" status
+   - Distribute bugs across current and future milestones for proper planning and capacity management
+
+3. **Consistent Weekly Throughput**
+
+   - Close minimum X weight in bugs weekly (X determined by Engineering Manager based on team capacity and historical throughput)
+   - Maintain this threshold consistently to demonstrate sustainable pace
+
+4. **Post-Exit Review**
+
+   - Reassess weekly commitment target after exiting the burn-down cycle
+   - Adjust commitment based on incoming bug rate and team capacity
+
+#### Re-entry Triggers: Entering a Bug Burn-down Cycle
+
+The team will **enter a bug burn-down cycle** if any of the following conditions occur:
+
+##### Trigger Conditions
+
+- **2 or more bugs** with missed SLOs exist within a single milestone
+- Bugs begin accumulating in **"Backlog"** status (unassigned to milestones)
+- Team falls **below minimum weekly weight** threshold for bug closure
+
+### Ongoing Sustainability Practice
+
+Assign all new bugs to specific milestones immediately upon discovery.  
+
 ## How we work across teams
 
 The Create Stage teams work together and play together. We are fortunate to be able to rely on each other to support and complement our features. Some examples of Cross Team Collaboration:

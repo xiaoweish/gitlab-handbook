@@ -20,6 +20,7 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Coverage: 24x5 partial (2-hour gap)
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01JJWAE08T9WDE8T6D4VZPBNXE)
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01JJWB07RXAG02RXYR4QR47J9E)
+- [More Information](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#on-call-rotation)
 
 ### AI Powered
 
@@ -46,6 +47,20 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K7HSQ433CMD61V4RNS70BJ47)
 - Primary Slack Channel: #g_runners_platform
+
+### Dev Escalation
+
+- This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.
+- Development team currently does NOT use PagerDuty or incident.io for scheduling and paging.
+- No weekday schedule is maintained, the **pagerslack** app will ping available engineers for help.
+- A weekend on-call schedule is maintained in this [schedule sheet](https://docs.google.com/spreadsheets/d/10uI2GzqSvITdxC5djBo3RN34p8zFfxNASVnFlSh8faU/edit#gid=0).
+- Issues are escalated in the Slack channel [#dev-escalation](https://gitlab.slack.com/messages/CLKLMSUR4) by the Infrastructure team.
+- On weekdays, the pagerslack app pings a new engineer every 2 minutes, and if none respond after 6 attempts, it pings all engineering managers with backend engineers to find someone.
+- On weekends, first response SLO is 15 minutes. If no response within the first 5 minutes, the requesting team will call the engineer's phone number on the schedule sheet.
+- Development engineers do 4-hour shifts.
+- Engineering managers do monthly shifts as scheduling coordinators.
+- Check out [process description and on-call workflow](/handbook/engineering/development/processes/infra-dev-escalation/process/) when escalating GitLab.com operational issue(s).
+- Check out more detail for [general information](/handbook/engineering/development/processes/infra-dev-escalation/) of the escalation process.
 
 ### Pilot Program
 

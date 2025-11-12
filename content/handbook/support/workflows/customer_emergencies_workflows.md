@@ -193,9 +193,13 @@ As the CEOC you will work with the customer along with other Support Engineers t
    above, and is therefore entitled to emergency support. If they are not,
    lower the priority of the ticket and inform the customer kindly that their
    subscription does not include emergency support.
-1. Work with the on-call Support Manager to [determine if the situation qualifies as an emergency](#determine-if-the-situation-qualifies-as-an-emergency).
-   1. Create a Public Comment in the ticket acknowledging receipt of the emergency request and communicating according to the qualification determination. Please note that the responding Support Engineer needs to add a Public Comment to ensure that the ticket SLA is "reset".
-1. If the situation does not qualify as an emergency, work on [downgrading the emergency report](#handling-an-emergency-downgrade).
+1. First, [triage](#triage-the-emergency-request) the emergency request. The on-call Support Manager is always available to work with you on this if needed.
+   1. Create a Public Comment in the ticket acknowledging receipt of the
+      emergency request and communicating according to the acceptance
+      determination. Please note that the responding Support Engineer needs
+      to add a Public Comment to ensure that the ticket SLA is "reset".
+1. If we determine the situation can be downgraded, progress to
+   [downgrading the emergency report](#handling-an-emergency-downgrade).
 
 ### Stage 3: Engage
 
@@ -247,24 +251,66 @@ As the CEOC you will work with the customer along with other Support Engineers t
    This includes GitLab URLs, Zendesk URLs, Slack handles, and Slack conversations. This helps ensure nothing gets lost in the shuffle.
    You can schedule this by using the ![Pairify emoji](/images/support/workflows/assets/pairify.png "Pairify emoji") (`:pairify:`).
 
-#### Determine if the situation qualifies as an emergency
+#### Triage the emergency request
 
-According to our [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1) an emergency exists when a "GitLab server or cluster in production is not available, or otherwise unusable". In the event that the situation does not clearly qualify under the strict definition of emergency, an exception may be granted.
+Our initial task is to determine **quickly** the right path forward for the
+emergency request. In most instances, that will mean either offering a call
+or joining a call the customer has offered. There are occasions when this
+is not the case. 
 
-We [assume positive intent](/handbook/values/#assume-positive-intent) and use our [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria) in the [Emergency Exception Workflow](/handbook/support/workflows/emergency_exception_workflow) as a framework for understanding the business impact of situations customers raise. During any crisis, the customer may be stressed and have immense pressure on them. Later, after the crisis, if we've determined that the ticket didn't strictly qualify as an emergency, the CSM for the customer or a Support Manager can discuss that with the customer.
+**Most of the time we will accept the request because we 
+[assume positive intent](/handbook/values/#assume-positive-intent), and
+prioritize [results for customers](/handbook/values/#results)** 
+
+- Remember you're supporting a person, not just processing a ticket: focus on
+  the individual behind the request and their needs
+- Consider the customer's perspective: reflect on how you would experience
+  this situation if you were in their position
+- Approach each request with the presumption that it's legitimate: begin
+  from a place of trust in the customer and their judgment
+- Focus on qualification rather than disqualification: direct your energy
+  toward understanding the situation rather than finding reasons to decline
+- Prioritize understanding business impact: make the customer's business
+  needs central to your evaluation and decision making
+
+To make this determination, evaluate these questions:
+
+1. Does the request line up so well with our
+   [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1)
+   that it is clearly an emergency?
+   - The heart of that definition is the statement that a "GitLab server or
+     cluster in production is not available, or is otherwise unusable"
+1. Does the request align with any of our
+   [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria)?
+1. Is the problem causing a significant impact to the customer's business?
+   - This question intentionally allows for flexibility
+   - We cannot anticipate every possible emergency scenario, so we remain open to understanding the customer's situation and acting with genuine empathy
+
+Finally, simply consider: "what's the right thing to do for this customer?"
+If you end up making your determination based solely on this question, you'll
+be ok.
+
+Remember that when a customer submits an emergency request, they are likely
+feeling some sense of panic or crisis. They are likely under stress and have
+immense pressure on them. Use your calmness, your empathy, your generosity to
+lead them kindly out of crisis.
+
+Later, after the crisis, if we've determined that the ticket really didn't
+present an emergency, the CSM or a Support Manager can discuss with the customer
+how to use the emergency service more appropriately.
 
 | When you decide the request... | Then apply the Zendesk macro... | and communicate to the customer... |
 | ------------------------------ | ------------------------------- | ---------------------------------- |
 | ...meets the [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1), | `General::Emergency::Strict Definition` | ...your plan to work the emergency. |
-| ...qualifies under one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...that the situation is being treated as an emergency as a courtesy. |
-| ...needs more information to allow us to determine whether it qualifies as an emergency, | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) until that determination can be made. |
-| ...does not meet the criteria for an [emergency](https://about.gitlab.com/support/definitions/#severity-1) or an [exception](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
+| ...aligns with one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...your plan to work the emergency. |
+| ...needs more information to allow us to determine the right path forward | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) for the moment. |
+| ...clearly does not need an emergency response, | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
 
 #### Communicating that you need more info
 
 When an emergency request ticket does not contain information sufficient to
-allow you to determine whether the situation qualifies as an emergency or for
-an exception, send the customer a message through the ticket:
+allow you to determine the appropriate path forward, send the
+customer a message through the ticket:
 
 1. explaining that in order to correctly categorise the situation, you would
    like to understand more about the effect it is having on their ability to
@@ -272,7 +318,9 @@ an exception, send the customer a message through the ticket:
 1. asking for the specific additional context that you require in order to
    understand what problem they are facing and what help they need
 
-Once you have enough information to make a determination, use one of the other macros to tag the ticket with the final qualification determination. Note that the `Needs more info` tag will intentionally remain attached.
+Once you have enough information to make a determination, use one of the
+other macros to tag the ticket with the final qualification determination. Note
+that the `Needs more info` tag will intentionally remain attached.
 
 #### Handling an emergency downgrade
 
@@ -323,7 +371,7 @@ If at any point you would like advice or help finding additional support, [conta
 
 In rare cases, the on-call engineer may experience concurrent emergencies triggered by separate customers. If this happens to you, please remember that you are not alone; you need only take the first step in the following process to ensure proper engagement and resolution of each emergency:
 
-1. **You**: [Contact the on-call Support Manager](/handbook/support/on-call/#paging-the-on-call-manager) to inform them of the new incoming emergency. The Support Manager is responsible for finding an engineer to own the new emergency page.
+1. **You**: [Contact the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) to inform them of the new incoming emergency. The Support Manager is responsible for finding an engineer to own the new emergency page.
 1. **Support Manager**: In Slack, ping the regional support group (*e.g.* `@support-team-americas`) and request assistance from anyone who is available to assist with the new incoming emergency case.
 1. **Second Support Engineer**: Acknowledge and resolve the emergency page to indicate that you are assisting the customer with the case.
 
@@ -370,7 +418,7 @@ If this situation arises during the week:
 If this situation arises during the weekend:
 
 - Handle the page as a `high` priority ticket that requires an immediate response. Work with the customer to try to resolve or mitigate the issue before it becomes an emergency.
-- If you are actively engaged with another emergency, [contact the on-call Support Manager](/handbook/support/on-call/#paging-the-on-call-manager) to request assistance. They will assist the customer or work to find another Support Engineer to handle the ticket as a `high` priority that requires an immediate response.
+- If you are actively engaged with another emergency, [contact the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) to request assistance. They will assist the customer or work to find another Support Engineer to handle the ticket as a `high` priority that requires an immediate response.
 
 See more examples of [situations that might be emergencies](/handbook/support/workflows/emergency_exception_workflow#examples-of-situations-that-might-or-might-not-qualify-for-an-exception) and [situations that are not emergencies](/handbook/support/workflows/emergency_exception_workflow#situations-that-are-not-emergencies).
 
@@ -400,7 +448,7 @@ When the call has ended:
 1. Write post-call notes (using macro [`Support::Customer Calls::Call Completed - Summary`](https://gitlab.com/search?utf8=%E2%9C%93&group_id=2573624&project_id=17008590&scope=&search_code=true&snippets=false&repository_ref=master&nav_source=navbar&search=id%3A+360028010274)) relevant to the customer in a public reply on the ticket.
 1. Add all relevant internal-only information as an internal note on the ticket.
 1. Tag the next on-call engineer in the emergency's Slack thread.
-1. Review the guidance in the general [On-call - Ending your on-call shift](/handbook/support/on-call/index#ending-your-on-call-shift) section and follow the relevant steps.
+1. Review the guidance in the general [On-call - Ending your on-call shift](/handbook/support/on-call/#ending-your-on-call-shift) section and follow the relevant steps.
 
 Remember that as the DRI, you maintain ownership of the ticket until one of these conditions is met:
 
@@ -479,7 +527,7 @@ Remember to say only things that help the customer and that maintain their confi
 
 If you encounter a SaaS emergency at the weekend that you are unable to progress, then consider checking if the [CMOC engineer on call](https://gitlab.pagerduty.com/escalation_policies#PNH1Z1L) is available to offer any help or guidance.
 
-If you are still stuck *and* are having difficulty finding help, contact the [manager on-call](/handbook/support/on-call/#paging-the-on-call-manager).
+If you are still stuck *and* are having difficulty finding help, contact the [manager on-call](/handbook/support/on-call/#engaging-the-on-call-manager).
 
 ### Triggering a Developer Escalation
 
