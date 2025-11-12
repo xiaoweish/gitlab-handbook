@@ -1,7 +1,7 @@
 ---
 title: Cloud-native development
 status: proposed
-creation-date: "yyyy-mm-dd"
+creation-date: "2025-11-12"
 authors: ["@gitlab.mschoenlaub", "@kkloss"]
 coaches: ["@splattael"]
 dris: ["@mgamea"]
@@ -140,7 +140,7 @@ designate error budgets similar to how we approach this for production
 environments.
 
 Our vision is that GDK core feels like a GitLab-specific, supercharged
-`kubectl` command that doesn't just orchestrates your development
+`kubectl` command that doesn't just orchestrate your development
 environment but also helps you with troubleshooting and guides you
 through configurations.
 
@@ -256,7 +256,7 @@ To facilitate the largest possible production parity, we could force
 development environments to run solely on a production instance powered
 by CNG or Omnibus. This would, however, have a huge negative impact on
 the velocity of engineers because developer experience features like hot
-moudule/class reload or incremental compilation of frontend assets and Go
+module/class reload or incremental compilation of frontend assets and Go
 services aren't available in production.
 
 Engineering time is among the most expensive time across the whole SDLC,
