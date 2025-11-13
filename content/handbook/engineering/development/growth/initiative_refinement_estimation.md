@@ -5,31 +5,28 @@ description: "Continuous refinement process and estimation guidelines for Growth
 
 ## Refinement And Estimation
 
-Growth is now operating from a kanban board, marking a shift from fixed-milestone planning to continuous flow. In a kanban system, work moves fluidly through the pipeline as capacity becomes available, rather than being batched into sprints. This creates velocity but also introduces potential chaos if the pipeline isn't well-maintained with clearly defined, ready-to-work issues.
+Growth follows the GitLab [Product Development Flow](/handbook/product-development/how-we-work/_index.md), supported by a series of automations that we’ve fine-tuned to improve clarity during refinement, streamline prioritization, and speed up experiment delivery.
 
-The refinement process also reduces chaos by creating natural quality gates. Epics must be refined and broken down before issues enter the pipeline. Issues must be estimated and clarified before they're ready for development. This structured flow prevents half-baked ideas from consuming engineering time and ensures that when someone picks up work, they have everything needed to succeed. For a team running experiments with uncertain outcomes, this upfront investment in clarity pays dividends by allowing engineers to move fast on execution rather than spending cycles figuring out what to build.
+The refinement process reduces chaos by creating natural quality gates. Epics must be refined and broken down before issues enter the pipeline. Issues must be estimated and clarified before they're ready for development. This structured flow prevents half-baked ideas from consuming engineering time and ensures that when someone picks up work, they have everything needed to succeed. For a team running experiments with uncertain outcomes, this upfront investment in clarity pays dividends by allowing engineers to move fast on execution rather than spending cycles figuring out what to build.
 
 The refinement process is driven by [triage bot automations and policies](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/groups/gitlab-org/growth/refine-automations.yml) to ensure that it's smooth and consistent.
 
-Note: The Growth team currently operates as a single, unified team following a kanban-style workflow. As a result, any process / automated workflows or nudges are designed to target the broader Growth Engineering group rather than individual subteams.
+Note: The Growth team currently operates as a single, unified team following a kanban-style workflow. As a result, any process / automated workflows or nudges are designed to target the broader Growth Engineering stage rather than individual groups.
 
 ## Refinement Steps
 
 ### Epic-Level Refinement
 
-1. Epics are moved to `~"workflow::refinement"` manually after the epic is ideated and initial design is ready.
+1. An epic is created and moved to problem validation using `~"workflow::problem validation"` where it is validated that the problem is clearly defined, worth solving, has no obvious blockers (legal, security, architectural), and the team has sufficient context to begin exploring solutions.
 
-2. After the epic is moved to refinement, a dedicated `refinement thread` is created, which acts as a place for discussion and feedback on the overall direction and feasibility. During this phase, the team evaluates technical risks, dependencies, and discusses potential approaches for implementation.
+2. Once the problem is validated, if the epic requires UX/UI changes, it is labeled with `~"workflow::ready for design"` to enter the design phase. Note that not all epics need design (backend, API, and infrastructure work typically skip this). The designs created during this phase are exploratory and expected to evolve based on technical feedback during refinement.
 
-3. To break down the epic, engineers can volunteer by reacting with 🙌 in the refinement thread. If multiple engineers volunteer, selection will be random from the interested pool. If no volunteers emerge after three business days, the bot randomly assigns someone from engineers who participated in the epic refinement discussion, as they already have context. The assigned engineer has five business days to complete the breakdown or request an extension.
+3. After the epic is moved to refinement, a dedicated `refinement thread` is created by the bot where the team discusses technical risks, dependencies, and implementation complexity, and design can still be adjusted if refinement reveals technical constraints.
 
-4. When breakdown work begins, the selected engineer move the epic label from `~"workflow::refinement"` to `~"workflow::planning breakdown"` to indicate active decomposition is underway.
+4. Once the discussions are concluded, to break down the epic, engineers can self-volunteer in the refinement thread and move the epic to `~"workflow::planning breakdown"`. If no volunteers emerge after seven business days from the time of refinement, the bot will tag the EM in the epic to manually assign an engineer based on relevant experience and capacity.
 
-5. During breakdown, issues are created with clear acceptance criteria and appropriate sequential dependencies using the blocking issue feature. Each issue should be scoped to be independently deliverable where possible.
+5. Once an engineer is assigned for breakdown, they move the epic to `~"workflow::planning breakdown"` to indicate decomposition is underway, and begin breaking down the epic into individual issues using the [issue template](tbd). If an issue's scope and weight are well understood at creation time, it can be directly labeled `~"workflow::ready for development"` with appropriate weight estimates, bypassing the formal issue refinement process—however, if the issue requires further clarification or has unclear implementation details, it should be labeled `~"workflow::refinement"` to go through the standard issue refinement process individually. Once all issues from the epic breakdown are created and appropriately labeled, the engineer moves the epic itself to `~"workflow::scheduling"` to indicate the breakdown is complete and the epic is ready for PM/EM to schedule the constituent issues into milestones based on team capacity and strategic priorities.
 
-6. Newly created issues are labeled with `~"workflow::refinement"` so that the standard issue refinement process can begin. If the issue scope is clear and well-defined at the time of issue creation, the label can be directly updated to `~"workflow::ready for development"`, bypassing formal refinement.
-
-7. Once all issues are created from the epic breakdown, the epic itself is labeled with `~"workflow::ready for development"` to indicate the decomposition is complete and implementation can proceed.
 
 ### Issue-Level Refinement
 
