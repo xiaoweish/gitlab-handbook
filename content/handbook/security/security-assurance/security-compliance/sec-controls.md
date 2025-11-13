@@ -88,4 +88,4 @@ Once the Security Compliance Intake issue is populated, Security Risk assigns th
 
 ## References
 
-<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance</a>
+<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance Team page</a>
