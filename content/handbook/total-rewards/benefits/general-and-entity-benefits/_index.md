@@ -244,7 +244,7 @@ We've got you covered from departure to return. Our 24/7 medical, safety, and se
 </details>
 
 <details markdown="1">
-<summary>Business Travel Accident Policy Details</summary>
+<summary>Business Travel Accident Policy Details  - (Business Travel Insurance)</summary>
 
 Team Members can review the [full policy here.](https://drive.google.com/file/d/1XRxpv2kGOQ4Ap03tW6sfk36CZoDVFkTQ/view?usp=sharing)
 
