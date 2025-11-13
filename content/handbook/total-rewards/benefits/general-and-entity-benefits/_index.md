@@ -135,6 +135,8 @@ Returning to work after welcoming a new child is a major life transition, and yo
 
 **Program Details:**
 
+**This benefit is currently on hold. We are transitioning to a new vendor and will share more soon!**
+
 - Open to all team members taking parental leave, regardless of gender
 - Participants should sign up before starting their parental leave (though you can also join while already on leave)
 - Barbara from Your 4th Trimester begins working with participants before their leave starts and continues through 30 days before their return
