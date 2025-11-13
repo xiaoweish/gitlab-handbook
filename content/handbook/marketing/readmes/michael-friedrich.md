@@ -1,6 +1,6 @@
 ---
-title: "Michael 'dnsmichi' Friedrich README (Staff Developer Advocate)"
-description: "Learn more about working with Michael 'dnsmichi' Friedrich, Staff Developer Advocate, GitLab"
+title: "Michael 'dnsmichi' Friedrich README (Principal Developer Advocate)"
+description: "Learn more about working with Michael 'dnsmichi' Friedrich, Principal Developer Advocate, GitLab"
 job: "Developer Advocate"
 ---
 
@@ -16,29 +16,28 @@ Outside of work, you'll find me building LEGO models, combining embedded hardwar
 
 ### Biography and headshots
 
-I have a detailed biography and CV available in different text lengths and languages, as well as professional headshot photos. You can find these resources in [this public document](https://docs.google.com/document/d/1UZVKbMgB-3dvOdahxpvSm94KBP6vu4fAHex937hlzQQ/edit#heading=h.2eg84apkwfv7).
+A detailed biography and CV available in different text lengths and languages, as well as professional headshot photos, are available in [this public document](https://docs.google.com/document/d/1UZVKbMgB-3dvOdahxpvSm94KBP6vu4fAHex937hlzQQ/edit#heading=h.2eg84apkwfv7). This gets typically requested by event organizers.
 
 ## My work values
 
 I follow [GitLab's values](/handbook/values/) and specifically embrace these:
 
-- **I always [assume positive intent](/handbook/values/#assume-positive-intent).** and encourage others to do the same.
+- **I always [assume positive intent](/handbook/values/#assume-positive-intent)** and encourage others to do the same.
 - **I love [transparency](/handbook/values/#transparency), and keeping everyone SAFE.** I work in public by default, with a [low level of shame](/handbook/values/#low-level-of-shame-when-dogfooding). You can expect me to document my work, share updates, and engage in important discussions to help achieve company goals.
-- **We are [managers of one](/handbook/leadership/#managers-of-one).** I will go with a bias for action and not ask for permission to propose an idea, MR, action. If you want me to prioritize a request, please ask me directly by tagging me in an issue. You do not need to ask my manager to ask me.
-- **[Say why, not just what](/handbook/values/#say-why-not-just-what).** Understanding the _why_ helps me validate decisions, and make better proposals. Merge Requests without a description explaining the why can lead to questions in Slack, or otherwise back-and-forth communication. Time that could be used more efficiently.
-- **[Handbook first](/handbook/about/handbook-usage/#why-handbook-first).** Everything needs to be documented in the handbook so that everyone can learn async. If something is wrong or not documented in the handbook, it is a bug, and we need to create an issue or a merge request to fix it.
-- **I love project management.** GitLab issues, epics, labels, due dates, and overall tracking. This provides transparency and results reporting, and enables efficient collaboration. Often, I identify feature proposals through [dogfooding](/handbook/values/#dogfooding).
-- **I believe in "Everyone can contribute".** Technical problems/blockers/barriers, product features, handbook updates, etc. need to be broken down, and explained on everyone's knowledge level. If you see me "testing" your knowledge in a conversation, be honest and frank and let me know if the explanation attempt is too low level, or instead needs a more in-depth deep-dive. I'm always happy to help and make it a learning coffee chat.
-- **There is only one [Single Source of Truth](/handbook/values/#single-source-of-truth)**, and it is discoverable by all team members, async.
-- **Slack is not a knowledge base** (and [messages will expire after 90 days](/handbook/communication/#slack)). Every Slack thread should be summarized and broken down into actionnable issues.
+- **We are [managers of one](/handbook/leadership/#managers-of-one).** I will go with a bias for action and not ask for permission to propose an idea, MR, or action. If you want me to prioritize a request, please ask me directly by tagging me in an issue. You do not need to ask my manager to ask me.
+- **[Say why, not just what](/handbook/values/#say-why-not-just-what).** Understanding the _why_ behind decisions helps me validate approaches and make better proposals. I always try to provide context so others can understand my reasoning and contribute more effectively.
+- **[Handbook first](/handbook/about/handbook-usage/#why-handbook-first).** Everything needs to be documented in the handbook so that everyone can learn async. If something is wrong or not documented in the handbook, it is a bug, and we need to create an issue or a merge request to fix it. There is only one [Single Source of Truth](/handbook/values/#single-source-of-truth), and it is discoverable by all team members.
+- **I believe in "Everyone can contribute".** Technical problems/blockers/barriers, product features, handbook updates, etc. need to be broken down and explained at everyone's knowledge level. I love [honest and actionable feedback](/handbook/values/#give-feedback-effectively) -- please use a private message or schedule a coffee chat to help me grow.
 - **I follow [disagree, commit, advocate](/handbook/values/#disagree-and-commit)** and trust that decisions can be changed.
-- **I often step on everyone's toes.** My role requires cross-functional knowledge. Learning and discussing outside my comfort zone and expertise keeps me challenged, and requires a safe environment where [short toes are the default](/handbook/values/#short-toes).
-- **I love [honest and actionnable feedback](/handbook/values/#give-feedback-effectively).** Do not feel intimidated to share feedback -- use a private message, or schedule a coffee chat to help me grow.
-- **[No agenda, no attenda](/handbook/communication/#external-communication)**. If a calendar invite does not attach a Google document, or has an empty agenda, I will not attend in sync.
-- **Inclusive communication**: We are an all-remote global company. I will remind everyone to [use ISO dates and time zones, and provide clear due dates](/handbook/communication/#communicating-dates-and-time).
-- **Manual work is a bug.** If you see me using [quick actions](https://about.gitlab.com/blog/2021/02/18/improve-your-gitlab-productivity-with-these-10-tips/), terminal commands, or writing [scripts for the GitLab API](https://about.gitlab.com/blog/2023/02/01/efficient-devsecops-workflows-hands-on-python-gitlab-api-automation/), it often is because the manual work will continously consume too much time, making me less efficient. I also love challenges -- Do not hesitate to ask to learn more. We can do "pair programming" coffee chats together.
 - **Family and friends first, work second.** While I am passionate about my work, I enjoy the freedom of flexible work hours and PTO, and working remotely, allowing me to put family and friends first.
-- **Trust needs to be earned.** I will work hard to earn yours.
+
+### How I apply these values
+
+- **I document everything publicly.** You'll find me creating [handbook merge requests](https://gitlab.com/groups/gitlab-com/content-sites/-/merge_requests?scope=all&state=all&author_username=dnsmichi) and GitLab issues to track work transparently. I often identify feature proposals through [dogfooding](/handbook/values/#dogfooding).
+- **I automate manual work.** I automate repetitive tasks to stay efficient and love sharing those solutions with others. Whether it's GitLab API scripts, quick actions, or leveraging GitLab Duo, I'm always looking for ways to eliminate toil.
+- **I work across functions.** My role requires cross-functional knowledge. Learning and discussing outside my comfort zone and expertise keeps me challenged, and requires a safe environment where [short toes are the default](/handbook/values/#short-toes).
+- **I build trust through consistent action.** I work hard to earn your trust by being reliable, transparent, and following through on commitments.
+
 
 I bring my authentic-self to work every day -- can you spot all easter eggs in [my remote workspace](https://dnsmichi.at/all-remote-workspace/)?
 
@@ -49,9 +48,9 @@ I bring my authentic-self to work every day -- can you spot all easter eggs in [
 - **I'm a fast learner.** I'm always eager to expand my knowledge and skills, whether it's learning a new programming language, framework, or technology. I enjoy tackling challenges and finding creative solutions.
 - **I'm adaptable.** I'm comfortable working in various environments and can quickly adjust to changing priorities or requirements. I'm able to pivot and find new ways to contribute when needed.
 - **I document everything.** Depending on the scope, a [handbook merge request](https://gitlab.com/groups/gitlab-com/content-sites/-/merge_requests?scope=all&state=all&author_username=dnsmichi) or GitLab issue is never far away. You can help me with your bias for action, and also assign handbook merge requests for review.
-- **I love connecting everyone.** I'm not shy to engage in important discussions to help achieve company goals or contribute to cross-functional work, often in [key Slack channels](/handbook/communication/chat/#key-slack-channels), epics, working groups, cross-functional initiatives, or monthly field syncs.
-- **I'm a team player and prioritize helping others achieve their results.** I take the time to unblock processes and results (content reviews, feature and setup debugging, etc.) or contribute ideas to iterate faster.
-- **I have a broad knowledge base.** [My career](https://dnsmichi.at/about/) has touched on many different technical topics and open-source collaboration. I'm here to share my knowledge and help you advance your knowledge, goals and career.
+- **I love connecting everyone.** I'm not shy to engage in important discussions to help achieve company goals or contribute to cross-functional work, often in [key Slack channels](/handbook/communication/chat/#key-slack-channels), epics, working groups, cross-functional initiatives, or monthly field syncs. Happy to connect and introduce in my network and relationships.
+- **I'm a team player and prioritize helping others achieve their results.** I take the time to unblock processes and results (content reviews, feature and setup debugging, Duo adoption, etc.) or contribute ideas to iterate faster.
+- **I have a broad knowledge base.** [My career](https://dnsmichi.at/about/) has touched on many different technical topics, open-source collaboration, creating engaging stories, speaking at events, and developing stragies for content, events, GTM. I'm here to share my knowledge and help you advance your knowledge, goals and career.
 
 ### Weaknesses
 
@@ -76,6 +75,8 @@ I bring my authentic-self to work every day -- can you spot all easter eggs in [
   - Feel free to adjust the time to fit everyone's schedule.
   - No worries about short-notice reschedules. I always have a task or project to work on, or appreciate the short break.
   - My default Zoom URL has a waiting room set up for external guests. If I don't show up in Zoom on time and let you in, ping me on Slack.
+- **[No agenda, no attenda](/handbook/communication/#external-communication).** If a calendar invite doesn't include an agenda or attached Google document, I won't attend. This helps ensure meetings are productive and respectful of everyone's time.
+
 - If you think a repeating coffee chat or a topic-specific 1:1 would be beneficial for efficient collaboration, propose a new calendar event and include an agenda document.
 - My work hours cover mostly AMER and EMEA time zones.
   - Meetings can be scheduled in my afternoon (5 AM to 10 AM PT, 2 PM CET to 7 PM CET). My mornings are reserved for focused work or personal time (shopping, extended lunch with friends).
@@ -83,7 +84,7 @@ I bring my authentic-self to work every day -- can you spot all easter eggs in [
 - Team members can always schedule a coffee chat with me. I'd love to learn about you, your background, life stories, experiences, and interests.
   - Wider community members can ask for my Calendly link.
 
-### Finding me
+### How to Reach Me
 
 I go by `dnsmichi` everywhere: [Slack](https://gitlab.enterprise.slack.com/team/UUCF3K61G), [GitLab.com profile](https://gitlab.com/dnsmichi), [GitLab forum](https://forum.gitlab.com/u/dnsmichi/summary), [social media](https://dnsmichi.at/about/), and my [personal website](https://dnsmichi.at/). However, for email and calendar, you need to find my full name `Michael Friedrich` or the short form `mfriedrich`. I love coffee chats, so please schedule one without asking for permission. :-)
 
@@ -101,15 +102,23 @@ I love creating tutorials, workshops, and trainings about GitLab use cases and n
 
 I usually try to understand the big picture and always want to look behind the curtain. I am interested in many cloud-native and DevSecOps technologies, but often reduce my scope after understanding the basics, blockers, and challenges. For example, I was fascinated by Chaos Engineering and WebAssembly in FY23 but found it hard to build a business case for it, after creating talks and workshops, for example at [KubeCon EU 2022](https://dnsmichi.at/talks/#kubecon-eu-2022-from-monitoring-to-observability-left-shift-your-slos-with-chaos). I also invested in [learning eBPF in FY24](https://o11y.love/topics/ebpf/#learning-resources) and created [workshops for GitLab Summit 2024](https://gitlab.com/gitlab-da/workshops/gitlab-summit-2024) to share the knowledge with team members, but did not identify an immediate business impact for the Observability group, and paused the efforts.
 
-GitLab Duo and AI required me to learn everything from scratch again. Finding a strategy to learn and scheduling coffee chats with product and engineering team members allowed me to expand my expertise. This also led to the [GitLab Duo Coffee Chat on YouTube](https://www.youtube.com/playlist?list=PL05JrBw4t0Kp5uj_JgQiSvHw1jQu0mSVZ), a boring solution to help customers with real-world scenarios. [Researching GitLab Duo with embedded use cases](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/415) and [GitLab Duo prompts and challenges](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/405) took priority in FY25, and excite me every day in close collaboration with customers.
+GitLab Duo and AI required me to learn everything from scratch again in Summer 2023. How do Code Suggestions work, what are the best Chat prompts for quality output and efficient use? Do I really need to understand how an LLM works to use it? RAG, tool calls, Agents, MCP -- I asked lots of questions, experimented, researched, and shared my learnings. Grateful for many team members, breaking things down for me to understand.
 
-I thrive in areas where I am not an expert, and someone has asked for help, providing a real use case. For example, GitLab Duo adoption in a customer environment requires me to learn Java Spring Boot. My knowledge about GitLab features continuously sources from helping users on the [GitLab Community Forum](https://forum.gitlab.com/u/dnsmichi/activity). I also help maintain the [GitLab handbook backend](https://gitlab.com/groups/gitlab-com/content-sites/-/group_members?with_inherited_permissions=exclude) and engage in [CI/CD components initiatives](https://gitlab.com/components).
+Peeking into Embedded DevSecOps in early FY26 allowed me to build my homelab with Arduino, Raspberry Pi 5, and NVIDIA Jetson and Ansible automation for GitLab Runners - to solve the burning questions whether LLMs can run on Embedded hardware, and how AI can help with development. The results were shared in the [Learning AI 101 talk](https://dnsmichi.at/talks/#open-source-siemens-2025-learning-ai-101-practical-foundations-for-developers) at Open Source @ Siemens 2025, and later at Container Days 2025, [Evolving the Edge: AI, CI and Hardware-in-the-loop for Embedded](https://dnsmichi.at/talks/#container-days-2025-evolving-the-edge-ai-ci-and-hardware-in-the-loop-for-embedded). For FY27, I plan to leverage this environment to run Agents/Flows in a self-managed GitLab Duo Agent Platform use case.
 
-My role as Developer Advocate enables me to take different hats: provide product feedback from different user personas' views, evaluate marketing messaging, or generally brainstorm about product feature ideas and architecture. Feel free to loop me into UX workflows, architecture proposals, product roadmaps, or website design for different target personas. Recent examples of my cross-functional engagements are the SaaS Free User Efficiency initiative, the CI Use Case Adoption WG, and Developer Relations initiatives to drive company goals with [GitLab Duo Adoption](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics/475) and [CI/CD, Security Adoption](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics/466).
+After the successful GitLab DACH Roadshow 2024 AI use cases talk, I went all-in for 2025 with a [talk story](https://dnsmichi.at/talks/#gitlab-dach-roadshow-2025-efficient-devsecops-workflows-%E2%80%A6-with-a-little-help-from-my-ai-agents) that develops as fast as GitLab R&D releases new Duo Agent Platform features from September to December 2025 - and [live demos](https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/demo-environments/tanuki-iot-platform) with an attached Arduino hardware board for real data collection.
 
-I'm a leader within GitLab, and I'm happy to share my knowledge, expertise, and connections with everyone. I'm active in the [Global Voices TMRG](/handbook/company/culture/inclusion/tmrg-global-voices/), and I'm an ally, for example, by supporting underrepresented groups in my [mentoring and coaching activities](/handbook/marketing/developer-relations/developer-advocacy/mentoring-coaching/).
+I thrive in areas where I am not an expert, and someone has asked for help, providing a real problem to solve. For example, customers asking about COBOL code modernization inspired me to leverage GitLab Duo Agent Platform to learn COBOL and identify migration strategies. I also love live demos where unexpected things can happen, requiring me to leverage my experience to debug and move forward - just like developers do on a daily basis. This creates authenticity and trust, and I learn a lot about the problems that users might face. It inspires many content ideas, too.
 
-## Resources
+My knowledge about GitLab features continuously sources from helping users on the [GitLab Community Forum](https://forum.gitlab.com/u/dnsmichi/activity) and field team members in Slack as AI SME. I also help maintain the [GitLab handbook backend](https://gitlab.com/groups/gitlab-com/content-sites/-/group_members?with_inherited_permissions=exclude), adding a production environment that needs to run stable.
+
+My role as Developer Advocate enables me to take different hats: provide product feedback from different user personas' views, evaluate marketing messaging, or generally brainstorm about product feature ideas and architecture. Offer: Feel free to loop me into UX workflows, architecture proposals, product roadmaps, or website design for different target personas. Examples of my cross-functional engagements are [competitive research](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/competitive-research/), AI SME ([`#sme-ai` in Slack](https://gitlab.enterprise.slack.com/archives/C05GK6M7FBQ)), launch support for [GitLab Duo Agent Platform](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/878), [FY27 event strategy for DevRel](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics/527), and use case adoption for GitLab Duo and CI/CD.
+
+I'm a leader within GitLab, and happy to share my knowledge, expertise, and connections with everyone. I'm an ally in the [Global Voices TMRG](/handbook/company/culture/inclusion/tmrg-global-voices/), and support underrepresented groups, for example in the [Women TMRG Mentorship program](/handbook/company/culture/inclusion/tmrg-gitlab-women/mentorship-program/).
+
+## Talks, Blogs, and Content
+
+You can find my [maintained talks in Developer Advocacy content library](/handbook/marketing/developer-relations/developer-advocacy/content/#maintained-talks).
 
 ### All-remote experience
 
