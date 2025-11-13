@@ -225,7 +225,7 @@ Want to share your remote work experience? Add a remote_story: element to your t
 
 ### Travel, Community & Support
 
-#### Business Travel Emergency Assistance & Accident Policy
+#### Business Travel Emergency Assistance & Accident Policy - (Business Travel Insurance)
 
 We've got you covered from departure to return. Our 24/7 medical, safety, and security assistance through International SOS keeps you safe during business travel, while our comprehensive travel insurance provides emergency medical coverage, baggage protection, and accident coverage for domestic and international trips. Focus on your work while we handle your safety and security.
 
@@ -259,6 +259,8 @@ Team Members can review the [full policy here.](https://drive.google.com/file/d/
 **Trip Duration:** Coverage for trips under 180 days
 
 **Additional Resource:** AIG Travel Assistance App for emergency travel support
+
+**How To Submit a claim:** Follow the instructions on the [AIG Accident Claims Kit](https://drive.google.com/file/d/1hFqrGJ4VxPgrnYMxO7O-9h5LTG9Mw0L8/view?usp=sharing)
 
 </details>
 
