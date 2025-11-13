@@ -434,39 +434,6 @@ Delivery specialist is an engineer that focuses on improving the engineering rel
 - Develop monitoring and alerting to measure release process velocity.
 - Identify process bottlenecks and introduce optimizations.
 
-### Scalability
-
-The [Scalability team](/handbook/engineering/infrastructure/team/scalability/) is responsible for optimising GitLab.com
-performance through improving the reliability, availability and performance of individual GitLab services and the application as a whole.
-
-#### Responsibilities
-
-- Create, analyze, and maintain GitLab.com [Service Level Objectives](https://en.wikipedia.org/wiki/Service-level_objective) (SLOs).
-- Resolve problems that contribute to missed SLOs.
-- Find, define, and resolve application bottlenecks as observed on GitLab.com.
-- Work with other engineering stakeholders on resolving larger architectural bottlenecks and participate as a representative of GitLab.com.
-- Provide guidance to other engineering stakeholders on scaling considerations.
-- Work closely with embedded Site Reliability Engineers to prepare and perform production changes.
-- Prepare and deliver scaling projects as a Directly Responsible Individual (DRI).
-- Participate in many scaling initiatives concurrently.
-- Enable others to perform systems analysis on scaling problems.
-
-#### Requirements
-
-Candidate should ideally be:
-
-- Methodical when troubleshooting and solving problems.
-- Experienced in working on large scale systems.
-- Experienced in application and systems observability.
-- Have working knowledge of one or more of the services used to deliver GitLab.com.
-- Able to articulate systems performance concepts to team members outside of Engineering.
-
-Other qualifications include:
-
-- Language expertise. Application contributions are expected in Ruby and the ability to contribute in Go is helpful.
-- Knowledge of profiling, and performance testing.
-- Understanding of basic database principles and optimisation mechanisms.
-
 ### Search
 
 Elasticsearch engineers are focused on delivering a first class global search experience throughout GitLab products.  They are experienced Ruby/GoLang developers who focus on implementing core Elasticsearch functions while advising other development teams on best practices (e.g. indexing).

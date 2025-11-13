@@ -587,33 +587,6 @@ every GitLab release reaches the public in time.
 - Develop monitoring and alerting to measure release process velocity
 - Identify process bottlenecks and introduce optimizations
 
-### Scalability
-
-The [Scalability team](/handbook/engineering/infrastructure/team/scalability/) is responsible for optimising GitLab.com
-performance through improving reliability, availability and performance of GitLab individual services and application as a whole.
-
-#### Responsibilities
-
-- Analyse existing, create and maintain new GitLab.com [Service Level Objectives](https://en.wikipedia.org/wiki/Service-level_objective) (SLOs).
-- Resolve problems that contribute to missed SLOs.
-- Find, define and resolve application bottlenecks as observed on GitLab.com.
-- Work closely with embedded Site Reliability Engineers to prepare production changes.
-
-#### Requirements
-
-Candidate should ideally be:
-
-- Methodical when troubleshooting and solving problems.
-- Experienced in working on large scale systems.
-- Experienced in application and systems observability.
-- Have working knowledge of one or more of the services used to deliver GitLab.com.
-
-Other qualifications include:
-
-- High proficiency in Ruby or Go. Knowledge of other languages is a nice to have.
-- Knowledge of profiling, and performance testing.
-- Understanding of basic database principles and optimization mechanisms.
-
 ### Search
 
 Elasticsearch engineers are focused on delivering a first class global search experience throughout GitLab products.  They are experienced Ruby/GoLang developers who focus on implementing core Elasticsearch functions while advising other development teams on best practices (e.g. indexing).
