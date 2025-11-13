@@ -30,7 +30,8 @@ There is no self-service provisioning flow available in CustomersDot (CDot), Git
 This manual process exists because the Subscription Management team has identified the integration of Duo Enterprise licenses into CustomersDot as blocked by the [larger initiative to unify purchase flows](https://gitlab.com/groups/gitlab-org/-/epics/12199).
 The estimated timeline for adding Duo Enterprise licenses to CustomersDot is after FY27-Q1.
 
-This document proposes a solution that integrates Duo Enterprise license provisioning into the GDK setup process, minimizing manual steps and enabling engineers to contribute immediately through development or code review.
+This document proposes a solution to integrate Duo Enterprise license provisioning into the GDK setup process.
+The solution will keep the manual steps for engineers to a minimum and leverage the technical capabilities of GitLab and CustomersDot to enable as much automation as possible.
 
 ## Motivation
 
@@ -74,7 +75,7 @@ This will enable developers to test AI features locally without manual license c
 
 GDK will then:
 
-- Validate the subscription ID against staging CustomersDot.
+- Validate the subscription ID against staging CustomersDot using the JWT of the team member.
 - Automatically attach a Duo Enterprise license to the subscription.
 - Provision the default or a specified number of seats.
 - Assign the previously purchased seats to the root user.
@@ -93,29 +94,28 @@ To successfully measure the impact of this proposal, track the time of the steps
 
 ### Further clarifications
 
-Some aspects of the proposal are still unclear and will need further clarification:
+Some questions with their answers or for future clarification:
 
-- How will authentication from GDK to CustomersDot work? Is the GitLab account of team members sufficient?
-  - As per the Fulfillment Provision team, only the GitLab account of team members won't suffice.
-  To authenticate team members, we could make use of OAuth by redirecting users to the browser where they can use their GitLab account. Similar to the flow of setting up `gclod`.
-- What will be the behavior if CustomersDot is unavailable?
-- What happens if the subscription already has a Duo Enterprise license attached?
+- Q: How will authentication from GDK to CustomersDot work? Is the GitLab account of team members sufficient?
+- A: As per the Fulfillment team, only the GitLab account of team members won't suffice.
+- A: To authenticate team members, we will make use of team members' staging JWT token.
+
+- Q: What will be the behavior if CustomersDot is unavailable?
+- A: Perhaps we can have a single license still stored in a password vault as a fallback.
+
+- Q: What happens if the subscription already has a Duo Enterprise license attached?
+- A: We can identify the specifics of licenses in the Rails console and act accordingly.
+
+- Q: How are we going to get team members staging JWT?
 
 ## Design and implementation details
 
 The following steps describe the flow when installing a fresh GDK instance:
 
-1. Use the GitLab account of the user to authenticate against the CustomersDot platform and create a new subscription while using default values for the number of seats.
-1. This can be done using the [REST API](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/api/openapi.yaml) or as [recommended](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/api), the GraphQL API:
-
-    ```shell
-      curl --location --request PUT 'https://customers.staging.gitlab.com/subscriptions' \
-      --header 'X-Customer-Email: updateme@email.com' \
-      --header 'X-Customer-Token: updateMeTokenHere' \
-      --header 'Content-Type: application/json' \
-      --header 'Accept: application/json'
-    ```
-
+1. To authenticate against CustomersDot, we will need to get users' GitLab staging JWTs.
+1. Use the JWT to check for the default payment method on CustomersDot. If there is no payment method present, users will be redirected in the browser to create it and buy the first license. This is required since creating a payment method is only possible through the UI.
+1. Use the CustomersDot GraphQL API to get the default payment method ID of the payment method previously created.
+1. Create a new subscription with a self-managed GitLab Ultimate license and add Duo Enterprise seats.
 1. Store the new subscription in an encrypted file like `.gitlab_license`, which is ignored in `.gitignore`.
 1. When seeding the database, use the new subscription and add it to the local GitLab instance.
 1. This makes sure that users automatically have a GitLab Enterprise license when setting up their GDK.
@@ -140,7 +140,7 @@ graph TD
 
 When setting up the local AI development environment:
 
-1. Use the subscription ID and the GitLab account of the user to add Duo Enterprise to the previously created subscription. This can happen inside the `lib/tasks/setup_ai_services.rake` task.
+1. Use the subscription ID and the staging GitLab JWT of the user to add Duo Enterprise to the previously created subscription. This can happen inside the `lib/tasks/setup_ai_services.rake` task.
 1. While adding the Duo Enterprise license, use default values for the number of seats.
 1. Once the Duo Enterprise license is set, activate the Duo Agent Platform and potentially other settings needed for local AI development.
 
@@ -159,12 +159,23 @@ graph TD
 
 To make sure that users already using GDK also get a GitLab Enterprise license:
 
-1. Add the creation of a subscription through the CustomersDot platform when updating GDK and as a separate task.
+1. Add the creation of a subscription through the CustomersDot platform when reconfiguring GDK.
 1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform and create a new one as described before.
 1. Because there is a database already existing, the license needs to be added retrospectively.
-1. If there is a license already in place, check if it is a cloud license `License.first.cloud?`.
+1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
 1. If the present license is not a cloud license, we need to create a new one and swap them.
-1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it or prompt the user with a warning to extract it.
+1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
+
+The structure of `.gitlab_license` will be a JSON containing the details about the subscription:
+```json
+{
+  "activation_code": "activation_code",
+  "experation_date": "2026-11-12",
+  "edition": "self_managed",
+  "gitlab_tier": "ultimate",
+  "duo_tier": ""
+}
+```
 
 Once users have their GitLab Enterprise license set up, they can follow the steps to configure local AI services and get a Duo Enterprise license automatically provided as described before.
 
@@ -189,12 +200,27 @@ With the password vault in place, there are several options to implement:
 
 Once the GitLab Enterprise license is available in GDK, follow the steps defined in the main proposal to rotate or directly activate local GitLab Enterprise licenses.
 
-Some aspects of this alternative proposal are still unclear and will need further clarification:
+**Disadvantages**:
 
-- Who will own the license?
-- How will the license be generated? Is the established path going to be used for that?
-  - To start with, we can use the established manual path to store the license in a vault.
-- How do we guarantee a smooth license rotation?
-- Are there concerns with sharing a single license between multiple users?
-  - As per the Fulfillment Provision team, sharing a single license should work. We only need to consider that changes to that license will impact all the instances using it.
-- Are the seats of cloud subscriptions used for Duo Enterprise licenses shared between instances?
+- Changes on a shared license, effect all instances using the same license.
+- Manual work of rotating the licenses if newer versions are established.
+- One-time effort to provide the most common combinations of licenses inside a vault.
+
+Some questions with their answers or for future clarification:
+
+- Q: Who will own the license?
+- A: We can start by owning the licenses within our team. In the long run, we will give the ownership to the respective AI teams.
+
+- Q: How will the license be generated?
+- A: To start with, we can use the established manual path and store the created licenses in a vault.
+
+- Q: How do we guarantee a smooth license rotation when they expire?
+- A: Licenses purchased over CustomersDot are already set to auto-renew. This means that as long as the payment method is present, no rotation of licenses is needed.
+- A: In the case of a new version of licenses, users can delete their local copy stored in `.gitlab_license` and rerun `gdk reconfigure`.
+
+- Q: Are there concerns with sharing a single license between multiple users?
+- A: As per the Fulfillment team, sharing a single license should work. We only need to consider that changes to a shared license will impact all the instances using it.
+
+- Q: Are the seats of cloud subscriptions used for Duo Enterprise licenses shared between instances?
+- A: As per the Fulfillment team, seats are not shared between instances.
+
