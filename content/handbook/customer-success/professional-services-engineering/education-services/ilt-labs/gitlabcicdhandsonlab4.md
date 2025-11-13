@@ -19,7 +19,6 @@ As Tanuki Enterprises scaled from one project to dozens, your team discovered th
 
 In this lab, you'll learn to create reusable CI/CD components that can be shared across projects and teams. You'll build a component catalog that allows Tanuki Enterprises to standardize their pipeline configurations, maintain them centrally, and version them just like application code.
 
-
 ## Task A. Creating a Component
 
 Let's create a component to use in our GitLab project.
