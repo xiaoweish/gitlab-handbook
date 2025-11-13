@@ -657,7 +657,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
   
 - It's up to the development team to define what is the correct actor for each feature, it could be a user, a project, a group, an organization, or the whole instance. This will enable us to develop a set of cascading controls where from the instance admin, down to the single user, a given feature preview could be enabled or not.
   
-- A "Feature Preview" is an admin page, where the instance administrator can see available features and their state (e.g. GA, beta, or experiment) and select what they want to enable and for which actors.
+- A "Feature Preview" is an admin page in the GitLab application, where the instance administrator can see available features and their state (e.g. GA, beta, or experiment) and select what they want to enable and for which actors.
 
 #### Dependencies
 
