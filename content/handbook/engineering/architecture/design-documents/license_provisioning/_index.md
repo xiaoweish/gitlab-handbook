@@ -170,6 +170,7 @@ To make sure that users already using GDK also get a GitLab Enterprise license:
 1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
 
 The structure of `.gitlab_license` will be a JSON containing the details about the subscription:
+
 ```json
 {
   "activation_code": "activation_code",
