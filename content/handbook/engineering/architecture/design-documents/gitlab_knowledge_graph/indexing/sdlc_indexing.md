@@ -120,8 +120,8 @@ We are going to transform the data from ClickHouse to a graph-like format by des
 
 The transformation from CDC data to the graph schema will be handled by one of the following approaches:
 
-- [ETL as SQL](./etl-as-sql.md), an approach that leverages ClickHouse materialized views and SQL queries to transform the data into the desired format.
-- [ETL as Rust](./etl-indexer.md), an approach that uses a Rust pipeline to transform the data into the desired format.
+- [ETL as SQL](./etl-as-sql), an approach that leverages ClickHouse materialized views and SQL queries to transform the data into the desired format.
+- [ETL as Rust](./etl-indexer), an approach that uses a Rust pipeline to transform the data into the desired format.
 
 #### Data Integrity and Recovery
 

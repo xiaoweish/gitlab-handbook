@@ -1,3 +1,8 @@
+---
+title: ETL Indexer Architecture
+description: High-level guide to the GitLab Knowledge Graph ETL pipeline in the `gkg-indexer`.
+---
+
 ### ETL Indexer
 
 This document outlines the approach of building the ETL pipeline for the Knowldege Graph in the `gkg-indexer`. Instead of relying on using SQL statements to transform the entites main ClickHouse database, we would write the ETL pipeline in Rust.

@@ -3,7 +3,7 @@ title: GitLab Knowledge Graph Indexing Architecture
 status: ongoing
 description: How the Knowledge Graph indexing service is designed to index SDLC metadata and code.
 creation-date: "2025-10-12"
-authors: ["@michaelangelo", "@michaelusa", "jgdoyon1", "bohdanpk", "@dgruzd", "@OmarQunsulGitlab"]
+authors: ["@michaelangelo", "@michaelusa", "@jgdoyon1", "@bohdanpk", "@dgruzd", "@OmarQunsulGitlab"]
 coaches: [ "@ahegyi", "@shekharpatnaik", "@andrewn" ]
 dris: [ "@michaelangelo", "@mnohr" ]
 owning-stage: "~devops::create"
@@ -69,14 +69,14 @@ flowchart TD
   JS -- Event Streams --> SDLC_IDX
   JS -- Push Events --> CODE_IDX
   CODE_IDX -- Git RPC --> Gitaly
-  
+
   SDLC_IDX -- Queries --> CH_RAW
   SDLC_IDX -- Writes --> CH_GRAPH
   CODE_IDX -- Writes --> CH_GRAPH
-  
+
   SDLC_IDX -.-> KV
   CODE_IDX -.-> KV
-  
+
   WEB -- Queries --> CH_GRAPH
   WEB -- Status --> KV
   WEB --> QE
@@ -87,7 +87,7 @@ flowchart TD
   classDef indexer fill:#eef2ff,stroke:#4338ca,color:#111
   classDef storage fill:#ecfeff,stroke:#06b6d4,color:#0e7490
   classDef query fill:#f0fdf4,stroke:#16a34a,color:#065f46
-  
+
   class PG,Gitaly source
   class SYP,JS,KV,CH_RAW platform
   class SDLC_IDX,CODE_IDX indexer

@@ -1,3 +1,8 @@
+---
+title: ETL as SQL
+description: High-level guide to the GitLab Knowledge Graph ETL pipeline using SQL statements.
+---
+
 ### ETL as SQL
 
 This document outlines the approach of building the ETL pipeline for the Knowldege Graph using SQL statements. Instead of relying on the Rust `gkg-indexer` codebase, we will use SQL statements to transform the data into the desired format for Knowledge Graph database.
