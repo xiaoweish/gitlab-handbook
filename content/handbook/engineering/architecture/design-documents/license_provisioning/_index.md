@@ -99,12 +99,15 @@ Some questions with their answers or for future clarification:
 - Q: How will authentication from GDK to CustomersDot work? Is the GitLab account of team members sufficient?
 - A: As per the Fulfillment team, only the GitLab account of team members won't suffice.
 - A: To authenticate team members, we will make use of team members' staging JWT token.
+</br>
 
 - Q: What will be the behavior if CustomersDot is unavailable?
 - A: Perhaps we can have a single license still stored in a password vault as a fallback.
+</br>
 
 - Q: What happens if the subscription already has a Duo Enterprise license attached?
 - A: We can identify the specifics of licenses in the Rails console and act accordingly.
+</br>
 
 - Q: How are we going to get team members staging JWT?
 
@@ -210,17 +213,20 @@ Some questions with their answers or for future clarification:
 
 - Q: Who will own the license?
 - A: We can start by owning the licenses within our team. In the long run, we will give the ownership to the respective AI teams.
+</br>
 
 - Q: How will the license be generated?
 - A: To start with, we can use the established manual path and store the created licenses in a vault.
+</br>
 
 - Q: How do we guarantee a smooth license rotation when they expire?
 - A: Licenses purchased over CustomersDot are already set to auto-renew. This means that as long as the payment method is present, no rotation of licenses is needed.
 - A: In the case of a new version of licenses, users can delete their local copy stored in `.gitlab_license` and rerun `gdk reconfigure`.
+</br>
 
 - Q: Are there concerns with sharing a single license between multiple users?
 - A: As per the Fulfillment team, sharing a single license should work. We only need to consider that changes to a shared license will impact all the instances using it.
+</br>
 
 - Q: Are the seats of cloud subscriptions used for Duo Enterprise licenses shared between instances?
 - A: As per the Fulfillment team, seats are not shared between instances.
-
