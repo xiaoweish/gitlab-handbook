@@ -236,7 +236,7 @@ We've got you covered from departure to return. Our 24/7 medical, safety, and se
 
 **How to Access:**
 
-- Download the [ISOS emergency app](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy) using your GitLab email
+- Download the [ISOS emergency app](https://apps.apple.com/us/app/international-sos-assistance/id465662561) using your GitLab email
 - Note that this is not a GitLab application and is managed by ISOS. You can read more about the app [here](https://www.internationalsos.com/subscriber/assistance-app).
 - Press "Need Assistance" for immediate support
 - Alternative: Use [membership card](https://www.internationalsos.com/Private/NET_StandardMembershipCards/comprehensive.aspx?CustomerNumber=401GDA935395IT&CompanyID=GitLab%2c+Inc.&ProgramName=Assignee+%26+International+Traveler+Assistance&PhoneNum1=Philadelphia+++%2b1+215+942+8226&PhoneNum2=Sydney+++%2b61+2+9372+2468&PhoneNum3=London+++%2b44+%280%2920+8762+8008&PhoneNum4=Singapore+++%2b65+6338+7800&Language=en-US) with emergency contact details
