@@ -221,12 +221,7 @@ description: "GitLab's Handbook is a public guide that documents nearly every as
     #td-lead li a:hover {
         text-decoration: none;
     }
-    #td-lead .row-cards {
-        background: #fff;
-        
-    }
     #td-lead .lead--card {
-        background-color: rgb(251, 250, 253);
         border-bottom-color: rgb(236, 236, 239);
         border-bottom-left-radius: 8px;
         border-bottom-right-radius: 8px;
@@ -246,6 +241,9 @@ description: "GitLab's Handbook is a public guide that documents nearly every as
         box-sizing: border-box;
         height: 100%;
         padding: 32px;
+    }
+    [data-bs-theme="dark"] #td-lead .lead--card {
+      border-color: var(--bs-tertiary-color)
     }
     /* smaller screen adjustments */
     @media (max-width: 768px) {
