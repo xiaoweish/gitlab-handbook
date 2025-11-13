@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4\*             |
 |------------|----------------------|------------------------|------------------------|------------------------|------------------------|
-| 2025-11-12 | Justin Mandell       | Libor Vanc             | Jason Hung             | Austin Regnery         |                        |
 | 2025-11-26 | Gina Doyle           | Alyssa Trinh           | Sascha Eggenberger     | Andrew Cummins         |                        |
 | 2025-12-10 | Jacki Bauer          | Michael Fangman        | Andrew Bacon           | Katie Macoy            |                        |
 | 2025-12-24 | APAC                 | Michael Le             | Alex Fracazo           | Bonnie Tsang           |                        |
