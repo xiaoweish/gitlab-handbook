@@ -10,9 +10,13 @@ Please feel free to contribute to this page by opening a merge request.
 
 ## About me
 
-Grown up in Linz, Austria, I wanted to understand how a computer works in school. A 486 PC turbo-boost button that was not enabled by default inspired me to study Hardware/Software Systems Engineering, leading to circuit design, hardware and software programming languages, and more adventures with NFC and multimedia streaming in 2005. A student's dorm network project in Vienna, Austria, allowed me to dive into spanning trees (and loops!) and routing, which I expanded on with DNS and monitoring at the University of Vienna, Computer Center. Maintaining an open-source monitoring project for 11 years required me to understand how the software is used in production. CVEs raised awareness about security scanning. I therefore engaged with global events and community meetups to learn and understand the roles in modern DevSecOps and cloud-native workflows. My passion for open-source communities also inspired me to move to Nuremberg, Germany, in 2012, where I live today in the countryside. In March 2020, I started my all-remote adventure at GitLab.
+Growing up in **Linz, Austria**, I wanted to understand how a computer works. A 486 PC turbo-boost button that wasn't enabled by default inspired me to study **Hardware/Software Systems Engineering**, leading to circuit design, hardware and software programming languages, and adventures with NFC and multimedia streaming in **2005**.
+
+A student's dorm network project in **Vienna, Austria**, allowed me to dive into spanning trees (and loops!) and routing, which I expanded on with DNS and monitoring at the **University of Vienna, Computer Center**. **Maintaining an open-source monitoring project for 11 years** taught me how software is used in production, how CVEs impact security, and the importance of engaging with global events and community meetups. This journey helped me understand the evolving roles in modern DevSecOps and cloud-native workflows.
 
 Outside of work, you'll find me building LEGO models, combining embedded hardware with home automation, exploring nature, and travelling. You can learn more on my personal website: https://dnsmichi.at/about/
+
+My passion for open-source communities inspired me to move to **Nuremberg, Germany, in 2012**, where I live today in the countryside. In **March 2020**, I started my all-remote adventure at **GitLab**. Today, I'm a **Principal Developer Advocate** focusing on AI, DevSecOps, and helping customers adopt GitLab Duo Agent Platform. Read on to learn how we can work together.
 
 ### Biography and headshots
 
