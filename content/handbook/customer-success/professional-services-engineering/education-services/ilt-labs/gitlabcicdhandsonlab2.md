@@ -66,7 +66,7 @@ Let’s introduce a new job that adds a release based on the current project cod
     release job:
       stage: release
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
     ```
 
 1. The release job requires a special CLI tool. Add the image that contains the required tool to your release job as per the code below:
@@ -76,7 +76,7 @@ Let’s introduce a new job that adds a release based on the current project cod
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
     ```
 
 1. To create a release, you need to provide a `tag_name` and a `description` for the release. To produce a unique version number, we will use the `CI_PIPELINE_IID` built in variable. This variable contains a project level ID of the current pipeline. Add the release keyword below the `script` of your `release job` job:
@@ -84,7 +84,7 @@ Let’s introduce a new job that adds a release based on the current project cod
     ```yml
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'
@@ -97,7 +97,7 @@ Let’s introduce a new job that adds a release based on the current project cod
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'
@@ -181,7 +181,7 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'

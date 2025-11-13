@@ -29,7 +29,7 @@ Let's create a component to use in our GitLab project.
 
 1. Click the **Create blank project** tile.
 
-1. Name your project `Example Component`.
+1. Name your project `Tanuki App Component`.
 
 1. Leave all other values as their default, and click the **Create project** button and wait for GitLab to redirect you to the new project's main page.
 
@@ -54,7 +54,7 @@ Let's create a component to use in our GitLab project.
             default: test
       ---
       component-job:
-        script: echo job 1
+        script: echo "The Tanuki Component is live"
         stage: $[[ inputs.stage ]]
       ```
 
@@ -100,7 +100,7 @@ Let's create a component to use in our GitLab project.
           - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
       ```
 
-      This code looks similar to our release job we made in a similar lab, but there is one key difference - component releases require a release format in semantic versioning (MAJOR.MINOR.PATCH). We use the PATCH version to differentiate between each commit.
+      This code looks similar to our release job we made in a similar lab, but there is one key difference - component releases require a release format in semantic versioning (Major.Minor.Patch). We use the Patch version to differentiate between each commit.
 
 1. Click **Commit changes**, and then click **Commit changes** in the pop-up screen.
 
@@ -110,7 +110,7 @@ Let's create a component to use in our GitLab project.
 
 ## Task C. Adding the Created Component to our Project
 
-1. Navigate to your CI/CD Catalogue by clicking on the search bar, and then clicking the **Explore** option.
+1. Navigate to your CI/CD Catalog by clicking on the search bar, and then clicking the **Explore** option.
 
 1. Click on the **CI/CD Catalog** option on the left.
 

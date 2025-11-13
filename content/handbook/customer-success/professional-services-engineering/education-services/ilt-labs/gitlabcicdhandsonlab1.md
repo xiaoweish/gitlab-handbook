@@ -27,7 +27,7 @@ In this lab, you'll implement a foundational CI/CD pipeline using GitLab to auto
 
 1. Select **Create blank project**.
 
-1. In the project name, type `CICD Demo`.
+1. In the project name, type `Tanuki App`.
 
 1. Leave all other options as default and select **Create project**.
 
@@ -49,7 +49,7 @@ In this lab, you'll implement a foundational CI/CD pipeline using GitLab to auto
     ) 
 
     func main() {
-      fmt.Println("We are up and running!")
+      fmt.Println("Tanuki Enterprises is up and running!")
     }
     ```
 
