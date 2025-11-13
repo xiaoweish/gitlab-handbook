@@ -83,11 +83,13 @@ Quarantine is a **temporary measure** for:
 - Stale/broken tests (Feature works for users)
 - Known acceptable issue causing `:smoke` test failures or excessive noise
 
-1. **Use [Fast Quarantine](quarantine-process.md#fast-quarantine)** for an urgent quarantine
-2. **Follow up with a [long-term quarantine](quarantine-process.md#long-term-quarantine)**
+1. **Use [Fast Quarantine](test-governance/quarantine-process.md#fast-quarantine)** for an urgent quarantine
+2. **Follow up with a [long-term quarantine](test-governance/quarantine-process.md#long-term-quarantine)**
 3. Tag this issue with `~quarantine` and `~automation:prevent-auto-close`
 
-[Quarantining-tests full guide](quarantine-process.md)
+[Quarantine Process - Quick Reference](quarantine-process.md)
+
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/quarantine-detailed-process.md)
 
 ### Need further assistance?
 

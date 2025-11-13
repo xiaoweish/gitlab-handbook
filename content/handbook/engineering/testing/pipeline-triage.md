@@ -135,12 +135,12 @@ The general triage steps are:
 After triaging failed tests, possible follow up actions are:
 
 - [Fixing tests](#fixing-the-test)
-- [Quarantining tests](quarantine-process.md)
-- [Dequarantining tests](quarantine-process.md#dequarantine-a-test)
+- [Quarantining tests](test-governance/quarantine-process.md)
+- [Dequarantining tests](test-governance/quarantine-process.md#dequarantine-a-test)
 
 ### Report the failure
 
-For scheduled pipelines, test failures will be crated and updated in the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues) project.
+For scheduled pipelines, test failures will be created and updated in the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues) project.
 
 Your priority is to make sure we have an issue for each failure, and to communicate the status of its investigation and resolution. When there are multiple failures to report, consider their impact when deciding which to report first. See the [pipeline triage responsibilities](/handbook/engineering/testing/oncall-rotation/#responsibility) for further guidance.
 
@@ -148,7 +148,8 @@ If there are multiple failures we recommend that you identify whether each one i
 
 The reason for reporting all new failures first is to allow faster discovery by engineers who might find the test failing in their own merge request test pipeline. If there is no open issue about that failure, the engineer will have to spend time trying to figure out if their changes caused it.
 
-Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues). This can be performed by the [DRI](https://gitlab.com/gitlab-org/ruby/gems/dri) gem by labelling with your profile emoji.
+Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues).
+This can be performed by the [DRI gem](https://gitlab.com/gitlab-org/ruby/gems/dri) (a tool that automates linking issues to pipeline triage reports) by labelling with your profile emoji.
 
 However, be aware that issues can be opened by anyone and are not created automatically.
 
@@ -270,7 +271,7 @@ The failure was caused by a bug in the application code.
 - If the problem adheres to the definition of a [transient bug](/handbook/product-development/how-we-work/issue-triage/#transient-bugs), apply the ~"bug::transient" label as well.
 - If there is an issue open already for the bug, use this issue instead and apply the above steps.
 - Communicate the issue in the corresponding Slack channels.
-- [Quarantine](#quarantining-tests) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
+- [Quarantine](test-governance/quarantine-detailed-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
 - When the reason for quarantining a test is because of a low severity bug in the code which will not be fixed in the upcoming couple of releases, add the `~"quarantine"` , quarantine with type and `~"failure::bug"` labels to the test failure issue(s).
 - When the bug is fixed, the related quarantined tests should be unquarantined and verified as well. The bug issue and all related test failure issues should be closed out together.
 
@@ -304,7 +305,10 @@ that have caused us flakiness include:
 For more details, see the list with example issues in our
 [unhealthy tests](https://docs.gitlab.com/ee/development/testing_guide/unhealthy_tests.html) documentation.
 
-See [Quarantine Process](quarantine-process.md)
+See [Quarantine Process - Quick Reference](quarantine-process.md)
+
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/quarantine-detailed-process.md)
+
 
 #### Failure due to test environment
 
@@ -367,11 +371,13 @@ If the test was in quarantine, [remove it from quarantine](#dequarantining-tests
 
 ### Quarantining Tests
 
-Please see the [Quarantine Process](quarantine-process.md)
+See [Quarantine Process - Quick Reference](quarantine-process.md)
+
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/quarantine-detailed-process.md)
 
 ### Dequarantining Tests
 
-Please see the Dequarantine section in [Quarantine Process](quarantine-process.md#dequarantine-a-test)
+Please see the Dequarantine section in [Quarantine Process](test-governance/quarantine-detailed-process.md#dequarantine-a-test)
 
 ## Training videos
 
