@@ -89,7 +89,7 @@ Currently as an Individual Contributor, your day to day tasks probably do not in
 **Strengthen your Diversity Value**
 
 * Join Diversity Inclusion & Belonging or TMRG Slack Channel(s)
-* Join a [TMRG](/handbook/company/culture/inclusion/erg-guide/)
+* Join a [TMRG](/handbook/company/culture/inclusion/tmrg-tmag/)
 * Attend TMRG Hosted Events
 * Participate in TMRG or DIB related events / initiatives
 
