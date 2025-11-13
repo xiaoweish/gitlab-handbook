@@ -32,12 +32,10 @@ Additional benefits are available based on your employment location. Select your
 
 ### Health & Wellness
 
-#### Modern Health - Mental Health Support
+<details markdown="1">
+<summary>Modern Health - Mental Health Support</summary>
 
 Mental health support that's there when you need it most. Our comprehensive program offers therapy sessions with licensed professionals, career and personal coaching, and wellness resources designed to support your wellbeing through all of life's ups and downs.
-
-<details markdown="1">
-<summary>Modern Health Details</summary>
 
 **Coverage:** Available to all team members and their dependents worldwide
 
@@ -54,12 +52,12 @@ Mental health support that's there when you need it most. Our comprehensive prog
 
 </details>
 
-#### HealthKick Well-being Platform
-
-Wellness support that fits your lifestyle and budget. Our [global wellness platform](https://drive.google.com/file/d/1AitsrkUDA66UV5xZsv5ooqxmr7BpxlLh/view) connects you with discounts and resources across fitness, nutrition, and wellness services, making it easier to prioritize your health no matter where life takes you.
 
 <details markdown="1">
+
 <summary>Healthkick Well-Being Platform Details</summary>
+
+Wellness support that fits your lifestyle and budget. Our [global wellness platform](https://drive.google.com/file/d/1AitsrkUDA66UV5xZsv5ooqxmr7BpxlLh/view) connects you with discounts and resources across fitness, nutrition, and wellness services, making it easier to prioritize your health no matter where life takes you.
 
 **Coverage:** Available to all team members worldwide
 
@@ -78,12 +76,10 @@ Wellness support that fits your lifestyle and budget. Our [global wellness platf
 
 ### Family Benefits
 
-#### Vivvi Caregiving Benefits
+<details markdown="1">
+<summary>Vivvi Caregiving Benefit</summary>
 
 Reliable backup care and tutoring services designed to support your family when you need it most. Whether it's unexpected childcare needs, educational support for your kids, or elder care assistance, these benefits help reduce stress and keep your family covered.
-
-<details markdown="1">
-<summary>Vivvi Caregiving Benefit Key Details</summary>
 
 **Benefit Options:**
 
@@ -100,12 +96,11 @@ More information on the program can be found on the [Vivvi FAQ](https://drive.go
 
 </details>
 
-#### Parental Leave
-
-Comprehensive parental leave to support you during one of life's most important transitions. Whether you're welcoming a child through birth or adoption, you'll have 16 weeks of paid leave to bond with your new family member, adjust to your new role as a parent, and focus on what matters most during this time.
 
 <details markdown="1">
-<summary>Parental Leave Key Details</summary>
+<summary>Parental Leave</summary>
+
+Comprehensive parental leave to support you during one of life's most important transitions. Whether you're welcoming a child through birth or adoption, you'll have 16 weeks of paid leave to bond with your new family member, adjust to your new role as a parent, and focus on what matters most during this time.
 
 **Key Features:**
 
@@ -126,12 +121,10 @@ For additional details on parental leave planning, commission policies during le
 
 </details>
 
-#### Return to Work Coaching Program: Your 4th Trimester
+<details markdown="1">
+<summary>Return to Work Coaching Program: Your 4th Trimester</summary>
 
 Returning to work after welcoming a new child is a major life transition, and you don't have to navigate it alone. [Your 4th Trimester](https://drive.google.com/file/d/1NOkpt1oBruKunt3IdR6bQuvR0P2ht6Tg/view) is a thoughtful 90-day coaching program designed to support you as you balance your new role as a parent with your professional responsibilities, helping you feel confident and prepared for this important chapter.
-
-<details markdown="1">
-<summary>4th Trimester program details</summary>
 
 **Program Details:**
 
@@ -144,31 +137,38 @@ Returning to work after welcoming a new child is a major life transition, and yo
 
 </details>
 
-#### Fertility & Family Planning
+<details markdown="1">
+<summary>Fertility & Family Planning</summary>
 
 Team Members can refer to their [entity-specific](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) medical plans to understand the fertility and family planning benefits available to them, as applicable. Please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) should you have any questions.
 
 GitLab plans to continue to iterate on fertility benefits as we evaluate and enhance our overall benefit plans. In a future state, GitLab aims to expand fertility and family planning services (including adoption support) in order to help our team members grow their families.
 
+</details>
+
 ### Financial Security & Professional Growth
 
-#### Equity Compensation
+<details markdown="1">
+<summary>Equity Compensation</summary>
 
 [Equity Compensation](/handbook/total-rewards/stock-options/) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
 
-#### Incentives: Discretionary Performance & Referral Bonuses
+</details>
+
+<details markdown="1">
+<summary>Incentives: Discretionary Performance & Referral Bonuses</summary>
 
 Performance and referral incentive programs that recognize your contributions and help us build our team together.
 
 - [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses)
 - [Referral Bonuses](/handbook/total-rewards/incentives/#referral-bonuses)
 
-#### Life Insurance Coverage
-
-We want you to have peace of mind knowing your loved ones are protected. Where local life insurance benefits aren't available, GitLab provides $20,000 in life insurance coverage that you can direct to any beneficiary you choose.
+</details>
 
 <details markdown="1">
-<summary>Life Insurance Key Details</summary>
+<summary>Life Insurance Key</summary>
+
+We want you to have peace of mind knowing your loved ones are protected. Where local life insurance benefits aren't available, GitLab provides $20,000 in life insurance coverage that you can direct to any beneficiary you choose.
 
 **Key Details:**
 
@@ -183,14 +183,12 @@ We want you to have peace of mind knowing your loved ones are protected. Where l
 
 </details>
 
-#### Growth and Development Fund
+<details markdown="1">
+<summary>Growth and Development Fund</summary>
 
 Your professional growth matters to us and strengthens our entire team. That's why we provide up to $10,000 each year specifically for your career development.
 
 Whether you want to upskill with new certifications, attend industry conferences, or explore courses to enhance your expertise, this fund is designed to help you shape your career at GitLab while contributing to [High Performing Teams](https://internal.gitlab.com/handbook/company/high-performing-teams/) across the company.
-
-<details markdown="1">
-<summary>Growth and Development Fund details</summary>
 
 **Eligibility:** All team members, subject to tenure, performance, and available budget
 
@@ -211,11 +209,15 @@ Resources and guidance to support your financial wellbeing and help you work tow
 
 ### Time Off & Flexibility
 
-#### Flexible Paid Time Off
+<details markdown="1">
+<summary>Flexible Paid Time Off</summary>
 
 Flexible time off designed to support your overall well-being, with the option to take up to 25 consecutive calendar days for vacation. We understand that everyone needs different amounts of time to truly disconnect and recharge - whether for travel, family moments, personal growth, or simply rest. Review the [full policy details here.](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto)
 
-#### All-Remote Work Environment
+</details>
+
+<details markdown="1">
+<summary>All-Remote Work Environment</summary>
 
 GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
 
@@ -223,14 +225,14 @@ GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-fo
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
+</details>
+
 ### Travel, Community & Support
 
-#### Business Travel Emergency Assistance & Accident Policy
+<details markdown="1">
+<summary>Business Travel Emergency Assistance Policy</summary>
 
 We've got you covered from departure to return. Our 24/7 medical, safety, and security assistance through International SOS keeps you safe during business travel, while our comprehensive travel insurance provides emergency medical coverage, baggage protection, and accident coverage for domestic and international trips. Focus on your work while we handle your safety and security.
-
-<details markdown="1">
-<summary>Business Travel Emergency Assistance Details</summary>
 
 **Coverage:** Automatic year-round coverage for all team members
 
@@ -262,12 +264,10 @@ Team Members can review the [full policy here.](https://drive.google.com/file/d/
 
 </details>
 
-#### Meal Train
+<details markdown="1">
+<summary>Meal Train Details</summary>
 
 Life's unexpected moments are easier to navigate when you know your community has your back. Our Meal Train program allows team members to support colleagues going through difficult times or major life transitions by organizing meal deliveries - a simple but meaningful way to show care and provide practical help when someone needs it most.
-
-<details markdown="1">
-<summary>Meal Train Details and Instructions</summary>
 
 **Examples of when someone may request a meal train (this list isn't exhaustive):**
 
@@ -281,12 +281,10 @@ See the [GitLab Meal Train Guide](https://docs.google.com/document/d/1JP0xnjKIxc
 
 </details>
 
-#### GitLab Cares - Disaster Relief Program
+<details markdown="1">
+<summary>Disaster Relief Program </summary>
 
 When natural disasters or unexpected emergencies create financial hardship, GitLab's Team Member Relief Program is here to help. Managed through our partnership with E4E Relief, this program provides short-term financial assistance to team members and their families during times of extreme need.
-
-<details markdown="1">
-<summary>Disaster Relief Program Details</summary>
 
 **How It Works:** Whether you're affected by fires, earthquakes, floods, or other emergencies, visit the GitLab Cares Portal to check your eligibility and apply for assistance. The process is designed to be straightforward when you're already dealing with difficult circumstances.
 
