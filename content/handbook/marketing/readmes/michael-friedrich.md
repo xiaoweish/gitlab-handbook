@@ -45,25 +45,6 @@ I follow [GitLab's values](/handbook/values/) and specifically embrace these:
 
 I bring my authentic-self to work every day -- can you spot all easter eggs in [my remote workspace](https://dnsmichi.at/all-remote-workspace/)?
 
-## Strengths and weaknesses
-
-### Strengths
-
-- **I'm a fast learner.** I'm always eager to expand my knowledge and skills, whether it's learning a new programming language, framework, or technology. I enjoy tackling challenges and finding creative solutions.
-- **I'm adaptable.** I'm comfortable working in various environments and can quickly adjust to changing priorities or requirements. I'm able to pivot and find new ways to contribute when needed.
-- **I document everything.** You'll find me creating [handbook merge requests](https://gitlab.com/groups/gitlab-com/content-sites/-/merge_requests?scope=all&state=all&author_username=dnsmichi) and updating GitLab issues and epics to track work transparently.
-- **I love connecting people.** I actively engage in cross-functional discussions across [key Slack channels](/handbook/communication/chat/#key-slack-channels), epics, working groups, and field syncs. I'm happy to make introductions within my network.
-- **I'm a team player and prioritize helping others achieve their results.** I take the time to unblock processes and results (content reviews, feature and setup debugging, Duo adoption, etc.) or contribute ideas to iterate faster.
-- **I have a broad knowledge base** across technical topics, open-source collaboration, content creation, and event strategy. [My career](https://dnsmichi.at/about/) has touched on many areas, and I'm here to share my knowledge and help you advance your goals and career.
-
-### Weaknesses
-
-- **I'm passionate about my work, and sometimes push my opinion.** When I think my solution has the most impact, I push for it even when I'm not the DRI. I can also be [direct](/handbook/values/#directness), which can come across as overbearing. I'm working on balancing my passion with consideration for others' perspectives.
-- **I say yes too often.** I sometimes overload myself with tasks and need to reprioritize. The [Eisenhower Matrix](https://slab.com/blog/eisenhower-matrix/) on my desk helps me manage this. Please track requests in an issue with a due date and assign them to me, or create [Developer Advocacy requests](/handbook/marketing/developer-relations/developer-advocacy/#want-to-work-with-the-team).
-- **My native language is German, not English, sometimes leading to misunderstandings.** I'm learning through coffee chats and using Grammarly to improve. When I share efficiency tips, I'm looking to help others benefit from what I've discovered, not implying you're inefficient.
-- **I'm not good at email communication.** If I need to follow up on an external email, please remind me or create a tracking issue.
-- **I occasionally fall into old habits and aim for perfection.** [Minimal valuable changes](/handbook/product/product-principles/#the-minimal-valuable-change-mvc), [boring solutions](/handbook/values/#boring-solutions), and [iteration](/handbook/values/#iteration) are challenging for me. If you see me writing a long tutorial or capture-everything issue, remind me to break it down.
-
 ## Working with me
 
 - I prefer asynchronous written communication over synchronous calls.
@@ -97,6 +78,25 @@ I enjoy connecting with team members on [LinkedIn](https://www.linkedin.com/in/d
 My private contact details are available internally to team members. Please do not share them with anyone, as I don't want to receive spam calls or phishing attempts. If a web form asks for a phone number, use the [company phone number](/handbook/communication/#company-phone-number) instead. You can connect with me through WhatsApp, Telegram, or Signal, which is more reliable for location sharing, dinner coordination, and private pictures.
 
 I do not have Slack installed on my mobile unless I am traveling for events. If an incident becomes urgent, text me on my private mobile.
+
+## Strengths and weaknesses
+
+### Strengths
+
+- **I'm a fast learner.** I'm always eager to expand my knowledge and skills, whether it's learning a new programming language, framework, or technology. I enjoy tackling challenges and finding creative solutions.
+- **I'm adaptable.** I'm comfortable working in various environments and can quickly adjust to changing priorities or requirements. I'm able to pivot and find new ways to contribute when needed.
+- **I document everything.** You'll find me creating [handbook merge requests](https://gitlab.com/groups/gitlab-com/content-sites/-/merge_requests?scope=all&state=all&author_username=dnsmichi) and updating GitLab issues and epics to track work transparently.
+- **I love connecting people.** I actively engage in cross-functional discussions across [key Slack channels](/handbook/communication/chat/#key-slack-channels), epics, working groups, and field syncs. I'm happy to make introductions within my network.
+- **I'm a team player and prioritize helping others achieve their results.** I take the time to unblock processes and results (content reviews, feature and setup debugging, Duo adoption, etc.) or contribute ideas to iterate faster.
+- **I have a broad knowledge base** across technical topics, open-source collaboration, content creation, and event strategy. [My career](https://dnsmichi.at/about/) has touched on many areas, and I'm here to share my knowledge and help you advance your goals and career.
+
+### Weaknesses
+
+- **I'm passionate about my work, and sometimes push my opinion.** When I think my solution has the most impact, I push for it even when I'm not the DRI. I can also be [direct](/handbook/values/#directness), which can come across as overbearing. I'm working on balancing my passion with consideration for others' perspectives.
+- **I say yes too often.** I sometimes overload myself with tasks and need to reprioritize. The [Eisenhower Matrix](https://slab.com/blog/eisenhower-matrix/) on my desk helps me manage this. Please track requests in an issue with a due date and assign them to me, or create [Developer Advocacy requests](/handbook/marketing/developer-relations/developer-advocacy/#want-to-work-with-the-team).
+- **My native language is German, not English, sometimes leading to misunderstandings.** I'm learning through coffee chats and using Grammarly to improve. When I share efficiency tips, I'm looking to help others benefit from what I've discovered, not implying you're inefficient.
+- **I'm not good at email communication.** If I need to follow up on an external email, please remind me or create a tracking issue.
+- **I occasionally fall into old habits and aim for perfection.** [Minimal valuable changes](/handbook/product/product-principles/#the-minimal-valuable-change-mvc), [boring solutions](/handbook/values/#boring-solutions), and [iteration](/handbook/values/#iteration) are challenging for me. If you see me writing a long tutorial or capture-everything issue, remind me to break it down.
 
 ### Experience and engagements
 
