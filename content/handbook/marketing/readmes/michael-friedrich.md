@@ -8,6 +8,8 @@ This page is intended to help everyone to understand how I work, how to find me,
 
 Please feel free to contribute to this page by opening a merge request.
 
+> **Transparency note:** This README was collaboratively edited with [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) to improve readability and structure while maintaining my authentic voice.
+
 ## About me
 
 Growing up in **Linz, Austria**, I wanted to understand how a computer works. A 486 PC turbo-boost button that wasn't enabled by default inspired me to study **Hardware/Software Systems Engineering**, leading to circuit design, hardware and software programming languages, and adventures with NFC and multimedia streaming in **2005**.
@@ -42,7 +44,6 @@ I follow [GitLab's values](/handbook/values/) and specifically embrace these:
 - **I work across functions.** My role requires cross-functional knowledge. Learning and discussing outside my comfort zone and expertise keeps me challenged, and requires a safe environment where [short toes are the default](/handbook/values/#short-toes).
 - **I build trust through consistent action.** I work hard to earn your trust by being reliable, transparent, and following through on commitments.
 
-
 I bring my authentic-self to work every day -- can you spot all easter eggs in [my remote workspace](https://dnsmichi.at/all-remote-workspace/)?
 
 ## Working with me
@@ -61,10 +62,9 @@ I bring my authentic-self to work every day -- can you spot all easter eggs in [
   - No worries about short-notice reschedules. I always have a task or project to work on, or appreciate the short break.
   - My default Zoom URL has a waiting room set up for external guests. If I don't show up in Zoom on time and let you in, ping me on Slack.
 - **[No agenda, no attenda](/handbook/communication/#external-communication).** If a calendar invite doesn't include an agenda or attached Google document, I won't attend. This helps ensure meetings are productive and respectful of everyone's time.
-
 - If you think a repeating coffee chat or a topic-specific 1:1 would be beneficial for efficient collaboration, propose a new calendar event and include an agenda document.
 - My work hours cover mostly AMER and EMEA time zones.
-  - Meetings can be scheduled in my afternoon (5 AM to 10 AM PT, 2 PM CET to 7 PM CET). My mornings are reserved for focused work or personal time (shopping, extended lunch with friends).
+  - Meetings can be scheduled in my afternoon (4:30 AM to 09:30 AM PT, 1:30 PM CET to 6:30 PM CET). My mornings are reserved for focused work or errands/lunch with friends.
   - Ask when scheduling during my focus time blocks (customer calls, EMEA syncs, etc.).
 - Team members can always schedule a coffee chat with me. I'd love to learn about you, your background, life stories, experiences, and interests.
   - Wider community members can ask for my Calendly link.
@@ -75,9 +75,7 @@ I go by `dnsmichi` everywhere: [Slack](https://gitlab.enterprise.slack.com/team/
 
 I enjoy connecting with team members on [LinkedIn](https://www.linkedin.com/in/dnsmichi/), and amplifying your voice into my network (hiring, product/engineering insights, marketing, etc.). Tips for social media messaging are documented in the [Developer Advocacy on Social Media handbook](/handbook/marketing/developer-relations/developer-advocacy/social-media/). I'm active on social media, but I have push notifications disabled on my mobile devices. I'm not good at responding to many private messages or connection requests, so using a different channel is more efficient. I uninstall social media apps during vacations to relax and maintain my mental health.
 
-My private contact details are available internally to team members. Please do not share them with anyone, as I don't want to receive spam calls or phishing attempts. If a web form asks for a phone number, use the [company phone number](/handbook/communication/#company-phone-number) instead. You can connect with me through WhatsApp, Telegram, or Signal, which is more reliable for location sharing, dinner coordination, and private pictures.
-
-I do not have Slack installed on my mobile unless I am traveling for events. If an incident becomes urgent, text me on my private mobile.
+My private contact details are available internally to team members. Please do not share them externally. If a web form asks for a phone number, use the [company phone number](/handbook/communication/#company-phone-number) instead. You can reach me via WhatsApp, Telegram, or Signal for location sharing, dinner coordination, and private pictures. If an incident becomes urgent and I do not respond in Slack, text me on my private mobile.
 
 ## Strengths and weaknesses
 
@@ -120,11 +118,13 @@ My knowledge about GitLab features continuously sources from helping users on th
 
 I'm a leader within GitLab, and happy to share my knowledge, expertise, and connections with everyone. I'm an ally in the [Global Voices TMRG](/handbook/company/culture/inclusion/tmrg-global-voices/), and support underrepresented groups, for example in the [Women TMRG Mentorship program](/handbook/company/culture/inclusion/tmrg-gitlab-women/mentorship-program/).
 
-## Talks, Blogs, and Content
+## Content & Resources
 
 You can find my [maintained talks in Developer Advocacy content library](/handbook/marketing/developer-relations/developer-advocacy/content/#maintained-talks).
 
 ### All-remote experience
+
+Read about my all-remote journey at GitLab:
 
 1. [Work setup](https://gitlab.com/dnsmichi/dotfiles)
 1. [GitLab profile](https://gitlab.com/dnsmichi)
