@@ -85,7 +85,7 @@ Team members can explore available adjustments, assistive tools, and country-spe
 
 ## Further Resources
 
-- [All TMRGs at GitLab](/handbook/company/culture/inclusion/erg-guide/)  
+- [All TMRGs at GitLab](/handbook/company/culture/inclusion/tmrg-tmag/)  
 - [Diversity, Inclusion & Belonging Overview](/handbook/company/culture/inclusion/)
 
 ---

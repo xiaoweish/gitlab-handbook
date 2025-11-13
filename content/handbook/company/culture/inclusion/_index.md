@@ -180,7 +180,7 @@ In our [GitLab Values](/handbook/values/#inclusive-language--pronouns) we list: 
 
 ### TMRGs - Team Member Resource Groups
 
-We have created several TMRGs and welcome interest in creating new ones. Would you like to sign up for an Team Member Resource Group, start an TMRG, or just learn more?  See our [TMRG Guide](/handbook/company/culture/inclusion/erg-guide/).
+We have created several TMRGs and welcome interest in creating new ones. Would you like to sign up for an Team Member Resource Group, start an TMRG, or just learn more?  See our [TMRG Guide](/handbook/company/culture/inclusion/tmrg-tmag/).
 
 ### Military veterans and spouses
 
