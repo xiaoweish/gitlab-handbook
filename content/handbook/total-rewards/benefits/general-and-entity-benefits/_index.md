@@ -260,7 +260,7 @@ Team Members can review the [full policy here.](https://drive.google.com/file/d/
 
 **Additional Resource:** AIG Travel Assistance App for emergency travel support
 
-**How To Submit a claim:** Follow the instructions on the [AIG Accident Claims Kit](https://drive.google.com/file/d/1hFqrGJ4VxPgrnYMxO7O-9h5LTG9Mw0L8/view?usp=sharing)
+**How to Submit a claim:** Follow the instructions on the [AIG Accident Claims Kit](https://drive.google.com/file/d/1hFqrGJ4VxPgrnYMxO7O-9h5LTG9Mw0L8/view?usp=sharing)
 
 </details>
 
