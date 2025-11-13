@@ -100,8 +100,7 @@ This phase focuses on delivery, with engineering taking primary ownership while 
 
 - Owns on-time delivery and progress tracking
 - Coordinates with other engineering teams
-- Escalates scope and timeline risks proactively (not just when blocked)
-- Protects team from scope creep and context switching
+- Makes product trade-off decisions in partnership with EM and PD, including scope adjustments when technical constraints emerge
 - Makes final call on "done" definition and release readiness
 
 **Product Manager:**
