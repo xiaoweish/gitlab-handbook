@@ -23,7 +23,6 @@ We work on the issues prioritized by our product teams including running [experi
 |------|--------|
 | Product Director | {{< member-by-name "Pearl Shu" >}} |
 | Engineering Director | {{< member-by-name "Jerome Ng" >}} |
-| Engineering Manager | {{< member-by-name "Abhinaba Ghosh" >}} |
 
 ### Product & Design
 
