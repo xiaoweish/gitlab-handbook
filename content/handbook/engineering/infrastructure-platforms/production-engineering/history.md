@@ -49,3 +49,30 @@ The team's impact was documented in annual overview issues:
 ### Legacy
 
 The Scalability group's work on horizontal scalability, platform capacity, and scalability advocacy continues to influence how Production Engineering teams approach scaling challenges. The foundational architectural work, particularly around background processing and observability, remains critical to GitLab.com's operations.
+
+### Regarding Coding at Scale
+
+Software development often happens on a single machine, with a single application version and almost no load.
+
+This configuration is very different from what happens on GitLab.com and our customers' installations.
+
+The problem _"at scale"_ comes from a different order of magnitude than the development and testing environments.
+Things like the number of servers, the number of incoming requests, the number of rows on a table or
+the number of application versions will make the difference between something that works on your computer and
+something that works in production.
+
+An extra challenge, almost unique to GitLab, is that we deploy from the main branch multiple times each day, but we have a monthly release cycle
+and [zero downtime updates](https://docs.gitlab.com/ee/update/zero_downtime.html) is a requirement for both releases.
+
+Overlooking the [compatibility with multiple versions of the application running at the same time](https://docs.gitlab.com/ee/development/multi_version_compatibility.html)
+can induce a production incident.
+
+You can find more detailed information in the links below. If this is not enough, please reach out to the
+[delivery](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) or
+[scalability](/handbook/engineering/infrastructure/team/scalability/) team.
+
+1. [Expand and Contract pattern](https://docs.gitlab.com/ee/development/multi_version_compatibility.html)
+2. [Zero Downtime Updates](https://docs.gitlab.com/ee/update/zero_downtime.html)
+3. [Sidekiq Compatibility across Updates](https://docs.gitlab.com/ee/development/sidekiq/compatibility_across_updates.html)
+4. [Avoiding downtime in migrations](https://docs.gitlab.com/ee/development/database/avoiding_downtime_in_migrations.html)
+5. [Uploads development documentation](https://docs.gitlab.com/ee/development/uploads/)

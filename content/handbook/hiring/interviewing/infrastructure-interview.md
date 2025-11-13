@@ -45,7 +45,7 @@ Now it's time to get excited! Here are some links that might help you understand
 - [GitLab Company Culture](/handbook/company/culture/)
 - [Informal Communication in an all-remote environment](/handbook/company/culture/all-remote/informal-communication/)
 - [Incident Management](/handbook/engineering/infrastructure/incident-management/)
-- [Coding at Scale](/handbook/engineering/infrastructure/team/scalability/#regarding-coding-at-scale)
+- [Coding at Scale](/handbook/engineering/infrastructure-platforms/production-engineering/history#regarding-coding-at-scale)
 
 ### **2. 30-Minute Screening call with a Recruiter**
 
