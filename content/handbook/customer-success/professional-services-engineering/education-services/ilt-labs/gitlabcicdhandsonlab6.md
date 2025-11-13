@@ -5,6 +5,20 @@ description: "This Hands-On Guide demonstrates how to deploy applications in a p
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+Tanuki Enterprises has built, tested, and validated their applications through automated pipelines, but a critical gap remains—getting code into production still requires manual intervention. The deployment challenges are mounting:
+
+- **Manual Deployment Steps**: Engineers must SSH into servers, copy files, configure services, and restart applications by hand
+- **Human Error Risk**: Manual deployments lead to forgotten steps, incorrect file permissions, and misconfigured services
+- **No Deployment Tracking**: The team has no visibility into what version is running in production or when deployments occurred
+- **Inconsistent Environments**: Each deployment might be slightly different depending on who performs it
+- **Deployment Delays**: Waiting for someone with server access and knowledge to perform deployments creates bottlenecks
+
+## Objectives
+
+In this lab, you'll complete the CI/CD journey by implementing automated deployment to production servers. You'll transform your Go application into a web service, use SSH and SCP to deploy artifacts, configure systemd services for process management, and create tracked deployment environments in GitLab—enabling one-click deployments from commit to production.
+
 ## Task A. Preparing Code
 
 First, let’s make some small adjustments to our code so that it runs as a web application:
@@ -196,6 +210,10 @@ We now have an SSH connection working between the GitLab runner and our target s
     ```
 
 1. After the pipeline has successfully completed, you can navigate to **Operate > Environments** , and see your environment has been deployed. Click on the **Open** button to access your newly deployed application.
+
+## Postface
+
+With automated deployment in place, your team achieved true continuous delivery. Every commit to the main branch now automatically deploys to production—the application binary is copied to the server, the systemd service is configured and restarted, and the deployment is tracked in GitLab's Environments page with a direct link to the running application. The combination of SSH automation, artifact management, and environment tracking eliminated manual deployment steps entirely, reduced deployment time from 30 minutes to under 3 minutes, and removed human error from the process. The team gained complete visibility into their production environment, including deployment history, who deployed what, and when. Most importantly, Tanuki Enterprises now operates with genuine continuous delivery—code flows automatically from commit through build, test, and deployment to production, allowing developers to ship features to users multiple times per day with confidence and zero manual intervention.
 
 ## Lab Guide Complete
 
