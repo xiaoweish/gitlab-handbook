@@ -170,7 +170,7 @@ Building this level of trust also enables DRIs to make faster decisions, as ther
 {{% details summary="Examples and resources for informal communication" %}}
 **Example 1:** [Scheduling coffee chats during team member onboarding](/handbook/company/culture/all-remote/informal-communication/#coffee-chats)
 
-To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
+To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
 
 **Example 2:** [Sharing READMEs (personal operating manuals) to build trust with new team members](/handbook/engineering/readmes/)
 

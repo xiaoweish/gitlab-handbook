@@ -191,7 +191,7 @@ Our team members are critical to our success. We provide pathways for them to th
 
 - **[Career development and mobility](/handbook/people-group/learning-and-development/career-development/)** – We provide resources and direction to help team members engage in lifelong growth to meet their unique career goals.
 
-- **[Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
+- **[Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
 
   - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-gitlab-api/)
   - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-gitlab-black/)
@@ -203,7 +203,7 @@ Our team members are critical to our success. We provide pathways for them to th
   - [Pride](/handbook/company/culture/inclusion/tmrg-gitlab-pride/)
   - [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/)
 
-- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/erg-guide/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
+- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
 
   - [Career Enablement](/handbook/company/culture/inclusion/tmdg-gitlab-early-career/)
   - Mental Health – Coming soon
