@@ -193,12 +193,12 @@ Our team members are critical to our success. We provide pathways for them to th
 
 - **[Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
 
-  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-gitlab-api/)
+  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-api/)
   - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-gitlab-black/)
-  - [Caregivers](/handbook/company/culture/inclusion/tmrg-caregivers/)
+  - [Caregivers](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/)
   - [Disabilities and Neurodivergence](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
   - [Gente](/handbook/company/culture/inclusion/tmrg-gitlab-gente/)
-  - [Generational Understanding](/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding/)
+  - [Generational Understanding](/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding/)
   - [Global Voices](/handbook/company/culture/inclusion/tmrg-global-voices/)
   - [Pride](/handbook/company/culture/inclusion/tmrg-gitlab-pride/)
   - [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/)
