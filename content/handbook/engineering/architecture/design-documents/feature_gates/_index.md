@@ -24,7 +24,7 @@ In this blueprint, the Feature Gates framework is scoped to GitLab SaaS platform
 ## Out of Scope
 
 - Implementation details, system architecture, and SDK APIs will be addressed in follow-up technical documents along with execution plan and timeline.
-- Existing feature flags in the codebase will not be migrated automatically to the new Feature Gates solution. They will be assessed by the owners and either be removed entirely if expired or not used, converted to settings by the [Project Zero Console](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1426) or be replaced by gates as per the guidelines in this document.
+- Existing feature flags in the codebase will not be migrated automatically to the new Feature Gates solution. They will be assessed by the owners and either be removed entirely if expired or not used, converted to settings, or replaced by gates as per the guidelines in this document.
 - This blueprint doesn't cover Self-Managed or JiHu rollouts.
 
 ## Motivation
@@ -151,9 +151,9 @@ Let's recap the process:
 - Feature gates control which features are visible or active:
   - Gates for new/incomplete features are OFF by default in the shipped release.
 
-  - Only features that have completed the gating workflow ("Public Availability" or "GA") are enabled by default in releases - Product decides on feature status using https://docs.gitlab.com/policy/development_stages_support/as a guide.
+  - Only features that have completed the gating workflow ("Public Availability" or "GA") are enabled by default in releases - Product sets the feature status using https://docs.gitlab.com/policy/development_stages_support/as a guide.
 
-  - Features in "Experiment" or "Beta" stages are only enabled to respective cohorts (e.g. internal staff, beta users) yet remain disabled by default for remaining cohorts in the release package unless promoted.
+  - Features in "Experiment" or "Beta" stages are only enabled to respective cohorts (e.g. internal staff, beta users) yet remain disabled by default for remaining cohorts in the release package.
 
 - Feature teams check that only completed, approved features are enabled by default.
 - Progressive rollouts/partial enablement have no effect on the default gate state in the monthly release.
