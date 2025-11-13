@@ -225,7 +225,7 @@ Want to share your remote work experience? Add a remote_story: element to your t
 
 ### Travel, Community & Support
 
-#### Business Travel Emergency Assistance & Accident Policy - (Business Travel Insurance)
+#### Business Travel Emergency Assistance & Accident Policy
 
 We've got you covered from departure to return. Our 24/7 medical, safety, and security assistance through International SOS keeps you safe during business travel, while our comprehensive travel insurance provides emergency medical coverage, baggage protection, and accident coverage for domestic and international trips. Focus on your work while we handle your safety and security.
 
