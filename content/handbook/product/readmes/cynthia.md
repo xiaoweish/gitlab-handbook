@@ -53,7 +53,7 @@ If it's outside my working hours, you can still send an invite to propose a time
 You will find me regularly in team meetings,
 and in various [donut](https://www.donut.com/) channels.
 
-I also participate in [TMRGs](/handbook/company/culture/inclusion/erg-guide/),
+I also participate in [TMRGs](/handbook/company/culture/inclusion/tmrg-tmag/),
 namely Women+, and Global voices.
 
 Ways to connect with me:
