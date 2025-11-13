@@ -142,21 +142,34 @@ The following chart explains the Feature Gates development workflow:
     style DecNote fill:#ffebcd,stroke:#666,stroke-width:1px,stroke-dasharray: 5 5
   ```
 
-#### How does this match to the monthly release?
+#### Monthly Release Alignment and Configuration Snapshots
 
-Let's recap the process:
+When the **monthly release** is prepared, all code merged behind feature gates is automatically included — regardless of rollout stage. However, **what ships enabled** is strictly governed by the **Control Plane snapshot process**, ensuring only validated and approved gates are active by default.
 
-- When the monthly release is cut, the Control Plane automatically generates configuration snapshots. These snapshots are versioned and stored centrally in the Control Plane, exported as artifacts into the release pipeline, and embedded into the deployment bundles. This ensures all environments run against a tested, validated, and signed set of gate defaults for that monthly release. Any failures are automatically routed to the owning feature team. Teams can either remediate the underlying issue or adjust the gate defaults before the snapshot is regenerated.
+- **Snapshot Generation & Embedding**
 
-- Feature gates control which features are visible or active:
-  - Gates for new/incomplete features are OFF by default in the shipped release.
+  As part of the release-cut pipeline, the **Control Plane automatically generates a “Feature Gate Release Snapshot.”**
 
-  - Only features that have completed the gating workflow ("Public Availability" or "GA") are enabled by default in releases - Product decides on feature status using https://docs.gitlab.com/policy/development_stages_support/as a guide.
+  - The snapshot captures every gate’s ID, default state, stage, and metadata at that point in time.
+  - Snapshots are **cryptographically signed**, versioned, and stored centrally in the Control Plane.
+  - The snapshot is **exported as an artifact** into the release pipeline and **embedded into the deployment bundles**.
+  - This guarantees that every deployed environment runs against a **tested, validated, and signed set of gate defaults** for that specific release.
+  - During this pipeline step, automated checks validate gate consistency and ownership.
+  - If any gate fails validation or causes build/test regressions, the release job automatically notifies the owning feature team. Teams can either fix the underlying issue or adjust the default state before the snapshot is re-generated.
 
-  - Features in "Experiment" or "Beta" stages are only enabled to respective cohorts (e.g. internal staff, beta users) yet remain disabled by default for remaining cohorts in the release package unless promoted.
+- **Gate States in the Release**
 
-- Feature teams check that only completed, approved features are enabled by default.
-- Progressive rollouts/partial enablement have no effect on the default gate state in the monthly release.
+  Once embedded, the snapshot defines **exactly which features are on or off** in that release:
+
+  - **New or incomplete features** → **OFF** by default.
+  - **Completed, approved GA features** → **ON** by default in releases - Product decides on feature status using [stages support policy](https://docs.gitlab.com/policy/development_stages_support/) as a guide.
+  - **Experiment / Beta features** → Enabled **only for designated cohorts** (e.g., internal users, beta participants); disabled for all others unless promoted later.
+  - Progressive rollouts or live percentages have **no effect** on the static snapshot — the release always ships with the **default configuration**, not the current live rollout state.
+
+- **Post-Release Validation**
+
+  - Feature teams verify that only completed, approved gates are **ON** by default.
+  - Any subsequent promotions (e.g., Beta → GA) are handled dynamically via the Control Plane after release, not by modifying the shipped defaults.
 
 #### Interaction between Application and Feature Gates
 
