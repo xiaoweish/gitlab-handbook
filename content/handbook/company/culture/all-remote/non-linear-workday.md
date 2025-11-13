@@ -186,7 +186,7 @@ GitLab's [approach to meetings](meetings/), as with all of our processes, is pub
 
 ### Find what works for you
 
-While embracing non-linear workdays can be incredibly freeing, it's also important to recognize that breaking daily routines might not be productive for everyone. In a conversation in GitLab's [#neurodiversity](/handbook/company/culture/inclusion/erg-gitlab-diversability/) Slack channel, team members shared a range of experiences with non-linear workdays.
+While embracing non-linear workdays can be incredibly freeing, it's also important to recognize that breaking daily routines might not be productive for everyone. In a conversation in GitLab's [#neurodiversity](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/) Slack channel, team members shared a range of experiences with non-linear workdays.
 
 Ultimately, it's up to each person to experiment and determine their optimal work preferences and schedule (or lack thereof). Whether your schedule looks different each day, or you stick to a strict routine, or you incorporate elements of both, the key is knowing that you have the freedom and [autonomy](/handbook/values/#managers-of-one) to decide what's best for you.
 

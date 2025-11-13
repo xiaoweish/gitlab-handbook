@@ -35,7 +35,7 @@ As a participant in this program, GitLab team members will:
 
 ## Eligibility
 
-All members, including allys, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-gitlab-women/#how-to-join) to join before applying.
+All members, including allys, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/#how-to-join) to join before applying.
 
 The size of this cohort is limited to 50 total participants. Applications for this pilot are currently closed.
 

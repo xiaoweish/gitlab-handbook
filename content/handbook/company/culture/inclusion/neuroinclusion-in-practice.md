@@ -62,7 +62,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 
 - Slack: [#disability-and-neurodivergence-TMRG](https://gitlab.enterprise.slack.com/archives/CP6GYPS15)
 - Executive Sponsor: **Rob Allen**, VP People  
-- [Disability & Neurodivergence TMRG Handbook Page](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
+- [Disability & Neurodivergence TMRG Handbook Page](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/)
 - [Disability & Neurodivergence Loop Page](https://theloop.gitlab.com/site/bf832402-54d4-40c1-8bc7-652f40efdd36/dashboard)
 
 ### Mental Health TMAG

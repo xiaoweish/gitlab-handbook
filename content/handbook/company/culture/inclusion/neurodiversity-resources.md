@@ -45,7 +45,7 @@ G--> |Yes| J[You should consider disclosing if you feel comfortable to get the s
 G--> |No| K[You can consider speaking with a People Business Partner or the DIB Team about accomodations and the best way to approach your manager]
 ```
 
-[Diverseability Resource - Disclosing your disability to your team and GitLab](/handbook/company/culture/inclusion/erg-gitlab-diversability/#disclosing-your-disability-to-your-team-and-gitlab)
+[Diverseability Resource - Disclosing your disability to your team and GitLab](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/#disclosing-your-disability-to-your-team-and-gitlab)
 
 ## Resources for Team Members and Managers+
 
