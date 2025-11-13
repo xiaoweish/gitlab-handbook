@@ -20,7 +20,7 @@ An example of a scope change would be a system like Calendly that might only be 
 
 ## Questions about this process
 
-Please reach out to the Security Compliance team using the `@sec-compliance-team` tag in the [#sec-assurance slack channel](https://gitlab.slack.com/archives/C0129P7DW75) and we can work with any questions you have about this process.
+Please reach out to the Security Compliance team using the `@sec-compliance-team` tag in the [#security_help slack channel](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) and we can work with any questions you have about this process.
 
 ## FAQ
 
