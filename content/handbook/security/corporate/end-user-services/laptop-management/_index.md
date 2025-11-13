@@ -40,7 +40,7 @@ Most roles that require higher performance machines are approved for a 14" or 16
 IT strongly encourages team members to select Macs; please only request a Linux laptop if you are experienced in Linux and capable of self-support.
 {{% /alert %}}
 
-We have standardized on the [Dell Precision](https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=precision-product-line) Mobile Workstation laptop. Due to supply constraints, specific models available from these lines may vary.
+We have standardized on the [Dell](https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=ubuntu-linux-os) laptop for Linux users. Due to supply constraints, specific models available from these lines may vary.
 
 Dell does not currently sell laptops pre-installed with Linux in some countries; team members will need to install Linux themselves in those cases.
 
@@ -54,9 +54,9 @@ Dell is GitLab's exclusive Linux vendor for the following reasons:
 * Dell is able to ship laptops to most countries in which GitLab team members live.
 * As we move forward with Zero Trust networking solutions, we need to have a stable and unified platform for deployment of software components in the GitLab environment.
     Standardization on a single platform for Linux simplifies this.
-* The current Ubuntu LTS is the preferred Linux platform; Ubuntu LTS has a record of stability and quick patching.
+* Current Ubuntu LTS is the **only approved Linux distribution**; Ubuntu LTS has a record of stability and quick patching.
 * Purchasing laptops from a single vendor opens the possibility of corporate discounts.
-* [Dell is a certified Ubuntu vendor](https://certification.ubuntu.com/desktop/models?query=&category=Desktop&category=Laptop&level=&release=18.04+LTS&vendors=Dell) They even have their own Ubuntu OEM release of Ubuntu they maintain, and as a result of their effort, the standard Ubuntu Linux 20.04 LTS image natively supports Dell hardware and even firmware updates.
+* [Dell is a certified Ubuntu vendor](https://certification.ubuntu.com/desktop/models?query=&category=Desktop&category=Laptop&level=&release=18.04+LTS&vendors=Dell) They even have their own Ubuntu OEM release of Ubuntu they maintain, and as a result of their effort, the standard Ubuntu Linux LTS image natively supports Dell hardware and even firmware updates.
 * To date, all of Dell's major security issues have not been related to their hardware.
 
 ### Windows for Customer Support and Product Development
