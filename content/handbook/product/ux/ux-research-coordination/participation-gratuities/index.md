@@ -107,7 +107,7 @@ To preserve the **best experience possible to our participants**, cancelling ses
   - The participant is rude or behaves inappropriately during the session.
   - The participant does not speak English.
   - Participant or interviewer has connection or sound issues.*
-  - The participant does not match the desired profile. 
+  - The participant does not match the desired profile.
 
 
 Please note if you need to cancel or reschedule the session, you will still need to process the gratuities in some cases.
