@@ -186,7 +186,6 @@ Review our [photography guidelines](https://design.gitlab.com/brand-design/photo
 
 Generally speaking, images of real people, objects, and landscapes are easier for viewers to recognize and relate to. If using AI-generated images, please adhere to the [photography guidelines](https://design.gitlab.com/brand-design/photography/) criteria and guidance from [Legal](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images).
 
-
 #### Partnership with third parties
 
 In certain cases, the help of a third party agency or design partner may be brought in for a project. The following serves as criteria for when to outsource design:
