@@ -31,14 +31,12 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 
 ### DevOps
 
-- Rotation Leader: Darva Satcher
+- Rotation Leader: [see who is on call](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G?startTime=2025-11-10T00%3A00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline) (falls back to Michelle Gill)
 - Coverage: 24x5
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
 - Escalation History Link: [escalation](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K6P0Q3D6B7AYV0JT41DP0VME)
 - Slack Channels for Rotation Swaps:
-  - `#tier-2-devops-rotation-swaps-apac`
-  - `#tier-2-devops-rotation-swaps-emea`
-  - `#tier-2-devops-rotation-swaps-amer`
+  - `#tier-2-devops-rotation-swaps`
 
 ### Runners Platform
 
