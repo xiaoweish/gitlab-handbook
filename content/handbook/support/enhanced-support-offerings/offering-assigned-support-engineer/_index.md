@@ -29,25 +29,16 @@ GitLab team members can view the current list of Assigned Support Engineers in t
 
 ### ASE Leadership Team
 
-Val Parsons, Director of Customer Support in EMEA, has led the effort to bring
-this first Enhanced Support Offering into existence. She holds overall
+Lissa Roberts, Senior Manager, Support Engineering, holds the overall
 responsibility for this part of GitLab Support, which includes things like
 working with Sales as necessary to bring in new ASE contracts and driving the
-definitions of what the service is and how we deliver it.
+definitions of what the service is and how we deliver it. She has all AMER ASEs reporting directly to her.
 
-Lee Matos, Director of Customer Support in AMER, has partnered with Val as the
-AMER DRI for the ASE Program, in large part due to the critical importance of
-the AMER region as the source of a high percentage of likely and actual ASE
-accounts. He has put a particular focus on determining how to find and develop
-internal talent for the ASE role and how to hire external talent for it, too.
+She is also working to build the ASE Program offering including:
 
-Mike Dunninger, Support Engineering Manager in AMER, manages all Global Support
-ASEs in AMER. As the only current manager globally with specific ASE Program
-responsibilities, he works to:
-
-1. enable and encourage teamwork among all of the ASEs (not just those in AMER)
-1. guide the team in identifying, developing and documenting best practices
-1. define and document standard processes and reports for the program
+1. Enabling and encourage teamwork among all of the ASEs (not just those in AMER)
+1. Guiding the team in identifying, developing, and documenting best practices
+1. Defining and documenting standard processes and reports for the program
 
 Ilia Kosenko, Support Engineering Manager in EMEA, manages the EMEA ASEs.
 
