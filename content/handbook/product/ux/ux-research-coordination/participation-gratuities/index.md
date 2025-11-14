@@ -106,7 +106,7 @@ To preserve the **best experience possible to our participants**, cancelling ses
   - The participant's 1st language is not english/has an accent.
   - The participant is rude or behaves inappropriately during the session.
   - The participant does not speak English.
-  - Participant or interviewer has connection or sound issues*
+  - Participant or interviewer has connection or sound issues.*
   - The participant does not match the desired profile. 
 
 
