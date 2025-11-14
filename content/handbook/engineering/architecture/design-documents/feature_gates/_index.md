@@ -284,7 +284,7 @@ sequenceDiagram
 
 **GitLab Dedicated**
 
-- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility and distributes bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
+- **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility (e.g. version compatbility, maintenance windows, licensing, etc) and distributes tenant-scoped signed bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
  
 - **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
