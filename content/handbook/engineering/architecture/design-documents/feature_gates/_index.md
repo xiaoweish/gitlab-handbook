@@ -334,7 +334,7 @@ To ensure a **secure aggregation path** the framework enforces the following:
 
 **Core Capabilities**
 
-- **Guarded Rollouts & Kill Switches** - Rollouts are bound to **alert thresholds** and **feature health**. Auto-rollbacks and kill switches allow instant disablement (e.g. via cache invalidation) of problematic gates, without redeployment. Operational controls (e.g., disabling a Sidekiq worker) can also use the same gate model - simply as **ops gates** with no rollout rules.
+- **Guarded Rollouts & Kill Switches** - Rollouts are bound to **alert thresholds** and **feature health**. Auto-rollbacks and kill switches allow instant disablement (e.g. via cache invalidation, expediting emergency policy regardless of maintenance window) of problematic gates, without redeployment. Operational controls (e.g., disabling a Sidekiq worker) can also use the same gate model - simply as **ops gates** with no rollout rules.
 
 - **Contextual Gate State Tags** - Instead of logging every gate state on every log line, only the states of **directly relevant feature gates** are logged as tags or metadata with error/exception events and key rollout changes. This dynamic tagging ensures critical context is available for diagnosis:
   - For feature-specific errors, the state of the guarding gate (and its direct dependencies) is included.
