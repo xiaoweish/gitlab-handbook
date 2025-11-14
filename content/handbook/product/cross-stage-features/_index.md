@@ -130,7 +130,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Emails on push](https://docs.gitlab.com/ee/user/project/integrations/emails_on_push.html) | group Create:Source Code | Source code event notification integration |
 | [Gmail Actions Buttons](https://docs.gitlab.com/ee/integration/gmail_action_buttons_for_gitlab.html) | [TO BE ASSIGNED] | Email integration with operational response capabilities |
 | [Squash TM](https://docs.gitlab.com/ee/user/project/integrations/squash_tm.html) | [TO BE ASSIGNED] | Test management integration |
-| [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group Runner | Monitoring integration |
+| [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group CI Platform | Monitoring integration |
 
 ### DRI Group Responsibilities
 
