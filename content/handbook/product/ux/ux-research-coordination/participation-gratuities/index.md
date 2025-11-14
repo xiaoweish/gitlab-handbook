@@ -64,7 +64,7 @@ Surveys for specific areas or high priority for the company. Please be aware tha
 | Survey Length | Incentive |
 | ------ | ------ |
 | Up to 10 Minutes | $15 |
-|10 - 15 Minutes | $20 |
+| 10 - 15 Minutes | $20 |
 | 15 - 20 Minutes | $25/30 |
 | 25 - 30  Minutes | $30 |
 
@@ -102,8 +102,8 @@ To preserve the **best experience possible to our participants**, cancelling ses
 - **Not valid reasons to cancel sessions**:
   - Research numbers were fulfilled.
   - DRI is busy with a busy calendar and prioritises other meetings over already scheduled sessions.
+  - DRI has a busy calendar and prioritizes other meetings over already scheduled sessions.
   - The participant's 1st language is not english/has an accent.
-- **Valid reasons to cut a sessions short**:
   - The participant is rude or behaves inappropriately during the session.
   - The participant does not speak English.
   - Participant or interviewer has connection or sound issues*
