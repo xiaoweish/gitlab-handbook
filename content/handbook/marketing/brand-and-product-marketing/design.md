@@ -184,7 +184,7 @@ If you need images beyond what are in that library, the Brand Design team has a 
 
 Review our [photography guidelines](https://design.gitlab.com/brand-design/photography) before searching for new images. For approval, download, or questions, [reach out to our team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) in Slack or the relevant issue.
 
-Generally speaking, images of real people, objects, and landscapes are easier for viewers to recognize and relate to. If using AI-generated images, please adhere to the [photography guidelines](https://design.gitlab.com/brand-design/photography/) criteria and guidance from [Legal](https://handbook.gitlab.com/handbook/legal/ip-public-materials-guidelines/#ai-generated-images).
+Generally speaking, images of real people, objects, and landscapes are easier for viewers to recognize and relate to. If using AI-generated images, please adhere to the [photography guidelines](https://design.gitlab.com/brand-design/photography/) criteria and guidance from [Legal](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images).
 
 
 #### Partnership with third parties
