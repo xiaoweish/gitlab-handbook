@@ -178,9 +178,14 @@ Constructive feedback takes into consideration our [values](/handbook/values/) o
 
 #### Stock photography
 
-When it comes to our brand, photography is a powerful medium that can better contextualize and humanize the complex stories we tell. Our team has gathered approved images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing) that are ready-to-use. If you need images beyond what are in that library (this will be common until the library becomes larger over time), the Brand Design team has a license to download unlimited images from [Adobe Stock](https://stock.adobe.com/) (Note: Premium images are not included in our license).
+When it comes to our brand, photography is a powerful medium that can better contextualize and humanize the complex stories we tell. Our team has gathered approved, ready-to-use stock images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing). 
 
-Review our [photography guidelines](https://design.gitlab.com/brand-design/photography) before searching for new images. For approval, download, and questions, [contact our team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) in Slack or the relevant issue.
+If you need images beyond what are in that library, the Brand Design team has a license to download unlimited images from [Adobe Stock](https://stock.adobe.com/) (Note: Standard media only; Premium content is not included in our license).
+
+Review our [photography guidelines](https://design.gitlab.com/brand-design/photography) before searching for new images. For approval, download, or questions, [reach out to our team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) in Slack or the relevant issue.
+
+Generally speaking, images of real people, objects, and landscapes are easier for viewers to recognize and relate to. If using images that are AI-generated, please adhere to the [photography guidelines](https://design.gitlab.com/brand-design/photography/) criteria and guidance from [Legal](https://handbook.gitlab.com/handbook/legal/ip-public-materials-guidelines/#ai-generated-images). 
+
 
 #### Partnership with third parties
 
