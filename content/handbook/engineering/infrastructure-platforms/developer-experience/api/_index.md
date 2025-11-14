@@ -49,7 +49,7 @@ The API team consists of 4 engineers (2 Staff, 2 Intermediate) and 1 Engineering
 
 ### Members
 
-{{< team-by-manager-slug manager="pjphillips" team="Developer Experience API(.*)" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Developer Experience:API(.*)" >}}
 
 ## Roadmap
 
