@@ -6,7 +6,6 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 ## Vision
 
 To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
-
 Our team is responsible for the following categories:
 
 - [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
@@ -108,7 +107,7 @@ Follow these steps:
 
 **Where:** Add updates directly in the issue comments rather than merge requests - this keeps the full story in one place.
 
-**Update Template**
+##### Update Template
 
 ```markdown
 ## Status Update
@@ -128,7 +127,7 @@ Follow these steps:
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
-/cc @gitlab-com/ci-platform-group
+/cc @golnazs
 ```
 
 You can also leverage Duo Agent inside the issue to pre-fill the template for you with the following prompt:
@@ -160,28 +159,21 @@ Succinctly fill the weekly status template below using the state of this issue a
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
-/cc @gitlab-com/ci-platform-group
+/cc @golnazs
 ```
 ````
 
 ### Async Collaboration
 
-#### Duo Agentic Chat Prompts
+#### Weekly Priority Update
 
-We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
-This list contains prompts we use in our day-to-day activities.
+We use [Geekbot](https://geekbot.com/) integrated with Slack to share our weekly priorities with the rest of the team.
 
-1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+#### Weekly Team Sync with Async Agenda
 
-#### Every other day
+We hold weekly sync meetings for available team members. Given our distributed nature, we strongly encourage async collaboration through our [Google Doc Agenda (internal)](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5). Slackbot sends weekly reminders to review and contribute to the agenda.
 
-We use [Geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
-
-#### Weekly
-
-Given the distributed nature of our team members, our "team meetings" consist of collaborating async through a [Google Doc Agenda (internal)](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5). Slackbot will remind the team weekly to review the agenda and encourage us to collaborate through the agenda.
-
-#### Monthly
+#### Monthly Retrospectives
 
 We use a GitLab issue in [the (internal) async retrospectives project](https://gitlab.com/gl-retrospectives/verify-stage/ci-scaling/-/issues/) for our monthly retrospective. The purpose of the monthly retrospective issue is to collaborate async and reflect on how the milestone went, in terms of:
 
@@ -190,7 +182,14 @@ We use a GitLab issue in [the (internal) async retrospectives project](https://g
 - what we can do improve upon
 - what praise we have for one another.
 
-Instead of waiting until the end of the milestone to add items to the retrospective issue, we encourage team members to add comments throughout the month. The issue's due dates and Slackbot reminders serve as reminders to contribute feedback to our issue prior to closing.
+We encourage team members to add retrospective feedback throughout the month rather than waiting until milestone end. Issue due dates, tags, and Slack reminders prompt ongoing contributions before closure.
+
+### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
 
 ### Labels
 

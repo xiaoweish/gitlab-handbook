@@ -176,6 +176,30 @@ we ask Verify maintainers to apply one of the following labels to a merge reques
 * `~"verify-review::not impacted"` for merge requests where the change was trivial
 or no issues were found by the Verify maintainer.
 
+#### When Rubberstamping is Appropriate
+
+"Rubberstamping" refers to lighter-weight approval when an MR has already received thorough review from other maintainers and the Verify-specific changes are minimal or well-understood. This is appropriate when:
+
+* The MR has already been thoroughly reviewed by a backend maintainer
+* Changes to CI-related code are minimal and straightforward
+* The change doesn't significantly affect CI stability, functionality, or architecture
+
+**How to request a rubberstamp:** Mention it explicitly when requesting review, for example: `@verify-maintainer - please rubberstamp this Verify MR`
+
+Doing so allows the Verify maintainer to better understand the expected effort of the review and can help with getting a review faster.
+The maintainer may still come to understand that more than a rubberstamp-level review is required – it is not a guarantee to have your changes waved through.
+
+#### Areas Requiring Less Deep Review
+
+The following areas typically don't require deep architectural review from Verify maintainers:
+
+* **Controllers** - Presentation layer logic
+* **Presenters** - View formatting logic
+* **Views** - UI templates
+* **Helpers** - View helper methods
+
+For these areas, Verify maintainer approval can focus on ensuring CI functionality isn't negatively impacted, rather than deep architectural review.
+
 ### Pipeline Authoring and Pipeline Execution Collaboration
 
 Pipeline Authoring and Pipeline Execution are closely related but they also represent different stages in the cycle of a user's interaction with a pipeline. At a very high-level, this image illustrates the main focus of each group and how they can both support a better pipeline experience.

@@ -75,7 +75,7 @@ If a rotation is 24x7, then coverage on weekends and public holidays is required
 
 ## Responsibilities for Rotation Leaders
 
-Slack Channel for Rotation Leaders: (#oncall-rotation-leaders](https://gitlab.enterprise.slack.com/archives/C09M62ECHHS)
+Slack Channel for Rotation Leaders: [#oncall-rotation-leaders](https://gitlab.enterprise.slack.com/archives/C09M62ECHHS)
 
 1. Define and maintain:
    1. Escalation rules

@@ -1713,7 +1713,11 @@ please make sure to specify them in the title, add the correct [category](../#ca
 
 **"What's new" can be seen by clicking on the `?` icon in the navigation menu of GitLab and choosing "What's new."**
 
-The What's New MR will be initiated by the Release Post Manager on the Tuesday of release week, finalized on the Wednesday of release week, and typically get merged by a `maintainer` 2 to 4 hours AFTER the release post is live on the [release date](/handbook/engineering/releases/). The exact timing of the merge depends on the availability of a `maintainer` to merge it**
+The [What's New](/handbook/product/categories/gitlab-the-product/#using-whats-new-to-communicate-updates-to-users) MR will be initiated by the Release Post Manager on the Tuesday of release week, finalized on the Wednesday of release week, and typically get merged by a `maintainer` 2 to 4 hours AFTER the release post is live on the [release date](/handbook/engineering/releases/). The exact timing of the merge depends on the availability of a `maintainer` to merge it**.
+
+{{< note >}}
+The instructions below outline the full manual process. The release post MR description provides instructions on any partial automation available.
+{{< /note >}}
 
 1. On the Tuesday of release week, the Release Post Manager creates the What's New MR.
 1. The RPM will pull all of the final/approved primary items in the release post to feature in  "What's New"
@@ -1731,8 +1735,7 @@ The What's New MR will be initiated by the Release Post Manager on the Tuesday o
    1. Images will end up at a URL like `https://about.gitlab.com/images/X_Y/XXXXXXX.XXX` Make sure you provide a full URL for the YAML entry. Ex: `https://about.gitlab.com/images/13_7/reviewers_sidebar.png`.
    1. If an image is not available, you can use a generic image (ex: `https://about.gitlab.com/images/ci/gitlab-ci-cd-logo_2x.png`) or omit the image_url.
    1. Before committing the MR, [check the YAML with a validator](https://jsonformatter.org/yaml-validator).
-1. Add the ~"documentation" label.
-1. Apply the affiliated release `milestone` (it's ok if it says "expired") and labels `whats new` and `release post`.
+1. Apply the affiliated release `milestone` (it's ok if it says "expired") and labels, `documentation`, `type::maintenance`, `whats new` and `release post`.
 1. On the Tuesday of release week, when the MR is ready for review, assign `@[name of PLT member who is reviewing this month]` as reviewer and `@mention` them in the MR to complete their review by the Wednesday of release week. The name of the PLT member who is reviewing this month can be found on the [release post scheduling page](/handbook/marketing/blog/release-posts/managers/)
 1. After the release post is live and you have verified the images load locally in GDK by pulling down the What's New branch, have the MR reviewed following our standard [code review process](https://docs.gitlab.com/ee/development/code_review.html) and have it merged by a `maintainer`. It is recommended to communicate directly to the maintainer that the MR is time sensitive to avoid unnecessary delays.
 1. Open a duplicate MR and set the target branch to `X-Y-stable-ee` where `X-Y` aligns with the version released `X.Y`. Assign it to the same maintainer that merged the previous MR. This second MR ensures that any additional releases to version `X.Y` include this "What's New" update. If you have trouble, ask for help in `#mr-buddies` or refer to the [full process for backporting an MR](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/process_new.md#gitlab-project).

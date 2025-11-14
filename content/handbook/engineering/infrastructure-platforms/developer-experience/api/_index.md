@@ -45,11 +45,11 @@ flowchart LR
 
 ## Team structure
 
-The API team consists of 3 engineers (2 Staff, 1 Intermediate) and 1 Engineering Manager.
+The API team consists of 4 engineers (2 Staff, 2 Intermediate) and 1 Engineering Manager.
 
 ### Members
 
-{{< team-by-manager-slug manager="amyphillips" team="DevEx API(.*)" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Developer Experience API(.*)" >}}
 
 ## Roadmap
 

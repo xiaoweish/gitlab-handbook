@@ -170,7 +170,7 @@ It is important that our blog content represents our company values of diversity
 #### More DIB writing tips
 
 - Is your blog post biased? We all have unconscious biases. Check the [list of unconscious biases in our DIB handbook page](/handbook/company/culture/inclusion/unconscious-bias) and practice strategies for recognizing and managing yours.
-- If you still have questions, don't hesitate to tag the editorial team lead @sgittlen, leads of the appropriate [team member resource group (TMRG)](/handbook/company/culture/inclusion/erg-guide/) in your blog issue, or email diversityinclusionandbelonging@gitlab.com with your questions.
+- If you still have questions, don't hesitate to tag the editorial team lead @sgittlen, leads of the appropriate [team member resource group (TMRG)](/handbook/company/culture/inclusion/tmrg-tmag/) in your blog issue, or email diversityinclusionandbelonging@gitlab.com with your questions.
 
 ### Blog categories and tags
 

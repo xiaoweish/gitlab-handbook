@@ -239,3 +239,17 @@
 # Add FinOps -> Cloud Cost Utilization redirects
 /handbook/engineering/infrastructure/team/finops/ /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/ 301
 /handbook/engineering/infrastructure/team/finops/* /handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/:splat 301
+
+# Moving DIB pages to a new structure - remove 2026-02-14
+/handbook/company/culture/inclusion/erg-guide/ /handbook/company/culture/inclusion/tmrg-tmag/ 301
+/handbook/company/culture/inclusion/tmrg-gitlab-api/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-api/ 301
+/handbook/company/culture/inclusion/tmag-mental-health/ /handbook/company/culture/inclusion/tmrg-tmag/tmag-mental-health/ 301
+/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding/ /handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding/ 301
+/handbook/company/culture/inclusion/tmrg-caregivers/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/ 301
+/handbook/company/culture/inclusion/tmrg-global-voices/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices/ 301
+/handbook/company/culture/inclusion/tmrg-gitlab-gente/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente/ 301
+/handbook/company/culture/inclusion/erg-gitlab-diversability/ /handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/ 301
+/handbook/company/culture/inclusion/tmrg-gitlab-pride/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/ 301
+/handbook/company/culture/inclusion/tmrg-gitlab-black/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ 301
+handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/ 301
+

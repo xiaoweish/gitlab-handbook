@@ -308,6 +308,8 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Trial - Default | SaaS  |    +20| 1/day    |
 |* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
 |* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
+|Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
+| Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
 
 ##### Interaction Boosters
 
@@ -316,8 +318,8 @@ Boosts to scores occur when a special action takes place above the traditional a
 |**Interaction Boosters**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:-------------:|:-------:|:-----:|:--------:|
 |Re-MQL Score|    Status is Nurture,user takes an activity that increases behaviour score<br>MQL Counter >0    |+20    |    1/month|
-|Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
 | [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab. Leads that have been pushed to Marketo via Integrate's DAP tool are excluded for 30 days from last Integrate push | +20| 1/ 3 month|
+|MM+ ICM Trials |Trials from target sales segments|+100 |1/6 months|
 
 <!--|PF Engagement Booster 2|Engagement Time > 4 minutes|+15|Everytime|
 |PF Engagement Booster 1|Engagement Time >  2 minutes < 4 minutes|+10|Everytime|

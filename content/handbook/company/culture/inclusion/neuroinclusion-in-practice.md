@@ -24,14 +24,14 @@ The programme combines lived experience, research, and practical guidance for ev
 
 ### Learning Path
 
-| Module | Audience | Focus |
-|---------|-----------|-------|
-| **Intro Module – Why NeuroInclusion Matters at GitLab** | All team members | GitLab values, the business and human case, and why this matters now |
-| **Course 1 – Work Well Together** | All team members | Building shared language, inclusive communication, and supportive colleague behaviours |
-| **Course 2 – Lead NeuroInclusive Teams** | Managers & Leads | Leadership skills for communication, psychological safety, fair workload design, and preventing burnout |
-| **Course 3 – Embedding NeuroInclusion** | HR, Talent & Senior Leaders | Integrating neuroinclusion into systems, policy, and long-term culture change |
+| Module | Audience | Focus | Release Date |
+|---------|-----------|-------|-------|
+| **Intro Module – Why NeuroInclusion Matters at GitLab** | All team members | GitLab values, the business and human case, and why this matters | November 2025 |
+| **Course 1 – Work Well Together** | All team members | Understanding neurodiversity, building inclusive practices in everyday collaboration, supportive colleague behaviours, and creating psychologically safe async work environments | November 2025 |
+| **Course 2 – Lead NeuroInclusive Teams** | People managers and leaders | Communication skills, neuroinclusive management practices, creating inclusive team cultures, and building high-performing neuroinclusive teams | December 2025 |
+| **Course 3 – Embedding NeuroInclusion** | HR, Talent & Senior Leaders | Designing neuroinclusive systems, processes, and policies across the employee lifecycle—from recruitment and onboarding to performance management and organizational strategy | January 2026 |
 
-Each course is short, practical, and self-paced.  
+Each course is practical and self-paced.  
 ➡️ **[Visit the NeuroInclusion Loop Site (Internal Only)](https://theloop.gitlab.com/site/d902ad5c-87fb-403b-a0ef-73fdccb01cde/dashboard)** for videos, templates, conversation guides, and manager tools.
 
 ---
@@ -62,7 +62,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 
 - Slack: [#disability-and-neurodivergence-TMRG](https://gitlab.enterprise.slack.com/archives/CP6GYPS15)
 - Executive Sponsor: **Rob Allen**, VP People  
-- [Disability & Neurodivergence TMRG Handbook Page](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
+- [Disability & Neurodivergence TMRG Handbook Page](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/)
 - [Disability & Neurodivergence Loop Page](https://theloop.gitlab.com/site/bf832402-54d4-40c1-8bc7-652f40efdd36/dashboard)
 
 ### Mental Health TMAG
@@ -70,7 +70,7 @@ A community for connection, lived-experience sharing, and influencing inclusive 
 Focused on emotional, social, and psychological wellbeing.  
 
 - Slack: [#mental-health-tmag](https://gitlab.enterprise.slack.com/archives/C834CM4HW)
-- [Mental Health TMAG Handbook Page](/handbook/company/culture/inclusion/tmag-mental-health/)
+- [Mental Health TMAG Handbook Page](/handbook/company/culture/inclusion/tmrg-tmag/tmag-mental-health/)
 - [Mental Health TMAG Loop Page](https://theloop.gitlab.com/site/cdb71a41-98e1-4b5e-b96e-18170d2d40fa/dashboard)
 
 ### Access & Accommodations
@@ -85,7 +85,7 @@ Team members can explore available adjustments, assistive tools, and country-spe
 
 ## Further Resources
 
-- [All TMRGs at GitLab](/handbook/company/culture/inclusion/erg-guide/)  
+- [All TMRGs at GitLab](/handbook/company/culture/inclusion/tmrg-tmag/)  
 - [Diversity, Inclusion & Belonging Overview](/handbook/company/culture/inclusion/)
 
 ---

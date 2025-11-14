@@ -35,7 +35,7 @@ As a participant in this program, GitLab team members will:
 
 ## Eligibility
 
-All members, including allys, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-gitlab-women/#how-to-join) to join before applying.
+All members, including allys, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/#how-to-join) to join before applying.
 
 The size of this cohort is limited to 50 total participants. Applications for this pilot are currently closed.
 
@@ -89,4 +89,4 @@ Below, use the infographic and list to understand what resources are available t
 | [CEO Shadow](/handbook/ceo/shadow) (and other shadow programs) | Did you know of all the others shadow programs at GitLab: [Security](/handbook/security/security-shadow/), [CFO](/handbook/finance/growth-and-development/cfo-shadow-program/), [CMO](/handbook/marketing/cmo-shadow/). | **Work as a Set of Projects** |
 | [Internship for Learning](/handbook/people-group/learning-and-development/internship-for-learning/) | Spend time during your work week on a new team, exploring and contributing to a new project. | **A/B test your Career** |
 | Self-Paced Learning | Use free licenses from resources like [O'Reilly Learning](/handbook/people-group/learning-and-development/self-paced-learning/#oreilly-learning), and [the Linux Foundation](/handbook/people-group/learning-and-development/self-paced-learning/#linux-foundation-courses)  | **Respond to Change** |
-| [Join a TMRG](/handbook/company/culture/inclusion/erg-guide/) | Review the handbook for active groups | **Activate your Feedback Squad** |
+| [Join a TMRG](/handbook/company/culture/inclusion/tmrg-tmag/) | Review the handbook for active groups | **Activate your Feedback Squad** |

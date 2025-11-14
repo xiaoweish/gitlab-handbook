@@ -5,14 +5,16 @@ title: Database Framework Group
 ## Vision
 
 Developing solutions for scalability, application performance, data growth and
-developer enablement especially where it concerns interactions with the
+developer enablement that concerns interactions with the
 database.
 
 ## Mission
 
 Focusing on the database, our mission is to provide solutions that allow us to
-scale to our customer's demands.  To provide tooling to proactively identify
-performance bottlenecks to inform developers early in the development lifecycle.
+scale to our customers' demands. To provide tooling to proactively identify
+performance bottlenecks on the database and inform developers early in the
+development lifecycle.
+
 To increase the number of database maintainers and provide database best
 practices to the community contributors and development teams within GitLab.
 
@@ -44,13 +46,11 @@ requests, and Slack. However, face-to-face meetings are useful to establish
 personal connection and to address items that would be more efficiently
 discussed synchronously such as blockers.
 
-- Database Group Sync every Tuesday and Thursday at 1:00 PM UTC
-  - Tuesdays - we start with any `~infradev` issues requiring reviews, then we
+- Database Frameworks Group Sync every Tuesday and Thursday.
+  - Tuesdays (15:00 UTC | EMEA) - We start with any [~infradev issues](https://gitlab.com/groups/gitlab-org/-/issues/?sort=created_date&state=opened&label_name%5B%5D=infradev&label_name%5B%5D=group%3A%3Adatabase%20frameworks&first_page_size=100) requiring attention, then we
     focus on weekly priorities.
-  - Thursdays - are optional and open agenda. Anyone can bring topics to the
-    team to discuss. Typically we reserve the first Thursday after the milestone
-closes to hold a synchronous retrospective.
-- [Database Office Hours](https://docs.google.com/document/d/1wgfmVL30F8SdMg-9yY6Y8djPSxWNvKmhR5XmsvYX1EI/edit#heading=h.oyp8amyknnr8)
+  - Thursdays (21:30 UTC | APAC) - We start with current week's [triage issue](https://gitlab.com/gitlab-org/database-team/team-tasks/-/issues/?sort=created_date&state=opened&search=Database%20Group%20Triage%20for%20week%20ending&first_page_size=100) and focus on weekly priorities.
+- [Database Office Hours](https://docs.google.com/document/d/1wgfmVL30F8SdMg-9yY6Y8djPSxWNvKmhR5XmsvYX1EI/edit?usp=sharing)
 (internal link); [YouTube recordings](https://www.youtube.com/playlist?list=PL05JrBw4t0Kp-kqXeiF7fF7cFYaKtdqXM)
   - Wednesdays, 3:30pm UTC (bi-weekly)
   - (APAC) Thursdays, 3:30am UTC (bi-weekly, alternating)
@@ -58,26 +58,39 @@ closes to hold a synchronous retrospective.
 ## Work
 
 We follow the GitLab [engineering workflow](/handbook/engineering/workflow/)
-guidelines.  To bring an issue to our attention please create an issue in the
-relevant project.  Add the `~"group::database"` label along with any other
-relevant labels.  If it is an urgent issue, please reach out to the Product
-Manager or Engineering Manager listed in the [Stable Counterparts](/handbook/engineering/data-engineering/data-frameworks/database-framework/)
-section above.
+guidelines. To bring an issue to our attention please create an issue in the
+relevant project. Add the `~"group::database frameworks"` label, along with any other
+relevant labels.
+
+If it is an urgent issue, please reach out to the [Engineering Manager](#team-members) or the slack channel ([#g_database_frameworks](https://gitlab.slack.com/app_redirect?channel=g_database_frameworks)).
 
 ### What we do
 
 The team is responsible for the PostgreSQL application interactions to enable
 high performance queries while offering features to support scalability and
-strengthen availability.  PostgreSQL is the heart of Rails application, and
+strengthen availability. PostgreSQL is the heart of Rails application, and
 there is no shortage of work to make GitLab more performant, scalable, and
-highly available from database perspective.  Some of the current priorities
-include implementing partitioning to improve query performance and creating
-tooling to enable development teams to implement their own partitioning
-strategies more easily.  We are working on tools that will help developers
-"shift left" in their migration testing prior to deployment.  We are always
-looking for ways to continuously care for the performance of our databsae and
-improve our developer documentation.  For more in-depth details of what we are
-working on please review our [Roadmap](#roadmap) section below.
+highly available from database perspective.
+
+Some of the past work includes,
+
+- Implemented different [partitioning](https://docs.gitlab.com/development/database/partitioning/)
+  strategies and related tools to improve query performances and control tables growth.
+- [Database migration pipeline](https://docs.gitlab.com/development/database/database_migration_pipeline/)
+  was introduced to run Db migrations in each MR during the development itself,
+  so that potential problems can be identified in the earlier stage.
+- Developed [Batched Background migrations](https://docs.gitlab.com/development/database/batched_background_migrations/)
+  to efficiently perform large data migrations with database health based throttling in-place.
+
+Some of current projects include,
+
+- Gitlab SQL traffic replay - [epics/17719](https://gitlab.com/groups/gitlab-org/-/epics/17719).
+- Building tools and graph to manage database saturation points.
+- Batched Background operations - [epics/16152](https://gitlab.com/groups/gitlab-org/-/epics/16152).
+
+We are always looking for ways to continuously care for the performance of our
+database and improve our developer [documentation](https://docs.gitlab.com/development/database/).
+For more in-depth details of what we are working on please review our [Roadmap](#roadmap) section below.
 
 In order to follow what the database group is currently working on, we recommend
 watching our [group's kickoff presentations for new milestones](https://www.youtube.com/playlist?list=PL05JrBw4t0KqP3MYrcoQHrqPUqn_jJZSN)
@@ -91,50 +104,44 @@ track of past projects and outcomes.
 ## Planning
 
 We use a [planning issue](https://gitlab.com/gitlab-org/database-team/team-tasks/-/blob/master/.gitlab/issue_templates/Planning.md)
-to discuss priorities and commitments for the milestone.  This happens largely
+to discuss priorities and commitments for the milestone. This happens largely
 asynchronously, but when we do need to discuss synchronously we discuss during
-the Tuesday team [meeting](#meetings) timeslot.
+the synchronous team [meeting](#meetings) timeslots.
 
 ### Issue Weights
 
-The database group is experimenting with using expected merge request count as
-an issue weight. Before each milestone starts, we'll ping each assigned issue
-without a weight and ask folks to add weights to them.
+The database frameworks group is experimenting with using expected merge request
+count as an issue weight. Before each milestone starts, we'll ping each assigned
+issue without a weight and ask folks to add weights to them.
 
 We decided to use merge request count as an issue weight for a few reasons:
 
 - The process encourages folks to consider ahead how an issue could be broken
-  down more and enumerate it in advance
+  down more and enumerate it in advance.
 - It's easy to describe and learn, making it easier for the team to come to a
   shared understanding
-- Merge request rate is one of the main ways our team is measured
+- Merge request rate is one of the main ways our team is measured.
 
 #### Process for weighting Issues
 
 1. With an emphasis towards smaller more iterative changes rather than large
    changes that may take longer to review and merge, consider how many merge
-requests could this be broken into.
-1. Add a comment enumerating the expected merge requests. For example:
+   requests could this be broken into.
+2. Add a comment enumerating the expected merge requests. For example:
 
    > Just one merge request to documentation
    >
    > One to gitlab for database changes, one for new functionality, one for
    > documentation changes, and one to omnibus
 
-1. Add the count as a weight. For example, if you think there could be one to
+3. Add the count as a weight. For example, if you think there could be one to
    gitlab for database changes, one for new functionality, one for documentation
-changes, and one to omnibus - you would assign `/weight 4`
-
-#### Timeline for implementation
-
-15.4 - 15.7: We'll ping each issue in the milestone without a weight and ask
-folks to add one to collect data
-15.8 +: TBD
+   changes, and one to omnibus - you would assign `/weight 4`
 
 ### Triage rotation
 
 We have a fairly simple triage rotation. Each week one team member is dedicated
-to triaging incoming issues for the database group. This allows for the rest of
+to triaging incoming issues for the database frameworks group. This allows for the rest of
 the team to focus on their current priorities with fewer interruptions. Each
 week, a bot will file an issue that gets automatically assigned to next team
 member in the rotation. We order the triage rotation by alpha-order based on
@@ -146,11 +153,11 @@ areas to monitor while on triage:
 
 - Newer issues (< 7 days old) with the `~database` label that are not assigned
   to a group. [Example search](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=database&scope=all&sort=created_date&state=opened&utf8=%E2%9C%93)
-- Newer issues that were assigned `~group::database` but do not have a
-  throughput label or `~database::triage` labels. [Example search](https://gitlab.com/dashboard/issues?scope=all&state=opened&label_name[]=group%3A%3Adatabase&not[label_name][]=type%3A%3Abug&not[label_name][]=type%3A%3Afeature&not[label_name][]=type%3A%3Amaintenance&not[label_name][]=type%3A%3Aignore)
+- Newer issues that were assigned `~group::database frameworks` but do not have a
+  throughput label or `~database::triage` labels. [Example search](https://gitlab.com/dashboard/issues?scope=all&state=opened&label_name[]=group%3A%3Adatabase%20frameworks&not[label_name][]=type%3A%3Abug&not[label_name][]=type%3A%3Afeature&not[label_name][]=type%3A%3Amaintenance&not[label_name][]=type%3A%3Aignore)
 - Newer issues that were assigned `~database::triage` and have not previously
-  been reviewed
-- When we get pinged on the #g_database slack channel for assistance
+  been reviewed.
+- When we get pinged on the #g_database slack channel for assistance.
 
 When the triage team member discovers an issue requiring team attention some of
 the possible outcomes are:
@@ -161,27 +168,28 @@ the possible outcomes are:
 - Add a milestone and ping the manager, or label the issue
   `~workflow::scheduling`
 - Close as duplicate and link to the duplicate issue
+- Discuss them in the team sync if there are any open questions, which was not answered async.
 
 The goal is to keep the number of issues for triage low and manageable.
 
-Tip: In order to remove closed issues from the triage board, use [this search](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&state=closed&label_name[]=group%3A%3Adatabase&label_name[]=database%3A%3Atriage)
+Tip: In order to remove closed issues from the triage board, use [this search](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&state=closed&label_name[]=group%3A%3Adatabase%20frameworks&label_name[]=database%3A%3Atriage)
 and edit multiple issues at once to remove the `~database::triage` label.
 
 ### Boards
 
-[Database by Milestone](https://gitlab.com/groups/gitlab-org/-/boards/1318796?&label_name%5B%5D=group%3A%3Adatabase)
+[Database by Milestone](https://gitlab.com/groups/gitlab-org/-/boards/1426239)
 The Milestone board gives us a "big picture" view of issues planned in each
 milestone.
 
 [Database: Build · Boards · GitLab.org · GitLab](https://gitlab.com/groups/gitlab-org/-/boards/1324138) The build board
-gives you an overview of the current state of work for `group::database`. These
-issues have already gone through validation and are on the [Product Development Build Track](/handbook/product-development/how-we-work/product-development-flow/#build-track). Issues are added
-to this board by adding the current active milestone and `group::database`
+gives you an overview of the current state of work for `group::database frameworks`. These
+issues have already gone through validation and are on the [Product Development Build Track](/handbook/product-development/how-we-work/product-development-flow/#build-track).
+Issues are added to this board by adding the current active milestone and `group::database frameworks`
 labels. Issues in the `workflow::ready for development` column are ordered in
 priority order (top down). Team members use this column to select the next item
 to work on.
 
-[Database: Validation](https://gitlab.com/groups/gitlab-org/-/boards/2305758?scope=all&utf8=%E2%9C%93&label_name[]=group%3A%3Adatabase&label_name[]=database%3A%3Avalidation)
+[Database: Validation](https://gitlab.com/groups/gitlab-org/-/boards/2305758?scope=all&utf8=%E2%9C%93&label_name[]=database%3A%3Avalidation)
 The validation board is a queue for incoming issues for the Product Manager to
 review. A common scenario for the Database Team validation board is when an
 issue is created that requires further definition before it can be prioritized.
@@ -194,15 +202,15 @@ an epic and small sub-issues will be created.
 [Database: Triage](https://gitlab.com/groups/gitlab-org/-/boards/2305765?scope=all&utf8=%E2%9C%93&label_name[]=database%3A%3Atriage)
 The triage board is for incoming issues that require further investigation for
 team assignment, prioritization, previously existing issues, etc. Within the
-Database Group we have implemented a weekly triage rotation where one team
+Database Frameworks Group we have implemented a weekly triage rotation where one team
 member is responsible for monitoring this board for timely responses.
 
 #### Say/Do Ratio
 
-We use the `~Deliverable` label to track our Say/Do ratio.  At the beginning of
+We use the `~Deliverable` label to track our Say/Do ratio. At the beginning of
 each milestone, during a Database Group Weekly meeting, we review the issues and
 determine those issues we are confident we can deliver within the milestone.
-The issue will be marked with the `~Deliverable` label.  At the end of the
+The issue will be marked with the `~Deliverable` label. At the end of the
 milestone the successfully completed issues with the `~Deliverable` label are
 tracked in two places.  We have a dashboard in Tableau that will calculate how
 many were delivered within the milestone and account for issues that were moved.
@@ -212,17 +220,15 @@ shipped along with those that missed the milestone.
 #### Roadmap
 
 The Database Group
-[Roadmap](https://gitlab.com/groups/gitlab-org/-/roadmap?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Roadmap&label_name[]=group%3A%3Adatabase)
+[Roadmap](https://gitlab.com/groups/gitlab-org/-/roadmap?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Roadmap&label_name[]=group%3A%3Adatabase%20frameworks)
 gives a view of what is currently in flight as well as projects that have been
 prioritized for the next 3+ months.
 
 ### Weekly Team Updates
 
-The enablement section is using status issues in order to provide regular status
-updates. Each week, the team's engineering manager posts general announcments,
-and members of the team post updates on their in progress projects.
-
-These issues can be found [here (internal)](https://gitlab.com/gitlab-org/enablement-section/enablement-status-update/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Adatabase&first_page_size=100).
+Each ongoing epic will get an automated comment from `@service-epic-status-automation` with a status template
+and the team member(s) working on those projects will post a reply with status details, which is then added to
+the [Database Frameworks Status](https://gitlab.com/groups/gitlab-org/data-access/dbf/-/epics/1) epic, this includes all the ongoing epics' statuses.
 
 ### Documentation
 
@@ -255,13 +261,12 @@ We document our insights, road maps and other relevant material in this section.
 ### Common Links
 
 - Slack Channel
-  [#g_database](https://gitlab.slack.com/app_redirect?channel=g_database) -
+  [#g_database_frameworks](https://gitlab.slack.com/app_redirect?channel=g_database_frameworks) -
 Official Business
 - Slack Channel
   [#db-lounge](https://gitlab.slack.com/app_redirect?channel=db-lounge) - Team Chat
-- [Database Epics](https://gitlab.com/groups/gitlab-org/-/epics?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Adatabase)
-- [Database Subgroup](https://gitlab.com/gitlab-org/database-team) - Issues and
-  templates related to team processes.
+- [Database Frameworks Epics](https://gitlab.com/groups/gitlab-org/-/epics?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Adatabase%20frameworks)
+- [Database Subgroup](https://gitlab.com/gitlab-org/database-team) - Issues and templates related to team processes and projects owned by the team.
 - [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline)
 - [YouTube: Database Team Playlist](https://www.youtube.com/watch?v=BqwsRDpknfg&list=PL05JrBw4t0KoxfN-uO2YfvQUabp2kdUYT)
 - [YouTube: Database Office Hours Playlist](https://www.youtube.com/watch?v=p3ful2h8H-c&list=PL05JrBw4t0Kp-kqXeiF7fF7cFYaKtdqXM)

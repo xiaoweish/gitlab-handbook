@@ -163,6 +163,8 @@ Netherlands team members receive the customary vacation money payment each May, 
 * Statutory Vacation Leave
   * Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.
 
+  </details>
+
 ### Retirement Plan
 
 Starting January 1, 2021, all team members over 21 receive a private pension plan through [ASR](https://www.asr.nl/zakelijk/pensioen/doenpensioen) (formerly Brand New Day) to supplement the standard state pension (AOW).

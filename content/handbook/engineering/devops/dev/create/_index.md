@@ -149,7 +149,7 @@ A **bug burn-down cycle** is an intensive, focused period where the team priorit
 
 3. **Consistent Weekly Throughput**
 
-   - Close minimum X weight in bugs weekly (X determined by Engineering Manager based on team capacity and historical throughput)
+   - Close minimum X bugs per milestone (X determined by Engineering Manager based on team capacity and historical throughput)
    - Maintain this threshold consistently to demonstrate sustainable pace
 
 4. **Post-Exit Review**
@@ -165,7 +165,7 @@ The team will **enter a bug burn-down cycle** if any of the following conditions
 
 - **2 or more bugs** with missed SLOs exist within a single milestone
 - Bugs begin accumulating in **"Backlog"** status (unassigned to milestones)
-- Team falls **below minimum weekly weight** threshold for bug closure
+- Team falls **below minimum number of issues** threshold for bug closure per milestone
 
 ### Ongoing Sustainability Practice
 

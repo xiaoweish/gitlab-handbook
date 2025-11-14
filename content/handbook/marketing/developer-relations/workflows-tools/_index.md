@@ -29,7 +29,6 @@ title: "Developer Relations Workflows and Tools"
 
 ### Communication
 
-- [Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)
 - [Email](/handbook/marketing/developer-relations/workflows-tools/e-mail/)
 - [Twitter](/handbook/marketing/developer-relations/workflows-tools/twitter/)
 
@@ -60,7 +59,6 @@ These are the tools the Developer Relations team is the DRI for:
 | Discord   | [Discord](https://discord.gg/gitlab) is the instant messaging platform the GitLab community communicates on (in addition to GitLab.com itself)          | popular channels are #contribute, #general and the support channels |
 | Proxi.id  | [Proxi.id](https://www.proxi.id/) is the platform we use to automatically qualify applications for our community programs                               | |
 | Zapier    | [Zapier](https://zapier.com) is an automation tool used to identify mentions and to route them into Zendesk as tickets, and also to Slack in some cases | [How we use Zapier](/handbook/marketing/developer-relations/workflows-tools/zapier) |
-| Zendesk   | [Zendesk](https://www.zendesk.com/support/) is the tool Community Ops, EDU & OSS work their program cases and applications                              | [How we use Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)|
 
 </details>
 

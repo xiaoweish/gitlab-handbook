@@ -250,7 +250,7 @@ Candidates for this position can expect the hiring process to follow the order b
 - 60-Minute Behavioral Panel Interview with a Support Engineering Manager & one other member of the team.
 - 60-Minute Interview with a Senior Manager or Director of Support.
 - Reference Checks.
-- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
+- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
 - Successful candidates will subsequently be made an offer.
 
 Additional details about our process can be found on our [hiring page](/handbook/hiring/).
