@@ -37,21 +37,20 @@ See [internal handbook page](https://internal.gitlab.com/handbook/engineering/co
 
 ### Milestone Planning Process
 
-Given the nature of CI Platform's work, we do not have a stable Product counterpart. However, we use planning issues as a place to visually centralize the work
-we are committing to in a milestone.
+CI Platform does not have a dedicated Product counterpart for CI Scaling, but works with a Product Manager for [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility). We use [planning issues](https://gitlab.com/gitlab-org/verify-stage/-/issues?sort=created_date&state=all&search=%22CI%20Platform%20Milestone%22%20Planning&first_page_size=20) to centralize milestone commitments. Our planning process:
+- Starts mid-milestone with goal-setting
+- Includes async discussions in the planning issue
+- Finalizes all issues including [weight](#issue-weighting-guidelines) assignment before the milestone begins
 
 Engineering Manager responsibilities:
-
 - Reviews carryover work from previous milestone
 - Evaluates realistic delivery capacity
 
 Team member responsibilities:
-
 - Selects next set of issues from their projects to meet roadmap timelines
 - Surfaces risks and timeline impacts early
 
 Non-roadmap items that may be planned include:
-
 - Security issues (to meet SLAs)
 - Customer bugs and requests for help (RFH)
 - Minor reliability/performance fixes
@@ -67,7 +66,7 @@ We use the issue status field to note the current state of the issue.
 - **New/Start**: issues that have just been created
 - **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details ([need refinement](#problem-validation--refinement))
 - **Blocked**: issues that require other issues to be completed first
-- **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
+- **Ready for development**: issues that have a clear implementation and have [weight](#issue-weighting-guidelines) set
 - **In dev**: work has started and is currently in progress
 - **In review**: all related MRs are now in the review process
 - **Verification**: all MRs have been merged and are waiting to be verified in pre/staging/production
@@ -81,9 +80,24 @@ We use the issue status field to note the current state of the issue.
 | 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
 | 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
 | 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
-| Larger | Should be broken down into smaller issues | ≥40% |
+| 5: Extra Large | Should be broken down into smaller issues before starting work | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
+
+Weight measures complexity and effort. When estimating issue weight, consider these technical factors:
+
+- Classes or files affected
+- Lines of code to change
+- Tests requiring updates
+- Number of MRs needed
+- Existing patterns to follow vs. new approaches to learn
+- Database migrations required?
+- Gradual rollout strategy needed?
+- Performance implications
+- Documentation updates needed?
+
+**Getting Help:**
+When lacking domain knowledge, ask team members with relevant expertise. For high-complexity issues, always seek a second opinion.
 
 #### Problem Validation / Refinement
 
@@ -96,7 +110,7 @@ Follow these steps:
 1. Review description for accuracy and verify if proposal/solution is ready for development
    1. If issue it's not ready, schedule time during the milestone to clarify the requirements
    1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
-1. Assign [appropriate weight](#issue-weighting-guidelines)
+1. Assign appropriate [weight](#issue-weighting-guidelines)
 1. Set status to `Ready for development`
 
 #### Async Status Updates
