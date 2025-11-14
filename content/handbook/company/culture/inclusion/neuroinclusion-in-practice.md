@@ -24,14 +24,14 @@ The programme combines lived experience, research, and practical guidance for ev
 
 ### Learning Path
 
-| Module | Audience | Focus |
-|---------|-----------|-------|
-| **Intro Module – Why NeuroInclusion Matters at GitLab** | All team members | GitLab values, the business and human case, and why this matters now |
-| **Course 1 – Work Well Together** | All team members | Building shared language, inclusive communication, and supportive colleague behaviours |
-| **Course 2 – Lead NeuroInclusive Teams** | Managers & Leads | Leadership skills for communication, psychological safety, fair workload design, and preventing burnout |
-| **Course 3 – Embedding NeuroInclusion** | HR, Talent & Senior Leaders | Integrating neuroinclusion into systems, policy, and long-term culture change |
+| Module | Audience | Focus | Release Date
+|---------|-----------|-------|-------|
+| **Intro Module – Why NeuroInclusion Matters at GitLab** | All team members | GitLab values, the business and human case, and why this matters | November 2025 |
+| **Course 1 – Work Well Together** | All team members | Understanding neurodiversity, building inclusive practices in everyday collaboration, supportive colleague behaviours, and creating psychologically safe async work environments | November 2025 |
+| **Course 2 – Lead NeuroInclusive Teams** | People managers and leaders | Communication skills, neuroinclusive management practices, creating inclusive team cultures, and building high-performing neuroinclusive teams | December 2025 |
+| **Course 3 – Embedding NeuroInclusion** | HR, Talent & Senior Leaders | Designing neuroinclusive systems, processes, and policies across the employee lifecycle—from recruitment and onboarding to performance management and organizational strategy | January 2026 |
 
-Each course is short, practical, and self-paced.  
+Each course is practical and self-paced.  
 ➡️ **[Visit the NeuroInclusion Loop Site (Internal Only)](https://theloop.gitlab.com/site/d902ad5c-87fb-403b-a0ef-73fdccb01cde/dashboard)** for videos, templates, conversation guides, and manager tools.
 
 ---
