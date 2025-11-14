@@ -135,17 +135,6 @@ Use the following searches to track completed style-related issues:
 - [GitLab project style MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=tw-style)
 - [Technical Writing project style issues](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=tw-style)
 
-#### Testing
-
-The Technical Writing team develops and maintains toolkits to test GitLab's documentation (and other technical content) for problems. These toolkits include (but aren't limited) to:
-
-- Text content and writing style: markdownlint, Vale
-- Text formatting: markdownlint, yamllint
-- Link validity: Lychee
-- File permissions and naming: `lint-doc.sh`
-
-Any contributor can suggest changes to our linting rules or tooling by creating an issue or merge request with the [`~tw-testing`](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name[]=tw-testing) label, and then assigning the issue or MR to a Technical Writer in the [DocOps group](#docops-group).
-
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
@@ -242,16 +231,35 @@ issue board to track ongoing and planned documentation enhancements and addition
 [DocOps](https://www.writethedocs.org/guide/doc-ops/) is like DevOps, but for documentation. It's an
 approach to help streamline the creation, management, and deployment of documentation.
 
-Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitlab-org/technical-writing/tw-docops), which is responsible for:
+Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitlab-org/technical-writing/tw-docops),
+which is responsible for:
 
-- Maintaining content quality through testing and linting in CI and on your local machine.
-- Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when those engineers are not online. For example,
-helping with Pages configuration, deployments, scheduled pipelines, and review apps.
+- Maintaining content quality through testing and linting in CI/CD pipelines and on your local machine.
+- Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when
+  those engineers are not online. For example, helping with Pages configuration, deployments, scheduled pipelines, and
+  review apps.
 - Updating dependencies for linting tools, and rolling those updates out in upstream documentation projects.
-The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts.
-DocOps tasks are [prioritized](#prioritization) below feature work and OKR-related work.
+  The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts.
+  DocOps tasks are [prioritized](#prioritization) below feature work and OKR-related work.
+- Monitoring the [TW: DocOps issue board](https://gitlab.com/groups/gitlab-org/-/boards/9427118?label_name%5B%5D=tw-testing).
 
 Participation in the DocOps group is based on team requirements. To express interest in joining, speak to your manager.
+
+#### Documentation testing
+
+The DocOps group develops and maintains toolkits to test GitLab's documentation (and other technical content) for
+problems. These toolkits include (but aren't limited) to:
+
+- Text content and writing style: markdownlint, Vale
+- Text formatting: markdownlint, yamllint
+- Link validity: Lychee
+- File permissions and naming: `lint-doc.sh`
+
+To suggest changes to our linting rules or tooling:
+
+1. Create an issue or merge request with the
+   [`~tw-testing`](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name[]=tw-testing) label.
+1. Assign the issue or MR to a Technical Writer in the DocOps group.
 
 ### Assignments to other projects and subjects
 
@@ -264,7 +272,7 @@ For collaboration in other projects and subjects:
 | The documentation's information architecture | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} {{< member-by-name "Suzanne Selhorn" >}} |
 | [GitLab Design System ("Pajamas")](https://design.gitlab.com/) information under [`content`](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/tree/main/contents/content) | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} |
 | [Style Guide](#style-guide)                                                          | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} |
-| [Testing](#testing) (DocOps/Vale/markdownlint)                                       | {{< member-by-name "Michael Belton" >}} |
+| [Documentation testing](#documentation-testing) (DocOps/Vale/markdownlint)           | {{< member-by-name "Michael Belton" >}} |
 | [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit) | {{< member-by-name "Ashraf Khamis" >}}, {{< member-by-name "Achilleas Pipinellis" >}}, {{< member-by-name "Evan Read" >}}, {{< member-by-name "Jon Glassman" >}}, {{< member-by-name "Lorena Ciutacu" >}}, {{< member-by-name "Marcel Amirault" >}}, {{< member-by-name "Phillip Wells" >}}, {{< member-by-name "Russell Dickenson" >}} |
 
 ### Content not reviewed by TWs
