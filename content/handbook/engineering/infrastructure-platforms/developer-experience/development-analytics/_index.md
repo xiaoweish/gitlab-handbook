@@ -33,14 +33,16 @@ Support the establishment and enforcement of the Infrastructure Platforms depart
 
 **Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
 
-- Complete from Q3, add failure categories and signatures to ClickHouse [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)
-- Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed. [Epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)
-- Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. **Epic TBD**
-- Create and share Test health dashboards for teams to enable them to improve CI stability. [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)
-- Refine plans to support SaaS availability call with dashboards **Epic TBD**
-- Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)
-- Support consolidation of Devex dashboards and data to Grafana/ClickHouse [Epic](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)
-- Clarify ownership of EP related tools (DangerFiles, Renovatebot, Triage Ops support) **Epic TBD**
+| Epic | Description |
+| ------ | ------ |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)| Complete from Q3, add failure categories and signatures to ClickHouse datastore. This will enable real time dashboards and alerts on CI failures, and put in place the data we need to better identify true master broken incidents quickly. This feeds in to pipeline stability improvements as a foundational element.        |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)| Complete from Q3, our ClickHouse based Test Observability dashboards. These dashboards will underpin our work on identifying and fix/delete/quarantine flakey tests, and will support deep links into specific flakey test issues we create, giving engineers much improved visibility into the health of their tests.       |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/-/epics/259)| Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. Our success metric here is to drive down the number of flaky tests, and reduce unneeded pipeline failures.     |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)| Aligned with our DX survey actions around CI stability, we will review the top reasons for CI failures (such as infx issues or timeouts) and create issues with the responsible teams to work through and resolve the issues. Our success metric here is to reducing the amount of unneeded pipeline failures       |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/-/epics/240)| Engineering teams lack visibility into test coverage trends and patterns across our codebase. While coverage data is generated during CI/CD, it's trapped in short-lived artifacts. This is a foundational component to being able to surface coverage to teams, to allow them understand how quarantined or deleted tests etc impact their coverage.   |
+|  TBD | Support SaaS availability call with dashboards   |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)| Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability  |
+|  [link](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)| Support consolidation of Devex dashboards and data to Grafana/ClickHouse |
 
 See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
 
@@ -48,10 +50,9 @@ See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team
 
 **Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
 
-- Deliver SaaS availability dashboard (subject to refinement in Q4)
+- Improved master branch broken detection process to improve time to recovery.
 - Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
 - Build scalable CI job telemetry reporting (into product, via runners)
-- Improved master branch broken detection process to improve time to recovery.
 - Dogfood Data Insight Platform Dashboarding capabilities (if ready)
 - Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
 
