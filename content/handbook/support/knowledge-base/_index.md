@@ -219,9 +219,9 @@ Note: Not **EVER** ticket will require a link. Do not just link for the sake of 
 - It helped in your research for the support ticket
 - Provides knowledge for you and the customer
 
-**When NOT to Link:**
+When NOT to Link
 
-- The article doesn't cover anything with the support ticket (doesn't help)
+- The article doesn't cover anything with the support ticket (doesn't help). 
 - The article wasn't really used to help support the issue
 - Is being used to just to close (doesn't match the issue of the ticket)
 
