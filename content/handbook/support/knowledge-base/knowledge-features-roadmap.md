@@ -5,6 +5,8 @@ description: This section provides the features requested or being worked on, al
 
 ### This table provides an overview of what we are working on **IN PROGRESS**
 
+See the [Tracking Sheet](https://docs.google.com/spreadsheets/d/1NvUNHK4fRL_KUt_Tgf2WU38DJ-DDTPhvj9ldnUlWeCw/edit?gid=1780747831#gid=1780747831) for more Information and Issues (Internal to GitLab Employees)
+
 | Feature                                                                | Status          | Notes    |
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
 |Local Repository using Markdown. Sync Repository                        | BLOCKED-Future  | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
