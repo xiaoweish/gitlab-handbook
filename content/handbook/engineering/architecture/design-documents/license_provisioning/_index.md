@@ -2,7 +2,7 @@
 # This is the title of your design document. Keep it short, simple, and descriptive. A
 # good title can help communicate what the design document is and should be considered
 # as part of any review.
-title: Design doc title
+title: Automated Duo Enterprise License Provisioning in GitLab Development Kit (GDK)
 status: proposed
 creation-date: "2025-10-24"
 authors: [ "@M_Alvarez" ]
@@ -37,28 +37,28 @@ The solution will keep the manual steps for engineers to a minimum and leverage 
 
 The current manual provisioning process creates several problems:
 
-- **Development velocity:** Engineers lose autonomy and experience delays during environment setup, increasing Time to Development (TTD).
+- **Developer productivity:** Engineers experience delays of several hours waiting for license provisioning, blocking their ability to set up environments and start work.
 - **Review quality:** The high friction discourages reviewers from testing AI features locally. When reviewers cannot easily set up their environments to test changes, they rely more on code review alone, increasing the likelihood of missed defects.
 - **Team load:** The Fulfillment team bears the operational burden of processing individual license requests, creating inefficiency for both requesters and provisioners.
 
 By enabling self-service license provisioning for internal development purposes, we can:
 
 - **Increase development speed** by giving engineers immediate access to required licenses.
-- **Reduce the likelihood** of missing defects by simplifying the testing of AI features locally.
+- **Reduce escaped defects ratio** by simplifying the testing of AI features within development environments using GDK.
 - **Reduce operational overhead** by eliminating the Fulfillment team bottleneck for internal development licenses.
 
 This integration will serve as a long-term solution that improves developer experience.
 
 ### Goals
 
-- Create an automated self-service process to provision Duo Enterprise licenses for team members.
+- Create an integrated automated self-service process to provision Duo Enterprise licenses for team members in GDK.
 - Reduce time to set up AI features in GDK for review and development.
 - Reduce operational burden on the Fulfillment team.
 
-The ultimate outcome is a development environment where engineers can contribute to AI features immediately, without manual intervention or waiting periods.
 
 ### Non-Goals
 
+- Automatic license generation for [community contributors](https://handbook.gitlab.com/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
 - Streamline the purchase flow for customers
 
 ### Expected outcomes
@@ -71,7 +71,7 @@ This will also lead to more manual testing of AI feature changes, reducing the n
 
 During the setup of AI components in GDK, developers will be prompted to provide their staging GitLab subscription ID.
 A Duo Enterprise License with a default number of seats will then automatically be connected to that subscription and activated in the local GDK instance.
-This will enable developers to test AI features locally without manual license configuration.
+This will enable developers to test AI features locally without waiting for manual license provisioning from the Fulfillment team.
 
 GDK will then:
 
@@ -84,13 +84,13 @@ To successfully measure the impact of this proposal, track the time of the steps
 
 ### Advantages
 
-- Licensing process hidden from developers.
+- License provisioning happens automatically
 - Reduction of manual steps for developers.
 - Easy reproduction.
 
 ### Disadvantages
 
-- New dependency with the CustomersDot platform.
+- New dependency on the CustomersDot platform. If CustomersDot is unavailable, automated license provisioning will be blocked.
 
 ### Further clarifications
 
@@ -102,7 +102,7 @@ Some questions with their answers or for future clarification:
 </br>
 
 - Q: What will be the behavior if CustomersDot is unavailable?
-- A: Perhaps we can have a single license still stored in a password vault as a fallback.
+- A: Perhaps we can have a single license still stored in a 1Password vault as a fallback.
 </br>
 
 - Q: What happens if the subscription already has a Duo Enterprise license attached?
@@ -183,9 +183,9 @@ The structure of `.gitlab_license` will be a JSON containing the details about t
 
 Once users have their GitLab Enterprise license set up, they can follow the steps to configure local AI services and get a Duo Enterprise license automatically provided as described before.
 
-## Alternative Solutions
+## Alternative solutions
 
-### Purchase Flow on CustomersDot
+### Purchase flow on CustomersDot
 
 The easiest alternative will be possible once there is a purchase flow on CustomersDot.
 Engineers can follow manual steps to add a Duo Enterprise license to their GitLab Enterprise license.
@@ -196,7 +196,7 @@ This requires the least work to implement, but still involves a significant amou
 
 Have a single GitLab Enterprise license that is shared across all engineers in the organization using a password vault.
 
-With the password vault in place, there are several options to implement:
+With a 1Password vault in place, there are several options to implement:
 
 - Engineers can manually copy the GitLab Enterprise license and add it to their local GDK instance.
 - Create a small Auth service hosting the GitLab Enterprise license that can be reached by GDK.
@@ -217,16 +217,16 @@ Some questions with their answers or for future clarification:
 </br>
 
 - Q: How will the license be generated?
-- A: To start with, we can use the established manual path and store the created licenses in a vault.
+- A: To start with, AI teams can use the established manual path and store the created licenses in a vault.
 </br>
 
 - Q: How do we guarantee a smooth license rotation when they expire?
 - A: Licenses purchased over CustomersDot are already set to auto-renew. This means that as long as the payment method is present, no rotation of licenses is needed.
-- A: In the case of a new version of licenses, users can delete their local copy stored in `.gitlab_license` and rerun `gdk reconfigure`.
+- A: In the case of a new version of licenses, GitLab engineers can delete their local copy stored in `.gitlab_license` and rerun `gdk reconfigure`.
 </br>
 
 - Q: Are there concerns with sharing a single license between multiple users?
-- A: As per the Fulfillment team, sharing a single license should work. We only need to consider that changes to a shared license will impact all the instances using it.
+- A: As per the Fulfillment team, sharing a single license should be fine.
 </br>
 
 - Q: Are the seats of cloud subscriptions used for Duo Enterprise licenses shared between instances?
