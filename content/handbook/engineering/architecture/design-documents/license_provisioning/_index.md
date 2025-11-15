@@ -213,7 +213,7 @@ Once the GitLab Enterprise license is available in GDK, follow the steps defined
 Some questions with their answers or for future clarification:
 
 - Q: Who will own the license?
-- A: We can start by owning the licenses within our team. In the long run, we will give the ownership to the respective AI teams.
+- A: We can start by owning the license within our team. In the long run, we will give the ownership to the respective AI teams.
 </br>
 
 - Q: How will the license be generated?
