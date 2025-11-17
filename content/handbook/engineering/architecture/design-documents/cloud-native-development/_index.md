@@ -33,7 +33,7 @@ For long pages, consider creating a table of contents.
 | Service | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
 | Runtime | The service process managed by GDK. We usually refer to a runtime as a running service. |
 | GDK core | The proposed core framework of GDK. A development orchestrator, similar to `docker-compose` but much more powerful and GitLab-specific. |
-| SLDC | Software Development Life Cycle |
+| SDLC | Software Development Life Cycle |
 | CNG | [Cloud-native GitLab](https://gitlab.com/gitlab-org/build/CNG) images |
 
 ## Summary
@@ -55,7 +55,7 @@ development environments now poses scalability and stability risks when
 the GitLab application keeps scaling in complexity at the current rate.
 
 To address this, we have improved stability reactively during FY26 Q2 but this
-doesn't prevent or delegate future instabilities in development
+doesn't prevent or mitigate future instabilities in development
 environments. Therefore, we still see a major opportunity to iterate
 towards adopting cloud-native standards in GDK. This would solve critical
 problems like service ownership, stability, and resource sharing
@@ -78,7 +78,7 @@ stable.
 
 Following [our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127), where we've seen a
 reduction of affected GDK-using team members by 60%, down to only 20% of
-team encountering at least one GDK update error on a weekly basis.
+the teams encountering at least one GDK update error on a weekly basis.
 Despite that, 20% of GDK-using team members still encounter an error on a
 weekly basis.
 
