@@ -154,7 +154,6 @@ by declaratively fulfilling an interface catering for the following functions:
 3. Health Checks (Today Ruby Code checking for local processes running)
 4. Troubleshooting (Today mostly based on ad-hoc diagnostics and a generic `gdk report` command) 
 
-
 ### Isolation
 
 Second, we incrementally migrate services from running natively on the
