@@ -147,12 +147,7 @@ environments.
 
 Our vision is that GDK core feels like an orchestrator - similar to `docker-compose` - 
 where any team can add components owned by them without tight coupling, 
-by declaratively fulfilling an interface catering for the following functions:
-
-1. Setup and configuration management (Today mostly Makefiles coupled with Rake and Ruby code)
-2. Runtime Management (Today mostly Runit/Procfile tightly coupled to services)
-3. Health Checks (Today Ruby Code checking for local processes running)
-4. Troubleshooting (Today mostly based on ad-hoc diagnostics and a generic `gdk report` command) 
+by declaratively fulfilling an interface.
 
 ### Isolation
 
