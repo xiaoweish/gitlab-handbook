@@ -287,7 +287,7 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 | [PTP Score](https://internal.gitlab.com/handbook/sales/propensity_models/)  |Newly assigned a 4 or 5 score via the Propensity Model alongside being assigned an `A` or `B` ranking via Lead Score Classification.<br> See [Educational deck](https://docs.google.com/presentation/d/1dxSXekzw-SIF1g4pjNf6QGNBUY1L6euggsqqr9BTHUY/edit#slide=id.g1d24c3e4ddd_5_252) or handbook for details <br>  | +100 | 1/90 days |
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
-|MM+ and PubSec ICP SaaS Trials |Trials from target ICP sales segments, currently limited to SaaS trials only|+100 |1/6 months|
+|MM+ and PubSec ICP SaaS Trials |Trials from target ICP sales segments, currently limited to SaaS trials|+100 |1/6 months|
 
 #### Behavior Scoring
 
