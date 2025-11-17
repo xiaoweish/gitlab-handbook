@@ -417,9 +417,6 @@ This runbook provides instructions for Finding Coordinators to manage finding is
 | `USRM workflow:Remediation Plan` | Remediation Manager is documenting detailed remediation plan with steps, owners, and due dates | When remediation work begins and issue enters active monitoring (apply `Monitoring Active` label) |
 | `USRM workflow:Monitoring Active` | Remediation work is underway with active progress monitoring - awaiting completion and validation | When Finding Identifier validates remediation complete (apply `Closed` label) |
 | `USRM workflow:Closed` | Security finding has been fully remediated and validated as resolved | N/A - Terminal state |
-| `USRM status:risk-accepted` | Formal business decision made to accept the risk without remediation after following the risk acceptance process | When risk is later remediated or risk condition no longer exists |
-| `USRM status:stalled` | Progress has stopped due to lack of response, resource allocation issues, or other internal factors requiring intervention | When issue resumes progress (remove label) |
-| `USRM status:blocked` | Progress cannot continue due to external dependencies, resource constraints, or technical obstacles beyond the team's control | When blockers are removed (remove label) |
 
 ---
 
