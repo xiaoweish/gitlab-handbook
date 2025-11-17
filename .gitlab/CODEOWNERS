@@ -180,6 +180,7 @@
 
 ^[Eng-Infrastructure-department]
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
+/content/handbook/engineering/infrastructure-platforms/change-management.md @marin @sabrinafarmer @rnienaber
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/ @glopezfernandez @nhxnguyen
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
