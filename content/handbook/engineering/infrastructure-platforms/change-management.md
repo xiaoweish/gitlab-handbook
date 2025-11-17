@@ -349,6 +349,7 @@ The following dates are currently scheduled PCLs. Times for the dates below begi
 | Recurring: [Scheduled Family and Friends Days](/handbook/company/family-and-friends-day/)         | Soft       | Family and Friends Days                   |
 | Recurring: Saturday 01:00 UTC -> Sunday 21:00 UTC | Soft       | Weekend                   |
 | 2025-11-26 22:00 UTC to 2025-12-01 02:00 UTC | Hard | Black Friday and Cyber Monday [issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27732) |
+| 2025-12-22 22:00 UTC to 2026-01-05 02:00 UTC | Hard | Low coverage over end-of-year [issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27733)                   |
 
 ## Feature Flags and the Change Management Process
 
