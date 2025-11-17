@@ -244,9 +244,10 @@ to remediate this.
 
 ### Adopt CNG Helm charts and images for development
 
-We've considered using the CNG Helm charts and container images for
-development. A key problem with these images is that they are
-fundamentally optimized for production usage by customers. Overcoming
+We've considered using the [CNG Helm charts](https://gitlab.com/gitlab-org/charts/gitlab) and [container images](https://gitlab.com/gitlab-org/build/CNG) for
+development. 
+A key problem with these images and the Helm charts is that they are
+[fundamentally optimized for production usage](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3055#note_2852833789) by customers. Overcoming
 this design challenge would require us to add development libraries to
 these images and development-related settings to the Helm charts, which
 will notably complicate the CNG image project. Further, doing so could
