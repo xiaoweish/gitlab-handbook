@@ -159,8 +159,17 @@ Succinctly fill the weekly status template below using the state of this issue a
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
+/label ~"workflow::in dev" 
+/status "In dev" 
 /cc @golnazs
-```
+
+<!--
+/label ~"workflow::in review" 
+/status "In review" 
+
+/label ~"workflow::verification" 
+/status "Verification" 
+-->
 ````
 
 ### Async Collaboration
