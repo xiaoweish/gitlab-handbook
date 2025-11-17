@@ -32,7 +32,7 @@ For long pages, consider creating a table of contents.
 | Component | Top-level project, such as Postgres, Gitaly, or Workhorse. It can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...) and is associated with zero or one repositories. |
 | Service | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
 | Runtime | The service process managed by GDK. We usually refer to a runtime as a running service. |
-| GDK core | The proposed core framework of GDK. A development orchestrator, similar to `kubectl` for Kubernetes but much more powerful and GitLab-specific. |
+| GDK core | The proposed core framework of GDK. A development orchestrator, similar to `docker-compose` but much more powerful and GitLab-specific. |
 | SLDC | Software Development Life Cycle |
 | CNG | [Cloud-native GitLab](https://gitlab.com/gitlab-org/build/CNG) images |
 
@@ -145,10 +145,15 @@ attribute stability of GDK to individual components, which helps us to
 designate error budgets similar to how we approach this for production
 environments.
 
-Our vision is that GDK core feels like a GitLab-specific, supercharged
-`kubectl` command that doesn't just orchestrate your development
-environment but also helps you with troubleshooting and guides you
-through configurations.
+Our vision is that GDK core feels like an orchestrator - similar to `docker-compose` - 
+where any team can add components owned by them without tight coupling, 
+by declaratively fulfilling an interface catering for the following functions:
+
+1. Setup and configuration management (Today mostly Makefiles coupled with Rake and Ruby code)
+2. Runtime Management (Today mostly Runit/Procfile tightly coupled to services)
+3. Health Checks (Today Ruby Code checking for local processes running)
+4. Troubleshooting (Today mostly based on ad-hoc diagnostics and a generic `gdk report` command) 
+
 
 ### Isolation
 
