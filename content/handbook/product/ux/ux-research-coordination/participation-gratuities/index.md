@@ -7,19 +7,19 @@ description: "Learn about how UX Research Incentives are processed"
 
 ## Impact of incentives
 
-### Benefits:
+### Benefits
 
 - Increases participation recruitment and enrollment rates by making participation more attractive.
 - Improves study completion rates and reduces dropout, particularly for longer or more demanding studies.
 - Demonstrating respect for participants’ time and effort.
 
-### Risks:
+### Risks
 
 - May attract professional survey-takers or fraudulent responses.
 - Can introduce response bias, resulting in more favorable feedback.
 - May skew demographic representation.
 
-### How we balance the two:
+### How we balance the two
 
 - We offer fair compensation aligning with industry standards.
 - We implement screening measures to identify and filter fraudulent responses.
@@ -28,6 +28,7 @@ description: "Learn about how UX Research Incentives are processed"
 ## Incentive Qualification
 
 We can only process incentives for studies that include UX Researcher involvement:
+
 - Studies led by a UX Researcher
 - Studies supported or collaborated on by a UX Researcher, regardless of the originating team.
 
@@ -40,6 +41,7 @@ All incentives will be paid using a [Tremendous](https://www.tremendous.com/) gi
 **Unsupported Countries** in Tremendous, meaning no rewards are available, in the following countries: Cuba, Iran, Myanmar, North Korea, Russia, Syria, Venezuela, and Ukraine. Check out RallyUXR’s Tremendous’ [FAQ page](https://help.rallyuxr.com/en/articles/9535325-incentives) or reach out in **#ux_research_operations channel** in Slack with any questions.
 
 There are some cases outside of country restrictions, such as the **United States**,  where we cannot provide a gratuity for participants. Such as:
+
 - The participant has received **$599 (USD) in one calendar year**.*
 - The participant has indicated that they are a **government or non-profit employee**.*
 - The participant has indicated that they are unable to receive an incentive based on their **company policy**.*
@@ -121,7 +123,7 @@ Please note if you need to cancel or reschedule the session, you will still need
 | <= 36 hours ahead of the session | 50% |
 | > 36 hours ahead of the session | 0% |
 
-For Cancellation or Reschedulling best practice, see the [Resources for Research DRIs page](/ux-research/resources-for-research-dris/#roles-and-responsibilities-by-phases)
+For Cancellation or Reschedulling best practice, see the [Resources for Research DRIs page](/handbook/product/ux/ux-research/resources-for-research-dris/#roles-and-responsibilities-by-phases)
 
 ## Incentive Fulfillment Timeline
 
