@@ -9,7 +9,7 @@ We have internal knowledge articles that are surfaced to our internal GitLab Emp
 
 With KCS, the standard for knowledge articles is 80% external customer-facing articles with 20% internal.
 
-Articles that are internal can be focused on, processes , workflows, Playbooks, best practices, etc.  These are articles that could also be searched from within Support ticket searches.
+Articles that are internal can be focused on processes, workflows, playbooks, best practices, etc. These are articles that could also be searched from within Support ticket searches.
 
 Internal knowledge articles are often surfaced through "iKB" which means "Internal Knowledge base" so that GitLab employees can quickly reference internal knowledge only.
 
