@@ -62,7 +62,7 @@ Empowering the individual contributors who drive innovation across GitLab's soft
 
 | Program | Overview | Website |  Email Address | DRI
 |-----------|-----------|-----------|-----------|-----
-| Co-Create|| [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext)
+| Co-Create| [Handbook](/handbook/marketing/developer-relations/strategy-programs/cocreate/) | [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext)
 |Notable Contributors|  | [Website](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext)
 
 ## Non DevRel programs
