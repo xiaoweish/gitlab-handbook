@@ -1382,9 +1382,16 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This report will highlight the best ICP accounts on our existing database, that are not actively being pursued by your team.
 
-**[Greenfield Accounts not in Actively Workin](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
+**[Greenfield Accounts not in Actively Working](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
 
 - This report will highlight the best ICP accounts that are NOt currently on our existing database. Please note that due to the complexity of our sales territories, there may be edits required on filter #8 (Address). There are multiple variants for City, Country or Region that can be used to accurately display each team's territory. Please feel free to reach out to the Ops team to help you determine these and generate the best reports possible.
+
+#### Short Sales Cycle Accounts
+
+These reports connect to the [initiative outlined here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1411), which focused on accounts that are more likely to have shorter sales cycles and thus convert to SAO quicker.
+
+**[6Sense Short Sales Cycle Accounts](https://gitlab.abm.6sense.com/segments/segment/2226154/accounts)** <br>
+**[SFDC Short Sales Cycles Accounts](https://gitlab.my.salesforce.com/00OPL00000J9kru)** <br>
 
 ### Sales Dev Territory and Role Reports
 
