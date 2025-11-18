@@ -513,9 +513,12 @@ GitLab reporters with 3 or more valid reports are eligible for a 1-year Ultimate
 1. Validate that the three reports were valid. That means they are `Triaged` or `Resolved`.
 1. Validate that the three reports have not been used to obtain a previous license.
 1. If the reports are not valid, respond to the reporter on H1 explaining the reason the license is not being issued.
-1. If the reports are valid, visit the [GitLab Support Internal Requests page](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) and use the **GitLab Support Internal Requests for Global customers** request option, then select **Hacker One Reporter license** for the internal request type.
-    - For `Contact Name` use the reporter's full name if available, otherwise their H1 handle
-    - For `Contact Email` use the reporter's `[username]@wearehackerone.com` email address
+1. If the reports are valid, please login using your Zendesk Global account (one can be requested [here](https://handbook.gitlab.com/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account) if you do not have one) and then navigate to [Submit a request](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) form:
+    - For `Choose the reason why you are reaching out to us today` keep the **L&R Internal Request** default option
+    - For `What category of request?` first select **Other** then select **Hacker One Reporter license**
+    - For `What expiration date should be used?` select the date that's one calendar year away from the requested date
+    - For `What category of request?` use the reporter's full name if available, otherwise their H1 handle
+    - For `What is the contact's email?` use the reporter's `[username]@wearehackerone.com` email address
 1. Enter the associated license information in the [H1 License Award sheet](https://docs.google.com/spreadsheets/d/1qJZ9jfIvQuSU5u4odj4Db_CRKJ_GHegtSZQvJx36FUE/edit)
 1. Reply to the report on H1 use the `20 - Ultimate License Creation` template.
 
