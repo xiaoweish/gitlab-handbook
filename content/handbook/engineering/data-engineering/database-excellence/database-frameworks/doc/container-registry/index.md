@@ -48,7 +48,7 @@ The idea of this approach is to treat all entities as first-class citizens and u
 
 This naturally leads to deduplicating records, as they are not physically tied to the existence of the `repository`. See above "Deduplication Ratios".
 
-![er_model](/images/engineering/data-engineering/data-frameworks/database-framework/doc/container-registry/container-registry/er_model.png)
+![er_model](/images/engineering/data-engineering/database-excellence/database-framework/doc/container-registry/container-registry/er_model.png)
 
 ##### Benefits
 
@@ -286,7 +286,7 @@ COMMIT;
 
 {{% /details %}}
 
-![alternative_model](/images/engineering/data-engineering/data-frameworks/database-framework/doc/container-registry/container-registry/alternative_model.png)
+![alternative_model](/images/engineering/data-engineering/database-excellence/database-framework/doc/container-registry/container-registry/alternative_model.png)
 
 What is not shown in the diagram is the possibility to have `blobs_layers` being tracked automatically. This can be implemented in the database, but we may also do this from the application. The in-database implementation would rely on a trigger like so:
 

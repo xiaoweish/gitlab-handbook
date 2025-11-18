@@ -195,8 +195,8 @@
 /handbook/engineering/architecture/design-documents/cloud_connector/decisions/003_unit_primitives/ /handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/decisions/prov_001_unit_primitives/ 301
 
 # Database Frameworks move to Data engineering - remove 2025-12-31
-/handbook/engineering/infrastructure-platforms/data-access/database-framework/ /handbook/engineering/data-engineering/data-frameworks/database-framework/ 301
-/handbook/engineering/infrastructure-platforms/data-access/database-framework/* /handbook/engineering/data-engineering/data-frameworks/database-framework/:splat 301
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/ /handbook/engineering/data-engineering/database-excellence/database-frameworks/ 301
+/handbook/engineering/infrastructure-platforms/data-access/database-framework/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
 
 # Paid Time Off move to Time Off Types - remove 2025-09-24
 /handbook/people-group/paid-time-off/ /handbook/people-group/time-off-and-absence/time-off-types/ 301
@@ -253,3 +253,8 @@
 /handbook/company/culture/inclusion/tmrg-gitlab-black/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ 301
 handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/ 301
 
+# Database team moves to data excellence - remove 2026-02-31
+/handbook/engineering/data-engineering/data-frameworks/database-framework/ /handbook/engineering/data-engineering/database-excellence/database-frameworks/ 301
+/handbook/engineering/data-engineering/data-frameworks/database-framework/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
+/handbook/engineering/infrastructure-platforms/data-access/database-operations/ /handbook/engineering/data-engineering/database-excellence/database-operations/ 301
+/handbook/engineering/infrastructure-platforms/data-access/database-operations/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301

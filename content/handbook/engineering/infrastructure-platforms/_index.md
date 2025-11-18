@@ -87,7 +87,7 @@ flowchart LR
     click DA "/handbook/engineering/infrastructure-platforms/data-access/"
 
     DA --> DO[Database Operations]
-    click DO "/handbook/engineering/infrastructure-platforms/data-access/database-operations/"
+    click DO "/handbook/engineering/infrastructure-platforms/data-engineering/database-excellence/database-operations/"
     DA --> Durability
     click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
     DA --> Git

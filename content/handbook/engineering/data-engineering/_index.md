@@ -22,7 +22,7 @@ flowchart LR
     click AN "/handbook/engineering/data-engineering/analytics"
     DEAM --> MON[Monetization]
     DEAM --> DE[Database Excellence]
-    click DE "/handbook/engineering/data-engineering/data-frameworks/"
+    click DE "/handbook/engineering/data-engineering/database-excellence/"
 
     AN --> AI[Analytics Instrumentation]
     click AI "/handbook/engineering/data-engineering/analytics/analytics-instrumentation"
@@ -53,8 +53,8 @@ flowchart LR
     click Engagement "/handbook/engineering/development/growth"
 
     DE --> DBF[Database Frameworks]
-    click DBF "/handbook/engineering/data-engineering/data-frameworks/database-framework"
+    click DBF "/handbook/engineering/data-engineering/database-excellence/database-framework"
     DE --> DBO[Database Operations]
-    click DBO "/handbook/engineering/infrastructure-platforms/data-access/database-operations"
+    click DBO "/handbook/engineering/infrastructure-platforms/data-engineering/database-excellence/database-operations"
     DE --> DBH[Database Health]
 ```

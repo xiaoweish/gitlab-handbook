@@ -74,7 +74,7 @@ Access Sub-department:
 
 ### Database Operations
 
-The [Database Operations](/handbook/engineering/infrastructure-platforms/data-access/database-operations/)
+The [Database Operations](/handbook/engineering/infrastructure-platforms/data-engineering/database-excellence/database-operations/)
 team builds, runis, and owns the entire lifecycle of the PostgreSQL database
 engine for GitLab.com.
 
