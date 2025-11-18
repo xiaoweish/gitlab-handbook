@@ -375,8 +375,8 @@ classDiagram
         ...
     }
 
-    note for security_scan_profile_exclusions "migration from project_security_exclusions"
-    class security_scan_profile_exclusions {
+    note for security_scan_profile_rule_exclusions "migration from project_security_exclusions"
+    class security_scan_profile_rule_exclusions {
         id: bigint
         trigger_id: bigint
         rule_id: bigint
@@ -395,9 +395,9 @@ classDiagram
     security_scan_profiles --> security_scan_profile_triggers : has_many
     security_scan_profile_triggers --> analyzers: has_many
     security_scan_profile_triggers --> security_scan_profile_rule_overrides : has_many
-    security_scan_profile_triggers --> security_scan_profile_exclusions : has_many
+    security_scan_profile_triggers --> security_scan_profile_rule_exclusions : has_many
     security_scan_profile_rule_overrides --> rules : belongs_to
-    security_scan_profile_exclusions --> rules : belongs_to
+    security_scan_profile_rule_exclusions --> rules : belongs_to
     security_scan_profile_projects <-- projects : has_many
     security_scan_profile_projects <-- security_scan_profiles : has_many
     namespaces --> security_scan_profiles : has_many
