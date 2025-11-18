@@ -34,6 +34,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 4. Once the issue is in `~"workflow::scheduling"`, it is awaiting final prioritization by PMs - it has to be manually moved to `~"workflow::ready for dev"` depending on the current priorities. This part of the process is PMs responsibility. This allows for additional fine-tuning of priorities and acts as a buffer for our ready for development column.
 
 ## Estimation Guidelines
+
 [The development estimation is the time during `~"workflow::in dev"` until moved to `~"workflow::in review"`]
 
 | Weight | LoE (Business Days) | Description |
