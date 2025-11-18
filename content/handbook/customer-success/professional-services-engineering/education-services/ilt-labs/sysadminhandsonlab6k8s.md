@@ -7,16 +7,18 @@ description: "This Hands-On Guide demonstrates how to troubleshoot your GitLab K
 
 ## Objectives
 
-The objective of this lab is to demonstrate how to use Prometheus and Grafana for log analysis and monitoring.
+The objective of this lab is to demonstrate how to troubleshoot common issues in a GitLab Kubernetes deployment using logs and diagnostic tools.
 
 ## Task A. Issues at the reverse proxy
 
-1. From a shell session on your GitLab instance, view one of the NGINX active logs.
+1. From a shell session on your GitLab instance, find the webservice pod and view its logs.
 
    ```bash
-   kubectl get pods
-   kubectl logs <webservice-pod-name>
+   kubectl get pods | grep webservice
+   kubectl logs <webservice-pod-name> -c gitlab-workhorse --tail=10
    ```
+
+    > Note: The webservice pod contains multiple containers. Use `-c gitlab-workhorse` to see workhorse/nginx logs, or `-c webservice` to see Rails logs.
 
 1. After typing this, navigate to your GitLab instance and try accessing various pages on the instance. Note how each request has an Nginx log message associated with it.
 
@@ -28,20 +30,21 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
 
 1. Attempt to navigate to `http://<your_gitlab_instance>` using a web browser. Your web browser should display "**This site can't be reached**" or a similar message.
 
-1. Check `nginx/access_log` again.
+1. Try to check the logs again (this will fail since the pod no longer exists).
 
    ```bash
-   kubectl logs <webservice-pod-name>
+   kubectl logs <webservice-pod-name> -c gitlab-workhorse
    ```
 
     > Take note that no new log messages have appeared in these logs. Since Nginx cannot be reached, it cannot log the access request. In this case, we can immediately understand that Nginx has an issue.
 
-1. Verify web services aren't running or listening anywhere.
+1. Verify no webservice pods are running.
 
    ```bash
-   curl -i http://localhost/nginx_status
-   curl -i http://localhost:80
+   kubectl get pods | grep webservice
    ```
+
+    > Note: You should see no webservice pods in the output.
 
 1. Restart NGINX services.
 
@@ -49,26 +52,28 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
    kubectl scale deploy -lapp=webservice,release=gitlab --replicas=1
    ```
 
-1. View the logs and verify that Nginx is now receiving and processing requests.
+1. Wait for the pod to be ready and view the logs to verify that it's now receiving requests.
 
    ```bash
-   kubectl logs <webservice-pod-name>
+   kubectl wait --for=condition=ready pod -lapp=webservice --timeout=60s
+   kubectl get pods | grep webservice
+   kubectl logs <new-webservice-pod-name> -c gitlab-workhorse --tail=5
    ```
 
-1. Verify the webserver is running and listening on port 80.
+1. Verify the webservice pod is running.
 
    ```bash
-   curl -i http://localhost/nginx_status
+   kubectl get pods -lapp=webservice
    ```
 
-## Task B. Tracing Issuing at the GitLab Rails level
+## Task B. Tracing issues at the GitLab Rails level
 
 For this example, let's suppose that an issue occurred in GitLab Rails. To simulate this:
 
-1. The first location that requests reach for this component is Nginx. Let's take a look at the logs by running:
+1. The first location that requests reach is the workhorse/nginx layer. Let's look at the workhorse logs:
 
     ```bash
-    kubectl logs <webservice-pod-name>
+    kubectl logs <webservice-pod-name> -c gitlab-workhorse --tail=20
     ```
 
 1. In this output, search for your HTTP request. It will look something like this:
@@ -79,11 +84,7 @@ For this example, let's suppose that an issue occurred in GitLab Rails. To simul
 
     > We can tell this is the request based on the URL being accessed and the Nginx status code. This status code is a 502 and the request is to the root of the web application.
 
-1. This output tells us our request reaches Nginx. From here, we can trace to the next location in the architecture, `Workhorse`. To view the logs for `Workhorse`, run:
-
-    ```bash
-    kubectl logs <webservice-pod-name>
-    ```
+1. The workhorse logs show requests with correlation IDs. Note the correlation ID from a request (e.g., `01JB22H7ENN72DH5XNMTB2170Z`).
 
 1. In this output, look for the request that matches the URL of your `Nginx` request. It will look like this:
 
@@ -96,13 +97,13 @@ For this example, let's suppose that an issue occurred in GitLab Rails. To simul
 1. To view the log for your Rails application, run the command:
 
     ```bash
-    kubectl logs <webservice-pod-name>
+    kubectl logs <webservice-pod-name> -c webservice --tail=20
     ```
 
-1. These logs have a lot of data, since we are looking for a correlation ID, we can try grepping for it in the logs:
+1. These logs have a lot of data. To search for a correlation ID in the Rails logs:
 
     ```bash
-    kubectl logs <webservice-pod-name> | grep your-correlation-id
+    kubectl logs <webservice-pod-name> -c webservice | grep -i <your-correlation-id>
     ```
 
 1. You will get no results. This tells you the GitLab Rails did not receive the request from Workhorse. From here, we can diagnose the issue with rails, starting by looking at the status:
@@ -118,10 +119,10 @@ In some cases, troubleshooting will require the assistance of GitLab Support. To
 1. To run GitLab SOS, use the following commands:
 
     ```bash
-    curl https://gitlab.com/gitlab-com/support/toolbox/kubesos/raw/main/kubeSOS.sh | bash -s -- 
+    curl -s https://gitlab.com/gitlab-com/support/toolbox/kubesos/raw/main/kubeSOS.sh | bash -s -- -r gitlab
     ```
 
-1. After the run completes, you will see the location of your support bundle, in the form of `/root/gitlabsos/gitlabsos.your-instance-name_gitaly-nginx-psql-puma-redis-sidekiq.tar.gz`.
+1. After the run completes, you will see the location of your support bundle, in the form of `./kubesos-TIMESTAMP.tar.gz`.
 
     > When you file support requests, you can attach this bundle to provide all of your instance logs.
 
