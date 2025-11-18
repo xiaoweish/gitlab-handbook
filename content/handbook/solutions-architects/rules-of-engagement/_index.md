@@ -38,7 +38,7 @@ The MEDDPPICC qualification must reflect the customer's **true pains and goals**
 
 **Stage 2-Scoping:**
 
-- SA engagement should have the ability to create a [Customer Success Plan](/customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
+- SA engagement should have the ability to create a [Customer Success Plan](/handbook/solutions-architects/processes/customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
 - The CSP documents business outcomes, strategic requirements, and technical evaluation criteria in collaboration with the customer
 - CSP creation indicates a consultative, strategic engagement
 
@@ -88,6 +88,7 @@ Exception tracking enables the organization to:
 ### SA Request Process
 
 When requesting SA engagement:
+
 1. Ensure the opportunity meets all ROE requirements above or an exception has been granted
 
 ### Benefits of These ROEs
