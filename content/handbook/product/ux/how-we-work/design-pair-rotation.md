@@ -96,6 +96,5 @@ Pairs to avoid
 | Jesse Hoek        | Katie Macoy                   |
 | Jeremy Elder      | Lina Fowler                   |
 | Veethika Mishra   | Michael Le                    |
-| Mark Unthank      | Divya Alagarsamy              |
 | Jesse Young       | Michael Fangman               |
-| Ilonah Pelaez     | Dan Mizzi-Harris              |
+| Ilonah Pelaez     | Dan Mizzi-Harris, Mark Unthank              |
