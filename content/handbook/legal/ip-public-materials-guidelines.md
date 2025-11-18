@@ -20,7 +20,7 @@ These guidelines do not apply to the use of trademarks in the GitLab product its
 
 Refer to the [Materials Legal Review Process](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) for information on the materials that require mandatory legal review and the materials that are excluded from legal review. 
 
-For any questions regarding these guideines, contact [#legal](https://app.slack.com/client/E03N1RJJX7C/C78E74A6L). 
+For any questions regarding these guidelines, contact [#legal](https://app.slack.com/client/E03N1RJJX7C/C78E74A6L). 
 
 ## Note about use of content obtained from the internet
 
