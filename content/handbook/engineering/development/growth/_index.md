@@ -29,6 +29,7 @@ We work on the issues prioritized by our product teams including running [experi
 | Role | Person |
 |------|--------|
 | Product Managers | {{< member-by-name "Gayle Doud" >}}, {{< member-by-name "Jeff Tucker" >}}, {{< member-by-name "Emma Fergen" >}} |
+| Design Manager | {{<member-by-name "Emily Sybrant">}} |
 | Design Counterparts | {{< member-by-name "Jesse Young" >}}, {{< member-by-name "Katie Macoy" >}} |
 
 ### Teams & Communication
@@ -52,7 +53,7 @@ Our teams collaborate using shared processes and tools:
 - [Initiative Refinement and Estimation](initiative_refinement_estimation) - continuous refinement process and estimation guidelines
 - [Engineering DRI for Large-Scale Initiatives](engineering_dri) - managing complex workstreams and epics
 - [Technical Exploration Guidelines](technical_spikes) - guidelines for research and spike work
-- [Labels and Workflow](labels_workflow) - workflow boards and issue tracking
+- [Growth Experimentation Guidelines](experimentation) - guidelines for growth experimentations
 
 ## Experimentation
 
