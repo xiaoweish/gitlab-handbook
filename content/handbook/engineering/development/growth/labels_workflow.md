@@ -30,7 +30,7 @@ Growth teams work across the GitLab codebase on multiple groups and projects inc
 - [GLEX](https://gitlab.com/gitlab-org/ruby/gems/gitlab-experiment)
 - [customers-gitlab-com](https://gitlab.com/gitlab-org/customers-gitlab-com)
 - The [gitlab.com/gitlab-com](https://gitlab.com/gitlab-com/) group
-- [www-gitlab-com](https://gitlab.com/gitlab-com/www-gitlab-com)
+- [about.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
 
 ### How We Use Issues
 
@@ -40,9 +40,9 @@ To help our team be [efficient](/handbook/values/#efficiency), we explicitly def
 
 We aim to create issues in the same project as where the future merge request will live. For example, if an experiment is being run in the [GitLab CustomersDot](https://customers.gitlab.com), both the issue and MR should be created in the [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com) project.
 
-We emphasize creating the issue in the right project to avoid having to close and move issues later in the development process. If the location of the future merge request cannot be determined, we will create the issue in our catch-all [growth team-tasks project](https://gitlab.com/gitlab-org/growth/team-tasks/issues).
+We emphasize creating the issue in the right project to avoid having to close and move issues later in the development process. If the location of the future merge request cannot be determined, we will create the issue in our catch-all [growth team-tasks project](https://gitlab.com/gitlab-org/growth/team-tasks/issues) and then move once the merge request is determined.
 
-We use [issue templates](experimentation/#experiment-issue-templates) for common tasks.
+We use [experiment issue templates](experimentation/#experiment-issue-templates) for experiments.
 
 #### Iteration
 
@@ -51,11 +51,11 @@ To support [Iteration](/handbook/values/#iteration) Growth engineering:
 1. Separates refactoring from feature [MVCs](/handbook/values/#minimal-valuable-change-mvc). When refactoring is raised in review, the preference is to resolve in a follow up issue.
 1. Addresses technical debt and follow up issues through prioritization and discussion by relevant stakeholders.
 1. Issues with a weight of `5` and higher should be reassigned to the Product Manager to make sure they can be split into smaller [MVCs](/handbook/values/#minimal-valuable-change-mvc). When this is not possible, the Product Manager will create a spike or research issue so that engineering can break it down and close the original.
-1. We make use of research issues and engineering spikes in the prior milestone, so estimations are more accurate.
+1. We make use of research issues and engineering spikes, so estimations are more accurate when we start implementation.
 
 #### Status Updates
 
-The DRI (assignee) of an issue is encouraged to add an async issue update, particularly for issues labeled `~Deliverable` or `~Stretch`. These updates can be added anytime and are useful to highlight when an issue is on track, blocked, or may need to be re-prioritized. This helps us maintain [transparency](/handbook/values/#transparency) and our [bias towards asynchronous communication](/handbook/values/#bias-towards-asynchronous-communication).
+The Directly responsible individual((DRI)[https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/]) of an issue is encouraged to add an async issue update, particularly for issues labeled `~Deliverable` or `~Stretch`. These updates can be added anytime and are useful to highlight when an issue is on track, blocked, or may need to be re-prioritized. This helps us maintain [transparency](/handbook/values/#transparency) and our [bias towards asynchronous communication](/handbook/values/#bias-towards-asynchronous-communication).
 
 ```markdown
 Async issue update
