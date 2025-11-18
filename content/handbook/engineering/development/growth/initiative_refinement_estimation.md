@@ -21,7 +21,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 2. Once the problem is validated, if the epic requires UX/UI changes, it is labeled with `~"workflow::ready for design"` to enter the design phase. Note that not all epics need design (backend, API, and infrastructure work typically skip this). The designs created during this phase are exploratory and expected to evolve based on technical feedback during refinement.
 3. After the epic is moved to refinement, a dedicated `refinement thread` is created by the bot where the team discusses technical risks, dependencies, and implementation complexity, and design can still be adjusted if refinement reveals technical constraints.
 4. Once the discussions are concluded, to break down the epic, engineers can self-volunteer in the refinement thread and move the epic to `~"workflow::planning breakdown"`. If no volunteers emerge after seven business days from the time of refinement, the bot will tag the EM in the epic to manually assign an engineer based on relevant experience and capacity.
-5. Once an engineer is assigned for breakdown, they move the epic to `~"workflow::planning breakdown"` to indicate decomposition is underway, and begin breaking down the epic into individual issues using the [issue template](tbd). Issues should use "blocking/blocked by" relationships to document implementation dependencies and required sequencing. If an issue's scope and weight are well understood at creation time, it can be directly labeled `~"workflow::scheduling"` with appropriate weight estimates, bypassing the formal issue refinement process. However, if the issue requires further clarification or has unclear implementation details, it should be labeled `~"workflow::refinement"` to go through the standard issue refinement process individually. Once all issues from the epic breakdown are created and appropriately labeled, the engineer moves the epic itself to `~"workflow::scheduling"` to indicate the breakdown is complete and the epic is ready for PM/EM to schedule the constituent issues into milestones based on team capacity and strategic priorities. All issues are placed on the team's kanban board and engineers pick up work based on their capacity.
+5. Once an engineer is assigned for breakdown, they move the epic to `~"workflow::planning breakdown"` to indicate decomposition is underway, and begin breaking down the epic into individual issues using the templates -  [Experiment implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) for experiments, and [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) for everything else. Issues should use "blocking/blocked by" relationships to document implementation dependencies and required sequencing. If an issue's scope and weight are well understood at creation time, it can be directly labeled `~"workflow::scheduling"` with appropriate weight estimates, bypassing the formal issue refinement process. However, if the issue requires further clarification or has unclear implementation details, it should be labeled `~"workflow::refinement"` to go through the standard issue refinement process individually. Once all issues from the epic breakdown are created and appropriately labeled, the engineer moves the epic itself to `~"workflow::scheduling"` to indicate the breakdown is complete and the epic is ready for PM/EM to schedule the constituent issues into milestones based on team capacity and strategic priorities. All issues are placed on the team's kanban board and engineers pick up work based on their capacity.
 6. The epic status needs to be moved to `~"workflow:: in-dev"` once the the issues are getting worked upon.
 
 ### Issue-Level Refinement
@@ -65,3 +65,27 @@ Currently, the team should prioritize any work labeled with ~"Growth::Driving Fi
 In order to convey Issue implementation order and blocking concepts, we leverage the [blocking issue linking feature](https://docs.gitlab.com/ee/user/project/issues/related_issues.html#blocking-issues).
 
 More on the discussion can be seen in https://gitlab.com/gitlab-org/growth/team-tasks/-/issues/752.
+
+## Labelling Issues & Epics
+
+We use workflow boards to track issue progress throughout a milestone. Workflow boards should be viewed at the highest group level for visibility into all nested projects in a group.
+
+The Growth stage uses the `~"devops::growth"` label and the following groups for tracking merge request rate and ownership of issues and merge requests.
+
+| Name          | Label                   | gitlab-org | All Groups |
+| ----------    | -----------             | ------     | ------     |
+| Growth        | `~"devops::growth"`     | [Growth Workflow](https://gitlab.com/groups/gitlab-org/-/boards/4152639) | [-](https://gitlab.com/dashboard/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=devops%3A%3Agrowth) |
+| Acquisition   | `~"group::acquisition"` | [Acquisition Workflow](https://gitlab.com/groups/gitlab-org/-/boards/4152639) | [-](https://gitlab.com/dashboard/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=devops%3A%3Agrowth&label_name[]=group%3A%3Aacquisition) |
+| Activation    | `~"group::activation"`  | [Activation Workflow](https://gitlab.com/groups/gitlab-org/-/boards/4152639) | [-](https://gitlab.com/dashboard/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=devops%3A%3Agrowth&label_name[]=group%3A%3Aactivation) |
+| Engagement    | `~"group::engagement"`  | [Engagement Workflow](https://gitlab.com/groups/gitlab-org/-/boards/4152639) | [-](https://gitlab.com/dashboard/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=devops%3A%3Agrowth&label_name[]=group%3A%3Aengagement) |
+| Experiments   | `~"experiment-rollout"` | [Experiment tracking](https://gitlab.com/groups/gitlab-org/-/boards/1352542) | [-](https://gitlab.com/dashboard/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=experiment-rollout) |
+| Feature Flags | `~"feature flag"`       | [Feature flags](https://gitlab.com/groups/gitlab-org/-/boards/1725470?&label_name[]=devops%3A%3Agrowth&label_name[]=feature%20flag) |  |
+
+Growth teams work across the GitLab codebase on multiple groups and projects including:
+
+- The [gitlab.com/gitlab-org](https://gitlab.com/gitlab-org/) group
+- [gitlab](https://gitlab.com/gitlab-org/gitlab)
+- [GLEX](https://gitlab.com/gitlab-org/ruby/gems/gitlab-experiment)
+- [customers-gitlab-com](https://gitlab.com/gitlab-org/customers-gitlab-com)
+- The [gitlab.com/gitlab-com](https://gitlab.com/gitlab-com/) group
+- [about.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
