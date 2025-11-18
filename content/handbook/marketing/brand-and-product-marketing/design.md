@@ -178,12 +178,12 @@ Constructive feedback takes into consideration our [values](/handbook/values/) o
 
 #### Sourcing creative assets
 
-Follow the steps below, in order, to source creative assets for your self-service needs.    I 
+Follow the steps below, in order, to source creative assets for your self-service needs.
 
 1. **Use existing Brand-approved content:** Browse [curated resources](https://design.gitlab.com/resources) for photography, illustrations, icons, graphics, and more. Content in Brand’s libraries can be used without prior approval from Brand.
 1. **Search for content on Adobe Stock:** Review the [photography guidelines](https://design.gitlab.com/brand-design/photography) and then choose something suitable from [Adobe Stock](https://stock.adobe.com/). [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#stock-photography) to review and download your asset.
 1. **Request a net new asset:** Submit an [issue request](/handbook/marketing/brand-and-product-marketing/design/#how-to-submit-a-request) for the Brand team to create custom visual content.
-1. **Generate content using AI:** All AI-generated content must be reviewed and approved by Brand before use and adhere to our Legal parameters. Ensure images follow the [photography guidelines](https://design.gitlab.com/brand-design/photography). [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#stock-photography) to request approval.
+1. **Generate content using AI:** All AI-generated content must be reviewed and approved by Brand before use and adhere to our [Legal parameters](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images). Ensure images follow the photography and brand guidelines. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#stock-photography) to request approval.
 
 Please note that any high-visibility, business-critical, or external-facing work must be routed through the Brand Creative team for development. These types of assets should not be self-served and must be created or directly supported by our internal designers; please submit a creative request using one of our [issue templates](/handbook/marketing/brand-and-product-marketing/design/#how-to-submit-a-request).
 
