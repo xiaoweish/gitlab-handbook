@@ -22,7 +22,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 3. After the epic is moved to refinement, a dedicated `refinement thread` is created by the bot where the team discusses technical risks, dependencies, and implementation complexity, and design can still be adjusted if refinement reveals technical constraints.
 4. Once the discussions are concluded, to break down the epic, engineers can self-volunteer in the refinement thread and move the epic to `~"workflow::planning breakdown"`. If no volunteers emerge after seven business days from the time of refinement, the bot will tag the EM in the epic to manually assign an engineer based on relevant experience and capacity.
 5. Once an engineer is assigned for breakdown, they move the epic to `~"workflow::planning breakdown"` to indicate decomposition is underway, and begin breaking down the epic into individual issues using the templates -  [Experiment implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) for experiments, and [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) for everything else. Issues should use "blocking/blocked by" relationships to document implementation dependencies and required sequencing. If an issue's scope and weight are well understood at creation time, it can be directly labeled `~"workflow::scheduling"` with appropriate weight estimates, bypassing the formal issue refinement process. However, if the issue requires further clarification or has unclear implementation details, it should be labeled `~"workflow::refinement"` to go through the standard issue refinement process individually. Once all issues from the epic breakdown are created and appropriately labeled, the engineer moves the epic itself to `~"workflow::scheduling"` to indicate the breakdown is complete and the epic is ready for PM/EM to schedule the constituent issues into milestones based on team capacity and strategic priorities. All issues are placed on the team's kanban board and engineers pick up work based on their capacity.
-6. The epic status needs to be moved to `~"workflow:: in-dev"` once the the issues are getting worked upon.
+6. The epic status needs to be moved to `~"workflow:: in dev"` once the the issues are getting worked upon.
 
 ### Issue-Level Refinement
 
@@ -34,6 +34,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 4. Once the issue is in `~"workflow::scheduling"`, it is awaiting final prioritization by PMs - it has to be manually moved to `~"workflow::ready for dev"` depending on the current priorities. This part of the process is PMs responsibility. This allows for additional fine-tuning of priorities and acts as a buffer for our ready for development column.
 
 ## Estimation Guidelines
+[The development estimation is the time during `~"workflow::in dev"` until moved to `~"workflow::in review"`]
 
 | Weight | LoE (Business Days) | Description |
 | ------ | ------ | ------ |
