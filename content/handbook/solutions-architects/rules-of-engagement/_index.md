@@ -6,19 +6,23 @@ description: "How to and when to enage an SA and the requirements for engagement
 ## Solutions Architecture Rules of Engagement (FY27)
 
 ### Overview
+
 To maximize Solutions Architecture leverage and ensure high-impact customer engagement, the following Rules of Engagement (ROE) define when and how SAs should be engaged during the sales cycle.
 
 ### Core Engagement Principles
 
 #### Stage Requirements
+
 **SAs should not be engaged prior to Stage 2-Scoping**
 
 Solutions Architects focus on qualified opportunities where business discovery has been completed and the custoemr is ready to work with an SA to scope a potential solution for evaluation. Early-stage discovery and qualification activities should be handled by the sales team before SA engagement.
 
 #### Opportunity Qualification
+
 **High-Quality MEDDPPICC Required**
 
 All Salesforce opportunities must have at a minimum, high-quality MEDDPPICC qualification before requesting SA engagement. 
+
 - **Metrics**: Clear success criteria and measurable business outcomes.  These are in the context of the customer.\
 - **Economic Buyer**: Identified and accessible
 - **Decision Criteria**: Business evaluation criteria documented.  This will be updated solution and technical  criteria during stage-2.
@@ -33,11 +37,13 @@ The MEDDPPICC qualification must reflect the customer's **true pains and goals**
 #### Customer Success Plan (CSP) Requirement
 
 **Stage 2-Scoping:**
-- SA engagement should have the ability to create a [Customer Success Plan](https://handbook.gitlab.com/handbook/solutions-architects/sa-practices/customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
+
+- SA engagement should have the ability to create a [Customer Success Plan](/customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
 - The CSP documents business outcomes, strategic requirements, and technical evaluation criteria in collaboration with the customer
 - CSP creation indicates a consultative, strategic engagement
 
 **Stage 3-Technical Evaluation:**
+
 - If a CSP cannot be created in Stage 2-Scoping, the SA will engage using a **lower-touch, high-velocity model** in Stage 3
 - High-velocity engagements focus on efficient and fewer overall technical validation activities (custom demos, workshop, specific technical questions) rather than strategic planning and higher touch POV related work.
 - The SA maintains discretion on engagement level based on opportunity complexity and strategic value
@@ -47,6 +53,7 @@ The MEDDPPICC qualification must reflect the customer's **true pains and goals**
 **SAs cannot engage in accounts where there is not a First Order or Growth opportunity forecasted in Salesforce within the next 3 quarters (maximum)**
 
 This ensures SA resources are focused on near-term revenue-generating activities. Accounts without active opportunities should be directed to:
+
 - Customer Success (for existing customers)
 - Support channels (for technical questions)
 
@@ -55,12 +62,14 @@ This ensures SA resources are focused on near-term revenue-generating activities
 **The SA team will remain flexible and accommodate exceptions to these ROEs**
 
 Exceptions should be coordinated through the following process:
+
 1. Account Executive or SA identifies a valid reason for an exception (e.g., strategic account, unusual circumstance, executive request)
 2. Request exception approval from the **SA Manager** before engaging
 3. SA Manager reviews and approves/denies based on business justification
 4. **SA Manager tracks all exceptions** for analysis and ROE iteration
 
 Exception tracking enables the organization to:
+
 - Identify patterns that may require ROE adjustments
 - Ensure consistent application of guidelines
 - Maintain visibility into SA resource allocation
@@ -70,6 +79,7 @@ Exception tracking enables the organization to:
 **[Placeholder: Field Marketing Planning Process]**
 
 *Process to be defined for SA engagement in field marketing events, including:*
+
 - *Event qualification criteria*
 - *Lead time requirements for SA participation*
 - *Planning collaboration workflow between SA and Field Marketing teams*
@@ -83,6 +93,7 @@ When requesting SA engagement:
 ### Benefits of These ROEs
 
 These Rules of Engagement enable:
+
 - **Increased SA Leverage**: SAs focus on high-quality, high-probability opportunities
 - **Better Customer Outcomes**: Customers receive strategic guidance for higher quality enagement, leading to better opportunity outcomes
 - **Improved Win Rates**: SAs engage when they can provide maximum value
