@@ -23,7 +23,7 @@ The Co-Create Program transforms enterprise customers into active GitLab contrib
 
 ### Program Health Metrics
 
-Program success is tracked through multiple metrics across the customer journey. See [Co-Create Success Metrics](/handbook/marketing/developer-relations/cocreate/success-metrics/) for detailed tracking methodology and current performance.
+Program success is tracked through multiple metrics across the customer journey. See [Co-Create Success Metrics](/handbook/marketing/developer-relations/strategy-programs/cocreate/success-metrics/) for detailed tracking methodology and current performance.
 
 ## Target Audience and Criteria
 
@@ -124,7 +124,7 @@ Customers can apply through our [Co-Create landing page](https://about.gitlab.co
 #### Activities
 
 1. Merge request reviews and iterations
-1. Ongoing mentorship from Contributor Success team - [details](/handbook/marketing/developer-relations/cocreate/on-site-engineer-guide/#building-long-term-success)
+1. Ongoing mentorship from Contributor Success team - [details](/handbook/marketing/developer-relations/strategy-programs/cocreate/on-site-engineer-guide/#building-long-term-success)
 1. Connection to broader GitLab community
 
 #### Deliverables
@@ -374,7 +374,7 @@ Use this conversation framework:
 
 ### For Engineering: On-Site Best Practices
 
-Please refer to [Co-Create On-Site Engineer Guide](/handbook/marketing/developer-relations/cocreate/on-site-engineer-guide)
+Please refer to [Co-Create On-Site Engineer Guide](/handbook/marketing/developer-relations/strategy-programs/cocreate/on-site-engineer-guide)
 
 ## FAQ
 
@@ -407,7 +407,7 @@ A: Contributions must align with GitLab's product direction. We maintain a [cura
 
 **Q: What if legal is concerned about contributions?**
 
-A: We have a [Compatibility Guide for Corporate Contributors](/handbook/marketing/developer-relations/cocreate/license-compatibility-guide) and can arrange consultation with our legal experts. The Corporate Contributor Agreement is standard across tech companies with open source contributions.
+A: We have a [Compatibility Guide for Corporate Contributors](/handbook/marketing/developer-relations/strategy-programs/cocreate/license-compatibility-guide) and can arrange consultation with our legal experts. The Corporate Contributor Agreement is standard across tech companies with open source contributions.
 
 **Q: How is this different from a feature request?**
 

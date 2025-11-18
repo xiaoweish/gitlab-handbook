@@ -30,7 +30,7 @@ We supplement this with targeted outreach to learners and hackathon participants
 * Highest potential for meaningful contributions due to platform experience and issues to scratch
 * Training customer contributors through Co-Create
   * [Co-Create success stories & benefits](https://about.gitlab.com/community/co-create/)
-  * [Co-Create handbook overview](/handbook/marketing/developer-relations/cocreate/)
+  * [Co-Create handbook overview](/handbook/marketing/developer-relations/strategy-programs/cocreate/)
   * Targeted outreach of contribution opportunities for all GitLab end users
 * Utilize ecosystem partners and hyperscalers to accelerate innovative changes
   * Collaborate with GitLab's Strategy & Ecosystem teams
@@ -69,7 +69,7 @@ We supplement this with targeted outreach to learners and hackathon participants
 * **Platform Improvements**
   * Study and deepen the usage of the Contributors platform to enhance the contributor journey
   * Automate leveling, rewards and recognition processes to retain and grow contributors
-  
+
 * **Contributor Support**
   * Improve issue discovery for contributors
   * Enhance MR coaching system to support contributors and reduce open community merge request age (OCMA)
