@@ -393,7 +393,7 @@ classDiagram
 
     analyzers --> rules : has_many
     security_scan_profiles --> security_scan_profile_triggers : has_many
-    security_scan_profile_triggers --> analyzers: has_many
+    security_scan_profile_triggers <--> analyzers: many to many
     security_scan_profile_triggers --> security_scan_profile_rule_overrides : has_many
     security_scan_profile_triggers --> security_scan_profile_rule_exclusions : has_many
     security_scan_profile_rule_overrides --> rules : belongs_to
