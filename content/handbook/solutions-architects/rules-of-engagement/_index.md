@@ -15,7 +15,7 @@ To maximize Solutions Architecture leverage and ensure high-impact customer enga
 
 **SAs should not be engaged prior to Stage 2-Scoping**
 
-Solutions Architects focus on qualified opportunities where business discovery has been completed and the customer is ready to work with an SA to scope a potential solution for evaluation. Early-stage discovery and qualification activities should be handled by the sales team before SA engagement.
+Solutions Architects focus on qualified opportunities where business discovery has been completed (e.g., MEDDPICC has been captured) and the customer is ready to work with an SA to scope a potential solution for evaluation. Early-stage discovery and qualification activities should be handled by the sales team before SA engagement.
 
 #### Opportunity Qualification
 
