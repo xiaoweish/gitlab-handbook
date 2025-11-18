@@ -332,6 +332,20 @@ Example schema:
 
 ```mermaid
 classDiagram
+    class analyzers {
+        id: bigint
+        image: text
+        version: integer
+        type: smallint
+        ...
+    }
+
+    class rules {
+        id: bigint
+        analyzer_id: bigint
+        ...
+    }
+
     class namespaces {
         id: bigint
         path: text
@@ -388,6 +402,8 @@ classDiagram
     projects <-- namespaces : has_many
     projects --> security_scans : has_many
 
+    analyzers --> rules : has_many
+    security_scan_profiles --> analyzers: has_many
     security_scan_profiles --> security_scans : has_many
     security_scan_profiles --> security_scan_profile_rule_overrides : has_many
     security_scan_profile_rule_overrides --> security_scan_profile_contexts
