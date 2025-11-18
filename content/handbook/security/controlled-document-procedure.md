@@ -4,9 +4,13 @@ description: "GitLab deploys control activities through policies and standards t
 controlled_document: true
 ---
 
-{{% pageinfo color="blue" %}}
-Visibility: Audit
-{{% /pageinfo %}}
+{{% alert title="Visibility: Audit" color="blue" %}}
+{{% /alert %}}
+
+{{< panel header="**Visibility: Audit**" header-bg="blue" >}}
+{{< /panel >}}
+
+{{< label name="Visibility: Audit" color="#ff6600" light="true" >}}
 
 ## Purpose
 
