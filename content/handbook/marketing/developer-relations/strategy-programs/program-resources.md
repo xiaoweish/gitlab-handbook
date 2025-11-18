@@ -88,4 +88,4 @@ We use this process for:
 ## Contributor Success requests
 
 The Strategy Programs team requests specific tasks from the wider Contributor Success team by opening a new issue in the [Contributor Success team-task project](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues).
-The default template will include the group ping for the wider Contributor Success team to triage.
+The [default issue template](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/new?type=ISSUE&initialCreationContext=list-route) pings the Contributor Success team to triage.
