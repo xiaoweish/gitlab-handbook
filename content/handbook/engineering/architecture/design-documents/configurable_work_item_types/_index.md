@@ -94,6 +94,14 @@ This means we will need two columns (`type_identifier`, `custom_type_id`) to sto
 3. Special features like Service Desk and incident management will be [mapped 1:1 to a system defined type](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2857326975).
 4. To avoid breaking changes, we will [keep the existing Global ID format for system-defined types](https://gitlab.com/gitlab-org/gitlab/-/issues/579238). The same format is also retained even when the system-defined type is customized.
 
+## Resources
+
+1. [Top level epic for this initiative](https://gitlab.com/groups/gitlab-org/-/epics/9365)
+1. Designs for [create/edit work item type](https://gitlab.com/gitlab-org/gitlab/-/issues/580932)
+1. Designs for [work item type detail view](https://gitlab.com/gitlab-org/gitlab/-/issues/580940)
+1. Designs for [work item types list view](https://gitlab.com/gitlab-org/gitlab/-/issues/580929)
+1. [POC for configurable work item types](https://gitlab.com/gitlab-org/gitlab/-/issues/580260)
+
 ## Team
 
 Please mention the current team in all MRs related to this document to keep everyone updated. We don't expect everyone to approve changes.
