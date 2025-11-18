@@ -124,7 +124,24 @@ First, let’s make some small adjustments to our code so that it runs as a web 
 
 We now have an SSH connection working between the GitLab runner and our target server. The final step we have is to deploy our application to the server! Ideally, we would only do this on commits to the default branch.
 
-1. Start by adding a rule to only run the deploy job on default branch commits.
+To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
+
+1. Create a new file at the root of your project named `array.service`. In this file, add the following text:
+
+    ```bash
+    [Unit]
+    Description=
+    After=network.target
+
+    [Service]
+    Type=simple
+    ExecStart=/www/array
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+
+1. In your `.gitlab-ci.yml` file, add a rule to only run the deploy job on default branch commits.
 
     ```yaml
     deploy app:
@@ -147,24 +164,21 @@ We now have an SSH connection working between the GitLab runner and our target s
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
-    To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
-
-1. Create a new file at the root of your project named `array.service`. In this file, add the following text:
-
+1. Our code will need to move the array binary to the www directory, and move the service definition file to the /lib/systemd/system directory. To achieve this, you can use scp. Add the following code block to your `script` section after the `ssh root@$ip 'ls /'` command:
+    
     ```bash
-    [Unit]
-    Description=
-    After=network.target
-
-    [Service]
-    Type=simple
-    ExecStart=/www/array
-
-    [Install]
-    WantedBy=multi-user.target
+        - ssh root@$ip 'mkdir -p /www'
+        -  ssh root@$ip 'test -e /www/array && rm -f /www/array || echo "No existing /www/array to delete"'
+        - scp array root@$ip:/www
+        - scp array.service root@$ip:/lib/systemd/system/
+        - ssh root@$ip 'ls /www'
+        - ssh root@$ip 'ls /lib/systemd/system'
+        - ssh root@$ip 'systemctl enable array.service'
+        - ssh root@$ip 'systemctl restart array.service'
+        - ssh root@$ip 'systemctl status array.service'
     ```
 
-    Our code will need to move the array binary to the www directory, and move the service definition file to the /lib/systemd/system directory. To achieve this, you can use scp.
+    Your `deploy app` job should now look like this:
 
     ```yaml
     deploy app:
