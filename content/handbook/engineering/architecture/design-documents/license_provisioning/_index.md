@@ -23,28 +23,32 @@ toc_hide: true
 ## Glossary
 
 | Term | Meaning |
-| ---- | ------ |
-| GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
+| ---- | ------- |
+| AI components | Components such as the AI gateway or the Duo workflow service that need to run in order to be able to use AI features locally. |
+| AI features | GitLab features such as the GitLab Agent Platform or GitLab Duo Chat. |
 | CustomersDot | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com), the Customers Portal for managing GitLab subscriptions, billing contacts, payments, and license details. |
-| AI components | |
-| AI features | |
-| GitLab subscription ID | |
+| GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
+| GitLab JWT | The GitLab JSON Web Token is the token used to authenticate users from GitLab to the CustomersDot GraphQL API. See [here](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/controllers/customers_dot/proxy_controller.rb?ref_type=heads#L24). |
+| GitLab license | A GitLab license can support a self-managed or a SaaS instance while having a tier like premium or ultimate. |
+| GitLab subscription | The GitLab subscription can be viewed as a bucket holding a GitLab license and the Duo Enterprise AddOn. |
+| GitLab subscription ID | The ID provided by CustomersDot after purchasing a subscription. |
 | Team members | Team members are GitLab employees and staff who work for GitLab Inc. |
 
 ## Summary
 
-When developing or reviewing AI features for the GitLab product using the staging AI gateway, team members require a Duo Enterprise license in their local development environment using the GitLab Development Kit (GDK).
+Developing GitLab AI features requires Duo Enterprise licenses, which are currently provisioned through a manual process that reduces teams' productivity and slows down feature development workflow.
+
+This document proposes integrating automated Duo Enterprise license provisioning into the GDK setup process, enabling team members to immediately access licenses for development and testing without manual intervention.
+
+## Motivation
+
+When developing or reviewing GitLab AI features for the GitLab product using the staging AI gateway, team members require a Duo Enterprise license in their local development environment using the GitLab Development Kit (GDK).
 As of October 27, 2025, these licenses can only be obtained through manual intervention by the Fulfillment team, creating a significant bottleneck in the development workflow.
 
 There is no self-service provisioning flow available in CustomersDot, GitLab's customer portal, which means team members must submit requests and wait for manual license assignment, which can take several hours.
 
 This manual process exists because the Subscription Management team has identified the integration of Duo Enterprise licenses into CustomersDot as blocked by the [larger initiative to unify purchase flows](https://gitlab.com/groups/gitlab-org/-/epics/12199).
 The estimated timeline for adding Duo Enterprise licenses to CustomersDot is after FY27-Q1.
-
-This document proposes a solution to integrate Duo Enterprise license provisioning into the GDK setup process.
-The solution will keep the manual steps for team members to a minimum and leverage the technical capabilities of GitLab and CustomersDot to enable as much automation as possible.
-
-## Motivation
 
 The current [manual provisioning process](https://docs.gitlab.com/development/ai_features/ai_development_license/#duo-enterprise) creates several problems:
 
@@ -66,17 +70,10 @@ This integration will serve as a long-term solution that improves developer expe
 - Reduce time to set up AI features in GDK for review and development.
 - Reduce operational burden on the Fulfillment team.
 
-
 ### Non-Goals
 
 - Automatic license generation for [community contributors](/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
 - Streamline the purchase flow for customers
-
-### Expected outcomes
-
-We expect that this proposal will eliminate the need for routine manual provisioning by the Fulfillment team as soon as the self-service process is available to team members.
-Further, we expect a significant drop in the provisioning time for Duo Enterprise licenses: from hours to a few minutes on average.
-This will also lead to more manual testing of AI feature changes, reducing the number of defects reaching production by 25% within six months.
 
 ## Proposal
 
@@ -86,16 +83,17 @@ This will enable developers to test AI features locally without waiting for manu
 
 GDK will then:
 
-- Validate the subscription ID against staging CustomersDot using the JWT of the team member.
-- Automatically attach a Duo Enterprise license to the subscription.
-- Provision the default or a specified number of seats.
-- Assign the previously purchased seats to the root user.
+- Validate the subscription ID against staging CustomersDot using the staging GitLab JWT of the team member.
+- Automatically attach a Duo Enterprise license to the subscription with a default or specified number of seats.
+- Store a copy of the GitLab subscription in a local `.gitlab_license` file.
+- Assign the GitLab subscription to the local GDK instance.
+- Assign one of the previously purchased seats to the root user.
 
 To successfully measure the impact of this proposal, track the time of the steps performed by GDK.
 
 ### Advantages
 
-- License provisioning happens automatically
+- License provisioning happens automatically.
 - Reduction of manual steps for developers.
 - Easy reproduction.
 
