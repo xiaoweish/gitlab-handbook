@@ -169,4 +169,4 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 - [Access Requests handbook page](/handbook/security/corporate/end-user-services/access-requests/access-requests/)
 - [Access Management Policy](/handbook/security/security-and-technology-policies/access-management-policy/)
 
-<a href="/handbook/security/security-assurance/" class="btn bg-primary text-white btn-lg">Return to the Field Security Homepage</a>
+<a href="/handbook/security/security-assurance/" class="btn bg-primary text-white btn-lg">Return to the Security Assurance Homepage</a>
