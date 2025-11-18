@@ -14,7 +14,7 @@ We envision GitLab to define Developer-Led Economy: A global shift where softwar
 ## Organization Structure
 
 ```mermaid
-flowchart TD
+flowchart LR
     DEAM[Data Engineering and Monetization]
     click DEAM "/handbook/engineering/data-engineering/"
 
