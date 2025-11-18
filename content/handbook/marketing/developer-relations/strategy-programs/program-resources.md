@@ -84,3 +84,8 @@ The recipient is the program member and therefore they will see the information 
 We use this process for:
 
 * Manual credit card validation for program members
+
+## Contributor Success requests
+
+The Strategy Programs team requests specific tasks from the wider Contributor Success team by opening a new issue in the [Contributor Success team-task project](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues).
+The default template will include the group ping for the wider Contributor Success team to triage.
