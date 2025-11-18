@@ -78,7 +78,6 @@ On occasion we hold virtual team days or meetings to take a break and participat
 - [September 2020](https://gitlab.com/gitlab-org/growth/team-tasks/-/issues/175)
 - [May 2020](https://gitlab.com/gitlab-org/growth/team-tasks/-/issues/119)
 
-
 ## Common Links
 
 - [Growth stage](/handbook/engineering/development/growth/)
