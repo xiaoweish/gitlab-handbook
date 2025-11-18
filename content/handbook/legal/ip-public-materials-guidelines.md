@@ -48,7 +48,7 @@ Just because something is available for free on the internet (including on Googl
 
 ## Visual content 
 
-For visual content sourcing, refer to the [Brand Guidelines](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/).
+For visual content sourcing, refer to the [Brand Guidelines](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/).
 
 ## AI-generated images
 
@@ -56,7 +56,7 @@ AI-generated images should be used only when existing Brand content, stock photo
 
 ### **General Requirements for AI-generated images:**
 
-- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
+- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
 - Follow Brand's [photography guidelines](https://design.gitlab.com/brand-design/photography/) and the [General Purpose AI Tool Usage Requirements](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/).
 - Use only the following tools for generating images:
   - Google Gemini
