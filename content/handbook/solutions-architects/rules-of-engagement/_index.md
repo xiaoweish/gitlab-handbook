@@ -1,6 +1,6 @@
 ---
 title: Solutions Architecture Rules of Engagement
-description: "How to and when to enage an SA and the requirements for engagement."
+description: "How to and when to engage an SA and the requirements for engagement."
 ---
 
 ## Solutions Architecture Rules of Engagement (FY27)
@@ -15,20 +15,20 @@ To maximize Solutions Architecture leverage and ensure high-impact customer enga
 
 **SAs should not be engaged prior to Stage 2-Scoping**
 
-Solutions Architects focus on qualified opportunities where business discovery has been completed and the custoemr is ready to work with an SA to scope a potential solution for evaluation. Early-stage discovery and qualification activities should be handled by the sales team before SA engagement.
+Solutions Architects focus on qualified opportunities where business discovery has been completed and the customer is ready to work with an SA to scope a potential solution for evaluation. Early-stage discovery and qualification activities should be handled by the sales team before SA engagement.
 
 #### Opportunity Qualification
 
 **High-Quality MEDDPPICC Required**
 
-All Salesforce opportunities must have at a minimum, high-quality MEDDPPICC qualification before requesting SA engagement. 
+All Salesforce opportunities must have at a minimum, high-quality MEDDPPICC qualification before requesting SA engagement.
 
 - **Metrics**: Clear success criteria and measurable business outcomes.  These are in the context of the customer.\
 - **Economic Buyer**: Identified and accessible
 - **Decision Criteria**: Business evaluation criteria documented.  This will be updated solution and technical  criteria during stage-2.
 - **Decision Process**: Timeline, stakeholders, and approval process understood
 - **Paper Process**: Contract/procurement requirements identified
-- **Identify Pain**: Customer's true pain points clearly articulated based on discovery.  
+- **Identify Pain**: Customer's true pain points clearly articulated based on discovery.
 - **Champion**: Active internal champion identified and engaged
 - **Competition**: Competitive landscape understood
 
@@ -38,7 +38,7 @@ The MEDDPPICC qualification must reflect the customer's **true pains and goals**
 
 **Stage 2-Scoping:**
 
-- SA engagement should have the ability to create a [Customer Success Plan](/handbook/solutions-architects/processes/customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
+- SA engagement should have the ability to create a [Customer Success Plan](/handbook/solutions-architects/processes#customer-success-plan/).  This is only possible when there is the opportunity to do deeper technical discovery, map technical capabilities to the customer's desired outcome, and define the holistic solutions (e.g., software, use-cases, services required, expected time to value)
 - The CSP documents business outcomes, strategic requirements, and technical evaluation criteria in collaboration with the customer
 - CSP creation indicates a consultative, strategic engagement
 
@@ -96,7 +96,7 @@ When requesting SA engagement:
 These Rules of Engagement enable:
 
 - **Increased SA Leverage**: SAs focus on high-quality, high-probability opportunities
-- **Better Customer Outcomes**: Customers receive strategic guidance for higher quality enagement, leading to better opportunity outcomes
+- **Better Customer Outcomes**: Customers receive strategic guidance for higher quality engagement, leading to better opportunity outcomes
 - **Improved Win Rates**: SAs engage when they can provide maximum value
 - **Efficient Resource Allocation**: SA time invested where it drives revenue
 - **Consistent Experience**: Clear expectations for sales teams and customers
