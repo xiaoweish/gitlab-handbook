@@ -50,7 +50,7 @@ Managing a [variety of tools](/handbook/security/security-assurance/#i-idbiz-tec
 - High-Level quality oversight
 - etc.
 
-We will assist in managing and providing guidance to carry out day to day activities related to the core competencies of all compliance activities within Hyperproof such as Control Testing, UARs, Vendor Reviews and Risk Assessments. We strive to automate, integrate and streamline business processes to increase GitLab's Information Security Program maturity and deliver measurable ROI.
+We will assist in managing and providing guidance to carry out day to day activities related to the core competencies of all compliance activities within GAS such as Control Testing, UARs, Vendor Reviews and Risk Assessments. We strive to automate, integrate and streamline business processes to increase GitLab's Information Security Program maturity and deliver measurable ROI.
 
 ## <i class="fas fa-id-card" style="color:rgb(110,73,203)" aria-hidden="true"></i> Contact the Team
 
