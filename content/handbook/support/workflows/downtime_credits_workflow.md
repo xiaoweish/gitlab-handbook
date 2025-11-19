@@ -89,26 +89,13 @@ This workflow details how Support processes customer requests for credits due to
 
 **Important:** This workflow applies only to **Ultimate GitLab.com or GitLab Dedicated customers**. Self-Managed customers are not eligible.
 
-## Related Topics
-
-- [Calculation Spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/)
-- [Infrastructure Epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1762)
-- [Support Ops Form Creation](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/709)
-
 ## Definitions
 
 - **Monthly Uptime**: The percentage of time GitLab.com services were available during a calendar month, calculated from monitoring data.
 - **Eligible Customer**: A customer with a new or renewed Ultimate subscription on GitLab.com or GitLab Dedicated (not Self-Managed). The subscription must have a start date of 2025-12-01 or later, or have an exception noted in their org notes.
 - **Affected Month**: The calendar month during which downtime occurred.
 - **Namespace**: The namespace on GitLab.com or Instance URL on GitLab Dedicated where the customer experienced downtime.
-
-## Credit Tiers
-
-Credits are calculated based on monthly uptime percentage:
-
-- **99.5% - 99.9% uptime**: 5% of monthly subscription fee
-- **Less than 99.5% uptime**: 10% of monthly subscription fee
-- **99.9% or higher uptime**: Not eligible for credits
+- **Credit Tiers**: Credits are calculated based on monthly uptime percentage. Refer to [the SLA handbook page](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/diffs#c01d3f1a95e516a85744800ee399622ba1e31df3_0_96) for the calculation of credits.
 
 ## Eligibility Requirements
 
@@ -117,8 +104,10 @@ A customer must meet **all** of the following conditions:
 1. Has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated
 1. Experienced downtime that resulted in **monthly uptime below 99.9%**
 1. Submits claim **within 30 days** after the affected month ends.
+
     - Example: For downtime in November 2025, claims must be submitted between December 1, 2025 and December 31, 2025
     - Customers may submit claims **only after the affected month has ended**
+
 1. Has not previously submitted a claim for the same month
 
 ## Processing Timeline
@@ -142,7 +131,7 @@ Customers submit downtime credit requests via the **Downtime Credit Request** Ze
 - Brief description of impact experienced
 - Customer should attest they were impacted
 
-**Note:** If a customer submits claims for multiple months, separate tickets are created for each month.
+**Note:** If a customer submits claims for multiple months, separate tickets should be created for each month.
 
 ### Step 2: Support Validation
 
@@ -153,26 +142,33 @@ Support validates the claim against monitoring data and eligibility requirements
 Complete the following checks in order:
 
 1. **Duplicate Check**
+
     - Search for existing tickets: same customer + same month
     - If duplicate found: Link tickets, close new submission with reference to original ticket number: "We're already processing your claim for [Month] in ticket #[original]. Please refer to that ticket for updates."
     - If previously processed (already claimed and credited): {+ Refuse with explanation that credit was already applied +} : "A credit for [Month] was already applied to your account on [Date]."
 
 1. **Timing Validation**
+
     - Confirm submission is within 30-day window after month end
     - If outside window: {+ Refuse claim +}
     - If they provided the current month:
+
         - Reply back explaining the claim can only be validated once the month ends
         - Set ticket type to `Task` with Due date of 1st of the next month
         - Set ticket to On hold
         - On the 1st of the next month, return back to the validation steps
 
 1. **Eligibility Check**
+
     - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
     - If not eligible: {+ Refuse claim +}
 
 1. **Monitoring Data Retrieval**
-    - Access monitoring dashboard to retrieve uptime percentage for the namespace or instance for the specified month
-    - Use [calculation spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/) to calculate uptime. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
+
+    - Open the [calculation spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/)
+    - Make a copy of the spreadsheet
+    - Set the title of the spreadsheet to `Downtime credits-[CustomerName]-[Month]-[TicketNumber]`
+    - Retrieve uptime percentage for the namespace or instance for the specified month. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
     - If monitoring data is missing or incomplete: {- Escalate to Engineering via RFH -}
 
 1. **Threshold Check**
@@ -194,7 +190,7 @@ Complete the following checks in order:
 - Add tag: `credit_claim_rejected`
 - Set status: Solved
 
-```
+```text
 Hello,
 
 Thank you for submitting your downtime credit request for {{ticket.ticket_field_affected_month}}.
@@ -272,7 +268,7 @@ Best regards,
 1. Delete the internal note
 1. Add internal note with validation details:
 
-   ```
+   ```text
    Monthly Uptime: [X]%
    Namespace or Instance URL: [ID/Path/URL]
    Month: [YYYY-MM]
@@ -285,7 +281,7 @@ Best regards,
 
 - Add tag: `credit_claim_validated`
 
-```
+```text
 Hello,
 
 Thank you for your downtime credit request. We've validated your claim for {{ticket.ticket_field_affected_month}}.
@@ -325,11 +321,14 @@ Best regards,
 
 1. Retrieve Monthly subscription fee for the affected namespace/instance/customer from Salesforce
 1. **Calculate Credit Amount:**
+
     - If uptime 99.5% - 99.9%: 5% of monthly subscription fee
     - If uptime less than 99.5%: 10% of monthly subscription fee
     - Use [calculation spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/) if needed
+
 1. **Notify Customer:** Use macro: `Amount Calculated` including credit amount, percentage applied, expected application date
 1. **Update Ticket:**
+
     - Add internal note: `Credit Amount: $[X] | Calculation: [%] of $[subscription fee]`
     - Status: On-hold (waiting for monthly batch processing)
 
@@ -337,7 +336,7 @@ Best regards,
 
 - Add tag: `credit_claim_with_billing`
 
-```
+```text
 Hello,
 
 Your downtime credit has been calculated based on your subscription and the validated uptime data.
@@ -364,15 +363,18 @@ Best regards,
 #### Edge Cases
 
 **Subscription fee unclear (upgrades/downgrades mid-month):**
+
 - Use prorated amount or current tier at time of claim
 - Document calculation method in internal note
 
 **Customer disputes credit amount:**
+
 - Verify uptime percentage with Support/Engineering
 - Verify subscription fee in Salesforce
 - Escalate to Billing Manager if needed
 
 **Billing needs more information:**
+
 - Use incorrect form macro to send back to Support
 - Assign to Support with specific information request
 
@@ -394,10 +396,12 @@ Best regards,
 #### Edge Cases
 
 **Credit application fails:**
+
 - Escalate to Billing Manager
 - Notify customer of delay with expected resolution timeline
 
 **Customer account suspended or closed:**
+
 - Escalate to Billing Manager for manual review
 - Determine appropriate resolution (hold credit, refund, etc.)
 
@@ -419,7 +423,7 @@ Best regards,
 
 - Add tag: `credit_claim_completed`
 
-```
+```text
 Hello,
 
 Your downtime credit has been successfully applied to your account.
@@ -441,10 +445,12 @@ Best regards,
 #### Edge Cases
 
 **Customer replies after closure:**
+
 - Reopen ticket if substantive question
 - Route to Support if not a Billing question for response
 
 **Customer disputes applied amount:**
+
 - Escalate to Billing Manager for review
 - Verify calculation and application details
 
