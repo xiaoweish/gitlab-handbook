@@ -5,7 +5,7 @@ description: "The Database Excellence section ensures GitLab's databases run rel
 
 ## Mission
 
-Keep GitLab's databases running reliably through proactive health management, operational excellence, and strategic enablement. We maintain operational runway by identifying and mitigating saturation points, operate infrastructure with automated and scalable processes, and provide frameworks that help teams build sustainably with data.
+Keep GitLab's databases running reliably through proactive health management, operational excellence, and strategic enablement. We maintain operational runway by identifying and mitigating saturation points, operate infrastructure with automated and scalable processes, and provide tools and frameworks that help teams build features sustainably.
 
 ## Groups
 
