@@ -14,7 +14,7 @@ This page outlines the DBO team's incident escalation policy.
 ## Shortcuts
 
 * [DBO incident.io schedule](https://app.incident.io/gitlab/on-call/schedules/01JXJ7MN4T14008GQKWYYNT6E8)
-* Slack integration: **/inc escalate** in incident channel  (For urgent reach-outs, ALWAYS use PagerDuty)
+* Slack integration: **/inc escalate** in incident channel  (For urgent reach-outs, ALWAYS use incident.io escalations)
 * Slack handles: `@dbre` or `@dbo-oncall` (Non-urgent)
 * Slack channels: #g_database_operations
 * `group::database operations`
