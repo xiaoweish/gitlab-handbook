@@ -7,65 +7,68 @@ description: "Workflow for processing customer requests for credits due to downt
 
 ## Flowchart
 
+
 ```mermaid
 flowchart TD
     Start([Customer Submits<br/>Downtime Credit Request]) --> Step1[Step 1: Customer Submission<br/>via Zendesk Form]
-
+    
     Step1 --> Step2[Step 2: Support Validation]
-
+    
     Step2 --> Check1{Duplicate<br/>Check}
     Check1 -->|Duplicate Found| Refuse1[Refuse: Link to Original Ticket<br/>Tag: credit_claim_rejected<br/>Status: Solved]
     Check1 -->|Already Processed| Refuse2[Refuse: Credit Already Applied<br/>Tag: credit_claim_rejected<br/>Status: Solved]
     Check1 -->|No Duplicate| Check2{Timing<br/>Validation}
-
-    Check2 -->|Current Month| Hold[Set Type: Task<br/>Due Date: 1st of Next Month<br/>Status: On-hold]
+    
+    Check2 -->|Current Month| Hold[Reply to Customer<br/>Set Type: Task<br/>Due Date: 1st of Next Month<br/>Status: On-hold]
     Hold --> WaitMonth[Wait Until Month Ends]
     WaitMonth --> Check2
     Check2 -->|Outside 30-Day Window| Refuse3[Refuse: Outside Window<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check2 -->|Within Window| Check3{Eligibility<br/>Check}
-
-    Check3 -->|Not Eligible| Refuse4[Refuse: Not Eligible<br/>Tag: credit_claim_rejected<br/>Status: Solved]
+    Check2 -->|Within Window| Check3{Subscription<br/>Eligibility<br/>Check}
+    
+    Check3 -->|Not Eligible| Refuse4[Refuse: Not Eligible<br/>New/Renewed Ultimate after 2025-12-01<br/>Tag: credit_claim_rejected<br/>Status: Solved]
     Check3 -->|Eligible| Check4[Monitoring Data<br/>Retrieval]
-
+    
     Check4 -->|Data Missing| Escalate1[Escalate to Engineering<br/>via RFH]
     Escalate1 --> Check4
     Check4 -->|Data Available| Check5{Threshold<br/>Check}
-
+    
     Check5 -->|Uptime ≥ 99.9%| Refuse5[Refuse: Above Threshold<br/>Tag: credit_claim_rejected<br/>Status: Solved]
     Check5 -->|Uptime < 99.9%| Validated[Claim Validated<br/>Tag: credit_claim_validated]
-
-    Validated --> Step3[Step 3: Pass to Billing<br/>Add Internal Note<br/>Status: Open]
-
+    
+    Validated --> Step3[Step 3: Pass to Billing<br/>Notify Customer<br/>Add Internal Note<br/>Tag: credit_claim_with_billing<br/>Status: Open]
+    
     Step3 --> Step4[Step 4: Billing - Credit Calculation]
-
-    Step4 --> Calculate{Calculate<br/>Credit Amount}
+    
+    Step4 --> Retrieve[Retrieve Monthly<br/>Subscription Fee]
+    Retrieve --> Calculate{Calculate<br/>Credit Amount}
     Calculate -->|99.5% - 99.9%| Credit5[5% of Monthly Fee]
     Calculate -->|< 99.5%| Credit10[10% of Monthly Fee]
-
-    Credit5 --> Notify1[Notify Customer<br/>Tag: credit_claim_with_billing<br/>Status: On-hold]
+    
+    Credit5 --> Notify1[Notify Customer<br/>Add Internal Note<br/>Status: On-hold<br/>Tag: credit_claim_billing_reviewed]
     Credit10 --> Notify1
-
-    Notify1 --> Step5[Step 5: Monthly Bulk Processing<br/>First Week of Month]
-
-    Step5 --> Batch[Batch Process Credits]
-    Batch --> Verify{Verify<br/>Application}
-
+    
+    Notify1 --> Step5[Step 5: Monthly Bulk Processing<br/>First Week of Month<br/>Billing Team]
+    
+    Step5 --> Batch[Batch Process Credits<br/>All tickets with credit_claim_billing_reviewed]
+    Batch --> Apply[Apply Credits to Invoices]
+    Apply --> Verify{Verify<br/>Application}
+    
     Verify -->|Failed| Escalate2[Escalate to<br/>Billing Manager]
     Escalate2 --> Batch
-    Verify -->|Success| Applied[Credits Applied<br/>Add Internal Note]
-
-    Applied --> Step6[Step 6: Final Confirmation]
-
-    Step6 --> Confirm[Send Confirmation<br/>Tag: credit_claim_completed<br/>Status: Solved]
-
+    Verify -->|Success| Applied[Credits Applied<br/>Add Internal Note<br/>Credit applied on Date<br/>Invoice Number]
+    
+    Applied --> Step6[Step 6: Final Confirmation<br/>Billing Team]
+    
+    Step6 --> Confirm[Send Confirmation to Customer<br/>Tag: credit_claim_completed<br/>Status: Solved]
+    
     Confirm --> End([Process Complete])
-
+    
     Refuse1 --> End
     Refuse2 --> End
     Refuse3 --> End
     Refuse4 --> End
     Refuse5 --> End
-
+    
     style Start fill:#e1f5ff
     style End fill:#e1f5ff
     style Refuse1 fill:#ffebee
@@ -81,6 +84,9 @@ flowchart TD
     style Step4 fill:#ffe0b2
     style Step5 fill:#ffe0b2
     style Step6 fill:#ffe0b2
+    style Hold fill:#fff3e0
+    style Escalate1 fill:#fff3e0
+    style Escalate2 fill:#fff3e0
 ```
 
 ## Overview
@@ -158,7 +164,7 @@ Complete the following checks in order:
         - Set ticket to On hold
         - On the 1st of the next month, return back to the validation steps
 
-1. **Eligibility Check**
+1. **Subscription Eligibility Check**
 
     - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
     - If not eligible: {+ Refuse claim +}
@@ -265,8 +271,8 @@ Best regards,
 
 1. Respond back to the customer informing them that their claim has been validated. See **Sample Validated Macro:**
 1. Use macro: `Incorrect form`
-1. Delete the internal note
-1. Add internal note with validation details:
+1. Delete the contents of the incorrect form macro
+1. Use macro (TODO) that adds internal note with validation details and adds the tag `credit_claim_with_billing`:
 
    ```text
    Monthly Uptime: [X]%
@@ -320,12 +326,7 @@ Best regards,
 #### Billing Actions
 
 1. Retrieve Monthly subscription fee for the affected namespace/instance/customer from Salesforce
-1. **Calculate Credit Amount:**
-
-    - If uptime 99.5% - 99.9%: 5% of monthly subscription fee
-    - If uptime less than 99.5%: 10% of monthly subscription fee
-    - Use [calculation spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/) if needed
-
+1. Calculate Credit Amount:
 1. **Notify Customer:** Use macro: `Amount Calculated` including credit amount, percentage applied, expected application date
 1. **Update Ticket:**
 
@@ -334,7 +335,7 @@ Best regards,
 
 **Amount Calculated Response:**
 
-- Add tag: `credit_claim_with_billing`
+- Add tag: `credit_claim_billing_reviewed`
 
 ```text
 Hello,
@@ -488,12 +489,3 @@ A: We should
 
 **Q: Are there any costs of refreshing the spreadsheet?**
 A: https://gitlab.com/gitlab-com/gl-infra/data/sla-analytics-pipeline/-/issues/27#note_2879084261
-
-## Open Questions / TODOs
-
-- [ ] Confirm Support access to monitoring dashboard
-- [ ] Confirm Billing team member assigned to this workflow
-- [ ] Create all required Zendesk macros
-- [ ] Document process for US Gov customers (Carahsoft workflow)
-- [ ] Verify duplicate requests detection
-- [ ] What if sales opens a ticket for this claim using internal tickets?
