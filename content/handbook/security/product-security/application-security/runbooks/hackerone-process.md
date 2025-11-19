@@ -416,7 +416,7 @@ Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-
 
 ### PSIRT Security Engineer Procedures for Medium/Low severity issues
 
-Reports that have been triaged by HackerOne, scored as Medium/Low severity and assigned to the `GitLab Team` are automatically imported as an Issue. These issues are part of an automated triage process to review, and assigned the respective EM/PM for the vulnerable product feature documented in the report.
+Reports that have been triaged by HackerOne, scored as Medium/Low severity, and assigned to the `GitLab Team` are automatically imported as an Issue. These issues are part of an automated triage process and are assigned to the respective EM/PM for the vulnerable product feature documented in the report.
 
 PSIRT Engineers should cross-check the auto-imported reports to ensure the CVSS severity, assignment and details are accurate. Inaccuracies are tracked by applying the following labels:
 
