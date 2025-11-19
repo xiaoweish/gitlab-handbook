@@ -97,8 +97,8 @@ these goals because collaboration with component owners is difficult.
 ### Goals
 
 - Establish clear component ownership and stability attribution.
-- Make development setups more stable through modularization and containerization.
-- Allow GDK services to run in isolated environments.
+- Switch to a self-service model with a streamlined development setup.
+- Run GDK services in isolated environments for better stability.
 - Adopt cloud-native tech that is already being used in production environments.
 - Preserve developer experience with an edit mode for rapid and efficient code changes and debugging.
 
