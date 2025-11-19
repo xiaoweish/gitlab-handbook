@@ -65,4 +65,4 @@ We also employ a [Development Escalation Process](/handbook/engineering/developm
 
 ## How we monitor and alert GitLab
 
-[Here](/handbook/engineering/monitoring/) is an overview on our monitoring. We use an in house tool to alert when a service is in breach of its SLI or SLO, which will also connect to PagerDuty.
+[Here](/handbook/engineering/monitoring/) is an overview on our monitoring. We use an in house tool to alert when a service is in breach of its SLI or SLO, which will also connect to Incident.io.
