@@ -214,7 +214,7 @@ minimal.
 
 In case a developer needs to verify a change in an environment that has
 production parity, we should optimize the validation using CNG or other
-tools, such as by providing fast review apps through GDK. These tools
+tools (e.g. Runway), such as by providing fast review apps through GDK. These tools
 already accurately reflect production environments and adopting them for
 feature validation requires little changes to GDK.
 
