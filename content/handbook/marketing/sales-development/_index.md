@@ -1019,7 +1019,7 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 #### Claude Sales Dev BDR/SDR User Guide
 
-Please find some [guidance here](https://docs.google.com/presentation/d/1ZwemeDll2Zz4nwhtIFD64edcQCJ6nFYHv6fOPPqV2Hs/edit?slide=id.g3a48b9b62d8_0_18#slide=id.g3a48b9b62d8_0_18).
+Please find some [guidance here](https://docs.google.com/presentation/d/1ZwemeDll2Zz4nwhtIFD64edcQCJ6nFYHv6fOPPqV2Hs/edit?slide=id.g3a48b9b62d8_0_18#slide=id.g3a48b9b62d8_0_18) along with a [video walkthrough](https://drive.google.com/file/d/1Gn6BjD6TfRNJ1eDGf3rAUJfA4g7LmCnd/view?usp=sharing)
 
 - [Prompt Library](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) - a place to find prompts the Sales Dev Org is currently using and collaborating on
 - [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c)
