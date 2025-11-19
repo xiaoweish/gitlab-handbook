@@ -176,6 +176,7 @@ The contract phase is unique based upon the team member's relocation. The differ
 
 1. Upload the approval communication from HelpLab to the team members Workday > Documents folder (approvals & confidential)
 1. Create a new [contract](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) for the team member confirming new compensation (if applicable) and effective date.
+    - Ensure to remove the cover letter from the contract template (if applicable) for relocations, this is not needed.
     - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
         - The Template that you should use (A,B or C); and
         - The classification wording that should be added to the template (including information on where the wording should be placed on both the English & French sides)
