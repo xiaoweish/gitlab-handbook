@@ -98,7 +98,7 @@ This workflow details how Support processes customer requests for credits due to
 ## Definitions
 
 - **Monthly Uptime**: The percentage of time GitLab.com services were available during a calendar month, calculated from monitoring data.
-- **Eligible Customer**: A customer with a new or renewed Ultimate subscription on GitLab.com or GitLab Dedicated (not Self-Managed). The subscription must have a start date of 2025-12-01 or later.
+- **Eligible Customer**: A customer with a new or renewed Ultimate subscription on GitLab.com or GitLab Dedicated (not Self-Managed). The subscription must have a start date of 2025-12-01 or later, or have an exception noted in their org notes.
 - **Affected Month**: The calendar month during which downtime occurred.
 - **Namespace**: The namespace on GitLab.com or Instance URL on GitLab Dedicated where the customer experienced downtime.
 
@@ -167,7 +167,7 @@ Complete the following checks in order:
         - On the 1st of the next month, return back to the validation steps
 
 1. **Eligibility Check**
-    - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated
+    - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
     - If not eligible: {+ Refuse claim +}
 
 1. **Monitoring Data Retrieval**
@@ -276,6 +276,7 @@ Best regards,
    Monthly Uptime: [X]%
    Namespace or Instance URL: [ID/Path/URL]
    Month: [YYYY-MM]
+   Uptime Spreadsheet: [Link to copy of uptime spreadsheet, shared with GitLab]
    ```
 
 1. Submit as Open
