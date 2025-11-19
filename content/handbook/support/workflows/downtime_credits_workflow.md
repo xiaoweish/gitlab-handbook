@@ -7,7 +7,6 @@ description: "Workflow for processing customer requests for credits due to downt
 
 ## Flowchart
 
-
 ```mermaid
 flowchart TD
     Start([Customer Submits<br/>Downtime Credit Request]) --> Step1[Step 1: Customer Submission<br/>via Zendesk Form]
@@ -184,14 +183,14 @@ Complete the following checks in order:
 #### Validation Outcomes
 
 - **PASS**: All checks successful → Proceed to Step 3 (Pass to Billing)
-- **FAIL**: Use the refusal macro providing the reason for rejection
+- **FAIL**: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
 
 1. Review the claim and identify the applicable refusal reason(s)
 2. Edit the macro body to keep ONLY the relevant reason section(s)
 3. Delete all other reason sections before sending
 4. Ensure the closing paragraph remains intact
 
-**Sample Refusal Macro:**
+**Support::Billing::Downtime Credits::Refused Macro:**
 
 - Add tag: `credit_claim_rejected`
 - Set status: Solved
@@ -269,10 +268,10 @@ Best regards,
 
 **Actions:**
 
-1. Respond back to the customer informing them that their claim has been validated. See **Sample Validated Macro:**
-1. Use macro: `Incorrect form`
+1. Respond back to the customer informing them that their claim has been validated. See **Support::Downtime Credits::Claim Validated Macro:**
+1. Use macro: `General::Forms::Incorrect form used`
 1. Delete the contents of the incorrect form macro
-1. Use macro (TODO) that adds internal note with validation details and adds the tag `credit_claim_with_billing`:
+1. Use `Support::Downtime Credits::Pass to Billing` macro that adds internal note with validation details and adds the tag `credit_claim_with_billing`:
 
    ```text
    Monthly Uptime: [X]%
@@ -283,7 +282,7 @@ Best regards,
 
 1. Submit as Open
 
-**Sample Validated Macro:**
+**Support::Downtime Credits::Claim Validated Macro:**
 
 - Add tag: `credit_claim_validated`
 
@@ -376,7 +375,7 @@ Best regards,
 
 **Billing needs more information:**
 
-- Use incorrect form macro to send back to Support
+- Use `General::Forms::Incorrect form used` macro to send back to Support
 - Assign to Support with specific information request
 
 ### Step 5: Monthly Bulk Processing
