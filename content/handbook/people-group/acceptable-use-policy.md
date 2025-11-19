@@ -7,6 +7,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 This policy specifies requirements related to the use of GitLab computing resources and data assets by GitLab Team Members so as to protect our customers, Team Members, contractors, company, and other partners from harm caused by both deliberate and inadvertent misuse. Our intention in publishing this policy is to outline information security guidelines intended to protect GitLab assets.

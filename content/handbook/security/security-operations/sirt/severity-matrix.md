@@ -5,6 +5,8 @@ weight: 30
 controlled_document: true
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 The purpose of this document is to establish a standardized framework for classifying security incidents based on their severity and priority. This classification system enables the Security Incident Response Team to respond appropriately to security incidents, allocate resources effectively, and ensure consistent communication about incidents across the organization.

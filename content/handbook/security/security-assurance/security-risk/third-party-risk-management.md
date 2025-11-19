@@ -6,6 +6,8 @@ tags:
   - security_standard_sasr
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## GitLab's Integrated Third-Party Risk Management Program
 
 GitLab maintains an industry-leading Third Party Risk Management (TPRM) Program through the use of automation, continuous monitoring, and deep integration across business functions to validate the security of GitLab data shared with external parties.

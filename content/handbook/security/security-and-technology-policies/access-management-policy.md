@@ -6,6 +6,8 @@ tags:
   - security_policy_acia
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 This policy is intended to outline the access management controls implemented by GitLab.
