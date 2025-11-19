@@ -28,6 +28,7 @@ toc_hide: true
 | AI features | GitLab features such as the GitLab Agent Platform or GitLab Duo Chat. |
 | CustomersDot | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com), the Customers Portal for managing GitLab subscriptions, billing contacts, payments, and license details. |
 | GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
+| GitLab EE | The GitLab Enterprise Edition can be activated using an activation code and enables enterprise features. |
 | GitLab JWT | The GitLab JSON Web Token is the token used to authenticate users from GitLab to the CustomersDot GraphQL API. See [here](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/controllers/customers_dot/proxy_controller.rb?ref_type=heads#L24). |
 | GitLab license | A GitLab license can support a self-managed or a SaaS instance while having a tier like premium or ultimate. |
 | GitLab subscription | The GitLab subscription can be viewed as a bucket holding a GitLab license and the Duo Enterprise AddOn. |
@@ -148,7 +149,7 @@ A default payment method can be set in the [billing account settings](https://cu
 If there is no payment method present, team members will be redirected in the browser to create it and buy the first license. This is required since creating a payment method is only possible through the UI.
 1. Use the CustomersDot GraphQL API to get the default payment method ID of the payment method previously created.
 1. Create a new subscription with a self-managed GitLab Ultimate license and add Duo Enterprise seats.
-1. Store the new subscription in an encrypted file like `.gitlab_license`, which is ignored in `.gitignore`.
+1. Store the new subscription in a file like `.gitlab_license`, which is ignored in `.gitignore`.
 1. When seeding the database, use the new subscription and add it to the local GitLab instance.
 1. This makes sure that team members automatically have a GitLab Enterprise license when setting up their GDK.
 
@@ -160,14 +161,14 @@ graph TD
   A[GDK install/reconfigure] -- `.gitlab_license` present? --> DONE;
   A[GDK install/reconfigure] -- `.gitlab_license` missing? --> B[Authenticate to CustomersDot];
   B[Authenticate to CustomersDot] -- Subscription present? --> C[Create and populate `.gitlab_license`;]
-  C[Create and populate `.gitlab_license'] -- cloud license? --> D[Check the license on the local instance];
-  D[Check the license on the local instance] -- license active? --> DONE;
-  D[Check the license on the local instance] -- license not active? --> E[Activate the license on the local instance];
+  C[Create and populate `.gitlab_license'] -- cloud license? --> D[Check GitLab EE on the local instance];
+  D[Check GitLab EE on the local instance] -- GitLab EE active? --> DONE;
+  D[Check GitLab EE on the local instance] -- GitLab EE not active? --> E[Activate GitLab EE on the local instance];
   C[Create and populate `.gitlab_license`] -- legacy license? --> F[Create a new license];
-  E[Activate the license on the local instance] --> DONE;
+  E[Activate GitLab EE on the local instance] --> DONE;
   B[Authenticate to CustomersDot] -- Subscription missing? --> F[Create a new license];
-  F[Create a new license] --> G[Populate `.gitlab_license` & activate the license on the local instance];
-  G[Populate `.gitlab_license` & activate the license on the local instance] --> DONE;
+  F[Create a new license] --> G[Populate `.gitlab_license` & activate GitLab EE on the local instance];
+  G[Populate `.gitlab_license` & activate GitLab EE on the local instance] --> DONE;
 ```
 
 ### Setting up the local AI development environment with staging AI gateway
