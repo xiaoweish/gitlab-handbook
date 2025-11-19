@@ -11,6 +11,8 @@ description: "You can self-service purchase a YubiKey through our centralized or
 
 IT will automatically ship a primary YubiKey to new hire team members in the Engineering, Product, and Security divisions when they fill out their laptop order form. No action or approvals are required.
 
+> **NOTE**: Due to the ordering process, the Yubikey and laptop will not arrive at the same time. Please reach out to #it_help if your key does not arrive withing two weeks of starting.  
+
 ### Existing Team Members
 
 In FY25-Q1, IT performed a mass distribution of the latest generation of YubiKey 5 FIPS keys to all team members in the Engineering, Product, and Security divisions. These divisions will be required to use a YubiKey for 2FA after IT completes our system configuration change management in FY25-Q2.
