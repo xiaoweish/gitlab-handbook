@@ -274,7 +274,7 @@ Use these prompts with [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gi
 - "Create a new demo project setup guide for `technology/feature`"
 - "Document the prerequisites for this demo environment"
 - "Generate a troubleshooting guide for common demo setup issues"
-- "Create a quick start script for setting up `demo environment"
+- "Create a quick start script for setting up `demo environment`"
 
 **Demo Repository & Code**
 
@@ -367,7 +367,7 @@ Use these prompts with [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gi
 
 Developer Advocates can use `mise` to:
 
-1 **Manage multiple language versions**: Easily switch between different versions of Node.js, Python, Ruby, Go, etc., required for various projects or demos.
+1. **Manage multiple language versions**: Easily switch between different versions of Node.js, Python, Ruby, Go, etc., required for various projects or demos.
 
    ```shell
    mise use node@22
