@@ -1,28 +1,33 @@
 ---
 title: "Development Tooling team"
-description: "The Development Tooling team enables all GitLab contributors to efficiently deliver results for customers by providing stable and performant software development tools, such as the GitLab Development Kit."
+description: "The Development Tooling team’s vision is to create tools that enable GitLab team members and the wider community to contribute to GitLab efficiently, without the friction and manual toil that often come with working on large, complex software projects like GitLab."
 ---
 
 ## Mission
 
 - Build state-of-the-art developer tools that are efficient and reliable, empowering developers to keep their development environments up-to-date painlessly.
-- Enable contributors to contribute to our tools.
+- Enable contributors to contribute effeciently and rapidly to our tools and products.
 - Measure what matters: improvements in developer experience, efficiency, and toil reduction, using both quantitative and qualitative metrics.
 
 ## Vision
 
-The Development Tooling team's vision is to create tools that enable GitLab team members and the wider community to contribute to GitLab efficiently, without the friction and manual toil that often come with working on large, complex software projects like GitLab.
+The Development Tooling team’s vision is to create tools that enable GitLab team members and the wider community to contribute to GitLab rapidly and efficiently, without the friction and manual toil that often come with working on large, complex software projects like GitLab.
 
 ## Areas of responsibilities
 
 ```mermaid
 flowchart LR
-    DT[Development Tooling] --focuses on--> GDK[GitLab Development Kit]
+    DT[Development Tooling] --> DevEnv[Development Environements]
+    DevEnv --> GDK[GitLab Development Kit]
     click GDK "https://gitlab.com/gitlab-org/gitlab-development-kit"
-    GDK --> GDKRemoteDev[GDK remote development workspace]
+
+    DT --> ObservabilityTooling[Observability Tooling]
+    ObservabilityTooling --> labkit[LabKit]
+    
+    DT --> DeliveryTooling[Delivery Tooling]
+    DeliveryTooling --> featuregates[Feature Gates]
 
     DT --> CanonicalTooling[gitlab-org/gitlab tooling]
-
     CanonicalTooling --> StaticAnalysis[Static Analysis]
 
     DT --> AuxTooling[Auxiliary tooling<br><small>Useful tools for GitLab.com.</small>]
