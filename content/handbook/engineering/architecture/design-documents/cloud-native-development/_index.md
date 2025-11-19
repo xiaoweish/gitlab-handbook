@@ -45,12 +45,10 @@ instance on their local computers.
 GDK was created as a side-project in 2014, meant to reduce the manual
 labor involved with configuring GitLab development instances. Since then,
 the GitLab application has grown massively in features and complexity.
-Production environments have kept up and employ modern, cloud-native tech
+Our production environments employ modern, cloud-native tech
 to deploy GitLab in an isolated and reproducible way.
 
-However, development environments have not kept up because GDK has been
-a side-project maintained by volunteers until the formation of the
-Development Tooling team in 2024. This significant under-investment in
+However, development environments have not kept up because GDK didn't have a dedicated owner and relied mainly on voluntary contributions. This significant under-investment in
 development environments now poses scalability and stability risks when
 the GitLab application keeps scaling in complexity at the current rate.
 
@@ -77,10 +75,7 @@ isolation, causing resource sharing conflicts, which makes services less
 stable.
 
 Following [our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127), where we've seen a
-reduction of affected GDK-using team members by 60%, down to only 20% of
-the teams encountering at least one GDK update error on a weekly basis.
-Despite that, 20% of GDK-using team members still encounter an error on a
-weekly basis.
+reduction of affected GDK-using team members by 60%. Despite that, 20% of GDK-using team members still encounter an error on a weekly basis.
 
 Likewise, stability of development environments is still wholly owned by
 the Development Tooling group, even though GDK is orchestrating
@@ -105,7 +100,7 @@ these goals because collaboration with component owners is difficult.
 - Make development setups more stable through modularization and containerization.
 - Allow GDK services to run in isolated environments.
 - Adopt cloud-native tech that is already being used in production environments.
-- Preserve developer experience with an edit mode for efficient code changes and debugging.
+- Preserve developer experience with an edit mode for rapid and efficient code changes and debugging.
 
 ### Non-Goals
 
@@ -126,9 +121,7 @@ Each phase is discussed in its own sub-blueprint. We are including a
 high-level, minimally technical summary of each sub-blueprint in this
 blueprint.
 
-A major advantage of this phased approach is that we could pause our
-efforts after each phase and observe a tangible improvement for GDK
-users.
+A major advantage of this phased approach is that we are iterateively delivering a tangible improvement for GDK users after each phase.
 
 ### Modularization
 
@@ -138,7 +131,7 @@ installation, configuration, and runtime metadata.
 
 By separating the **GDK core** engine from the **GDK components** that it
 orchestrates, we establish a clear border between the orchestration layer
-and component definition. This ensures the scalability of this approach
+and component definition. This ensures the scalability of GDK, streamlines adding new GDK components,
 and allows teams to own their components in development like they own
 them in production. Additionally, this approach also allows us to
 attribute stability of GDK to individual components, which helps us to
