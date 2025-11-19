@@ -59,7 +59,7 @@ Learning from incidents individually is important. Incidents should also be revi
 
 ## On-call Schedule Management
 
-For most on-call schedule management, GitLab uses [PagerDuty](gitlab.pagerduty.com) to create schedules and set escalation policies.
+For most on-call schedule management, GitLab uses [Incident.io](incident.io) to create schedules and set escalation policies.
 
 We also employ a [Development Escalation Process](/handbook/engineering/development/processes/infra-dev-escalation/process/) to get expertise from development teams as needed.
 
