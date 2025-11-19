@@ -1,20 +1,20 @@
 ---
-title: "Guidelines for Use of Visual Content and Third-party Content in External Materials"
-description: "Guidelines for the use of visual content and third-party content in external materials"
+title: "Guidelines for Use of Creative Assets and Third-party Content in External Materials"
+description: "Guidelines for the use of creative assets and third-party content in external materials"
 ---
 
 ## Scope and purpose
 
-These guidelines apply to the use of third-party content in all [external](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) materials, including:
+These guidelines apply to the use of creative assets and third-party content in all [external](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) materials, including:
 
 - Pitch decks and other slide decks;
 - Presentations and talk tracks (including those delivered at conferences and marketing events);
 - Marketing collateral, including emails, blog posts, press releases, release posts, social media posts on GitLab accounts, and videos; and
 - Advertisements.
 
-"Visual content" means videos, GIFs, photographs, illustrations, diagrams, graphics, and other artwork.
+"Creative assets" means videos, GIFs, photographs, illustrations, diagrams, graphics, and other artwork.
 
-"Third-party content" means any content, including trademarks, visual content, and written content, created or owned by a third party. 
+"Third-party content" means any content, including trademarks, creative assets, and written content, created or owned by a third party. 
 
 These guidelines do not apply to the use of trademarks in the GitLab product itself. Refer to the [Use of Third-party Trademarks in GitLab](/handbook/legal/policies/product-third-party-trademarks-guidelines/#dos--donts-for-use-of-third-party-trademarks-in-gitlab) instead.
 
@@ -46,13 +46,13 @@ Just because something is available for free on the internet (including on Googl
 - Use a **logo** or **wordmark** in any way that denigrates or discredits the owner or their products or services.
 - Use a well-known wordmark in a general manner. For example, use `photo` rather than `Polaroid` unless refering to an actual Polaroid.
 
-## Visual content 
+## Creative assets 
 
-For visual content sourcing, refer to the [Brand Guidelines](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/).
+Creative assets must be sourced following the Brand team's [step-by-step process](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets), starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
 
 ## AI-generated images
 
-AI-generated images should be used only when existing Brand content, stock photography, and net new designs are not viable options as outlined in the Sourcing Visual Content section in the Brand guidelines. 
+AI-generated images should be used only when existing Brand-approved assets, stock photography, and net new designs are not viable options. Refer to the Brand team's [Sourcing creative assets guidance](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) first. 
 
 ### **General Requirements for AI-generated images:**
 
@@ -66,7 +66,7 @@ AI-generated images should be used only when existing Brand content, stock photo
 - Don't generate images that include copyrighted materials, e.g., characters from films, recognizable buildings, a recognizable artist's style.
 - Don't remove watermarks or other indicators applied by the tool you're using.
 - Don't misrepresent the provenance of an image, i.e., claim that it was made by a human.
-  - Apply the following statement beneath all AI-generated images: AI-generated image.
+- Apply the following statement beneath all AI-generated images: `AI-generated image`.
 
 ### **Written content** including books, papers, blog posts, and news articles
 
