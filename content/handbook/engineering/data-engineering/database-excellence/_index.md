@@ -7,18 +7,18 @@ description: "The Database Excellence section ensures GitLab's databases run rel
 
 Keep GitLab's databases running reliably through proactive health management, operational excellence, and strategic enablement. We maintain operational runway by identifying and mitigating saturation points, operate infrastructure with automated and scalable processes, and provide frameworks that help teams build sustainably with data.
 
-## Vision
-
-The Database Excellence section ensures GitLab's databases run reliably at scale while enabling teams to make informed decisions about data architecture, placement, and lifecycle management across all datastores.
-
 ## Groups
 
 This stage consists of the following group:
 
-### [Database Frameworks](database-frameworks/)
+### Database Frameworks
+
+The [Database Frameworks](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) group manages the rails application code that interfaces and communicates with our database systems.
 
 {{< group-by-slugs praba.m7n irina.bronipolsky jon_jenkins krasio l.rosa mattkasa morefice stomlinson  >}}
 
-### [Database Operations](database-operations/)
+### Database Operations
+
+The [Database Operations](/handbook/engineering/data-engineering/database-excellence/database-operations) group manages the infratstructure and automation that power gitlab.com's postgres databases.
 
 {{< group-by-slugs alexives alexander-sosna bshah11 rhenchen.gitlab vporalla  >}}
