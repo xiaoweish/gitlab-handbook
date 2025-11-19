@@ -309,7 +309,6 @@ See [Quarantine Process - Quick Reference](quarantine-process.md)
 
 For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/quarantine-detailed-process.md)
 
-
 #### Failure due to test environment
 
 The failure is due external factors outside the scope of the test but within a test environment under GitLab's control. This could be due to environments, deployment hang-ups, or upstream dependencies within GitLab's control.

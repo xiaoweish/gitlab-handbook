@@ -30,12 +30,20 @@ The issue must include:
 A Flaky Test Detection System checks Clickhouse and CI Alerts, and labels the test as status `Is Flaky?`
 and assigns a flakiness level. The test is also reported to the Flaky Tests Overview Dashboard.
 
-TODO - If the test is at Flaky level 1 or 2, the Labeller updates the status to `Flaky`.
+When the test is classified with flakiness level 1 or 2, the system automatically creates a long-term
+quarantine merge request and assigns it to an appropriate DRI (Engineering Manager or code owner based on
+the `feature_category` metadata).
 
-At this point, a long-term quarantine merge request is created and assigned to an appropriate DRI
-(Engineering Manager or code owner). The merge request can be merged so the test enters long-term quarantine,
-or the test can be fixed, deleted, or moved down a level on the test pyramid (for example, from an
-end-to-end spec to a frontend spec).
+The DRI should review the merge request and decide whether to:
+
+- Merge it (test enters long-term quarantine)
+- Fix the test immediately
+- Delete the test as low-value
+- Move it down a level on the test pyramid (for example, from an end-to-end spec to a frontend spec)
+
+NOTE:
+This classification process is part of Phase 1 and uses ClickHouse data to identify truly flaky tests,
+reducing false-positive quarantines.
 
 ## Quarantine types
 
@@ -162,16 +170,27 @@ The process creates automated quarantine merge requests for consistently failing
 
 When you're assigned a quarantine merge request:
 
-1. Review it within 48 hours.
-1. Merge it or provide feedback within one week.
+1. Review it within 48 hours (optional for test changes, mandatory for test framework changes).
+1. Decide the best approach:
+    - **Fix immediately**: If the root cause is clear and fixable within 2 weeks
+    - **Delete the test**: If it's low-value or redundant
+    - **Convert to lower level**: If it can be tested more reliably at unit/integration level
+    - **Quarantine**: If investigation will take longer than 2 weeks
+1. Merge it or provide feedback within two weeks.
 1. Create a follow-up issue for investigation or fix.
-1. Update the issue with a timeline for resolution.
+1. Update the issue when the fix is scheduled.
 
 If you don't take action:
 
-- The merge request is merged automatically after one week.
+- The merge request is approved by the Pipeline DRI after two weeks.
 - The test enters long-term quarantine.
 - The three-month deletion timeline begins.
+
+Throughout the quarantine period, you will receive:
+
+- **Weekly reminders**: To encourage progress updates and resolution
+- **One week before deletion**: Final warning notification
+- **At deletion**: Confirmation that the test has been removed
 
 ## Dequarantine a test
 
@@ -220,6 +239,10 @@ If a test is quarantined three or more times:
 - Discuss with the Test Governance team in `#g_test_governance`.
 - Consider alternative testing approaches.
 
+NOTE:
+Tracking how many times a test has been quarantined is planned for a future phase to automatically
+enforce this policy. For now, teams should manually track repeat quarantines in the test failure issue.
+
 ## Ownership and accountability
 
 ### Who owns a quarantined test
@@ -257,17 +280,31 @@ If you don't maintain ownership:
 
 ### Notification process
 
-One week before deletion:
+Throughout the quarantine lifecycle, owners receive automated notifications:
 
-- Issue notification to active issue users.
-- Comment on quarantine issue.
-- Deletion merge request created for review.
+- **Weekly reminders**: While test is in quarantine, to encourage progress updates
+- **One week before deletion**: Final warning with link to deletion MR
+- **At deletion**: Notification that test has been removed
 
 The deletion merge request:
 
-- Is assigned to the relevant Engineering Manager or code owners.
-- Is tagged with mentions.
-- Requires manual merge (not automatic).
+- Is assigned to the relevant Engineering Manager or code owners
+- Is tagged with mentions
+- **Requires manual approval by the Pipeline DRI** (semi-automatic process, not fully automatic)
+- Provides one final opportunity to resolve or justify an extension
+
+## Quarantine reporting
+
+To maintain visibility and accountability:
+
+- **Weekly summaries**: Sent to engineering teams with current quarantine status and encouragement to resolve tests
+- **Monthly rollups**: Provided to senior management on test health metrics
+- **Team dashboards**: Available to track your team's quarantined tests by feature category
+
+These reports help ensure quarantine remains a temporary state, not a backlog.
+
+For more information, see the [quarantine improvement initiative epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/259).
+
 
 ## Special cases
 
@@ -278,6 +315,15 @@ For staging environment problems:
 - Tests might be marked as `~"failure::investigating"` instead of quarantine.
 - Infrastructure team involvement is required.
 - Different SLA expectations apply.
+
+### Backport support
+
+Support for fast quarantine in backport scenarios is planned for a future phase. Currently, if you need
+to quarantine a test in a backport:
+
+1. Use the standard long-term quarantine process
+1. Coordinate with Release Managers in `#releases`
+1. Document the backport context in the quarantine issue
 
 ## Tools and resources
 
