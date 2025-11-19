@@ -6,12 +6,12 @@ title: "HackerOne Process"
 
 ### High-level description of the process
 
-GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The AppSec engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 30-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
+GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The PSIRT engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 30-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
 
 ## Key Stakeholders and Responsibilities
 
 - HackerOne Triage Team
-- GitLab AppSec Engineering
+- GitLab PSIRT Security Engineering
 - PSIRT Security Program Manager
 - GitLab Product Manager of the feature affected by the finding
 - GitLab Engineering (Development) Manager of the feature affected by the finding
@@ -29,7 +29,8 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
   - Pending Disclosure: reports ready for review and disclosure
 - Guiding principles for handling reports:
   - Monitor H1 Triage queue for Critical or High reports
-  - AppSec engineers on rotation should ensure proper assignment and triage
+  - Medium/Low reports are handled through automation
+  - PSIRT engineers on rotation should ensure proper assignment and triage
   - Reports can be reassigned to the next person on rotation if needed
 - Working the queue process:
   - Use a dedicated namespace with Ultimate license for reproduction testing
@@ -80,8 +81,8 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
 
 - When the `GitLab Team` queue is empty, regularly check that the `H1 Triage` queue doesn't contain reports that are rated as `Critical` or `High`. If there are such rated reports, evaluate if they are indeed `Critical` or `High`, and if so handle them directly without waiting on `H1 Triage`.
   - Generally speaking it's a good practice to keep an eye on the `H1 Triage` and `New` queues to look for `Criticals` and `Highs`.
-  - If a `Critical` report in the `New` queue has been evaluated by an AppSec engineer to be a lower severity, enter a comment in the report to `Team only` detailing why this report does not appear to be `Critical`. This will inform other team members it has already been quickly reviewed to avoid duplicate work. Be sure to leave the case in the `New` queue and leave a note informing H1 to continue to triage the case through their workflow.  
-- The AppSec engineer on rotation should make every effort to ensure that _all_ H1 reports that are assigned to `GitLab Team` within their triage week are both assigned (to themselves) and properly triaged.
+  - If a `Critical` report in the `New` queue has been evaluated by an PSIRT engineer to be a lower severity, enter a comment in the report to `Team only` detailing why this report does not appear to be `Critical`. This will inform other team members it has already been quickly reviewed to avoid duplicate work. Be sure to leave the case in the `New` queue and leave a note informing H1 to continue to triage the case through their workflow.  
+- The PSIRT engineer on rotation should make every effort to ensure that _all_ H1 reports that are assigned to `GitLab Team` within their triage week are both assigned (to themselves) and properly triaged.
   - If a report wasn't re-assigned to the person on rotation, the next person on rotation can freely assign it to them.
 
 ### GitLab Team On-boarding
@@ -108,6 +109,7 @@ We usually trust the HackerOne Triage Team and don't necessarily validate the re
 
 - When beginning work on a report, the security team member should assign the
 report to themselves immediately.
+- Medium/Low reports have triage automated. PSIRT Engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling. 
 - It is OK to take a report that you will not work on immediately, especially
 if it is a duplicate or related to another report you are familiar with, just
 be sure to get it reassigned if you won't be able to meet the estimated triage time.
@@ -393,7 +395,7 @@ a case-by-case basis, following the same process to remove sensitive information
 We should not disclose, or request to disclose, a HackerOne issue while the GitLab issue
  remains confidential.
 
-Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by AppSec or SecAuto team members using the `/h1 redact <comment_url>` Slack command.
+Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by PSIRT, AppSec or SecAuto team members using the `/h1 redact <comment_url>` Slack command.
 
 To create a HackerOne Hacktivity page which will help other researchers
 learn more about quality reporting we welcome disclosure of resolved
@@ -408,9 +410,20 @@ as this is the best way to raise and address non-vulnerability issues.
 If a researcher _insists_ on disclosure on HackerOne we should agree to
 disclose it regardless of quality unless there is a good reason not to.
 
-### Application Security Engineer Procedures for severity::1/priority::1 Issues
+### PSIRT Security Engineer Procedures for severity::1/priority::1 Issues
 
 Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+
+### PSIRT Security Engineer Procedures for Medium/Low severity issues
+
+Reports that have been triaged by HackerOne, scored as Medium/Low severity and assigned to the `GitLab Team` are automatically imported as an Issue. These issues are part of an automated triage process to review, and assigned the respective EM/PM for the vulnerable product feature documented in the report.
+
+PSIRT Engineers should cross-check the auto-imported reports to ensure the CVSS severity, assignment and details are accurate. Inaccuracies are tracked by applying the following labels:
+
+- If an imported GitLab issue is assigned to the wrong product team/DRI, apply the label `H1-Assignment::Incorrect`
+- If an imported GitLab issue is determined to be a false-positive, apply the label `H1-Status::FalsePositive`
+- If an imported GitLab issue is determined to be out of scope from the Bug Bounty program, apply the label `H1-Policy-OOS`
+    - `H1-Policy::In-scope` for issues that fall within the Bug Bounty program scope
 
 ### Closing reports as Informative, Not Applicable, or Spam
 
@@ -487,7 +500,7 @@ If a CVE request issue is automatically created but a CVE will not be issued:
 #### What if I cannot reproduce a HackerOne report?
 
 Ideally, we should only involve the product team once we've validated and reproduced the reported vulnerability.
-If AppSec cannot reproduce an issue, it is unlikely that the product team will be able to either. Without steps to reliably reproduce a vulnerability, it will be difficult to determine the root cause, propose a meaningful fix, or verify whether a solution will fully address the issue.
+If PSIRT cannot reproduce an issue, it is unlikely that the product team will be able to either. Without steps to reliably reproduce a vulnerability, it will be difficult to determine the root cause, propose a meaningful fix, or verify whether a solution will fully address the issue.
 
 - Reach out to the reporter or H1 triager who validated the report if the steps to reproduce the issue are unclear or lacking.
 - Use your best judgment.
