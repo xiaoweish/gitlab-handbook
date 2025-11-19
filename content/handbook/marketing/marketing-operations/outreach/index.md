@@ -462,6 +462,26 @@ While transparency in learning is valuable, unrestricted commenting can lead to:
   - The manager evaluates and decides whether to add it as a comment (attributing the source if appropriate)
   - Or the manager facilitates a direct conversation between the team members if more appropriate
 
+### Sales Development Spot Checking Call Views
+
+The views below show the calls placed in the last 7 days, pear Sales Development team and can be used for spot-checking and coaching purposes.
+
+- [BDR AMER COMM](https://web.outreach.io/kaia/recordings?smart_view=25330) <Br>
+- [BDR AMER EAST-WEST](https://web.outreach.io/kaia/recordings?smart_view=25331) <Br>
+- [BDR AMER FINS-LATAM](https://web.outreach.io/kaia/recordings?smart_view=25332) <br>
+- [BDR AMER PUBSEC](https://web.outreach.io/kaia/recordings?smart_view=25333) <br>
+- [BDR BASE TEAM](https://web.outreach.io/kaia/recordings?smart_view=25334) <br>
+- [BDR EMEA DACH](https://web.outreach.io/kaia/recordings?smart_view=25335) <br>
+- [BDR EMEA TELCO EGC](https://web.outreach.io/kaia/recordings?smart_view=25336) <br>
+- [BDR EMEA NEUR UKI](https://web.outreach.io/kaia/recordings?smart_view=25337) <br>
+- [BDR EMEA SEUR](https://web.outreach.io/kaia/recordings?smart_view=25338) <br>
+- [XDR APJ](https://web.outreach.io/kaia/recordings?smart_view=25339) <Br>
+- [SDR AMER](https://web.outreach.io/kaia/recordings?smart_view=25340) <br>
+- [SDR EMEA](https://web.outreach.io/kaia/recordings?smart_view=25341) <br>
+- [BDR ALL EMEA](https://web.outreach.io/kaia/recordings?smart_view=25345) <br>
+- [BDR ALL AMER](https://web.outreach.io/kaia/recordings?smart_view=25344) <Br>
+- [SDR ALL AMER/EMEA](https://web.outreach.io/kaia/recordings?smart_view=25346) <br>
+
 ### Comment Quality Standards
 
 **All authorized commenters must follow these guidelines:**
