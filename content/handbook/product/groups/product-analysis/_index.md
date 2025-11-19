@@ -6,12 +6,11 @@ description: Product Data Insights team handbook
 ## Product Data Insights Handbook
 
 The Product Data Insights group consists of a team of product analysts. This group reports to
-the VP, Product Management and serves as a functional analytics team to support the GitLab R&D
-Organization (Product and Engineering divisions), in addition to product data-related analysis
-across GitLab.
+the Senior Director, Product Management and serves as a functional analytics team to support
+the GitLab Product Organization, in addition to product data-related analysis across GitLab.
 
-In addition to supporting R&D, the Product Data Insights team is an active
-contributor to the GitLab Data Program. In addition, the Product Data Insights team is part of the [Functional Analytics Center of Excellence (FACE)](/handbook/enterprise-data/how-we-work/functional-analytics-center-of-excellence/),
+In addition to supporting R&D, the Product Data Insights team is an active contributor to the
+GitLab Data Program. The Product Data Insights team is part of the [Functional Analytics Center of Excellence (FACE)](/handbook/enterprise-data/how-we-work/functional-analytics-center-of-excellence/),
 along with other functional analytics groups across the GitLab Data Program.
 
 Read more about what we do at GitLab on our [Direction](https://about.gitlab.com/direction/product-analysis/) page.
@@ -118,9 +117,9 @@ request.
 
 #### PDI priority
 
-PDI priority is owned by the individual analyst. The Senior Manager, Product Data Insights will
-help refine priority based on importance and capacity. The team will work with the VP, Product
-Management and/or Product leadership on trade-offs (if needed).
+PDI priority is owned by the individual analyst. The Director, Product Data Insights will
+help refine priority based on importance and capacity. The team will work with the Senior
+Director, Product Management and/or Product leadership on trade-offs (if needed).
 
 Section priority and PM priority are both inputs in determining PDI priority. However, the
 scope of the team's work extends beyond section support (ex: cross-functional initiatives),
@@ -131,8 +130,8 @@ planning.
 
 | Label | Priority |
 | ----- | -------- |
-| `pdi-priority::1` | **High / Urgent Priority** Any analysis requests that are required to be completed within the current iteration. All requests that have Priority 1 should have a direct KPI and/or OKR that will be affected by the analysis. |
-| `pdi-priority::2` | **Medium Priority** This is where most requests would fall into. This can be any net-new analysis, reporting (dashboard creation), or exploratory analysis that is needed for decision making. |
+| `pdi-priority::1` | **High / Urgent Priority:** Any analysis requests that are required to be completed within the current iteration and/or as soon as the data is available. All requests that have Priority 1 should have a direct KPI impact and/or executive visibility. Examples include metrics for feature launches, executive-level dashboards, and board metric validation. |
+| `pdi-priority::2` | **Medium Priority:** This is where most requests would fall into. This can be any net-new analysis, reporting (dashboard creation), or exploratory analysis that is needed for decision making. |
 | `pdi-priority::3` | **Low Priority / Consultant:** This is for any analysis that does not have an immediate direct action as a result of the analysis and/or other low-level, non-urgent requests that can be placed in an analyst's backlog. |
 
 Most issues will fall under `pdi-priority::2` and `pdi-priority::3`.
