@@ -363,7 +363,7 @@ Use these prompts with [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gi
 
 ### mise for managing language runtimes
 
-[mise](https://mise.jdx.dev/) is a polyglot version manager that helps manage different language runtimes and tools. It is used in the [GitLab Development Kit (GDK)](https://docs.gitlab.com/development/contributing/first_contribution/configure-dev-env-gdk/) and [GitLab handbook](/docs/development/running-locally/) to manage Node.js, Ruby, Go, and other dependencies.
+[mise](https://mise.jdx.dev/) is a polyglot version manager that helps manage different language runtimes and tools. It is used in the [GitLab Development Kit (GDK)](https://docs.gitlab.com/development/contributing/first_contribution/configure-dev-env-gdk/) and [GitLab handbook](https://handbook.gitlab.com/docs/development/running-locally/) to manage Node.js, Ruby, Go, and other dependencies.
 
 Developer Advocates can use `mise` to:
 
