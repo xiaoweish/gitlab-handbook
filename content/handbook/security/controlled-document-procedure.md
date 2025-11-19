@@ -65,11 +65,11 @@ Controlled documents require a [handbook frontmatter attribute for controlled do
 
 For Controlled Documents that are audit-facing, please add the following label under the frontmatter.
 
-{{< label name="Visibility: Audit" color="#E24329" >}}
+({{< label name="Visibility: Audit" color="#E24329" >}})
 
 For Controlled Documents that are not audit-facing, please add the following label under the frontmatter.
 
-{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
+({{< label name="Visibility: Non-Audit" color="#428BCA" >}})
 
 If you need an example of how to do this, please review this page in the WebIDE.
 
