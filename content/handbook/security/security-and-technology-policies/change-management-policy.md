@@ -5,6 +5,8 @@ tags:
   - security_policy_cmma
 ---
 
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
+
 ## Purpose
 
 This policy is intended to outline the change management controls implemented by GitLab.

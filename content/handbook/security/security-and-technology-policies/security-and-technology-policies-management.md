@@ -5,6 +5,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
+
 ## Purpose
 
 This policy is intended to establish requirements for the creation and management of security and technology related policies.

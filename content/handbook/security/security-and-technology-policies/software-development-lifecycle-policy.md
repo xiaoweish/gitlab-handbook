@@ -5,6 +5,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
+
 ## Purpose
 
 Secure software development is critical to developing and maintaining a safe and trusted application. This policy outlines the general components of GitLab's software development lifecycle.
