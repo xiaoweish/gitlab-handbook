@@ -161,7 +161,7 @@ Recommended workflow for anyone running a Mac system.
     ```
 
     Accept the host key when prompted
-  
+
     ```text
     The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
     Are you sure you want to continue connecting (yes/no/[fingerprint])?
@@ -1696,3 +1696,31 @@ To specify the warehouse on the dbt model level (thus overriding the default war
 [dim_note.sql](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/models/common/dimensions_local/product_and_engineering/dim_note.sql) is an example model you can refer to.
 
 For more info on choosing the correct warehouse, please see the 'Check Warehouse Size viability' section of this page.
+
+## dbt full_refresh Refresh Types
+
+### force_full_refresh models
+
+Some models are excluded from the monthly dbt full refresh due to their size. These models use the `force_full_refresh` flag, which is set to `false` by default. When necessary, they can be rebuilt from scratch by passing `force_full_refresh=True` as a dbt variable.
+
+Example: [`prep_ci_build`](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/models/common_prep/prep_ci_build.sql#L5)
+
+### incremental_backfill models
+
+The largest models are not only excluded from the monthly full refresh, but they also cannot be rebuilt in a single run. Instead, they must be backfilled in chunks by passing `start_date` and `end_date` variables. These models all use the `incremental_backfill_filter` custom dbt macro to accomplish this.
+
+Example: [`snowplow_events_source`](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/models/sources/snowplow/snowplow_events_source.sql#L52)
+
+#### Optimizations to incremental_backfill models
+
+These models use two optimizations to improve performance:
+
+**1. Composite clustering key for faster merges**
+
+Although the primary key is `event_id`, we use a composite key of `["event_id", "behavior_at"]`. The tables are clustered on `behavior_at`. Since `snowplow_events_count` removes duplicates upstream, this composite key is valid in all downstream dbt models. Clustering on `behavior_at` allows Snowflake to quickly prune partitions when the table is being updated in the `merge` operation.
+
+**2. Append-only strategy for regular incremental runs**
+
+Normal incremental runs use append-only mode instead of merges. Since `snowplow_events_count` removes duplicates, we can safely append new data without checking for updates.
+
+The exception is incremental backfills, which must use the standard merge operation since backfill data may overlap with existing records. To handle these two conditions, we check if the `is_incremental_backfill` dbt variable was passed in the run, before using the appropriate incremental strategy.
