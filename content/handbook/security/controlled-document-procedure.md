@@ -14,8 +14,8 @@ The purpose of this procedure is to ensure that there is consistency in developi
 
 There are two types of documentation at GitLab:
 
-1. Controlled Documents: Formal policies, standards and procedures.
-1. Uncontrolled Documents: Informal runbooks, certain handbook pages, guidelines, blog posts, templates, etc.
+1. Controlled Documents: Change-controlled documents pertaining to policies, procedures, standards, or guidelines which are maintained for purposes of regulatory compliance, customer trust, and/or security best practices.
+1. Uncontrolled Documents: All other documents that do not need to be strictly change-controlled.
 
 Everyone at GitLab is welcomed and encouraged to submit an MR to create or suggest changes to controlled documents at any time.
 
@@ -62,6 +62,16 @@ Most controlled documents will be published to our public facing [handbook](/). 
 #### Handbook header
 
 Controlled documents require a [handbook frontmatter attribute for controlled documents](http://handbook.gitlab.com/docs/frontmatter/) to classify them. This attribute also renders a warning header.
+
+For Controlled Documents that are audit-facing, please add the following label under the frontmatter.
+
+({{< label name="Visibility: Audit" color="#E24329" >}})
+
+For Controlled Documents that are not audit-facing, please add the following label under the frontmatter.
+
+({{< label name="Visibility: Non-Audit" color="#428BCA" >}})
+
+If you need an example of how to do this, please review this page in the WebIDE.
 
 ### Review
 
