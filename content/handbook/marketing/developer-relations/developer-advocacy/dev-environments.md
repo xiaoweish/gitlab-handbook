@@ -2,7 +2,15 @@
 title: Development Environments for Developer Advocates
 ---
 
-Developer Advocates work with different types of platforms, editors and IDEs, including AI-native workflows. This page compiles best practices and useful tips to help optimize developer advocacy-related setups.
+Developer Advocates work with different types of platforms, editors and IDEs, including AI-native workflows using the GitLab Duo Agent Platform. This page compiles best practices and useful tips to help optimize developer advocacy-related setups.
+
+## Resources
+
+Start in the [GitLab Duo Agent Platformdocumentation](https://docs.gitlab.com/user/duo_agent_platform/) and read on for [IDEs](#ides), [CLI](#cli) and [extensibility and customization](#extensibility-and-customization) with MCP, custom rules, etc.
+
+For architecture insights, review the [architecture design document](/handbook/engineering/architecture/design-documents/duo_workflow/).
+
+The [GitLab Duo Agent Platform launch support issue - DevRel (internal)](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/878) collects product/engineering updates, GTM and content strategies, and use case development.
 
 ## IDEs
 
@@ -21,6 +29,8 @@ GitLab Duo can be integrated through the [GitLab Workflow extension in the VS Co
 > **Note**
 >
 > Review the [internal guide for Dev Environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments/) after completing the initial setup.
+
+![VS Code, light theme, with Duo Agentic Chat in the right panel. Editor shows diff view after agentic edits.](/handbook/marketing/developer-relations/developer/advocacy/dev-environments/vscode_light_theme_dap_agentic_chat_right_pane_diff_view.png)
 
 #### Tips and best practices for VS Code
 
@@ -43,9 +53,27 @@ GitLab Duo can be integrated through the [GitLab Workflow extension in the VS Co
    - Review the maintained list in [@dnsmichi's dotfiles project](https://gitlab.com/dnsmichi/dotfiles/-/blob/main/vscode-extensions-install.sh?ref_type=heads)
    - You can install extensions on the CLI with `code --install-extension`. Example `code --install-extension gitlab.gitlab-workflow`.
 
+#### Demo settings: Profiles and themes in VS Code
+
+The default profile in VS Code uses a dark theme.
+
+```json
+"workbench.colorTheme": "Default Dark Modern",
+```
+
+The light theme works better on in-person event projectors, and can help with [demo recordings](/handbook/marketing/developer-relations/developer-advocacy/content/#content-creation), too.
+
+```json
+"workbench.colorTheme": "Default Light Modern",
+```
+
+It is recommended to create multiple profiles to manage different themes, and extensions installed, for example `Default` and `Light theme for demos`.
+
+For required demo recording settings, review the [video guidelines handbook](/handbook/marketing/developer-relations/developer-advocacy/content/#content-creation).
+
 ##### Move Chat to the right panel
 
-By default, the Chat panel is on the left side of the VS Code UI. This might interfere with file trees in the explorer, Git commits, which are also located on the left.
+By default, the Chat panel is on the left side of the VS Code UI. This might interfere with file trees in the explorer and Git commits, which are also located on the left.
 
 In order to move the Chat to the right sidebar:
 
@@ -97,6 +125,8 @@ Need-to-know: The [GitLab Language Server](https://docs.gitlab.com/editor_extens
    - Open the settings by clicking the gear icon in the bottom left corner (shortcut: `cmd ,` on macOS). Search for `GitLab` or `gitlab` in the settings tree.
    - Tick the `GitLab: Debug` checkbox and restart VS Code.
 
+[GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) will also spawm terminals to run commands. If the execution is blocked or runs infinitely, investigate whether to [disable terminal integrations like Oh-My-ZSH or Powerlevel10k](https://docs.gitlab.com/user/duo_agent_platform/troubleshooting/#ide-commands-fail-or-run-indefinitely).
+
 ### JetBrains IDEs
 
 Developer Advocates can access [JetBrains IDEs](/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/) for different purposes and use cases:
@@ -120,12 +150,23 @@ GitLab Duo can be integrated using the [GitLab Duo plugin in the JetBrains marke
 >
 > Review the [internal guide for Dev Environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments/) after completing the initial setup.
 
+![JetBrains IntelliJ IDEA with Duo Agentic Chat, modernizing Java 8 to 21, editor shows diff view from agentic edits.](/handbook/marketing/developer-relations/developer/advocacy/dev-environments/jetbrains_intellij_idea_light_theme_dap_java_modernize_agentic_edits.png)
+
 #### Tips and best practices for JetBrains IDEs
 
 1. Review the [available IDE licenses](/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/licenses/), and eventually create an Access Request for additional permanent IDE licenses.
 1. Read the [setup and configuration guide](/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/setup-and-config/) and install the [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/) to manage individual IDEs and their updates.
    - Optional tip: By default, the toolbox keeps older installed versions. If this behavior causes problems with storage consumption, disable the setting in `Tools > Keep previous versions to enable instant rollback`.
    - JetBrains IDEs can migrate/import configuration from existing setups. This is convenient to install/configure the GitLab Duo plugin once, and import it into another JetBrains IDE.
+1. [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) will also spawm terminals to run commands. If the execution is blocked or runs infinitely, investigate whether to [disable terminal integrations like Oh-My-ZSH or Powerlevel10k](https://docs.gitlab.com/user/duo_agent_platform/troubleshooting/#ide-commands-fail-or-run-indefinitely).
+
+#### Demo settings: Appearance in JetBrains IDEs
+
+The default profile in JetBrains IDEs uses a dark theme. In order to switch to a light theme, navigate into `Settings > Appearance & Behavior > Appearance` and select `Light with Light Header`.
+
+The `Zoom` dropdown can be changed to 125% for increased details in talk live demos.
+
+For required demo recording settings, review the [video guidelines handbook](/handbook/marketing/developer-relations/developer-advocacy/content/#content-creation).
 
 ### MS Visual Studio
 
@@ -157,7 +198,7 @@ The GitLab Duo CLI provides access to [GitLab Duo Agent Platform](https://docs.g
 
 Requirements:
 
-1. Install NodeJS 22+, fr example, using [mise](#mise-for-language-version-management)
+1. Install NodeJS 22+, for example, using [mise](#mise-for-managing-language-runtimes)
 1. Create a Personal Access Token with `api` scope.
 1. Install the CLI.
 1. Run the CLI to start the configuration dialogue.
@@ -188,11 +229,45 @@ The CLI uses the [GitLab LSP](https://gitlab.com/gitlab-org/editor-extensions/gi
 
 Follow the [product epic](https://gitlab.com/groups/gitlab-org/-/epics/19070) for functionality and roadmap updates, and add feedback into the [Duo CLI Feedback & Dogfooding epic](https://gitlab.com/groups/gitlab-org/-/epics/19806).
 
+## Extensibility and Customization
+
+### Custom Rules
+
+**Consider addding custom rules by default to every new or existing Developer Advocacy project.**
+
+1. Custom rules for [Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/#create-custom-rules).
+2. Custom review instructions for [Code Review Agent](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#customize-instructions-for-gitlab-duo-code-review).
+3. System prompt for [custom agents in the AI Catalog](https://docs.gitlab.com/user/duo_agent_platform/agents/custom/).
+
+Example projects:
+
+- [Tanuki IoT platform](https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/demo-environments/tanuki-iot-platform/-/tree/main/.gitlab/duo?ref_type=heads)
+
+### MCP Clients
+
+Refer to the [GitLab MCP Clients documentation](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_clients/) on how to integrate MCP clients into IDEs.
+
+Internal research issue: [DAP MCP use case testing - DevRel](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/927)
+
+### MCP Server
+
+Refer to the [GitLab MCP Server documentation](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) for setup and configuration in AI tools and IDEs.
+
+### Knowledge Graph
+
+Follow the [Knowledge Graph documentation](https://gitlab-org.gitlab.io/rust/knowledge-graph/getting-started/overview/) for setup and integration steps.
+
+The [GitLab Knowledge Graph First Iteration](https://gitlab.com/groups/gitlab-org/-/epics/17514) product epic tracks the development and feature roadmap.
+
+### Self-hosted models for Duo Agent Platform
+
+Access to supported self-hosted models requires access to the engineering test infrastructure. Review the [self-hosted models research in FY26 (internal)](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/595#relevant-issues-epics-or-resources) for DRIs, options and ideas.
+
 ## GitLab Duo Agent Platform use cases
 
 ### Developer Advocates use case prompts
 
-Use these prompts with [GitLab Duo Agentic Chat]() in IDEs, and the [CLI](#gitlab-duo-cli)
+Use these prompts with [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) in IDEs, and the [CLI](#gitlab-duo-cli):
 
 **Demo Environment Management**
 
@@ -334,6 +409,11 @@ Developer Advocates can use `mise` to:
 1. **Update tools**: Keep your tools up-to-date with `mise upgrade`.
 
 For more advanced usage and configuration, refer to the [mise documentation](https://mise.jdx.dev/dev-tools/).
+
+#### mise environments in GitLab development
+
+- [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
+- [GitLab LSP](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp) (integrated into [IDEs](#ides) and [CLI](#cli))
 
 ## Remote Development Workspaces
 
