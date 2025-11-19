@@ -112,7 +112,7 @@ Sales Development promotions will be reviewed on a monthly basis.
 
 ### Engineering Promotion Planning
 
-In order to have insight into upcoming promotions, identify support needed and increased visibility into growth trajectories, Engineering keeps a Promotion Tracker. Managers are asked to complete [this form] (https://docs.google.com/forms/d/e/1FAIpQLScK24g4ia2oshA3krcXNvVtqip1byhgKc2X2gJhiCyx0qcVGw/viewform) throughout the fiscal year as they identify promotion readiness of team members.
+In order to have insight into upcoming promotions, identify support needed and increased visibility into growth trajectories, Engineering keeps a Promotion Tracker. Managers are asked to complete [this form](https://docs.google.com/forms/d/e/1FAIpQLScK24g4ia2oshA3krcXNvVtqip1byhgKc2X2gJhiCyx0qcVGw/viewform) throughout the fiscal year as they identify promotion readiness of team members.
 
 Responses are visible only to the Engineering Leadership team (CTO direct reports) and Engineering People Business Partners.
 
