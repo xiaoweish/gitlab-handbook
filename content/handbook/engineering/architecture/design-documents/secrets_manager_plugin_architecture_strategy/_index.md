@@ -2,7 +2,7 @@
 title: "Secrets Manager Plugin Architecture Strategy"
 status: proposed
 creation-date: "2025-11-17"
-authors: [ "@ken.mcdonald" ]
+authors: [ "@ken.mcdonald" , "@cipherboy-gitlab"]
 coaches: []
 approvers: []
 owning-stage: "~sec::sscs"
@@ -25,12 +25,10 @@ The current Secrets Manager architecture requires GitLab Rails to act as a proxy
 1. **Performance overhead**: All secret operations must pass through GitLab Rails, adding latency and increasing load on the Rails application.
 2. **Operational complexity**: Rails must maintain awareness of all secret operations, increasing the complexity of the system.
 3. **Limited extensibility**: Adding new secret management capabilities requires changes to both Rails and OpenBao, making it harder to iterate quickly.
-4. **Security surface area**: Rails has visibility into secret values during provisioning, which increases the risk of accidental logging or exposure.
 
 By moving toward direct client access to OpenBao with custom plugins, we can:
 
 - **Improve performance**: Clients can interact directly with OpenBao, reducing latency and Rails load.
-- **Enhance security**: GitLab Rails no longer needs to see secret values during provisioning, reducing the risk of accidental exposure.
 - **Increase flexibility**: Custom OpenBao plugins can implement GitLab-specific logic without requiring Rails changes.
 - **Eliminates operational complexity**: Less code to manage and maintain.
 - **Enable better scaling**: Direct access patterns allow for better horizontal scaling of secret operations.
@@ -199,11 +197,12 @@ graph TB
 
 ### OpenBao Profiles
 
-The [OpenBao Profiles feature](https://openbao.org/blog/profiles/) will be used to implement GitLab-specific authentication and authorization logic. Profiles allow us to:
+The [OpenBao Profiles feature](https://openbao.org/blog/profiles/) will be used to implement GitLab-specific provisioning, authentication, authorization and entitlement validation logic. Profiles allow us to:
 
 - Define custom authentication flows that integrate with GitLab's OIDC provider
 - Implement GitLab-specific authorization policies
 - Encapsulate GitLab permission logic within OpenBao
+- Define namespace or secret provisioning initialization logic
 
 Profiles will be configured to:
 
@@ -211,6 +210,7 @@ Profiles will be configured to:
 2. **Extract GitLab-specific claims** from JWT tokens (user ID, project ID, group ID, permissions, etc.)
 3. **Map GitLab permissions to OpenBao policies** based on the extracted claims
 4. **Enforce GitLab's access control model** within OpenBao's plugin system
+5. **Call Home to GitLab service** to pull any necessary details and cache within OpenBao as required. For example, license validation
 
 ### Custom OpenBao Plugins
 
@@ -219,12 +219,13 @@ GitLab-specific plugins will be developed to encapsulate business logic that is 
 1. **Integrate with GitLab's permission system**: Plugins will query GitLab's API (via GraphQL or REST) to validate permissions for specific operations
 2. **Implement GitLab-specific secret management logic**: Handle GitLab concepts like projects, groups, and organizations
 3. **Provide GitLab-aware secret operations**: Support GitLab-specific features like secret rotation policies, expiration, and audit logging
+4. **Implement GitLab event flows and integrations**: Support event flows driven by secret metadata such as key expiry and rotation.  This will allow for downstream integrations for email communications, dynamic secrets, API and WebHook integrations as needed
 
 Example plugin responsibilities:
 
 - **GitLab Permission Plugin**: Validates user permissions against GitLab's permission system
 - **GitLab Metadata Plugin**: Manages GitLab-specific metadata associated with secrets (project associations, group hierarchies, etc.)
-- **GitLab Audit Plugin**: Integrates secret operations with GitLab's audit logging system
+- **GitLab Rotation Reminder Plugin**: Integrate reminders for expiring secrets with GitLab email services
 
 ### Authentication Flow
 
@@ -256,7 +257,7 @@ GitLab Rails will continue to play a role in:
 
 - **OIDC Provider**: Issuing JWT tokens for authentication
 - **Permission Management**: Maintaining the source of truth for user permissions
-- **Policy Configuration**: Configuring OpenBao policies based on GitLab permissions (initially, with eventual migration to plugin-based management)
+- **Policy Configuration**: Configuring OpenBao policies based on GitLab permissions
 - **Audit Logging**: Receiving audit events from OpenBao plugins
 
 #### OpenBao
@@ -271,10 +272,8 @@ OpenBao will handle:
 ### Security Considerations
 
 1. **Token Validation**: All JWT tokens must be validated against GitLab's OIDC provider
-2. **Token Expiration**: JWT tokens should have short expiration times to limit exposure
-3. **Permission Verification**: Plugins must verify permissions against GitLab's permission system, not rely solely on JWT claims
-4. **Audit Logging**: All secret operations must be logged for compliance and security monitoring
-5. **Network Security**: Direct access to OpenBao should be over HTTPS with proper certificate validation
+2. **Audit Logging**: All secret operations must be logged for compliance and security monitoring
+3 **Network Security**: Direct access to OpenBao should be over HTTPS with proper certificate validation
 
 ### Implementation Phases
 
@@ -296,9 +295,8 @@ This architecture will be implemented in phases:
    - Enable Kubernetes Operator direct access
 
 4. **Phase 4: Optimization**
-   - Migrate existing functionality to plugins
    - Optimize performance
-   - Complete audit logging integration
+   - Implement any necessary enhancements
 
 ## Decisions
 
