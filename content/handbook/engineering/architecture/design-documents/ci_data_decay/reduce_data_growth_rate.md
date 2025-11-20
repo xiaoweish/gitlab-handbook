@@ -204,7 +204,7 @@ dataset. Technical evaluation will be required to find the best solution here.
 
 ## Results and impact
 
-After 1 week from introducing the new `p_ci_job_definitions` table, we achieved approximately **85% deduplication** of `p_ci_builds_metadata` records. This ratio continues to grow given how much faster `p_ci_builds_metadata` currently grows compared to `p_ci_job_definitions`.
+After 1 week from introducing the new `p_ci_job_definitions` table, we achieved approximately **85% deduplication** of `p_ci_builds_metadata` records.
 
 The chart below shows the growth rate of the affected CI tables from the moment we enabled writes to `p_ci_job_definitions`:
 
