@@ -33,7 +33,7 @@ Please read through the [security standards](/handbook/security/corporate/end-us
 
 ## OS Steps
 
-**Do not use your personal email address Apple ID.** Please create a new Apple ID using your `{handle}@gitlab.com` work email address to keep your personal and work data separate.
+Due to domain locking, you cannot create Apple IDs with @gitlab.com emails. Create a new Apple ID using a personal email address dedicated for work use. Do not use your existing personal Apple ID - create a separate one for work to keep your personal and work data separate.
 
 <!-- TODO -->
 
