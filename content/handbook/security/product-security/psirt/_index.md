@@ -2,18 +2,15 @@
 title: "Product Security Incident Response Team (PSIRT)"
 description: PSIRT home page
 ---
-
-Last updated: November 7, 2025
-
 ## Product Security Incident Response Team (PSIRT)
 
 ## Mission Statement
 
-PSIRT identifies, assesses, and responds to security vulnerabilities in GitLab's GA (Generally Available) features in production, where customers have production commitments affected. We provide [Coordinated Vulnerability Disclosure](https://about.gitlab.com/security/disclosure/), security releases, and incident response for externally reported vulnerabilities.  Through risk-based analysis of business and technical impact, PSIRT enables Engineering to correctly prioritize security fixes in relation to feature development. This ensures vulnerabilities are remediated while preserving development velocity except when security risks are significant. PSIRT contributes during security incidents by supporting as DRIs for coordinating engineering fixes, patch development, and customer communications around vulnerabilities.
+PSIRT identifies, assesses, and responds to security vulnerabilities in GitLab's GA (Generally Available) features in production, where customers have production commitments affected. We provide [Coordinated Vulnerability Disclosure](https://about.gitlab.com/security/disclosure/), security releases, and incident response for externally reported vulnerabilities. Through risk-based analysis of business and technical impact, PSIRT enables Engineering to correctly prioritize security fixes in relation to feature development. This ensures vulnerabilities are remediated while preserving development velocity except when security risks are significant. PSIRT contributes during security incidents by supporting as DRIs for coordinating engineering fixes, patch development, and customer communications around vulnerabilities.
 
 ## Value Proposition
 
-We provide vulnerability lifecycle management (triage, coordination, disclosure, and remediation) for production features so that Engineering teams can respond to security issues with appropriate urgency aligned to actual risk while maintaining coordinated disclosure practices, customer trust, and compliance requirements.
+We provide vulnerability lifecycle management (triage, coordination, remediation, and disclosure) for production features so that Engineering teams can respond to security issues with appropriate urgency aligned to actual risk while maintaining coordinated disclosure practices, customer trust, and compliance requirements. Additionally, we provide insight in lessons learned from vulnerabilities to help inform proactive mitigation. 
 
 ## Scope and Responsibilities
 
@@ -27,32 +24,34 @@ We provide vulnerability lifecycle management (triage, coordination, disclosure,
 
 - **Security Release:** We coordinate external communications regarding vulnerabilities affecting GitLab features with defined release processes during regular patch releases.
 
-- **Reactive Variants:** We complete reactive searches for variants of disclosed vulnerabilities in released versions to ensure that software remediations are complete and not easily bypassed.
+- **Variant Hunting:** We search for variants of disclosed vulnerabilities across the codebase to identify similar patterns.
+
+- **Remediation Verification:** We ensure that software remediations are complete and not easily bypassed.
 
 ### Interface Points
 
 Our accountability is to triage and technically assess critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues. PSIRT has several partners across the company including:
 
 - **Security Team Interlock**
-  - **AppSec team**
+  - **Application Security (AppSec) team**
     - Escalation for specialized product knowledge during incident response
     - Variant hunting insights sharing
     - Knowledge sharing for pre-GA → post-GA transition
-  - **VM (Vulnerability Management) Team**
+  - **Vulnerability Management (VM) Team**
     - Workflow alignment on vulnerability routing
     - Cross-domain vulnerability ownership coordination
-  - **SPA team**
+  - **Security Platforms and Architecture (SPA) team**
     - PSIRT seeks assistance from SPA for exploitability POC development
 
 - **Security Team Escalations:** We respond to requests for support in areas including: 
-  - Vulnerability management when a 3rd party vulnerability identified by Vulnerability Management is being actively exploited, is high profile, or requires a response to multiple customers \[Requestor: Vulnerability Management\]
+  - Support for vulnerability mitigation when a 3rd party vulnerability identified by Vulnerability Management is being actively exploited, is high profile, or requires a response to multiple customers [Requestor: Vulnerability Management]
   - Incident support by acting as  DRIs for coordinating engineering fixes, patch development, and customer communications around vulnerabilities and by providing POC/IOC development (supported when required by SPA) to use in threat detection \[Requestor: SecOps\]
   - Researcher communication for reported vulnerabilities in pre-release software while AppSec manages analysis and fixes  
   - Knowledge sharing for pre-GA → post-GA transition \[AppSec\]
 
 - **Product/Engineering Collaboration:**
   - Direct routing of vulnerability reports to Development Responsible Individuals (DRIs) and assistance with vulnerability reproduction
-  - Coordination on fix validation and security releases
+   - Verification of vulnerability fixes and coordination of security releases (CVEs, blog posts, communications)
 
 - **Comms/PR Collaboration:**
   - Collaboration for security vulnerability messaging
@@ -100,7 +99,7 @@ Team decisions should be discussed in the project issue tracker; currently PSIRT
 
 Routine communications with the PSIRT team happen through the following 
 
-- GitLab: Mention @gitlab-com/gl-security/product-security/appsec/psirt-group   
+- GitLab: Mention @gitlab-com/gl-security/product-security/psirt-group   
 - Slack: Use \#security-help or \#security-discuss and mention @psirt-team 
 
 For critical product vulnerabilities that are being actively exploited or have public exposure (press, customers, 0-day by researcher), engage the Security Engineer on-call by using `/security` in Slack; SecOps will engage PSIRT to collaborate on the incident. 
@@ -123,11 +122,13 @@ PSIRT consists of Security Engineers and Security Analysts.
 
 Security Engineers are responsible for: 
 
-- Technical assessment of critical and high security vulnerabilities
-- Support for engineering teams in reproducing, triaging, and addressing security vulnerabilities in GA features
-- Vulnerability validation and patch review for GA features
+- Technical assessment of security vulnerabilities
+- Support for engineering teams in reproducing, triaging, and addressing security vulnerabilities
+- Vulnerability validation and patch review 
 - Support for security releases through checklist task preparation and tooling automation.
-- Validation of vulnerability assessments for medium and low severity vulnerabilities
+- Development and validation of security mitigations and temporary workarounds for vulnerabilities prior to patch availability
+- Variant hunting and proactive searches for similar vulnerabilities to ensure complete remediation and prevent security bypasses
+- Development and enhancement of automation for security releases, vulnerability assessment workflows, and operational processes
 
 Security Analysts are responsible for:
 
@@ -136,9 +137,9 @@ Security Analysts are responsible for:
 - Incident management support including coordination with engineering and customer vulnerability communication
 - Support for security releases through checklist task preparation, communication, and process enhancements
 - Operations Management of runbooks, workflows and metrics
+- Metrics tracking and reporting on PSIRT operational health, vulnerability trends, and team performance
 
 ## Content Review and Updates
 
 This page will be reviewed quarterly to ensure alignment with company and divisional priorities, the GitLab Security product roadmap, and relevant business and operational changes. Updates may occur more frequently as business operations evolve.
 
-*Next scheduled review: TBD*
