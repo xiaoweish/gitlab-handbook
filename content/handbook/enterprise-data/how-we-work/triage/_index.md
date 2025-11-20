@@ -61,9 +61,9 @@ Having dedicated triagers on the team helps address the bystander affect. The sc
 
 Data triagers are the first responders to requests and problems for the Data Program.
 
-[**Data Platform triage guide**](content/handbook/enterprise-data/how-we-work/triage/data-platform-triage)
+[**Data Platform triage guide**](/handbook/enterprise-data/how-we-work/triage/data-platform-triage)
 
-[**Analytics Engineers triage guide**](content/handbook/enterprise-data/how-we-work/triage/analytics-engineering-triage)
+[**Analytics Engineers triage guide**](/handbook/enterprise-data/how-we-work/triage/analytics-engineering-triage)
 
 **Functional Analysts Responsibilities**
 
