@@ -138,6 +138,22 @@ Elevate tickets (seeking assistance from a Peer/Senior/Pod/Development – Reque
 
 By following these steps, you ensure a structured approach to ticket handling that can save time and enhance customer satisfaction.
 
+
+## Working with Internal Requests
+
+Tickets submitted by GitLab team members on behalf of customers appear in Zendesk with the GitLab org and under the Brand `GitLab - Internal`. 
+These tickets should be treated like any other ticket. Provide public responses.
+
+**Important:** If you don't provide a public response, the SLA clock will continue to run and may breach.
+
+### Handling the Zendesk Warning
+
+When you attempt to create your first public response on an internal request ticket, Zendesk will display this warning:
+
+> This ticket has no public comments, so the requester can't see it. If you add a public comment, they'll start to be notified (but internal notes will stay private). Do you want to add a public comment?
+
+Click `OK` to proceed with your public response. This warning can be safely ignored.
+
 ## Closure Process
 
 When closing a ticket:
