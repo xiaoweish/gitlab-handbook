@@ -22,7 +22,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 3. Epic moves to `~"workflow::refinement"` and triage-bot creates a refinement thread and tags `@gitlab-org/growth/engineers` where the team discusses technical approach, risks, and dependencies.
 4. Engineers volunteer in the refinement thread and self-assign the epic to further breakdown the epics into issues. If no volunteers after 7 business days from the time of refinement, triage-bot tags EM to assign someone.
 5. Assigned engineer moves epic to `~"workflow::planning breakdown"` and breaks it into issues using [Experiment Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) or [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) templates. Issues are labelled with `~"workflow::blocked"` with "blocking/blocked by" relationships to signal sequential execution.
-6. Issues with clear scope get labeled `~"workflow::scheduling"` with weight estimates (skips issue refinement), while unclear issues get labeled `~"workflow::refinement"` to go through [issue refinement process](###issue-level-refinement).
+6. Issues with clear scope get labeled `~"workflow::scheduling"` with weight estimates (skips issue refinement), while unclear issues get labeled `~"workflow::refinement"` to go through [issue refinement process](#issue-level-refinement).
 7. Once all issues are created and labeled, engineer moves epic to `~"workflow::ready for development"` to indicate breakdown is complete and un-assign themselves.
 8. Epic moves to `~"workflow::in dev"` once issues are actively being worked on.
 9. Epic moves to `~"workflow::production"` once deployed to production.
