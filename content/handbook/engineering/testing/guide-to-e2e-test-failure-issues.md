@@ -89,7 +89,7 @@ Quarantine is a **temporary measure** for:
 
 [Quarantine Process - Quick Reference](quarantine-process.md)
 
-For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/quarantine-detailed-process.md)
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
 
 ### Need further assistance?
 

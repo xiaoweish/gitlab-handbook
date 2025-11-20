@@ -1,9 +1,9 @@
 ---
-title: Detailed Quarantine Process
+title: Detailed quarantine process
 description: Detailed overview of GitLab's test quarantine process
 ---
 
-## Overview
+# Detailed quarantine process
 
 The quarantine process helps maintain pipeline stability by temporarily removing flaky or broken tests
 from CI execution while preserving them for future fixing. Quarantine is intended to be a temporary state,
@@ -11,35 +11,30 @@ with the test either fixed or removed from the test suite.
 
 ## Prerequisites
 
-Before you quarantine a test, you must have a test failure issue.
+Before you quarantine a test, you must have a test failure issue. Test failure issues are created automatically when a test fails on a scheduled pipeline.
 
-Test failure issues are created automatically when a test fails on a scheduled pipeline.
 The pipeline job retries failed tests. When the test fails again, a test failure issue is either updated (if it is found to exist) or created.
-If environment issues are found on an End to End test pipeline, a test environment issue is raised instead.
+If environment issues are found on an end-to-end test pipeline, a test environment issue is raised instead.
 You can also create a test failure issue manually in the
 [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/new) project.
 
 The issue must include:
 
 - The correct `group::*` label (for example, `group::code_review`). For failure issues created due to
-  a failing pipeline test, these labels are applied automatically by the labeller.
+  a failing pipeline test, these labels are applied automatically by the labeler.
 - A link to the failing pipeline or job.
 - The stack trace and failure pattern.
 - The `~"failure::flaky-test"` label.
 
-A Flaky Test Detection System checks Clickhouse and CI Alerts, and labels the test as status `Is Flaky?`
-and assigns a flakiness level. The test is also reported to the Flaky Tests Overview Dashboard.
-
-When the test is classified with flakiness level 1 or 2, the system automatically creates a long-term
-quarantine merge request and assigns it to an appropriate DRI (Engineering Manager or code owner based on
+A long-term quarantine merge request is created and assigned to an appropriate DRI (Engineering Manager or code owner based on
 the `feature_category` metadata).
 
 The DRI should review the merge request and decide whether to:
 
-- Merge it (test enters long-term quarantine)
-- Fix the test immediately
-- Delete the test as low-value
-- Move it down a level on the test pyramid (for example, from an end-to-end spec to a frontend spec)
+- Merge it (test enters long-term quarantine).
+- Fix the test immediately.
+- Delete the test as low-value.
+- Move it down a level on the test pyramid (for example, from an end-to-end spec to a frontend spec).
 
 NOTE:
 This classification process is part of Phase 1 and uses ClickHouse data to identify truly flaky tests,
@@ -53,7 +48,7 @@ Use fast quarantine when:
 
 - A test failure is blocking critical development work and needs immediate quarantine.
 - The root cause is known or easily identifiable.
-- You can commit to providing an update within three days.
+- You can commit to providing an update within 3 days.
 
 To use fast quarantine:
 
@@ -61,7 +56,7 @@ To use fast quarantine:
 1. Create or update the test failure issue.
 1. Add the correct labels and feature category.
 
-Within three days, you must do one of the following:
+Within 3 days, you must do one of the following:
 
 - Fix the test and dequarantine it.
 - Remove the test if it's unfixable.
@@ -69,7 +64,7 @@ Within three days, you must do one of the following:
 - Convert to long-term quarantine with an investigation plan.
 
 WARNING:
-If you don't take action within three days, the test enters long-term quarantine.
+If you don't take action within 3 days, the test enters long-term quarantine.
 
 ### Long-term quarantine
 
@@ -77,7 +72,7 @@ Use long-term quarantine when:
 
 - The root cause is unknown and requires extensive investigation.
 - You don't have immediate bandwidth available for this specific test.
-- Investigation is expected to take longer than three days.
+- Investigation is expected to take longer than 3 days.
 
 To use long-term quarantine:
 
@@ -86,9 +81,9 @@ To use long-term quarantine:
 1. Add the `~"quarantine"` label to the merge request.
 1. Link the merge request to the test failure issue.
 
-The maximum duration for long-term quarantine is three months (three milestones or releases).
+The maximum duration for long-term quarantine is 3 months (3 milestones or releases).
 The owner or Engineering Manager is alerted by the Quarantine Notification System that the test
-is to be deleted. The Quarantine Cleanup System then creates the deletion merge request.
+is to be deleted. The Quarantine Cleanup System then creates the deletion merge request to be actioned by the Pipeline DRI within a week.
 
 In the future, a Self Healing Test System will attempt to fix quarantined tests.
 
@@ -112,7 +107,7 @@ NOTE:
 Be sure to attach an `issue` to the quarantine metadata. This issue is used for tracking the average age
 of quarantined tests.
 
-##### Examples
+#### Examples
 
 ```ruby
 it 'is flaky', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky }
@@ -128,7 +123,7 @@ context 'when these tests rely on another MR', quarantine: {
 }
 ```
 
-##### Nested contexts
+#### Nested contexts
 
 You should apply the quarantine tag to the outermost `describe` or `context` block that has tags
 relevant to the test being quarantined.
@@ -172,25 +167,25 @@ When you're assigned a quarantine merge request:
 
 1. Review it within 48 hours (optional for test changes, mandatory for test framework changes).
 1. Decide the best approach:
-    - **Fix immediately**: If the root cause is clear and fixable within 2 weeks
-    - **Delete the test**: If it's low-value or redundant
-    - **Convert to lower level**: If it can be tested more reliably at unit/integration level
-    - **Quarantine**: If investigation will take longer than 2 weeks
-1. Merge it or provide feedback within two weeks.
+    - **Fix immediately**: If the root cause is clear and fixable within 2 weeks.
+    - **Delete the test**: If it's low-value or redundant.
+    - **Convert to lower level**: If it can be tested more reliably at unit or integration level.
+    - **Quarantine**: If investigation takes longer than 2 weeks.
+1. Merge it or provide feedback within 2 weeks.
 1. Create a follow-up issue for investigation or fix.
 1. Update the issue when the fix is scheduled.
 
 If you don't take action:
 
-- The merge request is approved by the Pipeline DRI after two weeks.
+- The merge request is approved by the Pipeline DRI after 2 weeks.
 - The test enters long-term quarantine.
-- The three-month deletion timeline begins.
+- The 3-month deletion timeline begins.
 
-Throughout the quarantine period, you will receive:
+Throughout the quarantine period, you receive:
 
-- **Weekly reminders**: To encourage progress updates and resolution
-- **One week before deletion**: Final warning notification
-- **At deletion**: Confirmation that the test has been removed
+- **Weekly reminders**: To encourage progress updates and resolution.
+- **One week before deletion**: Final warning notification.
+- **At deletion**: Confirmation that the test has been removed.
 
 ## Dequarantine a test
 
@@ -201,7 +196,7 @@ Before you dequarantine a test, ensure that one of the following is true:
 - The test passes consistently (more than 100 local runs), and the root cause is identified and fixed.
 - The test is removed or replaced with better coverage.
 
-You must also have a plan to monitor the test for one week after dequarantine, and commit to
+You must also have a plan to monitor the test for 1 week after dequarantine, and commit to
 re-quarantine immediately if failures occur.
 
 ### Dequarantine the test
@@ -214,11 +209,11 @@ To dequarantine a test:
     1. Add the `~"dequarantine"` label to the merge request.
     1. Link to the original quarantine issue.
     1. Include evidence of your verification.
-1. After the merge request is merged, monitor the test for one week:
+1. After the merge request is merged, monitor the test for 1 week:
     1. Watch `#master-broken` for failures.
     1. Check test failure issues for new reports.
     1. Be prepared to re-quarantine immediately if needed.
-1. After one week of stable runs, close the quarantine issue:
+1. After 1 week of stable runs, close the quarantine issue:
     1. Document the root cause and fix.
     1. Add the `~"quarantine::resolved"` label.
 
@@ -233,7 +228,7 @@ If a dequarantined test fails again:
     - Removed entirely.
     - Subject to deeper investigation.
 
-If a test is quarantined three or more times:
+If a test is quarantined 3 or more times:
 
 - The test is a candidate for permanent removal.
 - Discuss with the Test Governance team in `#g_test_governance`.
@@ -258,11 +253,11 @@ When your test is quarantined:
 1. Investigate the root cause.
 1. Provide a timeline for resolution.
 1. Update the issue with progress weekly.
-1. Resolve or remove within three months.
+1. Resolve or remove within 3 months.
 
 If you don't maintain ownership:
 
-- The test is automatically deleted after three months.
+- The test is automatically deleted after 3 months.
 - Your team's test health metrics might be impacted.
 - Repeated issues might require Test Governance intervention.
 
@@ -282,29 +277,28 @@ If you don't maintain ownership:
 
 Throughout the quarantine lifecycle, owners receive automated notifications:
 
-- **Weekly reminders**: While test is in quarantine, to encourage progress updates
-- **One week before deletion**: Final warning with link to deletion MR
-- **At deletion**: Notification that test has been removed
+- **Weekly reminders**: While test is in quarantine, to encourage progress updates.
+- **One week before deletion**: Final warning with link to deletion merge request.
+- **At deletion**: Notification that test has been removed.
 
 The deletion merge request:
 
-- Is assigned to the relevant Engineering Manager or code owners
-- Is tagged with mentions
-- **Requires manual approval by the Pipeline DRI** (semi-automatic process, not fully automatic)
-- Provides one final opportunity to resolve or justify an extension
+- Is assigned to the relevant Engineering Manager or code owners.
+- Is tagged with mentions.
+- **Requires manual approval by the Pipeline DRI** (semi-automatic process, not fully automatic).
+- Provides one final opportunity to resolve or justify an extension.
 
 ## Quarantine reporting
 
 To maintain visibility and accountability:
 
-- **Weekly summaries**: Sent to engineering teams with current quarantine status and encouragement to resolve tests
-- **Monthly rollups**: Provided to senior management on test health metrics
-- **Team dashboards**: Available to track your team's quarantined tests by feature category
+- **Weekly summaries**: Sent to engineering teams with current quarantine status and encouragement to resolve tests.
+- **Monthly rollups**: Provided to senior management on test health metrics.
+- **Team dashboards**: Available to track your team's quarantined tests by feature category.
 
 These reports help ensure quarantine remains a temporary state, not a backlog.
 
 For more information, see the [quarantine improvement initiative epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/259).
-
 
 ## Special cases
 
@@ -321,9 +315,9 @@ For staging environment problems:
 Support for fast quarantine in backport scenarios is planned for a future phase. Currently, if you need
 to quarantine a test in a backport:
 
-1. Use the standard long-term quarantine process
-1. Coordinate with Release Managers in `#releases`
-1. Document the backport context in the quarantine issue
+1. Use the standard long-term quarantine process.
+1. Coordinate with Release Managers in `#releases`.
+1. Document the backport context in the quarantine issue.
 
 ## Tools and resources
 
@@ -332,12 +326,18 @@ to quarantine a test in a backport:
 The [fast-quarantine](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine)
 repository automates merge request creation for immediate quarantine.
 
+## Glossary
+
+- **Test Failure Issue**: Failure issues raised when a test fails in a pipeline. They can also be manually created. See the [Test Failure Issue project](https://gitlab.com/gitlab-org/quality/test-failure-issues/).
+- **Quarantine merge request**: A merge request that quarantines a test such that it is ignored on test pipeline executions. The metadata includes the type of failure and the Test Failure Issue.
+- **Flaky test**: An unreliable test that occasionally fails but passes eventually if you retry it enough times. See [Flaky Tests handbook page](https://handbook.gitlab.com/handbook/engineering/testing/flaky-tests/).
+
 ## Get help
 
 For process questions:
 
 - `#g_test_governance` - Test Governance team
-- `#quality-engineering` - General quality questions
+- `#s_developer_experience` - Developer Experience team
 
 For technical issues:
 
