@@ -4,13 +4,12 @@ title: Apple ID for Work
 
 ## Overview
 
-**Please create a new Apple ID** using your `{handle}@gitlab.com` work email address to keep your personal and work data separate.
+Due to domain locking you cannot create Apple IDs with @gitlab.com emails. Please create a new Apple ID using a personal email address (Gmail, Outlook, etc.) dedicated for work use only. This keeps your personal and work data separate.
 
 If you encounter errors when creating an Apple ID via your laptop's system settings, please follow [this guide](https://support.apple.com/en-us/108647?device-type=web) to create an ID via Apple's web portal.
 
 **Do not provide any personal credit card information when creating the account**
 
-**Do not sign into your MacBook with a personal email address Apple ID.**
 
 ## Background Context
 
