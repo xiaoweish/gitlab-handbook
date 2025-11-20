@@ -34,7 +34,10 @@ Team members should add any [planned time off](/handbook/people-group/time-off-a
 
 See the [Code Creation Milestone Planning](/handbook/engineering/ai/code-creation/how-we-work/milestone_planning/) for more information on the milestone planning process.
 
-Team meetings are recorded and uploaded to the [Code Creation YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoZOUC-DfaJOzFb6w6hG198). Some meetings are marked as private, so internal team members will need to switch to use the [Unfiltered YouTube account](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).
+
+## YouTube Playlist
+
+Team meetings and demos are recorded and uploaded to the [Code Creation YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoZOUC-DfaJOzFb6w6hG198). Some meetings are marked as private, so internal team members will need to switch to use the [Unfiltered YouTube account](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).
 
 ## Weekly Status Updates
 
