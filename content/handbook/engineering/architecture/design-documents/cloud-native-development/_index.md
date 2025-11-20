@@ -110,7 +110,6 @@ these goals because collaboration with component owners is difficult.
 
 ## Proposal
 
-
 ### Decisions
 
 - [001: Support development mode on service-level](decisions/001_service_level_editing_mode.md)
