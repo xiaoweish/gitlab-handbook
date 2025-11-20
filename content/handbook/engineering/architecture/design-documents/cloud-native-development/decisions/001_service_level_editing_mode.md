@@ -1,9 +1,7 @@
 ---
-owning-stage: "~devops::developer experience"
-description: "Cloud-native Development ADR001: Service-level editing mode"
+title: 'Cloud-native Development ADR 001: Service-level editing mode'
+toc_hide: true
 ---
-
-# GitLab CI Events ADR 001: Service-level editing mode
 
 ## Context
 
