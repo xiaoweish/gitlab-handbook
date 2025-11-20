@@ -57,7 +57,7 @@ AI-generated images should be used only when existing Brand-approved assets, sto
 ### **General Requirements for AI-generated images:**
 
 - All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
-- Follow Brand's [photography guidelines](https://design.gitlab.com/brand-design/photography/) and the [General Purpose AI Tool Usage Requirements](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/).
+- Follow Brand's [photography guidelines](https://design.gitlab.com/brand-design/photography/) and the [General Purpose AI Tool Usage Requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/).
 - Use only the following tools for generating images:
   - Google Gemini
   - Canva
