@@ -1428,6 +1428,18 @@ In date spining, a snapshot model is joined with a date table using the `dbt_val
 
 If you are using date spining to generate record for each day, consider materializing the model as [incremental](https://docs.getdbt.com/docs/build/incremental-models).
 
+### Backfilling Data
+
+When data needs to be backfilled, for example on an incremental model, to the most common approach is to perform a full refresh, `--full-refresh` on the model. This is done on the first Sunday of each month, to minimize data drift, by the `dbt_full_refresh_monthly` DAG, or can be performed manually with the `dbt_manual_refresh` DAG if there is a need to reload the data outside of the monthly cadence. No specific configuration is needed on an incremental model for these backfill methods for function and should be considered the default approach.
+
+Should the data prove to be to large for this kind of backfill, the query times out or in the monthly refresh, generally takes more than an hour to refresh or if there is no business/technical need to monthly backfill, then the model can be set to not refresh when the `--full-refresh` flag is passed but configuring the models `full_refresh` property to use the `only_force_full_refresh()` macro.  This macro will return false, forcing the model to always run in its incremental mode, unless the `--full-refresh` flag is set and the `full_refresh_force` variable is set to `true`.  This allows us t programmatic enable a full refresh manually if is needed without changing the configuration of the model.
+
+Should the option of backfill data on a large incremental model still be needed, and the full refresh has been disabled for taking too long, then the model can be set up to allow for what we call an incremental backfill.  
+
+To set up the incremental backfill in the model, add the incremental_backfill_filter('date_filter_column', 'date_check_column') macro in the appropriate location within the WHERE clause. This macro applies a time period filter to the query, based on whether the incremental_backfill_start_date and incremental_backfill_end_date variables are provided at runtime.
+
+If the variables are not included then the macro will default to the max of the passed date check column and one month into the future from that date.  These variables can be passed manually, `{"incremental_backfill_start_date": "2025-09-01", "incremental_backfill_end_date": "2025-09-08"}'` and are used by existing backfill DAGs.  For more details information on the `incremental_backfill_filter` please see the dbt Docs page for the macro.
+
 ### Testing Downstream Impact
 
 To manually review the downstream impacts a change to a model may have use the asset and field level lineage in [MonteCarlo](https://getmontecarlo.com/).
