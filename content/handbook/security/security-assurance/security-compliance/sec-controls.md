@@ -53,38 +53,82 @@ GCF security controls are assessed at the entity, shared process, or system leve
 Control Owner - Ensures that the design of the control and the control activities operate effectively and is responsible for remediation of any control activities that are required to bring that control into a state of audit-readiness.
 Process Owner - Supports the operation of the control and carries out the process designed by the control owner. The process owner is most likely to be interviewed by an auditor to determine whether or not the process is operating as intended.
 
-## Security System Intake
+## Security Assurance System Intake
 
 To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/certifications/) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
 
+### Security Assurance System Intake Process Overview
+
+```mermaid
+flowchart TD
+    Start1[Zip Request] --> TPRM[TPRM Assessment]
+    Start2[Tech Stack Update] --> TPRM
+    
+    TPRM --> PRR{Tagged in PRR?}
+    PRR -->|No| End1[End]
+    PRR -->|Yes| Review[Review Issue]
+    
+    Review --> PotentialImpact{Potential External<br/>Cert Impact?}
+    PotentialImpact -->|No| End2[End]
+    PotentialImpact -->|Yes or ???| ActualImpact{External<br/>Cert Impact?}
+    
+    ActualImpact -->|No| Document1[Document Rationale<br/>in Issue]
+    Document1 --> End3[End]
+    
+    ActualImpact -->|Yes| HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
+    
+    HighRisk -->|No| End4[End]
+    HighRisk -->|Yes| Scope[Scope and<br/>Walkthrough/Test<br/>Controls]
+    
+    Scope --> GAS[Document in GAS]
+    GAS --> Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
+    Update --> End5[End]
+    
+    style Start1 fill:#e1f5ff
+    style Start2 fill:#e1f5ff
+    style TPRM fill:#fff4e1
+    style Review fill:#fff4e1
+    style Scope fill:#ffe1e1
+    style GAS fill:#ffe1e1
+    style Update fill:#e1ffe1
+
+```
+
 ### 1. System identification
 
-Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (e.g., SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Compliance Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
+Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (e.g., SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Assurance System Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
 
-If the system meets the criteria, we open up a new [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform).
+Identification of systems typically happens in one of the following ways:
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/third-party-risk-management/#what-triggers-a-tprm-assessment). 
+2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
+3) Directly tagged in a Production Readiness Review MR 
 
-### 2. Creating Security Compliance Intake Issue
+### 2. System Assessment
 
-[Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) asks the author to include details related to the system including:
+Based on the intake method, Security Compliance or Security Risk will review the information provided. If the new or changing system will potentially impact an external certaification, Security Compliance will asess the system for inclusion in the [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope').
 
-- System overview
-- Implemented security controls or impacted regulatory or compliance program
-- Link to TPRM reviews or Production Readiness reviews
-- [Critical System Tier](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) (CST)
-- Key Contact Details
-- Deployment model and implementation status
-- Data classification
-- Regulatory scope (supported by Security Compliance and [Internal Audit](https://internal.gitlab.com/handbook/internal-audit/))
-The author of the issue completes as much of the issue as they can and assigns it to the Security Risk team for completion/triage (if the issue is not originally created by the Security Risk team).
 
-### 3. Security Compliance workflow
+A [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) may be used to document our assessment and decision, but it is not mandatory.
 
-Once the Security Compliance Intake issue is populated, Security Risk assigns the issue to the Security Compliance team to complete the following tasks to incorporate the system into our Security Compliance Program:
-
+If Security Complinace determines the system should be in scope, they will perform the following tasks: 
 - Determine impact (if any) to compliance control environment (for example, determining if applicable to the PCI environment and need for inspecting PCI AoC and Responsibility Matrix documentation)
 - Notify stakeholders and system owners of upcoming testing requirements
 - Incorporate testing requirements (driven by CST and regulatory/compliance requirements) and recommendations into the fiscal year audit schedule
 - Determine when [user access reviews](/handbook/security/security-assurance/security-compliance/access-reviews/) for the new system need to start and communicate to compliance teams
+
+### 3. Security Complaince Additional Procedures
+
+Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthoughs or testing of these controls. 
+
+Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing. 
+
+### 4. Documentation
+
+Security Compliance makes documenation updates as follows: 
+- GAS - results for any control testing performed are documented in GAS Assessments
+- [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
+- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is perfomed 
+
 
 ## References
 
