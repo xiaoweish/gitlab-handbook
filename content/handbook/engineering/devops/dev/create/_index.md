@@ -93,6 +93,66 @@ The monthly milestone planning issue is triggered to be created the week before 
 
 During the [Build track](/handbook/product-development/how-we-work/product-development-flow/#build-track), we document what the measure of success is within the issue or epic description with quantitative or qualitative success metrics. The Product Manager and Product Designer are responsible for proposing these metrics and collaborating with Engineering to instrument and validate them.
 
+### Cross-Team Planning and Refinement
+
+These guidelines are intended to facilitate identification of cross-team dependencies, and early
+collaboration. It is done as part of the Product Development Flow, [Build Phase 1: Plan](/handbook/product-development/how-we-work/product-development-flow/#build-phase-1-plan) and should be done before you schedule the epic and/or issues for execution.
+
+#### Planning breakdown
+
+The main questions to be answered in the `Planning Breakdown` stage are:
+
+- Are requirements clear enough to understand the intent of the request?
+- Do we know the boundaries of work to be accomplished? (e.g. code maintained by another team)
+
+If either answer is "No", discussion continues to improve the DRI's understanding of the request.
+
+Engineering output:
+
+- Identify and resolve outstanding questions or discussions.
+- Engage other teams if the issue is relevant to them; e.g.: touches shared code, impacts their
+  APIs, affects their roadmap.
+- Explain any dependencies on other teams in the description, and engage your EM, PM, stable
+  counterparts to facilitate early collaboration.
+- For epics: create draft implementation issues within the epic(s).
+- Apply `Refinement` status to all issues.
+
+#### Refinement
+
+Engineers assigned to refine issues are encouraged to ask questions and push back if issues lack
+the information required for successful refinement and execution.
+
+##### Refinement guidelines
+
+1. Check the issue for completeness:
+   - It has the necessary designs, including UI, if applicable.
+   - The functionality is clearly articulated.
+   - The technical details are outlined, and discussions are resolved.
+   - Dependencies have been called-out.
+1. If the issue is not complete:
+   - Tag the relevant people that can help complete the issue and outline what is needed. Tag the EM and PM, so they are aware of the blocker.
+1. Ensure the issue is fully understood.
+   - Update the issue description with the final description of what will be implemented.
+   - Update the issue description with an implementation plan.
+
+In order for someone to understand the issue and its implementation, they should not have to read
+through all the comments. The necessary information must be in the description, as the single
+source of truth.
+
+##### Implementation Plan
+
+A list of the steps and the parts of the code that need to be updated to address this request. 
+The implementation plan should also call-out any responsibilities for other team members
+or teams, and confirm that their EM is in agreement with the plan.
+
+The goal of the implementation plan is to spur critical analysis of the issue and have the DRI
+think through what parts of the application will get touched. The implementation plan also permits
+other engineers to review the issue and highlight areas of the application that might have
+dependencies or have been overlooked.
+
+For complex changes, request a review from another engineer and consider looping in
+a subject-matter expert.
+
 ## Decision-making process
 
 See [Decision-making process](/handbook/engineering/devops/dev/create/decision-making-process) for details on the workflows the teams in Create follow to ensure a clear and dependable process for decision-making.
