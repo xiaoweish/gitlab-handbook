@@ -41,7 +41,7 @@ GitLab Duo Agentic chat can perform tasks for you, such as moving issues or movi
 
 1. Let's try making an issue. Type in something like, `Create an issue in this project that describes in detail how a team can implement a new security feature to improve their systems.`
 
-1. The GitLab Agentic chat will ask you to Approve of the workflow item. Click **Accept** to continue the action.
+1. The GitLab Agentic chat will ask you to Approve of the workflow item. Click **Approve** to continue the action.
 
 1. Once the action is complete, you will see the issue created in your project. Refresh your Issues page to see the new issue.
 
