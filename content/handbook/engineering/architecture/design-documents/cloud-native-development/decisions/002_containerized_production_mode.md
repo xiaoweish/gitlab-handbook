@@ -1,9 +1,7 @@
 ---
-owning-stage: "~devops::developer experience"
-description: "Cloud-native Development ADR002: Use containers for production mode deployments"
+title: 'Cloud-native Development ADR 002: Use containers for production mode deployments'
+toc_hide: true
 ---
-
-# GitLab CI Events ADR 002: Use containers for production mode deployments
 
 ## Context
 
