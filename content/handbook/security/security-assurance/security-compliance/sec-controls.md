@@ -60,37 +60,81 @@ To assess newly acquired/developed systems that enable security controls OR are/
 ### Security Assurance System Intake Process Overview
 
 ```mermaid
-flowchart TD
-    Start1[Zip Request] --> TPRM[TPRM Assessment]
-    Start2[Tech Stack Update] --> TPRM
+graph TD
+   subgraph Intake[Intake]
+    Start1[Zip Request]
+    Start2[Tech Stack Update]
+    Start3[Tagged in PRR]
+   end
+  
+   subgraph Assessment
+     subgraph SecRisk[Security Risk]
+       TPRM[TPRM Assessment]
+       TBU[???]
+       PotentialCertImpact{Potential External Certification Impact?}
+       End1[No additional<br/> procedures needed]
+       Tag[Tag Security Compliance]
+    end
+    subgraph SecComp1[Security Compliance]
+     Review[Review Issue]
+     ConfirmedImpact{Conirmed External<br/>Cert Impact?}
+     HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
+     end
+    end    
+
+   subgraph AddProc[Additional Procedures]
+    subgraph SecComp2[Security Compliance]
+       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]      
+     end
+   end   
+
+   subgraph Decision[Decision Making <br/>and Documentation]
+     subgraph SecComp3[Security Compliance]
+       Document1[Document Rationale<br/>in Issue]
+       GAS[Document in GAS]
+       Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
+     end
+   end  
     
-    TPRM --> PRR{Tagged in PRR?}
-    PRR -->|No| End1[End]
-    PRR -->|Yes| Review[Review Issue]
-    
-    Review --> PotentialImpact{Potential External<br/>Cert Impact?}
-    PotentialImpact -->|No| End2[End]
-    PotentialImpact -->|Yes or ???| ActualImpact{External<br/>Cert Impact?}
-    
-    ActualImpact -->|No| Document1[Document Rationale<br/>in Issue]
-    Document1 --> End3[End]
-    
-    ActualImpact -->|Yes| HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
-    
-    HighRisk -->|No| End4[End]
-    HighRisk -->|Yes| Scope[Scope and<br/>Walkthrough/Test<br/>Controls]
-    
-    Scope --> GAS[Document in GAS]
-    GAS --> Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
-    Update --> End5[End]
-    
-    style Start1 fill:#e1f5ff
-    style Start2 fill:#e1f5ff
-    style TPRM fill:#fff4e1
-    style Review fill:#fff4e1
-    style Scope fill:#ffe1e1
-    style GAS fill:#ffe1e1
-    style Update fill:#e1ffe1
+    Start1 --> TPRM
+    Start2 --> TBU
+    Start3 --> Review
+    TPRM --> PotentialCertImpact
+    TBU --> PotentialCertImpact
+    PotentialCertImpact -->|No| End1
+    PotentialCertImpact -->|Yes| Tag
+    Tag --> Review[Review Issue]
+    Review --> ConfirmedImpact
+    ConfirmedImpact -->|No| HighRisk
+    ConfirmedImpact -->|Yes| Scope
+    HighRisk -->|No| Document1
+    HighRisk -->|Yes| Scope
+    Scope --> GAS
+    GAS --> Update
+
+style Intake fill:#E5E4E2  
+style Start1 fill:#fc6d26   
+style Start2 fill:#fc6d26   
+style Start3 fill:#fc6d26   
+style Assessment fill:#E5E4E2   
+style SecRisk fill:#e1ddee   
+style TPRM fill:#fc6d26   
+style TBU fill:#fc6d26   
+style PotentialCertImpact fill:#fca326   
+style End1 fill:#fc6d26   
+style Tag fill:#fc6d26   
+style SecComp1 fill:#bbb1d8
+style SecComp2 fill:#bbb1d8   
+style SecComp3 fill:#bbb1d8   
+style Review fill:#fc6d26   
+style ConfirmedImpact fill:#fca326   
+style HighRisk fill:#fca326   
+style AddProc fill:#E5E4E2     
+style Scope fill:#fc6d26        
+style Decision fill:#E5E4E2   
+style Document1 fill:#fc6d26   
+style GAS fill:#fc6d26   
+style Update fill:#fc6d26   
 
 ```
 
@@ -105,29 +149,29 @@ Identification of systems typically happens in one of the following ways:
 
 ### 2. System Assessment
 
-Based on the intake method, Security Compliance or Security Risk will review the information provided. If the new or changing system will potentially impact an external certaification, Security Compliance will asess the system for inclusion in the [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope').
+Based on the intake method, Security Compliance or Security Risk will review the information provided. If the new or changing system will potentially impact an external certification, Security Compliance will assess the system for inclusion in the [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope').
 
 
 A [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) may be used to document our assessment and decision, but it is not mandatory.
 
-If Security Complinace determines the system should be in scope, they will perform the following tasks: 
+If Security Complianace determines the system should be in scope, they will perform the following tasks: 
 - Determine impact (if any) to compliance control environment (for example, determining if applicable to the PCI environment and need for inspecting PCI AoC and Responsibility Matrix documentation)
 - Notify stakeholders and system owners of upcoming testing requirements
 - Incorporate testing requirements (driven by CST and regulatory/compliance requirements) and recommendations into the fiscal year audit schedule
 - Determine when [user access reviews](/handbook/security/security-assurance/security-compliance/access-reviews/) for the new system need to start and communicate to compliance teams
 
-### 3. Security Complaince Additional Procedures
+### 3. Security Compliance Additional Procedures
 
-Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthoughs or testing of these controls. 
+Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls. 
 
 Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing. 
 
 ### 4. Documentation
 
-Security Compliance makes documenation updates as follows: 
+Security Compliance makes documentation updates as follows: 
 - GAS - results for any control testing performed are documented in GAS Assessments
 - [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
-- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is perfomed 
+- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed 
 
 
 ## References
