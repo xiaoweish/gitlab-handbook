@@ -73,7 +73,7 @@ The following are excluded from Valid Requests:
 
 The following minutes are excluded from being counted as Downtime Minutes:
 
-1. Scheduled Maintenance windows 
+1. Scheduled Maintenance windows
 1. Emergency maintenance necessary to address critical security or data integrity issues
 1. Force Majeure events or general Internet connectivity issues
 1. Issues caused by Customer's use of the Service in violation of the Terms of Service
@@ -93,25 +93,6 @@ Where:
   Covered Experiences met the Downtime Minute definition,
   excluding any Excluded Minutes
 
-### Service Credits
+### Credit eligibility
 
-If the Monthly Uptime Percentage falls below 99.9%, Customer may request Service Credits according to:
-
-| Monthly Uptime Percentage | Service Credit |
-|---------------------------|----------------|
-| 99.5% - < 99.9% | 5% of monthly fees |
-| < 99.5% | 10% of monthly fees |
-
-### Credit Request Process
-
-To receive a Service Credit, Customer must:
-
-1. Submit a request within 30 days after the end of the affected month
-1. Include information about when the Service was unavailable
-1. Provide reasonable detail about attempted access to Covered Experiences
-
-GitLab will verify the claim against internal monitoring data and, if validated, issue credits against future invoices.
-
-### Remedy
-
-This SLA and any applicable Service Credits constitute Customer's sole and exclusive remedy for any failure to meet the Service Availability commitment.
+Raise a request through [support.GitLab.com](https://support.gitlab.com) to check if you are eligible for credits caused by downtime.

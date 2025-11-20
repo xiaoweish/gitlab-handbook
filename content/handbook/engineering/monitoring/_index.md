@@ -4,78 +4,13 @@ title: Monitoring of GitLab.com
 
 ## GitLab.com Service Availability
 
-The calculation methodology for GitLab.com Service Availability definition is in [the monitoring policy](/handbook/engineering/gitlab-com/policies/monitoring/).
+Starting 2026 the availability of GitLab.com is monitored per customer. The
+methodology for determining downtime is documented in our
+[Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/)
+
+This page describes the tooling we use internally to monitor GitLab.com.
 
 More details on definitions of outage, and degradation are on the [incident-management page](/handbook/engineering/infrastructure/incident-management/#definition-of-outage-vs-degraded-vs-disruption)
-
-## Historical Service Availability
-
-| **Year Month** | **Availability** | **Comments** |
-| ---- | ----------- | ---- |
-| 2025 August | 100.00% |  |
-| 2025 July | 99.91% |  |
-| 2025 June | 99.84% |  |
-| 2025 May | 99.73% |  |
-| 2025 April | 99.97% |  |
-| 2025 March | 100.00% |  |
-| 2025 February | 99.99% |  |
-| 2025 January | 99.98% |  |
-| 2024 December | 99.95% |  |
-| 2024 November | 100.00% |  |
-| 2024 October | 99.66% |  |
-| 2024 September | 99.85% |  |
-| 2024 August | 100.00% |  |
-| 2024 July | 99.99% |  |
-| 2024 June | 99.99% |  |
-| 2024 May | 100.00% |  |
-| 2024 April | 99.96% | |
-| 2024 March | 100% | |
-| 2024 February | 99.86% | |
-| 2024 January | 100% | |
-| 2023 December | 99.99% |  |
-| 2023 November | 99.99% |  |
-| 2023 October | 99.89 | Oct 30 [Sev 1](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/17054) |
-| 2023 September | 99.98% |  |
-| 2023 August | 100% |  |
-| 2023 July | 99.78% | Two severity 1 incidents contributed to ~94% of service disruption.  [2023-07-07](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/15997), [2023-07-14](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/16042) |
-| 2023 June | 100% |  |
-| 2023 May | 99.92% |  |
-| 2023 April | 99.98% |  |
-| 2023 March | 99.99% |  |
-| 2023 February | 99.98% |  |
-| 2023 January | 99.80% |  |
-| 2022 December | 100% |  |
-| 2022 November | 99.86% |  |
-| 2022 October | 100% |  |
-| 2022 September | 99.98% |  |
-| 2022 August | 99.92% |  |
-| 2022 July | 99.95% |  |
-| 2022 June | 99.96% |  |
-| 2022 May | 99.99% |  |
-| 2022 April | 99.98% |  |
-| 2022 March | 99.91% |  |
-| 2022 February | 99.87% |  |
-| 2022 January | 99.95% |  |
-| 2021 December | 99.96% |  |
-| 2021 November | 99.71% |  |
-| 2021 October | 99.98% |  |
-| 2021 September | 99.85% |  |
-| 2021 August | 99.86% |  |
-| 2021 July | 99.78% |  |
-| 2021 June | 99.84% |  |
-| 2021 May | 99.85% | does not include manual adjustment for [PostgreSQL 12 Upgrade](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/4037) |
-| 2021 April | 99.98% | |
-| 2021 March | 99.34% | |
-| 2021 February | 99.87% | |
-| 2021 January | 99.88% | |
-| 2020 December | 99.96% | |
-| 2020 November | 99.90% | |
-| 2020 October | 99.74% | |
-| 2020 September | 99.95% | |
-| 2020 August | 99.87% | |
-| 2020 July | 99.81% | |
-| 2020 June | 99.56% | |
-| 2020 May | 99.58% | |
 
 ## Related Pages
 
