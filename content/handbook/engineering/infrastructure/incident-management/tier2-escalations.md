@@ -144,7 +144,7 @@ Please do not escalate for general Rails concerns.
 - SIRT issues S2 and above that reuqire immediate action from the engineering team to remediate the problem.
 - Recent feature additions for secrets manager, granular permissions or authentication services that are degrading availability of GitLab.com
 
-**Coverage:** 24x5 (Monday-Friday, business hours)
+**Coverage:** 24x5 (Monday-Friday, business hours but best effort for APAC)
 
 ---
 
