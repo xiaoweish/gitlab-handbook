@@ -46,6 +46,7 @@ While team members could obtain budget approval, community support requires loca
 This in turn, would either require manual setup by developers - increasing contribution friction, or adding maitenance overhead to GDK by providing automated management
 of a local Kubernetes cluster. 
 
-Additionally, while an SSH-based development workflow is in principle portable across IDEs, custom shell extensions and more "exotic" editors, such as emacs would require extra effort.
+Additionally, while an SSH-based development workflow is in principle portable across major IDEs, ensuring that custom shell extensions
+and configurations for editors like Emacs would require extra effort. 
 
 Furthermore, concerns were raised that Kubernetes itself could become a new source of instability in this context, especially if we had to support local and remote Kubernetes clusters.
