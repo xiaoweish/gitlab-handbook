@@ -50,14 +50,14 @@ To move toward a more maintainable and scalable architecture, we propose extract
 
 The implementation will begin by extracting the SEC domain into its own Rails Engine while introducing strict boundaries that control how it interacts with the rest of the monolith. Because the SEC engine may still require data or behavior from the main application, we will expose a dedicated set of Facade objects in the monolith that provide a stable and well-defined API for all SEC-related integrations. These facades will ensure that the engine communicates with the main application through explicit, intentional contracts rather than through direct dependencies on internal models or services.
 
-Here we can see an example user facede that can be used by the SEC engine;
+Here we can see an example user facade that can be used by the SEC engine;
 
 ```ruby
 # frozen_string_literal: true
 
 module Gitlab
   module Facade
-    # Engines must use only the facades from the Gitlan main application logic. And the facades
+    # Engines must use only the facades from the Gitlab main application logic. And the facades
     # should be kept as small as possible. Facades can access the whole Gitlab application logic.
     #
     # Facades can be either directly accessed by the engine via `Gitlab::Facade::User` or
