@@ -62,7 +62,7 @@ The frequency depends on your region and team size. Here's the current distribut
 
 **APAC (Asia-Pacific)**
 
-- Coverage: 02:00-10:00 UTC
+- Coverage: 02:00-10:00 UTC on best effort basis only
 - Approximately 6-7 weeks per person per year
 - Team size: 7 engineers (Authentication: 2, Authorization: 3, Pipeline Security: 2)
 - Higher frequency due to smallest regional team size
