@@ -101,7 +101,7 @@ Issues may require input from another team or, upon investigation, be identified
 
 ### Launches of Feature Flag rollouts
 
-Any decisions about launches or Feature Flag Rollouts need to be approved by both the Product Manager, Product Designer and Engineering Manager.
+Any decisions about launches or Feature Flag Rollouts need to be approved by both the Product Manager, Product Designer and Engineering Manager. Approvals should be captured as an approval on a merge request and/or a comment in the related issue.
 
 **Exception:** For [`gitlab_com_derisk` type feature flags](https://docs.gitlab.com/development/feature_flags/#gitlab_com-derisk-type), the assigned engineer may use their judgment to prioritize GitLab.com stability. Inform the Engineering Manager and Product Manager, but explicit approval is not required.
 
