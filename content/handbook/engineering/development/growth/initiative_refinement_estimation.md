@@ -17,12 +17,66 @@ Note: The Growth team currently operates as a single, unified team following a k
 
 ### Epic-Level Refinement
 
-1. An epic is created and moved to problem validation using `~"workflow::problem validation"` where it is validated that the problem is clearly defined, worth solving, has no obvious blockers (legal, security, architectural), and the team has sufficient context to begin exploring solutions.
-2. Once the problem is validated, if the epic requires UX/UI changes, it is labeled with `~"workflow::ready for design"` to enter the design phase. Note that not all epics need design (backend, API, and infrastructure work typically skip this). The designs created during this phase are exploratory and expected to evolve based on technical feedback during refinement.
-3. After the epic is moved to refinement, a dedicated `refinement thread` is created by the bot where the team discusses technical risks, dependencies, and implementation complexity, and design can still be adjusted if refinement reveals technical constraints.
-4. Once the discussions are concluded, to break down the epic, engineers can self-volunteer in the refinement thread and move the epic to `~"workflow::planning breakdown"`. If no volunteers emerge after seven business days from the time of refinement, the bot will tag the EM in the epic to manually assign an engineer based on relevant experience and capacity.
-5. Once an engineer is assigned for breakdown, they move the epic to `~"workflow::planning breakdown"` to indicate decomposition is underway, and begin breaking down the epic into individual issues using the templates -  [Experiment implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) for experiments, and [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) for everything else. Issues should use "blocking/blocked by" relationships to document implementation dependencies and required sequencing. If an issue's scope and weight are well understood at creation time, it can be directly labeled `~"workflow::scheduling"` with appropriate weight estimates, bypassing the formal issue refinement process. However, if the issue requires further clarification or has unclear implementation details, it should be labeled `~"workflow::refinement"` to go through the standard issue refinement process individually. Once all issues from the epic breakdown are created and appropriately labeled, the engineer moves the epic itself to `~"workflow::scheduling"` to indicate the breakdown is complete and the epic is ready for PM/EM to schedule the constituent issues into milestones based on team capacity and strategic priorities. All issues are placed on the team's kanban board and engineers pick up work based on their capacity.
-6. The epic status needs to be moved to `~"workflow:: in dev"` once the the issues are getting worked upon.
+1. Epic is created and moved to `~"workflow::problem validation"` where PM/EM validate the problem is clear, worth solving, and has no blockers.
+2. If the epic needs UX/UI changes, it's labeled `~"workflow::ready for design"` for design work (backend/infrastructure focused Epics skips this step).
+3. Epic moves to `~"workflow::refinement"` and triage-bot creates a refinement thread and tags `@gitlab-org/growth/engineers` where the team discusses technical approach, risks, and dependencies.
+4. Engineers volunteer in the refinement thread and self-assign the epic to further breakdown the epics into issues. If no volunteers after 7 business days from the time of refinement, triage-bot tags EM to assign someone.
+5. Assigned engineer moves epic to `~"workflow::planning breakdown"` and breaks it into issues using [Experiment Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) or [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) templates. Issues are labelled with `~"workflow::blocked"` with "blocking/blocked by" relationships to signal sequential execution.
+6. Issues with clear scope get labeled `~"workflow::scheduling"` with weight estimates (skips issue refinement), while unclear issues get labeled `~"workflow::refinement"` to go through [issue refinement process](#issue-level-refinement).
+7. Once all issues are created and labeled, engineer moves epic to `~"workflow::ready for development"` to indicate breakdown is complete and un-assign themselves.
+8. Epic moves to `~"workflow::in dev"` once issues are actively being worked on.
+9. Epic moves to `~"workflow::production"` once deployed to production.
+10. Epic moves to `~"workflow::closed"` once verified working in production.
+
+```mermaid
+graph TD
+    Start([Epic Created]) --> ProblemVal[Problem Validation<br/>PM/EM validate problem]
+
+    ProblemVal --> DesignCheck{Needs UX/UI<br/>changes?}
+
+    DesignCheck -->|Yes| ReadyDesign[Ready for Design<br/>Design work]
+    DesignCheck -->|No - Backend/Infra| Refinement
+    ReadyDesign --> Refinement
+
+    Refinement[Refinement<br/>Bot creates thread<br/>Tags @gitlab-org/growth/engineers<br/>Team discusses approach]
+
+    Refinement --> VolunteerWait{Engineer<br/>volunteers?}
+
+    VolunteerWait -->|Yes| SelfAssign[Engineer self-assigns]
+    VolunteerWait -->|No volunteers<br/>after 7 days| BotTag[Bot tags EM<br/>EM assigns engineer]
+
+    BotTag --> Breakdown
+    SelfAssign --> Breakdown
+
+    Breakdown[Planning Breakdown<br/>Break into issues using templates<br/>Mark blocking/blocked by]
+
+    Breakdown --> IssueLabel{Issue scope<br/>clear?}
+
+    IssueLabel -->|Clear scope| Scheduling[Issue: workflow::scheduling<br/>Add weight estimate]
+    IssueLabel -->|Unclear scope| IssueRef[Issue: workflow::refinement<br/>Go through issue refinement]
+
+    Scheduling --> AllDone{All issues<br/>created?}
+    IssueRef --> AllDone
+
+    AllDone -->|Yes| ReadyDev[Ready for Development<br/>Engineer unassigns self]
+    AllDone -->|No| Breakdown
+
+    ReadyDev --> InDev[In Dev<br/>Issues being worked on]
+
+    InDev --> Production[Production<br/>Deployed to production]
+
+    Production --> Closed[Closed<br/>Verified working in production]
+
+    Closed --> End([Done])
+
+    style Start fill:#e1f5e1
+    style End fill:#e1f5e1
+    style DesignCheck fill:#fff3cd
+    style VolunteerWait fill:#fff3cd
+    style IssueLabel fill:#fff3cd
+    style AllDone fill:#fff3cd
+    style Closed fill:#d4edda
+```
 
 ### Issue-Level Refinement
 
