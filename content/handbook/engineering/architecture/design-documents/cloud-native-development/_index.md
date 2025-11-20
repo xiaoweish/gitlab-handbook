@@ -1,5 +1,5 @@
 ---
-title: Cloud-native development
+title: Cloud-native Development
 status: proposed
 creation-date: "2025-11-12"
 authors: ["@gitlab.mschoenlaub", "@kkloss"]
@@ -109,6 +109,12 @@ these goals because collaboration with component owners is difficult.
 - Allow GDK to manage a Kubernetes cluster for development.
 
 ## Proposal
+
+
+### Decisions
+
+- [001: Support development mode on service-level](decisions/001_service_level_editing_mode.md)
+- [002: Use containers for production mode deployments](decisions/002_containerized_production_mode.md)
 
 We propose a three-phase approach to future-proof development of the
 GitLab application using GDK:
