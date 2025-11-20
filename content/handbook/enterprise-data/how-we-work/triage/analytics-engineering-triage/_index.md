@@ -57,7 +57,7 @@ When an issue is created during triage:
 
 When pipeline failures occur, proactive communication with stakeholders is essential. Our goal is to notify stakeholders before they encounter the problem themselves.
 
-Not all failures qualify as incidents. Review the [incident criteria](https://handbook.gitlab.com/handbook/enterprise-data/data-governance/incident-management/) to determine whether the failure requires the formal incident management process. If you're uncertain, err on the side of over-communicating
+Not all failures qualify as incidents. Review the [incident criteria](/handbook/enterprise-data/data-governance/incident-management/) to determine whether the failure requires the formal incident management process. If you're uncertain, err on the side of over-communicating
 
 ### Review new issues created by stakeholders
 
