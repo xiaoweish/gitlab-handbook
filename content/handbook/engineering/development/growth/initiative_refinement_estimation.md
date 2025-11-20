@@ -25,58 +25,6 @@ Note: The Growth team currently operates as a single, unified team following a k
 6. Issues with clear scope get labeled `~"workflow::scheduling"` with weight estimates (skips issue refinement), while unclear issues get labeled `~"workflow::refinement"` to go through [issue refinement process](#issue-level-refinement).
 7. Once all issues are created and labeled, engineer moves epic to `~"workflow::ready for development"` to indicate breakdown is complete and un-assign themselves.
 8. Epic moves to `~"workflow::in dev"` once issues are actively being worked on.
-9. Epic moves to `~"workflow::production"` once deployed to production.
-10. Epic moves to `~"workflow::closed"` once verified working in production.
-
-```mermaid
-graph TD
-    Start([Epic Created]) --> ProblemVal[Problem Validation<br/>PM/EM validate problem]
-
-    ProblemVal --> DesignCheck{Needs UX/UI<br/>changes?}
-
-    DesignCheck -->|Yes| ReadyDesign[Ready for Design<br/>Design work]
-    DesignCheck -->|No - Backend/Infra| Refinement
-    ReadyDesign --> Refinement
-
-    Refinement[Refinement<br/>Bot creates thread<br/>Tags @gitlab-org/growth/engineers<br/>Team discusses approach]
-
-    Refinement --> VolunteerWait{Engineer<br/>volunteers?}
-
-    VolunteerWait -->|Yes| SelfAssign[Engineer self-assigns]
-    VolunteerWait -->|No volunteers<br/>after 7 days| BotTag[Bot tags EM<br/>EM assigns engineer]
-
-    BotTag --> Breakdown
-    SelfAssign --> Breakdown
-
-    Breakdown[Planning Breakdown<br/>Break into issues using templates<br/>Mark blocking/blocked by]
-
-    Breakdown --> IssueLabel{Issue scope<br/>clear?}
-
-    IssueLabel -->|Clear scope| Scheduling[Issue: workflow::scheduling<br/>Add weight estimate]
-    IssueLabel -->|Unclear scope| IssueRef[Issue: workflow::refinement<br/>Go through issue refinement]
-
-    Scheduling --> AllDone{All issues<br/>created?}
-    IssueRef --> AllDone
-
-    AllDone -->|Yes| ReadyDev[Ready for Development<br/>Engineer unassigns self]
-    AllDone -->|No| Breakdown
-
-    ReadyDev --> InDev[In Dev<br/>Issues being worked on]
-
-    InDev --> Production[Production<br/>Deployed to production]
-
-    Production --> Closed[Closed<br/>Verified working in production]
-
-    Closed --> End([Done])
-
-    style Start fill:#e1f5e1
-    style End fill:#e1f5e1
-    style DesignCheck fill:#fff3cd
-    style VolunteerWait fill:#fff3cd
-    style IssueLabel fill:#fff3cd
-    style AllDone fill:#fff3cd
-    style Closed fill:#d4edda
-```
 
 ### Issue-Level Refinement
 
