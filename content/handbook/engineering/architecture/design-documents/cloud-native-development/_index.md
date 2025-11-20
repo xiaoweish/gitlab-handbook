@@ -126,7 +126,7 @@ Each phase is discussed in its own sub-blueprint. We are including a
 high-level, minimally technical summary of each sub-blueprint in this
 blueprint.
 
-A major advantage of this phased approach is that we are iterateively delivering a tangible improvement for GDK users after each phase.
+A major advantage of this phased approach is that we are iteratively delivering a tangible improvement for GDK users after each phase.
 
 ### Modularization
 
@@ -143,8 +143,8 @@ attribute stability of GDK to individual components, which helps us to
 designate error budgets similar to how we approach this for production
 environments.
 
-Our vision is that GDK core feels like an orchestrator - similar to `docker-compose` - 
-where any team can add components owned by them without tight coupling, 
+Our vision is that GDK core feels like an orchestrator - similar to `docker-compose` -
+where any team can add components owned by them without tight coupling,
 by declaratively fulfilling an interface.
 
 ### Isolation
@@ -212,7 +212,7 @@ minimal.
 
 In case a developer needs to verify a change in an environment that has
 production parity, we should optimize the validation using CNG or other
-tools (e.g. Runway), such as by providing fast review apps through GDK. These tools
+tools, such as Runway, providing a fast review option through GDK. These tools
 already accurately reflect production environments and adopting them for
 feature validation requires little changes to GDK.
 
@@ -242,7 +242,7 @@ to remediate this.
 ### Adopt CNG Helm charts and images for development
 
 We've considered using the [CNG Helm charts](https://gitlab.com/gitlab-org/charts/gitlab) and [container images](https://gitlab.com/gitlab-org/build/CNG) for
-development. 
+development.
 A key problem with these images and the Helm charts is that they are
 [fundamentally optimized for production usage](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3055#note_2852833789) by customers. Overcoming
 this design challenge would require us to add development libraries to
