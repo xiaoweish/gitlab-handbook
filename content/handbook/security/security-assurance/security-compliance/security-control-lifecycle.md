@@ -87,4 +87,4 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 
 - [Controlled Document Procedure](/handbook/security/controlled-document-procedure/)
 
-<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance</a>
+<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance Team page</a>
