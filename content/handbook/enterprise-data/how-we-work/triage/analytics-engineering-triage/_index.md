@@ -8,6 +8,12 @@ Analytics Engineers rotate weekly through triage duties. While the rotation is a
 
 **Triage is the priority during your rotation.** Focus your time and effort on triage responsibilities. Only when there are no active triage issues should you work on business operations or OKR-related tasks
 
+## Triage Rotation Schedule
+
+Triage is organized on an annual basis with all Analytics Engineers participating in the rotation. New team members are added to the rotation after one to two quarters on the team, depending on their seniority and team needs.
+
+If you cannot complete triage during your assigned week, you are welcome to coordinate a swap with another team member
+
 ## Daily Responsibilities
 
 ### Monitor pipeline health
@@ -19,10 +25,10 @@ Check the **#analytics-pipelines** channel each day for:
 
 When you encounter a failure:
 
-1. **Search existing issues** to confirm whether the failure is already tracked.  
+1. **Search existing issues** to confirm whether the failure is already tracked
 2. **Create or update issues**:
-   - Group related failures under a single issue when they share a root cause.
-   - Add context to existing issues rather than duplicating them.
+   - Group related failures under a single issue when they share a root cause
+   - Add context to existing issues rather than duplicating them
    - For new failures, create one issue per distinct root cause using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) template
 3. **Link to the weekly triage issue**:
    - Link all new and existing relevant issues to the current week’s triage issue
@@ -65,6 +71,6 @@ Post a brief end-of-day update in #analytics-pipelines. This ensures that if an 
 
 At the end of your triage week:
 
-- Close any issues that have been resolved during your rotation.
-- Provide updates on any issues that remain open, including current status and next steps.
-- Post an end-of-week handoff message in **#analytics-pipelines** so the next triager knows where to pick up when they start their week.
+- Close any issues that have been resolved during your rotation
+- Provide updates on any issues that remain open, including current status and next steps
+- Post an end-of-week handoff message in **#analytics-pipelines** so the next triager knows where to pick up when they start their week
