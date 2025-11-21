@@ -329,7 +329,7 @@ Note: One-off campaign routing changes should be clearly marked in the monitorin
 
 **If More Info Needed:** Use MktgOps::01: Needs More Information
 
-**Note:** Keep the Traction::One-Off-Campaign label throughout the entire lifecycle if the change is temporary. This makes it easy to filter and track all campaign routing that needs reversion.Retry
+**Note:** Keep the Traction::One-Off-Campaign label throughout the entire lifecycle if the change is temporary. This makes it easy to filter and track all campaign routing that needs reversion.
 
 # SLA Guidelines
 
