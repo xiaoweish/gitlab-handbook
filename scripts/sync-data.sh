@@ -69,6 +69,6 @@ done
 # Download the team.yml file direct from the public handbook website.
 # The combined team.yml is generated, so it's not checked in the repo.
 # See www-gitlab-com/doc/team_database.md for more details.
-download "https://about.gitlab.com/company/team/team.yml" "$PUBLIC_DATA_DIR/team.yml"
+download "https://aakriti-team-page-patch-1.about.gitlab-review.app/company/team/team.yml" "$PUBLIC_DATA_DIR/team.yml"
 
 echo "=== SYNC COMPLETE ==="
