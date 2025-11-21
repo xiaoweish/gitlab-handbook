@@ -418,7 +418,9 @@ Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-
 
 Reports that have been triaged by HackerOne, scored as Medium/Low severity, and assigned to the `GitLab Team` are automatically imported as an Issue. These issues are part of an automated triage process and are assigned to the respective EM/PM for the vulnerable product feature documented in the report.
 
-PSIRT Engineers should cross-check the auto-imported reports to ensure the CVSS severity, assignment and details are accurate. Inaccuracies are tracked by applying the following labels:
+The automation assigns a PSIRT engineer to the council issue as 'imported by [engineer name],' establishing their ownership and accountability for the issue. The assigned engineer is responsible for verifying the CVSS score and taking appropriate action as needed. PSIRT engineers should regularly review their to-do lists to monitor incoming assignments.
+
+Inaccuracies in issues created by the automation are tracked by applying the following labels:
 
 - If an imported GitLab issue is assigned to the wrong product team/DRI, apply the label `H1-Assignment::Incorrect`
 - If an imported GitLab issue is determined to be a false-positive, apply the label `H1-Status::FalsePositive`
