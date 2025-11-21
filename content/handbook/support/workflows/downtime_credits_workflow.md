@@ -9,88 +9,74 @@ description: "Workflow for processing customer requests for credits due to downt
 
 ```mermaid
 flowchart TD
-    Start([Customer Submits<br/>Downtime Credit Request]) --> Step1[Step 1: Customer Submission<br/>via Zendesk Form]
+    Start([Customer Submits Downtime Credit Request]) --> DuplicateCheck{Duplicate Request?}
     
-    Step1 --> Step2[Step 2: Support Validation]
+    DuplicateCheck -->|Yes| Reject1[Reject: Use Rejected Macro<br/>Tag: credit_claim_rejected]
+    DuplicateCheck -->|No| TimingCheck{Within 30-Day<br/>Window?}
     
-    Step2 --> Check1{Duplicate<br/>Check}
-    Check1 -->|Duplicate Found| Refuse1[Refuse: Link to Original Ticket<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check1 -->|Already Processed| Refuse2[Refuse: Credit Already Applied<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check1 -->|No Duplicate| Check2{Timing<br/>Validation}
+    TimingCheck -->|No| Reject2[Reject: Use Rejected Macro<br/>Tag: credit_claim_rejected]
+    TimingCheck -->|Current Month| OnHold[Set to On Hold<br/>Due Date: 1st of Next Month]
+    TimingCheck -->|Yes| SubscriptionCheck{Ultimate Subscription<br/>After 2025-12-01?}
     
-    Check2 -->|Current Month| Hold[Reply to Customer<br/>Set Type: Task<br/>Due Date: 1st of Next Month<br/>Status: On-hold]
-    Hold --> WaitMonth[Wait Until Month Ends]
-    WaitMonth --> Check2
-    Check2 -->|Outside 30-Day Window| Refuse3[Refuse: Outside Window<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check2 -->|Within Window| Check3{Subscription<br/>Eligibility<br/>Check}
+    OnHold --> ReturnValidation[Return to Validation<br/>on 1st of Next Month]
+    ReturnValidation --> SubscriptionCheck
     
-    Check3 -->|Not Eligible| Refuse4[Refuse: Not Eligible<br/>New/Renewed Ultimate after 2025-12-01<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check3 -->|Eligible| Check4[Monitoring Data<br/>Retrieval]
+    SubscriptionCheck -->|No| Reject3[Reject: Use Rejected Macro<br/>Tag: credit_claim_rejected]
+    SubscriptionCheck -->|Yes| MonitoringData[Retrieve Monitoring Data<br/>Create Spreadsheet Copy]
     
-    Check4 -->|Data Missing| Escalate1[Escalate to Engineering<br/>via RFH]
-    Escalate1 --> Check4
-    Check4 -->|Data Available| Check5{Threshold<br/>Check}
+    MonitoringData --> DataAvailable{Data Available?}
+    DataAvailable -->|No| EscalateEng1[Escalate to Engineering<br/>via RFH]
+    DataAvailable -->|Yes| UptimeCheck{Monthly Uptime<br/>< 99.9%?}
     
-    Check5 -->|Uptime ≥ 99.9%| Refuse5[Refuse: Above Threshold<br/>Tag: credit_claim_rejected<br/>Status: Solved]
-    Check5 -->|Uptime < 99.9%| Validated[Claim Validated<br/>Tag: credit_claim_validated]
+    UptimeCheck -->|No| ImpactCheck{Customer Describes<br/>Specific Issues?<br/>or disputes outcome}
+    ImpactCheck -->|Yes| EscalateEng2[Escalate to Engineering<br/>via RFH]
+    ImpactCheck -->|No| Reject4[Reject: Use Rejected Macro<br/>Tag: credit_claim_rejected]
     
-    Validated --> Step3[Step 3: Pass to Billing<br/>Notify Customer<br/>Add Internal Note<br/>Tag: credit_claim_with_billing<br/>Status: Open]
+    UptimeCheck -->|Yes| Validated[Validation Passed<br/>Tag: credit_claim_validated]
     
-    Step3 --> Step4[Step 4: Billing - Credit Calculation]
+    Validated --> NotifyCustomer[Send Claim Validated Macro]
+    NotifyCustomer --> PassBilling[Pass to Billing<br/>Tag: credit_claim_with_billing<br/>Status: Open]
     
-    Step4 --> Retrieve[Retrieve Monthly<br/>Subscription Fee]
-    Retrieve --> Calculate{Calculate<br/>Credit Amount}
-    Calculate -->|99.5% - 99.9%| Credit5[5% of Monthly Fee]
-    Calculate -->|< 99.5%| Credit10[10% of Monthly Fee]
+    PassBilling --> BillingCalc[Billing: Calculate Credit Amount<br/>Based on Subscription Fee]
+    BillingCalc --> BillingNotify[Billing: Notify Customer<br/>Tag: credit_claim_billing_reviewed<br/>Status: On-hold]
     
-    Credit5 --> Notify1[Notify Customer<br/>Add Internal Note<br/>Status: On-hold<br/>Tag: credit_claim_billing_reviewed]
-    Credit10 --> Notify1
+    BillingNotify --> MonthlyBatch[Monthly Batch Processing<br/>First Week of Month]
+    MonthlyBatch --> ApplyCredit{Credit Applied<br/>Successfully?}
     
-    Notify1 --> Step5[Step 5: Monthly Bulk Processing<br/>First Week of Month<br/>Billing Team]
+    ApplyCredit -->|No| EscalateBilling[Escalate to<br/>Billing Manager]
+    ApplyCredit -->|Yes| FinalConfirm[Send Credit Applied Confirmation<br/>Tag: credit_claim_completed]
     
-    Step5 --> Batch[Batch Process Credits<br/>All tickets with credit_claim_billing_reviewed]
-    Batch --> Apply[Apply Credits to Invoices]
-    Apply --> Verify{Verify<br/>Application}
+    FinalConfirm --> Solved([Solve Ticket])
     
-    Verify -->|Failed| Escalate2[Escalate to<br/>Billing Manager]
-    Escalate2 --> Batch
-    Verify -->|Success| Applied[Credits Applied<br/>Add Internal Note<br/>Credit applied on Date<br/>Invoice Number]
+    Reject1 --> End([End])
+    Reject2 --> End
+    Reject3 --> End
+    Reject4 --> End
     
-    Applied --> Step6[Step 6: Final Confirmation<br/>Billing Team]
-    
-    Step6 --> Confirm[Send Confirmation to Customer<br/>Tag: credit_claim_completed<br/>Status: Solved]
-    
-    Confirm --> End([Process Complete])
-    
-    Refuse1 --> End
-    Refuse2 --> End
-    Refuse3 --> End
-    Refuse4 --> End
-    Refuse5 --> End
-    
-    style Start fill:#e1f5ff
-    style End fill:#e1f5ff
-    style Refuse1 fill:#ffebee
-    style Refuse2 fill:#ffebee
-    style Refuse3 fill:#ffebee
-    style Refuse4 fill:#ffebee
-    style Refuse5 fill:#ffebee
-    style Validated fill:#e8f5e9
-    style Confirm fill:#e8f5e9
-    style Step1 fill:#fff9c4
-    style Step2 fill:#fff9c4
-    style Step3 fill:#fff9c4
-    style Step4 fill:#ffe0b2
-    style Step5 fill:#ffe0b2
-    style Step6 fill:#ffe0b2
-    style Hold fill:#fff3e0
-    style Escalate1 fill:#fff3e0
-    style Escalate2 fill:#fff3e0
+    style Start fill:#e1f5e1
+    style Solved fill:#e1f5e1
+    style End fill:#ffe1e1
+    style Reject1 fill:#ffe1e1
+    style Reject2 fill:#ffe1e1
+    style Reject3 fill:#ffe1e1
+    style Reject4 fill:#ffe1e1
+    style Validated fill:#fff4e1
+    style PassBilling fill:#e1f0ff
+    style BillingCalc fill:#e1f0ff
+    style BillingNotify fill:#e1f0ff
+    style MonthlyBatch fill:#e1f0ff
+    style FinalConfirm fill:#e1f5e1
 ```
 
 ## Overview
 
-This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/) for a list of features and services covered by the SLA.
+This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
+
+  - Application bugs that make covered features unusable without generating 5xx errors
+  - Sidekiq outages preventing job processing
+  - Other infrastructure issues affecting user experience without failing requests
+
+If customer describes such issues, open an RFH with the Observability team (for GitLab.com) or Environment Automation team (for GitLab Dedicated) to investigate further.
 
 **Important:** This workflow applies only to **Ultimate GitLab.com or GitLab Dedicated customers**. Self-Managed customers are not eligible.
 
@@ -148,14 +134,15 @@ Complete the following checks in order:
 
 1. **Duplicate Check**
 
-    - Search for existing tickets: same customer + same month
-    - If duplicate found: Link tickets, close new submission with reference to original ticket number: "We're already processing your claim for [Month] in ticket #[original]. Please refer to that ticket for updates."
-    - If previously processed (already claimed and credited): {+ Refuse with explanation that credit was already applied +} : "A credit for [Month] was already applied to your account on [Date]."
+Search for existing tickets from the same customer for the same month.
 
+    - **Duplicate request found**: Close the new ticket using `Support::Downtime Credits::Rejected` macro. Reference the original ticket number and explain it's a duplicate.
+    - **Credit already applied**: Close using `Support::Downtime Credits::Rejected` macro. Explain the credit was previously processed.
+ 
 1. **Timing Validation**
 
     - Confirm submission is within 30-day window after month end
-    - If outside window: {+ Refuse claim +}
+    - If outside window: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
     - If they provided the current month:
 
         - Reply back explaining the claim can only be validated once the month ends
@@ -166,7 +153,7 @@ Complete the following checks in order:
 1. **Subscription Eligibility Check**
 
     - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
-    - If not eligible: {+ Refuse claim +}
+    - If not eligible: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
 
 1. **Monitoring Data Retrieval**
 
@@ -175,10 +162,15 @@ Complete the following checks in order:
     - Set the title of the spreadsheet to `Downtime credits-[CustomerName]-[Month]-[TicketNumber]`
     - Retrieve uptime percentage for the namespace or instance for the specified month. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
     - If monitoring data is missing or incomplete: {- Escalate to Engineering via RFH -}
+    - If customer disputes the validation outcome: {- Escalate to Engineering via RFH -}
 
 1. **Threshold Check**
+
     - Verify monthly uptime is less than 99.9%
-    - If uptime is 99.9% or higher: {+ Refuse claim +}
+    - If uptime is 99.9% or higher: Review customer's description of impact
+
+        - If customer describes specific issues that may not be captured by monitoring (e.g., Sidekiq job processing failures, application bugs causing unusable features without 5xx errors), escalate to Engineering via RFH before refusing
+        - If no such issues described: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
 
 #### Validation Outcomes
 
@@ -222,12 +214,15 @@ After reviewing our monitoring data, the monthly uptime did not meet the thresho
 - Monthly uptime: {{ticket.ticket_field_uptime_percentage}}%
 - Required threshold: Less than 99.9%
 
-Credits are only available when monthly uptime falls below 99.9%. Your namespace achieved {{ticket.ticket_field_uptime_percentage}}% uptime during this period. If you experienced issues during this period that differ from our monitoring data, please reply with:
-- Specific dates and times when you experienced downtime
-- Description of the issues you encountered
-- Any error messages or screenshots
+Credits are only available when monthly uptime falls below 99.9%. Your namespace achieved {{ticket.ticket_field_uptime_percentage}}% uptime during this period. 
 
-Our Engineering team can review this additional information to determine if there were monitoring gaps.
+**If you experienced issues that may not be captured by our standard monitoring**, please reply with:
+- Specific dates and times when you experienced issues
+- Description of the issues you encountered (e.g., features that were unusable, jobs that failed to process)
+- Any error messages or screenshots
+- Whether the issues involved application bugs or infrastructure problems beyond failing requests
+
+Our Engineering team can review this additional information to determine if there were outages not captured by our monitoring systems.
 
 ---
 The downtime credits program is available only for GitLab.com and GitLab Dedicated customers, who have a new or renewed subscription after 2025-12-01. Self-Managed customers are not covered by this program.
@@ -251,18 +246,6 @@ If you believe this determination is incorrect, please reply to this ticket with
 
 Best regards,
 ```
-
-#### Edge Cases
-
-**Monitoring data missing or incomplete:**
-
-- Escalate to Engineering for data retrieval or determination
-- Engineering provides authoritative uptime percentage
-
-**Customer experience differs from monitoring data:**
-
-- Engineering determines authoritative uptime percentage based on all available data
-- Open an RFH with Infra to verify the data and communicate with the customer as needed
 
 ### Step 3: Pass to Billing
 
@@ -463,13 +446,16 @@ A: No, this workflow covers the features listed in https://gitlab.com/gitlab-com
 A: No. Claims can only be submitted after the affected month has ended. Close the ticket and request customer to open a new ticket once the month ends, if needed.
 
 **Q: What if a customer submits multiple months in one request?**
-A: Create separate tickets for each month to ensure clean tracking. {- TODO: can we allow multiple months claim in one ticket? -}
+A: Create separate tickets for each month to ensure clean tracking. We do not process multiple months in one ticket for audit reasons.
 
 **Q: How long does the entire process take?**
 A: From submission to credit application, the process takes up to 60 days, with most of that time in monthly batch processing.
 
 **Q: What if monitoring data shows different uptime than the customer experienced?**
 A: Engineering's monitoring data is authoritative. We escalate to Engineering via RFH if there are discrepancies.
+
+**Q: What if the customer experienced downtime but the monitoring data shows uptime above 99.9%?**
+A: Our SLA explicitly covers failing requests (5xx errors). However, some outages may not be captured by standard monitoring, such as application bugs making features unusable or Sidekiq job processing failures. If the customer experienced such issues, request them to provide specific details. We'll escalate to Engineering to investigate whether there were outages not captured by the monitoring systems.
 
 **Q: Can customers request a specific credit application method?**
 A: Credits are applied to the next invoice by default. Alternative requests are handled case-by-case by Billing.
