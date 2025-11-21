@@ -192,7 +192,7 @@ This guide assumes that you are using Ubuntu. Please adjust the syntax of any co
 You will not receive a YubiKey alongside your laptop but you can request one by following the steps [here](/handbook/security/corporate/systems/yubikey/purchasing/).<br>
 
 <ol>
-  <li>On your Linux laptop, download and install Google Chrome</li>
+  <li>On your Linux laptop, [download and install Google Chrome](https://support.google.com/chrome/a/answer/9025903?hl=en)</li>
     <ol type="a">
       <li><code>wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb</code></li>
       <li><code>sudo dpkg -i google-chrome-stable_current_amd64.deb</code></li>
