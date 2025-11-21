@@ -169,7 +169,8 @@ Additionally, if the system poses a high risk to the environment (regardless of 
 
 ### 4. Documentation
 
-Security Compliance makes documentation updates as follows: 
+Security Compliance makes documentation updates as follows:
+
 - GAS - results for any control testing performed are documented in GAS Assessments
 - [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
 - Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed 
