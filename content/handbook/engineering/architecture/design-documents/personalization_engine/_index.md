@@ -231,9 +231,9 @@ Automatic routing:
 
 #### Advantages
 
-- Non-Invasive: No modifications to lib/gitlab/internal_events.rb required
-- Proven Pattern: Follows the same architecture as ee/lib/gitlab/tracking/ai_tracking.rb
-- Declarative Configuration: Events configured via YAML, similar to ee/config/events/code_suggestion_rejected_in_ide.yml
+- Non-Invasive: No modifications are required to Internal events core logic
+- Proven Pattern: Follows the same architecture as [ee/lib/gitlab/tracking/ai_tracking.rb](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/ee/lib/gitlab/tracking/ai_tracking.rb#L7-7)
+- Declarative Configuration: Events configured via YAML, similar to [ee/config/events/code_suggestion_rejected_in_ide.yml](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/ee/config/events/code_suggestion_rejected_in_ide.yml#L1-1)
 - Independent Testing: Personalization tracking can be tested in isolation
 - Feature Flag Control: Easy to enable/disable without code changes
 - Future-Proof: Storage adapter pattern enables seamless migration to ClickHouse/DIP
