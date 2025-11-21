@@ -3,8 +3,6 @@ title: Detailed quarantine process
 description: Detailed overview of GitLab's test quarantine process
 ---
 
-# Detailed quarantine process
-
 The quarantine process helps maintain pipeline stability by temporarily removing flaky or broken tests
 from CI execution while preserving them for future fixing. Quarantine is intended to be a temporary state,
 with the test either fixed or removed from the test suite.
@@ -330,7 +328,7 @@ repository automates merge request creation for immediate quarantine.
 
 - **Test Failure Issue**: Failure issues raised when a test fails in a pipeline. They can also be manually created. See the [Test Failure Issue project](https://gitlab.com/gitlab-org/quality/test-failure-issues/).
 - **Quarantine merge request**: A merge request that quarantines a test such that it is ignored on test pipeline executions. The metadata includes the type of failure and the Test Failure Issue.
-- **Flaky test**: An unreliable test that occasionally fails but passes eventually if you retry it enough times. See [Flaky Tests handbook page](https://handbook.gitlab.com/handbook/engineering/testing/flaky-tests/).
+- **Flaky test**: An unreliable test that occasionally fails but passes eventually if you retry it enough times. See [Flaky Tests handbook page](../flaky-tests/automated-reporting-of-the-most-flaky-specs.md).
 
 ## Get help
 

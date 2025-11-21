@@ -3,8 +3,6 @@ title: Test quarantine quick reference
 description: What to do when you encounter a test failure or quarantine merge request
 ---
 
-# Test quarantine quick reference
-
 Quarantine temporarily removes flaky or broken tests from CI execution while preserving them for fixing.
 It's not about getting a green pipeline—it's about reducing noise so new failures aren't missed.
 Quarantine is always temporary: tests must be fixed, removed, or moved to a lower test level.
@@ -41,7 +39,7 @@ When you're assigned an automated quarantine merge request:
 - Update the issue with progress weekly.
 - Resolve or remove within 3 months.
 
-For more information, see the [detailed quarantine process](unhealthy_tests.md#quarantined-tests).
+For more information, see the [detailed quarantine process](test-governance/detailed-quarantine-process.md).
 
 ## How tests become quarantined
 
@@ -77,7 +75,7 @@ Discuss with `#g_test_governance`.
 
 ## Related topics
 
-- [Unhealthy tests](unhealthy_tests.md): Detailed process for quarantined tests
+- [Detailed quarantine process](test-governance/detailed-quarantine-process.md)
 - [Quarantine improvement initiative epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/259): Full context
 
 ## Get help
