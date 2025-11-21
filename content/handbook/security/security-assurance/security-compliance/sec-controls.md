@@ -57,7 +57,7 @@ Process Owner - Supports the operation of the control and carries out the proces
 
 ## Security Assurance System Intake
 
-To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/certifications/) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
+To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](content/handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](content/handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
 
 ### Security Assurance System Intake Process Overview
 
@@ -82,11 +82,11 @@ graph TD
      ConfirmedImpact{Conirmed External<br/>Cert Impact?}
      HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
      end
-    end    
+    end
 
    subgraph AddProc[Additional Procedures]
     subgraph SecComp2[Security Compliance]
-       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]      
+       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]
      end
    end   
 
@@ -97,7 +97,7 @@ graph TD
        Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
      end
    end  
-    
+
     Start1 --> TPRM
     Start2 --> TBU
     Start3 --> Review
@@ -114,29 +114,29 @@ graph TD
     Scope --> GAS
     GAS --> Update
 
-style Intake fill:#E5E4E2  
-style Start1 fill:#fc6d26   
-style Start2 fill:#fc6d26   
-style Start3 fill:#fc6d26   
-style Assessment fill:#E5E4E2   
-style SecRisk fill:#e1ddee   
-style TPRM fill:#fc6d26   
-style TBU fill:#fc6d26   
-style PotentialCertImpact fill:#fca326   
-style End1 fill:#fc6d26   
-style Tag fill:#fc6d26   
+style Intake fill:#E5E4E2
+style Start1 fill:#fc6d26
+style Start2 fill:#fc6d26
+style Start3 fill:#fc6d26
+style Assessment fill:#E5E4E2
+style SecRisk fill:#e1ddee
+style TPRM fill:#fc6d26
+style TBU fill:#fc6d26
+style PotentialCertImpact fill:#fca326
+style End1 fill:#fc6d26
+style Tag fill:#fc6d26
 style SecComp1 fill:#bbb1d8
-style SecComp2 fill:#bbb1d8   
-style SecComp3 fill:#bbb1d8   
-style Review fill:#fc6d26   
-style ConfirmedImpact fill:#fca326   
-style HighRisk fill:#fca326   
-style AddProc fill:#E5E4E2     
-style Scope fill:#fc6d26        
-style Decision fill:#E5E4E2   
-style Document1 fill:#fc6d26   
-style GAS fill:#fc6d26   
-style Update fill:#fc6d26   
+style SecComp2 fill:#bbb1d8
+style SecComp3 fill:#bbb1d8
+style Review fill:#fc6d26
+style ConfirmedImpact fill:#fca326
+style HighRisk fill:#fca326
+style AddProc fill:#E5E4E2
+style Scope fill:#fc6d26
+style Decision fill:#E5E4E2
+style Document1 fill:#fc6d26
+style GAS fill:#fc6d26
+style Update fill:#fc6d26
 
 ```
 
@@ -145,7 +145,8 @@ style Update fill:#fc6d26
 Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (e.g., SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Assurance System Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
 
 Identification of systems typically happens in one of the following ways:
-1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/third-party-risk-management/#what-triggers-a-tprm-assessment). 
+
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](content/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment).
 2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
 3) Directly tagged in a Production Readiness Review MR 
 
@@ -153,10 +154,10 @@ Identification of systems typically happens in one of the following ways:
 
 Based on the intake method, Security Compliance or Security Risk will review the information provided. If the new or changing system will potentially impact an external certification, Security Compliance will assess the system for inclusion in the [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope').
 
-
 A [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) may be used to document our assessment and decision, but it is not mandatory.
 
-If Security Complianace determines the system should be in scope, they will perform the following tasks: 
+If Security Complianace determines the system should be in scope, they will perform the following tasks:
+
 - Determine impact (if any) to compliance control environment (for example, determining if applicable to the PCI environment and need for inspecting PCI AoC and Responsibility Matrix documentation)
 - Notify stakeholders and system owners of upcoming testing requirements
 - Incorporate testing requirements (driven by CST and regulatory/compliance requirements) and recommendations into the fiscal year audit schedule
@@ -164,17 +165,17 @@ If Security Complianace determines the system should be in scope, they will perf
 
 ### 3. Security Compliance Additional Procedures
 
-Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls. 
+Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls.
 
-Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing. 
+Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing.
 
 ### 4. Documentation
 
-Security Compliance makes documentation updates as follows: 
+Security Compliance makes documentation updates as follows:
+
 - GAS - results for any control testing performed are documented in GAS Assessments
 - [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
-- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed 
-
+- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed
 
 ## References
 
