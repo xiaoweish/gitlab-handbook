@@ -55,7 +55,7 @@ Process Owner - Supports the operation of the control and carries out the proces
 
 ## Security Assurance System Intake
 
-To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/certifications/) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
+To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](content/handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](content/handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
 
 ### Security Assurance System Intake Process Overview
 
