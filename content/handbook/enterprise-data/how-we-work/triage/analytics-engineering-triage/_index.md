@@ -20,7 +20,7 @@ If you cannot complete triage during your assigned week, you are welcome to coor
 
 Check the **#analytics-pipelines** channel each day for:
 
-- `dbt-test` and `dbt-run` failures  
+- Airflow failures  
 - Monte Carlo anomalies  
 
 When you encounter a failure:
