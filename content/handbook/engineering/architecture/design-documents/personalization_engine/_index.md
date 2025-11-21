@@ -100,6 +100,7 @@ Based on the POC requirements, the initial metrics include:
   - [Epic 19917](https://gitlab.com/groups/gitlab-org/-/epics/19917)
   - [Epic 19918](https://gitlab.com/groups/gitlab-org/-/epics/19918)
   - [Epic 19919](https://gitlab.com/groups/gitlab-org/-/epics/19919)
+
 - **Proven Pattern**: Similar to implementation patterns that were proposed
   in [Epic 18068](https://gitlab.com/groups/gitlab-org/-/epics/18068) and in current namespace
   based Onboarding progress.
@@ -231,27 +232,28 @@ extra_trackers:
 **Application code triggers event**
 `Gitlab::InternalEvents.track_event('push_code', user: current_user, project: project)`
 
- Automatic routing:
- 1. Snowplow tracking (if enabled)
- 2. Redis counter updates
- 3. PersonalizationTracking.track_event (via extra_trackers)
- 4. Record to personalization_metrics table
+Automatic routing:
+
+1. Snowplow tracking (if enabled)
+2. Redis counter updates
+3. PersonalizationTracking.track_event (via extra_trackers)
+4. Record to personalization_metrics table
 
 #### Advantages
 
-* Non-Invasive: No modifications to lib/gitlab/internal_events.rb required
-* Proven Pattern: Follows the same architecture as ee/lib/gitlab/tracking/ai_tracking.rb
-* Declarative Configuration: Events configured via YAML, similar to ee/config/events/code_suggestion_rejected_in_ide.yml
-* Independent Testing: Personalization tracking can be tested in isolation
-* Feature Flag Control: Easy to enable/disable without code changes
-* Future-Proof: Storage adapter pattern enables seamless migration to ClickHouse/DIP
+- Non-Invasive: No modifications to lib/gitlab/internal_events.rb required
+- Proven Pattern: Follows the same architecture as ee/lib/gitlab/tracking/ai_tracking.rb
+- Declarative Configuration: Events configured via YAML, similar to ee/config/events/code_suggestion_rejected_in_ide.yml
+- Independent Testing: Personalization tracking can be tested in isolation
+- Feature Flag Control: Easy to enable/disable without code changes
+- Future-Proof: Storage adapter pattern enables seamless migration to ClickHouse/DIP
 
 #### Reference Implementations
 
-* Core Internal Events: lib/gitlab/internal_events.rb - Event routing and extra_trackers invocation
-* AI Tracking Example: ee/lib/gitlab/tracking/ai_tracking.rb - Similar multi-backend tracking pattern
-* Event Schema: db/docs/ai_code_suggestion_events.yml - Documentation pattern for tracked events
-* Event Configuration: ee/config/events/code_suggestion_rejected_in_ide.yml - YAML configuration example
+- Core Internal Events: lib/gitlab/internal_events.rb - Event routing and extra_trackers invocation
+- AI Tracking Example: ee/lib/gitlab/tracking/ai_tracking.rb - Similar multi-backend tracking pattern
+- Event Schema: db/docs/ai_code_suggestion_events.yml - Documentation pattern for tracked events
+- Event Configuration: ee/config/events/code_suggestion_rejected_in_ide.yml - YAML configuration example
 
 #### Migration Path to CQRS
 
@@ -346,21 +348,21 @@ The personalization engine will be implemented in phases to enable rapid iterati
 
 #### Phase 1: Foundation
 
-* Create database table and indexes with system for recording and querying metrics
+- Create database table and indexes with system for recording and querying metrics
 
-    (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
-* Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
-* Implement the following:
-   - https://gitlab.com/groups/gitlab-org/-/epics/19917
-   - https://gitlab.com/groups/gitlab-org/-/epics/19918
-   - https://gitlab.com/groups/gitlab-org/-/epics/19919
+  (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
+- Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
+- Implement the following:
+  - https://gitlab.com/groups/gitlab-org/-/epics/19917
+  - https://gitlab.com/groups/gitlab-org/-/epics/19918
+  - https://gitlab.com/groups/gitlab-org/-/epics/19919
 
 #### Phase 2: Expansion
 
-* Add remaining metric integrations
-* Expand data access capabilities
-* Create admin interface for metric management
-* Begin running personalization experiments
+- Add remaining metric integrations
+- Expand data access capabilities
+- Create admin interface for metric management
+- Begin running personalization experiments
 
 ## Alternative Solutions
 
