@@ -6,7 +6,7 @@
 # /<directory> <gitlab-user>
 #
 # The file is organized in to named sections generally based on folder structure, or division.
-# 
+#
 # ^ denotes an optional set of CodeOwners. Remove it to make approvals required for all MRs to these pages.
 #    Please make sure that @gitlab-com/content-sites and @gitlab-com/egroup groups are included for all required entries.
 #    If there is an optional and required section for a group of pages, ensure the required one comes after.
@@ -59,11 +59,6 @@
 /content/handbook/leadership/ @bill_staples
 /content/job-families/board-of-directors/ @bill_staples @robin
 /content/job-families/chief-executive-officer @bill_staples
-
-^[office-of-the-ceo]
-/content/handbook/ceo/office-of-the-ceo/ @gitlab-com/office-of-the-ceo @bill_staples
-/content/handbook/ceo/office-of-the-ceo/readmes/streas.md @bill_staples
-/content/handbook/ceo/office-of-the-ceo/readmes/yyugitlab.md @yyugitlab
 
 ^[communication]
 /content/handbook/communication/ @drogozinski @kimhaile
@@ -262,6 +257,7 @@
 /content/handbook/finance/spending-company-money.md @james.shen
 /content/handbook/finance/timekeeping/ @cgudgenov @simon-mundy
 /content/handbook/finance/internal-audit/ @atoomer @james.shen
+/content/handbook/finance/readmes/yyugitlab.md @yyugitlab
 /content/handbook/finance/tax/ @jgladen
 /content/job-families/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 

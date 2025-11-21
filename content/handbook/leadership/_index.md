@@ -125,7 +125,6 @@ GitLab division README pages are linked below for context. Reading other READMEs
 - [Sales Team READMEs](/handbook/sales/readmes/)
 - [Finance Team READMEs](/handbook/finance/readmes/)
 - [Legal Team READMEs](/handbook/legal/readmes/)
-- [Office of the CEO READMEs](/handbook/ceo/office-of-the-ceo/readmes)
 
 ### Creating Your README
 
@@ -317,7 +316,7 @@ When you give leadership training please [screen share the handbook instead of c
 1. Managers can participate in our [Elevate program](/handbook/people-group/learning-and-development/elevate-programs/), focused on developing management skills to lead all-remote teams.
 1. Leadership development coaching with the [growth & development benefit](/handbook/people-group/learning-and-development/growth-and-development/). More details about a formal GitLab coaching program to come.
 1. [Join the women's TMRG mentorship group](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program/) to either be a mentor to practice leadership or get paired with a leader to learn from.
-1. Explore opportunities to join the [CEO Shadow program](/handbook/ceo/shadow) or other division specific shadow programs with the [Chief of Staff](/handbook/ceo/office-of-the-ceo/#chief-of-staff-shadow), and [Security](/handbook/security/security-shadow/).
+1. Explore opportunities to join a [Shadow program](/handbook/people-group/learning-and-development/career-development/#job-shadow-programs).
 1. Explore the skills needed to successfully transistion from IC to Manager in [GitLab Learn](https://gitlab.edcast.com/channel/coming-soon-transitioning-from-ic-to-manager).
 1. Explore leadership and management courses on [LinkedIn Learning](https://www.linkedin.com/learning/topics/leadership-and-management)
 1. [Learning and Development](/handbook/people-group/learning-and-development/) is developing several programs in FY23 to include a [Managing at GitLab Course](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/78), [New Manager Bootcamp](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/33), [LifeLabs Learning Pilot and Launch](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/29), [coaching program](https://gitlab.com/gitlab-com/people-group/learning-development/general/-/issues/342), and much more!

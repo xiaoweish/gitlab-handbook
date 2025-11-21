@@ -24,7 +24,7 @@ The following rotations are defined:
     the either queue spikes.
   - Responsible for reviewing [security dashboards](/handbook/security/product-security/application-security/runbooks/security-dashboard-review/) on a best-effort level
 - (Weekly Assignment) Triage Rotation (mentions and issues), by order of priority:
-  - First responder to [JiHu Contribution pings](/handbook/ceo/office-of-the-ceo/jihu-support/jihu-security-review-process/) that come into the `#sec-appsec` Slack channel
+  - First responder to [JiHu Contribution pings](/handbook/finance/jihu-support/jihu-security-review-process/) that come into the `#sec-appsec` Slack channel
   - First responder to automated messages posted in the `#public_merge_requests_referencing_confidential_issues` Slack channel
     - Add a check mark emoji if the merge request can be public
     - If the merge request references a legitimate security issue
@@ -44,7 +44,7 @@ The following rotations are defined:
     - Refer to [this page](/handbook/security/engaging-with-security/#reproducibility-on-security-issues) to learn about the different labels that we can apply to issues when they're not vulnerabilities
 - (~Fortnightly Assignment) Security Engineer for [Security & Patch Releases](https://about.gitlab.com/releases/#patch-releases)
 - (Fortnightly Assignment, Federal AppSec only) Release Certifications
-  - Responsible for the [release certification process](/handbook/ceo/office-of-the-ceo/jihu-support/release-certification/)
+  - Responsible for the [release certification process](/handbook/finance/jihu-support/release-certification/)
   - This applies to any release that might have JiHu contributions, including monthly and patch releases
 - (Quarterly Assignment) Bug Bounty/AppSec Blog Post
 

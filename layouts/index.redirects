@@ -258,3 +258,9 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/data-engineering/data-frameworks/database-framework/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
 /handbook/engineering/infrastructure-platforms/data-access/database-operations/ /handbook/engineering/data-engineering/database-excellence/database-operations/ 301
 /handbook/engineering/infrastructure-platforms/data-access/database-operations/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
+
+# Office of the CEO removal - remove 2026-02-31
+/handbook/ceo/office-of-the-ceo/readmes/yyugitlab/ /handbook/finance/readmes/yyugitlab/ 301
+/handbook/ceo/office-of-the-ceo/jihu-support/ /handbook/finance/jihu-support/ 301
+/handbook/ceo/office-of-the-ceo/jihu-support/* /handbook/finance/jihu-support/:splat 301
+/handbook/ceo/office-of-the-ceo/embody-team/ /handbook/engineering/embody-team/ 301

@@ -59,7 +59,6 @@ Navigate to career development resources located throughout the GitLab handbook:
 <div class="flex-row" markdown="0">
   <div>
     <a href="/handbook/ceo/shadow" class="btn btn-primary" style="margin:5px;">CEO Shadow</a>
-    <a href="/handbook/ceo/office-of-the-ceo/#chief-of-staff-shadow" class="btn btn-primary" style="margin:5px;">Chief of Staff to CEO Shadow</a>
     <a href="/handbook/finance/growth-and-development/cfo-shadow-program/" class="btn btn-primary" style="margin:5px;">CFO Shadow</a>
     <a href="/handbook/marketing/cmo-shadow/" class="btn btn-primary" style="margin:5px;">CMO Shadow</a>
     <a href="/handbook/security/security-shadow/" class="btn btn-primary" style="margin:5px;">Security Team Shadow</a>
