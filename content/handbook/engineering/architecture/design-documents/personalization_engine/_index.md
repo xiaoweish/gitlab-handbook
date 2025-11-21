@@ -30,7 +30,7 @@ GitLab users face several challenges when navigating and utilizing the platform 
 - **Information Overload**: Users are presented with too much information and too many options, making it difficult to
   focus on what matters most to them.
 - **Generic Experience**: All users receive the same interface and recommendations regardless of their role, experience
-  level, or usage patterns.
+  level, or usage patterns
 - **Poor Discoverability**: Valuable features and capabilities remain hidden or hard to find for users who would benefit
   from them.
 - **Inefficient Workflows**: Users spend time navigating to frequently used features or recreating workflows that could
@@ -81,7 +81,7 @@ status for predefined metrics. This approach allows the Growth team to:
 
 #### User Journey Flow
 
-![User Flow Diagrame](static/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
+![User Flow Diagram](static/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
 
 #### Key Metrics to Track (Initial Scope)
 
@@ -143,6 +143,126 @@ end
 
 The personalization engine will use a service-oriented architecture with clear separation of concerns and an abstraction
 layer to enable future storage backend changes.
+
+## Internal Events Integration
+
+### Leveraging Extra Trackers Pattern
+
+The Personalization Engine will integrate with GitLab's existing Internal Events system using the proven `extra_trackers` pattern, similar to how AI usage tracking is
+implemented.
+
+#### Architecture Overview
+
+Instead of modifying core tracking logic, we'll extend the event tracking system through event definition configuration:
+
+1. **PersonalizationTracking Module:** A dedicated tracking module that receives events from the Internal Events router
+2. **Event Configuration:** YAML-based event definitions that declare personalization tracking
+3. **Storage Adapter:** An abstraction layer supporting multiple backends (PostgreSQL, and ClickHouse)
+
+#### Implementation Pattern
+
+**Tracking Module Example**
+_lib/gitlab/tracking/personalization_tracking.rb_
+
+```ruby
+module Gitlab
+    module Tracking
+        module PersonalizationTracking
+            class << self
+                def track_event(event_name, **context)
+                    storage_adapter.record_metric(event_name, context)
+                end
+
+                private
+
+                def storage_adapter
+                    if Feature.enabled?(:personalization_clickhouse_storage)
+                        ClickHouseAdapter.new
+                    else
+                        PostgresAdapter.new
+                    end
+                end
+            end
+
+            class PostgresAdapter
+                def record_metric(event_name, context)
+                    user = context[:user]
+                    metric_type = METRIC_MAPPINGS[event_name]
+
+                    return unless user && metric_type
+
+                    PersonalizationMetric.upsert(
+                        { user_id: user.id, metric: metric_type },
+                        unique_by: [:user_id, :metric]
+                    )
+                end
+
+                METRIC_MAPPINGS = {
+                    'push_code' => :code_push_activity,
+                    'pipeline_succeeded' => :pipeline_success,
+                    'merge_request_merged' => :merge_request_completion
+                }.freeze
+            end
+
+            class ClickHouseAdapter
+                def record_metric(event_name, context)
+                    # Future implementation for ClickHouse/DIP
+                end
+            end
+        end
+    end
+end
+```
+
+**Event Configuration**
+_config/events/push_code.yml_
+
+```yml
+action: push_code
+category: source_code
+internal_events: true
+extra_trackers:
+    - tracking_class: Gitlab::Tracking::PersonalizationTracking
+      protected_properties: {}
+```
+
+#### Event Flow
+
+**Application code triggers event**
+`Gitlab::InternalEvents.track_event('push_code', user: current_user, project: project)`
+
+ Automatic routing:
+ 1. Snowplow tracking (if enabled)
+ 2. Redis counter updates
+ 3. PersonalizationTracking.track_event (via extra_trackers)
+ 4. Record to personalization_metrics table
+
+#### Advantages
+
+* Non-Invasive: No modifications to lib/gitlab/internal_events.rb required
+* Proven Pattern: Follows the same architecture as ee/lib/gitlab/tracking/ai_tracking.rb
+* Declarative Configuration: Events configured via YAML, similar to ee/config/events/code_suggestion_rejected_in_ide.yml
+* Independent Testing: Personalization tracking can be tested in isolation
+* Feature Flag Control: Easy to enable/disable without code changes
+* Future-Proof: Storage adapter pattern enables seamless migration to ClickHouse/DIP
+
+#### Reference Implementations
+
+* Core Internal Events: lib/gitlab/internal_events.rb - Event routing and extra_trackers invocation
+* AI Tracking Example: ee/lib/gitlab/tracking/ai_tracking.rb - Similar multi-backend tracking pattern
+* Event Schema: db/docs/ai_code_suggestion_events.yml - Documentation pattern for tracked events
+* Event Configuration: ee/config/events/code_suggestion_rejected_in_ide.yml - YAML configuration example
+
+#### Migration Path to CQRS
+
+The storage adapter pattern naturally supports future CQRS evolution:
+
+* Write Path: PostgresAdapter → ClickHouseAdapter for high-volume event ingestion
+* Read Path: Direct PostgreSQL queries → DIP querying API for analytics
+* Transition: Feature flags control gradual migration without API changes
+* Compatibility: Maintains same interface as DIP support evolves
+
+This approach aligns with the design document's goals of rapid experimentation while establishing extensible patterns for future sophistication.
 
 #### Storage Abstraction
 
@@ -226,20 +346,21 @@ The personalization engine will be implemented in phases to enable rapid iterati
 
 #### Phase 1: Foundation
 
-1. Create database table and indexes with system for recording and querying metrics
+* Create database table and indexes with system for recording and querying metrics
 
     (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
-3. Integrate with 1-2 key events to validate the approach
-4. Establish data access patterns for backend and frontend consumption
-
-    **Example:** Being able to prompt users to merge their first MR if they haven't already
+* Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
+* Implement the following:
+   - https://gitlab.com/groups/gitlab-org/-/epics/19917
+   - https://gitlab.com/groups/gitlab-org/-/epics/19918
+   - https://gitlab.com/groups/gitlab-org/-/epics/19919
 
 #### Phase 2: Expansion
 
-1. Add remaining metric integrations
-2. Expand data access capabilities
-3. Create admin interface for metric management
-4. Begin running personalization experiments
+* Add remaining metric integrations
+* Expand data access capabilities
+* Create admin interface for metric management
+* Begin running personalization experiments
 
 ## Alternative Solutions
 
