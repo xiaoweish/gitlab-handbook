@@ -247,10 +247,10 @@ Automatic routing:
 
 The storage adapter pattern naturally supports future CQRS evolution:
 
-* Write Path: PostgresAdapter → ClickHouseAdapter for high-volume event ingestion
-* Read Path: Direct PostgreSQL queries → DIP querying API for analytics
-* Transition: Feature flags control gradual migration without API changes
-* Compatibility: Maintains same interface as DIP support evolves
+- Write Path: PostgresAdapter → ClickHouseAdapter for high-volume event ingestion
+- Read Path: Direct PostgreSQL queries → DIP querying API for analytics
+- Transition: Feature flags control gradual migration without API changes
+- Compatibility: Maintains same interface as DIP support evolves
 
 This approach aligns with the design document's goals of rapid experimentation while establishing extensible patterns for future sophistication.
 
@@ -341,9 +341,10 @@ The personalization engine will be implemented in phases to enable rapid iterati
   (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
 2. Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
 3. Implement the following:
-  - https://gitlab.com/groups/gitlab-org/-/epics/19917
-  - https://gitlab.com/groups/gitlab-org/-/epics/19918
-  - https://gitlab.com/groups/gitlab-org/-/epics/19919
+
+- https://gitlab.com/groups/gitlab-org/-/epics/19917
+- https://gitlab.com/groups/gitlab-org/-/epics/19918
+- https://gitlab.com/groups/gitlab-org/-/epics/19919
 
 #### Phase 2: Expansion
 
