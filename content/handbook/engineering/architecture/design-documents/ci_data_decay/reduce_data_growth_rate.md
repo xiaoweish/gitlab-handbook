@@ -25,7 +25,7 @@ The primary challenge is that job metadata (options, variables, secrets, etc.) i
 
 ## Job definition deduplication
 
-During the Rapid Action initiative, we implemented a normalization strategy to deduplicate job metadata by introducing two new tables that separate job configuration from job execution data.
+During the [Rapid Action](https://gitlab.com/groups/gitlab-org/-/epics/16520) initiative, we implemented a normalization strategy to deduplicate job metadata by introducing two new tables that separate job configuration from job execution data.
 
 This separation distinguishes between two types of data:
 
@@ -126,7 +126,7 @@ One of the key benefits of this architecture is efficient data removal:
 
 **Orphaned definition cleanup:**
 
-Job definitions that are no longer referenced by any build can be identified and removed, this happens naturally as old partitions are truncated.
+Job definitions that are no longer referenced by any build can be identified and removed. With [pipeline archival](https://gitlab.com/groups/gitlab-org/-/epics/19547) enabled this happens naturally as old jobs fell out of the retry window and the job definitions partitions can be truncated.
 
 #### Migration strategy
 
@@ -137,7 +137,7 @@ The migration to this new architecture is being rolled out gradually:
 1. Gradually shift reads from old to new tables via feature flags with fallback on the old tables when missing
 1. Existing data migrated from `p_ci_builds_metadata`, `p_ci_builds`, `p_ci_build_tags`, `p_ci_builds_execution_configs` to the other tables
 1. Remove old columns and tables once migration is complete
-1. Repack `p_ci_builds` partitions to recover table bloat
+1. [Repack `p_ci_builds` partitions](https://gitlab.com/groups/gitlab-org/-/epics/19286) to recover table bloat
 
 The background migration ([issue #552069](https://gitlab.com/gitlab-org/gitlab/-/issues/552069)) moves data to multiple destination tables as described below:
 
@@ -148,11 +148,11 @@ The background migration ([issue #552069](https://gitlab.com/gitlab-org/gitlab/-
 | `p_ci_build_tags` | `p_ci_job_definitions` | • `tag_list` | Job tags |
 | `p_ci_build_execution_configs` | `p_ci_job_definitions` | • `run_steps` | Execution steps |
 | `p_ci_builds_metadata` | `p_ci_job_definition_instances` | *(relationship)* | Links builds to definitions |
-| `p_ci_builds_metadata` | `p_ci_builds` | • `timeout`<br>• `timeout_source`<br>• `exit_code`<br>• `debug_trace_enabled` | Build execution data |
+| `p_ci_builds_metadata` | `p_ci_builds` | • `scoped_user_id`<br>• `timeout`<br>• `timeout_source`<br>• `exit_code`<br>• `debug_trace_enabled` | Build execution data |
 | `p_ci_builds_metadata` | `p_ci_job_artifacts` | • `exposed_as`<br>• `exposed_paths` | Artifact configuration |
 | `p_ci_builds_metadata` | `job_environments` | • `expanded_environment_name`<br>• `environment options` | Environment settings |
 
-The migration was split into multiple jobs, one for each table partition. This takes advantage of parallel execution and we will be able to truncate the metadata partitions as soon as the each migration job is complete.
+The migration was split into multiple jobs, one for each table partition. This takes advantage of parallel execution and we will be able to truncate the metadata partitions as soon as each migration job is complete.
 
 ## Alternative approaches considered
 
@@ -211,5 +211,35 @@ The chart below shows the growth rate of the affected CI tables from the moment 
 ![CI partitions growth rate comparison](/images/engineering/architecture/design-documents/ci_data_decay/metadata_growth_graph_comparison.png)
 
 This dramatic reduction in growth rate demonstrates the effectiveness of the job definition deduplication strategy. By normalizing job configurations and reusing them across multiple builds, we've successfully addressed one of the primary contributors to CI database growth while maintaining full functionality for pipeline execution and historical data access.
+
+## When is deduplication worth the effort?
+
+Deduplicating data is most effective when large portions of data remain constant between records--such as jobs that do not change from pipeline to pipeline. Consider the following data criteria when deciding if this pattern is suitable for your use-case:
+
+- **Immutable across executions:** The configuration does not vary from one execution to another.
+- **Shared by many records:** The same configuration is duplicated frequently.
+- **Logically separable:** The data represents a coherent concept that can reasonably live in its own table without complicating the main model.
+
+If the configuration changes often or is tightly coupled to per-run state, this pattern is unlikely to provide meaningful benefit. Teams should weigh query performance impact, refactoring effort, and migration complexity before deciding to adopt it.
+
+### Query performance considerations
+
+Moving data into a separate table affects how queries must be written and optimized. Consider:
+
+- **More complex query patterns:** Filtering or sorting moved columns may require additional JOINs or alternative query strategies (e.g. `IN`/`EXISTS` clauses, subqueries, or CTEs). These add structural complexity and can increase overall query cost on large datasets.
+- **Index effectiveness:** Cross-table sorts or filters may no longer benefit from single-table indexes. Some queries become less index-friendly when attributes are split across tables.
+- **Index-related overhead:**
+  - _Non-indexed columns:_ Lower cost to migrate because queries that rely on them were not index-optimized to begin with.
+  - _Indexed columns:_ High cost to migrate; indexes may need to be redesigned (e.g., removing the moved column, adding a foreign key column, or restructuring existing composite indexes). For large tables, index rebuilds or significant schema churn can create long-running operations or require complex rollout strategies.
+
+### Refactoring and migration complexity
+
+Adopting this pattern typically requires a structured transition plan. Evaluate:
+
+- **Migration path strategy:**
+  - _Dual-read period:_ Application reads from both old and new tables until migration is complete. This increases complexity and requires careful feature flag placements or fallbacks.
+  - _Full backfill first:_ Migrate all existing data upfront, then switch all reads to the new table at once. Simpler long-term but potentially riskier and more resource-intensive.
+- **Dependencies on existing data structures:** Features, services, or reporting queries may rely heavily on the current schema. The more coupling exists, the greater the refactor risk.
+- **Operational considerations:** Large data migrations and index updates must be planned to minimize impact on production workloads.
 
 Epic: [Reduce the rate of builds metadata table growth](https://gitlab.com/groups/gitlab-org/-/epics/7434).
