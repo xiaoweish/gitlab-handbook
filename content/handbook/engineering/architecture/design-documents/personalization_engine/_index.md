@@ -118,9 +118,7 @@ create_table :personalization_metrics do |t|
     t.integer :metric, null: false, limit: 2
     t.timestamps_with_timezone null: false
 
-    t.index :user_id, name: 'index_personalization_metric_on_user_id'
     t.index [:user_id, :metric], unique: true, name: 'index_personalization_metric_completions_on_user_id_and_metric'
-    t.index :created_at, name: 'index_personalization_metric_completions_on_completed_at'
 end
 ```
 
@@ -338,21 +336,20 @@ The personalization engine will be implemented in phases to enable rapid iterati
 
 #### Phase 1: Foundation
 
-- Create database table and indexes with system for recording and querying metrics
+1. Create database table and indexes with system for recording and querying metrics
 
   (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
-- Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
-- Implement the following:
+2. Extend internal events to include personalization efforts outlined in [internal events integration section](#internal-events-integration)
+3. Implement the following:
   - https://gitlab.com/groups/gitlab-org/-/epics/19917
   - https://gitlab.com/groups/gitlab-org/-/epics/19918
   - https://gitlab.com/groups/gitlab-org/-/epics/19919
 
 #### Phase 2: Expansion
 
-- Add remaining metric integrations
-- Expand data access capabilities
-- Create admin interface for metric management
-- Begin running personalization experiments
+1. Add remaining metric integrations
+2. Expand data access capabilities
+3. Begin running personalization experiments
 
 ## Alternative Solutions
 
