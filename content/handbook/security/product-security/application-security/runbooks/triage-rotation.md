@@ -43,6 +43,7 @@ The following rotations are defined:
     - All merge requests with the [`~appsec-sast-ping::unresolved` label](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=appsec-sast-ping%3A%3Aunresolved) must be reviewed as listed in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/) as "Custom SAST Reports"
     - Apply the `~appsec-sast-ping::resolved` label once the bot's findings have been resolved.
     - A dashboard with all the bot's findings can be found [here](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/sast-custom-rules/-/issues/80).
+  - First responder to any [Dependency Reviews](/handbook/security/product-security/application-security/runbooks/dependency-review-guidelines/) showing up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
 
 - (~Fortnightly Assignment) Security Engineer for [Security & Patch Releases](https://about.gitlab.com/releases/#patch-releases)
 - (Fortnightly Assignment, Federal AppSec only) Release Certifications
