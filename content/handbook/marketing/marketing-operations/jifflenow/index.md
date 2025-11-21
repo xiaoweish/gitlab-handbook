@@ -119,7 +119,7 @@ If you have already set a meeting location outside of our space, for example in 
 
 ### Requesting Standard Meetings
 
-1. Navigate to the Account, Contact or Opp in SFDC.
+1. Navigate to the Account or Contact in SFDC.
 2. In the top right drop down, you'll find JiffleNow Meetings.
 3. Select the appropriate event, and click Request Meeting.
 4. From there, you can request different meeting types that are available. Make sure to link the correct Account and Opportunity (if applicable - you must type it in).
