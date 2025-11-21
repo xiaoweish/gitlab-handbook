@@ -66,7 +66,7 @@ Gap analysis requests will be prioritized by the Gap Analysis Program DRI with a
 
 ## References
 
-- [GCF Contol Lifecycle](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/)
+- [GCF Control Lifecycle](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/)
 - [GitLab's Security Compliance Controls](/handbook/security/security-assurance/security-compliance/sec-controls/)
 
 ## Contact
