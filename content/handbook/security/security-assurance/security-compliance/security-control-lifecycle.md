@@ -75,7 +75,7 @@ Remediation is the phase of the lifecycle where required changes are made to the
 
 Controls that are tested with no observations noted during that testing activity are determined to be in an operational state. This indicates that the design and operating effectiveness of this control are at or above the level required to meet the current needs of the security compliance program.
 
-Controls in an operating state will still need to be re-tested as determined by the risk rating of the control to ensure no substantive changes have occured which would impact the design or operating effectiveness of that control.
+Controls in an operating state will still need to be re-tested as determined by the risk rating of the control to ensure no substantive changes have occurred which would impact the design or operating effectiveness of that control.
 
 ## Exceptions
 
