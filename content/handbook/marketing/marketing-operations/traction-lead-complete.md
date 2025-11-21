@@ -296,7 +296,7 @@ Actions:
 
 2. Perform Reversion:
    - Download original (pre-campaign) configuration from backup
-   - Upload to production mid week. 
+   - Upload to production mid week only.
    - Follow same deployment process as initial change
 
 3. Verify Reversion:
