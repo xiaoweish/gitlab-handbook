@@ -237,8 +237,8 @@ Moving data into a separate table affects how queries must be written and optimi
 Adopting this pattern typically requires a structured transition plan. Evaluate:
 
 - **Migration path strategy:**
-  - _Dual-read period:_ Application reads from both old and new tables until migration is complete. This increases complexity and requires careful feature flag placements or fallbacks.
-  - _Full backfill first:_ Migrate all existing data upfront, then switch all reads to the new table at once. Simpler long-term but potentially riskier and more resource-intensive.
+  - *Dual-read period:* Application reads from both old and new tables until migration is complete. This increases complexity and requires careful feature flag placements or fallbacks.
+  - *Full backfill first:* Migrate all existing data upfront, then switch all reads to the new table at once. Simpler long-term but potentially riskier and more resource-intensive.
 - **Dependencies on existing data structures:** Features, services, or reporting queries may rely heavily on the current schema. The more coupling exists, the greater the refactor risk.
 - **Operational considerations:** Large data migrations and index updates must be planned to minimize impact on production workloads.
 
