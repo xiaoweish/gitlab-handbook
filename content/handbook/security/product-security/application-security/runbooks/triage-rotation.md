@@ -18,7 +18,6 @@ Automation manages the scheduling and assignment of rotations:
 
 For any request to the Application Security team member during rotation, the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/) is the single-source-of-truth.
 
-
 The following rotations are defined:
 
 - (Weekly Assignment) HackerOne + Security Dashboard Review
