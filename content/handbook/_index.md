@@ -21,7 +21,7 @@ ask questions.
 For a very specific set of [internal](/handbook/communication/confidentiality-levels/#internal)
 information we also maintain an [Internal Handbook](https://internal.gitlab.com/handbook/)
 
-## Handbook Contents
+## Handbook Overview
 
 {{< handbook-data-toc >}}
 
