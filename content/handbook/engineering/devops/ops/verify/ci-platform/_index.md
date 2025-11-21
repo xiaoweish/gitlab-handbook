@@ -6,7 +6,6 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 ## Vision
 
 To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
-
 Our team is responsible for the following categories:
 
 - [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
@@ -38,8 +37,11 @@ See [internal handbook page](https://internal.gitlab.com/handbook/engineering/co
 
 ### Milestone Planning Process
 
-Given the nature of CI Platform's work, we do not have a stable Product counterpart. However, we use planning issues as a place to visually centralize the work
-we are committing to in a milestone.
+CI Platform does not have a dedicated Product counterpart for CI Scaling, but works with a Product Manager for [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility). We use [planning issues](https://gitlab.com/gitlab-org/verify-stage/-/issues?sort=created_date&state=all&search=%22CI%20Platform%20Milestone%22%20Planning&first_page_size=20) to centralize milestone commitments. Our planning process:
+
+- Starts mid-milestone with goal-setting
+- Includes async discussions in the planning issue
+- Finalizes all issues including [weight](#issue-weighting-guidelines) assignment before the milestone begins
 
 Engineering Manager responsibilities:
 
@@ -68,7 +70,7 @@ We use the issue status field to note the current state of the issue.
 - **New/Start**: issues that have just been created
 - **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details ([need refinement](#problem-validation--refinement))
 - **Blocked**: issues that require other issues to be completed first
-- **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
+- **Ready for development**: issues that have a clear proposal and have [weight](#issue-weighting-guidelines) set
 - **In dev**: work has started and is currently in progress
 - **In review**: all related MRs are now in the review process
 - **Verification**: all MRs have been merged and are waiting to be verified in pre/staging/production
@@ -82,9 +84,24 @@ We use the issue status field to note the current state of the issue.
 | 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
 | 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
 | 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
-| Larger | Should be broken down into smaller issues | ≥40% |
+| 5: Extra Large | Should be broken down into smaller issues before starting work | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
+
+Weight measures complexity and effort. When estimating issue weight, consider these technical factors:
+
+- Classes or files affected
+- Lines of code to change
+- Tests requiring updates
+- Number of MRs needed
+- Existing patterns to follow vs. new approaches to learn
+- Database migrations required?
+- Gradual rollout strategy needed?
+- Performance implications
+- Documentation updates needed? etc
+
+**Getting Help:**
+When lacking domain knowledge, ask team members with relevant expertise. For high-complexity issues, always seek a second opinion.
 
 #### Problem Validation / Refinement
 
@@ -97,7 +114,7 @@ Follow these steps:
 1. Review description for accuracy and verify if proposal/solution is ready for development
    1. If issue it's not ready, schedule time during the milestone to clarify the requirements
    1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
-1. Assign [appropriate weight](#issue-weighting-guidelines)
+1. Assign appropriate [weight](#issue-weighting-guidelines)
 1. Set status to `Ready for development`
 
 #### Async Status Updates
@@ -108,7 +125,7 @@ Follow these steps:
 
 **Where:** Add updates directly in the issue comments rather than merge requests - this keeps the full story in one place.
 
-**Update Template**
+##### Update Template
 
 ```markdown
 ## Status Update
@@ -128,27 +145,53 @@ Follow these steps:
 - [ ] :green_circle: On track - confident we'll deliver
 
 /health_status <on_track|needs_attention|at_risk>
-/cc @gitlab-com/ci-platform-group
+/cc @golnazs
 ```
+
+You can also leverage Duo Agent inside the issue to pre-fill the template for you with the following prompt:
+
+````markdown
+Succinctly fill the weekly status template below using the state of this issue and related MRs, and output it as markdown. Follow these guidelines:
+- When outputting GitLab user names, wrap them in backticks, so that they are not mentioned.
+- When writing feature flag names or about epics, try to link to the respective issue/epic.
+- Do not remove items from the list in the Confidence section.
+
+```
+## Status Update
+
+**Progress this week:**
+<!-- What got done? Any wins or learnings? --->
+-
+
+**What's next:**
+<!-- Planned work for next week -->
+- ...
+
+**Blockers:**
+<!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
+
+**Confidence for current milestone:**
+- [ ] :red_circle: At risk - may not make it
+- [ ] :yellow_circle: Some concerns - watching closely
+- [ ] :green_circle: On track - confident we'll deliver
+
+/health_status <on_track|needs_attention|at_risk>
+/cc @golnazs
+```
+````
 
 ### Async Collaboration
 
-#### Duo Agentic Chat Prompts
+#### Weekly Priority Update
 
-We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
-This list contains prompts we use in our day-to-day activities.
+We use [Geekbot](https://geekbot.com/) integrated with Slack to share our weekly priorities with the rest of the team.
 
-1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+#### Weekly Team Sync with Async Agenda
 
-#### Every other day
+We hold weekly sync meetings for available team members. Given our distributed nature, we strongly encourage async collaboration through our [Google Doc Agenda (internal)](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5). Slackbot sends weekly reminders to review and contribute to the agenda.
 
-We use [Geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
-
-#### Weekly
-
-Given the distributed nature of our team members, our "team meetings" consist of collaborating async through a [Google Doc Agenda (internal)](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5). Slackbot will remind the team weekly to review the agenda and encourage us to collaborate through the agenda.
-
-#### Monthly
+#### Monthly Retrospectives
 
 We use a GitLab issue in [the (internal) async retrospectives project](https://gitlab.com/gl-retrospectives/verify-stage/ci-scaling/-/issues/) for our monthly retrospective. The purpose of the monthly retrospective issue is to collaborate async and reflect on how the milestone went, in terms of:
 
@@ -157,7 +200,14 @@ We use a GitLab issue in [the (internal) async retrospectives project](https://g
 - what we can do improve upon
 - what praise we have for one another.
 
-Instead of waiting until the end of the milestone to add items to the retrospective issue, we encourage team members to add comments throughout the month. The issue's due dates and Slackbot reminders serve as reminders to contribute feedback to our issue prior to closing.
+We encourage team members to add retrospective feedback throughout the month rather than waiting until milestone end. Issue due dates, tags, and Slack reminders prompt ongoing contributions before closure.
+
+### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
 
 ### Labels
 

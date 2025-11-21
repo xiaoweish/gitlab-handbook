@@ -113,7 +113,7 @@ It is useful to have the following dashboards bookmarked and easily accessible
 
 ### Monitoring tools
 
-1. [PagerDuty](https://gitlab.pagerduty.com/incidents) Alerting
+1. [incident.io](https://app.incident.io/gitlab/dashboard) Alerting
 1. [Grafana](https://dashboards.gitlab.net/d/bd2Kl9Imk/host-stats?orgId=1) Performance Monitoring
 1. [Alert Dashboard](https://dashboards.gitlab.net/d/SOn6MeNmk/alerts)
 
@@ -235,7 +235,7 @@ There are sample brew files in the [Infrastructure Project](https://gitlab.com/g
 
 1. [Slack](https://apps.apple.com/us/app/slack/id618783545)
 1. [Zoom](https://apps.apple.com/us/app/zoom-workplace/id546505307)
-1. [PagerDuty](https://apps.apple.com/us/app/pagerduty/id594039512)
+1. [incident.io](https://apps.apple.com/ca/app/incident-io/id6471268530)
 1. [Working Copy](https://apps.apple.com/us/app/working-copy-git-client/id896694807) (Optional)
 
 ## Reference Material

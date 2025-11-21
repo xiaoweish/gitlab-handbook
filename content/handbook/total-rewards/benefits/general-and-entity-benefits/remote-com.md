@@ -181,7 +181,7 @@ Flexible healthcare options designed to enhance Denmark's public healthcare syst
 
 Comprehensive retirement planning through Group Pension Plan with Soderberg & Partners.
 
-**Contribution Structure**
+GitLab does not plan to offer life insurance at this time as team members can access the benefits from Social insurance system if they get ill, injured or have a disability. The [GitLab Life Insurance plan](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance-coverage) still applies.
 
 - Team member contribution: 4% of monthly base salary
 - Employer contribution: 8% of monthly base salary
@@ -193,7 +193,7 @@ Comprehensive retirement planning through Group Pension Plan with Soderberg & Pa
 <details markdown="1">
 <summary>Denmark Life Insurance</summary>
 
-GitLab does not offer life insurance at this time as team members can access the benefits from Social insurance system if they get ill, injured or have a disability. The [GitLab Life Insurance plan](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance) still applies.
+GitLab does not offer life insurance at this time as team members can access the benefits from Social insurance system if they get ill, injured or have a disability. The [GitLab Life Insurance plan](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance-coverage) still applies.
 
 </details>
 
@@ -390,8 +390,10 @@ Comprehensive healthcare coverage through multiple options designed to meet your
 
 **Government-Subsidized Healthcare**
 
-- **Fondo Est:** 24 EUR (employee) + 120 EUR (company) annually. [Learn more](https://www.fondoest.it/)
-- **Qu.AS (Quadro level only):** 56 EUR (employee) + 350 EUR (company) annually. [Learn more](https://www.quas.it/)
+- [Remote Allianz Benefit Guide](https://drive.google.com/file/d/1krO_RGt_H1_kPNgudHeuSIFjJohJuq-h/view)
+- [Allianz](https://drive.google.com/file/d/1hMw61FsriqRPfcFRQ-mzQsu6HF03IUFB/view)
+- Team members also have access to government-subsidized supplementary healthcare, either Fondo Est or Qu.AS, depending on their role. The annual cost for Fond Est is 24 EUR paid by the team member and 120 EUR paid by the company. There's more information [on the Fondo Est website](https://www.fondoest.it/). The annual cost for Qu.AS. (available for quadro level only) is 56 EUR paid by the team member and 350 EUR paid by the company. There's more information [on the Qu.AS website](https://www.quas.it/).
+- Pension and Life Insurance - As part of Remote payroll, mandatory contributions are made towards social security funds. Remote currently does not offer a supplementary pension but will be reviewing this in the upcoming year. The [GitLab Life Insurance plan](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance-coverage) still applies.
 
 </details>
 
@@ -400,7 +402,7 @@ Comprehensive healthcare coverage through multiple options designed to meet your
 
 **Pension:** Mandatory contributions to social security funds through Remote payroll. Supplementary pension options under review.
 
-**Life Insurance:** Access to [GitLab's company-wide life insurance policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance).
+**Life Insurance:** Access to [GitLab's company-wide life insurance policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#life-insurance-coverage).
 
 </details>
 

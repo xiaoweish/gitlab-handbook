@@ -121,7 +121,7 @@ Twice a milestone, on Tuesday we hold a milestone check up meeting, where we eit
 ### Team issue tracker
 
 - We use [team issues tracker](https://gitlab.com/gitlab-org/ci-cd/deploy-stage/environments-group/general/-/issues) for internal discussions such as: milestone planning issues, events planning, etc...
-- We also use a [special project](https://gitlab.com/gitlab-org/ci-cd/deploy-stage/environments-group/info/-/issues) for [Ops Section Async Updates](/handbook/engineering/devops/ops/#async-updates-no-status-in-meetings).
+- We also use a [special project](https://gitlab.com/gitlab-org/ci-cd/deploy-stage/environments-group/info/-/issues) for [Ops Section Async Updates](/handbook/engineering/devops/ops/).
 - These issues are [public by default](/handbook/values/#public-by-default), but can be confidential.
 
 ### Issue refinement
@@ -508,7 +508,7 @@ More specifically, the following points are important:
 
 ### Monthly Showcases DRI
 
-We participate in the [OPS showcase initiative](/handbook/engineering/devops/ops/#ops-engineering-showcase), to facilitate the selection of topics, the creation of the issues and content we have a Showcase DRI which will:
+We participate in the [OPS showcase initiative](/handbook/engineering/devops/ops/), to facilitate the selection of topics, the creation of the issues and content we have a Showcase DRI which will:
 
 - Ensure every month at least a showcase issue is created and linked in the right issues/epic
 - Facilitate the selection of the topic of each showcase, paying attention to give space to everyone in the team

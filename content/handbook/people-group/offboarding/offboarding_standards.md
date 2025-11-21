@@ -7,6 +7,8 @@ tags:
   - security_standard_ps
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 These standards specify requirements related to the offboarding of GitLab team members from all GitLab related computing resources and data assets so as to protect our customers, team members, contractors, company, and other partners from harm caused by both deliberate and inadvertent misuse. Our intention in publishing these standards is to outline information security standards intended to protect GitLab assets.

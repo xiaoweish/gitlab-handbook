@@ -41,7 +41,7 @@ Please read the [Communicating (& Preparing for) Planned Time Away](/handbook/pe
 
 ### Global Statutory Requirements
 
-As a global company, GitLab is committed to complying with all statutory requirements in the countries where our team members reside. While our Flexible PTO policy often exceeds local requirements, specific entitlements and obligations vary by location. Please refer to your [location-specific policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) for details about statutory minimums, accruals, and carryover rules that may apply to you. Ensuring compliance with these requirements is a shared responsibility between team members and GitLab.
+As a global company, GitLab is committed to complying with all statutory requirements in the countries where our team members reside. While our Flexible PTO policy often exceeds local requirements, specific entitlements and obligations vary by location. Please refer to your [location-specific policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) for details about statutory minimums, accruals, and carryover rules that may apply to you. Ensuring compliance with these requirements is a shared responsibility between team members and GitLab.
 
 ## Public Holiday
 
@@ -95,7 +95,7 @@ For a general list of public holidays by country, follow these steps:
 
 ## Sick Time
 
-*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).*
+*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 ### Overview
 
@@ -114,7 +114,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 ### Reporting Procedures
 
-*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your [location](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).*
+*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your [location](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 {{% details summary="For Sick Absences 1-5 Consecutive Days" %}}
 
@@ -133,7 +133,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 Sick absences that are 6 days or longer are considered a **leave of absence**.
 
-1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review [statutory benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) you may be eligible for, and walk you through any other next steps.
+1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review [statutory benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Out Sick".
    - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf.
 1. Eligibility for GitLab’s Sick Time policy will require team members to provide evidence, in accordance with local requirements, supporting the need for Sick Leave. Please be aware that the exact documentation required may vary by location (i.e. medical certificate, doctor’s note, fit note, etc.). Please review your employment contract or your country’s Sick Time policy to determine what documentation may be needed.
@@ -160,7 +160,7 @@ Regardless of how much information is shared, managers must never disclose any i
 
 ## Caregiver Sick Time
 
-*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).*
+*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).* 
 
 ### Overview
 

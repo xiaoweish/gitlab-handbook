@@ -8,7 +8,9 @@ description: The Import Group facilitates migrations.
 The Import group is a part of the [Create Stage](/handbook/engineering/devops/dev/create/).
 The group supports the product by migrating between GitLab instances and from other providers.
 
-This page covers processes and information specific to the Import group. See also the [group direction page](https://about.gitlab.com/direction/foundations/) and the [features we support per category](/handbook/product/categories/features/#import-and-integrate).
+This page covers processes and information specific to the Import group. See also the
+[group direction page](https://about.gitlab.com/direction/create/import/) and the
+[features we support per category](/handbook/product/categories/features/#import-and-integrate).
 
 ## How to reach us
 

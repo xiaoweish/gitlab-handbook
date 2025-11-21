@@ -96,10 +96,6 @@ From converging on real-time critical events with SIRT, exploiting vulnerabiliti
 
 The goal of the [CEO Shadow Program](/handbook/ceo/shadow/) is to give current and future [directors and senior leaders](/handbook/company/structure/) at GitLab an overview of all aspects of the [company](/handbook/company/).
 
-### Chief of Staff to the CEO Shadow Program
-
-The Chief of Staff to the CEO may occasionally have a [Chief of Staff to the CEO Shadow](/handbook/ceo/office-of-the-ceo/#chief-of-staff-shadow), a GitLab team member who will participate in a specific project or initiative for a fixed period of time.
-
 ## Mentoring Programs
 
 ### Self Select Mentoring

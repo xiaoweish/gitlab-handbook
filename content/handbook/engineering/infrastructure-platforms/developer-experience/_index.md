@@ -7,7 +7,56 @@ description: "The Developer Experience section is focused on improving the devel
 
 Accelerate GitLab's engineering velocity while elevating quality standards by connecting teams, tools, and insights into a cohesive development ecosystem that works for everyone.
 
-## Request for Help Process
+## Vision
+
+Establish a DevEx platform for GitLab engineering teams that connects engineering tools, practices, and data into a single, easily discoverable location. Built on the GitLab application wherever possible, this internal platform leverages our own product to serve our engineering organization.
+
+### What It Enables
+
+Every GitLab engineer will confidently ship high-quality features through:
+
+- Access to tools, tests, data, and insights about bugs, vulnerabilities, incidents, and production platform needs
+- Rapid feedback on production readiness, feature quality, and security compliance
+
+### Key Benefits
+
+- Improved tool discoverability
+- Stronger cross-department alignment
+- Standardized development practices across engineering teams
+- More consistent and efficient feature delivery
+- Dogfooding our own product capabilities
+
+## Strategic Objectives
+
+To support GitLab's growth without becoming an SDLC bottleneck, DevEx will focus on three areas:
+
+### 1. Build a DevEx Tools Platform
+
+Provide a single entry point to well-designed, easily discoverable tools integrated directly into the development process. This eliminates toolchain overhead and setup time, letting teams own their objectives and focus on business value.
+
+### 2. Capture Metrics and Provide Dashboards
+
+Deliver metrics that support team decision-making and provide VP+ visibility into developer experience and quality through rollup reports
+
+### 3. Deliver Complete, High-Quality User Experiences
+
+Move from reactive support to proactive quality standards through:
+
+- Thoughtfully designed processes
+- Integrated tooling platforms
+- Strategic testing frameworks
+
+We'll anticipate GitLab's evolving needs (like AI development workflows) and empower teams through strategic consultation and comprehensive platform tools rather than direct DevEx support work. This platform-first approach leverages the GitLab application itself, allowing us to dogfood our own product while serving our engineering organization 
+
+DevEx will run quarterly DX surveys to track progress and identify new roadmap items.
+
+## Working with us
+
+Each [DevEx team](#team-structure) maintains a roadmap on their handbook page, and works on epics linked to a top-level team epic.
+
+For ad-hoc or support requests, please use our [Request for Help Process](#request-for-help-process)
+
+### Request for Help Process
 
 Create issues to request support through the RFH process below. This will allow us to prioritize requests against our planned project roadmaps.
 
@@ -66,8 +115,6 @@ graph TD
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
     DE --> DT[Development Tooling]
     click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling"
-    DE --> FR[Feature Readiness]
-    click FR "/handbook/engineering/infrastructure-platforms/developer-experience/feature-readiness"
     DE --> PE[Performance Enablement]
     click PE "/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement"
     DE --> TG[Test Governance]
@@ -86,7 +133,7 @@ graph TD
 
 The following people are members of the [API group](api):
 
-{{< team-by-manager-slug manager="amyphillips" team="Developer Experience:API(.*)" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Developer Experience:API(.*)" >}}
 
 #### Development Analytics
 
@@ -99,12 +146,6 @@ The following people are members of the [Development Analytics group](developmen
 The following people are members of the [Development Tooling group](development-tooling):
 
 {{< team-by-manager-slug "mgamea" >}}
-
-#### Feature Readiness
-
-The following people are members of the [Feature Readiness group](feature-readiness):
-
-{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 #### Performance Enablement
 

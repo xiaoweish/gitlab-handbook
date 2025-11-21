@@ -21,37 +21,28 @@ These standards apply to all GitLab team members hired through GitLab Iberia s.r
 | People, Legal, Payroll, Total Rewards, Absence | Responsible for implementing and executing this document |
 | People, Legal, Payroll, Total Rewards, Absence (Code owners) | Responsible for approving changes to this document |
 
-## Employment Contracts
+## Employment Resources
 
-GitLab's Team Member contract templates, including for Spain, [is listed here](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#spain) (for reference only), viewable by **anyone in GitLab** (internal only). The DRI for all GitLab Team Member contracts is the People Operations Team. Any changes to any contracts should be requested through People Operations and will require approval from our Senior Director of Legal, Employment.
+### Employment Contracts
 
-Contract copies are lodged with the Spanish Labour Inspectorate by the payroll provider (Papaya) as required. Contact nonuspayroll@gitlab.com if you have any queries.
+GitLab's team member contract templates, including for Spain, [are here](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#spain) for reference purposes only, accessible to  GitLab team members (\**internal only*). Any changes to contract templates should be requested through Legal, Employment and will require approval from our Senior Director of Legal, Employment. The DRI for all individual GitLab team member contracts is the People Operations Team and individual contract copies are lodged with the Spanish Labour Inspectorate by the payroll provider (Papaya) as required. Contact nonuspayroll@gitlab.com if you have any queries.
 
-### Applicable Collective Bargaining Agreement (the "CBA")
+### Collective Bargaining Agreement
 
-The XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública [the XIX state collective agreement for consulting companies, information technologies and market and public opinion studies] applies at GitLab and the July 2025 version can be found [here](https://www.boe.es/boe/dias/2025/04/16/pdfs/BOE-A-2025-7766.pdf).
+The XIX Convenio colectivo estatal de empresas de consultor√≠a, tecnolog√≠as de la informaci√≥n y estudios de mercado y de la opini√≥n p√∫blica applies at GitLab and the July 2025 version can be found [here](https://www.boe.es/boe/dias/2025/04/16/pdfs/BOE-A-2025-7766.pdf).
 
 ### Professional Groups under the Applicable CBA
 
 Team members ought to be classified under a professional group and level (by area of activity) as required by the CBA. The CBA sets minimum salary levels per area and group and it also sets the required trial/probation period length (if applicable).
 
-## Employment Policies
+### Important Policies
 
-In addition to the [People Policies](/handbook/people-policies/) page of the Handbook, which serves as a directory of relevant policies and also lists entity specific employment policies where they are applicable, there are Spanish language versions of many of the policies available for reference and they can be accessed from [here](/handbook/people-policies/#translations).
-
-## Legal Policies
-
-In addition to the [Legal Policies](/handbook/legal/#gitlab-policies) page of the Handbook, there are Spanish language versions of many of the policies available for reference and they are accessible [here](/handbook/people-policies/#translations).
-
-## Payroll Details
-
-### Pay Dates
-
-The [pay date](https://internal.gitlab.com/handbook/finance/payroll/#pay-dates) is on the 28th of each month. If the 28th falls on a weekend or public holiday, payment will be made on the prior working day. For the December salary payment date, payroll team will make an announcement notifying team members of the precise date.
-
-### Payslip Access
-
-All team members can access their payslips though Papaya SSO available as a tile in OKTA. Access will be activated with the first payslip. For any payslip access or general payroll issues please contact payroll in HelpLab by following the [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/) guide.
+* [People Policies](/handbook/people-policies/) \- Directory of relevant policies with Spanish translations available for reference purposes [here](/handbook/people-policies/#translations)  
+* [Legal Policies](/handbook/legal/#gitlab-policies) \- Spanish translations available for reference purposes [here](/handbook/people-policies/#translations)
+* Daily time logging required (mandatory by Spanish law)  
+* Monthly timesheet submission by 2nd of following month  
+* Templates available in [English and Spanish](https://drive.google.com/drive/folders/1KFUjpX1T2EBLqsi2c6jauI7odIiu9WXF)  
+* Submit through HelpLab (Payroll ‚Üí Timecards)
 
 ## Timekeeping Policies
 
@@ -73,7 +64,7 @@ Between work days, team members are entitled to an uninterrupted rest period of 
 
 ### Overtime
 
-Overtime, if appropriate, _must be expressly and previously authorized in writing by GitLab_. If GitLab has _not_ required or authorized overtime work, then team members should not exceed the normal daily working hours and such time worked in excess will not be considered overtime for any purposes.
+Overtime, if appropriate, *must be expressly and previously authorized in writing by GitLab*. If GitLab has *not* required or authorized overtime work, then team members should not exceed the normal daily working hours and such time worked in excess will not be considered overtime for any purposes.
 
 ## Timesheets
 
@@ -104,260 +95,479 @@ For any questions relating to this process please reach out to the Non US Payrol
 
 Timesheets contain 4 columns for logging worked time: **Time In, Time Out, Breaks, and OOO**. Only enter “OOO” in the OOO column for any half or full days that you are Out of Office, whether it is paid or unpaid. **Team members must also accurately log all OOO time into Workday and provide sick notes per statutory sick leave guidelines.**
 
-## Spain-Specific Team Member Benefits
+## We've Got You Covered
 
-### Medical Plans
+**Clear benefits, real support**
 
-For Spain based team members, GitLab provides 100% paid membership of medical insurance with AXA VIP  (network+Reimbursement). Family members can be added to the insurance and GitLab will pay 50% of the cost to include them. If you would like to add your family member to the plan, please fill out the attached form.
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-You can view the [2025 plan premiums here](https://docs.google.com/document/d/1AwXbyOa070joyqXs-PnQXxRqj4kNbnnmyIHgiS0AVi4/edit?tab=t.0)
+In addition to the local benefits listed below, all Spain team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
-Further information can also be found in the [2025 AXA VIP Summary](https://drive.google.com/file/d/1IG5GWUL19Vg5f_lbHlxWoAkGmKRzYd-a/view?usp=sharing)
+## Health & Wellbeing
 
-You can also view the [VIP User Guide](https://drive.google.com/file/d/102bUKV0_zsJ8voRWmvcdpWQDr91gY1_k/view?usp=sharing) for more detials on accessing your plan amd [AXA Website and User Guide](https://docs.google.com/presentation/d/1osjT9rNwOIesauTviEXnh6-d8IkyqBDZ/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)
+### AXA VIP Medical Insurance
+
+GitLab provides comprehensive medical insurance through AXA VIP (network \+ reimbursement), designed to support your complete wellness journey. This plan combines extensive network access with reimbursement options for maximum flexibility.
 
 <details markdown="1">
-<summary>Taxability of Medical Plans</summary>
 
-Please note that Group Medical plan premiums are tax exempt up to €500 per year/per individual (employee and dependents). Any excess on premium must be reported as benefit in kind and subject to withholding tax.
+<summary>Eligibility</summary>
+
+* All GitLab Iberia team members automatically enrolled upon hire  
+* Coverage begins on your start date  
+* Family members eligible for coverage at 50% cost share
 
 </details>
 
 <details markdown="1">
-<summary>Medical Plan Enrollment and Opting Out</summary>
 
-Team Members will be automatically enrolled upon hire.
-The Total Rewards team will share your enrollment details with our brokers at WTW within the first week of their start date. Team Members can expect their AXA welcome package via email within 3 weeks of their start date.
+<summary>Coverage & Key Features </summary>
 
-New Hires can add Family members by filling out the Survey Link included in their onboarding document.
-
-Please note you will have 25 days to enroll your family with effective date as the same as the employee enrollment date to access the same medical insurance conditions as the employee, which are:
-
-No waiting periods except for the following procedures:
-
-12 months:
-
-- Urinary incontinence´s rehabilitation
-- Telemedicine Program: Children's Cognitive
-- Telerehabilitation (Guttmann)
-24 months:
-- BRCA Plus Determination
-- Prophylactic mastectomy/oophorectomy
-- Musculoskeletal physiotherapy in case of cerebrovascular accident
-- Assisted reproduction.
-60 months:
-- Bariatric surgery
-
-No medical questionnaire required (pre existing illness will be accepted, except serious illness).
-
- If you would like to opt out of the plan, please carefully review the [Spain Medical Opt From](https://docs.google.com/document/d/1Fz8kTyyu0SScMatTFI9r6vtIyWpuzdYW/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true). Download a copy, complete, sign, and return the document to total-rewards@gitlab.com.
+* 100% employer-paid coverage for team members  
+* Access to AXA's extensive provider network  
+* Reimbursement option for out-of-network care  
+* Comprehensive coverage including preventive care  
+* No waiting periods for most services (see exceptions below)  
+* [View 2025 Plan Premiums](https://docs.google.com/document/d/1AwXbyOa070joyqXs-PnQXxRqj4kNbnnmyIHgiS0AVi4/edit?tab=t.0)  
+* [AXA VIP Summary](https://drive.google.com/file/d/13GpHxj6s4UHwPygdWiqSLbzhw8ppFplr/view?usp=sharing)  
+* [VIP User Guide](https://drive.google.com/file/d/102bUKV0_zsJ8voRWmvcdpWQDr91gY1_k/view?usp=sharing)
 
 </details>
 
 <details markdown="1">
-<summary>Life Event Enrollment</summary>
 
-Other than during enrollment, Team Members can add dependents during certain life events such as birth or marriage, with an effective date of the life event. Please fill out the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd8YRqlEqfvlZgqUFm2fZ8A6JC5hKrm2JlZKInkUl_nQD3nww/viewform?usp=sf_link) to enroll your dependent.
+<summary>How to Enroll/Access</summary>
 
-The Team Member portion of the dependent cost will be deducted from their paycheck on a monthly basis. The Benefit in Kind amount will be reported on a monthly basis and team members will be taxed on the value of the benefit.
+1. Automatic enrollment upon hire - no action needed  
+2. Welcome package from AXA arrives within 3 weeks of start date  
+3. Add family members through the survey link in your onboarding documents  
+4. 25-day enrollment window for family members to receive same conditions  
+5. To add dependents during life events, complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd8YRqlEqfvlZgqUFm2fZ8A6JC5hKrm2JlZKInkUl_nQD3nww/viewform?usp=sf_link)  
+6. To opt out, review and complete the [Spain Medical Opt Form](https://docs.google.com/document/d/1Fz8kTyyu0SScMatTFI9r6vtIyWpuzdYW/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true) and send to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) 
 
 </details>
 
 <details markdown="1">
-<summary>Offboarding GitLab</summary>
 
-Your benefits will cease on the date of termination. You may be able to transfer your coverage to a personal plan through our brokers Willis Towers Watson (WTW). Reach out to WTW to Soportehb@wtwco.com and cc Fernanda.Dallagnese@wtwco.com to receive the guidelines for the plan.
+<summary>Important Dates & Details</summary>
+
+* **Enrollment deadline for family**: Within 25 days of your start date  
+* **Tax exemption limit**: EUR 500 per year per person  
+* **Temporary allowance**: EUR 140 monthly gross (for team members who started before July 1, 2023, through December 31, 2024\)  
+* **Waiting periods apply only for**:  
+  * 12 months: Urinary incontinence rehabilitation, Children's Cognitive Telemedicine, Telerehabilitation  
+  * 24 months: BRCA Plus Determination, Prophylactic procedures, Musculoskeletal physiotherapy for CVA  
+  * 60 months: Bariatric surgery
+
+</details>
+
+<details markdown="1">
+
+<summary>Contact Information</summary>
+
+* Enrollment questions: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)  
+* Plan questions: Willis Towers Watson at [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)   
+* Coverage continuation after leaving: Contact WTW at [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)  and cc [Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)
 
 </details>
 
 ### Computer Glasses Reimbursement
 
-Team Members experiencing eye problems due to work could be entitled to a reimbursement of corrective eye wear. The Team Member must be seen by an optician and must provide proof that lenses are specifically required for reading a display screen only and not required for general day to day use.
-
-Team Members should send their documentation (prescription) from the optician to total-rewards@gitlab.com for approval. The Team Member can request to be reimbursed for the frame, glasses and/or lenses, and eye test for a maximum reimbursement of 150 Euros.
-
-Once Total Rewards approves, the team member should submit their reimbursement through Navan. For the Navan entry under “Expense Type” select “Other” and under “GL” select “Benefits Medical & Other”.
-
-### Life and Disability Insurance
-
-Life Insurance provides peace of mind for you and your loved ones in the event of your untimely death, helping to relieve financial concern during a time of grief. GitLab offers Life Insurance via Generali.
-
-Team Members are automatically enrolled into the benefit with an insured lump sum of 200% Gross Base Salary. This includes cover for the following:
-
-- Death by any cause,
-- Accidental Death (additional lump sum),
-- Total and Permanent Disability for the own occupation by any cause,
-- Accidental Total and Permanent Disability for the own occupation (additional lump sum to TPD)
-
-The Free cover Limit is 500,000 EUR. If your cover is over the Free Cover Limit, you will be asked to fill out a form by the Total Rewards team.
+Support for team members experiencing eye strain from screen work, covering corrective eyewear specifically required for display screen reading.
 
 <details markdown="1">
-<summary>Taxability of Life and Disability Insurance Plans</summary>
 
- Group Life insurance premiums are benefit in kind and taxable on the employee's income tax. The premiums are subject to withholding tax. See the [2024 premium rates](https://docs.google.com/spreadsheets/d/1GD79QjfMkIEMxukH0t8vTE949oup_Hco/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true), which are based on age and salary.
+<summary>Eligibility</summary>
 
-</details>
-
-<details markdown="1">
-<summary>Beneficiary Assignment</summary>
-
-In case of Disability: The beneficiary is the insured herself/himself.
-In case of Death of the insured, the beneficiaries will be those expressly appointed as beneficiaries by the insured or, in case there is no express appointment, as determined in the beneficiary's general clause settled in the policy:
-
-1. Spouse not legally separated or divorce under final judgment or legal partner
-1. Children of the insured in equal shares or their descendants in case of death
-1. Parents of the insured in equal shares
-1. Legal heirs of the Insured
-
-To Update your Beneficiary please fill out the [beneficiary designation form](https://drive.google.com/file/d/1g15Kj36z4y0iGxoeSPw8X-ihVnq-kI9w/view?usp=sharing) and send to Fernanda.dallagnese@wtwco.com and total-rewards@gitlab.com along with a copy of the National Identity Card of the employee.
+* Must have prescription from optician  
+* Glasses must be specifically for screen work, not general use  
+* Documentation required showing work-related need
 
 </details>
 
 <details markdown="1">
 
-<summary>Enrollment and Opting Out</summary>
+<summary>Coverage & Key Features</summary>
 
-Team Members will be automatically enrolled in to the Life and Disability plan, as GitLab covers 100% of team member premiums. Team members are responsible for taxes associated with the plan. If you would like to opt out of the plan, please carefully review the [Spain Life Opt From](https://docs.google.com/document/d/1uShnipck7CwJmP-d8Inpcupj-ILPn81U/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true). Download a copy, complete, sign, and return the document to total-rewards@gitlab.com.  Please submit the opt out form within a week of your start date.
+* Maximum reimbursement: EUR 150  
+* Covers frames, lenses, and eye test  
+* Pre-approval required from Total Rewards
 
 </details>
-
-### Administrative Details for Benefits Team
 
 <details markdown="1">
-<summary>Joiners, Leavers, and Payroll Details</summary>
 
-Total Rewards Team will notify WTW whenever there is new hire, leaver, or salary change
-When a change in the life or medical premiums occur WTW will send total-rewards@gitlab.com and nonuspayroll@gitlab.com the updated report during the last week of the prior month (for example the June pay period will be sent the last week of May). Please note that the premiums are not prorated for the month.
+<summary>How to Access</summary>
 
-Team Members are on leave whose salary is paid directly via the Spanish government, will remain on the medical and life insurance plans during leave. Any deductions missed while on leave will be deducted once the team member comes back from leave.
+1. Get examined by an optician  
+2. Submit prescription to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) for approval  
+3. Once approved, submit reimbursement through Navan  
+4. Select "Other" for Expense Type and "Benefits Medical & Other" for GL
 
 </details>
 
-### Spain-Specific Expenses
+## Financial Security
 
-Team members will receive the monthly remote working allowance established under the CBA, which will be paid monthly, processed by payroll and will be listed on your payslip as **PLUS TELETRABAJO**.
+### Life & Disability Insurance
 
-Any additional expenses will be reimbursed under the [GitLab Global Travel and Expense Policy](/handbook/finance/expenses/), up to any limits set by GitLab.
+Comprehensive life insurance via Generali providing financial protection for you and your loved ones, with enhanced coverage for accidental events and disability protection.
 
-### Spain-Specific Leave
+<details markdown="1">
 
-Below is the information related to Spain's statutory leave policies. Team members may also be eligible for GitLab company leave policies as well, which will run concurrently with statutory policies whenever allowed by law.
+<summary>How to Access</summary>
 
-**Team Members must enter all scheduled time off at least 30 days prior to the start date to prevent delays or discrepancies in their pay. Any unplanned time away must be entered as soon as possible.**
+* All GitLab Iberia team members automatically enrolled  
+* Coverage begins on start date  
+* Medical questionnaire may be required for coverage over‚ EUR 500,000
 
-### Holiday Leave
+</details>
 
-All full-time workers are legally entitled to 23 working days of paid holiday (PTO) leave a year. In addition, full-time workers are eligible for up to 14 days of paid public holidays a year.
+<details markdown="1">
 
-### Sick Leave
+<summary>Coverage & Key Features</summary>
 
-Team members are entitled to paid sick leave from the fourth day up to 365 days (extendable by an additional 180 days) if they have provided medical certification.  **Team Members must submit sick leave confirmation reports, if any, within three days after they are signed off work by a doctor.  All reports or medical notes can be sent to the Absence Management Team (leaves@gitlab).**
+* 200% of gross base salary coverage  
+* Death benefit for any cause  
+* Additional accidental death benefit  
+* Total and permanent disability coverage  
+* Additional accidental disability benefit  
+* 100% employer-paid premiums
 
-If an occupational accident is involved, sick leave (including the first three days) is paid by the Safety Service of the Mutual Insurance Company for six months (extendable by another six months).
+</details>
 
-#### Reporting Sick Leave
+<details markdown="1">
 
-Team members must first notify their manager of their need for sick leave and then enter all sick time into Workday by selecting the `Out Sick` label.  Then, team members must contact the Absence Management Team and provide a medical certificate in order to take sick leave and claim sick pay.
+<summary>How to Update Beneficiaries</summary>
 
-### Sick Pay
+1. Complete the [beneficiary designation form](https://drive.google.com/file/d/1g15Kj36z4y0iGxoeSPw8X-ihVnq-kI9w/view?usp=sharing)  
+2. Include copy of your National Identity Card  
+3. Send to: [Fernanda.dallagnese@wtwco.com](mailto:Fernanda.dallagnese@wtwco.com) and [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com)
 
-If a team member has made at least 180 days of social security contributions throughout the previous five years, and has a sickness or injury lasting more than 20 days, they may be declared temporarily disabled by the National Social Security Institute. In that case, the contract of employment is suspended with the position reserved (i.e. without mutual obligations of work and payment) during the period of disability, and the team member is entitled to a partial wage replacement benefits.
+</details>
 
-Sick Pay is calculated as follows:
+<details markdown="1">
 
-- The first three days are unpaid, unless otherwise agreed.
-- The fourth to the fifteenth days are paid by the employer at the rate of 60% of the contribution base.
-- The sixteenth to the twentieth days are paid by the National Social Security Institute at the rate of 60% of the contribution base.
-- Thereafter, the National Social Security Institute pays the team member at the rate of 75% of the contribution base for up to 365 days (extendable  by an additional 180 days).
+<summary>Important Details</summary>
 
-In the case of an occupational temporary disability, the team member subsidy is paid as follows:
+* **Free cover limit**: EUR 500,000 (medical questionnaire required above this amount)  
+* **Tax implications**: Premiums are taxable as benefit in kind \- see [2024 premium rates](https://docs.google.com/spreadsheets/d/1GD79QjfMkIEMxukH0t8vTE949oup_Hco/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)  
+* **Default beneficiary order**: Spouse, Children‚ Parents, Legal heirs  
+* **Opt-out deadline**: Within one week of start date \- use [Spain Life Opt Form](https://docs.google.com/document/d/1uShnipck7CwJmP-d8Inpcupj-ILPn81U/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)
 
-- The first day is unpaid, unless otherwise agreed.
-- The second to the fifteenth days are paid by the employer at the rate of 75% of the contribution base.
-- Thereafter, the National Social Security Institute pays the team member at the rate of 75% of the contribution base for up to six months (extendable by an additional six months).
+</details> 
 
-### Paid Maternity leave
+<details markdown="1">
 
-Team members in Spain are eligible for up to 19 weeks of Maternity leave. This rises to 20 weeks for twins and 21 weeks in the case of triplets. For children with disabilities there is an additional two weeks.
+<summary>Contact Information</summary>
 
-Four out of the 19 weeks may be taken prior to the birth of the child.  At least six uninterrupted weeks must be taken immediately following the birth. Also, if you have to take time off whilst pregnant for medical reasons, you are still entitled to the 19 weeks maternity leave after your child is born.
+* Benefits questions: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)   
+* Insurance provider questions: [Fernanda.dallagnese@wtwco.com](mailto:Fernanda.dallagnese@wtwco.com)
 
-It is also possible to use the 19 weeks in combination with a part-time working timetable or even add holiday time that you are due in order to extend your leave.
+</details> 
 
-For mothers of premature babies or where a baby has to remain in hospital for more than seven days following the birth, standard maternity leave can be extended for up to 13 weeks.
+## **Growing Family Leaves**
 
-During the maternity period, team members are not paid a salary, but instead a maternity benefit. This contribution is paid directly from the [Social Security Administration](https://www.seg-social.es/wps/portal/wss/internet/Conocenos/QuienesSomos/29413?changeLanguage=es) to the team member.
+### **Maternity Leave**
 
-Same-sex couples: both parents are entitled to paid leave. One will have to apply for paternity benefits, and the other for maternity benefits. However, in order to qualify for paid paternity (or maternity) benefits, it is essential that each parent has a legal link with the child. This means that paid leave will only be granted either:
+19 weeks of protected leave for new mothers, with extensions available for multiple births and special circumstances. Financial support provided through Social Security benefits.
 
-- If you are a biological parent; or
-- If you have legally adopted the child.
-- **Being married to the biological or adoptive parent of a child does not qualify for paid leave.**
+<details markdown="1">
 
-#### Applying for Maternity Leave
+<summary>Eligibility</summary>
 
-In order to be eligible for paid maternity leave, you must make sure to meet the following requirements:
+* Must meet Social Security contribution requirements based on age:  
+  * Under 21: No prior contributions required  
+  * 21-26: 90 days in past 7 years OR 180 days lifetime  
+  * Over 26: 180 days in past 7 years OR 360 days lifetime
 
-- You must be working for a company, or as a self-employed worker.
-- If you are below 21 years old, you won't be required to have made contributions to social security before.
-- If you are 21 to 26 years old, then you must be making contributions to social security for at least 90 days during the past 7 years, or 180 days during your entire working life.
-- If you are over 26 years old, 180 days during the past 7 years or at least 360 days during your working life.
+</details> 
 
-If you don't meet this requirement, you can still get your maternity leave and get paid during those 16 weeks. Under certain conditions, you will get a non-contributory pension, which pays approximately 530€ per month. Team Members will need to request your [work-life certificate](https://balcellsgroup.com/employment-history-report/) at the "Tesorería de la Seguridad Social", which can be requested online.
+<details markdown="1">
 
-To help plan your leave click: [How Much Exactly Will You Get Paid On Leave](https://balcellsgroup.com/maternity-leave-spain/#How_much_exactly_will_you_get_paid_during_maternity_leave).
+<summary>Leave Entitlement</summary>
 
-Please enter the dates of your leave in Workday by selecting the `Parental leave` label about 30 days prior to the start of your leave.  The Absence Management team will contact you with more information.
+* 19 weeks standard (20 for twins, 21 for triplets)  
+* Additional 2 weeks for children with disabilities  
+* Up to 4 weeks available pre-birth  
+* Minimum 6 weeks required post-birth  
+* Can combine with part-time schedule or holiday time
 
-### Unpaid Maternity Leave
+</details> 
 
-Excedencia sin sueldo offers the right to take extended leave from work for up to a maximum of three years in total for a mother to care for her children and still return to the same employer. You can request that your exact post be held for a maximum of one year, after which you may be offered a similar post for up to 2 years.
+<details markdown="1">
 
-During this absence you will still be recognized as contributing to the social security system. You do not need to agree the time period with your employer beforehand and legally you are required to give two weeks notice before returning to your post.
+<summary>How to Apply</summary>
+
+1. Enter leave dates in Workday using "Parental Leave" label  
+2. Submit at least 30 days before leave start  
+3. Absence Management team will provide additional guidance  
+4. Benefits paid directly by Social Security Administration
+
+</details> 
+
+<details markdown="1">
+
+<summary>Extended Leave Options</summary>
+
+* **Premature birth**: Up to 13 additional weeks if hospitalization exceeds 7 days  
+* **Unpaid extended leave**: Up to 3 years with job protection (1 year same position guarantee)
+
+</details> 
+
+<details markdown="1">
+
+<summary>Work Life Certificate & Leave Payment Calculator</summary>
+
+* Request your [work-life certificate](https://balcellsgroup.com/employment-history-report/) at the "Tesorer√≠a de la Seguridad Social"  
+* Calculate your leave payment: [How Much Exactly Will You Get Paid On Leave](https://balcellsgroup.com/maternity-leave-spain/#How_much_exactly_will_you_get_paid_during_maternity_leave)
+
+</details> 
+
+### Parental leave
+
+<details markdown="1">
+
+<summary>Eligibility</summary>
+
+* All GitLab Full-Time Team Members.  
+* Team members have the right to parental leave to care for their child or foster child, until the child reaches eight years of age.
+
+</details> 
+
+<details markdown="1">
+
+<summary>Leave Entitlement</summary>
+
+* 2 paid parental care weeks at 100% salary  
+* 8 unpaid parental care weeks  
+* Can be taken continuously or discontinuously, may be taken full-time or part-time
+
+</details>  
+
+<details markdown="1">
+
+<summary>How to Apply</summary>
+
+* Notify [leaves@gitlab.com](mailto:leaves@gitlab.com) 10 days in advance  
+* Specify the start and end date of the leave or, where applicable, the periods of leave, and must notify the company ten days in advance
+
+</details>  
 
 ### Paternity Leave
 
-Team Members in Spain are eligible for 16 weeks of Paternity leave.  The first six weeks must be taken immediately and consecutively after the child's birth, whereas the other 10 weeks can be taken non-consecutively during the first 12 months of the baby's life, which can be extended by one week per child in the case of a multiple birth. An extra week's leave can also be applied for if the baby is born with a disability or health problems. If the baby is premature or has to be hospitalized for longer than seven days, leave can be extended for up to an additional 13 weeks.
+17 weeks of protected leave for new fathers, with flexible scheduling options to support your growing family.
 
-This leave must be taken in batches of one week as a minimum, but the weeks can be split over time if desired. The father is also entitled to take unpaid childcare leave until the child is three years old.
+<details markdown="1">
 
-Please enter the dates of your leave in Workday by selecting the `Parental Leave` label.  The Absence Management team will contact you with more information.
+<summary>Eligibility</summary>
 
-### Paternity Leave Payments
+* Social Security contributions: 180 days in past 7 years OR 360 days lifetime  
+* Legal relationship with child required
 
-As long as the father has correctly paid his social security contributions—for a minimum of 180 working days within the past seven years or 360 total days in his entire professional life — 100% of his salary will be covered (as long as payment does not exceed 4070.10 EUR).
+</details> 
 
-This money comes from the Spanish government, not his employer, though employers are liable for certain taxes that pertain to the salary, such as withholding.
+<details markdown="1">
 
-### Applying for Parental Leave in Spain
+<summary>Leave Entitlement</summary>
 
-To initiate your parental leave, submit your time off by selecting the `Parental Leave` label in Workday at least 30 days before your leave starts.
+* First 6 weeks: Must be taken immediately after birth  
+* Remaining 10 weeks: Flexible use within child's first year  
+* Additional week for multiple births  
+* Extra week for children with disabilities or health issues  
+* 100% salary coverage (up to ‚EUR 4,070.10)
 
-### Breastfeeding leave
+</details> 
 
-Parents can take an additional breastfeeding leave after parental leave. This breastfeeding leave can be enjoyed in two ways:
+<details markdown="1">
 
-- Take one hour off during the day, until the child is nine months old (it can either be one hour, or half an hour at the beginning and at the end of the working day)
-- Take 15 consecutive days after the parental leave
+<summary>How to Apply</summary>
 
-The breastfeeding leave is considered as working time, meaning that the team member doesn't receive anything from Social Security and is paid by the company at 100%.
+1. Submit time off in Workday using "Parental Leave" label  
+2. Enter at least 30 days before anticipated leave  
+3. Coordinate with Absence Management team  
+4. Benefits paid by Spanish government
 
-### Other leave policies
+</details> 
 
-- **Adoption leave:** upon adoption of a child or have taken in a foster child, team members are entitled to the same entitles apply as for maternity and paternity rights. Applies to both parents.  When adopting or fostering a child, each parent is eligible for the same 16 weeks as is the biological parent if the child is under six years old. If the child is older, both adoptive parents are eligible for the remaining optional 10 weeks that a biological parent would have after the first obligatory six weeks after birth.
-- **Emergency and short absense leave:** intended for unforeseen personal circumstances for which an team member has to take time off immediately. Examples include making arrangements for the care of a sick family member or in the event of a death in the family. Up to two calendar days or four if travel is required.
-- **Long-term care leave:** when a child, partner or parent of the team member is seriously (i.e. life threateningly) ill and requires care, the team member can request long-term care leave.
-- **Unpaid leave:** the team member may take unpaid leave in consultation with the employer on a full-time or part-time basis. Granted at the discretion of the employer, but must always be set in an individual or collective agreement. Unpaid leave periods are not regulated by law.
-- **Menstrual Leave:** team members are entitled to three days of menstrual leave, with the possibility of extending it to five days.  Team members must send their medical certificate to the Absence Management Team. Social security will pay the sickness benefit from the day of the sick leave during the menstrual leave. No minimum contribution period is required to be entitled to menstrual leave.
+### Adoption & Foster Care Leave
 
-## Health and Safety
+Equal parental leave benefits for team members welcoming children through adoption or foster care.
 
-These details will be added in due course - hold tight please.
+<details markdown="1">
 
-## On the Roadmap for Spain
+<summary>Leave Entitlement</summary>
 
-What's next in Spain? Any planned policy additions will be put on a roadmap here.
+* Same 17-week entitlement as biological parents  
+* Applies to children under 6 years  
+* Older children: 10 weeks available  
+* Both parents eligible
 
-## Transparency/Version control
+</details> 
 
-If/when country specific policies are added or updated, and where it is possible, previous versions of those policies will remain accessible internally and will be linked from current versions.
+<details markdown="1">
+
+<summary>How to Apply</summary>
+
+1. Enter leave dates in Workday using "Parental Leave" label  
+2. Submit at least 30 days (or as soon as reasonably practicable) before leave start  
+3. Absence Management team will provide additional guidance  
+4. Benefits paid directly by Social Security Administration
+
+</details> 
+
+### Breastfeeding Leave
+
+Additional support for new parents after parental leave ends, with flexible scheduling options.
+
+<details markdown="1">
+
+<summary>Leave Entitlement</summary>
+
+* Available until child is 9 months old  
+* Two options:  
+  * 1 hour off during workday (or 30 minutes at start and end)  
+  * 15 consecutive days after parental leave  
+* Paid at 100% by GitLab
+
+</details> 
+
+<details markdown="1">
+
+<summary>How to Apply</summary>
+
+Contact [leaves@gitlab.com](mailto:leaves@gitlab.com) who will advise you on next steps.
+
+</details> 
+
+## Time Off Policies
+
+Resources available when you need them.
+
+### Statutory Holiday Leave
+
+Generous paid time off to recharge and pursue personal interests.
+
+* 23 working days paid holiday annually  
+* 14 public holidays  
+* Must request at least 30 days in advance
+
+</details> 
+
+### Statutory Sick Leave
+
+Protected time to recover from illness or injury with financial support.
+
+<details markdown="1">
+
+<summary>Eligibility</summary>
+
+* Medical certification required from day 4  
+* Must have 180 days Social Security contributions in past 5 years for extended illness
+
+</details> 
+
+<details markdown="1">
+
+<summary>Statutory Sick Pay</summary>
+
+Sick Pay is calculated as follows:
+
+* Days 1-3: Unpaid (unless work-related)  
+* Days 4-15: 60% pay (employer-paid)  
+* Days 16-20: 60% pay (Social Security)  
+* Day 21+: 75% pay (Social Security) up to 365 days
+
+In case of occupational temporary disability, the subsidy is paid as follows:
+
+* Day 1: Unpaid, unless otherwise agreed.  
+* Days 2-15: 75% pay (employer-paid)  
+* Day 16+: 75% (Social Security) up to six months
+
+</details> 
+
+<details markdown="1">
+
+<summary>How to Report</summary>
+
+1. Notify your manager immediately and [leaves@gitlab.com](mailto:leaves@gitlab.com) if sick leave will exceed 3 days   
+2. Enter time in Workday using "Out Sick" label  
+3. Work-related injuries: Different payment structure applies
+
+</details> 
+
+### Emergency Leave
+
+Time off for unexpected personal emergencies requiring immediate attention.
+
+* 2 calendar days (4 if travel required)  
+* Examples: Family illness, bereavement  
+* Paid leave
+
+### Menstrual Leave
+
+Medical leave specifically for severe menstrual symptoms.
+
+* 3-5 days as medically certified  
+* Paid by Social Security from day 1  
+* No minimum contribution period required  
+* Medical certificate required
+
+## Financial Support
+
+### Remote Work Allowance
+
+Monthly allowance supporting your home office needs.
+
+* Amount per Collective Bargaining Agreement  
+* Paid monthly via payroll  
+* Listed as "PLUS TELETRABAJO" on payslip
+
+### Expense Reimbursement
+
+Reimbursement for approved business expenses.
+
+* Follows [GitLab Global Travel and Expense Policy](/handbook/finance/expenses/)  
+* Submit through standard expense process  
+* Subject to GitLab-established limits
+
+## Additional Resources
+
+Support that's there when you need it.
+
+### Key Contacts
+
+**Total Rewards Team**
+
+* Contact: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)   
+* For: Benefits enrollment, questions, life events
+
+**Absence Management**
+
+* Contact: [leaves@gitlab.com](mailto:leaves@gitlab.com)   
+* For: All leave requests and documentation
+
+**Payroll Support**
+
+* Contact: [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com)   
+* Access: Through [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/) in Okta  
+* For: Payslip access, payroll questions
+
+**Willis Towers Watson (Benefits Broker)**
+
+* Contact: [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)   
+* Contact: [Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)   
+* For: Insurance questions, coverage details
+
+### Important Administrative Information
+
+**Entity Details**
+
+* Company: GitLab Iberia s.r.l.  
+* Address: Avenida Concha Espina 39B, 28016 Madrid  
+* Collective Agreement: [XVIII state collective agreement for consulting companies](https://www.boe.es/boe/dias/2023/07/26/pdfs/BOE-A-2023-17238.pdf)
+
+**Payroll Information**
+
+* Pay date: 28th of each month ([view pay dates](https://internal.gitlab.com/handbook/finance/payroll/#pay-dates))  
+* December pay: Special announcement for exact date  
+* Payslip access: Through Papaya SSO in Okta

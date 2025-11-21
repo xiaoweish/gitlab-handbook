@@ -74,7 +74,8 @@ Push Groups are used to:
 
 **Examples:**
 
-- `push.google_workspace.app.gemini` — Creates a Group in Google Workspace, for providing access to the Gemini App
+- `push.google.gemini_users` — Creates a Group in Google Workspace, for providing access to the Gemini App
+- `push.google.systems_operations_friends@gitlab.com` - Creates a Group in Google Workspace, for granting membership to the systems_operations_friends@gitlab.com email group
 - `push.slack.security_team` — Slack user group for the security team
 - `push.tableau.viewer_license` — Tableau users with viewer license entitlement
 - `push.figma.product_team` — Figma group for product team file accesss

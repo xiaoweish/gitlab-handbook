@@ -48,8 +48,6 @@
         url: kpis
       - name: Pricing Model
         url: /handbook/company/pricing
-    - name: Office of the CEO
-      url: office-of-the-ceo
     - name: E-Group Weekly
       url: e-group-weekly
     - name: Environmental, Social, and Governance

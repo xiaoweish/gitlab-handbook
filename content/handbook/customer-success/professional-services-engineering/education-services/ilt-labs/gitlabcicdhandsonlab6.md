@@ -5,6 +5,20 @@ description: "This Hands-On Guide demonstrates how to deploy applications in a p
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+Tanuki Enterprises has built, tested, and validated their applications through automated pipelines, but a critical gap remains—getting code into production still requires manual intervention. The deployment challenges are mounting:
+
+- **Manual Deployment Steps**: Engineers must SSH into servers, copy files, configure services, and restart applications by hand
+- **Human Error Risk**: Manual deployments lead to forgotten steps, incorrect file permissions, and misconfigured services
+- **No Deployment Tracking**: The team has no visibility into what version is running in production or when deployments occurred
+- **Inconsistent Environments**: Each deployment might be slightly different depending on who performs it
+- **Deployment Delays**: Waiting for someone with server access and knowledge to perform deployments creates bottlenecks
+
+## Objectives
+
+In this lab, you'll complete the CI/CD journey by implementing automated deployment to production servers. You'll transform your Go application into a web service, use SSH and SCP to deploy artifacts, configure systemd services for process management, and create tracked deployment environments in GitLab—enabling one-click deployments from commit to production.
+
 ## Task A. Preparing Code
 
 First, let’s make some small adjustments to our code so that it runs as a web application:
@@ -32,7 +46,7 @@ First, let’s make some small adjustments to our code so that it runs as a web 
     }
     ```
 
-    This application will listen on port 80 for any requests to the "/" (root) endpoint. When it receives a request, it will print out the message _Hi there_.
+    This application will listen on port 80 for any requests to the "/" (root) endpoint. When it receives a request, it will print out the message *Hi there*.
 
     To accommodate our new application type, we will modify our CI/CD process by removing the tests to run the application binary. These tests will no longer work, as they will cause the application to pause and wait for connections. Instead, we will deploy this application to a test server to be able to test our application. To start, your CI/CD file should look like this:
 
@@ -124,7 +138,24 @@ First, let’s make some small adjustments to our code so that it runs as a web 
 
 We now have an SSH connection working between the GitLab runner and our target server. The final step we have is to deploy our application to the server! Ideally, we would only do this on commits to the default branch.
 
-1. Start by adding a rule to only run the deploy job on default branch commits.
+To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
+
+1. Create a new file at the root of your project named `array.service`. In this file, add the following text:
+
+    ```bash
+    [Unit]
+    Description=
+    After=network.target
+
+    [Service]
+    Type=simple
+    ExecStart=/www/array
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+
+1. In your `.gitlab-ci.yml` file, add a rule to only run the deploy job on default branch commits.
 
     ```yaml
     deploy app:
@@ -147,24 +178,21 @@ We now have an SSH connection working between the GitLab runner and our target s
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
-    To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
-
-1. Create a new file at the root of your project named `array.service`. In this file, add the following text:
-
+1. Our code will need to move the array binary to the www directory, and move the service definition file to the /lib/systemd/system directory. To achieve this, you can use scp. Add the following code block to your `script` section after the `ssh root@$ip 'ls /'` command:
+    
     ```bash
-    [Unit]
-    Description=
-    After=network.target
-
-    [Service]
-    Type=simple
-    ExecStart=/www/array
-
-    [Install]
-    WantedBy=multi-user.target
+        - ssh root@$ip 'mkdir -p /www'
+        - ssh root@$ip 'test -e /www/array && rm -f /www/array || echo "No existing /www/array to delete"'
+        - scp array root@$ip:/www
+        - scp array.service root@$ip:/lib/systemd/system/
+        - ssh root@$ip 'ls /www'
+        - ssh root@$ip 'ls /lib/systemd/system'
+        - ssh root@$ip 'systemctl enable array.service'
+        - ssh root@$ip 'systemctl restart array.service'
+        - ssh root@$ip 'systemctl status array.service'
     ```
 
-    Our code will need to move the array binary to the www directory, and move the service definition file to the /lib/systemd/system directory. To achieve this, you can use scp.
+    Your `deploy app` job should now look like this:
 
     ```yaml
     deploy app:
@@ -196,6 +224,10 @@ We now have an SSH connection working between the GitLab runner and our target s
     ```
 
 1. After the pipeline has successfully completed, you can navigate to **Operate > Environments** , and see your environment has been deployed. Click on the **Open** button to access your newly deployed application.
+
+## Postface
+
+With automated deployment in place, your team achieved true continuous delivery. Every commit to the main branch now automatically deploys to production—the application binary is copied to the server, the systemd service is configured and restarted, and the deployment is tracked in GitLab's Environments page with a direct link to the running application. The combination of SSH automation, artifact management, and environment tracking eliminated manual deployment steps entirely, reduced deployment time from 30 minutes to under 3 minutes, and removed human error from the process. The team gained complete visibility into their production environment, including deployment history, who deployed what, and when. Most importantly, Tanuki Enterprises now operates with genuine continuous delivery—code flows automatically from commit through build, test, and deployment to production, allowing developers to ship features to users multiple times per day with confidence and zero manual intervention.
 
 ## Lab Guide Complete
 

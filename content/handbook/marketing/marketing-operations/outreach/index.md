@@ -358,3 +358,132 @@ Triggers in Outreach automate actions and workflows based on specific prospect/a
 | Set Nurture Reason - Call Disposition: Not Opp yet | Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Answered: Info Gathered: Not Opp yet` |
 | Set Recycle Reason - Call Disposition: Gave referral |Sets status to `Recycle` and Recycle Reason to `Evaluating` when a call disposition is set to `CC: Incorrect Contact: Answered: Gave Referral` |
 | Set to Qualifying - Call Disposition: Answered: Asked for Call Back | Sets status to `Qualifying` when a call disposition is set to `CC: Answered: Asked for Call Back` |
+
+## Resources
+
+### Call Coaching Best Practices
+
+#### Permission and Selection Guidelines
+
+**1. For Group/Public Sessions:**
+
+- Team members must either self-nominate their calls OR provide explicit written permission before their call is shared
+- Never surprise someone by playing their call in front of others
+- Give the person at least 24-48 hours notice before the session
+- Allow them to preview the specific segments that will be discussed
+- Offer an opt-out option without requiring justification
+
+**2. For One-on-One Sessions:** 
+
+- Manager and rep should jointly select calls to review
+- Balance challenging calls with successful ones (aim for 2:1 ratio of wins to improvement areas)
+- Frame difficult calls as learning opportunities, not failures
+
+#### Feedback Delivery Standards
+
+| **Do** | **Don't** |
+|--------|-----------|
+| Start with what went well—always identify specific strengths first | Use sarcasm or mocking language |
+| Focus on behaviors and techniques, not personal attributes ("The question could have been more open-ended" vs. "You're not a good listener") | Compare team members to each other negatively |
+| Provide specific, actionable alternatives ("Try asking X instead" or "Here's a framework for handling that objection") | Pile on multiple criticisms without breaks for discussion |
+| Normalize mistakes as part of learning ("This is a tough objection we all struggle with") | Revisit the same calls repeatedly unless specifically requested |
+| Ask the rep what they noticed first—self-assessment builds awareness | Share call snippets in Slack or other channels without explicit permission |
+
+#### Session Structure Recommendations
+
+**1. Group Sessions (30-45 minutes)**
+
+| **Step** | **Description** |
+|----------|-----------------|
+| 1. Set ground rules | Set psychological safety ground rules at the start |
+| 2. Review clips | Review 2-3 short clips (2-3 minutes each maximum) |
+| 3. Apply framework | Use the "What went well / Even better if" framework |
+| 4. Invite observations | Invite peer observations, not judgments ("I noticed..." vs. "They should have...") |
+| 5. Close with action | End with key takeaways and role-play practice |
+
+**2. One-on-One Sessions (Weekly/Bi-weekly)**
+
+| **Step** | **Description** |
+|----------|-----------------|
+| 1. Review calls | Review 1-2 full calls or 3-4 key moments |
+| 2. Rep-led assessment | Let the rep lead with their observations first |
+| 3. Co-create plan | Co-create an action plan with 1-2 specific focus areas |
+| 4. Follow-up | Schedule follow-up to track progress |
+
+#### Protection Mechanisms
+
+- Establish a "learning zone" culture where sharing struggles is encouraged
+- Rotate whose calls are reviewed so no one feels targeted
+- Never tie call reviews directly to performance improvement plans (PIPs) or disciplinary action
+- If a call reveals a significant performance issue, address it privately first
+- Document that feedback is confidential between participants unless the rep agrees to share
+- Group call coaching sessions should be recorded
+
+<br>
+
+**If you notice these patterns, intervention is needed:**
+
+| **Red Flag** |
+|--------------|
+| Team members actively avoiding having their calls reviewed |
+| Defensive or withdrawn behavior during sessions |
+| Decrease in call volume (avoiding being recorded) |
+| Only the same "safe" calls being volunteered |
+
+#### Call Recording Access & Commenting Policy
+
+**Viewing Access**
+
+All employees in the org can view recorded calls for self-learning and professional development purposes.
+
+**Commenting Permissions**
+
+| **Role** | **Permission Level** | **Guidelines** |
+|----------|---------------------|----------------|
+| Rep's direct manager | May comment | Must follow quality standards |
+| Directors and VP within Sales Dev | May comment | Must follow quality standards |
+| Sales Dev Enablement | May comment | Must follow quality standards |
+| All other team members | View only | Can share feedback through rep's manager |
+
+**Rationale** 
+
+While transparency in learning is valuable, unrestricted commenting can lead to:
+
+- Inconsistent or conflicting feedback that confuses the rep
+- Pile-on criticism from multiple sources
+- Junior team members providing guidance beyond their expertise
+- Comments becoming a forum for venting rather than coaching
+
+**All Other Team Members**
+
+- Can view calls to learn from peer examples
+- If someone has valuable feedback on a call, they should:
+  - Share it with the rep's manager
+  - The manager evaluates and decides whether to add it as a comment (attributing the source if appropriate)
+  - Or the manager facilitates a direct conversation between the team members if more appropriate
+
+### Comment Quality Standards
+
+**All authorized commenters must follow these guidelines:**
+
+| **Standard** | **Description** |
+|--------------|-----------------|
+| **Constructive** | Focus on what can be improved and how |
+| **Specific** | Reference exact timestamps and provide clear examples |
+| **Balanced** | Note strengths as well as improvement areas |
+| **Actionable** | Include alternative approaches or techniques |
+| **Respectful** | Professional tone that assumes positive intent |
+
+#### Comment Review
+
+- Managers should review comments left by others on their direct reports' calls weekly
+- Directors/Enablement should coordinate to avoid redundant or conflicting feedback on the same call
+- If a comment violates the quality standards above, the rep's manager should flag it for removal
+
+#### Violations
+
+| **Instance** | **Action** |
+|--------------|------------|
+| First instance | Verbal coaching on the policy |
+| Second instance | Written warning |
+| Continued violations | Loss of commenting privileges and potential escalation |

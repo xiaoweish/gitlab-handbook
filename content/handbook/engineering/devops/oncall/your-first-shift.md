@@ -10,31 +10,37 @@ Getting ready for your first on-call rotation? Here's what you need to do.
 
 Make sure you have everything installed and configured:
 
-- **Incident.io** app on your phone (optional but recommended) 
-- **Slack** open so you can see incident channels and get notifications
+- **Incident.io** Install on your phone (iOS or Android), test that pages come through, ensure phone number is current, working, and reachable
+- **Email** Make sure your work email works and you can receive incident notifications.
+- **Slack** You should already have this, but make sure you are in the following Slack channels and have notifications on so you can see mentions:
+  - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
+  - [#tier-2-devops-rotation-swaps](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
 
-### 2. Learn the Basics
+### 2. Know Where to Look
+
+- **Grafana** — [Dashboards and metrics](/handbook/engineering/monitoring/#monitoring-infrastructure)
+- **Logs** — [Logs](/handbook/engineering/monitoring/#logs)
+- **Sentry** — [Error Tracking](/handbook/engineering/monitoring/#sentry)
+- [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)
+- [Playbooks](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/)
+
+### 3. Learn the Basics
 
 Read through these quickly:
 
+- [Understanding the Basics](/handbook/engineering/devops/oncall/understanding-the-basics)
 - [On Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
 - [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)   
 - [Incident.io - Get started as an On-call responder](https://help.incident.io/articles/3472064049-get-started-as-an-on-call-responder)
+- [Walk-throughs and FAQs](https://docs.google.com/document/d/1shCf1FuskKrzrTMb60hq0YP0ftbiqvqvHytJK-GlYnA/edit?tab=t.0)
 
 This doesn't need to be perfect. You're building familiarity, not becoming an expert overnight.
 
-### 3. Know Who to Contact
+### 4. Know Who to Contact
 
 Who do I contact if I get paged and don't know what to do?
   
 - Contact the [Incident Rotation Leader on Call](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G?startTime=2025-10-13T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline)
-
-What Slack channels should I monitor?
-   
-- [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
-- [#tier-2-devops-rotation-swaps-amer](https://gitlab.enterprise.slack.com/archives/C09LLF79AK0)
-- [#tier-2-devops-rotation-swaps-apac](https://gitlab.enterprise.slack.com/archives/C09M1GU888Z)
-- [#tier-2-devops-rotation-swaps-emea](https://gitlab.enterprise.slack.com/archives/C09MGTAAXQQ)
  
 ## The Night Before Your Shift
 
@@ -87,5 +93,4 @@ When you get paged, don't panic. Here's what to do:
 ### Related Pages
 
 - [Understanding the Basics](/handbook/engineering/devops/oncall/understanding-the-basics) — Start here if you're new to on-call
-- [Tools and Access](/handbook/engineering/devops/oncall/tools-and-access) — Get your tools set up before your shift
 - [Communication and Culture](/handbook/engineering/devops/oncall/communication-and-culture) — Know how to communicate when paged

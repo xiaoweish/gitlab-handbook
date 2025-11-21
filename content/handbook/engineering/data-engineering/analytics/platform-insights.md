@@ -50,7 +50,7 @@ We have slack-based standups (using [Geekbot](https://geekbot.com/)) on Wednesda
 
 ### Async Updates
 
-Every Friday, the EM provides an async update of the team's progress, following the [Ops sub-department async updates](/handbook/engineering/devops/ops/#async-updates-no-status-in-meetings) process.
+Every Friday, the EM provides an async update of the team's progress, following the [Ops sub-department async updates](/handbook/engineering/devops/ops/) process.
 
 These updates are published as [issues in the `general` project](https://gitlab.com/gitlab-org/opstrace/general/-/issues/?sort=created_date&state=all&label_name%5B%5D=OpsSection%3A%3AWeekly-Update&first_page_size=100).
 

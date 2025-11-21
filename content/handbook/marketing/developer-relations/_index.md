@@ -109,7 +109,6 @@ Organization:
 - [<i class="fas fa-shopping-cart"></i> Swag operations](/handbook/marketing/developer-relations/workflows-tools/swag/)
 - [<i class="fas fa-magic"></i> Automated Community Programs](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview)
 - [<i class="fas fa-robot"></i> Zapier](/handbook/marketing/developer-relations/workflows-tools/zapier/)
-- [<i class="fas fa-inbox"></i> Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)
 - [<i class="fas fa-envelope"></i> Email](/handbook/marketing/developer-relations/workflows-tools/e-mail/)
 - [<i class="fab fa-twitter"></i> Twitter/X](/handbook/marketing/developer-relations/workflows-tools/twitter/)
 - [<i class="fas fa-cloud"></i> Cloud Resources](/handbook/marketing/developer-relations/workflows-tools/cloud-resources/)
@@ -221,7 +220,7 @@ As DEI (Diversity, Equity and Inclusion) allies in the open source community, Gi
   - Offer GitLab swag and GitLab contributor points coupons at qualifying events.
   - Incentivize community members and potential contributors with coupon codes.
 - **GitLab contributor resource groups:**
-  - Form GitLab contributor resource groups similar to GitLab [Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/) (TMRGs).
+  - Form GitLab contributor resource groups similar to GitLab [Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/) (TMRGs).
   - Include mentoring/coaching opportunities.
   - Consider groups for non-contributing developers or for Developer Relations team members.
   - Consider hosting events/days for specified underrepresented groups.

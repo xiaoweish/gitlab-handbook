@@ -15,15 +15,15 @@ Coverage includes identified sources:
 | # | Project | Team | USRM Phase | Finding Coordinator |
 |:-:| :------ | :--: |-----------| :--: |
 | 1 | [Compliance Observations](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/observation-management/-/issues) | Sec Compliance | Phase 1 | Observation Manager |
-| 2 | [Security Policy Exceptions](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/exceptions/-/issues/?sort=created_asc&state=opened&first_page_size=100) | Sec Compliance | Phase 1 | @davoudtu |
-| 3 | [Product Risk Register](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=100) | ProdSec | TBD |  | 
+| 2 | [Security Policy Exceptions](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/security-governance/-/issues?sort=created_date&state=all&label_name%5B%5D=ExceptionRequest&first_page_size=100) | Security Governance | Phase 1 | @davoudtu |
+| 3 | [Product Risk Register](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=100) | ProdSec | Phase 1 |  | 
 | 4 | [TPRM Security Notices](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/issues/?sort=created_date&state=opened&label_name%5B%5D=TPRM%3ASecurity%20Notice&first_page_size=100) | Sec Risk | Phase 1 | Risk Manager |
 | 5 | [Vulnerabilities](https://gitlab.com/groups/gitlab-com/gl-security/product-security/vulnerability-management/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | Vuln Mgmt. | TBD | |
 | 6 | Incidents | SIRT | TBD | |
 | 7 | [Red Team Recommendations (~RTRec::)](https://gitlab.com/gitlab-com/gl-security/security-operations/leadership/-/wikis/OffSec-Recommendations-Dashboard) | Red Team | Phase 1 | @madlake |
-| 8 | [Inventory findings](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) | Sec Architecture | Phase 1 | @kylesmith2 |
+| 8 | [Inventory findings](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) | Sec Architecture | TBD | @kylesmith2 |
 | 9 | [Wiz Findings](https://app.wiz.io/p/production) | InfraSec | TBD |  |
-| 10 | Threat Intel Recommendations (~TIRec::) | Threat Intel | TBD |  |
+| 10 | [Threat Intel Recommendations (~TIRec::)](https://gitlab.com/gitlab-com/gl-security/security-operations/leadership/-/wikis/OffSec-Recommendations-Dashboard) | Threat Intel | TBD |  |
 | 11 | Signals Engineering (~SET::Signals-Improvement, SET::Detection-New, SET::Signal-Gap) | Signals Engineering | TBD |  |
 | 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple | TBD |  |
 | 13 | Data Security Recommendations (~DataSec::consult) | DataSec | TBD |  |
@@ -96,6 +96,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Department**|`Department:[department-name]`| To identify department that owns the risk |
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
+| **Risk Treatment** | `risk-treatment::remediate`, `risk-treatment::accept` | Indicates whether risk will be remediated or formally accepted |
 | **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting |
 | **Finding Coordinator** | `FindingCoordinator:@team member` | To identify the coordinator responsible for monitoring the finding through the USRM process |
 
@@ -107,6 +108,19 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
 | **Product Group** | `group::authorization` | For action owning group |
+
+#### Issue Status & Alert Labels
+
+These labels are applied either automatically by triage bot or manually by the Finding Coordinator to track issues requiring attention:
+
+| Label | When Applied | Applied By | When to Remove |
+|-------|--------------|------------|----------------|
+| `stale` | No updates for 30 days | Triage Bot (automatic) | When issue is updated with progress |
+| `overdue` | Issue is past its due date | Triage Bot (automatic) | When due date is extended or work completed |
+| `Blocked` | Progress cannot continue due to external dependencies, resource constraints, or technical obstacles beyond team's control | Finding Coordinator (manual) | When blockers are removed |
+| `Missing_Labels` | Required labels are missing from the issue | Triage Bot (automatic) | When all required labels are applied |
+| `Missing_Assignee` | Issue has no assignee after 48 hours of creation | Triage Bot (automatic) | When assignee is added |
+| `missing_duedate` | Issue older than 7 days without a due date | Triage Bot (automatic) | When due date is set |
 
 ### Risk Rating
 
@@ -324,8 +338,9 @@ This runbook provides instructions for Finding Coordinators to manage finding is
 
    - `stale` label (no updates for 30 days)
    - `overdue` label (past due date)
-   - `needs-assignee` label
-   - `missing-label` label
+   - `Missing_Assignee` label
+   - `missing_duedate` label
+   - `Missing_Labels` label
 5. Address triage bot alerts promptly with assignees
 6. Update STORM Risk issue with progress as needed
 

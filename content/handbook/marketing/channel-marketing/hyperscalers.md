@@ -291,9 +291,11 @@ Process two separate transactions:
        1. Use Channel MDF line item to create Marketo program (aligns with standard channel processes)
        2. Use Hyperscaler MDF line items for Zip payment request ( funding must flow through hyperscaler hierarchy for audit compliance)
 
-#### Third Play Involvement
+#### Triple Play
 
-When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3.
+When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3. 
+
+Please see more details regarding Triple Play events [here](https://docs.google.com/presentation/d/15UBEt5n0R6Hhd2jV-SHn9TdasUAXvZCJA0flDpIBU48/edit?slide=id.g37469a251c9_0_0#slide=id.g37469a251c9_0_0).
 
 ##### Invoice Allocadia Setup
 

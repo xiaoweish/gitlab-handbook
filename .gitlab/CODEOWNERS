@@ -46,7 +46,7 @@
 ^[ceo-and-company]
 /content/handbook/board-meetings/ @robin @bill_staples
 /content/handbook/ceo/ @bill_staples
-/content/handbook/ceo/shadow.md @jrotenberry @gitlab-com/office-of-the-ceo
+/content/handbook/ceo/shadow.md @jrotenberry
 /content/handbook/company/ @bill_staples @gitlab-com/egroup
 /content/handbook/company/amas.md @bill_staples
 /content/handbook/company/being-a-public-company.md @bill_staples
@@ -60,11 +60,6 @@
 /content/job-families/board-of-directors/ @bill_staples @robin
 /content/job-families/chief-executive-officer @bill_staples
 
-^[office-of-the-ceo]
-/content/handbook/ceo/office-of-the-ceo/ @gitlab-com/office-of-the-ceo @bill_staples
-/content/handbook/ceo/office-of-the-ceo/readmes/streas.md @bill_staples
-/content/handbook/ceo/office-of-the-ceo/readmes/yyugitlab.md @yyugitlab
-
 ^[communication]
 /content/handbook/communication/ @drogozinski @kimhaile
 
@@ -75,16 +70,16 @@
 /content/handbook/company/culture/cross-culture-collaboration-guide.md @glucchesi @rallen3
 /content/handbook/company/culture/gitlab-101.md @bill_staples
 /content/handbook/company/culture/inclusion/ @rallen3
-/content/handbook/company/culture/inclusion/tmrg-gitlab-black/ @erran @madou
-/content/handbook/company/culture/inclusion/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
-/content/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding.md @rallen3  @mdrussell @terrichu
-/content/handbook/company/culture/inclusion/tmrg-gitlab-gente.md @pmejia @romerg
-/content/handbook/company/culture/inclusion/tmrg-global-voices.md @eliran.mesika @marin @maw
+/content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ @erran @madou
+/content/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
+/content/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md @rallen3  @mdrussell @terrichu
+/content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente.md @pmejia @romerg
+/content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices.md @eliran.mesika @marin @maw
 
 ^[customer-success]
 /content/handbook/customer-success/ @spatching @kgeorgeson
 /content/handbook/customer-success/csm/segment/cse/ @afrusciano @esivak @ofalk
-/content/handbook/customer-success/csm/segment/cse/content/ @jwormwell @afrusciano @rpeterson5
+/content/handbook/customer-success/csm/segment/cse/content/ @afrusciano @rpeterson5 @ryaknight
 /content/handbook/customer-success/professional-services-engineering/ @bryan-may  @isteward
 /content/handbook/customer-success/professional-services-engineering/education-services/ @seanjsandoval @dplumbley-gitlab @IanErnst
 
@@ -96,7 +91,7 @@
 /content/handbook/engineering/cross-functional-prioritization.md @sabrinafarmer @bill_staples
 /content/handbook/engineering/developer-onboarding.md @jeromezng @timzallmann
 /content/handbook/engineering/open-source/ @rymai @sabrinafarmer @nick_vh
-/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos
+/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos @rnienaber
 /content/handbook/engineering/performance.md @timzallmann
 /content/job-families/engineering/ @sabrinafarmer @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
@@ -111,7 +106,7 @@
 /content/handbook/engineering/devops/ @m_gill
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
-/content/handbook/engineering/data-engineering/data-frameworks @alexives
+/content/handbook/engineering/data-engineering/ @nitinsinghal74 @dennis @alexives @jeromezng
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
@@ -136,14 +131,14 @@
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
-/content/handbook/engineering/devops/ops/ @sgoldstein @cheryl.li @nicolewilliams @crystalpoole
+/content/handbook/engineering/devops/ops/ @m_gill @cheryl.li @nicolewilliams @crystalpoole
 /content/handbook/engineering/devops/ops/deploy/ @cheryl.li
 /content/handbook/engineering/devops/ops/package/ @crystalpoole
 /content/handbook/engineering/devops/ops/verify/ @cheryl.li @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @adebayo_a
+/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @nicolewilliams @adebayo_a
 /content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
@@ -184,7 +179,6 @@
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @glopezfernandez
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
@@ -263,6 +257,7 @@
 /content/handbook/finance/spending-company-money.md @james.shen
 /content/handbook/finance/timekeeping/ @cgudgenov @simon-mundy
 /content/handbook/finance/internal-audit/ @atoomer @james.shen
+/content/handbook/finance/readmes/yyugitlab.md @yyugitlab
 /content/handbook/finance/tax/ @jgladen
 /content/job-families/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
@@ -321,10 +316,10 @@
 /content/handbook/marketing/demand-generation/ @bill_staples
 /content/handbook/marketing/demand-generation/campaigns/ @aoetama @eirinipan @ikryzeviciene @meilynda @ttran5 @kparisi @CamiloVelezGordon
 /content/handbook/marketing/developer-relations/ @esalvadorp @bill_staples
-/content/handbook/marketing/developer-relations/cocreate/ @esalvadorp @nick_vh @ihuerga
 /content/handbook/marketing/developer-relations/strategy-programs/ @esalvadorp @nick_vh @ihuerga
 /content/handbook/marketing/developer-relations/strategy-programs/education-program/ @esalvadorp @nick_vh @ihuerga
 /content/handbook/marketing/developer-relations/strategy-programs/open-source-program/ @esalvadorp @nick_vh @ihuerga
+/content/handbook/marketing/developer-relations/strategy-programs/cocreate/ @esalvadorp @nick_vh @ihuerga
 /content/handbook/marketing/developer-relations/strategy-programs/startups-program/ @akarsten1
 /content/handbook/marketing/developer-relations/contributor-success/ @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 /content/handbook/marketing/developer-relations/developer-advocacy/ @dnsmichi @johncoghlan @sugaroverflow @waarias @csaavedra1 @fjdiaz @iganbaruch @dhelfand @clavin1
@@ -333,7 +328,7 @@
 /content/handbook/marketing/developer-relations/technical-marketing/ @johncoghlan @csaavedra1 @fjdiaz @iganbaruch
 /content/handbook/marketing/developer-relations/workflows-tools/ @dnsmichi @johncoghlan @sugaroverflow @waarias
 /content/handbook/marketing/digital-experience/ @fqureshi @de_fraz @Tinaliseng
-/content/handbook/marketing/emergency-response.md @rkohnke @amy.waller @bill_staples
+/content/handbook/marketing/emergency-response.md @amy.waller @bill_staples @degan
 /content/handbook/marketing/events/ @bill_staples
 /content/handbook/marketing/growth/ @gdoud @bill_staples
 /content/handbook/marketing/inbound-marketing/ @bill_staples
@@ -360,7 +355,7 @@
 /content/handbook/marketing/strategy-performance/google-analytics-4.md @dennischarukulvanich
 /content/handbook/marketing/strategy-performance/google-tag-manager.md @dennischarukulvanich
 /content/handbook/marketing/team-member-social-media-policy.md @rchachra @robin @award4
-/content/handbook/marketing/utm-strategy.md @ikryzeviciene @rkohnke @aoetama
+/content/handbook/marketing/utm-strategy.md @ikryzeviciene @aoetama @degan
 /content/job-families/marketing/ @dparsonage @glucchesi @carlierussell @bill_staples @amccrank @rallen3
 # The MR Coach speciality is owned by Contributor Success
 /content/job-families/expert/merge-request-coach.md @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
@@ -403,37 +398,76 @@
 /content/handbook/hiring/ @rallen3 @jdallmar @jakefoster1 @jconnors3
 /content/handbook/leadership/underperformance.md @rallen3 @glucchesi
 /content/handbook/people-group/ @rallen3 @cgudgenov @kiacobucci
-/content/handbook/people-group/celebrations.md @rallen3 @kiacobucci
-/content/handbook/people-group/competencies.md @rallen3 @glucchesi
-/content/handbook/people-group/contracts-probation-periods.md @shensiek @alex_venter @Mowry @kiacobucci
-/content/handbook/people-group/employment-branding/ @jdallmar @drogozinski @cchiodo
-/content/handbook/people-group/employment-branding/people-communications.md @drogozinski @kimhaile
+/content/handbook/people-group/employment-branding/ @jdallmar @cchiodo @krevans
 /content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
-/content/handbook/people-group/general-onboarding/ @Mowry @alex_venter @ashleyjones @kiacobucci
-/content/handbook/people-group/incident-response.md @rallen3 @drogozinski @dmezza
-/content/handbook/people-group/offboarding/ @rallen3 @kiacobucci
-/content/handbook/people-group/organizational-change-management.md @rallen3
+/content/handbook/people-group/general-onboarding/ @kiacobucci @johnniehones @tely2
+/content/handbook/people-group/offboarding/ @kiacobucci @johnniejones @shensiek @Mowry
 /content/handbook/people-group/people-business-partners/_index.md @rallen3
-/content/handbook/people-group/people-compliance/ @cgudgenov
-/content/handbook/people-group/people-ops-tech-analytics/people-analytics/ @aperez349 @mccormack514
-/content/handbook/people-group/promotions-transfers.md @rallen3 @kiacobucci
-/content/handbook/people-group/pronouns.md @klang @ahanselka @sheridam
-/content/handbook/people-group/talent-assessment.md @rallen3 @glucchesi
-/content/handbook/people-group/team-member-relations.md @atisdale @lyndemeiers @dgoodgame @rallen3
+/content/handbook/people-group/people-compliance/ @kiacobucci @cgudgenov
+/content/handbook/people-group/people-ops-tech-analytics/people-analytics/ @drogozinski @aperez349 @mccormack514
+/content/handbook/people-group/promotions-transfers.md @amccrank @ariweir @stalat19
+/content/handbook/people-group/talent-assessment.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-policies/ @emilyplotkin @rallen3
 /content/handbook/people-policies/leave-of-absence/ @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
 /content/handbook/people-policies/leave-of-absence/us.md @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
 /content/handbook/total-rewards/incentives.md @rallen3 @Rkole @amccrank
 /content/handbook/total-rewards/stock-options.md @rallen3 @amccrank
 /content/handbook/finance/travel/ @rallen3
-/content/handbook/people-group/learning-and-development/team-workshops @tely2 @jallen16
-/content/handbook/people-group/time-off-and-absence/time-off-types.md @dgoodgame @teranay @JacquelineG
+/content/handbook/people-group/learning-and-development/team-workshops @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
+/content/handbook/people-group/time-off-and-absence/time-off-types.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
+/content/handbook/people-group/learning-and-development/elevate-programs/elevate/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/general-onboarding/mr-buddies.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/learning-and-development/manager-development/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/competencies.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/growth-and-development/tax.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/hone.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/level-up/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/directly-responsible-individuals.md @drogozinski
+/content/handbook/people-group/learning-and-development/elevate-programs/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/people-ops-tech-analytics/people-analytics/survey-support.md @drogozinski @aperez349 @mccormack514
+/content/handbook/people-group/learning-and-development/career-development/igp-guide.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/offboarding/faq.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/learning-and-development/growth-and-development/processing-g-and-d.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/growth-and-development/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/quarterly-talent-review.md @mtavano4 @glucchesi @bmcdonald5 @d3miller @dweiskopf @aakpan
+/content/handbook/people-group/learning-and-development/self-paced-learning.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/team-member-relations.md @mtavano4 @dgoodgame
+/content/handbook/people-group/givelab-volunteer-initiatives.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/manager-development/high-performing-teams.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/internship-for-learning.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/celebrations.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/360-feedback.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/time-off-and-absence/leave-types.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
+/content/handbook/people-group/learning-and-development/elevate-programs/elevate-applied @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/people-ops-tech-analytics/people-analytics/office-hours.md @drogozinski @aperez349 @mccormack514
+/content/handbook/people-group/learning-and-development/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/visas.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/time-off-and-absence/time-away-philosophy.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
+/content/handbook/people-group/people-ops-tech-analytics/people-analytics/people-tableau.md @drogozinski @aperez349 @mccormack514
+/content/handbook/people-group/talent-development-program.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/promotion-document-style-guide.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/people-business-partners/ @mtavano4 @aakpan
+/content/handbook/people-group/pronouns.md @sheridam @NaomiJohnson
+/content/handbook/people-group/employment-branding/content-library.md @jdallmar @cchiodo @krevans
+/content/handbook/people-group/guidance-on-feedback.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/people-group-program-management.md @drogozinski
+/content/handbook/people-group/general-onboarding/onboarding-buddies.md @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/employment-branding/people-communications.md @drogozinski @kimhaile @kyerraguntla
+/content/handbook/people-group/people-ops-tech-analytics/people-analytics/data-governance.md @drogozinski @aperez349 @mccormack514
+/content/handbook/people-group/general-onboarding/tanewki-tips.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/learning-and-development/career-development/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/learning-initiatives/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/learning-and-development/mentor/ @tely2 @smahlebjian @jallen16 @lcairns @mqgillespie
+/content/handbook/people-group/contracts-probation-periods.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/incident-response.md @drogozinski @dmezza
+/content/handbook/people-group/organizational-change-management.md @rallen3 @drogozinski @mtavano4
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [People Group required approvals]
 /content/handbook/labor-and-employment-notices/ @rallen3 @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
-/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @gitlab-com/content-sites @gitlab-com/egroup
+/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @kiacobucci @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
 /content/handbook/people-group/relocation.md @rallen3 @gitlab-com/content-sites @gitlab-com/egroup @kiacobucci
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
@@ -477,8 +511,8 @@
 /content/handbook/product/readmes/cynthia.md @cynthia
 
 ^[sales]
-/content/handbook/resellers/ @ecepulis
-/content/handbook/resellers/training.md @ecepulis @isteward
+/content/handbook/resellers/ @AlexPicker
+/content/handbook/resellers/training.md @isteward @AlexPicker
 /content/handbook/sales/ @isteward
 /content/handbook/sales/account-planning/ @lschoenfeld @isteward @danielhaden
 /content/handbook/sales/build-value-with-customers.md @isteward
@@ -618,8 +652,8 @@
 /content/handbook/support/workflows/working-with-pods.md @weimeng-gtlb
 
 ^[teamops]
-/content/teamops/ @nshah19
-/content/handbook/teamops/ @nshah19
+/content/teamops/ @spatching
+/content/handbook/teamops/ @spatching
 
 ^[Technical-Writing]
 /content/handbook/product/ux/technical-writing/ @dianalogan @michael.belton @rjlandry @uchandran @bill_staples
@@ -648,7 +682,7 @@
 /content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
 
 [values]
-/content/handbook/values/ @bill_staples @drogozinski @sheridam @rallen3 @gitlab-com/office-of-the-ceo @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/values/ @bill_staples @drogozinski @sheridam @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
 
 ##
 ## Please keep the _required_ handbook sections near the end
@@ -660,6 +694,8 @@
 /.markdownlint-cli2.jsonc @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /.vale.ini @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /.vale/ @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
+/.vale/handbook/spelling-*.txt @@developer @@maintainer @@owner 
+
 /config/ @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /content/_index.html @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /content/featured-background.png @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
@@ -685,14 +721,6 @@
 /content/job-families/people-group/ @rallen3  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
 /content/job-families/people-group/candidate-experience.md @rallen3  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
 
-## This section is for policies that Security Governance manages and aren't Controlled Documents. This should remain near the Controlled Documents section.
-[Security and Technology Policies]
-/content/handbook/security/security-and-technology-policies/change-management-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
-/content/handbook/security/product-security/vulnerability-management/encryption-policy.md @juliedavila @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/penetration-testing-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
-/content/handbook/security/security-and-technology-policies/security-and-technology-policies-management.md @tdilbeck @corey-oas @jlongo_gitlab @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/software-development-lifecycle-policy.md @jlongo_gitlab @joshlemos @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-
 ## This section is for SOX related documents.
 [SOX-Documents]
 /content/handbook/engineering/gitlab-com/policies/teleport/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
@@ -707,21 +735,27 @@
 /content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/people-group/acceptable-use-policy.md @rallen3 @emilyplotkin @cynthiamiller @bill_staples @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/people-group/offboarding/offboarding_standards.md @rallen3 @kiacobucci @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/people-group/acceptable-use-policy.md @boconnor @bill_staples @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-policies/_index.md @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/controlled-document-procedure.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
+/content/handbook/security/isms.md @joshlemos @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/cryptographic-standard.md @joshlemos @jlongo_gitlab @juliedavila @mloveless @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/data-classification-standard.md @joshlemos @jlongo_gitlab @juliedavila @tdilbeck @emccrann @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/isms.md @joshlemos @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/password-standard.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/physical-security-standard-for-company-assets.md @joshlemos @jlongo_gitlab @juliedavila @jdicken @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/product-security/vulnerability-management/_index.md @juliedavila @estrike @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/records-retention-deletion.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/policies_and_standards/software-development-lifecycle-standard.md @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/product-security/vulnerability-management/_index.md @juliedavila @estrike @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/product-security/vulnerability-management/encryption-policy.md @juliedavila @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-and-technology-policies/access-management-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-and-technology-policies/audit-logging-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/security-and-technology-policies/change-management-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
+/content/handbook/security/security-and-technology-policies/penetration-testing-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
+/content/handbook/security/security-and-technology-policies/security-and-technology-policies-management.md @tdilbeck @corey-oas @jlongo_gitlab @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/security-and-technology-policies/software-development-lifecycle-policy.md @jlongo_gitlab @joshlemos @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/governance/sec-training.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-compliance/access-reviews.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-compliance/pci-charter.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
@@ -733,6 +767,5 @@
 /content/handbook/security/security-operations/sirt/sec-incident-response.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @nslaughter @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-operations/sirt/security-incident-communication-plan.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @nslaughter @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-operations/sirt/severity-matrix.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @nslaughter @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/software-development-lifecycle-standard.md @joshlemos @jlongo_gitlab juliedavila @cibericua @jdicken @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/support/workflows/personal_data_access_account_deletion.md @lyle @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/support/workflows/account_deletion_access_request_workflows.md @lyle @BronwynBarnett @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/support/workflows/personal_data_access_account_deletion.md @lyle @gitlab-com/egroup @gitlab-com/content-sites

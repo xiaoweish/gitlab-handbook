@@ -241,7 +241,7 @@ dependencies to achieve project goals
 
 ## Performance Indicators
 
-We are exploring [ways to measure performance](/handbook/ceo/office-of-the-ceo/#measuring-results).
+We are exploring ways to measure performance.
 
 ## Career Ladder
 

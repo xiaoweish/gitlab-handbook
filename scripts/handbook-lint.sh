@@ -189,8 +189,8 @@ while read -r path; do
     if [[ "$path" == "content" || "$path" == "static" || "$path" == ".devfile" ]]; then
       continue
     fi
-    
-    # For files located at the root directory, '.' is its path 
+
+    # For files located at the root directory, '.' is its path
     if [[ "$path" == "." ]]; then
       continue
     fi
@@ -368,13 +368,45 @@ printf "%b" "${bold}Checking for broken CODEOWNER entries...${normal}"
 cat .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "s/[[:space:]].*//" | sed "s~^/~./~" | sort | uniq > /tmp/CODEOWNERS
 MISSING_FILE_ENTRY=""
 while read ENTRY; do
-  if ! [ -e $ENTRY ]; then
-    ERROR_FOUND=true
-    MISSING_FILE_ENTRY="$MISSING_FILE_ENTRY- $ENTRY\n"
-    fingerprint=$(sha256sum .gitlab/CODEOWNERS)
-    line=$(grep -n "${ENTRY:1}" .gitlab/CODEOWNERS | cut -d ":" -f 1 | head -n 1)
-    markdownlinjson=$(cat handbook-codequality.json)
-    cat << EOF | jq -s 'add' - > handbook-codequality.json
+  # Check if entry contains a wildcard
+  if [[ "$ENTRY" == *"*"* ]]; then
+    # Extract the part before the wildcard
+    PREFIX="${ENTRY%%\**}"
+    # Check if at least one file or folder matches the prefix
+    if ! ls -d ${PREFIX}* >/dev/null 2>&1; then
+      ERROR_FOUND=true
+      MISSING_FILE_ENTRY="$MISSING_FILE_ENTRY- $ENTRY\n"
+      fingerprint=$(sha256sum .gitlab/CODEOWNERS)
+      line=$(grep -n "${ENTRY:1}" .gitlab/CODEOWNERS | cut -d ":" -f 1 | head -n 1)
+      markdownlinjson=$(cat handbook-codequality.json)
+      cat << EOF | jq -s 'add' - > handbook-codequality.json
+$markdownlinjson
+[
+  {
+    "type": "issue",
+    "check_name": "CODEOWNERS.Missing file",
+    "description": "The wildcard entry \`$ENTRY\` is listed in CODEOWNERS but no files or folders match the pattern.  Please remove this CODEOWNER entry or add matching files",
+    "severity": "major",
+    "fingerprint": "$fingerprint",
+    "location": {
+      "path": ".gitlab/CODEOWNERS",
+      "lines": {
+        "begin": $line
+      }
+    }
+  }
+]
+EOF
+    fi
+  else
+    # No wildcard, check for exact match
+    if ! [ -e $ENTRY ]; then
+      ERROR_FOUND=true
+      MISSING_FILE_ENTRY="$MISSING_FILE_ENTRY- $ENTRY\n"
+      fingerprint=$(sha256sum .gitlab/CODEOWNERS)
+      line=$(grep -n "${ENTRY:1}" .gitlab/CODEOWNERS | cut -d ":" -f 1 | head -n 1)
+      markdownlinjson=$(cat handbook-codequality.json)
+      cat << EOF | jq -s 'add' - > handbook-codequality.json
 $markdownlinjson
 [
   {
@@ -392,6 +424,7 @@ $markdownlinjson
   }
 ]
 EOF
+    fi
   fi
 done < /tmp/CODEOWNERS
 if [[ $MISSING_FILE_ENTRY != "" ]]; then
@@ -440,7 +473,7 @@ BROKEN_OWNERSHIP=""
 sed -n '/^\[/,/^$/ p' .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" > /tmp/CODEOWNERS
 printf "%b" "${bold}Checking if files have broken ownership...${normal}"
 while read LINE; do
-  if ! echo $LINE | grep -qE "@gitlab-com/content-sites|@gitlab-com/egroup"; then
+  if ! echo $LINE | grep -qE "@gitlab-com/content-sites|@gitlab-com/egroup|@@owner"; then
     ERROR_FOUND=true
     FILE=$(echo $LINE | cut -d " " -f 1)
     BROKEN_OWNERSHIP="$BROKEN_OWNERSHIP- $FILE\n"
@@ -453,7 +486,7 @@ $markdownlinjson
   {
     "type": "issue",
     "check_name": "CODEOWNERS.Bad ownership",
-    "description": "The entry for \`$FILE\` doesn't have the handbook and egroup groups attached to it.  Please add them.",
+    "description": "The entry for \`$FILE\` doesn't have the handbook and egroup groups (or @@owner) attached to it.  Please add them.",
     "severity": "major",
     "fingerprint": "$fingerprint",
     "location": {

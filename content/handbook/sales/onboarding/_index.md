@@ -27,6 +27,7 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 | ------ | ------ | ------ | ------ |
 | November 10th - December 5th, 2025  | AMER / EMEA | Virtual | [SQS 52 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3221) |
 | December 2nd - December 17th, 2025  | AMER / EMEA | Virtual | [SQS 53 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3222) |
+| January 12th - January 30th, 2026  | AMER / EMEA | Virtual | [SQS 54 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3251) |
 
 ## Past Sales Quick Start (SQS) Workshops
 

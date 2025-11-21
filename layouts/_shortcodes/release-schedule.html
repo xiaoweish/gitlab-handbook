@@ -43,7 +43,7 @@
   {{- $sortedReleases := sort $upcomingReleases "date" -}}
 
   {{- $currentDate := now.Format "2006-01-02" -}}
-{{- $startDate := "2017-05-22" -}}
+{{- $startDate := "2017-05-21" -}}
 {{- $pastReleasesCount := 0 -}}
 {{- range site.Data.public.releases -}}
   {{- if and (gt .date $startDate) (lt .date $currentDate) -}}

@@ -486,4 +486,4 @@ We will make efforts to clean up any remaining tech debt that we have created - 
 #### Goals
 
 We can start rebalancing old partitions using functionality in PG15 - [Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/438394).
-[GitLab Postgres Upgrade Cadence](/handbook/engineering/data-engineering/data-frameworks/database-framework/postgresql-upgrade-cadence/)
+[GitLab Postgres Upgrade Cadence](/handbook/engineering/data-engineering/database-excellence/database-frameworks/postgresql-upgrade-cadence/)

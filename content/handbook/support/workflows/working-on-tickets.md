@@ -204,8 +204,8 @@ Over the weekend, Shift engineers will focus on *meeting First Response Times (F
 List of responsibilities to cover during your shift (Hours to cover is the same as the CEOC hours):
 
 1. Meet FRT for high priority Signature and Advanced tickets
-1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Assist the On-call Engineer (CEOC) with their workload
+1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Document common issues and solutions to build knowledge base
 1. Work on Next Response Times (NRT) for existing tickets adding internal comments (no public replies allowed)
 

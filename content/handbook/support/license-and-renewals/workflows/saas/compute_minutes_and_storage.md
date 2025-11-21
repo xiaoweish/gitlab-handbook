@@ -80,8 +80,8 @@ To transfer compute minutes from a user's personal namespace to a group namespac
 
 **If the force association does not work**, you will need to request a refund for the customer.  In this case:
 
-- Confirm that the compute minutes *are* associated with the user's personal namespace.
-- Verify that the compute minutes associated with the personal namespace have not been consumed. You can check this under Usage Quotas in the users personal profile.  Note: If compute minutes are assigned to a personal namespace with no project or pipeline, this page will show `0/Not supported minutes has been consumed.`
+- Confirm that the compute minutes *are* associated with the user's personal namespace by checking the "Gl namespace" of the [order in CDOT](https://customers.gitlab.com/admin/order).
+- Verify that the compute minutes associated with the personal namespace have not been consumed. You can check this under Usage Quotas in the users personal profile.  Note: If compute minutes are assigned to a personal namespace with no project or pipeline, no Usage Quotas will show. In this case, the minutes couldn't have been consumed.
   - **If they have not been consumed**, inform the customer that they've selected their personal namespace instead of their group when they purchased the compute minutes and pass the ticket to the [billing team](/handbook/support/license-and-renewals/workflows/billing_contact_change_payments#refunds) to process the refund. The customer can then repurchase the compute minutes for their group.
   - **If they have been consumed**, the customer is not eligible for a refund - inform the customer that they are already using the purchased compute minutes, and redirect the customer to purchase a new compute minutes pack corresponding to their group.
 

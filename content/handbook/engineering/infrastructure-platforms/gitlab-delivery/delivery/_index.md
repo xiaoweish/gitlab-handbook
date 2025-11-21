@@ -41,6 +41,8 @@ Each member of the Release & Deploy group is part of this vision:
 - Career development paths are clear
 - The team creates a database of knowledge through documentation, training sessions and outreach
 
+Ideas for how we can incorporate GitLab Duo/AI in our workflows are being captured [here](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases).
+
 ### Short-term
 
 - Develop tooling and processes to allow the [Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html) to be extended to fully support three versions

@@ -1,9 +1,12 @@
 ---
 title: "Change Management Policy"
+controlled_document: true
 tags:
   - security_policy
   - security_policy_cmma
 ---
+
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
 
 ## Purpose
 

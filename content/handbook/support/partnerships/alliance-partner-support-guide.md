@@ -8,7 +8,7 @@ description: "Guide for Support Engineering on how to work with Alliance Partner
 - **DRI** Tine Sørensen - Manager, Support Engineering, EMEA - @tsorensen
 - **Director** Val Parsons - Director of Support Engineering, EMEA - @vparsons
 - **AMER timezone contact** Mike Dunninger - Manager, Support Engineering, AMER - @mdunninger
-- **APAC timezone contact** Shaun McCann - Director of Support Engineering, APAC - @shaun
+- **APAC timezone contact** Wei-Meng Lee - Senior Manager, Support Engineering, APAC - @weimeng-gtlb
 
 ## Alliance Partner Support collaboration
 

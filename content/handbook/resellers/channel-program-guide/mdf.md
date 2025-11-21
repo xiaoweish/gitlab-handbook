@@ -17,7 +17,7 @@ GitLab Open and Select partners have access to the proposal-based GitLab Marketi
 
 #### To be considered for funding support you must
 
-- Be a Marketing Ready Select or Open GitLab Partner. Marketing ready means: partner has an approved business plan with GitLab; has a list of focus accounts mapped with GitLab; has a dedicated person who manages leads sent to the partner by GitLab (Partner Prospect Admin); ackowledges [the lead passing and recall process](/handbook/marketing/marketing-operations/vartopia/#partner-recall); has a dedicated marketing resposible person to work on the join activties with GitLab; has regular calls with the GitLab CHannel Marketing Manager; acknowledges [the MDF Policy](/handbook/resellers/channel-program-guide/mdf/) and requirements for MDF process (Reqests and Claims)
+- Be a Marketing Ready Select or Open GitLab Partner. Marketing ready means: partner has an approved business plan with GitLab; has a list of focus accounts mapped with GitLab; has a dedicated person who manages leads sent to the partner by GitLab (Partner Prospect Admin); ackowledges [the lead passing and recall process](/handbook/marketing/marketing-operations/impartner/#partner-recall); has a dedicated marketing resposible person to work on the join activties with GitLab; has regular calls with the GitLab CHannel Marketing Manager; acknowledges [the MDF Policy](/handbook/resellers/channel-program-guide/mdf/) and requirements for MDF process (Reqests and Claims)
 - Comply with GitLab Proof of Performance (POP) requirements for the activity
 - Meet minimum required MDF request amount of **$1,000 USD**
 - GitLab will cover up to **50%** of the total cost of the activity
@@ -174,7 +174,7 @@ Once a claim is submitted MDF Program Owner receives an automated email.
 - If applicable, CMPM to ping procurement and finance in the Coupa req to notify them that the MDF has been canceled.
 - Once all sub-issues are closed, the CMPM will also note the cancellation in the epic and close the epic.
 - The CMPM will change the MDF Request status in SFDC from `Approved` to `Cancelled` or `denied` (where applicable) if request has been submitted by the partner. By doing so the Partner will receive an automated email informing the Funds Request initially submitted has been cancelled or denied.
-- SFDC: CMPM to add `[CANCELED]` to the campaign name and select `Aborted` in the `Campaign Status` dropdown. Also, unlink the `Partner Account` and un-sync to `Vartopia`.
+- SFDC: CMPM to add `[CANCELED]` to the campaign name and select `Aborted` in the `Campaign Status` dropdown. 
 - Marketo: CMPM to delete Marketo program.
 
 <!--## FY25 Q2 GitLab Biz Development team to prospect leads from MDF Campaigns

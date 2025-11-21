@@ -46,7 +46,7 @@ Our knowledge sharing empowers everyone, not only to GitLab team members but als
 1. [Morehouse College Advanced Software Engineering Course](/handbook/company/culture/inclusion/)
 1. Targeted events such as [workshops organized for Rails Girls](/handbook/people-group/givelab-volunteer-initiatives/#rails-girls)
 1. [Minorities in Tech (MIT) mentoring](/handbook/company/culture/inclusion/) for GitLab team members
-1. [Women at GitLab Mentorship program](/handbook/company/culture/inclusion/tmrg-gitlab-women/mentorship-program/)
+1. [Women at GitLab Mentorship program](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program/)
 
 ### Access to Opportunities
 

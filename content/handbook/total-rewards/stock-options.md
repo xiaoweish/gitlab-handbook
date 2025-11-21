@@ -62,6 +62,14 @@ An ESPP is a benefit GitLab offers that allows team members to optionally purcha
 
 In September 2021, the Company's board of directors and its stockholders approved the 2021 Employee Stock Purchase Plan ("ESPP") to enable eligible team members to purchase shares of the Company's Class A common stock with accumulated payroll deductions and provides a 15% purchase price discount of the fair market value of the Company's Class A common stock on the IPO date or purchase date, whichever is lower. The 2021 ESPP also provides up to a 24-month look-back period with four purchase dates in May and November of each year, and the first purchase occurred in May 2022.
 
+### E*TRADE ESPP Training Events from November 2025
+
+- [Educational Session for US Team Members](https://events.zoom.us/ev/ApFOm-gvM5ibgAAnCdAc8GuXaUpcDiU_w-CZDsn9bCS0Qa_0e9oA~Anx1-ppzZXiMCORjX7ruil8273aPVkBufoaMa72Usjd0q7F8q8cw2nYgBA) 
+- [US Presentation Slides](https://drive.google.com/file/d/1RUdz-KFoPvjVeEutMhny61ZtjgcnAkvw/view?usp=sharing)
+
+- [Educational Session for Non-US Team Members](https://events.zoom.us/ev/AgJsS_xAALuy70h828sGVF3qmFc4bKe5YeOUstYp9xyn_JKTCssP~Aks7zRquKQYzqs3j09azJG48K7q7V9yfjDN-KsOnsVYeOcMF0xBhqKlZcg)
+- [Non-US Presentation Slides](https://drive.google.com/file/d/16zrxjod-0yys851PaMO58EInKxXMgCYo/view?usp=sharing)
+
 ### Eligibility Requirements
 
 1. Team member is employed via a GitLab entity with 50+ headcount
@@ -77,7 +85,9 @@ In September 2021, the Company's board of directors and its stockholders approve
    - GitLab UK Limited (United Kingdom)
    - GITLAB PTY LTD (Australia/New Zealand)
    - GITLAB IRELAND LIMITED (Ireland)
-   - GitLab France S.A.S. (France)  - as of 2025-06-01
+   - GitLab France S.A.S. (France) - as of 2025-06-01
+   - GitLab GK (Japan) - as of 2025-12-01
+   - GitLab India Private Limited (India) - as of 2025-12-01
 
 ### Changing Contribution Amounts
 
@@ -204,6 +214,11 @@ Equity 101: What You Need to Know About Your GitLab Restricted Stock Units (RSUs
 - Disbursing cash from and depositing cash to your brokerage account
 - Buying and selling securities in your brokerage account
 - Questions on the portal
+
+### Equity Policies
+
+- [Equity Leave of Absence Policy](https://drive.google.com/file/d/1F56wgopkP-JU15dvlX8-rO3jEIewE_GM/view?usp=drive_link)
+- [Equity Death & Disability Policy](https://drive.google.com/file/d/18CPWDU9brmG3mglJ0OjKaLqdN7gsdnYH/view?usp=drive_link)
 
 ### Option Expiration
 

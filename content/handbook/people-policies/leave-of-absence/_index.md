@@ -11,13 +11,13 @@ Your Absence Managment team is here to help before, during, or after your leave.
 
 This page is designed to educate our team members about the different GitLab-specific leave policies available.  Whenever allowed by law these leave programs are coordinated and run concurrently any entity specific leaves a team member may be eligible for. To find any entity-specific leave programs you may be eligible for, please click on the link below.
 
-- [GitLab B.V. Netherlands](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/#gitlab-bv-netherlands-leave-policy)
+- [GitLab B.V. Netherlands](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/)
 - [GitLab B.V. Belgium](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/#time-off--leave-benefits)
 - [GitLab B.V. Finland](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/#family--life-transitions)
 - [GitLab Inc (US)](/handbook/people-policies/leave-of-absence/us/)
 - [GitLab Israel Ltd.](/handbook/entity/israel-ltd/#leave-policy)
 - [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/)
-- [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/#gitlab-gmbh-germany-leave-policy)
+- [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/)
 - [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/)
 - [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/)
 - [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/)
@@ -25,8 +25,7 @@ This page is designed to educate our team members about the different GitLab-spe
 - [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/)
 - [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/)
 - [GitLab Singapore Pte. Ltd.](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/)
-- [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/#spain-specific-team-member-benefits)
-- [GitLab India Private Ltd](/handbook/entity/india-pvt-ltd/#india-specific-leave)
+- [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/)
 - [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/)
 - [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/)
 
