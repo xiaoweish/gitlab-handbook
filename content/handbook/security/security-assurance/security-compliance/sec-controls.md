@@ -55,7 +55,7 @@ Process Owner - Supports the operation of the control and carries out the proces
 
 ## Security Assurance System Intake
 
-To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
+To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](/handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
 
 ### Security Assurance System Intake Process Overview
 
@@ -80,7 +80,7 @@ graph TD
      ConfirmedImpact{Conirmed External<br/>Cert Impact?}
      HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
      end
-    end    
+    end
 
    subgraph AddProc[Additional Procedures]
     subgraph SecComp2[Security Compliance]
@@ -144,9 +144,9 @@ Our goal is to identify systems that enable security controls (e.g., access mana
 
 Identification of systems typically happens in one of the following ways:
 
-1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment). 
-2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
-3) Directly tagged in a Production Readiness Review MR 
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment).
+2) Changes to the [tech stack](/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
+3) Directly tagged in a Production Readiness Review MR
 
 ### 2. System Assessment
 
@@ -165,7 +165,7 @@ If Security Complianace determines the system should be in scope, they will perf
 
 Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls.
 
-Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing. 
+Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing.
 
 ### 4. Documentation
 
@@ -173,8 +173,7 @@ Security Compliance makes documentation updates as follows:
 
 - GAS - results for any control testing performed are documented in GAS Assessments
 - [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
-- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed 
-
+- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed
 
 ## References
 
