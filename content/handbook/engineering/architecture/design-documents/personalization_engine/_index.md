@@ -83,16 +83,6 @@ status for predefined metrics. This approach allows the Growth team to:
 
 ![User Flow Diagram](static/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
 
-#### Key Metrics to Track (Initial Scope)
-
-Based on the POC requirements, the initial metrics include:
-
-1. **Code Push Activity**: Number of times a user pushed code during a given period
-2. **Pipeline Success**: Number of successful pipelines a user initiated during a given period
-3. **Merge Request Completions**: Number of merged MRs the user authored during a given period
-4. **Active Days**: How many days a user was active during a given period
-5. **Team Growth**: For a namespace, the number of users that accepted an invite during a given period
-
 #### Advantages
 
 - **Faster Time to Market**: Allows Growth to start working on personalization experiments faster, supporting epics such
