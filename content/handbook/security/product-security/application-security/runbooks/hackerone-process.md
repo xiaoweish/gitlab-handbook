@@ -423,7 +423,6 @@ PSIRT Engineers should cross-check the auto-imported reports to ensure the CVSS 
 - If an imported GitLab issue is assigned to the wrong product team/DRI, apply the label `H1-Assignment::Incorrect`
 - If an imported GitLab issue is determined to be a false-positive, apply the label `H1-Status::FalsePositive`
 - If an imported GitLab issue is determined to be out of scope from the Bug Bounty program, apply the label `H1-Policy-OOS`
-    - `H1-Policy::In-scope` for issues that fall within the Bug Bounty program scope
 
 ### Closing reports as Informative, Not Applicable, or Spam
 
