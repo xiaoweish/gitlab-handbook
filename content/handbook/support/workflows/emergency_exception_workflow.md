@@ -76,10 +76,6 @@ Following is a sample list of problems a customer might submit to GitLab Support
 
 ### Situations that Are not Emergencies
 
-#### GitLab Geo secondary site is down or not replicating
-
-- **Reasoning**:  Even though the secondary site is down or not replicating, the primary site is still fully functional and so the customer's business is not impacted. This situation most likely should be treated as a normal support ticket with priority set to 'high', as it's not an emergency but it is still important to restore the secondary site quickly for business continuity purposes
-
 #### Third party integration is not working
 
 - **Reasoning**:  this is a problem to be addressed by the third party
