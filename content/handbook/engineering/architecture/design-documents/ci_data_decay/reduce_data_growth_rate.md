@@ -229,8 +229,8 @@ Moving data into a separate table affects how queries must be written and optimi
 - **More complex query patterns:** Filtering or sorting moved columns may require additional JOINs or alternative query strategies (e.g. `IN`/`EXISTS` clauses, subqueries, or CTEs). These add structural complexity and can increase overall query cost on large datasets.
 - **Index effectiveness:** Cross-table sorts or filters may no longer benefit from single-table indexes. Some queries become less index-friendly when attributes are split across tables.
 - **Index-related overhead:**
-  - _Non-indexed columns:_ Lower cost to migrate because queries that rely on them were not index-optimized to begin with.
-  - _Indexed columns:_ High cost to migrate; indexes may need to be redesigned (e.g., removing the moved column, adding a foreign key column, or restructuring existing composite indexes). For large tables, index rebuilds or significant schema churn can create long-running operations or require complex rollout strategies.
+  - *Non-indexed columns:* Lower cost to migrate because queries that rely on them were not index-optimized to begin with.
+  - *Indexed columns:* High cost to migrate; indexes may need to be redesigned (e.g., removing the moved column, adding a foreign key column, or restructuring existing composite indexes). For large tables, index rebuilds or significant schema churn can create long-running operations or require complex rollout strategies.
 
 ### Refactoring and migration complexity
 
