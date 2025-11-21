@@ -72,7 +72,7 @@ sequenceDiagram
 ```
 
 This design gives LLMs a stable vocabulary—“find_nodes”, “traverse_relationships”, “find_paths”, etc.—while 
-allowing the backend to enforce hop limits, relationship whitelists, sanitization, and projection logic. The same schema 
+allowing the backend to enforce hop limits, relationship allow-lists, sanitization, and projection logic. The same schema 
 surfaces through the CLI and HTTP API, so manual consumers can provide JSON bodies that map 1:1 to the tool 
 contracts.
 
