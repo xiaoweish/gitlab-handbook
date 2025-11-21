@@ -109,7 +109,7 @@ We usually trust the HackerOne Triage Team and don't necessarily validate the re
 
 - When beginning work on a report, the security team member should assign the
 report to themselves immediately.
-- Medium/Low reports have triage automated. PSIRT Engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling. 
+- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling. 
 - It is OK to take a report that you will not work on immediately, especially
 if it is a duplicate or related to another report you are familiar with, just
 be sure to get it reassigned if you won't be able to meet the estimated triage time.
@@ -395,7 +395,7 @@ a case-by-case basis, following the same process to remove sensitive information
 We should not disclose, or request to disclose, a HackerOne issue while the GitLab issue
  remains confidential.
 
-Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by PSIRT, AppSec or SecAuto team members using the `/h1 redact <comment_url>` Slack command.
+Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by PSIRT team members using the `/h1 redact <comment_url>` Slack command.
 
 To create a HackerOne Hacktivity page which will help other researchers
 learn more about quality reporting we welcome disclosure of resolved
@@ -416,7 +416,7 @@ Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-
 
 ### PSIRT Security Engineer Procedures for Medium/Low severity issues
 
-Reports that have been triaged by HackerOne, scored as Medium/Low severity, and assigned to the `GitLab Team` are automatically imported as an Issue. These issues are part of an automated triage process and are assigned to the respective EM/PM for the vulnerable product feature documented in the report.
+Reports that have been triaged by HackerOne, scored as Medium/Low severity, and assigned to the `GitLab Team` are automatically imported as an issue. The respective EM/PM for the vulnerable product feature documented in the report are notified in a comment.
 
 The automation assigns a PSIRT engineer to the council issue as 'imported by [engineer name],' establishing their ownership and accountability for the issue. The assigned engineer is responsible for verifying the CVSS score and taking appropriate action as needed. PSIRT engineers should regularly review their to-do lists to monitor incoming assignments.
 
