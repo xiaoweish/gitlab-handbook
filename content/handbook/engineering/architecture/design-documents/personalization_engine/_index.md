@@ -238,10 +238,10 @@ Automatic routing:
 
 #### Reference Implementations
 
-- Core Internal Events: lib/gitlab/internal_events.rb - Event routing and extra_trackers invocation
-- AI Tracking Example: ee/lib/gitlab/tracking/ai_tracking.rb - Similar multi-backend tracking pattern
-- Event Schema: db/docs/ai_code_suggestion_events.yml - Documentation pattern for tracked events
-- Event Configuration: ee/config/events/code_suggestion_rejected_in_ide.yml - YAML configuration example
+- Core Internal Events: [lib/gitlab/internal_events.rb](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/lib/gitlab/internal_events.rb#L4-4) - Event routing and extra_trackers invocation
+- AI Tracking Example: [ee/lib/gitlab/tracking/ai_tracking.rb](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/ee/lib/gitlab/tracking/ai_tracking.rb#L7-7) - Similar multi-backend tracking pattern
+- Event Schema: [db/docs/ai_code_suggestion_events.yml](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/db/docs/ai_code_suggestion_events.yml#L5-5) - Documentation pattern for tracked events
+- Event Configuration: [ee/config/events/code_suggestion_rejected_in_ide.yml](https://gitlab.com/gitlab-org/gitlab/blob/dabea7ad3f68f0ae1d0bac09191f4b82b30dc3a6/ee/config/events/code_suggestion_rejected_in_ide.yml#L1-1) - YAML configuration example
 
 #### Migration Path to CQRS
 
