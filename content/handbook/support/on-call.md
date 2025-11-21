@@ -111,9 +111,9 @@ staffing structure is unique.
 
 #### APAC schedule creation and publication
 
-APAC uses a mostly straighforward rotation, with participants schedules rolling over at the end of each cycle. Participants on rotations are all present in PagerDuty and we do not use a quarterly approach to the schedules.
+APAC uses a mostly straighforward rotation, with participants' schedules rolling over at the end of each cycle. Participants on rotations are all present in PagerDuty and we do not use a quarterly approach to the schedules.
 
-If changes are required (adds, removes, changes), APAC leaders will discuss and raise a notification issue in Support-Team-Meta to ensure impacted participants have plenty of notice of changes. Typcially, we would aim to give a minimum of 4 weeks notice of shift changes, however in some cases this is not possible and we work with the team to minimise disruptions.
+If changes are required (adds, removes, changes), APAC leaders will discuss and raise a notification issue in Support-Team-Meta to ensure impacted participants have plenty of notice of changes. Typically, we would aim to give a minimum of 4 weeks notice of shift changes, however in some cases this is not possible and we work with the team to minimize disruptions.
 
 Team members continue to be able to arrange swaps and enter overrides as needed.  Some team members prefer a different rotation structure and can work together to make this happen by using overrides. For example some people in CMOC group 1 do a multi week, sub-7 day rotation with each other - they are responsible for coordinating this and putting in the necessary overrides. They have a DRI and APAC leaders know they can discuss with this DRI if changes are needed or if there are any concerns. 
 
