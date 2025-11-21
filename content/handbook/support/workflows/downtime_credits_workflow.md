@@ -134,13 +134,13 @@ Complete the following checks in order:
 
 1. **Duplicate Check**: Search for existing tickets from the same customer for the same month.
 
-    - **Duplicate request found**: Close the new ticket using `Support::Downtime Credits::Rejected` macro. Reference the original ticket number and explain it's a duplicate.
-    - **Credit already applied**: Close using `Support::Downtime Credits::Rejected` macro. Explain the credit was previously processed.
+    - **Duplicate request found**: Close the new ticket using `Support::Downtime Credits::Claim Rejected` macro. Reference the original ticket number and explain it's a duplicate.
+    - **Credit already applied**: Close using `Support::Downtime Credits::Claim Rejected` macro. Explain the credit was previously processed.
  
 1. **Timing Validation**
 
     - Confirm submission is within 30-day window after month end
-    - If outside window: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
+    - If outside window: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
     - If they provided the current month:
 
         - Reply back explaining the claim can only be validated once the month ends
@@ -151,7 +151,7 @@ Complete the following checks in order:
 1. **Subscription Eligibility Check**
 
     - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
-    - If not eligible: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
+    - If not eligible: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
 
 1. **Monitoring Data Retrieval**
 
@@ -168,93 +168,29 @@ Complete the following checks in order:
     - If uptime is 99.9% or higher: Review customer's description of impact
 
         - If customer describes specific issues that may not be captured by monitoring (e.g., Sidekiq job processing failures, application bugs causing unusable features without 5xx errors), escalate to Engineering via RFH before refusing
-        - If no such issues described: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
+        - If no such issues described: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
 
 #### Validation Outcomes
 
 - **PASS**: All checks successful → Proceed to Step 3 (Pass to Billing)
-- **FAIL**: Use the `Support::Downtime Credits::Rejected` macro providing the reason for rejection
+- **FAIL**: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
 
 1. Review the claim and identify the applicable refusal reason(s)
 2. Edit the macro body to keep ONLY the relevant reason section(s)
 3. Delete all other reason sections before sending
 4. Ensure the closing paragraph remains intact
 
-**Support::Billing::Downtime Credits::Refused Macro:**
-
-- Add tag: `credit_claim_rejected`
-- Set status: Solved
-
-```text
-Hello,
-
-Thank you for submitting your downtime credit request for {{ticket.ticket_field_affected_month}}.
-
-After reviewing your request, we're unable to approve this claim. Please see the applicable reason below:
-
----
-
-Your claim was submitted outside the 30-day window. Claims must be submitted within 30 days after the affected month ends.
-
-**Your submission details:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Month end date: {{ticket.ticket_field_month_end_date}}
-- Submission deadline: {{ticket.ticket_field_submission_deadline}}
-- Your submission date: {{ticket.created_at}}
-
----
-
-After reviewing our monitoring data, the monthly uptime did not meet the threshold required for credits.
-
-**Monitoring data:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Namespace: {{ticket.ticket_field_namespace}}
-- Monthly uptime: {{ticket.ticket_field_uptime_percentage}}%
-- Required threshold: Less than 99.9%
-
-Credits are only available when monthly uptime falls below 99.9%. Your namespace achieved {{ticket.ticket_field_uptime_percentage}}% uptime during this period. 
-
-**If you experienced issues that may not be captured by our standard monitoring**, please reply with:
-- Specific dates and times when you experienced issues
-- Description of the issues you encountered (e.g., features that were unusable, jobs that failed to process)
-- Any error messages or screenshots
-- Whether the issues involved application bugs or infrastructure problems beyond failing requests
-
-Our Engineering team can review this additional information to determine if there were outages not captured by our monitoring systems.
-
----
-The downtime credits program is available only for GitLab.com and GitLab Dedicated customers, who have a new or renewed subscription after 2025-12-01. Self-Managed customers are not covered by this program.
-
----
-We've identified that you already have an existing claim for this month that is currently being processed. Please refer to ticket #{{ticket.ticket_field_original_ticket}} for updates on your claim. We're closing this ticket as a duplicate.
-
-If you have questions or need to provide additional information, please reply to ticket #{{ticket.ticket_field_original_ticket}}.
-
----
-Our records show that a credit for this month has already been processed and applied to your account.
-
-**Previous credit:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Credit amount: {{ticket.ticket_field_previous_credit_amount}}
-- Applied on: {{ticket.ticket_field_credit_applied_date}}
-
----
-
-If you believe this determination is incorrect, please reply to this ticket with additional information.
-
-Best regards,
-```
-
 ### Step 3: Pass to Billing
 
 **Actions:**
 
-1. Respond back to the customer informing them that their claim has been validated. See **Support::Downtime Credits::Claim Validated Macro:**
+1. Respond back to the customer using **Support::Downtime Credits::Claim Validated** macro.
 1. Use macro: `General::Forms::Incorrect form used`
 1. Delete the contents of the incorrect form macro
 1. Use `Support::Downtime Credits::Pass to Billing` macro that adds internal note with validation details and adds the tag `credit_claim_with_billing`:
 
    ```text
+   Customer name: [Org name]
    Monthly Uptime: [X]%
    Namespace or Instance URL: [ID/Path/URL]
    Month: [YYYY-MM]
@@ -262,35 +198,6 @@ Best regards,
    ```
 
 1. Submit as Open
-
-**Support::Downtime Credits::Claim Validated Macro:**
-
-- Add tag: `credit_claim_validated`
-
-```text
-Hello,
-
-Thank you for your downtime credit request. We've validated your claim for {{ticket.ticket_field_affected_month}}.
-
-**Validated Details:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Namespace: {{ticket.ticket_field_namespace}}
-- Monthly uptime: {{ticket.ticket_field_uptime_percentage}}%
-
-Your claim has been approved and forwarded to our Billing team for credit calculation and application.
-
-**Next Steps:**
-- Billing will calculate your credit amount based on your subscription fee
-- Credits are applied monthly in batch processing
-- Expected credit application: End of {{ticket.ticket_field_expected_application_month}}
-- You'll receive confirmation once the credit is calculated and again when it's applied
-
-This ticket will remain open until the credit is applied to your account. You don't need to take any action at this time.
-
-If you have questions, please reply to this ticket.
-
-Best regards,
-```
 
 ### Step 4: Billing - Credit Calculation
 
