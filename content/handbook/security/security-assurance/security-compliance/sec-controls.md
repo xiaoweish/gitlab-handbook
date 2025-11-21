@@ -94,8 +94,8 @@ graph TD
        GAS[Document in GAS]
        Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
      end
-   end  
-    
+   end
+
     Start1 --> TPRM
     Start2 --> TBU
     Start3 --> Review
