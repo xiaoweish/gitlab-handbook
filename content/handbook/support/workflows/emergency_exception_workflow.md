@@ -58,6 +58,12 @@ Following is a sample list of problems a customer might submit to GitLab Support
 - **Not Emergency**:  a single page is slow to load or GitLab is usable but slower than normal
 - **Reasoning**:  If a GitLab instance is running so slowly that users have to sit and wait for an amount of time that is orders of magnitude greater than usual (10s instead of 1s, minutes instead of seconds, etc.), the instance is virtually unusable. Also, when system performance is degrading more and more, it can quickly turn into the system hanging or crashing.
 
+#### GitLab Geo secondary site is not replicating
+
+- **Emergency**:  The customer has a disaster recovery failover exercise planned for tomorrow in order to meet regulatory requirements.
+- **Not Emergency**: The customer has a disaster recovery failover exercise planned for next month in order to meet regulatory requirements.
+- **Reasoning**:  Not executing a planned disaster recovery failover exercise will create immediate compliance problems for a customer's business and may even result in fines. If timelines are very short, this qualifies for an emergency. Otherwise, with customer agreement this situation may be treated as a normal support ticket with priority set to 'high' as it is still important to restore the secondary site quickly for business continuity purposes.
+
 #### Access tokens or SSH keys on the instance stopped working
 
 - **Emergency**:  all access tokens or SSH keys on the instance stopped working
