@@ -79,6 +79,10 @@ status for predefined metrics. This approach allows the Growth team to:
 - Maintain control over what metrics are tracked
 - Iterate quickly based on experiment results
 
+#### User Journey Flow
+
+![User Flow Diagrame](static/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
+
 #### Key Metrics to Track (Initial Scope)
 
 Based on the POC requirements, the initial metrics include:
@@ -111,28 +115,22 @@ Based on the POC requirements, the initial metrics include:
 
 ## Design and implementation details
 
+![Data Model](static/images/engineering/architecture/design-documents/personalization_engine/data_model_diagram.png)
+
 ### Database Schema
 
 #### Personalization metrics table
 
 ```ruby
 create_table :personalization_metrics do |t|
-  t.timestamps_with_timezone null: false
-  t.bigint :user_id, null: false
-  t.integer :metric, null: false, limit: 2
+    t.bigint :user_id, null: false
+    t.integer :metric, null: false, limit: 2
+    t.timestamps_with_timezone null: false
 
-  t.timestamps_with_timezone null: false
-
-  t.index [:user_id, :metric_name],
-          name: 'index_personalization_metrics_on_user_id_and_metric',
-          unique: true
+    t.index :user_id, name: 'index_personalization_metric_on_user_id'
+    t.index [:user_id, :metric], unique: true, name: 'index_personalization_metric_completions_on_user_id_and_metric'
+    t.index :created_at, name: 'index_personalization_metric_completions_on_completed_at'
 end
-
-add_concurrent_foreign_key :personalization_metrics, :users,
-                           column: :user_id,
-                           target_column: :id,
-                           validate: false,
-                           on_delete: :cascade
 ```
 
 #### Key Design Decisions
@@ -182,13 +180,9 @@ business logic.
 
 ### Integration Points
 
-The metric recording service will need to be triggered when specific user actions occur:
+The metric recording service will need to be triggered when specific user actions occur, for example:
 
-- **Code Push Events**: When a user pushes code to a repository
-- **Pipeline Completion**: When a user's pipeline completes successfully
-- **Merge Request Merge**: When a merge request authored by the user is merged
-- **User Activity**: Daily tracking of user activity
-- **Namespace Invitations**: When a user accepts an invitation to join a namespace
+- [Prompting users to merge their first MR](https://gitlab.com/groups/gitlab-org/-/epics/19912)
 
 The specific integration points and implementation approach will be determined during development based on existing
 GitLab patterns and performance requirements.
@@ -198,8 +192,6 @@ GitLab patterns and performance requirements.
 The personalization engine will need to expose metric data to support:
 
 - **UI Personalization**: Frontend components need to query user metric completion status to customize the interface
-- **Experimentation**: The experimentation framework needs access to metric data for variant assignment and analysis
-- **Admin Tools**: Administrative interfaces for monitoring and managing personalization metrics
 
 The specific access patterns and technologies will be determined during implementation based on performance requirements
 and existing GitLab patterns.
@@ -234,10 +226,13 @@ The personalization engine will be implemented in phases to enable rapid iterati
 
 #### Phase 1: Foundation
 
-1. Create database table and indexes
-2. Implement core service layer for recording and querying metrics
+1. Create database table and indexes with system for recording and querying metrics
+
+    (Implemented in [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/213365))
 3. Integrate with 1-2 key events to validate the approach
-4. Establish data access patterns for UI consumption
+4. Establish data access patterns for backend and frontend consumption
+
+    **Example:** Being able to prompt users to merge their first MR if they haven't already
 
 #### Phase 2: Expansion
 
@@ -246,19 +241,9 @@ The personalization engine will be implemented in phases to enable rapid iterati
 3. Create admin interface for metric management
 4. Begin running personalization experiments
 
-#### Phase 3: Optimization
-
-1. Performance tuning based on real-world usage
-2. Add advanced querying capabilities as needed
-3. Integrate more deeply with experimentation framework
-4. Evaluate and implement optimizations (caching, partitioning, etc.)
-
-The specific timeline and milestone assignments will be tracked in
-the [Implementation Epic](https://gitlab.com/groups/gitlab-org/-/epics/19831).
-
 ## Alternative Solutions
 
-### Alternative 1: Direct Snowflake Integration
+### Alternative 1: POC Connector - Direct Snowflake Integration
 
 **Description**: Query Snowflake directly for user behavior data.
 
@@ -274,9 +259,10 @@ the [Implementation Epic](https://gitlab.com/groups/gitlab-org/-/epics/19831).
 - High latency for real-time personalization
 - Requires complex data access patterns
 - Dependency on external system for core functionality
+- Does not use existing infrastructure (DIP)
 - **Rejected**: Does not align with architectural principles
 
-### Alternative 2: Extend Data Insights Platform (DIP)
+### Alternative 2: DIP Extension - Access to Snowflake Data
 
 **Description**: Extend DIP to support Snowflake connectivity and use it as the data access layer.
 
@@ -294,7 +280,7 @@ the [Implementation Epic](https://gitlab.com/groups/gitlab-org/-/epics/19831).
 - Blocks personalization experiments
 - **Rejected**: Timeline incompatible with business needs
 
-### Alternative 3: ClickHouse with DIP
+### Alternative 3: DIP Extension - Snowplow Events Direct to ClickHouse
 
 **Description**: Add ClickHouse as an additional destination in the Snowplow pipeline so DIP can access it.
 
@@ -311,24 +297,6 @@ the [Implementation Epic](https://gitlab.com/groups/gitlab-org/-/epics/19831).
 - Dependency on Analytics team roadmap
 - Blocks immediate experimentation needs
 - **Deferred**: May be considered for future iterations
-
-### Alternative 4: Audit Event Filtering
-
-**Description**: Dynamically filter and aggregate existing audit events for personalization.
-
-**Pros**:
-
-- Leverages existing data
-- No new tracking infrastructure
-- Comprehensive event coverage
-
-**Cons**:
-
-- Complex filtering logic
-- Performance concerns with large audit tables
-- Limited to events that are already audited
-- Difficult to add custom metrics
-- **Deferred**: May be considered for future enhancements
 
 ## Future Considerations
 
