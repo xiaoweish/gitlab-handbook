@@ -210,7 +210,7 @@ Who: Bryce Weatherford or Gill Murphy
 
 Pre-Deployment Requirements:
 
-- Deployment Window: Schedule for Early to Mid Week. No Friday Deployements
+- Deployment Window: Schedule for Early to Mid Week. No Friday Deployments
 - Build Monitoring Report: Create a report to track the change impact
 - Define key metrics to monitor (e.g., routing accuracy, volume changes, error rates)
 - Set up dashboards or queries to track these metrics
