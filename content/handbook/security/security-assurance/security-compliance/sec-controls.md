@@ -163,7 +163,7 @@ If Security Complianace determines the system should be in scope, they will perf
 
 ### 3. Security Compliance Additional Procedures
 
-Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls. 
+Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls.
 
 Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing. 
 
