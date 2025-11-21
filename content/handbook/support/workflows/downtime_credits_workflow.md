@@ -72,9 +72,9 @@ flowchart TD
 
 This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
 
-  - Application bugs that make covered features unusable without generating 5xx errors
-  - Sidekiq outages preventing job processing
-  - Other infrastructure issues affecting user experience without failing requests
+- Application bugs that make covered features unusable without generating 5xx errors
+- Sidekiq outages preventing job processing
+- Other infrastructure issues affecting user experience without failing requests
 
 If customer describes such issues, open an RFH with the Observability team (for GitLab.com) or Environment Automation team (for GitLab Dedicated) to investigate further.
 
@@ -132,9 +132,7 @@ Support validates the claim against monitoring data and eligibility requirements
 
 Complete the following checks in order:
 
-1. **Duplicate Check**
-
-Search for existing tickets from the same customer for the same month.
+1. **Duplicate Check**: Search for existing tickets from the same customer for the same month.
 
     - **Duplicate request found**: Close the new ticket using `Support::Downtime Credits::Rejected` macro. Reference the original ticket number and explain it's a duplicate.
     - **Credit already applied**: Close using `Support::Downtime Credits::Rejected` macro. Explain the credit was previously processed.
