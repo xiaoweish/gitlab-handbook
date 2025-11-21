@@ -55,7 +55,7 @@ Process Owner - Supports the operation of the control and carries out the proces
 
 ## Security Assurance System Intake
 
-To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](content/handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](content/handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
+To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
 
 ### Security Assurance System Intake Process Overview
 
@@ -84,9 +84,9 @@ graph TD
 
    subgraph AddProc[Additional Procedures]
     subgraph SecComp2[Security Compliance]
-       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]      
+       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]
      end
-   end   
+   end
 
    subgraph Decision[Decision Making <br/>and Documentation]
      subgraph SecComp3[Security Compliance]
@@ -134,7 +134,7 @@ style Scope fill:#fc6d26
 style Decision fill:#E5E4E2
 style Document1 fill:#fc6d26
 style GAS fill:#fc6d26
-style Update fill:#fc6d26   
+style Update fill:#fc6d26
 
 ```
 
@@ -144,7 +144,7 @@ Our goal is to identify systems that enable security controls (e.g., access mana
 
 Identification of systems typically happens in one of the following ways:
 
-1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](content/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment). 
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment). 
 2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
 3) Directly tagged in a Production Readiness Review MR 
 
