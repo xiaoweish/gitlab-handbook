@@ -137,10 +137,10 @@ layer to enable future storage backend changes.
 
 ## Internal Events Integration
 
-### Leveraging Extra Trackers Pattern
+### Leveraging Analytics Single instrumentation layer
 
-The Personalization Engine will integrate with GitLab's existing Internal Events system using the proven `extra_trackers` pattern, similar to how AI usage tracking is
-implemented.
+The Personalization Engine will integrate with GitLab's existing Internal Events system using the proven [Single Instrumentation Layer](https://docs.gitlab.com/development/internal_analytics/instrumentation_layer/), similar to how AI usage tracking is
+[implemented](https://docs.gitlab.com/development/internal_analytics/instrumentation_layer/#additional-tracking-systems).
 
 #### Architecture Overview
 
