@@ -46,7 +46,7 @@ When an issue is created during triage:
 3. **Investigate and attempt resolution**
    - Your primary responsibility as a triager is to determine the possible root cause of the issue
    - Debug, test, and explore potential fixes within your skill set
-   - If the fix is expected to be [**less than 3 issue points**](https://handbook.gitlab.com/handbook/enterprise-data/how-we-work/#issue-pointing), you should implement the fix yourself
+   - If the fix is expected to be [**less than 3 issue points**](/handbook/enterprise-data/how-we-work/#issue-pointing), you should implement the fix yourself
    - Document your investigation as you go, including attempted approaches, findings, and any SQL queries (with sensitive/MNPI data removed)
 4. **Escalate**
    - Reassign the issue if the root cause or required fix is clearly beyond your domain expertise **or** if the work exceeds **3 issue points**
