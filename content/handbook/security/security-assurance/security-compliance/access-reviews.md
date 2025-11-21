@@ -114,7 +114,7 @@ Evidence of the completed lookback review should be retained and documented with
 
 ### Validation of Modifications completed
 
-For any accounts that are requested for modification or removal, validation they were modified as requested should be completed and evidence captured of their successful modification (i.e screenshot, updated user listing that reflects changes made).
+For any accounts that are requested for modification or removal, validation they were modified as requested should be completed and evidence captured of their successful modification. This can be demonstrated by screenshot, updated user listing that reflects changes made, or similar evidence.
 
 ### Access Review Notification Reminders
 

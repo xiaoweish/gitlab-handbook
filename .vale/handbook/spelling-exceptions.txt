@@ -715,6 +715,7 @@ LSP
 Lua
 Lucene
 Lucidchart
+Lumos
 macOS
 Mailchimp
 Maildir
