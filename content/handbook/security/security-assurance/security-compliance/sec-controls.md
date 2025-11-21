@@ -66,7 +66,7 @@ graph TD
     Start2[Tech Stack Update]
     Start3[Tagged in PRR]
    end
-  
+
    subgraph Assessment
      subgraph SecRisk[Security Risk]
        TPRM[TPRM Assessment]
@@ -145,7 +145,7 @@ Our goal is to identify systems that enable security controls (e.g., access mana
 Identification of systems typically happens in one of the following ways:
 
 1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment).
-2) Changes to the [tech stack](/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
+2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness.md) process, newly developed systems are added to the tech stack.
 3) Directly tagged in a Production Readiness Review MR
 
 ### 2. System Assessment
@@ -154,8 +154,8 @@ Based on the intake method, Security Compliance or Security Risk will review the
 
 A [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) may be used to document our assessment and decision, but it is not mandatory.
 
-If Security Complianace determines the system should be in scope, they will perform the following tasks:
- 
+If Security Compliance determines the system should be in scope, they will perform the following tasks:
+
 - Determine impact (if any) to compliance control environment (for example, determining if applicable to the PCI environment and need for inspecting PCI AoC and Responsibility Matrix documentation)
 - Notify stakeholders and system owners of upcoming testing requirements
 - Incorporate testing requirements (driven by CST and regulatory/compliance requirements) and recommendations into the fiscal year audit schedule
