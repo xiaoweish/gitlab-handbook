@@ -143,7 +143,8 @@ style Update fill:#fc6d26
 Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (e.g., SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Assurance System Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
 
 Identification of systems typically happens in one of the following ways:
-1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/third-party-risk-management/#what-triggers-a-tprm-assessment). 
+
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](content/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment). 
 2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/readiness/) process, newly developed systems are added to the tech stack.
 3) Directly tagged in a Production Readiness Review MR 
 
