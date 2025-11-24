@@ -1,5 +1,5 @@
 ---
-title: "Application Security Engineer Handling priority::1/severity::1 Issues"
+title: "Handling priority::1/severity::1 Issues"
 ---
 
 The following process is a supplement to the first few steps of the [critical release process](https://gitlab.com/gitlab-org/release/docs/blob/master/general/security/process.md#critical-security-releases)
@@ -111,7 +111,7 @@ Share that a handover has happened in the incident's Slack channel, and cross-po
 Apply the correct labels and milestones in the SIRT issue so that we can track the work done in our metrics.
 
 ```text
-/label ~"AppSecWorkType::SIRTandSecurityComms" ~AppSecWeight::<> ~"Application Security Team" ~"AppSecWorkflow::complete" 
+/label ~"AppSecWorkType::SIRTandSecurityComms" ~AppSecWeight::<> ~"Application Security Team" ~"AppSecWorkflow::complete" 
 /milestone %<>
 ```
 
