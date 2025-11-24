@@ -100,6 +100,7 @@ As documented in the [GitLab Namespace documentation](https://docs.gitlab.com/de
 **Hierarchical Access Model**: GitLab's permission system is hierarchical. If a user has Reporter+ access to a group, they automatically have access to all resources in that group and all nested subgroups and projects beneath it. The Knowledge Graph respects this hierarchy through traversal ID prefix matching.
 
 For example:
+
 - User has Reporter+ on group `[100]` → Can access all resources with traversal_ids starting with `[100]`, including `[100, 200]`, `[100, 200, 300]`, etc.
 - User has Reporter+ on subgroup `[100, 200]` → Can access resources with traversal_ids starting with `[100, 200]`, but NOT resources under sibling group `[100, 300]`.
 
@@ -209,7 +210,6 @@ sequenceDiagram
     GKG-->>Rails: Return sanitized, authorized payload
     Note over Rails: Client receives only authorized data
 ```
-
 
 This final check guarantees that:
 
