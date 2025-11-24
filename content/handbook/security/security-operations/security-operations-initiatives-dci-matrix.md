@@ -16,25 +16,27 @@ This matrix defines roles and responsibilities for Security Operations initiativ
 - **Inform** teams marked "I" to keep them updated on progress
 - When multiple teams need coordination, the DRI is responsible for facilitating collaboration
 
-| Activity/Deliverable | Security Logging Team | SIRT | Signals Engineering | GRC/Compliance | SecOps Leadership |
-|---------------------|--------------------------|------|-------------------|--------------|---------------------|
-| **SIEM Platform Management** | **DRI** | C | C | I | I |
-| **Log Source Onboarding** | **DRI** | C | C | I | I |
-| **Security Logging Standard** | **DRI** | C | C | C | I |
-| **Platform Migration** | **DRI** | C | C | C | I |
-| **Detection Rule Development** | C | C | **DRI** | I | I |
-| **Detection Data Requirements** | C | C | **DRI** | I | I |
-| **Alert Triage & Response** | I | **DRI** | C | I | I |
-| **Incident Response Log Support** | C | **DRI** | I | I | I |
-| **Compliance Audit Data Extraction** | **DRI** | I | I | C | I |
-| **Logging Gap Identification** | C | **DRI** | **DRI** | C | I |
-| **Logging Requirements Definition** | C | C | C | **DRI** | I |
-| **SIEM Query Optimization** | **DRI** | C | C | I | I |
-| **Log Data Retention Policy** | **DRI** | C | I | **DRI** | C |
-| **Security Monitoring Workflows** | C | **DRI** | C | I | I |
-| **Platform Training & Adoption** | **DRI** | C | C | I | I |
-| **Detection Engineering Metrics** | C | I | **DRI** | I | C |
-| **Threat Hunting Support** | C | **DRI** | C | I | I |
+| Activity/Deliverable | Security Logging Team | SIRT | Signals Engineering | GRC/Compliance | SecOps Leadership | AppSec | Product Security |
+|---------------------|--------------------------|------|-------------------|--------------|---------------------|--------|------------------|
+| **SIEM Platform Management** | **DRI** | C | C | I | I | I | I |
+| **Log Source Onboarding** | **DRI** | C | C | I | I | C | C |
+| **Security Logging Standard** | **DRI** | C | C | C | I | C | C |
+| **Platform Migration** | **DRI** | C | C | C | I | I | I |
+| **Detection Rule Development** | C | C | **DRI** | I | I | I | C |
+| **Detection Data Requirements** | C | C | **DRI** | I | I | C | C |
+| **Alert Triage & Response** | I | **DRI** | C | I | I | I | I |
+| **Incident Response Log Support** | C | **DRI** | I | I | I | I | C |
+| **Compliance Audit Data Extraction** | **DRI** | I | I | C | I | I | I |
+| **Logging Gap Identification** | C | **DRI** | **DRI** | C | I | C | C |
+| **Logging Requirements Definition** | C | C | C | **DRI** | I | C | C |
+| **SIEM Query Optimization** | **DRI** | C | C | I | I | I | I |
+| **Log Data Retention Policy** | **DRI** | C | I | **DRI** | C | I | I |
+| **Security Monitoring Workflows** | C | **DRI** | C | I | I | I | I |
+| **Platform Training & Adoption** | **DRI** | C | C | I | I | I | I |
+| **Detection Engineering Metrics** | C | I | **DRI** | I | C | I | I |
+| **Threat Hunting Support** | C | **DRI** | C | I | I | I | C |
+| **New Application Logging Onboarding** | **DRI** | C | I | I | I | C | I |
+| **GitLab Product Logging Integration** | **DRI** | C | C | I | I | I | C |
 
 ### Key Definitions (DCI Framework)
 
