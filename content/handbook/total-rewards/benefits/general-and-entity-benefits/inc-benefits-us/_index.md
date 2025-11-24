@@ -312,11 +312,11 @@ If you're unable to work due to a qualifying disability, contact the Absence Man
    b. Providing NYLife with the employer eligibility intake information
    c. Sending you the Assignment of Benefits form
 
-2. After 12 weeks (maximum benefit period), you'll need to determine if you can return to work
+2. After 26 weeks (maximum benefit period), you'll need to determine if you can return to work
 
 **Returning to work:** Email leaves@gitlab.com a physician's Return to Work authorization at least 5 calendar days before your planned return date. Include any needed accommodations.
 
-**If you can't return after 12 weeks:** You'll move to unpaid leave with the option to continue benefits through COBRA. You can also apply for long-term disability at this time.
+**If you can't return after 26 weeks:** You'll move to unpaid leave with the option to continue benefits through COBRA. You can also apply for long-term disability at this time.
 
 </details>
 
