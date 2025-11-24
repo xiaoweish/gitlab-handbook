@@ -24,7 +24,7 @@ View the [Graph Query Engine](/handbook/engineering/architecture/design-document
 
 ### Intermediate Query Language
 
-View the [Intermediate Query Language](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/querying/intermediate_llm_query_language/) design document for more details on the intermediate LLM query language.
+View the [Intermediate Query Language](./intermediary_llm_query_language.md) design document for more details on the intermediate LLM query language.
 
 ## Web Server Architecture
 

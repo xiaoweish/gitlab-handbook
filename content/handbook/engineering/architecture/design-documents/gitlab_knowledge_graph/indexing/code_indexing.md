@@ -40,9 +40,9 @@ export class Bar {
 
 **Explanation:**
 
-* `fileA.ts` defines `class Foo` with a method `hello()`.
-* Inside `hello()`, it creates an instance of `Bar` and calls `myMethod()`.
-* `fileB.ts` defines `class Bar` with the `myMethod()` implementation.
+- `fileA.ts` defines `class Foo` with a method `hello()`.
+- Inside `hello()`, it creates an instance of `Bar` and calls `myMethod()`.
+- `fileB.ts` defines `class Bar` with the `myMethod()` implementation.
 
 We create a call graph between the two files, and the result looks like this:
 
@@ -108,7 +108,7 @@ As of November 2025, the [GitLab monolith](https://gitlab.com/gitlab-org/gitlab)
 
 Locally, with the limited support for Ruby. We currently index about 300,000 definitions and over 1,000,000 relationships.
 
-For simplicity's sake, let's say we want to keep an active code index for branches that are considered "active". This would require us to index (300,000 definitions * 4000 branches) = 1.2 billion definitions and (1,000,000 relationships * 4000 branches) = 4 billion relationships just for the GitLab monolith. This is simply not feasible if we extrapolate this to all the repositories in `.com`.
+For simplicity's sake, let's say we want to keep an active code index for branches that are considered "active". This would require us to index (300,000 definitions *4000 branches) = 1.2 billion definitions and (1,000,000 relationships* 4000 branches) = 4 billion relationships just for the GitLab monolith. This is simply not feasible if we extrapolate this to all the repositories in `.com`.
 
 ### Use cases
 
@@ -133,16 +133,19 @@ Let's first focus on indexing the main branch for every repository. This should 
 The extract phase involves listening to events from NATS and leveraging ClickHouse as both the data store and the mechanism for deriving project hierarchies and full paths.
 
 Push events from GitLab's PostgreSQL database are published to NATS JetStream subjects like:
+
 - `gkg_siphon_stream.events`
 - `gkg_siphon_stream.push_event_payloads`
 
 The indexing service subscribes to these NATS subjects and correlates events across tables:
+
 - Events table: Contains `event_id`, `project_id`, `author_id`, and push action.
 - Push payloads table: Contains `event_id`, `ref` (branch name), `commit_to` (SHA) and ref type.
 
 The indexer receives the events and confirms it's a push to the `main` branch before proceeding with the indexing process. Then, the service acquires a lock on the project + branch + ref combination. This is to prevent other workers or pods from indexing the same branch at the same time.
 
 Example NATS KV:
+
 - Key: `/gkg-indexer/indexing/{project_id}/{branch_name}/{ref_type}/lock`
 - Value: `{ "worker_id": String, "started_at": Instant }`
 - TTL: 1 hour (estimated based on the amount of resources)
@@ -154,18 +157,18 @@ Once the service acquires the lock, it will make a direct RPC call to Gitaly to 
 The next phase is documented at https://gitlab.com/gitlab-org/rust/knowledge-graph, however, here's a brief overview of the process:
 
 - `FileProcessor` chooses a language parser by extension and feeds the content through the analyzers to the [GitLab Code Parser](https://gitlab.com/gitlab-org/rust/gitlab-code-parser). Supported languages include:
-  * Ruby
-  * Python
-  * Kotlin
-  * Java
-  * C#
-  * TypeScript/JavaScript
-  * Rust
+  - Ruby
+  - Python
+  - Kotlin
+  - Java
+  - C#
+  - TypeScript/JavaScript
+  - Rust
 - The parser output is normalized into `FileProcessingResult` objects that contain definitions, imports, and references with precise byte offsets.
 - For each file, the `AnalysisService` turns those results into a graph:
-  * `FileSystemAnalyzer` builds directory and file nodes plus containment edges.
-  * Language-specific analyzers emit definition and import nodes using consistent structs.
-  * References are stitched into call-graph edges (definition → definition) and dependency edges (definition → imported symbol, imported symbol → definition/file).
+  - `FileSystemAnalyzer` builds directory and file nodes plus containment edges.
+  - Language-specific analyzers emit definition and import nodes using consistent structs.
+  - References are stitched into call-graph edges (definition → definition) and dependency edges (definition → imported symbol, imported symbol → definition/file).
 
 #### Load
 
@@ -327,20 +330,20 @@ Stale branches are in most cases branches that have been abandoned by the origin
 
 ### How Code Querying Works Today
 
-* **Purpose-built MCP tools**
-  * The Knowledge Graph team originally built dedicated MCP tools, which include code-specific tools implemented under `crates/mcp/tools`. Each tool wraps a focused workflow on top of the indexed call graph. Reference documentation lives at [`docs/mcp/tools`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/).
-* **What the tools currently do**
-  * [`list_projects`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#list_projects) enumerates indexed repositories for agent discovery.
-  * [`search_codebase_definitions`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#search_codebase_definitions) searches Definition nodes by name, FQN, or partial match and streams back signatures plus context.
-  * [`get_definition`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#get_definition) resolves a usage line to its Definition or ImportedSymbol node by leveraging call graph edges such as `CALLS` and `AMBIGUOUSLY_CALLS`.
-  * [`get_references`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#get_references) pivots the other way through relationships like `DEFINES_IMPORTED_SYMBOL` and `FILE_IMPORTS` to list every referencing definition with contextual snippets.
-  * [`read_definitions`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#read_definitions) batches definition bodies so agents can retrieve implementations efficiently.
-  * [`repo_map`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#repo_map) walks the directory nodes and summarizes contained definitions, using the graph to stay `.gitignore`-aware.
-  * [`index_project`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#index_project) invokes the repository indexer inside the MCP process, wiring the reindexing flow described earlier into an on-demand tool call.
-* **How they execute queries**
-  * Tools rely on `database::querying::QueryLibrary` (for example, `search_codebase_definitions` delegates to `QueryingService` via the shared query library) and on the same database connections managed by `crates/database`. This keeps query plans consistent with the schema imported during indexing.
-  * Many tools supplement database hits with filesystem reads (see `file_reader_utils`) so responses include code snippets, respecting byte offsets captured in the graph.
-* **Other consumers**
-  * The HTTP/GQL surfaces continue to use the shared schema metadata published at [`docs/reference/schema`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/reference/schema/); the MCP tools simply package the most common graph traversals for AI agents and IDE features while reusing the same underlying query service.
+- **Purpose-built MCP tools**
+  - The Knowledge Graph team originally built dedicated MCP tools, which include code-specific tools implemented under `crates/mcp/tools`. Each tool wraps a focused workflow on top of the indexed call graph. Reference documentation lives at [`docs/mcp/tools`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/).
+- **What the tools currently do**
+  - [`list_projects`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#list_projects) enumerates indexed repositories for agent discovery.
+  - [`search_codebase_definitions`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#search_codebase_definitions) searches Definition nodes by name, FQN, or partial match and streams back signatures plus context.
+  - [`get_definition`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#get_definition) resolves a usage line to its Definition or ImportedSymbol node by leveraging call graph edges such as `CALLS` and `AMBIGUOUSLY_CALLS`.
+  - [`get_references`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#get_references) pivots the other way through relationships like `DEFINES_IMPORTED_SYMBOL` and `FILE_IMPORTS` to list every referencing definition with contextual snippets.
+  - [`read_definitions`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#read_definitions) batches definition bodies so agents can retrieve implementations efficiently.
+  - [`repo_map`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#repo_map) walks the directory nodes and summarizes contained definitions, using the graph to stay `.gitignore`-aware.
+  - [`index_project`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/mcp/tools/#index_project) invokes the repository indexer inside the MCP process, wiring the reindexing flow described earlier into an on-demand tool call.
+- **How they execute queries**
+  - Tools rely on `database::querying::QueryLibrary` (for example, `search_codebase_definitions` delegates to `QueryingService` via the shared query library) and on the same database connections managed by `crates/database`. This keeps query plans consistent with the schema imported during indexing.
+  - Many tools supplement database hits with filesystem reads (see `file_reader_utils`) so responses include code snippets, respecting byte offsets captured in the graph.
+- **Other consumers**
+  - The HTTP/GQL surfaces continue to use the shared schema metadata published at [`docs/reference/schema`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/reference/schema/); the MCP tools simply package the most common graph traversals for AI agents and IDE features while reusing the same underlying query service.
 
 > **Important Note:** We intend to replace the above tools, where it makes sense, with the Graph Query Engine technology to enable agents and analytics to traverse the graph, which will be shared with SDLC querying.

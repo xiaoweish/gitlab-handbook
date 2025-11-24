@@ -8,6 +8,7 @@ description: High-level guide to the GitLab Knowledge Graph ETL pipeline using S
 This document outlines the approach of building the ETL pipeline for the Knowldege Graph using SQL statements. Instead of relying on the Rust `gkg-indexer` codebase, we will use SQL statements to transform the data into the desired format for Knowledge Graph database.
 
 ClickHouse will be responsible for:
+
 - Reading the data from the main ClickHouse database
 - Transforming the data into the desired format
 - Writing the data to the Knowledge Graph ClickHouse database
@@ -71,11 +72,13 @@ FROM remoteSecure('host_a:9440', 'database_a.source_table', 'user', 'password');
 ```
 
 They have a few advantages that make them a good fit for our use case:
+
 - They are easy to maintain and update.
 - They remain queryable when they are being refreshed.
 - They can be updated with zero-downtime by using the `RENAME` statement which is an atomic operation.
 
 A downside to this approach is that this approach leaves us little control over refreshing the data in the view. It is possible that for big tables this would come with a few issues:
+
 - Transferring big amounts of data in case of regular scans would require a lot of bandwidth, which would result in higher costs. We would need to investigate our compression options.
 - Occasional table scan could be a performance bottleneck for the main ClickHouse database. If this is a concern, it is not clear if we want create a dedicated read-only instance just for refreshing the views.
 
