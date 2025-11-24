@@ -28,7 +28,9 @@ Note: The Growth team currently operates as a single, unified team following a k
 9. The Engineering DRI continues to own the Epic throughout the implementation phase, coordinating work across issues, managing dependencies, providing weekly status updates, and ensuring steady progress until all issues are completed.
 10. When implementation is completed, Epic is moved to `~"workflow::verification"` and ownership transfers back to the PM for final validation and completion.
 
-[Note: Being the engineering DRI for an epic doesn't mean you have to implement every issue in it. The DRI is a coordinator, not a sole implementer. Other engineers pick up issues from the kanban board and contribute to the epic - the DRI ensures the work fits together and the epic reaches completion.]
+{{% alert title="⚠️ Note" color="warning" %}}
+Being the engineering DRI for an epic doesn't mean you have to implement every issue in it. The DRI is a coordinator, not a sole implementer. Other engineers pick up issues from the kanban board and contribute to the epic - the DRI ensures the work fits together and the epic reaches completion.
+{{% /alert %}}
 
 ### Issue-Level Refinement
 
