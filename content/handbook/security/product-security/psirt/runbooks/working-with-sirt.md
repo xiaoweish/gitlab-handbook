@@ -1,12 +1,12 @@
 ---
-title: "Application Security Engineer Working With SIRT"
+title: "Working with SIRT"
 ---
 
 This runbook is meant to help AppSec engineers who need to engage and work with SIRT to respond to a HackerOne report, discovered vulnerability, or other security incident.
 
 ## Requirements for using /security to engage SIRT
 
-If this is a P1S1, follow the [P1S1 runbook](/handbook/security/product-security/application-security/runbooks/handling-s1p1/) and [engage the security on-call](/handbook/security/security-operations/sirt/engaging-security-on-call/).
+If this is a P1S1, follow the [P1S1 runbook](/handbook/security/product-security/psirt/runbooks/handling-s1p1/) and [engage the security on-call](/handbook/security/security-operations/sirt/engaging-security-on-call/).
 
 When using `/security` to engage SIRT:
 

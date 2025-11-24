@@ -9,6 +9,7 @@ This section contains operational runbooks for the Product Security Incident Res
 ### Critical Incident Response
 
 - [Handling priority::1/severity::1 Issues](/handbook/security/product-security/psirt/runbooks/handling-s1p1/) - Process for handling critical security incidents
+- [Working with SIRT](/handbook/security/product-security/psirt/runbooks/working-with-sirt/) - Guide for engaging and collaborating with SIRT
 
 ## Note for Team Members
 
