@@ -26,7 +26,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 7. Once all issues are created, labeled and refined, the Engineering DRI moves Epic to `~"workflow::ready for development"` to indicate breakdown is complete.
 8. Once the issues inside the Epic are being worked on, the Engineering DRI moves the Epic to `~"workflow::in dev"`. A due date should be attached to estimate the delivery timeframe.
 9. The Engineering DRI continues to own the Epic throughout the implementation phase, coordinating work across issues, managing dependencies, providing weekly status updates, and ensuring steady progress until all issues are completed.
-10. When implementation is completed, Epic is moved to `~"workflow::verification"` and ownership transfers back to the PM for final validation and completion.
+10. When implementation is completed, Epic is moved to `~"workflow::verification"` and the Engineering DRI determines the appropriate verification level-either mentioning the PM and closing for straightforward completions, or requesting formal PM verification for complex changes.
 
 {{% alert title="⚠️ Note" color="warning" %}}
 Being the engineering DRI for an epic doesn't mean you have to implement every issue in it. The DRI is a coordinator, not a sole implementer. Other engineers pick up issues from the kanban board and contribute to the epic - the DRI ensures the work fits together and the epic reaches completion.
