@@ -26,11 +26,11 @@ If a macro would do anything other than those listed items, it is deemed "comple
 
 ### Simple macros
 
-For the creation of simple macros, the requester would utilize the Support Super Form. A submission from there will provide the processor all the information it needs to fully create the macro (including a managed content file if required).
+For the creation of simple macros, the requester would utilize the [Support Super Form](../../docs/gitlab/support-super-form). A submission from there will provide the processor all the information it needs to fully create the macro (including a managed content file if required).
 
 ### Complex macros
 
-For the creation of complex macros, the requester would utilize the Support Super Form. This will result in an issue being created for you to work. The issue should contain all the needed information. The processor will have also created a managed content file for you if required.
+For the creation of complex macros, the requester would utilize the [Support Super Form](../../docs/gitlab/support-super-form).. This will result in an issue being created for you to work. The issue should contain all the needed information. The processor will have also created a managed content file for you if required.
 
 Once you get the issue, you will need to navigate to the sync repo for the instance(s) the macro is being created on. Here, you will manually create the YAML file for the macro using the infromation provided in the issue.
 
