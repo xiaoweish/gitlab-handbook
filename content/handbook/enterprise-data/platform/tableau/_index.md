@@ -692,6 +692,7 @@ Watch a demonstration of how to use the Tableau add-on. Internal link [here](htt
 *Note: To embed only a specific chart from a Tableau dashboard into a Google Doc, you must first publish the individual worksheet separately, not as part of the full dashboard. Then, you can publish the individual worksheet to Tableau Server or Tableau Cloud and use the "Share" option to get a link for embedding, which can then be inserted into Google Docs or Slides. The original prompt also had a spelling error: "separaetly" should be "separately" and "specicic" should be "specific". 
 
 **Smart Features:**
+
 - **Link Unfurling**: Paste a Tableau Cloud URL and it automatically creates a Smart Chip (Docs) or Preview Link (Slides)
 - **Refresh Images**: Click **Refresh All** in the add-on to update all embedded Tableau images at once
 - **Refresh Tracking**: Refresh results are logged in document comments with timestamps
