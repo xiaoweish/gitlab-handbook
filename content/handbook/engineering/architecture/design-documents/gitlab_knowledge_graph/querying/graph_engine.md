@@ -52,7 +52,7 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 
 ## Authorization and Safety
 
-- Hard filters in SQL: every query carries `tenant_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects) when possible.
+- Hard filters in SQL: every query carries `tenant_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects).
 - Redaction layer: final pass to drop rows the upstream filters could not precisely exclude (e.g., confidential flags). Avoid redaction for aggregates; either pre‑filter or block the query shape.
 - All queries will be parameterized.
 - Depth caps and relationship allow‑lists to prevent runaway traversals; row and time limits per request.
