@@ -54,5 +54,5 @@ The appointed individual is empowered to identify when additional resources or s
 
 ### Standardized Status Update Template
 
-To ensure consistency and clarity in our communication, we've implemented a standardized comment template for status updates across the Growth team facilitated by triage-ops bot in a specific date in the week.
+To ensure consistency and clarity in our communication, we've implemented a standardized comment template for status updates across the Growth team, facilitated by the triage-ops bot on a specific day each week.
 For guidance on using comment templates, please refer to our [Comment Templates Usage Guide](https://docs.gitlab.com/ee/user/project/description_templates.html#use-the-templates).
