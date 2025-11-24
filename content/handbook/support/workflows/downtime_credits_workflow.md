@@ -85,7 +85,6 @@ If customer describes such issues, open an RFH with the Observability team (for 
 - **Monthly Uptime**: The percentage of time GitLab.com services were available during a calendar month, calculated from monitoring data.
 - **Eligible Customer**: A customer with a new or renewed Ultimate subscription on GitLab.com or GitLab Dedicated (not Self-Managed). The subscription must have a start date of 2025-12-01 or later, or have an exception noted in their org notes.
 - **Affected Month**: The calendar month during which downtime occurred.
-- **Namespace**: The namespace on GitLab.com or Instance URL on GitLab Dedicated where the customer experienced downtime.
 - **Credit Tiers**: Credits are calculated based on monthly uptime percentage. Refer to [the SLA handbook page](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/diffs#c01d3f1a95e516a85744800ee399622ba1e31df3_0_96) for the calculation of credits.
 
 ## Eligibility Requirements
@@ -118,7 +117,7 @@ Customers submit downtime credit requests via the **Downtime Credit Request** Ze
 **Required Information:**
 
 - Affected month (dropdown: last 6 completed months only)
-- Namespace ID/Path or GitLab Dedicated instance URL
+- Namespace Path or GitLab Dedicated instance URL
 - Brief description of impact experienced
 - Customer should attest they were impacted
 
@@ -156,8 +155,8 @@ Complete the following checks in order:
 1. **Monitoring Data Retrieval**
 
     - Open the [calculation spreadsheet](https://docs.google.com/spreadsheets/d/1GNZOq3K9tIR6LzWGay_2WHCTabksAVBDV26S7FPb4Zs/)
-    - Make a copy of the spreadsheet
-    - Set the title of the spreadsheet to `Downtime credits-[CustomerName]-[Month]-[TicketNumber]`
+    - Make a copy of the spreadsheet selecting the `Downtime credits spreadsheets` [drive folder](https://drive.google.com/drive/folders/1hfVWvkFPYQoWpyc4rNkCjlNMYG8N-cxQ?usp=sharing)
+    - Set the title of the spreadsheet to `[CustomerName]-[YYYY-MM]-[TicketNumber]`
     - Retrieve uptime percentage for the namespace or instance for the specified month. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
     - If monitoring data is missing or incomplete: {- Escalate to Engineering via RFH -}
     - If customer disputes the validation outcome: {- Escalate to Engineering via RFH -}
@@ -192,7 +191,7 @@ Complete the following checks in order:
    ```text
    Customer name: [Org name]
    Monthly Uptime: [X]%
-   Namespace or Instance URL: [ID/Path/URL]
+   Namespace Path or Instance URL: [Path/URL]
    Month: [YYYY-MM]
    Uptime Spreadsheet: [Link to copy of uptime spreadsheet, shared with GitLab]
    ```
@@ -206,7 +205,7 @@ Complete the following checks in order:
 #### Required Information (from Support handoff)
 
 - {- Customer name/account -} TODO: Do we need the Salesforce or Zuora account detail or what does Billing need?
-- Namespace ID or Instance URL
+- Namespace Path or Instance URL
 - Affected month (YYYY-MM)
 - Monthly uptime percentage (validated by Support)
 
