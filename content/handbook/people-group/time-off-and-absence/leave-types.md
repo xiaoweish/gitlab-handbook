@@ -149,3 +149,9 @@ Sick absences that are 6 days or longer are considered a leave of absence. You c
 ## Caregiving Sick Leave
 
 Caregiver sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-caregiver-sick-absences-6-consecutive-days).
+
+## Equity Vesting During Leave
+
+Stock vesting is paused after six months of continuous leave and resumes on your first day back at work. Please note that this policy is applied in accordance with applicable local laws and statutory requirements, and may not apply in all locations or to all types of leave globally.
+
+For complete details, please refer to our [Equity policy page](/handbook/total-rewards/stock-options/#equity-policies). If you have questions or concerns about how this applies to your specific situation, please submit a [HelpLab ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=103515bd97680e50a326158de053af6b) to the Stock Admin team directly.
