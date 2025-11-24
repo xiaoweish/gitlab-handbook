@@ -205,11 +205,6 @@ make a reasonable effort to not diverge from production too much without
 a benefit for development, which still allows us to obsess over developer
 experience.
 
-For example, we've widely adopted Vite in development for its performance
-benefits while production still uses Webpack. Instead of enforcing the
-use of Webpack in development, we've determined that differences are
-minimal.
-
 In case a developer needs to verify a change in an environment that has
 production parity, we should optimize the validation using CNG or other
 tools, such as Runway, providing a fast review option through GDK. These tools
