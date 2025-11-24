@@ -43,7 +43,7 @@ Example snippets:
 
 During runtime the MCP adapter (`namespace_graph/mcp_adapter.rs`) publishes these definitions to Model Context Protocol clients. When an agent selects a tool, the adapter:
 
-1. Validates the JSON arguments against the schema.
+1. Validates the JSON arguments against the schema and returns a validation error if the JSON is invalid. We will not attempt to fix the JSON.
 2. Converts the JSON payload into a strongly typed `GraphToolCall` (labels, filters, relationship selectors).
 3. Uses the namespace querying service (`namespace_graph/querying`) to compile ClickHouse SQL and a parameter map.
 4. Executes the SQL against ClickHouse and returns:
@@ -84,6 +84,8 @@ The Knowledge Graph provides eight primary tools for querying the graph. Each to
 
 Retrieves the complete schema of the knowledge graph including all node types, their properties, and all relationship types with their directionality. This tool helps agents and users discover what data exists and how entities connect. 
 
+This tool will not return the underlying ClickHouse or Postgres schema. 
+
 To reduce context window size, we will only return node types and relationship types, with the ability to expand the schema's nodes and relationship properties via a parameter (example):
 
 ```json
@@ -92,10 +94,120 @@ To reduce context window size, we will only return node types and relationship t
   "parameters": {
     "type": "object",
     "properties": {
-      "expand_schema": { "type": "boolean", "default": false},
-      "node_properties": { "array": {"type": "string"}},
-    }
+      "expand_schema": { "type": "boolean", "default": false },
+      "expand_nodes": { "type": "array", "items": { "type": "string" } },
+      "expand_relationship_types": { "type": "array", "items": { "type": "string" } }
+    },
+    "additionalProperties": false
   }
+}
+```
+
+Expected output (LLM-optimized JSON):
+
+Minimal response (default):
+
+```json
+{
+  "format": "knowledge_graph.schema.v1",
+  "revision": "2025-11-24T00:00:00Z#abcdef",
+  "node_types": [
+    { "name": "gl_group" },
+    { "name": "gl_issue" },
+    { "name": "gl_mr" },
+    { "name": "gl_project" },
+    { "name": "gl_user" }
+  ],
+  "relationship_types": [
+    { "name": "AUTHORED_ISSUE", "from": "gl_user", "to": "gl_issue" },
+    { "name": "ISSUE_IN_PROJECT", "from": "gl_issue", "to": "gl_project" },
+    { "name": "MR_TO_PROJECT", "from": "gl_mr", "to": "gl_project" }
+  ]
+}
+```
+
+Partial expansion (when `expand_nodes=["gl_issue"]`):
+
+```json
+{
+  "format": "knowledge_graph.schema.v1",
+  "revision": "2025-11-24T00:00:00Z#abcdef",
+  "node_types": [
+    { "name": "gl_group" },
+    {
+      "name": "gl_issue",
+      "properties": [
+        { "name": "id", "type": "int64", "nullable": false },
+        { "name": "iid", "type": "int32", "nullable": false },
+        { "name": "title", "type": "string", "nullable": false },
+        { "name": "state", "type": "enum", "values": ["opened", "closed"] },
+        { "name": "created_at", "type": "datetime" },
+        { "name": "updated_at", "type": "datetime" }
+      ],
+      "relationships": {
+        "outgoing": ["ISSUE_IN_PROJECT", "ISSUE_ASSIGNED_TO", "ISSUE_AUTHORED_BY", "ISSUE_TO_MERGE_REQUEST"],
+        "incoming": ["MENTIONED_IN_NOTE"]
+      }
+    },
+    { "name": "gl_mr" },
+    { "name": "gl_project" },
+    { "name": "gl_user" }
+  ],
+  "relationship_types": [
+    { "name": "AUTHORED_ISSUE", "from": "gl_user", "to": "gl_issue" },
+    { "name": "ISSUE_IN_PROJECT", "from": "gl_issue", "to": "gl_project" },
+    { "name": "MR_TO_PROJECT", "from": "gl_mr", "to": "gl_project" }
+  ]
+}
+```
+
+Expanded response (when `expand_schema=true`):
+
+```json
+{
+  "format": "knowledge_graph.schema.v1",
+  "revision": "2025-11-24T00:00:00Z#abcdef",
+  "node_types": [
+    {
+      "name": "gl_issue",
+      "properties": [
+        { "name": "id", "type": "int64", "nullable": false },
+        { "name": "iid", "type": "int32", "nullable": false },
+        { "name": "title", "type": "string", "nullable": false },
+        { "name": "state", "type": "enum", "values": ["opened", "closed"] },
+        { "name": "created_at", "type": "datetime" },
+        { "name": "updated_at", "type": "datetime" }
+      ],
+      "relationships": {
+        "outgoing": ["ISSUE_IN_PROJECT", "ISSUE_ASSIGNED_TO", "ISSUE_AUTHORED_BY", "ISSUE_TO_MERGE_REQUEST"],
+        "incoming": ["MENTIONED_IN_NOTE"]
+      }
+    },
+    {
+      "name": "gl_project",
+      "properties": [
+        { "name": "id", "type": "int64" },
+        { "name": "name", "type": "string" },
+        { "name": "description", "type": "string" },
+        { "name": "created_at", "type": "datetime" },
+        { "name": "updated_at", "type": "datetime" }
+      ],
+      "relationships": {
+        "incoming": ["ISSUE_IN_PROJECT", "MR_TO_PROJECT"]
+      }
+    }
+  ],
+  "relationship_types": [
+    {
+      "name": "ISSUE_IN_PROJECT",
+      "from": "gl_issue",
+      "to": "gl_project",
+      "properties": [
+        { "name": "created_at", "type": "datetime" },
+        { "name": "updated_at", "type": "datetime" }
+      ]
+    }
+  ]
 }
 ```
 
@@ -186,6 +298,6 @@ We will handle compilation + safety in the following ways at minimum:
     - Logging/metrics on generated ASTs and compiled SQL, so we can audit or block abusive patterns.
   - Because the Graph Query Engine is the **only** path from JSON/Cypher into SQL, we have a single choke point for enforcing these controls.
   
-> **Note:**: limits like Path length and result size will be set by the team as we collect data and usage patterns, with an initial focus of avoiding abuse and runaway queries.
+> **Note:**: limits like Path length and result size will be set by the team as we collect data and usage patterns, with an initial focus of avoiding abuse and runaway queries specced out at review time.
 
 The "compilation" step will be a controlled JSON→AST→SQL translation inside the Knowledge Graph service. All free-form values are parameterized, all enum-like inputs (node labels, edge types, directions) are validated against allow-lists, the database role is read-only and tenant-scoped, and we cap traversal depth and result sizes to protect the underlying infrastructure.
