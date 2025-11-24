@@ -178,7 +178,7 @@ This makes property graphs a far more flexible and schema-tolerant choice for bo
 
 The Knowledge Graph service is intentionally aligned with Open Cypher (GQL) and, most importantly, with Property Graphs, which are now standardized by [SQL 2023’s ISO/IEC 9075-16:2023)](https://www.iso.org/standard/79473.html) . Cypher-like patterns are the de facto standard for property-graph databases and Knowledge Graphs (Neo4j, Memgraph, Kùzu). By adopting it, we inherit a well-understood, declarative language for expressing complex traversals, aggregations, and pattern matching over graph data—operations required to fully leverage GitLab’s SDLC and code metaata.
 
-> You can read more about how we will enable all LLMs to query under the [llm_querying](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/llm_querying/) doc.
+> You can read more about how we will enable all LLMs to query under the [querying](./querying) documentation.
 
 ### Knowledge Graph is OLAP, not OLTP
 
@@ -426,7 +426,7 @@ Here are the differences and similarities between the two:
 
 While the topics of Code Indexing and SDLC Indexing differ in how they index, the architecture above provides a platform for both Code Indexing and SDLC data.
 
-Please see the [Code Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/code_indexing/) and [SDLC Metadata Indexing](/handbook/engineering/architecture/design-documents/gitlab_knowledge_graph/sdlc_indexing/) design documents for more details.
+Please see the [Code Indexing](./indexing/code_indexing) and [SDLC Metadata Indexing](./indexing/sdlc_indexing) design documents for more details.
 
 ### Phase 1 - SDLC Metadata Indexing and Project Level Code Graph Indexing
 
