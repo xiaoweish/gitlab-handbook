@@ -44,7 +44,7 @@ Always gather relevant heatmaps, analytics, metrics, KPI (key performance indica
 
 ## Announcing tests
 
-We will announce major tests in #whats-happening-at-gitlab on Slack. A major test is anything on a page with more than 10,000 pageviews in the last 30 days. For example, tests on `/pricing/`, `/free-trial/` and sub-pages, and the homepage would all qualifiy as major tests. The announcement should share basic details and timeline of the testing and link to the test issue for additional context.
+We will announce major tests in #product-changes on Slack. A major test is anything on a page with more than 10,000 pageviews in the last 30 days. For example, tests on `/pricing/`, `/free-trial/` and sub-pages, and the homepage would all qualifiy as major tests. The announcement should share basic details and timeline of the testing and link to the test issue for additional context.
 
 The DRI for the test should share the original Slack announcement in appropriate channels (#sales, #marketing, etc.).
 

@@ -287,6 +287,7 @@ that happened while you were away:
   - [#company-fyi](https://gitlab.slack.com/archives/C010XFJFTHN)
   - [#company-fyi-private](https://gitlab.slack.com/archives/C02E7JGBU4E)
   - [#whats-happening-at-gitlab](https://gitlab.slack.com/archives/C0259241C)
+  - [#product-changes](https://gitlab.enterprise.slack.com/archives/C09TSH662MD)
 
 Consider setting up a few coffee chats with teammates to simply reconnect with them. You can also ask your teammates who haven't taken PTO while you were out, during coffee chats or pairing sessions, to mention a thing or two that you might have missed.
 

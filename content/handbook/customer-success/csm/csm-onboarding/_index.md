@@ -224,11 +224,11 @@ New team members often struggle to find the right set of slack channels to parti
   - #questions
   - #whats-happening-at-gitlab
   - #company-fyi
+  - #product-changes
   - #it-help
   - #ai_field_strategy
   - #escalated_customers
   - #thanks
-  - #whats-happening-at-gitlab
 
 - **CSM - Regional - EMEA / DACH Team**
 

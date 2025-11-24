@@ -113,19 +113,35 @@ Some **internal** methods for communication include:
 - Recording walkthroughs on Unfiltered and promoting on social accounts
 - Writing a blog about the changes, if they are significant or disruptive
 
-### End-of-Line Testing Communication
+### Product change announcements
 
-When conducting [End-of-Line testing](/handbook/engineering/devops/dev/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
+Product changes often disrupted other team's workflows:
 
-#### End-of-Line Communication Guidelines
+- New feature appeared in the middle of customer demo raising questions
+    our sales team was not prepared to answer.
+- URL change broke internal tooling used by support team.
 
-- Internal announcement should precede End-of-Line Testing. Some suggested locations for the announcement and for cross-posting are the Slack channels: `#whats-happening-at-gitlab`, `#product`, `#customer-success`, `#solution-architects`. 
-- Coordinate with field teams who may be impacted during customer demonstrations
-- Use appropriate communication channels based on the scope of impact
+To prepare other teams we:
 
-#### Responsibility
+- Announce changes in [#product-changes](https://gitlab.enterprise.slack.com/archives/C09TSH662MD) Slack channel using [template below](#announcement-template)
+- Announce changes even if they only affect [Customer 0](./customer-0.md)
+- Give a week's notice when possible
+- Open [Support Preparedness issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/new?type=ISSUE&initialCreationContext=list-route&description_template=Support%20Preparedness)
+  **if we expect customers to reach out to Support team**
 
-This communication is a product-led responsibility, with product managers coordinating with their engineering counterparts to ensure appropriate stakeholder notification.
+This is typically a responsibility of Product Manager,
+but Engineering Manager or change DRI can take over it.
+
+#### Announcement template
+
+```markdown
+**Affected product:** Which workflows/pages/behaviours are affected
+**What:** describe the change in detail. Include [issue link](url) when possible
+**When:** 2020-01-01 00:00 UTC / Next week, time to be determined / Now
+**Why:** Describe what/how user workflows would be improved by the change
+**Feedback:** #slack_channel_name or [feedback issue](url)
+**More:** any other details you want to share
+```
 
 ### Writing to inspire action
 
