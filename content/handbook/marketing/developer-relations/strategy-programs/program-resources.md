@@ -6,11 +6,26 @@ This page contains the tools and workflows used to drive awareness, engagement, 
 
 ## Communication channels
 
+### Slack
+
+The team uses the following Slack channels:
+
+|Channel|Access|Description|
+|---|---|---|
+|community-programs|Public|For open discussion of GitLab for Open Source and GitLab for Education programs
+|community-programs-confidential|Private|For discussion of confidential topics related or relevant to the Strategy Programs team
+|cocreate-initiative|Public|For open discussion of the Co-Create program
+|cocreate-initiative-confidential|Private|For discussion of confidential topics related to the Co-Create program
+|contributor-succcess|Public|For open discussion of topics related to the Contributor Success team
+|contributor-succcess-and-strategy-programs-confidential|Private|For discussion of confidential topics related to the Contributor Success and Strategy Programs teams
+|strategy-programs-sustainability|Private|For discussion of confidential topics related to the programs managed by Strategy Programs and ESG teams
+
+
 ### E-mail
 
 #### Addresses
 
-The team uses a set of contact e-mails, generally one per program, with additional specialized e-mails. They are used to enable program members and anyone interested to directly contact the team. Emails are handled with [GitLab Service Desk](https://docs.gitlab.com/user/project/service_desk/), which allows to collaboratively manage the inbox.
+The team uses the following contact e-mails to enable program members and anyone interested to directly contact the team. Emails are handled with [GitLab Service Desk](https://docs.gitlab.com/user/project/service_desk/), which allows to collaboratively manage the inbox.
 
 Program e-mails:
 
@@ -69,11 +84,11 @@ Check the program pages to find each program specific resources. Generally:
 
 ## Measurement
 
-### UTM
+### Engagement tracking
 
-UTM allows to use attribution method to calculate the ROI of our campaigns, by identifying the source of traffic. Generally, all links we share should use UTM parameters.
+Any link or QR code shared through any of our activities must be tracked. This allows to measure clicks/scans as well as traffic generated for reporting.
 
-PMs can use the [UTM builder tool](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1101222914#gid=1101222914) to build URLs with UTM codes, following [these instructions](/handbook/marketing/utm-strategy/#how-to-create-utms).
+The team uses [Hovercode](https://hovercode.com/) to shorten links, create QR codes, and generate engagement analytics. User/password to access the platform is stored in the Marketing 1password vault. 
 
 ## Support
 
