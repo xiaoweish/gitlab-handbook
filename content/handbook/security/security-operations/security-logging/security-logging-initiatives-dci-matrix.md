@@ -34,7 +34,7 @@ This matrix defines roles and responsibilities for Security Logging initiatives 
 | **Security Monitoring Workflows** | C | **DRI** | C | I | I |
 | **Platform Training & Adoption** | **DRI** | C | C | I | I |
 | **Detection Engineering Metrics** | C | I | **DRI** | I | C |
-| **Threat Hunting Support** | C | C | **DRI** | I | I |
+| **Threat Hunting Support** | C | **DRI** | C | I | I |
 
 ### Key Definitions (DCI Framework)
 
