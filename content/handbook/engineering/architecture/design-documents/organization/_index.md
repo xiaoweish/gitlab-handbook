@@ -345,6 +345,7 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - [004: Organization path scope](decisions/004_path_scope.md)
 - [005: Organization login](decisions/005_organization_login.md)
 - [006: Administration and Settings](decisions/006_administration_and_settings.md)
+- [008: Deprecate the SaaS Default Organization](decisions/008_deprecate_saas_default_organization.md)
 
 ## Links
 
