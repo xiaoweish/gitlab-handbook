@@ -105,7 +105,11 @@ Follow the [training to create a knowledge article](https://docs.google.com/docu
 
  **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
 
-If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
+If you are a **Support Engineer**, you will automatically have access to Knowledge Articles (in Zendesk). You will not need to request access. 
+
+If you are **NOT** a Support Engineer, but have access to Zendesk as a Light Agent, Fillow the process below under the **Light Agent** section.
+
+If you are **NOT** a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
 **How to create a knowledge article if you are not in ZenDesk**
 
