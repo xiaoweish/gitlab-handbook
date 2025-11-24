@@ -7,11 +7,20 @@ description: How the Knowledge Graph enforces GitLab's permission model through 
 
 The Knowledge Graph unlocks querying capabilities across an entire GitLab namespace. To ensure data is never exposed to unauthorized users, the architecture implements a multi-layered security model that is enforced on every query. This document outlines the three layers of defense that work together to protect user data:
 
-- Segregation and tenant isolation at the storage layer.
-- Filtering at the query layer.
-- Final redaction at the application layer.
+- Logical tenant segregation at the storage layer via indexed columns.
+- Query-time filtering using traversal IDs.
+- Final redaction at the application layer via Rails authorization checks.
 
-All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader Auth Architecture program, these controls will evolve to integrate with GitLab future auth services. Until we have a finalized auth service, Rails remains the enforcement point and source of truth.
+All access to the Knowledge Graph is proxied through GitLab Rails, which acts as the primary authentication and authorization gateway. This ensures no user or agent can bypass GitLab's existing permission model. As part of the broader Auth Architecture program, these controls will evolve to integrate with GitLab's future auth services. Until we have a finalized auth service, Rails remains the enforcement point and source of truth.
+
+## Initial Access Model: Reporter+ at Group Level
+
+For the initial release, the Knowledge Graph enforces a simplified permission model to ensure security while enabling rapid delivery:
+
+- **Group-level Reporter+ access required**: Users must have at least Reporter role on a group to query any data within that group's hierarchy.
+- **Hierarchical access**: GitLab's permission model is hierarchical. If you have Reporter+ access to a group, you automatically have access to all subgroups and projects beneath it in the namespace tree. The Knowledge Graph honors this hierarchy.
+- **No sparse permissions in V1**: The first iteration does not support individual project-level access or item-level permissions (e.g., access to a single project without group access). This simplification aligns with GitLab's existing Analytics products, which require the same Reporter+ group-level access.
+- **Incremental filtering still applies**: Even with Reporter+ access, the system still filters results based on traversal IDs and performs final redaction checks to handle edge cases like confidential issues and runtime checks (like SAML/IP).
 
 ### Request Flow
 
@@ -21,31 +30,40 @@ The following diagram illustrates the end-to-end flow of a secure query, from th
 sequenceDiagram
     participant Client as AI Agent/Client
     participant Rails as GitLab Rails
-    participant GKG as Knowledge Graph Service
     participant AuthZ as Rails Permission Model<br/>(Declarative Policy)
+    participant GKG as Knowledge Graph Service
 
     Client->>+Rails: 1. Execute MCP tool call (e.g., query)
-    Rails->>+AuthZ: 2. Get user's accessible traversal IDs
-    AuthZ-->>-Rails: [[9970], [1234, 5678], ...]
+    Rails->>+AuthZ: 2. Check: User has Reporter+ on group(s)?
+    AuthZ-->>-Rails: Yes + Get user's accessible traversal IDs
+    Note over Rails: Trie-optimized: [[100], [200, 300], ...]
 
-    Rails->>+GKG: 3. Forward query + traversal_ids in JWT
-    Note over GKG: 4. Layer 2: Pre-filter query<br/>using traversal IDs
-    GKG-->>-Rails: 5. Return coarse-grained results
+    Rails->>+GKG: 3. Forward query + traversal_ids + user context<br/>(via JWT + MTLS)
+    Note over GKG: 4. Layer 1: Inject tenant_id filter<br/>Layer 2: Inject traversal_ids prefix filters
+    GKG->>GKG: 5. Execute filtered SQL query on ClickHouse
 
-    Rails->>+AuthZ: 6. Layer 3: For each result,<br/>perform granular permission check
-    Note over Rails, AuthZ: e.g., Ability.allowed?(user, :read_issue, issue)
-    AuthZ-->>-Rails: Filtered list of allowed resources
+    GKG->>+Rails: 6. For each result: Ability.allowed?<br/>(user, :read_issue, issue)
+    Note over GKG, Rails: Layer 3: Batch permission checks<br/>for confidential items, etc.
+    Rails-->>-GKG: ALLOW/DENY per resource
 
-    Rails->>-Client: 7. Return final, redacted data
+    GKG->>GKG: 7. Remove denied resources
+    GKG-->>-Rails: 8. Return sanitized results
+    Rails-->>-Client: 9. Return final, redacted data
 ```
 
-## Layer 1: Data Segregation by Namespace
+## Layer 1: Logical Tenant Segregation by Namespace
 
-The first and most fundamental security boundary is the physical segregation of data at the storage layer. All SDLC data (issues, merge requests, pipelines, etc.) is indexed into data structures that are indexed by the top-level namespace.
+The first security boundary is logical tenant segregation enforced through database schema design and query predicates. All SDLC data (issues, merge requests, pipelines, etc.) is stored in ClickHouse tables with a `tenant_id` column representing the top-level namespace.
 
-- **At the ClickHouse Storage Layer**: When Siphon streams data from PostgreSQL, it is written into ClickHouse tables that are indexed by `tenant_id` that resembles the to level namespace.
+- **At the ClickHouse Storage Layer**: When Siphon streams data from PostgreSQL, each row is written with a `tenant_id` column that identifies the top-level namespace it belongs to.
+- **Query-Level Enforcement**: Every query generated by the Knowledge Graph service **must** include a `WHERE tenant_id = ?` predicate. This is enforced at the query compilation layer, not optional.
+- **Multi-Tenant Queries Blocked**: The query planner explicitly rejects any attempt to query across multiple tenant_ids in a single request (e.g., `WHERE tenant_id IN [1, 2]`). Each query is scoped to exactly one top-level namespace.
 
-This pattern creates a hard tenant boundary. A query executed against one namespace's data can never access or leak data belonging to another as all conditions must meet the user's top level namespace permissions. This is our strongest guarantee against cross-tenant data exposure.
+This pattern creates a strong logical tenant boundary. While data from different namespaces resides in the same ClickHouse tables, the query engine ensures that no query can access data outside its authorized tenant scope. This is enforced through:
+
+1. **Application-level predicates**: The Knowledge Graph service injects `tenant_id` filters into every generated SQL query.
+2. **Read-only database role**: The ClickHouse user used by the query service has read-only permissions and cannot modify data or bypass table constraints.
+3. **Audit logging**: All queries are logged with their tenant context for security monitoring.
 
 ```mermaid
 graph TD
@@ -54,39 +72,47 @@ graph TD
         PG[(PostgreSQL)] --> Siphon
     end
 
-    subgraph Data_Lake ["Data Lake"]
+    subgraph ClickHouse_Storage ["ClickHouse Storage "]
         direction TB
-        subgraph Namespace_A ["Partition: namespace_id=A"]
-            TableA1["issues"]
-            TableA2["merge_requests"]
-        end
-        subgraph Namespace_B ["Partition: namespace_id=B"]
-            TableB1["issues"]
-            TableB2["merge_requests"]
-        end
+        Issues["issues table<br/>(tenant_id, id, title, ...)"]
+        MRs["merge_requests table<br/>(tenant_id, id, title, ...)"]
+        Pipelines["pipelines table<br/>(tenant_id, id, status, ...)"]
     end
 
-    subgraph Graph_Databases ["Graph Databases (Kùzu)"]
+    subgraph Query_Engine ["Knowledge Graph Query Engine"]
         direction TB
-        GraphA["namespace_A.kz"]
-        GraphB["namespace_B.kz"]
+        QE["Query Compiler<br/>Injects: WHERE tenant_id = ?"]
     end
 
-    Siphon --> Data_Lake
-    Namespace_A --> GraphA
-    Namespace_B --> GraphB
+    Siphon -->|Writes with tenant_id| ClickHouse_Storage
+    QE -->|Queries with tenant filter| ClickHouse_Storage
 
 ```
 
 ## Layer 2: Query-Time Filtering with Traversal IDs
 
-While Layer 1 isolates top-level namespaces, it does not handle permissions within a namespace (e.g., a user who only has access to a subset of projects). To solve this, we inject `traversal_ids` into every node of the graph.
+While Layer 1 isolates top-level namespaces, Layer 2 provides fine-grained filtering within a namespace based on the user's group memberships. We leverage GitLab's hierarchical permission model using `traversal_ids`.
+
+### Understanding Traversal IDs and Hierarchical Access
 
 As documented in the [GitLab Namespace documentation](https://docs.gitlab.com/development/namespaces/#querying-namespaces), the `traversal_ids` array represents the full ancestor hierarchy for any given namespace. For example, a project namespace with ID `300` inside a subgroup with ID `200` under a top-level group with ID `100` would have `traversal_ids` of `[100, 200, 300]`.
 
-During indexing, we enrich every entity (Issue, MR, Pipeline, etc.) with the `traversal_ids` of its parent project or group. When a user initiates a query, GitLab Rails computes the set of all namespace `traversal_ids` they have access to and passes this list to the Knowledge Graph service in a JWT.
+**Hierarchical Access Model**: GitLab's permission system is hierarchical. If a user has Reporter+ access to a group, they automatically have access to all resources in that group and all nested subgroups and projects beneath it. The Knowledge Graph respects this hierarchy through traversal ID prefix matching.
 
-The query engine then uses this list to pre-filter the query, ensuring that only nodes belonging to accessible namespaces are considered.
+For example:
+- User has Reporter+ on group `[100]` → Can access all resources with traversal_ids starting with `[100]`, including `[100, 200]`, `[100, 200, 300]`, etc.
+- User has Reporter+ on subgroup `[100, 200]` → Can access resources with traversal_ids starting with `[100, 200]`, but NOT resources under sibling group `[100, 300]`.
+
+### How It Works
+
+During indexing, we enrich every entity (Issue, MR, Pipeline, etc.) with the `traversal_ids` of its parent project or group. When a user initiates a query:
+
+1. GitLab Rails computes the list of all groups where the user has Reporter+ access.
+2. Rails converts these groups into their `traversal_ids` arrays and optimizes them using a trie structure to avoid redundancy. For example, if a user has access to `[100]`, we don't need to also include `[100, 200]` since it's already covered.
+3. This minimal set of traversal ID prefixes is passed to the Knowledge Graph service (either in a JWT or request body, with JWT+MTLS for enhanced security).
+4. The query engine generates SQL predicates that filter for resources whose `traversal_ids` start with any of the allowed prefixes.
+
+The query engine then uses this list to pre-filter the query, ensuring that only nodes belonging to accessible namespace hierarchies are considered.
 
 ```mermaid
 graph TD
@@ -122,33 +148,116 @@ While this serves as an efficient first pass of authorization and reduces the re
 
 In addition to authorization filtering, the query engine implements further safeguards to protect against resource exhaustion. These include depth caps on graph traversals, allow-lists for relationship types, limits on the number of rows returned and query timeouts. These mechanisms prevent potential malicious or accidental runaway queries from impacting system stability.
 
-## Layer 3: Final Redaction Layer in Rails (via GKG)
+## Layer 3: Final Redaction Layer via Rails Authorization
 
-The final and most authoritative security layer is executed by the Knowledge Graph service, which calls back to GitLab Rails for permissions. After receiving the pre-filtered data, the Knowledge Graph batches the results, queries Rails for authorization decisions (for example, `Ability.allowed?(user, :read_issue, issue)`), removes any disallowed resources, and only then returns the sanitized response to Rails for delivery to the client. This keeps Rails as the source of truth while offloading the response parsing from the application layer.
+The final and most authoritative security layer is executed by the Knowledge Graph service calling back to GitLab Rails for granular permission checks. After the query engine returns pre-filtered results (from Layers 1 and 2), the Knowledge Graph service performs a final authorization pass before returning data to the client.
+
+### Why This Layer Is Necessary
+
+While traversal IDs provide coarse-grained filtering at the group/project level, they cannot account for resource-specific permissions such as:
+
+- Confidential issues (only visible to project members and issue participants)
+- Private merge requests or restricted CI/CD variables
+- Custom roles or fine-grained permissions that may be added in the future
+
+Layer 3 closes these gaps by consulting Rails' authoritative permission model for each returned resource.
+
+### How It Works
+
+The Knowledge Graph service uses the same permission check mechanism as GitLab's Search Service. GitLab's [SearchService](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/services/search_service.rb) implements a `redact_unauthorized_results` method that filters search results based on user permissions:
+
+```ruby
+def visible_result?(object)
+  return true unless object.respond_to?(:to_ability_name) && DeclarativePolicy.has_policy?(object)
+
+  Ability.allowed?(current_user, :"read_#{object.to_ability_name}", object)
+end
+
+def redact_unauthorized_results(results_collection)
+  redacted_results = results_collection.reject { |object| visible_result?(object) }
+  # ... removes unauthorized results from collection
+end
+```
+
+The `Ability.allowed?` method is the single source of truth for resource-level permissions in GitLab. It evaluates all declarative policies, custom roles, and special cases including runtime checks (such as SAML group links or IP restrictions).
+
+The flow is:
+
+1. **GKG holds pre-filtered results** from the ClickHouse query.
+2. **Batch permission checks**: GKG extracts the resource IDs and types from the result set and makes batched RPC calls to a Rails endpoint for authorization decisions.
+3. **Rails evaluates**: For each resource, Rails runs `Ability.allowed?(user, :read_<resource_type>, resource)` and returns ALLOW or DENY.
+4. **GKG sanitizes**: The Knowledge Graph service removes any denied resources from the result set.
+5. **Final response**: Only the sanitized results are returned to Rails for delivery to the client.
 
 ```mermaid
 sequenceDiagram
     participant GKG as Knowledge Graph Service
-    participant Rails as GitLab Rails
+    participant Rails as GitLab Rails AuthZ Endpoint
 
-    note over GKG: GKG holds pre-filtered results
+    note over GKG: GKG holds pre-filtered results<br/>from ClickHouse query
 
-    loop For each resource (batch aware)
-        GKG->>Rails: 1. Permission check<br/>(user, resource)
-        alt Authorized
-            Rails-->>GKG: ALLOW
-        else Unauthorized
-            Rails-->>GKG: DENY
-        end
+    GKG->>GKG: Extract resource IDs and types
+
+    loop Batch authorization checks
+        GKG->>Rails: Check permissions for batch<br/>[(issue, 123), (mr, 456), ...]
+        Note over Rails: Ability.allowed?(user, :read_issue, issue)<br/>for each resource
+        Rails-->>GKG: [ALLOW, DENY, ALLOW, ...]
     end
 
-    GKG->>GKG: 2. Remove denied resources
-    GKG-->>Rails: 3. Return sanitized payload
-    Note right of Rails: Client receives filtered data
+    GKG->>GKG: Remove denied resources from results
+
+    GKG-->>Rails: Return sanitized, authorized payload
+    Note over Rails: Client receives only authorized data
 ```
 
-This final check guarantees that no matter what the graph query returns, the user only ever sees data they are explicitly authorized to view, closing any gaps left by the `traversal_ids` filtering and providing defense-in-depth for the entire system.
+
+This final check guarantees that:
+
+- No matter what the graph query returns, users only see data they are explicitly authorized to view.
+- Any bugs or gaps in traversal ID filtering are caught before data is exposed.
+- Future permission model changes in Rails automatically apply to Knowledge Graph queries without service changes.
+- Rails remains the single source of truth for all authorization decisions.
+
+## Service-to-Service Authentication and Authorization
+
+Communication between GitLab Rails and the Knowledge Graph service will use a defense-in-depth approach combining multiple security mechanisms:
+
+### JWT for Request Authentication
+
+JSON Web Tokens (JWTs) are used to authenticate requests from Rails to the Knowledge Graph service and carry user context:
+
+- **Signing**: Rails signs each JWT with a shared secret key (similar to the pattern used for Exact Code Search/Zoekt).
+- **User Context**: The JWT payload includes user identity and the computed set of traversal IDs the user can access.
+- **Verification**: The Knowledge Graph service verifies the JWT signature before processing any request, ensuring the request originated from a trusted Rails instance.
+- **Token Expiry**: JWTs include short expiration times to limit the window of potential token misuse.
+
+### MTLS for Transport Security
+
+In addition to JWT authentication, the system will use Mutual TLS (MTLS) to establish cryptographically verified connections between services:
+
+- **Service Identity**: Both Rails and the Knowledge Graph service present certificates that prove their identity.
+- **Encrypted Transport**: All traffic between services is encrypted, protecting sensitive data in transit.
+- **Certificate Validation**: Each service validates the other's certificate before establishing a connection.
+
+This dual approach provides zero-trust security:
+
+- **MTLS** ensures we're talking to the right service at the network level.
+- **JWT** ensures we're processing requests with the right user context and permissions.
+
+### Database Access Controls
+
+The Knowledge Graph service connects to ClickHouse with restricted privileges:
+
+- **Read-Only Role**: The database user has SELECT-only permissions, preventing any writes or schema modifications.
+- **Table-Level Restrictions**: Access is limited to Knowledge Graph tables only; the role cannot access system tables or other tenant data.
+- **Connection Pooling**: Connections are pooled and rate-limited to prevent resource exhaustion.
 
 ## Handling Aggregations
 
-This is WIP by the Knowledge Graph and Analytics teams. A follow-up merge request will be created to address this.
+For aggregation queries (counts, averages, etc.), the Reporter+ group-level access model provides the necessary security boundary. Since aggregations do not return individual resource details, the final redaction layer is not applicable. Instead:
+
+- **Pre-filtering Only**: Aggregation queries rely on Layers 1 and 2 (tenant_id and traversal_id filtering) to ensure users can only aggregate over data they have group-level access to.
+- **No Item-Level Redaction**: We do not perform post-aggregation filtering, as this would be ineffective (e.g., you cannot "redact" a count after it's been computed).
+- **Query Shape Restrictions**: The query planner may restrict certain aggregation patterns to prevent information leakage through timing attacks or result patterns.
+
+This approach aligns with GitLab's existing Analytics products, which use the same Reporter+ group-level access model for aggregations.
