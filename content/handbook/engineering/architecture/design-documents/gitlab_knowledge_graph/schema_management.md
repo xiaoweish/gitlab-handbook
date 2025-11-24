@@ -8,9 +8,10 @@ description: A guide to managing the schema of the GitLab Knowledge Graph.
 The GitLab Knowledge Graph schema will evolve over time as we add new entities and relationships. This document will outline the process for managing the schema ranging from initial schema design to schema evolution in ClickHouse. A robust schema management strategy is critical for ensuring the long-term maintainability, scalability and reliability of the service.
 
 This document covers four key areas:
-1.  **Schema Definition**: How node and edge types are defined.
-2.  **Schema Registration**: How the query engine discovers and understands the current schema.
-4.  **Schema Evolution**: The strategy for applying schema changes in a live environment with zero downtime.
+
+1. **Schema Definition**: How node and edge types are defined.
+2. **Schema Registration**: How the query engine discovers and understands the current schema.
+3. **Schema Evolution**: The strategy for applying schema changes in a live environment with zero downtime.
 
 ## Schema Definition and Registration
 
@@ -25,10 +26,11 @@ This approach relies on a **KG migration CLI tool**. This tool can be used manua
 The `gkg-webserver` instances subscribe to this KV store and maintain an in-memory cache of the schema. This allows the web-server to refresh its schema cache for dynamic updates, avoiding a static configuration.
 
 The process would be as follows:
-1.  A schema migration is applied using a GKG migration tool, either manually or through a deployment pipeline.
-2.  Once the migration is complete, the CLI tool updates a well-known NATS KV bucket with the new schema.
-3.  The `gkg-webserver` instances, subscribed to the KV bucket, detect the change and refresh their in-memory schema cache.
-4.  When a query arrives, the web server uses this up-to-date cache to construct the appropriate SQL to execute against ClickHouse.
+
+1. A schema migration is applied using a GKG migration tool, either manually or through a deployment pipeline.
+2. Once the migration is complete, the CLI tool updates a well-known NATS KV bucket with the new schema.
+3. The `gkg-webserver` instances, subscribed to the KV bucket, detect the change and refresh their in-memory schema cache.
+4. When a query arrives, the web server uses this up-to-date cache to construct the appropriate SQL to execute against ClickHouse.
 
 This approach provides a scalable and decoupled way for the query layer to be aware of all available graph entities and to handle schema evolution gracefully.
 
@@ -39,6 +41,7 @@ An alternative approach is to build this logic into the GKG service itself. For 
 Each pod checks the current database schema version on startup against its required version. If a migration is needed, pods compete for a NATS-based lock. The winner performs the migration while others wait for completion. A `schema_migrations` table in the database or NATS KV tracks the current version.
 
 The process would be as follows:
+
 1. During a rolling update, the first new pod to start detects a schema version mismatch.
 2. This pod acquires a distributed lock via NATS, preventing concurrent migration attempts.
 3. The pod executes the migration scripts in a transaction, updates the `schema_migrations` table and releases the lock.
@@ -57,21 +60,22 @@ Our migration strategy will be based on a multi-step process inspired by blue-gr
 
 While `ALTER TABLE` might seem like a simple solution for schema changes, its behavior in ClickHouse requires careful consideration for a zero-downtime system. Its usage is nuanced (see [GitHub issue on the topic](https://github.com/ClickHouse/ClickHouse/discussions/48613)):
 
--   **Simple Changes**: For additive, non-breaking changes like `ADD COLUMN`, the operation is a metadata-only change in ClickHouse. It is nearly instantaneous and does not block reads or writes for a significant duration, making it a viable option for such scenarios.
--   **Complex Changes**: For more complex or breaking changes, such as modifying a column's data type (`MODIFY COLUMN`), ClickHouse must rewrite the data for the affected column. This can be a long-running and resource-intensive process that locks the table, leading to significant service degradation or downtime.
+- **Simple Changes**: For additive, non-breaking changes like `ADD COLUMN`, the operation is a metadata-only change in ClickHouse. It is nearly instantaneous and does not block reads or writes for a significant duration, making it a viable option for such scenarios.
+- **Complex Changes**: For more complex or breaking changes, such as modifying a column's data type (`MODIFY COLUMN`), ClickHouse must rewrite the data for the affected column. This can be a long-running and resource-intensive process that locks the table, leading to significant service degradation or downtime.
 
 Given this, our strategy is as follows:
--   For simple, non-breaking schema changes, we may use `ALTER TABLE` where appropriate.
--   For any breaking or complex changes, we will use the **shadow table migration** process described bellow. This approach provides a robust, consistent, and safe mechanism for schema evolution, guaranteeing zero downtime regardless of the change's complexity.
+
+- For simple, non-breaking schema changes, we may use `ALTER TABLE` where appropriate.
+- For any breaking or complex changes, we will use the **shadow table migration** process described bellow. This approach provides a robust, consistent, and safe mechanism for schema evolution, guaranteeing zero downtime regardless of the change's complexity.
 
 ### Shadow Table Migrations
 
 The process for a breaking change (e.g., changing a property's data type) would be:
 
-1.  **Create Shadow Table**: Create a new set of "shadow" ClickHouse tables (e.g., `issues_v2`) with the desired new schema.
-2.  **Dual-write with Materialized Views**: Instead of modifying application code, set up a materialized view to copy incoming data from the original table to the shadow table. The view automatically transforms data to match the new schema as it arrives.
-3.  **Backfill Historical Data**: Copy existing data from the original table to the shadow table using `INSERT INTO ... SELECT`. For large tables, perform this in batches to avoid impacting production query performance.
-4.  **Atomic Exchange Table**: Once the shadow table is fully backfilled and kept in sync by the materialized view, use [ClickHouse's `EXCHANGE TABLES` statement](https://clickhouse.com/docs/sql-reference/statements/exchange). This atomically swaps the table names, so queries instantly hit the new table without seeing an intermediate state.
-5.  **Clean Up**: After verifying the newly-active table is working as expected, drop the old table (which now has the shadow name) and the materialized view.
+1. **Create Shadow Table**: Create a new set of "shadow" ClickHouse tables (e.g., `issues_v2`) with the desired new schema.
+2. **Dual-write with Materialized Views**: Instead of modifying application code, set up a materialized view to copy incoming data from the original table to the shadow table. The view automatically transforms data to match the new schema as it arrives.
+3. **Backfill Historical Data**: Copy existing data from the original table to the shadow table using `INSERT INTO ... SELECT`. For large tables, perform this in batches to avoid impacting production query performance.
+4. **Atomic Exchange Table**: Once the shadow table is fully backfilled and kept in sync by the materialized view, use [ClickHouse's `EXCHANGE TABLES` statement](https://clickhouse.com/docs/sql-reference/statements/exchange). This atomically swaps the table names, so queries instantly hit the new table without seeing an intermediate state.
+5. **Clean Up**: After verifying the newly-active table is working as expected, drop the old table (which now has the shadow name) and the materialized view.
 
 After every schema migration, the migration tool is responsible for updating the latest schema definition in the NATS KV store. This ensures that all `gkg-webserver` instances rapidly receive the new schema and use it for query planning, maintaining strong consistency between the data layer and the API without manual intervention.

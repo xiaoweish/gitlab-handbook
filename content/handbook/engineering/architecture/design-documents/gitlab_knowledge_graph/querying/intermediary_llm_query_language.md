@@ -118,3 +118,74 @@ Finds specific paths (sequences of nodes and relationships) connecting two known
 ### 6. `aggregate_nodes`
 
 Performs aggregations like count, sum, average, minimum, and maximum on nodes, optionally grouped by their relationships to other nodes. This is the analytics tool for understanding patterns and metrics.
+
+## Compilation Security
+
+From a security perspective, all JSON inputs will be appropriately validated and sanitized based on their contents. That will be a hard requirement for related MR reviews.
+
+Assuming the following JSON shape for a traversal request:
+
+- `from`: `{ label, ids?, filters? }`
+  - `label`: node table name (e.g. `gl_issue`, `gl_project`, `gl_user`, `gl_mr`)
+  - `ids`: optional list of starting node IDs
+  - `filters`: optional property filters on the starting nodes
+- `relationships`: `[{ type, direction?, max_hops? }]`
+  - `type`: relationship type name (e.g. `AUTHORED_ISSUE`, `ISSUE_IN_PROJECT`, `PROJECT_TO_GROUP`)
+  - `direction`: one of `outgoing | incoming | both` (optional, default `outgoing`)
+  - `max_hops`: integer 1–3 (optional, default 1)
+- `to`: `{ label, filters? }`
+  - `label`: target node table name
+  - `filters`: optional property filters on the destination nodes
+- `limit`: integer (default 30, max 30)
+
+We will handle compilation + safety in the following ways at minimum:
+
+- **Typed JSON → internal AST → SQL**
+  - We will never concatenate user/LLM strings into raw SQL.
+  - The JSON will be first deserialized into strongly-typed Rust structs that match the schema above.
+  - From those structs, we build an internal query AST (nodes, relationships, filters, limits).
+  - The SQL/Cypher generator only accepts this AST; it cannot take arbitrary strings. This prevents the LLM from "inventing" SQL fragments.
+
+- **Parameterization of all user-supplied values**
+  - All **user-supplied scalar values** (e.g. node IDs, filter values like `state = 'opened'`, date ranges, etc.) will always be passed as **bound parameters** to ClickHouse.
+  - The query builder only interpolates **placeholders** in the SQL and binds the actual values out-of-band via the driver, so there is no injection point.
+  - This applies equally whether the request comes directly from a user, an LLM, or another service.
+
+- **Enum / identifier validation as string literals**
+  - All **enum-like fields** (e.g. node `label`, relationship `type`, `direction`) are **validated against strict allow-lists**:
+    - Node labels must be one of the known table names (`gl_issue`, `gl_mr`, `gl_project`, `gl_group`, `gl_user`, etc.).
+    - Relationship types must be one of the known edge types in our schema (`AUTHORED_ISSUE`, `ISSUE_IN_PROJECT`, `MR_TO_PROJECT`, etc.).
+    - Directions must be one of the explicit enum values (`outgoing`, `incoming`, `both`).
+  - If the value is not in the allow-list, we reject the request with a validation error rather than passing it through to SQL.
+  - This means the LLM cannot introduce new table names, join arbitrary system tables, or call random functions.
+
+- **Path length and fan-out limits**
+  - Each relationship step has a hard-coded `max_hops` cap (1–3), and the tool schema enforces the same bounds.
+  - We apply additional limits on:
+    - Maximum number of relationship steps in `relationships`.
+    - Maximum `limit` (number of rows returned).
+  - These bounds protect us against unbounded graph explosions and resource exhaustion from a single request.
+
+- **Read-only, tenant-scoped execution**
+  - The generated SQL is executed using a **read-only** database user that:
+    - Can only run `SELECT` (no `INSERT/UPDATE/DELETE/DDL`).
+    - Is restricted to the Knowledge Graph tables.
+  - We also, as noted elsewhere in the docs, inject **permission predicates** (e.g. `traversal_id` filters) based on the caller's JWT, so the resulting query is still subject to GitLab's authorization model.
+  - This makes it harder for an LLM-originated query to read cross-tenant data or modify storage.
+
+- **Property filter sanitization**
+  - `filters` objects (both on `from` and `to`) are treated as structured input:
+    - Only known columns for the given label can be filtered on.
+    - Operators are limited to a small, explicit set (e.g. `=`, `IN`, `>=`, `<=`, maybe `LIKE`), represented as enums in the AST.
+    - Values are, again, bound parameters; we never splice them directly into SQL.
+
+- **Resource and abuse controls**
+  - We will enforce:
+    - Per-request timeouts and max result size.
+    - Per-user and per-token rate limiting for traversal endpoints.
+    - Logging/metrics on generated ASTs and compiled SQL, so we can audit or block abusive patterns.
+  - Because the Graph Query Engine is the **only** path from JSON/Cypher into SQL, we have a single choke point for enforcing these controls.
+  
+> **Note:**: limits like Path length and result size will be set by the team as we collect data and usage patterns, with an initial focus of avoiding abuse and runaway queries.
+
+The "compilation" step will be a controlled JSON→AST→SQL translation inside the Knowledge Graph service. All free-form values are parameterized, all enum-like inputs (node labels, edge types, directions) are validated against allow-lists, the database role is read-only and tenant-scoped, and we cap traversal depth and result sizes to protect the underlying infrastructure.
