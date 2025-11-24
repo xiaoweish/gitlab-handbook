@@ -1,5 +1,5 @@
 ---
-title: "Security Logging Initiatives - DCI Matrix"
+title: "Security Operations Initiatives - DCI Matrix"
 description: "This matrix defines roles and responsibilities for Security Logging initiatives using GitLab's DCI (DRI-Consulted-Informed) framework. It clarifies decision-making authority and collaboration patterns across security teams to ensure efficient delivery of logging capabilities that support threat detection, incident response, and compliance requirements."
 ---
 
