@@ -432,7 +432,7 @@ disclose it regardless of quality unless there is a good reason not to.
 
 ### PSIRT Security Engineer Procedures for severity::1/priority::1 Issues
 
-Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)
 
 ### PSIRT Security Engineer Procedures for Medium/Low severity issues
 
