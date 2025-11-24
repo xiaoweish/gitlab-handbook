@@ -444,7 +444,8 @@ Inaccuracies in issues created by the automation are tracked by applying the fol
 
 - If an imported GitLab issue is assigned to the wrong product team/DRI, apply the label `H1-Assignment::Incorrect`
 - If an imported GitLab issue is determined to be a false-positive, apply the label `H1-Status::FalsePositive`
-- If an imported GitLab issue is determined to be out of scope from the Bug Bounty program, apply the label `H1-Policy-OOS`
+- If an imported GitLab issue is determined to be out of scope from the Bug Bounty program, apply the label `H1-Policy::OOS`
+- If a report requires PSIRT intervention after being imported, apply the label `H1-Escalation::PSIRT`
 
 ### Closing reports as Informative, Not Applicable, or Spam
 
