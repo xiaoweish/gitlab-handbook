@@ -47,6 +47,8 @@ This matrix defines roles and responsibilities for Security Operations initiativ
 ### Key Collaboration Patterns
 
 1. **Signals Engineering → SIRT Flow**: Signals Engineering creates detections that generate alerts consumed by SIRT for incident response
-2. **Logging Gaps**: Both SIRT (from incident response) and Signals Engineering (from detection needs) identify gaps; Security Logging implements solutions
+2. **Logging Gaps**: Both SIRT (from incident response) and Signals Engineering (from detection needs) identify gaps; AppSec and Product Security surface application and product-specific requirements; Security Logging implements solutions
 3. **GRC Compliance**: GRC defines compliance requirements; Security Logging executes and provides audit data
-4. **Security Ops Leadership**: Provides strategic direction and approves significant changes
+4. **Application Onboarding**: AppSec identifies new applications and business changes requiring logging; Security Logging onboards log sources with input from relevant detection and response teams
+5. **Product Integration**: Product Security defines logging requirements for GitLab product features; Security Logging implements integration with consultation from Signals Engineering for detection coverage
+6. **Security Ops Leadership**: Provides strategic direction and approves significant changes
