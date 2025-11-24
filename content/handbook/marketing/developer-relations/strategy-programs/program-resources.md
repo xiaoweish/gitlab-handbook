@@ -52,6 +52,11 @@ PMs leverage the following newsletters to raise awareness of our programs, both 
 
 ## Content
 
+### GitLab Blog posts
+
+The Content Marketing team manages the GitLab Blog and can review blog pitches, provide editorial feedback, and schedule the post for publication and outreach.
+To submit a blog post pitch see the [GitLab Blog handbook page](handbook/marketing/blog/) instructions and use the relevant [blog pitch template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+
 ### Creating new assets
 
 The Brand Creative team can help design, create, support and review assets such as designs, tanuki tabs, swag, and more. To submit a creative request use the relevant [template](/handbook/marketing/brand-and-product-marketing/design/).
