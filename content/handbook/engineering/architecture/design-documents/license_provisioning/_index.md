@@ -77,8 +77,6 @@ This integration will serve as a long-term solution that improves developer expe
 ### Goals
 
 - Create an integrated automated self-service process to provision GitLab Duo Enterprise licenses for team members in GDK.
-- Reduce time to set up AI features in GDK for review and development.
-- Reduce operational burden on the Fulfillment team.
 
 ### Non-Goals
 
