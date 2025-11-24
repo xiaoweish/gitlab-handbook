@@ -40,7 +40,7 @@ Early identification of potential risks and proactive collaboration with the tea
 
 *Retrospective and Continuous Improvement*
 
-Upon completion of epics that exceed their due date, a brief retrospective session should be facilitated to gather feedback on successes and areas for improvement. This practice helps refine processes and improves the handling of future epics.
+Upon completion, when an epic exceeds the due date, or when any collaborator requests it, a brief retrospective session should be facilitated to gather feedback on successes and areas for improvement. This practice helps refine processes and improves the handling of future epics.
 
 *Collaboration with Product and Design*
 
