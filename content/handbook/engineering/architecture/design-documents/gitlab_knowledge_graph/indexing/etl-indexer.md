@@ -77,6 +77,7 @@ It is important to differentiate between initial and incremental indexing when p
 Example NATS JetStream stream: `GKG_INDEXING_JOBS`
 
 Example NATS JetStream subjects:
+
 - `gkg.indexing.jobs.initial`
 - `gkg.indexing.jobs.incremental`
 
@@ -85,6 +86,7 @@ Example NATS JetStream subjects:
 NATS JetStream ensures that each message is delivered at least once. This means that if a worker fails to process a message, it will be redelivered to another worker. To avoid duplicate processing on the same message, we will use the NATS KV store to store to acquire a lock on the namespace at the start of the indexing job.
 
 Example NATS KV:
+
 - Key: `/gkg-indexer/indexing/{namespace_id}/lock`
 - Value: `{ "worker_id": String, "started_at": Instant }`
 - TTL: 1 hour (estimated based on the amount of resources)
