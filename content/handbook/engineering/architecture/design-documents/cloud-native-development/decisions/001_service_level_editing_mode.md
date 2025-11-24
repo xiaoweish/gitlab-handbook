@@ -29,7 +29,7 @@ nor do users have an intuitive way to switch between binary- / container- and so
 
 As an example, the default configuration in GDK today looks like this:
 
-```
+```yaml
 gitaly:
   skip_compile: true
 workhorse:
@@ -49,7 +49,6 @@ Secondly, as it stands, we are faced with a choice whenever a new service is int
 **Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images - ideally for every commit of their service.
 
 The results of a service-based feasibility analysis can be found [here](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908)  and a comparison between the different deployment modes can be found [here](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
-
 
 ## Alternatives
 
@@ -86,7 +85,7 @@ Because support for containerization varies at the moment, we should abstract th
 
 Instead the proposal is to allow users to make certain services "editable", for example like so:
 
-```
+```yaml
 runner:
   editable: true
 ```
@@ -99,14 +98,14 @@ As long as a component is not configured as being editable, the user should not 
 
 A developer wishing to make changes to Gitaly should be able to do so simply by 
 
-```
+```shell
 gdk config set gitaly.editable true
 gdk reconfigure
 ```
 
 If they would like to compare certain behaviour with a binary version, they could do so by
 
-```
+```shell
 gdk config set gitaly.editable false
 gdk reconfigure
 ```
