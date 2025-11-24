@@ -64,7 +64,8 @@ Growth teams contribute to GitLab [experimentation](/handbook/engineering/develo
 Some useful links to see how and what we are working on include:
 
 - [Growth direction](/handbook/marketing/growth/)
-- [Growth Kanban board for development](https://gitlab.com/groups/gitlab-org/-/boards/1392106?&label_name%5B%5D=devops%3A%3Agrowth)
+- [Growth Epic Kanban board](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079888)
+- [Growth Issue Kanban board for development](https://gitlab.com/groups/gitlab-org/-/boards/1392106?&label_name%5B%5D=devops%3A%3Agrowth)
 - [Experimentation](experimentation/)
 - [GLEX](https://gitlab.com/gitlab-org/ruby/gems/gitlab-experiment)
 - [Experiment rollout](https://gitlab.com/groups/gitlab-org/-/boards/1352542?label_name[]=experiment-rollout)
