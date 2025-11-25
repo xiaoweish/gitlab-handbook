@@ -50,8 +50,6 @@ Please put together a [coverage issue](https://gitlab.com/gitlab-com/gl-infra/gi
 ### After PTO
 
 See [returning from pto](/handbook/people-group/time-off-and-absence/time-away-philosophy/#transitioning-back-mindfully).
-
-
 ### Geo Engagement Model For Dedicated Migrations
 
 Core Support Structure:
