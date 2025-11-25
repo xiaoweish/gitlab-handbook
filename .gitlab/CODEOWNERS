@@ -6,7 +6,7 @@
 # /<directory> <gitlab-user>
 #
 # The file is organized in to named sections generally based on folder structure, or division.
-# 
+#
 # ^ denotes an optional set of CodeOwners. Remove it to make approvals required for all MRs to these pages.
 #    Please make sure that @gitlab-com/content-sites and @gitlab-com/egroup groups are included for all required entries.
 #    If there is an optional and required section for a group of pages, ensure the required one comes after.
@@ -135,7 +135,7 @@
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
-/content/handbook/engineering/development/growth/ @jeromezng
+/content/handbook/engineering/development/growth/ @jeromezng @ghosh-abhinaba
 /content/handbook/engineering/devops/ops/ @sgoldstein @cheryl.li @nicolewilliams @crystalpoole
 /content/handbook/engineering/devops/ops/deploy/ @cheryl.li
 /content/handbook/engineering/devops/ops/package/ @crystalpoole
