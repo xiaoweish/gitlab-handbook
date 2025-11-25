@@ -10,7 +10,7 @@ These workflows discuss how support engineers can asynchronously manage and summ
 
 ### Using the OOO Ticket Summary macro
 
-As part of this workflow, the Support Engineer going on leave will leave notes on currently Open, Pending and On-Hold tickets with a macro. This macro will provide a summary of the ticket, add the Support Engineer to the ticket's CC list, and adds the `ooo_summary` summary tag to the ticket. It is recommended to follow this workflow for all high-priority tickets or when taking three or more days of PTO.
+As part of this workflow, the Support Engineer going on leave will leave notes on currently Open, Pending and On-Hold tickets with a macro. This macro will provide a summary of the ticket, add the Support Engineer to the ticket's CC list, and adds the `ooo_summary` summary tag to the ticket. It is recommended to follow this workflow for all high-priority tickets or when taking three or more days of PTO. Pending tickets do not need to be manually unassigned as the macro adds the `ooo_summary` tag, which enables automatic unassignment when customers respond.
 
 ### Ticket Prioritization Workflow
 

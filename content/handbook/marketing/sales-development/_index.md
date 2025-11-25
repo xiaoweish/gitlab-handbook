@@ -248,7 +248,7 @@ As part of your SDR responsibilities, you are expected to perform due diligence 
 
 For leads that connect to companies that operate in the Financial Services (AMER only) and Telecommunications (EMEA only) industries. We have a seperate routing process that supercedes all of our current [Rules of Engagement](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
-Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
+Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, regardless of sub-industry, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
 
 #### Company Address Based Routing Information
 
@@ -1019,13 +1019,14 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 #### Claude Sales Dev BDR/SDR User Guide
 
+Please find some [guidance here](https://docs.google.com/presentation/d/1ZwemeDll2Zz4nwhtIFD64edcQCJ6nFYHv6fOPPqV2Hs/edit?slide=id.g3a48b9b62d8_0_18#slide=id.g3a48b9b62d8_0_18) along with a [video walkthrough](https://drive.google.com/file/d/1Gn6BjD6TfRNJ1eDGf3rAUJfA4g7LmCnd/view?usp=sharing)
+
 - [Prompt Library](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) - a place to find prompts the Sales Dev Org is currently using and collaborating on
 - [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c)
+- [Sales Development Personalisation Claude Project](https://claude.ai/project/019a15a5-c78c-71dc-8ce8-f68048ec8e63)
 - [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa)
 - [EMEA Calling Analysis Claude Project](https://claude.ai/project/01961368-cd7e-7652-a1e3-3d2427367998)
   - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws)
-- [SAO Audit Claude Prompt](https://claude.ai/project/0197c14a-1a88-711c-8fa8-e28b3444367b)
-  - [Report Template for SAO Audits](https://gitlab.my.salesforce.com/00OPL00000HXTSt)
 
 Above are some examples of how information can be stored to a pre-made project. Pre-made prompts are also saved and shared on the same project in the Activity tab of this Project. Please feel free to use and/or duplicate this Project and the Saved Prompts for your purposes. We have the #sales_dev_claude_insights Slack channel or the [Prompt Library Issue](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) that you can use to report your wins to the team.
 
@@ -1040,7 +1041,6 @@ Above are some examples of how information can be stored to a pre-made project. 
 - Treat it like you are having a conversation with a highly intelligent robot (ex. C3P0)
 - Always try to ask follow up questions to get better answers
 - You can always have Claude write ideal prompts for you!
-- Because Claude's data cut off is from April you can upload up to date target account's 10Ks, annual reports, and investor letters for up to date research
 - You can use Claude to help you reformat your spreadsheets! It is recommended to upload your data in CSV format.
 
 **Examples of Questions to Ask**
@@ -1379,9 +1379,16 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This report will highlight the best ICP accounts on our existing database, that are not actively being pursued by your team.
 
-**[Greenfield Accounts not in Actively Workin](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
+**[Greenfield Accounts not in Actively Working](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
 
 - This report will highlight the best ICP accounts that are NOt currently on our existing database. Please note that due to the complexity of our sales territories, there may be edits required on filter #8 (Address). There are multiple variants for City, Country or Region that can be used to accurately display each team's territory. Please feel free to reach out to the Ops team to help you determine these and generate the best reports possible.
+
+#### Short Sales Cycle Accounts
+
+These reports connect to the [initiative outlined here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1411), which focused on accounts that are more likely to have shorter sales cycles and thus convert to SAO quicker.
+
+**[6Sense Short Sales Cycle Accounts](https://gitlab.abm.6sense.com/segments/segment/2226154/accounts)** <br>
+**[SFDC Short Sales Cycles Accounts](https://gitlab.my.salesforce.com/00OPL00000J9kru)** <br>
 
 ### Sales Dev Territory and Role Reports
 

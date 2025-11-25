@@ -2,7 +2,7 @@
 title: "Security Analyzer Configuration Profiles"
 status: proposed
 creation-date: "2024-10-31"
-authors: [ "@theoretick", "@ahmed.hemdan" ]
+authors: [ "@theoretick", "@ahmed.hemdan", "@minac" ]
 coach: [ ]
 approvers: [ "@or-gal", "@g.hickman" ]
 owning-stage: "~sec::security risk management"
@@ -98,29 +98,67 @@ sequenceDiagram
 
 ### Sequence for CI-based scans utilizing custom rule exclusions
 
+Here we are describing the process of configuring analyzers without requiring any changes on the analyzer side. 
+
+**Note:** This approach doesn't require any changes to analyzers, but the analyzer teams must document the folder structure of rules for each analyzer version. This is required because the rule extraction job will look for rules in image layers based on this information.
+
 ```mermaid
 sequenceDiagram
     autonumber
-    Analyzer->>+Rails: GET /api/projects/:id/security_profiles/:scan_type via ci_job_token
-    Rails-->>+Analyzer: {excluded_paths: ["vendor"], rule_overrides: {"gitlab_pat": {status: "disabled"} } }
-    Analyzer->>Analyzer: Execute scan with configuration profile
-    Analyzer->>-Analyzer: Generate report with configuration used
-    Analyzer->>+Rails: Store security report
-    Rails-->>-Rails: Associate profile to security_scan
+
+    User->>+Rails Backend: git push
+    Rails Backend->>-Rails Backend: Configure analyzer CI job with<br /> ENV variables
+    activate GitLab Runner
+    GitLab Runner->>+Rails Backend: Get Job
+    deactivate GitLab Runner
+    Rails Backend-->>-GitLab Runner: { Job information }
+    activate GitLab Runner
+    GitLab Runner->>+Rails Backend: Get profile configurations
+    deactivate GitLab Runner
+    Rails Backend-->>-GitLab Runner: TOML file
+    activate GitLab Runner
+    GitLab Runner->>GitLab Runner: Store TOML file under `.gitlab/` folder
+    GitLab Runner->>+Analyzer: Execute analyzer
+    deactivate GitLab Runner
+    Analyzer->>Analyzer: Scan code and generate artifact
+    Analyzer-->>-GitLab Runner: exit 0
+    activate GitLab Runner
+    GitLab Runner->>Rails Backend: Upload artifacts
+    deactivate GitLab Runner
+```
+
+The CI template for each analyzer will have the following `script` section to pull configurations;
+
+```yaml
+script:
+  - wget ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/security_profiles/${PROFILE_ID}/configurations -O .gitlab/analyzer-config.toml
+  - /analyzer run
 ```
 
 ### Sequence for CI-based scans utilizing custom configuration parameters
 
+Here we are describing the process of storing the rulesets from analyzers without requiring any changes on the analyzer side.
+
 ```mermaid
 sequenceDiagram
     autonumber
-    Analyzer->>+Rails: Provide list of configuration options via versioned configuration schema
-    Rails-->>+Analyzer: Use user-defined overrides + defaults
-    Analyzer->>Analyzer: Execute scan with configuration profile
-    Analyzer->>-Analyzer: Generate report with configuration used
-    Analyzer->>+Rails: Store security report
-    Rails-->>-Rails: Store scan configuration
+    Rails Deployment Process->>+Sidekiq: Schedule "analyzer introspection" Sidekiq job
+    Sidekiq->>-Image Registry: GET image manifest
+    activate Image Registry
+    Image Registry-->>+Sidekiq: manifest.json
+    deactivate Image Registry
+    loop for each item in the manifest
+      Sidekiq->>Image Registry: GET layer
+      deactivate Sidekiq
+      Image Registry-->>Sidekiq: blob
+      activate Sidekiq
+      Sidekiq->>Sidekiq: Extract layer
+      Sidekiq->>Sidekiq: Find the rules from the layers
+    end
+    Sidekiq->>-PostgreSQL: Save rules extracted from the image
 ```
+
+The aforementioned process would work on self-hosted installations as long as the instance has access to the image registry.
 
 ### Non-Goals
 

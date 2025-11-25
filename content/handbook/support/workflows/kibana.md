@@ -475,6 +475,23 @@ Here are some suggestions:
 - Use `pubsub-rails-inf-gprd-*` (Rails) with the filters `json.message : "Webhook rate limit exceeded"` and `json.meta.project : "path/to/project"` to identify webhooks that failed to send due to rate limiting.
   - You can filter between Group and Project hooks by using `json.meta.related_class : "GroupHook"` or `json.meta.related_class : "ProjectHook"`.
 
-#### Searching for Service Desk emails
+### Searching for Service Desk emails
 
-  When searching through Kibana for the `json.to_address`, make sure this is the address that appears on the `to:` line in the email, even if this is aliased to the GitLab project email address. If you search for the project email address and the Service Desk mail was sent to an alias of that (`support@domain.ext` for example), it won't show up in the searches.
+When searching through Kibana for the `json.to_address`, make sure this is the address that appears on the `to:` line in the email, even if this is aliased to the GitLab project email address. If you search for the project email address and the Service Desk mail was sent to an alias of that (`support@domain.ext` for example), it won't show up in the searches.
+
+### Searching for identity verification SMS logs
+
+When searching for identity verification SMS logs, use the `pubsub-rails-inf-gprd-*` index and apply the below filters:
+  
+- `json.message: "IdentityVerification::Phone"`
+- `json.username: <username>` - When checking logs for a specific user/customer
+
+You can also use [this saved search link](https://log.gprd.gitlab.net/app/r/s/Ge8yd) with some useful fields pre-selected and the above filters applied.
+
+The key JSON fields to look out for are:
+  
+- `json.telesign_response`
+- `json.telesign_status_code`
+- `json.telesign_reference_id` in cases where we need to check further in Telesign
+
+We expect to see `telesign_response` like `Delivered to handset` with a status code of `200` in a good case where the message was delivered by GitLab. If you can see `Delivered to handset` and the user/customer still has not received the code, it is possible that their device/carrier/messaging app is causing problems.

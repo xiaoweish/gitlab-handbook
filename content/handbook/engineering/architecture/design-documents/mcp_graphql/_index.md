@@ -1,9 +1,9 @@
 ---
 title: MCP GraphQL Integration
-status: proposed
+status: ongoing
 creation-date: "2025-10-27"
 authors: [ "@ngala" ]
-coaches: [ "@ntepluhina" ]
+coaches: [ "@ntepluhina", "@igor.drozdov" ]
 dris: [ "@armin.pasalic" ]
 owning-stage: "~devops::plan"
 participating-stages: []

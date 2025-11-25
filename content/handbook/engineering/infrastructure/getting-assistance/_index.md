@@ -77,7 +77,7 @@ Our Slack channel is: [#g_runners_platform](https://gitlab.enterprise.slack.com/
 
 ### Software Delivery
 
-#### Delivery
+#### Release and Deploy
 
 Open a request for help in the [Request For Help Tracker](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Delivery.md))
 
@@ -96,7 +96,7 @@ Open a request for help in the [Request For Help Tracker](https://gitlab.com/git
 1. Monthly and Patch Releases
 1. Backports
 
-Our Slack channel is: [#g_delivery](https://gitlab.enterprise.slack.com/archives/CCFV016SV)
+Our Slack channel is: [#g_release_and_deploy](https://gitlab.enterprise.slack.com/archives/CCFV016SV)
 
 ## Dedicated
 

@@ -12,6 +12,8 @@ tags:
   - security_standard_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 The Cryptography Standard defines approved cryptographic algorithms, settings, and cryptographic modules for the purposes of encrypting data at rest or in transit within the various systems and subsystems used by the GitLab product.

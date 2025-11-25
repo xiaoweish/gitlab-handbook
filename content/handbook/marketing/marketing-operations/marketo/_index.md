@@ -283,10 +283,11 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 | Auto-MQL Behavior | Campaign Description | Points Assigned | Schedule/Flow Limit |
 | ------ | ------ | ------ | ------|
 |   Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
-|  Inbound  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
+|  Inbound - High  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
 | [PTP Score](https://internal.gitlab.com/handbook/sales/propensity_models/)  |Newly assigned a 4 or 5 score via the Propensity Model alongside being assigned an `A` or `B` ranking via Lead Score Classification.<br> See [Educational deck](https://docs.google.com/presentation/d/1dxSXekzw-SIF1g4pjNf6QGNBUY1L6euggsqqr9BTHUY/edit#slide=id.g1d24c3e4ddd_5_252) or handbook for details <br>  | +100 | 1/90 days |
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
+|MM+ and PubSec ICP SaaS Trials |Trials matching the <abbr title="Internet Software & Services, Banking, Finance, Telecommunications, Aerospace & Defense, Insurance, Healthcare, Pharmaceuticals, Automotive, Manufacturing, Technology Or Fortune 500 ranking is true">ICP sales segment</abbr>, currently limited to SaaS trials|+100 |1/6 months|
 
 #### Behavior Scoring
 
@@ -319,7 +320,6 @@ Boosts to scores occur when a special action takes place above the traditional a
 |:-------------:|:-------:|:-----:|:--------:|
 |Re-MQL Score|    Status is Nurture,user takes an activity that increases behaviour score<br>MQL Counter >0    |+20    |    1/month|
 | [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab. Leads that have been pushed to Marketo via Integrate's DAP tool are excluded for 30 days from last Integrate push | +20| 1/ 3 month|
-|MM+ ICM Trials |Trials from target sales segments|+100 |1/6 months|
 
 <!--|PF Engagement Booster 2|Engagement Time > 4 minutes|+15|Everytime|
 |PF Engagement Booster 1|Engagement Time >  2 minutes < 4 minutes|+10|Everytime|
@@ -387,7 +387,8 @@ Marketo segmentations are used similar to a smartlist, but they are permanent an
 The following segmentations that are approved and live.
 
 <details><summary>Buyer Personas - Function</summary>
-[Segmentation in Marketo](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1008A1)
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1008A1)
 
 Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/buyer-persona/#buyer-personas).
 
@@ -406,7 +407,9 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 [Compliant and Emailable](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1016A1)
 
-<details><summary>[Personas - Level](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1018A1)</summary>
+<details><summary>Personas - Level</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1018A1)
 
 - C-Level Executives
 - Executives
@@ -419,7 +422,9 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 </details>
 
-<details><summary>[Sales Segment](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1017A1)</summary>
+<details><summary>Sales Segment</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1017A1)
 
 - Enterprise
 - Mid-Market
@@ -429,9 +434,12 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 </details>
 
-<details><summary>[Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1013A1)</summary>
+<details><summary>Region</summary>
+
 Not recommended for email. `Region` uses the country of the parent account, which might not be the location of the person being emailed. This segmentation is not recommended for email marketing unless the message is meant to be based on Account Demographics.
 
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1013A1)
+
 - AMER
 - EMEA
 - APAC
@@ -440,9 +448,12 @@ Not recommended for email. `Region` uses the country of the parent account, whic
 
 </details>
 
-<details><summary>[Person Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1031A1)</summary>
+<details><summary>Person Region</summary>
+
 Recommended for email lists. `Person Region` uses the country of the lead/contact, not the account. Use `Person Region` when you are offering a local event or are sending messaging for people in-region.
 
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1031A1)
+
 - AMER
 - EMEA
 - APAC
@@ -451,18 +462,23 @@ Recommended for email lists. `Person Region` uses the country of the lead/contac
 
 </details>
 
-<details><summary>[Funnel Stage](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1021A1)</summary>
+<details><summary>Funnel Stage</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1021A1)
 
 - Raw > INQ - `Status = NULL, Inquiry or Raw` OR (`Status = Recycle` AND `Person Score < 75`)
 - INQ > MQL - `Status = MQL, Accepted or Qualifying` OR (`Status = Recycle` AND `Person Score > 74`)
 - MQL > SAO - `Status = Qualified` OR `1 Open Opportunity` OR `Has an Open Opportunity`
-- Customer - `Current Customer = TRUE` OR `Status = Web Portal Purchase` OR `Is Paid Tier = True`
+- Customer - `Is Paid Tier = True` OR `SFDC Type = Customer`
 - Disqualified - Status is `Disqualified` or `Ineligible`
 
 </details>
 
-<details><summary>[Priority Countries](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1024A1)</summary>
+<details><summary>Priority Countries</summary>
+
 Complete list of priority countries as found [here](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/6648).
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1024A1)
 
 - Tier 1
 - Tier 2
@@ -472,7 +488,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Language Preference](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1023A1)</summary>
+<details><summary>Language Preference</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1023A1)
 
 - French
 - Japanese
@@ -486,7 +504,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Personas - Role](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1020A1)</summary>
+<details><summary>Personas - Role</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1020A1)
 
 - Developer
 - DevOps
@@ -508,14 +528,18 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Sales Territories](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1026A1)</summary>
+<details><summary>Sales Territories</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1026A1)
 
 - Currently available for US Public Sector only
 - List of available segments can be found in [this doc](https://docs.google.com/spreadsheets/d/1UAD3JKqe5y-NJBPB5CbjmN5Wq1OObzh_vsLqbuGk9dk/edit#gid=0)
 
 </details>
 
-<details><summary>[Order Type](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1028A1)</summary>
+<details><summary>Order Type</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1028A1)
 
 - First Order
 - Growth
@@ -523,7 +547,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Product](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1027A1)</summary>
+<details><summary>Product</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1027A1)
 
 - Ultimate
 - Premium
@@ -532,18 +558,47 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 - SaaS Trial
 - Free User - with previous trial
 - Free User
+- Previous trial - unknown
 - Default
 
 </details>
 
-<details><summary>[Education Sector](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1033A1)</summary>
+<details><summary>Education Sector</summary>
 Documentation describing this segment can be found [here](https://docs.google.com/spreadsheets/d/1Q_TwMimeBOR3rJ8CK4EM6DJ9YWYO56bTLNYevCS8UA0/edit?gid=0#gid=0)
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1033A1)
 
 - Students
 - Teachers
 - Faculty
 - Unrelated Faculty
 - Edu Domain
+
+</details>
+
+<details><summary>Industry</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1032A1)
+
+- Aerospace & Defense
+- Automotive
+- Banking
+- Education
+- Energy & Utilities
+- Financial services
+- Healthcare & Life Sciences
+- High tech
+- Insurance
+- Manufacturing
+- Media
+- No industry populated
+- Nonprofit
+- PubSec
+- Retail & Consumer goods
+- Services
+- Telecommunications
+- Travel, Transportation & Hospitality
+- Default
 
 </details>
 

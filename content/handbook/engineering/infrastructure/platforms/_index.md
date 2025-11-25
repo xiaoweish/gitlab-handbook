@@ -49,13 +49,13 @@ If you need assistance with a production issue or incident, please see the secti
 | [#g_dedicated-team-social](https://gitlab.enterprise.slack.com/archives/C03QBGQ3K5W)| Dedicated social channel|
 | [#dedicated-mr-review-stream](https://gitlab.enterprise.slack.com/archives/C065DDKPL21)| Visibility of new merge requests on Dedicated repos |
 
-**Delivery**
+**Release and Deploy (formerly Delivery)**
 
 | **Channel** | **Purpose** |
 |-----------|-----------|
-|[#g_delivery](https://gitlab.enterprise.slack.com/archives/CCFV016SV)| Delivery Group channel|
-|[#g_delivery_standups](https://gitlab.enterprise.slack.com/archives/C05KS71438B)| |
-|[#delivery_social](https://gitlab.enterprise.slack.com/archives/C01QX84J6UR)| Social channel for the group. |
+|[#g_release_and_deploy](https://gitlab.enterprise.slack.com/archives/CCFV016SV)| Delivery Group channel|
+
+|[#g_release_and_deploy_social](https://gitlab.enterprise.slack.com/archives/C01QX84J6UR)| Social channel for the group. |
 |[#releases](https://gitlab.enterprise.slack.com/archives/C0XM5UU6B)| General communication about the current Release/Patch|
 |[#f_upcoming_release](https://gitlab.enterprise.slack.com/archives/C0139MAV672)| Detailed Release status / Release Manager channel |
 |[#announcements](https://gitlab.enterprise.slack.com/archives/C8PKBH3M5)|Release-Tools automation posts related to deployment activity|

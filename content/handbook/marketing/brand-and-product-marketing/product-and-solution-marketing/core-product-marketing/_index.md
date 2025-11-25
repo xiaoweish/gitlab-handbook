@@ -1,6 +1,4 @@
 ---
-description: "Describes how we do Product Marketing at GitLab."
-
 title: Product Marketing Team
 description: "Product Marketing communicates GitLab business value internally and externally to position GitLab as a DevOps partner and solution."
 ---

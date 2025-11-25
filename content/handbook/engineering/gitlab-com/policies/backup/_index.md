@@ -7,6 +7,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 This policy outlines how GitLab performs, monitors, and validates backups and restorations of GitLab.com.

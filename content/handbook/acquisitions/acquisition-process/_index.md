@@ -129,6 +129,9 @@ The process is comprised of five key stages:
             1. Will help establish focus on both acquired target and our product team
             1. Be able to complete post-closing payouts (if any earned and due) to the target's entity and shut it down as soon as practicable and in accordance with the terms of the deal documents
         1. At least one milestone will focus on developing new functionality which will be based on the integration delivered in earlier milestones
+1. The Corporate Development Deal Process Manager will document who is read-in on the project and work with GitLab Legal to circulate a Read-in Acknowledgement form to sign and return.
+    1. [Project Read-In Acknowledgement Template (Google Forms)](https://drive.google.com/drive/folders/1UGS3PdaHx9V25dsEre7Wn0pTSi7x5pY-)
+    1. The list of read-in individuals will be maintained by the Corporate Development Deal Process Manager and made available as an Issue to the deal team for reference.
 1. To determine the deal ROI, the acquisition team will perform the analysis using the applicable model as well as the [acquisition NPV calculator](https://docs.google.com/spreadsheets/d/1ke36-mtEi8MhfMKXpYGMRP6H3HH6MimxXt86Zv_QkzM/edit#gid=0) (*internal* GitLab document).
     1. The Build vs. Buy & Integration timeline estimate delta is a key input into the deal models. As part of Early Diligence, and then later refined during Confirmatory Due Diligence, the Product and Engineering Champions and their support teams will detail and forecast both a build to parity estimate, including timeline and headcount, as well as an integration estimate forecast to deliver value to GitLab customers.
         1. Direction for the Build vs. Buy & Integration estimate exercise can be found [here](https://docs.google.com/document/d/18aZobFXSenjnYlyFl7GM-T9HUApQ0CFyZjtGgB4xuyM/edit?tab=t.0#heading=h.k6xpigwjqkmp) (internal GitLab document). The Build vs. Buy & Integration template can be found [here](https://docs.google.com/spreadsheets/d/1vBLlpyLJs4ZMvb9p_6VusEEedlwrPuDgWcD989mMy9o/edit?gid=1219624873#gid=1219624873) (internal GitLab document).
@@ -163,7 +166,6 @@ The process is comprised of five key stages:
     1. Key employees who were interviewed during the Early Diligence stage may go through further interview rounds as determined by the GitLab team to qualify for a role at GitLab
     1. All employees must identify an open vacancy at GitLab which they think best matches their professional profile. This will be shared in a spreadsheet gathered by the target's CEO.
 1. The Corporate Development Deal Process Manager will create an engagement debrief and lessons learned document and share it with the team for on-demand capturing of insights.
-1. Document who is read-in on the project and work with GitLab Legal to circulate a Read-in Acknowledgement form to sign and return.
 1. Complete [Technical diligence](https://internal.gitlab.com/handbook/corporate-development/acquisition-process-technical-diligence/)
 1. Complete financial diligence
 1. Legal diligence - Once both the technical and the financial diligence have been completed and signed off by the Engineering champion and Finance acquisition team member, respectively, the Corporate Development Deal Process Manager will contact legal to start the legal diligence. Legal will tag the relevant owners for each of the diligence tasks in the (template diligence table (see Corp Dev shared drive - GitLab internal-only) in the main acquisition doc.

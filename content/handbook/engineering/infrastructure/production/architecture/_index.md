@@ -6,6 +6,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 Our GitLab.com core infrastructure is primarily hosted in Google Cloud Platform's (GCP) `us-east1` region (see [Regions and Zones](https://cloud.google.com/compute/docs/regions-zones/)).
 
 This document does not cover servers that are not integral to the public facing operations of GitLab.com.

@@ -43,56 +43,6 @@ Recordings and agendas (internal only) listed in reverse chronological order.
 | 2022-11-16 | [FY23-Q4 Quarterly Kickoff](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/video/fy23-q4-quarterly-kickoff) | [AMA](https://docs.google.com/document/d/1jpm2cQb0HmD464HZVpSmc41-cfVH6Ecs6w_GZDV4PY8/edit#heading=h.jcmjxz6nb1le) |
 | 2022-09-22 | [FY23-Q2 Results GitLab Assembly](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/video/gitlab-assembly-fy23-q2-results) | [AMA](https://docs.google.com/document/d/1-CYLe7g4Vy0geOSzTINXiASu9VGF-nSmawtbBBluSsc/edit#heading=h.73bvjze4oj3a) |
 
-## Quarterly Kickoff
-
-The CEO has a Quarterly Kickoff in the first month of each quarter.
-
-This is a forum to review our long-term goals, recognize progress made in the previous fiscal quarter, recap any significant recent events, and discuss our aims for the upcoming fiscal quarter. Material shared is internal only on [Level Up](https://university.gitlab.com/learn/dashboard?query=quarterly%20kickoff).
-
-The Quarterly Kickoff is followed by an AMA hosted by the CEO.
-
-The CEO's Quarterly Kickoff Slides usually cover:
-
-- Recap of GitLab's [Mission](/handbook/company/mission/)/[Vision](/handbook/company/vision/)/Strategy noting any updates made
-- Review the previous quarter's OKRs, scores, and important details
-- Sharing of this new quarter's OKRs
-- Marathon Slide (as needed)
-
-The Quarterly Kickoff is an [Office of the CEO](/handbook/ceo/office-of-the-ceo/) initiative.
-
-A member of the Office of the CEO is the DRI, but we coordinate with Internal Comms, Legal, and the EBA team to get the slides prepared, recorded, shared, and AMA scheduled; following the [Quarterly Kickoff Planning template](https://drive.google.com/drive/search?q=Template:%20Quarterly%20Kickoff%20Planning) (internal). Please make a copy of this template for the respective Quarterly Kickoff.
-
-### Timeline for the Quarterly Kickoff
-
-| Week relative to quarter | Task |
-| ------------------------ | ---- |
-| -4.5                     | Pick the date for the next kickoff. See [schedule](#schedule) for tentative dates.<br>The preferred date to share the video is on the Monday of the second full week of the quarter. Work with internal comms to validate this date and schedule an AMA the following Wednesday with the appropriate invite list. The goal is to have as many E-Group members as possible participate. |
-| -4                       | Begin preparations, including slides and internal comms announcement. |
-| -3                       | Schedule three review/recording sessions with the CEO. The first session is a review only and in the last week of the quarter. The two review/recording sessions should follow quarter close to ensure any needed information is included in the deck. |
-| -2                       | Ensure time is scheduled on the chosen date for the CEO to send the comms. |
-| +2                       | Ensure comms has gone out. Attend the AMA which follows. |
-
-#### Schedule for remaining FY25 and FY26 Quarterly Kickoffs {#schedule}
-
-**Note:** This schedule is subject to change based on the CEO's availability
-
-1. FY25-Q4: Review/Record 2024-11-04 and 2024-11-06. Share the video on 2024-11-11. AMA on 2024-11-13.
-1. FY26-Q1: Review/Record 2025-02-03 and 2025-02-05. Share the video on 2025-02-10. AMA on 2025-02-12.
-1. FY26-Q2: Review/Record 2025-05-03 and 2025-05-05. Share the video on 2025-05-12. AMA on 2025-05-14.
-1. FY26-Q3: Review/Record 2025-08-04 and 2025-08-06. Share the video on 2025-08-11. AMA on 2025-08-13.
-1. FY26-Q4: Review/Record 2025-11-03 and 2025-11-05. Share the video on 2025-11-10. AMA on 2025-11-12.
-
-### Zoom recording settings
-
-Use the following settings in Zoom to record. It is best for the recorder to own the Zoom link in the invite otherwise the recorder needs to be granted permission.
-
-1. Pin the CEO
-1. Change `View` to `Speaker`
-1. Enable `Hide Self View`
-1. Enable `Hide Non-video participants`
-1. Ask everyone except the CEO to mute their audio/video
-1. Click `Record` -> `Record on this Computer`
-
 ## Post-Earnings Recap & AMA
 
 Held the week of our quarterly Earnings Call, the Post-Earnings Recap & AMA is an opportunity for team members to ask questions related to our Financial Results.

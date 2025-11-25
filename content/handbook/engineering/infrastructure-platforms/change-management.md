@@ -108,7 +108,7 @@ These are changes with high impact or high risk. If a change is going to cause d
 1. All the database changes related should have a review by a DBRE.
 1. Have the change approved by Infrastructure management at the Sr. Manager level or above by obtaining the `manager_approved` label on the Change Request issue. Mention `@gitlab-org/saas-platforms/inframanagers` to request approval and provide visbility to all SaaS Platforms infrastructure managers.
 1. Identify the Engineer On-Call (EOC) scheduled for the time of the change and make them aware of the change plan as soon as it is scheduled.
-(The source is pagerduty, if you don't have access try [getting assistance](/handbook/engineering/infrastructure/team/))
+(The source is [incident.io](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW), if you don't have access try [getting assistance](/handbook/engineering/infrastructure/team/))
 1. Mention `@release-managers` in slack or `@gitlab-org/release/managers` in the issue to make sure you can pause deployments or migrations as needed by the change.
 1. Announce the start of the plan execution in the `#production` Slack channel directly notifying the EOC using the `@sre-oncall` alias to ensure there are no ongoing incidents that could impact the timing of the change.  Once confirmed the EOC will apply the `eoc_approved` label and the change can proceed.
 1. Join The "Situation Room" zoom channel with the EOC and obtain verbal approval to start the plan execution.
@@ -139,10 +139,7 @@ These are changes that are not expected to cause downtime in Production, but whi
 1. All the database changes related should have a review by a DBRE.
 1. Have the change approved by Infrastructure management at the manager level or above by obtaining the `manager_approved` label on the Change Request issue. Mention `@gitlab-org/saas-platforms/inframanagers` to request approval and provide visbility to all SaaS Platforms infrastructure managers.
 1. Identify the Engineer On-Call (EOC) scheduled for the time of the change and review the plan with them.
-(The source is pagerduty, if you don't have access try [getting assistance](/handbook/engineering/infrastructure/team/))
-   - [APAC EOC Schedule](https://gitlab.pagerduty.com/schedules/PF02RF0)
-   - [EMEA EOC Schedule](https://gitlab.pagerduty.com/schedules/P40KYLY)
-   - [Americas EOC Schedule](https://gitlab.pagerduty.com/schedules/POL1GSQ)
+(The source is [incident.io](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW), if you don't have access try [getting assistance](/handbook/engineering/infrastructure/team/))
 1. Announce the start of the plan execution in the `#production` Slack channel directly notifying the EOC using the `@sre-oncall` alias and have the change approved by the EOC by obtaining the `eoc_approved` label on the Change Request issue.
 
 ### Criticality 3
@@ -348,7 +345,8 @@ The following dates are currently scheduled PCLs. Times for the dates below begi
 | Recurring: [Monthly release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)      | Soft       | Release day                   |
 | Recurring: [Scheduled Family and Friends Days](/handbook/company/family-and-friends-day/)         | Soft       | Family and Friends Days                   |
 | Recurring: Saturday 01:00 UTC -> Sunday 21:00 UTC | Soft       | Weekend                   |
-| 2025-11-26 22:00 UTC to 2025-12-01 02:00 UTC | Hard | Black Friday and Cyber Monday [issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27732) |
+| Recurring: US Thanksgiving week (Wednesday 22:00 UTC to Monday 02:00 UTC) | Hard | Thanksgiving, Black Friday, and Cyber Monday |
+| Recurring: End of year holidays (December 20 23:00 UTC to January 5 09:00 UTC) | Hard | Year-end holidays (reduced team availability) |
 
 ## Feature Flags and the Change Management Process
 

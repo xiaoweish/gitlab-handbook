@@ -1,9 +1,12 @@
 ---
 title: "Penetration Testing Policy"
+controlled_document: true
 tags:
   - security_policy
   - security_policy_caplscsi
 ---
+
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
 
 A penetration test is a process to identify security vulnerabilities in an application or infrastructure in order to evaluate the security of the system.
 
@@ -45,7 +48,7 @@ Penetrationn test results are documented and distributed to appropriate team mem
 
 ### Remediation
 
-Findings from penetration tests are assessed and addressed in accordance with GitLab's [Vulnerability Management Standard](vulnerability-management) (SI-2, RA-5)
+Findings from penetration tests are assessed and addressed in accordance with GitLab's [Vulnerability Management Standard](/handbook/security/product-security/vulnerability-management) (SI-2, RA-5)
 
 ### Retests
 

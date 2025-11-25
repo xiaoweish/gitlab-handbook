@@ -271,7 +271,7 @@ The development on-call DRI has the following responsibilities:
 
 1. Ensure the process and this handbook page is up to date and promptly fix any problems or answer any queries
 1. Select coordinators for the monthly schedule (at least 15 days before the new month starts) - a [tool](https://gitlab.com/jameslopez/coordinator-finder) can be used to assist with this
-1. Keep the [IMOC Rotation emails spreadsheet](#imoc-rotation-emails-spreadsheet) up to date and export them monthly from Pagerduty.
+1. Keep the [IMOC Rotation emails spreadsheet](#imoc-rotation-emails-spreadsheet) up to date and export them monthly from incident.io.
 1. Keep the [Excluded Team Member Emails spreadsheet](#excluded-team-member-emails) up to date.
 1. Keep the [On-call spreadsheet](#on-call-spreadsheet) up to date, including Family and Friends days, other general public holidays, `Total Shift counts`, and escalation tracking
 1. Keep the [Summit Availability spreadsheet](#summit-availability) up to date.

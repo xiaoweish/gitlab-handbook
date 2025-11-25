@@ -38,4 +38,4 @@ If you want to use a Best Effort Rotation, you need to [create an issue for trac
 
 #### More information
 
-Database Operations - ([details](/handbook/engineering/infrastructure-platforms/data-access/database-operations/dbre-escalation-process))
+Database Operations - ([details](/handbook/engineering/data-engineering/database-excellence/database-operations/dbre-escalation-process))

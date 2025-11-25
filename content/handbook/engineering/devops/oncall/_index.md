@@ -22,6 +22,10 @@ We track performance metrics to measure [success](/handbook/engineering/devops/o
 
 Questions? Ask your [rotation leader](/handbook/engineering/devops/oncall/rotation-leader). We're here to help you succeed!
 
+## Expense Mobile Phone Services
+
+Yes, being on-call for Tier 2 is considered **vital to position**, refer to the [expenses page](/handbook/finance/expenses/#phone-service) for more details.
+
 ### Related Pages
 
 - [Your First Shift](/handbook/engineering/devops/oncall/your-first-shift) — Get started as a new on-call engineer

@@ -107,17 +107,19 @@ Enterprise users [cannot modify their primary email address to an email with a n
 Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) is implemented, top level group owners are not able to change their enterprise users primary email address. They can request support to change the primary email of one or more enterprise user(s).
 
 1. Check the [Account Verification Matrix for eligibility](/handbook/support/workflows/account_verification#account-verification-matrix).
-1. Ask manager approval to proceed
 1. Use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
-1. If successful:
+1. Check whether the new email domain is verified by another group using the [Pages Domain API](https://docs.gitlab.com/api/pages_domains/#list-all-pages-domains) from an admin account. If it is, add an **internal note** on the ticket.
+1. Ask manager approval to proceed and respond to the customer:
 
-> Greetings,
->
-> Thank you, we were able to verify your identity as account owner.
->
-> Could you please confirm that you would like us to change the enterprise user primary address from example@primary-email.address to example@new-primary-email address ? Replying in this ticket stating you provide permission will be sufficient.
->
-> [Important notice](https://docs.gitlab.com/user/enterprise_user/#remove-enterprise-management-features-from-an-account): Changing an enterprise user's primary email to an email with a non-verified domain automatically disassociates them from their enterprise group. As a result of the change, your organization will **not** be able to manage the user account and GitLab Support will not intervene for any reason.
+   > Greetings,
+   >
+   > Thank you, we were able to verify your identity as account owner.
+   >
+   > Could you please confirm that you would like us to change the enterprise user primary address from example@primary-email.address to example@new-primary-email address? Replying in this ticket stating you provide permission will be sufficient.
+   >
+   > [**Important notice**](https://docs.gitlab.com/user/enterprise_user/#remove-enterprise-management-features-from-an-account): Changing an enterprise user's primary email to an email with a non-verified domain automatically disassociates them from their enterprise group. As a result of the change, your organization will **not** be able to manage the user account and GitLab Support will not intervene for any reason.
+   >
+   > **If this domain is verified by another organization:** Updating a user's primary email address to an email with a domain that is verified by another organization can result in the user being claimed as an enterprise user of the other organization. If the organization has [restricted authentication methods](https://docs.gitlab.com/user/enterprise_user/#restrict-authentication-methods), the user may lose access to their account.
 
 1. Update the primary email address of the enterprise user(s) using the UI and your admin account and add an Admin Note to the user's account(s).
 1. If the amount of users to modify is unpractical for manual modification, consider opening [a console escalation request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation) and request [this snippet](https://gitlab.com/gitlab-com/support/runbooks/-/commit/5870a924c936bf33f7f5a74e49d398b9b87de217) to be used.
@@ -126,14 +128,16 @@ Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) i
 
 Enterprise users have user accounts that are administered by an organization that has purchased a GitLab subscription. This means Support is not taking action without the explicit permission of one of the top level group owners.
 
-1. Send the snippet below as an initial answer:
+1. Check whether the new email domain is verified by another group using the [Pages Domain API](https://docs.gitlab.com/api/pages_domains/#list-all-pages-domains) from an admin account. If it is, add an **internal note** on the ticket.
+1. Send a first response to the user:   
 
-> Greetings,
->
-> Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
-> Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group.
->
-> If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
+   > Greetings,
+   >
+   > Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
+   > 
+   > Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group. **If the new domain is verified by another organization** and your account meets the [criteria](https://docs.gitlab.com/user/enterprise_user/#automatic-claims-of-enterprise-users) after the email change, it will be claimed as an enterprise user of the organization that owns the new domain.
+   >
+   > If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
 
 1. If they answer that they wish to proceed, use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
 
@@ -145,11 +149,15 @@ Enterprise users have user accounts that are administered by an organization tha
 - Apply the macro `General::Outbound Contact Request` that ensure the new ticket routes properly and the end-user we wish to contact receives the correct notification.
 - Copy the snippet below and mark the ticket as `On-hold`:
 
-> Hi,
->
-> We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a non-verified domain. This will disassociate the user from your organization: the user will no longer be an enterprise user.
->
-> As you will lose any current and future administration of the user account following this change, we are asking for your permission. Replying in this ticket stating you provide permission will be sufficient.
+   > Hi,
+   >
+   > We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a domain that is verified by another organization. This will disassociate the user from your organization. 
+   >
+   > **If this domain is verified by another organization:** Updating a user's primary email address to an email with a domain that is verified by another organization can result in the user being claimed as an enterprise user of the other organization. If the organization has [restricted authentication methods](https://docs.gitlab.com/user/enterprise_user/#restrict-authentication-methods), the user may lose access to their account.
+   >
+   > As you will lose any current and future administration of the user account following this change, we are asking for your permission. 
+   >
+   > Replying in this ticket stating you provide permission will be sufficient.
 
 - Make an internal comment providing a link to the requester's ticket.
 - If the group contains multiples owners, choose one owner (preferably an existing support contact) as the requester and CC the others. Limit to 5 owners if more (you can pick the owners that have the most recent Last activity in the page `https://gitlab.com/groups/<group_name>/-/group_members` or/and the owner(s) that is(are) listed as Source).

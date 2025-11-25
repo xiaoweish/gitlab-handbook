@@ -5,9 +5,19 @@ description: "This Hands-On Guide walks you through building a basic pipeline fo
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+The engineering team at Tanuki Enterprises currently builds their Go applications manually on individual developer workstations. This approach has led to several critical issues:
+
+- **Inconsistent Environments**: Builds succeed on one developer's machine but fail on another due to different Go versions or system configurations
+- **Wasted Time**: Developers repeatedly build the same application across different stages of development
+- **No Visibility**: Management has no clear view of build status or deployment readiness
+- **Slow Feedback**: Bugs aren't discovered until late in the development cycle
+- **Manual Processes**: Every build requires a developer to remember and execute the correct commands
+
 ## Objectives
 
-In this lab, you will explore the process of creating a build process for an application.
+In this lab, you'll implement a foundational CI/CD pipeline using GitLab to automate builds, ensure consistency, and create visibility into the development process. The techniques you'll practice—writing pipeline configurations, using Docker images, and managing artifacts—are industry-standard practices that will transform how Tanuki Enterprises builds and deploys software.
 
 ## Task A. Creating a Project
 
@@ -17,7 +27,7 @@ In this lab, you will explore the process of creating a build process for an app
 
 1. Select **Create blank project**.
 
-1. In the project name, type `CICD Demo`.
+1. In the project name, type `Tanuki App`.
 
 1. Leave all other options as default and select **Create project**.
 
@@ -39,7 +49,7 @@ In this lab, you will explore the process of creating a build process for an app
     ) 
 
     func main() {
-      fmt.Println("We are up and running!")
+      fmt.Println("Tanuki Enterprises is up and running!")
     }
     ```
 
@@ -297,6 +307,10 @@ Without artifacts, we need to build our application twice.
 1. Verify that your jobs run successfully.
 
 > In the `run go` job log, you will now see a line like `Downloading artifacts for build go (318742)`. This shows the actual download of artifacts between jobs.
+
+## Postface
+
+After implementing their first GitLab CI/CD pipeline, Tanuki Enterprises experienced immediate improvements. Every code commit now automatically triggers a standardized build in a Docker container, eliminating the "it works on my machine" problem. By using artifacts to share the compiled binary between stages, you eliminate redundant builds, reducing build times from 5-10 minutes to under 2 minutes and saving approximately 15-20 hours per week. Engineering managers gain complete visibility into build status, timing, and logs, while you receive instant feedback on code quality within minutes of committing changes.
 
 ## Lab Guide Complete
 

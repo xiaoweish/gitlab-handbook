@@ -1,9 +1,11 @@
 ---
 title: Knowledge Base Features and Roadmap
-description: This section provides the features requested or being worked on, along with our Knowledge Roadmap 
+description: This section provides the features requested or being worked on, along with our Knowledge Roadmap
 ---
 
 ### This table provides an overview of what we are working on **IN PROGRESS**
+
+See the [Tracking Sheet](https://docs.google.com/spreadsheets/d/1NvUNHK4fRL_KUt_Tgf2WU38DJ-DDTPhvj9ldnUlWeCw/edit?gid=1780747831#gid=1780747831) for more Information and Issues (Internal to GitLab Employees)
 
 | Feature                                                                | Status          | Notes    |
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
@@ -15,9 +17,9 @@ description: This section provides the features requested or being worked on, al
 |Draft article created automatically using AI/Resolved ticket            | Active          | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Arty Chan                                                                     |
 |Additional layout changes for second layer of knowledge articles.       | Active          | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
-|Knowledge Articles addded as a source to DuoChat                        | November 2025   | aligned with Dasha - November Timeframe                                                          |
+|Knowledge Articles added as a source to DuoChat                        | November 2025   | aligned November Timeframe                                                                       |
 |Ticket Deflection Page Updates - Doc First/KB First changes             | Investigating   | TBD                                                                                              |
-|Update Search Fitlers - streamline. Default to Knowledge articles.      | Investigating   | Future Request                                                                                   |
+|Update Search Filters - streamline. Default to Knowledge articles.      | Investigating   | Future Request                                                                                   |
 |Knowledge Champions - Planning and Process                              | Ongoing         | [7181](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7181)                    |
 |Add Published articles to Slack. Provides notification of published     | BLOCKED         | [6885](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6885)                    |
 |Signed in Users for Knowledge Articles                                  | Investigating   | [7183](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7183)                                                                 |
@@ -37,8 +39,8 @@ description: This section provides the features requested or being worked on, al
 |SuperForm and sync repositories deprecated                              | Removed May 2025           |
 |Markdown not working on copy/paste                                      | Completed June 2025        |
 |What are we working on for SWIR. Provide more updates weekly            | Completed June 2025        |
-|KCS Dashboard Metrics (ZenDesk Guide)                                   | Completed June 2025        |  
-|Add Technical Reviwers to the Skills by Subject Page                    | Completed June 2025        |
+|KCS Dashboard Metrics (ZenDesk Guide)                                   | Completed June 2025        |
+|Add Technical Reviewers to the Skills by Subject Page                    | Completed June 2025        |
 |Assign Knowledge Champion from Support Stable Counterpart               | Completed August 2025      |
 |US Government knowledge articles.                                       | Completed August 2025      |
 |Add Knowledge base link to Community Resources                          | Completed August 2025      |

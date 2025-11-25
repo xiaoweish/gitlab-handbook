@@ -244,9 +244,23 @@ The steps our People Operations Team member team uses to support relocations to 
 
 #### India
 
-##### Relocating **from** India
+##### Relocating **to** India
 
-Our PEO in India can only process terminations on working days (typically Monday to Friday), please take this into account when deciding on the relocation effective date.
+1. Once the relocation has been approved, the People Operations Specialist asks the relocating team member in a HelpLab case: “Please select your [Provident Fund contribution](/handbook/entity/india-pvt-ltd/#provident-fund-and-national-pension-scheme) election:
+
+- Uncapped percentage-based: 12% of basic salary per month
+OR
+- Capped amount: 1800 INR per month"
+
+1. Once the provident fund election has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1XQP4egCO2nn9Pj0_ssnbhIPozwRcqOLTljdiBcJcC8o/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
+
+1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated. 
+
+- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan > 
+- Select applicable ‘Compensation Plan’ as confirmed by the team member:
+"Provident Fund (INR)" if cappend OR
+"Provident Fund (%)" if uncapped
+- Note: Further Provident Fund fields will pre-populate and must not be changed
 
 #### Germany
 

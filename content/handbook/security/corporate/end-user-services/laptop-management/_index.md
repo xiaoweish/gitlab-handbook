@@ -32,7 +32,7 @@ Our standard laptop offerings include:
 * MacBook Pro 16-inch - 64GB Unified memory / 1TB storage **Performance model**
 * MacBook Pro 14-inch - 64GB Unified memory / 1TB storage **Performance model**
 
-Most roles that require higher performance machines are approved for a 14" or 16" MacBook Pro performance model. Please see this [spreadsheet](https://docs.google.com/spreadsheets/d/1OuC0_iliCzASKfOhDLWO4fBmDS-uL3VGRMI6063R6tk/edit?usp=sharing) (public) to locate your department group and determine which machine you are eligible for.
+Most roles that require higher performance machines are approved for a 14" or 16" MacBook Pro performance model. Please see this [spreadsheet](https://docs.google.com/spreadsheets/d/1409j22VpvOwF7DrVGhvJ4PJmwboG0NjoMu6UKx8YXfE/edit?usp=sharing) (public) to determine which machine you are eligible for.
 
 ### Linux Hardware
 

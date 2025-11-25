@@ -49,7 +49,7 @@ If you are willing to become a EOC-Buddy, add yourself to `@eoc-buddies` Slack g
 1. Join the `#eoc-shadowing` Slack channel introduce yourself
 1. Ping the `@eoc-buddies` Slack group in the channel, specify your timezone and availability and clearly state that you're looking for a buddy
 1. Once a Buddy is assigned, schedule an initial coffee chat with your new EOC-Buddy. Get to know each other and discuss expectations and suitable schedules for sync calls
-1. Join the [SRE Shadow rotation schedule](https://gitlab.pagerduty.com/schedules#PZEBYO0) in PagerDuty and align your shifts with your EOC-Buddy's on-call shifts.
+1. Join the [SRE Shadow rotation schedule](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW) in incident.io and align your shifts with your EOC-Buddy's on-call shifts.
 1. Schedule weekly 45-minute calls with your EOC-Buddy. These calls should occur after each on-call weekly shift.
 Review and discuss incidents from the past week
 1. Begin responding to S3/S4 incidents as primary responder. Your Buddy will provide guidance and support. Document learnings and questions
