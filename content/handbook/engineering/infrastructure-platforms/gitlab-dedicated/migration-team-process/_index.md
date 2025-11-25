@@ -64,12 +64,3 @@ Support is primarily asynchronous via Request for Help (RFH) tickets. Synchronou
    
    RFH Process:
    For sync issues outside the dedicated window, teams submit a Geo Support Request (https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Geo) indicating priority (P1-P4), sync start time, and cutover deadline. These are triaged by the weekly customer support DRI. Geo engineers need access to Opensearch, Grafana, and ideally break glass access to support effectively.
-
-
-
-
-
-
-
-
-
