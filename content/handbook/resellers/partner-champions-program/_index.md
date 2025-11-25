@@ -85,7 +85,7 @@ GitLab Champions enlists, supports, rewards, and recognizes members of the GitLa
 
 **Champions Program Manager and Ecosystem Specialists**
 
-1. The Champions Nomination form will email the Champions Program Manager (Manager) and Partner Support for new nominees.
+1. The [Champions Nomination form](https://docs.google.com/forms/d/e/1FAIpQLSdLonA8F4Msz8wujNeOYKwkC0ohjUamgv4ZH3FNgC2MQHgBzA/viewform?subject=GitLab%20Heroes%20Application&body) will email the Champions Program Manager (Manager) and Partner Support for new nominees.
 1. A partner support case will automatically open for an Ecosystem Specialist to follow up on the status of the Nominee Approval with the Manager.
 1. The Manager will communicate internally to determine approval.  If granted, the Manager will request Partner Support set the "GitLab Champion" user field in the Partner Portal to "Approved"
 1. Once approval is set in the Partner Portal, the Manager will notify the Sponsor GitLab SA to begin onboarding the new Champion.
