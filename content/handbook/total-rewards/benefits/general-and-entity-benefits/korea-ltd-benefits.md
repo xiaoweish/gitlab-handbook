@@ -134,13 +134,14 @@ Comprehensive maternity leave for all team members giving birth.
 
 ### Extended Parental Leave (Child Care Leave)
 
-Up to one year of additional leave for ongoing childcare needs, available to both parents.
+Up to one year of additional leave for ongoing childcare needs, available to eligible parents. Extended leave of up to 18 months may be available in certain circumstances.
 
 <details markdown="1">
 <summary>Eligibility Requirements</summary>
 
-- Minimum one year of GitLab employment
-- Child must be under six years old
+- Minimum of six months of GitLab employment prior to scheduled leave start date
+- Child must be eight years old or younger, or in second grade or below in elementary school
+- Pregnant employees may apply to protect their pregnancy
 - Parents cannot take leave simultaneously
 
 </details>
@@ -149,8 +150,12 @@ Up to one year of additional leave for ongoing childcare needs, available to bot
 <summary>Leave Entitlement</summary>
 
 - **Duration**: Up to one year per parent
+- **Extended Duration**: Up to 18 months total for parents who qualify under any of the following:
+ - Both parents have taken at least three months of childcare leave each for the same child
+ - Single parents as defined under the Single-Parent Family Support Act
+ - Parents of a child with a qualifying disability as prescribed by the Ministry of Employment and Labor
 - **Insurance Support**: 40% salary from Employment Insurance Fund
-- **GitLab Supplement**: Additional support to reach 100% pay for up to 16 weeks (if eligible under GitLab policy)
+- **GitLab Supplement**: Additional support to reach 100% pay for up to 16 weeks (if eligible under [GitLab's Parental Leave policy](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave))
 
 </details>
 
