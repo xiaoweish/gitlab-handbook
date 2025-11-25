@@ -1,5 +1,5 @@
 ---
-title: 'Cloud-native Development ADR 001: Service-level local-only editing mode'
+title: 'Cloud-native Development ADR 001: Component-level local-only editing mode'
 toc_hide: true
 ---
 
