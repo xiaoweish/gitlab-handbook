@@ -409,6 +409,10 @@ The personalization engine will be implemented in phases to enable rapid iterati
 - Blocks immediate experimentation needs
 - **Deferred**: May be considered for future iterations
 
+**Blockers**
+
+- This is currently blocked by https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/work_items/10
+
 ## Future Considerations
 
 ### Extensibility Path
