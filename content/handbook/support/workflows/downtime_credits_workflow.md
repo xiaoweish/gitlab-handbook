@@ -76,7 +76,7 @@ This workflow details how Support processes customer requests for credits due to
 - Sidekiq outages preventing job processing
 - Other infrastructure issues affecting user experience without failing requests
 
-If customer describes such issues, open an RFH with the Observability team (for GitLab.com) or Environment Automation team (for GitLab Dedicated) to investigate further.
+If customer describes such issues, open an [RFH with the Observability team](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [RFH with the Environment Automation team](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated) to investigate further.
 
 **Important:** This workflow applies only to **Ultimate GitLab.com or GitLab Dedicated customers**. Self-Managed customers are not eligible.
 
@@ -116,7 +116,7 @@ Customers submit downtime credit requests via the **Downtime Credit Request** Ze
 
 **Required Information:**
 
-- Affected month (dropdown: last 6 completed months only)
+- Affected month
 - Namespace Path or GitLab Dedicated instance URL
 - Brief description of impact experienced
 - Customer should attest they were impacted
@@ -158,15 +158,15 @@ Complete the following checks in order:
     - Make a copy of the spreadsheet selecting the `Downtime credits spreadsheets` [drive folder](https://drive.google.com/drive/folders/1hfVWvkFPYQoWpyc4rNkCjlNMYG8N-cxQ?usp=sharing)
     - Set the title of the spreadsheet to `[CustomerName]-[YYYY-MM]-[TicketNumber]`
     - Retrieve uptime percentage for the namespace or instance for the specified month. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
-    - If monitoring data is missing or incomplete: {- Escalate to Engineering via RFH -}
-    - If customer disputes the validation outcome: {- Escalate to Engineering via RFH -}
+    - If monitoring data is missing or incomplete: Escalate to Engineering via RFH. Use [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated)
+    - If customer disputes the validation outcome: Escalate to Engineering via RFH. Use [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated)
 
 1. **Threshold Check**
 
     - Verify monthly uptime is less than 99.9%
     - If uptime is 99.9% or higher: Review customer's description of impact
 
-        - If customer describes specific issues that may not be captured by monitoring (e.g., Sidekiq job processing failures, application bugs causing unusable features without 5xx errors), escalate to Engineering via RFH before refusing
+        - If customer describes specific issues that may not be captured by monitoring (e.g., Sidekiq job processing failures, application bugs causing unusable features without 5xx errors), escalate to Engineering via RFH before refusing. . Use [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated)
         - If no such issues described: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
 
 #### Validation Outcomes
