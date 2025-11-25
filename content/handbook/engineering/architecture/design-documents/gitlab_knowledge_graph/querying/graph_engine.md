@@ -14,14 +14,14 @@ This plan draws on the [team's research](https://gitlab.com/gitlab-org/rust/know
 The storage model aims to replicate the CSR (Compressed Sparse Row) adjacency list index concepts from [KuzuDB’s whitepaper](https://www.cidrdb.org/cidr2023/papers/p48-jin.pdf).
 
 - Nodes by type: separate ReplacingMergeTree tables per entity (e.g., `groups`, `projects`, `issues`, `merge_requests`, `files`, `symbols`).
-  - Primary key and ORDER BY include `tenant_id` and, when applicable, `version` (snapshot/commit for code) followed by the local identifier; e.g. `(tenant_id, version, symbol_id)`.
+  - Primary key and ORDER BY include `organization_id` and, when applicable, `version` (snapshot/commit for code) followed by the local identifier; e.g. `(organization_id, version, symbol_id)`.
 
 - Edges by relationship: separate MergeTree tables per relationship (e.g., `has_subgroup`, `has_project`, `mr_closes_issue`, `imports`, `calls`).
-  - ORDER BY `(tenant_id[, version], src_id, dst_id)` to create contiguous adjacency lists per source. This is the on‑disk adjacency index the query engine exploits for fast neighbor scans.
-  - Optional projection per edge table ordered by destination for reverse traversals: `ORDER BY (tenant_id[, version], dst_id, src_id)`.
+  - ORDER BY `(organization_id[, version], src_id, dst_id)` to create contiguous adjacency lists per source. This is the on‑disk adjacency index the query engine exploits for fast neighbor scans.
+  - Optional projection per edge table ordered by destination for reverse traversals: `ORDER BY (organization_id[, version], dst_id, src_id)`.
   - Versioned edges for code relationships; current‑state edges for SDLC hierarchy unless historical analysis is required.
 
-- Multi‑tenancy and versioning are enforced in every query by prefix filtering on `tenant_id` and `version` to keep scans local and safe.
+- Multi‑tenancy and versioning are enforced in every query by prefix filtering on `organization_id` and `version` to keep scans local and safe.
 
 ## Query Engine Design
 
@@ -32,7 +32,7 @@ There will be two ways to interact with the graph engine:
 
 The planner emits ClickHouse SQL similar to these patterns:
 
-- One‑hop neighbors: equality filter on the edge table’s leading keys, `WHERE tenant_id = ? AND version = ? AND src_id IN (...)`, producing O(degree) scans per source.
+- One‑hop neighbors: equality filter on the edge table’s leading keys, `WHERE organization_id = ? AND version = ? AND src_id IN (...)`, producing O(degree) scans per source.
 - Multi‑hop fixed depth (2–3): chained JOINs/CTEs with DISTINCT frontiers between hops to avoid blow‑ups.
 - Variable‑length paths: `WITH RECURSIVE` over the edge table(s) with a depth limit and optional accumulation of `nodes(path)` and `relationships(path)` as arrays.
 - Reverse hops: use the destination‑ordered projection or a reversed view produced on the fly.
@@ -44,7 +44,7 @@ These choices preserve factorization: each hop operates on a compact frontier an
 ## Request Flow (Deployed)
 
 1. Client (MCP or REST) submits a tool call or Cypher.
-2. Adapter validates/normalizes input, resolves `tenant_id`, and selects the active `version`/snapshot for the target scope.
+2. Adapter validates/normalizes input, resolves `organization_id`, and selects the active `version`/snapshot for the target scope.
 3. Planner compiles to ClickHouse SQL (CTEs, recursive CTEs, unions, joins) with bound parameters.
 4. ClickHouse executes; the server returns rows plus the generated SQL for audit.
 
@@ -52,7 +52,7 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 
 ## Authorization and Safety
 
-- Hard filters in SQL: every query carries `tenant_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects).
+- Hard filters in SQL: every query carries `organization_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects).
 - Redaction layer: final pass to drop rows the upstream filters could not precisely exclude (e.g., confidential flags). Avoid redaction for aggregates; either pre‑filter or block the query shape.
 - All queries will be parameterized.
 - Depth caps and relationship allow‑lists to prevent runaway traversals; row and time limits per request.

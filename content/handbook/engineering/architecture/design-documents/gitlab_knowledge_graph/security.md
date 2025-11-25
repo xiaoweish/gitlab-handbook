@@ -39,7 +39,7 @@ sequenceDiagram
     Note over Rails: Trie-optimized: [[100], [200, 300], ...]
 
     Rails->>+GKG: 3. Forward query + traversal_ids + user context<br/>(via JWT + MTLS)
-    Note over GKG: 4. Layer 1: Inject tenant_id filter<br/>Layer 2: Inject traversal_ids prefix filters
+    Note over GKG: 4. Layer 1: Inject organization_id filter<br/>Layer 2: Inject traversal_ids prefix filters
     GKG->>GKG: 5. Execute filtered SQL query on ClickHouse
 
     GKG->>+Rails: 6. For each result: Ability.allowed?<br/>(user, :read_issue, issue)
@@ -53,7 +53,7 @@ sequenceDiagram
 
 ## Layer 1: Logical Tenant Segregation by Organization
 
-The first security boundary is logical tenant segregation enforced through database schema design and query predicates. All SDLC data (issues, merge requests, pipelines, etc.) is stored in ClickHouse tables with a `tenant_id` column representing the organization.
+The first security boundary is logical tenant segregation enforced through database schema design and query predicates. All SDLC data (issues, merge requests, pipelines, etc.) is stored in ClickHouse tables with a `organization_id` column representing the organization.
 
 This layer is primarily intended for .com customers to ensure that they can only query data within their own organization.
 
@@ -61,23 +61,23 @@ This layer is primarily intended for .com customers to ensure that they can only
 
 **How It's Enforced**:
 
-- **At the ClickHouse Storage Layer**: When Siphon streams data from PostgreSQL, the indexer writes each row with a `tenant_id` column that identifies the top-level organization it belongs to.
-- **Query-Level Enforcement**: The query compiler automatically injects `WHERE tenant_id = ?` predicates into every generated SQL query before execution. The `tenant_id` value is extracted from the authenticated JWT token passed by Rails.
-- **Multi-Tenant Queries Blocked**: The query planner explicitly rejects any attempt to query across multiple tenant_ids in a single request (e.g., `WHERE tenant_id IN [1, 2]`). Each query is scoped to exactly one top-level organization.
-- **Parameterization**: All queries are parameterized; the tenant_id is bound as a parameter, never concatenated into SQL strings.
+- **At the ClickHouse Storage Layer**: When Siphon streams data from PostgreSQL, the indexer writes each row with a `organization_id` column that identifies the top-level organization it belongs to.
+- **Query-Level Enforcement**: The query compiler automatically injects `WHERE organization_id = ?` predicates into every generated SQL query before execution. The `organization_id` value is extracted from the authenticated JWT token passed by Rails.
+- **Multi-Tenant Queries Blocked**: The query planner explicitly rejects any attempt to query across multiple organization_ids in a single request (e.g., `WHERE organization_id IN [1, 2]`). Each query is scoped to exactly one top-level organization.
+- **Parameterization**: All queries are parameterized; the organization_id is bound as a parameter, never concatenated into SQL strings.
 
 **Code Review Requirements**:
 
-- Every query generation function must call a `inject_tenant_id_filter()` or similarly named method.
-- Unit tests must verify that queries without tenant filters are rejected.
-- Integration tests must verify cross-tenant queries are blocked.
-- Fuzz tests must verify that queries with invalid tenant_ids are rejected.
+- Every query generation function must call a `inject_organization_id_filter()` or similarly named method.
+- Unit tests must verify that queries without organization filters are rejected.
+- Integration tests must verify cross-organization queries are blocked.
+- Fuzz tests must verify that queries with invalid organization_ids are rejected.
 
 **Detection and Monitoring**:
 
-- **Metric**: `gkg.query.tenant_filter_applied` (counter) - tracks queries with tenant filtering applied.
+- **Metric**: `gkg.query.organization_filter_applied` (counter) - tracks queries with organization filtering applied.
 - **Metric**: `gkg.query.multi_tenant_rejected` (counter) - increments when a multi-tenant query is blocked.
-- **Audit Logging**: All queries are logged with `tenant_id`, `user_id`, and `query_hash` for security audit trails.
+- **Audit Logging**: All queries are logged with `organization_id`, `user_id`, and `query_hash` for security audit trails.
 - **Alert**: Trigger critical alert if cross-tenant access attempts are detected.
 
 ```mermaid
@@ -89,18 +89,18 @@ graph TD
 
     subgraph ClickHouse_Storage ["ClickHouse Storage "]
         direction TB
-        Issues["issues table<br/>(tenant_id, id, title, ...)"]
-        MRs["merge_requests table<br/>(tenant_id, id, title, ...)"]
-        Pipelines["pipelines table<br/>(tenant_id, id, status, ...)"]
+        Issues["issues table<br/>(organization_id, id, title, ...)"]
+        MRs["merge_requests table<br/>(organization_id, id, title, ...)"]
+        Pipelines["pipelines table<br/>(organization_id, id, status, ...)"]
     end
 
     subgraph Query_Engine ["Knowledge Graph Query Engine"]
         direction TB
-        QE["Query Compiler<br/>Injects: WHERE tenant_id = ?"]
+        QE["Query Compiler<br/>Injects: WHERE organization_id = ?"]
     end
 
-    Siphon -->|Writes with tenant_id| ClickHouse_Storage
-    QE -->|Queries with tenant filter| ClickHouse_Storage
+    Siphon -->|Writes with organization_id| ClickHouse_Storage
+    QE -->|Queries with organization filter| ClickHouse_Storage
 
 ```
 
@@ -296,7 +296,7 @@ Communication between GitLab Rails and the Knowledge Graph service will use a de
 JSON Web Tokens (JWTs) are used to authenticate requests from Rails to the Knowledge Graph service and carry user context:
 
 - **Signing**: Rails signs each JWT with a shared secret key using HS256 algorithm (similar to the pattern used for Exact Code Search/Zoekt).
-- **User Context**: The JWT payload includes: `{user_id, username, tenant_id, traversal_ids, iat, exp}`.
+- **User Context**: The JWT payload includes: `{user_id, username, organization_id, traversal_ids, iat, exp}`.
 - **Transport**: The JWT is passed in the `Authorization: Bearer <token>` header.
 - **Verification**: The Knowledge Graph service verifies the JWT signature using the same shared secret before processing any request.
 - **Token Expiry**: JWTs include short expiration times (5 minutes) to limit the window of potential token misuse.
@@ -338,7 +338,7 @@ The Knowledge Graph service connects to ClickHouse with restricted privileges:
 
 For aggregation queries (counts, averages, etc.), the Reporter+ group-level access model provides the necessary security boundary. Since aggregations do not return individual resource details, the final redaction layer is not applicable. Instead:
 
-- **Pre-filtering Only**: Aggregation queries rely on Layers 1 and 2 (tenant_id and traversal_id filtering) to ensure users can only aggregate over data they have group-level access to.
+- **Pre-filtering Only**: Aggregation queries rely on Layers 1 and 2 (organization_id and traversal_id filtering) to ensure users can only aggregate over data they have group-level access to.
 - **No Item-Level Redaction**: We do not perform post-aggregation filtering, as this would be ineffective (e.g., you cannot "redact" a count after it's been computed).
 - **Query Shape Restrictions**: The query planner may restrict certain aggregation patterns to prevent information leakage through timing attacks or result patterns.
 

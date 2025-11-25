@@ -169,14 +169,14 @@ Since we're going to do a `ClickHouse` to `ClickHouse` transformation and the am
 --- ClickHouse
 SELECT
     id,
-    tenant_id,
+    organization_id,
     author_id,
     created_at,
     state,
     title,
     traversal_id
 FROM sdlc.issues
-WHERE tenant_id = {tenant_id} AND _siphon_replicated_at > {since_date}
+WHERE organization_id = {organization_id} AND _siphon_replicated_at > {since_date}
 ```
 
 To minimize the memory footprint of queries with large result sets, we will stream the query results to the `gkg-indexer` worker. This is supported by default in the [Rust ClickHouse client](https://clickhouse.com/docs/integrations/rust). For each row, we will transform the data into the desired graph format and write it to the Knowledge Graph database using either ClickHouse server-side or client-side Inserting APIs.
