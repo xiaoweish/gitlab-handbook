@@ -50,8 +50,8 @@ These are values extracted from our current Values framework that have assisted 
 
 | Type of issue                                   | DRI for Severity                                              | DRI for Priority        |
 |-------------------------------------------------|---------------------------------------------------------------|-------------------------|
-| `type::feature`                                 | Product Manager                                               | Product Manager         |
-| `type::maintenance`                             | Engineering Manager                                           | Engineering Manager     |
+| `type::feature`                                 | n/a                                                           | Product Manager         |
+| `type::maintenance`                             | n/a                                                           | Engineering Manager     |
 | `type::bug` + `UX` or `bug::UX`                 | Product Designer                                              | Engineering Manager     |
 | `type::bug` + `bug::performance`                | Performance Enablement group `@gl-dx/performance-enablement`  | Engineering Manager     |
 | `type::bug` + `bug::vulnerability`              | AppSec `@gitlab-com/gl-security/appsec`                       | Engineering Manager     |
