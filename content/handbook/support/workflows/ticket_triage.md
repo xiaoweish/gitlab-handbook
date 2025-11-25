@@ -17,13 +17,7 @@ In previous years, triage of tickets was done in the `Needs Org` queue and requi
 
 A ticket should have the correct form applied to it to help route it to the right set of individuals who can assist with that request.
 
-*Important:* Before applying any form change, always add a public reply to the ticket first. This ensures the customer is aware of the change and has proper expectations about what will happen next with their request.
-
-For tickets submitted using an incorrect form or those that need to be moved to non-support forms:
-
-- First, add a public reply to inform the customer about the form change and what to expect.
-- Then, apply the `General::Forms::Incorrect form used` macro.
-Support Operations will handle the reassignment from there.
+For tickets submitted using an incorrect form or those that need to be moved to non-support forms, apply the `General::Forms::Incorrect form used` macro. Support Operations will handle the reassignment from there.
 
 ### For security related matters
 
@@ -47,7 +41,7 @@ If the request falls outside of such scenarios, see the [Other Requests section]
 ## After applying the correct form
 
 - Apply the correct `Support Ticket Category` value if possible.
-- If missing, gather information about the `GitLab Install Type`, `Reference Architecture` and `GitLab Version`.
+- If missing, gather information about the `GitLab Install Type`, `Reference Architecture` and `GitLab Version`
 - Consider gathering any other information that might be missing if the customer used the incorrect form.
 
 ## US Government tickets in Global Support Portal
