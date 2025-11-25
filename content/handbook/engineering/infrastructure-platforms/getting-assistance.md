@@ -5,7 +5,7 @@ description: "How to get assistance for problems on Production Platforms"
 
 ## GitLab.com
 
-If you need to report an incident - follow the instructions on the [Report An Incident page](./incident-management/#reporting-an-incident).
+If you need to report an incident - follow the instructions on the [Report An Incident page](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
 
 If you are looking for help, and you know what service you need help with - find the owner in the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). If they are listed below, then please create a Request For Help issue. If they aren't listed, please contact the owners through the Slack channel listed in the tech stack file.
 

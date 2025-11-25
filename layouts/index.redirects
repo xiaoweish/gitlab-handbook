@@ -268,3 +268,4 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 # Infrastructure environments move to infrastructure-platforms - remove 2026-03-21
 /handbook/engineering/infrastructure/environments/ /handbook/engineering/infrastructure-platforms/environments/ 301
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
+/handbook/engineering/infrastructure/getting-assistance/ /handbook/engineering/infrastructure-platforms/getting-assistance/ 301
