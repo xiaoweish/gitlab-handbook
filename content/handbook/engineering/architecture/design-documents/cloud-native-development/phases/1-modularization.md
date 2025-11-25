@@ -59,7 +59,6 @@ This architectural debt also leaves the GDK maintainers (the Development
 Tooling team) with the responsibility for service-caused instabilities,
 while making it hard to collaborate without a clearly defined interface.
 
-
 ### Goals
 
 - Create a decoupled, declarative interface to register GDK components.
@@ -84,21 +83,50 @@ negatively affected by it.
 
 1. Create component definition files with only metadata
 1. Add CI health checks
-1. Implement the component definition logic
+1. Implement the component definition parsing logic
 1. Incrementally migrate component definition files
 
 ## Design and implementation details
+
+We are proposing a Ruby DSL component definition that records the
+following properties about a component in a single file per component:
+
+- Name (inferred from directory)
+- Owning product category
+- Optional: Repository
+- File templates
+- Component configuration
+- Automated installation commands
+- Services
+  - Enabled status
+  - Runtime command
+  - Environment variables
+
+Each component file and the associated file templates, such as
+`gitaly.config.toml`, are stored in a the `components` directory in
+folder that's named in kebab-case after the component name, such as
+`gitlab-http-router`. This allows GDK to infer the name from a single
+source of truth.
+
+## Example component definition
 
 ```rb
 # /components/gitaly/GDK.rb
 GDK.component do
   needs :gitlab
-  owner 'group::gitaly'
+  owner :gitaly
   repository 'http://gitlab.com/gitlab-org/gitaly.git'
 
   templates do |tasks, config|
     tasks.add_template(name: 'gitaly/gitaly.config.toml', erb_extra_args: { node: config.gitaly })
     # ...
+  end
+
+  setup do
+    # Before this is run, the repository will be cloned and checked out
+    GDK::ToolVersionManager.install
+    GDK::Shellout.new(%w[support/migrate-praefect]).stream
+    GDK::Shellout.new(%w[make]).stream
   end
 
   config do
