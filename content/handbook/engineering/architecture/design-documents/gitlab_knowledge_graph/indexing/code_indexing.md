@@ -330,7 +330,7 @@ Stale branches are in most cases branches that have been abandoned by the origin
 
 #### Zero-Downtime Schema Changes
 
-Code Indexing is going to follow the same schema migration strategy as the main branch as described in [Zero-Downtime Schema Changes](./etl-indexer.md#zero-downtime-schema-changes).
+Code Indexing is going to follow the same schema migration strategy as the main branch as described in [Zero-Downtime Schema Changes](./sdlc_indexing.md#zero-downtime-schema-changes).
 
 ### How Code Querying Works Today
 
