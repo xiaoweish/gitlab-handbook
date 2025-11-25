@@ -5,7 +5,7 @@ description: "We are building an intelligent command-line interface that brings 
 
 ## Team Members
 
-### Group members
+This tool falls under the scope of [Editor Extension: Multi-Platform](https://handbook.gitlab.com/handbook/engineering/ai/editor-extensions-multi-platform/).
 
 {{&lt; group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas &gt;}}
 
