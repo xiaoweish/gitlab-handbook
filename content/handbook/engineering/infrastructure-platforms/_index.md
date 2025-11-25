@@ -105,7 +105,7 @@ flowchart LR
 
 ## Dogfooding
 
-The Infrastructure Platforms department uses GitLab and GitLab features extensively as the main tool for operating many [environments](/handbook/engineering/infrastructure/environments/), including GitLab.com.
+The Infrastructure Platforms department uses GitLab and GitLab features extensively as the main tool for operating many [environments](/handbook/engineering/infrastructure-platforms/environments/), including GitLab.com.
 
 We follow the same [dogfooding process](/handbook/engineering/development/principles/#dogfooding) as part of the Engineering function, while keeping the [department mission statement](#mission) as the primary prioritization driver. The prioritization process is aligned to [the Engineering function level prioritization process](/handbook/engineering/#prioritizing-technical-decisions) which defines where the priority of dogfooding lies with regards to other technical decisions the Infrastructure Platforms department makes.
 
@@ -397,7 +397,7 @@ All team members are encouraged to schedule time for personal development. The f
 
 - [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
 - [Operational Runbooks](https://gitlab.com/gitlab-com/runbooks)
-- [Environments](/handbook/engineering/infrastructure/environments/)
+- [Environments](/handbook/engineering/infrastructure-platforms/environments/)
 - [Monitoring](/handbook/engineering/monitoring/)
 - [Readiness Reviews](/handbook/engineering/infrastructure/production/readiness/)
 - [Infrastructure Platforms Standards](/handbook/company/infrastructure-standards/)

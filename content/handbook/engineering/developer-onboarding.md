@@ -10,14 +10,14 @@ If something is missing, add it (as goes with everything at GitLab)!
 
 ## GitLab Environments
 
-We have multiple [GitLab environments](/handbook/engineering/infrastructure/environments/).
+We have multiple [GitLab environments](/handbook/engineering/infrastructure-platforms/environments/).
 
 On those instances, please enable the
 [performance bar](https://docs.gitlab.com/ee/administration/monitoring/performance/performance_bar.html)
 by pressing <kbd>p</kbd> then <kbd>b</kbd> (even on production.)
 
 Then, read how to use and enable the
-[production Canary](/handbook/engineering/infrastructure/environments/canary-stage/)
+[production Canary](/handbook/engineering/infrastructure-platforms/environments/canary-stage/)
 on GitLab.com.
 
 ## Getting started with GitLab development
