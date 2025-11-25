@@ -204,7 +204,7 @@ The IT Compliance role is a [grade 10](/handbook/total-rewards/compensation/comp
 ### Director, IT Compliance Responsibilities
 
 - Develop and drive the overall IT compliance strategy aligned with business goals.
-- Ensure the organization’s compliance with relevant regulations (e.g., GDPR, HIPAA, SOX).
+- Ensure the organization’s compliance with relevant regulations (e.g., GDPR, CCPA, PCI DSS, SOX).
 - Oversee internal and external IT compliance audits and address findings.
 - Provide comprehensive compliance reports to executive leadership and the board.
 - Lead and mentor the IT compliance team, fostering a culture of continuous improvement.
@@ -223,7 +223,7 @@ This role includes all of the requirements above, plus:
 - Bachelor’s degree in IT, Computer Science, Business Administration, or a related field.
 - 10+ years of experience in IT compliance or information security, with leadership roles.
 - Relevant certifications such as CISA, CISM, CRISC, CISSP, or ITIL.
-- Expert knowledge of regulations and standards like SOX, GDPR, HIPAA,.
+- Expert knowledge of regulations and standards like SOX, GDPR,CCPA, or PCI DSS.
 - Exceptional leadership skills and excellent communication skills.
 - Advanced knowledge of IT systems, network security, and compliance technologies.
 - Proven experience in strategic planning and driving large-scale compliance initiatives.
