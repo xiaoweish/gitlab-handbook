@@ -328,6 +328,10 @@ An alternative approach if the time to first response is not critical is to inde
 
 Stale branches are in most cases branches that have been abandoned by the original author. They are not actively being worked. If we were to index them, we could follow the same strategy as the [alternative approach](#alternative-approach) described for active branches.
 
+#### Zero-Downtime Schema Changes
+
+Code Indexing is going to follow the same schema migration strategy as the main branch as described in [Zero-Downtime Schema Changes](./etl-indexer.md#zero-downtime-schema-changes).
+
 ### How Code Querying Works Today
 
 - **Purpose-built MCP tools**
