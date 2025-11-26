@@ -16,6 +16,8 @@ For the first iteration of protocells we will not redirect to branded organizati
 
 ### Sign in flow
 
+When signing into the legacy cell we will show the password field with JavaScript without reloading the page so that password managers can prefill the password field. See [consequences](#consequences) for more information about password managers and signing into an organization on the protocell.
+
 ```mermaid
 sequenceDiagram
   actor User as User
@@ -31,18 +33,30 @@ sequenceDiagram
   LegacyCell ->> Browser: Render sign-in page
   User ->> Browser: Enter email/username
   User ->> Browser: Click "Continue" button
-  Browser ->> LegacyCell: POST email/username
+  Browser ->> Router: AJAX POST email/username
+  Router ->> LegacyCell: Route to legacy cell
   LegacyCell ->> Typology: Request cell for email/username
   Typology ->> LegacyCell: Return cell ID
-  LegacyCell ->> Browser: Set cookie with cell ID
-  LegacyCell ->> Browser: Redirect to gitlab.com/users/sign_in
-  Browser ->> Router: GET /users/sign_in (with cell cookie)
-  Router ->> Protocell: Route to protocell from cookie
-  Protocell ->> Browser: Render sign-in page
-  User ->> Browser: Enter password
-  User ->> Browser: Click "Sign in" button
-  Browser ->> Protocell: POST credentials
-  Protocell ->> Browser: Authenticate
+  
+  alt If user is on Legacy Cell
+    LegacyCell ->> Browser: Return success (no cookie)
+    Browser ->> Browser: Show password field with JavaScript (no reload)
+    User ->> Browser: Enter password
+    User ->> Browser: Click "Sign in" button
+    Browser ->> Router: POST credentials
+    Router ->> LegacyCell: Route to legacy cell
+    LegacyCell ->> Browser: Authenticate
+  else If user is on Protocell
+    LegacyCell ->> Browser: Set cookie with cell ID<br>Redirect to gitlab.com/users/sign_in?login=foo@bar.com
+    Browser ->> Router: GET /users/sign_in (with cell ID cookie)
+    Router ->> Protocell: Route to protocell from cookie
+    Protocell ->> Browser: Render sign-in page with email/username prefilled and password field shown
+    User ->> Browser: Enter password
+    User ->> Browser: Click "Sign in" button
+    Browser ->> Router: POST credentials
+    Router ->> Protocell: Route to protocell
+    Protocell ->> Browser: Authenticate
+  end
 ```
 
 #### OmniAuth
@@ -59,7 +73,7 @@ If a user knows their organization path they can directly access organization si
 
 ## Consequences
 
-Some password managers may require an extra click to fill in password in the second step.
+When signing into an organization on the protocell we will be required to reload the sign in page after entering email/username to route to the protocell. This means that some password managers may require an extra click to fill the password in the second step.
 
 ## Future iterations
 
@@ -80,22 +94,33 @@ sequenceDiagram
   LegacyCell ->> Browser: Render sign-in page
   User ->> Browser: Enter email/username
   User ->> Browser: Click "Continue" button
-  Browser ->> LegacyCell: POST email/username
+  Browser ->> Router: AJAX POST email/username
+  Router ->> LegacyCell: Route to legacy cell
   LegacyCell ->> Typology: Request cell for email/username
   Typology ->> LegacyCell: Return cell ID
   
-  alt User has verified domain
-    LegacyCell ->> Browser: Redirect to gitlab.com/o/<org-path>/users/sign_in
-    Browser ->> Router: GET /o/<org-path>/users/sign_in
-  else User has no verified domain
-    LegacyCell ->> Browser: Set cookie with cell ID and redirect to gitlab.com/users/sign_in
-    Browser ->> Router: GET /users/sign_in (with cell ID cookie)
+  alt If user is on Legacy Cell
+    LegacyCell ->> Browser: Return success (no cookie)
+    Browser ->> Browser: Show password field with JavaScript (no reload)
+    User ->> Browser: Enter password
+    User ->> Browser: Click "Sign in" button
+    Browser ->> Router: POST credentials
+    Router ->> LegacyCell: Route to legacy cell
+    LegacyCell ->> Browser: Authenticate
+  else If user is on Protocell
+    alt If user has verified domain (e.g. john@apple.com)
+      LegacyCell ->> Browser: Redirect to gitlab.com/o/<org-path>/users/sign_in?login=john@apple.com
+      Browser ->> Router: GET /o/<org-path>/users/sign_in
+    else If user has no verified domain (e.g. john@gmail.com)
+      LegacyCell ->> Browser: Set cookie with cell ID<br>Redirect to gitlab.com/users/sign_in?login=john@gmail.com
+      Browser ->> Router: GET /users/sign_in (with cell ID cookie)
+    end
+    Router ->> Protocell: Route to protocell
+    Protocell ->> Browser: Render sign-in page with email/username prefilled and password field shown
+    User ->> Browser: Enter password
+    User ->> Browser: Click "Sign in" button
+    Browser ->> Router: POST credentials
+    Router ->> Protocell: Route to protocell
+    Protocell ->> Browser: Authenticate
   end
-  
-  Router ->> Protocell: Route to protocell
-  Protocell ->> Browser: Render sign-in page
-  User ->> Browser: Enter password
-  User ->> Browser: Click "Sign in" button
-  Browser ->> Protocell: POST credentials
-  Protocell ->> Browser: Authenticate
 ```
