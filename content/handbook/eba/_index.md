@@ -25,17 +25,17 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
 | [Product](/handbook/product/) & [Marketing](/handbook/marketing/) | **Lisette Kok**<br>Sr EBA| Manav Khurana (CPMO)|
-| [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA |<br>Fabian Zimmer (Sr. Director, Product Management)<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
-| [Product](/handbook/product/) | **Liz Costello**<br>EBA |<br>Fabian Zimmer (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA | Fabian Zimmer (Sr. Director, Product Management)<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
+| [Product](/handbook/product/) | **Liz Costello**<br>EBA |Fabian Zimmer (Sr. Director, Product Management) |
 | [Product](/handbook/product/) | **Sara Jamieson**<br>Sr EBA (interim)| Jonah Sterling (Chief Design Officer) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
-| [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture)<br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
+| [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture)<br> Jean-Baptiste Larramendy (VP of Sales Development) |
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
 | [Sales](/handbook/sales/) | **Janice Parker**<br> EBA | Craig Nielsen (VP of APJ Sales) |
 | [Sales](/handbook/sales/) | **Kiran Gill**<br>Sr EBA | Dave Hayward (VP Revenue, Strategy & Operations)<br>Alex Picker (VP, Global Ecosystems) |
 | [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP of AMER Sales) |
-| [Sales](/handbook/sales/) | **Oana Migeon**<br>EBA | Michel Isnard (VP of EMEA Sales) |
-| [Security](/handbook/security/) | **Marisa Carlson**<br>Staff EBA  | Josh Lemos (CISO) <br> Julie Davila (VP of Product Security)  |
+| [Sales](/handbook/sales/) | **Oana Migeon**<br>EBA | Duncan Greenwood (VP of Enterprise Sales) |
+| [Security](/handbook/security/) | **Marisa Carlson**<br>Staff EBA  | Josh Lemos (CISO) |
 | [Security](/handbook/security/) | **Destiny Jenkins**<br> EBA  | Julie Davila (VP of Product Security) <br> Jorge Lopez (VP of Security Operations)  |
 
 ## Contact us
