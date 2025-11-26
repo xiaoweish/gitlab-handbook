@@ -19,7 +19,7 @@ Examples of Internal articles:
 - Internal decisions, awareness 
 - Any details that should not be sent out to a customer, but should be captured can be internal knowledge
 
-### Notes: 
+### Notes
 
 - Today, all GitLab employees can go to the support portal (Support.gitlab.com) knowledge base and see ALL articles regardless of being internal or external.
 - A knowledge article that is INTERNAL ONLY will show a Lock icon.
