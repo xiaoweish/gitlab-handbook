@@ -4,7 +4,7 @@ title: Database Engineering
 
 This page is dedicated to database application engineering and provides an entry-point for resources on this topic.
 
-Also see [Database Team](/handbook/engineering/data-engineering/data-frameworks/database-framework/) in Enablement.
+Also see [Database Team](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) in Enablement.
 
 ## GitLab development
 

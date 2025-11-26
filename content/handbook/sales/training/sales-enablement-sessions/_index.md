@@ -23,10 +23,6 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Nov 6  |  WW Field Sales Meeting   |    |
-| Nov 13  |  **No Session**   |    |
-| Nov 17/18 |  DAP Monetization Enablement: Understanding Usage-Based Pricing   |  Product Marketing  |
-| Nov 20  |  DAP Monetization Enablement: Putting Usage Pricing into Practice  |  Product Marketing  |
 | Nov 27  |  **No Session**   |    |
 | Dec 4 |   GitLab 18.6 Release  |  Product Marketing   |
 | Dec 11 |  (Available)   |    |
@@ -34,7 +30,7 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 | Dec 25  |  **No Session**    |    |
 | Jan 1 |   **No Session**   |    |
 | Jan 8 |  (Available)   |    |
-| Jan 19/20 |  GitLab 18.8 Release   |    |
+| Jan 19/20 |  GitLab 18.8 Release   |  Product Marketing   |
 | Jan 22 |  *No session during the last two weeks of the quarter*   |    |
 | Jan 29 |  *No session during the last two weeks of the quarter*   |    |
 
@@ -45,6 +41,8 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-11-20  |  **[DAP Monetization Enablement: Putting Usage Pricing into Practice](https://gitlab.highspot.com/items/691f613983a8bbf05bd3fa00)**  |  Private  |
+| 2025-11-18 |  **[DAP Monetization Enablement: Understanding Usage-Based Pricing](https://gitlab.highspot.com/items/691cbc9d5ad89b2b41a4fc65)**   |  Private  |
 | 2025-10-21 |  **[GitLab 18.5 Release Enablement](https://gitlab.highspot.com/items/68f7be2993bdcc0dfdcb4c3a)**  |  Private  |
 | 2025-10-09 | **[Gartner Application Security Magic Quadrant + Critical SFDC Updates](https://gitlab.highspot.com/items/68e7ee9e09da0b5885d6646e)**  |  Private  |
 | 2025-00-30  | **[First Order Competitive Takeout + Gartner DevOps MQ](https://gitlab.highspot.com/items/68dc3823c7989a81fd4776b4)** |  Private  |
@@ -503,6 +501,7 @@ At the end of each Spotlight session, a zoom survey launches automatically and a
 
 ## Additional Enablement Pages
 
+- [GitLab Duo Agent Platform Release Page](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe)
 - [GitLab CI/CD for GitHub FAQ](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/github-ci-cd-faq/)
 - [Cloud Native Ecosystem](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/cloud-native-ecosystem/)
 - [Enterprise IT Roles](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enterprise-it-roles/)

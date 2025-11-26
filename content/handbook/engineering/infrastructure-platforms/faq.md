@@ -44,7 +44,7 @@ For Support team members looking for further guidance, please refer to [Support'
 
 #### Q: Can customers be put on the allowlist for the API?
 
-A: Yes, with sufficient evidence that it's necessary, customers can request to be allowlisted. To request to be added to the allowlist, see our section on [how we handle incoming requests](/handbook/engineering/infrastructure/getting-assistance/) in the handbook.
+A: Yes, with sufficient evidence that it's necessary, customers can request to be allowlisted. To request to be added to the allowlist, see our section on [how we handle incoming requests](/handbook/engineering/infrastructure-platforms/getting-assistance/) in the handbook.
 
 ### GitLab.com Logging
 

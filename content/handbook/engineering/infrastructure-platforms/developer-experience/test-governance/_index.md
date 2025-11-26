@@ -80,3 +80,12 @@ For more detailed guidance on E2E test coverage, consider these approaches:
 ### Work management
 #### Planning
 -->
+
+## Team meetings
+
+Please refer to [Group Test Governance's processes](/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/workflows/#processes-and-their-frequencies) for more details on the purposes of these meetings.
+
+* **Team sync, knowledge sharing**: bi-weekly (2 sessions to cover all timezones)
+* **Issues/Epics refinement**: weekly, alternating between sync (2 sessions to cover all timezones) and async
+* **Quarterly planning**: once per quarter
+* **Retrospective**: monthly but grouped by quarter

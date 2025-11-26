@@ -74,7 +74,8 @@ Push Groups are used to:
 
 **Examples:**
 
-- `push.google_workspace.app.gemini` — Creates a Group in Google Workspace, for providing access to the Gemini App
+- `push.google.gemini_users` — Creates a Group in Google Workspace, for providing access to the Gemini App
+- `push.google.systems_operations_friends@gitlab.com` - Creates a Group in Google Workspace, for granting membership to the systems_operations_friends@gitlab.com email group
 - `push.slack.security_team` — Slack user group for the security team
 - `push.tableau.viewer_license` — Tableau users with viewer license entitlement
 - `push.figma.product_team` — Figma group for product team file accesss
@@ -150,7 +151,7 @@ Note: Okta Push Groups can often be renamed in the downstream application so tha
 
 **Abbreviated Group Names**
 
-Group Names may be abbreviated using acronyms if a shorter form is widely understood within the organization. For example, use "app.aws.users" for all users in Amazon Web Services, where "AWS" is often more recognizable than the full form.
+Group Names may be abbreviated using acronyms if a shorter form is widely understood within the organization. For example, you can use "app.aws.users" for all users in Amazon Web Services, where "AWS" is often more recognizable than the full name.
 Add more information in the group description, to ensure consistency across the organization and help new team members understand the naming conventions.
 
 **Vendor-Dictated Requirements**

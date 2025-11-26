@@ -221,7 +221,6 @@ At any time an MDF campaign has been canceled, we want to ensure all programs cr
 
 1. Add `[CANCELLED]` to the beginning of the campaign name
 1. Update the Status to `Aborted`
-1. Remove the "Partner Account" and uncheck the "Sync to Vartopia" checkbox
 
 ### PRM MDF Request
 

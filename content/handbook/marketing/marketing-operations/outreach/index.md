@@ -462,6 +462,25 @@ While transparency in learning is valuable, unrestricted commenting can lead to:
   - The manager evaluates and decides whether to add it as a comment (attributing the source if appropriate)
   - Or the manager facilitates a direct conversation between the team members if more appropriate
 
+### Sales Development Spot Checking Call Views
+
+The table below shows calls placed in the last 7 days, per Sales Development team, with views for positive outcomes and objections for spot-checking and coaching purposes.
+
+| Team | Positive Outcomes | Objections |
+|------|------------------|------------|
+| BDR AMER COMM | [View Positive Calls](https://web.outreach.io/calls?smart_view=25376) | [View Objections](https://web.outreach.io/calls?smart_view=25388) |
+| BDR AMER EAST-WEST | [View Positive Calls](https://web.outreach.io/calls?smart_view=25377) | [View Objections](https://web.outreach.io/calls?smart_view=25389) |
+| BDR AMER FINS-LATAM | [View Positive Calls](https://web.outreach.io/calls?smart_view=25378) | [View Objections](https://web.outreach.io/calls?smart_view=25390) |
+| BDR AMER PUBSEC | [View Positive Calls](https://web.outreach.io/calls?smart_view=25379) | [View Objections](https://web.outreach.io/calls?smart_view=25391) |
+| BDR BASE TEAM | [View Positive Calls](https://web.outreach.io/calls?smart_view=25375) | [View Objections](https://web.outreach.io/calls?smart_view=25387) |
+| BDR EMEA DACH | [View Positive Calls](https://web.outreach.io/calls?smart_view=25380) | [View Objections](https://web.outreach.io/calls?smart_view=25392) |
+| BDR EMEA TELCO EGC | [View Positive Calls](https://web.outreach.io/calls?smart_view=25381) | [View Objections](https://web.outreach.io/calls?smart_view=25393) |
+| BDR EMEA NEUR UKI | [View Positive Calls](https://web.outreach.io/calls?smart_view=25382) | [View Objections](https://web.outreach.io/calls?smart_view=25394) |
+| BDR EMEA SEUR | [View Positive Calls](https://web.outreach.io/calls?smart_view=25383) | [View Objections](https://web.outreach.io/calls?smart_view=25395) |
+| XDR APJ | [View Positive Calls](https://web.outreach.io/calls?smart_view=25384) | [View Objections](https://web.outreach.io/calls?smart_view=25396) |
+| SDR AMER | [View Positive Calls](https://web.outreach.io/calls?smart_view=25385) | [View Objections](https://web.outreach.io/calls?smart_view=25398) |
+| SDR EMEA | [View Positive Calls](https://web.outreach.io/calls?smart_view=25386) | [View Objections](https://web.outreach.io/calls?smart_view=25397) |
+
 ### Comment Quality Standards
 
 **All authorized commenters must follow these guidelines:**

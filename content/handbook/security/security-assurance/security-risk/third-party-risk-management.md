@@ -6,6 +6,8 @@ tags:
   - security_standard_sasr
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## GitLab's Integrated Third-Party Risk Management Program
 
 GitLab maintains an industry-leading Third Party Risk Management (TPRM) Program through the use of automation, continuous monitoring, and deep integration across business functions to validate the security of GitLab data shared with external parties.
@@ -61,7 +63,7 @@ The Security Risk team's core working hours are 8:00AM to 4:00PM CST. For urgent
 
 Security Risk monitors various inputs to maintain compliance and ensure proper oversight. TPRM assessments are typically valid for 12 months unless otherwise specified, and are triggered in the following scenarios:
 
-- **New Vendor Engagement:** New vendors or systems accessing [Orange or Red data](https://internal.gitlab.com/handbook/security/policies_and_standards/data_classification/) require a TPRM review prior to approval.
+- **New Vendor Engagement:** New vendors or systems accessing [Orange or Red data](https://internal.gitlab.com/handbook/security/policies_and_standards/standards/data_classification/) require a TPRM review prior to approval.
 - **Vendor Renewal:** Vendor renewals may require a TPRM assessment prior to approval if the most recent assessment has expired.
 - **Changes in Services:** New services and functionality from existing vendors may introduce risks not covered by previous assessments.
 - **Security Incidents:** An assessment may be triggered, along with a [Technical Security Validation](/handbook/security/security-assurance/security-risk/third-party-risk-management/#technical-security-validations), if a vendor suffers a security incident potentially impacting GitLab data.

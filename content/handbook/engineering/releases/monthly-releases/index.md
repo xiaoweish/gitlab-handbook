@@ -28,9 +28,9 @@ The end-to-end process consists on the following stages:
 1. **GitLab.com deployments** - From the start of the milestone up to one week before the release date, GitLab.com receives multiple
     deployments per day. For application changes to be included in a monthly release they need to be successfully deployed to GitLab.com.
 1. **Release candidate** - A test [release candidate (RC)](#what-is-a-release-candidate-and-when-are-they-created) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
-    tested and deployed to the [pre environment](/handbook/engineering/infrastructure/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
+    tested and deployed to the [pre environment](/handbook/engineering/infrastructure-platforms/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
     announce the final commit to be included in the release.
-1. **Tag** - Release managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure/environments/#release).
+1. **Tag** - Release managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure-platforms/environments/#release).
 1. **Release** - On the release day, the release packages are published.
 
 ### Timelines
@@ -68,20 +68,20 @@ Merge requests included in a release candidate (RC) will be part of the monthly 
 
 A merge request will receive the `released::published` label (which replaces the `released::candidate` label)
 when included in the final release, such as `13.6.0` or `13.5.2`, and deployed to
-[`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release).
+[`release.gitlab.net`](/handbook/engineering/infrastructure-platforms/environments/#release).
 
 ### Merge request widget
 
 The merge request widget shows the environment and the time of deployment in every merge request.
 This provides information to understand where in the release process any merge request is:
 
-* `release` is for the final version that is going out for self-managed users. When an MR is deployed to [`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) instance, the `released::published` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
+* `release` is for the final version that is going out for self-managed users. When an MR is deployed to [`release.gitlab.net`](/handbook/engineering/infrastructure-platforms/environments/#release) instance, the `released::published` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
 * `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users. When an MR is included in a release candidate, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
 
 The merge request widget can also be used to reference where in the deployment process any merge request is:
 
-* `gstg-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS staging environment
-* `gprd-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS production environment
+* `gstg-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure-platforms/environments/canary-stage/) of the GitLab SaaS staging environment
+* `gprd-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure-platforms/environments/canary-stage/) of the GitLab SaaS production environment
 * `gstg` is the staging environment for GitLab SaaS - [staging.gitlab.com](https://staging.gitlab.com/)
 * `gprd` is the production environment for GitLab SaaS - [GitLab.com](https://gitlab.com/)
 * `db/gstg` indicates post migrations included in the merge request have been executed in the staging environment.
@@ -161,7 +161,7 @@ best option is to join one of the following Slack channels:
 * [#releases](https://gitlab.slack.com/archives/C0XM5UU6B)
 * [#f_upcoming_release](https://gitlab.slack.com/archives/f_upcoming_release)
 
-Release candidates are deployed to [`pre.gitlab.com`](/handbook/engineering/infrastructure/environments/#pre) for both automated and
+Release candidates are deployed to [`pre.gitlab.com`](/handbook/engineering/infrastructure-platforms/environments/#pre) for both automated and
 manual testing.
 
 ### Will release managers create a release candidate earlier if I ask them to?

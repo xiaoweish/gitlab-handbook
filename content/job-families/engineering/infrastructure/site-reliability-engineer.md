@@ -11,7 +11,7 @@ GitLab.com is a unique site and brings with it unique challenges: it is the larg
 
 ## As an SRE you will
 
-- Be on an on-call (PagerDuty) rotation to respond to incidents that impact GitLab.com availability, and provide support for service engineers with customer incidents.
+- Be on an on-call rotation to respond to incidents that impact GitLab.com availability, and provide support for service engineers with customer incidents.
 - Use your on-call shift to prevent incidents from ever happening.
 - Run our infrastructure with Chef, Ansible, Terraform, GitLab CI/CD, and Kubernetes.
 - Build monitoring that alerts on symptoms rather than on outages.
@@ -53,7 +53,7 @@ GitLab.com is a unique site and brings with it unique challenges: it is the larg
 - Configuration management: use Chef and Ansible to effectively manage our infrastructure
 - Infrastructure as code: use Terraform and GitLab CI/CD for automation, containerize our environments (Kubernetes), and leverage cloud technologies to meet our goals
 - Systems: manage, configure and troubleshoot operating system issues, storage (block and object), networking (VPCs, proxies and CDNs), and administer high-availability PostgreSQL and Redis clusters
-- Monitoring and instrumentation: implement metrics in Prometheus, Grafana, log management and related system, and Slack/PagerDuty integrations
+- Monitoring and instrumentation: implement metrics in Prometheus, Grafana, log management and related system, and Slack/incident.io integrations
 - Engineering practices: availability, reliability and scalability, as well as disaster recovery
 - Use and contribute to code to GitLab
 - Work in a variety of languages: Shell, Ruby, GoLang, Python

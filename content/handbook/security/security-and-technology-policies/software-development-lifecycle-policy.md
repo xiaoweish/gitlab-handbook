@@ -1,9 +1,12 @@
 ---
 title: "Software Development Lifecycle Policy"
+controlled_document: true
 tags:
   - security_policy
   - security_policy_caplscsi
 ---
+
+{{< label name="Visibility: Non-Audit" color="#428BCA" >}}
 
 ## Purpose
 

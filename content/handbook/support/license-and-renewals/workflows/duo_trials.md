@@ -8,8 +8,7 @@ category: General
 
 In general, Support Engineering does not have much control over Duo trials. These are mostly managed by Sales through $0 orders. 
 
-In responding to internal requests related to Duo trials, most often we will advise the requester to reach out in the [#duo-trial-requests channel](https://gitlab.enterprise.slack.com/archives/C06JNL6C9BM) on Slack. 
-
+In responding to internal requests related to Duo trials, if we are unable to assist the requestor, we should direct them to sales who can access the [Duo trial guidance in Highspot](https://gitlab.highspot.com/items/6813d316f55e5b1787cb1baf?lfrm=srp.0#9) for most answers.
 Customer requests should be directed to Sales either by reaching out to them directly or by submitting a request using the [Contact Sales form](https://about.gitlab.com/sales/).
 
 We can also initiate contact with sales in the trial request channel, or if they are an existing customer, by using the [working with sales workflow](working_with_sales.md).

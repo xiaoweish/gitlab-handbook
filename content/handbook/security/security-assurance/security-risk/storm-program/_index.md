@@ -6,6 +6,8 @@ tags:
   - security_standard_ra
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 {{% panel header="**Not a GitLab team member but want to provide feedback on our STORM program?**" header-bg="primary" %}}
 We receive [feedback](/handbook/people-group/guidance-on-feedback/#feedback-at-gitlab) from GitLab team members regularly and we wanted to provide a mechanism for non-GitLab team members to provide feedback as well to help us [iterate](/handbook/values/#iteration) and align more closely with [our values](/handbook/values). If you are not a GitLab team member and would like to provide feedback on our Security and Technology Operational Risk Management (STORM) program or methodology, please use this [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfmD4G6CTdpbCe5Aymoz0oD6Z3Oi1X-2xxYzGNbJ2wcYh6uOA/viewform?usp=sf_link) to submit anonymous feedback.
 {{% /panel %}}

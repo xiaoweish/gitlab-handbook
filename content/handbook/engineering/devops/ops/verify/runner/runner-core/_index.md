@@ -43,19 +43,20 @@ Issues planned for upcoming releases can be viewed in:
 
 Runner Core maintains other feature categories apart from developing and advancing GitLab Runners.
 
-The following categories are in maintenance mode:
+The following categories are in **maintenance mode**:
 
 - Auto DevOps
 - Deployment Management
 - Environment Management
 - Infrastructure as Code
 
-We does this mean? It means we typically only prioritize issues that met at least one criteria below:
+What does this mean? It means we typically only prioritize issues that met at least one criteria below:
 
 - All Security Vulnerabilities
-- S2+ Bugs, Availability/InfraDev and Scalability issues
+- S1 Bugs Only
+- InfraDev Issues
 - Error Budget related issues
-- Customer Escalations prioritised by the Product Manager
+- Support Escalations for Strategic Customers
 
 ### 🔍 Spike Issues for Complex Work
 

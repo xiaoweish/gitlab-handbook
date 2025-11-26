@@ -35,10 +35,7 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Coverage: 24x5
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
 - Escalation History Link: [escalation](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K6P0Q3D6B7AYV0JT41DP0VME)
-- Slack Channels for Rotation Swaps:
-  - `#tier-2-devops-rotation-swaps-apac`
-  - `#tier-2-devops-rotation-swaps-emea`
-  - `#tier-2-devops-rotation-swaps-amer`
+- Slack Channel for Rotation Swaps: `#tier-2-devops-rotation-swaps`
 
 ### Runners Platform
 

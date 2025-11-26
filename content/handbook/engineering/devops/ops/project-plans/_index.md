@@ -6,7 +6,7 @@ description: >-
 
 ## Key projects
 
-See [Ops Key Projects](/handbook/engineering/devops/ops/#key-projects) for context.
+See [Ops Key Projects](/handbook/engineering/devops/ops/) for context.
 
 - [Service Desk Ticket Work Item](/handbook/engineering/devops/ops/project-plans/service-desk-ticket-work-item/)
 - [CI Catalog](/handbook/engineering/devops/ops/project-plans/ci-catalog/)

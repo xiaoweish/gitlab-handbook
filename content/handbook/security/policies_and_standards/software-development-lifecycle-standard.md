@@ -11,6 +11,8 @@ tags:
   - security_standard_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 Secure software development is critical to developing and maintaining a safe and trusted application. This standard outlines the general components of GitLab's software development lifecycle.

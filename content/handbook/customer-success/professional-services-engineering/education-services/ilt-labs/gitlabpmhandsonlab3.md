@@ -21,7 +21,7 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. In the **Title** field, enter `Status::Open`. The 2 colons in the label title mean that this will be a [scoped label](https://docs.gitlab.com/ee/user/project/labels.html#scoped-labels).
 
-    > A scoped label uses a double-colon (::) syntax in its title, for example: `workflow::in-review`. An issue, merge request, or epic cannot have two scoped labels, of the form `key::value`, with the same key. If you add a new label with the same key but a different value, the previous key label is replaced with the new label.
+    > A scoped label uses a double-colon (::) syntax in its title, for example: `workflow::in review`. An issue, merge request, or epic cannot have two scoped labels, of the form `key::value`, with the same key. If you add a new label with the same key but a different value, the previous key label is replaced with the new label.
 
 1. In the **Description** field, type `Item that is ready to begin work` .
 

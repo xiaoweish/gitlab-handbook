@@ -93,7 +93,7 @@ When you work with Kubernetes, many of your administration tasks will run throug
 
 1. Save the resulting file.
 
-1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab -f values.yml`.
+1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab --version 9.4.3 -f values.yml`.
 
     > This command may take several minutes to run.
 

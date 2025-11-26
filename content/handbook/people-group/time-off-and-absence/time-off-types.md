@@ -54,7 +54,7 @@ As a company that prides itself on a [family & friends](/handbook/values/#family
 - Balances are reviewed and updated if appropriate annually, based on benchmarked data for “National Holidays”.*
 - The balance must be used within the calendar year, unused public holiday balances will **not** rollover to the following calendar year.
 
-***Note*** *: Contractors of GitLab IT BV are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a documented allocation of public holiday days annually as part of our commitment to supporting all team members. This allocation will remain at the current level and will not be increased, as it represents our consistent approach for contractors across the organization.
+***Note*** *: Contractors of GitLab GSI (previously IT BV) are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a standardized allocation of 12 public holidays as part of our commitment to supporting all team members. The 12-day allocation matches the weighted average of public holidays globally across countries where team members are employed by GitLab.
 
 {{% details summary="General List of Public Holidays" %}}
 

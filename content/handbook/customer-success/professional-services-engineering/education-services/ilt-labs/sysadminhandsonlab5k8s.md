@@ -8,16 +8,8 @@ description: "This Hands-On Guide demonstrates how to monitor your GitLab Kubern
 ## Objectives
 
 The objective of this lab is to demonstrate how to use Prometheus and Grafana for log analysis and monitoring.
-
-## Task A. Access the Prometheus Service
-
-1. GitLab's Prometheus server can be reached via TCP port 9090. Unfortunately, the training environment currently blocks inbound traffic to that port. As a workaround, you can open an SSH tunnel as follows.
-
-    ```bash
-    ssh -L 8001:localhost:8001 -i <SSH_KEY_NAME> root@<GITLAB_INSTANCE_HOSTNAME>
-    ```
     
-## Task B. Access the Prometheus Service
+## Task A. Access the Prometheus Service
 
 1. GitLab's Prometheus server can be reached via TCP port 9090. To access this port, you need to create a proxy into your Kubernetes cluster. This can be done with the following command:
 
@@ -61,9 +53,9 @@ The objective of this lab is to demonstrate how to use Prometheus and Grafana fo
 
     > Note that there are two sets of alert rules, one named GitLab and one named Node. The GitLab alerts correspond to platform issues such as a service being down, Postgres being down, or high queueing within services. A Node alert corresponds to the server GitLab is deployed on.
 
-1. Note the file that contains the alerting rules. By default, the file is `/var/opt/gitlab/prometheus/rules/gitlab.rules`.
+1. Note that in Kubernetes deployments, alert rules are configured through ConfigMaps and the Prometheus Helm chart configuration rather than file-based rules.
 
-    > As an administrator, you can define custom rules inside this file to use for alerting. This will allow you to monitor your system for any potential issues.
+    > As an administrator, you can define custom rules through Kubernetes ConfigMaps or by updating the Prometheus Helm values to add alerting rules.
 
 ## Task E. Common Performance Metrics
 
@@ -74,20 +66,20 @@ There are a variety of different metrics administrators can use to monitor the p
 1. In the input beside the **magnifying glass** button, type the following query:
 
     ```text
-    ((node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes) or ((node_memory_MemFree_bytes + node_memory_Buffers_bytes + node_memory_Cached_bytes) / node_memory_MemTotal_bytes)) * 100
+    sum(rate(gitlab_cache_misses_total[5m])) by (cache_key)
     ```
 
-    > This query will show you the percentage of memory available on your instance.
+    > This query will show you the rate of cache misses in GitLab, which can indicate performance issues. Note that the standard node metrics (memory, CPU) require additional exporters like node-exporter or kube-state-metrics to be installed in the Kubernetes cluster.
 
 1. Click **Graph** to view the percentage of memory over time.
 
 1. In the query input, delete your previous query and replace it with the following query:
 
     ```text
-    1 - avg without (mode,cpu) (rate(node_cpu_seconds_total{mode="idle"}[5m]))
+    sum(rate(http_requests_total[5m])) by (job)
     ```
 
-    > This query will show you the percentage of CPU used on your instance.
+    > This query will show you the rate of HTTP requests per job in your GitLab instance.
 
 1. Click **Graph** to view the percent of CPU used over time.
 

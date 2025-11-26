@@ -2,6 +2,10 @@
 title: Collaborating with Community Programs
 ---
 
+{{% alert title="Note" color="warning" %}}
+The Community Programs team is now Strategy Programs. The information from the original session has been preserved but links have been updated. 
+{{% /alert %}}
+
 ## 🌎 Overview
 
 This enablement material is for GitLab team members seeking to collaborate with the Community Programs team in order to identify and assist customers who might benefit from GitLab's community programs.
@@ -23,7 +27,7 @@ A [recording of this session](https://youtu.be/B75IPB5L4yI) is available for on-
 
 ## 👋 Introduction
 
-The Community Programs team supports communities that align with GitLab's CREDIT values by executing specific programs that help these communities grow and thrive. Our mission is to help these communities experience GitLab's vision of a world where everyone can contribute. Learn more about [Community Programs in the GitLab handbook](job-families/marketing/community-programs/).
+The Community Programs team supports communities that align with GitLab's CREDIT values by executing specific programs that help these communities grow and thrive. Our mission is to help these communities experience GitLab's vision of a world where everyone can contribute. Learn more about [Community Programs in the GitLab handbook](/handbook/marketing/developer-relations/strategy-programs).
 
 ## ❓ What is a community program?
 
@@ -123,7 +127,7 @@ Important points:
 
 You can engage with our team asynchronously by:
 
-- Using our Slack channel, `#community-programs`
+- Using our Slack channel, `#strategy-programs`
 - Tagging us in account-related conversations on Salesforce
 - Using our Slack channel, `#gitlab-for-campuses` for questions regarding the [GitLab for Campuses](/handbook/sales/public-sector#gitlab-for-campuses) paid offering.
 

@@ -6,6 +6,8 @@ tags:
   - security_policy_au
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 To ensure the proper operation and security of GitLab.com, GitLab logs critical information system activity.

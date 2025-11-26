@@ -76,3 +76,11 @@ In this case, we can recommend the following steps:
 2. The customer should then create a CustomersDot account using the GitLab account whose email is <gitlabZ@example.com>.
 3. We add the new CustomersDot account whose email is <gitlabZ@example.com> to the billing account.
 4. Additionally, the customer can also create a GitLab account with the email <customerZ@example.com> then [link it to the CustomersDot account whose email is <customerZ@example.com>](https://docs.gitlab.com/subscriptions/customers_portal/#link-a-gitlabcom-account).
+
+### 7. Customer's GitLab.com account is an enterprise user with passwords disabled
+
+If a user is part of an organization with [enterprise user](https://docs.gitlab.com/user/enterprise_user/#restrict-authentication-methods) claims, then it's possible they will not be able to access their GitLab.com account if they are not a part of the namespace and setup within the SAML. They will be able to create their GitLab.com account, but then not able to log in or get a password reset.
+
+To access the customer portal, they will need to use the [legacy login](https://customers.gitlab.com/customers/sign_in?legacy=true) to get into the customer portal.
+
+- If they do not have a customer portal account, then the legacy login will not work. This can be fixed by [changing the sold to contact](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases/#update-zuora-sold-to-contact-using-customersdot) to their email temporarily. Then setting it back to the original contact.

@@ -133,6 +133,8 @@ Returning to work after welcoming a new child is a major life transition, and yo
 <details markdown="1">
 <summary>4th Trimester program details</summary>
 
+**This benefit is currently on hold. We are transitioning to a new vendor and will share more soon!**
+
 **Program Details:**
 
 - Open to all team members taking parental leave, regardless of gender

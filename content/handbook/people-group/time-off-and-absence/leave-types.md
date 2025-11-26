@@ -20,6 +20,14 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
   - [GitLab’s Public Holiday](/handbook/people-group/time-off-and-absence/time-off-types/#public-holiday) policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
 
+*As you prepare for your parental leave, please note the following:*
+
+- **No Work Required During Your Leave:** You are not required to log into any GitLab systems, review or approve compensation documents, or respond to any work-related emails or deadlines.
+- **Automated System Emails:** You may receive automated emails from our systems during your leave. **Please disregard these emails** - they do not require any action from you.
+- **Approvals:** Any required approvals will be handled by the team or when you return from leave. You will not be disadvantaged for being unable to complete approvals during your protected leave period, and your compensation components will be preserved and addressed appropriately upon your return.
+
+If you have questions before your leave begins, please contact leaves@gitlab.com. 
+
 ### Supplement with Paid Time Off
 
 If you need additional time after your Parental Leave:

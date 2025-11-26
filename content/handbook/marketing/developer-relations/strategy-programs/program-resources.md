@@ -6,11 +6,25 @@ This page contains the tools and workflows used to drive awareness, engagement, 
 
 ## Communication channels
 
+### Slack
+
+The team uses the following Slack channels:
+
+|Channel|Access|Description|
+|---|---|---|
+|strategy-programs|Public|For open discussion of GitLab for Open Source and GitLab for Education programs|
+|strategy-programs-confidential|Private|For discussion of confidential topics related or relevant to the Strategy Programs team|
+|cocreate-initiative|Public|For open discussion of the Co-Create program|
+|cocreate-initiative-confidential|Private|For discussion of confidential topics related to the Co-Create program|
+|contributor-success|Public|For open discussion of topics related to the Contributor Success team|
+|contributor-success-and-strategy-programs-confidential|Private|For discussion of confidential topics related to the Contributor Success and Strategy Programs teams|
+|strategy-programs-sustainability|Private|For discussion of confidential topics related to the programs managed by Strategy Programs and ESG teams|
+
 ### E-mail
 
 #### Addresses
 
-The team uses a set of contact e-mails, generally one per program, with additional specialized e-mails. They are used to enable program members and anyone interested to directly contact the team. Emails are handled with [GitLab Service Desk](https://docs.gitlab.com/user/project/service_desk/), which allows to collaboratively manage the inbox.
+The team uses the following contact e-mails to enable program members and anyone interested to directly contact the team. Emails are handled with [GitLab Service Desk](https://docs.gitlab.com/user/project/service_desk/), which allows to collaboratively manage the inbox.
 
 Program e-mails:
 
@@ -52,6 +66,11 @@ PMs leverage the following newsletters to raise awareness of our programs, both 
 
 ## Content
 
+### GitLab Blog posts
+
+The Content Marketing team manages the GitLab Blog and can review blog pitches, provide editorial feedback, and schedule the post for publication and outreach.
+To submit a blog post pitch see the [GitLab Blog handbook page](/handbook/marketing/blog/) instructions and use the relevant [blog pitch template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+
 ### Creating new assets
 
 The Brand Creative team can help design, create, support and review assets such as designs, tanuki tabs, swag, and more. To submit a creative request use the relevant [template](/handbook/marketing/brand-and-product-marketing/design/).
@@ -69,11 +88,11 @@ Check the program pages to find each program specific resources. Generally:
 
 ## Measurement
 
-### UTM
+### Engagement tracking
 
-UTM allows to use attribution method to calculate the ROI of our campaigns, by identifying the source of traffic. Generally, all links we share should use UTM parameters.
+Any link or QR code shared through any of our activities must be tracked. This allows to measure clicks/scans as well as traffic generated for reporting.
 
-PMs can use the [UTM builder tool](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1101222914#gid=1101222914) to build URLs with UTM codes, following [these instructions](/handbook/marketing/utm-strategy/#how-to-create-utms).
+The team uses [Hovercode](https://hovercode.com/) to shorten links, create QR codes, and generate engagement analytics. User/password to access the platform is stored in the Marketing 1password vault. 
 
 ## Support
 
@@ -84,3 +103,9 @@ The recipient is the program member and therefore they will see the information 
 We use this process for:
 
 * Manual credit card validation for program members
+
+## Contributor Success requests
+
+The Strategy Programs team requests specific tasks from the wider Contributor Success team.
+Open a new issue in the [Contributor Success team-task project](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues),
+which will ping the Contributor Success team to triage.

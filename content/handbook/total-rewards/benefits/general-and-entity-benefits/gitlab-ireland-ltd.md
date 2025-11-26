@@ -25,7 +25,7 @@ GitLab provides comprehensive private medical coverage through VHI, giving you a
 
   - Team member's spouse  
   - Domestic partner  
-  - Children up to age 21 (if enrolled in school)
+  - Children up to age 21 (if enrolled in school). Please make sure to certify that your dependent is still enrolled in school when enrolling them. To do so, members need to sign up using the Online Enrolment portal and there will be a prompt to confirm Yes or No if they are a Student, there is no further details provided at this point as VHI will accept the members answer upon application.
 
 </details>  
 
@@ -35,9 +35,9 @@ GitLab provides comprehensive private medical coverage through VHI, giving you a
 - Access to private medical care and treatments  
 - Comprehensive health screenings  
 - 100% premium coverage by GitLab  
-- Plan details (PMI 4316)  
-- [Benefits brochure](https://drive.google.com/file/d/1s2Wa8K1tJm9E720ml5r1eJehjkQjIx-p/view?usp=sharing)  
-- [VHI Policy](https://drive.google.com/file/d/1RLJJDK7qConEmjvw8wiFmGrPX4O3SLIX/view?usp=sharing)
+- [Plan details (PMI 4316)](https://drive.google.com/file/d/1Snm1P04QmmaWKo7iOBHGcf0byi3kV7nS/view?usp=sharing)  
+- [Benefits brochure](https://drive.google.com/file/d/1s2Wa8K1tJm9E720ml5r1eJehjkQjIx-p/view?usp=sharing)
+- [2025 Renewal Webinar Recording](https://drive.google.com/file/d/131qnbKWvYcZbCHYWDFEv86P6THEGgY98/view?usp=sharing)  
 
 </details>  
 

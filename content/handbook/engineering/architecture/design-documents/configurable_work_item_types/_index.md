@@ -78,7 +78,59 @@ For the initial iterations, new types behave like the system-defined `issue` typ
 With custom types, a work item can either have a system-defined type or a custom type. We cannot store both in the existing `issues.work_item_type_id` column because of ID collisions and
 foreign key constraints.
 
-This means we will need two columns (`type_identifier`, `custom_type_id`) to store the type information with a constraint that only one value is not null.
+This means we will need two columns (`work_item_type_id`, `custom_type_id`) to store the type information with a constraint that only one value is not null.
+
+## Configurations and type checks
+
+To reduce hard-coded type checks throughout the application while maintaining clarity about type behavior,
+we use a configuration-based approach with a centralized interface for accessing type settings.
+
+Configurations are boolean flags (or value-based attributes in later iterations) that control
+how types behave and render. Multiple types can share the same configuration.
+
+### Configuration interface
+
+**Backend:**
+
+```ruby
+# Checking configurations
+type.configured_for?(:use_legacy_view)  # => true/false
+type.configured_for?(:group_level)      # => true/false
+type.configured_for?(:available_in_create_flow)  # => true/false
+
+# Future: value-based configurations
+type.configuration(:required_widgets)  # => [:title, :description]
+```
+
+**Frontend:** Configurations are exposed via GraphQL and passed to the frontend client.
+The frontend should not perform type checks but instead query the configuration flags to determine behavior.
+
+### Special type handling
+
+Service Desk and Incident Management functionality is tied to specific work item types (`ticket` and `incident`).
+We handle these through:
+
+1. Configuration flags for quick checks:
+
+   ```ruby
+   type.configured_for?(:service_desk)         # Is this the service desk type?
+   type.configured_for?(:incident_management)  # Is this the incident type?
+   ```
+
+2. Type provider for lookups
+
+   ```ruby
+   # Finding the designated type for a feature
+   # (concrete class name might be subject to change).
+   WorkItems::TypeProvider.new(namespace).service_desk_type
+   WorkItems::TypeProvider.new(namespace).incident_type
+   ```
+
+### Required widgets
+
+Types like `ticket` and `incident` have mandatory widgets needed for their associated features (Service Desk, Incident Management).
+These required widgets are defined as part of the system-defined type definition and
+inherited by converted custom types via `converted_from_system_defined_identifier`.
 
 ## Decision registry
 
@@ -93,6 +145,17 @@ This means we will need two columns (`type_identifier`, `custom_type_id`) to sto
 2. System-defined types will be stored [in-memory as `ActiveRecord::FixedItemsModel` objects](https://gitlab.com/gitlab-org/gitlab/-/issues/519894) to avoid cluster-wide tables and unblock Cells and sharding work.
 3. Special features like Service Desk and incident management will be [mapped 1:1 to a system defined type](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2857326975).
 4. To avoid breaking changes, we will [keep the existing Global ID format for system-defined types](https://gitlab.com/gitlab-org/gitlab/-/issues/579238). The same format is also retained even when the system-defined type is customized.
+5. [Use configuration-based approach for type behavior instead of separate capability concept](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17119#ai-summary-of-the-discussion-in-slack-for-the-record).
+
+   We explored introducing both "capabilities" (exclusive type identities) and "configurations" (behavioral flags) but chose a unified configuration approach. With only two special types requiring exclusive handling, a single concept is simpler to understand and maintain for now.
+
+## Resources
+
+1. [Top level epic for this initiative](https://gitlab.com/groups/gitlab-org/-/epics/9365)
+1. Designs for [create/edit work item type](https://gitlab.com/gitlab-org/gitlab/-/issues/580932)
+1. Designs for [work item type detail view](https://gitlab.com/gitlab-org/gitlab/-/issues/580940)
+1. Designs for [work item types list view](https://gitlab.com/gitlab-org/gitlab/-/issues/580929)
+1. [POC for configurable work item types](https://gitlab.com/gitlab-org/gitlab/-/issues/580260)
 
 ## Team
 

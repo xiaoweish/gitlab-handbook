@@ -193,15 +193,15 @@ Our team members are critical to our success. We provide pathways for them to th
 
 - **[Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
 
-  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-gitlab-api/)
-  - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-gitlab-black/)
-  - [Caregivers](/handbook/company/culture/inclusion/tmrg-caregivers/)
-  - [Disabilities and Neurodivergence](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
-  - [Gente](/handbook/company/culture/inclusion/tmrg-gitlab-gente/)
-  - [Generational Understanding](/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding/)
-  - [Global Voices](/handbook/company/culture/inclusion/tmrg-global-voices/)
-  - [Pride](/handbook/company/culture/inclusion/tmrg-gitlab-pride/)
-  - [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/)
+  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-api/)
+  - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/)
+  - [Caregivers](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/)
+  - [Disabilities and Neurodivergence](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/)
+  - [Gente](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente/)
+  - [Generational Understanding](/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding/)
+  - [Global Voices](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices/)
+  - [Pride](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/)
+  - [GitLab Women](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/)
 
 - **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
 
@@ -302,7 +302,7 @@ In FY24, our Contributor Success Team sought to enhance community relations and 
 
 Launched in 2023, GitLab’s [Philanthropy Policy](/handbook/legal/philanthropy-policy/) supports GitLab teams that want to engage in charitable giving and activities benefiting registered nonprofit organizations that align with GitLab’s mission, values, and ESG strategy. By enabling teams to contribute to causes aligned with their work, we foster connections between GitLab’s purpose and values and the opportunity to drive impact in the broader community. For example, in FY24:
 
-- [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/), our TMRG that helps women advance their skills and leadership potential, donated funds to [Women Who Code](https://www.womenwhocode.com/), a national organization focused on empowering women to excel in technology careers.
+- [GitLab Women](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/), our TMRG that helps women advance their skills and leadership potential, donated funds to [Women Who Code](https://www.womenwhocode.com/), a national organization focused on empowering women to excel in technology careers.
 - Participants in our sales incentive program, GitLab President’s Club, built filter kits with [Water to Wine](https://www.wtw.org/), an international nonprofit committed to building a holistic, community-based model by supporting the life and dignity of all through the power of clean water.
 
 ##### GitLab for Nonprofits

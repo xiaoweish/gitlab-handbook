@@ -133,7 +133,7 @@ graph TD
 
 The following people are members of the [API group](api):
 
-{{< team-by-manager-slug manager="amyphillips" team="Developer Experience:API(.*)" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Developer Experience:API(.*)" >}}
 
 #### Development Analytics
 

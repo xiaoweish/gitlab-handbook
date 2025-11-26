@@ -45,7 +45,7 @@ Shifts are 4 or 6 hours each at these times each day:
 
 Each Incident Manager On Call assignment is for 4 consecutive days. The Incident Manager On Call shifts are based on individual preferences specified in the [Incident Manager Onboarding issue](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#onboard-as-an-incident-manager). Shifts may include weekends based on this rotating assignment.
 
-We have two scheduling layers implemented in PagerDuty, as a way to make weekend coverage more equitable and with the updated guidance for public holidays and weekend coverage.
+We have two rotations configured as a way to make weekend coverage more equitable and with the updated guidance for public holidays and weekend coverage.
 
 1. Weekdays and Weekends - an Incident Manager's maximum 4-day shift can scheduled any day of the week. This is how the rotating assignments have been scheduled to date.
 1. Weekdays-only - an Incident Manager's maximum 4-day shift will only be scheduled on weekdays, which applies to team members who cannot cover weekend shifts. This layer has precedence over the "Weekdays and Weekends" layer, so that Incident Managers scheduled *any day of the week* will have their shifts scheduled less often.
@@ -58,9 +58,9 @@ We have two scheduling layers implemented in PagerDuty, as a way to make weekend
 
 It is more efficient to staff Incident Manager roles with fewer, but frequently longer, shifts during days where overall Team Member availability is lower due to Holidays or other global company events. These days will be designated as "Special Coverage Days" and volunteers will be sought to cover the relevant shifts. Examples of these days include New Years as well as the monthly Family & Friends days. Not all holidays will be covered in this manner as many holidays are local in nature and easier to cover simply by normal shift switches.
 
-Special Coverage Days will be designated by creation of an Issue. The Issue will indicate the approach to scheduling for the specific event and will provide a table for volunteers to add their name. A DRI will be clearly noted and will be responsible for transferring the resulting coverage to PagerDuty.
+Special Coverage Days will be designated by creation of an Issue. The Issue will indicate the approach to scheduling for the specific event and will provide a table for volunteers to add their name. A DRI will be clearly noted and will be responsible for transferring the resulting coverage to incident.io.
 
-During period with Special Coverage, indicated in the issue, Pager Duty schedule is void - incident managers are not expected to follow the PD schedule, however they are expected to collaborate DRI to provide full coverage for the given period.
+During period with Special Coverage, indicated in the issue, overrides will be put into the incident.io schedule.
 
 ### Onboard as an Incident Manager
 
@@ -74,10 +74,10 @@ If your eligibility status changes or you have been exempted from Incident Manag
 
 ### Starting your on-call shift
 
-Before your shift starts, verify your Slack alerts are working and your PagerDuty contact is up to date. Send a test page to make sure that you are receiving alerts correctly. You may get assigned to an [on-call handover issue](/handbook/engineering/on-call/#customer-emergency-on-call-rotation) if your shift start time
+Before your shift starts, verify your Slack alerts are working and your incident.io contact is up to date. Send a test page to make sure that you are receiving alerts correctly. You may get assigned to an [on-call handover issue](/handbook/engineering/on-call/#customer-emergency-on-call-rotation) if your shift start time
 lines up with the start of the 8 hour SRE on-call shifts.
 
-When your on-call shift starts, you will get notification(s) that your shift is starting (email or text, depending on your PagerDuty preferences). You will also get a Slack notification about being added to the `@incident-managers` user group.
+When your on-call shift starts, you will get notification(s) that your shift is starting (email or text, depending on your incident.io preferences). You will also get a Slack notification about being added to the `@incident-managers` user group.
 
 ### When an incident happens
 
@@ -89,10 +89,10 @@ to get help with the lesser customer impact issue.
 
 ### Ending your on-call shift
 
-Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This will mean paging the next on-call incident manager (through PagerDuty or the `@incident-managers` Slack handle) for ongoing incidents and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
+Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This will mean paging the next on-call incident manager (through incident.io or the `@incident-managers` Slack handle) for ongoing incidents and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
 
 In the case that the next on-call incident manager is not available, consider finding an available team member that can cover that next shift. You can use the channels `#im-general`, `#staff_plus_engineers` and `#eng-managers` for this task.
-If you end your shift and the next shift starts while looking for coverage, create a pager duty override ([example](#can-i-shift-my-incident-manager-on-call-days-around) of how to create an override) to make sure that you're pinged if an incident occurs while doing this.
+If you end your shift and the next shift starts while looking for coverage, create an incident.io override ([example](#can-i-shift-my-incident-manager-on-call-days-around) of how to create an override) to make sure that you're pinged if an incident occurs while doing this.
 If you can't find coverage for the next shift or do not have capacity to do so, use the [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) to get help with this.
 
 [Infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
@@ -116,7 +116,7 @@ In some cases, Senior Engineers may also participate as Incident Managers. This 
 
 ### Is this a volunteer effort?
 
-No.  All team members in eligible roles are expected to participate in the Incident Manager rotation.  All team members who are eligible are to be scheduled into PagerDuty. Those who have upcoming shifts will need to prioritize completing their Incident Manager On-Call onboarding issues.
+No.  All team members in eligible roles are expected to participate in the Incident Manager rotation.  All team members who are eligible are to be scheduled into incident.io. Those who have upcoming shifts will need to prioritize completing their Incident Manager On-Call onboarding issues.
 If anyone does not feel ready to become an Incident Manager, [follow our process to swap shifts with someone else](#can-i-shift-my-incident-manager-on-call-days-around) and work with your manager or the Incident Management Coordinator to resolve any challenges you are facing.
 
 Note that we will consider exceptions on a case by case basis.  Please talk to your manager if you do not think you can participate or would need an alternative schedule.  Assignment and exemptions to participation will be coordinated by the VP of Infrastructure and the VP of Development
@@ -153,20 +153,14 @@ See [the Incident Manager Coordinator responsibilities](/handbook/engineering/in
 
 ### Can I shift my Incident Manager On Call days around?
 
-Yes, this is one of the other benefits of having a well staffed pool of Team Members engaged as Incident Managers. Shift "trades" are easy to arrange in Pagerduty. It is your responsibility to ensure that your assigned shift is covered, but in extraordinary circumstances please reach out to the VP of Infrastructure for assistance.  Swapping shifts is totally fine.  Getting someone to cover for you for either planned vacation or a sudden/urgent family matter is something we should all do for each other.
+Yes, this is one of the other benefits of having a well staffed pool of Team Members engaged as Incident Managers. Shift "trades" are easy to arrange in incident.io. It is your responsibility to ensure that your assigned shift is covered, but in extraordinary circumstances please reach out to the VP of Infrastructure for assistance.  Swapping shifts is totally fine.  Getting someone to cover for you for either planned vacation or a sudden/urgent family matter is something we should all do for each other.
 
 What to do for covering a shift or asking for coverage:
 
 1. Post to the `#im-general` channel asking for help.  Make sure to @mention people or @here if you are in an urgent situation.  Let people know the days and times you will need help covering things.
-2. Get the override scheduled in PagerDuty.  Either person, the person asking or taking, can put in the override.
+2. Get the override scheduled in incident.io.  Either person, the person asking or taking, can put in the override.
 
-Example 1, Scheduling yourself: Go to https://gitlab.pagerduty.com/my-on-call/week and click the shift for which you need an override.  You should get a pop up which will let you pick the person covering you and the hours, which usually default to your whole shift.
-Example 2, Covering for someone.  Go to the [schedule in PagerDuty](https://gitlab.pagerduty.com/schedules#PK4YI6X) and pick the shift and person you will override.  You should get a pop up where you can pick yourself and the times for the override.
-
-### What role of Pagerduty shall I request?
-
-A **Professional Plus - Responder Role** is sufficient to be an Incident Manager.
-[PagerDuty Roles reference](https://support.pagerduty.com/main/docs/advanced-permissions#base-roles)
+Example, Covering for someone.  Go to the [schedule in incident.io](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF) and pick the shift and person you will override.  You should get a pop up where you can pick yourself and the times for the override.
 
 ### What if I am not available for my assigned shift?
 
@@ -209,13 +203,13 @@ when shifts overlap with weekends. Please make sure Incident Managers are empowe
 
 If the manager serves as an Incident Manager themselves as well, modelling similar behaviour is as vital as supporting their direct reports.
 
-### How do I see PagerDuty schedules from Google Calendar?
+### How do I see incident.io schedules from Google Calendar?
 
-1. Locate the *webcal feed* for the [Incident Manager - GitLab.com SaaS](https://gitlab.pagerduty.com/schedules#PK4YI6X) schedule in PagerDuty, which can be found in "Schedule Info". You can also link to your own Pagerduty shifts from [My On-Call Shifts](https://gitlab.pagerduty.com/my-on-call/month) found in "Export Calendar".
-1. Copy the `webcal://...` URL into Google Calendar by adding a calendar under the **Other Calendars** dropdown and select `from url`. Paste the webcal link.
-1. Each Incident Manager On-Call shift should now show up as an event in this read-only Calendar view. Feel free to rename the Calendar to something legible (and not `webcal://...`), e.g. IMOC Shifts, My On-Call Shifts, etc.
+1. Locate the *webcal feed* for the [Incident Manager - GitLab.com SaaS](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF) schedule in incident.io, which can be found in the `...` menu in the upper right. You can also link to your own incident.io shifts from [the on-call schedules page](https://app.incident.io/gitlab/on-call/schedules) with the "Sync calendar" button.
+2. Copy the `webcal://...` URL into Google Calendar by adding a calendar under the **Other Calendars** dropdown and select `from url`. Paste the webcal link.
+3. Each Incident Manager On-Call shift should now show up as an event in this read-only Calendar view. Feel free to rename the Calendar to something legible (and not `webcal://...`), e.g. IMOC Shifts, My On-Call Shifts, etc.
 
-Benefits of adding the PagerDuty IMOC schedule into Google Calendar:
+Benefits of adding the incident.io IMOC schedule into Google Calendar:
 
 - Search for yours or others' shifts, directly in Google Calendar.
 - Block off your time by duplicating events from this calendar into your own, then set reminders for yourself accordingly.
@@ -223,8 +217,6 @@ Benefits of adding the PagerDuty IMOC schedule into Google Calendar:
 ### How do I get notified when I am scheduled for on-call?
 
 New schedules are [announced](#how-are-incident-managers-scheduled) in the [#im-general](https://gitlab.slack.com/archives/C01NY82EJF6) channel every month.
-
-If you want to get notified when you are added to or removed from a schedule, or changes are made to your shifts, make sure to turn on the [On-Call Boosters](https://support.pagerduty.com/main/docs/mobile-app-settings#on-call-boosters) setting in the [PagerDuty App on your phone](https://support.pagerduty.com/main/docs/mobile-app).
 
 ## Learning about Incident Management
 

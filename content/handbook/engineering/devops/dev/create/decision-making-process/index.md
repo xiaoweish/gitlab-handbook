@@ -50,12 +50,12 @@ These are values extracted from our current Values framework that have assisted 
 
 | Type of issue                                   | DRI for Severity                                              | DRI for Priority        |
 |-------------------------------------------------|---------------------------------------------------------------|-------------------------|
-| `type::feature`                                 | Product Manager                                               | Product Manager         |
-| `type::maintenance`                             | Engineering Manager                                           | Engineering Manager     |
+| `type::feature`                                 | n/a                                                           | Product Manager         |
+| `type::maintenance`                             | n/a                                                           | Engineering Manager     |
 | `type::bug` + `UX` or `bug::UX`                 | Product Designer                                              | Engineering Manager     |
 | `type::bug` + `bug::performance`                | Performance Enablement group `@gl-dx/performance-enablement`  | Engineering Manager     |
 | `type::bug` + `bug::vulnerability`              | AppSec `@gitlab-com/gl-security/appsec`                       | Engineering Manager     |
-| `type::bug` + `bug::availability`               | —                                                             | Engineering Manager     |
+| `type::bug` + `bug::availability`               | Engineering Manager                                           | Engineering Manager     |
 | `type::bug` + `test`                            | Developer Experience stage                                    | Engineering Manager     |
 | `type::bug` + `GitLab.com Resource Saturation`  | Scalability Engineering Manager                               | Engineering Manager     |
 
@@ -101,7 +101,9 @@ Issues may require input from another team or, upon investigation, be identified
 
 ### Launches of Feature Flag rollouts
 
-Any decisions about launches or Feature Flag Rollouts need to be approved by both the Product Manager, Product Designer and Engineering Manager.
+Any decisions about launches or Feature Flag Rollouts need to be approved by both the Product Manager, Product Designer and Engineering Manager. Approvals should be captured in a thread of the Rollout issue with explicit messages or emoji reactions of approval from the DRIs.
+
+**Exception:** For [`gitlab_com_derisk` type feature flags](https://docs.gitlab.com/development/feature_flags/#gitlab_com-derisk-type), the assigned engineer may use their judgment to prioritize GitLab.com stability. Inform the Engineering Manager and Product Manager, but explicit approval is not required.
 
 **Applies to:** internal team members, [gitlab.com](https://gitlab.com) and defaulting (Self Managed/Dedicated).
 

@@ -10,7 +10,7 @@ description: "The Release & Deploy group enables GitLab Engineering to deliver f
 | **Workflow** | [Team workflow](#how-we-work) |
 | **GitLab.com** | `@gitlab-org/delivery` |
 | **Issue Tracker** | [**Delivery**](https://gitlab.com/gitlab-com/gl-infra/delivery) |
-| **Slack Channels** | [#g_delivery](https://gitlab.slack.com/archives/g_delivery) / `@delivery-team` |
+| **Slack Channels** | [#g_release_and_deploy](https://gitlab.slack.com/archives/g_release_and_deploy) / `@delivery-team` |
 | **Delivery Handbook** | [Team training](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/training/) |
 | **Delivery Metrics** | [Metrics](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/metrics/) |
 | Deployment and Release process | [Deployments and Releases](/handbook/engineering/deployments-and-releases/) |
@@ -40,6 +40,8 @@ Each member of the Release & Deploy group is part of this vision:
 - The team is able to reach a conclusion independently all the time, consensus most of the time
 - Career development paths are clear
 - The team creates a database of knowledge through documentation, training sessions and outreach
+
+Ideas for how we can incorporate GitLab Duo/AI in our workflows are being captured [here](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases).
 
 ### Short-term
 

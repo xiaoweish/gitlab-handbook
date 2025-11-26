@@ -11,6 +11,8 @@ tags:
   - security_standard_cmma
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 The GitLab records retention and disposal standard lists the specific retention and secure disposal requirements for critical GitLab records. These minimum requirements inform design and maintenance decisions for all GitLab [tier 1 and tier 2 critical systems](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/).

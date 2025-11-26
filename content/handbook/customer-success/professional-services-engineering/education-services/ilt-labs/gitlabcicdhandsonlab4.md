@@ -5,9 +5,19 @@ description: "This Hands-On Guide demonstrates how to add CI/CD components to a 
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+As Tanuki Enterprises scaled from one project to dozens, your team discovered they were copying and pasting the same CI/CD configurations across every repository. The problems multiplied quickly:
+
+- **Configuration Drift**: Each project has slightly different versions of the same jobs, making it impossible to maintain consistency
+- **Maintenance Nightmare**: When a security update requires changing a configuration, teams must manually update dozens of .gitlab-ci.yml files
+- **No Standardization**: New projects reinvent the wheel, with each developer writing their own version of common tasks
+- **Knowledge Silos**: Best practices from one team don't propagate to others because there's no central way to share CI/CD patterns
+- **Wasted Effort**: Developers spend hours configuring pipelines instead of focusing on application code
+
 ## Objectives
 
-A component is a reusable CI/CD configuration. Many of GitLab’s provided CI/CD features are provided as components. In this lab, you will learn how to create and add a CI/CD component to your GitLab project.
+In this lab, you'll learn to create reusable CI/CD components that can be shared across projects and teams. You'll build a component catalog that allows Tanuki Enterprises to standardize their pipeline configurations, maintain them centrally, and version them just like application code.
 
 ## Task A. Creating a Component
 
@@ -19,7 +29,7 @@ Let's create a component to use in our GitLab project.
 
 1. Click the **Create blank project** tile.
 
-1. Name your project `Example Component`.
+1. Name your project `Tanuki App Component`.
 
 1. Leave all other values as their default, and click the **Create project** button and wait for GitLab to redirect you to the new project's main page.
 
@@ -44,7 +54,7 @@ Let's create a component to use in our GitLab project.
             default: test
       ---
       component-job:
-        script: echo job 1
+        script: echo "The Tanuki Component is live"
         stage: $[[ inputs.stage ]]
       ```
 
@@ -90,7 +100,7 @@ Let's create a component to use in our GitLab project.
           - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
       ```
 
-      This code looks similar to our release job we made in a similar lab, but there is one key difference - component releases require a release format in semantic versioning (MAJOR.MINOR.PATCH). We use the PATCH version to differentiate between each commit.
+      This code looks similar to our release job we made in a similar lab, but there is one key difference - component releases require a release format in semantic versioning (Major.Minor.Patch). We use the Patch version to differentiate between each commit.
 
 1. Click **Commit changes**, and then click **Commit changes** in the pop-up screen.
 
@@ -100,7 +110,7 @@ Let's create a component to use in our GitLab project.
 
 ## Task C. Adding the Created Component to our Project
 
-1. Navigate to your CI/CD Catalogue by clicking on the search bar, and then clicking the **Explore** option.
+1. Navigate to your CI/CD Catalog by clicking on the search bar, and then clicking the **Explore** option.
 
 1. Click on the **CI/CD Catalog** option on the left.
 
@@ -153,6 +163,10 @@ Let's create a component to use in our GitLab project.
     ```
 
 1. Select **Commit changes**, and watch as your *component-job* now runs in the build stage.
+
+## Postface
+
+Due to you implementing CI/CD components, Tanuki Enterprises transformed their pipeline infrastructure from fragmented to standardized. Your team can now create a central component catalog where reusable pipeline configurations are published, versioned, and shared across all projects. When a security update or best practice change is needed, they now update a single component and bump the version—projects automatically receive the improvements by updating their component reference. The `inputs` feature allows your team to customize components for their specific needs while maintaining the core standardized logic, striking the perfect balance between flexibility and consistency. This approach reduced pipeline configuration time for new projects by 80%, ensured consistent security and quality standards across all repositories, and freed your team to focus on building features rather than maintaining CI/CD boilerplate.
 
 ## Lab Guide Complete
 

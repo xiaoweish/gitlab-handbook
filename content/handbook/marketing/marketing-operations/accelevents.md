@@ -26,10 +26,11 @@ The Accelevents UX for our instance is split into 2 distinct areas:
 ## Event Creation in Accelevents
 
 1. From the Events screen, click on `Templates`
-1. Accelevents currently has two templates for two usage scenarios:
+1. Accelevents currently has two primary templates for event scenarios:
    - Use `GitLab Owned + Public Event Template (w/ Marketo connection)` for any event that will be public. This template includes the Marketo integration for transferring registrant info into our CRM
    - Use `Internal GitLab Template (w/o Marketo connection)` for any internal event where registrant info will not be used for sales purposes. This template is not connected to Marketo by default
 1. Select the correct template from the options above and select `Use Template (create event)`
+   - It's possible to create events from scratch but that is unadvised in some cases. The template `GitLab Owned + Public Event Template (w/ Marketo connection)`has been customized for its use case. The landing page + registration form has been fitted with custom code, meant to fulfill the specific needs of a public event. Additionally, this template has been set to sync leads to Marketo. For internal-only events, it is acceptable to start from scratch or use an "internal" template - but foregoing the template potentially means a longer set up. 
 1. Name your event
 1. Create the Event URL, using our [Landing Page naming convention](/handbook/marketing/demand-generation/campaigns/landing-pages/#landing-page-naming-convention). These naming conventions are used in our reporting systems and will be shown to attendees. This is also how the event will appear in Marketo.
 1. The Event Organizer is GitLab Events
@@ -39,7 +40,7 @@ The Accelevents UX for our instance is split into 2 distinct areas:
    - To complete the Marketo set-up, visit the [Campaigns and Programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#adding-linkedin-lead-gen-forms-to-drive-event-registration) for detailed instructions to set-up Marketo and SFDC. If you are promoting the event on LinkedIn, you also need to follow the detailed setup instructions on the [Campaigns and Programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#adding-linkedin-lead-gen-forms-to-drive-event-registration).
    - Marketo programs created by Accelevents are assigned a name based on the URL of the Accevelents registration landing page and the programs are added to the Marketo folder `Program_Events`. The name and location of the Marketo program cannot be changed or it will break the sync between the two platforms (This remains true as of Aug 2025). The Salesforce campaign name can be changed, however.
 
-**Event Creation without a template (not recommended)**
+**Event Creation for Internal Events - Without a Template (Not Allowed for Public Events)**
 
 1. To create a new event within the Accelevents platform, press the blue `+ Create Event` button found at the top right of the `White Label Plan` dashboard.
 2. The prompt will ask to choose if the event format is `Online`, `Hybrid` and `In Person`. The next prompt will ask the event's elements - see Accelevents documentation for more details. For ticketed events, choose `Registration`. The last prompted will be for filling in the event details, like name, location and time/date.

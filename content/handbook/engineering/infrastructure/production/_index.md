@@ -11,6 +11,8 @@ If you're a GitLab team member and are looking to alert Reliability Engineering 
 If you're a GitLab team member looking for help with a security problem, please see the [Engaging the Security On-Call](/handbook/security/security-operations/sirt/engaging-security-on-call/) section.
 {{% /alert %}}
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## The Production Environment
 
 The GitLab.com production environment is comprised of services that operate–or support the operation of–gitlab.com.

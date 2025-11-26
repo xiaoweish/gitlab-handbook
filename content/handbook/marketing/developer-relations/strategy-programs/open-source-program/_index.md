@@ -109,7 +109,8 @@ While GitLab for Open Source Program benefits do not include product [support](h
 
 * Send questions or issues requiring immediate attention or sensitive information to the GitLab for Open Source Program team at `opensource@gitlab.com`.
 * Review [GitLab Docs](https://docs.gitlab.com/) for answers to general product-related questions.
-* Post questions in the [GitLab for Open Source](https://forum.gitlab.com/c/community/gitlab-for-open-source/) category of the [GitLab Forum](https://forum.gitlab.com), where community members and GitLab team members can review and discuss them.
+* Post questions in the [GitLab for Open Source](https://forum.gitlab.com/c/community/gitlab-for-open-source/) category of the [GitLab Forum](https://forum.gitlab.com),
+  or ask in [Discord](https://discord.gg/gitlab) where community members and GitLab team members can review and discuss them.
 * File bug reports and breaking behaviors [as issues](https://gitlab.com/gitlab-org/gitlab/-/issues) for product teams to review and address.
 
 ### Program management resources

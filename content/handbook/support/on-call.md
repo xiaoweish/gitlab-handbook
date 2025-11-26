@@ -101,22 +101,70 @@ There are several ways to view current and future schedules:
 1. In PagerDuty: View the [Customer Emergencies schedule (CEOC)](https://gitlab.pagerduty.com/schedules) and the [escalation policy](https://gitlab.pagerduty.com/escalation_policies#PKV6GCH)
 1. In Google Calendar, [subscribe to your on-call schedule](https://support.pagerduty.com/main/docs/schedules-in-apps#export-only-your-on-call-shifts)
 1. In the [`#spt_leaders-daily`](https://gitlab.enterprise.slack.com/archives/C03LL7Z2291) Slack channel, you can see who is on-call for the different schedules today
-1. In the [Support Pagerduty Worksheet](https://drive.google.com/drive/u/0/search?q=Support%20Pagerduty%20Worksheet), you may be able to see who will be on-call for future quarters.
 
-#### Scheduling PagerDuty rotations
+### Schedule creation and publication
 
-PagerDuty schedules for Support should be filled in by the Directly Responsible Individuals (DRIs) (such as readiness, support managers, etc.) directly on the [Support PagerDuty Worksheet](https://docs.google.com/spreadsheets/d/1FdUzVXCZleopfteC2QxW7LJwyylGWGl9hwXHMPkRHbQ/edit?usp=sharing).
-The Readiness Team uses this sheet's contents to populate the following quarter's PagerDuty schedules during the first week of the final month of the quarter (Jan., Apr., Jul., Oct.). On the first Monday of the second month of a quarter the Readiness Team will post in the Slack [#support_leadership channel](https://gitlab.enterprise.slack.com/archives/C01F9S37AKT) a reminder  to the DRIs of the upcoming implementation due date.
+Support Managers in each region create the on-call schedules for Support and
+enter them into PagerDuty. The schedules are updated every fiscal quarter. Each region uses its
+own process for setting and recording the schedules, since each region's
+staffing structure is unique.
 
-Once the Readiness Team has implemented the next quarter's schedule they remove the scheduled rows from the sheet and PagerDuty becomes the SSOT for the next quarter. For dates that exceed the next quarter, the spreadsheet is the SSOT.
+#### APAC schedule creation and publication
 
-##### Availability
+APAC uses a mostly straightforward rotation, with participants' schedules rolling over at the end of each cycle. Participants on rotations are all present in PagerDuty and we do not use a quarterly approach to the schedules.
 
-DRIs are free to use the spreadsheet to create the schedule in advance for up to one year from the current quarter. The schedule is **not** automatically populated and must be completely filled in for each quarter. If, at the time of Readiness implementation, there are blank spaces in one of the schedules, then the most relevant regional support director will be responsible for that shift until they find coverage and make an override in PagerDuty.
+If changes are required (adds, removes, changes), APAC leaders will discuss and raise a notification issue in Support-Team-Meta to ensure impacted participants have plenty of notice of changes. Typically, we would aim to give a minimum of 4 weeks notice of shift changes, however in some cases this is not possible and we work with the team to minimize disruptions.
+
+Team members continue to be able to arrange swaps and enter overrides as needed.  Some team members prefer a different rotation structure and can work together to make this happen by using overrides. For example some people in CMOC group 1 do a multi week, sub-7 day rotation with each other - they are responsible for coordinating this and putting in the necessary overrides. They have a DRI and APAC leaders know they can discuss with this DRI if changes are needed or if there are any concerns.
+
+APAC make use of the Layers functionality in PagerDuty to allow for future dated changes. This enables team members to see what the roster looks like in future months - though with the understanding that short notice changes could impact that.
+
+Team members can discuss any changes they may need with their manager at any time.
+
+#### EMEA schedule creation and publication
+
+PagerDuty is the Single Source of Truth (SSOT) to see when you are on call. The schedule will always be available for current month + 3 months ahead. This is to ensure team members can plan their life.
+
+By the end of each month, we will populate PD one more month into the future. Example: By end of February, the schedule for June will be imported to PagerDuty and visible for team members.
+
+##### Requests for changes to EMEA PagerDuty rotation
+
+Create an issue under the [EMEA On-call Tracking Epic](https://gitlab.com/groups/gitlab-com/support/-/epics/344) using the [EMEA PagerDuty Rotation Change](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?description_template=EMEA%20PagerDuty%20Rotation%20Change) template. Issues for changes can be submitted every month.
+
+- Changes to shadow rotations can happen immediately.
+- Changes to any other rotations will go into effect after 3 months + current month.
+  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used.
+  - Manager approval is not needed, but managers will be mentioned in the change issue.
+- Support Manager On Call (SMOC) schedule only needs issues for adding and removing team members. The monthly update is coordinated between the DRIs listed below.
+
+##### EMEA PagerDuty DRIs
+
+- DRI, PagerDuty admin: Tine Sørensen
+- DRI, rotation import: Kate Grechishkina
+- DRI, coordinating EMEA Support Manager On Call rotation: Erika Miklos
+
+Slack channel for questions: [#spt_emea-pagerduty-admin](https://gitlab.enterprise.slack.com/archives/C08PSPMKPJQ)
+
+#### AMER schedule creation and publication
+
+AMER schedule creation and planning is done through the [AMER on-call planning](https://docs.google.com/spreadsheets/d/10hih7a5m0tNhi69VtG6pu8fUQ1owvw01qAfziFIa0U4/edit?gid=1438538669) spreadsheet.
+Managers use the spreadsheet to update schedules through PagerDuty. For any suggestions or changes, please reach out to an AMER manager.
+
+Schedules for each quarter are published a couple of weeks before the end of the previous quarter and announced on the team call and in Slack channels.
+
+Unplanned changes can occur and will be updated as needed. Announcements are made the same way, and affected team members will be contacted to inform them of these changes.
 
 ##### Schedule Changes
 
-To make changes to the PagerDuty schedule, create a support team meta issue to discuss the changes with the affected participants. Once you decide on what changes to make, mention the support operations team in the issue to request that they implement those changes.
+If there's a need to change the PagerDuty schedule mid-quarter, such as to add or
+remove a person from the schedule, please explain the need to the manager in your
+region who is the DRI. They will work with the other managers and the on-call SEs
+to come up with an appropriate change and to put that into PagerDuty.
+
+To make changes to the PagerDuty schedule, create a support team meta issue to
+discuss the changes with the affected participants. Once you decide on what
+changes to make, mention the manager in your region who is the DRI so that they
+can put the changes into PagerDuty.
 
 #### Your first on-call shift
 
@@ -135,9 +183,9 @@ To swap on-call duty with a colleague:
 - Check with your team, see who has availability, and get confirmation from the person willing to cover you. Generally, it's best to ask for help as far in advance as possible.
 - If you're unable to find coverage, alert your manager.
 - To swap an on-call shift, or temporarily replace someone, create an override on the main schedule in PagerDuty.
-    1. Open the [correct schedule](https://gitlab.pagerduty.com/schedules) in PagerDuty.
-    1. Click on the relevant block of time in PagerDuty.
-    1. Select "override" and fill in the name of the person you are swapping with.
+  1. Open the [correct schedule](https://gitlab.pagerduty.com/schedules) in PagerDuty.
+  1. Click on the relevant block of time in PagerDuty.
+  1. Select "override" and fill in the name of the person you are swapping with.
 
 See [the PagerDuty documentation](https://support.pagerduty.com/main/docs/edit-schedules#create-overrides) for complete steps.
 
@@ -154,9 +202,9 @@ on-call. See the latest discussion in this [Support Team Meta issue](https://git
 ##### Support Engineer shifts are 4-hour long shifts
 
 APAC spans many timezones. Using an 8-hour shift to cover APAC business hours
-results in an on-call shift that can finish as late 9pm local time for APAC east
-based team members, and that starts as early as 04:30 local time for APAC west
-team members.  Consequently the support engineer shifts are split into 2 groups,
+results in an on-call shift that can finish as late as 9:00 p.m. local time for
+APAC east team members, and that starts as early as 4:30 a.m. local time for
+APAC west team members. Consequently the support engineer shifts are split into 2 groups,
 APAC 1 and APAC 2, allowing each team member to cover hours within their normal
 working hours.
 
@@ -311,27 +359,3 @@ We understand you may have plans outside of your normal workspace while you're o
 PagerDuty phone and SMS notifications can come from a variety of different phone numbers and as such, it is important to stay up to date with this to avoid missed pages. You should use [this PagerDuty documentation page](https://support.pagerduty.com/main/docs/notification-phone-numbers) to download the most recent vCard or setup an automatically updated PagerDuty contact on your device.
 
 If you use a "do not disturb" mode on your device, you should also allow the PagerDuty contact to bypass this.
-
-## EMEA region only - PagerDuty administration
-
-PagerDuty is the Single Source of Truth (SSOT) to see when you are on call. The schedule will always be available for current month + 3 months ahead. This is to ensure team members can plan their life.
-
-By the end of each month, we will populate PD one more month into the future. Example: By end of February, the schedule for June will be imported to PagerDuty and visible for team members.
-
-### Requests for changes to EMEA PagerDuty rotation
-
-Create an issue under the [EMEA On-call Tracking Epic](https://gitlab.com/groups/gitlab-com/support/-/epics/344) using the [EMEA PagerDuty Rotation Change](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?description_template=EMEA%20PagerDuty%20Rotation%20Change) template. Issues for changes can be submitted every month.
-
-- Changes to shadow rotations can happen immediately.
-- Changes to any other rotations will go into effect after 3 months + current month.
-  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used.
-  - Manager approval is not needed, but managers will be mentioned in the change issue.
-- Support Manager On Call (SMOC) schedule only needs issues for adding and removing team members. The monthly update is coordinated between the DRIs listed below.
-
-### EMEA PagerDuty DRIs
-
-- DRI, PagerDuty admin: Tine Sørensen
-- DRI, rotation import: Kate Grechishkina
-- DRI, coordinating EMEA Support Manager On Call rotation: Erika Miklos
-
-Slack channel for questions: [#spt_emea-pagerduty-admin](https://gitlab.enterprise.slack.com/archives/C08PSPMKPJQ)

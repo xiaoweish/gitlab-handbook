@@ -7,6 +7,8 @@ tags:
   - security_policy_ps
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 <!-- markdownlint-disable MD049 -->
 
 ## Purpose

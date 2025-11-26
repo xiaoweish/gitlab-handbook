@@ -72,14 +72,6 @@ Below is a non-exhaustive list of considerations from the perspective of new fea
 The following people are permanent members of teams that belong to the Data
 Access Sub-department:
 
-### Database Operations
-
-The [Database Operations](/handbook/engineering/infrastructure-platforms/data-access/database-operations/)
-team builds, runis, and owns the entire lifecycle of the PostgreSQL database
-engine for GitLab.com.
-
-{{< team-by-manager-slug manager="rmar1" >}}
-
 ### Gitaly
 
 The [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/)

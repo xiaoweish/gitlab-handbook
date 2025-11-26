@@ -54,13 +54,15 @@ The Localization team manages general localization-related, language-specific an
 - `#crowdin_gitlab`: For communication with our technology provider for product UI text localization, [Crowdin](https://crowdin.com/).
 - `#argos_multilingual`: For communication with [Argos Multilingual](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/60), our language services, solutions and technology provider for product and technical documentation.
 - `#terminology`: For communication with our terminology consultant, vendors (Translated and Argos Multilingual) and the technology provider of the terminology management system, [Kaleidoscope](https://kaleidoscope.at/en/).
-- `#japan_localization_gitlab`: For localization questions and collaboration between Japanese-speaking team mates, stakeholders, and [language specialists from Translated](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/125).
-- `#french-localization`: For collaboration between GitLab and language specialists from Translated.
-- `#german-localization`: For collaboration between GitLab and language specialists.
-- `#italian-localization`: For collaboration between GitLab and language specialists.
-- `#portuguese-brazil-localization`: For collaboration between GitLab and language specialists.
-- `#spanish-localization`: For collaboration between GitLab and language specialists.
-- `##french-localization`: For collaboration between GitLab and language specialists.
+
+Channels for collaboration between GitLab stakeholders and Localization team on language-specific initiatives:
+
+- `#japan_localization_gitlab`
+- `#french-localization`
+- `#german-localization`
+- `#italian-localization`
+- `#portuguese-brazil-localization`
+- `#spanish-localization`
 
 ### Labels
 

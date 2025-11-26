@@ -6,45 +6,10 @@ title: "GitLab Dedicated SLAs"
 
 ## Service Level Availability
 
-Service Level Availability is the percentage of time that GitLab Dedicated ("Dedicated") is in an available state for use by a customer over a given calendar month. This document defines how Service Level Availability is calculated for Dedicated.
+For GitLab Dedicated, we use the same [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement) as we
+do on GitLab.com.
 
-## Scope
-
-GitLab calculates Service Level Availability based on the available state of certain services and features provided with Dedicated. The services and features that are considered when calculating Service Level Availability include:
-
-| Service | Features |
-| ------ | ------ |
-| webservice | GitLab Issues, Merge Requests, CI Job Logs Page; GitLab API; Git Push, Pull, Clone Operations over HTTPS |
-| registry | Container Registry HTTPS requests |
-| gitlab-shell | Git Push, Git Pull, Clone Operations over SSH|
-
-## Service Level Availability Calculation
-
-For each service and feature described above, GitLab measures two service level indicators ("SLIs"), as further described in https://gitlab.com/gitlab-com/runbooks/-/tree/master/reference-architectures/get-hybrid#service-level-indicators:
-
-1. The **Error SLI** is an indication of requests that are successful, (i.e. not returning a 5xx error).
-1. The **Apdex SLI** is an indicator of requests that complete with a satisfactory latency. Apdex is defined using the [industry definition](https://en.wikipedia.org/wiki/Apdex) with two latency thresholds: _satisfactory_ and _tolerable_. For Dedicated, satisfactory requests take less than 1s to complete, tolerable requests take less than 10s to complete.
-
-Combining these two SLIs, GitLab scores each request as follows:
-
-| Server Error? | Latency <= 1s | Latency <= 10s | Latency > 10s |
-| --- | --- | ------ | ------ |
-| No | 1 | 0.5 | 0 |
-| Yes | 0 | 0 | 0 |
-
-Service Level Availability is then calculated using the following measurement:
-
-For each calendar month, we calculate the sum of the combined SLI scores for all requests in that month, excluding any requests made during maintenance windows, and divide this by the total number of requests during that period (again, excluding maintenance windows).
-
-Service Level Availability = the sum of qualifying SLIs for the entire month divided by the total qualifying requests for the entire month. The Service Level Availability of GitLab Dedicated should meet or exceed the current Service Level Objective (defined below).
-
-## Current Service Level Objective
-
-GitLab's current monthly service level objective for GitLab Dedicated is 99.5% (the "Service Level Objective").
-
-## Exclusions
-
-Calculation of Service Level Availability does not include failures resulting from (1) misuses or misconfiguration of the applicable service or feature provided with Dedicated, (2) customer activity outside GitLab's terms of service, (3) components or services not defined in the Scope section (above), (4) factors outside of GitLab's reasonable control, such as force majeure events, or (5) Customer's or selected cloud hosting providers services, equipment or other technologies. Scheduled maintenance or urgent unscheduled system maintenance necessary to address critical issues (e.g. security vulnerabilities, data consistency issues, etc) are also not included in the calculation of Service Level Availability.
+For Dedicated specifically, we base our measurements on nginx logs. Per minute we roll up the status codes for [covered experiences](/handbook/engineering/infrastructure-platforms/service-level-agreement#covered-experiences), and include wether or  not the service was undergoing scheduled maintenance at the time. No other details leave the tenant for analyzing SLA breaches.
 
 ## Disaster Recovery Plan
 

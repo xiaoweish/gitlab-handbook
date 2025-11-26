@@ -21,20 +21,6 @@ Each automation added to this page should contain the below details at minimum:
 
 ### What is in place and always running?
 
-#### Authomize Sync
-
-- This automation syncs user listings from various systems into Authomize (User Access Review Tool) on a daily basis. A manual sync can be triggered if required.
-- [Primary GitLab Project Link](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/authomize)
-- Contact: [Byron Boots - Senior Security Assurance Engineer](https://gitlab.com/byronboots)
-
-#### Hyperproof Task Sync
-
-- This is a two way sync between Hyperproof Tasks and GitLab Issues that scans for changes every 5 minutes and syncs to keep both data sources up to date.
-- [Primary GitLab Project Link](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/security-assurance-automation-subgroup/hyperproof-sync)
-- Contact:
-  - [Donovan Felton - Security Assurance Engineer](https://gitlab.com/dfelton)
-  - [James Sandlin - Staff Security Assurance Engineer](https://gitlab.com/jsandlin)
-
 #### Escalator Engine
 
 - This automation takes a defined ruleset for a specific project and leaves a comment to "escalate" issues that meet the defined criteria such as open issues without specific labels, open issues past due etc. If you'd like to set this up for another project, just reach out!
