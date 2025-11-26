@@ -350,4 +350,4 @@ Code Indexing is going to follow the same schema migration strategy as the main 
 - **Other consumers**
   - The HTTP/GQL surfaces continue to use the shared schema metadata published at [`docs/reference/schema`](https://gitlab-org.gitlab.io/rust/knowledge-graph/docs/reference/schema/); the MCP tools simply package the most common graph traversals for AI agents and IDE features while reusing the same underlying query service.
 
-> **Important Note:** We intend to replace the above tools, where it makes sense, with the Graph Query Engine technology to enable agents and analytics to traverse the graph, which will be shared with SDLC querying.
+> **Important Note:** We intend to replace the above tools, where it makes sense, with our Graph Query Engine technology to enable agents and analytics to traverse the graph using tools that will be shared with SDLC querying. Agents will never write or execute raw queries themselves. They can only interact with the graph through these exposed, parameterized tools, which enforce security and access controls.
