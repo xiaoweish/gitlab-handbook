@@ -569,16 +569,19 @@ Members of the public can ask questions about our HackerOne bug bounty program h
 
 All members of the HackerOne triage team have access to GitLab Ultimate licenses. HackerOne will inform us annually when the license needs to be renewed.
 
-- Visit the [GitLab Support Internal Requests page](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/)
-- Use the **GitLab Support Internal Requests for Global customers** request option, then select **Hacker One Reporter license** for the internal request type.
-- Paste the following:
+- Visit the [Zendesk portal](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)
+    - For `Choose the reason why you are reaching out to us today` keep the **L&R Internal Request** default option
+    - For `What category of request?` first select **Other** then select **Hacker One Reporter license**
+    - For `What expiration date should be used?` select the date that's one calendar year away from the requested date
+    - For `What is the contact's name?` use "HackerOne analysts"
+    - For `What is the contact's email?` use `analysts@h1triage.com`
+
+- In the description, paste the following:
 
 ```text
-Two new licenses are needed for our HackerOne Triage+ team. This team helps us triage HackerOne reports and will need at least two licenses with 50 users each. They need ultimate licenses to validate reports affecting any feature of the product.
+A new license is needed for our HackerOne Triage+ team. This team helps us triage HackerOne reports and will need a license with 50 users each. They need an ultimate license to validate reports affecting any feature of the product.
 
-License 1: `analysts@managed.hackerone.com`
-
-License 2: `analysts+1@managed.hackerone.com`
+The license should be sent to: analysts@h1triage.com
 
 Company: HackerOne Inc.
 
