@@ -97,16 +97,151 @@ following properties about a component in a single file per component:
 - File templates
 - Component configuration
 - Automated installation commands
+- CI verification steps (aka. integration smoke tests)
 - Services
   - Enabled status
   - Runtime command
   - Environment variables
+
+### Comparison
+
+| Property | Before | After |
+| --- | --- | --- |
+| Ownership | Not defined | Defined in each `GDK.rb` |
+| Repository | Defined in Makefiles and in global `config.rb` | Defined in each `GDK.rb` |
+| File templates | In the global `support/templates/` directory | In `components/<name>/` directory |
+| Component configuration | In global `config.rb` | Defined in each `GDK.rb` |
+| Installation commands | In Makefiles | Defined in each `GDK.rb` |
+| Service definition | In static `lib/gdk/services/*.rb` files | Dynamically in each `GDK.rb` |
+
+### Component directory structure
 
 Each component file and the associated file templates, such as
 `gitaly.config.toml`, are stored in a the `components` directory in
 folder that's named in kebab-case after the component name, such as
 `gitlab-http-router`. This allows GDK to infer the name from a single
 source of truth.
+
+```plaintext
+<gdk_root>
+└── components/
+    ├── gitaly/
+    │   ├── GDK.rb                    # Component definition
+    │   └── gitaly.config.toml.erb    # Configuration template
+    ├── workhorse/
+    │   ├── GDK.rb
+    │   └── config.toml.erb
+    └── redis/
+        ├── GDK.rb
+        └── redis.conf.erb
+```
+
+This structure provides clear separation of concerns and makes component
+ownership explicit through directory boundaries. It also enables us to
+use the `CODEOWNERS` feature of GitLab to
+
+### Configuration type system
+
+The configuration DSL supports the following types. This meta schema is
+the same as is already being used in GDK to define config value types
+and defaults, which speeds up migrations to components and keeps the
+`gdk.yml` config file compatible.
+
+- `bool(name) { default_value }` - Boolean configuration
+- `path(name) { default_path }` - File system paths
+- `string(name) { default_string }` - String values
+- `int(name) / integer(name) { default_int }` - Integer values
+- `array(name) { default_array }` - Array values
+- `hash(name) / hash_setting(name) { default_hash }` - Hash/dictionary values
+- `port(name, service_name) { default_port }` - Port numbers with service name mapping
+- `settings(name) { ... }` - Nested configuration settings group
+- `settings_array(name, size: -> { count }) { |i| ... }` - Array of settings groups with dynamic sizing
+- `anything(name) { default_value }` - Unrestricted type for any value (e.g., URI objects)
+
+Configuration values are lazily evaluated, allowing them to reference
+other configuration values and adapt to the development environment.
+
+### Service runtime types
+
+Services can specify different runtime types:
+
+- **Command** (default): Traditional process execution
+- **Docker** (future): Future container-based execution for isolated services
+- **Runway** (future): Support for Runway-based services
+
+The runtime specification allows GDK to evolve toward containerized
+development without breaking existing components.
+
+### Component lifecycle
+
+Components follow a standardized lifecycle:
+
+1. **Discovery**: GDK scans the `components/` directory and loads all `GDK.rb` files
+1. **Configuration**: Component configuration is merged with user-provided settings
+1. **Dependency resolution**: Component dependencies are resolved to determine initialization order
+1. **Service registration**: Services are registered with the runit process manager based on the configuration
+
+After these steps, GDK can enter the components into the following
+workflows:
+
+1. **Update**: GDK performs a dependency-aware update of all components, setting up those that aren't set up yet
+1. **Reconfigure**: GDK generates all config files based on the registered templates
+1. **Runtime**: Services are started, stopped, and monitored according to their definitions
+1. **Verify**: In CI, components are set up based on the instructions and smoke-tested
+
+TODO: update steps
+
+### Migration strategy
+
+The migration follows a phased approach to minimize risk:
+
+1. **Step 1 - Metadata only**: Create component definition files containing only metadata (name, owner, repository). This establishes the directory structure without changing GDK behavior.
+1. **Step 2 - CI health checks**: Implement automated testing that validates component definitions and ensures services start correctly. This provides a safety net for subsequent migrations.
+1. **Step 3 - Parser implementation**: Build the component definition parser and integrate it with GDK core. Initially, this runs in parallel with existing code paths for validation.
+1. **Step 4 - Incremental migration**: Migrate components one at a time, starting with simple, stable components. Each migration is validated through CI before proceeding to the next component.
+1. **Step 5 - Deprecation**: Once all components are migrated, remove the old component registration code paths.
+
+### Ownership and stability attribution
+
+Each component definition explicitly declares its owning product category
+through the `owner` field. This enables:
+
+- Clear accountability for component stability and maintenance
+- Automated routing of component-related issues to the correct team
+- Metrics and dashboards showing component health by owning team
+- Self-service component updates without requiring GDK maintainer involvement
+
+When a component service fails, GDK can display the owning team
+information, directing developers to the appropriate support channels.
+
+This also allows us to separately track core bugs of GDK, which alongside
+additions and improvements to the component definition schema, is the
+only work the Development Tooling team should be responsible for in GDK.
+
+### Backward compatibility
+
+During the migration period, GDK maintains backward compatibility by:
+
+- Supporting both old and new component registration methods simultaneously
+- Providing a compatibility layer that merges the definitions internally
+- Ensuring that user-facing commands and workflows remain unchanged
+- Validating that migrated components produce identical configuration output
+
+This allows for a gradual migration without disrupting existing GDK users.
+
+### Testing framework
+
+TODO: maybe remove this
+
+The new architecture enables comprehensive component testing:
+
+- **Definition validation**: Ensure component definitions are syntactically correct and complete
+- **Configuration generation**: Verify that templates render correctly with various configuration inputs
+- **Service startup**: Test that services start successfully and respond to health checks
+- **Dependency resolution**: Validate that component dependencies are correctly ordered
+- **Integration tests**: Ensure components work together as expected
+
+These tests run in CI for every component change, providing confidence in component stability.
 
 ## Example component definition
 
