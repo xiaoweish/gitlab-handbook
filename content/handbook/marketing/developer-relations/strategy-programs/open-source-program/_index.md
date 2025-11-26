@@ -77,8 +77,8 @@ After submission and passing checks, the applicant receives an email with furthe
 
 #### How are GitLab for Open Source Program applications processed?
 
-The GitLab for Open Source team processes applications according to the [Strategy Programs application workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview).
-For additional information on program-specific workflows, see the [Open Source Program Workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/oss-program-workflows/) page.
+The GitLab for Open Source team processes applications according to the [Strategy Programs application workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow).
+For additional information on program-specific workflows, see the [Open Source Program Workflows](/handbook/marketing/developer-relations/strategy-programs/open-source-program/oss-program-workflows/) page.
 
 #### Must members of the GitLab for Open Source Program renew their memberships?
 

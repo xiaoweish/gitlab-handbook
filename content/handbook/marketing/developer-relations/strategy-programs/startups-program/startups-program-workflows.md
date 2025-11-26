@@ -6,7 +6,6 @@ description: "Details on program-specific workflows related to the GitLab for St
 ## Overview
 
 This page contains details regarding workflows specific to the [GitLab for Startups](https://about.gitlab.com/solutions/startups/join/) program.
-Please see the [Community Programs Workflows page](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/) for complete details on the program's application process.
 
 Currently, only VC- or accelerator-backed startups are eligibile for the program.
 Startups are not eligible for the program if they have been paying GitLab customers within one calendar year.
@@ -124,5 +123,3 @@ Then, in **Salesforce**:
 7. Once the account executive has been confirmed, handoff the customer via the Service desk Ticket
 
 For more clarification regarding Startups sales process, please refer to this [highspot page](https://gitlab.highspot.com/items/6410e355fb9e0fe9d2823fcc?lfrm=irel.1#3)
-
-If they do not qualify, send them the [Startups:: Rejection macro](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/startups-program-workflows/) and offer to connect them to sales via the [Sales handoff process](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/).
