@@ -242,3 +242,6 @@
 
 # Moving DIB pages to a new structure - remove 2026-02-14
 /handbook/company/culture/inclusion/erg-guide/ /handbook/company/culture/inclusion/tmrg-tmag/ 301
+
+# Consolidated process pages for compliance readiness assessments - remove 2026-02-26
+c/handbook/security/security-assurance/production-readiness-compliance-assessment.md /handbook/security/security-assurance/security-compliance/sec-controls.md 301
