@@ -112,21 +112,36 @@ status for predefined metrics. This approach allows the Growth team to:
 
 #### Personalization metrics table
 
+The design uses a single table with normalization on read, keeping user-level tracking as the primary model while adding optional namespace context for future aggregation capabilities.
+
 ```ruby
 create_table :personalization_metrics do |t|
     t.bigint :user_id, null: false
     t.integer :metric, null: false, limit: 2
+    t.bigint :namespace_id, null: true
     t.timestamps_with_timezone null: false
 
     t.index [:user_id, :metric], unique: true, name: 'index_personalization_metric_completions_on_user_id_and_metric'
+    t.index [:namespace_id, :metric], name: 'index_personalization_metrics_on_namespace_id_and_metric'
 end
 ```
 
 #### Key Design Decisions
 
-1. **User**: Initially, support only user-level metrics
-2. **Metric**: String-based identifier for flexibility in adding new metrics
-3. **Uniqueness constraint**: Ensuring data integrity
+1. **User-level tracking**: Maintains user-level metrics as the primary tracking mechanism (as currently designed)
+2. **Optional namespace context**: Adds `namespace_id` to capture the context where the action occurred, enabling future namespace-level personalization
+3. **Normalization on read**: Data is stored at the user level and normalized/aggregated when querying for namespace-level personalization
+4. **Metric identifier**: Integer-based identifier for flexibility in adding new metrics
+5. **Uniqueness constraint**: Ensures data integrity at the user-metric level
+6. **Composite indexing**: Supports efficient queries for both user-level and namespace-level lookups
+
+#### Trade-offs
+
+**Query complexity vs. write simplicity**:
+
+- **Write simplicity**: Maintaining user-level tracking keeps the write path straightforward and performant. Recording metrics remains a simple insert/upsert operation without complex aggregation logic.
+- **Query complexity**: Namespace-level personalization requires aggregating user-level data at query time. This adds computational overhead to read operations but provides flexibility in how data is aggregated and interpreted.
+- **Scalability consideration**: As the number of tracked metrics and users grows, namespace-level queries may require optimization through caching, materialized views, or eventual migration to a CQRS pattern with pre-aggregated read models.
 
 ### Service Layer Architecture
 
@@ -176,12 +191,17 @@ module Gitlab
             class PostgresAdapter
                 def record_metric(event_name, context)
                     user = context[:user]
+                    namespace = context[:namespace] || context[:project]&.namespace
                     metric_type = METRIC_MAPPINGS[event_name]
 
                     return unless user && metric_type
 
                     PersonalizationMetric.upsert(
-                        { user_id: user.id, metric: metric_type },
+                        { 
+                            user_id: user.id, 
+                            metric: metric_type,
+                            namespace_id: namespace&.id
+                        },
                         unique_by: [:user_id, :metric]
                     )
                 end
@@ -272,7 +292,8 @@ migrate to more specialized storage solutions (for example, ClickHouse for analy
 A metric recording service will be responsible for:
 
 - Validating and recording user metric completions
-- Supporting user-level metrics (namespace-level may be added in future iterations)
+- Supporting user-level metrics with optional namespace context
+- Capturing the namespace where the action occurred when available
 - Delegating storage operations to the storage adapter
 - Recording metrics asynchronously where possible to avoid impacting user-facing request performance
 
@@ -282,11 +303,13 @@ A metric query service will provide:
 
 - Checking if a user has completed specific metrics
 - Retrieving user progress across all tracked metrics
+- Normalizing and aggregating user-level data for namespace-level personalization queries
 - Supporting queries for personalization experiments and UI customization
 - Delegating read operations to the storage adapter
 
 The storage abstraction enables caching strategies and query optimizations to be implemented independently of the
-business logic.
+business logic. For namespace-level queries, the service will aggregate user-level metrics at read time, allowing
+flexible interpretation of namespace progress and engagement patterns.
 
 ### Integration Points
 
