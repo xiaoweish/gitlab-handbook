@@ -50,7 +50,6 @@ These choices preserve factorization: each hop operates on a compact frontier an
 
 Namespace graph updates arrive via an ETL worker, described in [SDLC Indexing](../indexing/sdlc_indexing.md). The indexer publishes a small state record (namespace → active version). The web tier caches and injects that version into queries; no file swapping is required.
 
-
 ## Authorization and Safety
 
 - Hard filters in SQL: every query carries `organization_id` and an allow‑list of resource scopes (e.g., pre‑authorized projects).
