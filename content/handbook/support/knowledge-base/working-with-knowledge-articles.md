@@ -16,7 +16,7 @@ Articles that are internal can be focused on processes, workflows, Playbooks, be
 - Processes
 - Onboarding details
 - Policy and Procedures
-- Internal decisions, awareness 
+- Internal decisions, awareness
 - Any details that should not be sent out to a customer, but should be captured can be internal knowledge
 
 ### Notes:
