@@ -120,9 +120,10 @@ which will ping the Contributor Success team to triage.
 1. [Provisioning](/handbook/marketing/developer-relations/strategy-programs/program-resources/#provisioning): A subscription license is provisioned through the web direct process on the GitLab Customers Portal.
 1. [Compliance](/handbook/marketing/developer-relations/strategy-programs/program-resources/#compliance): Stage handled by Sales-Support and Billing Ops teams.
 1. [Renewal](/handbook/marketing/developer-relations/strategy-programs/program-resources/#renewal): Program members receive notifications when their subscriptions are due to expire. They also receive insturctions for renewing those subscriptions.
-1. [Support](/handbook/marketing/developer-relations/strategy-programs/program-resources/#supporting-the-automated-application-workflow): Both new applicants and renewing members can seek support for issues they encounter during most stages of the application process.
+1. [Support](/handbook/marketing/developer-relations/strategy-programs/program-resources/#common-issues): New applicants and renewing members can seek support for issues with the application process and other program requests.
 
 {{% details summary="<h3>Expand detailed workflow</h3>"%}}
+
 ### Application
 
 #### Customers Portal
@@ -215,6 +216,7 @@ Applicants renewing their program memberships must re-apply to the respective pr
 {{% /details %}}
 
 {{% details summary="<h3>Expand common issues</h3>"%}}
+
 ### Common Issues
 
 Each step of the automated application workflow has different set of potential errors and related support workflows.

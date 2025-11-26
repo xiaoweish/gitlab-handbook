@@ -6,8 +6,8 @@ description: "Details on program-specific workflows related to the GitLab for Op
 ## Overview
 
 This page contains details regarding workflows specific to the [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/).
-Because the GitLab for Open Source Program is part of GitLab's [Community Programs](/handbook/marketing/developer-relations/strategy-programs/), team members verify applications by using the team's standard, seven-step application workflow.
-See [the handbook page](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/) on that workflow for details that pertain to all GitLab community programs.
+Because the GitLab for Open Source Program is part of GitLab's [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/), team members verify applications by using the team's standard, seven-step application workflow.
+See [the handbook page](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow) on that workflow for details that pertain to all GitLab community programs.
 
 ## Program application form
 
@@ -40,7 +40,7 @@ For reasons relating to trade controls, we are unable to accept applicants from 
 Eligibility requirements for the GitLab for Open Source Program are listed in the [program's handbook page](/handbook/marketing/developer-relations/strategy-programs/open-source-program/).
 The application form performs basic alignment checks for program applications.
 
-Verification flow for projects located on GitLab.com (SaaS) is fully automated. However, the team still needs to process the [Verification phase](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#verification) for Self-managed applications manually.
+Verification flow for projects located on GitLab.com (SaaS) is fully automated. However, the team still needs to process the [Verification phase](/handbook/marketing/developer-relations/strategy-programs/program-resources/#verification) for Self-managed applications manually.
 The Self-managed workflow requires an application processing team until further automation is implemented.
 
 If the namespace does not qualify for the program, the team will send the applicant a rejection email that follows [the team's correspondence template](https://gitlab.com/gitlab-com/marketing/developer-relations/strategy-programs/operations/-/tree/main/support-macros/opensource).
