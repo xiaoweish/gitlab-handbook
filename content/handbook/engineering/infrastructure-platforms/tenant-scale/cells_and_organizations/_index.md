@@ -31,7 +31,7 @@ A key component of Cells is [isolated Organizations](/handbook/engineering/archi
 
 ### Roadmap
 
-* [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616)
+- [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616)
 
 ### DRIs and Stakeholders
 
@@ -46,7 +46,7 @@ A key component of Cells is [isolated Organizations](/handbook/engineering/archi
 
 ### Slack Channels
 
-* [#f_protocells (internal only)](https://gitlab.enterprise.slack.com/archives/C0609EXHX6F): Regular communication
+- [#f_protocells (internal only)](https://gitlab.enterprise.slack.com/archives/C0609EXHX6F): Regular communication
 
 ### Meetings
 
