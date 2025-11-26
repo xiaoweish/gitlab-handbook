@@ -4,15 +4,15 @@ title: "Analytics Engineering Triage Guide"
 
 ## Overview
 
-Analytics Engineers rotate weekly through triage duties. While the rotation is assigned by week, the triager is responsible for **daily monitoring**, **issue processing**, and **communication** throughout their shift. This guide outlines what needs to happen each day, how to handle issues, and what to complete at the end of the rotation
+Analytics Engineers rotate weekly through triage duties. While the rotation is assigned by week, the triager is responsible for **daily monitoring**, **issue processing**, and **communication** throughout their shift. This guide outlines what needs to happen each day, how to handle issues, and what to complete at the end of the rotation.
 
-**Triage is the priority during your rotation.** Focus your time and effort on triage responsibilities. Only when there are no active triage issues should you work on business operations or OKR-related tasks
+**Triage is the priority during your rotation.** Focus your time and effort on triage responsibilities. Only when there are no active triage issues should you work on business operations or OKR-related tasks.
 
 ## Triage Rotation Schedule
 
 Triage is organized on an annual basis with all Analytics Engineers participating in the rotation. New team members are added to the rotation after one to two quarters on the team, depending on their seniority and team needs.
 
-If you cannot complete triage during your assigned week, you are welcome to coordinate a swap with another team member
+If you cannot complete triage during your assigned week, you are welcome to coordinate a swap with another team member.
 
 ## Daily Responsibilities
 
@@ -57,15 +57,16 @@ When an issue is created during triage:
 
 When pipeline failures occur, proactive communication with stakeholders is essential. Our goal is to notify stakeholders before they encounter the problem themselves.
 
-Not all failures qualify as incidents. Review the [incident criteria](/handbook/enterprise-data/data-governance/incident-management/) to determine whether the failure requires the formal incident management process. If you're uncertain, err on the side of over-communicating
+Not all failures qualify as incidents. Review the [incident criteria](/handbook/enterprise-data/data-governance/incident-management/) to determine whether the failure requires the formal incident management process. If you're uncertain, err on the side of over-communicating.
 
 ### Review new issues created by stakeholders
 
-Monitor new issues and requests in the analytics project with the `Team::Analytics Engineering` and the `workflow::1 - triage and validation` labels. [This board](https://gitlab.com/gitlab-data/analytics/-/boards/9114946?label_name[]=Team%3A%3AAnalytics%20Engineering&label_name[]=workflow%3A%3A1%20-%20triage%20%26%20validation) can be used for monitoring new issues. If you have the necessary context, provide answers or direction. If the request requires a different owner, notify the team manager so they can assign an owner and schedule it for an iteration. Once an issue has been triaged, it can be moved to `workflow::2 - waiting for prioritization`
+1. Monitor new issues and requests in the analytics project with the `Team::Analytics Engineering` and the `workflow::1 - triage and validation` labels. [This board](https://gitlab.com/gitlab-data/analytics/-/boards/9114946?label_name[]=Team%3A%3AAnalytics%20Engineering&label_name[]=workflow%3A%3A1%20-%20triage%20%26%20validation) can be used for monitoring new issues. If you have the necessary context, provide answers or direction. If the request requires a different owner, notify the team manager so they can assign an owner and schedule it for an iteration. Once an issue has been triaged, it can be moved to `workflow::2 - waiting for prioritization`
+2. Monitor issues created with the `clean-up::review` label in order to [help our stakeholders route issues to the correct team](/handbook/enterprise-data/how-we-work/triage/#label-enforcement). You can use [this board](https://gitlab.com/gitlab-data/analytics/-/boards/9924098?label_name[]=clean-up%3A%3Areview) to find the issues
 
 ### End of day communication
 
-Post a brief end-of-day update in #analytics-pipelines. This ensures that if an incident occurs after your workday ends, other team members have context and can respond appropriately
+Post a brief end-of-day update in #analytics-pipelines. This ensures that if an incident occurs after your workday ends, other team members have context and can respond appropriately.
 
 ## End-of-Week Wrap-Up
 
