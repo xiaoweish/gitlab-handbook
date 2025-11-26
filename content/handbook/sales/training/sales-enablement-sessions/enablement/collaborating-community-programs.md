@@ -61,7 +61,7 @@ Please do not forward leads or emails from individual program members to GitLab 
 
 In Q3FY23, Community Programs launched an automated system which allows wider community members to apply, receive verification, and obtain new or renewed subscriptions directly through a specific portal on `gitlab.customers.com`. After successful verification, applicants will receive a coupon code to use in the Community Self-Checkout Portal.
 
-Below are details on the application process most pertinent to Sales team members. To learn about the application and renewal process in its entirety, please see the [Community Programs Applications Automated Workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-applications-workflow) handbook page.
+Below are details on the application process most pertinent to Sales team members. To learn about the application and renewal process in its entirety, please see the [Community Programs Applications Automated Workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow) handbook page.
 
 ### Application
 
