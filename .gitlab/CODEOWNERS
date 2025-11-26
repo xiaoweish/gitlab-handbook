@@ -276,7 +276,6 @@
 /content/handbook/legal/esg/ @robin @slcline @kbuncle @craigpatrick
 /content/handbook/legal/esg/esg-training.md @robin @slcline @kbuncle @craigpatrick
 /content/handbook/legal/privacy/gdpr.md @lasayers @emccrann @craigpatrick
-/content/handbook/legal/service-level-agreement/_index.md @robin @m_taylor @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Legal-and-Corporate-Affairs-approval-required]
@@ -737,6 +736,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/service-level-agreement/_index.md @robin @m_taylor @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/acceptable-use-policy.md @boconnor @bill_staples @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-policies/_index.md @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
