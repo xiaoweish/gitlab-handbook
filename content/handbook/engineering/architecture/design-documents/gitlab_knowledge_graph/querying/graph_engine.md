@@ -44,11 +44,12 @@ These choices preserve factorization: each hop operates on a compact frontier an
 ## Request Flow (Deployed)
 
 1. Client (MCP or REST) submits a tool call or Cypher.
-2. Adapter validates/normalizes input, resolves `organization_id`, and selects the active `version`/snapshot for the target scope.
+2. Adapter validates/normalizes input pursuant to the currently deployed schema, resolves `organization_id`, and selects the active `version`/snapshot for the target scope.
 3. Planner compiles to ClickHouse SQL (CTEs, recursive CTEs, unions, joins) with bound parameters.
 4. ClickHouse executes; the server returns rows plus the generated SQL for audit.
 
-Namespace graph updates arrive through NATS. The indexer publishes a small state record (namespace → active version). The web tier caches and injects that version into queries; no file swapping is required.
+Namespace graph updates arrive via an ETL worker, described in [SDLC Indexing](../indexing/sdlc_indexing.md). The indexer publishes a small state record (namespace → active version). The web tier caches and injects that version into queries; no file swapping is required.
+
 
 ## Authorization and Safety
 
@@ -56,6 +57,7 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 - Redaction layer: final pass to drop rows the upstream filters could not precisely exclude (e.g., confidential flags). Avoid redaction for aggregates; either pre‑filter or block the query shape.
 - All queries will be parameterized.
 - Depth caps and relationship allow‑lists to prevent runaway traversals; row and time limits per request.
+- Grammar‑based query validation: the planner validates generated SQL against a strict subset of the ClickHouse grammar. The validator walks the AST to verify that required predicates (e.g., `organization_id`, traversal ID filters) are present in `WHERE` clauses and rejects queries that omit them. This "fail closed" approach ensures malformed or overly broad queries are blocked before execution rather than relying solely on downstream filtering.
 
 ## Observability
 
@@ -65,7 +67,23 @@ Namespace graph updates arrive through NATS. The indexer publishes a small state
 
 ## Integration with Indexing
 
-The indexer writes denormalized, typed node and edge tables in ClickHouse. For reverse access paths, projections are built per table. Where needed, materialized views precompute stable summaries (e.g., group closure) that change infrequently.
+The indexer writes denormalized, typed node and edge tables in ClickHouse via ETL rather than synchronous materialized views. The exact mechanisms for this are covered in [SDLC Indexing](../indexing/sdlc_indexing.md) and [Schema Management](../schema_management.md). Materialized views would require filtered license checks on every inserted row, reducing ingestion efficiency. ETL decouples transformation from ingestion, allowing the indexer to batch writes and maintain control over schema evolution without impacting ClickHouse insert performance. Materialized views are reserved for precomputing stable summaries (e.g., group closure) that change infrequently and do not require per-row filtering, but these are optional enhancements for performance and may be subject to change. For reverse access paths, projections are built per table.
+
+## Unified Security and Performance Testing
+
+Security testing and performance testing share the same underlying techniques for the query engine. We treat them as a single validation effort:
+
+- **Fuzzing**: Automated generation of malformed, edge-case, and adversarial inputs to the JSON tool interface and (optionally) Cypher parser. The same fuzzer that finds performance regressions (e.g., queries that blow up in time or memory) will also surface authorization bypass attempts (e.g., queries missing required predicates).
+- **Automated Query Generation**: Property-based testing that generates random valid query shapes and verifies:
+  - All generated SQL includes `organization_id` and traversal ID predicates (security invariant).
+  - Query execution time stays within bounds (performance invariant).
+  - Result sets respect authorization constraints (correctness invariant).
+- **Automated Penetration Testing**: Scripted attack scenarios that attempt common bypass techniques (SQL injection, predicate stripping, cross-tenant access). These run as part of CI and are informed by the threat model.
+
+This unified approach ensures that security and performance are validated together—an authorization check that slows queries unacceptably is as much a bug as one that fails to block unauthorized access. Results from fuzzing and automated testing feed back into both the threat model and the grammar-based validation described in [Authorization and Safety](#authorization-and-safety).
+
+In addition to the above, a formal [threat model](https://handbook.gitlab.com/handbook/security/product-security/application-security/threat-modeling) is being developed for the query engine. This will be tracked as an epic under the broader GKGaaS effort, with specific issues for high-risk components such as the query planner and JSON-to-SQL transformation pipeline. For the full authorization model (tenant segregation, traversal ID filtering, JWT verification, and final redaction), see [Security Architecture](../security.md).
+
 
 ## References
 
