@@ -99,7 +99,7 @@ Note that [GitLab Duo add-ons](https://docs.gitlab.com/subscriptions/subscriptio
 |      |       |
 |:----:| ----- |
 |Self-managed| Rails console commands can be run by [starting the rails console](https://docs.gitlab.com/administration/operations/rails_console/) on any of the rails nodes. |
-|DotCom| On GitLab.com, rails console can be accessed by creating an [internal request](/handbook/support/workflows/internal_requests/#gitlabcom-console-escalation). |
+|DotCom| Rails console access on GitLab.com is restricted to GitLab team members with appropriate permissions. |
 |Dedicated| Rails console is not available for dedicated. In urgent matters please create a [request for help with dedicated team](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new). |
 
 ### Feature flags
