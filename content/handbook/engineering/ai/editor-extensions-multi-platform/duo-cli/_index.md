@@ -13,7 +13,7 @@ This tool falls under the scope of [Editor Extension: Multi-Platform](/handbook/
 
 The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Duo CLI group:
 
-{{< group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas >}}
+{{< group-by-slugs mcorren Sam_Reiss >}}
 
 ## Vision
 
