@@ -81,6 +81,7 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
     many platforms
     - This project includes a [large amount of plugins](https://github.com/asdf-vm/asdf-plugins)
       to control various packages as well as languages that you'd need
+  - [mise](https://mise.jdx.dev/) is an `asdf`-compatible modern replacement widely used throughout organization
 - Other common packages - this list includes things that always appear to be
   required no matter what realm of work you are in:
   - `gcc`
