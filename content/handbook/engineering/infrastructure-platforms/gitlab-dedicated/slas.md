@@ -6,10 +6,10 @@ title: "GitLab Dedicated SLAs"
 
 ## Service Level Availability
 
-For GitLab Dedicated, we use the same [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement) as we
+For GitLab Dedicated, we use the same [Service Level Agreement](/handbook/legal/service-level-agreement) as we
 do on GitLab.com.
 
-For Dedicated specifically, we base our measurements on nginx logs. Per minute we roll up the status codes for [covered experiences](/handbook/engineering/infrastructure-platforms/service-level-agreement#covered-experiences), and include wether or  not the service was undergoing scheduled maintenance at the time. No other details leave the tenant for analyzing SLA breaches.
+For Dedicated specifically, we base our measurements on nginx logs. Per minute we roll up the status codes for [covered experiences](/handbook/legal/service-level-agreement#covered-experiences), and include wether or  not the service was undergoing scheduled maintenance at the time. No other details leave the tenant for analyzing SLA breaches.
 
 ## Disaster Recovery Plan
 

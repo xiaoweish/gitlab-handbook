@@ -6,7 +6,7 @@ title: Monitoring of GitLab.com
 
 The availability of GitLab.com is monitored per customer. The
 methodology for determining downtime for a customer is documented in our
-[Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/).
+[Service Level Agreement](/handbook/legal/service-level-agreement/).
 The availability recorded on this page is measured using metrics for selected services. It covers both errors and latency for more than just Covered Experiences. This is different from what is in the SLA. These numbers are used internally.
 
 This page describes the tooling we use internally to monitor GitLab.com.

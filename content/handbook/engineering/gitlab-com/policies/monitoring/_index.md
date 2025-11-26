@@ -29,7 +29,7 @@ This policy applies to all GitLab.com monitoring services in support of the stat
 
 ## Procedure
 
-- GitLab defines how Availability is calculated in the [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/)
+- GitLab defines how Availability is calculated in the [Service Level Agreement](/handbook/legal/service-level-agreement/)
 - GitLab defines how logs are collected, and analyzed
 - GitLab defines capacity management procedures
 

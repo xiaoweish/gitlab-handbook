@@ -52,7 +52,7 @@ vacate the Situation Room Zoom in favour of the active incident.
 
 If brief periods of errors are expected during the scheduled maintenance, this
 should also be communicated to our users through updates to relevant status pages. In order
-to not count the duration of the maintenance as downtime towards our [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/), we also need to [set the maintenance window](https://runbooks.gitlab.com/monitoring/set_maintenance_window/).
+to not count the duration of the maintenance as downtime towards our [Service Level Agreement](/handbook/legal/service-level-agreement/), we also need to [set the maintenance window](https://runbooks.gitlab.com/monitoring/set_maintenance_window/).
 
 ## Ownership
 
