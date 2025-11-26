@@ -19,8 +19,8 @@ Articles that are internal can be focused on processes, workflows, Playbooks, be
 - Internal decisions, awareness
 - Any details that should not be sent out to a customer, but should be captured can be internal knowledge
 
-### Notes:
+### Notes
 
-- Today, all GitLab employees can go to the [support portal](support.gitlab.com) knowledge base and see ALL articles regardless of being internal or external.
+- Today, all GitLab employees can go to the [support portal](https://support.gitlab.com) knowledge base and see ALL articles regardless of being internal or external.
 - A knowledge article that is INTERNAL ONLY will show a Lock icon.
 - If an article is searched from a support ticket it will also show a LOCK Icon indicating that it is an internal only article. These should NOT be sent to a customer.
