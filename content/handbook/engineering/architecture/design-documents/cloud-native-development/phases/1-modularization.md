@@ -129,6 +129,14 @@ GDK.component do
     GDK::Shellout.new(%w[make]).stream
   end
 
+  verify do |config|
+    # gitaly is a default service, so it's enabled by default
+
+    GDK.services.start!
+    GDK::Verify.wait_for_socket(config.gitaly.address)
+    GDK::Verify.expect_socket_response(config.gitaly.address, '{"status":"OK"}')
+  end
+
   config do
     bool(:skip_compile) { config.__supports_precompiled_binaries }
     bool(:skip_setup) { false }
