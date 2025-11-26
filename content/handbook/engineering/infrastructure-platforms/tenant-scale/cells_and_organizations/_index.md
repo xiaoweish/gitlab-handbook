@@ -50,7 +50,7 @@ A key component of Cells is [isolated Organizations](/handbook/engineering/archi
 
 ### Meetings
 
-* [Group Tenant Scale weekly standup (internal only)](https://docs.google.com/document/d/18V5rTAcD7mU8UfTRmhXbMLXFBZE39AuzTf2X1IAlk-0)
+- [Group Tenant Scale weekly standup (internal only)](https://docs.google.com/document/d/18V5rTAcD7mU8UfTRmhXbMLXFBZE39AuzTf2X1IAlk-0)
 
 ### Status updates
 
