@@ -115,7 +115,7 @@ There are times when you need to find every instance of a word, phrase or link a
 1. Type in the word, phrase or link you are searching for.
 1. Type in the word, phrase or link you wish to replace it with in the Replace field, under the Search field.
 1. Press the Replace All symbol at the end of the Replace field (or Option-Command-Enter).
-1. You will get a pop-up asking you to confirm that you indeed with to `Replace X occurence(s) accross X files with X ?`. If correct, press `Replace`.
+1. You will get a pop-up asking you to confirm that you indeed with to `Replace X occurrence(s) across X files with X ?`. If correct, press `Replace`.
 *Please note that it is possible to click on a search result to see individual changes and replace only a subset of all occurrences by clicking the replace button next to a given search result only.*
 
     ![picture-of-vscode-replace](/images/about/vscode_employee.png)
@@ -221,7 +221,7 @@ Visual Studio Code provides an editor setting to remove trailing whitespaces per
 
 ### Bulk remove trailing whitespaces
 
-You can replace trailing whitespaces in multiple files on the command line using [GNU sed](#before-you-begin-in-command-line) and [find](#using-a-terminal). The following example recurisvely searches the `content/handbook` directory for files matching the pattern `*.md` and executes a script on each file, which replaces trailing whitespaces inline (`sed -i ...`).
+You can replace trailing whitespaces in multiple files on the command line using [GNU sed](#before-you-begin-in-command-line) and [find](#using-a-terminal). The following example recursively searches the `content/handbook` directory for files matching the pattern `*.md` and executes a script on each file, which replaces trailing whitespaces inline (`sed -i ...`).
 
 ```shell
 find content/handbook -type f -name '*.md' -exec sh -c "sed -i 's/[ \t]*$//' "$1" '{}'" \;
