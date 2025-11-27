@@ -98,7 +98,7 @@ If an emergency communication needs to be send out, Marketing Ops will need to a
 2. [Asana team portfolio](https://app.asana.com/0/portfolio/1208916940053448/1208917081724360) - adhoc and projects (soon to be deprecated)
 3. [MktgOps Team (issues by team member)](https://gitlab.com/groups/gitlab-com/-/boards/2629685)
 4. [MktgOps Open Milestone Issues](https://gitlab.com/groups/gitlab-com/-/boards/2629685?milestone_title=Started)
-4. [MktgOps Open Issues w/ Sales Systems](https://gitlab.com/groups/gitlab-com/-/boards/2626681)
+5. [MktgOps Open Issues w/ Sales Systems](https://gitlab.com/groups/gitlab-com/-/boards/2626681)
 
 ### Issues
 
