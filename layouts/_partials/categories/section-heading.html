@@ -14,6 +14,7 @@
 {{- $pmmTeam := slice }}
 {{- $qualityTeam := slice }}
 {{- $twTeam := slice }}
+{{- $twmTeam := slice }}
 {{- $csTeam := slice }}
 {{- $arTeam := slice }}
 {{- $sreTeam := slice }}
@@ -88,7 +89,13 @@
 {{- end }}
 {{- end }}
 
-
+{{- with $section_data.twm }}
+{{- range (slice | append .) }}
+{{- with . }}
+{{- $twmTeam =  append $twmTeam ($team_data.Get . | default slice) }}
+{{- end }}
+{{- end }}
+{{- end }}
 
 {{- with $section_data.uxr }}
 {{- range (slice | append .) }}
@@ -376,11 +383,12 @@
     </td>
 </tr>
 {{- end }}
-{{- with $twTeam  }}
+{{- if or $twmTeam $twTeam }}
 <tr>
     <th>Technical Writing</th>
     <td>
-        {{- range . -}}
+        {{- range $twmTeam -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
+        {{- range $twTeam -}}
             {{- if .slack_channel -}}
                 <a href="https://gitlab.slack.com/channels/{{ strings.TrimPrefix "#" .name }}"><i class="fa-brands fa-slack"></i> {{ .name }}</a>&nbsp;
             {{- else -}}
