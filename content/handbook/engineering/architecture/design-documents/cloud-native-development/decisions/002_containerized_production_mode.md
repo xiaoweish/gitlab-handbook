@@ -15,7 +15,7 @@ One drawback of this approach is, that we have to maintain the compilation jobs 
 In order to reduce coupling between the services and the host's system to some degree, we evaluated using a (local or remote) Kubernetes cluster as a deployment target.
 
 The original idea was to reuse CNG Helm Charts and the underlying images to deploy services to Kubernetes when configured in production-mode,
-while using extended images - based off the CNG images - in development mode. 
+while using extended images - based off the CNG images - in development mode.
 
 This should ensure smooth startup performance and  a level of production-parity, while using established tooling (e.g. SSH Development integrations in IDEs) for cloud-enabled development.
 
@@ -42,11 +42,11 @@ and [Tilt](https://tilt.dev), which we were hoping to use to craft a cloud-nativ
 However, there are some conceptual issues related to managing a Kubernetes cluster from within GDK.
 
 Providing only the option to use remote Kubernetes clusters is likely not inclusive of community members since most lack access to hosted infrastructure.
-While team members could obtain budget approval, community support requires local Kubernetes options like MiniKube. 
-This in turn, would either require manual setup by developers - increasing contribution friction, or adding maitenance overhead to GDK by providing automated management
-of a local Kubernetes cluster. 
+While team members could obtain budget approval, community support requires local Kubernetes options like MiniKube.
+This in turn, would either require manual setup by developers - increasing contribution friction, or adding maintenance overhead to GDK by providing automated management
+of a local Kubernetes cluster.
 
 Additionally, while an SSH-based development workflow is in principle portable across major IDEs, ensuring that custom shell extensions
-and configurations for editors like Emacs would require extra effort. 
+and configurations for editors like Emacs would require extra effort.
 
 Furthermore, concerns were raised that Kubernetes itself could become a new source of instability in this context, especially if we had to support local and remote Kubernetes clusters.

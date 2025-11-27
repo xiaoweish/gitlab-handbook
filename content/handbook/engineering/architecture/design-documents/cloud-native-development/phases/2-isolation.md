@@ -122,6 +122,9 @@ eventually resulting in a Runway-supporting Service Runtime.
 
 As production-parity is out of scope, viable container images can come from a variety of sources.
 
+> [!note]
+> Ultimately these images are not development-optimized images. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles) they are artifacts intended to be owned by the Component Owner.
+
 1. In an ideal world, CNG images would be great candidates for being used in a cloud-enabled GDK. However, due to current limitations, which are outlined below, this strategy has to be supplemented by alternative sources for container images.
 2. A subset of satellite services, such as the GitLab Runner, are readily available in the form of a [container image](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 3. Third-party services, such as PostgreSQL or NGINX, have officially backed and maintained container images readily available for newer releases.
@@ -131,7 +134,7 @@ As production-parity is out of scope, viable container images can come from a va
 
 Using CNG images is a double-edged sword at the moment.
 
-On the one hand, CNG images are already built and are an endorsed way to deploy our services.
+On the one hand, CNG images are already built and are an endorsed way to deploy our services. This means they are tested to work.
 
 On the other hand, the following drawbacks do still exist.
 
@@ -149,17 +152,15 @@ A minority of services, such as the [GitLab Runner](https://gitlab.com/gitlab-or
 
 ##### Locally built images as fallback
 
-Ultimately, if neither the team owning a service, nor Release and Deploy (through [CNG](https://gitlab.com/gitlab-org/build/CNG)) can provide a specific image for what the user has configured, an image must be built locally.
-
-> [!note]
-> Ultimately these images are not development-optimized images. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles) they are intended to be owned by the Component Owner.
+If neither the team owning a service, nor Release and Deploy (through [CNG](https://gitlab.com/gitlab-org/build/CNG)) can provide a specific image for what the user has configured, an image must be built locally.
+The goal is to minimize local builds and minimize the risk of Development Tooling owning the "recipes" for building the container images, as per the [Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles).
 
 #### A note on Architecture-specific images
 
 In principle, it has to be considered that multi-arch images would be the best case.
 
 MacOS hardware runs on arm64, while some team members and members of the community will likely have the need for amd64 images.
-Even so, amd64 container images can currently be used currently through [Rosetta](https://podman-desktop.io/docs/podman/rosetta) on Mac hardware, which is supported by all major tools used to create and run containers on MacOS.
+Even so, amd64 container images can currently be used through [Rosetta](https://podman-desktop.io/docs/podman/rosetta) on Mac hardware, which is supported by all major tools used to create and run containers on MacOS.
 
 > [!note]
 > There's the risk that the [planned phase-out of Rosetta in MacOS 28](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment/) will impact containerization tools. However, it is worth noting that even before Rosetta was available, these tools were working using QEMU's emulation layer. A performance degradation for containers on MacOS can be expected.
@@ -168,12 +169,7 @@ CNG seems to currently build multi-arch images successfully.
 
 ## Alternative Solutions
 
-We have considered implementing a Service Runtime based on local Kubernetes clusters.
-However, the added complexity is not compensated by equally impactful advantages.
-
-Solutions such as k3s or minikube ultimately - on MacOS - model K8s nodes as docker containers in a virtual machine, adding yet another layer of complexity, both entailing maintenance costs related on the users' side and on the side Development Tooling team.
-
-As we can currently not use CNG's Helm charts, the deployment specifications for Kubernetes would also require more implementation and maintenance effort, for no conceivable advantage.
+For a detailed discussion of alternative solutions, please refer to the [decision record related to containerized production mode](../decisions/002_containerized_production_mode).
 
 > [!note]
 > There are [architectural proposals](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16581) underway which could change the variables on the long run. It is worth noting that this proposal enables us to implement a Service Runner deploying services on a local Kubernetes cluster, should the need therefor arise.
