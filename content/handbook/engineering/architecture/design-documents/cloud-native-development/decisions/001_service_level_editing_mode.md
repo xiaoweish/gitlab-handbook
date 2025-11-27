@@ -7,29 +7,29 @@ toc_hide: true
 
 Today the GDK currently orchestrates around a large number of services, which can be executed in several ways:
 
-**Source-based services**: Originally GDK managed a per-service working directory coupled to a git repository compiling enabled services on demand, whenever GDK's users executed commands like `gdk start` or `gdk update`. 
+**Source-based services**: Originally GDK managed a per-service working directory coupled to a git repository compiling enabled services on demand, whenever GDK's users executed commands like `gdk start` or `gdk update`.
 The Rails application / monolith, the [HTTP Router](https://gitlab.com/gitlab-org/cells/http-router), and the Topology Service are prominent examples of services that still work this way.
 
-**Binary-only services**: These services can be run from pre-compiled binaries. Developers can configure the binary path and from the service's source directory. The GitLab Runner, Workhorse and Gitaly are all supported by GDK in this way, for example. 
+**Binary-only services**: These services can be run from pre-compiled binaries. Developers can configure the binary path and from the service's source directory. The GitLab Runner, Workhorse and Gitaly are all supported by GDK in this way, for example.
 
-**Cloud-native Services:** These services can be run from pre-built  container images. The GitLab Runner is one such example.  
+**Cloud-native Services:** These services can be run from pre-built  container images. The GitLab Runner is one such example.
 
 **Third-party Services:** These services are exclusively run from binaries. PostgreSQL, ElasticSearch, Redis are examples of such a service. These services are generally not modified on a code-level and they are integrated into GDK mostly for developers' convenience.
 
-It is worth noting that a developer - at any given point in time - is likely to work on a service and it's direct dependencies, which together constitute a **component**. Due to team members generally being embedded in a team with a set of components they own, it's also fair to assume that team members are unlikely to jump between development activity on multiple services in a short period of time. 
+It is worth noting that a developer - at any given point in time - is likely to work on a service and it's direct dependencies, which together constitute a **component**. Due to team members generally being embedded in a team with a set of components they own, it's also fair to assume that team members are unlikely to jump between development activity on multiple services in a short period of time.
 
-Additionally, the number of active developers per such component has a high variance, as does the number of incoming code changes. There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith. 
+Additionally, the number of active developers per such component has a high variance, as does the number of incoming code changes. There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
 
-To improve the development workflow, especially the time it takes to run `gdk update`, services with a comparatively low change-rate - like the GitLab Runner - were enabled to run from container images or binaries, instead of only being source-based services. 
+To improve the development workflow, especially the time it takes to run `gdk update`, services with a comparatively low change-rate - like the GitLab Runner - were enabled to run from container images or binaries, instead of only being source-based services.
 
-However, we did this on an iterative basis, largely without adapting GDKs architecture and without involving the service's owners.  
+However, we did this on an iterative basis, largely without adapting GDK's architecture and without involving the service's owners.
 
-One drawback of this approach is that as of today, [GDK's package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages)  hosts and Developer Toolings' pipelines build MacOS native versions of the binaries necessary for [Gitaly as well as other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile). 
+One drawback of this approach is that [GDK's package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages) currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile), which are built within GDK's pipelines.
 
-The other drawback - and the one this document is concerned with - is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective. 
+The other drawback - and the one this document is concerned with - is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective.
 
-Firstly, because there exists no bespoken interface between GDK's core and the services it manages, we cannot delegate integration with GDK to the teams owning a certain service, 
-nor do users have an intuitive way to switch between binary- / container- and source-based deployments in a consistent way across all services.
+First, GDK's core has no standard interface with the services it manages. We can't delegate integration with GDK to the teams owning a service.
+Users have no intuitive way to switch between binary-, container-, and source-based deployments consistently across all services.
 
 As an example, the default configuration in GDK today looks like this:
 
@@ -42,17 +42,17 @@ runner:
   install_mode: 'binary'
 ```
 
-Notice how,  there's multiple ways to toggle the same feature and which one to choose can only be found by looking at the options for the service you are interested in. 
+Notice how,  there's multiple ways to toggle the same feature and which one to choose can only be found by looking at the options for the service you are interested in.
 
 Secondly, as it stands, we are faced with a choice whenever a new service is integrated in GDK.
 
 **Option 1:** Integrate as source-based service. This entails that users will have to install more build tools and reduces stability, as well as performance due to recompilation of services.
 
-**Option 2:** Add capabilities to run from precompiled binaries. This increases maintenances burden on our team, as we need to build MacOS native binaries.
+**Option 2:** Add capabilities to run from precompiled binaries. This increases maintenance effort on our team, as we need to build MacOS native binaries.
 
 **Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images - ideally for every commit of their service.
 
-The results of a service-based feasibility analysis can be found [here](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908)  and a comparison between the different deployment modes can be found [here](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
+We conducted a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) and a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
 
 ## Alternatives
 
@@ -66,7 +66,7 @@ a rather significant gap between the services which are supported by CNG and tho
 
 Consequently, [containerizing edit-mode services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#2-dockerized-edit-mode-writing_hand) was then rejected because it adds a host of complexities around hot-reloading and debugging, due to additional filesystem and networking layers involved with containerized development environments.
 
-Furthermore, while containerized workflows are supported by major IDEs in principle, it would likely disrupt workflows of individuals relying on shell extensions or other highly configurable local tooling, such as Emacs. 
+Furthermore, while containerized workflows are supported by major IDEs in principle, it would likely disrupt workflows of individuals relying on shell extensions or other highly configurable local tooling, such as Emacs.
 
 Ultimately, without being able to effectively harness CNG for the editing-mode, the additional complexity by working around these challenges does not provide sufficient benefits compared to a local "edit mode", configurable on a
 per-service level.
@@ -75,17 +75,17 @@ per-service level.
 
 Follow a hybrid approach where **individual components** can be configured to start either in "development mode", using sources on the local disk, or in a containerized "production mode".
 
-Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where 
+Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where
 
 1. All Third-party services (PostgreSQL, ElasticSearch) are not compiled from source.
 2. The monolith is managed as source-based service
-3. All optional services are managed as a non-source-based service. 
+3. All optional services are managed as a non-source-based service.
 
 ### Configuration Layer
 
-As detailed above, the current configuration has at least two different ways to select "non-editable" deployment strategies for services, one being containers, the other being arm64 binaries. 
+As detailed above, the current configuration has at least two different ways to select "non-editable" deployment strategies for services, one being containers, the other being arm64 binaries.
 
-Because support for containerization varies at the moment, we should abstract the containerization. As detailed in the blueprint itself, this will be tackled in Phase 2: Isolation. 
+Because support for containerization varies at the moment, we should abstract the containerization. As detailed in the blueprint itself, this will be tackled in Phase 2: Isolation.
 
 Instead the proposal is to allow users to make certain services "editable", for example like so:
 
@@ -96,28 +96,28 @@ runner:
 
 Only when configured as being "editable" a component will be built on the user's machine from the source contained in the working directory.
 
-A component (and only this component) should know whether it is deployable via containers, binaries or neither of these approaches.
+A component (and only this component) should know whether it is deployable through containers, binaries or neither of these approaches.
 
-As long as a component is not configured as being editable, the user should not have to care about whether the component is run from a container or a binary - at this stage. 
+As long as a component is not configured as being editable, the user should not have to care about whether the component is run from a container or a binary - at this stage.
 
-A developer wishing to make changes to Gitaly should be able to do so simply by 
+A developer wishing to make changes to Gitaly should be able to do so simply by
 
 ```shell
 gdk config set gitaly.editable true
 gdk reconfigure
 ```
 
-If they would like to compare certain behaviour with a binary version, they could do so by
+If they would like to compare certain behavior with a binary version, they could do so by
 
 ```shell
 gdk config set gitaly.editable false
 gdk reconfigure
 ```
 
-Note that incompatibilities in the format of persisted data are explicitly out of scope. 
-As it is the case currently, if making changes that invalidate existing data, the developer would have to clean up. 
+Note that incompatibilities in the format of persisted data are explicitly out of scope.
+As it is the case currently, if making changes that invalidate existing data, the developer would have to clean up.
 
-It's worth to note, though, that a clean separation between GDKs orchestration core and a service's functionality would make some form of service-specific migration feasible. 
+It's worth to note, though, that a clean separation between GDK's orchestration core and a service's functionality would make some form of service-specific migration feasible.
 
 ### Separate GDK Core from Service Definition
 
@@ -125,18 +125,18 @@ As mentioned in the overall blueprint, we want to refactor GDK to separate the c
 
 ### Components in Development Mode
 
-As explained in the [glossary](../#glossary), components such as Gitaly, can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...). 
+As explained in the [glossary](../#glossary), components such as Gitaly, can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...).
 In this case, configuring `gitaly.editable` as being `true`, should result in all instances of this component's services to be run from source code.
 This is fine, because it will not increase the compilation cost, after all it's only several logical nodes of the same service.
 Should the need arise to run instances based on local source code together with already released versions of the same service, for example because one wants to test backwards-compatibility, we can follow up on this in future iterations by improving the service definition.
 
-To reiterate: Only a component should know how it gets deployed and whether their configuration is valid. 
+To reiterate: Only a component should know how it gets deployed and whether their configuration is valid.
 
 ## Consequences
 
 The hybrid model decided upon will make it much easier and faster to integrate new services into GDK by allowing to move ownership to the teams owning the service.
-They know best how to build their artifacts. 
+They know best how to build their artifacts.
 
-At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized. Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes. The rationale here is similar, teams know their services better than we. 
+At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized. Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes. The rationale here is similar, teams know their services better than we.
 
-Lastly, streamlining the configuration should encourage users to have higher confidence to optimize it for their use case, instead of simply relying on GDKs default values. 
+Lastly, streamlining the configuration should encourage users to have higher confidence to optimize it for their use case, instead of simply relying on GDK's default values.

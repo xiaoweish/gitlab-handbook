@@ -119,7 +119,7 @@ We propose a three-phase approach to future-proof development of the
 GitLab application using GDK:
 
 1. Modularization (logical isolation)
-2. Isolation (physical isolation)
+2. [Isolation (physical isolation)](phases/2-isolation)
 3. Production alignment
 
 Each phase is discussed in its own sub-blueprint. We are including a
