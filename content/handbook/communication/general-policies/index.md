@@ -67,8 +67,7 @@ OR
 
 | Communication Type | Explanation of Why | Feedback Mechanism | Example |
 |-----------|-------------|---------|---------|
-| Decision already made | 
-Within confines of SAFE, explain why this decision was made “What prompted you to make this decision, no feedback needed to modify this proposal” | Clear announcement with context | New Operating Model |
+| Decision already made | Within confines of SAFE, explain why this decision was made “What prompted you to make this decision, no feedback needed to modify this proposal” | Provide a link to an issue or similar where feedback can be submitted but with the understanding that the decision may not change in the near future | New Operating Model |
 | Intent/Proposal Discussion | Why explained in detail, with data where possible “What are we looking for, problem to solve, here are all the options, go deeper” – what do you expect from others (based on what they can influence) | Provide a link to the issue or similar where feedback can be provided. Also share timeline by when feedback is gathered and provide updates on decision making process | Moving Friends and Family to End of Year (we’ve seen problems with XYZ so we’d like to move to end of year, and would like feedback on these specific / more targeted areas) |
 
 ## Communicating Potentially Sensitive Topics
