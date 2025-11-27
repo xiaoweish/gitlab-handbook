@@ -117,7 +117,7 @@ following properties about a component in a single file per component:
 ### Component directory structure
 
 Each component file and the associated file templates, such as
-`gitaly.config.toml`, are stored in a the `components` directory in
+`gitaly.config.toml`, are stored in the `components` directory in
 folder that's named in kebab-case after the component name, such as
 `gitlab-http-router`. This allows GDK to infer the name from a single
 source of truth.
