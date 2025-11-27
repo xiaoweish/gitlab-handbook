@@ -54,8 +54,12 @@ Here you can see how different engines are planned to be communicating with each
 
 ```mermaid
 flowchart LR
+    Clients[Clients]
+
     subgraph RailsMonolith["GitLab Monolith"]
       direction TB
+
+      ActionDispatch["Rails ActionDispatch"]
 
       subgraph EngineCI["Engine: CI"]
         direction TB
@@ -110,7 +114,13 @@ flowchart LR
 
       EngineSEC --> CoreAppFacade
       EngineSEC --> EngineCIFacade
+
+      ActionDispatch --> CoreControllers
+      ActionDispatch --> SECControllers
+      ActionDispatch --> CIControllers
     end
+
+    Clients --> ActionDispatch
 ```
 
 Here we can see an example user facade that can be used by the SEC engine;
