@@ -65,11 +65,11 @@ Not every decision requires company-wide input, but all decisions should maintai
 
 OR 
 
-| Communication Type | Transparency Approach | Process | Example |
+| Communication Type | Explanation of Why | Feedback Mechanism | Example |
 |-----------|-------------|---------|---------|
-| Information sharing| High visibility, no input required | Clear announcement with context | Organizational changes |
-| Proposal Discussion | Open for feedback, collaborative | MR-first with feedback window | Process improvements |
-| Policy Communication | Structured communication with clear authority | Proposal -> Consultation -> Decision -> Communication | People policies, significant changes |
+| Decision already made | 
+Within confines of SAFE, explain why this decision was made “What prompted you to make this decision, no feedback needed to modify this proposal” | Clear announcement with context | New Operating Model |
+| Intent/Proposal Discussion | Why explained in detail, with data where possible “What are we looking for, problem to solve, here are all the options, go deeper” – what do you expect from others (based on what they can influence) | Provide a link to the issue or similar where feedback can be provided. Also share timeline by when feedback is gathered and provide updates on decision making process | Moving Friends and Family to End of Year (we’ve seen problems with XYZ so we’d like to move to end of year, and would like feedback on these specific / more targeted areas) |
 
 ## Communicating Potentially Sensitive Topics
 
