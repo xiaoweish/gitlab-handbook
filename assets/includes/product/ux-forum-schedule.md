@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4\*             |
 |------------|----------------------|------------------------|------------------------|------------------------|------------------------|
-| 2025-11-26 | Gina Doyle           | Katie Macoy            | Sascha Eggenberger     | Andrew Cummins         |                        |
 | 2025-12-10 | Jacki Bauer          | Michael Fangman        | Andrew Bacon           | Alyssa Trinh           |                        |
 | 2025-12-24 | APAC                 | Michael Le             | Alex Fracazo           | Bonnie Tsang           |                        |
 | 2026-01-07 | Marissa Henri        | Dan Mizzi-Harris       | Tim Noah               | Sam Reiss              |                        |
