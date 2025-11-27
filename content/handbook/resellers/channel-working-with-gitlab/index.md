@@ -268,14 +268,13 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 - Up to 10 Ultimate users per license type (20 total: 10 Self-Managed, 10 SaaS)
 
-**[AWS DevOps Competency Partners**](https://aws.amazon.com/devops/partner-solutions/?blog-posts-cards.sort-by=item.additionalFields.createdDate&blog-posts-cards.sort-order=desc&partner-case-studies-cards.sort-by=item.additionalFields.sortDate&partner-case-studies-cards.sort-order=desc&ams%23interactive-card-vertical%23pattern-data--1779552283.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-536548140.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-1402826068.filter=%257B%2522filters%2522%253A%255B%255D%257D):
+**[AWS DevOps Competency Partners](https://aws.amazon.com/devops/partner-solutions/?blog-posts-cards.sort-by=item.additionalFields.createdDate&blog-posts-cards.sort-order=desc&partner-case-studies-cards.sort-by=item.additionalFields.sortDate&partner-case-studies-cards.sort-order=desc&ams%23interactive-card-vertical%23pattern-data--1779552283.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-536548140.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-1402826068.filter=%257B%2522filters%2522%253A%255B%255D%257D):**
 
 - Up to 25 GitLab Duo with Amazon Q users
 
 #### Eligibility Requirements
 
-- Authorized Open or Select Partner in good standing
-- At least one employee with completed Solution Architect or Professional Services Engineer certification
+- Authorized Open or Select Partner in good standing as shown in the [GitLab Open and Select Partner Requirements & Benefits handbook.](/handbook/resellers/channel-program-guide/#gitlab-open-and-select-partner-requirements--benefits)
 
 #### Permitted Uses
 
