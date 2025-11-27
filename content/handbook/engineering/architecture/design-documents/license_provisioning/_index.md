@@ -175,7 +175,7 @@ graph TD
   E[Activate GitLab EE on the local instance] --> DONE;
   B[Authenticate to CustomersDot] -- Subscription missing? --> F[Create a new license];
   F[Create a new license] --> G[Populate `.gitlab_license` & activate GitLab EE on the local instance];
-  G[Populate `.gitlab_license` & activate GitLab EE on the local instance] --> DONE;
+  G[Populate `.gitlab_license` & activate GitLab EE on the instance] --> DONE;
 ```
 
 ### Setting up the local AI development environment with staging AI gateway
@@ -208,7 +208,7 @@ To make sure that team members already using GDK also get a GitLab Enterprise li
 and create a new one as described before.
 1. Because there is a database already existing, the license needs to be added retrospectively.
 1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
-1. If the present license is not a cloud license, we need to create a new one and swap them.
+1. If the present license is not a cloud license, we need to create a new one and swap it.
 1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
 
 The structure of `.gitlab_license` will be a JSON containing the details about the subscription:
@@ -228,7 +228,18 @@ to configure local AI services and get a GitLab Duo Enterprise license automatic
 
 ### Setting up the local AI development environment with staging AI gateway and cells infrastructure
 
-When GDK is running cells
+Running GDK with the cells infrastructure enabled requires licenses to be activated on each cell.
+This is because the license database table is not sharded yet.
+
+1. Check the current settings to determine if GDK is running with cells enabled: `GDK.config.cells.enabled`.
+1. Add the creation of a subscription through the CustomersDot platform when reconfiguring GDK.
+1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform
+and create a new one as described before.
+1. For each cell:
+  1. If there is a database already existing, the license needs to be added retrospectively.
+  1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
+  1. If the present license is not a cloud license, we need to create a new one and swap it.
+  1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
 
 ## Alternative solutions
 
