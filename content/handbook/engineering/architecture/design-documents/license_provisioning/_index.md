@@ -6,8 +6,8 @@ title: Automated Duo Enterprise License Provisioning in GitLab Development Kit (
 status: proposed
 creation-date: "2025-10-24"
 authors: [ "@M_Alvarez" ]
-coaches: [ "@username" ]
-dris: [ "@product-manager", "@engineering-manager" ]
+coaches: [ ]
+dris: [ "@mgamea" ]
 owning-stage: "~devops::developer experience"
 participating-stages: ["~section::developer experience", "~section::fulfillment"]
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
@@ -118,11 +118,11 @@ Some questions with their answers or for future clarification:
 - A: As per the Fulfillment team, only the GitLab account of team members won't suffice.
 - A: To authenticate team members, we will make use of team members' staging JWT token.
 - A: For a more detailed answer regarding the complete authentication process, please visit this [issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/2499).
-</br>
+<br>
 
 - Q: What will be the behavior if CustomersDot is unavailable?
 - A: Perhaps we can have a single license still stored in a 1Password vault as a fallback.
-</br>
+<br>
 
 - Q: What happens if the subscription already has a GitLab Duo Enterprise license attached?
 - A: We can identify the specifics of licenses in the Rails console and act accordingly.
@@ -216,7 +216,7 @@ The structure of `.gitlab_license` will be a JSON containing the details about t
 ```json
 {
   "activation_code": "activation_code",
-  "experation_date": "2026-11-12",
+  "expiration_date": "2026-11-12",
   "edition": "self_managed",
   "gitlab_tier": "ultimate",
   "duo_tier": ""
@@ -270,22 +270,22 @@ Some questions with their answers or for future clarification:
 - Q: Who will own the license?
 - A: We can start by owning the license within our team. In the long run, we will give the ownership
 to the respective AI teams.
-</br>
+<br>
 
 - Q: How will the license be generated?
 - A: To start with, AI teams can use the established manual path and store the created licenses in a vault.
-</br>
+<br>
 
 - Q: How do we guarantee a smooth license rotation when they expire?
 - A: Licenses purchased over CustomersDot are already set to auto-renew. This means that as long
 as the payment method is present, no rotation of licenses is needed.
 - A: In the case of a new version of licenses, team members can delete their local copy stored
 in `.gitlab_license` and rerun `gdk reconfigure`.
-</br>
+<br>
 
 - Q: Are there concerns with sharing a single license between multiple team members?
 - A: As per the Fulfillment team, sharing a single license should be fine.
-</br>
+<br>
 
 - Q: Are the seats of cloud subscriptions used for GitLab Duo Enterprise licenses shared between instances?
 - A: As per the Fulfillment team, seats are not shared between instances.
