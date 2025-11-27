@@ -1401,7 +1401,7 @@ These reports connect to the initiative outlined here and aim to identify either
 When using these templates, please change the `Account Demographics: Territory` to the territory you work with. 
 
 **[Expand Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heJp)** <br>
-**[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)
+**[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)**
 
 #### Sales Dev Territory and Role Reports
 
