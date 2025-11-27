@@ -21,9 +21,25 @@ If the user is a GitLab team member, have them [contact IT Ops](/handbook/securi
 
 ### Self Service 2FA removal
 
-In most cases, users can disable 2FA themselves and regain access to their accounts using [one of the documented methods](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#recovery-codes).
+In many cases, users can disable 2FA themselves and regain access to their accounts **without contacting support**. Before opening a support ticket, users should attempt all applicable recovery methods below.
 
-> As of August 2020, [Support will not intervene for free users](https://about.gitlab.com/blog/2020/08/04/gitlab-support-no-longer-processing-mfa-resets-for-free-users/) if self-service methods do not work for them.
+*Note that, as of August 2020, GitLab Support will [not assist with 2FA resets for free users](https://about.gitlab.com/blog/gitlab-support-no-longer-processing-mfa-resets-for-free-users/), if self-service methods do not work for them.*
+
+## Available Recovery Methods
+
+1. **GitLab Recovery Codes -** Users can use the [recovery codes](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#recovery-codes) they saved when they first enabled their Multi-Factor Authentication.
+2. **Regenerate codes via SSH keys -** If the user has added an SSH key to their GitLab account, they can regenerate their recovery codes with SSH, explained below.
+      
+   1. In a console/terminal, run `ssh git@gitlab.com 2fa_recovery_codes`.
+   2. Answer 'yes' when asked whether you wish to generate new recovery codes.
+   3. Copy one of the recovery codes.
+   4. Sign in to [https://gitlab.com](https://gitlab.com) using your normal username and password. When asked for a two-factor authentication code, paste the recovery code you copied previously.
+   5. After successfully authenticating, go to **Profile -> Account**.
+   6. Disable two-factor authentication.
+   7. Re-enable two-factor authentication with a new device (Google Authenticator, Duo Security, etc.).
+
+3. **Authenticator App Cloud Backup -** Some authenticator apps offer cloud backup features that allow you to restore your 2FA codes on a new device. **This only works if you enable backup before losing your device.**
+
 
 ### Enterprise Owner 2FA removal for Enterprise users
 
