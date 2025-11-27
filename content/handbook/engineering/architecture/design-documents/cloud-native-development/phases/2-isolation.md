@@ -109,6 +109,15 @@ This service runtime will expect the corresponding component to define full imag
 
 In the context of this runtime, the user-configurable `version` can generally be any kind of git reference at the moment, as long as a container image exists for this git reference.
 
+### Runway Support
+
+Runway is a Platform-as-a-Service [supporting the deployment of services](https://docs.runway.gitlab.com/runtimes/cloud-run/supported-features/) on Cloud-Run and Kubernetes.
+While it is currently somewhat [coupled to GCP](https://docs.runway.gitlab.com/team/guiding_principles/), eventually it is expected to mature and be widely adopted across the organization.
+
+While the Docker Service Runtime is the defined goal of the first iteration, our design is meant to be open to extension.
+Future iterations of the GDK could support a subset of Runway's service configuration and map this to Docker or Kubernetes concepts
+eventually resulting in a Runway-supporting Service Runtime.
+
 #### Container Images
 
 As production-parity is out of scope, viable container images can come from a variety of sources.
