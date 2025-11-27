@@ -1,9 +1,10 @@
 ---
 title: "Feature Gates - A framework for feature rollout and access control"
-status: proposed
+status: accepted
 creation-date: "2025-06-25"
-authors: [ "@mgamea", "@nao.hashizume", "@nolith", "@splattael" ]
-coach: "@rymai"
+authors: [ "mgamea", "@nolith" ]
+coach: ""
+dris: [ "@amyphillips" ]
 owning-stage: "~devops::developer experience"
 participating-stages: []
 toc_hide: true
