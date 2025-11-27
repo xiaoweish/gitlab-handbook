@@ -5,7 +5,7 @@ description: "The Field Update Tickers are a weekly summary of all relevant upda
 
 ## Overview
 
-The Field Update Tickers serve as a weekly summary of news that is relevant to the Field. Each region receives a Ticker that includes updates that are relevant to their region (AMER, EMEA, and APJ). The information is prioritized based on required action and high customer/business impact. The purpose of each Update Ticker is to provide targeted, focused and action-based communications to team members in each region. The Update Ticker is not inclusive of all internal communications and team members should continue to use company-wide Slack channels (#company-fyi, #whats-happening-at-gitlab and other Slack channels as appropriate) to stay informed.
+The Field Update Tickers serve as a weekly summary of news that is relevant to the Field. Each region receives a Ticker that includes updates that are relevant to their region (AMER, EMEA, and APJ). The information is prioritized based on required action and high customer/business impact. The purpose of each Update Ticker is to provide targeted, focused and action-based communications to team members in each region. The Update Ticker is not inclusive of all internal communications and team members should continue to use company-wide Slack channels (#company-fyi, #whats-happening-at-gitlab, #product-changes and other Slack channels as appropriate) to stay informed.
 
 ## Target Audience
 

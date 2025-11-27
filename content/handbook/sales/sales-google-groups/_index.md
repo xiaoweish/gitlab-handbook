@@ -239,15 +239,16 @@ The recommendation is to use public channels even while it may sometimes feel un
 
 The below channels are owned by teams outside of the field organization but might be helpful for field team members to follow given the nature of their roles.
 
-| Channel Name | Channel Access (Private/Public) | Description |
-| ------ | ------ | ------ |
-| #company-fyi | public (read-only) | Official company announcements channel |
-| #company-fyi-private | private (read-only) | Official & confidential company announcements channel |
-| #whats-happening-at-gitlab | public | Team-wide communication and announcements (reminders, events, project updates, etc.) |
-| #ceo | public | Questions and requests for the CEO |
-| #competition | public | Used to share competitive insight/information from the market in real time and to ask the competitive intelligence team questions about how they might handle certain situations |
-| #legal | public | General legal questions that are not confidential or seeking legal advice |
-| #marketing | public | General marketing team channel |
-| #content-updates | public | The latest GitLab-published content you can share with prospects on social media |
-| #diversity_inclusion_and_belonging | public | Get updates and receive feedback on all things related to Diversity, Inclusion & Belonging  |
-| #eba-team | public | Communicate with the EA team; schedule time with the CEO and CRO |
+| Channel Name                       | Channel Access (Private/Public) | Description                                                                                                                                                                      |
+|------------------------------------| ------ |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| #company-fyi                       | public (read-only) | Official company announcements channel                                                                                                                                           |
+| #company-fyi-private               | private (read-only) | Official & confidential company announcements channel                                                                                                                            |
+| #whats-happening-at-gitlab         | public | Team-wide communication and announcements (reminders, events, project updates, etc.)                                                                                             |
+| #product-changes                   | public | New features, deprecations and other product changes                                                                                                                             |
+| #ceo                               | public | Questions and requests for the CEO                                                                                                                                               |
+| #competition                       | public | Used to share competitive insight/information from the market in real time and to ask the competitive intelligence team questions about how they might handle certain situations |
+| #legal                             | public | General legal questions that are not confidential or seeking legal advice                                                                                                        |
+| #marketing                         | public | General marketing team channel                                                                                                                                                   |
+| #content-updates                   | public | The latest GitLab-published content you can share with prospects on social media                                                                                                 |
+| #diversity_inclusion_and_belonging | public | Get updates and receive feedback on all things related to Diversity, Inclusion & Belonging                                                                                       |
+| #eba-team                          | public | Communicate with the EA team; schedule time with the CEO and CRO                                                                                                                 |
