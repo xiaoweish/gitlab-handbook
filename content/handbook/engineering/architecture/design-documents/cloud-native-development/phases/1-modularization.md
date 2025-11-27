@@ -24,7 +24,7 @@ For long pages, consider creating a table of contents.
 -->
 
 > [!note]
-> This is a sub-blueprint for [Cloud-native development](.) (link pending until first MR is merged).
+> This is a sub-blueprint for [Cloud-native development](1-modularization.md) (link pending until first MR is merged).
 
 ## Summary
 
@@ -34,7 +34,7 @@ increasing maintenance cost for the GDK maintainers, stability concerns,
 and adopting modern, cloud-native technologies in development.
 
 By moving to a declarative, self-service model, we also align development
-environment setups with the company-wide [Component Ownership Model](../../../infrastructure/production/component-ownership-model.md).
+environment setups with the company-wide [Component Ownership Model](../../../../infrastructure/production/component-ownership-model.md).
 
 ## Motivation
 
