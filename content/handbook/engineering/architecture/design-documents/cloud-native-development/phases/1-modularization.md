@@ -156,7 +156,7 @@ and defaults, which speeds up migrations to components and keeps the
 - `port(name, service_name) { default_port }` - Port numbers with service name mapping
 - `settings(name) { ... }` - Nested configuration settings group
 - `settings_array(name, size: -> { count }) { |i| ... }` - Array of settings groups with dynamic sizing
-- `anything(name) { default_value }` - Unrestricted type for any value (e.g., URI objects)
+- `anything(name) { default_value }` - Unrestricted type for any value (like URI objects)
 
 Configuration values are lazily evaluated, allowing them to reference
 other configuration values and adapt to the development environment.
