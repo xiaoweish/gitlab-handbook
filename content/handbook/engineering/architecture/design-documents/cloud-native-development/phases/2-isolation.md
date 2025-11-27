@@ -39,14 +39,19 @@ The current architectural design of the GitLab Development Kit (GDK) is tightly 
 
 This introduces certain caveats, such as:
 
-1. Needed compilation of core services like PostgreSQL
-2. Needed compilation of binaries for satellite services, such as Gitaly or Workhorse.
-3. Dependency on MacOS-specific system libraries and build tools installed globally
+1. Compilation of core services like PostgreSQL for the developer's bare-metal system architecture is needed.
+2. Compilation of binaries for satellite services, such as Gitaly or Workhorse, for the developer's bare-metal system architecture is needed.
+3. Dependencies on MacOS-specific system libraries and globally globally installed build tools are introduced.
+
+The disadvantages become clearer, when considering that updates to GDK or some of the services it supports can trigger such updates.
 
 While we have spent effort to alleviate the problem in the past quarter, for example by introducing custom CI/CD pipelines pre-building some binaries for satellite services, this solution does not adequately solve the problem for the following reasons.
 
 1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
 2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture. These artifacts are not useful for production or they are already compiled somewhere else for production.
+
+> [!note]
+> The [GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit) was an earlier effort to isolate services from the hardware, by containerization. But it does not support MacOS.
 
 ### Goals
 
