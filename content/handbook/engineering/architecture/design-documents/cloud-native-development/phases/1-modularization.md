@@ -292,7 +292,7 @@ GDK.component do
   end
 
   services do |config|
-    service :gitaly, runtime: :docker do
+    service :gitaly do
       enabled { config.gitaly? }
 
       command do
