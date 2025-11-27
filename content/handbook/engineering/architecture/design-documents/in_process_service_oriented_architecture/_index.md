@@ -50,6 +50,69 @@ To move toward a more maintainable and scalable architecture, we propose extract
 
 The implementation will begin by extracting the SEC domain into its own Rails Engine while introducing strict boundaries that control how it interacts with the rest of the monolith. Because the SEC engine may still require data or behavior from the main application, we will expose a dedicated set of Facade objects in the monolith that provide a stable and well-defined API for all SEC-related integrations. These facades will ensure that the engine communicates with the main application through explicit, intentional contracts rather than through direct dependencies on internal models or services.
 
+Here you can see how different engines are planned to be communicating with each other and the core application;
+
+```mermaid
+flowchart LR
+    subgraph RailsMonolith["GitLab Monolith"]
+      direction TB
+
+      subgraph EngineCI["Engine: CI"]
+        direction TB
+
+        subgraph EngineCIDomain["Domain Specific"]
+            CIModels["Models"]
+            CIControllers["Controllers"]
+            CIServices["Services"]
+            CIOthers["..."]
+        end
+
+        EngineCIFacade["CI Facade"]
+
+        EngineCIFacade --> CIModels
+        EngineCIFacade --> CIServices
+        EngineCIFacade --> CIOthers
+      end
+
+      subgraph EngineSEC["Engine: SEC"]
+        direction TB
+
+        subgraph EngineSECDomain["Domain Specific"]
+            SECModels["Models"]
+            SECControllers["Controllers"]
+            SECServices["Services"]
+            SECOthers["..."]
+        end
+
+        EngineCIFacade["CI Facade"]
+
+        EngineSECFacade --> SECModels
+        EngineSECFacade --> SECServices
+        EngineSECFacade --> SECOthers
+      end
+
+      subgraph CoreApp["Core App"]
+        direction TB
+
+        subgraph CoreAppDomain["Domain Specific"]
+            CoreModels["Models"]
+            CoreControllers["Controllers"]
+            CoreServices["Services"]
+            CoreOthers["..."]
+        end
+
+        CoreAppFacade["Core App Facade"]
+
+        CoreAppFacade --> CoreModels
+        CoreAppFacade --> CoreServices
+        CoreAppFacade --> CoreOthers
+      end
+
+      EngineSEC --> CoreAppFacade
+      EngineSEC --> EngineCIFacade
+    end
+```
+
 Here we can see an example user facade that can be used by the SEC engine;
 
 ```ruby
