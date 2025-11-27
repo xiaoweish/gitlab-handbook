@@ -45,7 +45,7 @@ This introduces certain caveats, such as:
 
 While we have spent effort to alleviate the problem in the past quarter, for example by introducing custom CI/CD pipelines pre-building some binaries for satellite services, this solution does not adequately solve the problem for the following reasons.
 
-1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111)The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
+1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
 2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture. These artifacts are not useful for production or they are already compiled somewhere else for production.
 
 ### Goals
