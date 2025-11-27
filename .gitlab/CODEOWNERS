@@ -97,7 +97,7 @@
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
-/content/handbook/engineering/architecture/ @ayufan @grzesiek @glopezfernandez @andrewn @nicholasklick @DylanGriffith @theoretick @shekharpatnaik @stanhu @fabiopitino @tkuah @ntepluhina @jessieay @vitallium
+/content/handbook/engineering/architecture/ @gitlab-org/architecture/coaches
 
 [Eng-Architecture-Abstractions]
 /content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
