@@ -236,10 +236,10 @@ This is because the license database table is not sharded yet.
 1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform
 and create a new one as described before.
 1. For each cell:
-  1. If there is a database already existing, the license needs to be added retrospectively.
-  1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
-  1. If the present license is not a cloud license, we need to create a new one and swap it.
-  1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
+   1. If there is a database already existing, the license needs to be added retrospectively.
+   1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
+   1. If the present license is not a cloud license, we need to create a new one and swap it.
+   1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
 
 ## Alternative solutions
 
