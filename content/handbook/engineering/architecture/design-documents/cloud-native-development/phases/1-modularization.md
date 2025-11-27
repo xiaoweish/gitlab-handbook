@@ -215,8 +215,15 @@ When a component service fails, GDK can display the owning team
 information, directing developers to the appropriate support channels.
 
 This also allows us to separately track core bugs of GDK, which alongside
-additions and improvements to the component definition schema, is the
-only work the Development Tooling team should be responsible for in GDK.
+additions and improvements to the component definition schema and core
+CLI tool, is the only work the Development Tooling team should be
+responsible for in GDK.
+
+Likewise, this allows us to establish error budgets, similar to
+production, so that GDK stability is attributed to component owners. To
+visualize this, we will create a Grafana dashboard showing stability for
+each component, which will be used by the owners to be aware of them and
+remediate these themselves.
 
 ### Backward compatibility
 
