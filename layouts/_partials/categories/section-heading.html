@@ -2,8 +2,6 @@
 {{ $team_data := partial "categories/team-members" }}
 {{- $devTeam := slice }}
 {{- $backendManager := slice }}
-{{- $beTeam := slice }}
-{{- $feTeam := slice }}
 {{- $frontendManager := slice }}
 {{- $fullstackManager := slice }}
 {{- $pmTeam := slice }}
@@ -17,8 +15,6 @@
 {{- $twmTeam := slice }}
 {{- $csTeam := slice }}
 {{- $arTeam := slice }}
-{{- $sreTeam := slice }}
-{{- $setTeam := slice }}
 {{- $remTeam := slice }}
 {{- $legalTeam := slice }}
 {{- $appsecEngineer := slice }}
@@ -176,36 +172,38 @@
 
 
 
-
-
-
-{{- with $section_data.sets }}
-{{- range (slice | append .) }}
-{{- with . }}
-{{- $setTeam =  append $setTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- end }}
-{{- end }}
-
-
-
 {{- with $section_data.pm_team_tag }}
 {{- $pmTeam = append $pmTeam ($team_data.Get . | default slice) }}
 {{- end }}
 {{- with $section_data.development_team_tag }}
 {{- $devTeam = append $devTeam ($team_data.Get . | default slice) }}
 {{- end }}
-{{- with $section_data.be_team_tag }}
-{{- $beTeam = append $beTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.fe_team_tag }}
-{{- $feTeam = append $feTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.sre_team_tag }}
-{{- $sreTeam = append $sreTeam ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.set_team_tag }}
-{{- $setTeam = append $setTeam ($team_data.Get . | default slice) }}
+
+{{- /* Filter engineers by job_title and specialty matching group name */ -}}
+{{- $allEngineers := slice }}
+{{- if $section_data.name }}
+  {{- $groupName := $section_data.name }}
+
+  {{- range site.Data.public.team }}
+    {{- $currentMember := . }}
+    {{- $jobTitle := .job_title | default "" }}
+    {{- if findRE `(?i)\bengineer\b` $jobTitle }}
+      {{- with .specialty }}
+        {{- if reflect.IsSlice . }}
+          {{- range . }}
+            {{- $parts := split . ":" }}
+            {{- if eq (len $parts) 2 }}
+              {{- $specialtyGroup := trim (index $parts 1) " " }}
+
+              {{- if eq $specialtyGroup $groupName }}
+                {{- $allEngineers = $allEngineers | append $currentMember }}
+              {{- end }}
+            {{- end }}
+          {{- end }}
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
 {{- end }}
 {{- with $section_data.support_team_tag }}
 {{- $supportTeam = append $supportTeam ($team_data.Get . | default slice) }}
@@ -297,21 +295,9 @@
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
-{{- with $beTeam }}
-<tr>
-    <th>Backend Engineering</th>
-    <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
-</tr>
-{{- end }}
 {{- with $frontendManager }}
 <tr>
     <th>Frontend Engineering Manager</th>
-    <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
-</tr>
-{{- end }}
-{{- with $feTeam }}
-<tr>
-    <th>Frontend Engineering</th>
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
@@ -321,15 +307,9 @@
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
-{{- with $sreTeam }}
+{{- with $allEngineers }}
 <tr>
-    <th>Site Reliability Engineering</th>
-    <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
-</tr>
-{{- end }}
-{{- with $setTeam }}
-<tr>
-    <th>Software Engineer in Test</th>
+    <th>Engineers</th>
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
