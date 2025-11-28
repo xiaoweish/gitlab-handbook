@@ -16,7 +16,7 @@ Currently residing in Bulacan, Philippines and living with my wife and our 5 dog
 
 ### Communication
 
-I always appreciate clear, concise and relaxed communication. I encourage open dialogue and feedback, believeing that collaboration enhances my understanding and creativity. Feel free to reach out any time as I always monitor Slack and Emails.
+I always appreciate clear, concise and relaxed communication. I encourage open dialogue and feedback, believing that collaboration enhances my understanding and creativity. Feel free to reach out any time as I always monitor Slack and Emails.
 
 ### What I am currently working on
 
