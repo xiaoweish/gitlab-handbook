@@ -162,9 +162,9 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
 
   * **Warning:** Duo Enterprise NFR licenses are 5 seats/partner IN TOTAL. This means you have to decide when requesting them about how you would like to distribute those seats amongst your SaaS and self-managed NFR licenses. We generally recommend going with something like 3 for SaaS and 2 for self-managed (or the other way around), so you can use it for demoing (SaaS) as well as testing [self-hosted model](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/) installations and other admin tasks (self-managed).
 
-* In order to have a standardized level of technical expertise in your organization, each technical team member of our partners is advised to get the [**GitLab Professional Services Engineer (PSE) accreditation**](/handbook/resellers/training/#span-stylecolor-380d75gitlab-professional-services-engineer-psespan).
+* In order to have a standardized level of technical expertise in your organization, each technical team member of our partners is advised to get the **GitLab Professional Services Engineer (PSE) accreditation**.
 
-  Note that taking the PSE exam costs money, but the learning courses themselves are free. Getting the certification is mandatory only for a certain number of employees if you'd like to acquire the [GitLab Professional Services Partner (PSP)](/handbook/resellers/channel-program-guide/#gitlab-partner-services-program) status. For a detailed step-by-step guide about the latter, refer to [this document](https://partners.gitlab.com/prm/api/objects/v1/asset/ksxg6vwhdn1n/_view).
+  Note that taking the PSE exam costs money, but the learning courses themselves are free. Getting the certification is mandatory only for a certain number of employees if you'd like to acquire the [GitLab Professional Services Partner (PSP)](/handbook/resellers/channel-program-guide/#the-gitlab-professional-services-partner-psp-program) status. For a detailed step-by-step guide about the latter, refer to [this document](https://partners.gitlab.com/prm/api/objects/v1/asset/ksxg6vwhdn1n/_view).
 
 * Use the [**Tanuki Racing project's self-guided workshops**](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing) to learn about more advanced scenarios and get hands-on experience with the product.
 
