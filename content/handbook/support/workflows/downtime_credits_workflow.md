@@ -364,7 +364,7 @@ A: Our SLA explicitly covers failing requests (5xx errors). However, some outage
 A: Credits are applied to the next invoice by default. Alternative requests are handled case-by-case by Billing.
 
 **Q: Are we allowed to [provide customers with the data](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942#note_2760749119) + formula we're using to calculate the credits?**
-A: Yes?
+A: Yes, by request - export the raw data from the "Availability Calculation" tab as a .csv file and send it along as an attachment.
 
 **Q: What should Support Engineers do when Sales pushes back on a downtime credit claim that failed validation?**
 A: It depends on the reason for the pushback:
