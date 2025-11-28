@@ -4,7 +4,7 @@ title: "Education Growth Strategy"
 
 ## Education Growth Strategy
 
-This strategy creates a funnel that transforms educational outreach into industry influence. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals.
+This strategy creates a funnel that transforms educational outreach into industry influence, in alignment with our [Marketing's customer journey](/handbook/marketing/#marketing-alignment): our efforts drive awareness and generate evangelism, and as students move to the workforce, accelerate consideration and facilitate conversion. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals. 
 
 The model allows us to grow each segment of the ecosystem through two complementary pathways: expanding the upstream segment (institutions enable educators, educators enable students) and expanding through targeted programs for that specific audience. Students ultimately become Influenced Professionals entering the workforce, carrying forward the skills, tools, and methodologies they learned, creating long-term market impact through the natural education-to-career pipeline.
 
@@ -43,7 +43,7 @@ flowchart LR
 
 | Segment | Key Performance Indicator (KPI) |
 |-----------------|---------------------------------|
-| Institutions | Active GitLab for Education program members, MAU (Monthly Active Users) |
+| Institutions | [GitLab for Education Quarterly Active Seats, MAU (Monthly Active Users)](https://10az.online.tableau.com/#/site/gitlab/views/CommunityEDUAndOSSDashboard/CommunityEDUAndOSSProgramDashboard?:iid=1) |
 | Educators | TBD Number of Educators, TBD Number of Courses |
 | Students | TBD Number of Ambassadors |
 | Influenced Professionals | Number of Contributors, Number of Contributions, TBD Number of customer contacts |
@@ -57,9 +57,9 @@ We're prioritizing the Institutions segment and the following items across the k
 | **Segment Nurturing** | Institutions | In development |
 | | Educators | Roadmap |
 | | Students | Roadmap |
-| **Expand Education Outreach** | Events | Ongoing |
-| | Referenceable materials | Ongoing |
-| | Organic Campaigns | Ongoing |
+| **Expand Education Outreach** | Events | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
+| | Referenceable materials | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
+| | Organic Campaigns | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
 | **Establish Preference** | Compliance Support and Integrations | Roadmap |
 | | Strategic Partnerships | Roadmap |
 | | Sponsored Activities | Roadmap |
@@ -95,7 +95,7 @@ Meet educators and students where they already spend time, build community in pu
 
 ### Establish Preference
 
-Position our platform as the preferred choice through strategic partnerships, credibility building, and alignment with educational goals. Early reference in the educational ecosystem creates a strategic advantage.
+Position our platform as the preferred choice through strategic partnerships, credibility building, and alignment with educational goals. Early exposure in the educational ecosystem increases perceived usefulness and perceived ease of use, creating a strategic advantage through accelerated [technology acceptance](https://en.wikipedia.org/wiki/Technology_acceptance_model).
 
 #### Strategic Partnerships
 
