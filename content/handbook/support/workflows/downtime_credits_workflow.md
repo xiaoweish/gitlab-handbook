@@ -159,6 +159,10 @@ Complete the following checks in order:
     - Make a copy of the spreadsheet selecting the `Downtime credits spreadsheets` [drive folder](https://drive.google.com/drive/folders/1hfVWvkFPYQoWpyc4rNkCjlNMYG8N-cxQ?usp=sharing)
     - Set the title of the spreadsheet to `[CustomerName]-[YYYY-MM]-[TicketNumber]`
     - Retrieve uptime percentage for the namespace or instance for the specified month. Watch [this video](https://gitlab.com/-/group/1112072/uploads/71eb8ae1b42cf6c38ca63d6feb52284b/video1277894444.mp4) for a demo.
+
+        - GitLab.com: Ensure you enter the **top-level group path** (not group ID nor URL) in `Customer ID` and select `gitlab.com` for `Platform`.
+        - GitLab Dedicated: Retrieve the relevant `customer_id` from the **Dedicated Customer IDs** sheet in the calculation spreadsheet and enter it in `Customer ID` then select `gitlab-dedicated` for `Platform`.
+
     - If monitoring data is missing or incomplete: Escalate to Engineering via RFH. Use [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated)
     - If customer disputes the validation outcome: Escalate to Engineering via RFH. Use [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated)
 
@@ -363,8 +367,8 @@ A: Our SLA explicitly covers failing requests (5xx errors). However, some outage
 **Q: Can customers request a specific credit application method?**
 A: Credits are applied to the next invoice by default. Alternative requests are handled case-by-case by Billing.
 
-**Q: Are we allowed to [provide customers with the data](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942#note_2760749119) + formula we're using to calculate the credits?**
-A: Yes, by request - export the raw data from the "Availability Calculation" tab as a .csv file and send it along as an attachment.
+**Q: Are we allowed to provide customers with the data + formula we're using to calculate the credits?**
+A: Yes, by request - export the raw data from the "Availability Calculation" tab as a .csv file and send it along as an attachment. Any questions regarding credit amounts should be redirected to the Billing team.
 
 **Q: What should Support Engineers do when Sales pushes back on a downtime credit claim that failed validation?**
 A: It depends on the reason for the pushback:
@@ -372,7 +376,7 @@ A: It depends on the reason for the pushback:
 - If the customer believes they were affected by an outage not accounted for in the data: Open a Request for Help (RFH) to ensure that case is properly considered.
 - If Sales is pushing back for customer satisfaction reasons: Escalate to Support Engineering Management to decide whether to allow a one-time exception for CSAT reasons.
 
-**Q: If a customer disputes the credit amount or has any more questions about the data, Support is expected to 'explain' this data. Would we have some training on how this data is extracted?**
+**Q: If a customer disputes the uptime calculation or has any more questions about the data, Support is expected to 'explain' this data. Would we have some training on how this data is extracted?**
 A: A demo video provides an overview of the data. If you need further assistance, open a Request for Help (RFH).
 
 **Q: Are there any costs of refreshing the spreadsheet?**
