@@ -106,7 +106,7 @@ Information about what GitLab is and how it compares to other DevSecOps solution
 
 GitLab is a complex product in the highly competitive market of development tools. The content here will assist you in successfully selling our product.
 
-* [**GitLab Sales Professional Accreditation**](/handbook/resellers/training/#span-stylecolor-380d75gitlab-sales-professionalspan)
+* **GitLab Sales Professional Accreditation**
 
   The quickest way to start the learning and accreditation process:
 
