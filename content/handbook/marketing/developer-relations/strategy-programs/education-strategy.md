@@ -4,7 +4,7 @@ title: "Education Growth Strategy"
 
 ## Education Growth Strategy
 
-This strategy creates a funnel that transforms educational outreach into industry influence. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals. 
+This strategy creates a funnel that transforms educational outreach into industry influence. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals.
 
 The model allows us to grow each segment of the ecosystem through two complementary pathways: expanding the upstream segment (institutions enable educators, educators enable students) and expanding through targeted programs for that specific audience. Students ultimately become Influenced Professionals entering the workforce, carrying forward the skills, tools, and methodologies they learned, creating long-term market impact through the natural education-to-career pipeline.
 
@@ -20,12 +20,12 @@ flowchart LR
     prefer("Establish Preference"):::area
     enable("Accelerate Enablement"):::area
     adopt("Generate Advocacy"):::area
-    grow("Nurture Growth"):::area    
-    
+    grow("Nurture Growth"):::area
+
     outreach-->prefer
     outreach-->enable
     outreach-->adopt
-    outreach-->grow    
+    outreach-->grow
     prefer-->ii
     ii -->ei
     enable-->ei
@@ -33,7 +33,7 @@ flowchart LR
     adopt-->si
     si & grow---C[ ]:::empty-->ip
   end
-  
+
   classDef segment fill:#9370DB,stroke:#9370DB
   classDef area color:#6b4fbb, stroke:#9370DB
   classDef empty width:0px,height:0px;
@@ -45,10 +45,10 @@ flowchart LR
 |-----------------|---------------------------------|
 | Institutions | Active GitLab for Education program members, MAU (Monthly Active Users) |
 | Educators | TBD Number of Educators, TBD Number of Courses |
-| Students | TBD Numer of Ambassadors |
+| Students | TBD Number of Ambassadors |
 | Influenced Professionals | Number of Contributors, Number of Contributions, TBD Number of customer contacts |
 
-## Priorities 
+## Priorities
 
 We're prioritizing the Institutions segment and the following items across the key areas to maximize our impact within our current capacity. While all initiatives are valuable, this focused approach allows us to drive meaningful change more effectively.
 
@@ -121,7 +121,7 @@ Provide ready-to-use, pedagogically sound materials that reduce preparation time
 
 Curate and highlight relevant content, materials, and learning pathways that build educator confidence and competence. Connect educators to training resources, best practices, and guidance that help them effectively integrate new tools and pedagogical approaches into their teaching.
 
-#### Accessible Support 
+#### Accessible Support
 
 Build educator confidence and ensure they can quickly resolve issues and find answers independently through responsive support and self-service resources. Accessible help reduces frustration and prevents abandonment.
 
