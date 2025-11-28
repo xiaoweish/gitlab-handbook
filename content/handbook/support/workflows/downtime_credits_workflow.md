@@ -70,7 +70,7 @@ flowchart TD
 
 ## Overview
 
-This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-level-agreement/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
+This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](/handbook/engineering/infrastructure-platforms/service-level-agreement/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
 
 - Application bugs that make covered features unusable without generating 5xx errors
 - Sidekiq outages preventing job processing
