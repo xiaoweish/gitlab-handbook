@@ -7,7 +7,7 @@ This page is a collection of GitLab enablement resources targeted at partners. I
 
 For new partners, the intended usage is to go from top to bottom, following the numbered chapters in order, while being supported by an [Ecosystem Sales Manager](/job-families/sales/partner-account-manager/) and an [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) along the way.
 
-# 1. General Knowledge
+## 1. General Knowledge
 
 Resources that every GitLab partner should be familiar with.
 
@@ -42,7 +42,7 @@ Resources that every GitLab partner should be familiar with.
     Each DevSecOps stage covered by GitLab is represented by a team of engineers in the product organization, detailed [here](/handbook/product/categories/#devops-stages).
 
     They all publish their roadmap for the next couple of years on separate pages, all accessible from [here](https://about.gitlab.com/direction/#devsecops-stages).
-    
+
     These roadmaps contain links to the [public backlog of GitLab](https://gitlab.com/gitlab-org/gitlab/-/issues), where everybody can follow along and collaborate on the development of new or existing features. Bug reports and feature requests by everybody are also welcome here - including partners.
 
   * [**Architecture Design Documents**](/handbook/engineering/architecture/design-documents/)
@@ -80,7 +80,7 @@ Resources that every GitLab partner should be familiar with.
 
       * While the partner team is trying to keep things fully up to date, it's inevitable to have some outdated information on the Portal. It's a good rule of thumb to ignore assets older than 6 months.
 
-# 2. Understanding GitLab
+## 2. Understanding GitLab
 
 Information about what GitLab is and how it compares to other DevSecOps solutions on the market.
 
@@ -102,7 +102,7 @@ Information about what GitLab is and how it compares to other DevSecOps solution
 
   * [Slide deck](https://partners.gitlab.com/prm/api/objects/v1/asset/jemg8nqkecvc/_view)
 
-# 3. Selling GitLab
+## 3. Selling GitLab
 
 GitLab is a complex product in the highly competitive market of development tools. The content here will assist you in successfully selling our product.
 
@@ -150,7 +150,7 @@ GitLab is a complex product in the highly competitive market of development tool
 
   Please reach out to your [Ecosystem Sales Manager](/job-families/sales/partner-account-manager/) or [Ecosystem Solution Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) in case you need help with competitive situations against other vendors.
 
-# 4. Demoing GitLab
+## 4. Demoing GitLab
 
 Get a deeper technical understanding of GitLab in order to be able to execute an effective customer-facing demo.
 
@@ -174,13 +174,13 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
 
   Make sure to involve your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) and ask them for help if needed.
 
-# 5. Building services
+## 5. Building services
 
 Building a compelling service offering around GitLab for your customers is not a small task. To make it easier, our team has collected all the necessary technical resources to support you with that in [this Handbook page](/handbook/resellers/partner-enablement). We've dedicated a separate section just to partner services, which you can find [here](/handbook/resellers/partner-enablement/#4--post-sales-implementation-and-adoption-journey).
 
 In case you have a specific use-case with your customers that you can't find enough information about, then don't hesitate to contact your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect).
 
-# 6. Staying up to date
+## 6. Staying up to date
 
 As a partner, getting to know GitLab well is crucial. But staying up to date with it is just as important. Use the below resources to do exactly that.
 
