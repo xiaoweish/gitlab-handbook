@@ -216,7 +216,7 @@ Once Support validates and passes the ticket to Billing, the Billing team will:
 ## Frequently Asked Questions
 
 **Q: Is this workflow intended to be used for incidents affecting CI/CD minutes usage?**
-A: No, this workflow covers the features listed in [Covered Experiences](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-level-agreement/#covered-experiences).
+A: No, this workflow covers the features listed in [Covered Experiences](/handbook/engineering/infrastructure-platforms/service-level-agreement/#covered-experiences).
 
 **Q: Can customers submit claims for the current month?**
 A: No. Claims can only be submitted after the affected month has ended. Follow the steps if the customer is eligible to request downtime credits.
