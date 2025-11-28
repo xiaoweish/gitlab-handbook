@@ -38,7 +38,7 @@ Remote meetings that are accessible asynchronously encourage increased attendanc
 
 ## Benefits of in-person meetings
 
-If a live meeting is recorded and made available to others, many of the same benefits of remote meetings apply to in-person meetings as well. However, it's hard for technology to capture the non-verbals and cameraderie that inevitably happens in an in-person meeting, which sometimes falls flat online.
+If a live meeting is recorded and made available to others, many of the same benefits of remote meetings apply to in-person meetings as well. However, it's hard for technology to capture the non-verbals and camaraderie that inevitably happens in an in-person meeting, which sometimes falls flat online.
 
 ### Synchronicity
 
