@@ -40,7 +40,9 @@ Resources that every GitLab partner should be familiar with.
   * [**Product sections, stages, groups, and categories**](/handbook/product/categories/)
 
     Each DevSecOps stage covered by GitLab is represented by a team of engineers in the product organization, detailed [here](/handbook/product/categories/#devops-stages).
+
     They all publish their roadmap for the next couple of years on separate pages, all accessible from [here](https://about.gitlab.com/direction/#devsecops-stages).
+    
     These roadmaps contain links to the [public backlog of GitLab](https://gitlab.com/gitlab-org/gitlab/-/issues), where everybody can follow along and collaborate on the development of new or existing features. Bug reports and feature requests by everybody are also welcome here - including partners.
 
   * [**Architecture Design Documents**](/handbook/engineering/architecture/design-documents/)
@@ -169,7 +171,7 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
   Even though most of the content here is presented as workshops, you can use them as the basis of your own demos, depending on the customer use-case.
   The content of this repository is being kept up to date on an ongoing basis by our [Demo Architect](/job-families/sales/demo-architect/) team.
   Usage instructions are in the [README file](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing/-/blob/main/README.md?ref_type=heads) in the root of the repository.
-  
+
   Make sure to involve your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) and ask them for help if needed.
 
 # 5. Building services
