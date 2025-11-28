@@ -25,7 +25,6 @@ UserGems helps GitLab track up to 50K matched contacts from different, carefully
 - [Contacts associated with Open Opp (Large)](https://gitlab.lightning.force.com/lightning/r/Report/00OPL000006RsFN2A0/view);
 - [Contacts associated with Open Opp (Mid-Market)](https://gitlab.lightning.force.com/lightning/r/Report/00OPL000006RsGz2AK/view);
 - [Contacts associated with Open Opp (PubSec)](https://gitlab.lightning.force.com/lightning/r/Report/00OPL000006RsLp2AK/view).
-- 
 
 ### UserGems Target Account Tracking
 
@@ -33,7 +32,7 @@ In a separate motion to the contact tracking, UserGems also helps GitLab identif
 
 The current list of target accounts UserGems is tracking for GitLab are as follows:
 
-1. [Compensation Target Prospect Accountst](https://gitlab.lightning.force.com/lightning/r/Report/00OPL0000044fjp/view)
+1. [Compensation Target Prospect Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OPL0000044fjp/view)
 2. [6Sense 6QA Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OQq000003Gf77MAC/view)
 3. [Base Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000EtAcz2AF/view)
 
@@ -123,7 +122,7 @@ If false, they will be assigned to SDR.
 | 1C. Tracked Contacts that joined a business where we have an open opp at stage 3 or beyond.                                                  | Lead           | AE and Renewal Manager        | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping<br>UG - Started Within the Last 6 month = Yes                                             | Active |
 | 1D. Tracked Contacts that joined a business where we have an open opp at stage 0, 1 or 2 OR are a customer account with an open renewal opp. | Lead           | BDR, AE and Renewal Manager  | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping<br>Count of Open Renewal Opps GREATER THAN 0<br>UG - Started Within the Last 6 month = Yes | Active |
 | 3A. Contact leaves Company with Opportunity is in stage 3 and beyond                                                                         | Contact        | AE and Renewal Manager         | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                             | Active |
-| 3B. Contact leaves Company with Opportunity is in stage 1 or 2.                                                                              | Contact        | AE and Renewal Manager  | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                              | Active |                                                                                           |
+| 3B. Contact leaves Company with Opportunity is in stage 1 or 2.                                                                              | Contact        | AE and Renewal Manager  | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                              | Active |
 
 ### Dynamic Layouts
 
