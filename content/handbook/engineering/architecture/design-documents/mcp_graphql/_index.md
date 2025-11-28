@@ -1,6 +1,6 @@
 ---
 title: MCP GraphQL Integration
-status: ongoing
+status: implemented
 creation-date: "2025-10-27"
 authors: [ "@ngala" ]
 coaches: [ "@ntepluhina", "@igor.drozdov" ]
@@ -15,12 +15,10 @@ toc_hide: true
 
 This design introduces a reusable pattern for creating Model Context Protocol
 (MCP) tools that leverage GitLab's GraphQL API. The solution provides
-a two-layer architecture: a reusable `McpToolBase` class that handles GraphQL
+a two-layer architecture: a reusable `GraphqlTool` class that handles GraphQL
 execution and error processing, and service wrappers extending `GraphqlService`
 that handle validation and response formatting.
 
-The implementation supports both single and multiple GraphQL mutations in a
-single request, reducing network overhead.
 This pattern enables developers to create new GraphQL-powered MCP tools with
 minimal boilerplate while maintaining consistent security and error handling
 practices.
@@ -68,7 +66,7 @@ integration:
 
 Introduce a **two-layer architecture** for GraphQL-based MCP tools:
 
-**Layer 1: GraphQL Tool Classes** (`Gitlab::Graphql::Mcp::McpToolBase`)
+**Layer 1: GraphQL Tool Classes** (`Mcp::Tools::GraphqlTool`)
 
 - Define GraphQL operations (queries/mutations) as static constants
 - Support single mutation or multiple mutations in one request
@@ -90,7 +88,7 @@ Introduce a **two-layer architecture** for GraphQL-based MCP tools:
 ```mermaid
 graph TB
     A[AI Client<br/>Claude/Cursor] -->|MCP Request| B[GraphqlCreateIssueService<br/>GraphqlService]
-    B -->|params| E[CreateIssueTool<br/>McpToolBase]
+    B -->|params, version| E[CreateIssueTool<br/>GraphqlTool]
     E -->|GraphQL Mutation| F[GitlabSchema.execute]
     F -->|Response| E
     E -->|Structured Result| B
@@ -113,9 +111,9 @@ graph TB
    │  └─ Call perform(arguments)
    ↓
 3. perform method calls execute_graphql_tool(arguments)
-   ├─ Build GraphQL mutation with static schema
+   ├─ Build GraphQL query/mutation with static schema
    ├─ Transform params → GraphQL input variables
-   ├─ Execute GitlabSchema.execute(mutation, variables)
+   ├─ Execute GitlabSchema.execute(graphql_operation, variables)
    └─ Process result (success/errors)
    ↓
 4. Format response
@@ -129,91 +127,91 @@ graph TB
 
 ### Layer 1: GraphQL Tool Base Class
 
-**File**: `lib/gitlab/graphql/mcp/mcp_tool_base.rb`
+**File**: `app/services/mcp/tools/graphql_tool.rb`
+
+**Purpose**: Base class for GraphQL-based MCP tools that handles GraphQL
+execution, error processing, and versioning.
 
 ```ruby
-module Gitlab
-  module Graphql
-    module Mcp
-      class McpToolBase
-        attr_reader :current_user, :params
+module Mcp
+  module Tools
+    class GraphqlTool
+      include Mcp::Tools::Concerns::Versionable
 
-        def initialize(current_user:, params:)
-          @current_user = current_user
-          @params = params
+      attr_reader :current_user, :params
+
+      def initialize(current_user:, params:, version: nil)
+        @current_user = current_user
+        @params = params
+        initialize_version(version)
+      end
+
+      # Override in subclasses or use version metadata
+      def graphql_operation
+        raise NotImplementedError unless self.class.version_metadata(version)[:graphql_operation]
+
+        self.class.version_metadata(version)[:graphql_operation]
+      end
+
+      def operation_name
+        self.class.version_metadata(version)[:operation_name] ||
+        raise(NotImplementedError, "operation_name must be defined")
+      end
+
+      # Can be overridden with version-specific methods
+      def build_variables
+        raise NotImplementedError, "build_variables must be implemented"
+      end
+
+      def execute
+        result = GitlabSchema.execute(
+          graphql_operation_for_version,
+          variables: build_variables_for_version,
+          context: execution_context
+        )
+
+        process_result(result)
+      end
+
+      private
+
+      def execution_context
+        {
+          current_user: current_user,
+          is_sessionless_user: false
+        }
+      end
+
+      def process_result(result)
+        # Handle GraphQL-level errors (syntax, validation, etc.)
+        if result['errors']
+          error_messages = extract_error_messages(result['errors'])
+          return ::Mcp::Tools::Response.error(error_messages.join(', '))
         end
 
-        # Override in subclasses to define the GraphQL mutation/query
-        def graphql_operation
-          raise NotImplementedError, "#{self.class.name}#graphql_operation must be implemented"
+        operation_data = result.dig('data', operation_name)
+
+        return ::Mcp::Tools::Response.error("Operation returned no data") if operation_data.nil?
+
+        # Check for operation-specific errors
+        operation_errors = operation_data['errors']
+        if operation_errors&.any?
+          error_messages = extract_error_messages(operation_errors)
+          return ::Mcp::Tools::Response.error(error_messages.join(', '))
         end
 
-        # Override in subclasses to specify the operation name (e.g. 'createIssue', 'project')
-        def operation_name
-          raise NotImplementedError, "#{self.class.name}#operation_name must be implemented"
-        end
+        formatted_content = [{ type: 'text', text: Gitlab::Json.dump(operation_data) }]
+        ::Mcp::Tools::Response.success(formatted_content, operation_data)
+      end
 
-        # Override in subclasses to build GraphQL variables
-        # For mutations: typically returns { input: { projectPath: ..., title: ... } }
-        # For queries: typically returns { projectPath: ..., iid: ... }
-        def build_variables
-          raise NotImplementedError, "#{self.class.name}#build_variables must be implemented"
-        end
-
-        # Main execution method - stays in base class, not meant to be overridden
-        def execute
-          result = GitlabSchema.execute(
-            graphql_operation,
-            variables: build_variables,
-            context: execution_context
-          )
-
-          process_result(result)
-        end
-
-        private
-
-        def execution_context
-          {
-            current_user: current_user,
-            is_sessionless_user: false
-          }
-        end
-
-        def process_result(result)
-          # Handle GraphQL-level errors (syntax, validation, etc.)
-          if result['errors']
-            error_messages = extract_error_messages(result['errors'])
-            return ::Mcp::Tools::Response.error(error_messages.join(', '))
-          end
-
-          # Extract operation data
-          operation_data = result.dig('data', operation_name)
-
-          return ::Mcp::Tools::Response.error("Operation returned no data") if operation_data.nil?
-
-          # Check for operation-specific errors
-          operation_errors = operation_data['errors']
-          if operation_errors&.any?
-            error_messages = extract_error_messages(operation_errors)
-            return ::Mcp::Tools::Response.error(error_messages.join(', '))
-          end
-
-          # Success - format as MCP response
-          formatted_content = [{ type: 'text', text: Gitlab::Json.dump(operation_data) }]
-          ::Mcp::Tools::Response.success(formatted_content, operation_data)
-        end
-
-        # Helper to extract error messages from various formats
-        def extract_error_messages(errors)
-          errors.map do |error|
-            if error.is_a?(String)
-              error
-            elsif error.is_a?(Hash)
-              error['message'] || error.to_s
-            else
-              error.to_s
-            end
+      def extract_error_messages(errors)
+        errors.map do |error|
+          if error.is_a?(String)
+            error
+          elsif error.is_a?(Hash)
+            error['message'] || error.to_s
+          else
+            error.to_s
           end
         end
       end
@@ -250,8 +248,9 @@ module Mcp
       end
 
       override :set_cred
-      def set_cred(current_user:)
+      def set_cred(current_user: nil, access_token: nil)
         @current_user = current_user
+        _ = access_token # access_token is not used in GraphqlService
       end
 
       override :execute
@@ -278,7 +277,8 @@ module Mcp
       def execute_graphql_tool(arguments)
         tool = graphql_tool_class.new(
           current_user: current_user,
-          params: arguments
+          params: arguments,
+          version: version
         )
 
         tool.execute
@@ -295,6 +295,62 @@ end
 - **User validation**: Ensures `current_user` is set before execution
 - **GraphQL tool integration**: Provides `execute_graphql_tool` helper to instantiate and execute GraphQL tools
 - **Template pattern**: Subclasses define `graphql_tool_class` and version-specific `perform_X_Y_Z` methods
+
+### Versionable Concern Enhancements
+
+**File**: `app/services/mcp/tools/concerns/versionable.rb`
+
+**GraphQL-Specific Methods:**
+
+```ruby
+# Retrieve GraphQL operation from version metadata
+def graphql_operation
+  version_metadata.fetch(:graphql_operation) do
+    raise NotImplementedError, "GraphQL operation not defined for version #{version}"
+  end
+end
+
+# Retrieve operation name from version metadata
+def operation_name
+  version_metadata.fetch(:operation_name) do
+    raise NotImplementedError, "operation_name must be defined"
+  end
+end
+
+protected
+
+# Get operation with fallback to method override
+def graphql_operation_for_version
+  version_metadata[:graphql_operation] || graphql_operation
+end
+
+# Call version-specific build_variables method or fallback
+def build_variables_for_version
+  method_name = "build_variables_#{version_method_suffix}"
+  respond_to?(method_name, true) ? send(method_name) : build_variables
+end
+```
+
+**Version-Specific Variable Building:**
+
+Tools can define version-specific variable building methods:
+
+```ruby
+# Default implementation
+def build_variables
+  { input: { projectPath: params[:project_path] } }
+end
+
+# Version 2.0.0 specific implementation
+def build_variables_2_0_0
+  {
+    input: {
+      projectPath: params[:project_path],
+      includeArchived: params[:include_archived]
+    }.compact
+  }
+end
+```
 
 ### Service Wrapper Pattern
 
@@ -325,7 +381,7 @@ module Mcp
 
       # Specify which GraphQL tool class to use
       def graphql_tool_class
-        Gitlab::Graphql::Mcp::Tools::CreateIssueTool
+        Mcp::Tools::CreateIssueTool
       end
 
       # Version 0.1.0 implementation
@@ -352,142 +408,114 @@ end
 - **Simplified perform methods**: Just call `execute_graphql_tool(arguments)` which handles tool instantiation and execution
 - **Response handling**: Tool execution returns MCP Response directly
 
-### Single Mutation Tool Example
+### Mutation Tool Example
 
-**File**: `lib/gitlab/graphql/mcp/tools/create_issue_tool.rb`
+**File**: `app/services/mcp/tools/create_issue_tool.rb`
 
-**Use Case**: Create a single issue with basic fields.
+**Use Case**: Create an issue with basic fields.
 
 ```ruby
-module Gitlab
-  module Graphql
-    module Mcp
-      module Tools
-        class CreateIssueTool < McpToolBase
-          MUTATION = <<~GRAPHQL
-            mutation($input: CreateIssueInput!) {
-              createIssue(input: $input) {
-                issue {
-                  id
-                  iid
-                  title
-                  description
-                  webUrl
-                  state
-                }
-                errors
+module Mcp
+  module Tools
+    class CreateIssueTool < GraphqlTool
+      # Register version with GraphQL operation in metadata
+      register_version '0.1.0', {
+        operation_name: 'createIssue',
+        graphql_operation: <<~GRAPHQL
+          mutation($input: CreateIssueInput!) {
+            createIssue(input: $input) {
+              issue {
+                id
+                iid
+                title
+                description
+                webUrl
+                state
               }
+              errors
             }
+          }
           GRAPHQL
+        }
 
-          def graphql_operation
-            MUTATION
-          end
-
-          def operation_name
-            'createIssue'
-          end
-
-          def build_variables
-            {
-              input: {
-                projectPath: params[:project_path],
-                title: params[:title],
-                description: params[:description],
-                confidential: params[:confidential]
-              }.compact
+      # Can register additional versions with different operations
+      register_version '0.2.0', {
+        operation_name: 'createIssue',
+        graphql_operation: <<~GRAPHQL
+          mutation($input: CreateIssueInput!) {
+            createIssue(input: $input) {
+              issue {
+                id
+                iid
+                title
+                description
+                webUrl
+                state
+                createdAt
+                updatedAt
+              }
+              errors
             }
-          end
-        end
+          }
+        GRAPHQL
+      }
+
+      # Default variable building (used by v0.1.0)
+      def build_variables
+        {
+          input: {
+            projectPath: params[:project_path],
+            title: params[:title],
+            description: params[:description],
+            confidential: params[:confidential]
+          }.compact
+        }
+      end
+
+      private
+
+      # Version-specific variable building for v0.2.0
+      def build_variables_0_2_0
+        {
+          input: {
+            projectPath: params[:project_path],
+            title: params[:title],
+            description: params[:description],
+            confidential: params[:confidential],
+            labelIds: params[:label_ids]
+          }.compact
+        }
       end
     end
   end
 end
 ```
 
-### Multiple Mutations Tool Example
+### Composite Tool Example
 
-**File**: `lib/gitlab/graphql/mcp/tools/create_and_update_issues_tool.rb`
+Composite tools combine multiple related operations into a single, cohesive MCP tool.
+Instead of creating separate tools for each different resources, a composite
+tool provides a unified interface with operation-specific parameters.
 
-**Use Case**: Perform multiple independent mutations in a single request where
-all input parameters are known upfront.
+**Important Limitation**: You can only perform one mutation operation per tool
+invocation.
 
-**Important Limitation**: You cannot pass output from one mutation as input to
-another mutation in the same GraphQL request. All variables must be provided
-upfront.
+**Benefits of composite tools**:
 
-```ruby
-module Gitlab
-  module Graphql
-    module Mcp
-      module Tools
-        class CreateAndUpdateIssuesTool < McpToolBase
-          # GraphQL executes mutations sequentially in order
-          # Both mutations must have all required inputs provided upfront
-          MUTATION = <<~GRAPHQL
-            mutation($createInput: CreateIssueInput!, $updateInput: UpdateIssueInput!) {
-              createIssue(input: $createInput) {
-                issue {
-                  id
-                  iid
-                  title
-                  webUrl
-                }
-                errors
-              }
-              updateIssue(input: $updateInput) {
-                issue {
-                  id
-                  iid
-                  title
-                  state
-                }
-                errors
-              }
-            }
-          GRAPHQL
+- **Reduced tool proliferation**: Fewer tools for AI clients to discover and manage
+- **Consistent interface**: Related operations share common parameters
+- **Better discoverability**: Logical grouping makes it easier for users to find related functionality
+- **Simplified maintenance**: Shared validation and error handling logic
 
-          def graphql_operation
-            MUTATION
-          end
+**Example use cases**:
 
-          def operation_name
-          ['createIssue', 'updateIssue']  # Array for multiple operations
-          end
+- **Create work item notes (mutation)** - A single tool that handles creating notes (comments) on work items, with flexible identification methods (URL, project/group ID + IID)
+- **Get work item notes (query)** - A single tool that handles retrieving notes (comments) on work items, with flexible identification methods (URL, project/group ID + IID)
 
-          def build_variables
-            {
-              createInput: {
-                projectPath: params[:create_project_path],
-                title: params[:create_title],
-                description: params[:create_description],
-                labelIds: params[:create_label_ids]
-              }.compact,
-              # Second mutation: Update an EXISTING issue (IID must be known)
-              updateInput: {
-                projectPath: params[:update_project_path],
-                iid: params[:update_issue_iid],  # Must provide existing issue IID
-                title: params[:update_title],
-                state: params[:update_state]
-              }.compact
-            }
-          end
-        end
-      end
-    end
-  end
-end
-```
+**Implemented issues**:
 
-**Key Points for Multiple Mutations**:
-
-- GraphQL executes mutations **sequentially** in the order defined
-- Critical Limitation: You cannot use output from mutation 1 as input to mutation 2 in the same request. It can be addressed in future iteration
-- All input variables must be known before the GraphQL request is made
-- `operation_name` returns an **Array** when multiple operations exist
-- Mutations continue executing even if one fails (due to nullable fields)
-- Use multiple mutations only when operations are independent but logically related
-- Failure in one mutation does NOT automatically rollback others
+- [#581890](https://gitlab.com/gitlab-org/gitlab/-/issues/581890) - GraphQL-based MCP mutation tool for creating notes (comments) on work items
+- [#581892](https://gitlab.com/gitlab-org/gitlab/-/issues/581892) - GraphQL-based MCP query tool for retrieving notes (comments) from work items
 
 ### Security Model
 
@@ -525,7 +553,7 @@ end
 **Error Propagation**:
 
 ```plain
-GitlabSchema.execute → McpToolBase.process_result →
+GitlabSchema.execute → GraphqlTool.process_result →
 GraphqlService.execute_graphql_tool → Response.error → MCP Client
 ```
 
@@ -542,27 +570,44 @@ GraphqlService.execute_graphql_tool → Response.error → MCP Client
 **Step 1: Define GraphQL Tool Class**
 
 ```ruby
-# lib/gitlab/graphql/mcp/tools/your_tool.rb
-module Gitlab
-  module Graphql
-    module Mcp
-      module Tools
-        class YourTool < McpToolBase
-          MUTATION = <<~GRAPHQL
-            mutation($input: YourInput!) {
-              yourMutation(input: $input) {
-                result { id, title }
-                errors
-              }
+# app/services/mcp/tools/your_graphql_tool.rb
+module Mcp
+  module Tools
+    class YourGraphqlTool < GraphqlTool
+      # Register version with operation in metadata
+      register_version '0.1.0', {
+        operation_name: 'yourMutation',
+        graphql_operation: <<~GRAPHQL
+          mutation($input: YourInput!) {
+            yourMutation(input: $input) {
+              result { id title }
+              errors
             }
-          GRAPHQL
+          }
+        GRAPHQL
+      }
 
-            def graphql_operation; MUTATION; end
-            def operation_name; 'yourMutation'; end  # String
-            def build_input_variables
-                { projectPath: params[:project_path], title: params[:title] }
-            end
-        end
+      # Implement variable building
+      def build_variables
+        {
+          input: {
+            projectPath: params[:project_path],
+            title: params[:title]
+          }.compact
+        }
+      end
+
+      # Optional: Version-specific variable building
+      private
+
+      def build_variables_0_2_0
+        {
+          input: {
+            projectPath: params[:project_path],
+            title: params[:title],
+            extraField: params[:extra_field]
+          }.compact
+        }
       end
     end
   end
@@ -593,7 +638,7 @@ module Mcp
 
       # Specify the GraphQL tool class to use
       def graphql_tool_class
-        Gitlab::Graphql::Mcp::Tools::YourTool
+        Mcp::Tools::YourGraphqlTool
       end
 
       # Version 0.1.0 implementation
@@ -611,10 +656,22 @@ module Mcp
 end
 ```
 
+**Step 3: Register Tool in Manager**
+
+GraphQL tools are registered separately from custom tools in Mcp::Tools::Manager:
+
+```ruby
+GRAPHQL_TOOLS = {
+  'your_tool_name' => ::Mcp::Tools::YourService
+}.freeze
+```
+
 **Step 3: Add Tests**
 
 - Unit tests for GraphQL tool
 - Integration tests for service
+- Update test in `ee/spec/services/ee/mcp/tools/manager_spec.rb`
+- Update tests in `spec/requests/api/mcp/handlers/list_tools_spec.rb` and `ee/spec/requests/api/mcp/handlers/list_tools_spec.rb`
 
 ## Alternative Solutions
 
@@ -709,6 +766,6 @@ Manual tool creation provides better control and documentation.
 
 ## Future Enhancements
 
+- **Multiple Mutations**: Support multiple mutation GraphQL calls. This can be implemented by calling different tools from the service class and aggregating the responses
 - **Dependent mutations**: Execute multiple graphQL calls to support dependent mutations
-- **Tool composition**: Group similar tools together. For example, create a single tool for resource creation and specify the resource type as a parameter (issue, epic, MR, or vulnerability).
 - **Auto-Generated Tools**: Automatically generate MCP tools by introspecting GraphQL schema
