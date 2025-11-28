@@ -70,7 +70,7 @@ flowchart TD
 
 ## Overview
 
-This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
+This workflow details how Support processes customer requests for credits due to GitLab.com downtime. Credits are available to eligible customers when monthly uptime falls below 99.9%. See [this](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-level-agreement/) for a list of features and services covered by the SLA. The SLA explicitly covers failing requests (5xx errors), but certain outages may not be captured:
 
 - Application bugs that make covered features unusable without generating 5xx errors
 - Sidekiq outages preventing job processing
@@ -216,7 +216,7 @@ Once Support validates and passes the ticket to Billing, the Billing team will:
 ## Frequently Asked Questions
 
 **Q: Is this workflow intended to be used for incidents affecting CI/CD minutes usage?**
-A: No, this workflow covers the features listed in https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/diffs#c01d3f1a95e516a85744800ee399622ba1e31df3_0_14.
+A: No, this workflow covers the features listed in [Covered Experiences](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-level-agreement/#covered-experiences).
 
 **Q: Can customers submit claims for the current month?**
 A: No. Claims can only be submitted after the affected month has ended. Follow the steps if the customer is eligible to request downtime credits.
