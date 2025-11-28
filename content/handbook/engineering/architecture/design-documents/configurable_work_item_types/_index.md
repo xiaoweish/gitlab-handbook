@@ -132,6 +132,43 @@ Types like `ticket` and `incident` have mandatory widgets needed for their assoc
 These required widgets are defined as part of the system-defined type definition and
 inherited by converted custom types via `converted_from_system_defined_identifier`.
 
+### Implementation and release plan
+
+We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
+
+#### Beta
+For Beta (what we want to at least show) end of Jan so 18.9, we want to have
+
+1. System-defined types
+2. Migrate Service Desk issues to tickets
+3. Reduce type checks to bare minimum and prepare both BE and FE to consume "any kind of type" for at least the project level.
+4. Admin section at the organization (if feasible) and/or top group level where users can
+   1. List types
+   2. Rename types (maybe excluding group level ones)
+   3. Create new types (project level)
+5. New types can have an icon and behave like issues in terms of widgets and hierarchy
+
+#### GA (MVC1)
+For GA (what we want to ship) end of March so 18.11, we want to additionally
+
+1. Add cascading setting to enable/disable a type on any hierarchy level
+2. Add setting to lock visibility for groups/projects (right? 🤔) on the top level
+3. Admin interface to list widgets and disable/enable them on a type
+4. An additional mutation to toggle widgets on a single type.
+
+It would NOT involve:
+
+1. Enable/disable widgets on every hierarchy level (no cascading settings)
+2. Potentially no widget customization on group level work item types for now.
+
+#### Remaining iterations
+For completeness the remaining iterations/phases that would follow after GA/MVC1 are these. In my mind they don't necessarily depend on each other so we could also change the order:
+
+1. (widgets) if not part of GA
+2. group level work items
+3. shared (and local) policies (depending on finalized concept)
+4. hierarchy
+
 ## Decision registry
 
 1. [Configure types at the root namespace-level for SaaS instances and at the organization-level for self-managed instances](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2795232631).
