@@ -1,6 +1,6 @@
 ---
 title: "IT Compliance"
-description: "IT Compliance works collaboratively with multiple functional teams throughout the GitLab organization to ensure compliannce with various requirements related to financial reporting and security."
+description: "IT Compliance works collaboratively with multiple functional teams throughout the GitLab organization to ensure compliance with various requirements related to financial reporting and security."
 ---
 <link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
 
@@ -36,7 +36,7 @@ Our [IT Compliance](https://gitlab.com/groups/gitlab-com/-/boards/1802558?label_
 
 ## What we do
 
-### IT Compliance SOX program responsibilties
+### IT Compliance SOX program responsibilities
 
 - Single point of contact for IT owned applications for ITGCs
 - Participate in walkthroughs
@@ -60,7 +60,7 @@ The most common ITGCs:
 - System and data backup and recovery controls
 - Computer operation controls
 
-**GitLab's IT Complaince Function will focus on the following for the next 3 months:**
+**GitLab's IT Compliance Function will focus on the following for the next 3 months:**
 
 - Continuing to mature our access and change management programs
 - System development life cycle controls

@@ -22,7 +22,7 @@ This page describes the program methodology for GitLab IT programs to ensure str
   - Obtain testing screenshots only for high/critical risk test scenarios. These should be test cases that are used to validate the security and core functionalities of the system. If a high/critical test case failed, the failure would have a significant negative impact on the operations of the system and business processes.
   - For high/critical risk test failures, testers should take screenshots of their own testing and also obtain screenshots documenting resolution.
 
-***For SOX projects please ensure all requirments are met including screenshots for all UAT test scenarios**
+***For SOX projects please ensure all requirements are met including screenshots for all UAT test scenarios**
 
 ## Program governance
 
