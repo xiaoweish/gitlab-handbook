@@ -8,29 +8,338 @@ This catalog documents the various test environments used across GitLab, includi
 
 ## Environment Catalog
 
-| Environment Name | Type | Platform | Project/Repository | Owner/DRI | Purpose | More Details |
-|-----------------|------|----------|-------------------|-----------|---------|--------------|
-| **GitLab.com Staging** | Live | GitLab.com | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) | Infrastructure Team | Pre-production testing for GitLab.com deployments | Part of the deployment pipeline: staging-canary → staging → canary → production |
-| **GitLab.com Canary** | Live | GitLab.com | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) | Infrastructure Team | Gradual rollout testing before full production | Receives deployments before full production rollout |
-| **GitLab.com Production** | Live | GitLab.com | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) | Infrastructure Team | Production environment for GitLab.com | Main SaaS platform |
-| **Staging Ref** | Live | Self-Managed | [Staging-Ref GET Config](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref) | `group::release-and-deploy` | Geo testing and validation | [Handbook](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/staging-ref/). Shared environment, discussion about deprecation in favor of Release Environments. Rebuild process documented. |
-| **Release Environments** | Ephemeral | Self-Managed | [Release Environments](https://gitlab.com/gitlab-com/gl-infra/release-environments) | `group::release-and-deploy` | Validation for backports to maintained versions | Critical validation infrastructure for GitLab's release processes, uses GET for stable branch testing |
-| **Review Apps** | Ephemeral | GitLab.com | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) | Development Teams | Per-MR testing environments | Automatically created for merge requests |
-| **Dedicated Test Sandbox** | Live | Dedicated | [Dedicated Test Sandbox](https://dedicatedtestsandbox.gitlab-private.org/users/sign_in) | Support Team | Support team testing and reproduction | Static dedicated sandbox for Support workflows. [Support Handbook](https://handbook.gitlab.com/handbook/support/workflows/dedicated/#test-and-reproduction-on-gitlab-dedicated-instance) |
-| **Dedicated Instrumentor Review Apps** | Ephemeral | Dedicated | [Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor) | Dedicated SRE Team | Dedicated SRE sandbox for verifying changes | [Setup Guide](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/sandbox-setup.md). Runs E2E suite as smoke test. [Testing Docs](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor/-/blob/main/docs/testing.md) |
-| **Dedicated UAT** | Live | Dedicated | [Switchboard UAT](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/sandbox/switchboard_uat) | Dedicated Team | User acceptance testing for Dedicated | Test environment for Dedicated automation |
-| **Reference Architecture Tester (RAT)** | Ephemeral | Self-Managed | [Reference Architecture Tester](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) | `group::build` (formerly Distribution) | Multi-node deployment validation in Omnibus MRs | Provisions environment, runs full E2E suite, then destroys. Used in Omnibus MR pipelines and nightly FIPS testing. GCP project: `gitlab-build-4c16cc9e` |
-| **GitLab Sandbox Cloud** | Ephemeral | Multi-platform | [GitLab Sandbox Cloud](https://handbook.gitlab.com/handbook/company/infrastructure-standards/realms/sandbox/) | Support Team | Support engineer testing across cloud providers | GCP, AWS, Azure testing. [Support Workflows](https://handbook.gitlab.com/handbook/support/workflows/test_env/). Uses gitlabsandbox.cloud realm |
-| **CustomersDot Staging** | Live | SaaS Application | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com) | GTM Systems Team | GTM SaaS application testing | Connected with Zuora Central Sandbox. [GTM Environments](https://handbook.gitlab.com/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/) |
-| **GDK (GitLab Development Kit)** | Local | Development | [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) | Development Teams | Local development environment | Single-node development setup. Note: Does not fully replicate self-managed (e.g., gitlab.yml is directly editable unlike Omnibus/Charts) |
-| **Charts Review Apps** | Ephemeral | Kubernetes (Cloud Native) | [GitLab Charts](https://gitlab.com/gitlab-org/charts/gitlab) | `group::build` | Helm chart validation | Deployed to EKS and GKE clusters. Runs E2E and RSpec tests. [Charts Development](https://docs.gitlab.com/charts/development/#review-apps) |
-| **Operator Review Apps** | Ephemeral | OpenShift | [GitLab Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator) | `group::build` | GitLab Operator validation on OpenShift | Only known environment for OpenShift testing. [Operator CI](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/-/blob/master/doc/developer/ci.md#openshift-ci-clusters). Does not cover Geo deployments. |
-| **Upgrade Tester** | Ephemeral | Self-Managed | [Upgrade Tester](https://gitlab.com/gitlab-org/quality/upgrade-tester) | Quality Engineering (disabled) | Multi-level upgrade path validation | Built for upgrade testing validation. Pipelines currently disabled. [Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/software-delivery/upgrade/upgrade-path-testing/#testing-pyramid-approach) |
-| **Backup & Restore Testing** | Ephemeral | Self-Managed | [Backup & Restore Testing](https://gitlab.com/gitlab-com/gl-infra/gitlab-restore/backup-and-restore-testing) | Geo Team (formerly Durability) | Backup and restore validation | Automated backup/restore testing |
-| **UX Cloud Sandbox** | Live | Self-Managed | [UX Research](https://handbook.gitlab.com/handbook/product/ux/ux-research/ux-cloud-sandbox/) | UX Team | UX research and testing | Maintained by UX team for user research |
-| **Support GET Template** | Ephemeral | Self-Managed | [Support GET Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) | Support Team | Support team environment provisioning | Template for Support team to create test environments |
-| **Cells Test Environments** | Ephemeral | Multi-platform | [Cells Testing](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3585) | Cells Team | Cells architecture validation | Environments for testing Cells architecture |
-| **Performance Test RFH Environments** | Ephemeral | Self-Managed | [Performance Test RFH](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/performance-test-rfh) | Quality Engineering | Ad-hoc performance testing | Framework for creating performance test environments. Idempotent scripts for easy reset/reuse |
+### GitLab.com Staging
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+
+**Purpose:** Pre-production testing for GitLab.com deployments
+
+Part of the deployment pipeline: staging-canary → staging → canary → production.
+
+**Access:** Available to all engineers
+
+---
+
+### GitLab.com Canary
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+
+**Purpose:** Gradual rollout testing before full production
+
+Receives deployments before full production rollout, serving as the final validation stage.
+
+**Access:** Subset of production traffic automatically routed to canary
+
+---
+
+### GitLab.com Production
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+
+**Purpose:** Production environment for GitLab.com
+
+Main SaaS platform serving the GitLab community.
+
+**Access:** Public at [gitlab.com](https://gitlab.com)
+
+---
+
+### Staging Ref
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | Self-Managed | `group::release-and-deploy` | [Staging-Ref GET Config](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref) |
+
+**Purpose:** Geo testing and validation
+
+Shared environment for Geo-specific testing. [Documentation](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/staging-ref/)
+
+**Status:** Discussion ongoing about deprecation in favor of Release Environments. Rebuild process documented.
+
+**Access:** Available to all engineers
+
+---
+
+### Release Environments
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | `group::release-and-deploy` | [Release Environments](https://gitlab.com/gitlab-com/gl-infra/release-environments) |
+
+**Purpose:** Validation for backports to maintained versions
+
+Critical validation infrastructure for GitLab's release processes. Uses GitLab Environment Toolkit (GET) for stable branch testing.
+
+**Key Features:**
+- Validates changes to maintained stable branches
+- Ensures backports work correctly across supported versions
+- Ephemeral environments provisioned per validation
+
+**Access:** Contact `group::release-and-deploy` team
+
+---
+
+### Review Apps
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | GitLab.com | Development Teams | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+
+**Purpose:** Per-MR testing environments
+
+Automatically created for merge requests to enable testing changes before merging.
+
+**Key Features:**
+- Automatically provisioned for each MR
+- Destroyed when branch is deleted
+- Single container with fixture data
+
+**Access:** Available to all contributors with open MRs
+
+---
+
+### Dedicated Test Sandbox
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | Dedicated | Support Team | [Dedicated Test Sandbox](https://dedicatedtestsandbox.gitlab-private.org/users/sign_in) |
+
+**Purpose:** Support team testing and reproduction
+
+Static dedicated sandbox for Support workflows. Enables Support team to test and reproduce customer issues on GitLab Dedicated.
+
+[Support Handbook](https://handbook.gitlab.com/handbook/support/workflows/dedicated/#test-and-reproduction-on-gitlab-dedicated-instance)
+
+**Access:** Support team members
+
+---
+
+### Dedicated Instrumentor Review Apps
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Dedicated | Dedicated SRE Team | [Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor) |
+
+**Purpose:** Dedicated SRE sandbox for verifying changes
+
+Ephemeral environments for Dedicated infrastructure changes. Runs E2E suite as smoke test.
+
+**Resources:**
+- [Setup Guide](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/sandbox-setup.md)
+- [Testing Documentation](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor/-/blob/main/docs/testing.md)
+
+**Access:** Dedicated SRE team members
+
+---
+
+### Dedicated UAT
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | Dedicated | Dedicated Team | [Switchboard UAT](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/sandbox/switchboard_uat) |
+
+**Purpose:** User acceptance testing for Dedicated
+
+Test environment for Dedicated automation and workflows.
+
+**Access:** Dedicated team members
+
+---
+
+### Reference Architecture Tester (RAT)
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | `group::build` (formerly Distribution) | [Reference Architecture Tester](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) |
+
+**Purpose:** Multi-node deployment validation in Omnibus MRs
+
+Provisions environment, runs full E2E suite, then destroys. Validates that Omnibus packages work correctly in multi-node configurations.
+
+**Key Features:**
+- Used in Omnibus MR pipelines
+- Nightly FIPS testing
+- Tests reference architecture deployments
+- GCP project: `gitlab-build-4c16cc9e`
+
+**Access:** Automatically runs in Omnibus CI pipelines
+
+---
+
+### GitLab Sandbox Cloud
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Multi-platform | Support Team | [GitLab Sandbox Cloud](https://handbook.gitlab.com/handbook/company/infrastructure-standards/realms/sandbox/) |
+
+**Purpose:** Support engineer testing across cloud providers
+
+Enables Support engineers to test across GCP, AWS, and Azure. Uses `gitlabsandbox.cloud` realm.
+
+[Support Workflows](https://handbook.gitlab.com/handbook/support/workflows/test_env/)
+
+**Access:** Support engineers
+
+---
+
+### CustomersDot Staging
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | SaaS Application | GTM Systems Team | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com) |
+
+**Purpose:** GTM SaaS application testing
+
+Staging environment for the customers portal. Connected with Zuora Central Sandbox.
+
+[GTM Environments](https://handbook.gitlab.com/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/)
+
+**Access:** GTM Systems team and approved testers
+
+---
+
+### GDK (GitLab Development Kit)
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Local | Development | Development Teams | [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) |
+
+**Purpose:** Local development environment
+
+Single-node development setup for local GitLab development.
+
+**Important Note:** Does not fully replicate self-managed deployment (e.g., `gitlab.yml` is directly editable unlike Omnibus/Charts deployments).
+
+**Access:** Open source, available to all developers
+
+---
+
+### Charts Review Apps
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Kubernetes (Cloud Native) | `group::build` | [GitLab Charts](https://gitlab.com/gitlab-org/charts/gitlab) |
+
+**Purpose:** Helm chart validation
+
+Validates GitLab Helm charts in cloud-native Kubernetes environments. Deployed to EKS and GKE clusters. Runs E2E and RSpec tests.
+
+[Charts Development](https://docs.gitlab.com/charts/development/#review-apps)
+
+**Access:** Automatically runs in Charts CI pipelines
+
+---
+
+### Operator Review Apps
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | OpenShift | `group::build` | [GitLab Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator) |
+
+**Purpose:** GitLab Operator validation on OpenShift
+
+Only known environment for OpenShift testing. [Operator CI Documentation](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/-/blob/master/doc/developer/ci.md#openshift-ci-clusters)
+
+**Limitations:** Does not cover Geo deployments
+
+**Access:** Automatically runs in Operator CI pipelines
+
+---
+
+### Upgrade Tester
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | Quality Engineering (disabled) | [Upgrade Tester](https://gitlab.com/gitlab-org/quality/upgrade-tester) |
+
+**Purpose:** Multi-level upgrade path validation
+
+Built for testing complex upgrade scenarios across multiple GitLab versions.
+
+**Status:** Pipelines currently disabled
+
+[Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/software-delivery/upgrade/upgrade-path-testing/#testing-pyramid-approach)
+
+---
+
+### Backup & Restore Testing
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | Geo Team (formerly Durability) | [Backup & Restore Testing](https://gitlab.com/gitlab-com/gl-infra/gitlab-restore/backup-and-restore-testing) |
+
+**Purpose:** Backup and restore validation
+
+Automated testing for backup and restore functionality across different deployment scenarios.
+
+**Access:** Contact Geo team
+
+---
+
+### UX Cloud Sandbox
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Permanent | Self-Managed | UX Team | [UX Research](https://handbook.gitlab.com/handbook/product/ux/ux-research/ux-cloud-sandbox/) |
+
+**Purpose:** UX research and testing
+
+Maintained by UX team for user research studies and usability testing.
+
+**Access:** UX team and research participants
+
+---
+
+### Support GET Template
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | Support Team | [Support GET Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) |
+
+**Purpose:** Support team environment provisioning
+
+Template project for Support team members to quickly create test environments using GitLab Environment Toolkit.
+
+**Access:** Support team members
+
+---
+
+### Cells Test Environments
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Multi-platform | Cells Team | [Cells Testing](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3585) |
+
+**Purpose:** Cells architecture validation
+
+Specialized environments for testing the Cells architecture implementation.
+
+**Access:** Cells team members
+
+---
+
+### Performance Test RFH Environments
+
+| Type | Platform | Owner/DRI | Project |
+|------|----------|-----------|---------|
+| Ephemeral | Self-Managed | Quality Engineering | [Performance Test RFH](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/performance-test-rfh) |
+
+**Purpose:** Ad-hoc performance testing
+
+Framework for creating performance test environments with idempotent scripts for easy reset and reuse.
+
+**Key Features:**
+- Reference architecture configurations
+- Easy environment recreation
+- Performance benchmarking capabilities
+
+**Access:** Quality Engineering team
 
 ## Deployment Paths
 
