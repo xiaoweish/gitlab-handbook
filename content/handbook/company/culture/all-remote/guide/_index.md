@@ -101,7 +101,7 @@ Learn more about the [phases of remote adaptation](../phases-of-remote-adaptatio
 
 By hiring a Head of Remote in 2019, GitLab [triggered a global movement](../head-of-remote/) of appointing a dedicated leader to evolve a company's remote fluency.
 
-This page details the backstory of the movement's origins, explains what a Head of Remote is, provides job description templates, and open source certifications to enhance your markability as a remote work leader.
+This page details the backstory of the movement's origins, explains what a Head of Remote is, provides job description templates, and open source certifications to enhance your marketability as a remote work leader.
 
 ## Being a great remote manager
 

@@ -89,7 +89,7 @@ In February 2022, the Learning and Development team at GitLab hosted [Maria Moss
 1. Recognize when text communication isn't working and talk about it
 1. State your intent clearly and early in a conversation - leave nothing up to interpretation
 
-Watch the recording of this disucssion with Maria:
+Watch the recording of this discussion with Maria:
 
 {{< youtube "a9RNgt5u2MQ" >}}
 
@@ -127,7 +127,7 @@ You can learn more in GitLab's [communication handbook](/handbook/communication/
 
 Managers should strive to **incorporate positive feedback** into their day-to-day work. Particularly in an all-remote setting, where people can work for days, weeks, or months without seeing a colleague [in person](in-person/), friendly words go a long way.
 
-It's easy to brush [positive feedback](/handbook/leadership/#giving-feedback) aside as nonessential, but that is unwise in a remote setting. If the only feedback a report receives is negative — while hearing nothing when they are exceling — they are likely to view feedback as an attack. Moreover, they're likely to feel unappreciated and misunderstood, and are apt to view critical feedback as something that is being delivered to spite them rather than improve them.
+It's easy to brush [positive feedback](/handbook/leadership/#giving-feedback) aside as nonessential, but that is unwise in a remote setting. If the only feedback a report receives is negative — while hearing nothing when they are excelling — they are likely to view feedback as an attack. Moreover, they're likely to feel unappreciated and misunderstood, and are apt to view critical feedback as something that is being delivered to spite them rather than improve them.
 
 Said another way, putting effort into positive feedback as well as negative feedback creates a climate where the latter is taken seriously. If you are in a situation where you need to deliver [critical feedback](/handbook/people-group/guidance-on-feedback/), consider also offering up what a person is doing well. This creates an element of trust, that you are viewing things in totality and recognize that [people are not their work](/handbook/values/#people-are-not-their-work).
 
