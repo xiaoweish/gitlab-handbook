@@ -78,7 +78,7 @@ This workflow details how Support processes customer requests for credits due to
 
 If customer describes such issues, open an [RFH with the Observability team](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) (for GitLab.com) or [RFH with the Environment Automation team](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) (for GitLab Dedicated) to investigate further.
 
-**Important:** This workflow applies only to **Ultimate GitLab.com or GitLab Dedicated customers**. Self-Managed customers are not eligible.
+**Important:** This workflow applies only to **Ultimate GitLab.com or GitLab Dedicated customers**, or those with a documented exception in their org notes. Self-Managed customers are not eligible.
 
 ## Definitions
 
@@ -91,7 +91,7 @@ If customer describes such issues, open an [RFH with the Observability team](htt
 
 A customer must meet **all** of the following conditions:
 
-1. Has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated
+1. Has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or have a documented exception in their org notes.
 1. Experienced downtime that resulted in **monthly uptime below 99.9%**
 1. Submits claim **within 30 days** after the affected month ends.
 
@@ -121,7 +121,7 @@ Customers submit downtime credit requests via the **Downtime Credit Request** Ze
 - Brief description of impact experienced
 - Customer should attest they were impacted
 
-**Note:** If a customer submits claims for multiple months, separate tickets should be created for each month.
+**Note:** If a customer claims downtime for multiple months in one ticket, separate tickets should be created for each month.
 
 ### Step 2: Support Validation
 
@@ -135,11 +135,15 @@ Complete the following checks in order:
 
     - **Duplicate request found**: Close the new ticket using `Support::Downtime Credits::Claim Rejected` macro. Reference the original ticket number and explain it's a duplicate.
     - **Credit already applied**: Close using `Support::Downtime Credits::Claim Rejected` macro. Explain the credit was previously processed.
+
+1. **Subscription Eligibility Check**
+
+    - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
+    - If not eligible: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
  
 1. **Timing Validation**
 
     - Confirm submission is within 30-day window after month end
-    - If outside window: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
     - If they provided the current month:
 
         - Reply back explaining the claim can only be validated once the month ends
@@ -147,10 +151,7 @@ Complete the following checks in order:
         - Set ticket to On hold
         - On the 1st of the next month, return back to the validation steps
 
-1. **Subscription Eligibility Check**
-
-    - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
-    - If not eligible: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
+    - If outside window: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
 
 1. **Monitoring Data Retrieval**
 
@@ -181,9 +182,7 @@ Complete the following checks in order:
 
 ### Step 3: Pass to Billing
 
-**Actions:**
-
-1. Respond back to the customer using **Support::Downtime Credits::Claim Validated** macro.
+1. Respond back to the customer using **Support::Downtime Credits::Claim Validated** macro
 1. Use macro: `General::Forms::Incorrect form used`
 1. Delete the contents of the incorrect form macro
 1. Use `Support::Downtime Credits::Pass to Billing` macro that adds internal note with validation details and adds the tag `credit_claim_with_billing`:
@@ -198,7 +197,7 @@ Complete the following checks in order:
 
 1. Submit as Open
 
-### Step 4: Billing - Credit Calculation
+### Step 4: Billing - Credit Calculation and Application
 
 **Note:** This step is performed by the Billing team.
 
@@ -347,7 +346,7 @@ Best regards,
 A: No, this workflow covers the features listed in https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942/diffs#c01d3f1a95e516a85744800ee399622ba1e31df3_0_14.
 
 **Q: Can customers submit claims for the current month?**
-A: No. Claims can only be submitted after the affected month has ended. Close the ticket and request customer to open a new ticket once the month ends, if needed.
+A: No. Claims can only be submitted after the affected month has ended. Follow the steps if the customer is eligible to request downtime credits.
 
 **Q: What if a customer submits multiple months in one request?**
 A: Create separate tickets for each month to ensure clean tracking. We do not process multiple months in one ticket for audit reasons.
@@ -359,22 +358,22 @@ A: From submission to credit application, the process takes up to 60 days, with 
 A: Engineering's monitoring data is authoritative. We escalate to Engineering via RFH if there are discrepancies.
 
 **Q: What if the customer experienced downtime but the monitoring data shows uptime above 99.9%?**
-A: Our SLA explicitly covers failing requests (5xx errors). However, some outages may not be captured by standard monitoring, such as application bugs making features unusable or Sidekiq job processing failures. If the customer experienced such issues, request them to provide specific details. We'll escalate to Engineering to investigate whether there were outages not captured by the monitoring systems.
+A: Our SLA explicitly covers failing requests (5xx errors). However, some outages may not be captured by standard monitoring, such as application bugs making features unusable or Sidekiq job processing failures. If the customer experienced such issues, request them to provide specific details. We'll escalate to Engineering via RFH to investigate whether there were outages not captured by the monitoring systems.
 
 **Q: Can customers request a specific credit application method?**
 A: Credits are applied to the next invoice by default. Alternative requests are handled case-by-case by Billing.
 
-**Q: What happens if a customer's account is suspended when we try to apply the credit?**
-A: This is escalated to the Billing Manager for manual review and resolution.
-
 **Q: Are we allowed to [provide customers with the data](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15942#note_2760749119) + formula we're using to calculate the credits?**
 A: Yes?
 
-**Q: What if sales pushes to expedite the credit processing for a specific customer? Who do we escalate to?**
-A: Escalate to Billing managers
+**Q: What should Support Engineers do when Sales pushes back on a downtime credit claim that failed validation?**
+A: It depends on the reason for the pushback:
+
+- If the customer believes they were affected by an outage not accounted for in the data: Open a Request for Help (RFH) to ensure that case is properly considered.
+- If Sales is pushing back for customer satisfaction reasons: Escalate to Support Engineering Management to decide whether to allow a one-time exception for CSAT reasons.
 
 **Q: If a customer disputes the credit amount or has any more questions about the data, Support is expected to 'explain' this data. Would we have some training on how this data is extracted?**
-A: We should
+A: A demo video provides an overview of the data. If you need further assistance, open a Request for Help (RFH).
 
 **Q: Are there any costs of refreshing the spreadsheet?**
-A: https://gitlab.com/gitlab-com/gl-infra/data/sla-analytics-pipeline/-/issues/27#note_2879084261
+A: There is a small cost associated with refreshing the data. See [this comment](https://gitlab.com/gitlab-com/gl-infra/data/sla-analytics-pipeline/-/issues/27#note_2879084261) for more details.
