@@ -201,148 +201,17 @@ Complete the following checks in order:
 
 1. Submit as Open
 
-### Step 4: Billing - Credit Calculation and Application
+### Step 4: Billing Workflow
 
-**Note:** This step is performed by the Billing team.
+**Note:** This section is only for information purposes. The billing workflow is owned by Billing and subject to change. Refer back to the billing workflow in case of any questions (TODO).
 
-#### Required Information (from Support handoff)
+Once Support validates and passes the ticket to Billing, the Billing team will:
 
-- {- Customer name/account -} TODO: Do we need the Salesforce or Zuora account detail or what does Billing need?
-- Namespace Path or Instance URL
-- Affected month (YYYY-MM)
-- Monthly uptime percentage (validated by Support)
-
-#### Billing Actions
-
-1. Retrieve Monthly subscription fee for the affected namespace/instance/customer from Salesforce
-1. Calculate Credit Amount:
-1. **Notify Customer:** Use macro: `Amount Calculated` including credit amount, percentage applied, expected application date
-1. **Update Ticket:**
-
-    - Add internal note: `Credit Amount: $[X] | Calculation: [%] of $[subscription fee]`
-    - Status: On-hold (waiting for monthly batch processing)
-
-**Amount Calculated Response:**
-
-- Add tag: `credit_claim_billing_reviewed`
-
-```text
-Hello,
-
-Your downtime credit has been calculated based on your subscription and the validated uptime data.
-
-**Credit Details:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Namespace: {{ticket.ticket_field_namespace}}
-- Monthly uptime: {{ticket.ticket_field_uptime_percentage}}%
-- Monthly subscription fee: ${{ticket.ticket_field_subscription_fee}}
-- Credit percentage: {{ticket.ticket_field_credit_percentage}}%
-- **Credit amount: ${{ticket.ticket_field_credit_amount}}**
-
-Your credit will be applied to your next invoice during our monthly batch processing.
-
-**Expected Application:**
-- Processing date: {{ticket.ticket_field_batch_processing_date}}
-- You'll receive a confirmation email once the credit has been applied
-
-Thank you for your patience. If you have questions about this calculation, please reply to this ticket.
-
-Best regards,
-```
-
-#### Edge Cases
-
-**Subscription fee unclear (upgrades/downgrades mid-month):**
-
-- Use prorated amount or current tier at time of claim
-- Document calculation method in internal note
-
-**Customer disputes credit amount:**
-
-- Verify uptime percentage with Support/Engineering
-- Verify subscription fee in Salesforce
-- Escalate to Billing Manager if needed
-
-**Billing needs more information:**
-
-- Use `General::Forms::Incorrect form used` macro to send back to Support
-- Assign to Support with specific information request
-
-### Step 5: Monthly Bulk Processing
-
-**Note:** This step is performed by the Billing team on a monthly schedule.
-
-#### Timing
-
-- **Frequency**: Monthly (typically first week of each month)
-- **Scope**: All tickets tagged `credit_claim_with_billing` that are on-hold
-
-#### Billing Actions
-
-1. Batch Process Credits
-1. Verify Application of credits
-1. Add internal note: `Credit applied on [Date] | Invoice: [Invoice #]` or any other information.
-
-#### Edge Cases
-
-**Credit application fails:**
-
-- Escalate to Billing Manager
-- Notify customer of delay with expected resolution timeline
-
-**Customer account suspended or closed:**
-
-- Escalate to Billing Manager for manual review
-- Determine appropriate resolution (hold credit, refund, etc.)
-
-#### Tracking
-
-- Maintain log/spreadsheet of all credits applied per batch
-- Reconciliation: Compare tickets processed vs. credits applied
-
-### Step 6: Final Confirmation
-
-**Note:** This step is performed by the Billing team after credits are applied.
-
-#### Actions
-
-1. Send Confirmation to Customer. See `Credit Applied`
-1. Solve Ticket
-
-**Sample Response:**
-
-- Add tag: `credit_claim_completed`
-
-```text
-Hello,
-
-Your downtime credit has been successfully applied to your account.
-
-**Credit Summary:**
-- Affected month: {{ticket.ticket_field_affected_month}}
-- Namespace: {{ticket.ticket_field_namespace}}
-- Credit amount: ${{ticket.ticket_field_credit_amount}}
-- Applied to invoice: {{ticket.ticket_field_invoice_number}}
-- Application date: {{ticket.ticket_field_credit_applied_date}}
-
-You should see this credit reflected in your next billing statement or invoice.
-
-Thank you for your patience throughout this process. If you have any questions about this credit or your billing, please feel free to reply back.
-
-Best regards,
-```
-
-#### Edge Cases
-
-**Customer replies after closure:**
-
-- Reopen ticket if substantive question
-- Route to Support if not a Billing question for response
-
-**Customer disputes applied amount:**
-
-- Escalate to Billing Manager for review
-- Verify calculation and application details
+1. Calculate the credit amount based on the monthly subscription fee and uptime percentage
+1. Notify the customer of the calculated credit amount and expected application date
+1. Apply credits during monthly batch processing (typically the first week of each month)
+1. Confirm application to the customer once the credit appears on their invoice
+1. Solve the ticket
 
 ## Frequently Asked Questions
 
