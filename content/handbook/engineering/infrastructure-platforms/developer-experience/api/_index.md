@@ -3,6 +3,10 @@ title: "API team"
 description: "The API team enables GitLab contributors to efficiently build and maintain APIs that are discoverable and stable for customers"
 ---
 
+The API team owns GitLab's API architectures, standards, and platform-wide capabilities. Contact us for cross-cutting API concerns, design patterns, or foundational improvements. For feature-specific endpoints or functionality, [reach out to the team that owns that feature area](/handbook/product/categories/features/).
+
+Please direct all API team requests to our [request for help process](/handbook/engineering/infrastructure-platforms/developer-experience/api/#working-with-us).
+
 ## Mission
 
 The API team owns GitLab's REST and GraphQL APIs as a product, and enables API-first development across GitLab. As part of Developer Experience, the API team provides tooling, processes, and practices to help contributors efficiently build and maintain APIs for customers.
