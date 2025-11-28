@@ -119,8 +119,11 @@ GitLab is a complex product in the highly competitive market of development tool
 * [**GitLab Value Framework**](https://partners.gitlab.com/prm/api/objects/v1/asset/cryafg7tweuz/_view)
 
   It is a document that can support you in your sales conversations to best position GitLab to your customers and prospects. This is the perfect next step to extend on the knowledge acquired from the accreditation above.
+
   These are the same documents that GitLab's own sales teams are using in their day-to-day work. The information presented have been provided by GitLab leaders, and our sales, marketing and product teams. It has been validated by our customers and focus groups. It aligns our value based messaging with current market trends (AI, Security & Compliance, Value Stream Management, etc.) and customer priorities.
+
   Because GitLab competes in many product categories, sales conversation can easily get derailed and get lost in feature-by-feature comparisons. Using this framework of topics and discovery questions, you can easily structure your sales conversations to focus on values and business outcomes instead. You can make your conversations more impactful by leveraging our strategic product and marketing messages and connecting your customers' requirements with GitLab's solutions and unique differentiators.
+  
   There’s also a shorter, more concise [summary version](https://partners.gitlab.com/prm/api/objects/v1/asset/696818/_view) too that you can use to quickly refresh your memory.
   Due to their sensitive nature, these documents are not downloadable and only available for viewing on the Partner Portal.
 
