@@ -84,7 +84,9 @@ The following minutes are excluded from being counted as Downtime Minutes:
 
 **"Monthly Uptime Percentage"** is calculated as:
 
-$$\text{Monthly Uptime Percentage} = \frac{\text{Total Minutes in Month} - \text{Downtime Minutes}}{\text{Total Minutes in Month}} \times 100$$
+```math
+\text{Monthly Uptime Percentage} = \frac{\text{Total Minutes in Month} - \text{Downtime Minutes}}{\text{Total Minutes in Month}} \times 100
+```
 
 Where:
 
