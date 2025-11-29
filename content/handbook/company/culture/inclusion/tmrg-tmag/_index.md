@@ -11,7 +11,7 @@ We have two types of groups.  Some are community based groups that support both 
 
 Team Member **Resource Group** provide support and elevate underrepresented communities and their allies.
 
-- They provide a safe space for members and allies, ampliy voices, and create opportunities for connection and leadership.
+- They provide a safe space for members and allies, amplify voices, and create opportunities for connection and leadership.
 - The goal is to strengthen belonging and representation across the company.
 
 Team Member **Advocacy Group** are caused based groups that bring team members together around inclusion topics (e.g. mental health)
@@ -75,7 +75,7 @@ An Executive Sponsor can be any leader at GitLab who is an E-Group, Functional L
 - Champion TMRG/TMAG initiatives/success/challenges within E-Group/Functional leaders
 - Provide strategic guidance on annual planning and priority setting
 - Remove organizational barriers that impede TMRG/TMAG impact
-- Provide strategic guidance on career development to the community & allys
+- Provide strategic guidance on career development to the community & allies
 - Provide visibility opportunities for TMRG/TMAG initiatives & Leads
 
 **Engagement and Visibility**
@@ -279,7 +279,7 @@ expected to proceed with an interaction if levels of comfort or personal safety 
 
 ### TMRG and TMAG Lead Training
 
-All TMRG Leads should either watch the video or read through the slides of this training to ensure they are fully versed in the responsibilities, accountablilities and governance of TMRG leads.
+All TMRG Leads should either watch the video or read through the slides of this training to ensure they are fully versed in the responsibilities, accountabilities and governance of TMRG leads.
 
 [Video](https://www.youtube.com/watch?v=nLikJeVI9FY)
 [Slides](https://docs.google.com/presentation/d/1YhJsk0E20gdPQjMZYuwnUkCjohJkw0CNbqv8ge4creY/edit)
@@ -472,7 +472,7 @@ We have provided a number of optional resources for TMRGs to use that assist in 
 
 - [TMRG ACTION PLAN Template](https://docs.google.com/document/d/1VdH0S-pHMfy_XbltY9wYghSY9h04U-gcNwR3miZwkX0/edit?tab=t.0): This can be used to create an action plan, execute and measure.
 - [New TMRG Roadmap Template](https://docs.google.com/spreadsheets/d/19Qa6xLIaoxOBbPIoMjYTcL87lx1y1exGGB6z4iD64tY/edit?usp=sharing): This template gives some examples of a Roadmap for new or developing TMRGs
-- [Estabished TMRG Roadmap Template](https://docs.google.com/spreadsheets/d/19Qa6xLIaoxOBbPIoMjYTcL87lx1y1exGGB6z4iD64tY/edit?usp=sharing): This template gives some examples of a yearly roadmap for established or mature stage TMRGs
+- [Established TMRG Roadmap Template](https://docs.google.com/spreadsheets/d/19Qa6xLIaoxOBbPIoMjYTcL87lx1y1exGGB6z4iD64tY/edit?usp=sharing): This template gives some examples of a yearly roadmap for established or mature stage TMRGs
 - [Budget Tracker](https://docs.google.com/spreadsheets/d/1-BZrH1KsRBYl9r0EYEy6VXlKyvGGf585mwoj9Vz5rgA/edit?usp=sharing): This is a simple budget tracker for Lead or a treasurer of a TMRG to plan and keep a track of the annual budget given to TMRGs.
 
 ### TMRG and TMAG Goal Setting
