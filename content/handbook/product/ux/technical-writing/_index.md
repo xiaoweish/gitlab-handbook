@@ -201,9 +201,9 @@ These sections represent:
 | Area                      | Assigned Manager |
 |:--------------------------|:--------------------|
 | AI                        | {{< member-by-name "Sarah Watt" >}} |
-| Analytics & Monetization  | {{< member-by-name "Diana Logan" >}} |
+| Analytics & Monetization (incl. Growth and Fulfillment)  | {{< member-by-name "Diana Logan" >}} |
 | Core DevOps               | {{< member-by-name "Michael Belton" >}} |
-| Security & Platforms      | {{< member-by-name "Robert Landry" >}} |
+| Security & Platforms (incl. Dedicated)      | {{< member-by-name "Robert Landry" >}} |
 
 ### Stage leads
 
