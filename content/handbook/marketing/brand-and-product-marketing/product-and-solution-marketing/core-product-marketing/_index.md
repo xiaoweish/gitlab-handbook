@@ -20,7 +20,7 @@ In general, product marketing supports three main groups:
     1. Drafting the Release Post Headline and Introduction
     1. Reviewing and updating feature descriptions
 
-#### Sales Collaboration
+### Sales Collaboration
 
 In additional to enabling sales, PMMs should partner with sales and actively engage with the sales proecess by listening to call recordings and joining customer calls with reps. There are several outcomes that result from this process:
 
