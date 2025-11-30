@@ -198,6 +198,37 @@ GitLab does not plan to offer different Life Insurance Benefits because team mem
 
 This section summarizes the leave benefits for Germany team members. For detailed information on each type of leave, **review the [GitLab Germany Leave Policy](https://docs.google.com/document/d/1tSMUArSAGUt3AFdK2qU2PzQSM9KS6MbRJlXAvkDUh34/edit?usp=sharing)**.
 
+### Statutory Leave Protections (Gesetzlicher Schutz)
+
+#### Important: Complete Work Cessation During Protected Leave
+
+**German law requires that during Mutterschutz and Elternzeit, team members are completely released from all work obligations.** This is a statutory protection that cannot be waived.
+
+#### What This Means for Team Members
+
+During Mutterschutz (maternity protection) and Elternzeit (parental leave), you:
+
+- ✅ **Must NOT** log into any GitLab systems (Okta, Workday, Xactly, Slack, etc.)
+- ✅ **Must NOT** respond to work emails, Slack messages, or meeting invites
+- ✅ **Must NOT** approve any documents, compensation plans, or agreements
+- ✅ **Must NOT** meet any work-related deadlines
+- ✅ **Must NOT** attend any work meetings (including "optional" ones)
+- ✅ **Cannot be disadvantaged** for exercising your statutory leave rights (§ 16 BEEG)
+
+> **Legal Basis:** [§ 15 Abs. 4 BEEG(https://www.gesetze-im-internet.de/beeg/__15.html)] mandates complete suspension of the employment relationship during Elternzeit unless part-time work (Elternteilzeit) has been explicitly agreed in writing.
+
+#### Prohibition of Disadvantage (Benachteiligungsverbot)
+
+Under [§ 16 BEEG](https://www.gesetze-im-internet.de/beeg/__16.html) and [§ 612a BGB](https://www.gesetze-im-internet.de/bgb/__612a.html), **you cannot suffer any disadvantage** for taking parental leave. This includes:
+
+- No loss of compensation components
+- No missed bonus or incentive opportunities
+- No negative performance implications
+- No pressure to work during protected leave
+- No requirement to meet deadlines set during your leave
+
+**If you receive any communication during your leave requiring action, you are NOT obligated to respond.** Contact the Works Council ([DE-workscouncil@gitlab.com](mailto:DE-workscouncil@gitlab.com)) if you feel pressured.
+
 ### Maternity Protection (Mutterschutz)
 
 <details markdown="1">
@@ -230,6 +261,8 @@ This section summarizes the leave benefits for Germany team members. For detaile
 * No impact on annual bonus or other benefits
 
 </details>
+
+> ⚠️ **Important:** Mutterschutz counts as active employment (Beschäftigungszeit), not as leave. All employment benefits, including RSU vesting, should continue during Mutterschutz.
 
 **Table for birthing person**
 
