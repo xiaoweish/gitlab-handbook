@@ -16,7 +16,6 @@ Relevant solutions will differ by audience.
 - **DevSecOps buyers** are tasked with determining HOW to meet the transformational business objectives backed by their C suite. They likely have a budget to buy or replace specific DevSecOps capabilities (like CI) and the more Directors and VPs often look at the bigger picture of how to simplify a complex DevSecOps environment.
 - **DevSecOps users** are tasked with using the tools to make the transformation happen. They care about how a given tool makes their job easier, their time more productive, and their code more secure.
 
-
 ## Connecting solutions to value plays
 
 It's important to guide prospects from broad ideas down to specific actions, budgets, and sales opportunities. We do this via **core DevSecOps GTM solutions** where we articulate a message of how we help customers achieve positive business outcomes, and where we align sales efforts (Value plays and revenue programs) and marketing campaigns (such as digital ads, email campaigns, nurture, events), to focus on opportunities where we have the greatest likelihood of success. By providing a solutions framework and capturing steps in value plays, we expect to achieve repeatable, predictable sales outcomes with metrics that help us optimize marketing spend for greatest impact.
@@ -68,7 +67,6 @@ The Customer Success Managers (CSMs) are goaled on expanding an existing custome
 | **Analytics & Insights** | Aathira Nair                   | Justin Farris   | link                                                                                                                                                      | link                                                                                                                                                                         | |
 | **Platform Engineering**       | Saumya Upadhyaya | Justin Farris | link                         | link                                  | |
 
-
 ## Buyer's journey and typical collateral
 
 As a prospect is determining that they have a specific problem to solve, they typically go through several stages of a [buyer's journey](/handbook/marketing/brand-and-product-marketing/content/#content-stage--buyers-journey-definitions) which we hope ultimately leads them to selecting GitLab as their solution of choice.
@@ -90,7 +88,6 @@ In addition the **buyer's journey**, there are also different audiences in an or
 - **Contributors** need technical details about how it works, how it's better, and how it's going to help them in the future.
 
 The Buyer's journey can also start when developers and the team start to look for solutions to their day to day challenges. The staff initiates the effort, as they have identified a challenge and are the champion of a change. They then convince their managers and executives of the need to consider an alternative to their current state.
-
 
 ## Market Requirements
 
