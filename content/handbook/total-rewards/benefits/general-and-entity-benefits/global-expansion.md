@@ -231,7 +231,7 @@ In addition to your comprehensive coverage through [Denmark's public healthcare 
 - Team Members can add dependents at their own costs
 - Direct administration through Global Expansion
 
-**How to Access**: Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [Global Expansion team](gx_employeeexperience@globalexpansion.com) for any changes or modifications to your coverage.
+**How to Access**: Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [gx_employeeexperience@globalexpansion.com](mailto:gx_employeeexperience@globalexpansion.com) for any changes or modifications to your coverage.
 
 **Eye Care Benefit**
 
@@ -298,6 +298,7 @@ In total, parents in Denmark get 52 weeks of paid parental leave. The leave enti
 **Maternity and Paternity Leave Payment Eligibility**
 
 As a team member, you can receive maternity or paternity benefits if you meet these three conditions:
+
 - You must be employed on the first day of your leave or the day before.
 - You must have at least 160 hours within the last four full months before the leave.
 - You must have at least 40 hours per month for at least three of the four months.
@@ -307,12 +308,13 @@ Payment Denmark automatically receives the information about your employment and
 
 **Maternity and Paternity Leave Payment**
 The maximum maternity and paternity leave payment in Denmark is **DKK 4,865 per week (2025)** for full-time employees working 37 hours per week.
+
 - If you are employed full-time and earn more than DKK 21,092 per month, you will receive the maximum weekly benefit of DKK 4,865 before tax.
 - Maternity and paternity benefits are calculated based on your hourly wage (excluding Labour Market Contribution) and the number of hours of leave taken per week.
 - In 2025, the maximum hourly rate for maternity benefits is DKK 131.49 per hour (4,865 ÷ 37 hours). If your hourly wage is lower than this, benefits will be paid at your usual hourly rate.
 - Employees with a permanent job in addition to their education can apply for maternity benefits as a salaried employee for the hours during which they work.
 
-If eligible, [GitLab's Parental leave](/handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) will be applied concurrently with the statutory leave and/or pay entitlements the team member is eligible for. GitLab will top up state maternity/paternity benefits to ensure you receive 100% of your salary for up to 16 weeks (*). Any additional leave taken (up to 52 weeks total) will be unpaid by GitLab and paid at the statutory rate only.
+If eligible, [GitLab's Parental leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) will be applied concurrently with the statutory leave and/or pay entitlements the team member is eligible for. GitLab will top up state maternity/paternity benefits to ensure you receive 100% of your salary for up to 16 weeks (*). Any additional leave taken (up to 52 weeks total) will be unpaid by GitLab and paid at the statutory rate only.
 
 *GX (GitLab’s employer of record) will seek reimbursement from the public authority; Udbetaling Danmark for the state funded portion.
 
@@ -332,6 +334,7 @@ Application Deadlines: You must apply for maternity/paternity benefits no later 
 For detailed information regarding statutory/maternity benefits, review the Danish government [website](https://lifeindenmark.borger.dk/family-and-children/family-benefits/maternity-paternity-benefits?frm1=micro-articles-list-e4b24037-c8b4-4132-b97b-90e39d1d895b&frm2=micro-articles-list-a9dba0b7-ac1d-4f9f-9911-c66cf0eedb45). 
 
 **Denmark Other Leave Policies**
+
 - **Adoption Leave**: Adoptive parents are entitled to 4 weeks of leave prior to receiving the child, if the adoptive parents have to reside outside of Denmark to adopt. If the child is adopted in Denmark, and it is necessary to reside where the place child is situation, parents are eligible for one week of leave before the adoption. In all cases of adoption, one of the adoptive parents is entitled to adoption leave of 14 weeks and the other with to leave with statutory benefits for 2 weeks. The remaining 12 weeks can be split between the adoptive parents.
 - **Care leave(omsorgsdage)**: Intended to allow team members to care for a sick child. This is not a statutory requirement, but is common.
 
