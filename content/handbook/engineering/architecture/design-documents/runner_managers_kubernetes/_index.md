@@ -264,9 +264,9 @@ graph TB
     subgraph "gitlab-ci-155816 Project"
         GKE[GKE Cluster: runner-managers]
         subgraph "Runner Manager Pods"
-            K8S1[Pod: env:prod, shard:private]
-            K8S2[Pod: env:prod, shard:small]
-            K8S3[Pod: env:staging, shard:private]
+            K8S1[Pod: env:gprd, shard:private]
+            K8S2[Pod: env:gprd, shard:small]
+            K8S3[Pod: env:gstg, shard:private]
         end
     end
     
