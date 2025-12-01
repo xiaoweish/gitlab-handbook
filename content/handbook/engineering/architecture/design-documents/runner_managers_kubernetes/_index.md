@@ -168,9 +168,9 @@ The following diagrams illustrate the current state, migration phase, and target
 ```mermaid
 graph TB
     subgraph "Configuration Management"
-        TF[Terraform<br/>config-mgmt<br/>VM Provisioning]
-        Chef[Chef<br/>chef-repo<br/>Config + Version]
-        ChatOps[ChatOps<br/>Manual Draining]
+        TF[Terraform]
+        Chef[Chef]
+        ChatOps[ChatOps]
     end
     
     subgraph "gitlab-ci-155816 Project"
@@ -209,8 +209,8 @@ graph TB
 graph TB
     subgraph "Old System"
         subgraph "Configuration Management"
-            TF[Terraform<br/>config-mgmt]
-            Chef[Chef<br/>chef-repo]
+            TF[Terraform]
+            Chef[Chef]
         end
         
         subgraph "Chef-Managed VMs"
@@ -220,7 +220,7 @@ graph TB
     end
     
     subgraph "New System"
-        ArgoCD[ArgoCD<br/>argocd/apps<br/>Config + Version]
+        ArgoCD[ArgoCD]
         
         subgraph "GKE Cluster: runner-managers"
             K8S1[Runner Manager Pod]
@@ -256,9 +256,9 @@ graph TB
 ```mermaid
 graph TB
     subgraph "Configuration Management"
-        TF[Terraform<br/>config-mgmt<br/>Cluster Provisioning]
-        Renovate[Renovate<br/>Auto-updates]
-        ArgoCD[ArgoCD<br/>argocd/apps<br/>Config + Version]
+        TF[Terraform]
+        Renovate[Renovate]
+        ArgoCD[ArgoCD]
     end
     
     subgraph "gitlab-ci-155816 Project"
