@@ -221,8 +221,6 @@ Flexible time off designed to support your overall well-being, with the option t
 
 GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
 
-[Read stories](/handbook/company/culture/all-remote/) from your colleagues and access detailed guidance on our [All Remote handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote-work-environment) page.
-
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
 ### Travel, Community & Support
