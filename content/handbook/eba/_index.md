@@ -27,7 +27,7 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Product](/handbook/product/) & [Marketing](/handbook/marketing/) | **Lisette Kok**<br>Sr EBA| Manav Khurana (CPMO)|
 | [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA |<br>Fabian Zimmer (Sr. Director, Product Management)<br>Jonah Sterling (Chief Design Officer) |
 | [Product](/handbook/product/) | **Liz Costello**<br>EBA |<br>Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
-| [Product](/handbook/product/) | **Sara Jamieson**<br>Sr EBA (interim)| Jonah Sterling (Chief Design Officer) |
+| [Product](/handbook/product/) | **Sara Jamieson**<br>Sr EBA 
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture)<br> Jean-Baptiste Larramendy (VP of Sales Development) <br> Amie Bright (VP of Data & Insights)|
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
