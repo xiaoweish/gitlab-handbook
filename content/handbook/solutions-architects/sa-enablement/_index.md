@@ -14,12 +14,12 @@ description: "SA Enablement builds the capabilities and consistency required for
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Core Principles</h2>
   <p style="font-size: 14px; margin-bottom: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Grounded in SA Learning Organization Philosophy</p>
   <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-    <li style="margin-bottom: 8px;"><strong>Shared Vision & Customer Value Creation:</strong> Align enablement to customer value realization, AI adoption, and expanded engagement objectives; leverage mentorship and peer learning to foster a shared commitment to customer success.</li>
-    <li style="margin-bottom: 8px;"><strong>Personal Mastery & Continuous Learning:</strong> Provide self-service pathways for deliberate practice, technical skill growth, consultative expertise, and knowledge sharing that reflect the DevOps culture of continuous improvement.</li>
-    <li style="margin-bottom: 8px;"><strong>Systems Thinking & Customer-Centric Design:</strong> Build repeatable enablement processes that help SAs take a holistic view of customer challenges, identify opportunities, and design integrated solutions that optimize outcomes.</li>
-    <li style="margin-bottom: 8px;"><strong>Challenging Mental Models & Strategic Innovation:</strong> Pilot new enablement approaches that encourage SAs to question assumptions, experiment with innovative solutions, and scale what works in evolving market conditions.</li>
-    <li style="margin-bottom: 8px;"><strong>Teamwork & Collaborative Knowledge Architecture:</strong> Establish structured channels for peer learning, knowledge capture, and cross-functional collaboration that create a safe space for shared expertise and collective problem-solving.</li>
-    <li style="margin-bottom: 8px;"><strong>Feedback-Driven Continuous Improvement:</strong> Use data and learner insights to measure impact, make data-driven decisions, and continuously refine enablement to improve SA effectiveness and customer outcomes.</li>
+    <li style="margin-bottom: 8px;"><strong>Shared Vision & Customer Value Creation:</strong> Design enablement initiatives that directly drive customer value, AI adoption, and expanded engagement. Leverage mentorship, peer learning, and shared frameworks to foster alignment and collective ownership of customer success.</li>
+    <li style="margin-bottom: 8px;"><strong>Personal Mastery & Continuous Learning:</strong> Provide self-service learning paths, hands-on exercises, and knowledge-sharing opportunities that build technical, consultative, and domain expertise while reflecting the DevOps culture of continuous improvement.</li>
+    <li style="margin-bottom: 8px;"><strong>Systems Thinking & Customer-Centric Design:</strong> Create scalable enablement processes that help SAs take a holistic view of customer challenges, identify leverage points, and design integrated solutions that maximize outcomes.</li>
+    <li style="margin-bottom: 8px;"><strong>Challenging Mental Models & Strategic Innovation:</strong> Pilot and scale new enablement approaches that encourage SAs to question assumptions, explore innovative solutions, and adapt to evolving market conditions.</li>
+    <li style="margin-bottom: 8px;"><strong>Teamwork & Collaborative Knowledge Architecture:</strong> Build structured channels for peer learning, knowledge capture, and cross-functional collaboration that foster safe spaces for sharing expertise and solving problems collectively.</li>
+    <li style="margin-bottom: 8px;"><strong>Feedback-Driven Continuous Improvement:</strong> Use learner insights, data, and measurable outcomes to continuously refine enablement offerings and increase SA effectiveness, adoption, and customer impact.</li>
   </ul>
 </div>
 
@@ -53,7 +53,7 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 <div style="border-left: 4px solid #FC6D26; padding: 20px; margin-top: 24px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Commitment</h2>
-  <p style="margin-bottom: 12px;">SA Enablement partners strategically with the SA organization to deliver high-impact, prioritized initiatives that multiply organizational capability and foster a learning culture. By aligning to the SA organization's mission, enablement builds the trusted advisors, technical expertise, and collaborative environment needed to drive customer success and GitLab growth. Success is measured by the outcomes SAs achieve with customers, their career growth, and the value delivered across GitLab.</p>
+  <p style="margin-bottom: 12px;">SA Enablement partners with the SA organization and leadership to deliver high-impact, prioritized initiatives that strengthen team capability and foster a culture of continuous learning. By aligning to the SA mission, enablement develops trusted advisors, builds technical and consultative expertise, and equips leaders to guide high-performing teams. Success is measured by customer outcomes, SA effectiveness, and the overall value delivered across GitLab</p>
 </div>
 
 <div style="margin-bottom: 24px; margin-top: 40px;">
