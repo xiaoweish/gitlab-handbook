@@ -16,13 +16,8 @@ At the beginning of each month a CSM should review their list of accounts in Sal
 A "Renewal Review" meeting should have the following attendees:
 
 - Account Executive
-- Solutions Architect
+- Renewals Manager
 - Customer Success Manager
-
-For strategic accounts (with a ACV over $100k) the following attendees should be added as well:
-
-- Regional Sales Director
-- CSM Regional Manager
 
 The agenda of a "Renewal Review" meeting should include at least the following:
 
@@ -31,6 +26,7 @@ The agenda of a "Renewal Review" meeting should include at least the following:
  1. Review of high priority feature requests.
  1. Review of the customer's utilization of the product.
  1. Review of any changes in customer's budget or staffing.
+ 1. Review recent customer news (layofss, acquisitions, etc)
 
 From this meeting a set of action items should be created to improve customer utilization and satisfaction with the product.  These items can include:
 

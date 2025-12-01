@@ -54,13 +54,9 @@ There are five foundational elements that should already be in place in an organ
 1. **Team trust and inclusion.** Implementing new management and operating techniques can be uncomfortable at first. A baseline of [trust](/handbook/leadership/building-trust/) and [inclusivity](/handbook/company/culture/inclusion/) across the organization will better enable the team to embrace change and assume positive intent along the way.
 1. **Focus on results.** [Measuring output](/handbook/company/culture/all-remote/management/#focusing-on-results) instead of input is foundational to managing a virtual-first team. This means establishing clear, transparent goals so that team members at all levels of the organization can see and take ownership for how their work is contributing to the team, department, and company's success.
 
-If your organization is missing some of these building blocks, consider this an opportunity to invest in your team. A variety of [TeamOps Partners](/handbook/teamops/partners/) have been recruited to support you through the change management process.
-
 ## TeamOps Tips
 
 While exploring and adopting TeamOps as an operational model, it's important to remember a few things:
 
 1. **TeamOps describes an ideal state**. In management, it is not possible to remain in an ideal state in perpetuity. Competing priorities, conflict tradeoffs, and [coordination headwinds](https://komoroske.com/slime-mold/) will be present at varying times. When applying TeamOps, resist the urge to take a binary approach. Rather than asking, "Have we completely achieved TeamOps in our team or company?," leverage TeamOps principles to *navigate* with [more information](/teamops/shared-reality) and [greater velocity](/teamops/equal-contributions).
 1. **TeamOps is for individual contributors *and* people managers.** TeamOps empowers individual contributors to be better stewards of their own time and attention. Concurrently, it empowers people managers to lead with deeper conviction while creating more space for their direct reports to grow, develop, and contribute.
-
-![GitLab TeamOps teamwork illustration](/teamops/images/teamops-illustration_teamwork_blue.jpg)

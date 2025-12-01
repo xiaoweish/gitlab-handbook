@@ -77,8 +77,8 @@ After submission and passing checks, the applicant receives an email with furthe
 
 #### How are GitLab for Open Source Program applications processed?
 
-The GitLab for Open Source team processes applications according to the [Strategy Programs application workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview).
-For additional information on program-specific workflows, see the [Open Source Program Workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/oss-program-workflows/) page.
+The GitLab for Open Source team processes applications according to the [Strategy Programs application workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow).
+For additional information on program-specific workflows, see the [Open Source Program Workflows](/handbook/marketing/developer-relations/strategy-programs/open-source-program/oss-program-workflows/) page.
 
 #### Must members of the GitLab for Open Source Program renew their memberships?
 
@@ -109,7 +109,8 @@ While GitLab for Open Source Program benefits do not include product [support](h
 
 * Send questions or issues requiring immediate attention or sensitive information to the GitLab for Open Source Program team at `opensource@gitlab.com`.
 * Review [GitLab Docs](https://docs.gitlab.com/) for answers to general product-related questions.
-* Post questions in the [GitLab for Open Source](https://forum.gitlab.com/c/community/gitlab-for-open-source/) category of the [GitLab Forum](https://forum.gitlab.com), where community members and GitLab team members can review and discuss them.
+* Post questions in the [GitLab for Open Source](https://forum.gitlab.com/c/community/gitlab-for-open-source/) category of the [GitLab Forum](https://forum.gitlab.com),
+  or ask in [Discord](https://discord.gg/gitlab) where community members and GitLab team members can review and discuss them.
 * File bug reports and breaking behaviors [as issues](https://gitlab.com/gitlab-org/gitlab/-/issues) for product teams to review and address.
 
 ### Program management resources

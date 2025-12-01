@@ -163,7 +163,7 @@ A request to cancel the deletion of an account may be made by a member of a *pai
 Process:
 
 1. The paid user or top-level owner must successfully pass [account verification](/handbook/support/workflows/account_verification).
-1. Unblock the user and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
+1. [Unblock the user](https://docs.gitlab.com/administration/moderate_users/#unblock-a-user) and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
 
 ---
 

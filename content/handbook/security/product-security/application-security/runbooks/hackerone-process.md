@@ -6,12 +6,12 @@ title: "HackerOne Process"
 
 ### High-level description of the process
 
-GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The AppSec engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 30-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
+GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The PSIRT engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 30-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
 
 ## Key Stakeholders and Responsibilities
 
 - HackerOne Triage Team
-- GitLab AppSec Engineering
+- GitLab PSIRT Security Engineering
 - PSIRT Security Program Manager
 - GitLab Product Manager of the feature affected by the finding
 - GitLab Engineering (Development) Manager of the feature affected by the finding
@@ -29,7 +29,8 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
   - Pending Disclosure: reports ready for review and disclosure
 - Guiding principles for handling reports:
   - Monitor H1 Triage queue for Critical or High reports
-  - AppSec engineers on rotation should ensure proper assignment and triage
+  - Medium/Low reports are handled through automation
+  - PSIRT engineers on rotation should ensure proper assignment and triage
   - Reports can be reassigned to the next person on rotation if needed
 - Working the queue process:
   - Use a dedicated namespace with Ultimate license for reproduction testing
@@ -80,8 +81,8 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
 
 - When the `GitLab Team` queue is empty, regularly check that the `H1 Triage` queue doesn't contain reports that are rated as `Critical` or `High`. If there are such rated reports, evaluate if they are indeed `Critical` or `High`, and if so handle them directly without waiting on `H1 Triage`.
   - Generally speaking it's a good practice to keep an eye on the `H1 Triage` and `New` queues to look for `Criticals` and `Highs`.
-  - If a `Critical` report in the `New` queue has been evaluated by an AppSec engineer to be a lower severity, enter a comment in the report to `Team only` detailing why this report does not appear to be `Critical`. This will inform other team members it has already been quickly reviewed to avoid duplicate work. Be sure to leave the case in the `New` queue and leave a note informing H1 to continue to triage the case through their workflow.  
-- The AppSec engineer on rotation should make every effort to ensure that _all_ H1 reports that are assigned to `GitLab Team` within their triage week are both assigned (to themselves) and properly triaged.
+  - If a `Critical` report in the `New` queue has been evaluated by a PSIRT engineer to be of lower severity, enter a comment in the report to `Team only` detailing why this report does not appear to be `Critical`. This will inform the other team members that it has already been quickly reviewed to avoid duplication of work. Be sure to leave the report in the `New` queue and leave a note to inform the HackerOne triage team to continue triaging the report.
+- The PSIRT engineer on rotation should make every effort to ensure that _all_ the reports that are assigned to `GitLab Team` within their triage week are both assigned (to themselves) and properly triaged.
   - If a report wasn't re-assigned to the person on rotation, the next person on rotation can freely assign it to them.
 
 ### GitLab Team On-boarding
@@ -108,6 +109,7 @@ We usually trust the HackerOne Triage Team and don't necessarily validate the re
 
 - When beginning work on a report, the security team member should assign the
 report to themselves immediately.
+- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling.
 - It is OK to take a report that you will not work on immediately, especially
 if it is a duplicate or related to another report you are familiar with, just
 be sure to get it reassigned if you won't be able to meet the estimated triage time.
@@ -124,6 +126,7 @@ following guidelines as necessary:
   - [Request clarification](#if-a-report-is-unclear), from either the reporter or the triage team
   - Verify the report yourself
 - When a report contains externally-hosted static content for reproduction (for example some HTML file triggering a CSRF or a vulnerability exploiting a `postMessage` issue), follow the instructions in [this project](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/vuln-repro-static-pages) to re-host it internally
+  - Do not use a HackerOne reporter's PoC. Develop an exploit payload that will test the vulnerability while eliminating the risk of a malicious payload.
 - Potential, non-bounty outcomes:
   - Report is out-of-scope. If actionable, issues may still be created.
   - Report is a `~"type::feature"` as defined above and would not need to be
@@ -308,12 +311,32 @@ Similar to how we handle exposed secrets, we sometimes handle exposed personal d
 
 Sometimes researchers will report a vulnerability in features behind a [feature flag](https://docs.gitlab.com/ee/operations/feature_flags.html). These reports are excellent as they allow us to patch vulnerabilities prior to them affecting our wider audience that utilizes the default settings. These reports are eligible for the full amount of their calculated bounty.
 
+**Note:** Features behind feature flags are often in Experimental or Beta stages. See [Triaging vulnerabilities in Experimental and Beta features](#triaging-vulnerabilities-in-experimental-and-beta-features) for guidance on CVE assignment and blog post inclusion for these features.
+
 Pay attention to the full report to determine the `Attack Complexity`. The word `complex` in the bullet points below is as defined in the section **2.1.2 Attack Complexity** in [CVSS 3.1 Specification](https://www.first.org/cvss/v3.1/specification-document). Keep in mind, the aforementioned section says the following under the **2.1.2 Attack Complexity** section - _**"If a specific reasonable configuration is required for an attack to succeed, the Base metrics should be scored assuming the vulnerable component is in that configuration."**_.
 
 - A vulnerability in a feature behind a feature flag that is not complex will be paid out at `AC:L` (this is after assuming the feature flag is enabled on a vulnerable instance). However we will handle the report as if it's `AC:H` for triage and SLOs.
 - A vulnerability in a feature behind a feature flag that is quite complex will still be `AC:H` (this is after assuming the feature flag is enabled on a vulnerable instance)
 
 Vulnerabilities behind disabled-by-default feature flags do not need a CVE (use `~no-cve` when importing) as they are [patched in regular releases](https://docs.gitlab.com/ee/administration/feature_flags.html#risks-when-enabling-features-still-in-development), not security releases.
+
+### Triaging vulnerabilities in Experimental and Beta features
+
+GitLab does not issue CVE identifiers for vulnerabilities discovered in features that are in Experimental or Beta stages of development. These features are explicitly not ready for production use, require opt-in enablement, and do not follow standard vulnerability remediation SLOs.
+
+**Determining feature maturity stage:** To identify a feature's maturity stage, search for the feature in the [GitLab documentation](https://docs.gitlab.com/). Features in Experimental or Beta stages will display a status banner at the top of their documentation page (for example, see [GitLab Observability](https://docs.gitlab.com/operations/observability/)). If no status banner is present, the feature is considered Generally Available.
+
+When triaging reports affecting Experimental or Beta features:
+
+- Import the report with the `~no-cve` flag: `/h1 import <report> [project] ~no-cve`
+- Follow normal triage processes for severity assessment and remediation
+- The vulnerability will not be included in security release blog posts
+- Standard remediation SLOs do not apply to these features
+- Security fixes may be released in canonical (in the open) for features that are in Experimental or Beta status.
+
+**Rationale:** Experimental and Beta features lack the formal versioning, support commitments, and production-readiness required for CVE Records. Users who opt into these features accept the associated risks as documented in our [feature maturity policy](https://docs.gitlab.com/policy/development_stages_support/).
+
+For more details on maturity stages requirements, including around security, consult the [Development Stages Support policy](https://docs.gitlab.com/policy/development_stages_support/).
 
 ### Triaging issues in lower Ruby versions
 
@@ -392,7 +415,7 @@ a case-by-case basis, following the same process to remove sensitive information
 We should not disclose, or request to disclose, a HackerOne issue while the GitLab issue
  remains confidential.
 
-Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by AppSec or SecAuto team members using the `/h1 redact <comment_url>` Slack command.
+Comments made by GitLab Security Bot (`@gitlab-securitybot`) can be redacted by PSIRT team members using the `/h1 redact <comment_url>` Slack command.
 
 To create a HackerOne Hacktivity page which will help other researchers
 learn more about quality reporting we welcome disclosure of resolved
@@ -407,9 +430,22 @@ as this is the best way to raise and address non-vulnerability issues.
 If a researcher _insists_ on disclosure on HackerOne we should agree to
 disclose it regardless of quality unless there is a good reason not to.
 
-### Application Security Engineer Procedures for severity::1/priority::1 Issues
+### PSIRT Security Engineer Procedures for severity::1/priority::1 Issues
 
 Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+
+### PSIRT Security Engineer Procedures for Medium/Low severity issues
+
+Reports that have been triaged by HackerOne, scored as Medium/Low severity, and assigned to the `GitLab Team` are automatically imported as an issue. The respective EM/PM for the vulnerable product feature documented in the report are notified in a comment.
+
+The automation assigns a PSIRT engineer to the council issue as 'imported by [engineer name],' establishing their ownership and accountability for the issue. The assigned engineer is responsible for verifying the CVSS score and taking appropriate action as needed. PSIRT engineers should regularly review their to-do lists to monitor incoming assignments.
+
+Inaccuracies in issues created by the automation are tracked by applying the following labels:
+
+- If an imported GitLab issue is assigned to the wrong product team/DRI, apply the label `H1-Assignment::Incorrect`
+- If an imported GitLab issue is determined to be a false-positive, apply the label `H1-Status::FalsePositive`
+- If an imported GitLab issue is determined to be out of scope from the Bug Bounty program, apply the label `H1-Policy::OOS`
+- If a report requires PSIRT intervention after being imported, apply the label `H1-Escalation::PSIRT`
 
 ### Closing reports as Informative, Not Applicable, or Spam
 
@@ -486,7 +522,7 @@ If a CVE request issue is automatically created but a CVE will not be issued:
 #### What if I cannot reproduce a HackerOne report?
 
 Ideally, we should only involve the product team once we've validated and reproduced the reported vulnerability.
-If AppSec cannot reproduce an issue, it is unlikely that the product team will be able to either. Without steps to reliably reproduce a vulnerability, it will be difficult to determine the root cause, propose a meaningful fix, or verify whether a solution will fully address the issue.
+If PSIRT cannot reproduce an issue, it is unlikely that the product team will be able to either. Without steps to reliably reproduce a vulnerability, it will be difficult to determine the root cause, propose a meaningful fix, or verify whether a solution will fully address the issue.
 
 - Reach out to the reporter or H1 triager who validated the report if the steps to reproduce the issue are unclear or lacking.
 - Use your best judgment.
@@ -513,9 +549,12 @@ GitLab reporters with 3 or more valid reports are eligible for a 1-year Ultimate
 1. Validate that the three reports were valid. That means they are `Triaged` or `Resolved`.
 1. Validate that the three reports have not been used to obtain a previous license.
 1. If the reports are not valid, respond to the reporter on H1 explaining the reason the license is not being issued.
-1. If the reports are valid, visit the [GitLab Support Internal Requests page](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) and use the **GitLab Support Internal Requests for Global customers** request option, then select **Hacker One Reporter license** for the internal request type.
-    - For `Contact Name` use the reporter's full name if available, otherwise their H1 handle
-    - For `Contact Email` use the reporter's `[username]@wearehackerone.com` email address
+1. If the reports are valid, please login using your Zendesk Global account (one can be requested [here](../../../../support/internal-support/_index.md#requesting-a-zendesk-light-agent-account) if you do not have one) and then navigate to [Submit a request](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) form:
+    - For `Choose the reason why you are reaching out to us today` keep the **L&R Internal Request** default option
+    - For `What category of request?` first select **Other** then select **Hacker One Reporter license**
+    - For `What expiration date should be used?` select the date that's one calendar year away from the requested date
+    - For `What is the contact's name?` use the reporter's full name if available, otherwise their H1 handle
+    - For `What is the contact's email?` use the reporter's `[username]@wearehackerone.com` email address
 1. Enter the associated license information in the [H1 License Award sheet](https://docs.google.com/spreadsheets/d/1qJZ9jfIvQuSU5u4odj4Db_CRKJ_GHegtSZQvJx36FUE/edit)
 1. Reply to the report on H1 use the `20 - Ultimate License Creation` template.
 

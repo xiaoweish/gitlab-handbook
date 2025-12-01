@@ -7,6 +7,8 @@ tags:
   - security_standard_at
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 Security Trainings and Awareness is key to ensuring that GitLab team members are continuously provided with user education activities and exercises about evolving threats, compliance obligations, and secure workplace practices in order to refine and improve their awareness.

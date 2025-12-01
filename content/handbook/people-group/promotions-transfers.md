@@ -110,6 +110,12 @@ Sales Development promotions will be reviewed on a monthly basis.
 - Processing: promotions must be added to HRIS by the 5th day of each effective month
 - Effective date for promotions: 20XX-11-01, 20XX-12-01, 20XX-01-01
 
+### Engineering Promotion Planning
+
+In order to have insight into upcoming promotions, identify support needed and increased visibility into growth trajectories, Engineering keeps a Promotion Tracker. Managers are asked to complete [this form](https://docs.google.com/forms/d/e/1FAIpQLScK24g4ia2oshA3krcXNvVtqip1byhgKc2X2gJhiCyx0qcVGw/viewform) throughout the fiscal year as they identify promotion readiness of team members.
+
+Responses are visible only to the Engineering Leadership team (CTO direct reports) and Engineering People Business Partners.
+
 ### Twice Annual Process
 
 Below is the timeline for FY26:
@@ -756,6 +762,8 @@ While the [Organization Change Checklist](/handbook/people-group/promotions-tran
 1. The `new manager` should post the announcement in the `#team-member-updates` Slack channel. This should ideally happen (timezone permitting) on the **same day that the candidate signs their** [Job Change Letter](/handbook/people-group/promotions-transfers/#job-change-letter).
 1. For cases where announcing on the same day the Job Change Letter is signed is not possible, the announcement should be no more than 24 hours after the candidate has signed.
 1. Following this initial announcement, the `current manager` can proceed with making this announcement in other relevant team-specific channels.
+
+The announcement in all cases should explain the 'why' behind the promotion. Sharing in a few points the team member's contributions or their actual promotion document, promotes transparency, provides clarity on performance expectations and helps others understand the path to advancement.
 
 NOTE: Although the Total Rewards and People Operations Team may have visibility into promotions or transfers due to the administration of updating information as part of their roles, they should not communicate with the team member about their promotion/transfer until an announcement has been made._
 

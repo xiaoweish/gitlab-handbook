@@ -29,7 +29,7 @@ You can learn more about issues and metadata in the [documentation](https://docs
 
 1. Click on the **Third-party financial services integration** issue that you created in a previous lab.
 
-1. In the issue's metadata pane (on the right side of the screen), click **Edit** next to the **Epic** field.
+1. In the issue's metadata pane (on the right side of the screen), click **Edit** next to the **Parent** field.
 
 1. Assign this issue to the **Investment Tracking** epic by clicking on the **Investment Tracking** in the list.
 

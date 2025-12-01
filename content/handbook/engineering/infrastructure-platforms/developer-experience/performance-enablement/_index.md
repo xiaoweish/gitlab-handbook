@@ -5,8 +5,6 @@ description: "Performance Enablement group within Developer Experience sub-depar
 
 ![DevPerfOps Logo](/images/engineering/infrastructure-platforms/developer-experience/performance-enablement/devperfops-diagram.svg)
 
-[[_TOC_]]
-
 ## Mission
 
 Enable GitLab's R&D teams to deliver fast, reliable customer experiences by making performance testing accessible, actionable, and embedded throughout the development lifecycle.
@@ -24,6 +22,48 @@ A GitLab where every engineer confidently owns performance, catches issues befor
 ## Team Members
 
 {{< team-by-manager-slug manager="mkomor1" team="Performance Enablement(.*)" >}}
+
+## Roadmap
+
+This roadmap translates our team's strategic pillars — building platforms over bespoke solutions, shifting performance ownership to engineering teams, and enabling self-service capabilities — into quarterly execution phases.
+
+The direction outlined here reflects what we know today. As we execute, we'll learn what works, what team adoption actually looks like, and where our assumptions need adjustment. This is intentional: we're building organizational capabilities in a space where patterns aren't yet established. Discovery and course correction are part of the work.
+
+When we uncover new information through team feedback, incident trends, or adoption challenges, we'll adapt while staying anchored to our strategic intent. The roadmap provides direction and helps us make consistent decisions, not rigid commitments.
+
+We'll review this roadmap quarterly, updating it as we validate or refine our approach.
+
+### Now
+
+**Focus:** Build foundations and early adoption (FY26Q4)
+
+- Build Git SSH performance testing platform with Gitaly as early adopter, creating feedback loops and stress testing capabilities for common developer use cases
+- Expose direct k6 access within GPT to transform it from Reference Architecture-specific testing to a workflow-agnostic performance tool
+- Consolidate GitLab's k6 implementations and prevent tooling duplication by creating a flexible, standardized testing platform that serves as a building block for broader performance testing
+- Explore internal test environments within GitLab to understand usage and gaps, enabling informed decision-making for future testing environment unification initiatives
+
+### Next
+
+**Focus:** Expand platform adoption and build organizational influence (FY27Q1/Q2)
+
+- Apply learnings from Gitaly pilot to refine tooling, documentation, and support models for broader team adoption
+- Expand performance testing capabilities to 2-3 additional engineering teams, using established feedback loops and adoption patterns
+- Begin tracking performance-related incident trends to identify testing gaps and prioritize tooling investments
+- Develop initial opinions on performance testing approaches based on Gitaly collaboration and cross-team patterns
+- Create self-service enablement materials (guides, examples, templates) that allow teams to adopt performance testing with minimal support
+
+### Later
+
+**Focus:** Establish unified performance testing strategy and organizational standards (FY27Q3+)
+
+- Define and socialize opinionated testing guidelines: methodologies, environment usage, metrics that matter, and when/where to test
+- Build organizational consensus around standardized performance testing approaches, establishing Performance Enablement as the center of expertise
+- Create prescriptive patterns and best practices for performance testing across different service types and deployment models
+- Establish cross-organizational relationships and trust through consistent delivery, support, and thought leadership
+
+### Keeping The Lights On (KTLO)
+
+In addition to planned work, the Performance Enablement team will be responsible for ongoing support of existing performance testing infrastructure, responding to critical performance incidents, and maintaining current testing frameworks and tooling.
 
 ## Common Links
 
@@ -114,7 +154,7 @@ Resource allocation: Allocate 80% of team capacity to platform building, enhance
 **Shift performance ownership to development teams**
 Performance becomes a fundamental part of each team's responsibility throughout the SDLC, from local development, through MRs, CI/CD pipelines, and production monitoring. Development teams will leverage our tooling, platform, and general guidance to test, interpret, and remediate issues.
 
-Tradeoffs: Development teams take on additional responsibilities for performance testing and monitoring, but gain faster feedback loops, catch issues early, and prevent leaked performance issues to customers. They gain autonomy, but accept accountability for performance outcomes. 
+Tradeoffs: Development teams take on additional responsibilities for performance testing and monitoring, but gain faster feedback loops, catch issues early, and prevent leaked performance issues to customers. They gain autonomy, but accept accountability for performance outcomes.
 
 How performance decisions are made: Teams choose their performance thresholds. This includes input from their PM or other representatives close to customers. Teams are welcome to escalate Performance Enablement platform and tooling issues, as well as add or request additional functionality from the Performance Enablement team. The Performance Enablement team will prioritize work with the largest potential customer impact.
 

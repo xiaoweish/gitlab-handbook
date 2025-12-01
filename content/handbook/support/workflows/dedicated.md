@@ -15,7 +15,7 @@ When working on GitLab Dedicated tickets, a good mental model to follow is to de
 
 Use the [SaaS, Self-Managed and Dedicated Troubleshooting tables](/handbook/support/workflows/saas_sm_cheatsheet/) to learn more about the differences between `gitlab.com`, self-managed and GitLab Dedicated.
 
-If you'd like to work on GitLab Dedicated tickets, consider [creating an issue using the template](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab%20Dedicated) in Support Training, and read the [overview](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/).
+If you'd like to work on GitLab Dedicated tickets, consider [creating an issue using the template](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab%20Dedicated) in Support Training, and reading the [GitLab Dedicated engineering overview](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/engineering/overview.html) (GitLab internal only).
 
 Below is a list of other GitLab Dedicated Support workflow pages. This is list
 is a temporary measure to workaround the lack of until workflow categories are reintroduced
@@ -50,22 +50,22 @@ reproduction purposes. This instance can be accessed at the following URLs:
 - Grafana: https://grafana.dedicatedtestsandbox.gitlab-private.org
 - Switchboard: https://console.gitlab-private.org/tenants/40
 
-To receive an invite, ask Armin, Brie, Daphne or Wei-Meng in [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V).
+To receive an invite to the GitLab Dedicated instance, ask Armin, Daphne, Wade or Wei-Meng in [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V).
+
+You can also request an assigned GitLab Duo Enterprise seat.
 
 ### Conducting a test
 
 When running a test on the GitLab Support Dedicated instance,
 
-- consider whether your test can be conducted in an instance deployed via the [Sandbox Cloud Realm](/handbook/company/infrastructure-standards/realms/sandbox/)
-- communicate about it on the Slack channel [#support_gitlab-_dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V)
+- consider whether your test can be conducted in an instance deployed in the [Sandbox Cloud Realm](/handbook/company/infrastructure-standards/realms/sandbox/)
+- communicate about it on the Slack channel [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V)
 - revert your changes when you are done
 
 As the test instance is shared within the GitLab Support team, post a message at the beginning of a test with an estimate duration if the test is likely to impact the performance of the instance.
 Upon test completion, revert your changes and use the emoji `:done:` to show the test is completed and the instance has been restored to the previous state.
 
 This instance is deployed to the [`Test` environment](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/tree/main#deployed-environments).
-
-GitLab Duo is not supported on the test instance, see [STM 6619](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6619) for more information.
 
 ### Administrative access to a Dedicated instance
 
@@ -121,7 +121,7 @@ In GitLab Dedicated, [feature flags](https://docs.gitlab.com/subscriptions/gitla
 - notify the customer that we [don't keep tickets open](https://about.gitlab.com/support/general-policies/#we-dont-keep-tickets-open-even-if-the-underlying-issue-isnt-resolved) even if the underlying issue isn't resolved.
 - check whether the customer has any questions about the next steps.
 
-Support team members with questions can check in the [`#spt_pod_dedicated`](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V) Slack channel for additional guidance.
+Support team members with questions can check in the [`#support_gitlab-dedicated`](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V) Slack channel for additional guidance.
 
 ### Feature proposals
 
@@ -137,37 +137,15 @@ When any changes are required besides those listed below, raise [an issue with `
 
 #### Inbound (Forward) PrivateLink Request
 
-1. In the ticket, ask the customer to provide the [required information](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#inbound-private-link). In this case, it's an **IAM principal**.
-
-   - The IAM principal must be an [IAM role principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html#principal-roles) or [IAM user principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/).
-   - The IAM user principal has the following format: `arn:aws:iam::<Customer_AWS_Account_ID>:user/user-name`. The IAM role principal has the following format: `arn:aws:iam::<Customer_AWS_Account_ID>:role/role-name`. Keep the format of these two in mind to avoid prolonging the ticket if an unexpected format is provided.
-
-1. Open a new [PrivateLink Request issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-GitLabDedicatedPrivateLinkRequest) and confirm that the `support::request-for-help` label is added.
-1. Add the IAM principal to the issue. The Environment Automation team will provide a **Service Endpoint Name**.
-1. The customer will follow the steps in [our documentation](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#inbound-private-link).
+Inbound Private Link configuration is now available for the [customer to self-serve in Switchboard](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#inbound-private-link) and should no longer require support engagement.
 
 #### Outbound (Reverse) PrivateLink Request
 
-Outbound PriveLink allows any traffic from the GitLab Dedicated instance, or hosted runners for GitLab Dedicated to not be exposed to the public internet. While we advise for the onboarding to be completed, the customer can start these steps before.
-
-1. Open a new [PrivateLink Request issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-GitLabDedicatedPrivateLinkRequest) and confirm that the `support::request-for-help` label is added.
-
-   - As a comment in the issue, request two **Availability Zone IDs (AZ IDs)** that can be used by the customer. For hosted runners, we only need a primary **Availability Zone ID (AZ IDs)**.
-
-1. Provide the IAM role Principal to the customer. It has the following format: `arn:aws:iam::<AWS_Account_ID>:role/reverse_private_link@<tenant_id>`. You will find this information in the `Reverse Private Link IAM Principal` row of the `Tenant Details` section in Switchboard. Alternatively, read the instructions in the issue created for information on how to find the `<AWS_Account_ID>` and `<tenant_id>`.
-1. Provide the two **AZ IDs** from the issue to the customer. An example AZ ID is: `use-az1` or `usw-az4`. Note: *These are not AWS Zone IDs.*
-
-   - Provide the two AZ IDs early in the ticket to avoid prolonging the ticket. The AZ IDs must be in the same region as the customer's tenant instance. The customer can then make the decision of which specific zones that can be used. AZ IDs are shared between different zones in a region but cannot be used outside of the region. For example, AZ IDs in `us-west-1*` cannot be used in `us-west-2*`. Some of the zones in each reach share AZ IDs with other zones in the same region but you must work with the customer to find the overlap.
-
-1. Ask the customer to provide the [required information](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#outbound-private-link). In this case, it's a **Service Endpoint Name**, a list of **AZ IDs** they will be using (should match provided AZ IDs), and **Domain Name** (with one of two options).
-
-   - The **Service Endpoint Name** uses a reverse domain name notation and has the following format: `com.amazonaws.vpce.<region>.<vpce-svc-identifier>`
-
-1. Fill in the issue with the information provided by the customer and follow next steps in the issue.
+Customers can [self-serve outbound private link configuration](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#outbound-private-link) in Switchboard without engaging support.
 
 #### IP Allowlist Request
 
-In most cases, customers should use **Switchboard** to update the IP allowlist for their GitLab Dedicated instance. If this is not possible:
+In most cases, customers should use **Switchboard** to [update the IP allowlist](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#ip-allowlist) for their GitLab Dedicated instance. If this is not possible:
 
 1. Ask the customer to provided the [required information](https://docs.gitlab.com/administration/dedicated/configure_instance/network_security/#ip-allowlist) in the ticket. In this case, it's a comma-separated list of IP addresses.
 1. Open a [Request for Help issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-GitLabDedicated) and confirm that the `support::request-for-help`) in the GitLab Dedicated issue tracker.
@@ -201,14 +179,14 @@ During the course of the investigation, you may realize that you need to escalat
 
 ### Handling GitLab Dedicated emergencies
 
-GitLab Dedicated customer emergencies follow the same [definitions and exceptions](/handbook/support/workflows/customer_emergencies_workflows#determine-if-the-situation-qualifies-as-an-emergency)
-as regular customer emergencies.
+GitLab Dedicated customer emergencies follow the same process to
+[triage the emergency request](/handbook/support/workflows/customer_emergencies_workflows/#triage-the-emergency-request)
+as all other customer emergencies.
 
 If the customer is reporting an availability or performance issue:
 
-1. Check the [GitLab Dedicated incident management tracker](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/issues/?type%5B%5D=incident)
-   for relevant open incidents.
-1. If there is an open incident:
+1. Look up the customer on [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard). In the **Overview** tab, check if there are any **Active incidents**.
+1. If there is a relevant open incident:
    - Inform the customer that the GitLab Dedicated infrastructure team is actively investigating.
    - Get in touch with the Dedicated SRE on-call and determine if the customer needs to be involved
      with troubleshooting.
@@ -219,9 +197,12 @@ If the customer is reporting an availability or performance issue:
 
 When raising a GitLab Dedicated incident, you must complete all three steps:
 
-1. Follow the [Dedicated On-Call runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/incident-management.md#how-to-raise-an-incident).
+1. [Declare a Dedicated incident through Slack](../../engineering/infrastructure/incident-management/_index.md#reporting-an-incident).
+   - Provide the `internal_reference` and `tenant_id` (also known as identifier) of the customer by referring to [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard).
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
-1. Escalate to the Dedicated Engineer On-Call by following [the escalation process](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-to-an-on-call-person)
+1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you:
+   - Click on the button **📟 Escalate to someone** in the Slack channel, or
+   - Type `/inc escalate` into the Slack channel.
 
 You are now done raising the incident!
 

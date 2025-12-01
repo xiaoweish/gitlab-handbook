@@ -418,7 +418,7 @@ graph LR
     * `automation:ml wrong`
     * `reproduced on GitLab.com`, `reproduced on GitLab Dedicated`, `reproduced on GitLab Self-Managed`, `reproduced on GitLab Dedicated for Gov`
     * `Contributor Success`, `ActivityPub`
-    * `security` (label only for community members)
+    * `security` (can be added, but not removed)
   * The note is posted by the author, an assignee, or a team member
 * **Note**: to add or remove multiple labels, list all labels after the command, for example: `@gitlab-bot label ~"group::project management" ~"type::bug"`
 * Automation actions:

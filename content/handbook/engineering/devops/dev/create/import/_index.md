@@ -8,7 +8,9 @@ description: The Import Group facilitates migrations.
 The Import group is a part of the [Create Stage](/handbook/engineering/devops/dev/create/).
 The group supports the product by migrating between GitLab instances and from other providers.
 
-This page covers processes and information specific to the Import group. See also the [group direction page](https://about.gitlab.com/direction/foundations/) and the [features we support per category](/handbook/product/categories/features/#import-and-integrate).
+This page covers processes and information specific to the Import group. See also the
+[group direction page](https://about.gitlab.com/direction/create/import/) and the
+[features we support per category](/handbook/product/categories/features/#import-and-integrate).
 
 ## How to reach us
 
@@ -54,8 +56,7 @@ As owners of the issues assigned to them, engineers are expected to keep the
 workflow labels on their issues up to date, either by manually assigning the new
 label, or by dragging the issue from one column on the board to the next.
 
-Once an engineer starts working an issue, they mark it with the `workflow::"in
-dev"` label as the starting point and continue updating the issue throughout development.
+Once an engineer starts working an issue, they mark it with the `workflow::in dev` label as the starting point and continue updating the issue throughout development.
 The process primarily follows the guideline:
 
 ``` mermaid

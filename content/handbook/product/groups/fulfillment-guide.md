@@ -108,7 +108,9 @@ The [team member license process](/handbook/security/customer-support-operations
 
 ## Temporary renewal extensions
 
-Sales Rep can generate a temporary extension via SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
+*On 2025-08-14, GitLab removed external references to the 14-day grace period from Docs, website, renewal banners and emails. However, the grace period still exists in our applications and systems. [Read about it here](https://gitlab.com/groups/gitlab-org/-/epics/18050).*
+
+Sales Rep can generate a temporary extension in SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
 
 Please note for Self Managed extensions:
 
@@ -215,7 +217,7 @@ Auto-renewal will fail if:
 Accounts and Subscriptions excluded from auto-renewal:
 
 1. Subscriptions purchased through a Reseller or another Channel partner (where the customer didn't transact with GitLab directly).
-1. Subscriptions for Education, OSS, or Startup (Community Programs).
+1. Subscriptions for Education or OSS (Strategy Programs) or Startups Program.
 1. Subscriptions with non-standard term (not a 12-month term).
 1. Subscriptions with an Enterprise Agile Planning product.
 1. Accounts with the following settings in Zuora:
@@ -232,7 +234,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 - [Renewing a subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
 - [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-automatically)
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
-- [Community programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#renewal)
+- [Strategy programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#renewal)
 
 #### Developer docs
 
@@ -241,7 +243,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 - [Auto-Renew: Custom auto-renew feature](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/flows/custom_auto_renew/index.md)
 - [Auto-Renew: Experience Flowchart](https://www.figma.com/file/4IAnGWRKIxIKqMLUDxWf1A/Autorenew-experience-flowchart?node-id=0%3A1&t=x31XThz7dVzhhIaK-0)
   - You must be logged in to Figma with your @gitlab.com email to view Figma files. When asked to sign in, click "Continue with Google" and create an account if prompted.
-- [Generating coupon codes for community programs renewals](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/community_programs/coupons.md#coupons)
+- [Generating coupon codes for strategy programs renewals](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/community_programs/coupons.md#coupons)
 
 #### Related terminology
 

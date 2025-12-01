@@ -88,7 +88,8 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
 
    - Run ticket identification script (manual initially, full automation planned)
    - Review the results and confirm that they match the defined [priorities](#1-curate-queue-management)
-   - The number of tickets in a list SHOULD NOT exceed the number of available engineers -2, to prevent overwhelming the shift
+   - Each day must have at least (available engineers minus 2) tickets, but no more tickets than engineers present on the shift.
+     - The priority conditions can always be relaxed to include less urgent tickets, but we should also avoid overwhelming any given shift.
 
 2. **Publish and Coordinate**
 

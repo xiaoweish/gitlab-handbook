@@ -5,12 +5,19 @@ description: "This Hands-On Guide demonstrates how to troubleshoot and fix CI/CD
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+Tanuki Enterprises is ready to take the final step in their CI/CD journey: automated deployments to production servers. However, the team quickly encountered major issues:
+
+- **Cryptic Error Messages**: Jobs fail with unclear errors like "error in libcrypto" that provide no obvious solution
+- **Trial and Error Debugging**: Developers waste hours trying random fixes without a systematic troubleshooting approach
+- **Hidden Configuration Issues**: SSH keys, environment variables, and formatting problems cause silent failures
+- **No Troubleshooting Framework**: The team lacks a structured methodology for diagnosing and resolving pipeline failures
+- **Fear of Deployments**: Without confidence in their ability to debug issues, developers avoid setting up deployment automation
+
 ## Objectives
 
-- Syntax error catching
-- Cases where no jobs run due to rules/workflows
-
-In the next section, we are going to take a look at deploying an application using an SSH key. To start this process, we will need to add an SSH key as a variable to our pipeline. This process can sometimes cause errors due to the formatting of the SSH key. To help with implementing this process correctly, as well as learning how to troubleshoot, let’s take a look at a common error.
+In this lab, you'll learn systematic troubleshooting techniques for CI/CD pipelines. You'll intentionally introduce a common SSH key formatting error, practice isolating the root cause, leverage GitLab documentation to find solutions, and apply best practices for organizing job scripts using before_script sections for better maintainability.
 
 ## Task A. Setup the SSH Connection
 
@@ -197,6 +204,10 @@ Now that the job has been fixed, it is important to clean up the job so that the
       ```
 
 1. Run the pipeline to make sure the changes did not break anything in the pipeline.
+
+## Postface
+
+By working through a real-world SSH deployment error, you developed a systematic troubleshooting framework that transformed their team's confidence. Your team learned to isolate failing commands, search documentation for known issues, and verify fixes methodically rather than guessing randomly. The structured approach—identify the error, isolate the command, consult documentation, apply the fix, and verify—reduced average debugging time from hours to minutes. Additionally, by refactoring the deploy job to use `before_script` for setup tasks, your team improved code readability and made their pipelines easier to maintain and troubleshoot in the future. With these troubleshooting skills and a working SSH deployment configuration, Tanuki Enterprises now confidently automates deployments to production, knowing they can quickly diagnose and resolve any pipeline issues that arise.
 
 ## Lab Guide Complete
 

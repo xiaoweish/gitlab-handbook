@@ -28,7 +28,7 @@ As part of [GitLab Support on-call](/handbook/support/on-call/), Support Manager
 The [Support Engineer on-call](/handbook/support/on-call/) is the first responder for customer emergencies. Managers support this work as follows:
 
 - Act as the next-tier escalation point for emergency pages that get missed (you will be notified automatically by PagerDuty).
-- Respond to new emergency requests by helping the on-call engineer [determine if the situation qualifies as an emergency](/handbook/support/workflows/customer_emergencies_workflows#determine-if-the-situation-qualifies-as-an-emergency) or should be [granted an exception](/handbook/support/workflows/emergency_exception_workflow#exception-criteria)
+- Respond to new emergency requests by helping the on-call engineer [triage the emergency request](/handbook/support/workflows/customer_emergencies_workflows/#triage-the-emergency-request).
 - Assist the on-call engineer in difficult communications with the customer,
   such as [telling them that their request does not qualify as an emergency](/handbook/support/workflows/customer_emergencies_workflows/#communicate-the-emergency-downgrade)
 - Be aware of ongoing emergencies and assist or lead in our initial response as appropriate

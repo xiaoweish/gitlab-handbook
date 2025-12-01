@@ -138,6 +138,21 @@ Elevate tickets (seeking assistance from a Peer/Senior/Pod/Development – Reque
 
 By following these steps, you ensure a structured approach to ticket handling that can save time and enhance customer satisfaction.
 
+## Working with Internal Requests
+
+Support tickets submitted by GitLab team members will appear in Zendesk under the GitLab organization with the Brand "GitLab - Internal".
+These tickets should be treated like any other ticket. Provide public responses.
+
+**Important:** If you don't provide a public response, the SLA clock will continue to run and may breach.
+
+### Handling the Zendesk Warning
+
+When you attempt to create your first public response on an internal request ticket, Zendesk will display this warning:
+
+> This ticket has no public comments, so the requester can't see it. If you add a public comment, they'll start to be notified (but internal notes will stay private). Do you want to add a public comment?
+
+Click `OK` to proceed with your public response. This warning can be safely ignored.
+
 ## Closure Process
 
 When closing a ticket:
@@ -204,8 +219,8 @@ Over the weekend, Shift engineers will focus on *meeting First Response Times (F
 List of responsibilities to cover during your shift (Hours to cover is the same as the CEOC hours):
 
 1. Meet FRT for high priority Signature and Advanced tickets
-1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Assist the On-call Engineer (CEOC) with their workload
+1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Document common issues and solutions to build knowledge base
 1. Work on Next Response Times (NRT) for existing tickets adding internal comments (no public replies allowed)
 

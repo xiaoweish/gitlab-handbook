@@ -76,7 +76,7 @@ Visit the [GitLab Team page](/handbook/company/team/) and search for 'Parental L
 - Review our [parental leave benefits/policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 - Slack channel to connect with other parents — `#parenting` ([Join Slack channel](https://gitlab.enterprise.slack.com/archives/CHADS8G12) - *for GitLab team members only*)
 - Read the handbook section on [returning from parental leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) with tips for the transition back to work
-- Consider participating in the [**Your 4th Trimester program**](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources), a 90-day coaching program to help parents transition back to work.
+- Consider participating in the [**Your 4th Trimester program**](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-coaching-program-your-4th-trimester), a 90-day coaching program to help parents transition back to work.
 - Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)
 - Consider reaching out to a [Parental Leave Reentry Buddy](#parental-leave-reentry-buddies)
 - Watch the video below from [Crucial Conversations](/handbook/leadership/crucial-conversations) entitled `How Working Moms can Do it All`:

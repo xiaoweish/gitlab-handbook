@@ -15,7 +15,7 @@ description: "This realm is for the engineering security team to deploy shared a
 This realm is for the engineering security team to deploy shared and team-specific infrastructure resources.
 
 {{% panel header="**Future Iteration with Engineering Infrastructure Handbook Pages**" header-bg="info" %}}
-The [Engineering Infrastructure Environments handbook page](/handbook/engineering/infrastructure/environments/) is the current SSOT for environments. As the WIP initiative to iterate on our company-wide infrastructure standards evolves, the Engineering Infrastructure pages will be refactored incrementally as the standards are documented, implemented, and changes to environments take place.
+The [Engineering Infrastructure Environments handbook page](/handbook/engineering/infrastructure-platforms/environments/) is the current SSOT for environments. As the WIP initiative to iterate on our company-wide infrastructure standards evolves, the Engineering Infrastructure pages will be refactored incrementally as the standards are documented, implemented, and changes to environments take place.
 {{% /panel %}}
 
 ### Access requests

@@ -9,10 +9,6 @@ images:
 
 ![GitLab TeamOps collaboration illustration](/teamops/images/teamops-illustration_collaboration_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Shared Reality. To learn more about the other three principles, return to the main TeamOps page for a [complete overview of TeamOps](/teamops/), or enroll in the free [TeamOps Course](https://university.gitlab.com/learn/course/teamops/introduction-to-teamops/introduction).
-{{% /alert %}}
-
 *While other management philosophies prioritize the speed of knowledge **transfer**, TeamOps optimizes for the speed of knowledge **retrieval** in company-wide documentation.*
 
 All teamwork must be based on and informed by an objective — and shared — reality. A collective team member experience that your team shares to develop trust, direct contributions, motivate productivity and empowers new team members to quickly ramp up in their roles. Typically, this shared reality is composed of three elements:
@@ -174,7 +170,7 @@ Building this level of trust also enables DRIs to make faster decisions, as ther
 {{% details summary="Examples and resources for informal communication" %}}
 **Example 1:** [Scheduling coffee chats during team member onboarding](/handbook/company/culture/all-remote/informal-communication/#coffee-chats)
 
-To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
+To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
 
 **Example 2:** [Sharing READMEs (personal operating manuals) to build trust with new team members](/handbook/engineering/readmes/)
 
@@ -197,10 +193,6 @@ Two GitLab team members have never worked together before, so they set up a [cof
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Continue the learning experience by exploring <a href="https://handbook.gitlab.com/teamops/equal-contributions/">TeamOps - Everyone Contributes</a>

@@ -3,7 +3,7 @@ title: "Staging Monitoring"
 description: "How Staging is monitored and how traffic is generated"
 ---
 
-[Staging environment](../../../engineering/infrastructure/environments/#staging) has the same [service-level monitoring rules as Production](../):
+[Staging environment](../infrastructure-platforms/environments/#staging) has the same [service-level monitoring rules as Production](../):
 
 > A service is considered available when:
 >

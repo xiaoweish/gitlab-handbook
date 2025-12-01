@@ -67,6 +67,10 @@ Further details can be found in the [job family description](/job-families/secur
 <td>Yang Lyu</td>
 <td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
+<tr>
+<td>Joey Wu</td>
+<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+</tr>
 </tbody>
 </table>
 

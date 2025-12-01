@@ -124,26 +124,15 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
   slack_channel: '#g_scalability'
   handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/scalability/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues'
-- infra_deployment:
-  team_name: 'Delivery Deployment System'
+- infra_delivery_release_and_deploy:
+  team_name: 'Delivery::Release and Deploy Team'
   responsibilities:
-    - TODO
+    - Coordination of Monthly and Patch Releasese, Deploys to GitLab.com
   manager: dsmith
   counterparts:
     - dsmith
   gitlab_saas_tag: '@dawsmith'
-  slack_channel: '#g_delivery'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/delivery/'
-  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues'
-- infra_orchestration:
-  team_name: 'Delivery Release Orchestration'
-  responsibilities:
-    - TODO
-  manager: mbursi
-  counterpart:
-    - mbursi
-  gitlab_saas_tag: '@mbursi'
-  slack_channel: '#g_delivery'
+  slack_channel: '#g_release_and_deploy'
   handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/delivery/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues'
 - infra_dedicated_general:

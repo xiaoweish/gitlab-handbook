@@ -4,6 +4,8 @@ description: "GitLab deploys control activities through policies and standards t
 controlled_document: true
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 GitLab deploys control activities through policies and standards that establish what is expected and procedures that put policies and standards into action.
@@ -12,8 +14,8 @@ The purpose of this procedure is to ensure that there is consistency in developi
 
 There are two types of documentation at GitLab:
 
-1. Controlled Documents: Formal policies, standards and procedures.
-1. Uncontrolled Documents: Informal runbooks, certain handbook pages, guidelines, blog posts, templates, etc.
+1. Controlled Documents: Change-controlled documents pertaining to policies, procedures, standards, or guidelines which are maintained for purposes of regulatory compliance, customer trust, and/or security best practices. Approval of changes is restricted to appropriate maintainers via the [CODEOWNERS](https://docs.gitlab.com/user/project/codeowners/) file.
+1. Uncontrolled Documents: All other documents that do not need to be strictly change-controlled.
 
 Everyone at GitLab is welcomed and encouraged to submit an MR to create or suggest changes to controlled documents at any time.
 
@@ -61,6 +63,16 @@ Most controlled documents will be published to our public facing [handbook](/). 
 
 Controlled documents require a [handbook frontmatter attribute for controlled documents](http://handbook.gitlab.com/docs/frontmatter/) to classify them. This attribute also renders a warning header.
 
+For Controlled Documents that are audit-facing, please add the following label under the frontmatter.
+
+```{{< label name="Visibility: Audit" color="#E24329" >}}```
+
+For Controlled Documents that are not audit-facing, please add the following label under the frontmatter.
+
+```{{< label name="Visibility: Non-Audit" color="#428BCA" >}}```
+
+If you need an example of how to do this, please review this page in the WebIDE.
+
 ### Review
 
 Controlled documents are required to be reviewed and approved on at least an annual basis. Controlled documents may be updated ad-hoc as required by business operations. Changes must be approved by a code owner of the controlled document prior to merge.
@@ -80,7 +92,7 @@ Exceptions to Controlled Documents must be tracked and approved by the Controlle
 
 Information security considerations such as regulatory, compliance, confidentiality, integrity and availability requirements are most easily met when companies employ centrally supported or recommended industry standards. Whereas GitLab operates under the principle of least privilege, we understand that centrally supported or recommended industry technologies are not always feasible for a specific job function or company need. Exceptions from the aforementioned standard or recommended technologies is discouraged. However, it may be considered provided that there is a reasonable, justifiable business and/or research case for a Controlled Document exception; resources are sufficient to properly implement and maintain the alternative technology; the process outlined in this and other related documents is followed and other policies and standards are upheld.
 
-In the event a team member requires an exception from the standard course of business or otherwise allowed by policy, the requester must submit an [Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/exceptions-management/-/issues/new?issuable_template=controlled_documents_exception_request) to the Security Assurance Department, which contains, at a minimum, the elements outlined in the issue template.
+In the event a team member requires an exception from the standard course of business or otherwise allowed by policy, the requester must submit an [Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/security-governance/-/issues/new?issuable_template=controlled_documents_exception_request) to the Security Assurance Department, which contains, at a minimum, the elements outlined in the issue template.
 
 Exception request approval requirements are documented within the issue template. The requester should tag the appropriate individuals who are required to provide an approval per the approval matrix.
 

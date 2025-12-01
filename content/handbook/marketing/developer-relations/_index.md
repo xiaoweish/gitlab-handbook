@@ -42,18 +42,18 @@ Our operational strategy is [documented in our internal handbook](https://intern
 Teams within Developer Relations are reachable in these Slack channels:
 
 - [#dev-advocacy-team](https://gitlab.slack.com/archives/CMELFQS4B): the [Developer Advocate](/handbook/marketing/developer-relations/developer-advocacy/) team shares content updates, thought leadership & product ideas, and support community responses, CFPs, etc.
-- [#community-programs](https://gitlab.slack.com/archives/C024ZBWK5KJ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) 
+- [#community-programs](https://gitlab.slack.com/archives/C024ZBWK5KJ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
 - [#contributor-success](https://gitlab.slack.com/archives/C02R0NE6P6C): for all inquiries regarding [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
 
 ### Email us
 
-- Please use the [e-mail address specific to each program](/handbook/marketing/developer-relations/program-resources/#contact-e-mails)
+- Please use the [e-mail address specific to each program](/handbook/marketing/developer-relations/strategy-programs/)
 
 ### Open an issue
 
 We use GitLab to plan, collaborate and execute. More information about where and how you can open an issue can be found in our operational workflow pages.
 
-- [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/workflow/) 
+- [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/workflow/)
 - [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/operational-guidelines/)
 
 ### Emergency contact
@@ -66,7 +66,7 @@ We use GitLab to plan, collaborate and execute. More information about where and
 
 ### <i class="fas fa-map-signs fa-fw color-orange font-awesome"></i> Developer Relations Team resources
 
-- [Common program resources](/handbook/marketing/developer-relations/program-resources/)
+- [Programs resources](/handbook/marketing/developer-relations/strategy-programs/program-resources/)
 - [Meetup checklist](/handbook/marketing/developer-relations/meetup-checklist)
 
 ### <i class="far fa-edit fa-fw color-orange font-awesome"></i> Our handbooks
@@ -107,9 +107,8 @@ Organization:
 
 - [<i class="fas fa-credit-card"></i> Team Budgets](/handbook/marketing/developer-relations/workflows-tools/team-budgets)
 - [<i class="fas fa-shopping-cart"></i> Swag operations](/handbook/marketing/developer-relations/workflows-tools/swag/)
-- [<i class="fas fa-magic"></i> Automated Community Programs](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview)
+- [<i class="fas fa-magic"></i> License Grants](/handbook/marketing/developer-relations/strategy-programs/program-resources/#license-grants)
 - [<i class="fas fa-robot"></i> Zapier](/handbook/marketing/developer-relations/workflows-tools/zapier/)
-- [<i class="fas fa-inbox"></i> Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)
 - [<i class="fas fa-envelope"></i> Email](/handbook/marketing/developer-relations/workflows-tools/e-mail/)
 - [<i class="fab fa-twitter"></i> Twitter/X](/handbook/marketing/developer-relations/workflows-tools/twitter/)
 - [<i class="fas fa-cloud"></i> Cloud Resources](/handbook/marketing/developer-relations/workflows-tools/cloud-resources/)
@@ -221,7 +220,7 @@ As DEI (Diversity, Equity and Inclusion) allies in the open source community, Gi
   - Offer GitLab swag and GitLab contributor points coupons at qualifying events.
   - Incentivize community members and potential contributors with coupon codes.
 - **GitLab contributor resource groups:**
-  - Form GitLab contributor resource groups similar to GitLab [Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/) (TMRGs).
+  - Form GitLab contributor resource groups similar to GitLab [Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/) (TMRGs).
   - Include mentoring/coaching opportunities.
   - Consider groups for non-contributing developers or for Developer Relations team members.
   - Consider hosting events/days for specified underrepresented groups.

@@ -1,40 +1,26 @@
 ---
-title: Solutions Go-to-market
+title: Product Marketing - Solutions Go-to-market
 ---
 
-## Solutions and Value Plays
+## Product Marketing - Solutions and Value Plays
 
 Solutions are a product or suite or products and services that business purchase to solve business problems. They are typically categorized into 3 buckets that address
 
-1. Market segment requirements (e.g. DevOps platform solution). Ours are outlined below with more details [here](/handbook/marketing/use-cases/)
-1. Industries/verticals requirements (e.g. Pub Sec, High Tech, Retail)
-1. Business segment requirements (e.g. enterprise vs SMB)
+1. Market segment requirements (e.g. DevSecOps platform solution).
+1. Industries/verticals requirements (e.g. Public Sector, Financial Services, Aerospace, etc.)
+1. Business segment requirements (e.g. Enterprise vs SMB)
 
 Relevant solutions will differ by audience.
 
 - **C-level executives** care about broad business solutions, often characterized by well-funded strategic business initiatives - things that help them improve productivity, reduce cost, or deliver value faster - things that align with Command of the Message [Customer Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers). The C-level audience are important influencers who set an organizations agendas, strategic objectives, and fund major IT initiatives.
-- **DevOps buyers** are tasked with determining HOW to meet the transformational business objectives backed by their C suite. They likely have a budget to buy or replace specific DevOps capabilities (like CI) and the more Directors and VPs often look at the bigger picture of how to simplify a complex DevOps environment.
-- **DevOps users** are tasked with using the tools to make the transformation happen. They care about how a given tool makes their job easier, their time more productive, and their code more secure.
-
-A picture may help convey the **Solution Framework**.
-
-![Solution Framework](/images/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/Solution-framework.png)
-
-One of the most common of these sweeping initiatives is **Digital Transformation**. The Enterprise Project provides a useful [definition of Digital Transformation](https://enterprisersproject.com/what-is-digital-transformation): "Digital transformation is the integration of digital technology into all areas of a business, fundamentally changing how you operate and deliver value to customers.".
-
-A **Digital Transformation** initiative is typically executed through a set of strategic business solutions. [Research in November 2021](https://gitlab.com/gitlab-com/marketing/strategic-marketing/product-marketing/-/issues/5787#note_740205135), showed that C-level executives are concerned most with these **Digital Transformation Solutions**:
-
-| Strategic Solution | primary objective | exec sponsor | characteristics |
-| ----- | ----- | ------ | ---- |
-| 1. **Security and compliance** | understand and manage risk | CISO or CTO | requires technology and process transformations |
-| 1. **Cloud transformation** | gain business agility | line-of-business VP (LOB) or CTO | often technology-focused with adoption of cloud, containers, Kubernetes, IaC |
-| 1. **Application modernization** | improve software time-to-market | CTO | often process-focused with DevOps, Agile, velocity, VSM |
+- **DevSecOps buyers** are tasked with determining HOW to meet the transformational business objectives backed by their C suite. They likely have a budget to buy or replace specific DevSecOps capabilities (like CI) and the more Directors and VPs often look at the bigger picture of how to simplify a complex DevSecOps environment.
+- **DevSecOps users** are tasked with using the tools to make the transformation happen. They care about how a given tool makes their job easier, their time more productive, and their code more secure.
 
 ## Connecting solutions to value plays
 
-These transformative solutions must get connected to DevOps initiatives where GitLab is established. It's important to guide prospects from broad ideas down to specific actions, budgets, and sales opportunities. We do this via **core DevOps GTM solutions** where we articulate a message of how we help customers achieve positive business outcomes, and where we align sales efforts (Value plays and revenue programs) and marketing campaigns (such as digital ads, email campaigns, nurture, events), to focus on opportunities where we have the greatest likelihood of success. By providing a solutions framework and capturing steps in value plays, we expect to achieve repeatable, predictable sales outcomes with metrics that help us optimize marketing spend for greatest impact.
+It's important to guide prospects from broad ideas down to specific actions, budgets, and sales opportunities. We do this via **core DevSecOps GTM solutions** where we articulate a message of how we help customers achieve positive business outcomes, and where we align sales efforts (Value plays and revenue programs) and marketing campaigns (such as digital ads, email campaigns, nurture, events), to focus on opportunities where we have the greatest likelihood of success. By providing a solutions framework and capturing steps in value plays, we expect to achieve repeatable, predictable sales outcomes with metrics that help us optimize marketing spend for greatest impact.
 
-GitLab customers can purchase these solutions by working directly with our sales teams or by working with our Channel Partners and Technology Alliance Partners. Partners support GitLab customers by offering services that deliver DevOps solutions. The **core DevOps solutions** and the **value plays** each supports include:
+GitLab customers can purchase these solutions by working directly with our sales teams or by working with our Channel Partners and Technology Alliance Partners. Partners support GitLab customers by offering services that deliver DevSecOps solutions. The **core DevSecOps solutions** and the **value plays** each supports include:
 
 - **[Software Security](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devsecops/)**
 - **[Software Compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/)**
@@ -54,17 +40,6 @@ Understanding which solution to apply where requires consideration of the person
 | **Security** | [DevSecOps](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devsecops/) | [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) |[DevSecOps](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devsecops/), [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) |
 | **Ops** | [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) | [Platform](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devops-platform/) | [Automated Software Delivery](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/delivery-automation/) |
 | **Risk/legal/CFO** | [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) | [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) | [Software compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) |
-
-## DevOps Solution DRIs and key links
-
-|  | **Automated Software Delivery** | **Security/DevSecOps** | **Compliance** | **Platform** |
-| --- | ----------- | ------------------ | ----------- | -------------- |
-| **PMM** | TBH Saumya Upadhyaya as placeholder | Brian Mason | Brian Mason |  Saumya Upadhyaya |
-| **TMM** | Itzik | Fern | Fern |  William Arias |
-| **PM** | Jackie Porter | Hillary Benson | Hillary Benson | Mike Flouton / Justin Farris |
-| **Resource page** | [Automated Software Delivery](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/delivery-automation/) | [DevSecOps page](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devsecops/) | [Compliance](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/compliance/) | [Platform](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/devops-platform/) |
-| **Solution page** | [Automated Software Delivery solution](https://about.gitlab.com/solutions/delivery-automation/) | [DevSecOps solution](https://about.gitlab.com/solutions/security-compliance/) | [Compliance solution](https://about.gitlab.com/solutions/compliance/)  | [GitLab home page](https://about.gitlab.com/platform/) |
-| **Highspot page** | Automated Software Delivery | Software Security | Software Compliance | DevSecOps Platform |
 
 ## Use cases
 
@@ -92,32 +67,9 @@ The Customer Success Managers (CSMs) are goaled on expanding an existing custome
 | **Analytics & Insights** | Aathira Nair                   | Justin Farris   | link                                                                                                                                                      | link                                                                                                                                                                         | |
 | **Platform Engineering**       | Saumya Upadhyaya | Justin Farris | link                         | link                                  | |
 
-### Future Use cases
-
-- Test automation (UI test automation, mobile app testing, performance tests, load tests .. )
-- GitOps
-- Ecosystem - extensibility, plugins, content
-- Observability
-- AI (currently AI workflows will be captured as part of the usecases they are part of. Future decision to be made to track as a separate usecase)
-
-## Last mile alignment
-
-For optimal impact, sales and marketing efforts must align across the entire sales and marketing life cycle.
-
-Internally, solutions GTM should drive:
-
-- Value plays which align with revenue programs
-- campaigns which support value plays
-- Highspot and Path Factory topics/spaces
-- metrics fields in SFDC Command Plan for proper reporting and assessment
-
-Externally, solutions GTM should drive:
-
-- Solutions pages (from Home page drop-down)
-
 ## Buyer's journey and typical collateral
 
-As a prospect is determining that they have a specific problem to solve, they typically go through several stages of a [buyer's journey](/handbook/marketing/brand-and-product-marketing/content/#content-stage--buyers-journey-definitions) which we hope ultimately leads them to selecting GitLab as their solution of choice.
+As a prospect is determining that they have a specific problem to solve, they typically go through several stages of a buyer's journey which we hope ultimately leads them to selecting GitLab as their solution of choice.
 
 | **Awareness** | **Consideration** | **Decision/Purchase** |
 | --------- | ------------- | ----------------- |
@@ -137,12 +89,6 @@ In addition the **buyer's journey**, there are also different audiences in an or
 
 The Buyer's journey can also start when developers and the team start to look for solutions to their day to day challenges. The staff initiates the effort, as they have identified a challenge and are the champion of a change. They then convince their managers and executives of the need to consider an alternative to their current state.
 
-## Solution GTM Bill of Materials
-
-To this model, we need to add ideal customer profiles to better inform marketing on types of companies to target for campaigns and to help sales qualify opportunities.
-
-![GTM-bom](/images/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/BOM-Activation.png)
-
 ## Market Requirements
 
 Solution "Market Requirements" are the broad capabilities that a solution (product or multiple products) would need to support. Each GitLab DevOps solution should have roughly 8-12 market requirements defined.
@@ -158,15 +104,3 @@ The downstream impacts of market requirements are
 - Technical Demos are based on showcasing specific market requirements
 - Comparisons across the market (multiple vendors, multiple products) can be driven from market requirements
 - ROI models can be built highlighting the value of specific market requirements.
-
-![Market Requirements](/images/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/market-requirements.png)
-
-<!--
-### Solution GTM Bill of Material Priorities & Tracking (needs updating so commented out for now)
-
-<div class="wide-sheet">
-<iframe width="1200" height="1100" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTptvo1N7m8tjLSgJFOoy8l2fhnJmlyS83JhsT2DU6Ki3x1tcJ0Jd4Y4nvDnz0EbLEddAzpWHQYMWVs/pubhtml?gid=1180560927&amp;gridlines=false&amp;single=true&amp;widget=true&amp;headers=false&amp;rm=minimal&amp;range=A1:L42"></iframe>
-</div>
-
-- [GTM Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1K78pI_sqS91o8fpMReCF5n7gf7tZjCFxU4PjX2uddxk/edit#gid=2033522968) (requires updating)
--->

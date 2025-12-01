@@ -162,7 +162,7 @@ As with our unique ways of working, GitLab and its team members have identified 
 
 GiveLab 30 Days of Impact is GitLab's annual volunteer campaign created to encourage team members to foster connections, build trust among one another and embody our CREDIT values while positively impacting our communities. We have designed this program with our high-performing team culture and results for customers in mind.
 
-GiveLab 30 days of Impact runs annually in Q4 and our goal is to encourage as many team members as possible to volunteer over the course of 30 days.
+GiveLab 30 days of Impact runs annually in Q4 and our goal is to encourage as many team members as possible to volunteer over the course of 30 days. The information on GiveLab 30 Days of Impact 2025 can be found on the internal [Loop page](https://theloop.gitlab.com/site/9194c4c7-97eb-40dc-937c-2ae644bdbc0b/page/030b1d87-486d-4821-beb9-1a9889e57b21).
 
 Throughout the month, team members can volunteer as little as one hour of their time to make an impact. We understand that our team members are driven by many different factors, and we welcome that volunteer participation will look different for everyone. Through GiveLab 30 days of Impact we aim to offer many different ways for team members to get involved such as:
 

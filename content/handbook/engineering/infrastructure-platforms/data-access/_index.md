@@ -72,17 +72,9 @@ Below is a non-exhaustive list of considerations from the perspective of new fea
 The following people are permanent members of teams that belong to the Data
 Access Sub-department:
 
-### Database Operations
-
-The [Database Operations](/handbook/engineering/infrastructure-platforms/data-access/database-operations/)
-team builds, runis, and owns the entire lifecycle of the PostgreSQL database
-engine for GitLab.com.
-
-{{< team-by-manager-slug manager="rmar1" >}}
-
 ### Gitaly
 
-The [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/)
+The [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/)
 team builds and maintains systems to ensure Git data of GitLab instances, and
 *GitLab.com in particular*, is reliable, secure and fast.
 
@@ -90,7 +82,7 @@ team builds and maintains systems to ensure Git data of GitLab instances, and
 
 ### Git
 
-The [Git](/handbook/engineering/infrastructure-platforms/data-access/git/) team
+The [Git](/handbook/engineering/infrastructure-platforms/tenant-scale/git/) team
 develops Git in accordance with the goals of the community and GitLab, and
 integrate it into our products.
 

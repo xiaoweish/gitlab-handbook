@@ -13,7 +13,7 @@ toc_hide: true
 {{< engineering/design-document-header >}}
 
 > [!warning] No longer planned, subsumed into new blueprint
-> 
+>
 > This blueprint has been modified and folded into the [Migrate to ActiveRecord Encryption](/handbook/engineering/architecture/design-documents/migrate_to_activerecord_encryption/) blueprint. ("Rejected" is just the closest status we have available; "extended with some modifications" would be closer.) Please see that blueprint for our current plans.
 
 ## Introduction

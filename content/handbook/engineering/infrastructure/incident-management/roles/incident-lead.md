@@ -13,6 +13,7 @@ title: Incident Roles - Incident Lead
 5. Ensuring that the Timeline section of the incident in the `post-incident` tab is accurate and complete with the start and end of the customer impact.
 6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using emoji reactions. Reacting with the `:pushpin:` will post a public comment on the GitLab incident issue, reacting with a `:star:` will add an internal comment to the GitLab incident issue.
 7. Ensure all follow-up items are properly documented and assign initial owners when possible.
+8. Be available for customer interactions when requested by the Communications Lead. See [Communications Lead - Customer Call Management](communications-lead.html#customer-call-management).
 
 ### After the incident
 
@@ -44,7 +45,7 @@ The IMOC won't be engaged on these tasks unless they are paged, which is why the
 
 To page the Infrastructure Leadership directly, run `/inc escalate` and choose the `dotcom leadership escalation` from the `Oncall Teams` drop-down menu
 
-### Paging the Infrastructure Liason
+### Paging the Infrastructure Liaison
 
 During a verified Severity 1 Incident the IMOC will page the Infrastructure Liaison.
 

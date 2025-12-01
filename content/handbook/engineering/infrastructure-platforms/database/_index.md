@@ -3,6 +3,8 @@ title: "Database"
 controlled_document: true
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Database Reliability at GitLab
 
 The group of Database Reliability Engineers (DBREs) are on the Reliability

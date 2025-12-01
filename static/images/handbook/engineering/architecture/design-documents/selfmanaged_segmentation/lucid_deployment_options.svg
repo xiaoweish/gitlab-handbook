@@ -866,8 +866,8 @@
         <use xlink:href="#dF" transform="translate(8.278)scale(.00674)"/>
       </g>
       <g id="S">
-        <use xlink:href="#em" transform="scale(.00674)"/>
-        <use xlink:href="#en" transform="translate(7.577)scale(.00674)"/>
+        <use xlink:href="#el" transform="scale(.00674)"/>
+        <use xlink:href="#em" transform="translate(7.577)scale(.00674)"/>
         <use xlink:href="#dM" transform="translate(16.119)scale(.00674)"/>
       </g>
       <g id="T">
@@ -892,10 +892,10 @@
       <g id="V">
         <use xlink:href="#dU" transform="scale(.01085)"/>
         <use xlink:href="#eo" transform="translate(16.58)scale(.01085)"/>
-        <use xlink:href="#eq" transform="translate(29.937)scale(.01085)"/>
+        <use xlink:href="#ep" transform="translate(29.937)scale(.01085)"/>
       </g>
       <g id="W">
-        <use xlink:href="#er" transform="scale(.01085)"/>
+        <use xlink:href="#eq" transform="scale(.01085)"/>
         <use xlink:href="#ej" transform="translate(15.332)scale(.01085)"/>
       </g>
       <g id="X">
@@ -1044,7 +1044,7 @@
       <g id="bG">
         <path fill="#fff" d="M-1-13.9h49V4.2H-1z"/>
         <use xlink:href="#ex" transform="scale(.00651)"/>
-        <use xlink:href="#eq" transform="translate(4.863)scale(.00651)"/>
+        <use xlink:href="#ep" transform="translate(4.863)scale(.00651)"/>
         <use xlink:href="#dz" transform="translate(12.715)scale(.00651)"/>
         <use xlink:href="#dL" transform="translate(17.734)scale(.00651)"/>
         <use xlink:href="#es" transform="translate(25.026)scale(.00651)"/>
@@ -1068,14 +1068,14 @@
         <use xlink:href="#ey" transform="translate(35.065)scale(.00651)"/>
       </g>
       <g id="bJ">
-        <use xlink:href="#em" transform="scale(.01085)"/>
-        <use xlink:href="#en" transform="translate(12.196)scale(.01085)"/>
+        <use xlink:href="#el" transform="scale(.01085)"/>
+        <use xlink:href="#em" transform="translate(12.196)scale(.01085)"/>
         <use xlink:href="#dM" transform="translate(25.944)scale(.01085)"/>
       </g>
       <g id="bP">
-        <use xlink:href="#eA" transform="scale(.00574)"/>
-        <use xlink:href="#eB" transform="translate(7.145)scale(.00574)"/>
-        <use xlink:href="#eB" transform="translate(11.337)scale(.00574)"/>
+        <use xlink:href="#ez" transform="scale(.00574)"/>
+        <use xlink:href="#eA" transform="translate(7.145)scale(.00574)"/>
+        <use xlink:href="#eA" transform="translate(11.337)scale(.00574)"/>
         <use xlink:href="#eC" transform="translate(15.766)scale(.00574)"/>
         <use xlink:href="#dt" transform="translate(22.98)scale(.00574)"/>
         <use xlink:href="#eD" transform="translate(28)scale(.00574)"/>
@@ -1156,8 +1156,8 @@
         <use xlink:href="#dS" transform="translate(30.814)scale(.00651)"/>
       </g>
       <g id="cc">
-        <use xlink:href="#em" transform="scale(.01085)"/>
-        <use xlink:href="#en" transform="translate(12.196)scale(.01085)"/>
+        <use xlink:href="#el" transform="scale(.01085)"/>
+        <use xlink:href="#em" transform="translate(12.196)scale(.01085)"/>
         <use xlink:href="#dM" transform="translate(25.944)scale(.01085)"/>
       </g>
       <g id="ck">
@@ -1218,7 +1218,7 @@
         <use xlink:href="#dB" transform="scale(.00571)"/>
         <use xlink:href="#dL" transform="translate(10.244)scale(.00571)"/>
         <use xlink:href="#dz" transform="translate(16.81)scale(.00571)"/>
-        <use xlink:href="#em" transform="translate(21.395)scale(.00571)"/>
+        <use xlink:href="#el" transform="translate(21.395)scale(.00571)"/>
         <use xlink:href="#dA" transform="translate(27.55)scale(.00571)"/>
         <use xlink:href="#dS" transform="translate(34.368)scale(.00571)"/>
       </g>
@@ -1361,7 +1361,7 @@
         <use xlink:href="#eE" transform="translate(61.667)scale(.00868)"/>
       </g>
       <g id="cP">
-        <use xlink:href="#eB" transform="scale(.00868)"/>
+        <use xlink:href="#eA" transform="scale(.00868)"/>
         <use xlink:href="#eC" transform="translate(6.693)scale(.00868)"/>
         <use xlink:href="#dt" transform="translate(17.595)scale(.00868)"/>
       </g>
@@ -1371,7 +1371,7 @@
         <use xlink:href="#dr" transform="translate(18.238)scale(.00868)"/>
         <use xlink:href="#eD" transform="translate(28.559)scale(.00868)"/>
         <use xlink:href="#dw" transform="translate(34.896)scale(.00868)"/>
-        <use xlink:href="#eB" transform="translate(45.486)scale(.00868)"/>
+        <use xlink:href="#eA" transform="translate(45.486)scale(.00868)"/>
         <use xlink:href="#eQ" transform="translate(52.56)scale(.00868)"/>
         <use xlink:href="#eM" transform="translate(63.628)scale(.00868)"/>
       </g>
@@ -1416,7 +1416,7 @@
         <use xlink:href="#eR" transform="scale(.00868)"/>
         <use xlink:href="#dL" transform="translate(11.632)scale(.00868)"/>
         <use xlink:href="#eg" transform="translate(21.615)scale(.00868)"/>
-        <use xlink:href="#em" transform="translate(31.77)scale(.00868)"/>
+        <use xlink:href="#el" transform="translate(31.77)scale(.00868)"/>
         <use xlink:href="#dD" transform="translate(41.528)scale(.00868)"/>
         <use xlink:href="#dP" transform="translate(52.04)scale(.00868)"/>
       </g>
@@ -1558,11 +1558,11 @@
       <path id="ei" d="M798-719v166H144v-166z"/>
       <path id="ej" d="M180 0v-1490h270l367 940c28 72 75 218 110 339 35-117 81-264 110-339l362-940h271V0h-187c2-448-5-837 7-1287-157 497-311 829-483 1287H842C666-458 514-784 354-1284c12 438 5 843 7 1284z"/>
       <path id="ek" d="m52 0 541-1490h220L1361 0h-200l-149-416H398L254 0zm404-582h497c-103-290-145-390-251-756-108 377-145 460-246 756"/>
-      <path id="em" d="M158 0v-1490h180v865h22l478-493h223L593-638 1096 0H865L456-523 338-412V0z"/>
-      <path id="en" d="M633 20c-303 0-511-173-511-416 0-188 124-348 291-378v-8c-145-37-237-174-237-332 0-227 192-396 457-396 261 0 456 169 456 396 0 158-94 295-235 332v8c162 30 291 190 291 378 0 243-212 416-512 416m0-165c197 0 322-103 322-261 0-165-138-283-322-283-188 0-324 118-324 283 0 158 123 261 324 261m0-703c157 0 272-101 272-252 0-149-110-246-272-246-165 0-273 97-273 246 0 151 112 252 273 252"/>
+      <path id="el" d="M158 0v-1490h180v865h22l478-493h223L593-638 1096 0H865L456-523 338-412V0z"/>
+      <path id="em" d="M633 20c-303 0-511-173-511-416 0-188 124-348 291-378v-8c-145-37-237-174-237-332 0-227 192-396 457-396 261 0 456 169 456 396 0 158-94 295-235 332v8c162 30 291 190 291 378 0 243-212 416-512 416m0-165c197 0 322-103 322-261 0-165-138-283-322-283-188 0-324 118-324 283 0 158 123 261 324 261m0-703c157 0 272-101 272-252 0-149-110-246-272-246-165 0-273 97-273 246 0 151 112 252 273 252"/>
       <path id="eo" d="M180 0v-1490h908v168H370v486h669v168H370v500h727V0z"/>
-      <path id="eq" d="M98-1322v-168h1126v168H757V0H567v-1322z"/>
-      <path id="er" d="M600 0 52-1490h200c166 485 304 806 458 1336 156-533 285-846 449-1336h202L819 0z"/>
+      <path id="ep" d="M98-1322v-168h1126v168H757V0H567v-1322z"/>
+      <path id="eq" d="M600 0 52-1490h200c166 485 304 806 458 1336 156-533 285-846 449-1336h202L819 0z"/>
       <path id="es" d="M481 0 54-1118h197c107 314 236 620 325 951 87-331 217-637 324-951h197L670 0z"/>
       <path id="et" d="M338-670V0H158v-1490h180v566c73-149 190-208 336-208 226 0 379 139 379 422V0H872v-695c0-172-96-275-252-275-161 0-282 109-282 300"/>
       <path id="eu" d="M180 0v-1490h901v168H370v510h643v168H370V0z"/>
@@ -1570,8 +1570,8 @@
       <path id="ew" d="M1096 418H916v-591h-14C865-111 790 24 577 24c-279 0-473-224-473-580 0-354 195-576 474-576 218 0 287 134 324 193h20v-179h174zM604-137c203 0 314-172 314-421 0-247-108-413-314-413-212 0-317 181-317 413 0 235 108 421 317 421"/>
       <path id="ex" d="M218-607c0-325 108-727 258-974h175c-155 315-250 682-250 974 0 265 78 531 250 886H476C306-10 218-315 218-607"/>
       <path id="ey" d="M96 279C273-86 346-350 346-607c0-292-95-659-250-974h175c150 246 258 650 258 974 0 297-91 602-258 886z"/>
-      <path id="eA" d="M135 0v-1490h997v253H440v360h640v249H440v375h694V0z"/>
-      <path id="eB" d="M750-1118v229H516V0H217v-889H20v-229h197v-86c0-238 156-356 363-356 94 0 178 20 215 31l-54 226c-25-7-61-15-100-15-123-3-131 84-125 200z"/>
+      <path id="ez" d="M135 0v-1490h997v253H440v360h640v249H440v375h694V0z"/>
+      <path id="eA" d="M750-1118v229H516V0H217v-889H20v-229h197v-86c0-238 156-356 363-356 94 0 178 20 215 31l-54 226c-25-7-61-15-100-15-123-3-131 84-125 200z"/>
       <path id="eC" d="M628 22C291 22 81-210 81-554c0-346 210-578 547-578 336 0 547 232 547 578 0 344-211 576-547 576m0-236c160 0 242-146 242-341 0-197-82-341-242-341S387-753 387-555c0 195 81 341 241 341"/>
       <path id="eD" d="M683-1118v229H474v562c0 71 29 104 102 104 23 0 73-7 95-13l43 225C647 9 580 16 520 16 296 16 174-96 174-301v-588H20v-229h154v-266h300v266z"/>
       <path id="eE" d="M572 22C302 22 117-98 78-306l279-48c29 105 101 156 224 156 114 0 185-48 185-115 0-118-228-130-337-155-215-49-322-150-322-317 0-215 187-347 470-347 265 0 424 116 466 298l-266 47c-24-76-87-130-196-130-98 0-174 46-174 113 0 56 38 95 144 117l201 40c216 44 320 143 320 302 0 220-207 367-500 367"/>
@@ -1588,7 +1588,7 @@
       <path id="eP" d="M681 22C323 22 94-145 85-462h297c10 151 131 226 296 226 163 0 271-77 271-190 0-102-95-149-257-189l-164-41c-252-61-403-188-403-405 0-269 236-449 560-449 330 0 546 183 551 445H941c-11-119-106-188-259-188-156 0-244 72-244 172-3 156 226 185 373 221 250 61 445 186 445 436 0 271-213 446-575 446"/>
       <path id="eQ" d="M513 14c-232 0-385-159-385-421v-711h300v659c0 139 76 222 202 222 127 0 217-86 217-234v-647h301V0H864l-4-232C797-74 683 14 513 14"/>
       <path id="eR" d="M180 0v-1490h528c311 0 458 177 458 395 0 191-114 278-244 313v14c139 9 302 137 302 371 0 225-148 397-499 397zm190-168h350c232 0 321-102 321-231 0-149-120-277-311-277H370zm0-668h328c160 0 286-101 286-255 0-129-87-231-280-231H370z"/>
-      <path id="eX" d="M692-1560 212 224H46l480-1784z"/>
+      <path id="eW" d="M692-1560 212 224H46l480-1784z"/>
       <path id="eS" d="M180 0v-1490h190c0 262 1 526-3 784 217-279 467-523 702-784h249L716-845 1319 0h-225L585-716 370-489V0z"/>
       <pattern id="N" width="122.24" height="113.4" x="1186.94" y="772.96" patternUnits="userSpaceOnUse">
         <use xlink:href="#eT" transform="scale(12.22434 11.33968)"/>
@@ -1804,7 +1804,7 @@
       <use xlink:href="#eV" id="an" transform="scale(.00651)"/>
       <use xlink:href="#eV" id="cm" transform="scale(.01085)"/>
       <use xlink:href="#ei" id="cT" transform="scale(.00868)"/>
-      <use xlink:href="#eX" id="cX" transform="scale(.00868)"/>
+      <use xlink:href="#eW" id="cX" transform="scale(.00868)"/>
       <linearGradient id="O" x1="1197.4" x2="1197.4" y1="772.96" y2="874.29" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="#f9dd40"/>
         <stop offset="30%" stop-color="#ffe342"/>

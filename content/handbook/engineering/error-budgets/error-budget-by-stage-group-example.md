@@ -23,14 +23,11 @@ for how to check where budget is being spent.
 These are Service Level Indicators, Objectives and Agreements.
 
 An SLA is an agreement that one group has set with another regarding the level of service that will be provided.
-We have an SLA with our customers to achieve a certain level of availability each month. Currently this is 99.95%.
+We have an SLA with our customers to achieve a certain level of availability each month. Our [Service Level Agreement per customer](/handbook/engineering/infrastructure-platforms/service-level-agreement/) is defined in the handbook.
 
-We use that agreement to set service-level objectives (SLOs). These are the standards we must meet each month in order to
-fulfil our agreements.
+The SLI is the indicator we use to determine if will meet our objective. It is the measure of how our systems are performing.
 
-Finally, the SLI is the indicator we use to determine if will meet our objective. It is the measure of how our systems are performing.
-
-The SLA is the percentage of time that SLIs met their SLO.
+The SLO is the objective that we set for several of these SLIs. When an SLI breaches that SLO an alert will fire. For error budgets for stage groups, the SLO is 99.95%, meaning when a stage group goes below that target, we need to find out why that happened.
 
 ## Storing the data to use in calculations
 

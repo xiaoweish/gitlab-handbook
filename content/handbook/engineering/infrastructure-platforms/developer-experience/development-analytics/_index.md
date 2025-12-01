@@ -16,16 +16,51 @@ description: "Development Analytics Group under Developer Experience Stage"
 
 ## Mission
 
-Our mission is to enhance developer efficiency by delivering actionable insights, optimizing pipeline performance, and building scalable productivity tools that measurably improve the software development lifecycle.
+Our mission is to enhance developer efficiency by delivering actionable insights, empowering teams with quality, CI and related metrics, and to build scalable tools that measurably improve the software development lifecycle for our teams and customers.
 
 ## Vision
 
-We envision a future where GitLab's development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
+Support the establishment and enforcement of the Infrastructure Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
 
-- Establish GitLab as the industry benchmark for measurable developer productivity
-- Improve cycle time to industry-leading standards through tooling and practices
-- Create intuitive, powerful analytics dashboards that drive informed development decisions
-- Deploy AI-powered systems that optimize pipeline performance and resource utilization
+- Enable data visualisation from every test suite, job, and pipeline.
+- Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
+- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified by engineers and customers, incidents, and other Production-data to guide engineering teams
+- Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
+
+## FY26-FY27 Roadmap
+
+### Now FY26-Q4
+
+**Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
+
+| Epic | Description |
+| ------ | ------ |
+|  [Build CI Failure Signatures for Pattern Detection and Correlation](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)| Complete from Q3, add failure categories and signatures to ClickHouse datastore. This will enable real time dashboards and alerts on CI failures, and put in place the data we need to better identify true master broken incidents quickly. This feeds in to pipeline stability improvements as a foundational element.        |
+|  [Build single backend test observability solution across all test levels](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)| Complete from Q3, our ClickHouse based Test Observability dashboards. These dashboards will underpin our work on identifying and fix/delete/quarantine flakey tests, and will support deep links into specific flakey test issues we create, giving engineers much improved visibility into the health of their tests.       |
+|  [Improve the quarantine process for flaky tests](https://gitlab.com/groups/gitlab-org/quality/-/epics/259)| Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. Our success metric here is to drive down the number of flaky tests, and reduce unneeded pipeline failures.     |
+|  [Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)| Aligned with our DX survey actions around CI stability, we will review the top reasons for CI failures (such as infx issues or timeouts) and create issues with the responsible teams to work through and resolve the issues. Our success metric here is to reducing the amount of unneeded pipeline failures       |
+|  [Introduce test coverage observability with ClickHouse and Grafana](https://gitlab.com/groups/gitlab-org/quality/-/epics/240)| Engineering teams lack visibility into test coverage trends and patterns across our codebase. While coverage data is generated during CI/CD, it's trapped in short-lived artifacts. This is a foundational component to being able to surface coverage to teams, to allow them understand how quarantined or deleted tests etc impact their coverage.   |
+|  TBD | Support SaaS availability call with dashboards   |
+|  [Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)| Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability  |
+|  [Migrate existing Devex Dashboards to new Data Path](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)| Support consolidation of Devex dashboards and data to Grafana/ClickHouse |
+
+See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
+
+### Next FY27-Q1/Q2
+
+**Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
+
+- Improved master branch broken detection process to improve time to recovery.
+- Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
+- Build scalable CI job telemetry reporting (into product, via runners)
+- Dogfood Data Insight Platform Dashboarding capabilities (if ready)
+- Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
+
+### Later FY27-Q3 and beyond
+
+**Focus: Move from custom tooling to product features**
+
+- Prioritise custom tooling owned by the team to build into the product.
 
 ## Team members
 
@@ -62,10 +97,6 @@ flowchart LR
     click MRCT "https://gitlab.com/groups/gitlab-org/-/epics/16026"
     click CNG "https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-cng"
 ```
-
-## Roadmap
-
-As part of our commitment to aligning with GitLab's company goals, our team conducts a thorough review of company-level Roadmap and [Objectives and Key Results (OKRs)](/handbook/company/okrs/) at the beginning of each quarter. This process ensures that our efforts are strategically focused on delivering high-impact results that contribute to the broader organizational objectives. View the [Development Analytics Roadmap for FY26](https://gitlab.com/groups/gitlab-org/-/epics/16026) for detailed insights and upcoming priorities
 
 ## Custom Tooling and Dogfooding
 

@@ -64,10 +64,10 @@ DACI: A framework for clarifying roles and responsibilities
 
 - DRI: This is the person ultimately accountable for the successful completion of a specific task, decision, or project. They own the outcome and are the point person for that particular effort.
 - Accountable: The person who is ultimately answerable for the completion and success of the task. There should be only one person accountable for each task and it’s often the same as the DRI.
-- Consulted: These are individuals whose opinions and expertise are sought and valued before a decision or action is taken. They provide input and feedback, but they are not ultimately responsible for the outcome. 
-- Informed: These individuals are kept in the loop about the progress and decisions related to a task or project, but they don't necessarily need to be actively involved in the decision-making process. They are kept informed of the progress and outcome. 
+- Consulted: These are individuals whose opinions and expertise are sought and valued before a decision or action is taken. They provide input and feedback, but they are not ultimately responsible for the outcome.
+- Informed: These individuals are kept in the loop about the progress and decisions related to a task or project, but they don't necessarily need to be actively involved in the decision-making process. They are kept informed of the progress and outcome.
 
-This framework helps avoid confusion and ensures that everyone understands their role and level of involvement. It's a way to distribute responsibility and keep the project moving forward efficiently. 
+This framework helps avoid confusion and ensures that everyone understands their role and level of involvement. It's a way to distribute responsibility and keep the project moving forward efficiently.
 
 ## Circumstances Requiring the Rare Need for Approvals
 

@@ -15,7 +15,7 @@ The objective of this lab is to demonstrate how to upgrade a GitLab instance.
 
 1. In the left sidebar, select **Help > Help**.
 
-1. At the top of the page, you will see your full GitLab version. For this lab, you will see `17.4.1-ee`.
+1. At the top of the page, you will see your full GitLab version. For this lab, you will see `18.4.3-ee`.
 
 ## Task B. View the available GitLab versions
 
@@ -27,7 +27,7 @@ Updates to GitLab Omnibus are completed through your package manager, by install
 
 1. Run the command `helm search repo gitlab/gitlab --versions`.
 
-1. For this lab, locate version `17.5.0-ee.0` (associated with helm chart version `8.5.0`). Take note of this version, we will be upgrading to this version of GitLab.
+1. For this lab, locate version `18.5.1-ee.0` (associated with helm chart version `9.5.1`). Take note of this version, we will be upgrading to this version of GitLab.
 
 ## Task C. Run the upgrade
 
@@ -48,25 +48,25 @@ With our target GitLab version identified, we can now run an upgrade of GitLab.
     kubectl get secrets | grep rails-secret
 
     #Save the secrets to a local location
-    kubectl get secrets <rails-secret-name> -o jsonpath="{.data['secrets\.yml']}" | base64 --decode > gitlab-secrets.yaml
+    kubectl get secrets <rails-secret-name> -o jsonpath="{.data['secrets\.yml']}" | base64 --decode > gitlab-secrets.yml
     ```
 
 1. Navigate to `https://gitlab-com.gitlab.io/support/toolbox/upgrade-path/`.
 
-1. Input your current GitLab version (`17.4.1`) and your target version (`17.5.0`).
+1. Input your current GitLab version (`18.4.3`) and your target version (`18.5.1`).
 
 1. Ensure that **Edition** is set to **Enterprise**, and Distro is set to **Ubuntu**.
 
 1. Select `Go!`.
 
-In the upgrade path, you will see only a single step is required, which is to install `17.5.0`. Let's complete this process.
+In the upgrade path, you will see only a single step is required, which is to install `18.5.1`. Let's complete this process.
 
 1. On your GitLab instance, run the command:
 
     ```bash
     helm upgrade gitlab gitlab/gitlab \
-    --version 8.5.0 \
-    -f gitlab.yaml
+    --version 9.5.1 \
+    -f values.yml
     ```
 
 1. Wait for the installation to complete. Once it does, navigate to your instance in your web browser.
@@ -87,7 +87,7 @@ At this point, you have been redirected to the login page of your instance. To v
 
     > As an example, after this upgrade you will likely see the migration `BackfillIssuesCorrectWorkItemTypeId: issues`. Try to find this migration in either the **Queued** or **Finished** tab.
 
-1. To validate your version, in the left sidebar, select **Help**. In the resulting menu, you should now see version `17.5`.
+1. To validate your version, in the left sidebar, select **Help**. In the resulting menu, you should now see version `18.5.1`.
 
 ## Lab Guide Complete
 

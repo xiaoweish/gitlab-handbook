@@ -45,9 +45,12 @@ To engage with the Switchboard team:
 
 - Create an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) specifying
   - the specific environment ( Test / Beta / Production )
-  - level of access required (Readonly, Support, Provisioner, Operator)
+  - level of access required (Readonly, Support, Provisioner, Operator, Migration Operator)
+    - Environment Automation team members should apply for the Operator role
+    - Migration team members should apply for the Migration Operator role
   - justification for the access
 - Access & Provision Details for the application can be found in the `Switchboard - GitLab Dedicated` section of the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml)
+- Further documentation describing these roles and permissions can be found [here](https://about.gitlab.com/direction/platforms/switchboard/internal-user-roles)
 
 ## How we work
 
@@ -281,6 +284,29 @@ There are two groups for Switchboard, [Reviewers and Maintainers](https://gitlab
 - All Switchboard team members are included in the `Reviewer` group.
 - When a team member is fully onboarded and feel confident in their knowledge of the codebase they are invited to the Maintainer group.
 
+### Feature Flags
+
+#### Purpose
+
+Feature flags in Switchboard enable safe, incremental rollouts of new functionality and provide kill switches for rapid rollback when issues arise.
+
+#### Definition of Done
+
+**Feature flag code must be removed after successful rollout.** A feature is not considered complete until:
+
+- The feature has been rolled out to 100% of applicable tenants
+- The feature has been stable for a previously agreed upon amount of time (usually determined at epic planning level), with a minimum of 1 week.
+- All feature flag conditionals have been removed from the codebase
+
+#### Working with Feature Flags
+
+- **Assign an owner** - Every feature flag must have a designated owner(s) responsible for its removal. The owner(s) will be set as the assigned individual(s) in the removal issue.
+- **Create cleanup issue upfront** - When introducing a feature flag, immediately create a follow-up issue for flag removal and link it to the implementation issue
+- **Document removal plan in epic** - The epic introducing the feature flag must include the expected removal timeline and criteria for cleanup in the feature flag section
+- **Default to short-lived** - Flags should typically be removed within 1-2 weeks of 100% rollout
+
+Stale feature flags create technical debt and obscure the intended behaviour of our system. Timely cleanup is essential to maintaining code quality.
+
 #### Epic Template
 
 <details><summary>Epic Template</summary>
@@ -336,9 +362,9 @@ There are two groups for Switchboard, [Reviewers and Maintainers](https://gitlab
 
 <!-- This table should document any feature flags that were added or removed by the epic -->
 
-| Feature flag | Details |
-| ------------ | ------- |
-| | |
+| Feature flag | Details | Removal Issue |
+| ------------ | ------- | ------------ |
+| | | |
 
 ### Further details :mag:
 

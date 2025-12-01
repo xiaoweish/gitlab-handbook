@@ -157,11 +157,11 @@ If you are a Canada-based team member, your benefits will cease on your last day
 
 ## Spain
 
-See the [Spain Benefits page of the Handbook](/handbook/entity/iberia-srl-spain/#medical-plans) for details on the possibility of converting your benefits to individual coverage.
+See the [Spain Benefits page of the Handbook](/handbook/entity/iberia-srl-spain/) for details on the possibility of converting your benefits to individual coverage.
 
 ## India
 
-If you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the ProCloz Employee Self Service portal.
+If you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the [ProCloz Employee Self Service portal](https://gitlab-india.greythr.com/).
 
 ## Other
 

@@ -29,7 +29,15 @@ The description in the PagerDuty alert should contain details about an issue, or
 
 ## Communicating with the customer during an incident
 
-Follow these steps to communicate directly with the customer during an incident.
+During an incident the GDCMOC is responsible for alerting the impacted customer(s) of an active incident and sending regular incident updates.
+
+The GDCMOC should use Switchboard to broadcast one-way communication with the customer during the incident.
+If the customer reaches out to GitLab using ZenDesk and two-way communication is necessary the SRE should continue to use Zendesk for these two-way communications.
+This is a separate workflow and does not negate the need for the GDCMOC to send regular incident updates using Switchboard.
+Switchboard does not attempt to replace ZenDesk or provide a solution for two-way communication with the customer.
+Switchboard provides one way broadcast communication to keep the customer informed during an incident.
+
+### Broadcasting communications to external customers during an incident
 
 1. Find the `Switchboard (production)` tile in Okta and login to Switchboard.
 1. Select `Customer notifications` from the top-right drop down menu where you see your email address displayed.
@@ -43,13 +51,38 @@ Follow these steps to communicate directly with the customer during an incident.
     1. `Incident resolved` is sent when the incident is fixed or mitigated
 1. If known select a focus area and / or affected components
 1. If you wish to include customer reported impact, check the box and include this text.
-This freetext box should only be used for customer reported impact.
-The goal is to confirm with the customer that we are aligned by sharing the details of the impact that they have shared with us.
+   - This freetext box should only be used for customer reported impact.
+   - The goal is to confirm with the customer that we are aligned by sharing the details of the impact that they have shared with us.
 1. Preview the notification to ensure it is as expected
 1. Click Send
 1. Notifications are sent to all users included in the Operational Email Addresses list and Tenant Users with notifications enabled
 1. To view the notification and recipients navigate to the `Customer notifications` page and click on the relevant notification
 1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
+1. The GDCMOC is required to send Switchboard notifications to impacted customers every 60 minutes during an active incident.
+
+### Closing the incident communication
+
+The Switchboard notification scope is specifically for customer communication about a particular incident or maintenance. Once the communication about the incident/maintenance is complete (For example, maintenance is finished or the incident is resolved), you should:
+
+1. Send a final update to the customer using the `Incident resolved` Switchboard notification template.
+
+### Using two-way communications with external customers during an incident
+
+As mentioned above ZenDesk will continue to support two-way communication with customers.
+When a customer reaches out usng ZenDesk or two way communication is required the Support team member should follow these instructions:
+1. Find the `Switchboard (production)` tile in Okta and login to Switchboard.
+1. You should see the `Tenants` page when logged in. Find the relevant tenant and click `Manage`.
+1. Expand the `Cloud Account Config` section, and look for the `Primary Region`. This should tell us which region the customer is based in. See the [AWS docs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html#concepts-available-regions) if you're unsure of the AWS region code. Make a note of the region.
+1. Search for the `Contact information` section, and expand it. You should see values for `Operational email addresses` and `Customer Success Manager CSM`. You will need these values when creating the ticket.
+1. Follow the instructions [here](/handbook/support/workflows/sending_notices/#manually-create-a-zendesk-ticket) to create a Zendesk ticket for the outbound request.
+    1. For the **subject** of the ticket, use the following template: `GitLab Dedicated Notice: <description>`.
+    1. Apply the macro General::Outbound Contact Request
+    1. For the ticket **requestor**, use the first operational email address listed.
+    1. **CC** the other operational email addresses and the Customer CSM.
+    1. Set the **Preferred Region for Support** to the region similar to where the tenants' `Primary Region` is located.
+    1. Add a `dedicated_contacted_request` **tag** to the ticket.
+    1. Set the "Support Resolution Codes" to **Incident**.
+1. Assign the ticket to yourself.
 
 ## Keep the customer informed
 
@@ -68,12 +101,6 @@ The goal is to confirm with the customer that we are aligned by sharing the deta
 | Security-related out-of-band maintenance | SIRT                   | SIRT                  |
 | Incident communication                   | SRE / Incident manager | Optional              |
 | Other urgent communication               | It depends             | Optional              |
-
-## Closing the incident communication
-
-The Switchboard notification scope is specifically for customer communication about a particular incident or maintenance. Once the communication about the incident/maintenance is complete (For example, maintenance is finished or the incident is resolved), you should:
-
-1. Send a final update to the customer confirming the completion.
 
 ## Guidelines
 

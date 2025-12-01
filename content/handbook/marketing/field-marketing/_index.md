@@ -352,7 +352,7 @@ For all other event types (including in-person workshops), please see instructio
 - Once all sub-issues are closed, the FMC will also note the cancellation in the epic and close the epic.
 - SFDC: Add `[CANCELED]` to the campaign name and select `Aborted` in the `Campaign Status` dropdown.
 - Marketo: Add `[CANCELED]` to the program name. Deactivate any [activated smart campaigns](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-4-activate-marketo-smart-campaigns).
-  - If there are NO program members (registrations) or there are only internal test registrations, go to the `Salesforce campaign sync` field and click on the linked campaign, select `None` from the dropdown and click `Save.` This removes the SFDC and Marketo sync for the program. 
+  - If there are NO program members (registrations) or there are only internal test registrations, go to the `Salesforce campaign sync` field and click on the linked campaign, select `None` from the dropdown and click `Save.` This removes the SFDC and Marketo sync for the program.
   - If there are program members (registrations), follow the instructions to [close the landing page](/handbook/marketing/field-marketing/#closing-a-marketo-lp). No additional action is required.
 - If there are NO program members (registrations) or there are only internal test registrations, FMC to ping MOps with the Marketo program link in the `#mktgops` Slack channel and request the program be deleted (FM does not have access in Marketo to delete programs). Please Note: Once the Marketo program is deleted, the Marketo LP will also be deleted and not accessible by anyone with the registration link.
 
@@ -998,7 +998,7 @@ If you are looking into a new tool, platform, or software product for your team,
 - Once the partner has signed the agreement, FMM/FMC to ping `@RendiMiller` in the issue for GitLab signature
 - FMM/FMC to send the partner the fully executed agreement
 
-### Events where partners ARE paying sponsorship fees
+#### Events where partners ARE paying sponsorship fees
 
 - Please follow the steps [above](/handbook/marketing/field-marketing/#events-where-partners-are-not-paying-sponsorship-fees)
 - Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
@@ -1136,6 +1136,15 @@ New vendors are popping up frequently and in the spirit of iteration and testing
 
 - `#regional-partner-marketing`
 - `#marketing`
+
+## Regional Marketing Onboarding
+
+- We follow the general GitLab process ([here](/handbook/people-group/general-onboarding/))
+- The manager of the new team member to follow [this process](/handbook/people-group/general-onboarding/#managers-of-new-team-members) regarding the GitLab Onboarding issue.
+- In the GitLab Onboarding issue, there is a task for the manager to create a role-based Access Request (AR) issue for the new team member. You should receive an email confirming that the Regional Marketing AR template was utilizied and an issue was opened for the new team member. If that does NOT occur, please ping to `@krogel` in the onboarding issue. The Regional Marketing AR template lives [here](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/blob/master/.gitlab/issue_templates/role_baseline_access_request_tasks/department_regional_marketing.md).
+  - PLEASE NOTE: The manager is the main DRI for the AR and is responsible for filling out access details in the issue and making sure all access items listed in the issue have being granted. If a certain item in the issue has not been addressed in a timely manner, please ping the group listed as the DRI for follow up.
+- The manager of the new team member is responsible for creating the new team member's Regional Marketing Onboarding Asana Project from [this template](https://app.asana.com/0/project-templates/1209467670656753/list).
+  - PLEASE NOTE: The manager is the main DRI for the Asana project and is responsible for filling out the onboarding details and assigning roles. For any questions, please reach out to `@krogel`.
 
 ## Out of Office Process
 

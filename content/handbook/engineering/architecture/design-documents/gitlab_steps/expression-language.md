@@ -240,7 +240,7 @@ binary_op = "||" | "&&" | rel_op | add_op | mul_op .
 unary_op  = "+" | "-" | "!" .
 rel_op    = "==" | "!=" | "<" | "<=" | ">" | ">=" .
 add_op    = "+" | "-" .
-mul_op    = "*" | "/" .
+mul_op    = "*" | "/" | "%" .
 
 // Reserved words
 reserved = "array" | "as" | "break" | "case" | "const" | "continue" |
@@ -368,7 +368,7 @@ The following character sequences represent operators and punctuation:
 +    &&    ==    !=    (    )
 -    ||    <     <=    [    ]
 *    !     >     >=    {    }
-/    .     ,     :
+/    %     .     ,     :
 ```
 
 ##### Integer literals
@@ -468,7 +468,7 @@ The null value is represented by the predeclared constant `null`.
 
 ##### Number
 
-Numbers are high-precision decimal floating-point values with 53 bits of precision.
+Numbers are IEEE 754 double-precision floating-point values (53 bits of precision).
 
 ##### String
 
@@ -495,6 +495,7 @@ This section describes which operations are valid between different types and th
 | `-` (binary) | number - number | number      | Subtraction                          |
 | `*`          | number * number | number      | Multiplication                       |
 | `/`          | number / number | number      | Division (error on divide by zero)   |
+| `%`          | number % number | number      | Modulo (error on modulo by zero)     |
 | `+` (unary)  | number          | number      | Identity (returns unchanged)         |
 | `-` (unary)  | number          | number      | Negation                             |
 | `!`          | any             | boolean     | Logical NOT based on truthiness      |
@@ -655,7 +656,7 @@ Binary operators are left-associative and follow standard precedence rules.
 
 | Precedence | Operators | Associativity |
 |------------|-----------|---------------|
-| 5 | `*` `/` | left |
+| 5 | `*` `/` `%` | left |
 | 4 | `+` `-` | left |
 | 3 | `==` `!=` `<` `<=` `>` `>=` | left |
 | 2 | `&&` | left |
@@ -670,6 +671,7 @@ Binary operators are left-associative and follow standard precedence rules.
 | `-` | subtraction | number - number | number |
 | `*` | multiplication | number * number | number |
 | `/` | division | number / number | number |
+| `%` | modulo | number % number | number |
 
 Note: Division by zero results in a runtime error. The `+` operator performs addition for numbers and concatenation for strings. No implicit type conversion occurs - `"hello" + 42` is an error.
 
@@ -768,6 +770,6 @@ The precedence of operators is reflected in the grammar. From lowest to highest:
 2. `&&` (logical AND)
 3. `==`, `!=`, `<`, `<=`, `>`, `>=` (comparison)
 4. `+`, `-` (addition, subtraction)
-5. `*`, `/` (multiplication, division)
+5. `*`, `/`, `%` (multiplication, division, modulo)
 6. `+`, `-`, `!` (unary operators)
 7. `.`, `[]`, `()` (postfix operators)

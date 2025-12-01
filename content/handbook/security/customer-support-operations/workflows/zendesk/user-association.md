@@ -172,7 +172,18 @@ Once everything has been verified, you are ready to find the organization. To do
 1. Click the Organizations tab
 1. Open the found organization
 
-In the rare event the organziation seems to not exist, make an internal note indicating as much and assign the ticket to the Fullstack Engineer to review.
+### When no organization is found
+
+If you found a Salesforce account, but not an organization, it can mean one of the sync mechanisms GitLab uses have had an issue.
+
+- If the Salesforce account is missing the subscription (or the subscription is missing the product charges), the Zuora<>Salesforce sync has likely encountered an issue. You may be able to rectify this by forcing a resync. To do that:
+  1. Navigate to the Billing Account in Salesforce
+  1. Click the down caret at the top-right of the page (to the right of the Edit and Clone buttons)
+  1. Click `Sync Data from ZBilling`
+  1. Wait a few minutes, then re-check the subscriptions for the Salesforce Account
+     - If everything looks fixed, you will need to wait 1-2 hours for the ZD<>SFDC sync to create the organization. While you wait, add an internal note about what occurred, assign it to yourself, and check back on the ticket in 1-2 hours.
+     - If everything does not look fixed, use the `For anything else` bullet below
+- For anything else, make an internal note indicating what is going on and assign the ticket to the Fullstack Engineer to review
 
 ## Locating the SFDC account ID
 

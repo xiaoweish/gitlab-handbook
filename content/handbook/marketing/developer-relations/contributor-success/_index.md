@@ -65,7 +65,7 @@ Any engineering work required to reach these goals is within limits. For example
 #### Co-Create
 
 The GitLab [Co-Create program](https://about.gitlab.com/community/co-create/) is a
-cross-functional initiative that is led by the [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/), in combination with Product & Engineer. More GitLab specific instructions can be found in our [cocreate handbook page](/handbook/marketing/developer-relations/cocreate/).
+cross-functional initiative that is led by the [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/), in combination with Product & Engineer. More GitLab specific instructions can be found in our [cocreate handbook page](/handbook/marketing/developer-relations/strategy-programs/cocreate/).
 
 ## Team Responsibilities
 
