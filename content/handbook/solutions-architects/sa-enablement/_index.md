@@ -5,61 +5,73 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 ## Solutions Architecture Enablement
 
-<div style="max-width: 800px; margin: 0 auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.8; color: #334155;">
+<div>
 
-
-<div style="margin-bottom: 32px;">
-  <h2 style="font-size: 14px; font-weight: 600; color: #475569; margin-top: 0; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;">Purpose</h2>
-  <p style="color: #475569; margin-bottom: 16px;">SA Enablement empowers SAs to deliver customer value faster and more effectively. We equip every SA with the technical expertise, consultative skills, business acumen, and career pathways needed to operate as trusted advisors and drive GitLab's growth through impactful customer outcomes.</p>
+<div style="margin-bottom: 24px;">
+  <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers SAs to deliver customer value faster and more effectively. The function builds sustainable systems, drives strategic partnerships, and equips the SA organization with the technical expertise, consultative skills, business acumen, and career pathways needed to operate as trusted advisors and drive GitLab's growth through impactful customer outcomes.</p>
 </div>
 
-<div style="margin-bottom: 32px;">
-  <h2 style="font-size: 14px; font-weight: 600; color: #475569; margin-top: 0; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;">Key Objectives</h2>
-  <ul style="list-style: none; margin-left: 0;">
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Technical & Consultative Excellence:</span> Targeted training across product knowledge, solution architecture, industry domains, and advisory skills.</li>
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Accelerate Time-to-Productivity:</span> Structured onboarding, certifications, and clear ramp expectations for new and transitioning SAs.</li>
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Career Clarity & Growth:</span> Defined competencies, transparent progression paths, and development opportunities for both ICs and managers.</li>
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Organizational Learning:</span> Repeatable systems for knowledge capture, best practice sharing, and cross-functional alignment.</li>
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Sales Readiness & Business Impact:</span> Frameworks, tools, and training that support deal progression, objection handling, and value articulation.</li>
-    <li style="margin-bottom: 12px; color: #475569; padding-left: 24px; position: relative;"><span style="color: #0f172a; font-weight: 600;">Leadership Development:</span> Prepare aspiring managers and strengthen the effectiveness of current SA leaders.</li>
+<div style="margin-bottom: 24px;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Strategic Pillars</h2>
+  <ul style="list-style: none; margin-left: 0; padding-left: 0; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Build Repeatable Systems:</strong> Create scalable frameworks, documentation, and processes that enable sustained growth and reduce dependency on centralized delivery.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Enable Through Partnership:</strong> Leverage cross-functional collaboration and empower peer mentors and SA leaders to amplify enablement reach and maintain relevant content.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Prioritize Impact:</strong> Focus on initiatives with highest business impact and customer-facing value, informed by data and organizational priorities.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Measure and Iterate:</strong> Use continuous feedback loops and metrics to refine efforts and focus on outcomes that move the needle for customer success and SA capability.</li>
   </ul>
 </div>
 
-<div style="margin-bottom: 32px;">
-  <h2 style="font-size: 14px; font-weight: 600; color: #475569; margin-top: 0; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;">Core Principles</h2>
-  <p style="color: #64748b; font-size: 13px; margin-bottom: 20px;">Grounded in learning organization philosophy and DevOps principles</p>
-  <div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Shared Vision & Collective Growth</strong>
-      <span style="color: #64748b;">Align enablement toward customer value creation and organizational mission</span>
+<div style="margin-bottom: 24px;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Key Objectives</h2>
+  <ul style="list-style: none; margin-left: 0; padding-left: 0; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Build Technical & Consultative Excellence:</strong> Deliver targeted training on product knowledge, solution architecture, industry domains, and advisory skills.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Accelerate Time-to-Productivity:</strong> Create structured onboarding and clear ramp programs that reduce new SA time-to-contribution.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Enable Career Clarity & Growth:</strong> Establish transparent career frameworks and accessible development pathways for individual contributors and managers.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Foster Organizational Learning:</strong> Build systems for knowledge capture and peer-to-peer learning that amplify expertise across the SA team.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Drive Sales Readiness & Business Impact:</strong> Equip SAs with frameworks and tools that support deal progression, objection handling, and value articulation.</li>
+    <li style="margin-bottom: 8px; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #FC6D26; font-weight: bold;">•</span><strong>Support Leadership Development:</strong> Provide targeted support for first-time managers and SA leaders transitioning to people leadership.</li>
+  </ul>
+</div>
+
+<div style="margin-bottom: 24px;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Core Principles</h2>
+  <p style="font-size: 14px; margin-bottom: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Grounded in the SA learning organization philosophy and DevOps principles</p>
+  <div style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+    <div style="margin-bottom: 12px;">
+      <strong>Shared Vision & Collective Growth</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Align enablement toward customer value creation and organizational mission; leverage leadership and peer mentors to amplify ownership</p>
     </div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Personal Mastery Through Continuous Learning</strong>
-      <span style="color: #64748b;">Foster structured pathways for deliberate practice and expertise expansion</span>
+    <div style="margin-bottom: 12px;">
+      <strong>Personal Mastery Through Continuous Learning</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Create self-service pathways for deliberate practice, expertise expansion, and peer-to-peer knowledge sharing</p>
     </div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Systems Thinking & Role Integration</strong>
-      <span style="color: #64748b;">Help SAs understand interconnections and design holistic solutions</span>
+    <div style="margin-bottom: 12px;">
+      <strong>Systems Thinking & Sustainable Design</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Build enablement systems that scale sustainably; identify leverage points for cross-functional collaboration and peer enablement</p>
     </div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Innovation & Challenging Assumptions</strong>
-      <span style="color: #64748b;">Encourage new perspectives and foster experimentation and learning</span>
+    <div style="margin-bottom: 12px;">
+      <strong>Innovation & Strategic Experimentation</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Test new approaches through focused pilots; scale what works; align with organizational learning and evolution</p>
     </div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Collaborative Knowledge Architecture</strong>
-      <span style="color: #64748b;">Create structured channels and safe spaces for peer learning</span>
+    <div style="margin-bottom: 12px;">
+      <strong>Collaborative Knowledge Architecture</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Create structured channels and safe spaces for peer learning; empower SAs to share expertise and mentor one another</p>
     </div>
-    <div style="margin-bottom: 16px;">
-      <strong style="display: block; color: #0f172a; font-weight: 600; margin-bottom: 4px;">Feedback-Driven Iteration</strong>
-      <span style="color: #64748b;">Build continuous feedback loops to measure and improve programs</span>
+    <div style="margin-bottom: 12px;">
+      <strong>Feedback-Driven Prioritization</strong>
+      <p style="margin-top: 4px; margin-bottom: 0;">Build continuous feedback loops to measure impact; use data to focus on highest-value initiatives and organizational outcomes</p>
     </div>
   </div>
 </div>
 
-<div style="background-color: #f1f5f9; border-left: 4px solid #64748b; padding: 24px; margin-top: 32px; border-radius: 4px;">
-  <h2 style="font-size: 14px; font-weight: 600; color: #475569; margin-top: 0; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;">Commitment</h2>
-  <p style="margin-bottom: 12px; color: #475569;">We commit to being a trusted partner to every Solutions Architect by delivering high-quality, relevant, and continuously improving enablement. Our success is measured by the impact SAs achieve with customers, their ongoing growth, and the value delivered across GitLab.</p>
-  <p style="margin-bottom: 0; color: #475569;">By enabling our SAs, we strengthen GitLab's ability to help customers realize value quickly, drive adoption, and achieve meaningful business outcomes.</p>
+<div style="border-left: 4px solid #FC6D26; padding: 20px; margin-top: 24px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Commitment</h2>
+  <p style="margin-bottom: 12px;">SA Enablement serves as a strategic partner to the SA organization by delivering high-impact, thoughtfully prioritized initiatives that multiply organizational capability. Success is measured by the impact SAs achieve with customers, their career growth, and the value delivered across GitLab.</p>
+  <p style="margin-bottom: 0;">By enabling SAs strategically and sustainably, the organization strengthens GitLab's ability to help customers realize value quickly, drive adoption, and achieve meaningful business outcomes.</p>
+</div>
+
+<div style="text-align: center; margin-top: 40px;">
+  <img src="https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png" alt="GitLab" style="height: 60px;">
 </div>
 
 </div>
