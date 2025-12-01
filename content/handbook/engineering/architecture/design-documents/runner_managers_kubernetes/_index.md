@@ -192,8 +192,8 @@ graph TB
     Chef -->|Configures| VM1B
     Chef -->|Configures| VM1G
     
-    ChatOps -->|Drains| VM1B
-    ChatOps -->|Drains| VM1G
+    ChatOps -->|Deploys| VM1B
+    ChatOps -->|Deploys| VM1G
     
     VM1B -->|Spawns| DM1
     VM1G -->|Spawns| DM1
