@@ -262,10 +262,11 @@ graph TB
     end
     
     subgraph "gitlab-ci-155816 Project"
-        subgraph "GKE Cluster: runner-managers"
-            K8S1[Runner Manager Pod<br/>env:prod, shard:private]
-            K8S2[Runner Manager Pod<br/>env:prod, shard:small]
-            K8S3[Runner Manager Pod<br/>env:staging, shard:private]
+        GKE[GKE Cluster: runner-managers]
+        subgraph "Runner Manager Pods"
+            K8S1[Pod: env:prod, shard:private]
+            K8S2[Pod: env:prod, shard:small]
+            K8S3[Pod: env:staging, shard:private]
         end
     end
     
@@ -278,9 +279,7 @@ graph TB
         end
     end
     
-    TF -->|Provisions| K8S1
-    TF -->|Provisions| K8S2
-    TF -->|Provisions| K8S3
+    TF -->|Provisions| GKE
     
     Renovate -->|Creates MRs| ArgoCD
     ArgoCD -->|Deploys| K8S1
