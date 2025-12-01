@@ -348,11 +348,15 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 
  In order to deploy & close an issue the checklist below has to be signed off :
 
-- [ ] 1. [Business DRI] Business User Acceptance Testing Complete with Evidence
-- [ ] 2. [Business Program Owner] Business Process Owner sign-off.
-- [ ] 3. [Systems Owner] Systems Owner Sign-off.
-- [ ] 4. [Systems DRI] Add the correct `SalesSystems::Deployed - #` GitLab Label
-- [ ] 5. [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
+- [ ] 1\. \[Change Builder\] Components to be changed are documented in the change issue
+- [ ] 2\. \[Business DRI\] Business User Acceptance Testing Complete with evidence
+- [ ] 3\. \[Business Program Owner\] Business Process Owner sign-off
+- [ ] 4\. \[Systems Owner\] System Owner Sign-off
+- [ ] 5\. \[Change Implementor\] Verify components to be changed is documented by the builder in the change issue
+- [ ] 6\. \[Change Implementor\] Add the correct `entapps-` deployment type GitLab Label 
+- [ ] 7\. \[Change Implementor or Secondary Reviewer\] Complete PIR with evidence.
+    1. Screenshot of deployment status and components deployed in Salesforce production
+    2. Gearset deployment screenshot showing who deployed the change
 
 ### [Business DRI] Business User Acceptance Testing Complete with Evidence
 
