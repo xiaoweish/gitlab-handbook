@@ -85,7 +85,6 @@ When a customer reaches out usng Zendesk or two-way communication is required th
 1. Assign the ticket to yourself.
 1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 
-
 ## Keep the customer informed
 
 - Follow any issues or slack threads for any updates to the incident. If there's anything worth sharing with the customer (such as "we found a possible lead" or "We are currently digging into the sidekiq logs"), do so using a Switchboard notification. If you're unsure of anything, ask the GitLab Dedicated Engineer OnCall or Incident Manager for clarification.
