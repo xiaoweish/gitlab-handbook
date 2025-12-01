@@ -7,7 +7,7 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 <div style="margin-bottom: 24px;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Overview</h2>
-  <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers SAs to deliver customer value efficiently while advancing their careers. We provide the frameworks, training, and development pathways that enable SAs to act as trusted advisors, build specialized skills, and drive GitLab's growth through impactful customer outcomes. Aligned to the SA organization's mission as a learning organization, enablement fosters continuous improvement, shared expertise, and a collaborative culture where SAs become powerful catalysts for customer value realization.</p>
+  <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers Solutions Architects and leaders to deliver customer value efficiently while building expertise and advancing their careers. Through frameworks, training, and development pathways, enablement equips SAs to act as trusted advisors, drive GitLab growth, and foster a collaborative culture of continuous improvement and shared knowledge.</p>
 </div>
 
 <div style="margin-bottom: 24px;">
