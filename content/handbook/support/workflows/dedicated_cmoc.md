@@ -29,12 +29,12 @@ The description in the PagerDuty alert should contain details about an issue, or
 
 ## Communicating with the customer during an incident
 
-During an incident the GDCMOC is responsible for alerting the impacted customer(s) of an active incident and sending regular incident updates.
+During a Dedicated incident the Communications Lead is responsible for alerting the impacted customer(s) of an active incident and sending regular incident updates every 60 minutes.
 
-The GDCMOC should use Switchboard to broadcast one-way communication with the customer during the incident.
-If the customer reaches out to GitLab using ZenDesk and two-way communication is necessary the SRE should continue to use Zendesk for these two-way communications.
-This is a separate workflow and does not negate the need for the GDCMOC to send regular incident updates using Switchboard.
-Switchboard does not attempt to replace ZenDesk or provide a solution for two-way communication with the customer.
+The Communications Lead is required to use Switchboard to broadcast one-way communication with the customer during the incident.
+If the customer reaches out to GitLab using Zendesk and/or two-way communication is necessary the GDCMOC or Support Engineer should continue to use Zendesk for these two-way communications.
+This two-way communication is a separate workflow and does not negate the need for the Communications Lead to send regular incident updates using Switchboard.
+Switchboard does not attempt to replace Zendesk or provide a solution for two-way communication with the customer.
 Switchboard provides one way broadcast communication to keep the customer informed during an incident.
 
 ### Broadcasting communications to external customers during an incident
@@ -57,8 +57,7 @@ Switchboard provides one way broadcast communication to keep the customer inform
 1. Click Send
 1. Notifications are sent to all users included in the Operational Email Addresses list and Tenant Users with notifications enabled
 1. To view the notification and recipients navigate to the `Customer notifications` page and click on the relevant notification
-1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
-1. The GDCMOC is required to send Switchboard notifications to impacted customers every 60 minutes during an active incident.
+1. The Communication Lead is required to send Switchboard notifications to impacted customers every 60 minutes during an active incident.
 
 ### Closing the incident communication
 
@@ -66,10 +65,10 @@ The Switchboard notification scope is specifically for customer communication ab
 
 1. Send a final update to the customer using the `Incident resolved` Switchboard notification template.
 
-### Using two-way communications with external customers during an incident
+### Two-way communications with external customers during an incident
 
-As mentioned above ZenDesk will continue to support two-way communication with customers.
-When a customer reaches out usng ZenDesk or two way communication is required the Support team member should follow these instructions:
+As mentioned above Zendesk will continue to support two-way communication with customers.
+When a customer reaches out usng Zendesk or two-way communication is required the GDCMOC should follow these instructions:
 
 1. Find the `Switchboard (production)` tile in Okta and login to Switchboard.
 1. You should see the `Tenants` page when logged in. Find the relevant tenant and click `Manage`.
@@ -84,6 +83,8 @@ When a customer reaches out usng ZenDesk or two way communication is required th
     1. Add a `dedicated_contacted_request` **tag** to the ticket.
     1. Set the "Support Resolution Codes" to **Incident**.
 1. Assign the ticket to yourself.
+1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
+
 
 ## Keep the customer informed
 
