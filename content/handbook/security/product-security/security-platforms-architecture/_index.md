@@ -3,11 +3,11 @@ title: "Security Platforms & Architecture"
 description: "Security Platforms & Architecture Team Charter"
 ---
 
-Last Updated: October 3, 2025
+Last Updated: December 1, 2025
 
 ## Mission Statement
 
-The Security Platforms and Architecture (SPA) team addresses complex security challenges facing GitLab and its customers to enable GitLab to be the most secure software factory platform on the market. Composed of [Security Architecture](/handbook/security/product-security/security-platforms-architecture/security-architecture/) and [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/), we focus on systemic product security risks and work cross-functionally to mitigate them while maintaining Engineering's development velocity.
+The Security Platforms and Architecture (SPA) team addresses complex security challenges facing GitLab and its customers to enable GitLab to be the most secure software factory platform on the market. Composed of [Application Security Architecture](/handbook/security/product-security/security-platforms-architecture/security-architecture/) and [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/), we focus on systemic product security risks and work cross-functionally to mitigate them while maintaining Engineering's development velocity.
 
 ## Value Proposition
 
@@ -21,7 +21,7 @@ We provide proactive risk assessments, architectural security solutions and stan
 - **Security Research**: We assess the GitLab ecosystem to identify previously unknown security risks and vulnerabilities.
 - **Direct Product Contributions**: We contribute directly to the product's evolution by Designing secure architecture solutions and executing proofs-of-concept that accelerate engineering teams' delivery of security improvements.
 - **[Security Interlock](/handbook/security/product-security/security-platforms-architecture/security-interlock/)**: SPA is the DRI for coordinating cross-divisional Customer 0 efforts of new features and internal dogfooding of existing features that align to risk reduction, ensuring the platform's security capabilities meet real-world security use cases.
-- **Architecture Consultations and Review**: Proactively consult on and conduct security architecture reviews for large, complex, strategic, and high-impact projects.
+- **Application-layer Architecture Consultations and Review**: Proactively consult on and conduct security architecture reviews for large, complex, strategic, and high-impact projects, specifically at the application-layer 
 - **Security Visions and Standards**: We develop and communicate security visions and standards to proactively enable teams to make sound security decisions and establish clear expectations for secure software delivery.
 - **Product Security Metrics**: We design, implement metrics collection systems, and regularly present metrics that accurately measure both strategic and operational effectiveness across ProdSec teams.
 - **Thought Leadership**: SPA translates our security expertise into public and internal thought leadership contributions that establish GitLab as a leader and trusted enabler for secure software development.
@@ -32,13 +32,14 @@ We provide proactive risk assessments, architectural security solutions and stan
 - **Product Security Risk Register:**
   - All Product Security teams contribute to the creation, updating, and treatment of risks in the PSRR.
   - We collaborate with the [Security Risk Team](/handbook/security/security-assurance/security-risk/), who owns and operates the broader [Risk Register](/handbook/security/security-assurance/security-risk/storm-program/).
+- **Multi-layer Security Architectural Evaluations**:
+  - We partner with InfraSec when initiatives require both application-layer and infrastructure inputs
 - **Security Interlock**:
   - All Product Security teams contribute real-world testing of GitLab features and provide feedback to improve product usability, functionality, and effectiveness.
   - SPA consolidates and delivers structured feedback to Security Product Managers and Engineering teams to drive feature enhancements that address actual security team workflows and requirements.
 - **Security Team Escalations:** We respond to requests for support in areas including -
   - Vulnerability impact analysis and POC development [Requestor: AppSec]
-  - Security reviews requiring additional expertise [Requestor: AppSec or InfraSec]
-  - Common themes and pain points requiring product capability development, automation work, custom tooling, or standards [Requestor: AppSec or InfraSec]
+  - Security reviews requiring additional expertise [Requestor: AppSec]
   - [Technical Security Validation](/handbook/security/security-assurance/technical-security-validation/) of high-risk systems used by GitLab [Requestor: Security Risk]
 - **Product/Engineering Collaboration:**
   - SPA influences GitLab's security and compliance roadmap, recognizing we are a canary for external enterprise-grade customer needs.
@@ -48,6 +49,7 @@ We provide proactive risk assessments, architectural security solutions and stan
 ### Out of Scope
 
 - Non-escalated security design reviews of moderate or low-impact features [DRI: AppSec]
+- Security Architecture related to infrastructure/cloud/data security [DRI: InfraSec]
 - Routine vendor third-party risk assessments [DRI: Security Risk]
 - External Penetration Testing Coordination [DRI: AppSec]
 - Vulnerability Management Operations [DRI: Vulnerability Management, AppSec, and Security Compliance]
@@ -98,4 +100,4 @@ The following are key metrics we will start tracking in FY26 to measure the SPA 
 
 This charter will be updated quarterly to ensure alignment with company and divisional priorities, the GitLab Security product roadmap, and critical risks in the StORM and Product Security Risk Registers.
 
-Next scheduled review: January 30, 2026
+Next scheduled review: March 1, 2026

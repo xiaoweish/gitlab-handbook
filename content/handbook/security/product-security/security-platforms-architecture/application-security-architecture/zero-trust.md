@@ -1,5 +1,7 @@
 ---
 title: Zero Trust
+aliases:
+  - "/handbook/security/product-security/security-platforms-architecture/security-architecture/zero-trust.md"
 ---
 
 ## Zero Trust
