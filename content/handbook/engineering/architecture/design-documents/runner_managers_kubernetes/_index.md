@@ -170,41 +170,37 @@ graph TB
     subgraph "Configuration Management"
         TF[Terraform<br/>config-mgmt<br/>VM Provisioning]
         Chef[Chef<br/>chef-repo<br/>Config + Version]
+        ChatOps[ChatOps<br/>Manual Draining]
     end
     
     subgraph "gitlab-ci-155816 Project"
         subgraph "Blue Fleet"
             VM1B[Runner Manager VM]
-            VM2B[Runner Manager VM]
         end
         subgraph "Green Fleet"
             VM1G[Runner Manager VM]
-            VM2G[Runner Manager VM]
         end
     end
     
     subgraph "Shard Projects (e.g. gitlab-r-saas-l-p-amd64-1)"
         DM1[Docker Machine VMs]
-        DM2[Docker Machine VMs]
     end
     
     TF -->|Provisions| VM1B
-    TF -->|Provisions| VM2B
     TF -->|Provisions| VM1G
-    TF -->|Provisions| VM2G
     
     Chef -->|Configures| VM1B
-    Chef -->|Configures| VM2B
     Chef -->|Configures| VM1G
-    Chef -->|Configures| VM2G
+    
+    ChatOps -->|Drains| VM1B
+    ChatOps -->|Drains| VM1G
     
     VM1B -->|Spawns| DM1
-    VM2B -->|Spawns| DM1
-    VM1G -->|Spawns| DM2
-    VM2G -->|Spawns| DM2
+    VM1G -->|Spawns| DM1
     
     style TF fill:#ff9999
     style Chef fill:#ff9999
+    style ChatOps fill:#ff9999
 ```
 
 **Current Pain Points:**
@@ -266,9 +262,9 @@ graph TB
 ```mermaid
 graph TB
     subgraph "Configuration Management"
+        TF[Terraform<br/>config-mgmt<br/>Cluster Provisioning]
         Renovate[Renovate<br/>Auto-updates]
         ArgoCD[ArgoCD<br/>argocd/apps<br/>Config + Version]
-        Vault[Vault<br/>Secrets]
     end
     
     subgraph "gitlab-ci-155816 Project"
@@ -288,13 +284,14 @@ graph TB
         end
     end
     
+    TF -->|Provisions| K8S1
+    TF -->|Provisions| K8S2
+    TF -->|Provisions| K8S3
+    
     Renovate -->|Creates MRs| ArgoCD
     ArgoCD -->|Deploys| K8S1
     ArgoCD -->|Deploys| K8S2
     ArgoCD -->|Deploys| K8S3
-    Vault -->|Secrets| K8S1
-    Vault -->|Secrets| K8S2
-    Vault -->|Secrets| K8S3
     
     K8S1 -->|Spawns| DM1
     K8S2 -->|Spawns| DM2
@@ -302,7 +299,6 @@ graph TB
     
     style ArgoCD fill:#99ff99
     style Renovate fill:#99ff99
-    style Vault fill:#99ff99
 ```
 
 ### Infrastructure
