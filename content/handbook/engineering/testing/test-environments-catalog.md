@@ -2,8 +2,6 @@
 title: "GitLab Test Environments Catalog"
 ---
 
-# GitLab Test Environments Catalog
-
 This page provides a catalog of test environments available at GitLab for .com, Self-Managed, and Dedicated platforms.
 
 ## Overview
