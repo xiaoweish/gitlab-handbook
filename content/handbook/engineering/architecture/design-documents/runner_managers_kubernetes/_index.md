@@ -203,12 +203,6 @@ graph TB
     style ChatOps fill:#ff9999
 ```
 
-**Current Pain Points:**
-- Split configuration between Terraform and Chef
-- Manual blue/green coordination
-- Slow deployment cycle (1-2 weeks)
-- High operational toil
-
 #### During Migration
 
 ```mermaid
