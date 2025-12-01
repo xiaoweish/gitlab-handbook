@@ -1,3 +1,7 @@
+---
+title: "GitLab Test Environments Catalog"
+---
+
 # GitLab Test Environments Catalog
 
 This page provides a catalog of test environments available at GitLab for .com, Self-Managed, and Dedicated platforms.
@@ -12,7 +16,7 @@ This catalog documents the various test environments used across GitLab, includi
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure/environments/) |
 
 **Purpose:** Pre-production testing for GitLab.com deployments
 
@@ -26,7 +30,7 @@ Part of the deployment pipeline: staging-canary → staging → canary → produ
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure/environments/) |
 
 **Purpose:** Gradual rollout testing before full production
 
@@ -40,7 +44,7 @@ Receives deployments before full production rollout, serving as the final valida
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+| Permanent | GitLab.com | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure/environments/) |
 
 **Purpose:** Production environment for GitLab.com
 
@@ -58,7 +62,7 @@ Main SaaS platform serving the GitLab community.
 
 **Purpose:** Geo testing and validation
 
-Shared environment for Geo-specific testing. [Documentation](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/staging-ref/)
+Shared environment for Geo-specific testing. [Documentation](/handbook/engineering/infrastructure/environments/staging-ref/)
 
 **Status:** Discussion ongoing about deprecation in favor of Release Environments. Rebuild process documented.
 
@@ -77,6 +81,7 @@ Shared environment for Geo-specific testing. [Documentation](https://handbook.gi
 Critical validation infrastructure for GitLab's release processes. Uses GitLab Environment Toolkit (GET) for stable branch testing.
 
 **Key Features:**
+
 - Validates changes to maintained stable branches
 - Ensures backports work correctly across supported versions
 - Ephemeral environments provisioned per validation
@@ -89,13 +94,14 @@ Critical validation infrastructure for GitLab's release processes. Uses GitLab E
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Ephemeral | GitLab.com | Development Teams | [Infrastructure Environments](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/) |
+| Ephemeral | GitLab.com | Development Teams | [Infrastructure Environments](/handbook/engineering/infrastructure/environments/) |
 
 **Purpose:** Per-MR testing environments
 
 Automatically created for merge requests to enable testing changes before merging.
 
 **Key Features:**
+
 - Automatically provisioned for each MR
 - Destroyed when branch is deleted
 - Single container with fixture data
@@ -114,7 +120,7 @@ Automatically created for merge requests to enable testing changes before mergin
 
 Static dedicated sandbox for Support workflows. Enables Support team to test and reproduce customer issues on GitLab Dedicated.
 
-[Support Handbook](https://handbook.gitlab.com/handbook/support/workflows/dedicated/#test-and-reproduction-on-gitlab-dedicated-instance)
+[Support Handbook](/handbook/support/workflows/dedicated/#test-and-reproduction-on-gitlab-dedicated-instance)
 
 **Access:** Support team members
 
@@ -131,6 +137,7 @@ Static dedicated sandbox for Support workflows. Enables Support team to test and
 Ephemeral environments for Dedicated infrastructure changes. Runs E2E suite as smoke test.
 
 **Resources:**
+
 - [Setup Guide](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/sandbox-setup.md)
 - [Testing Documentation](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor/-/blob/main/docs/testing.md)
 
@@ -163,6 +170,7 @@ Test environment for Dedicated automation and workflows.
 Provisions environment, runs full E2E suite, then destroys. Validates that Omnibus packages work correctly in multi-node configurations.
 
 **Key Features:**
+
 - Used in Omnibus MR pipelines
 - Nightly FIPS testing
 - Tests reference architecture deployments
@@ -176,13 +184,13 @@ Provisions environment, runs full E2E suite, then destroys. Validates that Omnib
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Ephemeral | Multi-platform | Support Team | [GitLab Sandbox Cloud](https://handbook.gitlab.com/handbook/company/infrastructure-standards/realms/sandbox/) |
+| Ephemeral | Multi-platform | Support Team | [GitLab Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/) |
 
 **Purpose:** Support engineer testing across cloud providers
 
 Enables Support engineers to test across GCP, AWS, and Azure. Uses `gitlabsandbox.cloud` realm.
 
-[Support Workflows](https://handbook.gitlab.com/handbook/support/workflows/test_env/)
+[Support Workflows](/handbook/support/workflows/test_env/)
 
 **Access:** Support engineers
 
@@ -198,7 +206,7 @@ Enables Support engineers to test across GCP, AWS, and Azure. Uses `gitlabsandbo
 
 Staging environment for the customers portal. Connected with Zuora Central Sandbox.
 
-[GTM Environments](https://handbook.gitlab.com/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/)
+[GTM Environments](/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/)
 
 **Access:** GTM Systems team and approved testers
 
@@ -286,7 +294,7 @@ Automated testing for backup and restore functionality across different deployme
 
 | Type | Platform | Owner/DRI | Project |
 |------|----------|-----------|---------|
-| Permanent | Self-Managed | UX Team | [UX Research](https://handbook.gitlab.com/handbook/product/ux/ux-research/ux-cloud-sandbox/) |
+| Permanent | Self-Managed | UX Team | [UX Research](/handbook/product/ux/ux-research/ux-cloud-sandbox/) |
 
 **Purpose:** UX research and testing
 
@@ -335,6 +343,7 @@ Specialized environments for testing the Cells architecture implementation.
 Framework for creating performance test environments with idempotent scripts for easy reset and reuse.
 
 **Key Features:**
+
 - Reference architecture configurations
 - Easy environment recreation
 - Performance benchmarking capabilities
@@ -344,23 +353,29 @@ Framework for creating performance test environments with idempotent scripts for
 ## Deployment Paths
 
 ### GitLab.com Deployment Path
-```
+
+```plaintext
 staging-canary → staging → canary → production
 ```
+
 - Automated tests run at each stage
 - Managed by Delivery's Release Managers
 
 ### Dedicated Deployment Path
-```
+
+```plaintext
 Instrumentor Review Apps → UAT → Pre-Prod → Production Tenants
 ```
+
 - E2E suite runs as smoke tests at each stage
 - Cannot run tests in production tenants (customer data protection)
 
 ### Self-Managed Release Path
-```
+
+```plaintext
 Development → Release Environments → Stable Branch Release
 ```
+
 - Release environments validate backports to maintained versions
 - Uses GET for environment provisioning
 
@@ -369,26 +384,31 @@ Development → Release Environments → Stable Branch Release
 ### Current Challenges
 
 1. **Dedicated/Self-Managed Awareness Gap**
+
    - Developers primarily focus on GitLab.com
    - Architectural differences (Geo, FIPS, multi-node) discovered late
    - Self-managed constraints not obvious early in development
 
 2. **FIPS Testing Gap**
+
    - Limited FIPS-enabled testing environments
    - Pipeline is not maintained
    - [Issue #579848](https://gitlab.com/gitlab-org/gitlab/-/issues/579848)
 
 3. **Operational Validation Gap**
+
    - Limited automated testing for admin operations (backup/restore, disaster recovery, upgrades)
    - Product teams need to manually validate operational functionality
 
 4. **Environment Ownership Complexity**
+
    - Shared environments (like Staging Ref) have unclear ownership
    - Maintenance burden on teams that don't actively use the environment
 
 ### Opportunities
 
 **Docker Compose for Multi-Node Testing**
+
 - Developers are individually creating Docker Compose configurations for local multi-node testing (e.g., PostgreSQL HA clusters)
 - More efficient alternative to RAT (Reference Architecture Tester) for local validation
 - Opportunity to centralize and share these compose files across teams
@@ -398,15 +418,16 @@ Development → Release Environments → Stable Branch Release
 ## Environment Access & Setup
 
 ### For Developers
+
 - To be populated
 
 ## Related Resources
 
-- [Infrastructure Environments Handbook](https://handbook.gitlab.com/handbook/engineering/infrastructure/environments/)
+- [Infrastructure Environments Handbook](/handbook/engineering/infrastructure/environments/)
 - [End-to-End Testing Guide](https://docs.gitlab.com/development/testing_guide/end_to_end/)
-- [Staging Monitoring](https://handbook.gitlab.com/handbook/engineering/monitoring/staging-monitoring/)
+- [Staging Monitoring](/handbook/engineering/monitoring/staging-monitoring/)
 - [GitLab Environment Toolkit (GET)](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
-- [Browser Performance Testing](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/browser-performance-testing/)
+- [Browser Performance Testing](/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/browser-performance-testing/)
 
 ---
 
