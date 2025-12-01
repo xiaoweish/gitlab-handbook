@@ -5,16 +5,6 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 ## Solutions Architecture Enablement
 
-<div>
-
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap');
-  
-  body {
-    font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  }
-</style>
-
 <div style="margin-bottom: 24px;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Overview</h2>
   <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers SAs to deliver customer value efficiently while advancing their careers. We provide the frameworks, training, and development pathways that enable SAs to act as trusted advisors, build specialized skills, and drive GitLab's growth through impactful customer outcomes.</p>
@@ -74,10 +64,4 @@ description: "SA Enablement builds the capabilities and consistency required for
 <div style="margin-bottom: 24px; margin-top: 40px;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Enablement Success Metrics</h2>
   <p style="font-style: italic; color: #64748b; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 12px;">Work in Progress</p>
-</div>
-
-<div style="text-align: center; margin-top: 40px;">
-  <img src="https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png" alt="GitLab" style="height: 60px;">
-</div>
-
 </div>
