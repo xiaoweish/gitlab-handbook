@@ -70,6 +70,7 @@ The Switchboard notification scope is specifically for customer communication ab
 
 As mentioned above ZenDesk will continue to support two-way communication with customers.
 When a customer reaches out usng ZenDesk or two way communication is required the Support team member should follow these instructions:
+
 1. Find the `Switchboard (production)` tile in Okta and login to Switchboard.
 1. You should see the `Tenants` page when logged in. Find the relevant tenant and click `Manage`.
 1. Expand the `Cloud Account Config` section, and look for the `Primary Region`. This should tell us which region the customer is based in. See the [AWS docs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html#concepts-available-regions) if you're unsure of the AWS region code. Make a note of the region.
