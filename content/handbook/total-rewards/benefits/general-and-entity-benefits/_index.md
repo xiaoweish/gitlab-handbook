@@ -221,7 +221,7 @@ Flexible time off designed to support your overall well-being, with the option t
 
 GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
 
-[Read stories](/handbook/company/culture/all-remote/stories/) from your colleagues and access detailed guidance on our [All Remote handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote-work-environment) page.
+[Read stories](/handbook/company/culture/all-remote/) from your colleagues and access detailed guidance on our [All Remote handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote-work-environment) page.
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
@@ -319,7 +319,7 @@ GitLab IT BV contractors are eligible for company-wide benefits but not entity-s
 It can be helpful to connect with other team members who are parents or caregivers as you return to work. Consider:
 
 - Joining the `#intheparenthood` Slack channel to share tips, photos, and stories.
-- Attending a [Caregivers Team Member Resource Group (TMRG)](/handbook/company/culture/inclusion/tmrg-caregivers/) event or participating in the group.
+- Attending a [Caregivers Team Member Resource Group (TMRG)](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/) event or participating in the group.
 - Making a merge request to add contributions to this page.
 
 #### Your 4th Trimester
