@@ -7,62 +7,73 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 <div>
 
-<div style="margin-bottom: 24px;">
-  <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers SAs to deliver customer value faster and more effectively. The function builds sustainable systems, drives strategic partnerships, and equips the SA organization with the technical expertise, consultative skills, business acumen, and career pathways needed to operate as trusted advisors and drive GitLab's growth through impactful customer outcomes.</p>
-</div>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap');
+  
+  body {
+    font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+</style>
 
 <div style="margin-bottom: 24px;">
-  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Key Objectives</h2>
-  <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-    <li style="margin-bottom: 8px;"><strong>Build Technical & Consultative Excellence:</strong> Deliver targeted training on product knowledge, solution architecture, industry domains, and advisory skills.</li>
-    <li style="margin-bottom: 8px;"><strong>Accelerate Time-to-Productivity:</strong> Create structured onboarding and clear ramp programs that reduce new SA time-to-contribution.</li>
-    <li style="margin-bottom: 8px;"><strong>Enable Career Clarity & Growth:</strong> Establish transparent career frameworks and accessible development pathways for individual contributors and managers.</li>
-    <li style="margin-bottom: 8px;"><strong>Foster Organizational Learning:</strong> Build systems for knowledge capture and peer-to-peer learning that amplify expertise across the SA team.</li>
-    <li style="margin-bottom: 8px;"><strong>Drive Sales Readiness & Business Impact:</strong> Equip SAs with frameworks and tools that support deal progression, objection handling, and value articulation.</li>
-    <li style="margin-bottom: 8px;"><strong>Support Leadership Development:</strong> Provide targeted support for first-time managers and SA leaders transitioning to people leadership.</li>
-  </ul>
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Overview</h2>
+  <p style="margin-bottom: 12px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">SA Enablement empowers SAs to deliver customer value efficiently while advancing their careers. We provide the frameworks, training, and development pathways that enable SAs to act as trusted advisors, build specialized skills, and drive GitLab's growth through impactful customer outcomes.</p>
 </div>
 
 <div style="margin-bottom: 24px;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Core Principles</h2>
-  <p style="font-size: 14px; margin-bottom: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Grounded in the SA learning organization philosophy and DevOps principles</p>
-  <div style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-    <div style="margin-bottom: 12px;">
-      <strong>Shared Vision & Collective Growth</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Align enablement toward customer value creation and organizational mission; leverage leadership and peer mentors to amplify ownership</p>
-    </div>
-    <div style="margin-bottom: 12px;">
-      <strong>Personal Mastery Through Continuous Learning</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Create self-service pathways for deliberate practice, expertise expansion, and peer-to-peer knowledge sharing</p>
-    </div>
-    <div style="margin-bottom: 12px;">
-      <strong>Systems Thinking & Sustainable Design</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Build enablement systems that scale sustainably; identify leverage points for cross-functional collaboration and peer enablement</p>
-    </div>
-    <div style="margin-bottom: 12px;">
-      <strong>Innovation & Strategic Experimentation</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Test new approaches through focused pilots; scale what works; align with organizational learning and evolution</p>
-    </div>
-    <div style="margin-bottom: 12px;">
-      <strong>Collaborative Knowledge Architecture</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Create structured channels and safe spaces for peer learning; empower SAs to share expertise and mentor one another</p>
-    </div>
-    <div style="margin-bottom: 12px;">
-      <strong>Feedback-Driven Prioritization</strong>
-      <p style="margin-top: 4px; margin-bottom: 0;">Build continuous feedback loops to measure impact; use data to focus on highest-value initiatives and organizational outcomes</p>
-    </div>
+  <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+    <li style="margin-bottom: 8px;"><strong>Shared Vision & Collective Growth:</strong> Align enablement to customer value creation, AI adoption, and expanded engagement objectives; leverage mentorship and peer learning.</li>
+    <li style="margin-bottom: 8px;"><strong>Continuous Learning & Mastery:</strong> Provide self-service pathways for deliberate practice, technical skill growth, and knowledge sharing.</li>
+    <li style="margin-bottom: 8px;"><strong>Systems Thinking & Scalable Design:</strong> Build repeatable enablement processes that scale across teams and initiatives, including AI and customer coverage programs.</li>
+    <li style="margin-bottom: 8px;"><strong>Innovation & Strategic Experimentation:</strong> Pilot new enablement approaches, scale what works, and align to evolving SA priorities.</li>
+    <li style="margin-bottom: 8px;"><strong>Collaborative Knowledge Architecture:</strong> Establish structured channels for peer learning, knowledge capture, and cross-functional collaboration.</li>
+    <li style="margin-bottom: 8px;"><strong>Feedback-Driven Prioritization:</strong> Use data and learner insights to focus on high-impact initiatives and measure enablement outcomes.</li>
+  </ul>
+</div>
+
+<div style="margin-bottom: 24px;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Key Objectives</h2>
+  <p style="font-size: 14px; margin-bottom: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Aligned to FY27 SA Objectives</p>
+  
+  <div style="margin-bottom: 16px;">
+    <strong style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Maximize Customer Engagement Execution</strong>
+    <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; margin-top: 8px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <li style="margin-bottom: 8px;">Equip SAs with frameworks, engagement models, and consultative skills to cover expanded territories efficiently.</li>
+      <li>Provide enablement that supports opportunity collaboration and execution excellence.</li>
+    </ul>
+  </div>
+
+  <div style="margin-bottom: 16px;">
+    <strong style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Lead in Agentic AI</strong>
+    <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; margin-top: 8px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <li style="margin-bottom: 8px;">Build SA expertise and thought leadership in GitLab Duo Agent Platform and agentic AI.</li>
+      <li>Enable SAs to drive transformative AI modernization with measurable productivity gains.</li>
+    </ul>
+  </div>
+
+  <div style="margin-bottom: 16px;">
+    <strong style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Evergreen: World-Class SA Organization</strong>
+    <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; margin-top: 8px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <li style="margin-bottom: 8px;">Deliver initiatives that improve SA efficiency, knowledge sharing, and foundational capabilities at scale.</li>
+      <li>Support pre-sales enablement, activity capture automation, and knowledge repositories.</li>
+    </ul>
   </div>
 </div>
 
 <div style="border-left: 4px solid #FC6D26; padding: 20px; margin-top: 24px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Commitment</h2>
-  <p style="margin-bottom: 12px;">Solutions Architecture Enablement serves as a strategic partner to the SA organization by delivering high-impact, thoughtfully prioritized initiatives that multiply organizational capability. Success is measured by the impact SAs achieve with customers, their career growth, and the value delivered across GitLab.</p>
-  <p style="margin-bottom: 0;">By enabling SAs strategically and sustainably, the organization strengthens GitLab's ability to help customers realize value quickly, drive adoption, and achieve meaningful business outcomes.</p>
+  <p style="margin-bottom: 12px;">The SA Enablement function is a trusted partner to leadership and the broader SA organization. It delivers high-impact, thoughtfully prioritized initiatives that enhance SA capability, drive organizational effectiveness, and enable measurable customer and business outcomes. Success is measured by SA execution, adoption of AI and engagement initiatives, and the effectiveness of knowledge sharing and cross-team collaboration across the organization.
 </div>
 
 <div style="margin-bottom: 24px; margin-top: 40px;">
-  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">FY27 Goals and Deliverables</h2>
-  <p style="font-style: italic; color: #64748b; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Work in Progress</p>
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">FY27 Goals & Deliverables</h2>
+  <p style="font-style: italic; color: #64748b; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 12px;">Work in Progress</p>
+</div>
+
+<div style="margin-bottom: 24px; margin-top: 40px;">
+  <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Enablement Success Metrics</h2>
+  <p style="font-style: italic; color: #64748b; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 12px;">Work in Progress</p>
 </div>
 
 <div style="text-align: center; margin-top: 40px;">
