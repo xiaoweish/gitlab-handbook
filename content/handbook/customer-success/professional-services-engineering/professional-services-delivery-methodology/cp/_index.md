@@ -37,6 +37,12 @@ Please follow [this README](https://gitlab.com/gitlab-com/customer-success/profe
 - issue board
 - readme
 
+## How can the GitLab Project Manager invite customers to the Collaboration Project?
+
+The Collaboration Project can include [RED Data](~/content/handbook/security/policies_and_standards/data-classification-standard/).
+
+To avoid unwanted exposure, all new Professional Services projects now require synchronous verification between GitLab’s PS project manager and the customer’s project manager (or main stakeholder) before any access is granted. All subsequent team member invitations will be controlled and issued by Customer project managers, preventing cross-customer provision errors.
+
 ## How far we've come
 
 Customer Project (CP) automation was an effort initially designed back in 2022 by Adriano Fonseca as an OKR to improve our delivery processes. The original design can be found [here](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/258). This design has changed a bit as we have worked to revive the effort.
