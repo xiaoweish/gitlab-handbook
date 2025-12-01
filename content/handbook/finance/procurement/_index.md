@@ -8,18 +8,18 @@ The Procurement team manages GitLab's [Supplier Lifecycle](#vendor-lifecycle-man
 
 <a href="https://docs.google.com/presentation/d/1p4TVSjwa79zbVs-7iDZ3_YrR8WQgB7jC7ZC_iKyUq3Y/edit#slide=id.g127b84edaab_0_0"><img src="/images/finance/procurement/process2.png" alt="Procurement process"></a>
 
-### Procurement Team Alignment
+### Procurement Category Manager Alignment
 
-Division alignment for spend over >$25k USD / year:
-
-- Marketing - Ashley Abbate
-- Sales - Ashley Abbate
-- Product - Adrienne Ruhaak
-- Engineering - Adrienne Ruhaak
-- People - Adrienne Ruhaak
-- Finance - Adrienne Ruhaak
-- Legal - Adrienne Ruhaak
-- All division spend <$25k USD - Dasha Yarmusik
+- Marketing - Kokeb Zeleke
+- Sales - Kokeb Zeleke
+- Product - Kokeb Zeleke
+- Engineering - Ashley Abbate
+- Security - Ashley Abbate
+- IT - Ashley Abbate
+- People - Dasha Yarmusik
+- Finance - Dasha Yarmusik
+- Legal - Dasha Yarmusik
+- All division spend <$25k USD - Anam Shaikh
 - Individual Software Purchases - Anam Shaikh
 
 ### Shared Goals
@@ -130,13 +130,15 @@ For more Zip training materials, review the [Zip End Users Guide](/handbook/busi
 Depending on a few factors of your purchase, there are different ways to engage Procurement and start the Procurement process:
 
 1. Submit a Zip Request for
-   1. [Purchase Requests for renewals of existing vendor's services](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-initiate-a-new-request)
-   1. [Purchase Requests for new spend **under $25k**](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-initiate-a-new-request)
-   1. [Change Requests to existing POs](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-do-a-request-change)
-   1. [$0 contract reviews including demos and trials](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-request-a-signature-on-a-poc-agreement)
-   1. Partner Revenue Payments
-   1. [Individual Use Software](/handbook/finance/procurement/individual-use-software/)
+   1. Software new or renewal purchases or $0 software trials using the **Request Software, SaaS, or Hosting Services (includes Software Trials)** request type. _Note: Please review the [tech stack](https://handbook.gitlab.com/handbook/business-technology/tech-stack-applications/) before engaging with new software vendors to ensure GitLab does not already purchase a similar software that can meet your needs_
+   1. [Contingent Workers/Vendor Managed Services](https://handbook.gitlab.com/handbook/finance/procurement/contingent-worker-policy/) using the **Request Contingent Worker(s) or Consulting Services** request type 
+   1. All other goods or services categories using the **Request Other Goods or Services** request type
+   1. [Modifying an Existing Contract or Purchase Order (Change Request)](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-do-a-request-change)
    1. [Providing Termination or Non-Renewal Notice](/handbook/finance/procurement/#6-cancellation)
+   1. Requesting an [NDA](https://handbook.gitlab.com/handbook/legal/nda/) with a vendor or third party using the **Request a Non-Disclosure Agreement** request type
+   1. [No-Cost Agreements (ex: Master Service Agreements)](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-request-a-signature-on-a-poc-agreement)
+   1. [Individual Use Software](/handbook/finance/procurement/individual-use-software/)
+   1. Requesting Payment for Non-PO Backed Invoices based on the [PO Exception Policy](https://handbook.gitlab.com/handbook/finance/procurement/#what-are-the-exceptions-to-the-po-policy)
 1. For new spend, changing vendors for existing services, or after 3 years of renewing a service, follow the [RFP Process](https://internal.gitlab.com/handbook/finance/procurement/)
    1. Over $250K: Procurement led RFP, typically 5+ vendor bids
    1. $100K - $250K: Business led RFP, 2-3 vendor bids required
@@ -148,6 +150,10 @@ Depending on a few factors of your purchase, there are different ways to engage 
 If you're hiring a contingent worker, please read GitLab's [Contingent Worker Policy](/handbook/finance/procurement/contingent-worker-policy/), which provides comprehensive guidelines on engaging with different types of contingent workers. The policy outlines three main categories: Staff Augmentation Workers (agency-provided temporary resources), Consultancy Services (third-party professional services), and Independent Contractors (used by exception only). You'll find detailed information about each worker type's characteristics, duration limits, country hiring guidelines, contractor extension processes, and background screening requirements. This policy is designed to help team members understand when and how to properly engage contingent workers while mitigating classification risks.
 
 Note: For subcontractors for the Professional Services team, please use the process for Revenue Partner Payments.
+
+### Engaging a New Vendor or Third Party?
+
+When first engaging with a new vendor or third party, GitLab's standard, mutual Non-Disclosure Agreement (mNDA) **must** be executed before sharing any detailed and/or confidential information. 
 
 ### Review Steps, Timeline, and Considerations
 
