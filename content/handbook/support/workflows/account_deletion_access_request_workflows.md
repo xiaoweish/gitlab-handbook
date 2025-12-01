@@ -164,6 +164,14 @@ When a risk score of medium or high is generated, the user should be sent the `M
 
 If the automated checks do not find a portal account, the user will be notified via email message generated from the system. No action is required from Support. 
 
+#### Deceased Account Owner Deletion
+
+This workflow applies to deletion requests submitted by an authorized agent or a Designated Account Successor.
+
+NOTE: In 18.6 GitLab released a feature that allows GitLab.com users to designate an account successor and an account manager. In the event a deletion request is submitted by a designated Account Manager, this workflow does not apply; the account manager would be granted full access to the account and they should be instructed to self-serve for a deletion request.
+
+
+
 
 
 
