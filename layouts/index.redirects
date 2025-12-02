@@ -266,6 +266,8 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/ceo/office-of-the-ceo/embody-team/ /handbook/engineering/embody-team/ 301
 
 # Infrastructure environments move to infrastructure-platforms - remove 2026-03-21
+/handbook/engineering/infrastructure/team/gitlab-dedicated /handbook/engineering/infrastructure-platforms/gitlab-dedicated 301
+/handbook/engineering/infrastructure/team/gitlab-dedicated/* /handbook/engineering/infrastructure-platforms/gitlab-dedicated/:splat 301
 /handbook/engineering/infrastructure/environments/ /handbook/engineering/infrastructure-platforms/environments/ 301
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
 /handbook/engineering/infrastructure/getting-assistance/ /handbook/engineering/infrastructure-platforms/getting-assistance/ 301
