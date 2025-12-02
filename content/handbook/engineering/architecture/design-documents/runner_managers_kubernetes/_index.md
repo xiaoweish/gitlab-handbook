@@ -51,7 +51,7 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 A **lift-and-shift migration** of runner managers from Chef-managed VMs to Kubernetes. We keep Docker Machine executors unchanged — only the runner manager deployment changes.
 
 **Why this is low-risk:**
-- Job VMs stay in the same networks; we only validate runner manager ↔ executor connectivity
+- Job VMs stay in the same networks; we only validate runner manager to executor connectivity
 - Run both systems side-by-side during migration; control traffic via replica counts
 - [Two-way-door decision](https://handbook.gitlab.com/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
