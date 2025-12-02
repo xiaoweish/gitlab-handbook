@@ -18,13 +18,13 @@ toc_hide: true
 
 We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. Our current infrastructure requires manual, multi-step deployments that take hours of engineering time and limit us to updating runner managers every 2+ weeks. This operational burden has significant strategic costs: we cannot iterate quickly on infrastructure improvements, we must push back on teams requesting custom runner configurations, and the team spends substantial time on deployment toil instead of higher-value work.
 
-This migration eliminates the deployment bottleneck by enabling daily deployments instead of 2+ week cycles. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard deployment complexity, we lay the foundation for supporting custom runner configurations and eventually automating shard creation. This shift allows the Runners Platform team to be more responsive to internal customers and move from reactive maintenance to proactive infrastructure improvements.
+This migration eliminates the deployment bottleneck by enabling daily deployments. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard complexity, we lay the foundation for custom runner configurations and eventual shard automation.
 
 The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
 
 ## Motivation
 
-Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil, limiting us to updates every 2+ weeks.
+Our current runner manager infrastructure is Chef-managed VMs in a blue/green deployment model. This consumes roughly **2 engineer-days every 2 weeks** in deployment toil.
 
 **Pain points:**
 
@@ -64,8 +64,8 @@ A **lift-and-shift migration** of runner managers from Chef-managed VMs to Kuber
 
 - **Network connectivity**: Runner managers in Kubernetes must maintain proper network access to existing Docker Machine subnets
 - **Performance and scaling**: Kubernetes deployments may exhibit different behavior under high load; validation required
-- **Configuration parity**: Maintaining exact parity between old and new systems during migration is critical to avoid job failures or capacity issues
-- **Single cluster blast radius**: All runner managers in one GKE cluster means cluster-wide issues could affect multiple shards simultaneously. Mitigated by using a multi-AZ cluster for high availability
+- **Configuration parity**: Exact parity between old and new systems during migration is critical
+- **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (OOMKills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 
 ## Design and implementation details
