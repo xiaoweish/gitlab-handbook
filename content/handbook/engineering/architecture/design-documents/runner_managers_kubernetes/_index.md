@@ -26,10 +26,10 @@ The migration is low-risk: it's a lift-and-shift that keeps the same executor ar
 
 Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil, limiting us to updates every 1-2 weeks.
 
-**Key pain points:**
+**Pain points:**
 
-- **Split configuration**: VMs provisioned via Terraform ([config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)), configured via Chef ([chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)) — fragmented and hard to reason about
 - **Manual deployment process**: Change management issues, ChatOps draining, blue/green coordination
+- **Split configuration**: VMs provisioned via Terraform ([config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)), configured via Chef ([chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)) — fragmented and hard to reason about
 - **Limited custom configurations**: Deployment overhead forces us to push back on teams requesting custom runner setups
 
 ### Goals
@@ -42,6 +42,8 @@ Our current runner manager infrastructure is Chef-managed VMs operating in a blu
 ### Non-Goals
 
 - **Changing executor architecture**: We keep Docker Machine; the separate Kata/Firecracker/gVisor evaluation is out of scope
+- **Modifying runner functionality**: No changes to how runners execute jobs or interact with GitLab
+- **Immediate Chef deprecation**: While this reduces our Chef footprint, it does not address Chef usage elsewhere
 - **Automating shard creation**: GCP projects, quotas, and runner tokens still require manual provisioning
 
 ## Proposal
@@ -235,7 +237,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 ### Production Change Lock (PCL)
 
-Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) to prevent deployments during freeze periods.
+Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) to prevent deployments during freeze periods. See [PCL guide](https://gitlab-org.gitlab.io/release/docs/release_manager/pcl-guide/).
 
 ### Monitoring and Observability
 
@@ -252,10 +254,20 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 
 ### Do Nothing
 
-Keep current Chef + Terraform setup. **Rejected:** Operational burden is unsustainable at 2 engineer-days per deployment.
+Keep current Chef + Terraform setup.
+
+**Pros:** No migration effort, team familiar with tooling, existing runbooks remain valid.
+
+**Cons:** Operational toil remains (~2 engineer-days/deployment), no path to daily deployments.
+
+**Decision:** Rejected.
 
 ### Improve Automation in Current VM-Based System
 
 Automate the existing Chef + Terraform workflow instead of migrating.
 
-**Rejected:** Does not address fundamental problems (split config, blue/green complexity) and goes against our infrastructure direction (ArgoCD, Kubernetes). Custom automation investment better spent on migration.
+**Pros:** Lower migration risk, no need to validate Kubernetes behavior.
+
+**Cons:** Still maintains split config (Terraform + Chef), blue/green complexity remains, goes against infrastructure direction (ArgoCD, Kubernetes), custom automation requires significant investment.
+
+**Decision:** Rejected. Doesn't address fundamental problems; investment better spent on migration.
