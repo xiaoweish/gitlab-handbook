@@ -236,7 +236,9 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 - Renovate creates MRs for version updates; merge to deploy
 - Tune Kubernetes grace periods (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
 
-**Open Question:** Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
+**Open Questions:**
+- Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
+- How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
 
 ### Secrets Management
 
