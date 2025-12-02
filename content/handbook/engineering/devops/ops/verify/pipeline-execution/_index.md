@@ -29,15 +29,15 @@ The Verify:Pipeline Execution Group is focused on supporting the functionality w
 
 #### Sitespeed
 
-Frontend performance is tracked using our internal
-[sitespeed-measurement-setup](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup) project
+Frontend performance is tracked using our internal [sitespeed-measurement-setup](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup) project.
 
-The results of each sitespeed run can be seen in the [fe-perf: Sitespeed - Page summary (Runway)](https://dashboards.gitlab.net/d/fe-perf-sitespeed-page-summary-general/fe-perf3a-sitespeed-page-summary-runway?from=now-7d&orgId=1&timezone=utc&to=now&var-browser=chrome&var-connectivity=cable&var-function=median&var-group=gitlab_com&var-page=Verify_Pipeline_List&var-path=desktop&var-testname=gitlab) Grafana dashboard, the pages related to Pipeline Execution are listed using the `verify_*` prefix.
+The results of each sitespeed run can be seen in the [fe-perf: Sitespeed - Page summary (Runway)](https://dashboards.gitlab.net/d/fe-perf-sitespeed-page-summary-general/fe-perf3a-sitespeed-page-summary-runway?from=now-7d&orgId=1&timezone=utc&to=now&var-browser=chrome&var-connectivity=cable&var-function=median&var-group=gitlab_com&var-page=Verify_Pipeline_List&var-path=desktop&var-testname=gitlab) Grafana dashboard. The pages related to Pipeline Execution are listed using the `verify_*` prefix.
 
 Note: If the metrics are out of date, the servers that perform the sitespeed
-runs might need maintenance, please follow the instructions on the corresponding
+runs might need maintenance, please follow the instructions in the
+[sitespeed-measurement-setup](https://gitlab.com/gitlab-org/frontend/sitespeed-measurement-setup)
 repository to restart the services and continue the collection of Frontend
-performance metrics
+performance metrics.
 
 ### Scalability
 
