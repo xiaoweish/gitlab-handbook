@@ -83,14 +83,4 @@ In addition to specific hardware requirements, we also employ various policies a
 
 [Backblaze](https://www.backblaze.com/) is a tool that might be deployed to backup data on your company owned device in the event of a security or legal hold/investigation and only following a request of the Legal and People Ops teams, subject to local data, privacy and employment laws.
 
-### Apple IDs
-
-Laptops should be configured with security in mind.
-
-We require the use of an @gitlab.com Apple ID that is separate from any personal Apple IDs you may have. Some of these reasons include:
-
-* Backups, keychains and documents are all considered sensitive information, and should not be stored in personal services.
-* 2FA for remote lock, wipe, or account resets are common methods of account compromises, and ensuring the use of GitLab.com email addresses also ensures we are in control of that aspect of multi-factor authentication.
-* Keeping a strong separation between work and personal accounts will help prevent the accidental leak of information from one to the other, in either direction.
-
 Defense in depth, in part, means you make a best effort to be secure at each layer. To read through more instructions, please refer to [security best practices](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/) when configuring your new laptop.
