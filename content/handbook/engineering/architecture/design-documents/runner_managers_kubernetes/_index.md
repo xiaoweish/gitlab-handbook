@@ -1,7 +1,4 @@
 ---
-# This is the title of your design document. Keep it short, simple, and descriptive. A
-# good title can help communicate what the design document is and should be considered
-# as part of any review.
 title: Runner Managers on Kubernetes
 status: proposed
 creation-date: "2025-12-01"
@@ -10,73 +7,12 @@ coaches: []
 dris: [ "@kkyrala" ]
 owning-stage: "~team::Runners Platform"
 participating-stages: ["~devops::verify"]
-# Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
 
-<!--
-Before you start:
-
-- Copy this file to a sub-directory and call it `_index.md` for it to appear in
-  the design documents list.
-- Remove comment blocks for sections you've filled in.
-  When your document ready for review, all of these comment blocks should be
-  removed.
-
-To get started with a document you can use this template to inform you about
-what you may want to document in it at the beginning. This content will change
-/ evolve as you move forward with the proposal.  You are not constrained by the
-content in this template. If you have a good idea about what should be in your
-document, you can ignore the template, but if you don't know yet what should
-be in it, this template might be handy.
-
-- **Fill out this file as best you can.** At minimum, you should fill in the
-  "Summary", and "Motivation" sections.  These can be brief and may be a copy
-  of issue or epic descriptions if the initiative is already on Product's
-  roadmap.
-- **Create a MR for this document.** Assign it to an Architecture Evolution
-  Coach (i.e. a Principal+ engineer).
-- **Merge early and iterate.** Avoid getting hung up on specific details and
-  instead aim to get the goals of the document clarified and merged quickly.
-  The best way to do this is to just start with the high-level sections and fill
-  out details incrementally in subsequent MRs.
-
-Just because a document is merged does not mean it is complete or approved.
-Any document is a working document and subject to change at any time.
-
-When editing documents, aim for tightly-scoped, single-topic MRs to keep
-discussions focused. If you disagree with what is already in a document, open a
-new MR with suggested changes.
-
-If there are new details that belong in the document, edit the document. Once
-a feature has become "implemented", major changes should get new blueprints.
-
-The canonical place for the latest set of instructions (and the likely source
-of this file) is
-[content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
-
-Document statuses you can use:
-
-- "proposed"
-- "accepted"
-- "ongoing"
-- "implemented"
-- "postponed"
-- "rejected"
-
--->
-
-<!-- Design Documents often contain forward-looking statements -->
 <!-- vale gitlab.FutureTense = NO -->
 
-<!-- This renders the design document header on the detail page, so don't remove it-->
 {{< engineering/design-document-header >}}
-
-<!--
-Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
-
-For long pages, consider creating a table of contents.
--->
 
 ## Summary
 
@@ -88,7 +24,7 @@ The migration is low-risk: it's a lift-and-shift that keeps the same executor ar
 
 ## Motivation
 
-Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach has become a significant operational burden for the Runners Platform team:
+Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil alone, representing a significant operational burden for the Runners Platform team:
 
 - **Slow deployment cycles**: Bumping runner manager versions requires a manual, multi-step process that takes significant time and effort
 - **High operational toil**: Each deployment requires creating a change management issue, manually draining runners via ChatOps, and coordinating the blue/green switch
@@ -111,7 +47,7 @@ Our current runner manager infrastructure is Chef-managed VMs operating in a blu
 
 **Success metrics:**
 
-- Runner manager deployments take less than 30 minutes of human time (down from several hours)
+- **Runner manager deployments take less than 30 minutes of human time** (down from ~2 engineer-days)
 - Version updates happen at least weekly (ideally daily)
 - Rollbacks can be executed in under 5 minutes
 - Zero manual runner draining required for standard deployments
@@ -154,7 +90,7 @@ This is a [two-way-door decision](https://handbook.gitlab.com/handbook/values/#m
 - **Network connectivity**: Runner managers in Kubernetes must maintain proper network access to existing Docker Machine subnets
 - **Performance and scaling**: Kubernetes deployments may exhibit different behavior under high load; validation required
 - **Configuration parity**: Maintaining exact parity between old and new systems during migration is critical to avoid job failures or capacity issues
-- **Single cluster blast radius**: All runner managers in one GKE cluster means cluster-wide issues (control plane problems, node pool failures) could affect multiple shards simultaneously, unlike the current distributed VM architecture
+- **Single cluster blast radius**: All runner managers in one GKE cluster means cluster-wide issues could affect multiple shards simultaneously. Mitigated by using a multi-AZ cluster for high availability
 - **Kubernetes operational complexity**: Pod-specific failure modes (OOMKills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 
 ## Design and implementation details
@@ -301,7 +237,7 @@ graph TB
 - Network access to existing Docker Machine subnets
 
 **Cost Impact:**
-Runner manager infrastructure costs are negligible compared to the Docker Machine job VMs, which represent the bulk of our CI/CD infrastructure spending. The migration from VMs to GKE is expected to be cost-neutral or result in minor cost variations that are insignificant relative to overall runner fleet costs.
+GKE adds a flat ~$80/month cluster management fee, but this is negligible compared to the Docker Machine job VMs which represent the bulk of our CI/CD infrastructure spending. We expect better resource utilization with Kubernetes, and the architecture enables future autoscaling of runner managers.
 
 **Deployment Structure:**
 - One runner manager deployment per `(environment, shard, project)` tuple
@@ -328,9 +264,8 @@ We tag GitLab Runner releases infrequently, but we want to deploy pre-release im
 
 ### Secrets Management
 
-**Migration from Chef to Vault:**
+- Runner tokens are already stored in Vault; we will provision fresh tokens for the new Kubernetes-based runner managers
 - Integrate with ArgoCD's existing Vault synchronization capabilities
-- Runner tokens manually managed in Vault (runner token automation not yet available)
 - Reduced token count: one per `(environment, shard)` instead of one per host
 
 ### Production Change Lock (PCL)
