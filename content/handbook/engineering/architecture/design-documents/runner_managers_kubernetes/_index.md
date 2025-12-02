@@ -228,7 +228,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 - Uses official [GitLab Runner Helm chart](https://docs.gitlab.com/runner/install/kubernetes.html) with Docker Machine support
 - Renovate creates MRs for version updates; merge to deploy
 
-**Open Question:** Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packages.gitlab.com/runner/unstable](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
+**Open Question:** Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 
 ### Secrets Management
 
