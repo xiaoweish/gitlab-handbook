@@ -24,66 +24,39 @@ The migration is low-risk: it's a lift-and-shift that keeps the same executor ar
 
 ## Motivation
 
-Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil alone, representing a significant operational burden for the Runners Platform team:
+Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil, limiting us to updates every 1-2 weeks.
 
-- **Slow deployment cycles**: Bumping runner manager versions requires a manual, multi-step process that takes significant time and effort
-- **High operational toil**: Each deployment requires creating a change management issue, manually draining runners via ChatOps, and coordinating the blue/green switch
-- **Blue/Green complexity**: Managing two parallel fleets is operationally complex, and determining which fleet is currently active is not always clear
-- **Infrequent updates**: The operational overhead limits us to updating runner managers only every 1-2 weeks, preventing faster iteration and bug fixes
-- **Split configuration management**: Runner manager VMs are provisioned via Terraform in [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt) while the runner process, version, and configuration are managed separately via Chef in [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo), creating a fragmented and hard-to-reason-about system
-- **Chef maintenance burden**: Chef-based configuration management requires specialized knowledge and adds friction to configuration changes
-- **Limited ability to accommodate custom configurations**: The toil of managing multiple runner manager configurations and the ongoing deployment overhead per shard forces the team to push back on requests for custom runner configurations, limiting our ability to serve team-specific needs
+**Key pain points:**
+
+- **Split configuration**: VMs provisioned via Terraform ([config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)), configured via Chef ([chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)) — fragmented and hard to reason about
+- **Manual deployment process**: Change management issues, ChatOps draining, blue/green coordination
+- **Limited custom configurations**: Deployment overhead forces us to push back on teams requesting custom runner setups
 
 ### Goals
 
-- **Enable continuous deployment**: Deploy runner manager updates daily (or more frequently) with minimal manual intervention
-- **Eliminate blue/green complexity**: Use Kubernetes native deployment strategies and rollback mechanisms
-- **Reduce operational toil**: Remove manual runner draining, change management tickets, and ChatOps coordination from the deployment process
-- **Leverage existing infrastructure**: Utilize ArgoCD and the official GitLab Runner Helm chart (with Docker Machine support)
-- **Automate version management**: Enable automated version bumping and deployment through tools like Renovate
-- **Improve deployment visibility**: Provide clear, declarative configuration through GitOps workflows
-- **Maintain or improve reliability**: Ensure the new system meets or exceeds current uptime and performance standards
-- **Enable future automation**: By consolidating configuration in ArgoCD and reducing per-shard deployment complexity, lay the foundation for future automation of shard creation and management, reducing barriers to supporting custom runner configurations for teams
-
-**Success metrics:**
-
-- **Runner manager deployments take less than 30 minutes of human time** (down from ~2 engineer-days)
-- Version updates happen at least weekly (ideally daily)
-- Rollbacks can be executed in under 5 minutes
-- Zero manual runner draining required for standard deployments
+- **Daily deployments** with minimal manual intervention (down from ~2 engineer-days per deployment)
+- **Consolidated configuration** in ArgoCD, eliminating the Terraform/Chef split
+- **Automated version updates** via Renovate
+- **Foundation for future automation** of shard creation and custom configurations
 
 ### Non-Goals
 
-- **Changing the executor architecture**: This proposal maintains the current Docker Machine-based executor model; we are not migrating to a different autoscaling solution. The separate evaluation of Kubernetes-based executors (Kata/Firecracker/gVisor) is out of scope for this design document
-- **Modifying runner functionality**: No changes to how runners execute jobs or interact with GitLab
-- **Infrastructure provider changes**: This is about deployment methodology, not about changing cloud providers or regions
-- **Immediate Chef deprecation**: While this reduces our Chef footprint, it does not address Chef usage elsewhere in our infrastructure
-- **Automating shard creation**: Creating new shards still requires manual provisioning of GCP projects, quotas, and runner manager tokens
+- **Changing executor architecture**: We keep Docker Machine; the separate Kata/Firecracker/gVisor evaluation is out of scope
+- **Automating shard creation**: GCP projects, quotas, and runner tokens still require manual provisioning
 
 ## Proposal
 
-We propose a **lift-and-shift migration** of GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. This approach maintains the existing Docker Machine executor architecture while modernizing the deployment and configuration management layer.
+A **lift-and-shift migration** of runner managers from Chef-managed VMs to Kubernetes. We keep Docker Machine executors unchanged — only the runner manager deployment changes.
 
-**Context:** The Runners Platform team is already trialing Kubernetes-based runner managers as part of a separate evaluation of running CI/CD workloads directly on Kubernetes (using Kata/Firecracker/gVisor isolation). This proposal leverages learnings from that trial but focuses specifically on migrating our production Docker Machine-based runner managers to Kubernetes, independent of executor architecture changes.
+**Why this is low-risk:**
+- Job VMs stay in the same networks; we only validate runner manager ↔ executor connectivity
+- Run both systems side-by-side during migration; control traffic via replica counts
+- [Two-way-door decision](https://handbook.gitlab.com/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
-### High-Level Approach
-
-We will deploy runner managers to a new Kubernetes cluster using the official GitLab Runner Helm chart with Docker Machine support. The runner managers will continue to spawn Docker Machine VMs in existing shard-specific GCP projects, maintaining the current network topology and executor architecture.
-
-**Limited Network Scope:** Because runner job VMs continue to run in the same networks as before, we only need to validate network connectivity between runner managers (in Kubernetes) and runner executors (Docker Machine VMs). This significantly limits the scope and risk compared to changing the executor architecture, as the job execution environment and its network connectivity to GitLab remain unchanged.
-
-Configuration and deployment will be managed through ArgoCD with GitOps workflows, eliminating the current split between Terraform (VM provisioning) and Chef (configuration management). This consolidation enables automated version updates via Renovate and removes the need for manual blue/green coordination.
-
-**Migration Strategy:**
-
-The migration will follow a gradual rollout approach:
-- Run Chef-managed VMs and Kubernetes deployments side-by-side
-- Control traffic distribution through replica counts and concurrency settings
-- Gradually shift load to Kubernetes-based managers
-- Validate configuration parity throughout the migration
-- Decommission Chef-managed VMs once migration is complete
-
-This is a [two-way-door decision](https://handbook.gitlab.com/handbook/values/#make-two-way-door-decisions): we can roll back to Chef-managed VMs at any point during the migration if critical issues arise. The side-by-side approach ensures we maintain operational capacity throughout the transition.
+**What changes:**
+- Deploy runner managers via ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
+- Automated version updates via Renovate (merge MR → deploy)
+- No more manual blue/green coordination
 
 ### Risks
 
@@ -249,96 +222,40 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 ### Configuration Management
 
-**ArgoCD Application:**
-- Single application managed in [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps)
-- Separate configuration per `(environment, shard)`
+- Single ArgoCD application in [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps), separate config per `(environment, shard)`
 - Uses official [GitLab Runner Helm chart](https://docs.gitlab.com/runner/install/kubernetes.html) with Docker Machine support
+- Renovate creates MRs for version updates; merge to deploy
 
-**Automated Updates:**
-- Renovate monitors runner versions and creates merge requests in argocd/apps repository
-- Merging Renovate MRs triggers ArgoCD to deploy changes
-- No custom runner images required; Helm chart includes Docker Machine support
-
-**Open Question - Pre-release Image Tracking:**
-We tag GitLab Runner releases infrequently, but we want to deploy pre-release images more frequently (ideally daily). We need to configure Renovate to track and propose updates for pre-release images rather than only stable releases.
+**Open Question:** Configure Renovate to track pre-release images for daily deployments.
 
 ### Secrets Management
 
-- Runner tokens are already stored in Vault; we will provision fresh tokens for the new Kubernetes-based runner managers
-- Integrate with ArgoCD's existing Vault synchronization capabilities
-- Reduced token count: one per `(environment, shard)` instead of one per host
+- Runner tokens already in Vault; provision fresh tokens for new runners
+- One token per `(environment, shard)` instead of one per host
 
 ### Production Change Lock (PCL)
 
-**Integration Requirements:**
-- Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) system
-- Automated checks to prevent deployments during change freeze periods
-- Maintain compliance with [PCL guidelines](https://gitlab-org.gitlab.io/release/docs/release_manager/pcl-guide/)
+Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) to prevent deployments during freeze periods.
 
 ### Monitoring and Observability
 
-**Prometheus/Mimir:**
-- Configure metrics collection for the new Kubernetes cluster
-- Ensure runner manager and Docker Machine metrics are exposed
-
-**Dashboard Updates:**
-- Update CI dashboards in [runbooks](https://gitlab.com/gitlab-com/runbooks)
-- Support both old (Chef-managed VMs) and new (Kubernetes) manager fleets during migration
-- Ensure visibility into runner capacity, job queue depth, and performance metrics
+- Configure Prometheus/Mimir for the new cluster
+- Update CI dashboards in [runbooks](https://gitlab.com/gitlab-com/runbooks) to support both fleets during migration
 
 ### Migration Execution
 
-**Initial Deployment:**
-- Create GKE cluster `runner-managers` in `gitlab-ci-155816`
-- Deploy first runner manager with minimal capacity (low replica count)
-- Validate network connectivity to Docker Machine subnets
-- Verify monitoring and alerting
-
-**Gradual Rollout:**
-- Deploy additional runner managers per `(environment, shard)`
-- Increase replica counts and concurrency settings gradually
-- Monitor for configuration drift and performance differences
-- Validate job execution parity with Chef-managed fleet
-- Shift majority of load to Kubernetes-based managers while maintaining Chef-managed VMs as backup capacity
-
-**Decommissioning:**
-- Remove Chef-managed VMs once Kubernetes migration is validated
-- Clean up Terraform configuration in [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)
-- Archive Chef configuration in [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)
+1. Create GKE cluster, deploy first runner manager with minimal capacity, validate connectivity and monitoring
+2. Gradually deploy additional shards, increase capacity, validate parity with Chef-managed fleet
+3. Decommission Chef-managed VMs; clean up [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt) and [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)
 
 ## Alternative Solutions
 
-### Do Nothing (Keep Current Chef + Terraform Setup)
+### Do Nothing
 
-**Pros:**
-- No migration effort or risk
-- Team already familiar with current tooling
-- Existing runbooks and procedures remain valid
-
-**Cons:**
-- Operational toil remains high (manual draining, change management, blue/green coordination)
-- Slow deployment cycles continue (1-2 weeks per update)
-- Configuration remains split across Terraform and Chef repositories
-- No path to continuous deployment or automation
-- Chef expertise requirement continues to be a barrier
-
-**Decision:** Rejected. The operational burden is unsustainable and prevents the team from iterating quickly on runner infrastructure improvements.
+Keep current Chef + Terraform setup. **Rejected:** Operational burden is unsustainable at 2 engineer-days per deployment.
 
 ### Improve Automation in Current VM-Based System
 
-Instead of migrating to Kubernetes, invest in automating the existing Chef + Terraform workflow with better tooling (e.g., Ansible, Puppet, or improved Chef automation).
+Automate the existing Chef + Terraform workflow instead of migrating.
 
-**Pros:**
-- Lower migration risk (stay with known system)
-- Could potentially automate some manual steps (draining, blue/green switches)
-- No need to validate Kubernetes performance characteristics
-
-**Cons:**
-- Still requires maintaining two separate systems (Terraform for VMs, configuration management for runner config)
-- Blue/green complexity remains fundamental to the architecture
-- Limited ecosystem support for Chef automation compared to Kubernetes/GitOps tooling
-- Does not align with GitLab's broader infrastructure direction (ArgoCD, Kubernetes)
-- Would require significant custom tooling development
-- Renovate integration would still require custom implementation
-
-**Decision:** Rejected. While this reduces migration risk, it does not address the fundamental architectural problems (split configuration, blue/green complexity) and goes against our infrastructure direction. The investment in custom automation would be better spent on migrating to a modern, well-supported platform.
+**Rejected:** Does not address fundamental problems (split config, blue/green complexity) and goes against our infrastructure direction (ArgoCD, Kubernetes). Custom automation investment better spent on migration.
