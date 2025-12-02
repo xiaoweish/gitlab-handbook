@@ -31,10 +31,8 @@ toc_hide: true
 | GitLab EE | The GitLab Enterprise Edition can be activated using an activation code and enables enterprise features. |
 | GitLab JWT | The GitLab JSON Web Token is the token used to authenticate users from GitLab to the CustomersDot GraphQL API. See [here](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/controllers/customers_dot/proxy_controller.rb?ref_type=heads#L24). |
 | GitLab license | A GitLab license can support a self-managed or dedicated instance while having a tier like Premium or Ultimate. |
-| GitLab subscription | The GitLab subscription can be viewed as a bucket holding products.
-One of the products can be a GitLab license, and another the GitLab Duo Enterprise add-on. |
-| GitLab subscription name | The name provided by CustomersDot after purchasing a subscription.
-For example, 'A-S00012345'. |
+| GitLab subscription | The GitLab subscription can be viewed as a bucket holding products. One of the products can be a GitLab license, and another the GitLab Duo Enterprise add-on. |
+| GitLab subscription name | The name provided by CustomersDot after purchasing a subscription. For example, 'A-S00012345'. |
 | Team members | Team members are GitLab employees and staff who work for GitLab Inc. |
 
 ## Summary
@@ -140,7 +138,6 @@ and setting the GitLab user ID.
 
 For a more detailed answer regarding the complete authentication process, please visit this [issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/2499).
 
-
 ## Design and implementation details
 
 As the automatic license provisioning will only be available for team members, it will need to be enabled manually.
@@ -162,8 +159,7 @@ gdk:
 ### Installing a fresh GDK instance
 
 1. Enable license provisioning with `gdk config set gdk.license_provisioning.enabled true`.
-1. To authenticate against CustomersDot, we will need to get team members' GitLab staging JWTs.
-1. Use the JWT to check for a valid and active payment method on CustomersDot.
+1. Authenticate to CustomersDot to check for a valid and active payment method.
 A payment method can be set in the [billing account settings](https://customers.staging.gitlab.com/billing_accounts)
 and is usually created using the [test credit card](https://gitlab.com/gitlab-org/customers-gitlab-com/#testing-credit-card-information).
 If there is no payment method present, team members will be redirected to the browser for them to create
