@@ -256,6 +256,7 @@ Internal processes that need to be updated or replaced:
 
 - Update or replace ChatOps runner commands
 - Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
+- Update [CI runbooks](https://runbooks.gitlab.com/ci-runners/)
 - Update deployment templates (TODO: add links)
 
 ## Alternative Solutions
