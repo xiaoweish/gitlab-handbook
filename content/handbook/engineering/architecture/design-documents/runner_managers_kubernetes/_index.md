@@ -279,3 +279,13 @@ Automate the existing Chef + Terraform workflow instead of migrating.
 **Cons:** Still maintains split config (Terraform + Chef), blue/green complexity remains, goes against infrastructure direction (ArgoCD, Kubernetes), custom automation requires significant investment.
 
 **Decision:** Rejected. Doesn't address fundamental problems; investment better spent on migration.
+
+### Use GRIT (GitLab Runner Infrastructure Toolkit)
+
+Use [GRIT](https://docs.gitlab.com/runner/grit/) to manage runner infrastructure via Terraform modules.
+
+**Pros:** Purpose-built for GitLab Runner, supports multiple cloud providers, standardized approach.
+
+**Cons:** Still experimental status, Terraform-based (doesn't align with ArgoCD/GitOps direction), would require significant work to support our Docker Machine configuration, doesn't solve the deployment toil problem.
+
+**Decision:** Rejected. GRIT is better suited for new deployments than migrating existing infrastructure, and doesn't address our core goal of GitOps-based continuous deployment.
