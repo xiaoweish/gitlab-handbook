@@ -252,7 +252,7 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 
 ### Process Updates
 
-Internal processes that need to be updated or eliminated:
+Internal processes that need to be updated or replaced:
 
 - Update or replace ChatOps runner commands
 - Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
