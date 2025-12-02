@@ -66,11 +66,10 @@ Resources that every GitLab partner should be familiar with.
     Assets for trainings and other partner-only materials (PDF documents, slide decks and links to websites) can be found here. You can visit the Asset Library via the menu on the lefthand side of the portal.
 
     Most of the content here is publicly shareable, though not all. When it's not okay to share, it's always explicitly stated so in the given asset's description.
-    For example:
 
     * **Known quirks:**
 
-      * If you open a direct link to an asset here, sometimes the page opens empty displaying "0 Asset(s) Found". It's a known bug of the software powering the Asset Library. Please refresh the page to see the linked content.
+      * If you open a direct link to an asset in the Library, sometimes the page opens empty displaying "0 Asset(s) Found". It's a known bug of the software powering the Asset Library. Please refresh the page to see the linked content.
 
       * In case an asset is a link, clicking on the download button will open the embedded website directly in your browser instead of downloading anything.
 
@@ -123,7 +122,7 @@ GitLab is a complex product in the highly competitive market of development tool
   These are the same documents that GitLab's own sales teams are using in their day-to-day work. The information presented have been provided by GitLab leaders, and our sales, marketing and product teams. It has been validated by our customers and focus groups. It aligns our value based messaging with current market trends (AI, Security & Compliance, Value Stream Management, etc.) and customer priorities.
 
   Because GitLab competes in many product categories, sales conversation can easily get derailed and get lost in feature-by-feature comparisons. Using this framework of topics and discovery questions, you can easily structure your sales conversations to focus on values and business outcomes instead. You can make your conversations more impactful by leveraging our strategic product and marketing messages and connecting your customers' requirements with GitLab's solutions and unique differentiators.
-  
+
   There’s also a shorter, more concise [summary version](https://partners.gitlab.com/prm/api/objects/v1/asset/696818/_view) too that you can use to quickly refresh your memory.
   Due to their sensitive nature, these documents are not downloadable and only available for viewing on the Partner Portal.
 
