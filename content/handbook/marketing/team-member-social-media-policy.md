@@ -161,7 +161,7 @@ Feel free to share GitLab-created assets, even when they contain third-party log
 
 **DON’T use social media, blogs, or other digital channels for GitLab-related communications with other team members**
 
-While GitLab is a transparent company, we like to keep negative feedback 1:1. team members should not discuss work-related situations in public forums. For all communications that can be public-facing, please use issues and epics and mark them as not confidential.
+While GitLab is a transparent company, we like to keep negative feedback 1:1. Team members should not discuss work-related situations in public forums. For all communications that can be public-facing, please use issues and epics and mark them as not confidential.
 
 ## Connecting with team members on Social Media
 
