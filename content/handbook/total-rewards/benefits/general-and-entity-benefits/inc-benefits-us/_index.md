@@ -355,6 +355,7 @@ Comprehensive retirement savings with immediate eligibility and vesting. See the
 - **Enrollment:** Please see the [401(k) Administration and Enrollment Guide](https://docs.google.com/document/d/1VCYKS12tGBSx3jNF5-2NX-Rbf9dYkJoDev0ZtQfOYLE/edit?tab=t.0#heading=h.xd7xpnt38ckh) for more details.
 - **Company Match:** 50% of contributions on the first 6% of earnings (up to $1,500 annually). Please the [401(k) Company Match and Administration Guide](https://docs.google.com/document/d/1Op29SJ7dV_QEwuN-Ny7RAFaEbE01e0ukGOt2JYJGi88/edit?tab=t.0) for more details.
 - **Investment Options:** Full range of investment choices through [Fidelity NetBenefits](https://nb.fidelity.com/public/nbpreloginnav/spa/fidelitywork/core/home)
+- **Educational Resources:** Join our [live financial workshops and online classes](https://nb.fidelity.com/public/nbpreloginnav/spa/fidelitywork/core/online-financial-education-workshops) through Fidelity NetBenefits.
 
 ### 401(k) Plan Features
 
