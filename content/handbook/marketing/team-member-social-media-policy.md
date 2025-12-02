@@ -38,7 +38,7 @@ In situations like these, GitLab may request the removal of specific content, re
 
 Designated company spokespersons have additional responsibilities and guidelines. If you hold this role, please consult your team-specific guidelines or contact the communications team for detailed guidance about your expanded social media responsibilities.
 
-All team members must review and acknowledge this Policy during onboarding and must acknowledge significant Policy updates, as needed. team members are also expected to adhere to the Community Code of Conduct, Anti-Harassment Policy, and our Code of Business Conduct and Ethics when using social media and public online spaces, ensuring consistent professional behavior across all platforms.
+All Team members must review and acknowledge this Policy during onboarding and must acknowledge significant Policy updates, as needed. Team members are also expected to adhere to the Community Code of Conduct, Anti-Harassment Policy, and our Code of Business Conduct and Ethics when using social media and public online spaces, ensuring consistent professional behavior across all platforms.
 
 ## Scope
 
