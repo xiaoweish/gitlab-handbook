@@ -487,9 +487,9 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/job-families/product/product-designer.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-management-leadership.md @manav-gl @mflouton  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-manager.md @manav-gl @mflouton @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/technical-writer.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
-/content/job-families/product/technical-writing-manager.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
-/content/job-families/product/ux-fullstack-engineer.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
+/content/job-families/product/technical-writer.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
+/content/job-families/product/technical-writing-manager.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
+/content/job-families/product/ux-fullstack-engineer.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
 /content/job-families/product/ux-research-manager.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/ux-research-operations-specialist.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/ux-researcher.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
@@ -499,7 +499,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ^[product-dev-flow]
 /content/handbook/product-development/ @sabrinafarmer @bill_staples
-/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl @jonahsterling
 
 [product-dev-flow required]
 /content/handbook/product-development/how-we-work/product-development-flow/_index.md  @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
@@ -656,7 +656,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/teamops/ @spatching
 
 ^[Technical-Writing]
-/content/handbook/product/ux/technical-writing/ @dianalogan @michael.belton @rjlandry @uchandran @bill_staples
+/content/handbook/product/ux/technical-writing/ @dianalogan @michael.belton @rjlandry @uchandran @jonahsterling
 
 ^[total-rewards]
 /content/handbook/total-rewards/ @rallen3 @Rkole @amccrank
