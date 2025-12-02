@@ -38,7 +38,7 @@ description: "SA Enablement builds the capabilities and consistency required for
     <strong style="font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Lead in Agentic AI</strong>
     <ul style="list-style-type: disc; margin-left: 20px; padding-left: 0; margin-top: 8px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
       <li style="margin-bottom: 8px;">Build SA expertise and thought leadership in GitLab Duo Agent Platform and agentic AI.</li>
-      <li>Enable SAs to drive transformative AI modernization with measurable productivity gains.</li>
+      <li style="margin-bottom: 8px;">Enable SAs to drive transformative AI modernization with measurable productivity gains.</li>
     </ul>
   </div>
 
