@@ -52,7 +52,7 @@ A **lift-and-shift migration** of runner managers from Chef-managed VMs to Kuber
 
 **Why this is low-risk:**
 - Job VMs stay in the same networks; we only validate runner manager to executor connectivity
-- Run both systems side-by-side during migration; control traffic via replica counts
+- Run both systems side-by-side during migration; control traffic via replica counts and concurrency settings
 - [Two-way-door decision](https://handbook.gitlab.com/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
 **What changes:**
