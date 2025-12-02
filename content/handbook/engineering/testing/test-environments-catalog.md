@@ -14,13 +14,18 @@ This catalog documents the various test environments used across GitLab, includi
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Permanent | Active | GitLab.com | [staging.gitlab.com](https://staging.gitlab.com) | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | All engineers |
+| Permanent | Active | GitLab.com | [staging.gitlab.com](https://staging.gitlab.com) | Infrastructure Teams | N/A | All engineers |
 
 **Purpose:** Environment subset within Staging for capturing mixed deployment issues. Receives deployments before full Staging rollout.
 
 **Key Features:**
-- Shares most infrastructure with Staging
-- Tests mixed version deployments where multiple component versions share services (e.g., database)
+- Has Web, API, Git HTTPS, websockets, registry, pages, shell, Gitaly, and Praefect services available
+- Shares with Main (Staging): Sidekiq, PostgreSQL, Redis, and other data storage (meaning database and feature flags affect both stages)
+
+**Access:**
+You may already have an account since Production accounts are automatically brought to Staging. Create an access request in the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign to your manager for approval.
+
+Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Also, there will also be the word “next” in a green box next to the GitLab logo in the top left.
 
 **Testing:**
 - Runs two sets of blocking E2E smoke tests: one targeting Staging-Canary, one targeting Staging
@@ -35,7 +40,7 @@ This catalog documents the various test environments used across GitLab, includi
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Permanent | Active | GitLab.com | [staging.gitlab.com](https://staging.gitlab.com) | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | All engineers |
+| Permanent | Active | GitLab.com | [staging.gitlab.com](https://staging.gitlab.com) | Infrastructure Team | N/A | All engineers |
 
 **Purpose:** Pre-production testing for GitLab.com deployments. Same topology as Production with pseudonymized production database. Deployed frequently (at least every few hours) before production deployments.
 
@@ -47,7 +52,8 @@ This catalog documents the various test environments used across GitLab, includi
 **Testing:**
 - Runs smoke E2E test suite at each deployment
 
-**Access:** Use your GitLab.com credentials. For database/server access, create an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) with manager approval.
+**Access:** 
+You may already have an account since Production accounts are automatically brought to Staging. Create an access request in the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign to your manager for approval.
 
 [More details about Staging](/handbook/engineering/infrastructure-platforms/environments/#staging)
 
@@ -63,16 +69,23 @@ This catalog documents the various test environments used across GitLab, includi
 
 **Key Features:**
 - Deployed in parallel with Staging Canary using Deployer and GET
-- Can be destroyed and rebuilt automatically
-- Initial test data populated during deployment
-- Separate local database (not production snapshot)
+- 3k Cloud Native Hybrid Reference Architecture
+- Geo setup with US primary site and EU secondary site
+- Ultimate license with Free plan by default
+- Admin access available
+- Auto-rebuild capability
+- Pre-existing test accounts for various scenarios
+- Advanced Search, Sentry, Snowplow tracking, and Audit event streaming configured
 
 **Testing:**
+No tests are running at deploy time.
 
+**Access:** 
+Go to staging-ref.gitlab.com and use your GitLab Google account. For Admin access, Sign in with Admin credentials from 1Password Engineering vault, then promote your user in Admin Area. To access SSH/Rails console request access to `gitlab-staging-ref` project via `#staging-ref` Slack channel or through the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests).
 
-**Access:** Log in with your Production account. For database/server access, create an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) with manager approval.
+For Feature Flags, use Use ChatOps commands in `#staging-ref` Slack channel.
 
-[More details about Staging Ref](/handbook/engineering/infrastructure-platforms/environments/#staging-ref)
+[More details about Staging Ref](/handbook/engineering/infrastructure-platforms/environments/staging-ref)
 
 ---
 
@@ -80,16 +93,22 @@ This catalog documents the various test environments used across GitLab, includi
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Permanent | Active | GitLab.com | [gitlab.com](https://gitlab.com) | Infrastructure Team | N/A |  |
+| Permanent | Active | GitLab.com | [gitlab.com](https://gitlab.com) | Infrastructure Teams | N/A | SREs |
 
 **Purpose:** Gradual rollout testing before full production. Environment subset within Production for controlled rollouts. Receives deployments before main production stage to minimize impact of issues.
 
 **Key Features:**
-- Shares most infrastructure with Production
 - Subset of community traffic automatically routed to canary
-- See [canary stage documentation](/handbook/engineering/infrastructure-platforms/environments/canary-stage) for details on access and services covered
+- Has Web, API, Git HTTPS, websockets, registry, pages, shell, Gitaly, and Praefect services available
+- Shares with Main (Production): Sidekiq, PostgreSQL, Redis, and other data storage (meaning database and feature flags affect both stages)
+
+**Access:**
+Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Also, there will also be the word “next” in a green box next to the GitLab logo in the top left.
 
 **Testing:**
+- Runs smoke E2E test suite on deployment
+- Runs on Feature Flag toggle
+
 
 [More details about Production-Canary](/handbook/engineering/infrastructure-platforms/environments/#production-canary)
 
@@ -109,7 +128,12 @@ This catalog documents the various test environments used across GitLab, includi
 - Main stage serves remaining traffic for wider GitLab community
 - Release candidate deployments
 
+**Access:**
+Your GitLab account.
+
 **Testing:**
+- Runs smoke E2E test suite on deployment
+- Runs on Feature Flag toggle
 
 [More details about Production](/handbook/engineering/infrastructure-platforms/environments/#production)
 
@@ -123,7 +147,6 @@ This catalog documents the various test environments used across GitLab, includi
 
 **Purpose:** Tools for GitLab.com infrastructure. Critical infrastructure hosting builds and repositories needed when GitLab.com is offline.
 
-
 [More details about .org](/handbook/engineering/infrastructure-platforms/environments/#org)
 
 ---
@@ -135,14 +158,6 @@ This catalog documents the various test environments used across GitLab, includi
 | Permanent | Active | GitLab.com | [ops.gitlab.net](https://ops.gitlab.net) | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | SREs |
 
 **Purpose:** GitLab.com operations infrastructure. Holds all infrastructure critical for managing GitLab.com.
-
-**Key Features:**
-- ElasticCloud proxy
-- Internal monitoring infrastructure (dashboards.gitlab.net)
-- Isolated GitLab deployment for operations-related repositories
-- CI/CD jobs for critical operations tasks (backups, maintenance)
-- Runners with production infrastructure access (e.g., GitLab chatops)
-- Official EE releases deployment
 
 [More details about Ops](/handbook/engineering/infrastructure-platforms/environments/#ops)
 
@@ -160,8 +175,7 @@ This catalog documents the various test environments used across GitLab, includi
 - Does not have full production HA topology or production database copy
 
 **Testing:**
-
-**Note:** Does not have full production HA topology or production database copy.
+- Runs smoke E2E test suite on deployment
 
 [More details about Pre](/handbook/engineering/infrastructure-platforms/environments/#pre)
 
@@ -179,7 +193,7 @@ This catalog documents the various test environments used across GitLab, includi
 - Does not have full production HA topology or production database copy
 
 **Testing:**
-
+- Runs smoke E2E test suite on deployment
 
 [More details about Release](/handbook/engineering/infrastructure-platforms/environments/#release)
 
@@ -189,7 +203,7 @@ This catalog documents the various test environments used across GitLab, includi
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (ephemeral) | `group::release-and-deploy` | [Release Environments](https://gitlab.com/gitlab-com/gl-infra/release-environments) | Contact `@release-and-deploy` |
+| Ephemeral | Active | Self-Managed | N/A (ephemeral) | `group::release-and-deploy` | [Release Environments](https://gitlab.com/gitlab-com/gl-infra/release-environments) | Contact `#g_release_and_deploy` |
 
 **Purpose:** Validation for backports to maintained versions. Uses GitLab Environment Toolkit (GET) for stable branch testing.
 
@@ -297,14 +311,12 @@ Tests compliance requirements for U.S. Federal agencies and regulated industries
 
 **Key Features:**
 
-- Scheduled FIPS E2E pipelines at `#e2e-run-fips`
-- RAT configurations: Ubuntu 20.04 FIPS, RHEL 8 FIPS
+- Uses [RAT](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester)
 - Nightly FIPS Omnibus package builds
+
+**Testing:** 
 - Non-blocking, runs on nightly builds or manual EE pipeline triggers
-
-**Current Status:** Testing infrastructure exists but is outdated/unowned. RAT FIPS testing is expensive for default-enabled use.
-
-**Build Strategy:** Packages built with `USE_SYSTEM_SSL=true`, linking against system OpenSSL with golang-fips compiler.
+- Any scheduled FIPS E2E pipelines results available at `#e2e-run-fips`
 
 ---
 
@@ -312,11 +324,9 @@ Tests compliance requirements for U.S. Federal agencies and regulated industries
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Multi-platform | `*.gitlabsandbox.cloud` | Support Team | [GitLab Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/) | [Support Workflows](/handbook/support/workflows/test_env/) |
+| Ephemeral | N/A | Self-managed | `*.gitlabsandbox.cloud` | [In Transition to Infrasec](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/work_items/2356) | [GitLab Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/) | All engineers |
 
-**Purpose:** Support engineer testing across cloud providers
-
-Enables Support engineers to test across GCP, AWS, and Azure. Uses `gitlabsandbox.cloud` realm.
+**Purpose:** Enables teams to test across cloud providers. Uses `gitlabsandbox.cloud` realm.
 
 [Support Workflows](/handbook/support/workflows/test_env/)
 
@@ -340,13 +350,11 @@ Staging environment for the customers portal. Connected with Zuora Central Sandb
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Local | N/A | Development | `localhost:3000` | Development Teams | [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) | [Installation Guide](https://gitlab.com/gitlab-org/gitlab-development-kit#installation) |
+| Local | Active | Development | N/A | Development Teams | [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) | [Installation Guide](https://gitlab.com/gitlab-org/gitlab-development-kit#installation) |
 
 **Purpose:** Local development environment
 
 Single-node development setup for local GitLab development.
-
-**Important Note:** Does not fully replicate self-managed deployment (e.g., `gitlab.yml` is directly editable unlike Omnibus/Charts deployments).
 
 ---
 
@@ -354,18 +362,18 @@ Single-node development setup for local GitLab development.
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Kubernetes (Cloud Native) | N/A (Ephemeral per MR) | DevEx - Test Governance | [CNG Orchestrator](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-orchestrator) | Automatic in MR pipelines |
+| Ephemeral | Active | Cloud Native GitLab | N/A (Ephemeral per MR) | DevEx - Test Governance | [CNG Orchestrator](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-orchestrator) | Automatic in MR pipelines |
 
-**Purpose:** Pre-merge E2E validation for Cloud Native GitLab
-
-Tests MR changes against a [Cloud Native GitLab (CNG)](https://gitlab.com/gitlab-org/build/CNG) installation using E2E tests. Part of pre-merge validation lifecycle - must pass for code to merge.
+**Purpose:** Pre-merge E2E validation for Cloud Native GitLab. Tests MR changes against a [Cloud Native GitLab (CNG)](https://gitlab.com/gitlab-org/build/CNG) installation using E2E tests. Part of pre-merge validation lifecycle - must pass for code to merge.
 
 **Key Features:**
 
 - Triggered automatically in merge request pipelines (`e2e:test-on-cng` child pipeline)
 - Deployment managed by [`orchestrator`](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-orchestrator) CLI tool
-- Blocking pipeline - test failures prevent merge
-- Can be recreated locally using orchestrator CLI
+- The test environment can be recreated locally using orchestrator CLI
+
+**Testing:**
+- CNG environment-compatible E2E test suite
 
 ---
 
@@ -373,20 +381,18 @@ Tests MR changes against a [Cloud Native GitLab (CNG)](https://gitlab.com/gitlab
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Development | N/A (Ephemeral per MR) | DevEx - Test Governance | [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit) | Automatic in MR pipelines |
+| Ephemeral | Active | Development | N/A (Ephemeral per MR) | DevEx - Test Governance | [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit) | Automatic in MR pipelines |
 
-**Purpose:** Fast E2E test feedback for engineers
-
-Provides faster end-to-end test execution than Omnibus-based testing by running against [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit) (GDK). GDK builds and installs faster than Omnibus GitLab.
+**Purpose:** Fast E2E test feedback for engineers. Provides faster end-to-end test execution than Omnibus-based testing by running against [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit) (GDK).
 
 **Key Features:**
 
 - Triggered in merge request pipelines (`e2e:test-on-gdk` child pipeline)
 - Faster feedback loop for engineers
-- Catches GDK-specific bugs that developers using GDK encounter
-- Benefits engineers who use GDK day-to-day
+- `http router` is configured
 
-**Trade-offs:** May not catch production-specific bugs related to pre-compiled assets, official package configuration defaults, multi-server deployments, or other production environment preparation steps. Complements rather than replaces Omnibus testing.
+**Testing:**
+- GDK environment-compatible E2E test suite
 
 ---
 
@@ -394,7 +400,7 @@ Provides faster end-to-end test execution than Omnibus-based testing by running 
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed (Docker) | N/A (Ephemeral per MR) | DevEx - Test Governance | [Omnibus GitLab](https://gitlab.com/gitlab-org/omnibus-gitlab) | Manual trigger in MRs |
+| Ephemeral | N/A | Self-Managed | N/A (Ephemeral per MR) | DevEx - Test Governance | [Omnibus GitLab](https://gitlab.com/gitlab-org/omnibus-gitlab) | Manual trigger in MRs |
 
 **Purpose:** E2E validation against Omnibus installations
 
@@ -404,11 +410,11 @@ Tests against an [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) install
 
 - Manual trigger via `e2e:test-on-omnibus-ee` job
 - Not executed in MR pipelines by default
-- Non-blocking - allowed to fail even when manually triggered
-- Tests production-like packaging and configuration
+- Non-blocking the MR merge - tests are allowed to fail even when manually triggered
 - Self-managed environment running in Docker
 
-**Note:** This pipeline is allowed to fail and will not block merge ability, even when manually triggered in an MR.
+**Testing:**
+- Full E2E test suite
 
 ---
 
@@ -444,15 +450,11 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (disabled) | Quality Engineering (disabled) | [Upgrade Tester](https://gitlab.com/gitlab-org/quality/upgrade-tester) | Currently disabled |
+| Ephemeral | Inactive | Self-Managed | N/A | DevEx | [Upgrade Tester](https://gitlab.com/gitlab-org/quality/upgrade-tester) | All engineers |
 
-**Purpose:** Multi-level upgrade path validation
+**Purpose:** Multi-level upgrade path validation. Built for testing complex upgrade scenarios across multiple GitLab versions.
 
-Built for testing complex upgrade scenarios across multiple GitLab versions.
-
-**Status:** Pipelines currently disabled
-
-[Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/software-delivery/upgrade/upgrade-path-testing/#testing-pyramid-approach)
+[Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/software-delivery/upgrade/upgrade-path-testing)
 
 ---
 
@@ -460,11 +462,20 @@ Built for testing complex upgrade scenarios across multiple GitLab versions.
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (ephemeral) | Geo Team (formerly Durability) | [Backup & Restore Testing](https://gitlab.com/gitlab-com/gl-infra/gitlab-restore/backup-and-restore-testing) | Contact `@geo-team` |
+| Ephemeral | Active | Self-Managed | N/A (ephemeral) | Geo Team | [Backup & Restore Testing](https://gitlab.com/gitlab-com/gl-infra/gitlab-restore/backup-and-restore-testing) | All engineers |
 
-**Purpose:** Backup and restore validation
+**Purpose:** Automated testing framework for validating GitLab's backup and restore functionality across different Reference Architectures. Ensures reliability and integrity of GitLab's backup and restore processes through complete lifecycle testing from environment provisioning to data verification.
 
-Automated testing for backup and restore functionality across different deployment scenarios.
+**Key Features:**
+- Automated environment provisioning using GitLab Environment Toolkit (GET)
+- Realistic test data seeding via Test Data Generator
+- Full backup and restore lifecycle automation
+- Support for multiple Reference Architectures (1k, 3k, 3k-cng)
+- Manual pipeline execution with configurable parameters
+- GCP-based infrastructure (`gitlab-restore` project)
+
+**Testing:**
+- Automated weekly runs on Sundays for 1k and 3k architectures. Slack integration for automated reporting to `#tp-backup-results`.
 
 ---
 
@@ -472,11 +483,9 @@ Automated testing for backup and restore functionality across different deployme
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Permanent | Active | Self-Managed | N/A (internal) | UX Team | [UX Research](/handbook/product/ux/ux-research/ux-cloud-sandbox/) | Contact UX team |
+| Permanent | Active | Self-Managed | https://ux.gitlabdemo.cloud/ | UX Team | [UX Research](/handbook/product/ux/ux-research/ux-cloud-sandbox/) | Contact UX team |
 
-**Purpose:** UX research and testing
-
-Maintained by UX team for user research studies and usability testing.
+**Purpose:** UX research and testing. Safe environment for external participants to share screens without security/privacy concerns.
 
 ---
 
@@ -486,9 +495,7 @@ Maintained by UX team for user research studies and usability testing.
 |------|--------|----------|-----|-----------|---------|--------|
 | Ephemeral | N/A | Self-Managed | N/A (template) | Support Team | [Support GET Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) | [Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) |
 
-**Purpose:** Support team environment provisioning
-
-Template project for Support team members to quickly create test environments using GitLab Environment Toolkit.
+**Purpose:** Support team environment provisioning. Template project for Support team members to quickly create test environments using GitLab Environment Toolkit (GET).
 
 ---
 
@@ -496,7 +503,7 @@ Template project for Support team members to quickly create test environments us
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Multi-platform | N/A (ephemeral) | Cells Team | [Cells Testing](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3585) | Contact `@cells-team` |
+| Ephemeral | N/A | Multi-platform | N/A (ephemeral) | Cells Team | [Cells Testing](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/3585) | Contact `#g_cells_infrastructure` |
 
 **Purpose:** Cells architecture validation
 
@@ -508,11 +515,9 @@ Specialized environments for testing the Cells architecture implementation.
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (ephemeral) | DevEx - Performance Enablement | [Performance Test RFH](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/performance-test-rfh) | Contact Quality Engineering |
+| Ephemeral | Active | Self-Managed | N/A (ephemeral) | DevEx - Performance Enablement | [Performance Test RFH](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/performance-test-rfh) | Contact `#g_performance_enablement` |
 
-**Purpose:** Ad-hoc performance testing
-
-Framework for creating performance test environments with idempotent scripts for easy reset and reuse.
+**Purpose:** Ad-hoc performance testing. Framework for creating performance test environments with idempotent scripts for easy reset and reuse.
 
 **Key Features:**
 
