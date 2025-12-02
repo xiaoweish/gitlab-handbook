@@ -64,13 +64,11 @@ We take ownership of the things we build, with a focus on stability and availabi
 
 ## Who we are
 
-The Verify stage is made up of 4 groups:
+The Verify stage is made up of 3 groups:
 
 1. [Verify:Pipeline Authoring](/handbook/engineering/devops/ops/verify/pipeline-authoring/)
 
 1. [Verify:Pipeline Execution](/handbook/engineering/devops/ops/verify/pipeline-execution/)
-
-1. [Verify:Runner](/handbook/engineering/devops/ops/verify/runner/)
 
 1. [Verify:CI Platform](/handbook/engineering/devops/ops/verify/ci-platform/)
 
@@ -81,10 +79,6 @@ The Verify stage is made up of 4 groups:
 ### Verify:Pipeline Execution
 
 {{< team-by-manager-role "Engineering Manager(.+)Pipeline Execution" >}}
-
-### Verify:Runner
-
-{{< team-by-manager-role "Engineering Manager(.+)Runner" >}}
 
 ### Verify:CI Platform
 
@@ -106,7 +100,6 @@ A [Job to be Done (JTBD)](/handbook/product/ux/jobs-to-be-done/) is a framework,
 
 * [Verify:Pipeline Execution JTBD](/handbook/engineering/devops/ops/verify/pipeline-execution/jtbd/)
 * [Verify:Pipeline Authoring JTBD](/handbook/engineering/devops/ops/verify/pipeline-authoring/jtbd/)
-* [Verify:Runner JTBD](/handbook/engineering/devops/ops/verify/runner/jtbd/)
 
 ### Developer Onboarding in Verify
 
@@ -318,7 +311,6 @@ As part of our GitLab values, we strive to be [inclusive to those in regions wit
 * Verify [#s_verify](https://gitlab.slack.com/archives/C0SFP840G)
   * Verify:Pipeline Execution [#g_pipeline-execution](https://gitlab.slack.com/archives/CPCJ8CCCX)
   * Verify:Pipeline Authoring [#g_pipeline-authoring](https://gitlab.slack.com/archives/C019R5JD44E)
-  * Verify:Runner [#g_runner](https://gitlab.slack.com/archives/CBQ76ND6W)
   * Verify:Pipeline Security [#g_pipeline-security](https://gitlab.slack.com/archives/CPANF553J)
 * Verify Engineering Management [#s_verify-em](https://gitlab.slack.com/archives/C014UTH4W02)
 * Verify Frontend Engineering [#s_verify_fe](https://gitlab.slack.com/archives/CUYH1MP0Q)
