@@ -53,7 +53,7 @@ description: "SA Enablement builds the capabilities and consistency required for
 
 <div style="border-left: 4px solid #FC6D26; padding: 20px; margin-top: 24px; font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
   <h2 style="font-weight: 600; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Commitment</h2>
-  <p style="margin-bottom: 12px;">SA Enablement partners with the SA organization and leadership to deliver high-impact, prioritized initiatives that strengthen team capability and foster a culture of continuous learning. By aligning to the SA mission, enablement develops trusted advisors, builds technical and consultative expertise, and equips leaders to guide high-performing teams. Success is measured by customer outcomes, SA effectiveness, and the overall value delivered across GitLab</p>
+  <p style="margin-bottom: 12px;">SA Enablement partners with the SA organization and leadership to deliver high-impact, prioritized initiatives that strengthen team capability and foster a culture of continuous learning. By aligning to the SA mission, enablement develops trusted advisors, builds technical and consultative expertise, and equips leaders to guide high-performing teams. Success is measured by customer outcomes, SA effectiveness, and the overall value delivered across GitLab.</p>
 </div>
 
 <div style="margin-bottom: 24px; margin-top: 40px;">
