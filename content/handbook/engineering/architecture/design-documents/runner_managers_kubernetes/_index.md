@@ -259,6 +259,8 @@ Internal processes that need to be updated or replaced:
 - Update [CI runbooks](https://runbooks.gitlab.com/ci-runners/)
 - Update deployment templates (TODO: add links)
 
+Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/) for stale VM cleanup remains unchanged.
+
 ## Alternative Solutions
 
 ### Do Nothing
