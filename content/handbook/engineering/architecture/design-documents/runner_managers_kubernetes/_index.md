@@ -50,6 +50,12 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 
 A **lift-and-shift migration** of runner managers from Chef-managed VMs to Kubernetes. We keep Docker Machine executors unchanged — only the runner manager deployment changes.
 
+### Relation to Unified Runners Platform v5
+
+This work is a subset of the broader [Unified Runners Platform v5](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1611) initiative (see also [design doc](https://gitlab.com/gitlab-com/gl-infra/ci-runners/hosted-runners-mgmt/-/blob/master/docs/design/design.md)). We are extracting it into its own scope to ship value quickly rather than waiting for the full v5 rollout.
+
+**Why incremental?** Decoupling runner manager deployment from executor changes lets us deliver immediate value while limiting risk. A combined migration would increase complexity and delay benefits.
+
 **Why this is low-risk:**
 - Job VMs stay in the same networks; we only validate runner manager to executor connectivity
 - Run both systems side-by-side during migration; control traffic via replica counts and concurrency settings
