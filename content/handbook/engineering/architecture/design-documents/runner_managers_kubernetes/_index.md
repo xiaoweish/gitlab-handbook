@@ -255,9 +255,9 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 Internal processes that need to be updated or replaced:
 
 - Update or replace [ChatOps runner commands](https://gitlab.com/gitlab-com/gl-infra/ci-runners/deployer)
-- Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
 - Update [CI runbooks](https://runbooks.gitlab.com/ci-runners/)
 - Update [deployment process](https://gitlab.com/gitlab-org/ci-cd/shared-runners/infrastructure/-/work_items/303) (see also [runner-rollout-gen](https://gitlab.com/dbickford/runner-rollout-gen))
+- Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
 
 Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/) for stale VM cleanup remains unchanged.
 
