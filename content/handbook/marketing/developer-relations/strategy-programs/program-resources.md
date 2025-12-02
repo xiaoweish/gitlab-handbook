@@ -107,7 +107,7 @@ We use this process for:
 ## Contributor Success requests
 
 The Strategy Programs team requests specific tasks from the wider Contributor Success team.
-Open a new issue in the [Contributor Success team-task project](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues),
+Apply the `~"strategy-engineering-request"` label to any issue within the `gitlab-org` or `gitlab-com` group,
 which will ping the Contributor Success team to triage.
 
 ## License grants
