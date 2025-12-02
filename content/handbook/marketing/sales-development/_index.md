@@ -1396,9 +1396,13 @@ These reports connect to the [initiative outlined here](https://gitlab.com/gitla
 
 #### Churn and Expand Opportunity Reports
 
-These reports connect to the initiative outlined here and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
+These reports connect to the initiative outlined [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/work_items/1583) and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
 
-When using these templates, please change the `Account Demographics: Territory` to the territory you work with.
+When using these templates:
+
+- Please clone the templates, and change the `Account Demographics: Territory` field to the territory you work with.
+- Use the account health metrics and Propensity To Churn metrics to sort through results. You can find some [further guidance on these data-points here.](https://docs.google.com/presentation/d/184RA89u_vYuSy6xuH9kkiWZUNIjH6BWSOVWfODq_LOc/edit?slide=id.g2f4dd7e9716_0_0#slide=id.g2f4dd7e9716_0_0)
+- Use the `BDR Account Strategy` field values for `Growth - Upgrade` or `Risk Of Churn` to denote what accounts you're targetting.  
 
 **[Expand Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heJp)** <br>
 **[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)**
