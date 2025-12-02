@@ -16,15 +16,15 @@ toc_hide: true
 
 ## Summary
 
-We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. Our current infrastructure requires manual, multi-step deployments that take hours of engineering time and limit us to updating runner managers every 1-2 weeks. This operational burden has significant strategic costs: we cannot iterate quickly on infrastructure improvements, we must push back on teams requesting custom runner configurations, and the team spends substantial time on deployment toil instead of higher-value work.
+We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. Our current infrastructure requires manual, multi-step deployments that take hours of engineering time and limit us to updating runner managers every 2+ weeks. This operational burden has significant strategic costs: we cannot iterate quickly on infrastructure improvements, we must push back on teams requesting custom runner configurations, and the team spends substantial time on deployment toil instead of higher-value work.
 
-This migration eliminates the deployment bottleneck by enabling daily deployments instead of 1-2 week cycles. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard deployment complexity, we lay the foundation for supporting custom runner configurations and eventually automating shard creation. This shift allows the Runners Platform team to be more responsive to internal customers and move from reactive maintenance to proactive infrastructure improvements.
+This migration eliminates the deployment bottleneck by enabling daily deployments instead of 2+ week cycles. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard deployment complexity, we lay the foundation for supporting custom runner configurations and eventually automating shard creation. This shift allows the Runners Platform team to be more responsive to internal customers and move from reactive maintenance to proactive infrastructure improvements.
 
 The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
 
 ## Motivation
 
-Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil, limiting us to updates every 1-2 weeks.
+Our current runner manager infrastructure is Chef-managed VMs operating in a blue/green deployment model. This approach consumes roughly **2 engineer-days every 2 weeks** in deployment toil, limiting us to updates every 2+ weeks.
 
 **Pain points:**
 
