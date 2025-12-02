@@ -476,7 +476,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-policies/france-sas/ @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[product]
-/content/handbook/product/ @bill_staples
+/content/handbook/product/ @manav-gl
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
@@ -495,11 +495,11 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/job-families/product/ux-researcher.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 
 [product-ai]
-/content/handbook/product/ai/continuity-plan.md @robin @ktesh @m_taylor @dfrhodes @tichen @tmccaslin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/product/ai/continuity-plan.md @robin @ktesh @m_taylor @dfrhodes @tichen @tmccaslin @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[product-dev-flow]
-/content/handbook/product-development/ @sabrinafarmer @bill_staples
-/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl @jonahsterling
+/content/handbook/product-development/ @sabrinafarmer @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @manav-gl @jonahsterling
 
 [product-dev-flow required]
 /content/handbook/product-development/how-we-work/product-development-flow/_index.md  @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
@@ -664,14 +664,14 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/total-rewards/compensation/ @rallen3 @amccrank
 
 ^[tools-and-tips]
-/content/handbook/tools-and-tips/ai/ @dnsmichi @panand3 @smanzuik @dfrhodes @bill_staples
+/content/handbook/tools-and-tips/ai/ @dnsmichi @panand3 @smanzuik @dfrhodes @manav-gl
 
 ^[workspace-devfile]
 /.devfile.yaml @zhaochen_li
 
 ^[working-groups]
 /content/handbook/company/working-groups/ @gitlab-com/egroup
-/content/handbook/company/working-groups/ai-integration.md @timzallmann @tmccaslin @bill_staples
+/content/handbook/company/working-groups/ai-integration.md @timzallmann @tmccaslin @manav-gl
 /content/handbook/company/working-groups/api-vision.md @g.hickman @arturoherrero @timzallmann
 /content/handbook/company/working-groups/clickhouse-datastore.md @sgoldstein @nhxnguyen @nicolewilliams
 /content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @manav-gl
