@@ -73,7 +73,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Configuration parity**: Exact parity between old and new systems during migration is critical
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (OOMKills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
-- **Deployment timing tuning**: Kubernetes grace periods must exceed job timeouts; `maxUnavailable` and `maxSurge` settings impact deploy duration and require tuning
+
 
 ## Design and implementation details
 
@@ -234,6 +234,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 - Single ArgoCD application in [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps), separate config per `(environment, shard)`
 - Uses official [GitLab Runner Helm chart](https://docs.gitlab.com/runner/install/kubernetes.html) with Docker Machine support
 - Renovate creates MRs for version updates; merge to deploy
+- Tune Kubernetes grace periods (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
 
 **Open Question:** Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 
