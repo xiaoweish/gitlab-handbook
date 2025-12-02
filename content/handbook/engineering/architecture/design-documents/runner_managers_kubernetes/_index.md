@@ -73,6 +73,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Configuration parity**: Exact parity between old and new systems during migration is critical
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (OOMKills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
+- **Deployment timing tuning**: Kubernetes grace periods must exceed job timeouts; `maxUnavailable` and `maxSurge` settings impact deploy duration and require tuning
 
 ## Design and implementation details
 
