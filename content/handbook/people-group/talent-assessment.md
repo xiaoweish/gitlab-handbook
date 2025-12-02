@@ -5,16 +5,23 @@ description: "Overview of three critical pieces of GitLab's talent development p
 <!-- markdownlint-disable MD051 -->
 
 ## FY26 Talent Assessment & Q2 Promotion Cycle
+
 **Want the quick version?** Here's your TLDR on the next talent assessment cycle …
 
 **New for FY26:** We're combining the talent assessment cycle with Q2 promotion nominations to create a more streamlined experience. This means one assessment window where both performance/growth potential ratings and promotion nominations happen together.
 
 **Quick Timeline:**
+
 - **December 2025:** Get ready - [assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) template and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available to start drafting
+
 - **January 12-30, 2026:** Assessment and promotion nomination window
+
 - **February 2-27, 2026:** Leadership calibration sessions
+
 - **March 2026:** Annual Compensation Review (ACR)
+
 - **End of April 2026:** Manager communication window
+
 - **May 1, 2026:** Promotions and compensation changes effective
 
 **Want all the details?** Jump to the [full timeline](h/handbook/people-group/talent-assessment/#FY26-talent-assessment) for more details, or keep scrolling to learn about our approach, philosophy, and get answers to common questions.
@@ -443,7 +450,6 @@ Guidelines are as follows:
 1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
 1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
 
-
 It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
 
 While a recent promotion resets the performance factor evaluation, and a job transfer is internal mobility that may be a lateral job level, there are  soft skills and technical skills that are most likely transferable. When assessing team members who have transferred teams or changed roles throughout the year, managers should gather feedback from the previous manager on performance as well and take that into account when evaluating and documenting performance to reflect performance for the entire year. Managers should also provide the team member feedback on how they're doing in their current role to ensure they're set up for success, and aware of feedback moving forward in their current position.
@@ -704,7 +710,6 @@ Recommended process for our Mid Year check-in will be as follows:
 ### Timeline
 
 Mid-Year Check-In Timeline (FY2027): (to be updated)
-
 
 ## Succession Planning
 
