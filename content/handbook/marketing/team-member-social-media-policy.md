@@ -187,7 +187,7 @@ As a team member of GitLab, you are not authorized to create Company/brand socia
 
 **Contests or Sweepstakes on Your Social Media Profiles**
 
-As part of your role at GitLab, you may be responsible for a contest or a sweepstakes with social media elements. It’s important to follow legal guidelines. As a representative of GitLab, if you’re promoting the contest on your social media channels, it will need to follow the same rules as what the GitLab brand channels will need to follow. You can learn more about legal and contests in the handbook [here](/handbook/legal/marketing-collaboration/#contests-and-sweepstakes).
+As part of your role at GitLab, you may be responsible for a contest or a sweepstakes with social media elements. It’s important to follow legal guidelines. As a representative of GitLab, if you’re promoting the contest on your social media channels, it will need to follow the same rules as what the GitLab brand channels will need to follow. You can learn more about legal and contests in the handbook [here](/handbook/legal/policies/gifts-contributions/#broad-reach-marketing-activities).
 
 **Follow Website Terms of Use**
 
