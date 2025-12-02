@@ -250,6 +250,14 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 2. Gradually deploy additional shards, increase capacity, validate parity with Chef-managed fleet
 3. Decommission Chef-managed VMs; clean up [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt) and [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)
 
+### Process Updates
+
+Internal processes that need to be updated or eliminated:
+
+- Update or replace ChatOps runner commands
+- Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
+- Update deployment templates (TODO: add links)
+
 ## Alternative Solutions
 
 ### Do Nothing
