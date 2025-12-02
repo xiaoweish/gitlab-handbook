@@ -101,7 +101,7 @@ It’s your job to protect GitLab, our customers, and our team members. Whether 
 
 **DON’T speculate or add forward-looking statements**
 
-Forward-looking statements predict, project, or use future events as expectations or possibilities. team members must not speculate or add forward-looking statements to their opinions written on social media. Forward-looking statements could include statements on future financial growth projections, customer volume, subscription growth, and more. This would include forecasting, or when data is presented to argue for or against future trends. Not sure if it's public? Ask in the #safe Slack channel or [review the SAFE handbook page](https://handbook.gitlab.com/handbook/legal/safe-framework/).
+Forward-looking statements predict, project, or use future events as expectations or possibilities. team members must not speculate or add forward-looking statements to their opinions written on social media. Forward-looking statements could include statements on future financial growth projections, customer volume, subscription growth, and more. This would include forecasting, or when data is presented to argue for or against future trends. Not sure if it's public? Ask in the #safe Slack channel or [review the SAFE handbook page](/handbook/legal/safe-framework/).
 
 Some language indicators that you're talking about forward-looking statements would be using one of the following words: "will," "may," "should," "expects," "intends," "plans," "aims," "anticipates," "believes," "estimates," "predicts," "potential," "looking to," or "continue".
 
@@ -145,9 +145,9 @@ Before sharing work-related content, verify that the associated issue or documen
 
 Internet content (images, videos, text) is typically copyright protected, even when publicly posted. Always obtain permission before using others' content in your posts. Alternatives when permission isn't available:
 
-  * Link to the original content instead of copying it
-  * Use permissively-licensed resources like Unsplash for images
-  * Share GitLab-created assets, which are pre-approved for team use
+* Link to the original content instead of copying it
+* Use permissively-licensed resources like Unsplash for images
+* Share GitLab-created assets, which are pre-approved for team use
   
 When uncertain about usage rights, consult the `#legal` Slack channel for guidance.
 
@@ -167,7 +167,7 @@ While GitLab is a transparent company, we like to keep negative feedback 1:1. Te
 
 Professional relationships with fellow GitLab team members should extend to social media interactions. When connecting with team members on social media, maintain the same standards of professionalism and respect that guide our workplace communication.
 
-Follow GitLab’s [Communication Guidelines](https://handbook.gitlab.com/handbook/communication/) and [Anti-Harassment Policy](https://handbook.gitlab.com/handbook/people-group/anti-harassment/) to foster an inclusive and collaborative environment across all platforms.
+Follow GitLab’s [Communication Guidelines](/handbook/communication/) and [Anti-Harassment Policy](/handbook/people-group/anti-harassment/) to foster an inclusive and collaborative environment across all platforms.
 
 ## Brand Representation Guidelines
 
@@ -175,9 +175,9 @@ Follow GitLab’s [Communication Guidelines](https://handbook.gitlab.com/handboo
 
 Your social media presence should clearly distinguish you as a GitLab team member rather than the company itself. To prevent confusion:
 
-  * Do not use the GitLab logo as your profile picture
-  * Do not include GitLab in your @handle
-  * Do not add GitLab to your display name
+* Do not use the GitLab logo as your profile picture
+* Do not include GitLab in your @handle
+* Do not add GitLab to your display name
 
 Your profile should immediately identify you as an individual who works at GitLab, not as an official company account. The corporate marketing team actively monitors for brand impersonation and will report non-compliant profiles that fail to address concerns.
 
@@ -187,7 +187,7 @@ As a team member of GitLab, you are not authorized to create Company/brand socia
 
 **Contests or Sweepstakes on Your Social Media Profiles**
 
-As part of your role at GitLab, you may be responsible for a contest or a sweepstakes with social media elements. It’s important to follow legal guidelines. As a representative of GitLab, if you’re promoting the contest on your social media channels, it will need to follow the same rules as what the GitLab brand channels will need to follow. You can learn more about legal and contests in the handbook [here](https://handbook.gitlab.com/handbook/legal/marketing-collaboration/#contests-and-sweepstakes).
+As part of your role at GitLab, you may be responsible for a contest or a sweepstakes with social media elements. It’s important to follow legal guidelines. As a representative of GitLab, if you’re promoting the contest on your social media channels, it will need to follow the same rules as what the GitLab brand channels will need to follow. You can learn more about legal and contests in the handbook [here](/handbook/legal/marketing-collaboration/#contests-and-sweepstakes).
 
 **Follow Website Terms of Use**
 
@@ -208,5 +208,3 @@ GitLab will not enforce this Policy in a manner that would interfere with team m
 **United Kingdom**
 
 You may not use data obtained in the course of your employment with GitLab in any way which breaches the provisions of the Data Protection Act 1998.
-
-
