@@ -195,7 +195,7 @@ Most social media websites/services have rules concerning the use of and activit
 
 ## Ramifications of not following the social media policy
 
-If the Company finds any statements or claims that are false or misleading, or we discover an activity that does not follow this Policy, we will contact you to correct the situation. team members who violate this Policy may be subject to disciplinary action, up to and including termination, subject to local law. 
+If the Company finds any statements or claims that are false or misleading, or we discover an activity that does not follow this Policy, we will contact you to correct the situation. Team members who violate this Policy may be subject to disciplinary action, up to and including termination, subject to local law.
 
 ## Location-specific social media policy details
 
