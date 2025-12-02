@@ -269,3 +269,17 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/infrastructure/environments/ /handbook/engineering/infrastructure-platforms/environments/ 301
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
 /handbook/engineering/infrastructure/getting-assistance/ /handbook/engineering/infrastructure-platforms/getting-assistance/ 301
+
+# DevOps handbook structure reorganization - remove 2026-03-02
+/handbook/engineering/devops/dev/create/ /handbook/engineering/devops/create/ 301
+/handbook/engineering/devops/dev/create/* /handbook/engineering/devops/create/:splat 301
+/handbook/engineering/devops/dev/plan/ /handbook/engineering/devops/plan/ 301
+/handbook/engineering/devops/dev/plan/* /handbook/engineering/devops/plan/:splat 301
+/handbook/engineering/devops/ops/package/ /handbook/engineering/devops/package/ 301
+/handbook/engineering/devops/ops/package/* /handbook/engineering/devops/package/:splat 301
+/handbook/engineering/devops/ops/verify/ /handbook/engineering/devops/verify/ 301
+/handbook/engineering/devops/ops/verify/* /handbook/engineering/devops/verify/:splat 301
+/handbook/engineering/devops/ops/deploy/ /handbook/engineering/devops/deploy/ 301
+/handbook/engineering/devops/ops/deploy/* /handbook/engineering/devops/deploy/:splat 301
+/handbook/engineering/devops/ops/ /handbook/engineering/devops/ 301
+/handbook/engineering/devops/ops/* /handbook/engineering/devops/:splat 301
