@@ -4,7 +4,7 @@ description: Description of how PSIRT will manage cases
 aliases:
   - "/handbook/security/product-security/application-security/runbooks/psirt-case-lifecycle/"
 ---
-Last updated: September 2, 2025
+Last updated: December 3, 2024
 
 ## About the PSIRT Case Lifecycle
 
