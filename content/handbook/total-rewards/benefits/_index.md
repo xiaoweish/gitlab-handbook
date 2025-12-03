@@ -53,7 +53,6 @@ We create new programs with broad reach, high value, and long-term scalability a
 
 Benefits that support all team members, regardless of family structure or life circumstances. We conduct ongoing assessment to ensure our choices reflect our diverse, global team.
 
-
 #### 💡 Our CREDIT Values in Action
 
 **Collaboration:** We partner with top providers and networks to benchmark against similar companies, fostering understanding across all GitLab entities.
