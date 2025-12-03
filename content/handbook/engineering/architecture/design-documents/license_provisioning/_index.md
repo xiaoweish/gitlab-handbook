@@ -254,7 +254,7 @@ To make sure that team members already using GDK also get a self-managed GitLab 
       1. Find the related add-on purchase for the GitLab Duo add-on.
       1. Assign a seat for the GitLab Duo Enterprise add-on to the root user.
 
-```
+```mermaid
 graph TD
     accTitle: GitLab Duo Enterprise add-on provision flow
     accDescr: Flowchart showing the steps involved to provide a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on on an already installed GDK.
