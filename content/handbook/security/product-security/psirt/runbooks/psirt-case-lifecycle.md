@@ -46,7 +46,7 @@ We have the following SLO to triage, assess, and complete post-release reporting
 
 The PSIRT Triage workflow ensures accurate initial assessment and proper routing of vulnerabilities through the system based on their severity and characteristics.
 
-The following workflow applies to all reports within the scope of PSIRT but may include steps that are only applicable to [HackerOne reports](/handbook/security/product-security/application-security/runbooks/hackerone-process/).
+The following workflow applies to all reports within the scope of PSIRT but may include steps that are only applicable to [HackerOne reports](/handbook/security/product-security/psirt/runbooks/hackerone-process/).
 
 1. Monitor for new reports in [HackerOne](https://hackerone.com/bugs?organization_inbox_handle=gitlab_inbox&assigned_to_group_ids%5B%5D=108264&text_query=&end_date=&reported_to_team=&sort_direction=descending&sort_type=latest_activity&start_date=), email, and Slack.
 2. Acknowledge Receipt

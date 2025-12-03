@@ -27,7 +27,7 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**PSIRT Case Lifecycle**](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/)
 
-[**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+[**HackerOne Process**](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
 [**Handling unintended vulnerability disclosures**](/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/)
 

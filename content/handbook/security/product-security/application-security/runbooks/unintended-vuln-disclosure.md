@@ -56,7 +56,7 @@ For actions outlined below that involve paging SIRT, please check the "page imme
 
 #### Follow-up actions
 
-1. Ban the HackerOne researcher from the program following [the code of conduct violation](/handbook/security/product-security/application-security/runbooks/hackerone-process/#addressing-rules-of-engagement-or-code-of-conduct-violations) process.
+1. Ban the HackerOne researcher from the program following [the code of conduct violation](/handbook/security/product-security/psirt/runbooks/hackerone-process/#addressing-rules-of-engagement-or-code-of-conduct-violations) process.
 1. Communicate the situation to the Legal team via the `#legal` Slack channel or pinging them into the issue, so they can determine what (if any) steps need to be taken from a legal perspective
 1. Involve Communications to alert any potentially impacted customers.
 
