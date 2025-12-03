@@ -79,7 +79,7 @@ This approach offers several benefits:
 3. **Discoverability**: Design documents are easily accessible
    [through our public handbook](../../../architecture/design-documents/),
    aligning with engineering best practices.
-4. **Collaborative Decision-Making**: [Changes and discussions occur through merge requests](../../../architecture/workflow/#why-are-design-documents-tracked-in-merge-requests),
+4. **Collaborative Decision-Making**: [Changes and discussions occur through merge requests](../../architecture/workflow/#why-are-design-documents-tracked-in-merge-requests),
    ensuring visibility to all involved team members.
 5. **Comprehensive Entry Point**: The design document functions as a primary entry point for the initiative, containing:
    - An executive summary
