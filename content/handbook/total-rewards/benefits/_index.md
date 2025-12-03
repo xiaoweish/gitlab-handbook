@@ -61,7 +61,6 @@ Benefits that support all team members, regardless of family structure or life c
 
 **Efficiency:** We streamline processes to make accessing Benefits as simple as possible.
 
-
 **Diversity, Inclusion & Belonging:** We actively ensure our Benefit choices support every team member and regularly assess and improve inclusivity across all programs.
 
 **Iteration:** We iterate on improvements based on proven competitive practices and local regulations.
