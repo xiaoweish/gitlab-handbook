@@ -73,18 +73,41 @@ while making it hard to collaborate without a clearly defined interface.
 
 ## Proposal
 
-We propose modularizing the current GDK architecture by migrating Ruby
-and `Procfile` service definitions, Makefiles, component configuration,
-configuration file templates, Rake tasks, and Shell scripts to a single
-definition file for each component.
+By modularizing GDK, we transform the current monolithic development
+environment architecture into a **component-based architecture** where
+each GitLab component (such as Rails, Gitaly, Workhorse, PostgreSQL, and
+Redis) becomes a self-contained module that allows for integration
+through a standardized interface and logical isolation from the core GDK
+framework.
 
-We propose a multi-staged migration to ensure that GDK stability is not
-negatively affected by it.
+### Standardized component interface
 
-1. Create component definition files with only metadata
-1. Add CI health checks
-1. Implement the component definition parsing logic
-1. Incrementally migrate component definition files
+Each GDK component exposes a consistent contract that defines:
+
+- **Dependencies**: What other components this service requires (e.g., Rails requires PostgreSQL)
+- **Configuration**: Environment variables, ports, and settings the component needs
+- **Health checks**: How to verify the component is running correctly
+- **Lifecycle hooks**: Service start commands, setup instructions, and initialization procedures
+
+New components can be integrated by implementing this standard,
+well-known interface without having to modify the core GDK code. This
+makes it much easier for component owners to integrate their component
+into GDK.
+
+### Migration Path
+
+The transition to modularized GDK happens incrementally.
+
+1. **Foundation**: Establish the base component interface standard
+1. **Safety checks**: Introduce component ownership and smoke tests for each component
+1. **Immediate results**: Refactor 3-5 core services (Rails, PostgreSQL, Redis)
+1. **Expansion**: Convert remaining services to modular components
+1. **Default**: Make modular mode the default for new GDK installations
+
+This approach ensures that existing GDK installations continue to work
+unchanged during the transition. It also provides immediate results by
+adding smoke tests to yet untested components and refactoring a few
+components as examples.
 
 ## Design and implementation details
 
