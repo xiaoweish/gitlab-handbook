@@ -1,5 +1,7 @@
 ---
 title: "HackerOne Process"
+aliases:
+  - "/handbook/security/product-security/application-security/runbooks/hackerone-process/"
 ---
 
 ## Purpose and Overview of GitLab's Bug Bounty Program
