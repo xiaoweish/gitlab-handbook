@@ -43,21 +43,76 @@ instances for local development and reviews. It orchestrates required and
 optional services, manages service configuration, and assists in
 troubleshooting.
 
-Its architectural design has changed a lot since its creation in 2014 but
-it hasn't kept up with the scaling needs of GitLab development. Today,
-GDK already manages 40+ components, with more being added each year (7
-added in 2024), especially as soon as GDK supports Runway services.
+### Problem statement
 
-Adding a component to GDK requires changing core code in GDK in at least
-six places across three different programming languages, such as
-component configuration, its repository, installation and update
-instructions, runtime metadata, or config file templates. Additionally,
-there is no test framework for ensuring that component services are
-working correctly.
+GDK's monolithic architecture creates significant pain points that
+impact development velocity and system stability.
 
-This architectural debt also leaves the GDK maintainers (the Development
-Tooling team) with the responsibility for service-caused instabilities,
-while making it hard to collaborate without a clearly defined interface.
+**Tight coupling between component integration and orchestration code**:
+Component definitions are scattered across GDK's codebase in at least six
+different locations spanning three programming languages (Ruby, Shell,
+ERB templates). This includes component configuration in `config.rb`,
+repository definitions in Makefiles, installation instructions in Make
+targets, runtime metadata in static service files, and configuration
+templates in a global directory. This tight coupling makes it impossible
+to modify or test a component in isolation.
+
+**Monolithic nature preventing modular ownership**: All component
+integration code lives within GDK core, forcing every component addition
+or modification to go through the Development Tooling team. There is no
+clear interface or contract that component owners can implement
+independently, creating a bottleneck for service integration and making
+ownership attribution impossible.
+
+**Lack of component integration testability**: GDK has no test framework
+for validating that component services start correctly, respond to health
+checks, or integrate properly with their dependencies. This results in
+integration bugs regularly escaping to CI pipelines, the master branch,
+and even production deployments. Developers discover broken integrations
+only after time-consuming setup processes, often hours into their work.
+
+**Absence of clear ownership boundaries**: Many component integrations
+remain untested and unmaintained. When services fail, it's unclear
+whether the issue lies in GDK orchestration code or the component itself,
+leaving the Development Tooling team responsible for service-caused
+instabilities they don't own.
+
+### Current challenges
+
+These architectural limitations manifest in concrete challenges:
+
+**Reactive troubleshooting burden**: Developers spend significant time
+troubleshooting GDK issues that are difficult to diagnose due to the lack
+of component isolation.
+
+**Slow component integration**: Setting up and integrating new services
+takes 2-3 days for complex features such as AI services. This involves
+navigating GDK's codebase to find all the places that need modification,
+understanding implicit dependencies, and manually testing integration
+points without automated verification.
+
+**Unmaintained component integrations**: Without clear ownership
+attribution, many component integrations deteriorate over time. Component
+owners lack visibility into their service's GDK integration health, and
+the Development Tooling team lacks the domain expertise and capacity to
+maintain all 40+ components effectively.
+
+### Impact on business
+
+This monolithic architecture directly impacts GitLab's development
+velocity:
+
+- **Engineering productivity**: The 2-3 day integration time for new
+  services multiplied across teams significantly slows feature delivery,
+  particularly for strategic initiatives like AI capabilities.
+- **Increased maintenance costs**: Around [77% of the internal support requests](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
+  relating to GDK, which are handled by the Development Tooling group,
+  are about component-specific issues instead of improving core GDK
+  functionality. This friction reduces the innovation velocity of this
+  group.
+- **Quality and stability concerns**: Integration bugs escaping to
+  production create customer-facing incidents and erode confidence in the
+  development workflow.
 
 ### Goals
 
