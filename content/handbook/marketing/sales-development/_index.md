@@ -1709,7 +1709,7 @@ If the related SDR relays information that was not picked up in the new SDR's re
 **Q:** How do I request credit for a web direct opportunity? <br>
 **A:** On the opportunity record in Salesforce, compose a new Chatter message that includes the following:
 
-1. Tag a member of the Operations Team (Ramona Elliott or Ed Bao) or the Director of Global Commercial Sales Development (Brian Tabbert). **Do not tag Sales Support Yourself**
+1. Tag a member of the Operations Team (Ramona Elliott or Ed Bao)  **Do not tag Sales Support Yourself**
 2. Include a link to the record in Salesforce that shows your related two-way activity in the past 60 days. If your related activity is a phone call, you must have entered the details of the phone call into the Qualification Notes field on the lead record at the time of the call in order for it to be considered. Qualification Notes entered after the Web Direct opportunity has been created will not be considered for credit.
 3. Explain how you influenced their decision to purchase GitLab (helped with evaluation, uncovered a need, provided value, etc)
 The Operations team and/or Director will review the information and decide whether SAO credit is warranted. If confirmed, they will Chatter Sales Support to add you to the opportunity. If rejected, they will communicate to you the reasoning for their decision.
