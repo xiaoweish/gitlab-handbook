@@ -211,7 +211,7 @@ The shared services and components below are extracted from the GitLab [product 
 | Email - Outbound | |  | |
 | Elasticsearch  | Centralized with Specific Team | @changzhengliu<br />Global Search | |
 | GitLab K8S Agent  | Centralized with Specific Team | @nicholasklick<br />Configure |  |
-| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/dev/plan/knowledge/) |  |
+| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/plan/knowledge/) |  |
 | GitLab Rails  | Decentralized |  | DRI for each controller is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
 | GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
 | HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
