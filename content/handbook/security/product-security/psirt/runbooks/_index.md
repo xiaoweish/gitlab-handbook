@@ -13,10 +13,10 @@ This section contains operational runbooks for the Product Security Incident Res
 
 ### General Runbooks
 
-- [PSIRT Case Lifecycle](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/) - Description of how PSIRT manages vulnerability cases through their lifecycle
-- [How to handle upstream security patches](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/) - Process for handling security patches in upstream dependencies
 - [CVSS Calculation](/handbook/security/product-security/psirt/runbooks/cvss-calculation/) - Guide for calculating CVSS scores on GitLab security issues
 - [HackerOne Process](/handbook/security/product-security/psirt/runbooks/hackerone-process/) - Process for managing vulnerability reports through GitLab's bug bounty program
+- [How to handle upstream security patches](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/) - Process for handling security patches in upstream dependencies
+- [PSIRT Case Lifecycle](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/) - Description of how PSIRT manages vulnerability cases through their lifecycle
 
 ## Note for Team Members
 
