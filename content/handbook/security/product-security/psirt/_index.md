@@ -51,7 +51,7 @@ Our accountability is to triage and technically assess critical and exploitable 
 
 - **Product/Engineering Collaboration:**
   - Direct routing of vulnerability reports to Development Responsible Individuals (DRIs) and assistance with vulnerability reproduction
-   - Verification of vulnerability fixes and coordination of security releases (CVEs, blog posts, communications)
+  - Verification of vulnerability fixes and coordination of security releases (CVEs, blog posts, communications)
 
 - **Comms/PR Collaboration:**
   - Collaboration for security vulnerability messaging
@@ -142,4 +142,3 @@ Security Analysts are responsible for:
 ## Content Review and Updates
 
 This page will be reviewed quarterly to ensure alignment with company and divisional priorities, the GitLab Security product roadmap, and relevant business and operational changes. Updates may occur more frequently as business operations evolve.
-
