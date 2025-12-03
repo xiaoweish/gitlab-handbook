@@ -43,7 +43,7 @@ The Collaboration Project can include [RED Data](/handbook/security/policies_and
 
 To avoid unwanted exposure, all new Professional Services projects now require synchronous verification between GitLab’s PS Project Manager and the customer’s Project Manager (or main stakeholder) before any access is granted. This synchronous verification can happen in a Zoom session or in a session hosted by the customer. We will provide the Customer's representative on that synchronous call with `Developer` access.
 
-All subsequent team member invitations will be controlled and issued by Customer's Project Manager and require the Customer Project Manager to create a Merge Request adding or updating a `members.md` file with the names, emails, and access level (maximum: Developer) of the users they want added to the project. This Merge Request will then be reviewed and approved by the GitLab Proejct Manager, and the GitLab Project Manager will follow up by adding said team members to the project with `Developer` or lower access. This process will assist us in preventing cross-customer provision errors.
+All subsequent team member invitations will be controlled and issued by Customer's Project Manager and require the Customer Project Manager to create a Merge Request adding or updating a `members.md` file with the names, emails, and access level (maximum: Developer) of the users they want added to the project. This Merge Request will then be reviewed and approved by the GitLab Project Manager, and the GitLab Project Manager will follow up by adding said team members to the project with `Developer` or lower access. This process will assist us in preventing cross-customer provision errors.
 
 ## How far we've come
 
