@@ -132,7 +132,6 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group CI Platform | Monitoring integration |
 | [Diffblue Cover](https://docs.gitlab.com/integration/diffblue_cover/) | group Code Creation | AI based test generation |
 
-
 ### DRI Group Responsibilities
 
 Product groups designated as DRIs for integrations are responsible for:
