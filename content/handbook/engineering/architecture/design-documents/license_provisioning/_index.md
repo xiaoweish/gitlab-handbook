@@ -168,8 +168,11 @@ a payment method and buy the first license. This is required since creating a pa
 1. Create a new subscription with a self-managed GitLab Ultimate license and add the GitLab Duo Enterprise add-on
 with a default or specified number of seats.
 1. Store the new subscription in a file like `.gitlab_license`, which is ignored in `.gitignore`.
-1. When seeding the database, use the new subscription and add it to the local GitLab instance.
-1. This makes sure that team members automatically have a GitLab Enterprise license when setting up their GDK.
+1. When seeding the database, use the new subscription. In the database:
+   1. Create a new license using the activation code. This will store the self-managed GitLab Ultimate license.
+   1. Find the related add-on purchase for the GitLab Duo Enterprise add-on.
+   1. Assign a seat for the GitLab Duo Enterprise add-on to the root user.
+1. This makes sure that team members automatically have a self-managed GitLab Ultimate license with a GitLab Duo Enterprise add-on when setting up their GDK.
 
 The structure of `.gitlab_license` will be a JSON containing the details about the subscription:
 
@@ -179,14 +182,14 @@ The structure of `.gitlab_license` will be a JSON containing the details about t
   "expiration_date": "2026-11-12",
   "edition": "self_managed",
   "gitlab_tier": "ultimate",
-  "duo_tier": ""
+  "duo_tier": "enterprise"
 }
 ```
 
 ```mermaid
 graph TD
     accTitle: Fresh install flow
-    accDescr: Flowchart showing the steps involved to provide staging GitLab Enterprise licenses when installing GDK.
+    accDescr: Flowchart showing the steps involved to provide a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on when installing GDK.
 
   A[GDK install/reconfigure] -- `.gitlab_license` present? --> DONE;
   A[GDK install/reconfigure] -- `.gitlab_license` missing? --> B[Authenticate to CustomersDot];
@@ -211,8 +214,8 @@ other settings needed for local AI development.
 
 ```mermaid
 graph TD
-    accTitle: GitLab Duo Enterprise provision flow
-    accDescr: Flowchart showing the steps involved to provision staging GitLab Duo Enterprise licenses when setting up local AI development with GDK.
+    accTitle: GitLab Duo Enterprise add-on provision flow
+    accDescr: Flowchart showing the steps involved to provision a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on when setting up local AI development with GDK.
 
   A[setup_ai_services.rake] -- `.gitlab_license` present? --> B[Authenticate to CustomersDot];
   A[setup_ai_services.rake] -- `.gitlab_license` missing? --> C[Follow install/reconfigure approach];
@@ -224,18 +227,40 @@ graph TD
 
 ### Existing GDK instance
 
-To make sure that team members already using GDK also get a GitLab Enterprise license:
+To make sure that team members already using GDK also get a self-managed GitLab Ultimate license with the GitLab Duo Enterprise add-on:
 
-1. Add the creation of a subscription through the CustomersDot platform when reconfiguring GDK.
-1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform
-and create a new one as described before.
-1. Because there is a database already existing, the license needs to be added retrospectively.
-1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
-1. If the present license is not a cloud license, we need to create a new one and swap it.
-1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
-
-Once team members have their GitLab Enterprise license set up, they can follow the steps
-to configure local AI services and get a GitLab Duo Enterprise add-on automatically provided as described before.
+1. Enable license provisioning with `gdk config set gdk.license_provisioning.enabled true`.
+1. Because there is a database already existing, check if there is a license present.
+1. If there is a license present:
+   1. Check if it already fulfills the set configuration in the `gdk.yml`.
+   1. Check if it is a cloud license `License.current.cloud?`.
+   1. If the previous checks are met, extract the GitLab license into `.gitlab_license` and complete the provisioning.
+   1. If the previous checks are not met, authenticate to CustomersDot and check if the team member owns the present license.
+   1. If the team member owns the present license:
+     1. Authenticate to CustomersDot and add the missing products to the GitLab subscription.
+     1. Extract the GitLab license into `.gitlab_license`.
+     1. Do a quick database check to verify that the present license is the same as the one stored in `.gitlab_license`.
+     This can be done by comparing the data of the current license with the `activation_code` stored in `.gitlab_license`.
+     1. If the present license matches the stored license in `gitlab_license`, the desired license is already in use, and the provisioning is complete.
+     1. If the present license does not match the stored license in `gitlab_license`, use the new products. In the database:
+       1. Create a new license using the activation code. This will store the self-managed GitLab Ultimate license.
+       1. Find the related add-on purchase for the GitLab Duo Enterprise add-on.
+       1. Assign a seat of the GitLab Duo Enterprise add-on to the root user.
+   1. If the team member doesn't own the present license, it is not possible to add products to the GitLab subscription containing the license. Continue as if no license was present.
+1. If there is no license present:
+   1. Authenticate to CustomersDot to check for a valid and active payment method.
+   A payment method can be set in the [billing account settings](https://customers.staging.gitlab.com/billing_accounts)
+   and is usually created using the [test credit card](https://gitlab.com/gitlab-org/customers-gitlab-com/#testing-credit-card-information).
+   If there is no payment method present, team members will be redirected to the browser for them to create
+   a payment method and buy the first license. This is required since creating a payment method is only possible through the UI.
+   1. Use the CustomersDot GraphQL API to get the payment method ID of the payment method previously created.
+   1. Create a new subscription with a self-managed GitLab Ultimate license and add the GitLab Duo Enterprise add-on
+   with a default or specified number of seats.
+   1. Store the new subscription in `.gitlab_license`, which is ignored in `.gitignore`.
+   1. Use the new subscription. In the database:
+     1. Create a new license using the activation code. This will store the self-managed GitLab Ultimate license.
+     1. Find the related add-on purchase for the GitLab Duo add-on.
+     1. Assign a seat for the GitLab Duo Enterprise add-on to the root user.
 
 ### Setting up the local AI development environment with staging AI gateway and cells infrastructure
 
@@ -243,14 +268,40 @@ Running GDK with the cells infrastructure enabled requires licenses to be activa
 This is because the license database table is not sharded yet.
 
 1. Check the current settings to determine if GDK is running with cells enabled: `GDK.config.cells.enabled`.
-1. Add the creation of a subscription through the CustomersDot platform when reconfiguring GDK.
-1. If there is no license `.gitlab_license` available, connect to the CustomersDot platform
-and create a new one as described before.
-1. For each cell:
-   1. If there is a database already existing, the license needs to be added retrospectively.
-   1. If there is a license already in place, check if it is a cloud license `License.current.cloud?`.
-   1. If the present license is not a cloud license, we need to create a new one and swap it.
-   1. If the present license is a cloud license, but not present in `.gitlab_license`, we need to extract it.
+1. Enable license provisioning with `gdk config set gdk.license_provisioning.enabled true`.
+1. For the first cell:
+   1. If there is a database already existing, check if there is a license present.
+   1. If there is a license present:
+     1. Check if it already fulfills the set configuration in the `gdk.yml`.
+     1. Check if it is a cloud license `License.current.cloud?`.
+     1. If the previous checks are met, extract the license into `.gitlab_license`, complete the provisioning for this cell, and mark the license as valid for all other cells.
+     1. If the previous checks are not met, check if the team member owns the present license.
+     1. If the team member owns the present license, authenticate to CustomersDot and add the missing products to the GitLab subscription.
+     1. If the team member doesn't own the present license, it is not possible to add products to the GitLab subscription containing the license. Continue as if no license was present.
+   1. If there is no license present:
+     1. Authenticate to CustomersDot to check for a valid and active payment method.
+     A payment method can be set in the [billing account settings](https://customers.staging.gitlab.com/billing_accounts)
+     and is usually created using the [test credit card](https://gitlab.com/gitlab-org/customers-gitlab-com/#testing-credit-card-information).
+     If there is no payment method present, team members will be redirected to the browser for them to create
+     a payment method and buy the first license. This is required since creating a payment method is only possible through the UI.
+     1. Use the CustomersDot GraphQL API to get the payment method ID of the payment method previously created.
+     1. Create a new subscription with a self-managed GitLab Ultimate license and add the GitLab Duo Enterprise add-on
+     with a default or specified number of seats.
+     1. Store the new subscription in `.gitlab_license`, which is ignored in `.gitignore`.
+     1. Use the new subscription, add it to this cell, and mark the license as invalid for all other cells.
+1. For every other cell:
+   1. If the license is marked as valid:
+      1. Do a quick database check to verify that the present license is the same as the one stored in `.gitlab_license`.
+      This can be done by comparing the data of the current license with the `activation_code` stored in `.gitlab_license`.
+      1. If the present license matches the stored license in `gitlab_license`, the desired license is already in use.
+      1. If the present license doesn't match the stored license in `.gitlab_license`, continue as if the license was marked as invalid.
+   1. If the license is marked as invalid:
+      1. The current license in the database needs to be replaced by the one stored in `.gitlab_license`.
+      1. In the database:
+         1. Delete the current license.
+         1. Create a new license using the activation code. This will store the self-managed GitLab Ultimate license.
+         1. Find the related add-on purchase for the GitLab Duo add-on.
+         1. Assign a seat for the GitLab Duo Enterprise add-on to the root user.
 
 ## Alternative solutions
 
