@@ -2,6 +2,10 @@
 title: "R&D Interlock"
 ---
 
+## The R&D Interlock process is paused while being evaluated for alignment with the [Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/) planning effort. 
+## GitLab team members participating in the R&D Operating Model can find R&D Operating Model Instructions [here](https://docs.google.com/document/d/1r8rgOgN-3cCRiy0qn1GWexnkcU4DI9Zzm2CEPz8t3Yw/edit?usp=sharing)
+
+
 The **R&D Interlock Process** is used to align Product Management, User
 Experience, and Engineering teams on roadmap planning and coordinating
 execution. The interlock consists of three major components:
@@ -106,10 +110,6 @@ maintaining architectural integrity.
 - **Audience:** Product and Engineering leadership
 - **Owner:** Eng VP in alignment with Product
 - **Purpose:** Readiness, Feasibility, and Execution Planning
-- **Format:** One deck per section
-  ([template](https://docs.google.com/presentation/d/1UTjvJVl544gj9cYrmKeW8KI8dtXBZ6jzxywOuIxRHrI/edit)),
-  one roadmap overview for customer and engineering driven initiatives per
-  stage, Individual alignment slides for each initiative
 
 ### R&D Investment Roadmap
 
@@ -509,12 +509,6 @@ process.*
 Generally, where implementation work can be public, use an [internal note](https://docs.gitlab.com/user/discussions/#add-an-internal-note) to make notes or discuss any sensitive information. Examples include, but are not limited to, customer names, ARR impact, and other business details that shouldn't be publicly visible.
 
 If the implementation work is not in the `gitlab-org/` group, a separate interlock epic should be created using the [provided template](https://gitlab.com/groups/gitlab-org/-/epics/new?description_template=interlock_template). Each interlock epic should be linked to its corresponding workstream epic, allowing for easy navigation and drilldown into the actual implementation work. The interlock epic should be used to discuss anything related to the interlock process, and regularly updated with a summary on its "health" and progress.
-
-## R&D Interlock Planning Timelines
-
-- FY27Q2 Sep. 1, 2025 - Sep. 30, 2025
-- FY27Q3 Oct. 15, 2025 - Nov. 15, 2025
-- FY27Q4 Dec. 8, 2025 - Jan. 30, 2026
 
 ## Best Practices
 
