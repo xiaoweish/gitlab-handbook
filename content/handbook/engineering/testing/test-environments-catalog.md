@@ -19,15 +19,18 @@ This catalog documents the various test environments used across GitLab, includi
 **Purpose:** Environment subset within Staging for capturing mixed deployment issues. Receives deployments before full Staging rollout.
 
 **Key Features:**
+
 - Has Web, API, Git HTTPS, websockets, registry, pages, shell, Gitaly, and Praefect services available
 - Shares with Main (Staging): Sidekiq, PostgreSQL, Redis, and other data storage (meaning database and feature flags affect both stages)
 
 **Access:**
+
 You may already have an account since Production accounts are automatically brought to Staging. Create an access request in the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign to your manager for approval.
 
 Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Also, there will also be the word “next” in a green box next to the GitLab logo in the top left.
 
 **Testing:**
+
 - Runs two sets of blocking E2E smoke tests: one targeting Staging-Canary, one targeting Staging
 - Both test sets must pass for deployment to succeed
 - Runs full E2E environment-compatible tests
@@ -45,14 +48,17 @@ Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Al
 **Purpose:** Pre-production testing for GitLab.com deployments. Same topology as Production with pseudonymized production database. Deployed frequently (at least every few hours) before production deployments.
 
 **Key Features:**
+
 - Mirrors production topology and configuration
 - Includes Staging-Canary environment for gradual rollouts
 - Pseudonymized database snapshot from production
 
 **Testing:**
+
 - Runs smoke E2E test suite at each deployment
 
 **Access:** 
+
 You may already have an account since Production accounts are automatically brought to Staging. Create an access request in the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign to your manager for approval.
 
 [More details about Staging](/handbook/engineering/infrastructure-platforms/environments/#staging)
@@ -68,6 +74,7 @@ You may already have an account since Production accounts are automatically brou
 **Purpose:** Pre-production sandbox environment for testing latest Staging Canary code with full admin access and control over data. Covers Engineering Department testing needs in a production-like environment.
 
 **Key Features:**
+
 - Deployed in parallel with Staging Canary using Deployer and GET
 - 3k Cloud Native Hybrid Reference Architecture
 - Geo setup with US primary site and EU secondary site
@@ -78,9 +85,11 @@ You may already have an account since Production accounts are automatically brou
 - Advanced Search, Sentry, Snowplow tracking, and Audit event streaming configured
 
 **Testing:**
+
 No tests are running at deploy time.
 
 **Access:** 
+
 Go to staging-ref.gitlab.com and use your GitLab Google account. For Admin access, Sign in with Admin credentials from 1Password Engineering vault, then promote your user in Admin Area. To access SSH/Rails console request access to `gitlab-staging-ref` project via `#staging-ref` Slack channel or through the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests).
 
 For Feature Flags, use Use ChatOps commands in `#staging-ref` Slack channel.
@@ -98,14 +107,17 @@ For Feature Flags, use Use ChatOps commands in `#staging-ref` Slack channel.
 **Purpose:** Gradual rollout testing before full production. Environment subset within Production for controlled rollouts. Receives deployments before main production stage to minimize impact of issues.
 
 **Key Features:**
+
 - Subset of community traffic automatically routed to canary
 - Has Web, API, Git HTTPS, websockets, registry, pages, shell, Gitaly, and Praefect services available
 - Shares with Main (Production): Sidekiq, PostgreSQL, Redis, and other data storage (meaning database and feature flags affect both stages)
 
 **Access:**
+
 Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Also, there will also be the word “next” in a green box next to the GitLab logo in the top left.
 
 **Testing:**
+
 - Runs smoke E2E test suite on deployment
 - Runs on Feature Flag toggle
 
@@ -123,15 +135,18 @@ Set `gitlab_canary` cookie to `true` in your browser while accessing Staging. Al
 **Purpose:** Production environment for GitLab.com. Main SaaS platform serving the GitLab community. Full scale deployment with limited access.
 
 **Key Features:**
+
 - Two-stage deployment: Canary stage → Main stage
 - Canary stage receives deployments first, serves limited community traffic
 - Main stage serves remaining traffic for wider GitLab community
 - Release candidate deployments
 
 **Access:**
+
 Your GitLab account.
 
 **Testing:**
+
 - Runs smoke E2E test suite on deployment
 - Runs on Feature Flag toggle
 
@@ -172,9 +187,11 @@ Your GitLab account.
 **Purpose:** Validates release candidates for final self-managed releases and production patches. Also used by SREs for infrastructure change validation.
 
 **Key Features:**
+
 - Does not have full production HA topology or production database copy
 
 **Testing:**
+
 - Runs smoke E2E test suite on deployment
 
 [More details about Pre](/handbook/engineering/infrastructure-platforms/environments/#pre)
@@ -190,9 +207,11 @@ Your GitLab account.
 **Purpose:** Self-managed release validation. Validates security releases, self-managed final monthly and patch versions.
 
 **Key Features:**
+
 - Does not have full production HA topology or production database copy
 
 **Testing:**
+
 - Runs smoke E2E test suite on deployment
 
 [More details about Release](/handbook/engineering/infrastructure-platforms/environments/#release)
@@ -205,14 +224,18 @@ Your GitLab account.
 |------|--------|----------|-----|-----------|---------|--------|
 | Ephemeral | Active | Self-Managed | N/A (ephemeral) | `group::release-and-deploy` | [Release Environments](https://gitlab.com/gitlab-com/gl-infra/release-environments) | Contact `#g_release_and_deploy` |
 
-**Purpose:** Validation for backports to maintained versions. Uses GitLab Environment Toolkit (GET) for stable branch testing.
+**Purpose:** Validation for backports to maintained versions (three latest minor versions following GitLab's maintenance policy). Uses GitLab Environment Toolkit (GET) for stable branch testing.
 
 **Key Features:**
 
-- Validates changes to maintained stable branches
-- Ensures backports work correctly across supported versions
-- Ephemeral environments provisioned per validation
+- Creation is automated via CI
+- Environments deleted when versions fall out of maintenance policy support
+- Two Release Environment setups: pure Helm deployment in GKE cluster namespace (official). No manual testing; Uses GET and it is the encouraged environment for manual testing
 
+
+**Testing:**
+
+- Automated E2E smoke testing after deployments (blocking step in stable branch pipeline on Helm deployments)
 ---
 
 ### Review Apps
@@ -259,11 +282,10 @@ Static dedicated sandbox for Support workflows. Enables Support team to test and
 
 **Purpose:** Dedicated SRE sandbox for verifying changes
 
-Ephemeral environments for Dedicated infrastructure changes. Runs E2E suite as smoke test.
+Ephemeral environments for Dedicated infrastructure changes. Runs E2E smoke test suite.
 
 **Resources:**
 
-- [Setup Guide](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/sandbox-setup.md)
 - [Testing Documentation](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor/-/blob/main/docs/testing.md)
 
 ---
@@ -274,9 +296,7 @@ Ephemeral environments for Dedicated infrastructure changes. Runs E2E suite as s
 |------|--------|----------|-----|-----------|---------|--------|
 | Permanent | Active | Dedicated | N/A (internal) | Dedicated Team | [Switchboard UAT](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/sandbox/switchboard_uat) | Contact Dedicated team |
 
-**Purpose:** User acceptance testing for Dedicated
-
-Test environment for Dedicated automation and workflows.
+**Purpose:** User acceptance testing for Dedicated. Test environment for Dedicated automation and workflows.
 
 ---
 
@@ -286,16 +306,18 @@ Test environment for Dedicated automation and workflows.
 |------|--------|----------|-----|-----------|---------|--------|
 | Ephemeral | N/A | Self-Managed | N/A (ephemeral) | `group::build` (formerly Distribution) | [Reference Architecture Tester](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) | Automatic in CI |
 
-**Purpose:** Multi-node deployment validation in Omnibus MRs
+**Purpose:** Multi-node deployment validation in Omnibus MRs.
 
 Provisions environment, runs full E2E suite, then destroys. Validates that Omnibus packages work correctly in multi-node configurations.
 
 **Key Features:**
 
-- Used in Omnibus MR pipelines
-- Nightly FIPS testing
-- Tests reference architecture deployments
-- GCP project: `gitlab-build-4c16cc9e`
+- Currently supports 1k, 2k, and 3d architectures, as well as a more complex architectures - PG HA using Patroni - for testing omnibus-gitlab packages.
+
+**Testing:**
+
+- Nightly runs for EE, including FIPs testing (see below)
+- Runs full E2E test suite
 
 ---
 
@@ -303,18 +325,19 @@ Provisions environment, runs full E2E suite, then destroys. Validates that Omnib
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (ephemeral) | No clear owner (unowned) | [RAT FIPS](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) / [Issue #4022](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/work_items/4022) | Scheduled pipelines |
+| Ephemeral | Active | Self-Managed | N/A (ephemeral) | No clear owner | [RAT FIPS](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) / [Issue #4022](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/work_items/4022) | N/A |
 
-**Purpose:** Validate GitLab software meets FIPS 140-2/140-3 cryptographic standards
+**Purpose:** Validate GitLab software meets FIPS 140-2/140-3 cryptographic standards.
 
 Tests compliance requirements for U.S. Federal agencies and regulated industries. Infrastructure is created per pipeline run and destroyed after testing.
 
 **Key Features:**
 
-- Uses [RAT](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester)
+- Uses [RAT](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) for environment provision
 - Nightly FIPS Omnibus package builds
 
 **Testing:** 
+
 - Non-blocking, runs on nightly builds or manual EE pipeline triggers
 - Any scheduled FIPS E2E pipelines results available at `#e2e-run-fips`
 
@@ -336,13 +359,16 @@ Tests compliance requirements for U.S. Federal agencies and regulated industries
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Permanent | Active | SaaS Application | customers.staging.gitlab.com | GTM Systems Team | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com) | [GTM Environments](/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/) |
+| Permanent | Active | SaaS Application | customers.staging.gitlab.com | Fulfillment | [CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com) |  |
 
-**Purpose:** GTM SaaS application testing
+**Purpose:** Staging environment for GitLab Customers Portal. Connected with Zuora Central Sandbox.
 
-Staging environment for the customers portal. Connected with Zuora Central Sandbox.
+**Testing:**
 
-[GTM Environments](/handbook/sales/field-operations/sales-systems/gtm-integrated-environments/)
+- CustomersDot E2E tests run automatically against Staging after MR deployment. Test results appear in `#e2e-run-staging` and `#s_fulfillment_status` Slack channels.
+
+[CustomersDot Architecture](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/architecture#customersdot)
+[CustomersDot environment mappings](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/environment_mapping.md)
 
 ---
 
@@ -414,7 +440,7 @@ Tests against an [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) install
 - Self-managed environment running in Docker
 
 **Testing:**
-- Full E2E test suite
+- Full E2E test suite, excluding tests that run exclusively on live/permanent environments such as staging
 
 ---
 
@@ -442,7 +468,6 @@ Validates GitLab Helm charts in cloud-native Kubernetes environments. Deployed t
 
 Only known environment for OpenShift testing. [Operator CI Documentation](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/-/blob/master/doc/developer/ci.md#openshift-ci-clusters)
 
-**Limitations:** Does not cover Geo deployments
 
 ---
 
@@ -467,6 +492,7 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 **Purpose:** Automated testing framework for validating GitLab's backup and restore functionality across different Reference Architectures. Ensures reliability and integrity of GitLab's backup and restore processes through complete lifecycle testing from environment provisioning to data verification.
 
 **Key Features:**
+
 - Automated environment provisioning using GitLab Environment Toolkit (GET)
 - Realistic test data seeding via Test Data Generator
 - Full backup and restore lifecycle automation
@@ -475,6 +501,7 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 - GCP-based infrastructure (`gitlab-restore` project)
 
 **Testing:**
+
 - Automated weekly runs on Sundays for 1k and 3k architectures. Slack integration for automated reporting to `#tp-backup-results`.
 
 ---
@@ -493,7 +520,7 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
 |------|--------|----------|-----|-----------|---------|--------|
-| Ephemeral | N/A | Self-Managed | N/A (template) | Support Team | [Support GET Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) | [Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) |
+| Ephemeral | N/A | Self-Managed | N/A  | Support Team | [Support GET Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) | [Template](https://gitlab.com/gitlab-com/infra-standards/project-templates/support-Gitlab-Environment-Toolkit-template) |
 
 **Purpose:** Support team environment provisioning. Template project for Support team members to quickly create test environments using GitLab Environment Toolkit (GET).
 
@@ -518,13 +545,6 @@ Specialized environments for testing the Cells architecture implementation.
 | Ephemeral | Active | Self-Managed | N/A (ephemeral) | DevEx - Performance Enablement | [Performance Test RFH](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/performance-test-rfh) | Contact `#g_performance_enablement` |
 
 **Purpose:** Ad-hoc performance testing. Framework for creating performance test environments with idempotent scripts for easy reset and reuse.
-
-**Key Features:**
-
-- Reference architecture configurations
-- Easy environment recreation
-- Performance benchmarking capabilities
-
 
 ---
 
