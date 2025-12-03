@@ -182,17 +182,16 @@ graph TD
     accTitle: Fresh install flow
     accDescr: Flowchart showing the steps involved to provide a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on when installing GDK.
 
-  A[GDK install/reconfigure] -- `.gitlab_license` present? --> DONE;
-  A[GDK install/reconfigure] -- `.gitlab_license` missing? --> B[Authenticate to CustomersDot];
-  B[Authenticate to CustomersDot] -- Subscription present? --> C[Create and populate `.gitlab_license`;]
-  C[Create and populate `.gitlab_license'] -- cloud license? --> D[Check GitLab EE on the local instance];
-  D[Check GitLab EE on the local instance] -- GitLab EE active? --> DONE;
-  D[Check GitLab EE on the local instance] -- GitLab EE not active? --> E[Activate GitLab EE on the local instance];
-  C[Create and populate `.gitlab_license`] -- legacy license? --> F[Create a new license];
-  E[Activate GitLab EE on the local instance] --> DONE;
-  B[Authenticate to CustomersDot] -- Subscription missing? --> F[Create a new license];
-  F[Create a new license] --> G[Populate `.gitlab_license` & activate GitLab EE on the local instance];
-  G[Populate `.gitlab_license` & activate GitLab EE on the instance] --> DONE;
+  A[Enable license provisioning] -- `gdk config set gdk.license_provisioning.enabled true` --> B[GDK install];
+  B[GDK install] --> C{valid payment menthod present on CustomersDot?};
+  C{valid payment menthod present on CustomersDot?} -- no --> D[Redirect team member to CustomersDot];
+  C{valid payment menthod present on CustomersDot?} -- yes --> F[Subscription with GitLab Ultimate + GitLab Duo Enterprise];
+  D[Redirect team member to CustomersDot] -- Create new payment method by buying first product --> E[GDK reconfigure];
+  E[GDK reconfigure] -- use previously created payment method --> F[Subscription with GitLab Ultimate + GitLab Duo Enterprise];
+  F[Subscription with GitLab Ultimate + GitLab Duo Enterprise] --> G[store subscription in `.gitlab_license`];
+  G[Store subscription in `.gitlab_license`] --> H[Seed the database];
+  H[Seed the database] --> I[Create a new license and activate it with the code] --> K[DONE];
+  H[Seed the database] --> J[Assign a seat for the GitLab Duo Enterprise add-on to the root user] --> K[DONE];
 ```
 
 ### Setting up the local AI development environment with staging AI gateway
@@ -208,12 +207,14 @@ graph TD
     accTitle: GitLab Duo Enterprise add-on provision flow
     accDescr: Flowchart showing the steps involved to provision a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on when setting up local AI development with GDK.
 
-  A[setup_ai_services.rake] -- `.gitlab_license` present? --> B[Authenticate to CustomersDot];
-  A[setup_ai_services.rake] -- `.gitlab_license` missing? --> C[Follow install/reconfigure approach];
-  C[Follow install/reconfigure approach] -- restart --> A[setup_ai_services.rake];
-  B[Authenticate to CustomersDot] -- GitLab Duo Enterprise not assigned? --> D[Assign GitLab Duo Enterprise to current subscription];
-  B[Authenticate to CustomersDot] -- GitLab Duo Enterprise assigned? --> E[Activate GitLab Duo Agent Platform in current instance];
-  D[Assign GitLab Duo Enterprise to current subscription] --> E[Activate GitLab Duo Agent Platform in current instance];
+  A[setup_ai_services.rake] --> B{`.gitlab_license` present?};
+  B{`.gitlab_license` present?} -- yes --> C[Authenticate to CustomersDot];
+  B{`.gitlab_license` present?} -- no --> D[Follow install approach];
+  D[Follow install approach] -- restart --> A[setup_ai_services.rake];
+  C[Authenticate to CustomersDot] --> E{GitLab Duo Enterprise add-on assigned?};
+  E{GitLab Duo Enterprise add-on assigned?} -- no --> F[Assign GitLab Duo Enterprise to current subscription];
+  E{GitLab Duo Enterprise add-on assigned?} -- yes --> G[Activate GitLab Duo Agent Platform in the current instance];
+  F[Assign GitLab Duo Enterprise to current subscription] --> G[Activate GitLab Duo Agent Platform in the current instance];
 ```
 
 ### Existing GDK instance
@@ -252,6 +253,29 @@ To make sure that team members already using GDK also get a self-managed GitLab 
       1. Create a new license using the activation code. This will store the self-managed GitLab Ultimate license.
       1. Find the related add-on purchase for the GitLab Duo add-on.
       1. Assign a seat for the GitLab Duo Enterprise add-on to the root user.
+
+```
+graph TD
+    accTitle: GitLab Duo Enterprise add-on provision flow
+    accDescr: Flowchart showing the steps involved to provide a staging GitLab Ultimate license with the GitLab Duo Enterprise add-on on an already installed GDK.
+
+  A[Enable license provisioning] -- `gdk config set gdk.license_provisioning.enabled true` --> B[GDK reconfigure];
+  B[GDK reconfigure] --> C{Local license present?};
+  C{Local license present?} -- yes --> D{As configured in `gdk.yml`?};
+  C{Local license present?} -- no --> E[Authenticate to CustomersDot];
+  D{As configured in `gdk.yml`?} -- yes --> F{Cloud license?};
+  D{As configured in `gdk.yml`?} -- no --> E[Authenticate to CustomersDot];
+  F{Cloud license?} -- yes --> G[Extract the license to `.gitlab_license`];
+  F{Cloud license?} -- no --> E[Authenticate to CustomersDot];
+  E[Authenticate to CustomersDot] --> H[Add missing product/Create new subscription];
+  H[Add missing product/Create new subscription] --> G[Extract the license to `.gitlab_license`];
+  G[Extract the license to `.gitlab_license`] --> I{License in database?};
+  I{License in database?} -- yes --> J[Complete provisioning];
+  I{License in database?} -- no --> K[Seed the database];
+  J[Complete provisioning] --> L[DONE];
+  K[Seed the database] --> M[Create a new license and activate it with the code] --> L[DONE];
+  K[Seed the database] --> N[Assign a seat for the GitLab Duo Enterprise add-on to the root user] --> L[DONE];
+```
 
 ### Setting up the local AI development environment with staging AI gateway and cells infrastructure
 
