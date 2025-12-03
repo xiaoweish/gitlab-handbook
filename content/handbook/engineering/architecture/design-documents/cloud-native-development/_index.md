@@ -49,8 +49,7 @@ Our production environments employ modern, cloud-native tech
 to deploy GitLab in an isolated and reproducible way.
 
 However, development environments have not kept up because GDK didn't have a dedicated owner and relied mainly on voluntary contributions. This significant under-investment in
-development environments now poses scalability and stability risks when
-the GitLab application keeps scaling in complexity at the current rate.
+development environments now poses scalability and stability risks as the GitLab application continues to scale in complexity.
 
 To address this, we have improved stability reactively during FY26 Q2 but this
 doesn't prevent or mitigate future instabilities in development
