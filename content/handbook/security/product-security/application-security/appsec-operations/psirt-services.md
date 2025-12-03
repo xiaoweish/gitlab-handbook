@@ -21,7 +21,7 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**Working With SIRT**](/handbook/security/product-security/psirt/runbooks/working-with-sirt/)
 
-[**CVSS Calculation**](/handbook/security/product-security/application-security/runbooks/cvss-calculation/)
+[**CVSS Calculation**](/handbook/security/product-security/psirt/runbooks/cvss-calculation/)
 
 [**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
 
