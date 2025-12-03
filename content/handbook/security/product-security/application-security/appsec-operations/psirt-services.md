@@ -25,7 +25,7 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
 
-[**PSIRT Case Lifecycle**](/handbook/security/product-security/application-security/runbooks/psirt-case-lifecycle/)
+[**PSIRT Case Lifecycle**](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/)
 
 [**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
 
