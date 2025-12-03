@@ -175,7 +175,7 @@ Non-group specific counterparts typically also step in when the related group ha
 | Marketing        | Open Source Prog.      | TBD                                          | {{< member-by-name "Andrew Conrad" >}} | weekly team meeting |
 | Customer Success | Customer Success       | TBD                                          | TBD                                    | weekly on Fri join EMEA scrum |
 | Sales            | Sales                  | TBD                                          | {{< member-by-name "Mike Dunninger" >}} / {{< member-by-name "Tine Sørensen" >}} | N/A |
-| Security         | Security Operations    | TBD                                          | TBD | N/A |
+| Security         | Security Operations    | {{< member-by-name "Jorge Lopez" >}}         | TBD | N/A |
 | UX               | Tech Writing           | TBD                                          | {{< member-by-name "Mike Lockhart" >}} | weekly team meeting |
 | Quality          | Reference Architecture | {{< member-by-name "Grant Young" >}}         | {{< member-by-name "Simon Street" >}}  | N/A |
 
