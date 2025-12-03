@@ -37,7 +37,6 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | Jenkins | group Pipeline Execution | CI/CD pipeline integration |
 | JetBrains TeamCity CI | group Pipeline Execution | CI/CD pipeline integration |
 
-
 #### External Issue Trackers
 
 | Integration | DRI Group | Rationale |
