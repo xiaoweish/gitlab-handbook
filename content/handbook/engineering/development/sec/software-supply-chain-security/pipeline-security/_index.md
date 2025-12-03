@@ -176,7 +176,7 @@ Before the team will accept an issue into a milestone for work it must meet thes
 - Issues labeled with ~"type::feature" include a well stated "why" and customer problem
 - Issues labeled ~"type::bug" include steps to reproduce
 - Designs are in the design tab if needed
-- If the issue will be worked on by Software Supply Chain Security:Pipeline Security engineers, it has a [weight](/handbook/engineering/devops/dev/create/source-code/backend/#weighting-issues)
+- If the issue will be worked on by Software Supply Chain Security:Pipeline Security engineers, it has a [weight](/handbook/engineering/devops/create/source-code/backend/#weighting-issues)
 - Design proposal satisfies the [UX Definition of Done (DoD)](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)
 
 #### Definition of Blocked

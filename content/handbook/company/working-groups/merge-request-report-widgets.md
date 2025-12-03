@@ -16,7 +16,7 @@ description: "The GitLab Merge Request Report Widgets Working Group aim is to as
 | Pajamas documentation | [Region: Merge request reports](https://design.gitlab.com/patterns/merge-request-reports/) |
 | Design specs | [Pajamas UI Kit](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Component-library?node-id=38193%3A30482) |
 | Associated OKRs | [product#2872](https://gitlab.com/gitlab-com/Product/-/issues/2872) |
-| DRIs for each Widget | [DRI list](/handbook/engineering/devops/dev/create/code-review/report-widgets-dri-list/) |
+| DRIs for each Widget | [DRI list](/handbook/engineering/devops/create/code-review/report-widgets-dri-list/) |
 
 ## Charter
 
