@@ -193,4 +193,4 @@ We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/creat
 
 Even though the topic of Merge Request falls under Code Review, the code powering the Merge Request Report Widgets (see [Working Group](/handbook/company/working-groups/merge-request-report-widgets/)) is written and maintained by a larger group.
 
-Please refer to the [List of DRIs](/handbook/engineering/devops/dev/create/code-review/report-widgets-dri-list/) for communication and troubleshooting purposes relating to these Widgets.
+Please refer to the [List of DRIs](/handbook/engineering/devops/create/code-review/report-widgets-dri-list/) for communication and troubleshooting purposes relating to these Widgets.
