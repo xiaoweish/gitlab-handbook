@@ -46,7 +46,7 @@ Follow these steps to create a new Outbound Contact Request ticket for the custo
 1. Assign the ticket to yourself.
 1. [Avoid sending RED data](handbook/support/workflows/sending_notices/#avoid-sending-red-data) in the ticket:
     1. Include information in a password protected, zipped file following the steps for [sending logs and personal data](handbook/support/workflows/log_requests/#sending-logs-and-other-personal-data).
-    1. For project paths, use the [GitLab API Helper](https://chromewebstore.google.com/detail/gitlab-api-helper/eahadajgihknngdbmbnaodnaoghndknd?authuser=0&hl=en) to [generate anonymous project URLs](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7309#note_2904096631).
+    1. For project paths, use the [GitLab API Helper](https://chromewebstore.google.com/detail/gitlab-api-helper/eahadajgihknngdbmbnaodnaoghndknd?authuser=0&hl=en) to [generate anonymous project URLs](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7309).
 1. After sending the initial outreach message to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 
 ## Keep the customer informed
