@@ -153,6 +153,34 @@ Everything in the Staff Product Designer role, plus:
 
 A Principal Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while [fostering a culture of ownership of personal performance](/handbook/values/#results-competency).
 
+### Distinguished Product Designer
+
+A Distinguished Product Designer operates at the highest level of individual contribution, serving as a strategic design leader who shapes GitLab's product direction and represents design excellence both internally and externally.
+
+#### Distinguished Job Grade
+
+The Distinguished Product Designer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+
+#### Distinguished Responsibilities
+
+Everything in the Principal Product Designer role, plus:
+
+- **Product knowledge:** Possess comprehensive knowledge across GitLab's entire product surface and deep expertise in multiple domains. Partner with executives and senior leadership to shape product strategy, ensuring user-centered design is foundational to company direction.
+- **Research:** Champion a culture of evidence-based design across the organization. Synthesize research across multiple domains to identify patterns, opportunities, and strategic insights that inform company-wide decisions. Partner with UX Research leadership to define research strategy.
+- **Deliverables:** Lead design on the most complex, ambiguous, and strategically important initiatives--those that span multiple stages, require significant organizational alignment, or represent new product territoroes. Define multi-year design visions that connect product experiences to GitLab's mission and market position.
+- **Communication:** Communicate design vision and strategy to executives, board members, and external stakeholders with clarity and conviction. Represent GitLab's design perspective in exeucutive-level discussions, influencing company direction and investment priorities.
+- **Craft:** Set and evolve the quality bar for design excellence across GitLab. Establish frameworks, principles, and criteria that guide design decisions organization-wide. Drive innovation in design practice, introducing approaces that elevate the entire design team's capabilities.
+- **Design system:** Provide strategic direction for the Pajamas Design System evolution, ensuring it scales with product complexity and supports long-term experience goals. Identify systemic experience patterns that should become platform capabilities.
+- **Thought leadership:** Represent GitLab as a recognized voice in the design industry through keynotes, publications, and community engagement. Shape industry conversations on topics relevant to GitLab's mission. Build GitLab's reputation as a destination for world-class design talent.
+- **Cross-stage collaboration:** Build strong partnerships with VPs and Directors across Product, Engineering, Brand, and other functions. Navigate complex organizational dynamics to drive alignment on experience-critical intitatives. Represent design in cross-functional forums.
+- **Mentoring:** Partner with design leadership on organizational strategy, team structure, and capbility development. Mentor Principal and Staff designers, accelerating their growth and expanding their impact. Cultivate a healthy design culture that attracts and retains exceptional talent.
+- **Vision:** Anticipate market shifts and emerging user needs, translating foresight into strategic design initiatives. Lead speculative design initiatives that inform long-term product strategy. Balance near-term execution needs with investment in future-focused design exploration.
+- **Goal setting:** Partner with executives to define experience-level goals that drive company results. Ensure design intiatives are measureable and connected to business outcomes.
+
+#### Distinguished Requirements
+
+A Distinguished Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while driving a culture of accountability across the organization and coaching others to achieve ambitious goals.
+
 ## Foundations Specialty
 
 In addition to embedding in [groups](/handbook/product/categories/#hierarchy) that focus on a specific product area, we also have a Foundations team that works on building a cohesive and consistent user experience across platform experiences like navigation, both visually and functionally. You'll be responsible for leading the direction of the experience design, visual style, and technical tooling of the GitLab product. You'll act as a centralized resource, helping to triage large-scale experience problems as the need arises.
