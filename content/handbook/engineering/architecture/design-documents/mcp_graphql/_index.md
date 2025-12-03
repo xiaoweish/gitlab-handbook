@@ -62,7 +62,7 @@ integration:
 - Creating a generic GraphQL client library
 - Parallel mutation execution (GraphQL executes mutations sequentially)
 
-## Proposal
+## Solution
 
 Introduce a **two-layer architecture** for GraphQL-based MCP tools:
 
