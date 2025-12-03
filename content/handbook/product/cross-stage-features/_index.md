@@ -36,7 +36,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | GitHub | group Pipeline Execution | CI/CD pipeline integration |
 | Jenkins | group Pipeline Execution | CI/CD pipeline integration |
 | JetBrains TeamCity CI | group Pipeline Execution | CI/CD pipeline integration |
-| Diffblue Cover | group Pipeline Execution | CI/CD pipeline integration |
+
 
 #### External Issue Trackers
 
@@ -131,6 +131,8 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Gmail Actions Buttons](https://docs.gitlab.com/ee/integration/gmail_action_buttons_for_gitlab.html) | group Plan:Project Management | Email integration with operational response capabilities |
 | [Squash TM](https://docs.gitlab.com/ee/user/project/integrations/squash_tm.html) | group Plan:Product Planning | Test management integration |
 | [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group CI Platform | Monitoring integration |
+| [Diffblue Cover](https://docs.gitlab.com/integration/diffblue_cover/) | group AI-powered: Code Creation Group | AI based test generation |
+
 
 ### DRI Group Responsibilities
 
