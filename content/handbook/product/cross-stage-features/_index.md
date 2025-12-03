@@ -131,7 +131,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Gmail Actions Buttons](https://docs.gitlab.com/ee/integration/gmail_action_buttons_for_gitlab.html) | group Plan:Project Management | Email integration with operational response capabilities |
 | [Squash TM](https://docs.gitlab.com/ee/user/project/integrations/squash_tm.html) | group Plan:Product Planning | Test management integration |
 | [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group CI Platform | Monitoring integration |
-| [Diffblue Cover](https://docs.gitlab.com/integration/diffblue_cover/) | group AI-powered: Code Creation Group | AI based test generation |
+| [Diffblue Cover](https://docs.gitlab.com/integration/diffblue_cover/) | group Code Creation | AI based test generation |
 
 
 ### DRI Group Responsibilities
