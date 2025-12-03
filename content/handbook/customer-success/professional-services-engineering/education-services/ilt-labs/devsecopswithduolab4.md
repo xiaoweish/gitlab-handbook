@@ -11,7 +11,7 @@ In this lab, you will see how GitLab Duo can writing and testing code inside of 
 
 ## Task A. Using Code Suggestions to Write a New Function
 
-1. Navigate to the root of your GitLab Duo Principles Project.
+1. Navigate to the root of your *Duo Demo* project.
 
 1. Select the `main.go` file.
 

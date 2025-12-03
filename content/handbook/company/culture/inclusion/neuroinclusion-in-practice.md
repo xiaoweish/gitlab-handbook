@@ -79,7 +79,7 @@ Team members can explore available adjustments, assistive tools, and country-spe
 
 - [Accessibility & Accommodations Handbook](https://internal.gitlab.com/handbook/people-group/diversity-inclusion-belonging/accessibility-and-accommodations/)  
 - [Global Accessibility and Accommodations Policy](/handbook/people-policies/)  
-- Contact **Team Member Relations** via HelpLab 
+- Contact **Team Member Relations** via HelpLab
 
 ---
 

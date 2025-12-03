@@ -282,12 +282,12 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 
 | Auto-MQL Behavior | Campaign Description | Points Assigned | Schedule/Flow Limit |
 | ------ | ------ | ------ | ------|
-|   Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
-|  Inbound - High  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
+| Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
+| Inbound - High  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
 | [PTP Score](https://internal.gitlab.com/handbook/sales/propensity_models/)  |Newly assigned a 4 or 5 score via the Propensity Model alongside being assigned an `A` or `B` ranking via Lead Score Classification.<br> See [Educational deck](https://docs.google.com/presentation/d/1dxSXekzw-SIF1g4pjNf6QGNBUY1L6euggsqqr9BTHUY/edit#slide=id.g1d24c3e4ddd_5_252) or handbook for details <br>  | +100 | 1/90 days |
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
-|MM+ and PubSec ICP SaaS Trials |Trials matching the <abbr title="Internet Software & Services, Banking, Finance, Telecommunications, Aerospace & Defense, Insurance, Healthcare, Pharmaceuticals, Automotive, Manufacturing, Technology Or Fortune 500 ranking is true">ICP sales segment</abbr>, currently limited to SaaS trials|+100 |1/6 months|
+|MM+ Valuable Trials | MM+ and Valuable Trials (SaaS & Self-Managed) |+100 |1/6 months|
 
 #### Behavior Scoring
 
@@ -302,6 +302,7 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Content - High|Analyst Reports| +35|Everytime|
 |* Content - Med|Gated Content|+15|  Everytime|
 |* Content -  Low|Content Syndication|+10| 1/30 days|
+| Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
 |* Survey - Med|(None Defined)    |+30| Everytime|
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
@@ -310,7 +311,6 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
 |* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
 |Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
-| Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
 
 ##### Interaction Boosters
 

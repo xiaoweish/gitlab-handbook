@@ -53,4 +53,4 @@ as soon as the documents are ready for review.
 - Go multi-modal and [add an announcement](https://gitlab-com.gitlab.io/support/toolbox/forms_processor/SWIR/) to the [Support Week in Review (SWIR)](/handbook/support/#support-week-in-review), using the "Team Member Updates" category
 - Move the promotion doc to the [Individual Docs folder](https://drive.google.com/drive/search?q=Individual%20Docs)
   in the shared `Support` drive on Google Drive.
-- Add a link to the doc to the [Completed Promotions](https://drive.google.com/drive/u/0/search?q=completed%20promotions) document for future promotees to refer to. 
+- Add a link to the doc to the [Completed Promotions](https://drive.google.com/drive/u/0/search?q=completed%20promotions) document for future promotees to refer to.

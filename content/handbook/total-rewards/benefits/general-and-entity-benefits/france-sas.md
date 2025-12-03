@@ -8,7 +8,7 @@ description: "GitLab France S.A.S. benefits specific to France-based team member
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all France team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all France team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -17,7 +17,7 @@ In addition to the local benefits listed below, all France team members have acc
 GitLab provides comprehensive supplementary medical insurance through AXA Health Insurance to enhance your healthcare coverage beyond the French social security system. This valuable coverage includes medical, vision, dental, and maternity benefits designed to support your health and wellness needs.
 
 <details markdown="1">
-<summary>Eligibility Requirements</summary> 
+<summary>Eligibility Requirements</summary>
 
 - All GitLab France S.A.S. team members
 - Coverage begins from your hire date
@@ -26,7 +26,7 @@ GitLab provides comprehensive supplementary medical insurance through AXA Health
 </details>
 
 <details markdown="1">
-<summary>Coverage & Key Features</summary> 
+<summary>Coverage & Key Features</summary>
 
 - 100% employer-paid coverage for team members
 - 66% employer contribution for dependent premiums
@@ -47,7 +47,7 @@ GitLab provides comprehensive supplementary medical insurance through AXA Health
 </details>
 
 <details markdown="1">
-<summary>Important Dates & Details</summary> 
+<summary>Important Dates & Details</summary>
 
 - Enrollment window: First two weeks from hire date
 - Coverage effective: Date of hire
@@ -165,7 +165,7 @@ GitLab France offers comprehensive parental leave benefits that meet or exceed s
 1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
 2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 3. Apply for social security benefits as applicable
-4. Provide required documentation to leaves@gitlab.com 
+4. Provide required documentation to leaves@gitlab.com
 
 </details>
 
@@ -198,7 +198,7 @@ GitLab France offers comprehensive parental leave benefits that meet or exceed s
 1. Submit "Parental Leave" request in Workday at least 30 days before leave start date
 2. Review [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 3. Apply for social security benefits as applicable
-4. Provide required documentation to leaves@gitlab.com 
+4. Provide required documentation to leaves@gitlab.com
 
 </details>
 
@@ -226,7 +226,7 @@ Generally unpaid unless eligible for GitLab Sick Time policy
 <details markdown="1">
 <summary>How to Request</summary>
 
-- Contact Absence Management Team at leaves@gitlab.com 
+- Contact Absence Management Team at leaves@gitlab.com
 - Submit medical certificate with your request
 - Specify dates needed
 
@@ -279,8 +279,8 @@ Must track time in both Workday and Mihi
 <details markdown="1">
 <summary>Contact Information</summary>
 
-- Technical support (Mihi): support@mihi.info 
-- Policy questions: leaves@gitlab.com 
+- Technical support (Mihi): support@mihi.info
+- Policy questions: leaves@gitlab.com
 
 </details>
 
@@ -319,7 +319,7 @@ Beyond 6 months:
 
 1. Notify GitLab within 48 hours via "Out Sick" in Workday
 2. Enter sick time in Mihi platform
-3. Send sheet no. 3 from physician to leaves@gitlab.com 
+3. Send sheet no. 3 from physician to leaves@gitlab.com
 4. Submit sheets no. 1 & 2 to social security organization
 5. For extensions: Notify within 48 hours with updated sheet no. 3
 
@@ -337,7 +337,7 @@ Beyond 6 months:
 <details markdown="1">
 <summary>Contact Information</summary>
 
-Sick leave reporting and policy questions: leaves@gitlab.com 
+Sick leave reporting and policy questions: leaves@gitlab.com
 
 </details>
 
@@ -357,7 +357,7 @@ All France team members must track working hours and time away to comply with Fr
 <details markdown="1">
 <summary>Contact Information</summary>
 
-- Technical support: support@mihi.info 
+- Technical support: support@mihi.info
 - Policy questions: leaves@gitlab.com
 
 </details>
@@ -367,5 +367,5 @@ All France team members must track working hours and time away to comply with Fr
 For any questions, reach out to our support teams:
 
 - **Benefits**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
-- **Leave and absence**: leaves@gitlab.com 
+- **Leave and absence**: leaves@gitlab.com
 - **Additional resources**: [People Operations page](/handbook/people-group/)

@@ -30,7 +30,7 @@ The Accelevents UX for our instance is split into 2 distinct areas:
    - Use `GitLab Owned + Public Event Template (w/ Marketo connection)` for any event that will be public. This template includes the Marketo integration for transferring registrant info into our CRM
    - Use `Internal GitLab Template (w/o Marketo connection)` for any internal event where registrant info will not be used for sales purposes. This template is not connected to Marketo by default
 1. Select the correct template from the options above and select `Use Template (create event)`
-   - It's possible to create events from scratch but that is unadvised in some cases. The template `GitLab Owned + Public Event Template (w/ Marketo connection)`has been customized for its use case. The landing page + registration form has been fitted with custom code, meant to fulfill the specific needs of a public event. Additionally, this template has been set to sync leads to Marketo. For internal-only events, it is acceptable to start from scratch or use an "internal" template - but foregoing the template potentially means a longer set up. 
+   - It's possible to create events from scratch but that is unadvised in some cases. The template `GitLab Owned + Public Event Template (w/ Marketo connection)`has been customized for its use case. The landing page + registration form has been fitted with custom code, meant to fulfill the specific needs of a public event. Additionally, this template has been set to sync leads to Marketo. For internal-only events, it is acceptable to start from scratch or use an "internal" template - but foregoing the template potentially means a longer set up.
 1. Name your event
 1. Create the Event URL, using our [Landing Page naming convention](/handbook/marketing/demand-generation/campaigns/landing-pages/#landing-page-naming-convention). These naming conventions are used in our reporting systems and will be shown to attendees. This is also how the event will appear in Marketo.
 1. The Event Organizer is GitLab Events
@@ -98,7 +98,7 @@ Official Accelevents documentation can be found [here](https://support.acceleven
 
 ## Stripe Integration
 
-The Stripe integration has been set up to run platform-wide, so implementing on any event form is possible as long as the event was created after the integration was completed. Stripe cannot be retroactively added to created events. 
+The Stripe integration has been set up to run platform-wide, so implementing on any event form is possible as long as the event was created after the integration was completed. Stripe cannot be retroactively added to created events.
 
 To add Stripe functionality to your event, first create the event. Then follow these steps:
 

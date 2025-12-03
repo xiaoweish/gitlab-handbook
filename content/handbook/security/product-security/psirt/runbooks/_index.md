@@ -1,0 +1,16 @@
+---
+title: "PSIRT Runbooks"
+---
+
+## PSIRT Runbooks
+
+This section contains operational runbooks for the Product Security Incident Response Team (PSIRT).
+
+### Critical Incident Response
+
+- [Handling priority::1/severity::1 Issues](/handbook/security/product-security/psirt/runbooks/handling-s1p1/) - Process for handling critical security incidents
+- [Working with SIRT](/handbook/security/product-security/psirt/runbooks/working-with-sirt/) - Guide for engaging and collaborating with SIRT
+
+## Note for Team Members
+
+When you're on-call or handling a security incident and need help or advice, reach out in the `#security-department` Slack channel or escalate according to the [Security Engineer On-Call process](/handbook/security/security-operations/sirt/engaging-security-on-call/).

@@ -198,7 +198,7 @@ This takes the form of a weekly thanks message in:
 
 - The `#thanks` channel in discord.
 - The `community` area of the forum.
- 
+
 Thanking wider community members for having MRs merged, as well as participating in other's MRs that were merged.
 
 These messages are generated with the help of a [script](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox).

@@ -181,7 +181,7 @@ When we see infradev issues, bugs, error budgets, incidents, or customer escalat
 - We track active incidents and customer escalations as measures of system reliability and customer impact
 - When metrics decline or targets are missed, we pause or slow non-essential feature work and redirect team member capacity to quality and reliability remediation
 
-### The Outcome 
+### The Outcome
 
 - Quality and reliability are maintained as the first priority because the team responds proactively to declining metrics rather than reactively to outages or customer pain. (per [Product process](/handbook/product/product-processes/#prioritization))
 - Interlock commitments (including dedicated reliability initiatives) continue, but discretionary features yield to quality and reliability needs, ensuring we never accumulate technical debt that compromises system stability, product integrity, or customer experience.

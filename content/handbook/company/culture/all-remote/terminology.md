@@ -14,7 +14,7 @@ GitLab is the world's largest all-remote company. We are 100% remote, with no co
 
 ## What does "all-remote" mean?
 
-[All-remote](hybrid-remote/#all-remote-upgrade) means that each individual in an organization is empowered to [work and live](people/) where they are most fulfilled. By including the word "all" in "all-remote," it makes clear that every team member is equal. No one, not even the executive team, meets in-person on a daily basis.
+[All-remote](/handbook/company/culture/all-remote/) means that each individual in an organization is empowered to [work and live](/handbook/company/culture/all-remote/) where they are most fulfilled. By including the word "all" in "all-remote," it makes clear that every team member is equal. No one, not even the executive team, meets in-person on a daily basis.
 
 {{< youtube "IU2nTj6NSlQ?start=181" >}}
 
@@ -36,13 +36,13 @@ GitLab is the world's largest all-remote company. We are 100% remote, with no co
 
 ### Contrasting with remote-first
 
-All-remote is different than [remote-first](hybrid-remote/#differences-between-all-remote-and-remote-first). A remote-first organization embodies many of the principles that create a [thriving all-remote culture](building-culture/) — [handbook-first documentation](handbook-first/), [asynchronous workflows](asynchronous/), no [hybrid calls](/handbook/communication/#hybrid-calls-are-annoying), etc. — but these entities reserve the right to establish a physical company headquarters.
+All-remote is different than [remote-first](/handbook/company/culture/all-remote/). A remote-first organization embodies many of the principles that create a [thriving all-remote culture](building-culture/) — [handbook-first documentation](handbook-first/), [asynchronous workflows](asynchronous/), no [hybrid calls](/handbook/communication/#hybrid-calls-are-annoying), etc. — but these entities reserve the right to establish a physical company headquarters.
 
-It *is* possible to [find remote-first companies](jobs/#remote-first-companies) with a healthy, understanding culture that works to support both colocated and remote colleagues. Prospective employees should do their own due diligence to make sure the requisite values are established and lived out.
+It *is* possible to [find remote-first companies](/handbook/company/culture/all-remote/) with a healthy, understanding culture that works to support both colocated and remote colleagues. Prospective employees should do their own due diligence to make sure the requisite values are established and lived out.
 
 ### No company-owned offices
 
-The company [does not have an office occupied by their employees](remote-benefits/#benefits-for-all-remote-organizations) in an all-remote setting. By extension, this ensures that [every member of leadership is remote](transition/#make-the-executive-team-remote), creating a level playing field that is not possible when even one or two executives congregate daily in the same physical space.
+The company [does not have an office occupied by their employees](remote-benefits/#benefits-for-all-remote-organizations) in an all-remote setting. By extension, this ensures that [every member of leadership is remote](/handbook/company/culture/all-remote/), creating a level playing field that is not possible when even one or two executives congregate daily in the same physical space.
 
 ### A more inclusive work environment
 
@@ -56,7 +56,7 @@ In an all-remote company, there is no single location or region that is more imp
 
 All-remote is not partial to where you work, nor how frequently you relocate. All-remote does not mandate that you work from *home*; it simply affirms that there is no company office to commute to. This empowers team members to work from co-working spaces, dedicated rental offices, their home, planes/trains, hotels, parks, or anywhere else where there is a strong, reliable internet connection.
 
-Because there is no central office, all-remote enables team members to live and work in underserved and rural locales. This [bolsters economies in small communities](people/#reversing-rural-depopulation) and simultaneously reduces infrastructure strain on dense cities.
+Because there is no central office, all-remote enables team members to live and work in underserved and rural locales. This [bolsters economies in small communities](/handbook/company/culture/all-remote/) and simultaneously reduces infrastructure strain on dense cities.
 
 ## What "all-remote" does not mean
 
@@ -70,22 +70,22 @@ For employees, being part of an all-remote company does not mean working indepen
 
 Technology allows us to [stay closely in touch](informal-communication/) with our teams, whether asynchronously in text or in real time with high-fidelity conversations through video. Teams should collaborate closely, [communicate](informal-communication/) often, [build relationships virtually](https://about.gitlab.com/blog/2019/07/31/pyb-all-remote-mark-frein/), and feel like valuable members of a larger team.
 
-Working remotely also doesn't mean you're physically constrained to home. You're free to work [wherever you want](people/#travelers). That could be at home with family, a coffee shop, a co-working space, or your local library while your little one is enjoying story-time. You can have frequent video chats or virtual pairing sessions with coworkers throughout the day, and you can even meet up with other coworkers to work together in person if you're located near each other.
+Working remotely also doesn't mean you're physically constrained to home. You're free to work [wherever you want](/handbook/company/culture/all-remote/). That could be at home with family, a coffee shop, a co-working space, or your local library while your little one is enjoying story-time. You can have frequent video chats or virtual pairing sessions with coworkers throughout the day, and you can even meet up with other coworkers to work together in person if you're located near each other.
 
-At the organizational level, "all-remote" does not mean simply offshoring work. Instead, it means you're able to [hire the best talent from all around the world](hiring/). It's also not a management paradigm. You still have a hierarchical organization, but with a [focus on output instead of input](management/).
+At the organizational level, "all-remote" does not mean simply offshoring work. Instead, it means you're able to [hire the best talent from all around the world](/handbook/company/culture/all-remote/). It's also not a management paradigm. You still have a hierarchical organization, but with a [focus on output instead of input](/handbook/company/culture/all-remote/).
 
 All in all, remote is fundamentally about *freedom* and *individual choice*. At GitLab, we [value your results](/handbook/values/#results), regardless of where you get your work done.
 
 ### Careers, not outsourcing or offshoring
 
-It's important to recognize that all-remote is *not* a synonym for outsourcing or offshoring. Outsourcing typically has a central authority who farms work out to low-cost regions for the primary purpose of saving money. This is not the same as spreading career-building opportunity to underserved regions. All-remote seeks to [hire the world's *best* talent](hiring/), regardless of location.
+It's important to recognize that all-remote is *not* a synonym for outsourcing or offshoring. Outsourcing typically has a central authority who farms work out to low-cost regions for the primary purpose of saving money. This is not the same as spreading career-building opportunity to underserved regions. All-remote seeks to [hire the world's *best* talent](/handbook/company/culture/all-remote/), regardless of location.
 
 ## In-person considerations
 
 ![GitLab in-person interactions at Commit SF 2020](/images/all-remote/gitlab-commit-sf-2020-in-person.jpg)
 {style="max-width: 50%;"}
 
-GitLab believes that [in-person interactions](in-person/) are valuable. We are intentional about gathering the entire team every 9 to 12 months for a shared experience ([GitLab Contribute](/handbook/company/culture/summit/)), and we encourage team members to gather in-person for [reimbursed holiday gatherings](/handbook/finance/expenses/#team-building), [GitLab Commit](https://about.gitlab.com/events/) events, and other opportunities such as conferences and trade shows.
+GitLab believes that [in-person interactions](/handbook/company/culture/all-remote/) are valuable. We are intentional about gathering the entire team every 9 to 12 months for a shared experience ([GitLab Contribute](/handbook/company/culture/summit/)), and we encourage team members to gather in-person for [reimbursed holiday gatherings](/handbook/finance/expenses/#team-building), [GitLab Commit](https://about.gitlab.com/events/) events, and other opportunities such as conferences and trade shows.
 
 GitLab also gathers its [e-group](/handbook/company/structure/#e-group) for a [quarterly four-day offsite](/handbook/company/offsite/). These offsites are planned and highly structured as to create exceptional efficiencies. The agenda, takeaways, and changes are all documented for the rest of the company to see, with broader company discussion in a dedicated `#e-group` Slack channel. This is intentionally designed to be [transparent](/handbook/values/#transparency).
 
@@ -118,7 +118,7 @@ All all-remote teams are distributed by nature, but not all distributed teams ar
 
 In an all-remote environment, there is no central authority dictating where teams must be built. The term "distributed" does not absolutely imply remote. Many companies refer to themselves as distributed, noting that they have several colocated teams strategically placed in various locales around the globe. While these offices are remote to each other, individuals hired into said offices are still forced to commute.
 
-There are distributed environments where certain individuals are fully remote, and are never required to commute to a company-owned office. This is not the same as all-remote, as there exists a location hierarchy where remote team members are disadvantaged by missing out on colocated conversation. A more appropriate term for this type of environment is [hybrid-remote](hybrid-remote/).
+There are distributed environments where certain individuals are fully remote, and are never required to commute to a company-owned office. This is not the same as all-remote, as there exists a location hierarchy where remote team members are disadvantaged by missing out on colocated conversation. A more appropriate term for this type of environment is [hybrid-remote](/handbook/company/culture/all-remote/).
 
 ### Fully-distributed
 
@@ -132,9 +132,9 @@ While the term "remote-only" does preclude a company-owned office from entering 
 
 ## Evaluating a remote company
 
-If you encounter a company that uses any of the above terms interchangeably, consider reading our guide on [evaluating remote jobs](evaluate/). In it, you'll find a number of probing questions that will uncover the true identity of the work environment.
+If you encounter a company that uses any of the above terms interchangeably, consider reading our guide on [evaluating remote jobs](/handbook/hiring/). In it, you'll find a number of probing questions that will uncover the true identity of the work environment.
 
-For added context, consider reading GitLab's guide on the [various stages of remote work](stages/), as well as a comprehensive look at [hybrid-remote](hybrid-remote/).
+For added context, consider reading GitLab's guide on the [various stages of remote work](stages/), as well as a comprehensive look at [hybrid-remote](/handbook/company/culture/all-remote/).
 
 {{% include "includes/is_this_advice_any_good_remote.md" %}}
 

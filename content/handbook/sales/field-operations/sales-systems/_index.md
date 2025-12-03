@@ -294,9 +294,9 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 
 |Sandbox name|URL|Sandbox type|Standard Username|Used for|Refresh cadence|Last refresh date|Next refresh issue|Zuora Billing Sandbox|Zuora Billing Sandbox Tenant ID|Other Critical Connected Integrations|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|[Developer](https://gitlab--developer.sandbox.my.salesforce.com)|https://gitlab--developer.sandbox.my.salesforce.com|Partial|<email>.developer|Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[12/26/2024](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6403)|[TBD Q2 2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/8985)|Developer Sandbox (i.e. "Dev Sandbox")|10002574|CustomerDot|
-|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full|<email>.test1|Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[05/24/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6663)|TBD Q4 2025|Central Sandbox 2|10000796|CustomerDot<br>Marketo<br>Vartopia<br>RingLead<br>PSQuote|
-|[Test2](https://gitlab--test2.sandbox.my.salesforce.com)|https://gitlab--test2.sandbox.my.salesforce.com|Full|<email>.test2|Used for UAT of Systems . Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[1/9/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/7074)|TBD|Central Sandbox 1 (i.e. "Staging Sandbox")|10000719|CustomerDot|
+|[Partial](https://gitlab--partial.sandbox.my.salesforce.com)|https://gitlab--partial.sandbox.my.salesforce.com|Partial| \<email>.partial |Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[11/06/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/10357)|TBD Q2 2026|Developer Sandbox (i.e. "Dev Sandbox")|10002574|CustomerDot|
+|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full| \<email>.test1 |Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[10/18/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/10219)|TBD Q4 2025|Central Sandbox 2|10000796|CustomerDot|
+|[GTLBUAT](https://gitlab--gtlbuat.sandbox.my.salesforce.com)|https://gitlab--gtlbuat.sandbox.my.salesforce.com|Full| \<email>.gtlbuat |Used for UAT of Systems. Also used for troubleshooting. Penultimate org in Gearset pipeline.|As needed, up to once per month, minimum once per quarter|[08/14/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/9633)|TBD|Central Sandbox 1 (i.e. "Staging Sandbox")|10000719|CustomerDot<br>Marketo<br>RingLead<br>PSQuote|
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> How we Operate
 
@@ -348,11 +348,15 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 
  In order to deploy & close an issue the checklist below has to be signed off :
 
-- [ ] 1. [Business DRI] Business User Acceptance Testing Complete with Evidence
-- [ ] 2. [Business Program Owner] Business Process Owner sign-off.
-- [ ] 3. [Systems Owner] Systems Owner Sign-off.
-- [ ] 4. [Systems DRI] Add the correct `SalesSystems::Deployed - #` GitLab Label
-- [ ] 5. [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
+- [ ] 1\. \[Change Builder\] Components to be changed are documented in the change issue
+- [ ] 2\. \[Business DRI\] Business User Acceptance Testing Complete with evidence
+- [ ] 3\. \[Business Program Owner\] Business Process Owner sign-off
+- [ ] 4\. \[Systems Owner\] System Owner Sign-off
+- [ ] 5\. \[Change Implementor\] Verify components to be changed is documented by the builder in the change issue
+- [ ] 6\. \[Change Implementor\] Add the correct `entapps-` deployment type GitLab Label 
+- [ ] 7\. \[Change Implementor or Secondary Reviewer\] Complete PIR with evidence.
+    1. Screenshot of deployment status and components deployed in Salesforce production
+    2. Gearset deployment screenshot showing who deployed the change
 
 ### [Business DRI] Business User Acceptance Testing Complete with Evidence
 

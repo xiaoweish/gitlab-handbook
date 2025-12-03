@@ -256,11 +256,11 @@ As the CEOC you will work with the customer along with other Support Engineers t
 Our initial task is to determine **quickly** the right path forward for the
 emergency request. In most instances, that will mean either offering a call
 or joining a call the customer has offered. There are occasions when this
-is not the case. 
+is not the case.
 
-**Most of the time we will accept the request because we 
+**Most of the time we will accept the request because we
 [assume positive intent](/handbook/values/#assume-positive-intent), and
-prioritize [results for customers](/handbook/values/#results)** 
+prioritize [results for customers](/handbook/values/#results)**
 
 - Remember you're supporting a person, not just processing a ticket: focus on
   the individual behind the request and their needs

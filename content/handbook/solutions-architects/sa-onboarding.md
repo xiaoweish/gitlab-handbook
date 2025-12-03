@@ -29,7 +29,7 @@ _We are so excited you're here and look forward to setting you up for [all-remot
 
 Now that you have completed your core GitLab onboarding issue housed in GitLab.com, and Sales Quick Start (SQS) it is time to jump into your [role-based onboarding path](https://docs.google.com/document/d/1BNxW0n9tr-65IEUbARb0zUZj14atIRURVT1BiuGBD0g/edit). This onboarding program will cover Technical Onboarding as it relates to the SA role. An overview of topics and links covered in your role-based learning path can be found in this [role-specific onboarding guide](https://docs.google.com/document/d/1BNxW0n9tr-65IEUbARb0zUZj14atIRURVT1BiuGBD0g/edit). Please make a copy of this document and check off items as you complete them.
 
-This onboarding still adheres to the sentiments of [self directed and continuous learning](/handbook/company/culture/all-remote/self-service/), using the diverse set of high and low touch resources available to all GitLab team members such as videos; handbook pages; blog pieces; Zoom sessions and knowledge assessments, while encouraging [asynchronous communication and workflows](/handbook/company/culture/all-remote/asynchronous/).
+This onboarding still adheres to the sentiments of [self directed and continuous learning](/handbook/company/culture/all-remote/), using the diverse set of high and low touch resources available to all GitLab team members such as videos; handbook pages; blog pieces; Zoom sessions and knowledge assessments, while encouraging [asynchronous communication and workflows](/handbook/company/culture/all-remote/asynchronous/).
 
 ### Support and our Single Source of Truth
 

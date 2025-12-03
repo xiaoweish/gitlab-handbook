@@ -31,7 +31,7 @@ No other fields need to be filled out, therefore you may then click **Create Inc
 
 If you are locked out of [FedRAMP Okta](https://gitlabus.okta.com/), the unlock process can take some time.  Be sure to test this early in the week _before_ your on-call shift starts
 
-- Log in to [FedRAMP Okta](https://gitlabus.okta.com/). 
+- Log in to [FedRAMP Okta](https://gitlabus.okta.com/).
 - From that Okta, log in to [CompSecGov](https://compsecgov.gitlab-dedicated.us/)
 - Connect to the AppGuard VPN.  If you've never set this up, find the instructions in the [Support Materials](https://compsecgov.gitlab-dedicated.us/gov-support/support-materials) project
 - Find credentials for one of the OpenSearch or Grafana instances in 1Password and ensure you can connect.

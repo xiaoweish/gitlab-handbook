@@ -539,19 +539,19 @@ _Content Viewing_
 
 #### Regional Marketing team [Event settings]
 
-| Settings | Status | 
-| ------ | ------ | 
+| Settings | Status |
+| ------ | ------ |
 |  Video Q&A | OFF |
-|  Text Q&A  |  ON | 
-|   Moderate Text Q&A |  ON | 
-|   Assign Questions from Q&A  |  OFF | 
-|   Anonymous Text Q&A |  ON | 
-|   Show Answerers' Identity |  OFF | 
+|  Text Q&A  |  ON |
+|   Moderate Text Q&A |  ON |
+|   Assign Questions from Q&A  |  OFF |
+|   Anonymous Text Q&A |  ON |
+|   Show Answerers' Identity |  OFF |
 |   Audience Count for Speakers & Organizers |  ON |
 |   Audience Count for Attendees |  OFF |
-|   Public Chat  |  ON | 
-|   GIFs  |  OFF | 
-|   Direct Message |  OFF | 
+|   Public Chat  |  ON |
+|   GIFs  |  OFF |
+|   Direct Message |  OFF |
 
 ### Event
 

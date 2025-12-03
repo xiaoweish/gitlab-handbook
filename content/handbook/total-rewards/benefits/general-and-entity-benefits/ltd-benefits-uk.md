@@ -8,7 +8,7 @@ description: "GitLab LTD (UK) benefits specific to UK based team members."
 **Clear Benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all UK team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -61,7 +61,7 @@ Please allow 7-10 working days for confirmation from AXA PPP. Team members who j
 </details>
 
 <details markdown="1">
-<summary>Medical Premiums and Benefit In Kind Reporting</summary> 
+<summary>Medical Premiums and Benefit In Kind Reporting</summary>
 
 Please see the Annual 2025 Rates effective 2025-03-01:
 
@@ -86,7 +86,7 @@ The Team Member cost will be deducted from their paycheck on a monthly basis. Th
 </details>
 
 <details markdown="1">
-<summary>AXA Health Mobile App</summary> 
+<summary>AXA Health Mobile App</summary>
 
 - Review the [guide](https://drive.google.com/file/d/198FteY47hHvokSztLZlNAc3bCONpx9Lf/view?usp=sharing) on how to set-up your AXA Health Account via the app
 - GitLab Access Code: **A333345**
@@ -94,10 +94,10 @@ The Team Member cost will be deducted from their paycheck on a monthly basis. Th
 </details>
 
 <details markdown="1">
-<summary>Contact Information</summary> 
+<summary>Contact Information</summary>
 
-- Total Rewards: total-rewards@gitlab.com 
-- Willis Towers Watson: Lisa.Holland@wtwco.com 
+- Total Rewards: total-rewards@gitlab.com
+- Willis Towers Watson: Lisa.Holland@wtwco.com
 - [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) for claims support
 
 </details>
@@ -131,7 +131,7 @@ As you work with display screens regularly, GitLab reimburses:
 
 **Resources available when you need them.**
 
-Through our life insurance benefit with Unum, you have access to Employee Assistance and Wellbeing resources. 
+Through our life insurance benefit with Unum, you have access to Employee Assistance and Wellbeing resources.
 
 <details markdown="1">
 <summary>Employee Assistance Program (EAP)</summary>
@@ -295,7 +295,7 @@ Save on National Insurance contributions while building your pension. Team membe
 
 **Salary Sacrifice FAQ**
 
-- Can we change the amount during the period we’re contracted for salary exchange? 
+- Can we change the amount during the period we’re contracted for salary exchange?
   - Yes it is possible to change the amount/increase your employee percent
 
 - What happens if our ‘actual’ salary changes during the period?
@@ -384,16 +384,16 @@ Having enabled online fund management, you can search for and select the funds o
 - A fund fact sheet is provided for each fund with usual information such as previous performance.
 
 Management charges vary by fund and are not on the fact sheets: use the charges sheet tool on the [workplace pension page](https://drive.google.com/file/d/1e38np_Q8_s9Ty5JdbXTiMFXYVPTa20UQ/view?usp=sharing).
-</details> 
+</details>
 
 <details markdown="1">
 <summary>Contact Information</summary>
 
 - Scottish Widows: 0345 755 6557 | www.scottishwidows.co.uk/gppae
-- Willis Towers Watson - Rachel Haggarty: 07385 558317 | rachel.haggarty@wtw.com 
+- Willis Towers Watson - Rachel Haggarty: 07385 558317 | rachel.haggarty@wtw.com
 
 Willis Towers Watson act as employee benefit advisers to the GitLab GPPP and although cannot provide you with financial advice are available to explain the details of the GitLab GPPP and answer any questions you may have.
-</details> 
+</details>
 
 ## Bike to Work/Tax Saver Commuter Scheme
 
@@ -432,7 +432,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 - Team members must have continuous employment with GitLab for at least 26 weeks leading up to the "qualifying week" (15th week before the expected week of childbirth)
 - Up to 52 weeks leave available
 - First 39 weeks paid (combining statutory and GitLab benefits)
-- 90% of average earnings for first 6 weeks (before tax), then statutory rate (£172.48/week) or 90% (whichever is lower) of the team member's average weekly earnings (whichever is lower) for the next 33 weeks. This also applies to the leave amounts provided for Parental Leave and Adoption Leave. 
+- 90% of average earnings for first 6 weeks (before tax), then statutory rate (£172.48/week) or 90% (whichever is lower) of the team member's average weekly earnings (whichever is lower) for the next 33 weeks. This also applies to the leave amounts provided for Parental Leave and Adoption Leave.
 - GitLab's enhanced policy provides up to 16 weeks at 100% salary
 
 </details>
@@ -465,7 +465,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 
 - Submit leave request in Workday (Parental Leave Category) 30+ days before start
 - Send completed [SPP Form](https://www.tax.service.gov.uk/print-and-post/form/PersonalTax_iForms/1.0/SC3/sc3.xdp) or one of the [SPL Forms](https://www.acas.org.uk/shared-parental-leave-form-templates) to leaves@gitlab.com
-- The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc). 
+- The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc).
 
 </details>
 
@@ -485,7 +485,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <summary>How to Apply</summary>
 
 - Submit leave request in Workday (Parental Leave Category) 28+ days before start
-- Provide proof of the adoption or surrogacy to leaves@gitlab.com 
+- Provide proof of the adoption or surrogacy to leaves@gitlab.com
 - The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc)
 
 </details>
@@ -527,13 +527,13 @@ Team members who have been employed with GitLab for more than one year are eligi
 <details markdown="1">
 <summary>How to Apply</summary>
 
-Contact leaves@gitlab.com. 
+Contact leaves@gitlab.com.
 
 </details>
 
 ### Other Protected leaves
 
-Support for all of life's responsibilities. 
+Support for all of life's responsibilities.
 
 <details markdown="1">
 <summary>Carer's Leave</summary>
@@ -552,7 +552,7 @@ Support for all of life's responsibilities.
 <details markdown="1">
 <summary>Jury Service</summary>
 
-Time off for civic duty. Jury Service usually lasts up to 10 days, but can last longer. 
+Time off for civic duty. Jury Service usually lasts up to 10 days, but can last longer.
 
 </details>
 
@@ -588,7 +588,7 @@ Time to recharge and refresh.
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/) 
+- 28 days total (20 days annual leave + 8 public holidays) as per the [statutory requirements](/handbook/people-group/time-off-and-absence/time-off-types/)
 - Accrues from start date
 - Pro-rated for part-time team members
 

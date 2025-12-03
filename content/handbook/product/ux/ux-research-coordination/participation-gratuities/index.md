@@ -111,7 +111,7 @@ To preserve the **best experience possible to our participants**, cancelling ses
   - The participant is rude or behaves inappropriately during the session.
   - The participant does not speak English.
   - Participant or interviewer has connection or sound issues*
-  - The participant does not match the desired profile. 
+  - The participant does not match the desired profile.
 
 Please note if you need to cancel or reschedule the session, you will still need to process the gratuities in some cases.
 
@@ -126,14 +126,14 @@ For Cancellation or Reschedulling best practice, see the [Resources for Research
 
 ## Incentive Fulfillment Timeline
 
-Requests for incentives should be fulfilled **at least twice per week** so that users receive their gift promptly after participating in research. It’s important to maintain a customer first mindset when interacting with participants - receiving their gift is the end of the research cycle, and another touchpoint in their relationship with GitLab. 
+Requests for incentives should be fulfilled **at least twice per week** so that users receive their gift promptly after participating in research. It’s important to maintain a customer first mindset when interacting with participants - receiving their gift is the end of the research cycle, and another touchpoint in their relationship with GitLab.
 
-If being sent by ReOps - we will use a general template to thank participants. If the research DRI is sending the incentive, they should feel free to customize the note and make it more personable to thank the participant for their time. 
+If being sent by ReOps - we will use a general template to thank participants. If the research DRI is sending the incentive, they should feel free to customize the note and make it more personable to thank the participant for their time.
 
 Participants who take part through **3rd party tools**, will have their incentives processed the **next business day** by the UX Research Operations Specialist - only if the UX Research DRI on the project has marked the participants as attended.
 
 ## Incentives budget tracking and funding
 
-The accounting team funds Tremendous via RallyUXR with a lump sum amount from the pre-approved research incentives budget twice a year (Q1, February and Q3, August). A ZIP req is opened by the ReOps team with the pre-approved invoice amount for processing and should be done at least 4 weeks before the funds are needed (within the same quarter). 
+The accounting team funds Tremendous via RallyUXR with a lump sum amount from the pre-approved research incentives budget twice a year (Q1, February and Q3, August). A ZIP req is opened by the ReOps team with the pre-approved invoice amount for processing and should be done at least 4 weeks before the funds are needed (within the same quarter).
 
 We issue incentives from that prepaid amount.

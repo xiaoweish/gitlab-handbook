@@ -109,12 +109,12 @@ We usually trust the HackerOne Triage Team and don't necessarily validate the re
 
 - When beginning work on a report, the security team member should assign the
 report to themselves immediately.
-- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling. 
+- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling.
 - It is OK to take a report that you will not work on immediately, especially
 if it is a duplicate or related to another report you are familiar with, just
 be sure to get it reassigned if you won't be able to meet the estimated triage time.
 - When starting a triage work cycle, team members should prioritize as follows:
-  1. Identify, triage, and [escalate any New severity::1/priority::1](/handbook/security/product-security/application-security/runbooks/handling-s1p1/) issues first, from any queue.
+  1. Identify, triage, and [escalate any New severity::1/priority::1](/handbook/security/product-security/psirt/runbooks/handling-s1p1/) issues first, from any queue.
   1. Close duplicate and invalid reports.
   1. Triage further using Sort by "Oldest" reports.
   1. Triage the `GitLab Team` queue.
@@ -275,7 +275,7 @@ Exposure of information and secrets is handled a little differently to vulnerabi
 - In the H1 report use the reference field to link to the SIRT issue (for example if the incident issue is `https://gitlab.com/gitlab-sirt/incident_XXXX/-/issues/1` the reference should be `gitlab-sirt/incident_XXXX/-/issues/1`)
 - Identify the most appropriate [non-CVSS bounty amount](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/) and add your initial [suggested bounty](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7) in H1
 - Use `/h1 bounty REPORT_ID` to create a comment on the Bug Bounty Council issue (this step should not be necessary if `/h1 import` was previously run without the `~no-bounty` option.
-- Support SIRT as required and, if applicable, follow the process for [handling severity::1/priority::1 issues](handling-s1p1.html)
+- Support SIRT as required and, if applicable, follow the process for [handling severity::1/priority::1 issues](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)
 - Investigate the location of the exposure, and locations like it, for further exposure.
   - Check the history on issue / MR descriptions
   - Check git commit history
@@ -432,7 +432,7 @@ disclose it regardless of quality unless there is a good reason not to.
 
 ### PSIRT Security Engineer Procedures for severity::1/priority::1 Issues
 
-Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+Please see [Handling severity::1/priority::1 Issues](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)
 
 ### PSIRT Security Engineer Procedures for Medium/Low severity issues
 

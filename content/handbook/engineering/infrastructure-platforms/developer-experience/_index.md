@@ -46,7 +46,7 @@ Move from reactive support to proactive quality standards through:
 - Integrated tooling platforms
 - Strategic testing frameworks
 
-We'll anticipate GitLab's evolving needs (like AI development workflows) and empower teams through strategic consultation and comprehensive platform tools rather than direct DevEx support work. This platform-first approach leverages the GitLab application itself, allowing us to dogfood our own product while serving our engineering organization 
+We'll anticipate GitLab's evolving needs (like AI development workflows) and empower teams through strategic consultation and comprehensive platform tools rather than direct DevEx support work. This platform-first approach leverages the GitLab application itself, allowing us to dogfood our own product while serving our engineering organization
 
 DevEx will run quarterly DX surveys to track progress and identify new roadmap items.
 

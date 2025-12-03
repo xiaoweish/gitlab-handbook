@@ -13,17 +13,9 @@ twitter_image: '/images/tweets/handbook-marketing.png'
 
 ### Meet the GitLab Content Strategy & Ops team 👋
 
-[**Grace Madlinger**](https://gitlab.com/gmadlinger)
-
-* **Title**: Director, Global Content
-
-* **GitLab handle**: @gmadlinger
-
-* **Slack handle**: @gmadlinger
-
 [**Chandler Gibbons**](https://gitlab.com/chandlergibb)
 
-* **Title**: Principal Content Strategist
+* **Title**: Director, Global Content
 
 * **GitLab handle**: @chandlergibb
 

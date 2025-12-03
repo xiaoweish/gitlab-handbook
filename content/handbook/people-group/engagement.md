@@ -108,95 +108,115 @@ The survey factors we primarily focus on:
 
 Overall survey ranges anywhere from 40 to 50 questions. The format of the survey was predominantly Likert or Rating Scale with a handful of free text questions or comments toward the end. The favorable score is the percentage of participants who selected 'agree' and 'strongly agree'.
 
-## FY'26 Engagement Survey
+## FY26-Q4 Pulse Survey
 
-Our Engagement Survey for FY'26 is scheduled to run from 2025-06-16 to 2025-06-27. The survey will be open to all team members with start dates before 2025-05-31.
+### Overview
 
-### FY'26 Annual Engagement Survey Timeline
+The FY26-Q4 Pulse Survey is our first pulse survey, designed to provide a focused check-in on key sentiment areas from the annual survey and gather feedback following the All-Company assembly. This lighter-weight survey helps us track progress on our action plans and understand team member reactions to important business communications without waiting another 6+ months for the next annual survey.
 
-- 2025-06-16: Survey launch @ 8am PT/3pm UTC
-- 2025-06-27: Survey close @ 5pm PT/2025-06-28 12am UTC
-- 2025-07-01: High-level summary shared with People Leadership Team
-- 2025-07-03: High-level summary & Culture Amp reports shared with E-Group
-- Week of 7th July: Functional Leaders level reports shared in CultureAmp*
-- Week of 7th July: All People Managers level reports shared in CultreAmp*
-- Week of 14th July : High-level summary release (company-wide) and followed by handbook updates
-- Week of 14th July: Division-level results summary shared by division leaders
-- Week of 1st August - Finalize company wide action plans
-- 2025-08-31: Divisional action plans complete and communicated
+### Survey Details
+
+- **Launch Date:** November 12, 2025
+- **Close Date:** November 26, 2025 at 11:59 PM PST
+- **Eligible Participants:** All active team members hired on or before October 13, 2025
+- **Estimated Completion Time:** 5-7 minutes
+- **Total Questions:** 18 questions (16 rating & 2 open feedback)
 
 *Only leaders with 5 or more respondents will receive a report in CultreAmp
 
-## FY'25 Engagement Survey
+### Survey Focus Areas
 
-Our Engagement Survey for FY'25 is scheduled to run from 2024-06-17 to 2024-06-28. Survey will be open to all team members hired before 2024-05-31.
+The pulse survey includes questions on:
 
-### FY'25 Annual Engagement Survey Timeline
+- **Overall Engagement and Confidence** - Core engagement metrics to track overall team member sentiment
+- **Recent Assembly** - Understanding of GitLab's current priorities
 
-- 2024-06-17: Survey launch @ 8am PT
-- 2024-06-28: Survey close @ 5pm PT
-- 2024-07-08: High-level summary shared with People Leadership Team
-- 2024-07-10: High-level summary shared with E-Group
-- 2024-07-15: Vice President, Sr. Director, and Director level reports shared in CultureAmp*
-- 2024-07-16: Sr. Manager and Manager level reports shared in CultreAmp*
-- 2024-08-19: High-level summary release (company-wide) and followed by handbook updates
-- 2024-07-18 through 2024-08-30: Division-level results summary shared by division leaders
-- Q3 - Finalize Division specific action plans
+### Results and Reporting
 
-*Only leaders with 5 or more respondents will receive a report in CultreAmp
+- **Results Timeline:** Available within 3 weeks of survey close (approximately December 12, 2025)
+  - **Report Sharing Timeline:**
+    - Culture Amp Reports will be shared with E-Group on `2025-12-02`
+    - Culture Amp Reports will be shared with Functional Leaders on `2025-12-08`
+    - Managers with 5+ responses will have access to their reports on `2025-12-10`
+    - All Company deck - to be shared `12-15-2025`
+- **Company Summary:** Shared with all team members
+- **Divisional Results:** Leaders access detailed data through Culture Amp self-service dashboards
+- **Reporting Approach:** Self-service reporting with documentation support (no custom divisional presentations)
 
-### FY'25 Engagement Survey Results
+### Resources
 
-Our FY'25 Annual Engagement Survey ran from 2024-06-17 to 2024-06-28. The survey was open to team members hired before 2024-05-31.
+- [FY26-Q4 Pulse Survey Manager FAQ Guide](https://theloop.gitlab.com/site86fb486b-2c79-43d7-85f0-edbb946866b4/page/0e140917-2308-449c-93b5-92826e5ec9d7)
+- Culture Amp Self-Service Reporting Documentation - LINK TO BE ADDED
+- For questions or support, contact your People Business Partner or submit a request via HelpLab
 
-- We reached 83% participation which is 8% higher than the Post-Summit Survey and 5% lower than the FY24 Engagement survey.
-- Overall engagement score of 78% favourable, 14%  neutral and 8% unfavourable.
-- We scored 3% higher than we did in the FY'24 Engagement Survey overall, and 7% higher than our New Tech peer group, which consists of ~200 fast growing and disruptive tech companies who have ~1000+ total team members.
-- GitLab remains in a strong position from an overall engagement score perspective with several opportunities highlighted in the detailed results section.
+### Why a Pulse Survey?
+
+The pulse survey serves two key purposes:
+
+1. **Track key sentiment areas** from our annual survey to monitor progress on our action plans
+2. **Gauge understanding and reactions** following the All-Company assembly where important business context and strategic direction were shared
+
+This focused approach allows us to:
+
+- Validate whether current action plans are working
+- Respond more quickly to emerging concerns
+- Reduce temporal bias from annual-only surveying
+- Minimize survey burden while maintaining data quality
+
+---
+
+## FY26 Engagement Survey Results
+
+Our FY26 Annual Engagement Survey ran from 2025-06-09 to 2025-06-30. The survey was open to team members hired before 2025-05-31.
+
+- We reached 86% participation, which is 3% higher than the FY25 Engagement Survey.
+- Overall engagement score of 75% favourable, 16% neutral and 9% unfavourable.
+- We scored 3% lower than we did in the FY25 Engagement Survey overall, and 4% higher than our New Tech 1000+ peer group (January 2025 benchmark), which consists of fast-growing tech companies with 1000+ total team members.
+- GitLab remains in a solid position from an overall engagement score perspective with several key opportunities highlighted in the detailed results section.
 
 Below you will find a summary of our overall results, as well as key insights and opportunities. A huge thanks to everyone who completed the survey and made their voices heard. Your feedback helps us to continually improve the experience of working at GitLab.
 
-#### Company Results (Overall)
+### Company Results (Overall)
 
 | **Favourable** | **Neutral** | **Unfavourable** |
 | ---------- | ------- | ------------ |
-| 78% | 14% | 8% |
+| 75% | 16% | 9% |
 
-### Detailed Results (Overall)
+## Detailed Results (Overall)
 
-We've documented our detailed FY25 Annual Engagement Survey results in a [presentation](https://docs.google.com/presentation/d/1LnUaYi52EcAFululv6ok2z1VdAGKIl4F1aRZvTbxQrU/edit#slide=id.g1d24c3e4ddd_5_252) that is available only for GitLab team members.
+We've documented our detailed FY26 Annual Engagement Survey results in a presentation shared in [this post](https://theloop.gitlab.com/site/d57fe4fa-990a-4b6d-b092-5e05dab2c04e/page/33651b42-b71b-4c73-aa9c-e595c2bf286b) by Bill.
 
 Those detailed results highlight the strengths and opportunities shared below in greater detail.
 
-#### Top Three Scores
+### Top Three Scores
 
 In addition to Engagement, we asked questions about other factors regarding our workplace and culture. A factor score is the average score of all questions within that factor.
 
 | **Factor** | **Favourability Rating** |
 | ------ | -------------------- |
-| Psychological Safety | 90% |
-| Your Manager | 83% |
-| Values | 82% |
+| Psychological Safety | 88% |
+| Your Manager | 85% |
+| Values | 83% |
 
 | **Top Scores - Individual statements** | **Favourability Rating** |
 | ------ | -------------------- |
-| I enjoy engaging with my peers at GitLab | 94% |
-| It is easy to ask other members of your team for help | 92% |
-| No one on my team would deliberately act in a way that undermines my efforts | 91% |
+| Members of my team are able to bring up problems and tough issues | 90% |
+| I trust team members at GitLab | 89% |
+| I would rate my team as high performing | 88% |
 
-#### Top Three Opportunities
+### Top Three Opportunities
 
 | **Factor** | **Favourability Rating** |
 | ------ | -------------------- |
-| Action | 60% |
-| Benefits & Compensation | 63% |
-| Company Confidence | 64% |
+| Change Success | 56% |
+| Action | 59% |
+| Our Leaders | 62% |
 
 | **Opportunities - Individual statements** | **Favourability Rating** |
 | ------ | -------------------- |
+| The changes introduced during this fiscal year have improved our company culture | 36% |
+| I can easily find the information I need in the handbook | 46% |
 | I believe action will take place as a result of this survey | 58% |
-| GitLab effectively directs resources (funding, people and effort) towards company goals | 59% |
-| Most of the systems and processes here support us getting our work done effectively | 59% |
 
 #### Using Epics and Issues to Create an Action Plan
 

@@ -15,9 +15,9 @@ Currently, at GitLab we use SupportLogic for:
 
 We are still exploring and identifying other use cases for SupportLogic.
 
-## Getting access 
+## Getting access
 
-Access to SupportLogic can be requested using [Lumos](../../security/corporate/systems/lumos/_index.md). Refer to [Create an Access Request](../../security/corporate/systems/lumos/ar/_index.md#create-an-access-request). 
+Access to SupportLogic can be requested using [Lumos](../../security/corporate/systems/lumos/_index.md). Refer to [Create an Access Request](../../security/corporate/systems/lumos/ar/_index.md#create-an-access-request).
 
 ## Getting started
 

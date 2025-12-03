@@ -78,9 +78,9 @@ flowchart LR
     click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
     SD --> Operate
     click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
-    SD --> R[Release]
+    SD --> R[Release and Deploy]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> O[Operate]
+    SD --> O[Unnamed Team]
     click O "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/operate/"
 
     TS --> DA[Data Access]

@@ -129,12 +129,12 @@ Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) i
 Enterprise users have user accounts that are administered by an organization that has purchased a GitLab subscription. This means Support is not taking action without the explicit permission of one of the top level group owners.
 
 1. Check whether the new email domain is verified by another group using the [Pages Domain API](https://docs.gitlab.com/api/pages_domains/#list-all-pages-domains) from an admin account. If it is, add an **internal note** on the ticket.
-1. Send a first response to the user:   
+1. Send a first response to the user:
 
    > Greetings,
    >
    > Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
-   > 
+   >
    > Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group. **If the new domain is verified by another organization** and your account meets the [criteria](https://docs.gitlab.com/user/enterprise_user/#automatic-claims-of-enterprise-users) after the email change, it will be claimed as an enterprise user of the organization that owns the new domain.
    >
    > If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
@@ -151,11 +151,11 @@ Enterprise users have user accounts that are administered by an organization tha
 
    > Hi,
    >
-   > We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a domain that is verified by another organization. This will disassociate the user from your organization. 
+   > We're contacting you because we've received a request from one of your enterprise users <username and email address> to modify their primary email address to an email address with a domain that is verified by another organization. This will disassociate the user from your organization.
    >
    > **If this domain is verified by another organization:** Updating a user's primary email address to an email with a domain that is verified by another organization can result in the user being claimed as an enterprise user of the other organization. If the organization has [restricted authentication methods](https://docs.gitlab.com/user/enterprise_user/#restrict-authentication-methods), the user may lose access to their account.
    >
-   > As you will lose any current and future administration of the user account following this change, we are asking for your permission. 
+   > As you will lose any current and future administration of the user account following this change, we are asking for your permission.
    >
    > Replying in this ticket stating you provide permission will be sufficient.
 

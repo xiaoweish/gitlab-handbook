@@ -10,7 +10,7 @@ Growth is driving a pooled staffing model which contains a prioritized list of i
 
 **Wednesday 06:00 UTC**
 
-The triage bot automatically creates status update threads in issues marked with `~"workflow::in dev"`, `~"workflow::in review"`, and `~"workflow::verification"`. 
+The triage bot automatically creates status update threads in issues marked with `~"workflow::in dev"`, `~"workflow::in review"`, and `~"workflow::verification"`.
 
 Assignees are expected to provide updates using the bot's comment template and  include demo links if available. All demos should be recorded and uploaded to the [Growth weekly demo playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KrwPNlpnpqeXIlIjOy_ifFl) as unlisted videos for team reference with a prefix of `[Date]: Theme/title`
 

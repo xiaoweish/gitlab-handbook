@@ -52,7 +52,7 @@ If your customer contacts you requiring technical support, the following options
     - **Note:** To submit the form you must have a [Zendesk Light Agent account](#requesting-a-zendesk-light-agent-account), which all GitLab team members can request. The account also enables team members to see customer tickets in Zendesk, and leave notes for the Support team.
 
 1. In sensitive cases where asking a customer to open a ticket would aggravate a situation, you can open a Support ticket on behalf of the customer via [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). To Do it, select the option `Create a support ticket on behalf of a prospect or customer` in the dropdown `What is this request concerning?` and fill in all the required fields.
-   - **Note:** This process should **not** be used for: 
+   - **Note:** This process should **not** be used for:
      - Adding organization support contacts. In this case, customer should contact support team directly on their own.
      - L&R Internal Requests.
 

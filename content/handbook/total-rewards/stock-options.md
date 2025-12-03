@@ -64,7 +64,7 @@ In September 2021, the Company's board of directors and its stockholders approve
 
 ### E*TRADE ESPP Training Events from November 2025
 
-- [Educational Session for US Team Members](https://events.zoom.us/ev/ApFOm-gvM5ibgAAnCdAc8GuXaUpcDiU_w-CZDsn9bCS0Qa_0e9oA~Anx1-ppzZXiMCORjX7ruil8273aPVkBufoaMa72Usjd0q7F8q8cw2nYgBA) 
+- [Educational Session for US Team Members](https://events.zoom.us/ev/ApFOm-gvM5ibgAAnCdAc8GuXaUpcDiU_w-CZDsn9bCS0Qa_0e9oA~Anx1-ppzZXiMCORjX7ruil8273aPVkBufoaMa72Usjd0q7F8q8cw2nYgBA)
 - [US Presentation Slides](https://drive.google.com/file/d/1RUdz-KFoPvjVeEutMhny61ZtjgcnAkvw/view?usp=sharing)
 
 - [Educational Session for Non-US Team Members](https://events.zoom.us/ev/AgJsS_xAALuy70h828sGVF3qmFc4bKe5YeOUstYp9xyn_JKTCssP~Aks7zRquKQYzqs3j09azJG48K7q7V9yfjDN-KsOnsVYeOcMF0xBhqKlZcg)

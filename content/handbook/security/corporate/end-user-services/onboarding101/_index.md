@@ -213,7 +213,7 @@ You will not receive a YubiKey alongside your laptop but you can request one by 
       <li>On the <b>Passkeys & Security Keys</b> pop-up, you have two options:</li>
         <ol>
           <li><b>Use your phone or tablet</b>: Scan the QR code with the camera app on your phone and save the passkey to the Password app (iOS) or Google account (Android)</li>
-          <li><b>Use your security key</b>: Insert your YubiKey into the laptop and push the authentication button on the key</li> 
+          <li><b>Use your security key</b>: Insert your YubiKey into the laptop and push the authentication button on the key</li>
         </ol>
    </ol>
   </li>

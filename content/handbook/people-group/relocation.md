@@ -255,9 +255,9 @@ OR
 
 1. Once the provident fund election has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1XQP4egCO2nn9Pj0_ssnbhIPozwRcqOLTljdiBcJcC8o/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
 
-1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated. 
+1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated.
 
-- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan > 
+- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan >
 - Select applicable ‘Compensation Plan’ as confirmed by the team member:
 "Provident Fund (INR)" if cappend OR
 "Provident Fund (%)" if uncapped

@@ -46,7 +46,7 @@ GitLab administers pension insurance through [ELO](https://www.elo.fi/en/about-e
 **Contribution Rates:**
 
 - Ages 17-52: 7.15% (employee) + 17.40% (employer)
-- Ages 53-62: 8.65% (employee) + 17.40% (employer) 
+- Ages 53-62: 8.65% (employee) + 17.40% (employer)
 - Ages 63-67: 7.15% (employee) + 17.40% (employer)
 
 Contributions are automatically handled through payroll.

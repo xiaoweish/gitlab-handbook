@@ -190,7 +190,7 @@ To access a customer case study, visit Decap at about.gitlab.com/admin, and logi
 1. Click the `New Event - Full Event Pages` button at the top of the page.
 1. Fill in the fields:
 
-- **Config**: URL is the filename/slug of your event. So if you'd like your event to be at `about.gitlab.com/events/my-event-name`, this field should be `my-event-name` 
+- **Config**: URL is the filename/slug of your event. So if you'd like your event to be at `about.gitlab.com/events/my-event-name`, this field should be `my-event-name`
 - **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field.
 - **Content**: These are customizable blocks, which you can click `Add content blocks` and select different types of content from the dropdown. You can delete content blocks, or drag and drop them to reorder. Details on each content block below.
 
@@ -206,10 +206,10 @@ To access a customer case study, visit Decap at about.gitlab.com/admin, and logi
 
 ![Hero](/images/marketing/digital-experience/hero.png)
 
-- **Header**: The main large bold text. Required. 
+- **Header**: The main large bold text. Required.
 - **Description**: Supports markdown. Optional.
 - **Primary & Secondary button**: both are Optional.
-- **Background image**: We only support background images, not images to the side of the content. Use the widget to upload your hero into Cloudinary or choose from an existing hero image in the Events folder. 
+- **Background image**: We only support background images, not images to the side of the content. Use the widget to upload your hero into Cloudinary or choose from an existing hero image in the Events folder.
 
 #### Agenda
 
@@ -217,14 +217,14 @@ To access a customer case study, visit Decap at about.gitlab.com/admin, and logi
 
 - **Title**: The overall title (i.e. 'Agenda'). Optional.
 - **Subtitle**: Optional
-- **Agenda**: Select `Add agenda +` to add a session name/time/description and optional registration button. Can also add optional speaker info and headshots. 
+- **Agenda**: Select `Add agenda +` to add a session name/time/description and optional registration button. Can also add optional speaker info and headshots.
 - Can add as many agenda items and speakers as necessary.
 
 #### Two Column Block
 
-This contains any number of half-width items. You select what goes in the right column, then what goes in the left column. 
+This contains any number of half-width items. You select what goes in the right column, then what goes in the left column.
 
-- **Config**: Can input an anchor ID to scroll to a section on the page (i.e. #register) or set sticky to true to keep the item at the top of the screen while scrolling. 
+- **Config**: Can input an anchor ID to scroll to a section on the page (i.e. #register) or set sticky to true to keep the item at the top of the screen while scrolling.
 - **Nested components**: These are the individual components that you can customize. EventsAccordionWrapper, EventsFormWrapper, EventsImageCard, EventsLightningTalk, EventsScheduleColumns are available and are detailed below.
 
 #### Events Accordion Wrapper
@@ -281,44 +281,44 @@ Default CTA at the bottom of the page. Not required, and not customizable.
 
 ## Customer Case Studies
 
-To access a customer case study, visit Decap at [about.gitlab.com/admin](https://about.gitlab.com/admin/), and login with your GitLab credentials. 
+To access a customer case study, visit Decap at [about.gitlab.com/admin](https://about.gitlab.com/admin/), and login with your GitLab credentials.
 
 ### Creating a new Customer Case Study
 
-1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order. 
-1. Click the `New Customers Case Studies` button at the top of the page. 
+1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order.
+1. Click the `New Customers Case Studies` button at the top of the page.
 1. Fill in the fields:
 
 - **Config**: Size, Region, and Industry dropdowns are used for filtering on the [All Customers page](https://about.gitlab.com/customers/all/)
-- **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field. 
+- **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field.
 - **Content**: This is what displays on the webpage.
 - **Name**: Company name. This will also create the url by taking the company name, converting it to lowercase, and adding hyphens where any spaces are. i.e. `/my-case-study/`
 - **Logo**: Select `Choose an Image`, and upload the logo to Cloudinary so that it can be used throughout the website
-- **Hero Heading**: The large text that appears above the hero image. 
+- **Hero Heading**: The large text that appears above the hero image.
 - **Hero image**: Upload or select an existing image from Cloudinary
 - **Image Attribution**: If the hero image requires a source or credit from a photographer, you can place it here. [Example](https://about.gitlab.com/customers/deutsche-bahn-ag/)
 - **3 Benefits**: will appear above your hero image. Please note that the `icon` should be one of the icons listed [here](https://slippers.gitlab.com/?path=/story/foundations-icons--icons), with the exact spelling/capitalization.
 - **Industry/Location/Solution/Employee count**: Appear below the hero image
-- **3 Stats**: These appear on the left hand side of the page, and move as you scroll. 
+- **3 Stats**: These appear on the left hand side of the page, and move as you scroll.
 - **Headline**: Appears in bold at the top of the article
-- **Summary**: Right below the headline 
+- **Summary**: Right below the headline
 - **Quote**: Will have a purple background
 - **Content**: Can have as many sections as you'd like.
 
-1. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review. 
+1. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
 1. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
 1. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
-1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request. 
-1. Merge your MR, and the changes will be live on the site after about 15 minutes. 
+1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request.
+1. Merge your MR, and the changes will be live on the site after about 15 minutes.
 
 ### Editing an existing Customer Case Study
 
-1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order. 
-2. Find the Customer Case Study you'd like to edit, and click into it. 
-3. Make the edits (see above for which fields correspond to which sections on the page). 
-4. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review. 
+1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order.
+2. Find the Customer Case Study you'd like to edit, and click into it.
+3. Make the edits (see above for which fields correspond to which sections on the page).
+4. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
 5. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
 6. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
-7. Merge your MR, and the changes will be live on the site after about 15 minutes. 
+7. Merge your MR, and the changes will be live on the site after about 15 minutes.
 
 Video Tutorial: https://youtu.be/TvUVW4X1Aco

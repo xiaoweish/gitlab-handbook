@@ -276,7 +276,7 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### Learning and Development
 
-- [Learning & Development](/handbook/company/culture/all-remote/learning-and-development/)
+- [Learning & Development](/handbook/company/culture/all-remote/)
 - [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/)
 
 ### Diversity, Inclusion and Belonging

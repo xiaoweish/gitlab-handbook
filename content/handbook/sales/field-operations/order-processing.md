@@ -557,17 +557,17 @@ For assistance with a Subscription Transfer Agreement please open a Legal Reques
 
 ### Open Source, Education, and Startup Application Opportunities
 
-GitLab provides free licenses to qualifying entities through the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/): [GitLab for Education Program](https://about.gitlab.com/solutions/education/), [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/) and [GitLab for Startups Program](https://about.gitlab.com/solutions/startups/). All applications to these programs are routed through the [Strategy Programs applications automated workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview). **Only Developer Relations team members** should handle these applications and opportunities because the team verifies program requirements before issuing/renewing licenses and these opportunities are handled differently since the opportunities are free.
+GitLab provides free licenses to qualifying entities through the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/): [GitLab for Education Program](https://about.gitlab.com/solutions/education/) and [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/), as well as through the [GitLab for Startups Program](https://about.gitlab.com/solutions/startups/). All applications to these programs are routed through the [Strategy Programs applications automated workflows](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow). **Only Developer Relations team members** should handle these applications and opportunities because the team verifies program requirements before issuing/renewing licenses and these opportunities are handled differently since the opportunities are free.
 
 #### Inquiry and Application Process (Leads or Contacts)
 
-1. If an existing contact or new lead is interested in applying to one of the programs, use the [Strategy Programs lead routing matrix](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#inbound-sales-requests-routing-workflows) to determine how best to assist. If the lead has specific questions, direct them to send an email to `education@gitlab.com`, `startups@gitlab.com`, or `opensource@gitlab.com`. Then reassign the lead to the appropriate program manager.
-1. In the situation that you need direct assistance with the lead/contact, chatter the program manager in Salesforce with a note about the requested action.
+1. If an existing contact or new lead is interested in applying to one of the programs, use the resources in the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/#active-programs) to guide them apropriately. If the lead has specific questions, direct them to send an email to `education@gitlab.com`, `startups@gitlab.com`, or `opensource@gitlab.com`. Then reassign the lead to the appropriate program manager (DRI).
+1. In the situation that you need direct assistance with the lead/contact, chatter the 'Community Program Owner' in Salesforce with a note about the requested action.
 
 #### Assigning Opportunities and Renewal Opportunities
 
-1. All Education opportunities should be owned by the Manager, Education Programs and all open source or startup opportunities should be owned by Sr. Open Source Program Manager.
-1. If you need to assign an opportunity or a renewal opportunity to the Manager, Education Programs or the Sr. Open Source Program Manager, please chatter the program manager in Salesforce.
+1. All opportunities related to a program should be owned by the Program Manager of the corresponding program as indicated in the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/#active-programs) handbook.
+1. If you need to assign an opportunity or a renewal opportunity please reach out to the #strategy-programs Slack channel.
 
 ### **How to Submit a Quote for Discount and Payment Term Approval**
 

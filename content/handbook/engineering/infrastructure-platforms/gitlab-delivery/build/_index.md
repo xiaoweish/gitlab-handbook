@@ -330,7 +330,7 @@ For new team members, the following resources provide examples on how to focus t
 - [How team members approach their day](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/907)
 - Blog post: [A day in life of a remote worker](https://about.gitlab.com/blog/2019/06/18/day-in-the-life-remote-worker/)
 - The option of a [non-linear workday](/handbook/company/culture/all-remote/non-linear-workday/)
-- GitLab handbook: [Work/life Harmony](/handbook/company/culture/all-remote/people/#worklife-harmony)
+- GitLab handbook: [Work/life Harmony](/handbook/company/culture/all-remote/)
 
 The following GitLab Handbook areas are key in maintaining a healthy work/life balance.
 

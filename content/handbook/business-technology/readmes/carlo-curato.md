@@ -22,7 +22,7 @@ As an IT Professional, what I enjoy most is navigating through various challenge
 - Everyone is encouraged to take risks, be decisive and give their opinion.
 - Being at work, we need to understand that there is a mission. There's a reason why we are here and in our roles.
 - Technology can take you far but its in the team that runs it where transformation happens.
- 
+
 #### Method
 
 - We answer to the Mission, I expect us to collaborate and be decisive in support of our mission.

@@ -7,7 +7,7 @@ At GitLab and on the Code Creation team, we believe in a structured yet flexible
 
 ## Issue Creation
 
-When creating a new issue, add as many details as possible during initial creation when knowledge is fresh. [Assume low context](/handbook/company/culture/all-remote/effective-communication/#understanding-low-context-communication) for anyone reading or picking up the issue, and write down any information you think would be relevant.
+When creating a new issue, add as many details as possible during initial creation when knowledge is fresh. [Assume low context](/handbook/company/culture/all-remote/) for anyone reading or picking up the issue, and write down any information you think would be relevant.
 
 Label new issues with “workflow::refinement” if they need further discussion or estimation.
 

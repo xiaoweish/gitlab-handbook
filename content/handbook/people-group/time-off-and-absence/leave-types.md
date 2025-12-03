@@ -26,7 +26,7 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - **Automated System Emails:** You may receive automated emails from our systems during your leave. **Please disregard these emails** - they do not require any action from you.
 - **Approvals:** Any required approvals will be handled by the team or when you return from leave. You will not be disadvantaged for being unable to complete approvals during your protected leave period, and your compensation components will be preserved and addressed appropriately upon your return.
 
-If you have questions before your leave begins, please contact leaves@gitlab.com. 
+If you have questions before your leave begins, please contact leaves@gitlab.com.
 
 ### Supplement with Paid Time Off
 

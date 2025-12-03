@@ -9,7 +9,7 @@ We have two types of groups.  Some are community based groups that support both 
 
 ## Definition of the TMRG - Team Member Resource Groups
 
-Team Member **Resource Group** provide support and elevate underrepresented communities and their allies. 
+Team Member **Resource Group** provide support and elevate underrepresented communities and their allies.
 
 - They provide a safe space for members and allies, ampliy voices, and create opportunities for connection and leadership.
 - The goal is to strengthen belonging and representation across the company.
@@ -17,7 +17,7 @@ Team Member **Resource Group** provide support and elevate underrepresented comm
 Team Member **Advocacy Group** are caused based groups that bring team members together around inclusion topics (e.g. mental health)
 
 - They provide awareness, education, and advocacy that benefits the whole company.
-- The goal is to strengthen inclusion and belonging across all communities 
+- The goal is to strengthen inclusion and belonging across all communities
 
 ### What is not an TMRG at GitLab
 

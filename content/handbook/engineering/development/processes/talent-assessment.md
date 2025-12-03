@@ -4,7 +4,7 @@ title: Development Talent Assessment Process
 
 ### Talent Assessment Process
 
-Company-wide guidelines on the Talent Assessment can be found [here](/handbook/people-group/talent-assessment/#q4-formal-talent-assessment). The company timeline for the process remains SSOT, the guidelines below are meant to:
+Company-wide guidelines on the Talent Assessment can be found [here](/handbook/people-group/talent-assessment/#fy26-talent-assessment). The company timeline for the process remains SSOT, the guidelines below are meant to:
 
 - Provide additional check points and due dates built into the company-wide timeline for Development specifically (as one of the larger departments at GitLab)
 - Guidance on department-specific calibration section structure (attendees, leveling, etc.)

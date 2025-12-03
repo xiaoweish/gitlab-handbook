@@ -14,7 +14,7 @@ The following is a guide to go over the basics of what is recommended for instal
 
 ## Basic Setup
 
-Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. Currently, the corporate standard for a Linux laptop is Dell running Ubuntu, and the installation is discussed in detail [here](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow these instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
+Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. Currently, the corporate standard for a Linux laptop is Dell running Ubuntu, and the installation is discussed in detail in the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow these instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
 
 ## General Applications
 

@@ -143,7 +143,7 @@ The background migration ([issue #552069](https://gitlab.com/gitlab-org/gitlab/-
 
 | Source Table | Target Table | Columns | Purpose |
 |--------------|--------------|---------|----------|
-| `p_ci_builds_metadata` | `p_ci_job_definitions` | • `config_options`<br>• `config_variables`<br>• `id_tokens`<br>• `secrets`<br>• `interruptible` | Job configuration data | 
+| `p_ci_builds_metadata` | `p_ci_job_definitions` | • `config_options`<br>• `config_variables`<br>• `id_tokens`<br>• `secrets`<br>• `interruptible` | Job configuration data |
 | `p_ci_builds` | `p_ci_job_definitions` | • `options`<br>• `yaml_variables` | Legacy job configuration data |
 | `p_ci_build_tags` | `p_ci_job_definitions` | • `tag_list` | Job tags |
 | `p_ci_build_execution_configs` | `p_ci_job_definitions` | • `run_steps` | Execution steps |

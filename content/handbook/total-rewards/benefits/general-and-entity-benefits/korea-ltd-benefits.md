@@ -60,7 +60,7 @@ All Korea team members receive comprehensive group insurance coverage through Me
 
 <details markdown="1">
 <summary>Contact Information</summary>
- 
+
 - **Questions**: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 - **Life Event Enrollment**: Complete the [enrollment form](https://docs.google.com/forms/d/e/1FAIpQLSfNcDxqaNJlp372cPepq5Dm6L5KIvDeOFeF4-EgmzTvDu7x8w/viewform)
 
@@ -121,7 +121,7 @@ Comprehensive maternity leave for all team members giving birth.
 
 ### Paternity Leave
 
-10 days of paid leave for new fathers to bond with their child and support their partner. If you are eligible, you will receive 100% paid Parental Leave from GitLab up to 16 weeks. 
+10 days of paid leave for new fathers to bond with their child and support their partner. If you are eligible, you will receive 100% paid Parental Leave from GitLab up to 16 weeks.
 
 <details markdown="1">
 <summary>Leave Entitlement</summary>

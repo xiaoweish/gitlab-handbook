@@ -127,7 +127,7 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 
 - Gated behind feature flags
 - Default `authentication_mode: 'second_factor'` maintains existing 2FA behavior
-- No breaking changes to existing queries 
+- No breaking changes to existing queries
 
 ### UX Designs
 
@@ -351,11 +351,11 @@ During the registration of a new WebAuthn device for 2FA, we would send a reques
 
 If it returns `credProps.rk == true`, it confirms that the user's credential is discoverable(passkey) and their authenticator is `passkey_eligible`.
 
-This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their existing 2FA WebAuthn devices before we can suggest upgrading to passkeys. 
+This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their existing 2FA WebAuthn devices before we can suggest upgrading to passkeys.
 
 The request options will be:
 
-```ruby 
+```ruby
 
 def base_webauthn_request_params
   {
@@ -376,11 +376,11 @@ end
 
 ```
 
-The `WebAuthn::RegistrationService` will check `credProps.rk` and update `passkey_eligible` if needed. 
+The `WebAuthn::RegistrationService` will check `credProps.rk` and update `passkey_eligible` if needed.
 
 Finally, when a user wants to upgrade their webauthn device to a passkey, the `WebAuthn::UpgradeService` will change `authentication_mode: second_factor` to `authentication_mode: passwordless` if `passkey_eligible: true`.
 
-### Instrumentation 
+### Instrumentation
 
 Instrument the adoption of passkeys with the following suggested metrics:
 
@@ -396,16 +396,16 @@ All passkey operations logged with context as audit-events.
 
 Collaborate with UX, Technical Writing, and Product teams to create comprehensive documentation that educates users about the phased release. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
 
-## Application Security 
+## Application Security
 
 See https://gitlab.com/gitlab-org/gitlab/-/issues/532450.
 
 ## Alternative Solutions
 
-### Multi-table Implementation 
+### Multi-table Implementation
 
 To account for future user growth and passkey adoption, we can create a separate passkeys table that belongs to each user. What we lose in duplication, we gain in scalable growth.
 
-### Domain Binding 
+### Domain Binding
 
 Although we currently use implicit domain binding with our WebAuthn implementation, there is an opportunity for us to restrict a list of domains per passkey under the control of a top-level-group owner (enterprise users verified domains) and self-managed administrator (self-hosted domains) with authenticator attestation data.

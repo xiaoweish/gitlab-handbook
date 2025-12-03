@@ -18,7 +18,7 @@ Final holiday coverage plans must be published before the 4th Thursday in Novemb
 
 Rotation leaders are responsible for arranging their rotation's coverage. This can be done through several suggested approaches:
 
-- **Extended shifts**: Team members cover longer periods (12-hours instead of 8-hours). Not currently recommended for 24x5 rotations. 
+- **Extended shifts**: Team members cover longer periods (12-hours instead of 8-hours). Not currently recommended for 24x5 rotations.
 - **Trades and Overrides**: Team members who are not scheduled can provide coverage for primary on-call engineers
 - **Cross-team support**: Coordination with related teams that have overlapping expertise
 - **Splitting the shift**: Have several team members each cover a smaller time period

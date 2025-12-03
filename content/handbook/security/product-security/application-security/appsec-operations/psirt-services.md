@@ -17,9 +17,9 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**Root Cause Analysis for Critical Vulnerabilities**](/handbook/security/root-cause-analysis)
 
-[**Application Security Engineer Handling priority::1/severity::1 Issues**](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+[**Handling priority::1/severity::1 Issues**](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)
 
-[**Application Security Engineer Working With SIRT**](/handbook/security/product-security/application-security/runbooks/working-with-sirt/)
+[**Working With SIRT**](/handbook/security/product-security/psirt/runbooks/working-with-sirt/)
 
 [**CVSS Calculation**](/handbook/security/product-security/application-security/runbooks/cvss-calculation/)
 

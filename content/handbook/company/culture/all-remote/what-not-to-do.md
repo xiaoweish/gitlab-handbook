@@ -20,12 +20,12 @@ On this page, we're detailing what not to do when transitioning to remote, or mo
 
 GitLab has created a **[comprehensive guide to working well remotely](guide/)**, covering popular topics such as:
 
-1. [Transitioning to remote](transition/)
-1. [Forcing functions to work remote-first](how-to-work-remote-first/)
-1. [Hybrid-remote pitfalls to avoid](hybrid-remote/)
+1. [Transitioning to remote](/handbook/company/culture/all-remote/)
+1. [Forcing functions to work remote-first](/handbook/company/culture/all-remote/)
+1. [Hybrid-remote pitfalls to avoid](/handbook/company/culture/all-remote/)
 1. [Phases of remote adaptation](phases-of-remote-adaptation/)
 1. [Meetings](meetings/)
-1. [Management](management/)
+1. [Management](/handbook/company/culture/all-remote/)
 1. [Scaling](scaling/)
 1. [Informal communication](informal-communication/)
 1. [Building culture](building-culture/)
@@ -34,7 +34,7 @@ GitLab has created a **[comprehensive guide to working well remotely](guide/)**,
 1. [Remote workspaces](guide/#workspace)
 1. [Getting started in a remote role](getting-started/)
 
-The pages within, just like the entire GitLab [handbook](/handbook), are [publicly accessible](hiring/#advertise-accurately-and-transparently). Please consider studying these guides, implementing them, and contributing your learnings to make them better.
+The pages within, just like the entire GitLab [handbook](/handbook), are [publicly accessible](/handbook/company/culture/all-remote/). Please consider studying these guides, implementing them, and contributing your learnings to make them better.
 
 ## Do not replicate the in-office/colocated experience, remotely
 
@@ -62,20 +62,20 @@ Merely [transferring planned office meetings to virtual meetings](https://www.sc
 
 While long-term remote workers have had years to tweak and iterate on their [home office](workspace/), those who are thrust into working from anywhere may be ill-prepared. Organizations should not expect team members to be masters in office design and ergonomics. Too, what works best for one person [will look different](https://about.gitlab.com/blog/2019/09/12/not-everyone-has-a-home-office/) than another person.
 
-If [transitioning to remote](transition/), organizations should empower team members to [spend company money as if it is their own](/handbook/finance/spending-company-money/) when constructing a home office. Consider [reimbursing](/handbook/finance/expenses/#co-working-space) expenses related to coworking spaces and external offices, as some team members will prefer to work outside of their homes.
+If [transitioning to remote](/handbook/company/culture/all-remote/), organizations should empower team members to [spend company money as if it is their own](/handbook/finance/spending-company-money/) when constructing a home office. Consider [reimbursing](/handbook/finance/expenses/#co-working-space) expenses related to coworking spaces and external offices, as some team members will prefer to work outside of their homes.
 
 ## Do this, not that
 
 Some may find it useful to see examples of comparisons between colocated norms, and the most closely correlated remote recommendation. You will notice that many suggestions link back to [asynchronous](asynchronous/) workflows, [transparency](/handbook/values/#transparency), and working [handbook-first](handbook-first/), which are cornerstones to doing remote well.
 
-Note that all of these suggestions are not exclusive to remote. Even for companies which intend to maintain offices or transition to a [hybrid-remote company](hybrid-remote/), implementing [remote-first techniques](hybrid-remote/#differences-between-all-remote-and-remote-first) ensure that all employees are viewed as first-class citizens and companies avoid the [five dysfunctions](/handbook/values/#five-dysfunctions) of a team.
+Note that all of these suggestions are not exclusive to remote. Even for companies which intend to maintain offices or transition to a [hybrid-remote company](/handbook/company/culture/all-remote/), implementing [remote-first techniques](/handbook/company/culture/all-remote/) ensure that all employees are viewed as first-class citizens and companies avoid the [five dysfunctions](/handbook/values/#five-dysfunctions) of a team.
 
 - Sending an email or Slack message <> Leverage a [transparent, asynchronous communications tool](handbook-first/#tools-for-building-a-handbook)
 - Scheduling a meeting <> Communicate [asynchronously](asynchronous/)
-- Gathering executives in a shared physical space <> Model commitment to remote by [getting the executive team out of the office](transition/#make-the-executive-team-remote)
+- Gathering executives in a shared physical space <> Model commitment to remote by [getting the executive team out of the office](/handbook/company/culture/all-remote/)
 - Grappling with a large project <> Breaking discussions down into their [smallest, most minimally viable parts](/handbook/values/#iteration)
 - Gathering consensus for a one-way door decision <> Break decisions down into a series of smaller, [two-way door decisions](/handbook/values/#make-two-way-door-decisions) which can be iterated upon and reverted
-- Sharing updates verbally <> Write things down with detail and precision, in a [low-context manner](effective-communication/)
+- Sharing updates verbally <> Write things down with detail and precision, in a [low-context manner](/handbook/company/culture/all-remote/)
 - Expecting an immediate response <> Approach your work as if [everyone else is asleep](asynchronous/#4-asynchronous-work-alleviates-stress-and-supports-mental-health), and work to create a [non-judgmental culture](mental-health/#create-a-non-judgemental-culture)
 
 ## Do not assume that remote happens overnight
@@ -85,7 +85,7 @@ Note that all of these suggestions are not exclusive to remote. Even for compani
 
 For companies who move into an office building, it's unlikely that everything works perfectly on the first day. Signage may be missing, security gates may be erratic, elevators may be stuck, etc. Adapting to a workplace takes time, and polish comes with [iteration](/handbook/values/#iteration).
 
-The same is true when embracing remote work. Particularly for companies which were established with colocated norms, it is vital for leadership to recognize that the remote transition is a *process*, not a binary switch to be flipped. Leaders are responsible for embracing iteration, being open about [what is and is not working](transition/), and messaging this to all employees.
+The same is true when embracing remote work. Particularly for companies which were established with colocated norms, it is vital for leadership to recognize that the remote transition is a *process*, not a binary switch to be flipped. Leaders are responsible for embracing iteration, being open about [what is and is not working](/handbook/company/culture/all-remote/), and messaging this to all employees.
 
 Remote isn't a structure that merely works or doesn't work. Remote is a way of working that requires intentional and perpetual care and evaluation — just as you'd expect in an office environment. Working well remotely (or in-office, for that matter) is not something that is ever *done* or *accomplished*. There are always new tools to consider, new workflows to integrate, and new expertise to ingest.
 
@@ -96,11 +96,11 @@ Too, what works for a small remote team may not work for a remote team consistin
 ![GitLab journey illustration](/images/all-remote/gitlab-journey-and-navigation.jpg)
 {style="max-width: 50%;"}
 
-In truth, [managing a remote company](management/) is much like managing any company. **It comes down to trust, communication, and company-wide support of shared goals**, all of which aid in [avoiding dysfunction](/handbook/values/#five-dysfunctions).
+In truth, [managing a remote company](/handbook/company/culture/all-remote/) is much like managing any company. **It comes down to trust, communication, and company-wide support of shared goals**, all of which aid in [avoiding dysfunction](/handbook/values/#five-dysfunctions).
 
 Remote forces you to do the things you should be doing [way earlier and better](https://nohq.co/blog/sid-sijbrandij-people-dont-want-to-commute-they-ju/). It forces discipline that sustains culture and efficiency [at scale](scaling/), particularly in areas which are easily deprioritized in small colocated companies.
 
-It's important to not assume that team members understand good remote work practices. GitLab managers are [expected](/handbook/company/structure/#management-group) to coach their reports to utilize [asynchronous communication](management/#asynchronous), be [handbook-first](/handbook/about/handbook-usage/#why-handbook-first), design an [optimal workspace](workspace/), and understand the importance of [self-learning/self-service](self-service/).
+It's important to not assume that team members understand good remote work practices. GitLab managers are [expected](/handbook/company/structure/#management-group) to coach their reports to utilize [asynchronous communication](/handbook/company/culture/all-remote/), be [handbook-first](/handbook/about/handbook-usage/#why-handbook-first), design an [optimal workspace](workspace/), and understand the importance of [self-learning/self-service](/handbook/company/culture/all-remote/).
 
 Leaders should ensure that new remote hires read a [getting started guide](getting-started/), and make themselves available to answer questions throughout one's journey with the company.
 
@@ -109,9 +109,9 @@ Leaders should ensure that new remote hires read a [getting started guide](getti
 ![GitLab values illustration](/images/all-remote/gitlab-values-tanukis.jpg)
 {style="max-width: 50%;"}
 
-To operate well as a remote enterprise, your values [must be in support of this way of working](remote-values/). GitLab's collection of [values](/handbook/values/) and [operating principles](/handbook/values/#operating-principles) contribute to a thriving all-remote environment. Consider studying the nuances of these values and adjusting or adding to your company's existing values. Values that were established to support colocated norms may not apply to remote, particularly those which obstruct transparency.
+To operate well as a remote enterprise, your values [must be in support of this way of working](/handbook/company/culture/all-remote/). GitLab's collection of [values](/handbook/values/) and [operating principles](/handbook/values/#operating-principles) contribute to a thriving all-remote environment. Consider studying the nuances of these values and adjusting or adding to your company's existing values. Values that were established to support colocated norms may not apply to remote, particularly those which obstruct transparency.
 
-Don't be quick to brush values off as understood, either. For example, collaboration in a colocated space  is routinely demonstrated by gathering people in a shared physical space in search of [consensus](management/#separating-decision-gathering-from-decision-making). [Collaboration](/handbook/values/#collaboration) in a remote setting is demonstrated by empowering the greatest amount of people to contribute insights asynchronously while enabling the DRI (directly responsible individual) to [make decisions without explanation](/handbook/people-group/directly-responsible-individuals/#empowering-dris).
+Don't be quick to brush values off as understood, either. For example, collaboration in a colocated space  is routinely demonstrated by gathering people in a shared physical space in search of [consensus](/handbook/company/culture/all-remote/). [Collaboration](/handbook/values/#collaboration) in a remote setting is demonstrated by empowering the greatest amount of people to contribute insights asynchronously while enabling the DRI (directly responsible individual) to [make decisions without explanation](/handbook/people-group/directly-responsible-individuals/#empowering-dris).
 
 {{% include "includes/is_this_advice_any_good_remote.md" %}}
 

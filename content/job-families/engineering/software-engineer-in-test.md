@@ -39,7 +39,7 @@ You see distributed systems as a core challenge of good test automation infrastr
 - You're interested in growing your knowledge and skills in Test Environment Provisioning and Configuring using technologies like Terraform, Ansible, Kubernetes, GCP, or AWS
 - You have experience with Continuous Integration systems (e.g., Jenkins, Travis, GitLab)
 - Our [values](/handbook/values/) of collaboration, results, efficiency, diversity, iteration, and transparency resonate with you
-- You'll thrive in an environment where [self-learning and self-service](/handbook/company/culture/all-remote/self-service/#self-service-and-self-learning-in-onboarding) is encouraged and instilled as a part of our culture
+- You'll thrive in an environment where [self-learning and self-service](/handbook/company/culture/all-remote/) is encouraged and instilled as a part of our culture
 - Ability to use GitLab
 
 ## Levels

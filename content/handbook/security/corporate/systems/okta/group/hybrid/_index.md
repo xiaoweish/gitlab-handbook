@@ -19,19 +19,25 @@ Hybrid groups combine the best of both worlds: **automated membership** based on
 ### Example
 
 **Group:** push.google.dept.brand_design - A mailing list that includes all members of the “Brand Design” department
+
 **Google Group:** dept.brand_design@gitlab.com
+
 **Automated members:** All employees where Department = Brand Design
+
 **Manual additions:** Executive Business Administrator (EBA) supporting the Marketing Division (parent of Brand Design), and a member of the Campaigns Department doing a career experience for 6 months (performing both roles simultaneously)
 
 ## Membership Lifecycle
 
 **Automated members:** Added/removed automatically when Workday data changes (within 1 hour)
+
 **Manual members:** Team members can use an access request issue to be manually added to a group
+
 **Both types:** Users are automatically removed when they leave GitLab
 
 ## Naming Convention
 
 Hybrid groups are almost always application push groups and will generally follow the same pattern as other app groups:
+
 **Pattern:** push.{application}.{attribute}.{value}.{secondary_value}.{tertiary_value}
 
 ### Examples

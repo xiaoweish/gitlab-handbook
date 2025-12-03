@@ -30,6 +30,17 @@ instructions:
       12. Always add image ALT text for accessibility.
       13. Do not allow newly added files with spaces and capitalized letters. For example, `Business Objective One.md` needs to be renamed to `business-objective-one.md`.
 
+  # YAML Frontmatter validation
+  - name: Frontmatter Validation
+    fileFilters:
+      - "content/**/*.md"
+    instructions: |
+      1. Flag any duplicate keys in YAML frontmatter (between --- delimiters at the top of the file).
+      2. Ensure required frontmatter fields are present: title, description.
+      3. Verify date fields use ISO 8601 format (YYYY-MM-DD).
+      4. Check for common typos in standard Hugo frontmatter keys (e.g., 'titel' instead of 'title', 'desciption' instead of 'description').
+
+
   # Protect maintainer files
   - name: Maintainer Files
     fileFilters:

@@ -177,7 +177,7 @@ Generally, tests will run inside of the test stage of a CI/CD process.
 
 ## Postface
 
-With you implementing automated testing, your team shifted from "hope it works" to "know it works" deployments. Unit tests now run automatically on every code commit, catching logical errors and edge cases before code even reaches the build stage. The test stage executes first in the pipeline, ensuring that broken code never wastes resources on unnecessary builds or releases. When the team introduced the `allow_failure` attribute for experimental or non-critical tests, they gained flexibility—allowing pipelines to complete even when optional tests fail, while still maintaining visibility into potential issues through the warning indicators. 
+With you implementing automated testing, your team shifted from "hope it works" to "know it works" deployments. Unit tests now run automatically on every code commit, catching logical errors and edge cases before code even reaches the build stage. The test stage executes first in the pipeline, ensuring that broken code never wastes resources on unnecessary builds or releases. When the team introduced the `allow_failure` attribute for experimental or non-critical tests, they gained flexibility—allowing pipelines to complete even when optional tests fail, while still maintaining visibility into potential issues through the warning indicators.
 
 ## Lab Guide Complete
 

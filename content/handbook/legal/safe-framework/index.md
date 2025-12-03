@@ -52,7 +52,7 @@ Team members have a responsibility to make sure that the information they are sh
 The **F** in SA**F**E serves as a reminder that the company's **F**inancial information is so important to protect that it requires Chief Financial Officer's approval prior to sharing externally. Things to consider before disclosing:
 
 1. Is there a **F**inancial element such as dollars, performance metrics, or margins including actual results or future expectations contained in the information you are about to share? Is the information derived from or based on the Financial information?
-1. Does the information you are about to share include any [forward-looking statements](/handbook/marketing/team-member-social-media-policy/#you-can-protect-gitlab-by-not-sharing-the-following-data-with-the-public-on-your-social-media-profiles)? This includes quantitative (something that CAN be expressed as a number) and qualitative (something that CANNOT be expressed as a number) statements.
+1. Does the information you are about to share include any forward-looking statements? This includes quantitative (something that CAN be expressed as a number) and qualitative (something that CANNOT be expressed as a number) statements.
 1. Is the information related to process and procedures rather than financials and data? Information related to process and procedures may be safer to distribute.
     - For example, it would be ok to share the timeline related to when quarterly financials need to be complete but it would not be ok to share the quarterly financial results.
 

@@ -135,11 +135,12 @@ The general triage steps are:
 After triaging failed tests, possible follow up actions are:
 
 - [Fixing tests](#fixing-the-test)
-- [Quarantining tests](#quarantining-tests)
-- [Dequarantining tests](#dequarantining-tests)
-- [Re-evaluating tests](#re-evaluating-tests)
+- [Quarantining tests](test-governance/detailed-quarantine-process.md)
+- [Dequarantining tests](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
 
 ### Report the failure
+
+For scheduled pipelines, test failures will be created and updated in the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues) project.
 
 Your priority is to make sure we have an issue for each failure, and to communicate the status of its investigation and resolution. When there are multiple failures to report, consider their impact when deciding which to report first. See the [pipeline triage responsibilities](/handbook/engineering/testing/oncall-rotation/#responsibility) for further guidance.
 
@@ -147,7 +148,10 @@ If there are multiple failures we recommend that you identify whether each one i
 
 The reason for reporting all new failures first is to allow faster discovery by engineers who might find the test failing in their own merge request test pipeline. If there is no open issue about that failure, the engineer will have to spend time trying to figure out if their changes caused it.
 
-Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues). However, issues can be opened by anyone and are not linked automatically, so be sure to confirm there is no existing issue before creating one.
+Known failures should be linked to the current [pipeline triage report](https://gitlab.com/gitlab-org/quality/pipeline-triage/-/issues).
+This can be performed by the [DRI gem](https://gitlab.com/gitlab-org/ruby/gems/dri) (a tool that automates linking issues to pipeline triage reports) by labelling with your profile emoji.
+
+However, be aware that issues can be opened by anyone and are not created automatically.
 
 1. Search for existing issues that have already been created with the `failure::*` label. By order of likelihood:
     1. [`failure::investigating`](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name%5B%5D=failure%3A%3Ainvestigating)
@@ -267,7 +271,7 @@ The failure was caused by a bug in the application code.
 - If the problem adheres to the definition of a [transient bug](/handbook/product-development/how-we-work/issue-triage/#transient-bugs), apply the ~"bug::transient" label as well.
 - If there is an issue open already for the bug, use this issue instead and apply the above steps.
 - Communicate the issue in the corresponding Slack channels.
-- [Quarantine](#quarantining-tests) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
+- [Quarantine](test-governance/detailed-quarantine-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
 - When the reason for quarantining a test is because of a low severity bug in the code which will not be fixed in the upcoming couple of releases, add the `~"quarantine"` , quarantine with type and `~"failure::bug"` labels to the test failure issue(s).
 - When the bug is fixed, the related quarantined tests should be unquarantined and verified as well. The bug issue and all related test failure issues should be closed out together.
 
@@ -301,7 +305,9 @@ that have caused us flakiness include:
 For more details, see the list with example issues in our
 [unhealthy tests](https://docs.gitlab.com/ee/development/testing_guide/unhealthy_tests.html) documentation.
 
-See [Quarantining Tests](#quarantining-tests)
+See [Quarantine Process - Quick Reference](quarantine-process.md)
+
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
 
 #### Failure due to test environment
 
@@ -364,151 +370,13 @@ If the test was in quarantine, [remove it from quarantine](#dequarantining-tests
 
 ### Quarantining Tests
 
-The aim of quarantining a test is not to get back a green pipeline, but rather to reduce the noise (due to constantly failing tests, flaky tests, and so on) so that new failures are not missed. If you're unsure about quarantining a test ask for help in the`#quality` Slack channel, and then consider adding to the list of examples below to help future pipeline triage DRIs.
+See [Quarantine Process - Quick Reference](quarantine-process.md)
 
-Examples of when to quarantine a test:
-
-- Bug in test code (`~"failure::broken-test"`), and a fix won't be ready for review within 24 hours
-- Stale test (`~"failure::stale-test"`), and a fix won't be ready for review within 24 hours
-
-Examples of when not to quarantine a test:
-
-- Test failure is environment-related (`~"failure::test-environment"`), and neither the application code nor test code are the cause of the failure
-- A merge request to fix the failure will be ready for review within 24 hours
-- A flaky smoke test.
-  - The `:smoke` tag should be removed from the test to prevent it running with the `smoke` suite, but still allowed to run elsewhere while the flakiness is under investigation or being worked on to unblock deployment.
-  - Create an issue to follow up and restore the `:smoke` tag as soon as possible. Tests at the `:smoke` level should be given priority when addressing flakiness within our test suites.
-  - Create a `# TODO` note in the test as a reminder with a link to the previously created issue url. For example:
-    - `# TODO restore :smoke tag and close https://gitlab.com/gitlab-org/gitlab/-/issues/######`
-
-> **Note** The time limit for the fix is just a suggestion.
-> You can use your judgement to pick a different threshold.
-
-#### Fast quarantine
-
-If a test is failing and you have good reason to quarantine it quickly you can [fast quarantine](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine/-/blob/main/README.md) it. Fast quarantine can be done by a single person, without requiring review by another engineer.
-
-You should use fast quarantine to unblock deployment pipelines and MRs if the failure is disruptive and you've ruled out bugs as the cause of the failure (e.g., you've identified that the test is stale, or flaky).
-
-> **Note**: Failing `gdk-instance` job in the `e2e: test-on-gdk` child pipeline will block MR pipelines as well as scheduled master pipelines. Failures of those tests are good candidates for fast quarantine.
-
-After fast quarantining, please follow the long-term quarantine process below.
-
-#### Long-term quarantine
-
-- Add the `:quarantine` metadata to the test with a link to the issue (see [quarantined test types](#quarantined-test-types))
-
-> **Note** If the example has a `before` hook, [the `quarantine` metadata should be assigned to the outer context](#nested-contexts) to avoid running the `before` hook.
-
-- Create a merge request using the [Quarantine end-to-end Test](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/merge_request_templates/Quarantine%20End%20to%20End%20Test.md) template.
-  - The merge request shall have the labels: `~"Quality", ~"QA", ~"type::bug"`.
-  - The merge request may have auto-deploy labels: `~"Pick into auto-deploy", ~"priority::1", and ~"severity::1"`. Please note that this is reserved for emergency cases only, such as blocked deployments, as it will delay all other deployments by around two hours.
-  - The merge request may have stage or group labels. E.g. `~"devops::create" ~"group::source code"`.
-  - The merge request shall have the current milestone.
-  - The merge request shall link to (but not close) the failure issue.
-- The failure issue should remain open and be assigned a DRI for fixing, re-evaluating, or dequarantining the test as needed.
-
-To be sure that the test is quarantined quickly, ask in the `#quality` Slack channel for someone to review and merge the merge request, rather than assigning it directly.
-
-Here is an [example quarantine merge request](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/83575/diffs).
-
-> **Note** Be aware that for blocked release cycle auto deploy with quarantined test will not work. During canary deployment we trigger tests against both staging and canary. Spec is not quarantined on staging yet because quarantined MR didn't reach it. That leads to environment circular dependency problem.
->
-> In that case the Release Managers should decide whether it is possible to rollback Staging, or whether to [manually deploy the quarantined MR to Staging](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/deploy-to-a-single-environment.md). Manually deploying the fix to Staging will reduce the amount of mixed-version testing but may be the only option to allow deployment pipelines to continue.
-
-##### Quarantined Test Types
-
-If a test is placed under quarantine, it is important to specify *why*. By specifying a quarantine type we can see
-quickly the reason for the quarantine.
-
-Below is a list of quarantine types you may use, and their purpose. If the reason for quarantine is not listed
-below, please consider contributing to this list:
-
-| Quarantine Type | Description |
-| --------------- | ----------- |
-| [`:flaky`](#flaky-test) | This test fails intermittently |
-| [`:bug`](#bug-in-the-application) | This test is failing due to a bug in the application |
-| [`:stale`](#stale-test-due-to-application-change) | This test is outdated due to a feature change in the application and must be updated to fit the new changes |
-| `:broken` | This test is failing because of a change to the test code or framework |
-| `:waiting_on` | This test is quarantined temporarily due to an issue or MR that is a prerequisite for this test to pass |
-| `:investigating` | This test is a `:flaky` test but it might be blocking other MRs and so should be quarantined while it's under investigation |
-| `:test_environment` | This test is failing due to problems with the test environment and will not be fixed within 24 hours |
-| `:dependency` | This test is failing due to an external dependency the test is reliant on, but is outside of GitLab's control |
-
-> **Note**: Be sure to attach an `issue` to the quarantine metadata. We use this issue for tracking the average age of the quarantined tests.
-
-##### Examples
-
-``` ruby
-it 'is flaky', quarantine: { issue: 'https://gitlab.com/gitlab-org/gitlab/issues/12345', type: :flaky }
-it 'is due to a bug', quarantine: {
-                        issue: 'https://gitlab.com/gitlab-org/gitlab/issues/12345',
-                        type: :bug
-                      }
-context 'when these tests rely on another MR', quarantine: {
-                                                 type: :waiting_on,
-                                                 issue: 'https://gitlab.com/gitlab-org/gitlab/merge_requests/12345'
-                                               }
-```
-
-##### Nested contexts
-
-You should apply the quarantine tag to the outermost `describe`/`context` block that has tags relevant
-to the test being quarantined.
-
-```ruby
-## Good
-RSpec.describe 'Plan', :smoke, quarantine: { issue: 'https://gitlab.com/gitlab-org/gitlab/issues/12345', type: :flaky } do
-  describe 'Feature' do
-    before(:context) do
-      # This before(:context) block will only be executed in smoke quarantine jobs
-    end
-  end
-end
-
-## Bad
-RSpec.describe 'Plan', :smoke do
-  describe 'Feature', quarantine: { issue: 'https://gitlab.com/gitlab-org/gitlab/issues/12345', type: :flaky } do
-    before(:context) do
-      # This before(:context) block could be mistakenly executed in quarantine jobs that _don't_ have the smoke tag
-    end
-  end
-end
-```
+For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
 
 ### Dequarantining Tests
 
-Failing to dequarantine tests periodically reduces the effectiveness of the test suite. Hence, the tests should be dequarantined on or before the due-date mentioned in the corresponding issue.
-
-Before dequarantining a test:
-
-- If the test failure was originally discovered in [`gitlab-org/gitlab` nightly schedule pipeline](https://gitlab.com/gitlab-org/gitlab/-/pipeline_schedules), MR or [master](https://gitlab.com/gitlab-org/gitlab/pipelines) pipeline, please make sure that the test passes on your local against GDK with latest code and that it has passed a few times
-  in the nightly pipeline's quarantine job for that test.
-- If the test failure was originally discovered in [staging](https://ops.gitlab.net/gitlab-org/quality/staging/pipelines), [canary](https://ops.gitlab.net/gitlab-org/quality/canary/pipelines) or [production](https://ops.gitlab.net/gitlab-org/quality/production/pipelines) pipeline, please make sure that the test passes in the CI pipeline against that environment.
-  You can trigger a CI pipeline against a live environment by clicking "Run Pipeline" button on the [staging](https://ops.gitlab.net/gitlab-org/quality/staging/pipelines), [canary](https://ops.gitlab.net/gitlab-org/quality/canary/pipelines) or [production](https://ops.gitlab.net/gitlab-org/quality/production/pipelines) pipelines page
-  and setting the `RELEASE` variable to the release that has your changes. See [Running GitLab-QA pipeline against a specific GitLab release](https://docs.gitlab.com/development/testing_guide/end_to_end/tips_and_tricks/#running-gitlab-qa-pipeline-against-a-specific-gitlab-release)
-  for instruction on finding your release version created and tagged by the Omnibus pipeline.
-
-To dequarantine a test:
-
-- Create a merge request that removes the `:quarantine` tag using the [Quarantine End to End Test](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/merge_request_templates/Quarantine%20End%20to%20End%20Test.md) MR template.
-- Close the issue created as part of the quarantining process.
-
-As with quarantining a test, you can ask in the `#quality` Slack channel for someone to review and merge the merge request, rather than assigning it.
-
-### Re-evaluating tests
-
-If the due date of a failing test issue is reached, you should re-evaluate if the failing test should really be covered at the end-to-end test level, or if it should be covered in a lower level of the [testing levels pyramid](https://docs.gitlab.com/ee/development/testing_guide/testing_levels.html).
-
-If you decide to delete the test, open a merge request to delete it and close the test failure issue. In the MR description or comment, mention the stable counterpart SET for the test's stage for their awareness. Then open a new issue to cover the test scenario in a different test level.
-
-If you decide the test is still valuable but don't want to leave it quarantined, you could replace `:quarantine` with `:skip`, which will skip the test entirely (i.e., it won't run even in jobs for quarantined tests). That can be useful when you know the test will continue to fail for some time (e.g., at least the next milestone or two).
-
-### Quarantined test report
-
-Every week, a list of the current [long-term quarantined](#long-term-quarantine) E2E tests in both the GitLab and CustomersDot project is reported to the `#quality-reports` Slack channel.
-
-This report is generated from the Test Platform Department's [toolbox](https://gitlab.com/gitlab-org/quality/toolbox) project.
+Please see the Dequarantine section in [Quarantine Process](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
 
 ## Training videos
 

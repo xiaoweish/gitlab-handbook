@@ -150,7 +150,7 @@ Dual pension plan structure supplementing mandatory state pension. Review the [G
 
 </details>
 
-### Personal Accident Insurance 
+### Personal Accident Insurance
 
 Comprehensive accident coverage through Allianz.
 

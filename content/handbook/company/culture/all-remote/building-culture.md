@@ -77,7 +77,7 @@ Diversity, [Inclusion](/handbook/company/culture/inclusion/) & Belonging is fund
 
 ### 1. Be empathetic
 
-Empathy and [kindness](/handbook/values/#kindness) are core to being a great remote manager. It can be challenging to put yourself in the shoes of a direct report using [text communication](effective-communication/) and [Zoom calls](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/). In-person interactions allow for body language to be more easily read. In a remote setting, managers must instead be proactive in *asking* direct reports how life is going and what their learning preferences are.
+Empathy and [kindness](/handbook/values/#kindness) are core to being a great remote manager. It can be challenging to put yourself in the shoes of a direct report using [text communication](/handbook/company/culture/all-remote/) and [Zoom calls](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/). In-person interactions allow for body language to be more easily read. In a remote setting, managers must instead be proactive in *asking* direct reports how life is going and what their learning preferences are.
 
 GitLab [gives people agency](/handbook/values/#give-agency) and trusts each team member to embrace [ownership](/handbook/values/#have-ownership--accountability), and act as a [manager of one](/handbook/values/#managers-of-one).
 
@@ -101,7 +101,7 @@ Anyone can chime in on any subject, including people who don't work at GitLab. C
 
 ### 5. Encourage participation within a diverse space
 
-  Both formal and informal communication [in-person interactions](in-person/) matters in an all-remote [culture](/handbook/company/culture/). Here's our list of more than 20 different ways to encourage a happy, healthy [informal work culture](informal-communication/).
+  Both formal and informal communication [in-person interactions](/handbook/company/culture/all-remote/) matters in an all-remote [culture](/handbook/company/culture/). Here's our list of more than 20 different ways to encourage a happy, healthy [informal work culture](informal-communication/).
 
 ### 6. Proactively develop and mentor all team members based on their individual requirements
 
@@ -115,7 +115,7 @@ Diversity, inclusion and belonging are fundamental to the success of GitLab. We 
 
 One way to create inclusion among your remote staff is to remove time zone bias via asynchronous communication.
 
-Take initiative to operate [asynchronously](asynchronous/) whenever possible. This shows care and consideration for those who may not be in the same time zone, are traveling outside of their usual time zone, or are [structuring their day](people/#creating-a-more-efficient-day) around pressing personal or local commitments.
+Take initiative to operate [asynchronously](asynchronous/) whenever possible. This shows care and consideration for those who may not be in the same time zone, are traveling outside of their usual time zone, or are [structuring their day](/handbook/company/culture/all-remote/) around pressing personal or local commitments.
 
 For example, you can record and share team [meetings](meetings/) using GitLab Issues and Merge Requests rather than sending texts, calls, or Slack messages. Be aware of local holidays, personal vacation statuses, and encourage others to default to [documentation](/handbook/product/ux/technical-writing/#documentation) rather than pressuring team members to be online outside of their working hours.
 
@@ -129,7 +129,7 @@ For many, it is assumed that culture is simply the aura, energy, or vibe one get
 
 A company culture is a company's list of values. Culture is an assurance that each employee respects, admires, and feels invested in a company's values, and that leadership works to ensure values are not violated. As GitLab, an operating principle within our Diversity, Inclusion & Belonging  value is "[culture fit is a bad excuse](/handbook/values/#culture-fit-is-a-bad-excuse)."
 
-Remote [interviewers](interviews/) should link a company's values during the interview and have a conversation to assess a candidate's alignment and understanding of those values. Particularly in a remote setting, [values](/handbook/values/) serve as the north star, guiding every business decision by people you cannot physically see and shaping how colleagues treat one another.
+Remote [interviewers](/handbook/hiring/) should link a company's values during the interview and have a conversation to assess a candidate's alignment and understanding of those values. Particularly in a remote setting, [values](/handbook/values/) serve as the north star, guiding every business decision by people you cannot physically see and shaping how colleagues treat one another.
 
 ## No unwritten rules in a remote work culture
 
@@ -142,7 +142,7 @@ There should be no unwritten rules in remote culture. Intentional documentation 
 
 ## Intentional onboarding
 
-A team member's first experience with company culture is unavoidable. The [onboarding experience](learning-and-development/#how-do-you-onboard-new-team-members) serves as the first post-interview encounter with culture, and it is essential to infuse the [importance of values](remote-values/) into that experience.
+A team member's first experience with company culture is unavoidable. The [onboarding experience](/handbook/company/culture/all-remote/) serves as the first post-interview encounter with culture, and it is essential to infuse the [importance of values](/handbook/company/culture/all-remote/) into that experience.
 
 Remote onboarding should set aside time for a new team member to read and digest a company's values, which serve as a company roadmap to culture. Consider having a mentor or [onboarding buddy](/handbook/people-group/general-onboarding/onboarding-buddies.md) specifically ask questions related to values, providing opportunity for the new team member to dive deeper into how they are lived day-to-day.
 
@@ -150,7 +150,7 @@ Remote onboarding should set aside time for a new team member to read and digest
 
 GitLab is a collaboration tool designed to help people work better together whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 ## Reinforcing your values
 
@@ -176,7 +176,7 @@ While the importance of culture is driven home during onboarding, continual rein
 
 *Every* decision a business makes should align with their values. Otherwise, values will be seen as "merely words," and culture will disintegrate.
 
-If your company gets all team members together on a regular basis, consider resurfacing values or providing opportunities for groups to live out those values through community service. Just as certain trainings are recommended or required each year as part of a company's ongoing [learning and development](learning-and-development/) efforts, reminding team members of values is vital to sustaining a strong culture.
+If your company gets all team members together on a regular basis, consider resurfacing values or providing opportunities for groups to live out those values through community service. Just as certain trainings are recommended or required each year as part of a company's ongoing [learning and development](/handbook/company/culture/all-remote/) efforts, reminding team members of values is vital to sustaining a strong culture.
 
 ## How to sustain your organization's culture when everyone is remote
 
@@ -190,7 +190,7 @@ Be open about as many things as possible by making information public. This tran
 
 ### Continually promote and enhance work-life balance and flexibility
 
-From family time to travel plans, there are [many examples and stories](stories/) of how remote work has enhanced the lives of GitLab team members.
+From family time to travel plans, there are [many examples and stories](/handbook/company/culture/all-remote/) of how remote work has enhanced the lives of GitLab team members.
 
 > **"The flexibility makes family life exponentially easier, which reduces stress and makes you more productive and motivated. You can't put a dollar value on it – it's priceless."** - Haydn, Regional Sales Director, GitLab
 
@@ -258,7 +258,7 @@ Documentation is a shared benefit, and is something that should be embraced by a
 
 ## Close the office
 
-Where feasible, consider closing the office and operating as a 100% remote company. This eliminates the possibility of any remote employee being seen, intentionally or unintentionally, as [deprioritized](hybrid-remote/#disadvantages-to-hybrid-remote) within the organization.
+Where feasible, consider closing the office and operating as a 100% remote company. This eliminates the possibility of any remote employee being seen, intentionally or unintentionally, as [deprioritized](/handbook/company/culture/all-remote/) within the organization.
 
 If this is not feasible, and your company operates elsewhere on the [spectrum of remote](stages/), ensure that your culture reinforces a remote-first way of doing business. It takes a concerted effort to transcribe hallway conversations into one's handbook or Slack channels, but ensuring that each employee is seen as a remote employee is the only way to ensure equal access to information.
 

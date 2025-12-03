@@ -77,7 +77,7 @@ This section provides examples from the many blog posts authored by the Develope
 
 Product tours are a self-guided journey emphasizing the 'What' of a feature, skipping the 'How-to' steps to directly showcase the value aspects.
 
-#### Centralized demo hub 
+#### Centralized demo hub
 
 We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**.
 
@@ -228,17 +228,17 @@ For your screen recording:
 1. Tools: We recommend Quicktime, [OBS](#recording-with-obs) or [Screen Studio](#recording-with-screen-studio).
    - Post-editing: Adobe Premiere Pro (video cuts, audio gain boost, etc)
    - Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
-1. Video settings to follow: 
+1. Video settings to follow:
    - Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
        - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
        - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
        - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
    - If using Screen Studio for videos that will be used in videos edited by the Brand team, please follow this guidance:
        - Remove all Zooms in Screen Studio, the brand team will add Zooms as needed.
-       - Set rounded corners and padding to 0% to maximize screen size. 
-       - Turn on `Always use pointer cursor`. 
-       - Set cursor size to 1.2x, use the left-most `Cursor style` option. 
-       - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web. 
+       - Set rounded corners and padding to 0% to maximize screen size.
+       - Turn on `Always use pointer cursor`.
+       - Set cursor size to 1.2x, use the left-most `Cursor style` option.
+       - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
 
 Demo environments setup:
 

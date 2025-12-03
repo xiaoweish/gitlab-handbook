@@ -28,7 +28,7 @@ Exec Connect events are 60-minute, in-person gatherings held in locations where 
 - **Coordination:** EBAs (or other designated DRI) manage logistics; the DIB team provides templates, context, and tracking support.
 - **Timing:** "Existing travel through Q1 2026"  
 - **Format:** 10 min arrival  |  40 min conversation  |  5 min wrap-up  
-- **Budget:** Funded through sponsoring leader and/or DIB (if needed)    
+- **Budget:** Funded through sponsoring leader and/or DIB (if needed)
 - **Attendance:** Open to all team members in the area  
 - **Travel reimbursement:** Up to $25 in local currency (e.g., Uber, rail, or local transport) — may vary slightly by location  
 

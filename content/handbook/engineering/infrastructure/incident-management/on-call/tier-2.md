@@ -45,6 +45,15 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K7HSQ433CMD61V4RNS70BJ47)
 - Primary Slack Channel: #g_runners_platform
 
+### Fulfillment
+
+- Rotation Leader: James Lopez
+- Coverage: 24x5 (Monday-Friday, business hours)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K99JAT82M1D5HB1MVXX79WHR)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K99K4HEXYB7Z7P21BTCY44BF)
+- Primary Slack Channel: #s_fulfillment_engineering
+- [More Information](/handbook/engineering/development/fulfillment/#escalation-process-for-incidents-or-outages)
+
 ### Dev Escalation
 
 - This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.

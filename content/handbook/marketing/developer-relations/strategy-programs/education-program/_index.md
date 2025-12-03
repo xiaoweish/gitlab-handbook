@@ -18,7 +18,7 @@ This program enables institutions to equip their educators, researchers, and stu
 The Strategy Programs team tracks the health of the GitLab for Education program through these metrics:
 
 1. Monthly active education institutions (active = 1 active user)
-1. Monthly active education users (active = ping received) 
+1. Monthly active education users (active = ping received)
 1. Website visits
 1. YoY trends
 

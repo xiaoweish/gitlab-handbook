@@ -28,7 +28,7 @@ If you determine that a meeting is needed to move a project forward, address a b
 1. Link the agenda in the meeting invite.
 1. Establish the agenda as far in advance of the meeting as possible.
 1. Agendas should use [numbered lists](/handbook/communication/#writing-style-guidelines), not bulleted lists.
-1. `Context` section includes: The goal(s) of the meeting; clear pre-work or pre-watch/read instructions; intent and expected outcomes using [low-context communication](effective-communication/).
+1. `Context` section includes: The goal(s) of the meeting; clear pre-work or pre-watch/read instructions; intent and expected outcomes using [low-context communication](/handbook/company/culture/all-remote/).
 
 ### Pre-work and meeting kick-off
 
@@ -64,7 +64,7 @@ Establishing a culture where team members are cognizant that they work with othe
 
 Improving your meeting hygiene can start by shifting to live doc meetings. It is a relatively simple step, and tends to create an understanding of the value of documentation. If you're looking for a place to start in capturing team-wide buy-in on documentation, consider adding agendas to all work-related meetings and insist on live documentation during them.
 
-1. It prevents [knowledge leaks](effective-communication/#why-text-communication-is-important-for-successful-remote-working). Meetings without agendas are only useful to those in it, and even then, it's likely that outcomes will be forgotten, or critical pieces of the puzzle will become less familiar over time.
+1. It prevents [knowledge leaks](/handbook/company/culture/all-remote/). Meetings without agendas are only useful to those in it, and even then, it's likely that outcomes will be forgotten, or critical pieces of the puzzle will become less familiar over time.
 1. It creates a more inclusive meeting atmosphere. People can add questions and insights before (and even after) a synchronous meeting. Plus, those who are less comfortable verbalizing points in front of management can use the agenda doc to properly articulate their complete thoughts.
 1. It creates a takeaway. The agenda doc lives longer after the meeting. If you want to share it further, perhaps sending to a person or team that you realize would have benefited from attending, you're able to do so.
 1. It shifts the memorization burden away from humans. If there's an agenda doc affixed to each calendar invite, you can easily search your calendar for key words (marketing, CEO, engineering, etc.), find a given meeting, and immediately access a documented history of what was discussed.

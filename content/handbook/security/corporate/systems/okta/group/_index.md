@@ -60,7 +60,7 @@ Learn more: [Managed Okta Groups](/handbook/security/corporate/systems/okta/grou
 
 **Hybrid Groups (App assignment or App Push Groups with Manual Additions)**
 
-Use when you need a communication group (Google or Slack) where most of the members are defined by attributes, but you need flexibility for manual exceptions. 
+Use when you need a communication group (Google or Slack) where most of the members are defined by attributes, but you need flexibility for manual exceptions.
 
 Examples:
 

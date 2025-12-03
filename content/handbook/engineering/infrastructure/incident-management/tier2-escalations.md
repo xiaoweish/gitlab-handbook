@@ -128,6 +128,28 @@ Please do not escalate for general Rails concerns.
 
 ---
 
+### Fulfillment
+
+**Expertise Areas:**
+
+- CustomersDot application and purchasing infrastructure
+- Subscription management, billing, and provisioning systems
+- Usage billing flows and consumption-based pricing
+- License generation and validation
+- Zuora integration and order processing
+- Customer portal and self-service workflows
+
+**When to Escalate:**
+
+- CustomersDot outages or critical errors affecting purchases
+- Subscription provisioning or license generation failures
+- Billing system integration issues impacting customers
+- High error rates in purchase or subscription workflows
+
+**Coverage:** 24x5 (Monday-Friday, business hours)
+
+---
+
 ## Coverage Expectations
 
 - **24x5 Coverage**: Monday 00:00 UTC through Friday 23:59 UTC

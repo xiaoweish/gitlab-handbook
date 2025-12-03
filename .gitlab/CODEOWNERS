@@ -54,7 +54,7 @@
 /content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @yyugitlab
 /content/handbook/company/history.md @bill_staples
 /content/handbook/company/only-healthy-constraints.md @bill_staples
-/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @rhardarson @shreyasagarwal @jrabbits @mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
+/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @shreyasagarwal @jrabbits @mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
 /content/handbook/company/stewardship.md @bill_staples
 /content/handbook/leadership/ @bill_staples
 /content/job-families/board-of-directors/ @bill_staples @robin
@@ -97,7 +97,7 @@
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
-/content/handbook/engineering/architecture/ @ayufan @grzesiek @glopezfernandez @andrewn @nicholasklick @DylanGriffith @theoretick @shekharpatnaik @stanhu @fabiopitino @tkuah @ntepluhina @jessieay @vitallium
+/content/handbook/engineering/architecture/ @gitlab-org/architecture/coaches
 
 [Eng-Architecture-Abstractions]
 /content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
@@ -128,7 +128,7 @@
 /content/handbook/engineering/devops/dev/plan/project-management.md @acroitor
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
-/content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
+/content/handbook/engineering/development/fulfillment/provision.md @ppalanikumar @jeromezng
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
 /content/handbook/engineering/devops/ops/ @m_gill @cheryl.li @nicolewilliams @crystalpoole
@@ -401,7 +401,7 @@
 /content/handbook/people-group/employment-branding/ @jdallmar @cchiodo @krevans
 /content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
-/content/handbook/people-group/general-onboarding/ @kiacobucci @johnniehones @rallen3
+/content/handbook/people-group/general-onboarding/ @kiacobucci @rallen3
 /content/handbook/people-group/offboarding/ @kiacobucci @johnniejones @shensiek @Mowry
 /content/handbook/people-group/people-business-partners/_index.md @rallen3
 /content/handbook/people-group/people-compliance/ @kiacobucci @cgudgenov
@@ -480,13 +480,13 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @manav-gl @vkarnes @mflouton  @dparsonage @glucchesi @carlierussell
+/content/job-families/product/ @manav-gl @vkarnes @dparsonage @glucchesi @carlierussell
 /content/job-families/product/pricing.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-analyst.md @cbraza  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-design-management.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-designer.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-management-leadership.md @manav-gl @mflouton  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-manager.md @manav-gl @mflouton @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-management-leadership.md @manav-gl  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-manager.md @manav-gl @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/technical-writer.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
 /content/job-families/product/technical-writing-manager.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
 /content/job-families/product/ux-fullstack-engineer.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
@@ -518,7 +518,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/sales/build-value-with-customers.md @isteward
 /content/handbook/sales/club/ @kdemarest @kagarrett
 /content/handbook/sales/command-of-the-message/ @isteward @bill_staples
-/content/handbook/sales/commercial/ @bcaller @MDines @isteward @staylor35
+/content/handbook/sales/commercial/ @bcaller @MDines @isteward
 /content/handbook/sales/commissions/ @isteward
 /content/handbook/sales/faq-from-prospects.md @isteward
 /content/handbook/sales/field-communications/ @shannonthompson @danielhaden
