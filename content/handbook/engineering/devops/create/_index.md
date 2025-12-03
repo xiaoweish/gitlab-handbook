@@ -276,7 +276,7 @@ During talent assessments, Engineering Managers take a holistic approach to eval
 - Merge Request Impact
 - Multiple Others
 
-This comprehensive approach allows for a well-rounded evaluation of an engineer's contributions and growth. For more details, refer to our [Talent Assessments](/handbook/engineering/devops/dev/create/talent-assessments/) page.
+This comprehensive approach allows for a well-rounded evaluation of an engineer's contributions and growth. For more details, refer to our [Talent Assessments](/handbook/engineering/devops/create/talent-assessments/) page.
 
 We believe it's important to communicate expectations clearly and transparently so we can all know what is expected and what to expect. This section looks to add clarity to this topic and promote higher awareness among the entire Create stage.
 
