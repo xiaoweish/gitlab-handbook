@@ -2,9 +2,13 @@
 title: "R&D Interlock"
 ---
 
-## The R&D Interlock process is paused while being evaluated for alignment with the [Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/) planning effort. 
-## GitLab team members participating in the R&D Operating Model can find R&D Operating Model Instructions [here](https://docs.google.com/document/d/1r8rgOgN-3cCRiy0qn1GWexnkcU4DI9Zzm2CEPz8t3Yw/edit?usp=sharing)
+## The R&D Interlock process is paused
 
+The R&D Interlock process is paused while being evaluated for alignment with the [Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/) planning effort.
+
+## R&D Operating Model Instructions
+
+GitLab team members participating in the R&D Operating Model can find [R&D Operating Model Instructions](https://docs.google.com/document/d/1r8rgOgN-3cCRiy0qn1GWexnkcU4DI9Zzm2CEPz8t3Yw/edit?usp=sharing) in this document.
 
 The **R&D Interlock Process** is used to align Product Management, User
 Experience, and Engineering teams on roadmap planning and coordinating
