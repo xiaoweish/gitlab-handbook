@@ -30,7 +30,7 @@ See the [dedicated page](/handbook/security/product-security/application-securit
 
 ### HackerOne Process
 
-See the [dedicated page](/handbook/security/product-security/application-security/runbooks/hackerone-process/) to read about our HackerOne process.
+See the [dedicated page](/handbook/security/product-security/psirt/runbooks/hackerone-process/) to read about our HackerOne process.
 
 ### Security Dashboard Review
 
