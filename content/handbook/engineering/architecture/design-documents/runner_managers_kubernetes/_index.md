@@ -72,7 +72,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 
 - **Network connectivity**: Runner managers in Kubernetes must maintain proper network access to existing Docker Machine subnets
 - **Performance and scaling**: Kubernetes deployments may exhibit different behavior under high load; validation required
-- **Configuration parity**: Exact parity between old and new systems during migration is critical
+- **Configuration parity**: Exact parity between old and new systems during migration is critical. Post migration the old system will be allowed to gather dust, and then eventually deleted from config.
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 - **Pod ephemeral storage**: If a pod dies, in-progress jobs are abandoned (not transferable). Orphaned VMs cleaned up by [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/)
