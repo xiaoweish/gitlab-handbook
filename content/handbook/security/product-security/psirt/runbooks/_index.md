@@ -20,6 +20,7 @@ This section contains operational runbooks for the Product Security Incident Res
 - [Holiday and Friends and Family Day Coverage](/handbook/security/product-security/psirt/runbooks/holiday-coverage/) - Process for PSIRT coverage during holidays and Friends and Family days
 - [How to handle upstream security patches](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/) - Process for handling security patches in upstream dependencies
 - [PSIRT Case Lifecycle](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/) - Description of how PSIRT manages vulnerability cases through their lifecycle
+- [Verifying Security Fixes](/handbook/security/product-security/psirt/runbooks/verifying-security-fixes/) - Process for validating and verifying security fixes
 
 ## Note for Team Members
 
