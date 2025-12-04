@@ -706,7 +706,7 @@ An Advocate should talk to their Manager to determine if SA support is necessary
 
 If a Customer needs support, they can reach our Support team by filing a ticket [here](https://about.gitlab.com/support/).
 
-Internal GitLab team members can find further instructions on how to work with our GitLab Support team [here](https://handbook.gitlab.com/handbook/support/internal-support/#overview).
+Internal GitLab team members can find further instructions on how to work with our GitLab Support team [here](/handbook/support/internal-support/#overview).
 
 ### Transitioning Accounts to Mid-Market / Enterprise
 
