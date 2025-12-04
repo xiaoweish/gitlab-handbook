@@ -239,7 +239,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 - Single ArgoCD application in [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps), separate config per `(environment, shard)`
 - Uses official [GitLab Runner Helm chart](https://docs.gitlab.com/runner/install/kubernetes.html) with Docker Machine support
-- Renovate creates MRs for version updates; merge to deploy
+- Renovate creates MRs for version updates; human review and merge triggers deploy (fully automated deploys may come later as we gain confidence)
 - Tune Kubernetes termination grace period (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
 
 ### Rolling Deploys and Graceful Shutdown
