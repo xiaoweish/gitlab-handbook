@@ -241,7 +241,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) via `maxSurge`/`maxUnavailable` settings.
 
 **Configuration:**
-- **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
+- **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile: `docker inspect registry.gitlab.com/gitlab-org/gitlab-runner:alpine-v18.4.0 --format='{{.Config.StopSignal}}'` returns `SIGQUIT`)
 - **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
 - **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
 - **Monitoring**: Terminating pods may drop out of the Service during long shutdown phases. Use `PodMonitor` instead of `ServiceMonitor`, or set `publishNotReadyAddresses` on the Service to keep them discoverable by Prometheus
