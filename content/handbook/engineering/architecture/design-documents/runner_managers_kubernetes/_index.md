@@ -314,27 +314,28 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 
 ### Current Shard Configuration
 
-| Shard | Instance Type | Concurrent | IdleCount | Runner Count | Job Timeout |
-|-------|---------------|------------|-----------|--------------|-------------|
-| saas-linux-small-amd64 | c2-standard-30 | 1200 | 600 | 12 | 3h |
-| saas-linux-medium-amd64 | c2-standard-30 | 1200 | 200 | 10 | 3h |
-| saas-linux-large-amd64 | c2-standard-30 | 1200 | 125 | 10 | 3h |
-| saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 5 | 10 | 3h |
-| saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 2 | 10 | 3h |
-| saas-linux-small-arm64 | c2-standard-30 | 220 | 40 | 6 | 3h |
-| saas-linux-medium-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
-| saas-linux-large-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
-| saas-linux-medium-amd64-gpu-standard | c2-standard-30 | 1200 | 25 | 6 | 3h |
-| saas-macos-medium-m1 | c2-standard-30 | 40 | - | 4 | 3h |
-| saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 | 3h |
-| saas-windows-medium-amd64 | c2-standard-30 | - | - | - | 2h |
-| private (gitlab-org, small) | n2d-standard-4 | 1980 | 10 | 16 | 4h |
-| private (gitlab-org, medium) | n2d-standard-4 | 1980 | 10 | 16 | 3h |
-| private (gitlab-org, large) | n2d-standard-4 | 1980 | 10 | 16 | 3h |
-| private (gitlab-com) | n2d-standard-4 | 1980 | 10 | 16 | 2h |
-| shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 | 1.5h |
+| Shard | Instance Type | Concurrent | Limit | IdleCount | Runner Count | Job Timeout |
+|-------|---------------|------------|-------|-----------|--------------|-------------|
+| saas-linux-small-amd64 | c2-standard-30 | 1200 | 1300 | 600 | 12 | 3h |
+| saas-linux-medium-amd64 | c2-standard-30 | 1200 | 1300 | 200 | 10 | 3h |
+| saas-linux-large-amd64 | c2-standard-30 | 1200 | 1300 | 125 | 10 | 3h |
+| saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 1200 | 5 | 10 | 3h |
+| saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 1200 | 2 | 10 | 3h |
+| saas-linux-small-arm64 | c2-standard-30 | 220 | 220 | 40 | 6 | 3h |
+| saas-linux-medium-arm64 | c2-standard-30 | 375 | 1200 | 15 | 6 | 3h |
+| saas-linux-large-arm64 | c2-standard-30 | 375 | 1200 | 15 | 6 | 3h |
+| saas-linux-medium-amd64-gpu-standard | c2-standard-30 | 1200 | 1300 | 25 | 6 | 3h |
+| saas-macos-medium-m1 | c2-standard-30 | 40 | - | - | 4 | 3h |
+| saas-macos-large-m2pro | c2-standard-30 | 12 | - | - | 4 | 3h |
+| saas-windows-medium-amd64 | c2-standard-30 | - | - | - | - | 2h |
+| private (gitlab-org, small) | n2d-standard-4 | 1980 | 1125 | 10 | 16 | 4h |
+| private (gitlab-org, medium) | n2d-standard-4 | 1980 | 625 | 10 | 16 | 3h |
+| private (gitlab-org, large) | n2d-standard-4 | 1980 | 100 | 10 | 16 | 3h |
+| private (gitlab-com) | n2d-standard-4 | 1980 | 150 | 10 | 16 | 2h |
+| shared-gitlab-org | n2d-standard-4 | 1200 | 900 | 15 | 12 | 1.5h |
 
 - **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
+- **Limit** (gitlab-runner): Max jobs per runner (within a manager); private shard has multiple runners with different limits
 - **IdleCount** (docker-machine): Pre-warmed idle VMs; high values impact shutdown time
 - **Runner Count**: Current fleet size (for reference)
 - **Job Timeout**: Maximum job duration configured in GitLab
