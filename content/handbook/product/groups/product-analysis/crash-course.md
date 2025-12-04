@@ -343,7 +343,7 @@ Resource to understand the Performance Indicators for the Ops Section - Page can
 
 **Key handbook pages**
 
-[Deploy Primary Handbook Page](/handbook/engineering/devops/deploy/)
+[Deploy Primary Handbook Page](/handbook/engineering/devops/runner/environments)
 
 **Slack channels**
 
