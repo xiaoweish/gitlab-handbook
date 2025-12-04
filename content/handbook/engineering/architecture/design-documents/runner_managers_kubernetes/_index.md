@@ -294,6 +294,15 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 2. Gradually deploy additional shards, increase capacity, validate parity with Chef-managed fleet
 3. Decommission Chef-managed VMs; clean up [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt) and [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)
 
+### Rollback Procedures
+
+**During migration:** Reduce Kubernetes replica count to 0, increase Chef-managed VM capacity. Runner managers are stateless.
+
+**After full migration:**
+
+- **Version/config rollback:** Revert the MR in Git; ArgoCD syncs the previous state automatically
+- **Emergency (return to Chef VMs):** Scale down Kubernetes deployments to 0, re-enable Chef-managed VMs. This path remains viable as long as Chef configuration is maintained
+
 ### Process Updates
 
 Internal processes that need to be updated or replaced:
