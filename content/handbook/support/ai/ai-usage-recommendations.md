@@ -28,6 +28,10 @@ Bad:
  - "This exception was thrown while a pipeline was running. Why did the pipeline cause the exception? [paste error]" 
  - "Was this issue caused by a misconfiguration or a bug? [paste error]"
 
+## Don't count on LLMs
+
+LLMs are terrible with numbers and math. Do not count on their abilities to do math or understand numbers in relation to each other.
+
 ## Things to watch out for
 
 LLMs get confused about dates easily. They can suggest versions that are older than expected, or suggest that a version is invalid because it "hasn't been released". This may also apply to _relative_ dates: somethat that "released last year" might not be.
