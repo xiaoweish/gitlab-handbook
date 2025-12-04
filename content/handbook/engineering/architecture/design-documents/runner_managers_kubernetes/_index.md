@@ -248,7 +248,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 
 **Graceful shutdown timing:**
 
-The [current VM-based deployment](/handbook/engineering/infrastructure/production/architecture/ci-architecture/#important-process) uses a 7200-minute (5-day) timeout for graceful shutdown. This is overly conservative — actual maximum job timeouts by shard are much shorter:
+The current VM-based deployment uses a conservative timeout for graceful shutdown. Actual maximum job timeouts by shard are much shorter:
 
 | Shard | Maximum Timeout |
 |-------|-----------------|
