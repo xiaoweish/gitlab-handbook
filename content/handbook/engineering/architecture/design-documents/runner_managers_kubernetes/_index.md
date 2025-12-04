@@ -331,8 +331,8 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 | private (gitlab-com) | docker+machine | n2d-standard-4 | 1980 | 150 | 10 | 16 | 2h |
 | shared-gitlab-org | docker+machine | n2d-standard-4 | 1200 | 900 | 15 | 12 | 1.5h |
 | tamland | docker | n2d-standard-4 | 20 | 10 | - | 1 | - |
-| saas-macos-medium-m1 | instance | c2-standard-30 | 40 | 40 | - | 4 | 3h |
-| saas-macos-large-m2pro | instance | c2-standard-30 | 12 | 40 | - | 4 | 3h |
+| saas-macos-medium-m1 | instance (anka) | c2-standard-30 | 40 | 40 | - | 4 | 3h |
+| saas-macos-large-m2pro | instance (anka) | c2-standard-30 | 12 | 40 | - | 4 | 3h |
 | saas-windows-medium-amd64 | custom (autoscaler) | n1-standard-4 | 100 | 100 | - | 2 | 2h |
 
 - **Executor**: Runner executor type (docker+machine, anka, custom)
