@@ -119,28 +119,25 @@
 /content/handbook/engineering/ai/duo-chat/ @juan-silva @timzallmann
 /content/handbook/engineering/ai/agent-foundations/ @bastirehm @timzallmann
 /content/handbook/engineering/development/database.md @alexives
-/content/handbook/engineering/devops/dev/ @m_gill
-/content/handbook/engineering/devops/dev/create/ @dsatcher
-/content/handbook/engineering/devops/dev/create/remote-development/ @adebayo_a
-/content/handbook/engineering/devops/dev/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
-/content/handbook/engineering/devops/dev/plan/knowledge.md @acroitor
-/content/handbook/engineering/devops/dev/plan/product-planning/ @vshushlin
-/content/handbook/engineering/devops/dev/plan/project-management.md @acroitor
+/content/handbook/engineering/devops/create/ @dsatcher
+/content/handbook/engineering/devops/create/remote-development/ @adebayo_a
+/content/handbook/engineering/devops/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
+/content/handbook/engineering/devops/plan/knowledge.md @acroitor
+/content/handbook/engineering/devops/plan/product-planning/ @vshushlin
+/content/handbook/engineering/devops/plan/project-management.md @acroitor
+/content/handbook/engineering/devops/package/ @crystalpoole
+/content/handbook/engineering/devops/verify/ @cheryl.li @nicolewilliams
+/content/handbook/engineering/devops/verify/pipeline-authoring/ @cheryl.li
+/content/handbook/engineering/devops/verify/pipeline-execution/ @cheryl.li
+/content/handbook/engineering/devops/verify/ci-platform/ @cheryl.li @drew
+/content/handbook/engineering/devops/runner/ @nicolewilliams
+/content/handbook/engineering/devops/runner/runner-core/ @nicolewilliams @adebayo_a
+/content/handbook/engineering/devops/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
 /content/handbook/engineering/development/fulfillment/provision.md @ppalanikumar @jeromezng
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
-/content/handbook/engineering/devops/ops/ @m_gill @cheryl.li @nicolewilliams @crystalpoole
-/content/handbook/engineering/devops/ops/deploy/ @cheryl.li
-/content/handbook/engineering/devops/ops/package/ @crystalpoole
-/content/handbook/engineering/devops/ops/verify/ @cheryl.li @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
-/content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
-/content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @nicolewilliams @adebayo_a
-/content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
 /content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @ken.mcdonald @mmishaev
@@ -164,14 +161,14 @@
 
 # CODEOWNER approvals are required for Code Review to support dogfooding approvals
 [Eng-CodeReview]
-/content/handbook/engineering/devops/dev/create/code-review/ @phikai @andr3 @francoisrose @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/code-review/backend/ @francoisrose @phikai @kerrizor @marc_shaw @dskim_gitlab @garyh @patrickbajao @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/code-review/frontend.md @andr3 @phikai @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/ @phikai @andr3 @francoisrose @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/backend/ @francoisrose @phikai @kerrizor @marc_shaw @dskim_gitlab @garyh @patrickbajao @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/frontend.md @andr3 @phikai @gitlab-com/egroup @gitlab-com/content-sites
 
 # CODEOWNER approvals are required for Source Code to support dogfooding approvals
 [Eng-SourceCode]
-/content/handbook/engineering/devops/dev/create/source-code/backend/ @andr3 @vyaklushin @jwoodwardgl @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/source-code/frontend/ @andr3 @jerasmus @psjakubowska @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/source-code/backend/ @andr3 @vyaklushin @jwoodwardgl @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/source-code/frontend/ @andr3 @jerasmus @psjakubowska @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[Eng-Infrastructure-department]
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer

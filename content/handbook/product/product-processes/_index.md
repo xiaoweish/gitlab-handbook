@@ -115,7 +115,7 @@ Some **internal** methods for communication include:
 
 ### End-of-Line Testing Communication
 
-When conducting [End-of-Line testing](/handbook/engineering/devops/dev/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
+When conducting [End-of-Line testing](/handbook/engineering/devops/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
 
 #### End-of-Line Communication Guidelines
 

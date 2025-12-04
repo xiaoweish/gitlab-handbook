@@ -21,9 +21,9 @@ GitLab Project: [Verify](https://gitlab.com/gitlab-org/verify-stage)
 
 Verify teams:
 
-- [Verify:Pipeline Execution](/handbook/engineering/devops/ops/verify/pipeline-execution/)
-- [Verify:Pipeline Authoring](/handbook/engineering/devops/ops/verify/pipeline-authoring/)
-- [Verify:Runner](/handbook/engineering/devops/ops/verify/runner/)
+- [Verify:Pipeline Execution](/handbook/engineering/devops/verify/pipeline-execution/)
+- [Verify:Pipeline Authoring](/handbook/engineering/devops/verify/pipeline-authoring/)
+- [Verify:Runner](/handbook/engineering/devops/runner/)
 - [Verify:Pipeline Security](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/)
 
 ### What do y'all do?
