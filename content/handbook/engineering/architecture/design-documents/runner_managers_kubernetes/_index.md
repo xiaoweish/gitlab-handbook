@@ -243,6 +243,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 **Configuration:**
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
 - **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
+- **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
 - **Monitoring**: Use `PodMonitor` instead of `ServiceMonitor` — terminating pods may drop out of the Service during long shutdown phases, making them undiscoverable by Prometheus
 
 **Open Questions:**
