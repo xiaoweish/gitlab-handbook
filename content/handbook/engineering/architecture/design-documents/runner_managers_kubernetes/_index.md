@@ -238,7 +238,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 ### Rolling Deploys and Graceful Shutdown
 
-Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles rolling deploys natively via `maxSurge`/`maxUnavailable` settings.
+Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) via `maxSurge`/`maxUnavailable` settings.
 
 **Configuration:**
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
