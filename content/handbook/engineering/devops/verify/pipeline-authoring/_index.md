@@ -24,7 +24,7 @@ description: "The GitLab team page for the Pipeline Authoring Group"
 
 ### Team Resources
 
-- [Team Resources](/handbook/engineering/devops/ops/verify/pipeline-authoring/team-resources/)
+- [Team Resources](/handbook/engineering/devops/verify/pipeline-authoring/team-resources/)
 - [Workflow board: `~group::pipeline authoring`](https://gitlab.com/gitlab-org/gitlab/-/boards/5726606?label_name[]=group%3A%3Apipeline%20authoring&milestone_title=Started)
 
 ### Videos
@@ -285,7 +285,7 @@ If we find that solutions are consistently not matching the agreed upon design, 
 
 #### Duo Agentic Chat Prompts
 
-See [Duo Prompts](/handbook/engineering/devops/ops/verify/pipeline-authoring/duo-prompts/).
+See [Duo Prompts](/handbook/engineering/devops/verify/pipeline-authoring/duo-prompts/).
 
 ### Technical Debt
 
@@ -310,4 +310,4 @@ Instructions on how to integrate with the `Verify:Pipeline Authoring` calendar c
 
 ## Developer Onboarding
 
-Refer to the [Developer Onboarding in Verify](/handbook/engineering/devops/ops/verify/#developer-onboarding-in-verify) section.
+Refer to the [Developer Onboarding in Verify](/handbook/engineering/devops/verify/#developer-onboarding-in-verify) section.

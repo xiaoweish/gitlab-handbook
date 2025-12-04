@@ -84,7 +84,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 The DevOps department is comprised of:
 
 - [Dev](/handbook/engineering/devops/)
-- [Ops](/handbook/engineering/devops/ops/)
+- [Ops](/handbook/engineering/devops/)
 
 To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
 

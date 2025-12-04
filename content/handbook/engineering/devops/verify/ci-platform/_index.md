@@ -15,7 +15,7 @@ Our team is responsible for the following categories:
 
 - Ensure that GitLab Continuous Integration is scalable, performant and reliable by improving product resiliency and future-proofing the CI platform as we grow.
 - Provide fleet visibility and CI/CD analytics to enable proactive management of CI/CD efficiency and infrastructure costs.
-- Support database and infrastructure initiatives that our CI Platform requires to remain operational. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
+- Support database and infrastructure initiatives that our CI Platform requires to remain operational. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/verify/#fy25-to-fy26).
 
 ## Team Members
 
@@ -230,4 +230,4 @@ The CI Scaling group supports the feature categories described below:
 
 ## Developer Onboarding
 
-Refer to the [Developer Onboarding in Verify](/handbook/engineering/devops/ops/verify/#developer-onboarding-in-verify) section.
+Refer to the [Developer Onboarding in Verify](/handbook/engineering/devops/verify/#developer-onboarding-in-verify) section.

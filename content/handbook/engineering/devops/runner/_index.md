@@ -15,8 +15,8 @@ Our mission is to enable organizations to efficiently run GitLab CI/CD jobs on a
 
 Verify:Runner is made up of two teams:
 
-- [CI Functions Platform](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
-- [Runner Core](/handbook/engineering/devops/ops/verify/runner/runner-core/_index.md)
+- [CI Functions Platform](/handbook/engineering/devops/verify/runner/ci-functions-platform/_index.md)
+- [Runner Core](/handbook/engineering/devops/verify/runner/runner-core/_index.md)
 
 ### CI Functions Platform
 
@@ -525,4 +525,4 @@ As part of the pre-sales and post-sales engagement, your customer may have in-de
 
 ## Team Resources
 
-See [dedicated page](/handbook/engineering/devops/ops/verify/runner/team-resources/#overview).
+See [dedicated page](/handbook/engineering/devops/verify/runner/team-resources/#overview).

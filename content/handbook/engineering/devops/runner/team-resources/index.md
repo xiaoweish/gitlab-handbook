@@ -9,7 +9,7 @@ The goal of this page is to document resources needed for day-to-day work within
 
 ## Good bookmarks
 
-- [Team Handbook](/handbook/engineering/devops/ops/verify/runner/)
+- [Team Handbook](/handbook/engineering/devops/verify/runner/)
 - [Internal Engineering Handbook](https://internal.gitlab.com/handbook/engineering/)
 - [Runner SaaS HQ issue](https://gitlab.com/groups/gitlab-org/-/epics/9969)
 - [Public Runner Docs](https://docs.gitlab.com/runner/)
