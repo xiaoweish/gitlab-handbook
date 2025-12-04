@@ -78,13 +78,13 @@ break;
 collectAllPages();
 ```
 
-Ths will output the array to the console window.
+This will output the array to the console window.
 
 #### Querying Snowflake
 
 You are now ready to use fetch the ticket data from Snowflake.
 
-Using [this](https://app.snowflake.com/ys68254/gitlab/w3cd6hFh6KvV#query) Snowflake worksheet as an example, you can query the summarized data, using the ticket IDs you retrived earlier:
+Using [this](https://app.snowflake.com/ys68254/gitlab/w3cd6hFh6KvV#query) Snowflake worksheet as an example, you can query the summarized data, using the ticket IDs you retrieved earlier:
 
 ```sql
 SELECT TICKET_ID,AI_INSPECTED_SUMMARY,AI_INSPECTED_FEATURES,AI_INSPECTED_PRODUCT_GROUP,AI_INSPECTED_CURRENT_VERSION FROM PROD.COMMON_PREP.PREP_ZENDESK_PROCESSED_TICKETS WHERE
