@@ -318,6 +318,8 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 - Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
 - Validate Kubernetes deployment compatibility with the docker-machine executor.
 - Validate observability integration with current metrics.
+- Migration order: Determine which shard to migrate first. Consider starting with a low-risk shard (e.g., `tamland`) for initial validation.
+- Scope: macOS and Windows shards use different executors (instance/anka and custom/autoscaler). Determine whether they are in scope for this migration or handled separately.
 
 ### Current Shard Configuration
 
