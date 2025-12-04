@@ -140,7 +140,8 @@ our established request process:
   - [Automated Reporting for the most flaky tests](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) - Weekly assignments for high-impact flaky tests
 - [Product Engineer guide to E2E test failure issues](guide-to-e2e-test-failure-issues.md)
 - [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical debugging reference for GitLab contributors
-- [🪄 Debug MR Test Failures with Duo](using-duo-to-debug-test-failures-in-mrs.md) - Use Duo to quickly diagnose and fix test failures in your MR
+- [🪄 Debug MR Test Failures with Duo](using-duo-to-debug-test-failures.md#-using-duo-to-debug-and-fix-test-failures-in-your-merge-request) - Use Duo to quickly diagnose and fix test failures in your MR
+- [🔥 Debug Live Environment Test Failures with Duo](using-duo-to-debug-test-failures.md#-using-duo-to-debug-live-environment-test-failures) - Use Duo to quickly diagnose and fix test failures in your MR
 
 #### 📹 GitLab End-to-End Testing Overview (Video)
 
