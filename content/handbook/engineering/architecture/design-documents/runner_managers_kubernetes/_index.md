@@ -43,7 +43,7 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 
 - **Changing executor architecture**: We keep Docker Machine; the separate Kata/Firecracker/gVisor evaluation is out of scope
 - **Modifying runner functionality**: No changes to how runners execute jobs or interact with GitLab
-- **Immediate Chef deprecation**: While this reduces our Chef footprint, it does not address Chef usage elsewhere
+- **Immediate Chef deprecation**: While this reduces our Chef footprint, it does not address Chef usage elsewhere in GitLab.com infrastructure
 - **Automating shard creation**: GCP projects, quotas, and runner tokens still require manual provisioning
 
 ## Proposal
