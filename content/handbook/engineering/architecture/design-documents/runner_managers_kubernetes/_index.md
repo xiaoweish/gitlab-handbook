@@ -327,6 +327,12 @@ The following table summarizes key configuration values that affect pod sizing a
 | saas-linux-large-amd64 | c2-standard-30 | 1200 | 125 | 10 |
 | saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 5 | 10 |
 | saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 2 | 10 |
+| saas-linux-small-arm64 | c2-standard-30 | 220 | 40 | 6 |
+| saas-linux-medium-arm64 | c2-standard-30 | 375 | 15 | 6 |
+| saas-linux-large-arm64 | c2-standard-30 | 375 | 15 | 6 |
+| saas-linux-medium-amd64-gpu-standard | c2-standard-30 | 1200 | 25 | 6 |
+| saas-macos-medium-m1 | c2-standard-30 | 40 | - | 4 |
+| saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 |
 | private | n2d-standard-4 | 1980 | 10 | 16 |
 | shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 |
 
