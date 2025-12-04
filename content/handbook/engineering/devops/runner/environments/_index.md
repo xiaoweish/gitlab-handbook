@@ -429,7 +429,7 @@ Within the Environments group we use the following processes and best practices 
 
 ### End to End Testing
 
-The Environments group uses [GitLab QA](https://gitlab.com/gitlab-org/gitlab-qa) for End-to-End testing. We have [guidelines](/handbook/engineering/devops/deploy/environments/quality) for how our team is leveraging these tests.
+The Environments group uses [GitLab QA](https://gitlab.com/gitlab-org/gitlab-qa) for End-to-End testing. We have [guidelines](/handbook/engineering/devops/runner/environments/quality) for how our team is leveraging these tests.
 
 ### gitlab-agent QA bot
 
