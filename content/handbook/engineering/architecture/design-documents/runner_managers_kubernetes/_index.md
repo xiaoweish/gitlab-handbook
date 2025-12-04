@@ -269,6 +269,12 @@ The current VM-based deployment uses a 2-hour systemd timeout (`TimeoutStopSec=2
 - Runner tokens already in Vault; provision fresh tokens for new runners
 - One token per `(environment, shard)` instead of one per host
 
+### GCP Authentication
+
+Runner managers need GCP credentials to provision Docker Machine VMs. Currently, Chef-managed VMs use a shared, long-lived service account key file on disk (`/etc/gitlab-runner/service-account.json`, using `runners-cache@gitlab-ci-155816.iam.gserviceaccount.com`).
+
+For Kubernetes, we use [Workload Identity](https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity) to map Kubernetes ServiceAccounts to GCP service accounts. This eliminates long-lived keys and allows pods to authenticate to GCP APIs using short-lived, automatically rotated credentials.
+
 ### Production Change Lock (PCL)
 
 Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) to prevent deployments during freeze periods. See [PCL guide](https://gitlab-org.gitlab.io/release/docs/release_manager/pcl-guide/).
