@@ -91,6 +91,6 @@ SELECT TICKET_ID,AI_INSPECTED_SUMMARY,AI_INSPECTED_FEATURES,AI_INSPECTED_PRODUCT
 TICKET_ID IN ( #TICKET_ARRAY_GOES_HERE ) ORDER BY TICKET_ID DESC;
 ```
 
-Do note that this is not an exhaustive list of the fields availble, that the ```CREATED_AT``` and ```SYNCED_AT``` fields _do not_ reflect the date of the ticket, and Snowflake uses a reasonably standard SQL query format to this query could easily be extended.
+Do note that this is not an exhaustive list of the fields available, that the ```CREATED_AT``` and ```SYNCED_AT``` fields _do not_ reflect the date of the ticket, and that Snowflake uses a reasonably standard SQL query format so this query could easily be extended.
 
 ## Reports and dashboards for ASEs
