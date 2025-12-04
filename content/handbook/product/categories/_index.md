@@ -162,7 +162,7 @@ When requesting approvals, the author should clearly state whether the approvers
 
 The **approvers for sections, stages, and groups** should ensure that all relevant changes are made, and reflect the decisions of the section, stage, or group.
 
-The **approvers for categories and features** should consist of a team within Product that has general understanding of the product as a whole, the different sections, and how they're relevant to customers. The Pricing & Packaging team has taken on this responsibility as the "Required Approver". They are expected to flag any concerns, and ensure that any ["very significant" changes](#very-significant) have been discussed and approved by the relevant PLT member(s). For any additional requirements, the required approvers should review the description that tasks have been completed and/or a relevant issue is linked.
+The **approvers for categories and features** should consist of a team within Product that has a general understanding of the product as a whole, the different sections, and how they're relevant to customers. The Pricing & Packaging team has taken on this responsibility as the "Required Approver". They are expected to flag any concerns, and ensure that any ["very significant" changes](#very-significant) have been discussed and approved by the relevant PLT member(s). For any additional requirements, the required approvers should review the description that tasks have been completed and/or a relevant issue is linked.
 
 Due to technical limitations, Strategy & Operations team members have been added as additional codeowners where approvals are [not required](#less-significant).
 
@@ -236,7 +236,7 @@ In these cases, you may ask a Strategy & Operations team member for approval.
 
 ```mermaid
 flowchart TD
-    Start([Change Request]) --> Type{Change Type?}
+    Type{Change Type?}
 
     Type -->|Membership| Member[team assignments]
     Member --> MemberApproval[Relevant Manager]
@@ -266,7 +266,7 @@ that the affected team member(s) report to.
 
 For Engineering-led sections, stages, or groups, the same applies but with Engineering leads instead.
 
-### Notifications
+### Notifications of changes
 
 The list of notifications is duplicated in the [Group-Stage-Category-Change MR template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md).
 
