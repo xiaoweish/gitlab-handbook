@@ -163,7 +163,7 @@ Additionally, she posted a Slack message in the public `#values` channel asking 
 
 ## Informal communication
 
-An intentional approach to [informal communication](/handbook/company/culture/all-remote/informal-communication/) is crucial in a fast-paced organization with a bias for [asynchronous workflows](/handbook/company/culture/all-remote/asynchronous) and [text-based communication](/handbook/company/culture/all-remote/effective-communication/). Understanding a colleague's unique personality will help teams collaborate more effectively, so leaders should encourage team members to prioritize informal connections (e.g. coffee chats, social calls, special interest chat channels) and [get to know the people](/handbook/values/#get-to-know-each-other) behind the text. This builds trust, prevents conflict, and enables better communication during work-related interactions.
+An intentional approach to [informal communication](/handbook/company/culture/all-remote/informal-communication/) is crucial in a fast-paced organization with a bias for [asynchronous workflows](/handbook/company/culture/all-remote/asynchronous) and [text-based communication](/handbook/company/culture/all-remote/). Understanding a colleague's unique personality will help teams collaborate more effectively, so leaders should encourage team members to prioritize informal connections (e.g. coffee chats, social calls, special interest chat channels) and [get to know the people](/handbook/values/#get-to-know-each-other) behind the text. This builds trust, prevents conflict, and enables better communication during work-related interactions.
 
 Building this level of trust also enables DRIs to make faster decisions, as there's a foundation of confidence in interacting with others.
 

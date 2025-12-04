@@ -10,6 +10,8 @@ Beyond our Partners Handbook pages you will find sales guides, use cases, traini
 
 Remember that some of the links below require you to login to [GitLab's Partner Portal](https://partners.gitlab.com/) first. If you haven't already, [here is where you register for portal access](https://partners.gitlab.com/partner/registration).
 
+For a step-by-step onboarding guide, please refer to the [GitLab POWER page](/handbook/resellers/partner-enablement/power).
+
 ## Presales and Technical Enablement Resources
 
 ## Foundational Knowledge

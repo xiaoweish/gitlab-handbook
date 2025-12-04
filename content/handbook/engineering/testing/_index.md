@@ -135,6 +135,7 @@ our established request process:
 - [Testing Best Practices](https://docs.gitlab.com/development/testing_guide/best_practices/) - Everything you should know about how to write good tests in the GitLab project
 - [Code Review Guidelines](../../engineering/workflow/code-review/) - Mandatory review process for all merge requests
 - [Product Engineer guide to E2E test failure issues](guide-to-e2e-test-failure-issues.md)
+- [🪄 Debug MR Test Failures with Duo](using-duo-to-debug-test-failures-in-mrs.md) - Use Duo to quickly diagnose and fix test failures in your MR
 
 #### 📹 GitLab End-to-End Testing Overview (Video)
 

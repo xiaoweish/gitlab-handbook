@@ -34,7 +34,7 @@ What a manager perceives as proactively working to keep a project on track can b
 
 ### Empathy
 
-Empathy and [kindness](/handbook/values/#kindness) are core to being a great remote manager. It can be challenging to put yourself in the shoes of a direct report using [text communication](effective-communication/) and [Zoom calls](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/). In-person interactions allow for body language to be more easily read. In a remote setting, managers must instead be proactive in *asking* direct reports how life is going and what their learning preferences are.
+Empathy and [kindness](/handbook/values/#kindness) are core to being a great remote manager. It can be challenging to put yourself in the shoes of a direct report using [text communication](/handbook/company/culture/all-remote/) and [Zoom calls](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/). In-person interactions allow for body language to be more easily read. In a remote setting, managers must instead be proactive in *asking* direct reports how life is going and what their learning preferences are.
 
 GitLab [gives people agency](/handbook/values/#give-agency) and trusts each team member to embrace [ownership](/handbook/values/#have-ownership--accountability), and act as a [manager of one](/handbook/values/#managers-of-one).
 
@@ -88,7 +88,7 @@ All-remote settings empower team members to live and work where they're most ful
 
 ### Delegate
 
-As teams grapple with [transitioning](transition/) from a colocated environment to a remote one, it's common to see differing levels of [adaptability](remote-work-emergency-plan/). For some, the transition is fairly smooth, as a [remote-first infrastructure](how-to-work-remote-first/) was already established. For others, the shift is thoroughly disruptive.
+As teams grapple with [transitioning](/handbook/company/culture/all-remote/) from a colocated environment to a remote one, it's common to see differing levels of [adaptability](remote-work-emergency-plan/). For some, the transition is fairly smooth, as a [remote-first infrastructure](/handbook/company/culture/all-remote/) was already established. For others, the shift is thoroughly disruptive.
 
 The amount of disruption is generally tied to two maturity factors: [culture](building-culture/) and tools. It's important to perfect the art of the handoff. To better understand how to delegate well, move your team through these [phases of remote adaptation](phases-of-remote-adaptation/).
 
@@ -112,13 +112,13 @@ Want to see how GitLab does it? [Here's our tool stack](/handbook/business-techn
 
 So long as your company adheres — even if unofficially — to set working hours, you'll be biased towards candidates who are in your preferred time zone.
 
-The only way to remove that bias and open your company to a [truly global and diverse workforce](hiring/) is to destroy the epicenter of power as it relates to working hours.
+The only way to remove that bias and open your company to a [truly global and diverse workforce](/handbook/company/culture/all-remote/) is to destroy the epicenter of power as it relates to working hours.
 
 This also enables your workforce to design their work around their life, empowering them to be [managers of one](/handbook/values/#managers-of-one). This is a more [inclusive](https://about.gitlab.com/blog/2019/12/06/how-all-remote-supports-inclusion-and-bolsters-communities/) and [healthier](mental-health/) way of working.
 
 ### Make it fun
 
-Informal communication complements [in-person interactions](in-person/) and matters in an all-remote [culture](/handbook/company/culture/). Here's our list of more than 20 ways to encourage a happy, healthy [informal work culture](informal-communication/).
+Informal communication complements [in-person interactions](/handbook/company/culture/all-remote/) and matters in an all-remote [culture](/handbook/company/culture/). Here's our list of more than 20 ways to encourage a happy, healthy [informal work culture](informal-communication/).
 
 #### Stay lighthearted
 
@@ -189,13 +189,13 @@ The first month in a remote role can feel [lonely](https://about.gitlab.com/blog
 Remote settings can cause a breakdown in communication skills if organizations aren't deliberate about creating ways for their people to stay connected.
 
 - All-remote companies should default to asynchronous communication to combat feelings of being left out of important discussions.
-- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](learning-and-development/#ask-me-anything-ama-and-key-reviews) that are open to all.
+- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](/handbook/company/culture/all-remote/) that are open to all.
 
 ### Overworking
 
 It can be hard to separate personal and work life. It's important to model and encourage boundaries.
 
-- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), to regular [1:1s](/handbook/leadership/1-1/).
+- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](/handbook/company/culture/all-remote/), to regular [1:1s](/handbook/leadership/1-1/).
   - All-remote companies should consider putting focus on [impact (as opposed to activity)](/handbook/values/#measure-impact-not-activity). Fundamentally, this requires organizational trust — believing that colleagues will do the right thing rather than implementing rigid rules.
   - At GitLab, we encourage team members to [communicate with their manager when they recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/), and to be mindful of the last time a team member [took time off from work](/handbook/people-group/time-off-and-absence/time-off-types/).
 
@@ -213,17 +213,17 @@ Not only do we get to know our coworkers better by seeing them in real time duri
 
 A natural inclination when managing a team is to manage people — the *individuals*. In a remote setting, consider focusing management efforts first on **process**. GitLab operates [handbook-first](/handbook/about/handbook-usage/#why-handbook-first), which is to say that everything which can be documented is documented.
 
-To better understand how this impacts management style, consider this example. Each time a manager is asked a question by a direct report, there is a loss of productivity and focus in answering. If this answer is delivered verbally and privately, its benefit is highly specific and ephemeral. If, however, the manager considers the answer, documents it in a searchable location, and [answers with a link](self-service/#answer-with-a-link), the process of answering becomes far more useful long-term.
+To better understand how this impacts management style, consider this example. Each time a manager is asked a question by a direct report, there is a loss of productivity and focus in answering. If this answer is delivered verbally and privately, its benefit is highly specific and ephemeral. If, however, the manager considers the answer, documents it in a searchable location, and [answers with a link](/handbook/company/culture/all-remote/), the process of answering becomes far more useful long-term.
 
 In the latter case, this act of managing a *process* instead of a *person* creates outsized long-term [efficiency](/handbook/values/#efficiency). Every future direct report who has the same question will now be able to side-step the interruption and locate the answer themselves, creating two positive loops in the process.
 
-One, new hires recognize that they are [empowered to search for answers](self-service/), securing important information to keep projects moving even when their manager is on vacation, out of the office, or engaged in other work. This should lead to fewer blockers, less [dysfunction](/handbook/values/#five-dysfunctions), greater [autonomy](/handbook/values/#give-agency), improved [mental health](mental-health/), and greater productivity.
+One, new hires recognize that they are [empowered to search for answers](/handbook/company/culture/all-remote/), securing important information to keep projects moving even when their manager is on vacation, out of the office, or engaged in other work. This should lead to fewer blockers, less [dysfunction](/handbook/values/#five-dysfunctions), greater [autonomy](/handbook/values/#give-agency), improved [mental health](mental-health/), and greater productivity.
 
 Two, managers carve out more bandwidth in their day to focus, rather than re-answering questions.
 
 ## Document solutions
 
-It is the job of a manager to ensure a direct report has what they need to be successful on an ongoing basis. By [documenting](management/#scaling-by-documenting) processes, guides, solutions, how-tos, and policies, a manager is practicing [servant leadership](https://www.shrm.org/topics-tools/news/organizational-employee-development/art-servant-leadership) in a powerful way.
+It is the job of a manager to ensure a direct report has what they need to be successful on an ongoing basis. By [documenting](/handbook/company/culture/all-remote/) processes, guides, solutions, how-tos, and policies, a manager is practicing [servant leadership](https://www.shrm.org/topics-tools/news/organizational-employee-development/art-servant-leadership) in a powerful way.
 
 If your company has yet to implement their own handbook, start now and start small. Don't be overwhelmed with the notion of building a complete handbook from the get-go; simply start with one process, then document the next, and so on. This is the power of [iteration](/handbook/values/#iteration). GitLab (the company) uses GitLab ([the product](https://about.gitlab.com/stages-devops-lifecycle/)) to build and maintain our public-facing [handbook](/handbook), and options from other companies are available as well.
 
@@ -262,7 +262,7 @@ Managers of global teams should also anticipate a variety of styles to be repres
 ![GitLab all-remote computer](/images/all-remote/gitlab-commit-sf-2020-map.jpg)
 {style="max-width:50%;"}
 
-A common concern of remote workers is the perceived inability to further their career while outside of an office. This is often seen in [hybrid-remote](hybrid-remote/) companies, where remote employees may wonder if team members who commute into the office will be better positioned for raises and promotion opportunities.
+A common concern of remote workers is the perceived inability to further their career while outside of an office. This is often seen in [hybrid-remote](/handbook/company/culture/all-remote/) companies, where remote employees may wonder if team members who commute into the office will be better positioned for raises and promotion opportunities.
 
 Great remote managers will proactively ask about one's [career goals](/handbook/people-group/learning-and-development/career-development/), and frequently discuss how a report is moving towards a particular career objective.
 
@@ -309,11 +309,11 @@ Transparency helps keep your team connected to the work and each other. Some bes
 
 In an [all-remote environment](stages/), where every single member works outside of a centralized company office, you won't be put in a situation where a remote manager must manage a non-remote team member.
 
-However, it *is* conceivable that a remote leader would manage a colocated third-party team. For example, a remote public relations (PR) manager overseeing a colocated agency team on contract. In [hybrid-remote companies](hybrid-remote/), this scenario is more common, as a subset of the company commutes into a physical office while others work remotely.
+However, it *is* conceivable that a remote leader would manage a colocated third-party team. For example, a remote public relations (PR) manager overseeing a colocated agency team on contract. In [hybrid-remote companies](/handbook/company/culture/all-remote/), this scenario is more common, as a subset of the company commutes into a physical office while others work remotely.
 
-This arrangement is best addressed when colocated members adopt [remote-first communication and workflow practices](how-to-work-remote-first/). Managing these teams may require additional coaching to use tools like Zoom and Slack in place of in-person communication, even if it feels unnatural, in order to treat everyone as equally as possible.
+This arrangement is best addressed when colocated members adopt [remote-first communication and workflow practices](/handbook/company/culture/all-remote/). Managing these teams may require additional coaching to use tools like Zoom and Slack in place of in-person communication, even if it feels unnatural, in order to treat everyone as equally as possible.
 
-For example, if you're leading a synchronous meeting with colocated reports, ask that each person [use their own](how-to-work-remote-first/#everyone-must-use-their-own-webcam-no-hybrid-calls) webcam and microphone, and that all [documented discussion](handbook-first/) occur in a shared document.
+For example, if you're leading a synchronous meeting with colocated reports, ask that each person [use their own](/handbook/company/culture/all-remote/) webcam and microphone, and that all [documented discussion](handbook-first/) occur in a shared document.
 
 ## Contribute your lessons
 

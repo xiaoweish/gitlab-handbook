@@ -7,7 +7,7 @@ twitter_site: "@gitlab"
 twitter_creator: "@gitlab"
 ---
 
-On this page, we're detailing how informal communication occurs at GitLab, how it complements [in-person interactions](in-person/), and why it matters in an all-remote [culture](/handbook/company/culture/#culture-at-gitlab). There are over 20 different ways to foster informal communication below, and we are constantly discovering and adding new methods.
+On this page, we're detailing how informal communication occurs at GitLab, how it complements [in-person interactions](/handbook/company/culture/all-remote/), and why it matters in an all-remote [culture](/handbook/company/culture/#culture-at-gitlab). There are over 20 different ways to foster informal communication below, and we are constantly discovering and adding new methods.
 
 ## What do we mean by **informal communication**?
 
@@ -95,7 +95,7 @@ Encourage your workforce to join remote communities which exist to create chance
 
 ### Conferences and events
 
-Remote teams have a tendency to savor and anticipate [in-person engagements](in-person/). As in-person interactions are less common in a remote role, this presents an opportunity for leadership to maximize the utility of conferences and events.
+Remote teams have a tendency to savor and anticipate [in-person engagements](/handbook/company/culture/all-remote/). As in-person interactions are less common in a remote role, this presents an opportunity for leadership to maximize the utility of conferences and events.
 
 Leaders should consider sending teams to conferences as an efficient way to organize a dense series of chance meetings, with each person then returning to saner spaces to process, distill, and put effort into newly seeded ideas.
 
@@ -348,7 +348,7 @@ If the Team DJ Zoom Room strikes a proverbial chord with your team, consider cre
 ![GitLab values illustration](/images/all-remote/gitlab-values-tanukis.jpg)
 {style="max-width: 50%;"}
 
-Hosting an [AMA](learning-and-development/#ask-me-anything-ama-and-key-reviews) is a great way for people to learn about others. While questions *can* be about work, these serve as an opportunity to ask funny and far-fetched questions that enable a more personal connection. It's particularly important to consider ongoing AMAs with executives. AMAs humanize leaders and remind teams that we are [all more alike than we are unalike](https://allpoetry.com/Human-Family).
+Hosting an [AMA](/handbook/company/culture/all-remote/) is a great way for people to learn about others. While questions *can* be about work, these serve as an opportunity to ask funny and far-fetched questions that enable a more personal connection. It's particularly important to consider ongoing AMAs with executives. AMAs humanize leaders and remind teams that we are [all more alike than we are unalike](https://allpoetry.com/Human-Family).
 
 ## Celebrations and holidays
 

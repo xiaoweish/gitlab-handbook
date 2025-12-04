@@ -187,7 +187,7 @@ GitLab monitors, measures, and improves security controls and AI systems through
 - [Ongoing third party scorecard monitoring (BitSight)](/handbook/security/security-assurance/field-security/independent_security_assurance/#third-party-security-ratings)
 - [Infrastructure Vulnerability scanning](product-security/vulnerability-management/)
 - [Application Vulnerability Scanning](product-security/application-security/vulnerability-management/)
-- [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+- [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 - [Audit log monitoring](/handbook/security/security-and-technology-policies/audit-logging-policy/)
 - ISMS & AIMS Council (annual management review)
 - Integrated risk management across security and AI domains

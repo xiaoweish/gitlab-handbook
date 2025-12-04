@@ -63,7 +63,7 @@ Let’s introduce a new job that adds a release based on the current project cod
 1. Add a new job in the release stage below the `run go` job:
 
     ```yml
-    release job:
+    release go:
       stage: release
       script:
         - echo "Generating the latest Tanuki App release!"
@@ -72,7 +72,7 @@ Let’s introduce a new job that adds a release based on the current project cod
 1. The release job requires a special CLI tool. Add the image that contains the required tool to your release job as per the code below:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
@@ -93,7 +93,7 @@ Let’s introduce a new job that adds a release based on the current project cod
     The job should now look like this:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
@@ -177,7 +177,7 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
     The release job should now look like this:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:

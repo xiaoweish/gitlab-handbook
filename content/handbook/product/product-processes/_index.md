@@ -91,7 +91,7 @@ You can promote your work in several ways:
 the different teams
 - schedule meetings, if you think it's important, with the teams listed above.
 
-When referencing issues in written communication using just the issue number `#123456` and a link is not [low-context communication](/handbook/company/culture/all-remote/effective-communication/#understanding-low-context-communication). Instead use the title of the issue and the link or the issue number and description of the problem that issue will solve:
+When referencing issues in written communication using just the issue number `#123456` and a link is not [low-context communication](/handbook/communication/#low-context). Instead use the title of the issue and the link or the issue number and description of the problem that issue will solve:
 
 - Good: `We will next be working on [Detect and display code coverage reports on MR](https://gitlab.com/gitlab-org/gitlab/-/issues/21549)`. OR `We will next be working on [gitlab#21549](https://gitlab.com/gitlab-org/gitlab/-/issues/21549) which will help developers view code coverage reports directly in GitLab instead of losing context by looking in another tool while reviewing an MR`.
 - Avoid: `We will next be working on #21549.`.
@@ -1260,21 +1260,21 @@ feedback.
 This is a mutual collaboration, so we also want to keep them up to date with the
 new features that we release, and help them to adopt all our own features.
 
-### USAT responder outreach
+### USAT+ Responder Outreach
 
-Each quarter, we reach out to [User Satisfaction (USAT)](/handbook/product/ux/performance-indicators/usat) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
+Twice a year, we reach out to [User Satisfaction (USAT+)](/handbook/product/ux/performance-indicators/usat) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
 
 When we speak to users directly during this workflow, we must be mindful of [Product Legal guidance](/handbook/product/product-processes/product-safe-guidance/) and the [SAFE framework](/handbook/legal/safe-framework/), just as we would be with any other documentation or communication within Product.
 
 #### Overall process
 
-1. UX Researcher DRI opens a Responder Outreach issue and notifies Product team members in the comments that the issue is ready.
-1. Product team members go through the list of USAT responders who have agreed to a follow up conversation. Those team members either sign up for outreach or tag in Product Managers or Product Designers where appropriate.
+1. UX Researcher DRI opens a USAT+ Responder Outreach issue and notifies Product team members in the comments that the issue is ready.
+1. Product team members go through the list of USAT+ responders who have agreed to a follow up conversation. Those team members either sign up for outreach or tag in Product Managers or Product Designers where appropriate.
 1. Product team members then view the sheet and confirm who they want to talk with.
-1. Product team members reach out to users and schedule interviews.
-1. Product team members add notes and video recordings from the interviews to the `USAT` column in this [Dovetail project](https://gitlab.dovetailapp.com/projects/36nmGVKvkaT7SGMXtUeHVg/v/70xPTo5RzTRZnCNEVz1fWH).
+1. Product team members reach out to users to schedule interviews or gather more feedback via email.
+1. Product team members add video recordings from the interviews to the `USAT+` column in this [Dovetail project](https://gitlab.dovetailapp.com/projects/36nmGVKvkaT7SGMXtUeHVg/v/70xPTo5RzTRZnCNEVz1fWH).
 1. Product team members mark which users they interviewed, the link to the session recording, and include any additional notes about the session in the follow up users sheet.
-1. As Product team members create or continue to work on issues related to USAT follow up interviews, they should the following label ([USAT::Responder Outreach](https://gitlab.com/groups/gitlab-org/-/labels?subscribed=&sort=relevance&search=usat)) to help the UX Research team track the impact of those interviews.
+1. Product team members create or continue to work on issues related to USAT follow up interviews. Within all related issues, please include the following label ([USAT::Responder Outreach](https://gitlab.com/groups/gitlab-org/-/labels?subscribed=&sort=relevance&search=usat)) to help the UX Research team track the impact of those interviews.
 
 **Note:** GitLab Customer Success Managers can also follow the process above, so please be mindful to coordinate with them if they reach out or if they've already signed up to speak with a user. Users should never be contacted by more than one GitLab team member. Users should never be contacted more than twice if they do not respond to an outreach email.
 
@@ -1291,7 +1291,35 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 1. If you see other users that have not been assigned to another team member and you feel may be relevant to speak with, assign that user to yourself.
 1. If you see other users that have been assigned to another team member, reach out to that team member and coordinate a joint conversation. It is very important you do not reach out to users that have been assigned to other team member as we want to be mindful of our users time and not risk negative sentiment due to over-communication. We are limiting these conversations to one per user for these reasons.
 
-#### Process for reaching out to users
+#### Process for gathering additional feedback via email
+
+1. Draft an email that you'll send to users. Example copy is below. You can re-phrase things as you wish but make sure you still cover the same points as the example.
+
+**Example email copy**:
+
+> Subject: Following up on your [Product/Feature Name] feedback
+>
+> Hello [Name],
+>
+> Thank you for taking the time to share your feedback in our recent survey about [specific feature/area]. I'm [Your Name], the [Product Manager/Designer] for [Product/Feature] at GitLab, and I read through your response with interest.
+>
+> You mentioned [1-2 specific points from their survey response]. I'd love to understand this better so we can improve the experience for you and others.
+>
+> If you have a few minutes, could you help me understand:
+>
+> - [Specific question related to their feedback]
+> - [Specific question about context or impact]
+> - [Optional: Ask about what would make it better]
+>
+> Feel free to respond directly to this email with whatever level of detail works for you—even a few sentences would be incredibly valuable.
+>
+> Thank you again for helping us build a better product. Your perspective as a [customer/user] directly shapes what we prioritize.
+>
+> Best,
+> [Your Name]
+> [Your Title] • GitLab
+
+#### Process for scheduling follow up interviews with users
 
 1. Calendly is the best method for scheduling users. [Set up your free Calendly account](https://calendly.com/signup) if you haven't done so. Add details to the invite description describing yourself and the conversation purpose. Also add your personal Zoom link, either via connecting your Zoom account or pasting in your personal Zoom URL.
 1. You'll need to add three extra questions to the invite form in order to ask for consent to record, example below. Please use these questions as written in the example as they closely mirror the content that has been validated by the UX Research Team.
@@ -1302,18 +1330,28 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 
 **Example email copy**:
 
-> Hello,
-> My name is X and I'm the Product Manager/Designer for X at GitLab. Thank you for giving us the opportunity to follow up on your response to our recent survey.
+> Subject: Would you be open to a 30-minute conversation about [Product/Feature]?
 >
-> I would be very interested in speaking further about some of the points you raised in your survey response. Would you be willing to do a 30 minute Zoom call to give us some more detailed feedback on your experience using GitLab? You'd be able to schedule the call at a time convenient to you.
+> Hello [Name],
 >
-> Schedule a time for the call using this link:
-> `https://calendly.com/yourname/30min`
+> Thank you for sharing your thoughts in our recent survey about [specific feature/area]. I'm [Your Name], the [Product Manager/Designer] for [Product/Feature] at GitLab, and your feedback really stood out to me.
 >
-> Thank you for your feedback and let me know if you have any questions.
+> You mentioned [1-2 specific points from their survey response], and I'd love to dig deeper into your experience. A conversation would help me understand the full context and ensure we're addressing what matters most to users like you.
+>
+> **What we'd cover in 30 minutes:**
+> Your current workflow with [feature/product]
+> The specific challenges or friction points you've encountered
+> What would make your experience better
+>
+> These conversations directly inform our roadmap, and I find them far more valuable than any amount of analytics data. If you're open to it, you can choose a time that works for you here:
+>
+> **Schedule a call:** https://calendly.com/yourname/30min
+>
+> No pressure if the timing doesn't work—I know you're busy. Either way, thank you for taking the time to give us feedback.
 >
 > Best,
-> Your name
+> [Your Name]
+> [Your Title] • GitLab
 
 **Copy for three extra questions in Calendly invite**:
 
@@ -1335,7 +1373,7 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 >
 > No
 
-#### After the call
+#### After the follow up interview
 
 1. If multiple GitLab employees are on the call, it can be beneficial to debrief immediately afterwards.
 1. Collect all notes that were taken and Zoom recording from the interview and add them to the `USAT` column in this [Dovetail project](https://gitlab.dovetailapp.com/projects/36nmGVKvkaT7SGMXtUeHVg/v/70xPTo5RzTRZnCNEVz1fWH).

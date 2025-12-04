@@ -100,15 +100,15 @@ As part of a Harvard Business School case study [interview](https://youtu.be/jdN
 >
 > I continued to hire people in The Netherlands, and continually they stopped showing up after a couple of days.
 >
-> Then, we did Y Combinator and almost all of the company lived in the same house. That was effective and intense. There is something to be said if you're one team of people and you can be in the same room together, and you have to move quickly, I'm supportive of doing that [in-person](/handbook/company/culture/all-remote/in-person/).
+> Then, we did Y Combinator and almost all of the company lived in the same house. That was effective and intense. There is something to be said if you're one team of people and you can be in the same room together, and you have to move quickly, I'm supportive of doing that [in-person](/handbook/company/culture/all-remote/).
 >
-> Afterwards, everyone went back home because they were away from the [people they cared most about](/handbook/company/culture/all-remote/people/#worklife-harmony). Our Y Combinator coaches said, 'Look, this whole remote thing, it kind of works for engineering, but it doesn't work for other functions, so consider getting an office.'
+> Afterwards, everyone went back home because they were away from the [people they cared most about](/handbook/company/culture/all-remote/). Our Y Combinator coaches said, 'Look, this whole remote thing, it kind of works for engineering, but it doesn't work for other functions, so consider getting an office.'
 >
 > I thought that was good advice. You see, a typical flaw of a technical, product-focused CEO [like me] is that they think they can reinvent management. I believed in middle management, I believed in sales, and I thought: 'Let's not fall into that same trap by being adamant about having to be remote.'
 >
 > So, we got an office in San Francisco. It housed 15 people. The first person to show up there was our sales person, who had been with the company for a while. He stopped coming after a couple of days, and the same pattern continued.  People came in a few days, then stopped coming.
 >
-> It was because we were so used to using systems correctly, and using a remote work style. We used Slack, video calls, Google Docs, GitLab Issues, GitLab merge requests — we were just used to [that way of working](/handbook/company/culture/all-remote/management/).
+> It was because we were so used to using systems correctly, and using a remote work style. We used Slack, video calls, Google Docs, GitLab Issues, GitLab merge requests — we were just used to [that way of working](/handbook/company/culture/all-remote/).
 >
 > A few times it became contentious — mostly on executive hiring. Then, they come in and talk to the other executives, where they'd hear 'This is my first remote company as well, but I have an easier time reaching people here than at my previous job. People are super good at replying to messages and reading things here.'
 >
@@ -116,7 +116,7 @@ As part of a Harvard Business School case study [interview](https://youtu.be/jdN
 >
 > At a certain point, we decided: 'OK, this works. Almost nobody in the company wants to come to the office because it's a waste of time.'
 >
-> The worst thing you can do is have a [hybrid company](/handbook/company/culture/all-remote/hybrid-remote/), where some people are at the office using certain communication styles, while others are remote using [different communication styles](/handbook/company/culture/all-remote/evaluate/). That leads to a lot of inefficiency.
+> The worst thing you can do is have a [hybrid company](/handbook/company/culture/all-remote/), where some people are at the office using certain communication styles, while others are remote using [different communication styles](/handbook/hiring/). That leads to a lot of inefficiency.
 >
 > When we decided to become remote, our investors were worried about it. They said, 'Look, there are very few remote companies at scale.' At the time, there was WordPress and InVision.
 >

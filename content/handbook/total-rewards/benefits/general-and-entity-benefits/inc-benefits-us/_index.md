@@ -29,6 +29,7 @@ Please see additional information on the 2026 US Benefit Plans
 
 - Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs.
 - Review the [2026 Benefits Memo](https://theloop.gitlab.com/site/cdd5f8a8-3cb0-4d48-a561-721e360418c2/page/6179981b-f2de-4afc-a474-051ae1f26d3c) for highlights and updates
+- Review the [2026 Benefits At A Glance](https://drive.google.com/file/d/1mWNnQw97V_tMrI9_uAvOoYojX7av8yjc/view) for benefits overview
 - See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
 - See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)
 - See our 2026 [Annual Rights Notices](https://drive.google.com/file/d/1YK79mgmrv3qwkD-7DqWF8ZfBlOTFsEoq/view)
@@ -137,28 +138,28 @@ Available to team members in all US states except Hawaii, with three coverage op
 
 #### Cigna EPO
 
-EPO: [2025 Cigna EPO (PPO $0)](https://drive.google.com/file/d/1V9oWpbYWBVuyYoiKNyFj_y7LoFH0QR8P/view?usp=sharing) | [2025 EPO](https://drive.google.com/file/d/1MAn1Y5GRKV_YaBGQK6onUeGI0fzbqTBL/view?usp=sharing)
+EPO: [2025 Summary)](https://drive.google.com/file/d/1V9oWpbYWBVuyYoiKNyFj_y7LoFH0QR8P/view?usp=sharing) | [2025 SBC](https://drive.google.com/file/d/1MAn1Y5GRKV_YaBGQK6onUeGI0fzbqTBL/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1mBHIR5xsAEpyArBLrDSMIZSOUhV3yn3R/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/1AHoN2uuG_qd6bwu-fDGOYPTuB6zOewFk/view?usp=sharing)
 
-RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
+RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view) | [2026 Standard 3-Tier](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view?usp=sharing)
 
 *See Important Coverage Notes
 
 #### Cigna High Deductible Health Plan
 
-HDHP: [2025 Cigna PPO 500](https://drive.google.com/file/d/1QCjFCIsbE73WnAvQTruangFOnPYsDhlP/view?usp=sharing) | [2025 HDHP](https://drive.google.com/file/d/1UoSJxzk4oCUvDlrtpFSn6XYaON_2neiC/view?usp=sharing)
+HDHP: [2025 Summary](https://drive.google.com/file/d/1Gb6HaLmEeswxdszUxOQhh5m24jdrmTNp/view?usp=sharing) | [2025 SBC](https://drive.google.com/file/d/1UoSJxzk4oCUvDlrtpFSn6XYaON_2neiC/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1jh3QmCvkt1rfjcLaoJqisz13rXPrsaJ7/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/1-8zHX89X1EX5yf3HAzAmvJlFcO-XZnei/view?usp=sharing)
 
 **GitLab HSA Contributions:**
 
 - Team Member Only Coverage: $100 a month
 - Team Member + Spouse/Child/Family Coverage: $125
 
-RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
+RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)  | [2026 Standard 3-Tier](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view?usp=sharing)
 
 #### Cigna PPO
 
-PPO: [PPO](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing) | [2025 PPO Utah](https://drive.google.com/file/d/17amF3mBc7duZbsjw92eLhBtmsInfhoUM/view?usp=sharing) | [2025](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing)
+PPO: [2025 SBC](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing) | [2025 Summary](https://drive.google.com/file/d/17amF3mBc7duZbsjw92eLhBtmsInfhoUM/view?usp=sharing) | [2025](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/1o6IHytz5ddiOedimgyFWU8obquF5BxFx/view?usp=sharing) | [2026 Summary Utah](https://drive.google.com/file/d/1uNHA_0Xtk7EEUscovappLZa5PD8sdG68/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1dwKYobzRKSdulXDDzSXzlOieMN_U7jsp/view?usp=sharing) | [2026 SBC Utah](https://drive.google.com/file/d/1WsiTvy5PYVhTgcjwUqNNc3s5CDUETTCt/view?usp=sharing)
 
-RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
+RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view) | [2026 Standard 3-Tier](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view?usp=sharing)
 
 *See Important Coverage Notes for details on Utah Network
 
@@ -194,9 +195,9 @@ Available to team members in Hawaii, California. Each state has its own Kaiser p
 <details markdown="1">
 <summary>Plan Summaries</summary>
 
-- Kaiser NorCal: [2025 HMO NorCal](https://drive.google.com/file/d/1byP2FD7CcA8cszh_1SZoRTBP_cjUXuOh/view?usp=sharing)
-- Kaiser SoCal: [2025 HMO SoCal](https://drive.google.com/file/d/1yrNt4Y0PSfCSEXWnp5YbOs0f2OKtYhz3/view?usp=sharing)
-- Kaiser Hawaii: [2025 HMO Hawaii](https://drive.google.com/file/d/1qkWTsJ2vPOAGuWSzCxgpLWhZvCyzG-q0/view?usp=sharing)
+- Kaiser NorCal: [2025 HMO NorCal](https://drive.google.com/file/d/1byP2FD7CcA8cszh_1SZoRTBP_cjUXuOh/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/1qcZtEM28dus7ltdd7aym5IJUptSOEd65/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1UOsMV37R8QyiljsubawhcRNIxeDTnvhm/view?usp=sharing)
+- Kaiser SoCal: [2025 HMO SoCal](https://drive.google.com/file/d/1yrNt4Y0PSfCSEXWnp5YbOs0f2OKtYhz3/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/1pG3cKY2qroZMVVncOSpDS6LOUZ7Huptg/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1VTHmUutjRvFpuJt-2zYBANKjQTkWFLiZ/view?usp=sharing)
+- Kaiser Hawaii: [2025 HMO Hawaii](https://drive.google.com/file/d/1qkWTsJ2vPOAGuWSzCxgpLWhZvCyzG-q0/view?usp=sharing) | [2026 SBC](https://drive.google.com/file/d/1YBpS1-Kh6jtygJNs61lc0oJ2ZWuVHF3A/view?usp=sharing) | [2026 Summary](https://drive.google.com/file/d/15MigkT822LXKQx6tRIUWy1WXE9MS9D_M/view?usp=sharing)
 
 </details>
 
@@ -216,8 +217,8 @@ Comprehensive dental care through Cigna offers two coverage levels. See the [**U
 
 **Plan Summaries:**
 
-- [DPPO 2025 Base Plan](https://drive.google.com/file/d/1nQ6a8ew4o5Kh7fG4x4wZVJxEvczPLmgV/view)
-- [DPPO 2025 Buy Up](https://drive.google.com/file/d/1wFpHm0mHX1vqbIxun59DjhvNhi3RxRc4/view?usp=sharing)
+- [DPPO 2025 Base Plan](https://drive.google.com/file/d/1cBwl-Hkf7E8EqbRfHgCJzS1oJpSoHvA5/view?usp=sharing) | [DPPO 2026 Base Plan](https://drive.google.com/file/d/1-XZvZjN2sz_CWtHz5q-iOvKNdsIGNTVi/view?usp=sharing)
+- [DPPO 2025 Buy Up](https://drive.google.com/file/d/1wFpHm0mHX1vqbIxun59DjhvNhi3RxRc4/view?usp=sharing) | [DPPO 2026 Buy Up Plan](https://drive.google.com/file/d/1VZBbNZX9M5A8P0cs_b1Q5kkTMRSL_vMX/view?usp=sharing)
 
 ### Vision Coverage
 
@@ -225,8 +226,8 @@ Vision care through Cigna in partnership with EyeMed. See the [**US Benefits Gui
 
 **Plan Summaries:**
 
-- [Vision 2025 Base](https://drive.google.com/file/d/1mK8tCw9p5Nh6fG3x2wZVJxEvczPLmgV/view)
-- [Vision 2025 Buy Up](https://drive.google.com/file/d/13kattV90EQVyJN3ifV5suG4_kLLENvEw/view?usp=sharing)
+- [Vision 2025 Base](https://drive.google.com/file/d/1mK8tCw9p5Nh6fG3x2wZVJxEvczPLmgV/view) | [Vision 2026 Base](https://drive.google.com/file/d/1qfDmbwsiAhKf-h_GI6_ZcMr9CMqqSor6/view?usp=sharing)
+- [Vision 2025 Buy Up](https://drive.google.com/file/d/13kattV90EQVyJN3ifV5suG4_kLLENvEw/view?usp=sharing) | [Vision 2026 Buy Up](https://drive.google.com/file/d/1_omcfVakTHoJqvmEjKdrPyJ3Mvd_M6tU/view?usp=sharing)
 
 ### Employee Assistance Program (EAP)
 
@@ -263,8 +264,9 @@ GitLab provides company-paid basic life insurance valued at two times your annua
 <summary>Additional Resources</summary>
 
 - [Summary of Benefits](https://drive.google.com/file/d/1rkA8n3zgZvnoiqzu3ZJuLwZ_9zMaNbZW/view?usp=sharing)
-- [Life Insurance Flyer](https://drive.google.com/file/d/1i7JmrI5paxfRnIIp8fi1jvJwAGjCa2By/view?usp=sharing)
-- [AD&D Insurance Flyer](https://drive.google.com/file/d/1uhMSM2PfeMigPQDR95wQ5rdLG9xZ-6td/view?usp=sharing)
+- [Life Insurance Flyer](https://drive.google.com/file/d/15orwUz1ozFt4pdCNlaVhhI0AF0oPnYuQ/view?usp=sharing)
+- [AD&D Insurance Flyer](https://drive.google.com/file/d/1tAsLztIL0SzCy6F6-6NRiOWqjKBow4Rq/view?usp=sharing)
+- [Filing A Claim Guide](https://drive.google.com/file/d/1xRW7yCMbFkhS-ZGJUngc-cu545amd9cZ/view?usp=sharing)
 
 </details>
 
@@ -274,8 +276,9 @@ Additional voluntary life insurance is available through Cigna. See the [**US Be
 
 **Resources**
 
-- [Voluntary Life Insurance Details](https://drive.google.com/file/d/1tybaRkRL5SGpDObdRVlSt-VG5GQMoHeX/view?usp=sharing)
-- [2024 Cost Sheet](https://drive.google.com/file/d/1B_fNqboB3Nkkiq0mvd_yLs_-HceoY2ad/view?usp=sharing)
+- [Voluntary Life Insurance Details](https://drive.google.com/file/d/1q10xugbtFJMhoMJ6tCzD4It5bSdoKEf4/view?usp=sharing)
+- [2025 Cost Sheet](https://drive.google.com/file/d/1B_fNqboB3Nkkiq0mvd_yLs_-HceoY2ad/view?usp=sharing)
+- [2026 Cost Sheet](https://drive.google.com/file/d/1MqQGQFYHj2tq2r85Ey3lDvqIdxo8W0gR/view?usp=sharing)
 
 <details markdown="1">
 <summary>Evidence of Insurability & Leavers</summary>

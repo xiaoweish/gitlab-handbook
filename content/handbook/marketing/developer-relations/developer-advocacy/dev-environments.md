@@ -30,7 +30,7 @@ GitLab Duo can be integrated through the [GitLab Workflow extension in the VS Co
 >
 > Review the [internal guide for Dev Environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments/) after completing the initial setup.
 
-![VS Code, light theme, with Duo Agentic Chat in the right panel. Editor shows diff view after agentic edits.](/images/marketing/developer-relations/developer-advocacy/dev-environments/vscode_light_theme_dap_agentic_chat_right_pane_diff_view.png)
+![VS Code, light theme, with Duo Agentic Chat in the right panel. Editor shows diff view after agentic edits.](/images/handbook/marketing/developer-relations/developer-advocacy/dev-environments/vscode_light_theme_dap_agentic_chat_right_pane_diff_view.png)
 
 #### Tips and best practices for VS Code
 
@@ -150,7 +150,7 @@ GitLab Duo can be integrated using the [GitLab Duo plugin in the JetBrains marke
 >
 > Review the [internal guide for Dev Environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments/) after completing the initial setup.
 
-![JetBrains IntelliJ IDEA with Duo Agentic Chat, modernizing Java 8 to 21, editor shows diff view from agentic edits.](/images/marketing/developer-relations/developer-advocacy/dev-environments/jetbrains_intellij_idea_light_theme_dap_java_modernize_agentic_edits.png)
+![JetBrains IntelliJ IDEA with Duo Agentic Chat, modernizing Java 8 to 21, editor shows diff view from agentic edits.](/images/handbook/marketing/developer-relations/developer-advocacy/dev-environments/jetbrains_intellij_idea_light_theme_dap_java_modernize_agentic_edits.png)
 
 #### Tips and best practices for JetBrains IDEs
 

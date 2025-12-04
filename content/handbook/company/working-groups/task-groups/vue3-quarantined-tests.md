@@ -34,6 +34,8 @@ The strategy for fixing these tests has been documented in the [epic](https://gi
 
 * [Tests](https://docs.gitlab.com/development/testing_guide/testing_vue3/#quarantine-list) issuing any compatibility errors fixed (where applicable, see non-goals above).
 
+As of 2025-12-01, the above criteria have been met, so this task group is disbanded.
+
 ## Roles and Responsibilities
 
 | Task Group Role | Person | Title |

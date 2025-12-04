@@ -104,7 +104,7 @@ The group regularly works on the following tasks, in the order of priority:
 
 The following people are members of the Delivery:Releases&Deploy Team:
 
-{{< team-by-departments departments="GitLab Delivery:Release BE,GitLab Delivery:Release SRE, GitLab Delivery:Deploy BE, GitLab Delivery:Deploy SRE" >}}
+{{< team-by-departments departments="GitLab Delivery:Release-and-Deploy BE,GitLab Delivery:Release-and-Deploy SRE" >}}
 
 ## Performance indicators
 

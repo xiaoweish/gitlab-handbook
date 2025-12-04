@@ -19,19 +19,19 @@ In the [video](https://youtu.be/CwOLAKSdlfs) above, GitLab Director of Technical
 
 [Remote-first](stages#7-remote-first) typically means there is a physical workplace of some kind available to employees who need or prefer a traditional office space outside of the home. However, these spaces are not always company-owned, they could be a shared workspace, coffee shop, or public library.
 
-Remote-first organizations optimize their company for remote by creating documentation, policies, and [workflows](how-to-work-remote-first/) that assume 100% of the organization is remote.
+Remote-first organizations optimize their company for remote by creating documentation, policies, and [workflows](/handbook/company/culture/all-remote/) that assume 100% of the organization is remote.
 
-These companies work to ensure that offices are simply [venues to work remotely from](how-to-work-remote-first/#offices-are-simply-venues-to-work-remotely-from), and are not the epicenter of power or culture.
+These companies work to ensure that offices are simply [venues to work remotely from](/handbook/company/culture/all-remote/), and are not the epicenter of power or culture.
 
 ## Remote work challenges and solutions for employees
 
 ### Challenge: Onboarding
 
-[Onboarding](learning-and-development/#how-do-you-onboard-new-team-members) can be difficult when you're remote, because it involves [more self-learning](learning-and-development/) and you're not physically with your new coworkers and fellow new hires.
+[Onboarding](/handbook/company/culture/all-remote/) can be difficult when you're remote, because it involves [more self-learning](/handbook/company/culture/all-remote/) and you're not physically with your new coworkers and fellow new hires.
 
 **Solution**
 
-Learn more about how GitLab [onboards its all-remote team members](learning-and-development/#how-do-you-onboard-new-team-members).
+Learn more about how GitLab [onboards its all-remote team members](/handbook/company/culture/all-remote/).
 
 ### Challenge: Loneliness
 
@@ -49,7 +49,7 @@ Remote settings can cause a breakdown in communication skills if organizations a
 **Solutions**
 
 - All-remote companies should default to asynchronous communication to combat feelings of being left out of important discussions.
-- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](learning-and-development/#ask-me-anything-ama-and-key-reviews) that are open to all.
+- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](/handbook/company/culture/all-remote/) that are open to all.
 
 ### Challenge: Work/life balance
 
@@ -75,7 +75,7 @@ It can be hard to separate your personal and work life. It's important to encour
 
 **Solutions**
 
-- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), to regular [1:1s](/handbook/leadership/1-1/).
+- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](/handbook/company/culture/all-remote/), to regular [1:1s](/handbook/leadership/1-1/).
 - All-remote companies should consider implementing a [Results value](/handbook/values/#results), where [impact (as opposed to activity) are measured](/handbook/values/#measure-impact-not-activity). Fundamentally, this requires organizational trust — believing that colleagues will do the right thing rather than implementing rigid rules.
 - At GitLab, we encourage team members to [communicate with their manager when they recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/), and to be mindful of the last time a team member [took time off from work](/handbook/people-group/time-off-and-absence/time-off-types/).
 
@@ -117,11 +117,11 @@ Differences in currency as well as tax, immigration, and labor laws around the w
 
 **Solution**
 
-- While each organization is unique, we welcome other all-remote companies to learn from GitLab's [ever-evolving approach to hiring and remaining compliant across the globe](hiring/).
+- While each organization is unique, we welcome other all-remote companies to learn from GitLab's [ever-evolving approach to hiring and remaining compliant across the globe](/handbook/company/culture/all-remote/).
 
 ### Challenge: Company culture
 
-You have to be more intentional about [cultivating](https://about.gitlab.com/blog/2019/06/04/contribute-wrap-up/), [sustaining](learning-and-development/#ask-me-anything-ama-and-key-reviews), and [documenting](learning-and-development/#the-importance-of-documenting-everything) your company culture.
+You have to be more intentional about [cultivating](https://about.gitlab.com/blog/2019/06/04/contribute-wrap-up/), [sustaining](/handbook/company/culture/all-remote/), and [documenting](/handbook/company/culture/all-remote/) your company culture.
 
 **Solutions**
 
@@ -149,7 +149,7 @@ If teams aren't intentional about creating ways for their people to stay connect
 **Solutions**
 
 - Asynchronous communication invites everyone to be a part of important discussions.
-- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](learning-and-development/#ask-me-anything-ama-and-key-reviews) that are open to all.
+- We welcome all-remote companies to glean from [GitLab's approach to meetings](meetings/), as well as our [scheduled AMAs, group conversations, and Key Reviews](/handbook/company/culture/all-remote/) that are open to all.
 
 ### Challenge: Boundaries
 
@@ -157,7 +157,7 @@ It's not easy to separate work and personal life when working remote. It's impor
 
 **Solutions**
 
-- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), to regular [1:1s](/handbook/leadership/1-1/).
+- [Preventing a culture of burnout starts at the top](https://about.gitlab.com/blog/2018/03/08/preventing-burnout/). In all-remote companies, it's important to reinforce this from the [interview process](https://about.gitlab.com/blog/2019/03/28/what-its-like-to-interview-at-gitlab/), to [onboarding](/handbook/company/culture/all-remote/), to regular [1:1s](/handbook/leadership/1-1/).
 - Focus on [impact (as opposed to activity)](/handbook/values/#measure-impact-not-activity).
 - At GitLab, we encourage team members to [communicate with their manager when they recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/), and to be mindful of the last time a team member [took time off from work](/handbook/people-group/time-off-and-absence/time-off-types/).
 - Remote work requires you to [manage your own time](/handbook/values/#managers-of-one) and be self-motivated, disciplined, and [organized](https://about.gitlab.com/blog/2019/06/18/day-in-the-life-remote-worker/).
@@ -168,7 +168,7 @@ An all-remote job will best suit [self-motivated people](https://about.gitlab.co
 
 - Reduced [interruption stress](https://about.gitlab.com/blog/2018/05/17/eliminating-distractions-and-getting-things-done/) and increased [productivity](https://www.inc.com/brian-de-haaff/3-ways-remote-workers-outperform-office-workers.html).
 - Remote makes it [easier to communicate](informal-communication/) with difficult colleagues remotely, [reducing distractions](https://about.gitlab.com/blog/2018/03/15/working-at-gitlab-affects-my-life/) from interpersonal drama or office politics.
-- Flexibility to [choose your working hours](people/#worklife-harmony) based on when you're [most productive](asynchronous/).
+- Flexibility to [choose your working hours](/handbook/company/culture/all-remote/) based on when you're [most productive](asynchronous/).
 
 ## Tips for independent remote working
 

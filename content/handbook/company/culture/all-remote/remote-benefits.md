@@ -59,24 +59,24 @@ In the home, aim to create a dedicated working space (or work from a coworking s
 
 Be intentional about replacing your recovered commute time. Whether it's fitness, cooking, cleaning, spending time with family, or resting, be deliberate about reclaiming that time and using it to improve your overall well-being.
 
-1. You have more [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](people/#those-who-value-flexibility-and-autonomy) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
+1. You have more [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](/handbook/company/culture/all-remote/) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
 1. No more time, [stress](https://www.forbes.com/sites/markeghrari/2016/01/21/a-long-commute-could-be-the-last-thing-your-marriage-needs/), or money wasted on a [commute](https://www.inc.com/business-insider/study-reveals-commute-time-impacts-job-satisfaction.html) (subway and bus fees, gas, car maintenance, tolls, etc.).
 1. It's safer. With no commute, there's no risk of getting into an accident traveling to and from work.
 1. You can optimize your life for superior air quality and medical facilities, a healthier community environment, and better schools for your children, rather than access to onsite jobs.
 1. Reduced [interruption stress](https://about.gitlab.com/blog/2018/05/17/eliminating-distractions-and-getting-things-done/) and increased [productivity](https://www.inc.com/brian-de-haaff/3-ways-remote-workers-outperform-office-workers.html).
 1. Ability to [travel to other places](https://about.gitlab.com/blog/2017/01/31/around-the-world-in-6-releases/) without taking vacation (family, fun, etc.).
-1. Freedom to [relocate](/handbook/people-group/relocation/), be [location independent](https://about.gitlab.com/blog/2019/06/25/how-remote-work-at-gitlab-enables-location-independence/), or even [travel with other remote professionals](resources/#organizations-for-traveling-remote-work).
+1. Freedom to [relocate](/handbook/people-group/relocation/), be [location independent](https://about.gitlab.com/blog/2019/06/25/how-remote-work-at-gitlab-enables-location-independence/), or even [travel with other remote professionals](/handbook/company/culture/all-remote/).
 1. Less exposure to germs from sick coworkers.
 1. It can be [easier to communicate](informal-communication/) with difficult colleagues remotely, [reducing distractions](https://about.gitlab.com/blog/2018/03/15/working-at-gitlab-affects-my-life/) from interpersonal drama or office politics.
 1. You can [set up and decorate your office or workspace](https://community.thriveglobal.com/how-remote-work-can-reduce-stress-and-revitalize-your-mindset/) in whatever way [works best for you](https://about.gitlab.com/blog/2019/08/01/working-remotely-with-children-at-home/).
-1. You can [choose your working hours](people/#worklife-harmony) based on when you're [most productive](asynchronous/).
+1. You can [choose your working hours](/handbook/company/culture/all-remote/) based on when you're [most productive](asynchronous/).
 1. You have the opportunity to meet and work with people from many locations around the world, widening one's view of the world and creating opportunities to learn about new cultures.
-1. [Onboarding may be less stressful socially](learning-and-development/#how-do-you-onboard-new-team-members).
+1. [Onboarding may be less stressful socially](/handbook/company/culture/all-remote/).
 1. Eating at home is better (sometimes) and cheaper.
 1. Taxes can be cheaper in some countries.
 1. Work clothes [are not required](https://about.gitlab.com/blog/2019/07/09/tips-for-working-from-home-remote-work/).
 
-From family time to travel plans, there are [many examples and stories](stories/) of how remote work has impacted the lives of GitLab team members around the world.
+From family time to travel plans, there are [many examples and stories](/handbook/company/culture/all-remote/) of how remote work has impacted the lives of GitLab team members around the world.
 
 > **"The flexibility makes family life exponentially easier, which reduces stress and makes you more productive and motivated. You can't put a dollar value on it – it's priceless."** - Haydn, Regional Sales Director, GitLab
 
@@ -104,9 +104,9 @@ Not only does this create a less [inclusive](/handbook/company/culture/inclusion
 1. Employees are [increasingly](https://web.archive.org/web/20240523000654/https://www.iofficecorp.com/blog/workplace-design-statistics) expecting remote work options from their employers.
    - GitLab sees **over 3,000 applicants per week** for open [vacancies](https://about.gitlab.com/jobs/). Each applicant is given access to our and an overview of [Life at GitLab](/handbook/company/culture/#life-at-gitlab) *before* they are asked to invest time and energy in applying. We get more qualified applicants due to our [transparency](/handbook/values/#transparency), showcased through examples like [role description videos](https://youtu.be/BOeXgGu1Vco) hosted on the [GitLab Unfiltered YouTube channel](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A).
 1. Companies often experience [lower employee turnover](https://resources.owllabs.com/blog/remote-work-statistics) and higher morale with remote work.
-   - GitLab enjoys a **[strong year-over-year voluntary retention rate](/handbook/people-group/people-success-performance-indicators/#executive-summary)**.  All-remote contributes to our high retention of people, as they're able to [take their career with them](people/) through life's changes.
+   - GitLab enjoys a **[strong year-over-year voluntary retention rate](/handbook/people-group/people-success-performance-indicators/#executive-summary)**.  All-remote contributes to our high retention of people, as they're able to [take their career with them](/handbook/company/culture/all-remote/) through life's changes.
 1. You have [fewer meetings](meetings/) and more focus on results and [output of great work](/handbook/values/#results).
-   - Each meeting which is avoided by [asynchronous communication](/handbook/communication/) and intentional [documentation](management/#scaling-by-documenting) saves thousands of dollars in wages. Too, the time savings can be repurposed for generating additional value and empowering people to live [richer lives](people/) as they work more [efficiently](/handbook/values/#efficiency).
+   - Each meeting which is avoided by [asynchronous communication](/handbook/communication/) and intentional [documentation](/handbook/company/culture/all-remote/) saves thousands of dollars in wages. Too, the time savings can be repurposed for generating additional value and empowering people to live [richer lives](/handbook/company/culture/all-remote/) as they work more [efficiently](/handbook/values/#efficiency).
 1. You don't have to pay to relocate someone to join your team.
    - GitLab's talent acquisition department tracks cost per hire, which currently does not have a target.
 1. With employees located all over the world [working asynchronously](https://about.gitlab.com/blog/2019/02/27/remote-enables-innovation/), contributions can continue even when one time zone's working day is over.
@@ -133,7 +133,7 @@ Working remotely gives each person the autonomy to serve in a place that matters
 
 Remote enables a more diverse and inclusive workforce, greater efficiency in workflows, and broader global coverage in servicing clients. It significantly de-risks a business, making it more resilient in the face of crises and able to maintain continuity regardless of whether an office is open or closed.
 
-Companies may need to create a [remote leadership team](transition/#make-the-executive-team-remote) and invest in manager training. However, there is little debate on whether this is an option. Remote work will soon simply be "work," with global flexibility an expectation. Companies which have multiple offices already have teams which are remote to one another, and thus need a solid baseline of remote fluency to operate in optimal fashion.
+Companies may need to create a [remote leadership team](/handbook/company/culture/all-remote/) and invest in manager training. However, there is little debate on whether this is an option. Remote work will soon simply be "work," with global flexibility an expectation. Companies which have multiple offices already have teams which are remote to one another, and thus need a solid baseline of remote fluency to operate in optimal fashion.
 
 ### Top tier talent, without location being a factor
 
@@ -163,11 +163,11 @@ All-remote work wouldn't be possible without the constant evolution of technolog
 
 ## Determining eligibility for hybrid or remote work
 
-While [job sites](jobs/) and common conversation can lump each remote role into a single category, it's important to realize that not every remote role is created equal. Just as colocated roles need to be evaluated in totality, those seeking to transition into a remote role for the first time should ask certain questions during the interview or evaluation phase.
+While [job sites](/handbook/company/culture/all-remote/) and common conversation can lump each remote role into a single category, it's important to realize that not every remote role is created equal. Just as colocated roles need to be evaluated in totality, those seeking to transition into a remote role for the first time should ask certain questions during the interview or evaluation phase.
 
-There are [various stages of remote work](stages/), which can be easily pictured as a sliding scale. From no-remote to [hybrid-remote](hybrid-remote/) to all-remote, and all points in between, a remote worker's experience in each setting will likely vary. Below, we're highlighting key topics to cover when seeking an understanding of how you'll be treated in a full-time remote role. Additional questions should be considered depending on your specific scenario and familiarity with the hiring company.
+There are [various stages of remote work](stages/), which can be easily pictured as a sliding scale. From no-remote to [hybrid-remote](/handbook/company/culture/all-remote/) to all-remote, and all points in between, a remote worker's experience in each setting will likely vary. Below, we're highlighting key topics to cover when seeking an understanding of how you'll be treated in a full-time remote role. Additional questions should be considered depending on your specific scenario and familiarity with the hiring company.
 
-While there are a growing number of freelance gigs which can be completed remotely, this article is centered around [full-time remote careers](jobs/).
+While there are a growing number of freelance gigs which can be completed remotely, this article is centered around [full-time remote careers](/handbook/company/culture/all-remote/).
 
 ## GitLab remote work manifesto
 
@@ -189,7 +189,7 @@ GitLab is one of the world's largest all-remote companies with [team members](/h
 
 Our all-remote workforce implementation is featured in [The Journal of Organizational Design](https://link.springer.com/article/10.1186/s41469-020-00087-8). It is also the centerpiece of case studies authored by [Harvard Business School](https://www.hbs.edu/faculty/Pages/item.aspx?num=57917) and [INSEAD](https://publishing.insead.edu/case/gitlab).
 
-Click around to learn more about what "all-remote" really means, [how it works at GitLab](tips/#how-it-works-at-gitlab), some [tips and tricks](tips/#tips-for-leaders-and-other-companies) for remote teams, and [resources](resources/) to learn more.
+Click around to learn more about what "all-remote" really means, [how it works at GitLab](/handbook/hiring/), some [tips and tricks](/handbook/hiring/) for remote teams, and [resources](/handbook/company/culture/all-remote/) to learn more.
 
 ## Contribute your lessons
 

@@ -51,7 +51,7 @@ Scaled across an organization, this meeting-free approach to making decisions en
 
 In organizations practicing TeamOps, every project or decision has a single [directly responsible individual (DRI)](/handbook/people-group/directly-responsible-individuals/). Assigning this person is crucial. The DRI is the person solely responsible for a project's success or failure. To be clear: that person isn't responsible for doing all of the work; the DRI is simply the ultimate decision-maker.
 
-This decision-making model [combines beneficial dynamics from both hierarchical and consensus-guided organizations](/handbook/company/culture/all-remote/management/#separating-decision-gathering-from-decision-making). It opens decisions to a wider collection of voices and perspectives while avoiding unclear expectations and delays that might result from having too many people involved in reaching a conclusion.
+This decision-making model [combines beneficial dynamics from both hierarchical and consensus-guided organizations](/handbook/company/culture/all-remote/). It opens decisions to a wider collection of voices and perspectives while avoiding unclear expectations and delays that might result from having too many people involved in reaching a conclusion.
 
 Leaders must foster a culture where DRIs are empowered, able to [escalate to unblock](/handbook/values/#escalate-to-unblock), and willing to share their ideas in the open. This unlocks the team's highest potential. A successful DRI should consult and collaborate with all teams and stakeholders and welcome input from a broad range of diverse perspectives as they form their thoughts.
 
