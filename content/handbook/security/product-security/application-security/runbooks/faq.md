@@ -3,7 +3,7 @@ title: "AppSec Frequently Asked Questions"
 description: "A curated list of the most frequently asked AppSec related questions"
 ---
 
-This is a curated list of commonly asked questions related to Application Security. If you have a question that is not answered here or in the [handbook page](/handbook/security/product-security/application-security/) please reach out to the AppSec slack channel #sec-appsec.
+This is a curated list of commonly asked questions related to Application Security. If you have a question that is not answered here or in the [handbook page](/handbook/security/product-security/application-security/) please reach out to the AppSec team in the `#security_help` Slack channel.
 
 ---
 
@@ -13,7 +13,7 @@ Check if the related confidential security issue has the label `~"security-fix-i
 
 ## Who can I contact if my Stable Counterpart is out of office?
 
-In GitLab, @ mention `@gitlab-com/gl-security/product-security/appsec` and the AppSec engineer on rotation will respond. In Slack, reach out on `#sec-appsec`.
+In GitLab, @ mention `@gitlab-com/gl-security/product-security/appsec` and the AppSec engineer on rotation will respond. In Slack, reach out on `#security_help`.
 
 ## I ran a scan on 3rd party images used by GitLab and found vulnerabilities on them. Can they be updated?
 

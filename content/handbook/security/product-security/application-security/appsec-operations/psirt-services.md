@@ -40,7 +40,7 @@ Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/pr
 ## How to Contact the Product Security Incident Response Team
 
 - Mention `@gitlab-com/gl-security/product-security/appsec/psirt-group` on GitLab
-- Ask in `#sec-appsec` and mention `@psirt-team` on Slack
+- Ask in `#security_help` and mention `@psirt-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## Content Review and Updates

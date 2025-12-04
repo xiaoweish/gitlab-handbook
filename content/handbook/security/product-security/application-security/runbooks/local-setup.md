@@ -15,7 +15,7 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
    - once the install finished do a `gdk restart` to make sure all services started
 1. Once the install is done login with `root` / `5iveL!fe` and change the default password
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
-1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
+1. Check if the licese was applied correctly in admin/subscription(<http://localhost:3000/admin/subscription>)
 
 ## Enable GitLab Duo in GDK
 
@@ -164,7 +164,7 @@ Watching logs can be helpful: `tail -f gitlab/log/development.log`.
 
 Your role might not require you to do "penetration testing", but having access to a testing proxy that lets you intercept and manipulate requests can help with reproducing HackerOne issues.
 
-The AppSec team have a multi-user license for [Burp Suite Professional](https://portswigger.net/burp/pro). Ask in #sec-appsec about getting a license, and ([download the latest stable version here](https://portswigger.net/burp/releases)). You can also use [OWASP ZAP](https://www.zaproxy.org/) which is free and open source.
+The AppSec team have a multi-user license for [Burp Suite Professional](https://portswigger.net/burp/pro). Ask the AppSec team in `#security_help` about getting a license, and ([download the latest stable version here](https://portswigger.net/burp/releases)). You can also use [OWASP ZAP](https://www.zaproxy.org/) which is free and open source.
 
 These tools can easily cause damage to websites or eat up your CPU with active scans. In OWASP Zap, use "Safe" mode to prevent any potentially malicious requests. In Burp Suite, disable any live "audit" scans.
 
