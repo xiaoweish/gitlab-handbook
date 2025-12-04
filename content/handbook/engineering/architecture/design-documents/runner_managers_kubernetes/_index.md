@@ -314,6 +314,24 @@ Internal processes that need to be updated or replaced:
 
 Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/) for stale VM cleanup remains unchanged.
 
+### Current Shard Configuration
+
+The following table summarizes key configuration values that affect pod sizing and shutdown behavior:
+
+| Shard | Instance Type | Concurrent | IdleCount | Runner Count |
+|-------|---------------|------------|-----------|--------------|
+| saas-linux-small-amd64 | c2-standard-30 | 1200 | 600 | 12 |
+| saas-linux-medium-amd64 | c2-standard-30 | 1200 | 200 | 10 |
+| saas-linux-large-amd64 | c2-standard-30 | 1200 | 125 | 10 |
+| saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 5 | 10 |
+| saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 2 | 10 |
+| private | n2d-standard-4 | 1980 | 10 | 16 |
+| shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 |
+
+- **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
+- **IdleCount** (docker-machine): Pre-warmed idle VMs; high values impact shutdown time
+- **Runner Count**: Current fleet size (for reference)
+
 ### Open Questions
 
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
