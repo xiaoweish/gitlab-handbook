@@ -13,7 +13,7 @@ As an ASE, you [can request access](/handbook/security/corporate/systems/lumos/a
 
 There are a few steps required to generate data for each customer, and these notes will assume that you already have working access to Snowflake and Zendesk.
 
-As Zendesk does not provide an API, you will first need to manually scrape the list of ticket IDs that you'd like to include in your report.
+As we do not have access to the Zendesk API, you will first need to manually scrape the list of ticket IDs that you'd like to include in your report.
 
 To start, you will need to go to the appropriate organization page for your customer, in Zendesk, and then open the Chrome Developer tools panel, and paste either of the following blocks of code;
 
