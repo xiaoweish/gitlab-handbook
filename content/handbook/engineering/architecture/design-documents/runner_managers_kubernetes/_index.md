@@ -234,7 +234,16 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 - Single ArgoCD application in [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps), separate config per `(environment, shard)`
 - Uses official [GitLab Runner Helm chart](https://docs.gitlab.com/runner/install/kubernetes.html) with Docker Machine support
 - Renovate creates MRs for version updates; merge to deploy
-- Tune Kubernetes grace periods (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
+- Tune Kubernetes termination grace period (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
+
+### Rolling Deploys and Graceful Shutdown
+
+Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles rolling deploys natively via `maxSurge`/`maxUnavailable` settings.
+
+**Key configuration:**
+- **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
+- **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
+- **Monitoring**: Use `PodMonitor` instead of `ServiceMonitor` — terminating pods may drop out of the Service during long shutdown phases, making them undiscoverable by Prometheus
 
 **Open Questions:**
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
