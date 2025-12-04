@@ -58,8 +58,8 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 
 **Why this is low-risk:**
 
-- Job VMs stay in the same networks; we only validate runner manager to executor connectivity
-- Run both systems side-by-side during migration; control traffic using replica counts and concurrency settings
+- Ephemeral Job VMs stay in the same networks; we only validate runner manager to executor connectivity
+- Run both runner manager architectures side-by-side during migration; control traffic using replica counts and concurrency settings
 - [Two-way-door decision](/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
 **What changes:**
