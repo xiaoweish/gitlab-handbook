@@ -75,7 +75,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Configuration parity**: Exact parity between old and new systems during migration is critical
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
-- **Pod ephemeral storage**: If a pod is killed, in-progress jobs are abandoned and cannot be transferred to another pod. Both `docker-machine` state and usage logs rely on local disk, which is ephemeral in Kubernetes. Orphaned VMs from lost `docker-machine` state are cleaned up by [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/)
+- **Pod ephemeral storage**: If a pod dies, in-progress jobs are abandoned (not transferable). Orphaned VMs cleaned up by [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/)
 
 ## Design and implementation details
 
