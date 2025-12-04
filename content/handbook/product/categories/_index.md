@@ -168,7 +168,7 @@ Due to technical limitations, Strategy & Operations team members have been added
 
 ### Approvals
 
-In addition to approvals, please see the list of [notifications](#notifications).
+In addition to approvals, please see the list of [notifications](#notifications-of-changes).
 
 #### Category and Feature changes
 
