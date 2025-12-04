@@ -175,7 +175,7 @@ Everything in the Principal Product Designer role, plus:
 - **Cross-stage collaboration:** Build strong partnerships with VPs and Directors across Product, Engineering, Brand, and other functions. Navigate complex organizational dynamics to drive alignment on experience-critical initiatives. Represent design in cross-functional forums.
 - **Mentoring:** Partner with design leadership on organizational strategy, team structure, and capability development. Mentor Principal and Staff designers, accelerating their growth and expanding their impact. Cultivate a healthy design culture that attracts and retains exceptional talent.
 - **Vision:** Anticipate market shifts and emerging user needs, translating foresight into strategic design initiatives. Lead speculative design initiatives that inform long-term product strategy. Balance near-term execution needs with investment in future-focused design exploration.
-- **Goal setting:** Partner with executives to define experience-level goals that drive company results. Ensure design initiatives are measureable and connected to business outcomes.
+- **Goal setting:** Partner with executives to define experience-level goals that drive company results. Ensure design initiatives are measurable and connected to business outcomes.
 
 #### Distinguished Requirements
 
