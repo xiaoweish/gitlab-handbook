@@ -242,33 +242,6 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 - Renovate creates MRs for version updates; human review and merge triggers deploy (fully automated deploys may come later as we gain confidence)
 - Tune Kubernetes termination grace period (must exceed job timeouts) and `maxUnavailable`/`maxSurge` settings to balance deploy speed with job completion
 
-### Current Shard Configuration
-
-| Shard | Instance Type | Concurrent | IdleCount | Runner Count | Job Timeout |
-|-------|---------------|------------|-----------|--------------|-------------|
-| saas-linux-small-amd64 | c2-standard-30 | 1200 | 600 | 12 | 3h |
-| saas-linux-medium-amd64 | c2-standard-30 | 1200 | 200 | 10 | 3h |
-| saas-linux-large-amd64 | c2-standard-30 | 1200 | 125 | 10 | 3h |
-| saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 5 | 10 | 3h |
-| saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 2 | 10 | 3h |
-| saas-linux-small-arm64 | c2-standard-30 | 220 | 40 | 6 | 3h |
-| saas-linux-medium-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
-| saas-linux-large-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
-| saas-linux-medium-amd64-gpu-standard | c2-standard-30 | 1200 | 25 | 6 | 3h |
-| saas-macos-medium-m1 | c2-standard-30 | 40 | - | 4 | 3h |
-| saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 | 3h |
-| saas-windows-medium-amd64 | c2-standard-30 | - | - | - | 2h |
-| private (gitlab-org, small) | n2d-standard-4 | 1980 | 10 | 16 | 4h |
-| private (gitlab-org, medium) | n2d-standard-4 | - | - | - | 3h |
-| private (gitlab-org, large) | n2d-standard-4 | - | - | - | 3h |
-| private (gitlab-com) | n2d-standard-4 | - | - | - | 2h |
-| shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 | 1.5h |
-
-- **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
-- **IdleCount** (docker-machine): Pre-warmed idle VMs; high values impact shutdown time
-- **Runner Count**: Current fleet size (for reference)
-- **Job Timeout**: Maximum job duration configured in GitLab
-
 ### Rolling Deploys and Graceful Shutdown
 
 Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) using `maxSurge`/`maxUnavailable` settings.
@@ -338,6 +311,33 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 - Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
 - Validate Kubernetes deployment compatibility with the docker-machine executor.
 - Validate observability integration with current metrics.
+
+### Current Shard Configuration
+
+| Shard | Instance Type | Concurrent | IdleCount | Runner Count | Job Timeout |
+|-------|---------------|------------|-----------|--------------|-------------|
+| saas-linux-small-amd64 | c2-standard-30 | 1200 | 600 | 12 | 3h |
+| saas-linux-medium-amd64 | c2-standard-30 | 1200 | 200 | 10 | 3h |
+| saas-linux-large-amd64 | c2-standard-30 | 1200 | 125 | 10 | 3h |
+| saas-linux-xlarge-amd64 | c2-standard-30 | 375 | 5 | 10 | 3h |
+| saas-linux-2xlarge-amd64 | c2-standard-30 | 187 | 2 | 10 | 3h |
+| saas-linux-small-arm64 | c2-standard-30 | 220 | 40 | 6 | 3h |
+| saas-linux-medium-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
+| saas-linux-large-arm64 | c2-standard-30 | 375 | 15 | 6 | 3h |
+| saas-linux-medium-amd64-gpu-standard | c2-standard-30 | 1200 | 25 | 6 | 3h |
+| saas-macos-medium-m1 | c2-standard-30 | 40 | - | 4 | 3h |
+| saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 | 3h |
+| saas-windows-medium-amd64 | c2-standard-30 | - | - | - | 2h |
+| private (gitlab-org, small) | n2d-standard-4 | 1980 | 10 | 16 | 4h |
+| private (gitlab-org, medium) | n2d-standard-4 | - | - | - | 3h |
+| private (gitlab-org, large) | n2d-standard-4 | - | - | - | 3h |
+| private (gitlab-com) | n2d-standard-4 | - | - | - | 2h |
+| shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 | 1.5h |
+
+- **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
+- **IdleCount** (docker-machine): Pre-warmed idle VMs; high values impact shutdown time
+- **Runner Count**: Current fleet size (for reference)
+- **Job Timeout**: Maximum job duration configured in GitLab
 
 ## Alternative Solutions
 
