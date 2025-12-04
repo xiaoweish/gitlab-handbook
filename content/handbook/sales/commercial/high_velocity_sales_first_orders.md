@@ -704,7 +704,7 @@ An Advocate should talk to their Manager to determine if SA support is necessary
 
 ### Support
 
-Loop in supportteam@gitlab.com, and set the Resolution Action of the current open case to Transferred to Support.
+You can reach our Support team by filing a ticket [here](https://about.gitlab.com/support/).
 
 ### Transitioning Accounts to Mid-Market / Enterprise
 
