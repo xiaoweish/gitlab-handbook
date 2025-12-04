@@ -59,7 +59,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 **Why this is low-risk:**
 - Job VMs stay in the same networks; we only validate runner manager to executor connectivity
 - Run both systems side-by-side during migration; control traffic via replica counts and concurrency settings
-- [Two-way-door decision](https://handbook.gitlab.com/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
+- [Two-way-door decision](/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
 **What changes:**
 - Deploy runner managers via ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
@@ -90,7 +90,7 @@ graph TB
         Chef[Chef]
         ChatOps[ChatOps]
     end
-    
+
     subgraph "gitlab-ci-155816 Project"
         subgraph "Blue Fleet"
             VM1B[Runner Manager VM]
@@ -99,23 +99,23 @@ graph TB
             VM1G[Runner Manager VM]
         end
     end
-    
+
     subgraph "Shard Projects (e.g. gitlab-r-saas-l-p-amd64-1)"
         DM1[Docker Machine VMs]
     end
-    
+
     TF -->|Provisions| VM1B
     TF -->|Provisions| VM1G
-    
+
     Chef -->|Configures| VM1B
     Chef -->|Configures| VM1G
-    
+
     ChatOps -->|Deploys| VM1B
     ChatOps -->|Deploys| VM1G
-    
+
     VM1B -->|Spawns| DM1
     VM1G -->|Spawns| DM1
-    
+
     style TF fill:#ff9999
     style Chef fill:#ff9999
     style ChatOps fill:#ff9999
@@ -130,40 +130,40 @@ graph TB
             TF[Terraform]
             Chef[Chef]
         end
-        
+
         subgraph "Chef-Managed VMs"
             VM1[Runner Manager VM]
             VM2[Runner Manager VM]
         end
     end
-    
+
     subgraph "New System"
         ArgoCD[ArgoCD]
-        
+
         subgraph "GKE Cluster: runner-managers"
             K8S1[Runner Manager Pod]
             K8S2[Runner Manager Pod]
         end
     end
-    
+
     subgraph "Shard Projects (e.g. gitlab-r-saas-l-p-amd64-1)"
         DM1[Docker Machine VMs]
         DM2[Docker Machine VMs]
     end
-    
+
     TF -->|Provisions| VM1
     TF -->|Provisions| VM2
     Chef -->|Configures| VM1
     Chef -->|Configures| VM2
-    
+
     ArgoCD -->|Deploys| K8S1
     ArgoCD -->|Deploys| K8S2
-    
+
     VM1 -->|Spawns| DM1
     VM2 -->|Spawns| DM1
     K8S1 -->|Spawns| DM2
     K8S2 -->|Spawns| DM2
-    
+
     style TF fill:#ff9999
     style Chef fill:#ff9999
     style ArgoCD fill:#99ff99
@@ -178,7 +178,7 @@ graph TB
         Renovate[Renovate]
         ArgoCD[ArgoCD]
     end
-    
+
     subgraph "gitlab-ci-155816 Project"
         subgraph GKE["GKE Cluster: runner-managers"]
             K8S1[Pod: env:gprd, shard:private]
@@ -186,7 +186,7 @@ graph TB
             K8S3[Pod: env:gstg, shard:private]
         end
     end
-    
+
     subgraph "Shard Projects"
         subgraph "gitlab-r-saas-l-p-amd64-1"
             DM1[Docker Machine VMs]
@@ -195,18 +195,18 @@ graph TB
             DM2[Docker Machine VMs]
         end
     end
-    
+
     TF -.->|Provisions| GKE
-    
+
     Renovate -->|Creates MRs| ArgoCD
     ArgoCD -->|Deploys| K8S1
     ArgoCD -->|Deploys| K8S2
     ArgoCD -->|Deploys| K8S3
-    
+
     K8S1 -->|Spawns| DM1
     K8S2 -->|Spawns| DM2
     K8S3 -->|Spawns| DM1
-    
+
     style ArgoCD fill:#99ff99
     style Renovate fill:#99ff99
 ```
