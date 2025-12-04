@@ -250,15 +250,15 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 
 The [current VM-based deployment](/handbook/engineering/infrastructure/production/architecture/ci-architecture/#important-process) uses a 7200-minute (5-day) timeout for graceful shutdown. This is overly conservative — actual maximum job timeouts by shard are much shorter:
 
-| Shard Category | Maximum Timeout | Examples |
-|----------------|-----------------|----------|
-| Private (gitlab-org, small) | 4 hours (14400s) | private shard, small size |
-| Private (gitlab-org, medium/large) | 3 hours (10800s) | private shard, medium/large |
-| Private (gitlab-com) | 2 hours (7200s) | private shard |
-| Linux SaaS (amd64/arm64) | 3 hours (10800s) | saas-linux-small-amd64, saas-linux-large-amd64 |
-| macOS SaaS | 3 hours (10800s) | saas-macos-medium-m1, saas-macos-large-m2pro |
-| Windows SaaS | 2 hours (7200s) | saas-windows-medium-amd64 |
-| shared-gitlab-org | 1.5 hours (5400s) | Internal GitLab runners |
+| Shard | Maximum Timeout |
+|-------|-----------------|
+| private (gitlab-org, small) | 4 hours (14400s) |
+| private (gitlab-org, medium/large) | 3 hours (10800s) |
+| private (gitlab-com) | 2 hours (7200s) |
+| saas-linux-* | 3 hours (10800s) |
+| saas-macos-* | 3 hours (10800s) |
+| saas-windows-* | 2 hours (7200s) |
+| shared-gitlab-org | 1.5 hours (5400s) |
 
 **Recommendation:** Set `terminationGracePeriodSeconds` to the shard's max job timeout plus 5 minutes for cleanup overhead. For private gitlab-org small, this means **14700s** (4h 5m); for most other shards, **11100s** (3h 5m).
 
