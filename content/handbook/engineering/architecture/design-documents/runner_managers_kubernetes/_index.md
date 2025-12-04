@@ -20,7 +20,7 @@ We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-
 
 This migration eliminates the deployment bottleneck by enabling daily deployments. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard complexity, we lay the foundation for custom runner configurations and eventual shard automation.
 
-The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
+The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. The lift-and-shift assumption needs validation, particularly Kubernetes deployment compatibility with the docker-machine executor and observability integration with current metrics. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
 
 ## Motivation
 
