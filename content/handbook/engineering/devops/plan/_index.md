@@ -66,8 +66,8 @@ If an issue is `> 3 weight`, it should be promoted to an epic (quick action) and
 #### Design Documents
 
 For all tier T1 and T2 roadmap items, and initiatives spanning multiple milestones, we recommend creating
-[a design document](../../../architecture/design-documents/) using the
-[Architecture design workflow](../../../architecture/workflow/).
+[a design document](../../architecture/design-documents/) using the
+[Architecture design workflow](../../architecture/workflow/).
 This approach offers several benefits:
 
 1. **Single Source of Truth (SSOT)**: A design document serves as the central place for all important information related
