@@ -7,15 +7,15 @@ description: >-
 
 ## Hello
 
-[We're the Create Stage](/handbook/engineering/devops/dev/create/engineering-managers/) and we are a group of teams within the Dev Sub Department. We're comprised of three areas [within the GitLab product](/handbook/product/categories/#create-stage).
+[We're the Create Stage](/handbook/engineering/devops/create/engineering-managers/) and we are a group of teams within the DevOps Department. We're comprised of three areas [within the GitLab product](/handbook/product/categories/#create-stage).
 
 | Team | Engineering Managers |
 | ---- | -------------------- |
-| [Create Stage](/handbook/engineering/devops/dev/create/) | [Darva Satcher](/handbook/company/team/#dsatcher) (Director, Engineering) |
-| [Create:Code Review](/handbook/engineering/devops/dev/create/code-review/) | [François Rosé](/handbook/company/team/#francoisrose) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
-| [Create:Import](/handbook/engineering/devops/dev/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) |
-| [Create:Remote Development](/handbook/engineering/devops/dev/create/remote-development/) | [Adebayo Adesanya](/handbook/company/team/#adebayo_a) (Fullstack) |
-| [Create:Source Code](/handbook/engineering/devops/dev/create/source-code/) | [Andre Richards](/handbook/company/team/#andrevr) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
+| [Create Stage](/handbook/engineering/devops/create/) | [Darva Satcher](/handbook/company/team/#dsatcher) (Director, Engineering) |
+| [Create:Code Review](/handbook/engineering/devops/create/code-review/) | [François Rosé](/handbook/company/team/#francoisrose) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
+| [Create:Import](/handbook/engineering/devops/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) |
+| [Create:Remote Development](/handbook/engineering/devops/create/remote-development/) | [Adebayo Adesanya](/handbook/company/team/#adebayo_a) (Fullstack) |
+| [Create:Source Code](/handbook/engineering/devops/create/source-code/) | [Andre Richards](/handbook/company/team/#andrevr) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
 
 ## Mission
 
@@ -58,26 +58,26 @@ If there is an area you are interested in learning more about, please reach out 
 
 **Engineering Managers**
 
-- [Recommended Books](/handbook/engineering/devops/dev/create/engineering-managers/books/)
-- [Training Materials](/handbook/engineering/devops/dev/create/engineering-managers/training/)
+- [Recommended Books](/handbook/engineering/devops/create/engineering-managers/books/)
+- [Training Materials](/handbook/engineering/devops/create/engineering-managers/training/)
 
 **Individual Contributors**
 
-- [Professional Development](/handbook/engineering/devops/dev/create/engineers/professional-development/)
-- [Recommended Books](/handbook/engineering/devops/dev/create/engineers/books/)
+- [Professional Development](/handbook/engineering/devops/create/engineers/professional-development/)
+- [Recommended Books](/handbook/engineering/devops/create/engineers/books/)
 - [Training Materials](/handbook/engineering/training/)
 - [Transitioning from an Individual Contributor to a Manager](/handbook/engineering/training/ic-to-manager)
-- [Skip-level Meetings](/handbook/engineering/devops/dev/create/engineers/skip-level/)
-- [Iteration](/handbook/engineering/devops/dev/create/engineers/iteration/)
+- [Skip-level Meetings](/handbook/engineering/devops/create/engineers/skip-level/)
+- [Iteration](/handbook/engineering/devops/create/engineers/iteration/)
 
 ## How we work
 
 Each team work in the manner that best meets the needs of their product and their team.
 
-- [Create Engineering Managers](/handbook/engineering/devops/dev/create/engineering-managers/)
-- [Remote Development Team](/handbook/engineering/devops/dev/create/remote-development/)
-- [Code Review Team](/handbook/engineering/devops/dev/create/code-review/#work)
-- Source Code Team [Backend](/handbook/engineering/devops/dev/create/source-code/backend/#workflow), [Frontend](/handbook/engineering/devops/dev/create/code-review/frontend/#work)
+- [Create Engineering Managers](/handbook/engineering/devops/create/engineering-managers/)
+- [Remote Development Team](/handbook/engineering/devops/create/remote-development/)
+- [Code Review Team](/handbook/engineering/devops/create/code-review/#work)
+- Source Code Team [Backend](/handbook/engineering/devops/create/source-code/backend/#workflow), [Frontend](/handbook/engineering/devops/create/code-review/frontend/#work)
 
 ### Working with product and design
 
@@ -157,7 +157,7 @@ a subject-matter expert.
 
 ## Decision-making process
 
-See [Decision-making process](/handbook/engineering/devops/dev/create/decision-making-process) for details on the workflows the teams in Create follow to ensure a clear and dependable process for decision-making.
+See [Decision-making process](/handbook/engineering/devops/create/decision-making-process) for details on the workflows the teams in Create follow to ensure a clear and dependable process for decision-making.
 
 ## Templates
 
@@ -246,14 +246,14 @@ Every quarter we participate in a cross team bonding activity, Create Team Day.
 
 Engineering Managers live our [values](/handbook/values/) every day.
 
-[Read More about how Engineering Managers live GitLab Values](/handbook/engineering/devops/dev/create/engineering-managers/live/)
+[Read More about how Engineering Managers live GitLab Values](/handbook/engineering/devops/create/engineering-managers/live/)
 
 ## How we measure Results
 
-- [OKRs](/handbook/engineering/devops/dev/create/engineering-managers/okrs/)
+- [OKRs](/handbook/engineering/devops/create/engineering-managers/okrs/)
 - Dashboards
 - Issue Boards
-- [Monitoring](/handbook/engineering/devops/dev/create/engineering-managers/monitoring/)
+- [Monitoring](/handbook/engineering/devops/create/engineering-managers/monitoring/)
 
 ## How we measure Iteration
 
