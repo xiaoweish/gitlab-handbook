@@ -253,14 +253,6 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 - **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
 - **Monitoring**: Terminating pods may drop out of the Service during long shutdown phases. Use `PodMonitor` instead of `ServiceMonitor`, or set `publishNotReadyAddresses` on the Service to keep them discoverable by Prometheus
 
-**Open Questions:**
-
-- Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
-- How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
-- Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
-- Validate Kubernetes deployment compatibility with the docker-machine executor.
-- Validate observability integration with current metrics.
-
 ### Secrets Management
 
 - Runner tokens already in Vault; provision fresh tokens for new runners
@@ -291,6 +283,14 @@ Internal processes that need to be updated or replaced:
 - Update [gameday template](https://gitlab.com/gitlab-com/gl-infra/production/-/blob/master/.gitlab/issue_templates/gameday_cirunners_zonal.md)
 
 Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/) for stale VM cleanup remains unchanged.
+
+### Open Questions
+
+- Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
+- How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
+- Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
+- Validate Kubernetes deployment compatibility with the docker-machine executor.
+- Validate observability integration with current metrics.
 
 ## Alternative Solutions
 
