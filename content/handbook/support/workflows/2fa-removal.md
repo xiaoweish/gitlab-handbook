@@ -219,7 +219,7 @@ This section is typically done by the peer reviewer. If needed, the peer reviewe
 
 #### Request for 2FA removal initiated by the Owner (Non-Enterprise User)
 
-Requests initiated by the an owner for a non-enterprise user will be prompted by an autoreply to provide information to satisfy the security challenges.
+Requests initiated by an owner for a non-enterprise user will be prompted by an autoreply to provide information to satisfy the security challenges.
 
 ##### Step 0: Validation
 
@@ -235,7 +235,7 @@ If a user submits a 2FA reset request ticket using the `2FA Assistance` category
 
 ##### Step 1: Checking challenge answers
 
-The steps to verify the challenges and subsequent steps are same as [account holder verification](#step-1-checking-challenge-answers). 
+The steps to verify the challenges and subsequent steps are same as [Checking challenge answers for account holder](#step-1-checking-challenge-answers). 
 
 **Note:** The target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner may **NOT** answer the questions on behalf of the target user.
 
