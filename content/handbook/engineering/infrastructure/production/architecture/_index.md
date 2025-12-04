@@ -74,7 +74,7 @@ In keeping with GitLab's value of transparency, all of the Kubernetes cluster co
 The following projects are used to manage the installation:
 
 - [k8s-workloads/gitlab-com](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com): Contains the GitLab.com configuration for the [GitLab helm chart](https://gitlab.com/gitlab-org/charts/gitlab).
-- [k8s-workloads/gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/): Contains the configuration cluster logging, monitoring and integrations like PlantUML.
+- [k8s-workloads/gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/): Contains the configuration cluster logging, monitoring and integrations.
 - [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps): Utilized to manage Kubernetes workloads on GKE clusters for GitLab.com infrastructure. Apps project contains the Applications for all services.
 - [argocd/config](https://gitlab.com/gitlab-com/gl-infra/argocd/config): Utilized to manage Kubernetes workloads on GKE clusters for GitLab.com infrastructure. Config project contains the top-level Applications, AppProjects, Repositories, cluster inventory and RBAC configuration.
 - [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt): Terraform configuration for the cluster, all resources necessary to run the cluster are configured here including the cluster, node pools, service accounts and IP address reservations.
