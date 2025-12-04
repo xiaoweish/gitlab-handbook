@@ -125,6 +125,8 @@ graph TB
 
 #### During Migration
 
+Note: Old system continues to use ChatOps for deployment. New system uses Terraform to provision the GKE cluster, ArgoCD for deployments.
+
 ```mermaid
 graph TB
     subgraph "Old System"
