@@ -8,7 +8,8 @@ description: Descriptions of each standard report and dashboard available to ASE
 ## Reports and dashboards for ASE accounts
 
 ### Fetching ticket data from Snowflake
-	As an ASE, you will get access to the GitLab [SnowFlake](https://handbook.gitlab.com/handbook/enterprise-data/platform/snowflake/) instance, and this can be quite useful in preparing reports or keeping documentation on your assigned customer's environments up to date.
+
+As an ASE, you will get access to the GitLab [SnowFlake](handbook/enterprise-data/platform/snowflake) instance, and this can be quite useful in preparing reports or keeping documentation on your assigned customer's environments up to date.
 
 There are a few steps required to generate data for each customer, and these notes will assume that you already have working access to Snowflake and Zendesk.
 
@@ -16,16 +17,19 @@ As Zendesk does not provide an API, you will first need to manually scrape the l
 
 To start, you will need to go to the appropriate organization page for your customer, in Zendesk, and then open the Chrome Developer tools panel, and paste either of the following blocks of code;
 
+#### Single page
 
 To get only the tickets visible on the current Zendesk page - so filtered by your chosen customer, but this could be extended to only include open tickets or a specific requester, part of this information is not easily available in Snowflake - use this code:
 
-``` javascript
+```javascript
 copy(Array.from(document.querySelectorAll('[data-test-id="generic-table-cells-id"]'))
         .map(cell => cell.textContent.trim().replace('#', ''))
         .join(', '));
 ```
 
 Will copy a comma seperated list of the ticket numbers from that page.
+
+#### All of the customer's tickets
 
 If you need to fetch more than 30 tickets, you can use this js to fetch all of the tickets for your specific customer:
 
@@ -74,15 +78,11 @@ break;
 collectAllPages();
 ```
 
-Ths will output the array to the console window, eg:
+Ths will output the array to the console window.
 
-```
-✓ Collected 144 ticket IDs total:
-[...]
-```
+#### Querying Snowflake
 
 You are now ready to use fetch the ticket data from Snowflake.
-
 
 Using [this](https://app.snowflake.com/ys68254/gitlab/w3cd6hFh6KvV#query) Snowflake worksheet as an example, you can query the summarized data, using the ticket IDs you retrived earlier:
 
@@ -92,7 +92,5 @@ TICKET_ID IN ( #TICKET_ARRAY_GOES_HERE ) ORDER BY TICKET_ID DESC;
 ```
 
 Do note that this is not an exhaustive list of the fields availble, that the ```CREATED_AT``` and ```SYNCED_AT``` fields _do not_ reflect the date of the ticket, and Snowflake uses a reasonably standard SQL query format to this query could easily be extended.
-
-
 
 ## Reports and dashboards for ASEs
