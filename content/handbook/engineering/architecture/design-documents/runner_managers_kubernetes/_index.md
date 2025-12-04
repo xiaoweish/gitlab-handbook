@@ -327,7 +327,7 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 | saas-linux-medium-amd64-gpu-standard | docker+machine | c2-standard-30 | 1200 | 1300 | 25 | 6 | 3h |
 | saas-macos-medium-m1 | anka | c2-standard-30 | 40 | - | - | 4 | 3h |
 | saas-macos-large-m2pro | anka | c2-standard-30 | 12 | - | - | 4 | 3h |
-| saas-windows-medium-amd64 | custom (autoscaler) | - | 100 | 100 | - | 2 | 2h |
+| saas-windows-medium-amd64 | custom (autoscaler) | n1-standard-4 | 100 | 100 | - | 2 | 2h |
 | private (gitlab-org, small) | docker+machine | n2d-standard-4 | 1980 | 1125 | 10 | 16 | 4h |
 | private (gitlab-org, medium) | docker+machine | n2d-standard-4 | 1980 | 625 | 10 | 16 | 3h |
 | private (gitlab-org, large) | docker+machine | n2d-standard-4 | 1980 | 100 | 10 | 16 | 3h |
