@@ -258,7 +258,9 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 | saas-macos-medium-m1 | c2-standard-30 | 40 | - | 4 | 3h |
 | saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 | 3h |
 | saas-windows-medium-amd64 | c2-standard-30 | - | - | - | 2h |
-| private (gitlab-org) | n2d-standard-4 | 1980 | 10 | 16 | 4h (small), 3h (medium/large) |
+| private (gitlab-org, small) | n2d-standard-4 | 1980 | 10 | 16 | 4h |
+| private (gitlab-org, medium) | n2d-standard-4 | - | - | - | 3h |
+| private (gitlab-org, large) | n2d-standard-4 | - | - | - | 3h |
 | private (gitlab-com) | n2d-standard-4 | - | - | - | 2h |
 | shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 | 1.5h |
 
