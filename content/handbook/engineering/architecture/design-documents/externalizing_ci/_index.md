@@ -266,14 +266,60 @@ A compromised CI component, include, or container image could alter the pipeline
 - **Dependency Locking**: Pipeline dependencies can be captured in a lock file with checksums. While we cannot fully predict which steps an orchestrator will use, we can guarantee they fall within an approved dependency graph.
 - **Controlled Channel**: Jobs cannot create other jobs directly via API. All job creation flows through Runner to KAS (the Job Router), providing a central enforcement point.
 
-### Policy Enforcement via KAS
+### Pipeline Execution Policy Integration
 
-The [Job Router](../runner_job_router/) mediates all job creation requests:
+[Pipeline Execution Policies](https://docs.gitlab.com/user/application_security/policies/pipeline_execution_policies/) (PEP) inject compliance jobs into pipelines at creation time. This continues to work with externalized CI:
 
-- Job creation requests flow from Step Runner → Runner → KAS → Rails
-- KAS can enforce policies on what jobs can be created, by whom, and with what configurations
-- Admission controllers can validate job creation requests before they reach Rails
-- Future: hosted policy languages (CEL, Starlark, OPA/Rego) for custom enforcement rules
+**The Model:**
+
+1. Pipeline creation happens normally in Rails—even if the pipeline contains only an orchestrator job
+2. PEP applies at this point: injecting `.pipeline-policy-pre` jobs, setting/overriding variables
+3. The orchestrator job starts only after PEP has been applied
+4. When the orchestrator creates jobs via the Job API, each batch becomes a **lightweight child pipeline**
+5. Child pipelines inherit variables from the parent—they cannot override compliance-set values
+6. The UI presents all dynamic children as a unified view (labeled "dynamic" rather than "child")
+
+**Why This Works:**
+
+| Concern | How It's Addressed |
+|---------|-------------------|
+| Pre-execution gates | `.pipeline-policy-pre` runs before orchestrator starts |
+| Variable enforcement | Orchestrator inherits locked variables, cannot escape them |
+| Audit trail | Each child pipeline is a real database entity |
+| UI clarity | Dynamic jobs smooshed into unified stage-aligned view |
+
+**Limitation:** PEP cannot inspect pipeline structure today (it's static YAML injection). Structure-aware policies like "inject security scan before every deploy" require the runtime policy approach below.
+
+### Policy Enforcement via Job Router
+
+The [Job Router](../runner_job_router/) mediates all job traffic, providing three enforcement points:
+
+```text
+                    ┌─────────────────────────────────────┐
+                    │            Job Router (KAS)         │
+                    │                                     │
+Jobs to Runner ────►│  ► Admission Controller            │────► Runner
+                    │  ► OPA Policy Evaluation            │
+                    │                                     │
+Job Creation    ◄───│  ► Policy on created jobs          │◄─── Runner
+(from orchestrator) │  ► Variable validation              │
+                    │  ► Structure-aware rules            │
+                    └─────────────────────────────────────┘
+```
+
+**Three enforcement points:**
+
+1. **Jobs entering queue** - validate job definitions before scheduling
+2. **Jobs dispatched to runner** - enforce runner selection policies
+3. **Jobs created by orchestrator** - validate dynamically created jobs against policy
+
+This enables runtime policies that PEP cannot express:
+
+- "All jobs must have variable X set to Y" (even dynamically generated variables)
+- "No job may run on runner tag Z without approval"
+- "Jobs creating jobs tagged `deploy` must include a preceding security scan"
+
+**Implementation:** Admission Controllers for programmatic validation, OPA/Rego for declarative policy rules. This is why job creation flows through KAS rather than directly to Rails—central policy enforcement.
 
 ### Ambient Credentials
 
@@ -429,12 +475,10 @@ The following questions require further exploration and will be addressed in sub
 
 - **Why not a simple Rails REST API?** What does this architecture (Runner → KAS → Rails) provide that a direct Rails endpoint doesn't?
 - **Socket vs localhost API**: Why expose the Job Service as a local Unix socket rather than an HTTP API on localhost?
-- **Light-weight child pipelines**: Should each batch of dynamically created jobs be modeled as a child pipeline, with the UI presenting them as a unified view?
 - **Rails API specification**: What specific Rails API changes are needed to support job creation from Runner?
 
 ### Compliance & Security
 
-- **Pipeline Execution Policy integration**: How do PEPs work when pipelines are fully dynamic? The compliance team cannot know the pipeline structure upfront. (Requires detailed design)
 - **Audit trail**: How are dynamically created jobs tracked for compliance auditing?
 
 ### Execution Model
