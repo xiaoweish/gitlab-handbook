@@ -248,7 +248,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 
 **Graceful shutdown timing:**
 
-The current VM-based deployment uses a conservative timeout for graceful shutdown. Actual maximum job timeouts by shard are much shorter:
+The current VM-based deployment has no effective timeout for graceful shutdown. Actual maximum job timeouts by shard are:
 
 | Shard | Maximum Timeout |
 |-------|-----------------|
