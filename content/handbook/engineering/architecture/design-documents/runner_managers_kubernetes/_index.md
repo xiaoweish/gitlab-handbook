@@ -244,7 +244,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
 - **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
 - **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
-- **Monitoring**: Use `PodMonitor` instead of `ServiceMonitor` — terminating pods may drop out of the Service during long shutdown phases, making them undiscoverable by Prometheus
+- **Monitoring**: Terminating pods may drop out of the Service during long shutdown phases. Use `PodMonitor` instead of `ServiceMonitor`, or set `publishNotReadyAddresses` on the Service to keep them discoverable by Prometheus
 
 **Open Questions:**
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
