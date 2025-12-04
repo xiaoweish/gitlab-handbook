@@ -134,9 +134,9 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 <details markdown="1">
 <summary>How to Enroll or Change Your Contributions</summary>
 
-1. Download the [Aviva Pension Form](https://docs.google.com/document/d/1i5ir2xMWMIQznq-tEGCmTkSfZ_GuuV46ARlKhAGYrS0/edit) (create a copy)
+1. Download the [Aviva Pension Form](https://docs.google.com/spreadsheets/d/13MBiRthEI0vOUiVTqO_5mayEuoOMyxRu/edit?usp=sharing&ouid=108025801343696146787&rtpof=true&sd=true) (create a copy)
 2. Complete with your details
-3. Email to employeebenefits@nfpireland.ie from your GitLab email
+3. Email to employeebenefits@nfpireland.ie from your GitLab email and copy total-rewards@gitlab.com 
 
 </details>
 
