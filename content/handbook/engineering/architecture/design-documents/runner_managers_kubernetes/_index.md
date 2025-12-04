@@ -29,14 +29,14 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 **Pain points:**
 
 - **Manual deployment process**: Change management issues, ChatOps draining, blue/green coordination
-- **Split configuration**: VMs provisioned via Terraform ([config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)), configured via Chef ([chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)) — fragmented and hard to reason about
+- **Split configuration**: VMs provisioned with Terraform ([config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt)), configured with Chef ([chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)) — fragmented and hard to reason about
 - **Limited custom configurations**: Deployment overhead forces us to push back on teams requesting custom runner setups
 
 ### Goals
 
 - **Daily deployments** with minimal manual intervention (down from ~2 engineer-days per deployment)
 - **Consolidated configuration** in ArgoCD, eliminating the Terraform/Chef split
-- **Automated version updates** via Renovate
+- **Automated version updates** with Renovate
 - **Foundation for future automation** of shard creation and custom configurations
 
 ### Non-Goals
@@ -58,12 +58,12 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 
 **Why this is low-risk:**
 - Job VMs stay in the same networks; we only validate runner manager to executor connectivity
-- Run both systems side-by-side during migration; control traffic via replica counts and concurrency settings
+- Run both systems side-by-side during migration; control traffic using replica counts and concurrency settings
 - [Two-way-door decision](/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
 **What changes:**
-- Deploy runner managers via ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
-- Automated version updates via Renovate (merge MR → deploy)
+- Deploy runner managers using ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
+- Automated version updates with Renovate (merge MR → deploy)
 - No more manual blue/green coordination
 
 ### Risks
@@ -72,7 +72,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Performance and scaling**: Kubernetes deployments may exhibit different behavior under high load; validation required
 - **Configuration parity**: Exact parity between old and new systems during migration is critical
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
-- **Kubernetes operational complexity**: Pod-specific failure modes (OOMKills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
+- **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 
 
 ## Design and implementation details
@@ -238,7 +238,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 ### Rolling Deploys and Graceful Shutdown
 
-Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) via `maxSurge`/`maxUnavailable` settings.
+Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) using `maxSurge`/`maxUnavailable` settings.
 
 **Configuration:**
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile: `docker inspect registry.gitlab.com/gitlab-org/gitlab-runner:alpine-v18.4.0 --format='{{.Config.StopSignal}}'` returns `SIGQUIT`)
@@ -306,7 +306,7 @@ Automate the existing Chef + Terraform workflow instead of migrating.
 
 ### Use GRIT (GitLab Runner Infrastructure Toolkit)
 
-Use [GRIT](https://docs.gitlab.com/runner/grit/) to manage runner infrastructure via Terraform modules.
+Use [GRIT](https://docs.gitlab.com/runner/grit/) to manage runner infrastructure with Terraform modules.
 
 **Pros:** Purpose-built for GitLab Runner, supports multiple cloud providers, standardized approach.
 
