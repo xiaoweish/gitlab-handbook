@@ -248,7 +248,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 
 **Graceful shutdown timing:**
 
-The current VM-based deployment uses a 2-hour systemd timeout (`TimeoutStopSec=2h`) for graceful shutdown. Actual maximum job timeouts by shard are:
+The current VM-based deployment uses a 2-hour systemd timeout (`TimeoutStopSec=2h`, configured in [cookbook-wrapper-gitlab-runner](https://ops.gitlab.net/gitlab-cookbooks/cookbook-wrapper-gitlab-runner)) for graceful shutdown. Actual maximum job timeouts by shard are:
 
 | Shard | Maximum Timeout |
 |-------|-----------------|
