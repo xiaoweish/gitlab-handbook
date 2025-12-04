@@ -255,9 +255,9 @@ The current VM-based deployment uses a conservative timeout for graceful shutdow
 | private (gitlab-org, small) | 4 hours (14400s) |
 | private (gitlab-org, medium/large) | 3 hours (10800s) |
 | private (gitlab-com) | 2 hours (7200s) |
-| saas-linux-* | 3 hours (10800s) |
-| saas-macos-* | 3 hours (10800s) |
-| saas-windows-* | 2 hours (7200s) |
+| saas-linux-small-amd64, saas-linux-medium-amd64, saas-linux-large-amd64, saas-linux-xlarge-amd64, saas-linux-2xlarge-amd64 | 3 hours (10800s) |
+| saas-macos-medium-m1, saas-macos-large-m2pro | 3 hours (10800s) |
+| saas-windows-medium-amd64 | 2 hours (7200s) |
 | shared-gitlab-org | 1.5 hours (5400s) |
 
 **Recommendation:** Set `terminationGracePeriodSeconds` to the shard's max job timeout plus 5 minutes for cleanup overhead. For private gitlab-org small, this means **14700s** (4h 5m); for most other shards, **11100s** (3h 5m).
