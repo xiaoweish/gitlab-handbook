@@ -255,9 +255,9 @@ The current VM-based deployment uses a conservative timeout for graceful shutdow
 | private (gitlab-org, small) | 4 hours (14400s) |
 | private (gitlab-org, medium/large) | 3 hours (10800s) |
 | private (gitlab-com) | 2 hours (7200s) |
-| saas-linux-small-amd64, saas-linux-medium-amd64, saas-linux-large-amd64, saas-linux-xlarge-amd64, saas-linux-2xlarge-amd64, saas-linux-medium-amd64-gpu-standard | 3 hours (10800s) |
-| saas-linux-small-arm64, saas-linux-medium-arm64, saas-linux-large-arm64 | 3 hours (10800s) |
-| saas-macos-medium-m1, saas-macos-large-m2pro | 3 hours (10800s) |
+| saas-linux-(small\|medium\|large\|xlarge\|2xlarge)-amd64, saas-linux-medium-amd64-gpu-standard | 3 hours (10800s) |
+| saas-linux-(small\|medium\|large)-arm64 | 3 hours (10800s) |
+| saas-macos-(medium-m1\|large-m2pro) | 3 hours (10800s) |
 | saas-windows-medium-amd64 | 2 hours (7200s) |
 | shared-gitlab-org | 1.5 hours (5400s) |
 
