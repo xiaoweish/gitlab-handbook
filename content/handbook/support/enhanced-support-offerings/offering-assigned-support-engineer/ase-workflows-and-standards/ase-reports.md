@@ -9,7 +9,7 @@ description: Descriptions of each standard report and dashboard available to ASE
 
 ### Fetching ticket data from Snowflake
 
-As an ASE, you will get access to the GitLab [SnowFlake](handbook/enterprise-data/platform/snowflake) instance, and this can be quite useful in preparing reports or keeping documentation on your assigned customer's environments up to date.
+As an ASE, you will get access to the GitLab [SnowFlake](/handbook/enterprise-data/platform/snowflake) instance, and this can be quite useful in preparing reports or keeping documentation on your assigned customer's environments up to date.
 
 There are a few steps required to generate data for each customer, and these notes will assume that you already have working access to Snowflake and Zendesk.
 
