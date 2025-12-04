@@ -23,7 +23,7 @@ Verify teams:
 
 - [Verify:Pipeline Execution](/handbook/engineering/devops/verify/pipeline-execution/)
 - [Verify:Pipeline Authoring](/handbook/engineering/devops/verify/pipeline-authoring/)
-- [Verify:Runner](/handbook/engineering/devops/verify/runner/)
+- [Verify:Runner](/handbook/engineering/devops/runner/)
 - [Verify:Pipeline Security](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/)
 
 ### What do y'all do?
