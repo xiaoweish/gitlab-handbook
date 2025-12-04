@@ -240,7 +240,7 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles rolling deploys natively via `maxSurge`/`maxUnavailable` settings.
 
-**Key configuration:**
+**Configuration:**
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile via `STOPSIGNAL`)
 - **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
 - **Monitoring**: Use `PodMonitor` instead of `ServiceMonitor` — terminating pods may drop out of the Service during long shutdown phases, making them undiscoverable by Prometheus
