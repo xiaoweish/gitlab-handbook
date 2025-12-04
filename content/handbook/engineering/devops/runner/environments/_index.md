@@ -532,7 +532,7 @@ Follow the guidance in our [request for help documentation](https://gitlab.com/g
 ### How to contribute to Auto DevOps
 
 Read our [specific GDK](https://gitlab.com/gitlab-org/gitlab-development-kit/-/tree/main/doc/howto/kubernetes)
-instructions as well as our [handbook entry](/handbook/engineering/devops/deploy/environments/autodevops/)
+instructions as well as our [handbook entry](/handbook/engineering/devops/runner/environments/autodevops/)
 on what existing testing does and how to develop features for Auto DevOps.
 
 ### Useful links for contributing to Auto DevOps
