@@ -329,9 +329,9 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 | saas-macos-large-m2pro | c2-standard-30 | 12 | - | 4 | 3h |
 | saas-windows-medium-amd64 | c2-standard-30 | - | - | - | 2h |
 | private (gitlab-org, small) | n2d-standard-4 | 1980 | 10 | 16 | 4h |
-| private (gitlab-org, medium) | n2d-standard-4 | - | - | - | 3h |
-| private (gitlab-org, large) | n2d-standard-4 | - | - | - | 3h |
-| private (gitlab-com) | n2d-standard-4 | - | - | - | 2h |
+| private (gitlab-org, medium) | n2d-standard-4 | 1980 | 10 | 16 | 3h |
+| private (gitlab-org, large) | n2d-standard-4 | 1980 | 10 | 16 | 3h |
+| private (gitlab-com) | n2d-standard-4 | 1980 | 10 | 16 | 2h |
 | shared-gitlab-org | n2d-standard-4 | 1200 | 15 | 12 | 1.5h |
 
 - **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
