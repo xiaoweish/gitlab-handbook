@@ -57,11 +57,13 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 **Why incremental?** Decoupling runner manager deployment from executor changes lets us deliver immediate value while limiting risk. A combined migration would increase complexity and delay benefits.
 
 **Why this is low-risk:**
+
 - Job VMs stay in the same networks; we only validate runner manager to executor connectivity
 - Run both systems side-by-side during migration; control traffic using replica counts and concurrency settings
 - [Two-way-door decision](/handbook/values/#make-two-way-door-decisions): roll back to Chef VMs anytime if issues arise
 
 **What changes:**
+
 - Deploy runner managers using ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
 - Automated version updates with Renovate (merge MR → deploy)
 - No more manual blue/green coordination
@@ -73,7 +75,6 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Configuration parity**: Exact parity between old and new systems during migration is critical
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
-
 
 ## Design and implementation details
 
@@ -214,6 +215,7 @@ graph TB
 ### Infrastructure
 
 **GKE Cluster:**
+
 - Name: `runner-managers`
 - GCP Project: `gitlab-ci-155816` (existing project)
 - Network access to existing Docker Machine subnets
@@ -222,6 +224,7 @@ graph TB
 GKE adds a flat ~$80/month cluster management fee, but this is negligible compared to the Docker Machine job VMs which represent the bulk of our CI/CD infrastructure spending. We expect better resource utilization with Kubernetes, and the architecture enables future autoscaling of runner managers.
 
 **Deployment Structure:**
+
 - One runner manager deployment per `(environment, shard, project)` tuple
 - Shards may contain multiple projects for horizontal scaling
 - Docker Machine executors continue to provision VMs in shard-specific GCP projects:
@@ -241,12 +244,14 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) using `maxSurge`/`maxUnavailable` settings.
 
 **Configuration:**
+
 - **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile: `docker inspect registry.gitlab.com/gitlab-org/gitlab-runner:alpine-v18.4.0 --format='{{.Config.StopSignal}}'` returns `SIGQUIT`)
 - **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
 - **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
 - **Monitoring**: Terminating pods may drop out of the Service during long shutdown phases. Use `PodMonitor` instead of `ServiceMonitor`, or set `publishNotReadyAddresses` on the Service to keep them discoverable by Prometheus
 
 **Open Questions:**
+
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 - How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
 - Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
