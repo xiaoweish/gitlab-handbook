@@ -18,4 +18,5 @@ This page lists runbooks used by the Secret Detection team for monitoring, mitig
   * _Troubleshooting (TBA, once we complete [#494910](https://gitlab.com/gitlab-org/gitlab/-/issues/494910) and [#499249](https://gitlab.com/gitlab-org/gitlab/-/issues/499249))_
 * Secret Validity Check
   * External Token Verification
+    * [General FAQs](secret-detection-validity-check-faqs)
     * [Troubleshooting](https://runbooks.gitlab.com/secret-detection/troubleshooting)
