@@ -16,7 +16,7 @@ toc_hide: true
 
 ## Summary
 
-We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. Our current infrastructure requires manual, multi-step deployments that take hours of engineering time and limit us to updating runner managers every 2+ weeks. This operational burden has significant strategic costs: we cannot iterate quickly on infrastructure improvements, we must push back on teams requesting custom runner configurations, and the team spends substantial time on deployment toil instead of higher-value work.
+We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-managed deployments. Our current infrastructure requires manual, multi-step deployments that take hours of engineering time and limit us to updating runner managers roughly once per month. This operational burden has significant strategic costs: we cannot iterate quickly on infrastructure improvements, we must push back on teams requesting custom runner configurations, and the team spends substantial time on deployment toil instead of higher-value work.
 
 This migration eliminates the deployment bottleneck by enabling daily deployments. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard complexity, we lay the foundation for custom runner configurations and eventual shard automation.
 
@@ -24,7 +24,7 @@ The migration is low-risk: it's a lift-and-shift that keeps the same executor ar
 
 ## Motivation
 
-Our current runner manager infrastructure is Chef-managed VMs in a blue/green deployment model. This consumes roughly **2 engineer-days every 2 weeks** in deployment toil.
+Our current runner manager infrastructure is Chef-managed VMs in a blue/green deployment model. This consumes roughly **2 engineer-days per month** in deployment toil.
 
 **Pain points:**
 
