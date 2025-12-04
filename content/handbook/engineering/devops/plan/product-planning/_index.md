@@ -5,10 +5,10 @@ title: Plan:Product Planning Engineering Team
 ## Plan:Product Planning team
 
 The Plan:Product Planning team works on both the backend and frontend parts of
-GitLab's [Product Planning](/handbook/product/categories/#product-planning-group) category in the [Plan stage](/handbook/engineering/devops/dev/plan/).
+GitLab's [Product Planning](/handbook/product/categories/#product-planning-group) category in the [Plan stage](/handbook/engineering/devops/plan/).
 
 For more details about the vision for this area of the product, see the
-[Plan stage](/handbook/engineering/devops/dev/plan/) page.
+[Plan stage](/handbook/engineering/devops/plan/) page.
 
 ### Team members
 

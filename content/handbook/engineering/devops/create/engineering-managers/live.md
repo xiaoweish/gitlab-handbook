@@ -20,7 +20,7 @@ The Create Engineering Managers lead by example.  This page shares how the EMs l
 - Participation in Working Groups
 - Regularly Review Dashboards
 - Host Team Retrospectives
-- Continuously refine and improve team processes based on feedback from Retrospectives, [Skip Level Meetings](/handbook/engineering/devops/dev/create/engineers/skip-level/), 1-1's, 360 Feedback and Employee Engagement Surveys
+- Continuously refine and improve team processes based on feedback from Retrospectives, [Skip Level Meetings](/handbook/engineering/devops/create/engineers/skip-level/), 1-1's, 360 Feedback and Employee Engagement Surveys
 - Support Team Members in their Employee Development
 
 ## Efficiency
@@ -34,7 +34,7 @@ The Create Engineering Managers lead by example.  This page shares how the EMs l
 
 **Meetings**
 
-- [Pre-populated Meeting Agendas](/handbook/engineering/devops/dev/create/engineering-managers/meetings/)
+- [Pre-populated Meeting Agendas](/handbook/engineering/devops/create/engineering-managers/meetings/)
 - Always prepare agendas as far as possible in advance and ask the attendees to review and fill out as much as they can before the meeting
 - Default meetings to a maximum of 30 minutes
 - If you find you must have a 1 hour meeting determine if you can break it into two sections, Verbalize and Read Only

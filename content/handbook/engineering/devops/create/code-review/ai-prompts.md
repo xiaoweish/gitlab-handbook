@@ -7,7 +7,7 @@ description: Common prompts we can use with Duo Chat to be more efficient
 
 ### Use Case / Impact
 
-When responding to a [request for help (RFH)](/handbook/engineering/devops/dev/create/code-review/#requests-for-help-rfh) issue,
+When responding to a [request for help (RFH)](/handbook/engineering/devops/create/code-review/#requests-for-help-rfh) issue,
 we need to generate ideas based on knowledge of the product (features and implementation) to determine a root cause.
 
 To triage and respond to RFH issues faster, Duo Chat can help identify potential root causes,

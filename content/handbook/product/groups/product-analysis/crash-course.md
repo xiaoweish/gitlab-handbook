@@ -164,7 +164,7 @@ Must be logged into GitLab Unfiltered account
 
 **Product roadmap link**
 
-[Link to product direction / vision](/handbook/engineering/devops/dev/create/#vision)
+[Link to product direction / vision](/handbook/engineering/devops/create/#vision)
 
 Resource to understand the goals for this team
 
@@ -176,7 +176,7 @@ Resource to understand the Performance Indicators for the Dev Section - Page can
 
 **Key handbook pages**
 
-[Primary Create Stage handbook page](/handbook/engineering/devops/dev/create/)
+[Primary Create Stage handbook page](/handbook/engineering/devops/create/)
 
 Contains helpful information about how Create operates and current team members
 

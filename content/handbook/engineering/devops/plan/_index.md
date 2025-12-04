@@ -4,9 +4,9 @@ title: "Plan Stage"
 
 Plan teams:
 
-- [Plan:Project Management Team](/handbook/engineering/devops/dev/plan/project-management/)
-- [Plan:Product Planning Team](/handbook/engineering/devops/dev/plan/product-planning/)
-- [Plan:Knowledge Team](/handbook/engineering/devops/dev/plan/knowledge/)
+- [Plan:Project Management Team](/handbook/engineering/devops/plan/project-management/)
+- [Plan:Product Planning Team](/handbook/engineering/devops/plan/product-planning/)
+- [Plan:Knowledge Team](/handbook/engineering/devops/plan/knowledge/)
 
 The responsibilities of this collective team are described by the [Plan stage](/handbook/product/categories/#plan-stage). Among other things, this means
 working on GitLab's functionality around issues, boards, milestones, to-do list, issue lists and filtering, roadmaps, time tracking, requirements management, notifications, value stream analytics (VSA), wiki, and pages.
@@ -661,11 +661,11 @@ and can be formed of just Functional Leads and members who participate in fulfil
 
 #### Active Stage Working Groups
 
-1. [Work Items API Performance](/handbook/engineering/devops/dev/plan/working-groups/work-items-api-performance/)
+1. [Work Items API Performance](/handbook/engineering/devops/plan/working-groups/work-items-api-performance/)
 
 #### Archived Stage Working Groups
 
-1. [Epic Work Items Migration](/handbook/engineering/devops/dev/plan/working-groups/epic-work-items-migration/)
+1. [Epic Work Items Migration](/handbook/engineering/devops/plan/working-groups/epic-work-items-migration/)
 
 ### Product Outreach
 

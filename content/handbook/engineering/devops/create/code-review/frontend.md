@@ -62,7 +62,7 @@ The following members of other functional teams are our stable counterparts:
 
 ### Work
 
-See the [work section](/handbook/engineering/devops/dev/create/code-review/#work) of the main Code Review page.
+See the [work section](/handbook/engineering/devops/create/code-review/#work) of the main Code Review page.
 
 ### Capacity planning
 
@@ -76,7 +76,7 @@ This is scheduled ad-hoc within the first 5-10 days of the milestone.
 
 ## Other related pages
 
-* [Create:Code Review AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/), common prompts we use to be more efficient.
+* [Create:Code Review AI prompts](/handbook/engineering/devops/create/code-review/ai-prompts/), common prompts we use to be more efficient.
 
 ### Issues
 

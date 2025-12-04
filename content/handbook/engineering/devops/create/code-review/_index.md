@@ -15,8 +15,8 @@ The following people are permanent members of the Create:Code Review Group:
 
 ### Sub-department specific pages
 
-- [Backend](/handbook/engineering/devops/dev/create/code-review/backend/)
-- [Frontend](/handbook/engineering/devops/dev/create/code-review/frontend/)
+- [Backend](/handbook/engineering/devops/create/code-review/backend/)
+- [Frontend](/handbook/engineering/devops/create/code-review/frontend/)
 
 ### Product categories
 
@@ -187,7 +187,7 @@ For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enoug
 
 ### AI prompts
 
-We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/) we use to be more efficient.
+We maintain a list of [common AI prompts](/handbook/engineering/devops/create/code-review/ai-prompts/) we use to be more efficient.
 
 ## Merge Request Report Widgets shared responsibility
 

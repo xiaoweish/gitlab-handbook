@@ -51,7 +51,7 @@ You can find our dashboards here:
 
 ## How We Work
 
-See the [work section](/handbook/engineering/devops/dev/create/code-review/#work) of the main Code Review page.
+See the [work section](/handbook/engineering/devops/create/code-review/#work) of the main Code Review page.
 
 ### Working with our team
 
@@ -91,7 +91,7 @@ for the current iteration cycle, which
 lists all of the Deliverable and Stretch issues scheduled for this cycle.
 
 The lists are compiled by the Product Manager and Engineering Managers following the
-[milestone planning process](/handbook/engineering/devops/dev/create/code-review/backend/manager),
+[milestone planning process](/handbook/engineering/devops/create/code-review/backend/manager),
 with input from the team and other stakeholders.
 The iteration cycle start on the Monday before the 3rd Thursday of the month,
 and is identified by the GitLab version set to be released.
@@ -237,6 +237,6 @@ Open an issue using the [Code Review onboarding template for Backend Engineers](
 
 ## Other Related Pages
 
-- [Create:Code Review BE Engineer Resources](/handbook/engineering/devops/dev/create/code-review/backend/engineers), e.g. team building and career development
-- [Create:Code Review BE Engineering Manager Responsibilities](/handbook/engineering/devops/dev/create/code-review/backend/manager), e.g. milestone planning, talent assessment, and project management
-- [Create:Code Review AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/), common prompts we use to be more efficient.
+- [Create:Code Review BE Engineer Resources](/handbook/engineering/devops/create/code-review/backend/engineers), e.g. team building and career development
+- [Create:Code Review BE Engineering Manager Responsibilities](/handbook/engineering/devops/create/code-review/backend/manager), e.g. milestone planning, talent assessment, and project management
+- [Create:Code Review AI prompts](/handbook/engineering/devops/create/code-review/ai-prompts/), common prompts we use to be more efficient.

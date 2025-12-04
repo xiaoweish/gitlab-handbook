@@ -35,7 +35,7 @@ Run `git pull` [enter] on occasion to make sure you have the most recent changes
 
 ### Static Site Editor Developer Tips
 
-There is a handy resource the Static Site Editor group has put together for [Git Tips here](/handbook/engineering/devops/dev/create/remote-development/developer-cheatsheet/#git-tips).
+There is a handy resource the Static Site Editor group has put together for [Git Tips here](/handbook/engineering/devops/create/remote-development/developer-cheatsheet/#git-tips).
 
 ## Getting Recent Changes From Main
 
@@ -94,5 +94,5 @@ If you're having problems with Git, reach out in the following Slack channels =)
 
 Here are some existing resources from GitLab for Git.
 
-- [Developer Cheatsheet, Engineering Handbook](/handbook/engineering/devops/dev/create/remote-development/developer-cheatsheet/)
+- [Developer Cheatsheet, Engineering Handbook](/handbook/engineering/devops/create/remote-development/developer-cheatsheet/)
 - [Git Cheat Sheet for Press](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
