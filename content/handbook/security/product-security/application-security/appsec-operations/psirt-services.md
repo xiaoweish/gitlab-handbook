@@ -23,13 +23,13 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**CVSS Calculation**](/handbook/security/product-security/psirt/runbooks/cvss-calculation/)
 
-[**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
+[**General process for the application security team in patch releases**](/handbook/security/product-security/psirt/runbooks/security-engineer/)
 
 [**PSIRT Case Lifecycle**](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/)
 
 [**HackerOne Process**](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
-[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/)
+[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/psirt/runbooks/unintended-vuln-disclosure/)
 
 [**How to handle upstream security patches**](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/)
 
