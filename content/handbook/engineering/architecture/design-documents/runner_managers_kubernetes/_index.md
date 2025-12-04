@@ -249,6 +249,7 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 **Open Questions:**
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 - How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
+- Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
 
 ### Secrets Management
 
