@@ -65,3 +65,7 @@ Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?
 | Dec 15, 2025 | 12:00p ET | 12:55p ET | Intro to Business Value Platform - ROI Calculator | Business Value Team |
 | Dec 16, 2025 | 12:00p ET | 12:50p ET | Intro to Data Driven Account Planning | Field Enablement |
 | Dec TBD, 2025 | 10:00a ET | 10:50a ET | Mock Discovery Calls | Mock Customers / Replicate Labs |
+
+### SQS 54 - January 2026
+
+- Workshop dates & times coming soon...
