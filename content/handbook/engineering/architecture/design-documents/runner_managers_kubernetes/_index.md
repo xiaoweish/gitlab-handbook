@@ -246,12 +246,33 @@ GKE adds a flat ~$80/month cluster management fee, but this is negligible compar
 
 Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/blob/main/docs/designs/rolling-deployments/README.md), Kubernetes handles [rolling deploys natively](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment) using `maxSurge`/`maxUnavailable` settings.
 
+**Graceful shutdown timing:**
+
+The [current VM-based deployment](/handbook/engineering/infrastructure/production/architecture/ci-architecture/#important-process) uses a 7200-minute (5-day) timeout for graceful shutdown. This is overly conservative — actual maximum job timeouts by shard are much shorter:
+
+| Shard Category | Maximum Timeout | Examples |
+|----------------|-----------------|----------|
+| Private (gitlab-org, small) | 4 hours (14400s) | private shard, small size |
+| Private (gitlab-org, medium/large) | 3 hours (10800s) | private shard, medium/large |
+| Private (gitlab-com) | 2 hours (7200s) | private shard |
+| Linux SaaS (amd64/arm64) | 3 hours (10800s) | saas-linux-small-amd64, saas-linux-large-amd64 |
+| macOS SaaS | 3 hours (10800s) | saas-macos-medium-m1, saas-macos-large-m2pro |
+| Windows SaaS | 2 hours (7200s) | saas-windows-medium-amd64 |
+| shared-gitlab-org | 1.5 hours (5400s) | Internal GitLab runners |
+
+**Recommendation:** Set `terminationGracePeriodSeconds` to the shard's max job timeout plus 5 minutes for cleanup overhead. For private gitlab-org small, this means **14700s** (4h 5m); for most other shards, **11100s** (3h 5m).
+
+**Idle VM cleanup adds shutdown time:** Runner managers sequentially remove idle VMs on stop. High-capacity shards (e.g., 600 idle VMs on small-amd64) could add 20-30 minutes to shutdown. Consider setting `remove_machines_on_stop: false` and relying on ci-project-cleaner for orphan cleanup.
+
 **Configuration:**
 
-- **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Dockerfile: `docker inspect registry.gitlab.com/gitlab-org/gitlab-runner:alpine-v18.4.0 --format='{{.Config.StopSignal}}'` returns `SIGQUIT`)
-- **Termination grace period**: Must exceed maximum job timeout to allow jobs to complete
-- **maxSurge**: Job timeouts are long (hours), so `maxSurge` should be high — possibly 100% to mirror current blue/green behavior where new capacity comes up before old capacity drains
+- **Shutdown signal**: Must be `SIGQUIT` for graceful runner shutdown (already set in Helm chart defaults)
+- **Termination grace period**: Set per-shard based on maximum job timeout (see timing above)
+- **maxSurge**: Set to 100% to mirror current blue/green behavior — new pods come up before old pods drain. This avoids capacity reduction during deploys
+- **maxUnavailable**: Set to 0 during rollout to maintain capacity
 - **Monitoring**: Terminating pods may drop out of the Service during long shutdown phases. Use `PodMonitor` instead of `ServiceMonitor`, or set `publishNotReadyAddresses` on the Service to keep them discoverable by Prometheus
+
+**ArgoCD and long-running deploys:** ArgoCD does not block new syncs while pods are terminating — rapid successive deploys may cause resource pressure (multiple pod generations running). Renovate's MR-based workflow provides a natural gate.
 
 ### Secrets Management
 
