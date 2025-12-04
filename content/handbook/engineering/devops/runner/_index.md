@@ -1,5 +1,5 @@
 ---
-title: "Verify:Runner"
+title: "Runner"
 description: "The GitLab Runner team page."
 ---
 

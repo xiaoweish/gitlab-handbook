@@ -1,5 +1,5 @@
 ---
-title: Package Stage
+title: Package
 ---
 
 ## Mission and Vision

@@ -1,5 +1,5 @@
 ---
-title: Create Stage
+title: Create
 description: >-
   The Create Stage is a group of teams including
   Code Review, Remote Development, and Source Code.

@@ -1,7 +1,7 @@
 ---
-title: Project Plans
+title: Key Projects
 description: >-
-  Project plans for the Ops Sub-department.
+  Project plans for DevOps
 ---
 
 ## Key projects

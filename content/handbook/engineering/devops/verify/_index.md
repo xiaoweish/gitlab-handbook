@@ -1,5 +1,5 @@
 ---
-title: "Verify Stage"
+title: "Verify"
 description: "The verify development group handbook page."
 ---
 

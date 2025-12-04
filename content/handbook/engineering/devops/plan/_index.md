@@ -1,5 +1,5 @@
 ---
-title: "Plan Stage"
+title: "Plan"
 ---
 
 Plan teams:
