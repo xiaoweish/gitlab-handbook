@@ -277,7 +277,7 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 
 ### Migration Execution
 
-1. Create GKE cluster, deploy first runner manager with minimal capacity, validate connectivity and monitoring
+1. Create GKE cluster, deploy first runner manager with minimal capacity, validate connectivity, monitoring, and deploys
 2. Gradually deploy additional shards, increase capacity, validate parity with Chef-managed fleet
 3. Decommission Chef-managed VMs; clean up [config-mgmt](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt) and [chef-repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)
 
