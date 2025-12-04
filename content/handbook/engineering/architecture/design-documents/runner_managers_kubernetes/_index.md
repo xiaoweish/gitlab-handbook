@@ -20,7 +20,7 @@ We propose migrating GitLab runner managers from Chef-managed VMs to Kubernetes-
 
 This migration eliminates the deployment bottleneck by enabling daily deployments. More importantly, it unlocks our ability to scale runner infrastructure to meet team needs: by consolidating configuration management and reducing per-shard complexity, we lay the foundation for custom runner configurations and eventual shard automation.
 
-The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. The lift-and-shift assumption needs validation, particularly Kubernetes deployment compatibility with the docker-machine executor and observability integration with current metrics. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
+The migration is low-risk: it's a lift-and-shift that keeps the same executor architecture, runs both systems in parallel, and can roll back anytime. This unlocks faster iteration on CI/CD infrastructure for all of GitLab.
 
 ## Motivation
 
@@ -258,6 +258,8 @@ Unlike the [legacy rolling deployment approach](https://gitlab.com/gitlab-org/ci
 - Configure Renovate to track pre-release images for daily deployments. Nightly releases are pushed to [packagecloud](https://packages.gitlab.com/runner/unstable), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 - How does ArgoCD handle long-running deploys? Can we roll back while a previous deploy is still waiting for graceful shutdown, or is there locking?
 - Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
+- Validate Kubernetes deployment compatibility with the docker-machine executor.
+- Validate observability integration with current metrics.
 
 ### Secrets Management
 
