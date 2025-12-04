@@ -54,6 +54,7 @@ A top-level group owner can [disable 2FA for any enterprise user](https://docs.g
 
 - **Account holder**: The person who uses the account day-to-day. The individual themselves may or may not be the account owner.
 - **Enterprise owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
+- ** Owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are NOT [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
 
 **Note:** For the purposes of support, a user may still be considered an enterprise user when they meet [support's definition for an enterprise user](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 
@@ -215,6 +216,27 @@ This section is typically done by the peer reviewer. If needed, the peer reviewe
 1. If the user is still unable to pass the risk factor:
    1. Inform them that without verification we will not be able to remove 2FA, use the `Support::SaaS::Gitlab.com::2FA::2FA Removal Verification - GitLab.com - Failed - Final Response` [macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/2FA/2FA%20Removal%20Verification%20-%20GitLab.com%20-%20Failed%20-%20Final%20Response.md?ref_type=heads).
    1. Mark the ticket as "Solved".
+
+#### Request for 2FA removal initiated by the Owner (Non-Enterprise User)
+
+Requests initiated by the an owner for a non-enterprise user will be prompted by an autoreply to provide information to satisfy the security challenges.
+
+##### Step 0: Validation
+
+Some initial validation steps will occur automatically:
+
+- Email / Username match
+- Group membership validation
+- Group subscription validation
+
+If any of these are inaccurate, the ticket will be closed.
+
+If a user submits a 2FA reset request ticket using the `2FA Assistance` category but does not use the `2FA removal` ticket subcategory, set the form subcategory to `2FA removal`. If the ticket is obviously about 2FA reset but the customer didn't use any of the 2FA ticket categories, use the [`General::Forms::Incorrect form used` macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/General/Forms/Incorrect%20form%20used.md) to have Support Operations take the appropriate action on the ticket. If the user is not eligible for support, the ticket will automatically close.
+
+##### Step 1: Checking challenge answers
+
+The steps to verify the challenges is the same as [account holder verification](https://handbook.gitlab.com/handbook/support/workflows/2fa-removal/#step-1-checking-challenge-answers). However please note that the target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner cannot answer the questions on behalf of the target user. 
+
 
 ##### Backup methods for authenticating an owner
 
