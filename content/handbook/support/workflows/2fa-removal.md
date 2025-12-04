@@ -54,7 +54,7 @@ A top-level group owner can [disable 2FA for any enterprise user](https://docs.g
 
 - **Account holder**: The person who uses the account day-to-day. The individual themselves may or may not be the account owner.
 - **Enterprise owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
-- ** Owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are NOT [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
+- **Owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are NOT [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
 
 **Note:** For the purposes of support, a user may still be considered an enterprise user when they meet [support's definition for an enterprise user](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 
@@ -235,7 +235,8 @@ If a user submits a 2FA reset request ticket using the `2FA Assistance` category
 
 ##### Step 1: Checking challenge answers
 
-The steps to verify the challenges is the same as [account holder verification](https://handbook.gitlab.com/handbook/support/workflows/2fa-removal/#step-1-checking-challenge-answers). However please note that the target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner cannot answer the questions on behalf of the target user. 
+The steps to verify the challenges and subsequent steps are same as [account holder verification](https://handbook.gitlab.com/handbook/support/workflows/2fa-removal/#step-1-checking-challenge-answers). 
+- **Note:** The target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner may **NOT** answer the questions on behalf of the target user.
 
 
 ##### Backup methods for authenticating an owner
