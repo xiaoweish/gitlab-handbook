@@ -283,7 +283,7 @@ If you cannot find the answer to your question in the resources listed above, pl
 
 Two Backend Engineers take on the "Milestone Doctor" role at every milestone. Their capacity for Deliverable work is reduced to 60% to allow taking over additional responsibilities as "Milestone Doctors".
 
-The current doctors can be tagged with `@gitlab-org/foundations/import-and-integrate/reaction-rotation`.
+The current doctors can be tagged with `@gitlab-com/create-team/import/reaction-rotation`.
 
 #### Responsibilities
 
@@ -297,7 +297,7 @@ The current doctors can be tagged with `@gitlab-org/foundations/import-and-integ
 #### Rotation schedule
 
 - Two Backend Engineers claim shifts themselves on the [Milestone Doctor schedule spreadsheet](https://docs.google.com/spreadsheets/d/1N6ObBcCnliu4uZS-_IbpsjzgrF5f-etcLohYKAzR6KQ/edit?usp=sharing).
-- At the beginning of a new milestone, Milestone Doctors update [membership of `@gitlab-org/foundations/import-and-integrate/reaction-rotation`](https://gitlab.com/groups/gitlab-org/foundations/import-and-integrate/reaction-rotation/-/group_members?with_inherited_permissions=exclude).
+- At the beginning of a new milestone, Milestone Doctors update [membership of `@gitlab-com/create-team/import/reaction-rotation`](https://gitlab.com/groups/gitlab-com/create-team/import/reaction-rotation/-/group_members?with_inherited_permissions=exclude).
 - Given the current team size, every Backend Engineer is expected to sign up as Milestone Doctor once per quarter.
 - At the end of each quarter, the EM assigns unassigned shifts for the upcoming quarter to engineers.
 
@@ -387,7 +387,7 @@ We have 1 regularly scheduled "Per Milestone" retrospective, and can have ad-hoc
 
 #### Per Milestone
 
-The Import group conducts [milestone retrospectives in GitLab issues](https://gitlab.com/gl-retrospectives/manage-stage/import-and-integrate/-/issues). These include the engineers, UX, PM, and
+The Import group conducts [milestone retrospectives in GitLab issues](https://gitlab.com/gl-retrospectives/manage-stage/import/-/work_items). These include the engineers, UX, PM, and
 all stable counterparts who have worked with that team during the milestone.
 
 Participation by our team members is highly encouraged for every milestone.
@@ -588,7 +588,7 @@ You can view data for feature usage in Tableau.
 
 {{% include "includes/engineering/foundations/shared-links.md" %}}
 
-- [Milestone retrospectives](https://gitlab.com/gl-retrospectives/manage-stage/import-and-integrate/-/issues)
+- [Milestone retrospectives](https://gitlab.com/gl-retrospectives/manage-stage/import/-/work_items)
 - Our Slack channels
   - Manage:Import [#g_manage_import_and_integrate](https://gitlab.slack.com/archives/C04RDL3MEH5)
   - Daily standups [#g_manage_import_and_integrate_daily](https://gitlab.slack.com/archives/C04UYQV7716)
