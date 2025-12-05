@@ -176,6 +176,8 @@ Target projects:
 
 ## Translation workflow
 
+## Translation workflow
+
 We've established a two-tier translation workflow that balances speed and quality. AI-assisted translations are published to the documentation site before linguistic human review is complete, giving users faster access to the latest information. These translations are then reviewed by professional and specialized human translators and updated as needed for accuracy and quality. This approach ensures the localized documentation site stays as close as possible to the English version while we iteratively improve translation quality.
 Here's an overview diagram:
 
