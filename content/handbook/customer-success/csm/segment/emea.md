@@ -45,6 +45,7 @@ To address the challenge of maintaining deep product knowledge amid rapid produc
 #### The Challenge We're Addressing
 
 CSMs and CSAs face a critical gap between the need to maintain deep product knowledge and the reality of their workload:
+
 * Team members need weekly learning time but typically have only 0-1 hours available
 * Rapid product evolution (especially AI/Agentic) means knowledge becomes outdated faster than it can be refreshed
 * Training is often too generic or too technical rather than customer and business-oriented
@@ -53,6 +54,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 #### How It Works
 
 #### Protected Time Allocation
+
 * **2 hours every Friday morning** reserved for learning and upskilling
 * Learning time is **factored into capacity planning** - it's not "extra" work
 * Managers support and protect learning time from meeting encroachment
@@ -62,6 +64,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 **Q4 FY26 Priority:** GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY27 customer success goals
 
 **General Learning Categories:**
+
 * Hands-on product exploration and testing (not just videos or documentation)
 * Customer-relevant scenarios and use cases
 * Strategic positioning and business value articulation
@@ -69,6 +72,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 * Discovery and expansion strategies
 
 #### Buddy Learning (Optional but Encouraged)
+
 * Pair up with another team member during your protected learning time
 * Share discoveries and insights in real-time
 * Build collective knowledge faster through collaboration
@@ -78,22 +82,26 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 #### For All CS Team Members
 
 **1. Block Your Calendar**
+
 * Reserve **Friday mornings (2 hours)** starting December 20, 2025
 * Mark as "Protected Learning Time - Do Not Schedule"
 * This is non-negotiable capacity planning time
 
 **2. Plan Your Learning**
+
 * Identify learning goals aligned with your customer portfolio needs
 * Focus on Q4 FY26 priority: DAP/Agentic capabilities
 * Choose hands-on learning over passive content consumption
 * Track what you're learning in your personal notes
 
 **3. Share Your Learnings**
+
 * Contribute key insights to regional team meetings
 * Document useful discoveries in the team Slack channel
 * Help scale knowledge across the team
 
 **4. Measure Your Progress**
+
 * Set quarterly learning objectives
 * Track skills development in 1:1s with your manager
 * Connect learnings to customer outcomes
@@ -101,16 +109,19 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 #### For Managers
 
 **1. Protect the Time**
+
 * Do not schedule team meetings on Friday mornings
 * Support team members in declining meeting requests during protected time
 * Factor learning time into capacity planning and account load assessments
 
 **2. Enable Learning**
+
 * Help team members identify relevant learning priorities
 * Connect learning to customer portfolio needs and team OKRs
 * Recognize and celebrate learning achievements
 
 **3. Track Impact**
+
 * Review learning progress in 1:1s
 * Connect upskilling to customer satisfaction and outcomes
 * Participate in quarterly effectiveness reviews
@@ -118,6 +129,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 #### Learning Resources
 
 **Recommended Starting Points:**
+
 * [GitLab Duo Documentation](https://docs.gitlab.com/ee/user/gitlab_duo/)
 * [Duo Agent Platform Overview](https://about.gitlab.com/direction/ai-ml/duo_agent_platform/)
 * GitLab University courses relevant to your role
@@ -125,6 +137,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 * Technical Skills Exchange sessions
 
 **Where to Get Help:**
+
 * #emea-cs-team Slack channel for questions and discussion
 * Regional team meetings for knowledge sharing
 * CSA team for technical deep-dives
@@ -133,6 +146,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 #### Success Metrics
 
 We'll measure the success of Protected Learning Time through:
+
 * Quarterly team surveys on learning effectiveness
 * Increased GitLab Duo Enterprise / DAP adoption in customer accounts
 * Improved product knowledge scores in customer interactions
@@ -142,6 +156,7 @@ We'll measure the success of Protected Learning Time through:
 #### Quarterly Review Process
 
 **Every Quarter (Starting Q1 FY26):**
+
 * Team feedback collection on program effectiveness
 * Adjustment of focus areas based on product roadmap and customer needs
 * Recognition of learning achievements and knowledge sharing contributions
@@ -172,12 +187,14 @@ A: Start with DAP/Agentic capabilities for Q4 FY26. Your manager may also be abl
 This is a living program. We want your input to make it better.
 
 **How to Provide Feedback:**
+
 * Regular team retrospectives
 * Direct feedback to @manuel.kraft or @azaher2 in Slack
 * Quarterly surveys (distributed by program owners)
 * Your manager's 1:1s
 
 **Program Evolution:**
+
 * Quarterly reviews of focus areas
 * Adjustments based on team feedback
 * Alignment with GitLab product roadmap and customer needs
