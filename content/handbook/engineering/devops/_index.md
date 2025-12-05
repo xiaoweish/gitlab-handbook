@@ -66,7 +66,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 *** Source Code
 *** Import
 ** Package
-** Verify
+** Runner
 *** Environments
 *** Runner Core
 *** CI Functions Platform
