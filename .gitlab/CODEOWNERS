@@ -107,6 +107,11 @@
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
 /content/handbook/engineering/data-engineering/ @nitinsinghal74 @dennis @alexives @jeromezng
+/content/handbook/engineering/devops/package/ @crystalpoole @jaime
+/content/handbook/engineering/devops/verify/ @cheryl.li @nicolewilliams
+/content/handbook/engineering/devops/verify/pipeline-authoring/ @manuelgrabowski
+/content/handbook/engineering/devops/verify/pipeline-execution/ @drew
+/content/handbook/engineering/devops/verify/ci-platform/ @golnazs
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
