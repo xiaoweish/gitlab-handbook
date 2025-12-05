@@ -20,57 +20,59 @@ You'll find an appointment in the Support Team Google calendar for the recording
 
 1. Prepare customer feedback from tickets input
 
-- Feedback is gathered into the SSAT work item in the [SWIR project](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review/-/issues)
-- Some input will have been provided by managers during the week, but most will need to be ingested using the `populate_ssat` job from the pipeline
-- Run `populate_ssat` job - this will gather any open positive feedback into the SSAT work item
-- Review the content (automated or other) and make corrections and remove anything that is not actually positive. If there is a lot of content, consider reducing the number by removing some items that are short and not personalised - use your judgement here. Remove the line about "automated content".
+   - Feedback is gathered into the SSAT work item in the [SWIR project](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review/-/issues)
+   - Some input will have been provided by managers during the week, but most will need to be ingested using the `populate_ssat` job from the pipeline
+   - Run `populate_ssat` job - this will gather any open positive feedback into the SSAT work item
+   - Review the content (automated or other) and make corrections and remove anything that is not actually positive. If there is a lot of content, consider reducing the number by removing some items that are short and not personalised - use your judgement here. Remove the line about "automated content".
 
 1. Prepare the Knowledgebase articles published the week prior
 
-- Edit the `New KB Articles - <date>` work item
-- Copy both columns from [this Zendesk report](https://gitlab.zendesk.com/explore#/pivot-table/connection/12063682/report/229844642)
-- You can format them by pasting in to this [spreadsheet](https://docs.google.com/spreadsheets/d/1GVsJO8OGDqsC6ifL79ubccotTekkVAvCay4Kp2axu0U/edit?gid=0#gid=0). Copy from column D and paste special (command-shift-v) in to the work item. (If you don't use paste special it turns them in to a table.)
-- Save the work item
+   - Edit the `New KB Articles - <date>` work item
+   - Copy both columns from [this Zendesk report](https://gitlab.zendesk.com/explore#/pivot-table/connection/12063682/report/229844642)
+   - You can format them by pasting in to this [spreadsheet](https://docs.google.com/spreadsheets/d/1GVsJO8OGDqsC6ifL79ubccotTekkVAvCay4Kp2axu0U/edit?gid=0#gid=0). Copy from column D and paste special (command-shift-v) in to the work item. (If you don't use paste special it turns them in to a table.)
+   - Save the work item
 
 1. Prepare the metrics
 
-- Edit the `Metrics - <date>` work item
-- take screenshots of the key metrics from the [MM: Support KPIs](https://gitlab.zendesk.com/explore/studio#/dashboards/3DC60497A02C9E0EDB02ECE9C20153733D4AF220B656C550418FF2E42B7E2329) Zendesk dashboard and insert them into the work item where indicated. The following 4 items need to be included:
-  - From the SWIR tab: the top row of 4 graphs, from `Total average CES` through to volume
-  - From the SWIR tab: scroll to the bottom of `Total FRT SLA achievement - Last 4 Weeks` and capture the current week
-  - From the SWIR L&R tab: the top row of 4 graphs, from `Total average CES` through to volume
-  - From the SWIR L&R tab: scroll to the bottom of `L&R FRT SLA achievement - Last 4 Weeks` and capture the current week
-- Type the key metrics values into the appropriate sections of the work item
-- Refer to the [US Government team call document](https://drive.google.com/drive/u/0/search?q=U.S.%20Government%20Support%20Team%20Call) for the USGov metrics and add them to the work item
-- Observe the current number of total pairings in the [open pairings milestone](https://gitlab.com/groups/gitlab-com/support/-/milestones?search_title=pairing&state=&sort=). Compare it to the previous week's SWIR to determine how many new pairings were created since then. Add these details to the work item.
-- Save the Metrics work item
+   - Edit the `Metrics - <date>` work item
+   - take screenshots of the key metrics from the [MM: Support KPIs](https://gitlab.zendesk.com/explore/studio#/dashboards/3DC60497A02C9E0EDB02ECE9C20153733D4AF220B656C550418FF2E42B7E2329) Zendesk dashboard and insert them into the work item where indicated. The following 4 items need to be included:
+
+     - From the SWIR tab: the top row of 4 graphs, from `Total average CES` through to volume
+     - From the SWIR tab: scroll to the bottom of `Total FRT SLA achievement - Last 4 Weeks` and capture the current week
+     - From the SWIR L&R tab: the top row of 4 graphs, from `Total average CES` through to volume
+     - From the SWIR L&R tab: scroll to the bottom of `L&R FRT SLA achievement - Last 4 Weeks` and capture the current week
+
+   - Type the key metrics values into the appropriate sections of the work item
+   - Refer to the [US Government team call document](https://drive.google.com/drive/u/0/search?q=U.S.%20Government%20Support%20Team%20Call) for the USGov metrics and add them to the work item
+   - Observe the current number of total pairings in the [open pairings milestone](https://gitlab.com/groups/gitlab-com/support/-/milestones?search_title=pairing&state=&sort=). Compare it to the previous week's SWIR to determine how many new pairings were created since then. Add these details to the work item.
+   - Save the Metrics work item
 
 1. Create the Digest work item
 
-- run the `create_digest_issue` job. This will collate all of the team contributions, customer feedback, KB Articles & Metrics into a new digest work item
-- Edit the SWIR digest work item and add a phrase of the week as the title
+   - run the `create_digest_issue` job. This will collate all of the team contributions, customer feedback, KB Articles & Metrics into a new digest work item
+   - Edit the SWIR digest work item and add a phrase of the week as the title
 
 ### Making the recording
 
 1. Join the Zoom room in the team calendar appointment for SWIR
 1. Determine speaking order for narrators. A useful set of conventions is:
 
-- Read in alphabetical order by your first initials.
-- If you have an item and it comes up, you will read it which will reset the order.
+   - Read in alphabetical order by your first initials.
+   - If you have an item and it comes up, you will read it which will reset the order.
 
 1. Review the content of the items you'll be narrating
 
-- click on each link and understand what is being expressed by the point
-- check you know how to pronounce any names you'll need to read
-- by convention, we verbalize work item and MR links by reading out their project name and number, such as "Support Team Meta 1234", or "Handbook MR 4321". You can see these while narrating by hovering over the link. This is particularly important when the item has a "here-link" such as "see **this work item**".
-- typically we'll read new team member introductions in 1st person and note that we are doing that before reading it out
+   - click on each link and understand what is being expressed by the point
+   - check you know how to pronounce any names you'll need to read
+   - by convention, we verbalize work item and MR links by reading out their project name and number, such as "Support Team Meta 1234", or "Handbook MR 4321". You can see these while narrating by hovering over the link. This is particularly important when the item has a "here-link" such as "see **this work item**".
+   - typically we'll read new team member introductions in 1st person and note that we are doing that before reading it out
 
 1. When everyone is ready, begin recording. It's easiest for the person publishing the recording to "Record locally", so that they'll have the audio on their computer for processing and upload.
 
 ### After the recording
 
-- [Publish](#publish-the-podcast) the podcast
-- [Prepare SWIR for the next week](#prepare-swir-for-the-next-week)
+1. [Publish](#publish-the-podcast) the podcast
+1. [Prepare SWIR for the next week](#prepare-swir-for-the-next-week)
 
 #### Publish the Podcast
 
