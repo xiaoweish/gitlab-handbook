@@ -121,7 +121,7 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 *Cadence*: Switchboard Metrics are collected from GitLab.com and sent to the data warehouse contemporaneously.
 
-*Ownership*: Switchboard Metrics are owned by the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) and the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
+*Ownership*: Switchboard Metrics are owned by the [GitLab Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/) and the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
 
 *Types of Data*: A full list of the Switchboard Metrics collected can be viewed [here](https://metrics.gitlab.com/events/?serviceName=Switchboard).
 

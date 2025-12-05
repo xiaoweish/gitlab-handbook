@@ -144,7 +144,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - aphillips
   gitlab_saas_tag: '@aphillips'
   slack_channel: '#g_dedicated-team'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - infra_dedicated_env_automation:
   team_name: 'Dedicated Environment Automation'
@@ -155,7 +155,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - olluch
   gitlab_saas_tag: '@o-lluch @gitlab-dedicated/environment-automation'
   slack_channel: '#g_dedicated-team'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - infra_dedicated_switchboard:
   team_name: 'Dedicated Switchboard'

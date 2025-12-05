@@ -33,7 +33,7 @@ Our counterparts in the Infrastructure department are responsible for the archit
 
 The Dedicated Product Kingdom is managed by the Environment Automation team.
 
-You can learn more on the [GitLab Dedicated Group handbook page](/handbook/engineering/infrastructure/team/gitlab-dedicated/).
+You can learn more on the [GitLab Dedicated Group handbook page](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/).
 
 ## Black Ops Kingdom
 

@@ -41,7 +41,7 @@ An internal release has the following phases:
    * Critical bug: The Dedicated team reports a high-severity issue causing a performance degradation.
 
 2. **Prepare**: The first step in the internal release process, when a release issue is created and stakeholders,
-   including the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated) are notified.
+   including the [GitLab Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated) are notified.
 
 3. **GitLab.com remediation**:
    * The group relevant to the vulnerability/bug prepares the security fix on the GitLab security repositories.
