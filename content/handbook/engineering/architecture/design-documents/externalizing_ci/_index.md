@@ -257,6 +257,49 @@ Users only engage with the complexity they need:
 - Complex logic can be extracted to orchestrator jobs
 - The platform provides both the floor (easy things) and ceiling (hard things possible)
 
+### Execution Model: Layered Approach
+
+The Job API and orchestrator execution model are separate concerns that should be addressed in layers:
+
+**Layer 1: Idempotent Job API**
+
+The foundation is an idempotent Job API:
+
+```protobuf
+service JobService {
+  // Idempotent: returns existing job if already created
+  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
+
+  // Non-blocking status query
+  rpc GetJobStatus(GetJobStatusRequest) returns (GetJobStatusResponse);
+
+  // List jobs created by this orchestrator
+  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
+}
+```
+
+Higher-level primitives (`wait_for()`, `wait_all()`) are built on top of these. The idempotency of `CreateJob` is critical—it enables multiple execution models without the API needing to know which one is in use.
+
+**Layer 2: Orchestrator Execution Models**
+
+Different models trade off simplicity vs. efficiency:
+
+| Model | How It Works | Constraints | Efficiency |
+|-------|--------------|-------------|------------|
+| **Long-running** | Orchestrator runs continuously, polls/waits for jobs | None | Runner occupied while waiting |
+| **Replay** | Re-run from scratch on each event, cached results for existing jobs | Must be deterministic | Runner only used when active |
+| **Explicit state** | Serialize state on exit, deserialize on resume | Must design state schema | Runner only used when active |
+
+**Recommended Approach:**
+
+1. **Start with long-running model.** Simplest to implement and debug. No new infrastructure needed. Orchestrator jobs are lightweight (just making decisions), so the efficiency cost is acceptable for most pipelines.
+
+2. **Idempotent API enables future optimization.** Because `CreateJob` returns the existing job if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
+
+3. **Productize replay if demand emerges.** If replay becomes common, add an "orchestrator job type" that automatically re-triggers when child jobs complete. But validate the pattern in practice first.
+
+This layered approach lets us ship value quickly (long-running orchestrators work immediately) while leaving the door open for efficiency optimizations (replay model) without requiring them.
+
 ### Static vs Dynamic Full Externalization
 
 Full externalization can operate in two modes:
@@ -511,12 +554,6 @@ The following questions require further exploration and will be addressed in sub
 ### Compliance & Security
 
 - **Audit trail**: How are dynamically created jobs tracked for compliance auditing?
-
-### Execution Model
-
-- **Event-driven vs long-running orchestrators**: Should orchestrators occupy a runner for the pipeline duration, or be event-driven and resumed on triggers?
-- **Resumable jobs**: Can orchestrators suspend and resume based on external triggers?
-- **WASM-based orchestrators**: Would WASM runtimes closer to GitLab provide efficiency gains for lightweight orchestration?
 
 ### Inputs & Data Flow
 
