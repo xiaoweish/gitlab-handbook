@@ -14,6 +14,7 @@ description: Overview of how GitLab's documentation localization infrastructure 
   - [Argo-GitLab integration](#argo-gitlab-integration)
   - [Branch strategy](#branch-strategy)
   - [Translation MRs](#translation-mrs)
+  - [Translated Documentation Push MR Reviews](#translated-documentation-push-mr-reviews)
 - [Translation workflow](#translation-workflow)
   - [AI translation generation](#ai-translation-generation)
   - [Markdown processing for translation](#markdown-processing-for-translation)
@@ -173,6 +174,47 @@ Target projects:
 3. [gitlab-org/omnibus-gitlab](https://gitlab.com/gitlab-org/omnibus-gitlab)
 4. [gitlab-org/charts/gitlab](https://gitlab.com/gitlab-org/charts/gitlab)
 5. [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)
+
+### Translated Documentation Push MR Reviews
+
+Translated Documentation Push MRs move translated content from production forks to upstream production projects. The translations have undergone QA on the production fork MR and have been merged once before the upstream project push. Localization team members are assigned to review merge requests and GitLab maintainers are assigned to approve and merge the MRs to ensure translated content maintains quality and technical integrity.
+
+Localization team members:
+
+-	Assign yourself as Assignee
+-	Review the MR description and read through all content in provided links
+-	Review the translated file structure and format by viewing:
+    -	the Changes tab
+    - the Review app (when available)
+- Verify the formatting and links. 
+-	Verify that Hugo shortcodes render correctly
+- Review the translation history on forks:
+- Read the discussion threads in the fork MR
+    - Note any unresolved concerns
+    - Verify any unresolved concerns by checking Argo requests and Phrase projects
+- Verify pipeline status. Pipelines typically pass as issues are resolved on forks.
+- If pipelines fail:
+    - Investigate root cause
+    - Engage localization engineers for resolution
+- Always follow the communication best practices:
+    - Be specific in your comments
+    - Include links and full-screen screenshots
+    - Use @ to request collaboration
+    - cc @user vendor team for visibility
+- Assign to a reviewer with maintainer permissions once the pipelines pass
+
+Note: Currently, Technical Writing team maintainers merge these MRs. Localization team is working on obtaining maintainer permissions.
+
+GitLab maintainers:
+
+When assigned a Translated Documentation Push MR:
+
+- Verify that the pipelines pass
+- Confirm the MR structure is complete
+- Approve and merge to upstream production projects
+
+Note: Maintainers do not review language content or translation quality, as this occurs earlier in the translation workflow on forks and in the translation management system (Phrase).
+
 
 ## Translation workflow
 
