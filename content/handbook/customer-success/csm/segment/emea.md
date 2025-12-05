@@ -84,7 +84,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 
 **1. Block Your Calendar**
 
-* Reserve **Friday mornings (2 hours)** starting December 20, 2025
+* Reserve **Friday mornings (2 hours)** starting December 19, 2025
 * Mark as "Protected Learning Time - Do Not Schedule"
 * This is non-negotiable capacity planning time
 
