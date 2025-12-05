@@ -208,9 +208,10 @@ This single capability enables emergent complexity without platform complexity. 
 ### Why gRPC Services in Job Environments?
 
 - **Language agnostic**: Any language with gRPC support can orchestrate pipelines
-- **Secure by default**: Local socket access only, no network exposure
+- **Secure by default**: Local Unix socket access only, no network exposure
 - **Composable**: Services can be mixed and matched as needed
 - **Debuggable**: Standard tooling works with gRPC services
+- **Consistent pattern**: GitLab Runner uses Unix sockets for local services throughout—Step Runner's own service endpoint, the Nesting service for macOS VMs, etc. This follows established conventions in the codebase.
 
 ### Why Route Through KAS, Not Direct to Rails?
 
@@ -505,7 +506,6 @@ The following questions require further exploration and will be addressed in sub
 
 ### Architecture & Implementation
 
-- **Socket vs localhost API**: Why expose the Job Service as a local Unix socket rather than an HTTP API on localhost?
 - **Rails API specification**: What specific Rails API changes are needed to support job creation from Runner?
 
 ### Compliance & Security
