@@ -957,11 +957,11 @@ For the subscription tier where the feature is available, use `available_in` wit
 Features can be made available on GitLab.com, GitLab Self-Managed, GitLab Dedicated,
 and GitLab Dedicated for Government using the following fields:
 
-| Field | Description | Default |
-|----|----|---|
-| `gitlab_com` | Controls availability on GitLab.com. | `true` |
-| `self_managed` | Controls availability on GitLab Self-Managed. | `true` |
-| `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
+| Field                         | Description                                               | Default |
+| ----------------------------- | --------------------------------------------------------- | ------- |
+| `gitlab_com`                  | Controls availability on GitLab.com.                      | `true`  |
+| `self_managed`                | Controls availability on GitLab Self-Managed.             | `true`  |
+| `gitlab_dedicated`            | Controls availability on GitLab Dedicated.                | `false` |
 | `gitlab_dedicated_government` | Controls availability on GitLab Dedicated for Government. | `false` |
 
 Common scenarios:
@@ -1002,15 +1002,6 @@ Common scenarios:
     gitlab_dedicated_government: false
   ```
 
-- For features available on both GitLab Dedicated offerings:
-
-  ```yaml
-    gitlab_com: false
-    self_managed: false
-    gitlab_dedicated: true
-    gitlab_dedicated_government: true
-  ```
-
 - For features available only on GitLab Dedicated for Government:
 
   ```yaml
@@ -1020,7 +1011,16 @@ Common scenarios:
     gitlab_dedicated_government: true
   ```
 
-- For features available in all offerings:
+- For features available on both GitLab Dedicated offerings:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: true
+    gitlab_dedicated_government: true
+  ```
+
+- For features available on all offerings:
 
   ```yaml
     gitlab_com: true
