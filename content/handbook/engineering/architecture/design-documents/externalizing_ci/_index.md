@@ -50,17 +50,54 @@ By making one architectural change—allowing jobs to create other jobs—we ena
 
 ### Use Cases
 
-Several patterns in GitLab today would benefit from dynamic job creation:
+#### The 10,000-Line YAML Problem
 
-1. **Dynamic Child Pipeline Simplification**: Customers use dynamic child pipelines to generate pipeline configurations at runtime, but this adds unnecessary indirection. Often a main pipeline contains only a trigger job that creates a child pipeline with all the actual work. Direct job creation eliminates this extra layer.
+GitLab's own `.gitlab-ci.yml` demonstrates the scalability ceiling of declarative-only CI. What starts as simple configuration evolves into a programming language implemented in YAML—with control flow, abstraction layers, includes, and inheritance patterns that require specialized knowledge to modify safely.
 
-2. **Pipeline Execution Policy Flexibility**: [Pipeline Execution Policies](https://docs.gitlab.com/user/application_security/policies/pipeline_execution_policies/) inject compliance jobs into pipelines at creation time. Customers need more flexible injection points—adding jobs at specific positions in the pipeline based on its structure, not just at reserved stages.
+This proposal provides an incremental escape hatch: teams can start with simple YAML, extract complex sections to orchestrator jobs as needed, and eventually move to fully programmable pipelines. The path from "simple config" to "real code" becomes gradual, not cliff-like.
 
-3. **Pipeline Simulation**: The [pipeline linter](https://docs.gitlab.com/ci/yaml/lint/) cannot simulate scheduled or merge request pipelines. With externalized pipeline creation logic, users can test their materialization code locally with different variable inputs.
+#### Local Pipeline Development
 
-4. **Limits Workarounds**: Large configurations hit limits on expanded YAML size and number of `includes`. Often these configurations run only 10% of materialized jobs. Dynamic creation avoids these limits by creating only what's needed.
+One of the most requested and missing features: the ability to develop and debug CI pipelines locally. Today, CI development follows a painful commit-push-wait-fail-repeat cycle.
 
-## Three Responsibilities Model
+With externalized orchestration, the same code runs locally and in CI. Developers can:
+
+- Run orchestration logic on their laptop with real job execution (via loopback)
+- Set breakpoints and step through pipeline decisions
+- Test with different variable combinations without pushing
+- Iterate in seconds, not minutes
+
+#### AI-Powered CI
+
+As AI agents become more capable, they need programmatic interfaces to systems—not YAML templates. Externalized CI provides a natural API for agents to:
+
+- Generate pipelines based on code analysis
+- Adapt pipelines based on test results
+- Create optimized job graphs dynamically
+
+This positions GitLab CI for the agentic future where pipelines are generated, not authored.
+
+#### Third-Party Integration & Extensibility
+
+Large customers increasingly want to mix and match: bring their own CD system, integrate specialized CI tools, or connect to existing build infrastructure. GitLab CI needs to be a platform, not just a product.
+
+This proposal, combined with [Job Router](../runner_job_router/) (routing, admission control) and [Steps](../gitlab_steps/) (modular execution), creates a layered architecture with well-defined extension points:
+
+- **Job Router**: Hook into job routing, admission control, and now job creation
+- **Steps**: Modular, composable execution units
+- **External CI**: Programmable pipeline creation
+
+This is the Kubernetes model: provide an integrated solution as the default, but expose a layered architecture that enables customization, expansion, and connection. Customers who need it can go deep; those who don't never see the complexity.
+
+## Proposal
+
+### The Core Idea: Jobs Creating Jobs
+
+The fundamental capability is simple: allow CI jobs to create other CI jobs through a gRPC Job Service API.
+
+This single primitive unlocks profound flexibility. Instead of building every orchestration pattern into GitLab CI syntax, we provide the building block that lets users construct their own patterns. Complex pipelines become programs—debuggable, testable, and maintainable.
+
+### Three Responsibilities Model
 
 Today's `.gitlab-ci.yml` conflates three distinct responsibilities:
 
@@ -72,7 +109,65 @@ Today's `.gitlab-ci.yml` conflates three distinct responsibilities:
 
 This separation clarifies what we're externalizing: the *authoring* logic that decides which jobs exist and with what configuration. The scheduling (how jobs relate and when they run) and execution (what happens inside jobs) remain unchanged.
 
-## Architecture
+### Layered Engagement
+
+The design follows a "simple made easy" philosophy through progressive disclosure. Users engage with only the complexity they need:
+
+#### Layer 0: Traditional CI (No Change)
+
+```yaml
+test:
+  script: npm test
+
+deploy:
+  script: deploy.sh
+```
+
+Simple pipelines remain simple. No changes required.
+
+#### Layer 1: Embedded Orchestration
+
+```yaml
+generate-tests:
+  run:
+    - name: discover_and_create_tests
+      step: gitlab.com/my-org/test-orchestrator@v1  # Creates test jobs dynamically
+```
+
+Complex sections can be externalized while keeping the rest in YAML.
+
+#### Layer 2: Full Externalization
+
+```yaml
+.init:
+  stage: .pre
+  run:
+    - name: orchestrate_entire_pipeline
+      step: github.com/myorg/pipeline-orchestrator@v2
+      inputs:
+        strategy: progressive
+        config: pipeline.config.json
+```
+
+Entire pipeline logic moves to code for maximum flexibility.
+
+#### Layer 3: Interactive Development
+
+Connect to a running orchestrator job via Debug API:
+
+```bash
+$ step-runner debug --job-id abc123
+Connected to orchestrator job
+
+> jobs = discover_test_files("./tests")
+> for job in jobs:
+>   result = create_job(name=f"test-{job.name}", steps=job.steps)
+>   print(f"Created: {result.job_id}")
+```
+
+REPL-driven CI development becomes possible.
+
+## Technical Design
 
 ### System Evolution
 
@@ -141,69 +236,113 @@ message CreateJobRequest {
 }
 ```
 
-### Layered Complexity Model
+### Execution Mechanics
 
-The design follows a "simple made easy" philosophy through progressive disclosure:
+#### Execution Model: Layered Approach
 
-#### Layer 0: Traditional CI (No Change)
+The Job API and orchestrator execution model are separate concerns that should be addressed in layers:
 
-```yaml
-test:
-  script: npm test
+**Layer 1: Idempotent Job API**
 
-deploy:
-  script: deploy.sh
+The foundation is an idempotent Job API:
+
+```protobuf
+service JobService {
+  // Idempotent: returns existing job if already created
+  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
+
+  // Non-blocking status query
+  rpc GetJobStatus(GetJobStatusRequest) returns (GetJobStatusResponse);
+
+  // List jobs created by this orchestrator
+  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
+}
 ```
 
-Simple pipelines remain simple. No changes required.
+Higher-level primitives (`wait_for()`, `wait_all()`) are built on top of these. The idempotency of `CreateJob` is critical—it enables multiple execution models without the API needing to know which one is in use.
 
-#### Layer 1: Embedded Orchestration
+**Layer 2: Orchestrator Execution Models**
 
-```yaml
-generate-tests:
-  run:
-    - name: discover_and_create_tests
-      step: gitlab.com/my-org/test-orchestrator@v1  # Creates test jobs dynamically
+Different models trade off simplicity vs. efficiency:
+
+| Model | How It Works | Constraints | Efficiency |
+|-------|--------------|-------------|------------|
+| **Long-running** | Orchestrator runs continuously, polls/waits for jobs | None | Runner occupied while waiting |
+| **Replay** | Re-run from scratch on each event, cached results for existing jobs | Must be deterministic | Runner only used when active |
+| **Explicit state** | Serialize state on exit, deserialize on resume | Must design state schema | Runner only used when active |
+
+**Recommended Approach:**
+
+1. **Start with long-running model.** Simplest to implement and debug. No new infrastructure needed. Orchestrator jobs are lightweight (just making decisions), so the efficiency cost is acceptable for most pipelines.
+
+2. **Idempotent API enables future optimization.** Because `CreateJob` returns the existing job if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
+
+3. **Productize replay if demand emerges.** If replay becomes common, add an "orchestrator job type" that automatically re-triggers when child jobs complete. But validate the pattern in practice first.
+
+This layered approach lets us ship value quickly (long-running orchestrators work immediately) while leaving the door open for efficiency optimizations (replay model) without requiring them.
+
+#### Static vs Dynamic Full Externalization
+
+Full externalization can operate in two modes:
+
+**Static Full Externalization**: The orchestrator job runs in `.pre` stage and creates the entire pipeline DAG at once. All jobs are materialized before any execute. This provides full visibility into the pipeline structure upfront and integrates cleanly with existing dependency management.
+
+**Dynamic Full Externalization**: The orchestrator creates an initial bootstrap of jobs, then continues running and appending jobs based on results. Jobs are created progressively as the pipeline executes. This enables truly adaptive pipelines but requires more sophisticated progress visualization.
+
+Both modes use the same Job Service API. The difference is in when and how often the orchestrator calls it.
+
+#### CI/CD Inputs and Dynamic Jobs
+
+[CI/CD Inputs](https://docs.gitlab.com/ci/inputs/) (`spec:inputs`) are evaluated at job execution time, not pipeline creation time. This is their defining characteristic—input expressions are resolved by Runner or Step Runner when the job is picked up, using the job's execution context.
+
+This works naturally with dynamic job creation:
+
+```python
+def orchestrate():
+    # Orchestrator creates jobs with unbound expressions
+    create_job("deploy",
+        inputs={
+            "environment": "${{ pipeline.variables.DEPLOY_ENV }}",
+            "version": "${{ needs.build.outputs.version }}"
+        }
+    )
 ```
 
-Complex sections can be externalized while keeping the rest in YAML.
+The orchestrator builds job *definitions*, not resolved values. When the created job is picked up by a runner:
 
-#### Layer 2: Full Externalization
+1. Job definition + context are sent to Runner
+2. Runner/Step Runner evaluates input expressions
+3. Job executes with resolved values
 
-```yaml
-.init:
-  stage: .pre
-  run:
-    - name: orchestrate_entire_pipeline
-      step: github.com/myorg/pipeline-orchestrator@v2
-      inputs:
-        strategy: progressive
-        config: pipeline.config.json
-```
+This means orchestrators can create jobs with expressions referencing:
 
-Entire pipeline logic moves to code for maximum flexibility.
+- Pipeline variables
+- Outputs from other jobs (including jobs not yet created)
+- Any context available at job execution time
 
-#### Layer 3: Interactive Development
+No special input propagation is needed—the existing evaluation model handles it.
 
-Connect to a running orchestrator job via Debug API:
+### Integration Points
 
-```bash
-$ step-runner debug --job-id abc123
-Connected to orchestrator job
+#### With Step Runner
 
-> jobs = discover_test_files("./tests")
-> for job in jobs:
->   result = create_job(name=f"test-{job.name}", steps=job.steps)
->   print(f"Created: {result.job_id}")
-```
+- Job Service runs as a downward service in Step Runner
+- Steps can discover and connect to the service via environment metadata
+- Debug API enables breakpoint debugging of orchestration logic
 
-REPL-driven CI development becomes possible.
+#### With GitLab Rails
 
-## Design Decisions
+- New API endpoints for dynamic job creation
+- Pipeline state management handles mixed static/dynamic jobs
+- Job parent-child relationships track orchestration lineage
 
-### Why Jobs Creating Jobs?
+#### With Job Router (Future)
 
-This single capability enables emergent complexity without platform complexity. Instead of building every orchestration pattern into GitLab CI syntax, we provide the primitive that lets users build their own patterns.
+- Dynamic jobs participate in intelligent routing decisions
+- Orchestrator jobs can request locality for data-intensive pipelines
+- Priority and cost optimization apply to both static and dynamic jobs
+
+## Design Rationale
 
 ### Why gRPC Services in Job Environments?
 
@@ -257,111 +396,7 @@ Users only engage with the complexity they need:
 - Complex logic can be extracted to orchestrator jobs
 - The platform provides both the floor (easy things) and ceiling (hard things possible)
 
-### Execution Model: Layered Approach
-
-The Job API and orchestrator execution model are separate concerns that should be addressed in layers:
-
-**Layer 1: Idempotent Job API**
-
-The foundation is an idempotent Job API:
-
-```protobuf
-service JobService {
-  // Idempotent: returns existing job if already created
-  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
-
-  // Non-blocking status query
-  rpc GetJobStatus(GetJobStatusRequest) returns (GetJobStatusResponse);
-
-  // List jobs created by this orchestrator
-  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
-}
-```
-
-Higher-level primitives (`wait_for()`, `wait_all()`) are built on top of these. The idempotency of `CreateJob` is critical—it enables multiple execution models without the API needing to know which one is in use.
-
-**Layer 2: Orchestrator Execution Models**
-
-Different models trade off simplicity vs. efficiency:
-
-| Model | How It Works | Constraints | Efficiency |
-|-------|--------------|-------------|------------|
-| **Long-running** | Orchestrator runs continuously, polls/waits for jobs | None | Runner occupied while waiting |
-| **Replay** | Re-run from scratch on each event, cached results for existing jobs | Must be deterministic | Runner only used when active |
-| **Explicit state** | Serialize state on exit, deserialize on resume | Must design state schema | Runner only used when active |
-
-**Recommended Approach:**
-
-1. **Start with long-running model.** Simplest to implement and debug. No new infrastructure needed. Orchestrator jobs are lightweight (just making decisions), so the efficiency cost is acceptable for most pipelines.
-
-2. **Idempotent API enables future optimization.** Because `CreateJob` returns the existing job if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
-
-3. **Productize replay if demand emerges.** If replay becomes common, add an "orchestrator job type" that automatically re-triggers when child jobs complete. But validate the pattern in practice first.
-
-This layered approach lets us ship value quickly (long-running orchestrators work immediately) while leaving the door open for efficiency optimizations (replay model) without requiring them.
-
-### Static vs Dynamic Full Externalization
-
-Full externalization can operate in two modes:
-
-**Static Full Externalization**: The orchestrator job runs in `.pre` stage and creates the entire pipeline DAG at once. All jobs are materialized before any execute. This provides full visibility into the pipeline structure upfront and integrates cleanly with existing dependency management.
-
-**Dynamic Full Externalization**: The orchestrator creates an initial bootstrap of jobs, then continues running and appending jobs based on results. Jobs are created progressively as the pipeline executes. This enables truly adaptive pipelines but requires more sophisticated progress visualization.
-
-Both modes use the same Job Service API. The difference is in when and how often the orchestrator calls it.
-
-### CI/CD Inputs and Dynamic Jobs
-
-[CI/CD Inputs](https://docs.gitlab.com/ci/inputs/) (`spec:inputs`) are evaluated at job execution time, not pipeline creation time. This is their defining characteristic—input expressions are resolved by Runner or Step Runner when the job is picked up, using the job's execution context.
-
-This works naturally with dynamic job creation:
-
-```python
-def orchestrate():
-    # Orchestrator creates jobs with unbound expressions
-    create_job("deploy",
-        inputs={
-            "environment": "${{ pipeline.variables.DEPLOY_ENV }}",
-            "version": "${{ needs.build.outputs.version }}"
-        }
-    )
-```
-
-The orchestrator builds job *definitions*, not resolved values. When the created job is picked up by a runner:
-
-1. Job definition + context are sent to Runner
-2. Runner/Step Runner evaluates input expressions
-3. Job executes with resolved values
-
-This means orchestrators can create jobs with expressions referencing:
-
-- Pipeline variables
-- Outputs from other jobs (including jobs not yet created)
-- Any context available at job execution time
-
-No special input propagation is needed—the existing evaluation model handles it.
-
-## Integration Points
-
-### With Step Runner
-
-- Job Service runs as a downward service in Step Runner
-- Steps can discover and connect to the service via environment metadata
-- Debug API enables breakpoint debugging of orchestration logic
-
-### With GitLab Rails
-
-- New API endpoints for dynamic job creation
-- Pipeline state management handles mixed static/dynamic jobs
-- Job parent-child relationships track orchestration lineage
-
-### With Job Router (Future)
-
-- Dynamic jobs participate in intelligent routing decisions
-- Orchestrator jobs can request locality for data-intensive pipelines
-- Priority and cost optimization apply to both static and dynamic jobs
-
-## Security Considerations
+## Security & Compliance
 
 Dynamic job creation introduces supply chain risks that require careful mitigation:
 
@@ -454,9 +489,11 @@ Entitlement checking at the KAS layer can enforce:
 
 Jobs created by the orchestrator cannot create additional jobs. The job creation capability is restricted to designated orchestrator jobs only. This is enforced by the Job Service—only jobs marked as orchestrators receive the service endpoint.
 
-## Patterns Enabled
+## Patterns & Benefits
 
-### Conditional Execution
+### Patterns Enabled
+
+#### Conditional Execution
 
 ```python
 def orchestrate(job_service):
@@ -467,7 +504,7 @@ def orchestrate(job_service):
         create_job("deploy-production")
 ```
 
-### Dynamic Parallelization
+#### Dynamic Parallelization
 
 ```python
 def orchestrate(job_service):
@@ -478,7 +515,7 @@ def orchestrate(job_service):
     create_job("aggregate-coverage")
 ```
 
-### Progressive Materialization
+#### Progressive Materialization
 
 ```python
 def orchestrate(job_service):
@@ -489,23 +526,23 @@ def orchestrate(job_service):
         wait_for_state_change()
 ```
 
-## Benefits
+### Benefits
 
-### For Developers
+#### For Developers
 
 - **Faster iteration**: Debug CI logic locally before pushing
 - **Real programming**: Use actual languages, not YAML pseudo-code
 - **Clearer pipelines**: Complex logic lives in testable code
 - **Interactive development**: REPL-driven pipeline development
 
-### For Organizations
+#### For Organizations
 
 - **Reduced complexity**: Move from 10,000-line YAMLs to modular code
 - **Better resource usage**: Create only the jobs actually needed
 - **Improved velocity**: Teams can solve their own CI problems
 - **Platform flexibility**: Adapt to new requirements without platform changes
 
-### For GitLab
+#### For GitLab
 
 - **Simplified platform**: Fewer built-in features, more emergent capabilities
 - **Competitive parity**: Match and exceed competitor flexibility
