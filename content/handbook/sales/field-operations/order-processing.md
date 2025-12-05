@@ -629,7 +629,7 @@ For quotes that contain the Professional Services SKU [consulting block](https:/
 
 **For Waived True-Ups that are less than 10 seats**
 
-Sales can bypass the True-Up approval process and directly submit a ticket to the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `L&R internal requests option` option followed by `reset max seats for QSR`. When specifying that the number of seats to be waived is less than 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+Sales can bypass the True-Up approval process and directly submit a ticket to the [Zendesk Form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) using the `L&R internal requests option` option followed by `Gitlab.com Subscription Related  > Reset max seats for QSR`. When specifying that the number of seats to be waived is less than or equal to 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
 
 **For Waived True-Ups that are 10 or greater seats, executive approval is required**
 
