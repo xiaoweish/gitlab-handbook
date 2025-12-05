@@ -16,17 +16,9 @@ toc_hide: true
 
 Externalizing CI transforms GitLab's pipeline execution from static, pre-materialized configurations to dynamic, programmatically-controlled workflows. By enabling CI jobs to create other jobs through a gRPC Job Service API, we provide an escape hatch from the limitations of YAML-based configuration while maintaining the simplicity of GitLab CI for straightforward use cases.
 
-## Overview
-
-GitLab CI has reached a complexity inflection point. Our own `.gitlab-ci.yml` file exemplifies the problem—it has become a programming language implemented in YAML, complete with control flow, abstraction layers, and debugging nightmares. Teams across GitLab build external systems to work around CI limitations rather than extending the platform itself.
-
-This design introduces a Job Service that allows jobs to programmatically create other jobs during pipeline execution. This simple capability unlocks profound architectural flexibility: pipelines can adapt based on runtime conditions, developers can debug CI logic interactively, and complex orchestration can be written in real programming languages—all while keeping simple pipelines simple.
-
-The solution builds on our Step Runner architecture, exposing job creation as a local gRPC service within the job environment itself, turning pipeline materialization into just another debuggable, testable, evolvable piece of code.
-
 ## Motivation
 
-### The Complexity Crisis
+### The Problem
 
 **GitLab's Own Pipeline**: Our `.gitlab-ci.yml` has become nearly unmanageable, requiring specialized knowledge to modify safely. The DevEx team builds external systems for flaky test detection. The AppSec team creates separate compliance enforcement tools. Each team solves the same problem differently because the platform doesn't provide adequate escape hatches.
 
@@ -39,26 +31,17 @@ The solution builds on our Step Runner architecture, exposing job creation as a 
 
 **The Debugging Desert**: CI development follows a painful commit-push-wait-fail-repeat cycle. There's no way to test configurations locally, set breakpoints in pipeline logic, or understand why certain jobs do or don't run.
 
-### The Opportunity
-
-By making one architectural change—allowing jobs to create other jobs—we enable:
-
-- Pipeline logic in any programming language
-- Interactive CI development with real debuggers
-- Just-in-time job creation based on actual conditions
-- Gradual migration from YAML complexity to programmatic clarity
-
 ### Use Cases
 
 #### The 10,000-Line YAML Problem
 
-GitLab's own `.gitlab-ci.yml` demonstrates the scalability ceiling of declarative-only CI. What starts as simple configuration evolves into a programming language implemented in YAML—with control flow, abstraction layers, includes, and inheritance patterns that require specialized knowledge to modify safely.
+Declarative CI has a scalability ceiling. What starts as simple configuration evolves into a programming language implemented in YAML—with control flow, abstraction layers, includes, and inheritance patterns.
 
 This proposal provides an incremental escape hatch: teams can start with simple YAML, extract complex sections to orchestrator jobs as needed, and eventually move to fully programmable pipelines. The path from "simple config" to "real code" becomes gradual, not cliff-like.
 
 #### Local Pipeline Development
 
-One of the most requested and missing features: the ability to develop and debug CI pipelines locally. Today, CI development follows a painful commit-push-wait-fail-repeat cycle.
+One of the most requested and missing features: the ability to develop and debug CI pipelines locally.
 
 With externalized orchestration, the same code runs locally and in CI. Developers can:
 
@@ -66,6 +49,8 @@ With externalized orchestration, the same code runs locally and in CI. Developer
 - Set breakpoints and step through pipeline decisions
 - Test with different variable combinations without pushing
 - Iterate in seconds, not minutes
+
+This transforms CI development from the debugging desert described above into a proper development experience with real tooling.
 
 #### AI-Powered CI
 
@@ -91,11 +76,9 @@ This is the Kubernetes model: provide an integrated solution as the default, but
 
 ## Proposal
 
-### The Core Idea: Jobs Creating Jobs
+### The Core Idea
 
-The fundamental capability is simple: allow CI jobs to create other CI jobs through a gRPC Job Service API.
-
-This single primitive unlocks profound flexibility. Instead of building every orchestration pattern into GitLab CI syntax, we provide the building block that lets users construct their own patterns. Complex pipelines become programs—debuggable, testable, and maintainable.
+Allow CI jobs to create other CI jobs through a gRPC Job Service API. Instead of building every orchestration pattern into GitLab CI syntax, provide the building block that lets users construct their own patterns.
 
 ### Three Responsibilities Model
 
@@ -244,22 +227,7 @@ The Job API and orchestrator execution model are separate concerns that should b
 
 **Layer 1: Idempotent Job API**
 
-The foundation is an idempotent Job API:
-
-```protobuf
-service JobService {
-  // Idempotent: returns existing job if already created
-  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
-
-  // Non-blocking status query
-  rpc GetJobStatus(GetJobStatusRequest) returns (GetJobStatusResponse);
-
-  // List jobs created by this orchestrator
-  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
-}
-```
-
-Higher-level primitives (`wait_for()`, `wait_all()`) are built on top of these. The idempotency of `CreateJob` is critical—it enables multiple execution models without the API needing to know which one is in use.
+The Job Service API (defined above) is designed with idempotent operations: `CreateJob` returns the existing job if already created, `GetJobStatus` is non-blocking. Higher-level primitives (`wait_for()`, `wait_all()`) build on these foundations. This idempotency is critical—it enables multiple execution models without the API needing to know which one is in use.
 
 **Layer 2: Orchestrator Execution Models**
 
@@ -387,14 +355,6 @@ The question isn't "Rails API vs. KAS"—it's "coupled to GitLab vs. portable ab
 ### Why Build on Steps?
 
 Steps provide the consistent execution model that makes this possible. They already support delegation, debugging, and service injection. We're not inventing new concepts—we're connecting existing ones.
-
-### How Does This Preserve Simplicity?
-
-Users only engage with the complexity they need:
-
-- Simple scripts stay as simple scripts
-- Complex logic can be extracted to orchestrator jobs
-- The platform provides both the floor (easy things) and ceiling (hard things possible)
 
 ## Security & Compliance
 
