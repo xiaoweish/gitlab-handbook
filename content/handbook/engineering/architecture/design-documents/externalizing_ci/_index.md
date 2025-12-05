@@ -212,6 +212,38 @@ This single capability enables emergent complexity without platform complexity. 
 - **Composable**: Services can be mixed and matched as needed
 - **Debuggable**: Standard tooling works with gRPC services
 
+### Why Route Through KAS, Not Direct to Rails?
+
+A simpler approach would be a Rails REST API that jobs call directly. However, routing through KAS provides critical capabilities:
+
+**Central Control Point**: All job traffic flows through KAS—both jobs dispatched to runners and jobs created by runners. This makes KAS the natural location for:
+
+- Policy enforcement via Admission Controllers and OPA
+- Entitlement and quota checking
+- Autoscaling signal aggregation
+- Audit logging of all job operations
+
+**Local Pipeline Execution**: The Job API is an abstraction, not a Rails client. Step Runner provides the implementation:
+
+```text
+CI Execution:
+  Orchestrator → Step Runner → Runner → KAS → Rails
+
+Local Execution:
+  Orchestrator → Step Runner → [loopback implementation]
+```
+
+In CI, Step Runner routes job creation through Runner to KAS to Rails. Locally, Step Runner provides a loopback implementation that runs created jobs on the same machine. **The orchestrator code is identical in both cases.**
+
+This enables:
+
+- Testing pipeline logic locally without GitLab access
+- Debugging orchestrators with real job execution
+- Simulating pipelines without network connectivity
+- Customers running pipelines in air-gapped environments
+
+The question isn't "Rails API vs. KAS"—it's "coupled to GitLab vs. portable abstraction."
+
 ### Why Build on Steps?
 
 Steps provide the consistent execution model that makes this possible. They already support delegation, debugging, and service injection. We're not inventing new concepts—we're connecting existing ones.
@@ -473,7 +505,6 @@ The following questions require further exploration and will be addressed in sub
 
 ### Architecture & Implementation
 
-- **Why not a simple Rails REST API?** What does this architecture (Runner → KAS → Rails) provide that a direct Rails endpoint doesn't?
 - **Socket vs localhost API**: Why expose the Job Service as a local Unix socket rather than an HTTP API on localhost?
 - **Rails API specification**: What specific Rails API changes are needed to support job creation from Runner?
 
