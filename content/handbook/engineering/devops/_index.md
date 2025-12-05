@@ -133,7 +133,7 @@ To better fulfill our goals and vision, we are following [R&D interlock process]
 
 1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
 1. All engineers who meet eligibility criteria contribute to incident management through the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
-1. Some Engineering Managers are [Rotation Leaders](https://handbook.gitlab.com/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
+1. Some Engineering Managers are [Rotation Leaders](/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 
 We **do not** expect individuals to participate in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations).
 
