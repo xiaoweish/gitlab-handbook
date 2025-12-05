@@ -37,7 +37,7 @@ In this report, you will see a variety of analytic details about your current pr
 
 1. There are two options to choose from, creating from a default template and creating from no template. Select **Create from no template**.
 
-1. For Stage 1, type in `Unassigned Issues` for the stage name, and select **Issue created** as our start event. This will mark when a issue will first be tracked in this stage. 
+1. For Stage 1, type in `Unassigned Issues` for the stage name, and select **Issue created** as our start event. This will mark when a issue will first be tracked in this stage.
 
 1. For the end event, select `Issue first assigned` as our end event. This will create our first Stage to track work in our project.
 
@@ -49,7 +49,7 @@ In this report, you will see a variety of analytic details about your current pr
 
 1. For the end event, select **Issue closed** as our end event. This will create our final Stage to track work in our project.
 
-1. Select **New Value Stream**. You will be taken to a page where you can see your Value stream analytics in action. If you do not see any data in your stream, check the `Last updated X minutes ago` note in the top right section. It should be noted that existing value streams update roughly every ten minutes. Since this is a new value stream, it may be a bit longer than that until the first refresh. 
+1. Select **New Value Stream**. You will be taken to a page where you can see your Value stream analytics in action. If you do not see any data in your stream, check the `Last updated X minutes ago` note in the top right section. It should be noted that existing value streams update roughly every ten minutes. Since this is a new value stream, it may be a bit longer than that until the first refresh.
 
 ## Lab Guide Complete
 

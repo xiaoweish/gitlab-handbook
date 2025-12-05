@@ -275,66 +275,121 @@ While changes we make are rigorously tested and carefully deployed, it is a good
 
 Risks of making a production environment change during these periods includes immediate customer impact and/or reduced engineering team availability in case an incident occurs. Therefore, we have introduced a mechanism called **Production Change Lock (PCL)**. During a PCL, automated deployments are paused. A deployment may be manually executed at the discretion of the EOC. For example, the EOC may choose to deploy changes because they are necessary to ensure the stability of GitLab.com, or in order to ensure that deployments continue running smoothly when the PCL is lifted.
 
-There are 2 types of PCLs: soft and hard.
+There are 2 types of PCLs: **Soft** and **Hard**.
+
+### What is restricted during a PCL?
+
+| Activity | Soft PCL | Hard PCL |
+|----------|----------|----------|
+| **Infrastructure changes (C2+)** | ❌ BLOCKED | ❌ BLOCKED |
+| **Infrastructure changes (C3, C4)** | ✅ ALLOWED | ❌ BLOCKED |
+| **Code deployments to canary** | ✅ ALLOWED | ❌ BLOCKED |
+| **Code deployments to production (without post-deploy migrations)** | ✅ ALLOWED (with EOC coordination) | ❌ BLOCKED |
+| **Code deployments to production (with post-deploy migrations)** | ❌ BLOCKED (emergency only) | ❌ BLOCKED |
+| **Feature flag toggles (no change issue required)** | ✅ ALLOWED | ❌ BLOCKED |
+| **Feature flag toggles (change issue required)** | Follow change management process | ❌ BLOCKED |
+| **S1/S2 incident response changes** | ✅ ALLOWED (with approvals) | ✅ ALLOWED (with IM & EOC approval) |
 
 ### Soft PCL
 
 Soft PCLs aim to mitigate risk without halting all changes to production.
-Soft PCLs prohibit infrastructure changes with a criticality level of 2 or higher. In case of an emergency, the EOC should interact with the Incident Manager On Call for C1 and C2 changes.
 
-During the soft PCL, code deployments to canary are allowed since we have tools to control canary impact. Production deployments, without the explicit execution of post-deployment migrations, are allowed in coordination with the EOC. High criticality code deployments that include the need to execute post-deployment migrations are allowed in case of emergency and with EOC approval.
+**What is BLOCKED:**
 
-During the soft PCL, feature flags can be conditionally toggled, depending on their criticality, as described in the [guidelines about feature flags and the Change Management Process](/handbook/engineering/infrastructure-platforms/change-management#feature-flags-and-the-change-management-process). Feature flags that do not require a change management issue can be toggled by engineers. In case of a change management issue being required, follow guidelines for change management process described on this page.
+- Infrastructure changes with criticality level C2 or higher
+- Post-deployment migrations (except in emergencies with EOC approval)
+- Feature flag toggles that require a change management issue (follow the change management process)
+
+**What is ALLOWED:**
+
+- Infrastructure changes with criticality level C3 or C4
+- Code deployments to canary (we have tools to control canary impact)
+- Code deployments to production without post-deployment migrations (requires EOC coordination)
+- Feature flag toggles that don't require a change management issue
+- Emergency changes for C1 and C2 infrastructure (requires EOC and Incident Manager On Call interaction)
+
+For feature flag guidelines during Soft PCL, see [Feature Flags and the Change Management Process](/handbook/engineering/infrastructure-platforms/change-management#feature-flags-and-the-change-management-process).
 
 ### Hard PCL
 
-In addition to all of the restrictions in the Soft PCL, Hard PCLs include code deploys and infrastructure changes for every criticality level (see [change criticalities](/handbook/engineering/infrastructure-platforms/change-management/#change-criticalities)).
+Hard PCLs include all restrictions from Soft PCL, plus additional restrictions on code deployments and all infrastructure changes regardless of criticality level.
 
-In case of an active S1/S2 incident, the EOC should interact with the Incident Manager On Call prior to making any decision. It is at EOC and Incident Manager On Call discretion to make a decision on whether a change should be approved and executed. If the change is approved, Incident Manager On Call should inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
+**What is BLOCKED:**
 
-#### Exceptions
+- All code deployments (to canary and production)
+- All infrastructure changes (C1, C2, C3, C4)
+- All feature flag toggles
+- Post-deployment migrations
+
+**What is ALLOWED:**
+
+- Changes required for active S1/S2 incident response (requires approval from both EOC and Incident Manager On Call)
+
+**Approval process for S1/S2 incident changes:**
+
+In case of an active S1/S2 incident, the EOC must interact with the Incident Manager On Call prior to making any decision. It is at their discretion to approve whether a change should be executed. If approved, the Incident Manager On Call must inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
+
+### Requesting exceptions
 
 If you need something deployed during a PCL:
 
-1. Create an issue in the [Production issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new) that includes clear justification for why this change should be exempt.
-2. Reference your work and project in this issue, and link the new issue to the relevant PCL issue. Include the estimated nARR impact.
-3. Ensure that the new issue has approval from the VP Infrastructure Platforms (or their delegate) documented in a comment.
-4. Coordinate with the EOC and release managers to have this change shipped.
+1. Create an issue in the [Production issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new) that includes clear justification for why this change should be exempt
+2. Reference your work and project in this issue, and link the new issue to the relevant PCL issue. Include the estimated nARR impact
+3. Ensure that the new issue has approval from the VP Infrastructure Platforms (or their delegate) documented in a comment
+4. Coordinate with the EOC and release managers to have this change shipped
 
 ### Declaring a PCL
 
-Roles in declaring a Production Change Lock:
+Production Change Locks (PCLs) can be either **planned** (for recurring events like holidays) or **emergency** (for unexpected situations requiring immediate action). For recurring PCLs like Thanksgiving and end-of-year holidays, see the [Recent PCLs table](/handbook/engineering/infrastructure-platforms/change-management/#recent-pcls) which documents the standard dates.
 
-- Production Engineering:
-  - Responsible: Creates the change locks.
-  - Accountable: Ensures adherence to the change locks.
-- Software Delivery:
-  - Consulted: Provides input on dates and feasibility based on release activities
-  - Accountable: Ensures adherence to change locks and enforces them in auto-deploy processes
-- Engineering:
-  - Informed: Keeps track of change locks for development and planning purposes
-- Product:
-  - Informed: Keeps track of change locks for planning purposes
-- Security:
-  - Informed: Keeps track of change locks for security purposes
+#### Roles and responsibilities
 
-Steps to declare a new Production Change Lock (PCL):
+| Team | Role | Responsibilities |
+|------|------|------------------|
+| **Production Engineering** | Responsible & Accountable | Creates change lock issues and entries; ensures adherence to change locks |
+| **Software Delivery** | Consulted & Accountable | Provides input on dates and feasibility based on release activities; ensures adherence and enforces in auto-deploy processes |
+| **Engineering** | Informed | Tracks change locks for development and planning purposes |
+| **Product** | Informed | Tracks change locks for planning purposes |
+| **Security** | Informed | Tracks change locks for security purposes |
 
-1. Create a Change Issue and Change Lock entry
-   - Production Engineering creates a [C1 Change issues](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/new?issuable_template=change_pcl&issue[title]=Production+Change+Lock) that will block deployments and feature flags. Remember to mark this as `~change::in-progress` at the start of the PCL.
-   - Production Engineering creates a corresponding entry in [gl-infra/change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
-2. Review and Approval
-   - Software Delivery Engineering Managers (EMs) are added as reviewers
-   - Software Delivery EMs approves the changes
-3. Inform the Engineering Organization
-   - Software Delivery notifies the Engineering Organization through the #engineering-fyi Slack channel and updates the [internal document](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
-   - Software Delivery communicates (via [ChatOps Notify](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager?ref_type=heads#utilities)) the new PCL to relevant Slack channels, providing details on any changes required for deployment and release processes
+#### Declaring a planned PCL
 
-#### If this is an emergency PCL
+For recurring PCLs (such as Thanksgiving or end-of-year holidays), follow these steps:
 
-1. Check with the `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases.
-2. Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet.
-3. Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns.
+1. **Create tracking issues and entries** (Production Engineering)
+   - Create a [C1 Change issue](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/new?issuable_template=change_pcl&issue[title]=Production+Change+Lock) that will block deployments and feature flags
+   - Create a corresponding entry in [gl-infra/change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
+   - If needed, add specific dates to the [Recent PCLs table](/handbook/engineering/infrastructure-platforms/change-management/#recent-pcls) in this handbook page (recurring entries are already documented)
+   - Mark the issue as `~change::in-progress` at the start of the PCL period
+
+2. **Obtain review and approval** (Software Delivery)
+   - Add Software Delivery Engineering Managers (EMs) as reviewers on the change-lock merge request
+   - Software Delivery EMs review and approve the changes
+
+3. **Communicate to stakeholders** (Software Delivery)
+   - Notify the Engineering Organization through the `#engineering-fyi` Slack channel
+   - Add the entry to the [Engineering Week In Review](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
+   - Use [ChatOps Notify](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager?ref_type=heads#utilities) to communicate the PCL to relevant Slack channels
+   - Provide details on any changes required for deployment and release processes
+
+4. **Clean up after PCL ends** (Production Engineering)
+   - Close the C1 Change issue
+   - Remove any specific dated entries from the Recent PCLs table (keep recurring entries)
+
+#### Declaring an emergency PCL
+
+For unplanned PCLs (such as during critical incidents or unexpected events):
+
+1. **Assess the situation**
+   - Check with `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases
+   - Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet
+   - Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns
+   - Inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
+
+2. **Follow the planned PCL process with expedited approvals**
+   - Once the need is confirmed, follow steps 1-3 from the planned PCL process above
+   - Expedite approvals and communications given the urgent nature
+   - Clearly document the reason for the emergency PCL in the C1 Change issue
 
 ### Recent PCLs
 

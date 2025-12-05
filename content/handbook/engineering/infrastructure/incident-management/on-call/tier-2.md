@@ -31,14 +31,11 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 
 ### DevOps
 
-- Rotation Leader: Darva Satcher
+- Rotation Leader: [see who is on call](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G) (falls back to Michelle Gill)
 - Coverage: 24x5
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z)
 - Escalation History Link: [escalation](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K6P0Q3D6B7AYV0JT41DP0VME)
-- Slack Channels for Rotation Swaps:
-  - `#tier-2-devops-rotation-swaps-apac`
-  - `#tier-2-devops-rotation-swaps-emea`
-  - `#tier-2-devops-rotation-swaps-amer`
+- Slack Channel for Rotation Swaps: `#tier-2-devops-rotation-swaps`
 
 ### Runners Platform
 
@@ -47,6 +44,15 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
 - Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K7HSQ433CMD61V4RNS70BJ47)
 - Primary Slack Channel: #g_runners_platform
+
+### Fulfillment
+
+- Rotation Leader: James Lopez
+- Coverage: 24x5 (Monday-Friday, business hours)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K99JAT82M1D5HB1MVXX79WHR)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01K99K4HEXYB7Z7P21BTCY44BF)
+- Primary Slack Channel: #s_fulfillment_engineering
+- [More Information](/handbook/engineering/development/fulfillment/#escalation-process-for-incidents-or-outages)
 
 ### Dev Escalation
 

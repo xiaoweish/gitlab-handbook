@@ -10,7 +10,7 @@ Getting ready for your first on-call rotation? Here's what you need to do.
 
 Make sure you have everything installed and configured:
 
-- **Incident.io** app on your phone (optional but recommended) 
+- **Incident.io** app on your phone (optional but recommended)
 - **Slack** open so you can see incident channels and get notifications
 
 ### 2. Learn the Basics
@@ -18,7 +18,7 @@ Make sure you have everything installed and configured:
 Read through these quickly:
 
 - [On Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
-- [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)   
+- [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)
 - [Incident.io - Get started as an On-call responder](https://help.incident.io/articles/3472064049-get-started-as-an-on-call-responder)
 
 This doesn't need to be perfect. You're building familiarity, not becoming an expert overnight.
@@ -32,14 +32,14 @@ Who do I contact if I get paged and don't know what to do?
 - Escalate to your Engineering Manager if needed
 
 What Slack channels should I monitor?
-   
+
 - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
 - [#sscs-tier2-rotation-coordination](https://gitlab.enterprise.slack.com/archives/C09R509V25V)
 - Your team-specific channels:
   - Authentication team channel: #g_sscs_authentication/#authentication_lounge
   - Authorization team channel: #g_sscs_authorization
   - Pipeline Security team channel:#g_sscs_pipeline-security
- 
+
 ## The Night Before Your Shift
 
 - **Check your schedule** in Incident.io so you know exactly when you start

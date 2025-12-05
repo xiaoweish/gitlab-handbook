@@ -25,7 +25,7 @@ The Community Newsletter is scheduled to send on last Thursday of each month at 
 * GitLab Release Highlights
 * Resources: technical content from the GitLab Blog and other newsletters or resources.
 * Upcoming opportunities (e.g CFPs, projects)
-* Community Spotlight: a spotlight on our [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) 
+* Community Spotlight: a spotlight on our [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
 * Community Shoutout: sharing a tweet, video, or fun clip from the community.
 
 #### Submissions

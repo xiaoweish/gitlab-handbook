@@ -179,7 +179,7 @@ Target projects:
 We've established a two-tier translation workflow that balances speed and quality. AI-assisted translations are published to the documentation site before linguistic human review is complete, giving users faster access to the latest information. These translations are then reviewed by professional and specialized human translators and updated as needed for accuracy and quality. This approach ensures the localized documentation site stays as close as possible to the English version while we iteratively improve translation quality.
 Here's an overview diagram:
 
-```mermaid 
+```mermaid
 graph TD
     Start[English Source Files on Fork] --> A1[Step 1: Files added to Argo Translation Request]
     A1 --> A2[Files sent to Phrase]
@@ -232,7 +232,7 @@ Argos Multilingual's solutions team developed comprehensive parser configuration
 
 - Code blocks (triple-backtick and inline code)
 - URLs and GitLab-specific icon placeholders (e.g., `{check-circle}`, `{tanuki}`)
-- Alert boxes 
+- Alert boxes
 - Tabbed content syntax (`::Tabs`, `::TabTitle`, `::EndTabs`)
 - YAML headers, front matter, and navigation files with mixed content
 - Standalone i18n YAML/JSON files
@@ -284,7 +284,7 @@ Key settings:
 
 After the AI translations are uploaded to Phrase TMS, we run the custom [Tech Docs MR QA checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker). It currently checks only Markdown files and produces a list of errors that human linguists go through and fix. The second set of QA checks are happening directly in Phrase TMS, using its [list of QA checks](https://support.phrase.com/hc/en-us/articles/5709703799324-Quality-Assurance-QA-TMS#list-of-qa-checks-0-4). The issues listed by the Tech Docs MR QA checker and the Phrase TMS QA are fixed before the QA-ed Markdown file gets pushed into the fork as part of an AI Translation MR. The comprehensive list of QA checks was developed through investigation in [this issue](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/372#note_2861022087). Automated prevention logic was added to the AI translation script to prevent certain errors from occurring, while the QA checker validates other items that cannot be automatically prevented.
 
-Phrase TMS segments source files during parsing and restricts QA checks to individual segments without access to surrounding context. The [Tech Docs MR QA checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) script is used for context-dependent validation. 
+Phrase TMS segments source files during parsing and restricts QA checks to individual segments without access to surrounding context. The [Tech Docs MR QA checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) script is used for context-dependent validation.
 
 That's why we created the custom Tech Docs MR QA checker. This QA checker digests the whole source and target Markdown files and performs [all of these checks](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker#tech-docs-mr-qa-checker). Some of those checks are custom and are not implementable in Phrase TMS QA.
 

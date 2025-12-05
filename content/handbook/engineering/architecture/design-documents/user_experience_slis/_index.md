@@ -245,4 +245,4 @@ And 2 more events, emitted at the end of the flow, to signify error and success:
 
 ## History
 
-User Experience SLIs were formely named Covered Experience SLIs. It has been [renamed](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues/4347) to avoid clashing with industry SLA terminology.
+User Experience SLIs were formely named Covered Experience SLIs. It has been [renamed](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues/4347) to avoid clashing with industry SLA terminology, also used in our [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/).

@@ -271,7 +271,7 @@ Eligible team members may apply for tax advantages under the 30% ruling.
 
 <details markdown="1"\>
 
-<summary>How to Access</summary> 
+<summary>How to Access</summary>
 
 * Review eligibility on our [Visas page](/handbook/people-group/visas/#30-ruling-in-the-netherlands)
 * [Expense reimbursement available](/handbook/people-group/visas/#expensing)
@@ -285,7 +285,7 @@ Tax-advantaged bicycle purchase program to support sustainable commuting.
 
 <details markdown="1"\>
 
-<summary>Key Features</summary> 
+<summary>Key Features</summary>
 
 * Up to EUR 2,000 for bike purchase
 * Available every 2 years
@@ -296,7 +296,7 @@ Tax-advantaged bicycle purchase program to support sustainable commuting.
 
 <details markdown="1"\>
 
-<summary>How to Access</summary> 
+<summary>How to Access</summary>
 
 1. Email [payroll@savvy-group.eu](mailto:payroll@savvy-group.eu) with bike choice
 2. HR Savvy prepares contract addendum
@@ -306,7 +306,7 @@ Tax-advantaged bicycle purchase program to support sustainable commuting.
 
 <details markdown="1"\>
 
-<summary>Important Details</summary> 
+<summary>Important Details</summary>
 
 * For bikes over EUR 2,000, difference deducted from net salary
 * Tax benefit only applies to first EUR 2,000
@@ -319,7 +319,7 @@ Support for your home internet costs as part of our remote work setup.
 
 <details markdown="1"\>
 
-<summary>How to Access</summary> 
+<summary>How to Access</summary>
 
 * See [Global Travel and Expense Policy \- Internet section](/handbook/finance/expenses/#internet)
 
@@ -395,7 +395,7 @@ Time to bond with your new child and support your partner.
 
 <summary>How to Access</summary>
 
-* Notify [leaves@gitlab.com](mailto:leaves@gitlab.com) at least 3 weeks in advance 
+* Notify [leaves@gitlab.com](mailto:leaves@gitlab.com) at least 3 weeks in advance
 * Designate as "Parental Leave" in Workday
 
 </details>
@@ -475,7 +475,7 @@ Comprehensive coverage when you're unable to work due to illness.
 
 <details markdown="1"\>
 
-<summary\>Leave Entitlement</summary> 
+<summary\>Leave Entitlement</summary>
 
 * 100% salary for first 25 days
 * 70% salary continuation for up to 104 weeks total
@@ -485,7 +485,7 @@ Comprehensive coverage when you're unable to work due to illness.
 
 <details markdown="1"\>
 
-<summary>How to Report</summary> 
+<summary>How to Report</summary>
 
 * Select "Out Sick" in Workday
 
@@ -499,7 +499,7 @@ Employees of GitLab B.V. have further rights and responsibilities regarding sick
 * HRSavvy will be registering the sick time in their HR portal from the first day of absence (retrospectively).
 * GitLab has engaged with an occupational health and safety centre, called Leuk Personeel, to assist employees of GitLab B.V. who may need support while being on long-term sick leave.
 * If the team members is on long-term sick leave (8 days of more), the Absence Management team will instruct HRSavvy to register the team member at the occupational health and safety service, depending on the situation and agreement with the team member.
-* Team members are expected to be available and follow the applicable Act (Gatekeeper Act) and internal policy. 
+* Team members are expected to be available and follow the applicable Act (Gatekeeper Act) and internal policy.
 
 </details>
 

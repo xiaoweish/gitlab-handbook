@@ -169,3 +169,16 @@ For Slack notifications, you will be notified through a direct message from the 
 The following image shows the configuration.
 
 ![Incident.io personal alert configuration](/images/support/incident-io-personal-notifications.png)
+
+### Request access to the `@dedicated-ase` Slack group
+
+NOTE: This is applicable only for ASEs managing customers on GitLab Dedicated.
+
+To request access:
+
+1. File an access request using the [Slack Request template](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Slack_Request).
+1. Under **👨‍👩‍👧‍👦 Slack Group**, indicate the following:
+   - **Group handle**: `dedicated-ase`
+   - **Members**: Your GitLab email
+   - **Action**: `Update Group`
+1. Request manager approval for the access request.

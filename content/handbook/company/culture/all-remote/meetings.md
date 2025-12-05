@@ -177,7 +177,7 @@ All-remote meetings are made simpler given that there's no jockeying for space i
 
 A major enabler for reducing the quantity of meetings necessary at GitLab is our own product. GitLab is a collaboration tool designed to help people work better together whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 ### 7. Avoid hybrid calls
 
@@ -282,11 +282,11 @@ When working in an all-remote company, there is a strong tendency to avoid tradi
 1. Schedule breaks during calls longer than 1 hour.
 1. Keep in mind the downsides of time-zone shifting to attend these synchronous meetings. Team members in shifted time-zones may arrive with lower energy.
 1. Combine asynchronous activities between synchronous meetings.
-1. Take more time than you normally would to explain activities and intent, framing your position with [additional context](effective-communication/). In traditional offsites, understanding comes from observing others in the room, and this can be more difficult remotely. If you are leading the offsite, encourage people to have [short toes](/handbook/values/#short-toes) and [assume positive intent](/handbook/values/#assume-positive-intent) when it comes to being interrupted, as a higher-than-expected amount of back-and-forth may be necessary to achieve understanding.
+1. Take more time than you normally would to explain activities and intent, framing your position with [additional context](/handbook/company/culture/all-remote/). In traditional offsites, understanding comes from observing others in the room, and this can be more difficult remotely. If you are leading the offsite, encourage people to have [short toes](/handbook/values/#short-toes) and [assume positive intent](/handbook/values/#assume-positive-intent) when it comes to being interrupted, as a higher-than-expected amount of back-and-forth may be necessary to achieve understanding.
 1. If possible, spend a full day working together with breaks, and share a remote meal together [coffee-chat](informal-communication/#coffee-chats) style.
 1. Check your [tools](/handbook/tools-and-tips) to make sure they can support the synchronous setup you are proposing.
 
-All-remote virtual offsites are cost-effective and enable team members to pivot back to [life outside of work](people/#worklife-harmony) as soon as the meeting concludes. However, there is still great value in [in-person interactions](in-person/), and leaders should aim to include those opportunities when possible rather than shifting entirely to remote offsites.
+All-remote virtual offsites are cost-effective and enable team members to pivot back to [life outside of work](/handbook/company/culture/all-remote/) as soon as the meeting concludes. However, there is still great value in [in-person interactions](/handbook/company/culture/all-remote/), and leaders should aim to include those opportunities when possible rather than shifting entirely to remote offsites.
 
 ### How do I run a remote board meeting?
 

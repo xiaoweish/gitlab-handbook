@@ -179,7 +179,7 @@ To be able to launch and maintain the execution of our web application, we will 
     ```
 
 1. Our code will need to move the array binary to the www directory, and move the service definition file to the /lib/systemd/system directory. To achieve this, you can use scp. Add the following code block to your `script` section after the `ssh root@$ip 'ls /'` command:
-    
+
     ```bash
         - ssh root@$ip 'mkdir -p /www'
         - ssh root@$ip 'test -e /www/array && rm -f /www/array || echo "No existing /www/array to delete"'

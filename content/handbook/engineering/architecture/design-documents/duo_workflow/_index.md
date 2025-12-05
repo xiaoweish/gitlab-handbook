@@ -28,12 +28,11 @@ several components:
    infrastructure. The Workflow service is built on top of
    [LangGraph](https://github.com/langchain-ai/langgraph) and lives in a shared
    repo with the AI Gateway to allow code sharing.
-1. The Duo Workflow Executor, which is a Go binary that communicates via a long
-   running gRPC connection to the Workflow service and executes the arbitrary
-   commands. This is used to run workflows in CI Pipelines.
-1. The `gitlab-lsp` executor client which also communicates via a long running
-   gRPC connection to the Workflow service and exectues arbitrary commands. This
-   is used in our Editor Extensions (e.g. VS Code).
+1. The `gitlab-lsp` executor client which communicates via a long running
+   gRPC connection to the Workflow service and executes arbitrary commands. This
+   is used in our Editor Extensions (e.g. VS Code) or built separately as a
+   standalone binary that can be run in an interactive mode or a non-interactive
+   headless mode.
 
 In our first release we will support 2 execution modes:
 
@@ -70,12 +69,8 @@ Duo Workflow is built upon many different core components:
    it's own deployment separate from the AI Gateway.
 1. The [protocol buffers](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/contract/contract.proto)
    which form the contract between `Executor <-> Workflow Service` and `GitLab Rails <-> Workflow Service`
-1. The [Workflow executor](https://gitlab.com/gitlab-org/duo-workflow/duo-workflow-executor).
-   runs in CI jobs or on a user's local workstation. It is only responsible for
-   opening a gRPC connection to the Workflow service and executing the actions
-   it is told to.
 1. The [`gitlab-lsp` executor code](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/packages/lib_workflow_executor/src/executors/node/node_executor.ts)
-   which adheres to the same interface as the Go based Workflow executor.
+   It is only responsible for opening a gRPC connection to the Workflow service or a WebSocket connection to GitLab Rails and executing the actions it is told to do.
 
 #### Key constraints
 

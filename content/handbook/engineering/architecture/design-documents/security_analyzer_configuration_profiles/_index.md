@@ -98,7 +98,7 @@ sequenceDiagram
 
 ### Sequence for CI-based scans utilizing custom rule exclusions
 
-Here we are describing the process of configuring analyzers without requiring any changes on the analyzer side. 
+Here we are describing the process of configuring analyzers without requiring any changes on the analyzer side.
 
 **Note:** This approach doesn't require any changes to analyzers, but the analyzer teams must document the folder structure of rules for each analyzer version. This is required because the rule extraction job will look for rules in image layers based on this information.
 

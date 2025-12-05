@@ -1401,7 +1401,7 @@ LinkedIn Lead Gen forms can be used to drive event registration without adding a
      - {{my.epic link}} - this can be a link to a GitLab epic or Asana project
      - {{my.landingpageURL}}
      - {{my.utm}} - Fill in the utm_campaign value (leave the rest of the utms as-is). You can use the [UTM Generator](/handbook/marketing/utm-strategy/#how-to-create-utms) to create the campaign UTM.
-     - {{my.reply email}} 
+     - {{my.reply email}}
      - Partner Campaigns: update the {{my.partner name}} and {{my.CRM Partner ID}}. This is used for Last Interesting Moment and partner lead processing.
      - If your program qualifies for Action Streams (currently only available for Security), please update the {{my.Action Stream}} token with the relevant type here.
 1. Clone processing campaigns and emails into your program.

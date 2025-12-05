@@ -24,7 +24,7 @@ The ten models described here should actually be viewed on a spectrum or a slidi
 
 Once you've identified a model that should work for you, commit to the transition fully - but be open to iterating as feedback comes in.
 
-For more, see GitLab's [guide to transitioning a company to remote work](transition/).
+For more, see GitLab's [guide to transitioning a company to remote work](/handbook/company/culture/all-remote/).
 
 {{< youtube "_HhlqwJsNyM" >}}
 
@@ -86,7 +86,7 @@ What distinguishes this model from hybrid-remote or remote-first is that the off
 
 The biggest benefit to this model is flexibility for team members. Individuals can theoretically choose where and how they work, keeping access to the office for networking and collaboration while also having focus time away from its distractions.
 
-However, job seekers should [inquire](evaluate/) to what degree remote workers are supported in such environments. There is a marked difference between *allowing* remote and *supporting* remote. Some employers believe that remote employees are bypassing a commute, therefore no additional support is warranted.
+However, job seekers should [inquire](/handbook/hiring/) to what degree remote workers are supported in such environments. There is a marked difference between *allowing* remote and *supporting* remote. Some employers believe that remote employees are bypassing a commute, therefore no additional support is warranted.
 
 Other employers make concerted efforts to ensure that remote workers feel included, valued, and welcomed.
 
@@ -94,7 +94,7 @@ Firms such as [Twitter](https://blog.twitter.com/en_us/topics/company/2020/keepi
 
 ## 5. Hybrid-remote
 
-There are many flavors of [hybrid-remote](hybrid-remote/). The key attribute of a hybrid-remote arrangement is that *some* employees — but not all — are allowed to work remotely 100% of the time. These organizations have at least one physical office, and on any given day, a significant portion of the team physically commutes to that location.
+There are many flavors of [hybrid-remote](/handbook/company/culture/all-remote/). The key attribute of a hybrid-remote arrangement is that *some* employees — but not all — are allowed to work remotely 100% of the time. These organizations have at least one physical office, and on any given day, a significant portion of the team physically commutes to that location.
 
 Who works remotely, and who is in the office? This is where hybrid models vary the most. For some teams, certain people are in the office all or most of the time, and others are remote all or most of the time. Other companies are experimenting with assigned remote days and in-office days for everyone. At some workplaces, the employee can choose where they work and how. At many others, it's up to management.
 
@@ -102,7 +102,7 @@ Who works remotely, and who is in the office? This is where hybrid models vary t
 
 Hybrid-remote is one of the most popular models currently being explored by organizations worldwide. The potential benefits are many: workplace flexibility; lower overhead from reduced attendance; increased productivity; and the potential for around-the-clock work.
 
-However, hybrid-remote is a [tempting compromise that masks many downsides](hybrid-remote/). In a hybrid-remote organization, leaders are forced to manage two fundamentally distinct ways of working. There is administrative burden to manage a default-onsite experience and a default-offsite experience, and some employees may choose to oscillate between the two.
+However, hybrid-remote is a [tempting compromise that masks many downsides](/handbook/company/culture/all-remote/). In a hybrid-remote organization, leaders are forced to manage two fundamentally distinct ways of working. There is administrative burden to manage a default-onsite experience and a default-offsite experience, and some employees may choose to oscillate between the two.
 
 While such organizations work well for some employees, it's important to note that many hybrid-remote companies are not comfortable being publicly labeled as such. Their job vacancies may not be listed as remote-friendly. Should you apply for such a role, be prepared to lobby for assuming the role in a remote environment every step of the way.
 
@@ -120,7 +120,7 @@ In an effort to ensure that there is only ever one playing field to manage, some
 
 ### Benefits and challenges of remote days
 
-This approach may lead to stronger remote muscle being built, and [remote-first workflows](how-to-work-remote-first/) used on remote days could become the default even on colocated days. The entire team is subject to a [forcing function](how-to-work-remote-first/): on some workdays, office equipment and workflows just aren't an option.
+This approach may lead to stronger remote muscle being built, and [remote-first workflows](/handbook/company/culture/all-remote/) used on remote days could become the default even on colocated days. The entire team is subject to a [forcing function](/handbook/company/culture/all-remote/): on some workdays, office equipment and workflows just aren't an option.
 
 Remote days can be very beneficial to teams seeking a reduction in commute time, but who also want to keep equitable "face time" and in-person interaction without excluding any members of the team. Meetings can be scheduled on office days, while remote days can effectively become focus days. This also provides some flexibility for team members to reduce work/life conflict.
 
@@ -128,9 +128,9 @@ However, this can be challenging because of the significant context switch that 
 
 ## 7. Remote first
 
-Remote-first organizations optimize their workplaces for remote. They create documentation, policies, and [workflows](how-to-work-remote-first/) that work when assuming that 100% of the organization is remote, even if some continue to occasionally visit a company-owned office.
+Remote-first organizations optimize their workplaces for remote. They create documentation, policies, and [workflows](/handbook/company/culture/all-remote/) that work when assuming that 100% of the organization is remote, even if some continue to occasionally visit a company-owned office.
 
-These companies work to ensure that offices are simply [venues to work remotely from](how-to-work-remote-first/#offices-are-simply-venues-to-work-remotely-from), and are not the epicenter of power or culture.
+These companies work to ensure that offices are simply [venues to work remotely from](/handbook/company/culture/all-remote/), and are not the epicenter of power or culture.
 
 [Quora shifting to remote-first](https://news.ycombinator.com/item?id=23646164) in June 2020 is an example of this, as is [Upwork's move](https://twitter.com/hydnbrwn/status/1263840533144727552) in May 2020.
 
@@ -160,7 +160,7 @@ Second, a timezone-biased company that wants to scale its team can run into sour
 
 "All-remote" describes organizations that do not maintain offices and work globally across many time zones. [GitLab is an all-remote company](terminology/), with [team members](/handbook/company/team) in 65+ countries.
 
-In all-remote companies, there is no effort placed on trying to coordinate team members to a given time zone. Rather, a bias towards [asynchronous communication](asynchronous/) encourages documentation, discourages synchronous meetings as a default for collaboration, and provides greater flexibility for each member to determine the working hours that best suites their [lifestyle](people/).
+In all-remote companies, there is no effort placed on trying to coordinate team members to a given time zone. Rather, a bias towards [asynchronous communication](asynchronous/) encourages documentation, discourages synchronous meetings as a default for collaboration, and provides greater flexibility for each member to determine the working hours that best suites their [lifestyle](/handbook/company/culture/all-remote/).
 
 This goes beyond enabling a work from home arrangement; all-remote creates a work from *anywhere* arrangement.
 

@@ -18,7 +18,7 @@ Please read the next sections on [GitLab Support's Purpose](#gitlab-supports-pur
 | I want to see tickets | Get a [Light Agent ZenDesk account](#requesting-a-zendesk-light-agent-account). |
 | My customer can't open a ticket (or they get closed)  | Make sure they are a [support contact](https://about.gitlab.com/support/managing-support-contacts/#managing-contacts). Or maybe, [they can't log into ZenDesk](#if-a-customer-cannot-login-to-gitlab-support-zendesk--customer-portal).  |
 | Customer is asking about a ticket | Check the status of the ticket in Zendesk with your Light Agent account. Reach out to the assigned Support Engineer, or add an internal note with the customers ask. If there is a need, you can open a [Support Ticket Attention Requestion (STAR)](#i-want-to-escalate-a-ticket). If no ticket, [open one](#requesting-support-for-customers) .|
-| My customer has [an emergency](https://about.gitlab.com/support/definitions/#Definitions%20of%20Support%20Impact)! | The customer must send a **new** [email](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency) (internal) to [trigger an emergency](https://about.gitlab.com/support/#how-to-trigger-emergency-support). If not an emergency, you can [STAR it](#i-want-to-escalate-a-ticket). |
+| My customer has [an emergency](https://about.gitlab.com/support/definitions/#Definitions%20of%20Support%20Impact)! | If a Support entitled customer needs to raise an emergency they should first attempt to do so via the support portal forms listed in [How to engage emergency support](https://about.gitlab.com/support/#how-to-trigger-emergency-support). If the form is not available or reachable for the customer, they may also send a **new** [email](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency) (internal). If the issue does not meet Support's definition of an emergency, you can open a [STAR](#i-want-to-escalate-a-ticket). |
 | My customer has a subscription / license issue  | If a [ticket with the customer](#requesting-support-for-customers) is not possible, open [an internal request](#internal-requests).  |
 
 This is not an exhaustive list. For anything else you believe the Support team covers, please check the table of contents or search this page.
@@ -52,7 +52,7 @@ If your customer contacts you requiring technical support, the following options
     - **Note:** To submit the form you must have a [Zendesk Light Agent account](#requesting-a-zendesk-light-agent-account), which all GitLab team members can request. The account also enables team members to see customer tickets in Zendesk, and leave notes for the Support team.
 
 1. In sensitive cases where asking a customer to open a ticket would aggravate a situation, you can open a Support ticket on behalf of the customer via [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). To Do it, select the option `Create a support ticket on behalf of a prospect or customer` in the dropdown `What is this request concerning?` and fill in all the required fields.
-   - **Note:** This process should **not** be used for: 
+   - **Note:** This process should **not** be used for:
      - Adding organization support contacts. In this case, customer should contact support team directly on their own.
      - L&R Internal Requests.
 

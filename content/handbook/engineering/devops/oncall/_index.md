@@ -6,7 +6,7 @@ Welcome to the DevOps Tier 2 On-Call program! This documentation will guide you 
 
 ## What is Tier 2 On-Call?
 
-[Tier 2 on-call](/handbook/engineering/devops/oncall/understanding-the-basics) is the second level of incident response here at GitLab meant to engage Subject Matter Experts from the Core DevOps domains. When critical issues affect our services, Tier 2 engineers are the specialists who handle domain-specific problems that go beyond what our first-line responders can resolve. Tier 2 on-call integrates with other on-call rotations including IMOC (Incident Manager on Call) and EOC (Engineer On Call), which all follow similar [handoff continuity](/handbook/engineering/devops/oncall/handoff-and-continuity), and [communication and culture](/handbook/engineering/devops/oncall/communication-and-culture) guidelines. However, you should not be in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations) if you are participating in Tier 2 on-call. 
+[Tier 2 on-call](/handbook/engineering/devops/oncall/understanding-the-basics) is the second level of incident response here at GitLab meant to engage Subject Matter Experts from the Core DevOps domains. When critical issues affect our services, Tier 2 engineers are the specialists who handle domain-specific problems that go beyond what our first-line responders can resolve. Tier 2 on-call integrates with other on-call rotations including IMOC (Incident Manager on Call) and EOC (Engineer On Call), which all follow similar [handoff continuity](/handbook/engineering/devops/oncall/handoff-and-continuity), and [communication and culture](/handbook/engineering/devops/oncall/communication-and-culture) guidelines. However, you should not be in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations) if you are participating in Tier 2 on-call.
 
 ## Getting Started
 
@@ -18,7 +18,7 @@ Understanding how the rotation works is essential. Learn how team members are [a
 
 ## Tracking and Improvement
 
-We track performance metrics to measure [success](/handbook/engineering/devops/oncall/measuring-success) and understand what we're aiming for, and Rotation Leaders perform [proactive reviews](/handbook/engineering/devops/oncall/rotation-leader/#regular-reviews). We actively seek feedback and suggestions for improvements, and we welcome you to share your experience with the program. 
+We track performance metrics to measure [success](/handbook/engineering/devops/oncall/measuring-success) and understand what we're aiming for, and Rotation Leaders perform [proactive reviews](/handbook/engineering/devops/oncall/rotation-leader/#regular-reviews). We actively seek feedback and suggestions for improvements, and we welcome you to share your experience with the program.
 
 Questions? Ask your [rotation leader](/handbook/engineering/devops/oncall/rotation-leader). We're here to help you succeed!
 

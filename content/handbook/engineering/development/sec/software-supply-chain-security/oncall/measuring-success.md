@@ -336,7 +336,7 @@ As an on-call engineer, you contribute by:
 - Celebrating wins and learning from failures
 - Sharing knowledge across domains
 - Contributing to runbook development
- 
+
 ### Related Pages
 
 - [Rotation Leader](/handbook/engineering/development/sec/software-supply-chain-security/oncall/rotation-leader) — Rotation leaders track these metrics

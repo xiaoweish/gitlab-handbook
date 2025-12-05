@@ -215,7 +215,7 @@ The fields are available in the **Technical Evaluation** section of an opportuni
 
 #### Customer Success Plan
 
-- Required for all opportunities $300k+ Net ARR where an SA is meaningfully engaged
+- Required for all opportunities $100k+ Net ARR where an SA is meaningfully engaged
 - Must be populated with a link to the plan document
 - Plan should be continuously developed and updated throughout the opportunity lifecycle until deal closure
 - See [Customer Success Plans](/handbook/solutions-architects/processes/activity-capture/customer-success-plans) for more details

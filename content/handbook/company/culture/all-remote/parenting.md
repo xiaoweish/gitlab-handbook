@@ -24,14 +24,14 @@ When looking for a parent-friendly job, instead of focusing on the specific role
 
 While there are numerous [advantages to remote work](remote-benefits/), being able to pair working and parenting/caregiving is considered an enormous benefit to many people.
 
-1. You have more [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](people/#those-who-value-flexibility-and-autonomy) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
+1. You have more [flexibility](https://web.archive.org/web/20200606214525/https://shedoesdatathings.com/post/1-year-at-gitlab/) in your [daily life](/handbook/company/culture/all-remote/) (for [kids](https://about.gitlab.com/blog/2019/07/25/balancing-career-and-baby/), parents, friends, groceries, sports, deliveries).
 1. No more time, [stress](https://www.forbes.com/sites/markeghrari/2016/01/21/a-long-commute-could-be-the-last-thing-your-marriage-needs/), or money wasted on a [commute](https://www.inc.com/business-insider/study-reveals-commute-time-impacts-job-satisfaction.html) (subway and bus fees, gas, car maintenance, tolls, etc.).
 1. You can optimize your life for superior air quality and medical facilities, a healthier community environment, and better schools for your children, rather than access to onsite jobs.
 1. Expectant parents have the autonomy to more easily plan around and attend doctor's appointments, optimize for their physical comfort during the day, and work [non-linear workdays](non-linear-workday/) to build in rest when needed.
 1. Ability to [travel to other places](https://about.gitlab.com/blog/2017/01/31/around-the-world-in-6-releases/) without taking vacation (family, fun, etc.).
-1. Freedom to [relocate](/handbook/people-group/relocation), be [location independent](https://about.gitlab.com/blog/2019/06/25/how-remote-work-at-gitlab-enables-location-independence/), or even [travel with other remote professionals](resources/#organizations-for-traveling-remote-work).
+1. Freedom to [relocate](/handbook/people-group/relocation), be [location independent](https://about.gitlab.com/blog/2019/06/25/how-remote-work-at-gitlab-enables-location-independence/), or even [travel with other remote professionals](/handbook/company/culture/all-remote/).
 1. You can [set up and decorate your office or workspace](https://community.thriveglobal.com/how-remote-work-can-reduce-stress-and-revitalize-your-mindset/) in whatever way [works best for you](https://about.gitlab.com/blog/2019/08/01/working-remotely-with-children-at-home/).
-1. You can [choose your working hours](people/#worklife-harmony) based on when you're [most productive](asynchronous/).
+1. You can [choose your working hours](/handbook/company/culture/all-remote/) based on when you're [most productive](asynchronous/).
 
 ## Q: What are the challenges of work from home parenting?
 
@@ -85,7 +85,7 @@ If appropriate, consider inviting your child or children into meetings, or let t
 
 ## Q: What are some tips for balancing parenting and work as a remote employee?
 
-Parents bring a great deal of wisdom and experience to the workforce and contribute to a diverse and inclusive culture. No one should feel pressured to apologize for being a parent or [caregiver](people/#caretakers). Instead, embrace the multiple roles you embody and take a few pointers from some of GitLab's employees who are both remote workers and parents/caregivers.
+Parents bring a great deal of wisdom and experience to the workforce and contribute to a diverse and inclusive culture. No one should feel pressured to apologize for being a parent or [caregiver](/handbook/company/culture/all-remote/). Instead, embrace the multiple roles you embody and take a few pointers from some of GitLab's employees who are both remote workers and parents/caregivers.
 
 ### Create and reinforce supportive values
 
@@ -97,7 +97,7 @@ Parents will only get so far in juggling work and parenting without organization
 
 GitLab expires all Slack messages after 90 days as a remote-first forcing function. This serves multiple purposes.
 
-1. It forces work to begin and end in GitLab ([the product](gitlab-for-remote/))
+1. It forces work to begin and end in GitLab ([the product](/handbook/company/culture/all-remote/))
 1. It lowers [anxiety](mental-health/) often associated with chat tools by reinforcing a [bias towards asynchronous workflows](/handbook/values/#bias-towards-asynchronous-communication)
 1. It reminds employees that the tool's primary function is [informal communication](informal-communication/), where parents can converse about challenges and solutions related to parents. (We're humans first, colleagues second!)
 
@@ -168,7 +168,7 @@ It's not impossible to work from home while being a parent or caregiver; it's in
 >
 > When I joined GitLab, it was great to see things in people's calendars like `baby time`, `homework with kids`, `date night`, etc. Part of [onboarding](getting-started/) was [coffee chats](informal-communication/#coffee-chats) so I saw these "meetings" on calendars as I tried to schedule chats. It reinforced our [family first operating principle](/handbook/values/#family-and-friends-first-work-second), and also normalized these activities. It helped me understand that I could set up similar boundaries and not sacrifice bed time or something similar just to have an empty hour on my calendar. — [*Seth B.*](https://gitlab.com/sethgitlab)
 
-<!-- From family time to unforgettable adventures, there are [many great stories](stories/) of how remote work has impacted the lives of GitLab team members and their families around the world. -->
+<!-- From family time to unforgettable adventures, there are [many great stories](/handbook/company/culture/all-remote/) of how remote work has impacted the lives of GitLab team members and their families around the world. -->
 From family time to unforgettable adventures, there are many great stories of how remote work has impacted the lives of GitLab team members and their families around the world.
 
 ## Other resources

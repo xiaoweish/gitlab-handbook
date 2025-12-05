@@ -132,6 +132,42 @@ Types like `ticket` and `incident` have mandatory widgets needed for their assoc
 These required widgets are defined as part of the system-defined type definition and
 inherited by converted custom types via `converted_from_system_defined_identifier`.
 
+### Implementation and release plan
+
+We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
+
+#### Beta
+
+For Beta (what we want to demo)
+
+1. System-defined types
+2. Migrate Service Desk issues to tickets
+3. Reduce type checks to bare minimum and prepare both BE and FE to consume "any kind of type" for at least the project level.
+4. Admin section at the admin settings(organization does not support editing for now) and/or top group level where users can
+   1. List types
+   2. Rename project work item types
+   3. Create new project level work item types
+5. New types can have an icon and behave like issues in terms of widgets and hierarchy. Users can associate new types to custom fields and status lifecycles in the top-level group.
+
+#### GA (MVC1)
+
+For GA (what we want to ship)
+
+1. Add cascading setting to enable/disable a type on any hierarchy level
+2. Add setting to lock visibility for groups/projects on the top level
+
+#### Remaining iterations
+
+For completeness the remaining iterations/phases that would follow after GA/MVC1 are these. They don't necessarily depend on each other so the order could be changed:
+
+1. [Widget customization on work item types](https://gitlab.com/groups/gitlab-org/-/epics/20075)
+2. [Customizable types within groups and configurable hierarchy](https://gitlab.com/groups/gitlab-org/-/epics/20076)
+3. [Enhanced configuration options for types (policies)](https://gitlab.com/groups/gitlab-org/-/epics/20077)
+
+#### Timeline
+
+The target dates are linked in the [internal wiki page](https://gitlab.com/groups/gitlab-org/plan-stage/-/wikis/Plan-Stage-Roadmap/Configurable-Work-Item-Types#target-dates) which may change depending on implementation blockers.
+
 ## Decision registry
 
 1. [Configure types at the root namespace-level for SaaS instances and at the organization-level for self-managed instances](https://gitlab.com/groups/gitlab-org/-/epics/7897#note_2795232631).

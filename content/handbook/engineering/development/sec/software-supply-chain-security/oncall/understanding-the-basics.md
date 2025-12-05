@@ -45,7 +45,7 @@ graph TD
 
 When you're on-call, you're responsible for being reachable during your shift (8-hour blocks aligned with your timezone), responding within 15 minutes when you get paged with a critical issue, investigating and resolving problems in your domain (Authentication, Authorization, or Pipeline Security), communicating progress and next steps during incidents, documenting what happened so others can learn from it, and handing off to the next on-call engineer when your shift ends.
 
-You're not expected to know everything or fix every problem instantly. You're expected to be available, engaged, and willing to dig into issues when they arise.
+You're not expected to know everything or fix every problem instantly. You're expected to be available, engaged, and willing to dig into issues when they arise. It's very possible, that an authentication engineer may not be able to fully debug or investigate every pipeline security issue. That's perfectly acceptable. You will do your best, and then reach out to that team's slack or escalate to the secondary layer to help find a team member from that team.
 
 ## Why Do We Have Tier 2 On-Call?
 

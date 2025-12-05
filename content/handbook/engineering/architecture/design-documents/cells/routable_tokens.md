@@ -261,9 +261,9 @@ classify_service.classify(
 
 The Topology Service routes by the available information following this precedence:
 
-1. `o`
-1. `g`
 1. `p`
+1. `g`
+1. `o`
 1. `u`
 1. `c`
 

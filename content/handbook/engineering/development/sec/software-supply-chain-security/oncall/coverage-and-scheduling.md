@@ -68,7 +68,7 @@ If you are currently in the IMOC rotation and you have been selected for Tier 2 
 
 - Confirm with the [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6) slack channel that your offboarding will not negatively impact the IMOC rotation, if it does not then proceed with Offboarding from the IMOC rotation
 - Onboard into the Tier 2 rotation
- 
+
 ## How Shifts Are Distributed Fairly
 
 Your rotation leader considers:

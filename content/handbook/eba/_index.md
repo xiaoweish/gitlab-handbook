@@ -40,7 +40,7 @@ This page details processes and general guidelines specific to the Executive Bus
 
 ## Contact us
 
-Please feel free to ping/hang out with us in slack at #eba-team. If you need to quickly communicate with the entire team please @ mention exec-admins in slack. 
+Please feel free to ping/hang out with us in slack at #eba-team. If you need to quickly communicate with the entire team please @ mention exec-admins in slack.
 
 ## Meeting request requirements
 
@@ -73,7 +73,7 @@ Please follow the instructions above for scheduling a call with your customer, p
 If you are an EBA and your Executive is requesting customer meetings while onsite or virtually, please reach out to the relevant sales account teams, or refer to the following contacts as a helpful starting point. These contacts will assist in engaging the proper Sales representatives:
 
 - **AMER**: Bob Stevens, VP AMER Sales
-- **APJ (APAC/Japan)**: Craig Nielsen, VP APJ Sales 
+- **APJ (APAC/Japan)**: Craig Nielsen, VP APJ Sales
 - **EMEA**: Duncan Greenwood, VP EMEA Sales
 
 Please contact the @sales-eba-team with any questions.

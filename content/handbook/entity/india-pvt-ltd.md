@@ -91,14 +91,14 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 1. Shortly after your start date, you will receive an email from Connect and Heal with Log in details
 2. Download the CNH App, login with your GitLab email address and the OTP received on your official email
 3. Update your personal details and book through the app
-4. Booking confirmation within 48 hours, post health check reports available inapp under order summary 
+4. Booking confirmation within 48 hours, post health check reports available inapp under order summary
 5. See full instructions on slides 31-35 of the [India Benefit Deck](https://drive.google.com/file/d/1sqHJEL28ZFwDYq3Y5B5TIqTLIGkf7Z8Z/view)
 
 </details>
 
 <details markdown="1">
 
-<summary>Contact Information</summary> 
+<summary>Contact Information</summary>
 - Customer Care:  `gitlab.support@connectandheal.com`; +91 - 91118 91118
 - Pranav Ramakanthan: `pranav.ramakanthan@connectandheal.com`
 - Dr Mansi Pandit:  `mansi.pandit@connectandheal.com`

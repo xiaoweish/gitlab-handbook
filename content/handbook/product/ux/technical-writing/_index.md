@@ -188,6 +188,23 @@ When a Technical Writer [is on PTO](#technical-writer-pto), the whole team acts 
 
 <!-- vale handbook.Spelling = NO -->
 
+### Section leads
+
+Technical Writing Managers are assigned to key [sections](/handbook/product/categories/).
+The designated Manager is the go-to person for their assigned sections. They represent technical
+writing in the leadership group, and act as the point of contact for the team.
+
+{{% product/tech-writing-sections %}}
+
+These sections represent:
+
+| Area                      | Assigned Manager |
+|:--------------------------|:--------------------|
+| AI                        | {{< member-by-name "Sarah Watt" >}} |
+| Analytics & Monetization (incl. Growth and Fulfillment)  | {{< member-by-name "Diana Logan" >}} |
+| Core DevOps               | {{< member-by-name "Michael Belton" >}} |
+| Security & Platforms (incl. Dedicated)      | {{< member-by-name "Robert Landry" >}} |
+
 ### Stage leads
 
 {{< alert type="note" >}}
@@ -375,7 +392,7 @@ that need to be regularly completed:
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
 | 19.1| June 2026 | TBD | TBD | {{< member-by-name "Uma Chandran" >}} |
-| 19.0| May 2026 | TBD | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
+| 19.0| May 2026 | TBD | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
 | 18.11| April 2026 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
 | 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |

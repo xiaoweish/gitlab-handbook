@@ -22,25 +22,19 @@ twitter_image: '/images/tweets/handbook-marketing.png'
 
 We develop umbrella, corporate-level messaging to establish GitLab as market and category leader. We conduct research to define, evolve, and measure the health of the GitLab brand. We provide brand stewardship and governance, empowering internal and external advocates to become brand champions.
 
-### Product and Solution Marketing
-
-[Product and Solution Marketing](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/): We develop insights, positioning, and messaging that communicate the value of our platforms and solutions.
-
-Product and Solution Marketing consists of several specialities including [core product marketing](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/core-product-marketing/),  [customer advocacy](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/), [market insights](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/market-insights/), [analyst relations](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/analyst-relations/), and [competitive intelligence](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/competitive-intelligence/).
-
-We create positioning and messaging to fuel demand and adoption of GitLab's solutions and products. We develop market and competitive intelligence in order to develop actionable insights on market trends, customer needs, and competitive insights that guide go-to-market and product strategy. We identify, recruit, and activate customer advocates to demonstrate momentum and trust in the market.
-
 ### Creative
 
 [Design](/handbook/marketing/brand-and-product-marketing/design/) and [video](/handbook/marketing/brand-and-product-marketing/brand-video/) - Deliver creative content and experiences that elevate our brand and fuel demand.
 
 We develop our brand visual identity design to ensure it stays relevant in the market and reflects the benefits and quality of our product. We are the creative partners for GitLab marketing. We create, conceptualize, and design high quality brand experiences.
 
-### Content
+### Product Marketing: Core, Solutions and Content Strategy
 
-[Content](/handbook/marketing/brand-and-product-marketing/content/) - Showcase our leadership through easy-to-find content that is educational, thought-provoking, and market-defining.
+[Product Marketing](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/): We develop insights, positioning, and messaging that communicate the value of our [core platform](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/core-product-marketing/) and our [vertical / horizontal solutions](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/) with a unified [content strategy](/handbook/marketing/brand-and-product-marketing/content/).
 
-We create, review, and improve content to establish GitLab as the leader in modern software development and DevOps, while also sharing the company's vision for the future. We create content that maintains and improves our search rankings around key terms. We create content for go-to-market campaigns that drive awareness, growth, engagement, and conversion.
+We create positioning and messaging to fuel demand and adoption of GitLab's solutions and products. We develop market and competitive intelligence in order to develop actionable insights on market trends, customer needs, and competitive insights that guide go-to-market and product strategy. We identify, recruit, and activate customer advocates to demonstrate momentum and trust in the market.
+
+Our [content strategy](/handbook/marketing/brand-and-product-marketing/content/) focuses on creating content that is educational, thought-provoking, and market-defining. We create, review, and improve content to establish GitLab as the leader in modern software development and DevSecOps, while also sharing the company's vision for the future. We create content that maintains and improves our search rankings around key terms. We create content for go-to-market campaigns that drive awareness, growth, engagement, and conversion.
 
 ## Our core capabilities
 

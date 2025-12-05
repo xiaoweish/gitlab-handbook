@@ -30,7 +30,7 @@ Read through these quickly:
 
 - [Understanding the Basics](/handbook/engineering/devops/oncall/understanding-the-basics)
 - [On Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
-- [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)   
+- [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)
 - [Incident.io - Get started as an On-call responder](https://help.incident.io/articles/3472064049-get-started-as-an-on-call-responder)
 - [Walk-throughs and FAQs](https://docs.google.com/document/d/1shCf1FuskKrzrTMb60hq0YP0ftbiqvqvHytJK-GlYnA/edit?tab=t.0)
 
@@ -41,7 +41,7 @@ This doesn't need to be perfect. You're building familiarity, not becoming an ex
 Who do I contact if I get paged and don't know what to do?
   
 - Contact the [Incident Rotation Leader on Call](https://app.incident.io/gitlab/on-call/schedules/01K611ZT9YX2PSA8WAMEP6A66G?startTime=2025-10-13T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline)
- 
+
 ## The Night Before Your Shift
 
 - **Check your schedule** in [Incident.io](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z?startTime=2025-10-13T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline) so you know exactly when you start

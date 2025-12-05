@@ -139,11 +139,11 @@ To do that, track subsequent activity on issues that you have closed and adjust 
 
 ## Availability
 
-Issues with `~"bug::availability"` label directly impacts the availability of GitLab.com SaaS. It is considered as another category of `~"type::bug"`.
+Issues with `~"bug::availability"` label directly impacts the availability of GitLab SaaS (GitLab.com or a GitLab Dedicated Tenant). It is considered as another category of `~"type::bug"`.
 
 For the purposes of [Incident Management](/handbook/engineering/infrastructure/incident-management/), incident issue severities are chosen based on the `availability` severity matrix below.
 
-We categorize these issues based on the impact to GitLab.com's customer business goal and day to day workflow.
+We categorize these issues based on the impact to the customer's business goal and day to day workflow.
 
 The prioritization scheme adheres to our [product prioritization](/handbook/product/product-processes/#prioritization) where security and availability work are prioritized over feature velocity.
 
@@ -151,10 +151,10 @@ The presence of these severity labels modifies the standard severity labels(`~"s
 
 | Severity | Availability impact | Time to mitigate (TTM)(1) | Time to resolve (TTR)(2) | Minimum priority |
 |-|-|-|-|-|
-| `~"severity::1"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/monthly-releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
-| `~"severity::2"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users, but a reasonable workaround is available.<br/><br/>Impacts between 5%-20% of users without an available workaround | Within 24 hrs | Within 7 days |  `~"priority::1"` |
-| `~"severity::3"` | Broad impact on GitLab.com and minor inconvenience to typical user's workflow. No workaround needed.<br/><br/>Impacts up to 5% of users | Within 72 hrs | Within 30 days | `~"priority::2"` |
-| `~"severity::4"` | Minimal impact on GitLab.com typical user's workflow to less than 5% of users <br/><br/>May also include incidents with no impact, but with importance to resolve to prevent future risk| Within 7 days | Within 60 days | `~"priority::3"` |
+| `~"severity::1"` | Problem on GitLab SaaS blocking the typical user's workflow<br/><br/>Impacts 20% or more of users in GitLab.com or a tenant on Dedicated, without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/monthly-releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers <br/>**AND/OR**<br/> Causes repeated incidents on SaaS hindering our ability to onboard new customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
+| `~"severity::2"` | Problem on GitLab SaaS blocking the typical user's workflow<br/><br/>Impacts 20% or more of users on GitLab.com or a tenant on Dedicated, but a reasonable workaround is available.<br/><br/>Impacts between 5%-20% of users on GitLab.com or a tenant on Dedicated without an available workaround | Within 24 hrs | Within 7 days |  `~"priority::1"` |
+| `~"severity::3"` | Broad impact on GitLab SaaS and minor inconvenience to typical user's workflow. No workaround needed.<br/><br/>Impacts up to 5% of users on GitLab.com or a tenant on Dedicated| Within 72 hrs | Within 30 days | `~"priority::2"` |
+| `~"severity::4"` | Minimal impact on GitLab SaaS typical user's workflow to less than 5% of users on GitLab.com or a tenant on Dedicated <br/><br/>May also include incidents with no impact, but with importance to resolve to prevent future risk| Within 7 days | Within 60 days | `~"priority::3"` |
 
 (1) - Mitigation uses non-standard work processes, eg. hot-patching, critical code and configuration changes. Owned by Infrastructure department, leveraging available escalation processes (dev-escalation and similar)
 

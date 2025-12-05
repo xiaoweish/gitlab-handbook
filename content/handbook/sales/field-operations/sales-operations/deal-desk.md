@@ -896,9 +896,9 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 
 ##### Creating a Professional Services Quote for Standard Services
 
-- If you are selling a standard PS SKU, this is a templated package with a set scope and number of hours associated to the deliverables that informs off-the-shelf pricing. This does not require any custom scoping or additional SOW terms. The SKU should be added to the Quote in Zuora and included on the Order Form. 
+- If you are selling a standard PS SKU, this is a templated package with a set scope and number of hours associated to the deliverables that informs off-the-shelf pricing. This does not require any custom scoping or additional SOW terms. The SKU should be added to the Quote in Zuora and included on the Order Form.
 - Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12-month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor-led training offering(s)).
-- For Standard Services, a signed Order Form is sufficient to book the deal. Note: Some customers may also require the issuance of a PO. 
+- For Standard Services, a signed Order Form is sufficient to book the deal. Note: Some customers may also require the issuance of a PO.
 - Effective August 06, 2025, if you are selling services through a Channel Partner, you must use the service SKU with “(Ecosystem)” in the SKU name (i.e., “GitLab CI/CD Training - Onsite (Ecosystem)”).
 - For more information on Professional Services SKUs please see the [GitLab Services Catalog](https://about.gitlab.com/services/catalog/)
 
@@ -915,8 +915,8 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 - Create a New Business Opportunity and select "Professional Services Only" under "Opportunity Record Type."
 - Create a new subscription quote under the Professional Services opportunity by following the steps above under "new Subscription Quote."
   - **If the SOW contains purely Professional Services**, select the applicable GitLab Custom Service SKU:
-    - **Custom Service Package - Fixed Fee ($330 per hour)**: This SKU is to be used when we plan to invoice a customer upfront for a Fixed Fee price that has been scoped with a Services Engagement Manager, based on a set $330/hour bill rate. As a best practice, any negotiated and approved discounts on this SKU should be structured in a way that supports discounting the full List Price of the SOW to a maximum of two (2) decimal places. 
-    - **Custom Service Package - Hourly T&M**: This SKU is to be used when we plan to invoice a customer monthly for the hours consumed on a project that has been scoped with a Services Engagement Manager - Time & Materials. This is not the same as our Fixed Fee structure, which is when we invoice a customer for a fixed price up front based on predetermined scope & hours. 
+    - **Custom Service Package - Fixed Fee ($330 per hour)**: This SKU is to be used when we plan to invoice a customer upfront for a Fixed Fee price that has been scoped with a Services Engagement Manager, based on a set $330/hour bill rate. As a best practice, any negotiated and approved discounts on this SKU should be structured in a way that supports discounting the full List Price of the SOW to a maximum of two (2) decimal places.
+    - **Custom Service Package - Hourly T&M**: This SKU is to be used when we plan to invoice a customer monthly for the hours consumed on a project that has been scoped with a Services Engagement Manager - Time & Materials. This is not the same as our Fixed Fee structure, which is when we invoice a customer for a fixed price up front based on predetermined scope & hours.
   - **If the SOW contains purely Education Services**, select the matching training and/or certification SKUs. Update the price to reflect the total price on the SOW. If you cannot find a match, use the `Custom PS Education Services` SKU.
   - **If the SOW contains a mixture of Professional Services and Education Services**, two separate quotes should be created under the same opportunity.
     - Create one quote using the correct GitLab Custom Service SKU (Custom Service Package - Fixed Fee ($330 per hour) or Custom Service Package - Hourly T&M) and reflect the List Price and any approved Discounts for this portion of the Services in the SOW.
@@ -924,12 +924,12 @@ To learn more about the SuperSonics Billing and Subscription Management experien
     - The sum of the values from these two quotes should equal to the total price on the SOW. **Note: Once this second quote is added, it is likley to overwrite the "Professional Services Value" field against the opportunity. Please ensure that this field continues to reflect the sum of both quotes, in line with the overall SOW.**
   - To determine which portion of the SOW is for Professional Services vs. Education Services, note the following: Education and Services are split out on the SOW in separate sections. The Education portion would display standard SKU names such as "CI/CD Training" and "Admin Training" and will contain a total cost for the full Education portion. The Services portion would be custom, but would often denote "Time and Materials" or "PS Hours" and will contain a total cost for the full Services Portion.
 
-**Note:** 
+**Note:**
 
-- Please set up any custom services SKUs on a Quote in SFDC **before** sending a Statement of Work for signature. This will help alleviate potential issues on the backend when incorrect SKUs are set up or discounts are negotiated in a manner that is difficult for us to include in Zuora CPQ. For example, Zuora CPQ discounts are limited to 2 decimal points at the Quote level. This means discounts should be included in the SOW that align with how our Quoting system operates.    
-- Discount approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y). 
-- All Custom Service SKUs require approval from Revenue on the Quote to ensure alignment between the SKU & SOW requirements. 
-- The SAE/AE remains responsible for obtaining all required approvals. As well as any SKU or discount approvals, this also includes non-standard payment terms. Once approved, the Custom SOW will be sent to the customer for signature. 
+- Please set up any custom services SKUs on a Quote in SFDC **before** sending a Statement of Work for signature. This will help alleviate potential issues on the backend when incorrect SKUs are set up or discounts are negotiated in a manner that is difficult for us to include in Zuora CPQ. For example, Zuora CPQ discounts are limited to 2 decimal points at the Quote level. This means discounts should be included in the SOW that align with how our Quoting system operates.
+- Discount approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y).
+- All Custom Service SKUs require approval from Revenue on the Quote to ensure alignment between the SKU & SOW requirements.
+- The SAE/AE remains responsible for obtaining all required approvals. As well as any SKU or discount approvals, this also includes non-standard payment terms. Once approved, the Custom SOW will be sent to the customer for signature.
 
 - To gain support from the Professional Services team with a Custom SOW, initiate a scoping issue using the [Services Calculator](https://services-calculator.gitlab.io/) and work with a Professional Services [Engagement Manager](/handbook/customer-success/professional-services-engineering/engagement-mgmt/).
 

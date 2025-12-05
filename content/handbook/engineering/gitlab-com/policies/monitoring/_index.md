@@ -11,7 +11,7 @@ tags:
 
 ## Purpose
 
-This policy specifies how GitLab ensures continuous monitoring of GitLab.com services, how are SLAs, logging and capacity planning defined.
+This policy specifies how GitLab ensures continuous monitoring of GitLab.com services, logging and capacity planning are defined.
 
 GitLab implements these measures to ensure compliance with various policies and agreements within the cloud environment, and to ensure that any potential security issues are quickly identified.
 
@@ -29,53 +29,9 @@ This policy applies to all GitLab.com monitoring services in support of the stat
 
 ## Procedure
 
-- GitLab defines how service availability is calculated
+- GitLab defines how Availability is calculated in the [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/)
 - GitLab defines how logs are collected, and analyzed
 - GitLab defines capacity management procedures
-
-### Service Availability Definition
-
-Service Availability is the percentage of time during which the platform is in an available state. Other states are _degraded_ and _outage_.
-
-Each of the _user facing_ services have two Service Level Indicators (SLI): the [Apdex](https://en.wikipedia.org/wiki/Apdex) score, and the [Error rate](https://en.wikipedia.org/wiki/Bit_error_rate).
-The Apdex score is generally a measure of the service performance (latency).
-The Error rate measures the percentage of requests that fail due to an error (usually, a `5XX` status code).
-
-A service is considered available when:
-
-1. The Apdex score of the service is _above_ its Service Level Objective ([SLO](https://en.wikipedia.org/wiki/Service-level_objective)),
-1. _AND_ The error rate is _below_ its Service Level Objective ([SLO](https://en.wikipedia.org/wiki/Service-level_objective)).
-
-An example of available `web` service; within a 5 minute period:
-
-- At least 90% of requests have a latency within their "satisfactory" threshold
-- AND, less than 0.5% of requests return a 5XX error status response.
-
-A service is unavailable, if, for 5 minutes:
-
-- Less than 90% of requests have a latency within their "satisfactory" threshold
-- **OR**, more than 0.5% of requests return a 5XX error status response.
-
-In other words, a service needs to simultaneously meet both of its Service Level Objectives (SLO) targets in order to be considered available. If either target is not met, the service is considered unavailable.
-
-The availability score for a service is then calculated as the percentage of time that it is available. The Availability score for _each_ service combined define the platform Service Availability. This number indicates the availability of GitLab.com for a select period of time.
-
-For example, if service becomes unavailable for a 10 minute period, the availability score will be:
-
-- 99.90% for the week (10 070 minutes of availability out of 10 080 minutes in a week)
-- 99.97% for the month (43 190 minutes of availability out of 43 200 minutes in the month)
-
-Finally, the availability metric for GitLab.com is calculated as a weighted average availability over the following services ([weights](https://gitlab.com/gitlab-com/runbooks/blob/master/services/service-catalog.yml) in brackets):
-
-1. `web` (5)
-1. `api` (5)
-1. `git` (5)
-1. `registry` (1)
-1. `ci runners` (0)
-1. `pages` (0)
-1. `sidekiq` (0)
-
-The availability score can be seen on the [SLA dashboard](https://dashboards.gitlab.net/d/general-slas/general-slas?orgId=1&from=now%2FM&to=now), and the Service Availability target is set as an [Infrastructure key performance indicator](/handbook/engineering/infrastructure/performance-indicators/#gitlabcom-availability).
 
 ### Log management
 

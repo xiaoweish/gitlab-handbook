@@ -8,7 +8,7 @@ description: "This Hands-On Guide demonstrates how to monitor your GitLab Kubern
 ## Objectives
 
 The objective of this lab is to demonstrate how to use Prometheus and Grafana for log analysis and monitoring.
-    
+
 ## Task A. Access the Prometheus Service
 
 1. GitLab's Prometheus server can be reached via TCP port 9090. To access this port, you need to create a proxy into your Kubernetes cluster. This can be done with the following command:

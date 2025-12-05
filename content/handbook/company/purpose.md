@@ -57,7 +57,7 @@ We empower how people work by providing thought leadership on remote work which 
 1. Enable more companies to work remotely, which spreads job opportunities more evenly globally across regions and countries
 1. Published [The Remote Playbook](https://learn.gitlab.com/suddenlyremote) and the [Remote Work Report](/handbook/company/culture/all-remote/remote-work-report/): with over 100,000 downloads, it's the de facto blueprint as the world transitions to remote work
 1. GitLab's all-remote culture is being taught to execs and business students via case studies with [Harvard Business School](https://www.hbs.edu/faculty/Pages/item.aspx?num=57917) and [INSEAD](https://web.archive.org/web/20230608075828/https://www.insead.edu/conversations/gitlab-can-all-remote-scale)
-1. All remote and remote-first [job boards](/handbook/company/culture/all-remote/jobs/#all-remote-and-remote-first-job-boards)
+1. All remote and remote-first [job boards](/handbook/company/culture/all-remote/)
 1. Reaching hundreds of thousands of remote transitioners via our [How to Manage a Remote Team](https://www.coursera.org/learn/remote-team-management) course on Coursera
 1. REMOTE by GitLab Event
 1. Network effects around evangelizing the remote movement: 30+ organizations openly [inspired by GitLab](/handbook/)

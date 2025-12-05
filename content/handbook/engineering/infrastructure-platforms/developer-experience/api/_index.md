@@ -3,6 +3,12 @@ title: "API team"
 description: "The API team enables GitLab contributors to efficiently build and maintain APIs that are discoverable and stable for customers"
 ---
 
+## Team scope
+
+The API team owns GitLab's API architectures, standards, and platform-wide capabilities. Contact us for cross-cutting API concerns, design patterns, or foundational improvements. For feature-specific endpoints or functionality, [reach out to the team that owns that feature area](/handbook/product/categories/features/).
+
+Please direct all API team requests to our [request for help process](/handbook/engineering/infrastructure-platforms/developer-experience/api/#working-with-us). Alternatively, GitLab team members are welcome to attend our [office hours](https://docs.google.com/document/d/1MuN71IU-Y_EhMRKouiANMHdz7yG5znhO4lhT0Lyfdpk/edit?tab=t.0#heading=h.k0ifed17isg9) held at **11am UK time** on the last Tuesday of the month.
+
 ## Mission
 
 The API team owns GitLab's REST and GraphQL APIs as a product, and enables API-first development across GitLab. As part of Developer Experience, the API team provides tooling, processes, and practices to help contributors efficiently build and maintain APIs for customers.
@@ -32,16 +38,6 @@ The API team transforms GitLab into an API-first platform where APIs are a core 
 These initiatives create a flywheel effect: better documentation drives adoption, deprecation management builds trust, data insights guide improvements, and development tools make it all sustainable.
 
 As the owners of APIs at GitLab, the API team provides the stewardship and platform-level investment needed to transform our APIs into a product customers can rely on. Through scalable automation and tooling rather than one-off fixes, we achieve economies of scale that benefit both contributors and customers.
-
-## Areas of responsibilities
-
-```mermaid
-flowchart LR
-    API[API Team] --> REST[REST API]
-    click REST "https://docs.gitlab.com/api/rest/"
-    API --> GQL[GraphQL API]
-    click GQL "https://docs.gitlab.com/api/graphql/"
-```
 
 ## Team structure
 

@@ -30,7 +30,7 @@ See the [dedicated page](/handbook/security/product-security/application-securit
 
 ### HackerOne Process
 
-See the [dedicated page](/handbook/security/product-security/application-security/runbooks/hackerone-process/) to read about our HackerOne process.
+See the [dedicated page](/handbook/security/product-security/psirt/runbooks/hackerone-process/) to read about our HackerOne process.
 
 ### Security Dashboard Review
 
@@ -50,7 +50,7 @@ On the day of the security release several things happen in order:
 - All security patches are pushed to the public repository.
 - The public is notified via the GitLab blog release post, security alerts email, and Twitter.
 
-The GitLab issue should then be closed and - after 30 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/application-security/runbooks/hackerone-process/#closing-out--disclosing-issues).
+The GitLab issue should then be closed and - after 30 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/#closing-out--disclosing-issues).
 
 ### Process for disclosing security issues
 
@@ -164,7 +164,7 @@ a external
 metric that may be evaluated by users as an indication of GitLab's commitment
 to protecting our users and customers. It is also an important measurement that
 security researchers use when choosing to engage with the security team, either
-directly or through our [HackerOne Bug Bounty Program](product-security/application-security/runbooks/hackerone-process.md").
+directly or through our [HackerOne Bug Bounty Program](/handbook/security/product-security/psirt/runbooks/hackerone-process/).
 
 Vulnerabilities must be mitigated and remediated according to specific timelines.
 The timelines are specified in the [Vulnerability Management handbook](/handbook/security/product-security/vulnerability-management/sla/) (a [controlled document](controlled-document-procedure/)).

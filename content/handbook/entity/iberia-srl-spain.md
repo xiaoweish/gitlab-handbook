@@ -101,7 +101,7 @@ Timesheets contain 4 columns for logging worked time: **Time In, Time Out, Break
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
 
-In addition to the local benefits listed below, all Spain team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Spain team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -143,7 +143,7 @@ GitLab provides comprehensive medical insurance through AXA VIP (network \+ reim
 3. Add family members through the survey link in your onboarding documents  
 4. 25-day enrollment window for family members to receive same conditions  
 5. To add dependents during life events, complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd8YRqlEqfvlZgqUFm2fZ8A6JC5hKrm2JlZKInkUl_nQD3nww/viewform?usp=sf_link)  
-6. To opt out, review and complete the [Spain Medical Opt Form](https://docs.google.com/document/d/1Fz8kTyyu0SScMatTFI9r6vtIyWpuzdYW/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true) and send to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) 
+6. To opt out, review and complete the [Spain Medical Opt Form](https://docs.google.com/document/d/1Fz8kTyyu0SScMatTFI9r6vtIyWpuzdYW/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true) and send to [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com)
 
 </details>
 
@@ -166,7 +166,7 @@ GitLab provides comprehensive medical insurance through AXA VIP (network \+ reim
 <summary>Contact Information</summary>
 
 * Enrollment questions: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)  
-* Plan questions: Willis Towers Watson at [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)   
+* Plan questions: Willis Towers Watson at [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)
 * Coverage continuation after leaving: Contact WTW at [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)  and cc [Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)
 
 </details>
@@ -254,16 +254,16 @@ Comprehensive life insurance via Generali providing financial protection for you
 * **Default beneficiary order**: Spouse, Children‚ Parents, Legal heirs  
 * **Opt-out deadline**: Within one week of start date \- use [Spain Life Opt Form](https://docs.google.com/document/d/1uShnipck7CwJmP-d8Inpcupj-ILPn81U/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)
 
-</details> 
+</details>
 
 <details markdown="1">
 
 <summary>Contact Information</summary>
 
-* Benefits questions: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)   
+* Benefits questions: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 * Insurance provider questions: [Fernanda.dallagnese@wtwco.com](mailto:Fernanda.dallagnese@wtwco.com)
 
-</details> 
+</details>
 
 ## **Growing Family Leaves**
 
@@ -280,7 +280,7 @@ Comprehensive life insurance via Generali providing financial protection for you
   * 21-26: 90 days in past 7 years OR 180 days lifetime  
   * Over 26: 180 days in past 7 years OR 360 days lifetime
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -292,7 +292,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * Minimum 6 weeks required post-birth  
 * Can combine with part-time schedule or holiday time
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -303,7 +303,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 3. Absence Management team will provide additional guidance  
 4. Benefits paid directly by Social Security Administration
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -312,7 +312,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * **Premature birth**: Up to 13 additional weeks if hospitalization exceeds 7 days  
 * **Unpaid extended leave**: Up to 3 years with job protection (1 year same position guarantee)
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -321,7 +321,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * Request your [work-life certificate](https://balcellsgroup.com/employment-history-report/) at the "Tesorer√≠a de la Seguridad Social"  
 * Calculate your leave payment: [How Much Exactly Will You Get Paid On Leave](https://balcellsgroup.com/maternity-leave-spain/#How_much_exactly_will_you_get_paid_during_maternity_leave)
 
-</details> 
+</details>
 
 ### Parental leave
 
@@ -332,7 +332,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * All GitLab Full-Time Team Members.  
 * Team members have the right to parental leave to care for their child or foster child, until the child reaches eight years of age.
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -364,7 +364,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * Social Security contributions: 180 days in past 7 years OR 360 days lifetime  
 * Legal relationship with child required
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -376,7 +376,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 * Extra week for children with disabilities or health issues  
 * 100% salary coverage (up to ‚EUR 4,070.10)
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -387,7 +387,7 @@ Comprehensive life insurance via Generali providing financial protection for you
 3. Coordinate with Absence Management team  
 4. Benefits paid by Spanish government
 
-</details> 
+</details>
 
 ### Adoption & Foster Care Leave
 
@@ -402,7 +402,7 @@ Equal parental leave benefits for team members welcoming children through adopti
 * Older children: 10 weeks available  
 * Both parents eligible
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -413,7 +413,7 @@ Equal parental leave benefits for team members welcoming children through adopti
 3. Absence Management team will provide additional guidance  
 4. Benefits paid directly by Social Security Administration
 
-</details> 
+</details>
 
 ### Breastfeeding Leave
 
@@ -429,7 +429,7 @@ Additional support for new parents after parental leave ends, with flexible sche
   * 15 consecutive days after parental leave  
 * Paid at 100% by GitLab
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -437,7 +437,7 @@ Additional support for new parents after parental leave ends, with flexible sche
 
 Contact [leaves@gitlab.com](mailto:leaves@gitlab.com) who will advise you on next steps.
 
-</details> 
+</details>
 
 ## Time Off Policies
 
@@ -451,7 +451,7 @@ Generous paid time off to recharge and pursue personal interests.
 * 14 public holidays  
 * Must request at least 30 days in advance
 
-</details> 
+</details>
 
 ### Statutory Sick Leave
 
@@ -464,7 +464,7 @@ Protected time to recover from illness or injury with financial support.
 * Medical certification required from day 4  
 * Must have 180 days Social Security contributions in past 5 years for extended illness
 
-</details> 
+</details>
 
 <details markdown="1">
 
@@ -483,17 +483,17 @@ In case of occupational temporary disability, the subsidy is paid as follows:
 * Days 2-15: 75% pay (employer-paid)  
 * Day 16+: 75% (Social Security) up to six months
 
-</details> 
+</details>
 
 <details markdown="1">
 
 <summary>How to Report</summary>
 
-1. Notify your manager immediately and [leaves@gitlab.com](mailto:leaves@gitlab.com) if sick leave will exceed 3 days   
+1. Notify your manager immediately and [leaves@gitlab.com](mailto:leaves@gitlab.com) if sick leave will exceed 3 days
 2. Enter time in Workday using "Out Sick" label  
 3. Work-related injuries: Different payment structure applies
 
-</details> 
+</details>
 
 ### Emergency Leave
 
@@ -538,24 +538,24 @@ Support that's there when you need it.
 
 **Total Rewards Team**
 
-* Contact: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)   
+* Contact: [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
 * For: Benefits enrollment, questions, life events
 
 **Absence Management**
 
-* Contact: [leaves@gitlab.com](mailto:leaves@gitlab.com)   
+* Contact: [leaves@gitlab.com](mailto:leaves@gitlab.com)
 * For: All leave requests and documentation
 
 **Payroll Support**
 
-* Contact: [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com)   
+* Contact: [nonuspayroll@gitlab.com](mailto:nonuspayroll@gitlab.com)
 * Access: Through [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/) in Okta  
 * For: Payslip access, payroll questions
 
 **Willis Towers Watson (Benefits Broker)**
 
-* Contact: [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)   
-* Contact: [Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)   
+* Contact: [Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)
+* Contact: [Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)
 * For: Insurance questions, coverage details
 
 ### Important Administrative Information

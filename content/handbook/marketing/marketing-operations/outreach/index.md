@@ -328,7 +328,7 @@ The sync from Outreach to SFDC and vice versa will happen every 10 mins automati
 
 ## Triggers
 
-Triggers in Outreach automate actions and workflows based on specific prospect/account/task conditions. The following triggers are active in Outreach 
+Triggers in Outreach automate actions and workflows based on specific prospect/account/task conditions. The following triggers are active in Outreach
 
 | Trigger Name | Description  |
 | ------ | ------ |
@@ -373,7 +373,7 @@ Triggers in Outreach automate actions and workflows based on specific prospect/a
 - Allow them to preview the specific segments that will be discussed
 - Offer an opt-out option without requiring justification
 
-**2. For One-on-One Sessions:** 
+**2. For One-on-One Sessions:**
 
 - Manager and rep should jointly select calls to review
 - Balance challenging calls with successful ones (aim for 2:1 ratio of wins to improvement areas)
@@ -445,7 +445,7 @@ All employees in the org can view recorded calls for self-learning and professio
 | Sales Dev Enablement | May comment | Must follow quality standards |
 | All other team members | View only | Can share feedback through rep's manager |
 
-**Rationale** 
+**Rationale**
 
 While transparency in learning is valuable, unrestricted commenting can lead to:
 

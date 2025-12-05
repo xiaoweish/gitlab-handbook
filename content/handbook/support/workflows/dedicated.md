@@ -50,7 +50,7 @@ reproduction purposes. This instance can be accessed at the following URLs:
 - Grafana: https://grafana.dedicatedtestsandbox.gitlab-private.org
 - Switchboard: https://console.gitlab-private.org/tenants/40
 
-To receive an invite to the GitLab Dedicated instance, ask Armin, Daphne, Wade or Wei-Meng in [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V). 
+To receive an invite to the GitLab Dedicated instance, ask Armin, Daphne, Wade or Wei-Meng in [#support_gitlab-dedicated](https://gitlab.enterprise.slack.com/archives/C058LM1RL3V).
 
 You can also request an assigned GitLab Duo Enterprise seat.
 
@@ -200,9 +200,9 @@ When raising a GitLab Dedicated incident, you must complete all three steps:
 1. [Declare a Dedicated incident through Slack](../../engineering/infrastructure/incident-management/_index.md#reporting-an-incident).
    - Provide the `internal_reference` and `tenant_id` (also known as identifier) of the customer by referring to [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard).
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
-1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you: 
-   - Click on the button **📟 Escalate to someone** in the Slack channel, or 
-   - Type `/inc escalate` into the Slack channel. 
+1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you:
+   - Click on the button **📟 Escalate to someone** in the Slack channel, or
+   - Type `/inc escalate` into the Slack channel.
 
 You are now done raising the incident!
 

@@ -2,7 +2,7 @@
 title: LevelUp
 ---
 
-## Leveling Up LevelUp
+## LevelUp
 
 We're currently rolling out a new platform for LevelUp to better support the pace, demand, complexity, and culture of GitLab. This overhaul will allow team members to engage around learning in a completely different way, that links in with Talent, career pathing, project opportunities, and more.
 
@@ -20,8 +20,6 @@ With the launch of this new technology solution, it's important to note that Lev
 | **Platform** | Runs on ThoughtIndustries Learning System | Runs on Cornerstone Talent Experience Platform |
 | **Training Type** | Delivers external-facing product training | Delivers internal training for team members - including product, professional development, and compliance training |
 
-If you'd like to take any courses / certifications that are currently hosted on GitLab University, don't worry, we'll make them accessible via LevelUp.
-
 ## Benefits and Features
 
 The new Cornerstone Talent Experience Platform (TXP) offers significant improvements over our current learning management system, and is specifically designed to support internal employee development and career growth at GitLab. Key features include:
@@ -32,15 +30,172 @@ The new Cornerstone Talent Experience Platform (TXP) offers significant improvem
 - Seamless integration with our talent management infrastructure, ensuring skills development is reflected in performance data
 - Skills library linked to GitLab job architecture
 
-## Project Team
+## Platform Guide
 
-- Tre Ely - Sr Director Talent Management & Development
-- Jamie Allen - Sr Talent Development Program Manager
-- Michelle Bencomo - Sr Program Manager, People Leadership Group
+### Content Creation in LevelUp
 
-## Timeline
+There are a number of different ways content can be shared in LevelUp:
 
-The system is currently live for our engineering and security divisions, details on the company wide rollout to follow, but all team members will have access by the end of Q2.
+- **Bringing in content from third parties via direct integration** - e.g. Masterclass, Hone, etc.
+- **Creating content natively in LevelUp** - Best for simple, quick courses without much need for interactivity, or auditing of completion etc.
+- **Creating content in third party tools and uploading it into LevelUp** - Best for longer form content - built in collaboration with Talent Development team
+
+Here I will break down each of these in more detail.
+
+---
+
+### Bringing in third party content integrations 
+
+LevelUp runs on the Cornerstone Learning Management System. Cornerstone is one of the largest LMS platforms in the world, and as such, has partnerships with a number of content partners that can be set up to integrate directly into our learning catalogue. For example - O'Reilly, BizLibrary, CyberU, MadeCraft.
+
+These partnerships are generally set up via the Talent Development team. If you or your team are working with a content partner or vendor that could integrate with Cornerstone, please get in touch in the **#learninganddevelopment** Slack channel and we can explore the opportunity.
+
+---
+
+### Creating content natively in LevelUp
+
+LevelUp allows you to create content directly within the platform using three main content types: **SmartCards**, **Pathways**, and **Journeys**.
+
+### SmartCards
+
+SmartCards are individual pieces of content that form the foundation of learning in LevelUp. You can create various types of SmartCards:
+
+- **Web URL** - Link to external web content
+- **Uploaded Content** - Share documents, videos, or other files
+- **Text Card** - Write articles or text-based content directly in the platform
+- **Poll** - Gather feedback or opinions from learners
+- **Quiz** - Test knowledge with multiple choice questions
+- **Live Event** - Schedule and manage virtual training sessions
+- **Project** - Assign work that requires submission and grading
+- **SCORM File** - Upload industry-standard e-learning packages
+
+#### How to create a SmartCard
+
+1. Click **More > Tools > Manage content**
+2. Select **SmartCard**
+3. Choose the type of SmartCard you want to create
+4. Fill in the required information:
+   - **Title** - Give your content a clear, descriptive name
+   - **Description** - Explain what learners will gain from this content
+   - **Upload/Link** - Depending on your SmartCard type, upload a file or paste a URL
+   - **Skills** (optional) - Tag up to 3 skills that this content develops
+   - **Tags** (optional) - Add keywords to help others find your content
+   - **Level** - Select Beginner, Foundation, or Advanced
+   - **Duration** - Estimate how long it will take to complete
+   - **Content Type** - Categorize your content (e.g., Article, Video, Course)
+5. Set your **Privacy Settings** - Choose whether the content is Public or Private
+6. Click **Create Card** to publish, or **Save as Draft** to finish later
+
+**Tip:** The platform has AI-powered features that can help rewrite your titles and descriptions to make them more engaging. Look for the "Rewrite it for me" option when hovering over these fields.
+
+---
+
+### Pathways
+
+A Pathway is a curated collection of SmartCards organized around a specific topic or learning goal. Think of it as a structured learning journey - for example, an onboarding program for new employees or a certification course.
+
+Pathways allow you to:
+
+- Combine multiple SmartCards in a logical sequence
+- Mix different content types (videos, articles, quizzes, etc.)
+- Set prerequisites and mark certain cards as optional
+- Award badges upon completion
+
+#### How to create a Pathway
+
+1. Click **More > Tools > Manage content > Pathway**
+2. Enter your Pathway details:
+   - **Pathway Title** - Name your learning path
+   - **Description** - Explain the learning objectives and what learners will achieve
+   - **Upload Thumbnail** (optional) - Add an image to make your Pathway visually appealing
+   - **Skills** (optional) - Associate up to 3 skills with this Pathway
+   - **Tags** (optional) - Add searchable keywords
+   - **Level** - Choose the difficulty level
+   - **Provider Name** - Identify who created this content
+   - **Badge** (optional) - Set up a badge that learners earn upon completion
+3. Click **Continue**
+4. In the **Add SmartCards** section:
+   - Search for existing SmartCards to add to your Pathway
+   - Click **Create New SmartCard** to build content directly within the Pathway
+   - Use **Dynamic Pathway** to automatically generate up to 10 relevant SmartCards based on a topic
+   - Drag and drop SmartCards to reorder them
+   - Mark SmartCards as optional using the checkbox (at least one card must remain required)
+5. Click **Save as Draft** to continue editing later, or **Publish** to make it available to learners
+
+**Important note:** SmartCards created directly within a Pathway cannot be used independently or in other Pathways/Journeys - they're tied to that specific Pathway.
+
+---
+
+### Journeys
+
+Journeys take learning to the next level by combining multiple Pathways into a comprehensive learning experience. They're organized into sections, where each section can contain multiple SmartCards or even entire Pathways.
+
+There are three types of Journeys:
+
+- **Self-Paced** - Learners can access all sections immediately in any order
+- **Progressive Unlocking** - Learners must complete one section before the next unlocks
+- **Time-Based** - Content is released on a schedule over 1-12 weeks with a specific start date
+
+Journeys are ideal for complex skill development programs or long-term learning initiatives like leadership development tracks or certification programs.
+
+#### How to create a Journey
+
+1. Click **More > Tools > Manage content > Journey**
+2. Fill in the Journey details:
+   - **Journey Title** - Name your learning journey
+   - **Description** - Outline what learners will accomplish through this Journey
+   - **Upload Thumbnail** (optional) - Add a visual element
+   - **Skills** (optional) - Associate up to 3 skills
+   - **Tags** (optional) - Add searchable keywords
+   - **Level** - Select the proficiency level
+   - **Journey Type** - Choose Self-Paced, Progressive Unlocking, or Time-Based
+   - **Badge** (optional) - Reward learners with a badge upon completion
+3. Click **Continue**
+4. Organize your content into sections:
+   - Click to enter a **Section Title** for each grouping of content
+   - Within each section, search for existing SmartCards or create new ones
+   - Add existing Pathways as complete sections (you can also add a Pathway after saving the Journey by using the Context Menu on the Pathway)
+   - Use **Dynamic Pathway** to auto-generate relevant content
+   - Choose how the section displays: **Tile View** or **List View**
+   - Click **+ Create New Section** to add more sections
+   - Mark SmartCards as optional (at least one must remain required per section)
+5. Click **Save as Draft** or **Publish**
+
+**Best practice:** Design each section to build upon the previous one, creating a sense of progression. Try to keep similar content types together within sections for better learner engagement.
+
+---
+
+## Creating content in third party tools and uploading it into LevelUp
+
+If you're putting together a course that has requirements around completion tracking, or you'll be assigning it to a large group of users, it might be better to build it in collaboration with the Talent Development team using the **Articulate Rise** authoring tool. 
+
+The team has a number of licenses available for Rise that they use for authoring e-learning content. Depending on availability, demand, and the nature of your request, you may be granted a license yourself to create the content, or a Talent Development team member may collaborate with you to build the content themselves and go through stages of iteration and feedback to get your course to a completed state.
+
+Once completed, courses built in Articulate Rise are exported as SCORM files and uploaded to LevelUp as SCORM SmartCards, ensuring proper completion tracking and reporting.
+
+**Interested in building a course with Articulate Rise?** Get in touch in **#learninganddevelopment** and a team member will connect with you to:
+
+- Learn more about the nature of your request
+- Demo the Rise authoring tool
+- Understand your full requirements
+
+---
+
+## Channels
+
+Topic-based collections of content that help you discover learning materials on specific subjects. You can follow channels to stay updated when new content is added.
+
+## Groups
+
+Communities of learners organized around teams, departments, or shared interests. Groups allow content to be shared with specific audiences.
+
+## Manager Dashboard
+
+A tool for managers to view their team's learning activity, assign content to team members, and track progress on assigned learning materials.
+
+## Need help?
+
+For any questions about content creation in LevelUp, reach out in the **#learninganddevelopment** Slack channel. The Talent Development team is here to support you in creating engaging learning experiences.
 
 ## FAQs
 
@@ -69,195 +224,3 @@ The system is currently live for our engineering and security divisions, details
 
 - **I received a notification about compliance training, how can I check what courses I've completed in LevelUp??**
 - The best place to check is your [learning transcript](https://levelup.csod.com/DeepLink/ProcessRedirect.aspx?module=transcript), which can be accessed from the top navigation bar in the system by choosing More > System Transcript.
-
-## Platform Guide
-
-Read on below to learn about the functionality in LevelUp, including terminology, and guides to specific features.
-
-Watch the video below for more information on the content hierachy in LevelUp:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z4QpE-Mb-nE?si=Ig0hzrIdIW0RWLJn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-**Note**: Following some UX updates, you can now access the 'Create' option by navigating to More > Tools > Manage Content > 'Create New', or just head to [https://levelup.edcast.com/content](https://levelup.edcast.com/content)
-
-### Smartcards
-
-The basic unit of content in LevelUp. A SmartCard is a single piece of learning material like a video, article, quiz, or link to helpful resources.
-
-> **Note:** By default, all users can create SmartCards, but if you're interested in putting a Pathway together, please open an access request to be a course author in LevelUp, and assign it to @jallen16, who can uplift your access permissions.
-
-#### How to Create a SmartCard in LevelUp
-
-Creating a SmartCard is simple and allows you to share valuable learning content with your team or the wider organization.
-
-**Basic Steps**
-
-1. From the LevelUp homepage, click the Create button in the top navigation bar
-1. Select SmartCard from the options
-1. Choose the type of content you want to share (article, video, link, etc.)
-1. Add the URL or upload your content
-1. Fill in the title and description
-1. Set the estimated time to complete
-1. Add relevant tags to make your content discoverable
-1. Choose whether the content should be public or private
-1. Click Create to publish your SmartCard
-
-**Best Practices**
-
-- Clear Titles: Use descriptive titles that clearly indicate what the content is about
-- Add Instructions: Include a brief note telling learners what to do with the content
-- Set Accurate Time Estimates: Be realistic about how long it will take to consume the content
-- Use Relevant Tags: Add specific tags to help others discover your content
-- Consider Privacy Settings: Create SmartCards independently (outside of pathways) if you want them to be reusable across the platform
-- Add to Channels: Share your SmartCard to relevant channels to increase visibility
-- Quality Over Quantity: Focus on sharing truly valuable content that addresses specific learning needs
-
-Remember, SmartCards created within a Pathway will only be discoverable in that Pathway, while SmartCards created independently can be discovered and used across the platform.
-
-Watch the video below for a walkthrough on how to create Smartcards:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tDtdp3OdFDQ?si=WcxaZNeInM1nwC4v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-**Note**: Following some UX updates, you can now access the 'Create' option by navigating to More > Tools > Manage Content > 'Create New', or just head to [https://levelup.edcast.com/content](https://levelup.edcast.com/content)
-
-#### Smartcard Thumbnails
-
-We have a directory of branded Smartcard thumbnails available here for team members to use for content they're creating - you can [access it here](https://drive.google.com/drive/u/0/folders/1vhI_6VsQ9EZ9lCTMrD2lGrCM4HodQ55S).
-
-### Pathways
-
-Collections of SmartCards organized in a sequence to help you achieve a specific learning goal. Think of a Pathway as a short course made up of individual learning pieces.
-
-#### How to Create a Pathway in LevelUp
-
-A Pathway is a collection of SmartCards organized as a learning sequence. Here's how to create one:
-
-**Basic Steps**
-
-1. From the LevelUp homepage, click the **Create** button in the top navigation bar
-1. Select **Pathway** from the options
-1. Fill in the basic information: Title for your Pathway, a description explaining what learners will achieve, and any relevant tags
-1. Decide if your Pathway should be public or private
-1. Add existing SmartCards by using the search function
-1. Create new SmartCards directly within the Pathway if needed
-1. Arrange SmartCards in the desired order by dragging and dropping
-1. Enable "Lock" functionality if you want learners to progress in sequence
-1. Add a badge if applicable for Pathway completion
-1. Click **Create** or **Save** to publish your Pathway
-
-**Best Practices**
-
-- Organize content in a logical sequence from basic to advanced concepts
-- Include a clear introduction at the beginning explaining what learners will gain
-- Consider using Lock functionality for content that builds on previous knowledge
-- Add quizzes or knowledge checks to reinforce learning
-- Keep Pathways focused on a specific learning objective
-- Consider ending with next steps or related Pathways
-
-> **Note:** By default, all users can create SmartCards, but if you're interested in putting a Pathway together, please open an access request to be a course author in LevelUp, and assign it to @jallen16, who can uplift your access permissions.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mu_hRz69i0c?si=G3F2ukQzroGDHdAD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-**Note**: Following some UX updates, you can now access the 'Create' option by navigating to More > Tools > Manage Content > 'Create New', or just head to [https://levelup.edcast.com/content](https://levelup.edcast.com/content)
-
-### Journeys
-
-Larger learning experiences made up of multiple Pathways. Journeys offer comprehensive learning on a topic by combining several related Pathways into chapters or sections.
-
-### Channels
-
-Topic-based collections of content that help you discover learning materials on specific subjects. You can follow channels to stay updated when new content is added.
-
-### Groups
-
-Communities of learners organized around teams, departments, or shared interests. Groups allow content to be shared with specific audiences.
-
-### Manager Dashboard
-
-A tool for managers to view their team's learning activity, assign content to team members, and track progress on assigned learning materials.
-
-### Skills
-
-In Cornerstone, skills are the metadata that describe what you can do and know - like professional DNA that the system tracks and analyzes. They help connect you with the right learning content, projects, and opportunities to grow your capabilities, in keeping with your career and development goals.
-
-## Early Access for Compliance Training
-
-While LevelUp is being rolled out division by division, some team members outside of Engineering and Security are being granted early access to complete required compliance training. This ensures all team members can complete their mandatory training in one consistent platform. Compliance training was previously deployed through NavexENGAGE and other platforms; we will now centralize all compliance trainings on LevelUp.
-
-### What you need to know
-
-If you've been granted early access for compliance training:
-
-- Your access is currently limited to the compliance training section of LevelUp
-- You can complete and track your assigned compliance courses
-- Full platform access will be available when your division is rolled out (by end of Q2)
-- You've been enrolled in:
-  - **Code of Conduct**: Ethical decision-making and workplace guidance
-  - **Regulation FD**: Material information handling and disclosure practices
-- **Due Date**: (2025-07-11) July 11, 2025
-
-### Early Access FAQ
-
-<details>
-<summary>Why am I getting early access to LevelUp?</summary>
-
-You've been granted early access specifically to complete mandatory compliance training. Rather than having different team members use different systems, we're providing limited access to LevelUp so everyone can complete their compliance training in the same platform.
-</details>
-
-<details>
-<summary>What can I access with early access?</summary>
-
-With early access, you can only access the compliance training section of LevelUp. You'll be able to view, complete, and track progress on your assigned compliance courses. Full platform features will become available when your division officially rolls out LevelUp.
-</details>
-
-<details>
-<summary>When will I get full access to LevelUp?</summary>
-
-Full access to LevelUp will be granted when we launch for your division. All team members will have access by the end of Q2. Check back on this page for updated rollout timelines.
-</details>
-
-<details>
-<summary>How do I access my compliance training?</summary>
-
-You can use the direct links provided in your enrollment email to access specific courses. You should see the email from sender: "learning@gitlab.com".
-</details>
-
-<details>
-<summary>What if I can't access LevelUp or my training?</summary>
-
-For any technical issues or access problems with the LevelUp platform, please post in the **#fy26-levelup-support** Slack channel. The learning team will help resolve any access or technical issues.
-</details>
-
-<details>
-<summary>Who do I contact for questions about the training content?</summary>
-
-For questions about the actual content of the compliance training (not technical issues), please use the **#compliance-training** Slack channel. The compliance team monitors this channel and can answer content-specific questions.
-</details>
-
-<details>
-<summary>What happens if I don't complete the training by the due date?</summary>
-
-Compliance training is mandatory and must be completed by July 11, 2025. You'll receive reminder notifications at regular intervals. Managers will be notified if training remains incomplete after the due date.
-</details>
-
-<details>
-<summary>Will my learning history from the legacy system transfer over?</summary>
-
-Yes, your learning history is preserved and will be migrated to LevelUp over the coming weeks and months. You do not need to retake any courses you've already completed. The migration happens automatically - no action needed from you.
-</details>
-
-<details>
-<summary>Can I access other learning content besides compliance training?</summary>
-
-During the early access period, your access is restricted to compliance training only. Once your division officially rolls out LevelUp, you'll have access to all learning content, pathways, and platform features.
-</details>
-
-<details>
-<summary>Where can I find more information about LevelUp?</summary>
-
-For general information about LevelUp, including platform features and rollout updates, refer to the main sections of this handbook page. For immediate support, use the **#fy26-levelup-support** Slack channel.
-</details>
-
----
-
-*This section is temporary and will be removed once all divisions have full access to LevelUp.*

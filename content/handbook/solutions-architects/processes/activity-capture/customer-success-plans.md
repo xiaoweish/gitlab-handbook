@@ -25,8 +25,8 @@ A Customer Success Plan should be initiated when:
 
 1. An opportunity has completed Stage-3 Technical Evaluation with a technical win
 2. First Order opportunities for accounts with LAM over $2M in Proposal stage (Stage-4) and beyond
-3. All New or Growth Opportunities over $300k net ARR, in Proposal stage (Stage-4) and beyond
-4. All existing customers with upcoming Renewals, over $300k in ARR basis
+3. All New or Growth Opportunities over $100k net ARR, in Proposal stage (Stage-4) and beyond
+4. All existing customers with upcoming Renewals, over $100k in ARR basis
 
 *Note: SA Managers have discretion for additional opportunities to be included or excluded.*
 

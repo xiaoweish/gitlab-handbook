@@ -11,7 +11,7 @@ GitLab is one of the world's largest all-remote companies with over 1,500 [team 
 
 Our all-remote workforce implementation is featured in [The Journal of Organizational Design](https://link.springer.com/article/10.1186/s41469-020-00087-8). It is also the centerpiece of case studies authored by [Harvard Business School](https://www.hbs.edu/faculty/Pages/item.aspx?num=57917) and [INSEAD](https://publishing.insead.edu/case/gitlab).
 
-On this page and subpages, we'll share what "all-remote" really means, [how it works at GitLab](../tips#how-it-works-at-gitlab), some [tips and tricks](../tips/#tips-for-leaders-and-other-companies) for remote teams, and [resources](../resources/) to learn more.
+On this page and subpages, we'll share what "all-remote" really means, [how it works at GitLab](/handbook/company/culture/all-remote/), some [tips and tricks](/handbook/company/culture/all-remote/) for remote teams, and [resources](/handbook/company/culture/all-remote/) to learn more.
 
 ## The Remote Manifesto
 
@@ -63,7 +63,7 @@ You can learn more at GitLab's [remote team solutions page](../gitlab-for-remote
 
 As GitLab has grown, we've learned a lot about what it takes to build and manage a fully remote team, and want to share this knowledge to help others be successful.
 
-Find out [how GitLab makes it work](../tips/#how-it-works-at-gitlab).
+Find out [how GitLab makes it work](/handbook/company/culture/all-remote/).
 
 ## Advantages and benefits
 
@@ -99,7 +99,7 @@ Learn more about the [phases of remote adaptation](../phases-of-remote-adaptatio
 
 ## GitLab pioneers the 'Head of Remote' role
 
-By hiring a Head of Remote in 2019, GitLab [triggered a global movement](../head-of-remote/) of appointing a dedicated leader to evolve a company's remote fluency.
+By hiring a Head of Remote in 2019, GitLab [triggered a global movement](/handbook/company/culture/all-remote/) of appointing a dedicated leader to evolve a company's remote fluency.
 
 This page details the backstory of the movement's origins, explains what a Head of Remote is, provides job description templates, and open source certifications to enhance your markability as a remote work leader.
 
@@ -113,7 +113,7 @@ Learn what it takes to be a [great remote manager](../being-a-great-remote-manag
 
 All-remote organizations tend to attract people who place a high degree of value on autonomy, flexibility, empathy, and mobility. It also presents outsized opportunity for people who must live or prefer to live in rural areas, where well-paying careers in technical industries are few and far between.
 
-Learn more about the [types of people who are adopting a remote lifestyle](../people/).
+Learn more about the [types of people who are adopting a remote lifestyle](/handbook/company/culture/all-remote/).
 
 ## Non-linear workday
 
@@ -125,7 +125,7 @@ Learn more about what life can look and feel like when [embracing a non-linear w
 
 While all-remote isn't a value itself, it's something we do in order to practice our values.
 
-Learn how a collection of values at GitLab [contributes to a thriving all-remote environment](../remote-values/).
+Learn how a collection of values at GitLab [contributes to a thriving all-remote environment](/handbook/company/culture/all-remote/).
 
 ## Building and reinforcing a sustainable culture
 
@@ -143,11 +143,11 @@ Learn more about [combating burnout, isolation, and anxiety in the remote workpl
 
 Job seekers are wise to point their efforts towards companies that are built to support 100% remote. You're able to bypass hours of lobbying for a remote arrangement during the interview process, and you're assured that the tools you need to operate effectively from anywhere will be included from the get-go.
 
-Learn more about [all-remote and remote-first organizations leading the way,  job boards that curate high-quality remote roles, and informal job searching tactics](../jobs/).
+Learn more about [all-remote and remote-first organizations leading the way,  job boards that curate high-quality remote roles, and informal job searching tactics](/handbook/company/culture/all-remote/).
 
 ## How to evaluate a remote role
 
-Not every remote job is created equal. Learn more about [considerations and questions to ask when evaluating a remote role](../evaluate/).
+Not every remote job is created equal. Learn more about [considerations and questions to ask when evaluating a remote role](/handbook/company/culture/all-remote/).
 
 ## Getting started in a remote role
 
@@ -157,13 +157,13 @@ Learn more about [considerations and tips for starting a new remote role](../get
 
 Managing an all-remote company is much like managing any other company. It comes down to trust, communication, and company-wide support of shared goals.
 
-Learn more about [what's required to effectively and efficiently manage an all-remote company](../management/).
+Learn more about [what's required to effectively and efficiently manage an all-remote company](/handbook/company/culture/all-remote/).
 
 ## Forcing functions to work remote-first
 
 Whether it's unwinding from offices entirely and going all-remote, or attempting to create a level playing field for in-office and remote team members in a hybrid-remote arrangement, leaders should consider key forcing functions to ensure a commitment to remote-first practices.
 
-Learn more about [tactical, actionable steps](../how-to-work-remote-first/) that will send a clear message that leadership is serious about implementing remote in the organization.
+Learn more about [tactical, actionable steps](/handbook/company/culture/all-remote/) that will send a clear message that leadership is serious about implementing remote in the organization.
 
 ## Collaboration and whiteboarding with remote teams
 
@@ -189,11 +189,11 @@ Learn more about the [various stages of remote work](../stages/), from no remote
 
 ## Tips for working remotely
 
-Building a remote team or starting your first all-remote job? Check out our [tips for working remotely.](../tips/)
+Building a remote team or starting your first all-remote job? Check out our [tips for working remotely.](/handbook/company/culture/all-remote/)
 
 ## Resources
 
-Browse our [resources page](../resources/) to learn more about GitLab's approach, read about remote work in the news, and see what other companies are leading the way.
+Browse our [resources page](/handbook/company/culture/all-remote/) to learn more about GitLab's approach, read about remote work in the news, and see what other companies are leading the way.
 
 We've also compiled a [list of companies](/handbook/) that have been inspired by GitLab's culture.
 
@@ -203,25 +203,25 @@ GitLab envisions a world where talented, driven individuals can find roles and s
 
 Hiring across the globe isn't without its challenges. There are local regulations and risks unique to countries and regions around the globe. We believe that these challenges are worth overcoming, and opening our talent acquisition pipeline beyond the usual job centers creates a competitive advantage. We hope to see this advantage wane as more all-remote companies are created.
 
-Learn more about [hiring in an all-remote environment](../hiring/).
+Learn more about [hiring in an all-remote environment](/handbook/company/culture/all-remote/).
 
 ## Compensation
 
-While there are certain complexities to paying team members who are spread out in over 50 countries, we believe that it's worthwhile. Being an all-remote company enables us to [hire the world's best talent](../hiring/), not just the best talent from a few cities.
+While there are certain complexities to paying team members who are spread out in over 50 countries, we believe that it's worthwhile. Being an all-remote company enables us to [hire the world's best talent](/handbook/company/culture/all-remote/), not just the best talent from a few cities.
 
-Learn more about [compensation in an all-remote environment](../remote-compensation/).
+Learn more about [compensation in an all-remote environment](/handbook/company/culture/all-remote/).
 
 ## Learning and Development
 
 We believe that all-remote companies are at a competitive advantage when it comes to educating and developing team members.
 
-Learn more on how to make [learning and development a company-wide mindset in an all-remote environment](../learning-and-development/).
+Learn more on how to make [learning and development a company-wide mindset in an all-remote environment](/handbook/company/culture/all-remote/).
 
 ## Self-service
 
 It's not what you know. It's knowing **where to look**. This is true at GitLab and other organizations that are intentional about documenting processes, and it is entirely counter to how typical work environments are structured.
 
-Learn more about the [importance of self-searching, self-learning, and self-service in an all-remote organization](../self-service/).
+Learn more about the [importance of self-searching, self-learning, and self-service in an all-remote organization](/handbook/company/culture/all-remote/).
 
 ## Informal Communication
 
@@ -249,13 +249,13 @@ Learn how to decide when a meeting is necessary and [how to optimize them in an 
 
 Embracing text communication and learning to use it effectively requires a mental shift. This can feel unusual or even uncomfortable for those who come from a colocated environment, where in-person meetings and vocalized communiques are the norm.
 
-Learn more about [mastering the use of the written word in an all-remote setting](../effective-communication/).
+Learn more about [mastering the use of the written word in an all-remote setting](/handbook/company/culture/all-remote/).
 
 ## In-person interactions
 
 While there are tremendous advantages to operating a 100% remote company, leaders should consider being intentional about planning in-person elements, even if they're optional for team members.
 
-Learn more about [considerations for in-person interactions in a remote company](../in-person/).
+Learn more about [considerations for in-person interactions in a remote company](/handbook/company/culture/all-remote/).
 
 ## Workspace
 
@@ -271,29 +271,29 @@ Learn more about [balancing remote work and parenting](../parenting/).
 
 ## Stories
 
-Read the [stories](../stories/) of some of our team members and hear how remote work has impacted their lives.
+Read the [stories](/handbook/company/culture/all-remote/) of some of our team members and hear how remote work has impacted their lives.
 
 ## Interviews
 
-Read and listen to [interviews](../interviews/) on the topic of working remotely, hosted by GitLab team members.
+Read and listen to [interviews](/handbook/company/culture/all-remote/) on the topic of working remotely, hosted by GitLab team members.
 
 ## History
 
-Learn about [historical milestones, inflection points, and prescient interviews](../remote-history/) in the evolution and expansion of remote work.
+Learn about [historical milestones, inflection points, and prescient interviews](/handbook/company/culture/all-remote/) in the evolution and expansion of remote work.
 
 ## Hybrid-remote
 
 Hybrid-remote companies have one or more offices where a subset of the company commutes to each day, paired with a subset of the company that works remotely.
 
-Learn more about [advantages, challenges, and the primary differences between all-remote and other forms of remote working](../hybrid-remote/).
+Learn more about [advantages, challenges, and the primary differences between all-remote and other forms of remote working](/handbook/company/culture/all-remote/).
 
 ## Comparing All-Remote Benefits vs. Hybrid-Remote Benefits
 
-Learn more about the [differences in workplace experience](../hybrid-remote/) by individuals who are *remote by default* in an all-remote setting vs. a hybrid-remote setting, working with colleagues who are onsite by default.
+Learn more about the [differences in workplace experience](/handbook/company/culture/all-remote/) by individuals who are *remote by default* in an all-remote setting vs. a hybrid-remote setting, working with colleagues who are onsite by default.
 
 ## Transitioning or adding remote
 
-Learn more about [considerations for transitioning a colocated or hybrid-remote company to 100% remote](../transition/).
+Learn more about [considerations for transitioning a colocated or hybrid-remote company to 100% remote](/handbook/company/culture/all-remote/).
 
 ## What not to do when implementing remote
 
@@ -311,7 +311,7 @@ Learn more about [optimizing comfort and efficiency when taking your office with
 
 Particularly for those who are seeking a new role with an all-remote or remote-first company, events can be a great place to meet others who have experience and connections in the space.
 
-Learn more about [remote work conferences and summits, the power of networking, and the unique elements of experiencing a virtual event](../events/).
+Learn more about [remote work conferences and summits, the power of networking, and the unique elements of experiencing a virtual event](/handbook/company/culture/all-remote/).
 
 ## Remote internships
 
@@ -337,7 +337,7 @@ These remote work guides are written specifically for external parties who wish 
 
 ## All-remote Pick Your Brain interviews
 
-If people want advice on structuring or managing an all-remote organization, we'd love to connect. Learn more about [requesting a Pick Your Brain interview on all-remote](../pick-your-brain/).
+If people want advice on structuring or managing an all-remote organization, we'd love to connect. Learn more about [requesting a Pick Your Brain interview on all-remote](/handbook/company/culture/all-remote/).
 
 ## Contribute to this page
 

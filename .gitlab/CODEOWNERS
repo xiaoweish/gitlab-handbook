@@ -54,7 +54,7 @@
 /content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @yyugitlab
 /content/handbook/company/history.md @bill_staples
 /content/handbook/company/only-healthy-constraints.md @bill_staples
-/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @rhardarson @shreyasagarwal @jrabbits @mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
+/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @shreyasagarwal @jrabbits @mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
 /content/handbook/company/stewardship.md @bill_staples
 /content/handbook/leadership/ @bill_staples
 /content/job-families/board-of-directors/ @bill_staples @robin
@@ -97,7 +97,7 @@
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
-/content/handbook/engineering/architecture/ @ayufan @grzesiek @glopezfernandez @andrewn @nicholasklick @DylanGriffith @theoretick @shekharpatnaik @stanhu @fabiopitino @tkuah @ntepluhina @jessieay @vitallium
+/content/handbook/engineering/architecture/ @gitlab-org/architecture/coaches
 
 [Eng-Architecture-Abstractions]
 /content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
@@ -119,28 +119,25 @@
 /content/handbook/engineering/ai/duo-chat/ @juan-silva @timzallmann
 /content/handbook/engineering/ai/agent-foundations/ @bastirehm @timzallmann
 /content/handbook/engineering/development/database.md @alexives
-/content/handbook/engineering/devops/dev/ @m_gill
-/content/handbook/engineering/devops/dev/create/ @dsatcher
-/content/handbook/engineering/devops/dev/create/remote-development/ @adebayo_a
-/content/handbook/engineering/devops/dev/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
-/content/handbook/engineering/devops/dev/plan/knowledge.md @acroitor
-/content/handbook/engineering/devops/dev/plan/product-planning/ @vshushlin
-/content/handbook/engineering/devops/dev/plan/project-management.md @acroitor
+/content/handbook/engineering/devops/create/ @dsatcher
+/content/handbook/engineering/devops/create/remote-development/ @adebayo_a
+/content/handbook/engineering/devops/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
+/content/handbook/engineering/devops/plan/knowledge.md @acroitor
+/content/handbook/engineering/devops/plan/product-planning/ @vshushlin
+/content/handbook/engineering/devops/plan/project-management.md @acroitor
+/content/handbook/engineering/devops/package/ @crystalpoole
+/content/handbook/engineering/devops/verify/ @cheryl.li @nicolewilliams
+/content/handbook/engineering/devops/verify/pipeline-authoring/ @cheryl.li
+/content/handbook/engineering/devops/verify/pipeline-execution/ @cheryl.li
+/content/handbook/engineering/devops/verify/ci-platform/ @cheryl.li @drew
+/content/handbook/engineering/devops/runner/ @nicolewilliams
+/content/handbook/engineering/devops/runner/runner-core/ @nicolewilliams @adebayo_a
+/content/handbook/engineering/devops/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
-/content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
+/content/handbook/engineering/development/fulfillment/provision.md @ppalanikumar @jeromezng
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
-/content/handbook/engineering/devops/ops/ @m_gill @cheryl.li @nicolewilliams @crystalpoole
-/content/handbook/engineering/devops/ops/deploy/ @cheryl.li
-/content/handbook/engineering/devops/ops/package/ @crystalpoole
-/content/handbook/engineering/devops/ops/verify/ @cheryl.li @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
-/content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
-/content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @nicolewilliams @adebayo_a
-/content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
 /content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @ken.mcdonald @mmishaev
@@ -164,14 +161,14 @@
 
 # CODEOWNER approvals are required for Code Review to support dogfooding approvals
 [Eng-CodeReview]
-/content/handbook/engineering/devops/dev/create/code-review/ @phikai @andr3 @francoisrose @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/code-review/backend/ @francoisrose @phikai @kerrizor @marc_shaw @dskim_gitlab @garyh @patrickbajao @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/code-review/frontend.md @andr3 @phikai @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/ @phikai @andr3 @francoisrose @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/backend/ @francoisrose @phikai @kerrizor @marc_shaw @dskim_gitlab @garyh @patrickbajao @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/code-review/frontend.md @andr3 @phikai @gitlab-com/egroup @gitlab-com/content-sites
 
 # CODEOWNER approvals are required for Source Code to support dogfooding approvals
 [Eng-SourceCode]
-/content/handbook/engineering/devops/dev/create/source-code/backend/ @andr3 @vyaklushin @jwoodwardgl @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/source-code/frontend/ @andr3 @jerasmus @psjakubowska @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/source-code/backend/ @andr3 @vyaklushin @jwoodwardgl @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/create/source-code/frontend/ @andr3 @jerasmus @psjakubowska @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[Eng-Infrastructure-department]
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
@@ -217,7 +214,6 @@
 /content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ @amyphillips
 
 ^[Engineering-READMEs]
-/content/handbook/engineering/readmes/andras-horvath.md @glopezfernandez
 /content/handbook/engineering/readmes/ben-king.md @benjaminking
 /content/handbook/engineering/readmes/craig-miskell.md @cmiskell
 /content/handbook/engineering/readmes/emily-chang.md @emchang
@@ -401,7 +397,7 @@
 /content/handbook/people-group/employment-branding/ @jdallmar @cchiodo @krevans
 /content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
-/content/handbook/people-group/general-onboarding/ @kiacobucci @johnniehones @rallen3
+/content/handbook/people-group/general-onboarding/ @kiacobucci @rallen3
 /content/handbook/people-group/offboarding/ @kiacobucci @johnniejones @shensiek @Mowry
 /content/handbook/people-group/people-business-partners/_index.md @rallen3
 /content/handbook/people-group/people-compliance/ @kiacobucci @cgudgenov
@@ -480,13 +476,13 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @manav-gl @vkarnes @mflouton  @dparsonage @glucchesi @carlierussell
+/content/job-families/product/ @manav-gl @vkarnes @dparsonage @glucchesi @carlierussell
 /content/job-families/product/pricing.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-analyst.md @cbraza  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-design-management.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/product-designer.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-management-leadership.md @manav-gl @mflouton  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-manager.md @manav-gl @mflouton @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-management-leadership.md @manav-gl  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/product-manager.md @manav-gl @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
 /content/job-families/product/technical-writer.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
 /content/job-families/product/technical-writing-manager.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
 /content/job-families/product/ux-fullstack-engineer.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl @dweiskopf
@@ -518,7 +514,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/sales/build-value-with-customers.md @isteward
 /content/handbook/sales/club/ @kdemarest @kagarrett
 /content/handbook/sales/command-of-the-message/ @isteward @bill_staples
-/content/handbook/sales/commercial/ @bcaller @MDines @isteward @staylor35
+/content/handbook/sales/commercial/ @bcaller @MDines @isteward
 /content/handbook/sales/commissions/ @isteward
 /content/handbook/sales/faq-from-prospects.md @isteward
 /content/handbook/sales/field-communications/ @shannonthompson @danielhaden
@@ -733,6 +729,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
+/content/handbook/engineering/infrastructure-platforms/service-level-agreement/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites

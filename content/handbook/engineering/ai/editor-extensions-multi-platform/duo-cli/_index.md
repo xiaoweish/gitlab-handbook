@@ -1,5 +1,5 @@
 ---
-title: Duo CLI Group
+title: Duo CLI
 description: "We are building an intelligent command-line interface that brings GitLab Duo's AI capabilities directly to developers' terminals, enhancing productivity through natural language interactions with GitLab's DevSecOps platform."
 ---
 
@@ -7,13 +7,13 @@ description: "We are building an intelligent command-line interface that brings 
 
 This tool falls under the scope of [Editor Extension: Multi-Platform](/handbook/engineering/ai/editor-extensions-multi-platform/).
 
-{{&lt; group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas &gt;}}
+{{< group-by-slugs aelhusseiny andrei.zubov elwyn-gitlab aspringfield viktomas >}}
 
 ### Stable counterparts
 
 The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Duo CLI group:
 
-{{&lt; group-by-slugs mcorren sam_reiss &gt;}}
+{{< group-by-slugs mcorren sam_reiss >}}
 
 ## Vision
 

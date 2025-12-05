@@ -32,7 +32,7 @@ A typical schedule shows:
 
 Occasionally, circumstances require a change:
 
-- Public holidays or planned / unplanned time off 
+- Public holidays or planned / unplanned time off
 - Someone calls out sick and needs coverage
 - Business priorities shift
 - There's an error in the schedule

@@ -109,9 +109,9 @@ Leverage the GitLab Champions program to drive high-value technical investment a
 
 ### Partner Activation Planning
 
-The primary content the team leverages for activating partner team members to be able to effectively pitch and demo GitLab is the [Partner Onboarding Workflow & Enablement Resource (POWER) guide.](https://content.gitlab.com/viewer/0ed393608b135917d713d8ddeedf1398)
+The primary content the team leverages for activating partner team members to be able to effectively pitch and demo GitLab is the [Partner Onboarding Workflow & Enablement Resource (POWER) guide.](/handbook/resellers/partner-enablement/power/)
 
-A well 30-60-90 day  plan for partner onboarding is being developed in this [Onboarding Blueprint](https://content.gitlab.com/viewer/c6d3f8818abe58bb3ee4bba266c4e6c4).  It provides a concise approach to consume the content from the POWER guide above.
+A well 30-60-90 day  plan for partner onboarding is being developed in this [Onboarding Blueprint](https://content.gitlab.com/viewer/c6d3f8818abe58bb3ee4bba266c4e6c4). It provides a concise approach to consume the content from the POWER guide above.
 
 ### DRIVE the Champions Program
 

@@ -6,7 +6,7 @@ description: "Discover GitLab's benefits for team members in Singapore"
 ## We've Got You Covered
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
 ## Health & Wellbeing
 
@@ -15,7 +15,7 @@ In addition to the local benefits listed below, all Singapore team members have 
 GitLab Singapore team members are enrolled in comprehensive medical insurance benefits through HSBC Insurance.
 
 <details markdown="1">
-<summary>Coverage & Key Features</summary> 
+<summary>Coverage & Key Features</summary>
 
 - **Hospital and Surgical** - Coverage for inpatient procedures and hospital stays
 - **Major Medical** - Protection for significant medical expenses
@@ -39,7 +39,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 </details>
 
 <details markdown="1">
-<summary>IHP Portal - Your benefits hub</summary> 
+<summary>IHP Portal - Your benefits hub</summary>
 
 Access the IHP Portal to:
 
@@ -65,7 +65,7 @@ Access the IHP Portal to:
 </details>
 
 <details markdown="1">
-<summary>How to Enroll</summary> 
+<summary>How to Enroll</summary>
 
 - **New Team Members**: You'll receive a Singapore Benefits Onboarding Form during your first week. Once completed, our Total Rewards team works with Willis Towers Watson to enroll you in all group plans. Expect underwriting forms from WTW within your first month.
 - **Life Changes**: Email total-rewards@gitlab.com with updates. When adding dependents, include: Dependent's full name, Date of birth, NRIC number, Gender Nationality.
@@ -73,7 +73,7 @@ Access the IHP Portal to:
 </details>
 
 <details markdown="1">
-<summary>Resources</summary> 
+<summary>Resources</summary>
 
 - [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 51)
 - [IHP Panel Clinics Directory](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
@@ -96,7 +96,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 </details>
 
 <details markdown="1">
-<summary>How to Book Your Screening</summary> 
+<summary>How to Book Your Screening</summary>
 
 - Visit the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login)
 - Click "Sign Up" and complete your information
@@ -106,7 +106,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 </details>
 
 <details markdown="1">
-<summary>Contact Information</summary> 
+<summary>Contact Information</summary>
 Contact Fullerton Health at ehs@fullertonhealth.com or +65 6333 3636 (Option 3)
 
 </details>
@@ -146,7 +146,7 @@ GitLab Singapore combines statutory leave with our global parental leave policy 
 Team members employed for at least 3 months before birth may be eligible for the maternity leaves listed below.
 
 <details markdown="1">
-<summary>Government-Paid Maternity Leave (16 weeks)</summary> 
+<summary>Government-Paid Maternity Leave (16 weeks)</summary>
 
 - **1st and 2nd births**: 8 weeks employer-paid + 8 weeks government-paid
 - **3rd+ births**: 16 weeks government-paid
@@ -186,7 +186,7 @@ Team members employed for at least 3 months before due date may receive:
 1. Submit "Parental Leave" request in Workday
 2. Send [GPPL Declaration Form](https://file.go.gov.sg/gpfd1.pdf) to leaves@gitlab.com
 
-Learn more about eligibility at the [Ministry of Manpower website](https://www.mom.gov.sg/employment-practices/leave/paternity-leave). 
+Learn more about eligibility at the [Ministry of Manpower website](https://www.mom.gov.sg/employment-practices/leave/paternity-leave).
 
 </details>
 

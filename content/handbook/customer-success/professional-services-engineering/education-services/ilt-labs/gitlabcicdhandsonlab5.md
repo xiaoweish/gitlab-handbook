@@ -45,6 +45,8 @@ As a part of this course, you were provided with an SSH key to use for deploymen
 
 1. In the `key` field, enter `SSH_INVALID_KEY`.
 
+1. Set the variable Visibility to **Visible**.
+
 1. In the value, paste your SSH key.
 
 1. Delete the new line at the end of the key value. Doing this will create an error when we try to use the key.

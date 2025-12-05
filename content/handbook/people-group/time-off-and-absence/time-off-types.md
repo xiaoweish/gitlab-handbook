@@ -160,7 +160,7 @@ Regardless of how much information is shared, managers must never disclose any i
 
 ## Caregiver Sick Time
 
-*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).* 
+*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 ### Overview
 

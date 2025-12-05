@@ -176,6 +176,7 @@ The contract phase is unique based upon the team member's relocation. The differ
 
 1. Upload the approval communication from HelpLab to the team members Workday > Documents folder (approvals & confidential)
 1. Create a new [contract](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) for the team member confirming new compensation (if applicable) and effective date.
+    - Ensure to remove the cover letter from the contract template (if applicable) for relocations, as the cover letter is not needed.
     - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
         - The Template that you should use (A,B or C); and
         - The classification wording that should be added to the template (including information on where the wording should be placed on both the English & French sides)
@@ -254,9 +255,9 @@ OR
 
 1. Once the provident fund election has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1XQP4egCO2nn9Pj0_ssnbhIPozwRcqOLTljdiBcJcC8o/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
 
-1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated. 
+1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated.
 
-- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan > 
+- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan >
 - Select applicable ‘Compensation Plan’ as confirmed by the team member:
 "Provident Fund (INR)" if cappend OR
 "Provident Fund (%)" if uncapped

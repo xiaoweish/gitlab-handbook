@@ -30,7 +30,7 @@ Particularly for leaders who survey their workforce to understand their perspect
 ![GitLab all-remote illustration](/images/all-remote/gitlab-all-remote-v1-opengraph-social-1200x630.jpg)
 {style="max-width: 50%"}
 
-Shifting an entire division or company to remote triggers a [shockwave of change](transition/). Evaluate current managers and rally a team of experts who have remote work experience, and are able to communicate nuances and serve as resources to those who will inevitably have questions. A core part of this team's role will be to document challenges in real time, transparently prioritize those challenges, and assign DRIs ([directly responsible individuals](/handbook/people-group/directly-responsible-individuals/#empowering-dris)) to find solutions.
+Shifting an entire division or company to remote triggers a [shockwave of change](/handbook/company/culture/all-remote/). Evaluate current managers and rally a team of experts who have remote work experience, and are able to communicate nuances and serve as resources to those who will inevitably have questions. A core part of this team's role will be to document challenges in real time, transparently prioritize those challenges, and assign DRIs ([directly responsible individuals](/handbook/people-group/directly-responsible-individuals/#empowering-dris)) to find solutions.
 
 Executive assistants may take on a more significant role in the transition, functioning as a documentarian in meetings and aiding with internal communications cascaded to the rest of the organization.
 
@@ -41,9 +41,9 @@ Executive assistants may take on a more significant role in the transition, func
 
 This will be rudimentary to start, and will serve as a [single source of truth](handbook-first/) for more pressing questions. Communicate this company-wide, and update it continually with DRIs for common questions around tools and access. This can start as a single company webpage or repository in [Notion](https://www.notion.com) or similar tools, and will serve you well even after the current crisis subsides.
 
-[GitLab uses GitLab](gitlab-for-remote/) to build, sustain, and evolve its company handbook. GitLab is a collaboration tool designed to help people work better together whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
+[GitLab uses GitLab](/handbook/company/culture/all-remote/) to build, sustain, and evolve its company handbook. GitLab is a collaboration tool designed to help people work better together whether they are in the same location or spread across multiple time zones. Originally, GitLab let software developers collaborate on writing code and packaging it up into software applications. Today, GitLab has a wide range of capabilities used by people around the globe in all kinds of companies and roles.
 
-You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
+You can learn more at GitLab's [remote team solutions page](/handbook/company/culture/all-remote/).
 
 One of the most sizable challenges when going remote is keeping everyone informed in an efficient way. Put concerted effort around systematically documenting important process changes in a central place to minimize [confusion and dysfunction](/handbook/values/#five-dysfunctions).
 
@@ -59,7 +59,7 @@ For a fast-boot on this front, consider replicating GitLab's public [communicati
 
 While functioning remotely, strip the tool stack down to a minimum. Google Docs, a company-wide chat tool (like Microsoft Teams or [Slack](/handbook/communication/#slack)), and [Zoom](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/) are all you need to start. If your team needs access to internal systems through a VPN, ensure that everyone has easy access, and instructions on usage are clear.
 
-Working well remotely requires [writing things down](effective-communication/). For companies who do not have an existing culture of documentation, this will prove to be the most difficult shift. Aim to funnel communication into as few places as possible to reduce silos and fragmentation. You'll want to proactively solve for mass confusion when it comes to finding things — policies, protocols, outreach mechanisms, messaging, etc.
+Working well remotely requires [writing things down](/handbook/company/culture/all-remote/). For companies who do not have an existing culture of documentation, this will prove to be the most difficult shift. Aim to funnel communication into as few places as possible to reduce silos and fragmentation. You'll want to proactively solve for mass confusion when it comes to finding things — policies, protocols, outreach mechanisms, messaging, etc.
 
 ## Drive change
 
@@ -84,10 +84,10 @@ We recognize that many companies are in need of establishing baseline remote pri
 
 - [Pitfalls to watch out for when embracing remote](what-not-to-do/)
 - [Navigating the phases of remote adaptation](phases-of-remote-adaptation/)
-- [Transitioning a company to remote](transition/)
-- [How to use forcing functions to work remote-first](how-to-work-remote-first/)
+- [Transitioning a company to remote](/handbook/company/culture/all-remote/)
+- [How to use forcing functions to work remote-first](/handbook/company/culture/all-remote/)
 - [Combating burnout, isolation, and anxiety](mental-health/)
-- [Adopting a self-service mindset](self-service/)
+- [Adopting a self-service mindset](/handbook/company/culture/all-remote/)
 - [Remote Without Warning Webinar: How to adapt and thrive as a suddenly-remote company](https://www.youtube.com/embed/n4ZZaE-XCVs?start=5)
 - [Preparing Your Team for Remote Work Webinar](https://www.youtube.com/embed/9tYEKAFgQQw?start=5)
 

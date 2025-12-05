@@ -9,9 +9,9 @@ Welcome to the Rotation Leader role for the DevOps Tier 2 On-Call program. As a 
 Rotation Leaders are expected to:
 
 - [align according to Infrastructure Platform expectations](/handbook/engineering/infrastructure/incident-management/on-call/#responsibilities-for-rotation-leaders),
-- coordinate the DevOps on-call rotation (adding and removing shifts), 
-- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure/incident-management/tier2-escalations/), 
-- ensure those team members understand their role, 
+- coordinate the DevOps on-call rotation (adding and removing shifts),
+- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure/incident-management/tier2-escalations/),
+- ensure those team members understand their role,
 - serve as a point of escalation on the escalation path, and  
 - conduct regular reviews on the effectiveness of the rotation
 
