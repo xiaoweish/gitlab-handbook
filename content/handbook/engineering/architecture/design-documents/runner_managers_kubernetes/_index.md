@@ -283,6 +283,7 @@ Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
 ### Monitoring and Observability
 
 - Configure Prometheus/Mimir for the new cluster
+- Enable JSON logging and ship logs to Elasticsearch
 - Update CI dashboards in [runbooks](https://gitlab.com/gitlab-com/runbooks) to support both fleets during migration
 - Consider adding process-exporter to monitor docker-machine processes (not currently in place for VM-based runner managers, not a blocker)
 
