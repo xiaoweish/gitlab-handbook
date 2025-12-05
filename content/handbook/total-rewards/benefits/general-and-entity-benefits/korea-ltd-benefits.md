@@ -196,7 +196,7 @@ Leave to care for family members due to illness, accident, old age, or to care f
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- **Short-term Family Care Leave**: Up to 10 das per year (unpaid), can be split over multiple occasions
+- **Short-term Family Care Leave**: Up to 10 days per year (unpaid), can be split over multiple occasions
 - **Extended Family Care Leave**: Up to 90 days per year (unpaid), including any short-term leave taken. Minimum 30 days must be used at a time for extended leave.
 - **How to Request**: Please provide advanced notice when possible. You can submit a HelpLab case to the Absence Management team for more information.
 
