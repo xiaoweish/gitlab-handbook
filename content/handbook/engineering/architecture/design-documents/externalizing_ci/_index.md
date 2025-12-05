@@ -310,6 +310,37 @@ Full externalization can operate in two modes:
 
 Both modes use the same Job Service API. The difference is in when and how often the orchestrator calls it.
 
+### CI/CD Inputs and Dynamic Jobs
+
+[CI/CD Inputs](https://docs.gitlab.com/ci/inputs/) (`spec:inputs`) are evaluated at job execution time, not pipeline creation time. This is their defining characteristic—input expressions are resolved by Runner or Step Runner when the job is picked up, using the job's execution context.
+
+This works naturally with dynamic job creation:
+
+```python
+def orchestrate():
+    # Orchestrator creates jobs with unbound expressions
+    create_job("deploy",
+        inputs={
+            "environment": "${{ pipeline.variables.DEPLOY_ENV }}",
+            "version": "${{ needs.build.outputs.version }}"
+        }
+    )
+```
+
+The orchestrator builds job *definitions*, not resolved values. When the created job is picked up by a runner:
+
+1. Job definition + context are sent to Runner
+2. Runner/Step Runner evaluates input expressions
+3. Job executes with resolved values
+
+This means orchestrators can create jobs with expressions referencing:
+
+- Pipeline variables
+- Outputs from other jobs (including jobs not yet created)
+- Any context available at job execution time
+
+No special input propagation is needed—the existing evaluation model handles it.
+
 ## Integration Points
 
 ### With Step Runner
@@ -554,10 +585,6 @@ The following questions require further exploration and will be addressed in sub
 ### Compliance & Security
 
 - **Audit trail**: How are dynamically created jobs tracked for compliance auditing?
-
-### Inputs & Data Flow
-
-- **CI/CD Inputs propagation**: How do `spec:inputs` (processed at pipeline creation in Rails) flow to orchestrator jobs that run later?
 
 ### Scalability & Adoption
 
