@@ -31,7 +31,7 @@ We **are** the platform advantage -- we deliver unmatched DevOps acceleration an
    - Key differentiators
    - Platform intelligence
 
-We aim to create an environment where teams bring each other along the path of high-performance, where they can thrive with efficiency, innovate and execute with autonomy, and ultimately drive GitLab's competitive edge and future in the market. Today, GitLab has succeeded in it's first 10-year vision of creating the DevOps Platform category as part of Gartner &reg; Magic Quadrant. Now, it is DevOps Engineering who will take us into the next 10 years with the cornerstone functionalities of our product.
+We aim to create an environment where high-performing teams can thrive, innovate and execute efficiently, ultimately driving GitLab's competitive edge in the market.
 
 ### Having a rock-solid foundation
 
@@ -54,7 +54,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 
 ### Competitive Displacement
 
-We are at an inflection point. Our enterprise customers consistently tell us the same thing: they need **depth**, not breadth. They need features that handle complex workflows, scale to thousands of users, and support sophisticated enterprise requirements - customers need us to simplify or mature our product and we will do so by eliminating adoption barriers to our platform along the way.
+We are at an inflection point. Our enterprise customers consistently tell us the same thing: they need **depth**, not breadth. They need features that handle complex workflows, scale to thousands of users, and support sophisticated enterprise requirements. Customers want to see a simpler and more mature product offering. We will accomplish this by eliminating adoption barriers to our platform along the way.
 
 With limited resources and a lot of surface-area to maintain, we cannot afford to "build blindly." We must become ruthlessly data-driven and customer-focused in our prioritization. This means:
 
@@ -62,8 +62,8 @@ With limited resources and a lot of surface-area to maintain, we cannot afford t
 
 - Using instrumentation and telemetry to understand where customers hit walls
 - Analyzing support tickets and customer feedback to identify pain points that cost them real money
-- Leveraging Customer Zero insights to validate what actually matters in production environments
-- Measuring competitive displacement opportunities by customer value, not feature count
+- Leveraging Customer Zero insights (considering **we** are the target personas) to validate what actually matters in production environments
+- Measuring competitive displacement opportunities by customer value (impact on a customer, their workflows, or budget), not feature count
 - Working back from business outcomes to prioritize work that we drive
 
 #### Delivering depth where it drives proven wins
@@ -75,7 +75,7 @@ Using our data and customer insights, we will identify the high-value areas wher
 - **Artifact Management as Platform Intelligence:** Where enterprises manage millions of artifacts across containers, packages, and dependencies - our native integration with source control and CI/CD creates artifact lifecycle management with automatic cleanup, vulnerability tracking, and build-time optimizations.
 - **Deploy with Intelligence and Safety + Orchestration that scales:** In environments where deployment failures cost millions and organizations must manage deployments across multiple environments, cloud, and regulatory boundies, enterprises need more than basic CD - they need deployment strategies informed by pipeline history, artifact provenance, and real-time production signals, all unified in a single platform rather than stitched together from point solutions.
 
-Every feature we build must pass this test: **What are you optimizing for, and Why?** If we cannot answer that with data, we should not build it.
+Every feature we build must pass this test: **What are you optimizing for, and Why is it important for the business?** If we cannot answer that with data, we should not build it.
 
 ### Innovation and Creativity
 
