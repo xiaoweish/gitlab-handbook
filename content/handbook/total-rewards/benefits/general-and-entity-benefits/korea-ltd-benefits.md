@@ -152,9 +152,9 @@ Up to one year of additional leave for ongoing childcare needs, available to eli
 - **Duration**: Up to one year per parent
 - **Extended Duration**: Up to 18 months total for parents who qualify under any of the following:
 
- - Both parents have taken at least three months of childcare leave each for the same child
- - Single parents as defined under the Single-Parent Family Support Act
- - Parents of a child with a qualifying disability as prescribed by the Ministry of Employment and Labor
+  - Both parents have taken at least three months of childcare leave each for the same child
+  - Single parents as defined under the Single-Parent Family Support Act
+  - Parents of a child with a qualifying disability as prescribed by the Ministry of Employment and Labor
 
 - **Insurance Support**: 40% salary from Employment Insurance Fund
 - **GitLab Supplement**: Additional support to reach 100% pay for up to 16 weeks (if eligible under [GitLab's Parental Leave policy](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave))
