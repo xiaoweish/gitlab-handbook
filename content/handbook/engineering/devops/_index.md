@@ -63,17 +63,17 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 * DevOps Engineering
 ** Create
 *** Code Review
-*** Remote Development
 *** Source Code
 *** Import
-** Ops
-*** Deploy
-*** Package
-*** Verify:Runner
-*** Verify:CI Platform
-*** Verify:Pipelines
-**** Pipeline Authoring
-**** Pipeline Execution
+** Package
+** Runner
+*** Environments
+*** Runner Core
+*** CI Functions Platform
+** Verify
+*** CI Platform
+*** Pipeline Authoring
+*** Pipeline Execution
 ** Plan
 *** Product Planning
 *** Project Management
@@ -81,14 +81,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 @endwbs
 ```
 
-The DevOps department is comprised of:
-
-- [Dev](/handbook/engineering/devops/)
-- [Ops](/handbook/engineering/devops/)
-
-To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
-
-**Onboarding**
+### Onboarding
 
 Welcome to GitLab! We are excited for you to join us.
 Here are some curated resources to get you started:
@@ -103,8 +96,9 @@ Here are some curated resources to get you started:
 | **Meeting (Internal Only, limited access)** | **Frequency** | **DRI**  | **Topics**  |
 |-------|--------|-------|----------|
 | [SaaS Availability](/handbook/engineering/#saas-availability-weekly-standup)   | Weekly        | Infrastructure  | Incident corrective actions, Feature Change Lock status, Past Due Infradev, Error Budget, or Security updates    |
-| Core DevOps Meeting     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
+| DevOps Weekly     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
 |[Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh)       | Weekly        | Michelle Gill   | Coordination on shared quality objectives (bug burndown, instrumentation) across groups   |
+| Core DevOps All-Hands | Every other month | Anand, Michelle, Marcel | Look-back at progress made, forecast upcoming vision, calls to action |
 
 ### Slack Channels
 
@@ -131,14 +125,17 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
 
 ## How We Work
 
+### Planning & Priorities
+
+To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
+
 ### Incident Management
 
-Team members in [some job families](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) contribute to incident management directly through an on-call schedule for Incident Managers.
-Team members should [complete onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) so they can be added to the schedule when needed.
-These [frequently asked questions](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions) cover exemptions and changing shifts.
+1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
+1. All engineers who meet eligibility criteria contribute to incident management through the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
+1. Some Engineering Managers are [Rotation Leaders](/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
-- [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+We **do not** expect individuals to participate in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations).
 
 ### Availability
 
@@ -157,10 +154,6 @@ At times when cross-functional, or cross-departmental architectural collaboratio
 #### Follow the Sun Coverage
 
 When cross-functional collaboration is required across global regions and time zones, it is recommended to adopt the [Follow the Sun Coverage](/handbook/engineering/development/processes/follow-the-sun-coverage/) approach to ensure seamless global collaboration.
-
-#### Decisions requiring approvals
-
-At GitLab we value [freedom and responsibility over rigidity](/handbook/values/#freedom-and-responsibility-over-rigidity). However, there are some technical decisions that will require approval before moving forward. Those scenarios are outlined in our [required approvals](/handbook/engineering/development/required-approvals/) section.
 
 #### Security Vulnerability Handling
 
