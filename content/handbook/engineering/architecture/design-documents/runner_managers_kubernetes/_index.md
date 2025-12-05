@@ -76,7 +76,6 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 - **Pod ephemeral storage**: If a pod dies, in-progress jobs are abandoned (not transferable). Orphaned VMs cleaned up by [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/)
-- **GKE node upgrades**: During node upgrades, pods are evicted. With termination grace periods of 4+ hours, this creates scheduling complexity. Mitigations: use [blue/green node pool upgrades](https://cloud.google.com/kubernetes-engine/docs/concepts/node-pool-upgrade-strategies#blue-green-upgrade-strategy) with soak time >= termination grace period, configure [PodDisruptionBudgets](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) to control eviction rate
 
 ## Design and implementation details
 
@@ -279,6 +278,12 @@ For Kubernetes, we use [Workload Identity](https://cloud.google.com/kubernetes-e
 ### Production Change Lock (PCL)
 
 Integrate with [change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock) to prevent deployments during freeze periods. See [PCL guide](https://gitlab-org.gitlab.io/release/docs/release_manager/pcl-guide/).
+
+### GKE Node Upgrades
+
+GKE node upgrades evict pods, which is problematic with termination grace periods of 4+ hours. Use [blue/green node pool upgrades](https://cloud.google.com/kubernetes-engine/docs/concepts/node-pool-upgrade-strategies#blue-green-upgrade-strategy) with soak time >= termination grace period. Configure [PodDisruptionBudgets](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) to control eviction rate. Blue/green upgrades can run beyond the maintenance window, be cancelled/resumed/rolled back, and respect PDBs and termination grace periods.
+
+Unlike our current blue/green VM deployments, GKE blue/green node pool upgrades are fully automated and transparent to the application — no manual coordination required.
 
 ### Monitoring and Observability
 
