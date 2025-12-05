@@ -176,7 +176,7 @@ The following internal-only scheduling spreadsheets are maintained as part of th
 
 #### Eligibility
 
-All backend and fullstack engineers within Core Development, Expansion Development, or Core Platform who have been with the company for at least 3 months, with exceptions recorded in the [Excluded Team Member Emails spreadsheet](#excluded-team-member-emails).
+All backend and fullstack engineers within AI Engineering, DevOps Engineering, Monetization Engineering, or Sec Engineering who have been with the company for at least 3 months, with exceptions recorded in the [Excluded Team Member Emails spreadsheet](#excluded-team-member-emails).
 
 Other general exceptions: (i.e. exempted from on-call duty)
 
