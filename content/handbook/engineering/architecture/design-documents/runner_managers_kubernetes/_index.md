@@ -37,7 +37,7 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 - **Daily deployments** with minimal manual intervention (down from ~2 engineer-days per deployment)
 - **Consolidated configuration** in ArgoCD, eliminating the Terraform/Chef split
 - **Automated version updates** with Renovate
-- **Foundation for future automation** of shard creation and custom configurations
+- **Foundation for future automation**: shard creation, custom configurations, maybe autoscaling
 
 ### Non-Goals
 
