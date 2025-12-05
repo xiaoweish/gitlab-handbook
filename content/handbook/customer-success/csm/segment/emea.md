@@ -61,6 +61,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 * No customer meetings or internal meetings should be scheduled during this time
 
 #### Focus Areas
+
 **Q4 FY26 Priority:** GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY27 customer success goals
 
 **General Learning Categories:**
