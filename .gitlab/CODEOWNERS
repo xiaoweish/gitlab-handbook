@@ -165,7 +165,7 @@
 # CODEOWNER approvals are required for Code Review to support dogfooding approvals
 [Eng-CodeReview]
 /content/handbook/engineering/devops/dev/create/code-review/ @phikai @andr3 @francoisrose @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/devops/dev/create/code-review/backend/ @francoisrose @phikai @gitlab-com/create-team/code-review/backend @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/devops/dev/create/code-review/backend/ @francoisrose @andr3 @phikai @gitlab-com/create-team/code-review/backend @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/devops/dev/create/code-review/frontend.md @andr3 @phikai @gitlab-com/egroup @gitlab-com/content-sites
 
 # CODEOWNER approvals are required for Source Code to support dogfooding approvals
