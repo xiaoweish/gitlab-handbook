@@ -79,25 +79,29 @@ This integration will serve as a long-term solution that improves developer expe
 
 ### Non-Goals
 
-- Automatic license generation for [community contributors](/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
+- Automatic license generation for community contributors because they don't have access to staging CustomersDot
+and require creating a [request](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/new?issuable_template=contributor_ee_license_request)
+to obtain a license as outlined [here](/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
 - Streamline the purchase flow for customers
 
 ## Proposal
 
-During the setup of AI components in GDK, developers will be prompted to provide their staging GitLab subscription name.
-The GitLab Duo Enterprise add-on, with a default number of seats, will then automatically be purchased for that
-subscription and activated in the local GDK instance.
-This will enable developers to test AI features locally without waiting for manual add-on provisioning from the Fulfillment team.
+During the setup of AI components in GDK, team members will be prompted to specify how they want to setup the AI gateway.
+If they decide to use the staging AI gateway over the local AI gateway,
+they require a subscription with a staging self-managed GitLab Ultimate license and the GitLab Duo Enterprise add-on.
+Instead of manually purchasing a new subscription with a staging self-managed GitLab Ultimate license over staging CustomersDot
+and requesting the Fulfillment team to provision the GitLab Duo Enterprise add-on,
+GDK will take over purchasing a new subscription with the mentioned products and activate it in the local instance.
+This will enable team members to test AI features locally without waiting for manual add-on provisioning from the Fulfillment team.
 
 GDK will then:
 
-- Validate the subscription name against staging CustomersDot.
+- Authenticate through GitLab staging to staging CustomersDot.
+- Create a new subscription with a staging self-managed GitLab Ultimate license.
 - Automatically attach a GitLab Duo Enterprise add-on to the subscription with a default or specified number of seats.
 - Store a copy of the GitLab subscription in a local `.gitlab_license` file.
 - Assign the GitLab subscription to the local GDK instance.
 - Assign one of the previously purchased seats to the root user.
-
-To successfully measure the impact of this proposal, track the time of the steps performed by GDK.
 
 ### Advantages
 
@@ -110,24 +114,10 @@ To successfully measure the impact of this proposal, track the time of the steps
 
 - New dependency on the CustomersDot platform. If CustomersDot is unavailable, automated license provisioning will be blocked.
 
-### Authentication from GDK to CustomersDot
+### Success Metrics
 
-To directly authenticate team members from GDK to CustomersDot,
-every team member would need to set the staging [JWT signing key](https://gitlab.com/gitlab-org/gitlab/-/blob/68d9fb11446cbfe156a8ac437d99ea6ef9c2e510/ee/lib/gitlab/customers_dot/jwt.rb#L37)
-in their GDK instance.
-This is not a secure practice as it would mean sharing a single confidential credential across multiple team members and staging.
-
-To authenticate team members to CustomersDot more securely, make a GraphQL request to GitLab staging
-using the GitLab staging credentials of the team members.
-GitLab staging can then forward the request to staging CustomersDot.
-
-1. Get the GitLab staging credentials of the team member.
-1. Use the GitLab staging credentials to make a GraphQL request to the `staging.gitlab.com/-/customers_dot/proxy/graphql` endpoint.
-1. The GitLab staging server (`staging.gitlab.com`) will forward the request to staging CustomersDot (`customers.staging.gitlab.com`).
-1. The request will be forwarded by using the [JWT signing key](https://gitlab.com/gitlab-org/gitlab/-/blob/68d9fb11446cbfe156a8ac437d99ea6ef9c2e510/ee/lib/gitlab/customers_dot/jwt.rb#L37)
-and setting the GitLab user ID.
-
-For a more detailed answer regarding the complete authentication process, please visit this [issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/2499).
+To successfully measure the impact of this proposal, track the time of the steps performed by GDK.
+The total time to automatically provision GitLab subscriptions should be less than 5 minutes.
 
 ## Design and implementation details
 
@@ -146,6 +136,25 @@ gdk:
       seats: 150 # this should be a reasonable number, the default seed creates 68 users
       tier: ['ultimate', 'premium'] # 'ultimate' as default as it covers most use cases
 ```
+
+### Authentication from GDK to CustomersDot
+
+To directly authenticate team members from GDK to CustomersDot,
+every team member would need to set the staging [JWT signing key](https://gitlab.com/gitlab-org/gitlab/-/blob/68d9fb11446cbfe156a8ac437d99ea6ef9c2e510/ee/lib/gitlab/customers_dot/jwt.rb#L37)
+in their GDK instance.
+This is not a secure practice as it would mean sharing a single confidential credential across multiple team members and staging.
+
+To authenticate team members to CustomersDot more securely, GDK will make a GraphQL request
+to GitLab staging using the GitLab staging credentials of the team members.
+GitLab staging can then forward the request to staging CustomersDot.
+
+1. GDK will get the GitLab staging credentials of the team member.
+1. GDK will use the GitLab staging credentials to make a GraphQL request to the `staging.gitlab.com/-/customers_dot/proxy/graphql` endpoint.
+1. The GitLab staging server (`staging.gitlab.com`) will forward the request to staging CustomersDot (`customers.staging.gitlab.com`).
+1. The request will be forwarded by using the [JWT signing key](https://gitlab.com/gitlab-org/gitlab/-/blob/68d9fb11446cbfe156a8ac437d99ea6ef9c2e510/ee/lib/gitlab/customers_dot/jwt.rb#L37)
+and setting the GitLab user ID.
+
+For a more detailed answer regarding the complete authentication process, please visit this [issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/2499).
 
 ### Installing a fresh GDK instance
 
@@ -335,8 +344,9 @@ With a 1Password vault in place, there are several options to implement:
 Once the GitLab subscription is available in GDK, follow the steps defined in the main proposal
 to rotate or directly activate local GitLab licenses with the respective add-on.
 
-**Note**: The approach described in 3 will serve as an alternative solution as part of the [Streamline AI development environment setup](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/86) initiative
-as described in this [related issue](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3096).
+**Note**: Sharing a single GitLab subscription will serve as an intermediate solution and
+will be implemented following the approach described in 3 as part of the [Streamline AI development environment setup](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/86) initiative.
+More details are described in this [related issue](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3096).
 
 **Disadvantages**:
 
