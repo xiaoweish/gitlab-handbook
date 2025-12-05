@@ -319,7 +319,7 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 - Validate Kubernetes deployment compatibility with the docker-machine executor.
 - Validate observability integration with current metrics.
 - Migration order: Determine which shard to migrate first. Consider starting with a low-risk shard (e.g., `tamland`) for initial validation.
-- Scope: macOS and Windows shards use different executors (instance/anka and custom/autoscaler). Determine whether they are in scope for this migration or handled separately.
+- Scope: macOS and Windows shards use different executors (instance/fleeting and custom/autoscaler). macOS runs on AWS bare metal via fleeting and requires VPN connectivity to the GKE cluster, adding complexity around network wiring and potential IP conflicts. Determine whether they are in scope for this migration or handled separately.
 
 ### Current Shard Configuration
 
@@ -340,11 +340,11 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 | private (gitlab-com) | docker+machine | n2d-standard-4 | 1980 | 150 | 10 | 16 | 2h |
 | shared-gitlab-org | docker+machine | n2d-standard-4 | 1200 | 900 | 15 | 12 | 1.5h |
 | tamland | docker | n2d-standard-4 | 20 | 10 | - | 1 | - |
-| saas-macos-medium-m1 | instance (anka) | c2-standard-30 | 40 | 40 | - | 4 | 3h |
-| saas-macos-large-m2pro | instance (anka) | c2-standard-30 | 12 | 40 | - | 4 | 3h |
+| saas-macos-medium-m1 | instance (fleeting) | c2-standard-30 | 40 | 40 | - | 4 | 3h |
+| saas-macos-large-m2pro | instance (fleeting) | c2-standard-30 | 12 | 40 | - | 4 | 3h |
 | saas-windows-medium-amd64 | custom (autoscaler) | n1-standard-4 | 100 | 100 | - | 2 | 2h |
 
-- **Executor**: Runner executor type (docker+machine, anka, custom)
+- **Executor**: Runner executor type (docker+machine, instance, custom)
 - **Concurrent** (gitlab-runner): Max simultaneous jobs per runner manager
 - **Limit** (gitlab-runner): Max jobs per runner (within a manager); private shard has multiple runners with different limits
 - **IdleCount** (docker-machine): Pre-warmed idle VMs; high values impact shutdown time
