@@ -954,13 +954,15 @@ For the subscription tier where the feature is available, use `available_in` wit
 
 ##### Offering
 
-Features must be specified as available on GitLab.com, GitLab Self-Managed, or GitLab Dedicated using the following fields:
+Features can be made available on GitLab.com, GitLab Self-Managed, GitLab Dedicated,
+and GitLab Dedicated for Government using the following fields:
 
 | Field | Description | Default |
 |----|----|---|
 | `gitlab_com` | Controls availability on GitLab.com. | `true` |
 | `self_managed` | Controls availability on GitLab Self-Managed. | `true` |
 | `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
+| `gitlab_dedicated_government` | Controls availability on GitLab Dedicated for Government. | `false` |
 
 Common scenarios:
 
@@ -970,6 +972,7 @@ Common scenarios:
     gitlab_com: true
     self_managed: false
     gitlab_dedicated: false
+    gitlab_dedicated_government: false
   ```
 
 - For features available only on GitLab Self-Managed:
@@ -978,6 +981,7 @@ Common scenarios:
     gitlab_com: false
     self_managed: true
     gitlab_dedicated: false
+    gitlab_dedicated_government: false
   ```
 
 - For features available for GitLab.com and GitLab Self-Managed:
@@ -986,6 +990,7 @@ Common scenarios:
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: false
+    gitlab_dedicated_government: false
   ```
 
 - For features available only on GitLab Dedicated:
@@ -994,6 +999,25 @@ Common scenarios:
     gitlab_com: false
     self_managed: false
     gitlab_dedicated: true
+    gitlab_dedicated_government: false
+  ```
+
+- For features available on both GitLab Dedicated offerings:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: true
+    gitlab_dedicated_government: true
+  ```
+
+- For features available only on GitLab Dedicated for Government:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: false
+    gitlab_dedicated_government: true
   ```
 
 - For features available in all offerings:
@@ -1002,12 +1026,18 @@ Common scenarios:
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: true
+    gitlab_dedicated_government: true
   ```
 
 ##### Legacy configurations using `available_in`
 
-NOTE:
-While the following configurations still work for backwards compatibility, we recommend using the explicit offering flags shown above for clearer and more maintainable configuration.
+{{< alert type="note" >}}
+
+While the following configurations still work for backwards compatibility,
+you should use the explicit offering fields described in the previous section.
+The explicit fields make it clear which offerings support each feature without needing to interpret tier combinations.
+
+{{< /alert >}}
 
 For features available on GitLab.com only, use `available_in:` with:
 
