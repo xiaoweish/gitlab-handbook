@@ -28,7 +28,7 @@ Services, which are not to receive code-changes can be started in a containerize
 
 ## Consequences
 
-This will allow us to use use a lightweight approach to ensure isolation of configured services from the host system.
+This will allow us to use a lightweight approach to ensure isolation of configured services from the host system.
 The decision will further ensure we harness stability and startup performance benefits, without introducing unnecessary
 complexity and potential sources of instability.
 

@@ -5,26 +5,35 @@ toc_hide: true
 
 ## Context
 
-Today the GDK currently orchestrates around a large number of services, which can be executed in several ways:
+Today, GDK currently orchestrates around a large number of services, which can be executed in several ways:
 
-**Source-based services**: Originally GDK managed a per-service working directory coupled to a git repository compiling enabled services on demand, whenever GDK's users executed commands like `gdk start` or `gdk update`.
+**Source-based services**: Originally, GDK managed a per-service working directory coupled to a git repository compiling enabled services on demand, whenever the GDK users executed commands like `gdk start` or `gdk update`.
 The Rails application / monolith, the [HTTP Router](https://gitlab.com/gitlab-org/cells/http-router), and the Topology Service are prominent examples of services that still work this way.
 
-**Binary-only services**: These services can be run from pre-compiled binaries. Developers can configure the binary path and from the service's source directory. The GitLab Runner, Workhorse and Gitaly are all supported by GDK in this way, for example.
+**Binary-only services**: These services can be run from pre-compiled binaries.
+Developers can configure the binary path from the source directory of the service.
+The GitLab Runner, Workhorse, and Gitaly are all supported by GDK in this way, for example.
 
-**Cloud-native Services:** These services can be run from pre-built  container images. The GitLab Runner is one such example.
+**Cloud-native Services:** These services can be run from pre-built container images. The GitLab Runner is one such example.
 
-**Third-party Services:** These services are exclusively run from binaries. PostgreSQL, ElasticSearch, Redis are examples of such a service. These services are generally not modified on a code-level and they are integrated into GDK mostly for developers' convenience.
+**Third-party Services:** These services are exclusively run from binaries. PostgreSQL, ElasticSearch, and Redis are examples of third-party services.
+These services are generally not modified on a code level, and they are integrated into GDK mostly for the convenience of developers.
 
-It is worth noting that a developer - at any given point in time - is likely to work on a service and it's direct dependencies, which together constitute a **component**. Due to team members generally being embedded in a team with a set of components they own, it's also fair to assume that team members are unlikely to jump between development activity on multiple services in a short period of time.
+It is worth noting that a developer is likely to work on a service and its direct dependencies, which together constitute a **component**.
+Team members are also unlikely to frequently switch between development activities on multiple services in a short period of time.
 
-Additionally, the number of active developers per such component has a high variance, as does the number of incoming code changes. There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
+Additionally, the number of active developers and the number of incoming code changes, per such component, have a high variance.
+There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state, and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
 
-To improve the development workflow, especially the time it takes to run `gdk update`, services with a comparatively low change-rate - like the GitLab Runner - were enabled to run from container images or binaries, instead of only being source-based services.
+To improve the development workflow, especially the runtime of `gdk update`,
+services with a comparatively low change rate, like the GitLab Runner,
+were enabled to run from container images or binaries, instead of only being source-based services.
 
-However, we did this on an iterative basis, largely without adapting GDK's architecture and without involving the service's owners.
+However, we did this iteratively, largely without adapting the GDK architecture and without involving the owners of the services.
 
-One drawback of this approach is that [GDK's package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages) currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile), which are built within GDK's pipelines.
+One drawback of this approach is that [the GDK package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages),
+currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile),
+which are built within the GDK pipelines.
 
 The other drawback - and the one this document is concerned with - is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective.
 
@@ -121,7 +130,11 @@ It's worth to note, though, that a clean separation between GDK's orchestration 
 
 ### Separate GDK Core from Service Definition
 
-As mentioned in the overall blueprint, we want to refactor GDK to separate the core functionality of orchestrating services from the service's definition itself. This will not entail any new tools to be used, but will rather entail changes to folder structure and existing `make`/`rake` tasks with the goal to define owners for components. For the time being the service definitions continue to live within the GDK repository and we envision a documentation guide on how to integrate new services with GDK. Existing services would likely be ported to the new model by our team.
+As mentioned in the overall blueprint, we want to refactor GDK to separate the core functionality of orchestrating services from the service's definition itself. This will not entail any new tools to be used, but will rather entail changes to folder structure and existing `make`/`rake` tasks with the goal to define owners for components.
+
+Component definitions will remain in the GDK repository but use `CODEOWNERS` to assign maintenance responsibility to component teams. In the future (Phase 3), we may evaluate moving component definitions to their respective service repositories as git submodules or using a package-based distribution model. For the time being, centralized definitions ensure atomic updates and simplified dependency management.
+
+We envision a documentation guide on how to integrate new services with GDK. Existing services would likely be ported to the new model by our team initially, with component teams taking over maintenance after the migration.
 
 ### Components in Development Mode
 
@@ -137,6 +150,7 @@ To reiterate: Only a component should know how it gets deployed and whether thei
 The hybrid model decided upon will make it much easier and faster to integrate new services into GDK by allowing to move ownership to the teams owning the service.
 They know best how to build their artifacts.
 
-At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized. Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes. The rationale here is similar, teams know their services better than we.
+At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized. Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes. The rationale here is similar, teams know their services better than us.
 
-Lastly, streamlining the configuration should encourage users to have higher confidence to optimize it for their use case, instead of simply relying on GDK's default values.
+Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
+instead of simply relying on the default values of GDK.

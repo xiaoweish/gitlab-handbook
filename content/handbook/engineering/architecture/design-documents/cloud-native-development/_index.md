@@ -26,15 +26,16 @@ For long pages, consider creating a table of contents.
 
 ## Glossary
 
-| Term | Meaning |
-| ---- | ------ |
-| GDK | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
+| Term      | Meaning |
+|-----------| ------ |
+| GDK       | The [GitLab Development Kit](https://gitlab.com/gitlab-org/gitlab-development-kit/), the development tool to set up local GitLab instances. |
 | Component | Top-level project, such as Postgres, Gitaly, or Workhorse. It can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...) and is associated with zero or one repositories. |
-| Service | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
-| Runtime | The service process managed by GDK. We usually refer to a runtime as a running service. |
-| GDK core | The proposed core framework of GDK. A development orchestrator, similar to `docker-compose` but much more powerful and GitLab-specific. |
-| SDLC | Software Development Life Cycle |
-| CNG | [Cloud-native GitLab](https://gitlab.com/gitlab-org/build/CNG) images |
+| Service   | The runtime blueprint of a component, such as the Rails web service and Sidekiq background jobs for the Rails component. |
+| Runtime   | The service process managed by GDK. We usually refer to a runtime as a running service. |
+| GDK core  | The proposed core framework of GDK. A development orchestrator, similar to `docker-compose` but much more powerful and GitLab-specific. |
+| SDLC      | Software Development Life Cycle |
+| CNG       | [Cloud-native GitLab](https://gitlab.com/gitlab-org/build/CNG) images |
+| UBI       | A distribution of GitLab based on Red Hat Universal Base Image |
 
 ## Summary
 
@@ -48,14 +49,14 @@ the GitLab application has grown massively in features and complexity.
 Our production environments employ modern, cloud-native tech
 to deploy GitLab in an isolated and reproducible way.
 
-However, development environments have not kept up because GDK didn't have a dedicated owner and relied mainly on voluntary contributions. This significant under-investment in
-development environments now poses scalability and stability risks as the GitLab application continues to scale in complexity.
+However, development environments have not kept up because GDK didn't have a dedicated owner and relied mainly on voluntary contributions.
+This significant under-investment in development environments now poses scalability and stability risks as the GitLab application continues to scale in complexity.
 
 To address this, we have improved stability reactively during FY26 Q2 but this
-doesn't prevent or mitigate future instabilities in development
-environments. Therefore, we still see a major opportunity to iterate
-towards adopting cloud-native standards in GDK. This would solve critical
-problems like service ownership, stability, and resource sharing
+doesn't prevent or mitigate future instabilities in development environments.
+Therefore, we still see a major opportunity to iterate
+towards adopting cloud-native standards in GDK.
+This would solve critical problems like service ownership, stability, and resource sharing
 conflicts, ultimately making development more efficient and scalable.
 
 This proposal also better aligns development environments with production
@@ -68,29 +69,29 @@ and [self-managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway
 
 A recurring problem source with development at GitLab has been
 platform-related instabilities, such as missing or incomplete compilation
-dependencies that are managed globally on the user's system. Furthermore,
-a lot of services are compiled from source and run without any form of
-isolation, causing resource sharing conflicts, which makes services less
-stable.
+dependencies that are managed globally on the systems of users.
+Furthermore, a lot of services are compiled from source and run without any form of
+isolation, causing resource sharing conflicts, which makes services less stable.
 
-Following [our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127), where we've seen a
-reduction of affected GDK-using team members by 60%. Despite that, 20% of GDK-using team members still encounter an error on a weekly basis.
+Following [our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127),
+resulted in a reduction of affected GDK-using team members by 60%.
+Nevertheless, 20% of GDK-using team members still encounter an error on a weekly basis.
 
-Likewise, stability of development environments is still wholly owned by
-the Development Tooling group, even though GDK is orchestrating
-services owned by multiple other teams. Due to architectural
-constraints in GDK, we cannot attribute instabilities to certain
-components or component owners. This causes reactive work for the
-Development Tooling group to remediate instabilities, even though they
-are not experts in these components.
+Likewise, stability of development environments is still entirely owned by
+the Development Tooling team, even though GDK is orchestrating
+services owned by multiple other teams.
+Due to architectural constraints in GDK, we cannot attribute instabilities to certain
+components or component owners.
+This causes reactive work for the Development Tooling team to remediate instabilities,
+even though they are not experts in these components.
 
-Both the architectural constraints and this lack of ownership already
-causes teams to not engage with us to improve long-standing challenges,
+Both the architectural constraints and this lack of ownership
+causes teams not to engage with the Development Tooling team to improve long-standing challenges,
 such as the difficult state of setting up the AI components in GDK.
 
 Furthermore, the "DX Surveys" held in 2025 [show the need](https://gitlab.com/gitlab-org/quality/tooling/team/-/issues/126) (internal)
-for more stable and easier to set up development environments. If we keep
-the ownership and architecture as-is, we can only alleviate a fraction of
+for more stable and easier to set up development environments.
+If we keep the ownership and architecture as-is, we can only alleviate a fraction of
 these goals because collaboration with component owners is difficult.
 
 ### Goals
@@ -134,13 +135,11 @@ a declarative interface that component owners can use to define
 installation, configuration, and runtime metadata.
 
 By separating the **GDK core** engine from the **GDK components** that it
-orchestrates, we establish a clear border between the orchestration layer
-and component definition. This ensures the scalability of GDK, streamlines adding new GDK components,
-and allows teams to own their components in development like they own
-them in production. Additionally, this approach also allows us to
-attribute stability of GDK to individual components, which helps us to
-designate error budgets similar to how we approach this for production
-environments.
+orchestrates, we establish a clear border between the orchestration layer and component definition.
+This ensures the scalability of GDK, streamlines adding new GDK components,
+and allows teams to own their components in development like they own them in production.
+Additionally, this approach allows us to attribute stability of GDK to individual components,
+helping us designate error budgets similar to how we approach this for production environments.
 
 Our vision is that GDK core feels like an orchestrator - similar to `docker-compose` -
 where any team can add components owned by them without tight coupling,

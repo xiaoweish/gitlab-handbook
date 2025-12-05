@@ -48,7 +48,9 @@ The disadvantages become clearer, when considering that updates to GDK or some o
 While we have spent effort to alleviate the problem in the past quarter, for example by introducing custom CI/CD pipelines pre-building some binaries for satellite services, this solution does not adequately solve the problem for the following reasons.
 
 1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
-2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture. These artifacts are not useful for production or they are already compiled somewhere else for production.
+2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture.
+   These artifacts are not useful for production or they are already compiled somewhere else for production.
+3. Development Tooling became the owner of compiling and distributing binaries for services we don't own.
 
 > [!note]
 > The [GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit) was an earlier effort to isolate services from the hardware, by containerization. But it does not support MacOS.
@@ -178,4 +180,7 @@ We have also considered using MacOS' new container runtime briefly. However, as 
 
 ## Rollout Plan
 
-We intend to migrate existing components one by one to the new Service Runner, as this would allow us to demonstrate value early on in the process and would also provide in valuable examples to guide component owning teams in integration of new services. We also intend to use asks to implement new features for existing services to nudge teams into migrating existing services to the new runner.
+We intend to migrate existing components one by one to the new Service Runner,
+as this would allow us to demonstrate value early on in the process and
+would also provide valuable examples to guide component owning teams in the integration of new services.
+We also intend to use tasks to implement new features for existing services to nudge teams into migrating existing services to the new runner.
