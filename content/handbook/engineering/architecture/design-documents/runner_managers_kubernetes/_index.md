@@ -76,7 +76,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - **Single cluster blast radius**: Cluster-wide issues could affect multiple shards. Mitigated by multi-AZ cluster
 - **Kubernetes operational complexity**: Pod-specific failure modes (out-of-memory kills, image pull failures, evictions) require Kubernetes-specific troubleshooting expertise
 - **Pod ephemeral storage**: If a pod dies, in-progress jobs are abandoned (not transferable). Orphaned VMs cleaned up by [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project-cleaner/)
-- **GKE node upgrades**: During node upgrades, pods are evicted. With termination grace periods of 4+ hours, this creates scheduling complexity. Mitigations: configure [PodDisruptionBudgets](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) to control eviction rate, use separate node pools per shard for independent upgrade scheduling
+- **GKE node upgrades**: During node upgrades, pods are evicted. With termination grace periods of 4+ hours, this creates scheduling complexity. Mitigations: use [blue/green node pool upgrades](https://cloud.google.com/kubernetes-engine/docs/concepts/node-pool-upgrade-strategies#blue-green-upgrade-strategy) with soak time >= termination grace period, configure [PodDisruptionBudgets](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) to control eviction rate
 
 ## Design and implementation details
 
