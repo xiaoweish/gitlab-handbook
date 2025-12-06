@@ -66,7 +66,7 @@ This positions GitLab CI for the agentic future where pipelines are generated, n
 
 Large customers increasingly want to mix and match: bring their own CD system, integrate specialized CI tools, or connect to existing build infrastructure. GitLab CI needs to be a platform, not just a product.
 
-This proposal, combined with [Job Router](../runner_job_router/) (routing, admission control) and [Steps](../gitlab_steps/) (modular execution), creates a layered architecture with well-defined extension points:
+This proposal builds on two projects in active development: [Job Router](../runner_job_router/) (Runner Core team) for routing and admission control, and [Steps](../gitlab_steps/) (Functions Platform team) for modular execution. Together, they create a layered architecture with well-defined extension points:
 
 - **Job Router**: Hook into job routing, admission control, and now job creation
 - **Steps**: Modular, composable execution units
@@ -135,10 +135,9 @@ Connect to a running orchestrator job via Debug API:
 $ step-runner debug --job-id abc123
 Connected to orchestrator job
 
-> jobs = discover_test_files("./tests")
-> for job in jobs:
->   result = create_job(name=f"test-{job.name}", steps=job.steps)
->   print(f"Created: {result.job_id}")
+> files = discover_test_files("./tests")
+> jobs = create_jobs([{"name": f"test-{f.name}", "steps": f.steps} for f in files])
+> print(f"Created {len(jobs)} test jobs")
 ```
 
 REPL-driven CI development becomes possible.
@@ -223,7 +222,7 @@ test:
       step: gitlab.com/my-org/test-orchestrator@v1
 ```
 
-Because Step Runner executes all jobs regardless of executor type, platform services are available uniformly across Linux, Windows, macOS, Docker, and shell environments.
+Step Runner executes all jobs via the [Script-to-Steps migration](https://gitlab.com/groups/gitlab-org/-/work_items/19901), so platform services are available regardless of whether jobs use `script:` or `run:`. This works uniformly across Linux, Windows, macOS, Docker, and shell environments.
 
 The `job_creation` service is one platform service. Others (signing, upload URLs) follow the same pattern—declared in `services:`, provided by Step Runner, accessed via local socket.
 
@@ -433,11 +432,10 @@ A compromised CI component, include, or container image could alter the pipeline
 **The Model:**
 
 1. Pipeline creation happens normally in Rails—even if the pipeline contains only an orchestrator job
-2. PEP applies at this point: injecting `.pipeline-policy-pre` jobs, setting/overriding variables
+2. **PEP applies once at this point**: injecting `.pipeline-policy-pre` jobs, setting/overriding variables
 3. The orchestrator job starts only after PEP has been applied
-4. When the orchestrator creates jobs via the Job API, each batch becomes a **lightweight child pipeline**
-5. Child pipelines inherit variables from the parent—they cannot override compliance-set values
-6. The UI presents all dynamic children as a unified view (labeled "dynamic" rather than "child")
+4. When the orchestrator creates jobs via the Job API, jobs are added to the existing pipeline
+5. Created jobs inherit variables from the parent pipeline—they cannot override compliance-set values
 
 **Why This Works:**
 
@@ -445,8 +443,7 @@ A compromised CI component, include, or container image could alter the pipeline
 |---------|-------------------|
 | Pre-execution gates | `.pipeline-policy-pre` runs before orchestrator starts |
 | Variable enforcement | Orchestrator inherits locked variables, cannot escape them |
-| Audit trail | Each child pipeline is a real database entity |
-| UI clarity | Dynamic jobs smooshed into unified stage-aligned view |
+| Audit trail | Created jobs are tracked in the pipeline |
 
 **Limitation:** PEP cannot inspect pipeline structure today (it's static YAML injection). Structure-aware policies like "inject security scan before every deploy" require the runtime policy approach below.
 
@@ -581,16 +578,6 @@ The declarative approach of `.gitlab-ci.yml` makes dependency management straigh
 | **Distributed logic** | Pipeline structure spread across scripts makes optimization harder | Step Results capture full execution graph for analysis |
 | **Progress visibility** | Dynamic pipelines lack upfront structure for progress estimation | Display materialized DAG from orchestrator output; show "in progress" for active orchestrators |
 
-### DAG Visualization
-
-How do we visualize dynamically created job graphs?
-
-1. **Step Results Protocol**: The [Step Results proto](https://gitlab.com/gitlab-org/step-runner/-/blob/main/proto/step.proto) captures execution traces including inputs, outputs, and timing. This provides the data needed for visualization.
-
-2. **Orchestrator Output**: When using an official DAG-processing step, the materialized DAG is available as step output. The UI can display this structure.
-
-3. **Progressive Rendering**: For dynamic externalization, the UI renders jobs as they're created, similar to how we handle child pipelines today. The orchestrator job shows as "running" while its created jobs appear below it.
-
 ### Testing Pipeline Logic
 
 One significant benefit: pipeline authoring logic becomes testable code. Users can:
@@ -617,6 +604,7 @@ Externalizing CI is not about replacing YAML—it's about providing an escape ha
 
 - [GitLab Steps Design](../gitlab_steps/)
 - [Job Router Design](../runner_job_router/)
+- [Script-to-Steps Migration](https://gitlab.com/groups/gitlab-org/-/work_items/19901) - Transparently runs all jobs via Step Runner
 - [Step Runner Repository](https://gitlab.com/gitlab-org/step-runner)
 - [CI/CD Steps Documentation](https://docs.gitlab.com/ci/steps/)
 - [Debug API Design](https://gitlab.com/gitlab-org/step-runner/-/merge_requests/168)
@@ -637,7 +625,12 @@ The following questions require further exploration and will be addressed in sub
 
 ### Architecture & Implementation
 
-- **Rails API specification**: What specific Rails API changes are needed to support job creation from Runner?
+- **Rails API specification**: What specific Rails API changes are needed to support job creation from KAS?
+- **Platform services architecture**: How are platform services declared, discovered, and provided? (Separate proposal needed)
+
+### User Experience
+
+- **UI/UX for dynamic pipelines**: How are dynamically created jobs visualized? How is progress shown when pipeline structure is unknown upfront?
 
 ### Compliance & Security
 
