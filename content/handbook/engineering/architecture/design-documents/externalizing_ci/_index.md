@@ -359,7 +359,7 @@ No new Runner configuration or job lifecycle changes required.
 
 - KAS calls Rails API to create jobs (only KAS can create jobs)
 - Pipeline state management handles mixed static/dynamic jobs
-- Job parent-child relationships track orchestration lineage
+- Rails tracks which orchestrator created which jobs
 
 #### With Job Router (Future)
 
@@ -513,33 +513,32 @@ Enforcement happens at Step Runner: the `job_creation` service rejects any `Crea
 #### Conditional Execution
 
 ```python
-def orchestrate(job_service):
+def orchestrate():
     test_result = create_and_wait("run-tests")
     if test_result.failed:
-        create_job("debug-failures", runner_id=test_result.runner_id)
+        create_jobs([{"name": "debug-failures", "runner_id": test_result.runner_id}])
     else:
-        create_job("deploy-production")
+        create_jobs([{"name": "deploy-production"}])
 ```
 
 #### Dynamic Parallelization
 
 ```python
-def orchestrate(job_service):
+def orchestrate():
     files = discover_files("tests/**/*.test.js")
-    jobs = [create_job(f"test-{i}", steps=[test_step(f)])
-            for i, f in enumerate(files)]
-    wait_all(jobs)
-    create_job("aggregate-coverage")
+    create_jobs([{"name": f"test-{i}", "steps": [test_step(f)]} for i, f in enumerate(files)])
+    wait_all()
+    create_jobs([{"name": "aggregate-coverage"}])
 ```
 
 #### Progressive Materialization
 
 ```python
-def orchestrate(job_service):
+def orchestrate():
     while not should_stop():
         next_job = determine_next_job(get_pipeline_state())
         if next_job:
-            create_job(next_job)
+            create_jobs([next_job])
         wait_for_state_change()
 ```
 
@@ -549,7 +548,7 @@ def orchestrate(job_service):
 
 - **Faster iteration**: Debug CI logic locally before pushing
 - **Real programming**: Use actual languages, not YAML pseudo-code
-- **Clearer pipelines**: Complex logic lives in testable code
+- **Testable pipelines**: Write unit tests for orchestration logic, mock Job Service responses, debug with standard tooling
 - **Interactive development**: REPL-driven pipeline development
 
 #### For Organizations
@@ -576,23 +575,7 @@ The declarative approach of `.gitlab-ci.yml` makes dependency management straigh
 |---------|--------|------------|
 | **Dependency management** | Jobs created dynamically may have dependencies on jobs not yet created | Use stage anchors; allow `needs:` to reference stages, not just job names |
 | **Distributed logic** | Pipeline structure spread across scripts makes optimization harder | Step Results capture full execution graph for analysis |
-| **Progress visibility** | Dynamic pipelines lack upfront structure for progress estimation | Display materialized DAG from orchestrator output; show "in progress" for active orchestrators |
-
-### Testing Pipeline Logic
-
-One significant benefit: pipeline authoring logic becomes testable code. Users can:
-
-- Write unit tests for their orchestration functions
-- Test locally with mocked Job Service responses
-- Debug with standard language tooling before pushing
-
-## Success Metrics
-
-- Reduction in average `.gitlab-ci.yml` size for complex pipelines
-- Decrease in "just in case" job materialization
-- Increase in CI iteration speed (time from edit to test)
-- Adoption of orchestrator patterns for complex workflows
-- Reduction in external CI tooling built outside GitLab
+| **Progress visibility** | Dynamic pipelines lack upfront structure for progress estimation | See Open Questions: UI/UX for dynamic pipelines |
 
 ## Conclusion
 
