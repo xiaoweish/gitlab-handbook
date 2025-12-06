@@ -108,33 +108,26 @@ deploy:
 
 Simple pipelines remain simple. No changes required.
 
-#### Layer 1: Embedded Orchestration
+#### Layer 1: Orchestration
 
 ```yaml
-generate-tests:
+test:
+  stage: test
+  services:
+    - job_creation
   run:
-    - name: discover_and_create_tests
-      step: gitlab.com/my-org/test-orchestrator@v1  # Creates test jobs dynamically
+    - name: create_test_jobs
+      step: gitlab.com/my-org/test-orchestrator@v1
+
+deploy:
+  stage: deploy
+  script: ./deploy.sh
+  needs: [test-*]  # Waits for dynamically created test jobs
 ```
 
-Complex sections can be externalized while keeping the rest in YAML.
+The `test` job uses the `job_creation` platform service to create test jobs dynamically. The `deploy` job is plain YAML. Static and dynamic jobs coexist—extract the complex parts, keep the simple parts simple.
 
-#### Layer 2: Full Externalization
-
-```yaml
-.init:
-  stage: .pre
-  run:
-    - name: orchestrate_entire_pipeline
-      step: github.com/myorg/pipeline-orchestrator@v2
-      inputs:
-        strategy: progressive
-        config: pipeline.config.json
-```
-
-Entire pipeline logic moves to code for maximum flexibility.
-
-#### Layer 3: Interactive Development
+#### Layer 2: Interactive Development
 
 Connect to a running orchestrator job via Debug API:
 
@@ -168,56 +161,101 @@ GitLab Rails → Orchestrator Job → Job Service → Dynamic Jobs → Execution
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐
-│                     GitLab Rails                             │
-│  - Accepts job creation requests via API                     │
+│                      GitLab Rails                            │
+│  - Accepts job creation requests from KAS                    │
 │  - Maintains pipeline and job state                          │
 │  - Handles both static and dynamic jobs uniformly            │
-└───────────────────────┬─────────────────────────────────────┘
-                        │ Job Creation API
+└─────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ Job Creation API (POST)
                         │
-┌───────────────────────▼─────────────────────────────────────┐
-│                   GitLab Runner                              │
-│  - Executes orchestrator jobs                                │
-│  - Bridges job creation requests to Rails                    │
-│  - Provides service connections to Step Runner               │
-└───────────────────────┬─────────────────────────────────────┘
-                        │ Service Bridge
+┌─────────────────────────────────────────────────────────────┐
+│                         KAS                                  │
+│  - Central control point for all job traffic                 │
+│  - Calls admission controllers before creating jobs          │
+│  - Only KAS can create jobs (enforced)                       │
+└─────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ gRPC stream (bidirectional)
                         │
-┌───────────────────────▼─────────────────────────────────────┐
-│                    Step Runner                               │
-│  - Exposes Job Service as local gRPC socket                  │
-│  - Executes steps in job environment                         │
-│  - Integrates with Debug Service for interactive development │
+┌─────────────────────────────────────────────────────────────┐
+│                    GitLab Runner                             │
+│  - Receives jobs from KAS, sends job creation requests up    │
+│  - Calls AttachServices(job_id) to handle service requests   │
+│  - Forwards requests to KAS, relays responses to Step Runner │
+└─────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ AttachServices (bidirectional stream)
+                        │
+┌─────────────────────────────────────────────────────────────┐
+│                     Step Runner                              │
+│  - Hosts platform services on local gRPC sockets             │
+│  - Job accesses via ${{ services.job_creation.path }}        │
+│  - Sends service requests up to Runner via AttachServices    │
 │                                                              │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │ Job Service  │  │Debug Service │  │ Other Services│      │
-│  └──────────────┘  └──────────────┘  └──────────────┘      │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │ Job Creation │  │   Signing    │  │ Upload URLs  │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+└─────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ Local gRPC socket
+                        │
+┌─────────────────────────────────────────────────────────────┐
+│                   Orchestrator Job                           │
+│  - Calls CreateJobs on the Job Creation service              │
+│  - No auth needed (local socket, job context implied)        │
 └─────────────────────────────────────────────────────────────┘
 ```
 
+Job creation requests flow **upward** from the orchestrator job through each layer to Rails. Each layer can validate and enforce policies.
+
+### Platform Services
+
+GitLab CI's existing `services:` keyword provides Docker containers to jobs (postgres, redis, etc.). **Platform services** extend this concept to include GitLab-provided gRPC services accessible via local socket.
+
+```yaml
+test:
+  services:
+    - postgres:14         # Container service (user-provided)
+    - job_creation        # Platform service (GitLab-provided)
+  run:
+    - name: create_test_jobs
+      step: gitlab.com/my-org/test-orchestrator@v1
+```
+
+Because Step Runner executes all jobs regardless of executor type, platform services are available uniformly across Linux, Windows, macOS, Docker, and shell environments.
+
+The `job_creation` service is one platform service. Others (signing, upload URLs) follow the same pattern—declared in `services:`, provided by Step Runner, accessed via local socket.
+
 ### The Job Service API
 
-A simple gRPC service available within any job environment:
+The `job_creation` platform service exposes a gRPC API on a local socket. Jobs access it via `${{ services.job_creation.path }}`:
 
 ```protobuf
 service JobService {
-  // Create a new job in the current pipeline
-  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
-  
-  // Query job status
+  // Create jobs in the current pipeline (batch, idempotent)
+  rpc CreateJobs(CreateJobsRequest) returns (CreateJobsResponse);
+
+  // Query job status (non-blocking)
   rpc GetJobStatus(GetJobStatusRequest) returns (GetJobStatusResponse);
-  
-  // Wait for job completion
-  rpc WaitForJob(WaitForJobRequest) returns (WaitForJobResponse);
+
+  // List jobs created by this orchestrator
+  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
 }
 
-message CreateJobRequest {
+message CreateJobsRequest {
+  repeated JobDefinition jobs = 1;
+}
+
+message JobDefinition {
   string name = 1;
   repeated Step steps = 2;
   map<string,string> variables = 3;
-  JobRequirements requirements = 4;
+  repeated string services = 4;  // Platform services (cannot include job_creation)
 }
 ```
+
+`CreateJobs` is idempotent—if a job with the same name already exists, it returns the existing job. This enables multiple execution models (long-running, replay) without API changes.
 
 ### Execution Mechanics
 
@@ -227,7 +265,7 @@ The Job API and orchestrator execution model are separate concerns that should b
 
 **Layer 1: Idempotent Job API**
 
-The Job Service API (defined above) is designed with idempotent operations: `CreateJob` returns the existing job if already created, `GetJobStatus` is non-blocking. Higher-level primitives (`wait_for()`, `wait_all()`) build on these foundations. This idempotency is critical—it enables multiple execution models without the API needing to know which one is in use.
+The Job Service API is designed with idempotent operations: `CreateJobs` returns existing jobs if already created, `GetJobStatus` is non-blocking. Higher-level primitives (`wait_for()`, `wait_all()`) build on these foundations. This idempotency is critical—it enables multiple execution models without the API needing to know which one is in use.
 
 **Layer 2: Orchestrator Execution Models**
 
@@ -243,7 +281,7 @@ Different models trade off simplicity vs. efficiency:
 
 1. **Start with long-running model.** Simplest to implement and debug. No new infrastructure needed. Orchestrator jobs are lightweight (just making decisions), so the efficiency cost is acceptable for most pipelines.
 
-2. **Idempotent API enables future optimization.** Because `CreateJob` returns the existing job if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
+2. **Idempotent API enables future optimization.** Because `CreateJobs` returns existing jobs if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
 
 3. **Productize replay if demand emerges.** If replay becomes common, add an "orchestrator job type" that automatically re-triggers when child jobs complete. But validate the pattern in practice first.
 
@@ -294,13 +332,33 @@ No special input propagation is needed—the existing evaluation model handles i
 
 #### With Step Runner
 
-- Job Service runs as a downward service in Step Runner
-- Steps can discover and connect to the service via environment metadata
-- Debug API enables breakpoint debugging of orchestration logic
+Step Runner exposes a gRPC API to GitLab Runner:
+
+| RPC | Purpose |
+|-----|---------|
+| `Run(job)` | Start a job |
+| `Status()` | List running jobs (for reconnection) |
+| `FollowLogs(job_id)` | Attach to job's log stream |
+| `AttachServices(job_id)` | Attach to job's service channel (bidirectional) |
+
+Platform services use `AttachServices`: Runner attaches to a job's service channel, Step Runner sends requests up (e.g., `CreateJobs`), Runner forwards to KAS and relays responses back down.
+
+This design supports Runner restart—Runner can call `Status()` to discover running jobs and reattach with `FollowLogs` and `AttachServices`.
+
+#### With GitLab Runner
+
+Runner changes are minimal:
+
+- Call `AttachServices(job_id)` after starting jobs with platform services
+- Handle service requests on that bidirectional stream
+- Forward requests to KAS over the existing gRPC connection
+- Relay responses back to Step Runner
+
+No new Runner configuration or job lifecycle changes required.
 
 #### With GitLab Rails
 
-- New API endpoints for dynamic job creation
+- KAS calls Rails API to create jobs (only KAS can create jobs)
 - Pipeline state management handles mixed static/dynamic jobs
 - Job parent-child relationships track orchestration lineage
 
@@ -447,7 +505,9 @@ Entitlement checking at the KAS layer can enforce:
 
 ### Recursive Job Creation Prohibited
 
-Jobs created by the orchestrator cannot create additional jobs. The job creation capability is restricted to designated orchestrator jobs only. This is enforced by the Job Service—only jobs marked as orchestrators receive the service endpoint.
+Jobs created via `job_creation` cannot themselves have the `job_creation` service. This prevents fork bombs and limits blast radius.
+
+Enforcement happens at Step Runner: the `job_creation` service rejects any `CreateJobs` request that includes `job_creation` in the services list. The constraint is enforced early, at the source of the request.
 
 ## Patterns & Benefits
 
