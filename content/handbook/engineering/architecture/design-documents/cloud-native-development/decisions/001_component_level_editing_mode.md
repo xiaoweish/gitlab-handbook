@@ -76,12 +76,14 @@ and/or the underlying container images directly to allow for cloud-native develo
 However, at this point, a solution harnessing CNG's artifacts would [not be feasible](https://gitlab.com/groups/gitlab-org/-/epics/17447#note_2889556056), due to
 a significant gap between the services supported by CNG and those supported by GDK.
 
-Consequently, [containerizing edit-mode services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#2-dockerized-edit-mode-writing_hand) was then rejected because it adds a host of complexities around hot-reloading and debugging, due to additional filesystem and networking layers involved with containerized development environments.
+Consequently, [containerizing edit-mode services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#2-dockerized-edit-mode-writing_hand) was rejected
+because it adds various complexities around hot-reloading and debugging, due to additional filesystem and networking layers involved with containerized development environments.
 
-Furthermore, while containerized workflows are supported by major IDEs in principle, it would likely disrupt workflows of individuals relying on shell extensions or other highly configurable local tooling, such as Emacs.
+Furthermore, while containerized workflows are supported by major IDEs, it would likely disrupt the workflows of users
+relying on shell extensions or other highly configurable local tooling, such as Emacs.
 
-Ultimately, without being able to effectively harness CNG for the editing-mode, the additional complexity by working around these challenges does not provide sufficient benefits compared to a local "edit mode", configurable on a
-per-service level.
+Ultimately, without being able to effectively harness CNG for the edit-mode, the additional complexity of working around these challenges does not provide sufficient benefits compared to a local "edit mode",
+configurable on a per-service level.
 
 ## Decision
 
@@ -90,7 +92,7 @@ Follow a hybrid approach where **individual components** can be configured to st
 Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where
 
 1. All Third-party services (PostgreSQL, ElasticSearch) are not compiled from source.
-2. The monolith is managed as source-based service
+2. The monolith is managed as a source-based service.
 3. All optional services are managed as a non-source-based service.
 
 ### Configuration Layer
