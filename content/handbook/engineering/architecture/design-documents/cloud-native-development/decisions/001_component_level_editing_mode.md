@@ -67,12 +67,14 @@ We conducted a [service-based feasibility analysis](https://gitlab.com/gitlab-or
 ## Alternatives
 
 We considered several alternatives for the "editing-mode" of services, as described in [this issue](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084)
-One option considered was to continue with what we are doing today - that is deploying pre-compiled binaries, where feasible. One drawback compared with the selected model is that we'd have to continue to own building these binaries, just as we do now for Gitaly and other services.
-With the organization having decided to aim for CNG (Cloud-native GitLab) being the default way of deployment, it would make more sense to rely on containers.
+One option considered was to continue deploying pre-compiled binaries, where feasible, as we are doing today.
+A drawback compared to the selected model is that we would have to continue being responsible for building these binaries, the same way we do now for Gitaly and other services.
+With the organization having decided to aim for CNG (Cloud-native GitLab) being the default way of deployment, it makes more sense to rely on containers.
 
-Furthermore we conducted [spikes](https://gitlab.com/gitlab-org/quality/tooling/team/-/issues/121#note_2864497246) to use CNG's Helm Charts and / or the underlying container images directly to allow for cloud-native development workflows.
-However, at this point a solution harnessing CNG's artifacts would [not be feasible](https://gitlab.com/groups/gitlab-org/-/epics/17447#note_2889556056), due to
-a rather significant gap between the services which are supported by CNG and those who are supported by the GDK.
+Furthermore, we conducted [spikes](https://gitlab.com/gitlab-org/quality/tooling/team/-/issues/121#note_2864497246) to use CNG Helm Charts
+and/or the underlying container images directly to allow for cloud-native development workflows.
+However, at this point, a solution harnessing CNG's artifacts would [not be feasible](https://gitlab.com/groups/gitlab-org/-/epics/17447#note_2889556056), due to
+a significant gap between the services supported by CNG and those supported by GDK.
 
 Consequently, [containerizing edit-mode services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#2-dockerized-edit-mode-writing_hand) was then rejected because it adds a host of complexities around hot-reloading and debugging, due to additional filesystem and networking layers involved with containerized development environments.
 
