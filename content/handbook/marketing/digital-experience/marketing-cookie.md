@@ -16,7 +16,6 @@ For more information, read the [docs on that](https://docs.gitlab.com/ee/user/pr
 
 Note that this cookie can sometimes not show up for GitLab team members. This does not affect production. Make sure to check with Marketing analytics to see the user breakdown between authenticated and non-authenticated users.
 
-
 ## Related MRs
 
 * `gitlab_tier` MVC 1 MR: <https://gitlab.com/gitlab-org/gitlab/-/merge_requests/151323>
