@@ -35,9 +35,9 @@ One drawback of this approach is that [the GDK package registry](https://gitlab.
 currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile),
 which are built within the GDK pipelines.
 
-The other drawback - and the one this document is concerned with - is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective.
+The drawback this document is concerned with is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective.
 
-First, GDK's core has no standard interface with the services it manages. We can't delegate integration with GDK to the teams owning a service.
+First, the GDK core has no standard interface with the services it manages. Therefore, we can't delegate the integration with GDK to the teams owning a service.
 Users have no intuitive way to switch between binary-, container-, and source-based deployments consistently across all services.
 
 As an example, the default configuration in GDK today looks like this:
@@ -51,15 +51,16 @@ runner:
   install_mode: 'binary'
 ```
 
-Notice how,  there's multiple ways to toggle the same feature and which one to choose can only be found by looking at the options for the service you are interested in.
+Notice how there are multiple ways to toggle the same feature, and which one to choose can only be found by looking at the options for the service you are interested in.
 
 Secondly, as it stands, we are faced with a choice whenever a new service is integrated in GDK.
 
-**Option 1:** Integrate as source-based service. This entails that users will have to install more build tools and reduces stability, as well as performance due to recompilation of services.
+**Option 1:** Integrate as a source-based service. Following this approach, users will have to install more build tools.
+This reduces stability and performance, due to recompilation of services.
 
 **Option 2:** Add capabilities to run from precompiled binaries. This increases maintenance effort on our team, as we need to build MacOS native binaries.
 
-**Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images - ideally for every commit of their service.
+**Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images, ideally for every commit of their service.
 
 We conducted a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) and a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
 
