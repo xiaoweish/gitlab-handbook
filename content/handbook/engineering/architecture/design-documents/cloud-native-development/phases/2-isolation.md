@@ -70,7 +70,12 @@ While we have spent effort to alleviate the problem in the past quarter, for exa
 
 ## Proposal
 
-Following the modularization of the GDK, we propose to implement the notion of a component runtime. More concretely, we propose to refactor the existing process-based service management into one implementation of a well-tested Service Runtime. Based on this implementation and the resulting interface, we would then implement a second implementation, which manages containers - as opposed to processes.
+We propose introducing a **Component Runtime** abstraction layer that decouples GDK from how services are executed. Currently, GDK directly manages services as host processes. We will refactor this into a generic **Service Runtime interface** with two implementations:
+
+1. **Process Runtime**: Manages services as native host processes (the current approach, preserved for backward compatibility)
+2. **Container Runtime**: Manages services as isolated containers (the new default for improved stability)
+
+This abstraction allows GDK to switch between execution modes without changing its core orchestration logic, enabling a gradual migration path from process-based to container-based service management.
 
 ### Service Runtime
 
