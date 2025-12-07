@@ -57,9 +57,8 @@ While we have spent effort to alleviate the problem in the past quarter, for exa
 
 ### Goals
 
-- Isolate third-party and satellite services from the bare metal the GDK runs on.
-- Improve stability of common GDK workflows by reducing compilation
-- Ease the integration of future components by
+- Improve the stability of GDK workflows
+- Ease the integration of future components into GDK
 
 ### Non-Goals
 
@@ -185,7 +184,7 @@ We have also considered using MacOS' new container runtime briefly. However, as 
 
 ## Rollout Plan
 
-We intend to migrate existing components one by one to the new Service Runner,
+We intend to migrate a few components (e.g. leaf components for example) to the new Service Runner,
 as this would allow us to demonstrate value early on in the process and
-would also provide valuable examples to guide component owning teams in the integration of new services.
+would also provide valuable examples to guide component owning teams in the integration of new services as migrations will follow self-service approach.
 We also intend to use tasks to implement new features for existing services to nudge teams into migrating existing services to the new runner.
