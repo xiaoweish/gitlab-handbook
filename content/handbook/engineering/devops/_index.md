@@ -133,12 +133,24 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
 
 ### Incident Management
 
-Team members in [some job families](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) contribute to incident management directly through an on-call schedule for Incident Managers.
-Team members should [complete onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) so they can be added to the schedule when needed.
-These [frequently asked questions](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions) cover exemptions and changing shifts.
+GitLab manages incidents at multiple levels to ensure effective response and resolution:
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
-- [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+1. **Tier 1 On-Call** - When an incident is triggered, [Tier 1 on-call](/handbook/engineering/infrastructure/incident-management/on-call/tier-1/) responders handle initial triage and investigation.
+2. **Incident Manager On-Call (IMOC)** - For higher severity incidents, an IMOC may be engaged to coordinate the response alongside the Tier 1 team.
+   - Team members in [some job families](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) contribute to incident management directly through an on-call schedule for Incident Managers.
+   - Team members should [complete onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) so they can be added to the schedule when needed.
+   - These [frequently asked questions](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions) cover exemptions and changing shifts.
+      - [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
+      - [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+3. **Tier 2 On-Call** - If the Tier 1 team cannot resolve an issue quickly, they escalate to [Tier 2 On-Call](/handbook/engineering/devops/oncall/), where engineers provide domain-specific expertise to tackle problems beyond the scope of first-line responders.
+
+   - [Categories](/handbook/engineering/infrastructure/incident-management/tier2-escalations/#devops) covered by the DevOps rotation
+   - [Guidance](/handbook/engineering/devops/oncall/your-first-shift/) to help team members get started on their first Tier 2 Rotation shift
+   - Explanation of [coverage and scheduling](/handbook/engineering/devops/oncall/coverage-and-scheduling/)
+   - Best practices for [handing over your shift](/handbook/engineering/devops/oncall/handoff-and-continuity/)
+   - Current [OnCall Schedule](https://app.incident.io/gitlab/on-call/schedules/01K611MG8T5CW874Q5JZER3H0Z?startTime=2025-10-20T00%3A00%3A00.000%2B00%3A00&timePeriodOption=two_weeks&calendarToggle=timeline) (internal only)
+
+This multi-tiered approach ensures comprehensive coverage and specialized expertise for platform incidents.
 
 ### Availability
 
