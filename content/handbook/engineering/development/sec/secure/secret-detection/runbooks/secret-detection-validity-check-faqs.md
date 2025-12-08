@@ -4,13 +4,13 @@ title: "Secret Detection Validity Checks: General FAQs"
 
 ### When to use this runbook?
 
-Use this runbook to understand Validity Checks feature, answer common questions, and troubleshoot
-basic configuration issues. For detailed troubleshooting, see the
-[troubleshooting guide](./validity-checks-troubleshooting.md).
+Use this runbook to understand Validity Checks feature, answer common questions, and
+troubleshoot basic configuration issues. For detailed troubleshooting, see the
+[troubleshooting guide](secret-detection-validity-check-troubleshooting.md).
 
 ### What is Validity Checks?
 
-Validity Checks verifies token status by calling partner APIs (AWS, GCP, Postman etc.) and checking
+Validity Checks verifies token status by calling partner APIs (AWS, GCP, Postman) and checking
 GitLab token database. Status: **Active**, **Inactive**, or **Unknown**.
 
 ## Feature availability
@@ -23,9 +23,9 @@ GitLab token database. Status: **Active**, **Inactive**, or **Unknown**.
 
 ## How it works
 
-**GitLab tokens**: Checked immediately via database query during report ingestion.
+**GitLab tokens**: Checked immediately through database query during report ingestion.
 
-**Partner tokens**: Verified asynchronously via Sidekiq worker with rate limiting.
+**Partner tokens**: Verified asynchronously through Sidekiq worker with rate limiting.
 Tokens show "Checking..." until verification completes (< 1 min typical).
 
 ## Enabling the feature
@@ -45,12 +45,11 @@ Tokens show "Checking..." until verification completes (< 1 min typical).
 
 Click **Verify token status** button on vulnerability details page to refresh status on-demand.
 
-
 ## Token privacy
 
 Token strings are sent to partner APIs for validation:
 
-- AWS, GCP, Postman etc.: Tokens sent to partner endpoints
+- AWS, GCP, Postman: Tokens sent to partner endpoints
 - GitLab: Tokens never leave GitLab (database only)
 
 ## Disabling the feature
@@ -71,22 +70,20 @@ A: No. Runs asynchronously. GitLab tokens: < 100ms. Partner tokens: 500ms–5s.
 
 **Q: How often are tokens checked?**
 
-A: Once per scan automatically. Manually on-demand via button.
+A: Once per scan automatically. Manually on-demand through button.
 
 **Q: Why is my token "Unknown"?**
 
 A: Partner API down, rate limited, invalid token format, or unexpected response. See
-[troubleshooting](./validity-checks-troubleshooting.md).
+[troubleshooting](secret-detection-validity-check-troubleshooting.md).
 
 ## Report issues
 
-File issues in [#g_ast-secret-detection](https://gitlab.slack.com/archives/C03T9RP81G2) Slack
-or [GitLab tracker](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name=group%3A%3Asecret%20detection).
+File issues in #g_ast-secret-detection Slack or
+[GitLab tracker](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name=group%3A%3Asecret%20detection).
 
 ## Related documentation
 
-- [User guide](https://docs.gitlab.com/ee/user/application_security/secret_detection/validity_checks.html)
-- [Admin guide](https://docs.gitlab.com/ee/administration/credentials/validity_checks.html)
-- [Monitoring guide](./validity-checks-monitoring.md)
-- [Troubleshooting](./validity-checks-troubleshooting.md)
-- [Architecture design](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/)
+- [Monitoring guide](secret-detection-validity-check-monitoring.md)
+- [Troubleshooting](secret-detection-validity-check-troubleshooting.md)
+- [Architecture design](../../../../../architecture/design-documents/secret_detection_validity_checks/_index.md)

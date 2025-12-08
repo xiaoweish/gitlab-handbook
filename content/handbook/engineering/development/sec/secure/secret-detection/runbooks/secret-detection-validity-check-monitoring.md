@@ -35,7 +35,7 @@ Validity Checks spans these components:
 |--------|--------|-------|
 | API Response P95 | < 5s | > 5s for 5+ min |
 
-Measured via `validity_check_partner_api_duration_seconds_bucket` (95th percentile).
+Measured using `validity_check_partner_api_duration_seconds_bucket` (95th percentile).
 
 **Location**: "API Response Time (P95)"
 
@@ -57,7 +57,7 @@ Measured via `validity_check_partner_api_duration_seconds_bucket` (95th percenti
 |--------|-------|
 | Rate limit hits/sec | > 0.1 req/sec sustained |
 
-Measured via `validity_check_rate_limit_hits_total` (requests rejected due to limits).
+Measured with `validity_check_rate_limit_hits_total` (requests rejected due to limits).
 
 **Location**: "Rate Limit Hits", "Rate Limits by Partner"
 
@@ -70,7 +70,7 @@ Measured via `validity_check_rate_limit_hits_total` (requests rejected due to li
 **Check**: "Current Error Rate" gauge, "Success Rate by Partner" chart
 
 **Action**: Identify affected partner(s). Check partner status pages. See
-[troubleshooting](./validity-checks-troubleshooting.md#partner-api-high-error-rate).
+[troubleshooting](secret-detection-validity-check-troubleshooting.md#partner-api-high-error-rate).
 
 ### `SecretDetectionPartnerAPIHighLatency`
 
@@ -79,7 +79,7 @@ Measured via `validity_check_rate_limit_hits_total` (requests rejected due to li
 **Check**: "API Response Time (P95)" chart
 
 **Action**: Check if systemic (all partners) or partner-specific. See
-[troubleshooting](./validity-checks-troubleshooting.md#partner-api-high-latency).
+[troubleshooting](secret-detection-validity-check-troubleshooting.md#partner-api-high-latency).
 
 ### `SecretDetectionPartnerAPIRateLimitHit`
 
@@ -88,7 +88,7 @@ Measured via `validity_check_rate_limit_hits_total` (requests rejected due to li
 **Check**: "Rate Limit Hits" stat, "Rate Limits by Partner" chart
 
 **Action**: See
-[troubleshooting](./validity-checks-troubleshooting.md#rate-limits-hit-frequently).
+[troubleshooting](secret-detection-validity-check-troubleshooting.md#rate-limits-hit-frequently).
 
 ### `SecretDetectionPartnerAPINetworkErrors`
 
@@ -97,7 +97,7 @@ Measured via `validity_check_rate_limit_hits_total` (requests rejected due to li
 **Check**: "Network Errors by Partner" chart
 
 **Action**: Identify error type (Timeout, ConnectionRefused, HTTPError). See
-[troubleshooting](./validity-checks-troubleshooting.md#network-errors-to-partner-apis).
+[troubleshooting](secret-detection-validity-check-troubleshooting.md#network-errors-to-partner-apis).
 
 ## Dashboards
 
@@ -106,7 +106,6 @@ Measured via `validity_check_rate_limit_hits_total` (requests rejected due to li
 | [Validity Checks](https://dashboards.gitlab.net/d/secret-detection-sd-partner-token-verify/93b6ec2) | Request rate, latency, errors, rate limits |
 | [Sidekiq Workers](https://dashboards.gitlab.net/dashboards?query=sidekiq) | Job processing, retries |
 | [PostgreSQL Tables](https://dashboards.gitlab.net/dashboards/f/postgresql/postgresql) | `finding_token_status` growth |
-
 
 ## Panel descriptions
 
