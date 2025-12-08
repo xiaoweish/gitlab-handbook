@@ -208,7 +208,7 @@ git fetch security # fetch the security fork repo references.
 git checkout -b security-main security/main # checkout the security fork's main branch.
 git rebase --rebase-merges origin/main # rebase the canoncial main onto the security main.
 git log --color --topo-order --oneline # ensure the resulting history is sane.
-git push --force # push the resulting local security main brnach to the security remote repo.
+git push --force # push the resulting local security main branch to the security remote repo.
 ```
 
 Notes:
