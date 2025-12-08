@@ -41,6 +41,47 @@ When launching Switchboard, you should default to the `/tenants` page with a lis
 **Name**, **Identifier**, **Internal reference**, and **External URL** are listed in a table.
 Click on **Manage** to view settings for that customer.
 
+### Understanding Tenant Status Indicators
+
+The Switchboard Overview page displays real-time status information about each GitLab Dedicated instance. Support engineers should understand these status indicators when troubleshooting:
+
+#### Status States
+
+**Normal**
+- **What it means**: The GitLab instance is operating as expected with no known issues
+- **When displayed**: No active Severity 1 or Severity 2 incidents affecting the instance
+- **Support action**: Instance is healthy, investigate customer-specific issues
+
+**Degraded Performance**
+- **What it means**: GitLab services might be slow or unresponsive for some or all users
+- **When displayed**: One or more active Severity 2 (S2) incidents affecting the instance
+- **Support action**: Inform customer that SREs are actively investigating, coordinate with on-call team
+
+**Service Disruption**
+- **What it means**: GitLab services might be unavailable for users
+- **When displayed**: One or more active Severity 1 (S1) incidents affecting the instance
+- **Support action**: Escalate immediately, ensure incident is properly tracked
+
+#### Maintenance Indicators
+
+**Scheduled Maintenance**
+- **What it means**: Instance is in a planned maintenance window
+- **When displayed**: During scheduled maintenance windows
+- **Support action**: Inform customer of expected brief disruptions, reference maintenance documentation
+
+**Emergency Maintenance**
+- **What it means**: Instance is undergoing critical, time-sensitive updates
+- **When displayed**: During emergency maintenance procedures
+- **Support action**: Coordinate with SRE team, keep customer informed of progress
+
+#### Important Notes for Support
+
+- Status indicators are **informational only** and not factored into SLA calculations
+- Status updates may take 1-2 minutes to appear after incident state changes
+- Severity 3 or 4 incidents aren't displayed (minimal customer impact)
+- Incidents in non-impacting lifecycle stages won't appear
+- If incident occurs during maintenance, both notices will be displayed
+
 ### Version information
 
 Check the `Tenant Details` collapsible section.
