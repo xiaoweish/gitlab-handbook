@@ -92,7 +92,7 @@ When a customer reaches out using Zendesk replies will be sent using Zendesk.
 
 ## Keep the customer informed
 
-- Follow any issues or slack threads for any updates to the incident. If there's anything worth sharing with the customer (such as "we found a possible lead" or "We are currently digging into the sidekiq logs"), do so using a Switchboard notification. If you're unsure of anything, ask the GitLab Dedicated Engineer OnCall or Incident Manager for clarification.
+- Follow any issues or slack threads for any updates to the incident. If there's anything worth sharing with the customer (such as "we found a possible lead" or "We are currently digging into the sidekiq logs"), do so using a Switchboard notification or the Zendesk ticket depending which form of communication was used. If you're unsure of anything, ask the GitLab Dedicated Engineer OnCall or Incident Manager for clarification.
 - Work with the customer to set expectations about the frequency of updates, especially if you are the Communications Lead within the same region as the customer. They will likely expect more updates during their regional business hours.
   - If we proceed with lower frequency updates, the important thing is that we communicate our expected update frequency to them. For example, we can let the customer know that during their regional business hours, we will provide an update every 1-2 hours, and during their non-regional hours we will update them if there is anything substantial to share.
 - Keep in mind the [information that we **should not** share with the customer](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs)
