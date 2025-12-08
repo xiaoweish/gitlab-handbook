@@ -6,8 +6,6 @@ description: "This Employee Privacy Policy explains what types of personal data 
 
 # Team Member Privacy Policy
 
-## Introduction
-
 This Team Member Privacy Policy ("Privacy Policy") explains what types of personal data we may collect about our employees, consultants, individual contractors and contingent workers ("Team Member(s)") and how it may be used.
 
 Before reading further, please note you have the right to object to the processing of your personal data where we rely on legitimate interests as our legal basis. This right is explained in detail below and you can exercise it by contacting us at [dpo@gitlab.com](mailto:dpo@gitlab.com).
