@@ -5,7 +5,7 @@ description: PSIRT scope
 
 ## PSIRT Scope
 
-PSIRT manages and responds to security vulnerabilities identified in GitLab’s in-market products and services, and in some cases in experimental and beta features. PSIRT’s first priority is critical or high severity issues caused by a code defects or design flaws in our products or services that we have confirmed POC exploitability of, followed by lower severity issues that have been reported to GitLab via our bug bounty program and may present brand risk should they be publicly disclosed prior to remediation.
+PSIRT manages and responds to security vulnerabilities identified in GitLab's in-market products and services, and in some cases in experimental and beta features. PSIRT's first priority is critical or high severity issues caused by code defects or design flaws in our products or services that we have confirmed POC exploitability of, followed by lower severity issues that have been reported to GitLab via our bug bounty program and may present brand risk should they be publicly disclosed prior to remediation.
 
 The term “GitLab products/services” in the table below should be understood to be inclusive of all three GitLab platform types, along with components necessary for operation of GitLab features including, but not limited to, LSP, AI Gateway, runners, etc.  PSIRT is also responsible for some non-product technology such as [customers.gitlab.com](http://customers.gitlab.com) as a secondary priority.
 
@@ -20,7 +20,7 @@ The term “GitLab products/services” in the table below should be understood 
 
 ## PSIRT Case Types
 
-While important to remediate promptly, critical and high severity vuln \*reports\* should not trigger an immediate SIRT/PSIRT incident until risk to customers has been validated.  We want to ensure GitLab’s emergency response resources are used judiciously and not deplete the reserves of engineering or security teams unnecessarily.
+While important to remediate promptly, critical and high severity vuln *reports* should not trigger an immediate SIRT/PSIRT incident until risk to customers has been validated.  We want to ensure GitLab's emergency response resources are used judiciously and not deplete the reserves of engineering or security teams unnecessarily.
 
 * Vulnerability Investigations
   * The majority of cases are expected to be handled by PSIRT/ProdSec without SecOps involvement.
@@ -54,4 +54,4 @@ To be defined: handoffs to Vuln Mgmt for third party supply chain vulns that are
 
 ## Intersections with Infrastructure 
 
-To be defined: handoffs to Vuln Mgmt for third party supply chain vulns that are not high/critical or have confirmed POC
+To be defined: handoffs to Infrastructure for infrastructure-related vulnerabilities and configurations
