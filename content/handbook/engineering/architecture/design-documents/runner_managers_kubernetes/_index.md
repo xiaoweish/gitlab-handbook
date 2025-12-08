@@ -68,7 +68,7 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - Automated version updates with Renovate (merge MR → deploy)
 - No more manual blue/green coordination
 
-**Future executor migration:** [Docker Machine is deprecated](https://docs.gitlab.com/runner/executors/docker_machine/) and scheduled for removal in GitLab 20.0 (May 2027). This migration simplifies a future move away from Docker Machine, whether to [docker-autoscaler](https://docs.gitlab.com/runner/executors/docker_autoscaler/) or a [Kubernetes-based executor](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1611).
+**Future executor migration:** [Docker Machine is deprecated](https://docs.gitlab.com/runner/executors/docker_machine/) and scheduled for removal in GitLab 20.0 (May 2027). This migration simplifies a future move away from Docker Machine, whether to [docker-autoscaler](https://docs.gitlab.com/runner/executors/docker_autoscaler/) or a [Kubernetes-based executor](https://gitlab.com/groups/gitlab-com/gl-infra/ci-runners/-/epics/6).
 
 ### Risks
 
