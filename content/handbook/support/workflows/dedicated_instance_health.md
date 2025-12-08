@@ -12,6 +12,33 @@ customers by default.
 If you think sharing graphs would benefit the customer, please read
 [Sharing internal logs, data & graphs](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs).
 
+## Correlating Grafana Data with Tenant Status
+
+When investigating performance issues, correlate Grafana metrics with the tenant status displayed in Switchboard:
+
+**Normal Status**
+- Grafana metrics should show typical baseline performance
+- Service Apdex should be within normal ranges
+- Service Error Ratio should be minimal
+- Any anomalies may indicate emerging issues not yet classified as incidents
+
+**Degraded Performance Status**
+- Expect to see decreased Service Apdex scores
+- Increased Service Error Ratio
+- Higher response times and potential saturation indicators
+- Use Grafana to identify which specific services are affected
+
+**Service Disruption Status**
+- Significant drops in Service Apdex (potentially to zero)
+- High Service Error Ratio or complete service unavailability
+- RPS may drop to zero for affected services
+- Saturation metrics may show resource exhaustion
+
+**During Maintenance**
+- Brief spikes in error rates or response times are expected
+- Service restarts may show as temporary drops in availability
+- Overall trends should return to normal after maintenance completion
+
 ## Accessing Grafana
 
 The credentials for accessing the Grafana instance associated with each GitLab Dedicated tenant are stored in the `GitLab Dedicated - Support` [1Password Vault](/handbook/security/#vaults).  As with [the OpenSearch instances](/handbook/support/workflows/dedicated_logs/), the passwords are referred to by customer number. Use the information in the internal note in the ticket and the subdomain in the `website` field in 1Password to find the credentials for the correct GitLab Dedicated tenant.
