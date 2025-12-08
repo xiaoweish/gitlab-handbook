@@ -47,7 +47,7 @@ For a comprehensive list of counterparts, look at the [runner product categories
 
 ## Technical Vision
 
-The Runner Core and CI Functions Platform teams' priorities and technical roadmap are guided by the [Runner technical vision](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/runner_technical_vision/), an architectural blueprint defining how GitLab Runner will evolve to support effortless installation, configuration, and execution of CI/CD workloads at any scale.
+The Runner Core and CI Functions Platform teams' priorities and technical roadmap are guided by the [Runner technical vision](/handbook/engineering/architecture/design-documents/runner_technical_vision/), an architectural blueprint defining how GitLab Runner will evolve to support effortless installation, configuration, and execution of CI/CD workloads at any scale.
 
 ## How We Work
 
@@ -86,22 +86,12 @@ Each week, an automated issue is created in the [team-tasks project](https://git
 
 Detailed instructions for each section can be found in the team task generator [issue template](https://gitlab.com/gitlab-org/ci-cd/runner-tools/runner-team-task-issue-generator/-/blob/main/template.md?ref_type=heads).
 
-#### 🐛 Bug Wrangler 🤠
-
-Responsible for triaging incoming bugs to ensure they have appropriate severity and priority labels.
-
-#### 🛟 Support & Security Responder 🚒
-
-Responsible for monitoring, labeling and responding to incoming security vulnerabilities and support requests. You can find more details on our security review process on the team resources page.
-
-#### 🥷 Merge Marauder 🏴‍☠️
-
-Responsible for ensuring community contributor merge requests receive timely attention.
-
-#### 💬 Community Contribution Triager 📌
-
-Responsible for initial triage of new community contributions.
-
+| Task | Description |
+| ------ | ------ |
+|    **🐛 Bug Wrangler 🤠**     |   Responsible for triaging incoming bugs to ensure they have appropriate severity and priority labels.     |
+|   **🛟 Support & Security Responder 🚒**     |    Responsible for monitoring, labeling and responding to incoming security vulnerabilities and support requests. You can find more details on our security review process on the team resources page.    |
+|     **🥷 Merge Marauder 🏴‍☠️**    |    Responsible for ensuring community contributor merge requests receive timely attention.    |
+|     **💬 Community Contribution Triager 📌**    |    Responsible for initial triage of new community contributions.    |
 ### Finding Your Assignment
 
 Check the current week's issue in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) to see your assignment. Issues are automatically created each Monday with the week's rotation schedule and include checkboxes for tracking completion of duties throughout the week.
