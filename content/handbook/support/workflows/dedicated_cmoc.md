@@ -29,10 +29,10 @@ The description in the PagerDuty alert should contain details about an issue, or
 
 ## Communicating with the customer during an incident
 
-During a Dedicated incident the Communications Lead is responsible for alerting the impacted customer(s) of an active incident and sending regular incident updates every 60 minutes.
+During a Dedicated incident the [Communications](/handbook/engineering/infrastructure/incident-management/roles/communications-lead/) Lead is responsible for alerting the impacted customer(s) of an active incident and sending regular incident updates every 60 minutes.
 
 The Communications Lead is required to use Switchboard to broadcast one-way communication with the customer during the incident.
-If the customer reaches out to GitLab using Zendesk and/or two-way communication is necessary Zendesk will continue to be used for these two-way communications.
+If the customer reaches out to GitLab using Zendesk and/or two-way communication is necessary, Zendesk will continue to be used for these two-way communications.
 This two-way communication is a separate workflow and does not negate the need for the Communications Lead to send regular incident updates using Switchboard.
 Switchboard does not attempt to replace Zendesk or provide a solution for two-way communication with the customer.
 Switchboard provides one way broadcast communication to keep the customer informed during an incident.
@@ -44,7 +44,7 @@ Switchboard provides one way broadcast communication to keep the customer inform
 1. Click `+ New notification`
 1. Select the impacted tenant(s)
 1. Select the relevant template:
-    1. `Incident investigation start` is used at the beginning of the incident. It is the most generic template available.
+    1. `Incident investigation start` is used at the beginning of the incident. It is the most generic template available
     1. `Incident investigation update` is the first update to show we are working on the incident and share information
     1. `Incident escalated response` is used to show we are giving the incident maximum priority
     1. `Incident mitigation in progress` is used to show we are actively working on mitigating the incident
@@ -55,7 +55,7 @@ Switchboard provides one way broadcast communication to keep the customer inform
    - The goal is to confirm with the customer that we are aligned by sharing the details of the impact that they have shared with us.
 1. Preview the notification to ensure it is as expected
 1. Click Send
-1. Notifications are sent to all users included in the Operational Email Addresses list and Tenant Users with notifications enabled
+1. Notifications are sent to all users included in the Operational Email Addresses list and Switchboard Users with notifications enabled
 1. To view the notification and recipients navigate to the `Customer notifications` page and click on the relevant notification
 1. The Communication Lead is required to send Switchboard notifications to impacted customers every 60 minutes during an active incident.
 1. After sending the initial notification to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the Communications Lead to start communication.
