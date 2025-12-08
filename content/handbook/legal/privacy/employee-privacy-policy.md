@@ -5,6 +5,8 @@ description: "This Employee Privacy Policy explains what types of personal data 
 
 # Team Member Privacy Policy
 
+*Last updated: December 12, 2025*
+
 ## Introduction
 
 This Team Member Privacy Policy ("Privacy Policy") explains what types of personal data we may collect about our employees, consultants, individual contractors and contingent workers ("Team Member(s)") and how it may be used.
