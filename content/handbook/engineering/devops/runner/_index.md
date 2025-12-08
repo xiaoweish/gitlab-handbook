@@ -45,7 +45,9 @@ For customer support requests please [open an issue](https://gitlab.com/gitlab-c
 
 For a comprehensive list of counterparts, look at the [runner product categories](/handbook/product/categories/#runner-group).
 
-## Our Vision
+## Technical Vision
+
+The Runner Core and CI Functions Platform teams' priorities and technical roadmap are guided by the [Runner technical vision](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/runner_technical_vision/), an architectural blueprint defining how GitLab Runner will evolve to support effortless installation, configuration, and execution of CI/CD workloads at any scale.
 
 ## How We Work
 
