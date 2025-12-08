@@ -88,7 +88,7 @@ flowchart LR
             SECOthers["..."]
         end
 
-        EngineCIFacade["CI Facade"]
+        EngineSECFacade["SEC Facade"]
 
         EngineSECFacade --> SECModels
         EngineSECFacade --> SECServices
