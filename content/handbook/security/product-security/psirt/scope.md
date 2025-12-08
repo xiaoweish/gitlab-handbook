@@ -48,6 +48,27 @@ PSIRT may receive reports of issues that fall wholly within SIRT scope and will 
 - Report of misconfiguration/flaw in corporate infrastructure
 - Security MR pushed to public prior to release
 
+### Workflows in incident phases for SIRT and PSIRT
+
+| Incident phase | SIRT | PSIRT |
+| :---- | :---- | :---- |
+| Identification | tbd | - Advise on the severity of product-related incidents by calculating CVSS scores<br>- Help identify key indicators and what to look for in logs by reproducing the vulnerability<br>- Provide technical details such as endpoints, parameters, or specific conditions used in the exploitation of the vulnerability<br>- Clarify the technical scope and impact of product vulnerabilities |
+| Containment | tbd | - Advise on remediation efforts, such as creating WAF rules or temporary mitigations<br>- Recommend disabling specific functionality to limit risk exposure<br>- Provide guidance on the effectiveness and potential side effects of proposed containment measures |
+| Eradication | tbd | - Advise on permanent fixes and patches<br>- Review proposed code changes for security effectiveness<br>- Provide technical validation that the root cause has been addressed |
+| Report | tbd | - Draft technical vulnerability descriptions for inclusion in incident communications<br>- Provide vulnerability summaries and technical details to the communications team for review and external disclosure<br>- Support SIRT in documenting the technical aspects of product-related incidents |
+
+### Exit criteria from incident to PSIRT monitoring of engineering work
+
+In some incidents, it may be appropriate to end the incident after the danger has passed but engineering work continues to implement a permenent solution. PSIRT is responsible for working with engineering as they release the fix and communicating to customers via the release process. These situations include: 
+
+- critical vulnerabilities with active exploitation that we think can be mitigated through infrastructure stopgaps
+- critical vulnerabilities with active exploitation that can be mitigated by changing a setting in the software temporarily
+
+Before ending an incident and turning it over to PSIRT for fix validation and release communications, the following criteria must be met: 
+- a short term mitigation that prevents exploitation on .com has been rolled out
+- active exploitation is mitigated and there are no reports of active exploitation from customers
+- there is additional long tail engineering work to roll out a permanent fix 
+
 ## Intersections with Vulnerability Management 
 
 To be defined: handoffs to Vuln Mgmt for third party supply chain vulns that are not high/critical or have confirmed POC
