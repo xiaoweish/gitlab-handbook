@@ -34,7 +34,7 @@ Verify:Runner is made up of two teams:
 
 Slack: 
 - [`#runner_help`](https://gitlab.slack.com/archives/CBQ76ND6W)
-- [`#g_runner_core`](https://gitlab.slack.com/archives/CBQ76ND6W) 
+- [`#g_runner_core`](https://gitlab.slack.com/archives/C09EDQXBMPH) 
 - [`#g_ci_functions_platform`](https://gitlab.slack.com/archives/C09HJ2UL9L4)
 
 Requests for Help:
