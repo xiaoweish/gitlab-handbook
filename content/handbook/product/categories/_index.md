@@ -32,28 +32,21 @@ The categories form a hierarchy:
 1. **Sections**: Are a collection of stages. We attempt to align these logically along common workflows like Dev, Sec and Ops.
 Sections are maintained in [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml).
 1. **Stages**: are maintained in [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml).
-Each stage has a corresponding [`devops::<stage>` label](https://docs.gitlab.com/development/labels/#stage-labels) under the `gitlab-org` group.
+Each stage has a corresponding [`devops::<stage>` label](https://docs.gitlab.com/development/labels/#stage-labels) under the `gitlab-org` and `gitlab-com` group.
 1. **Group**: A stage has one or more [groups](/handbook/company/structure/#product-groups).
 Groups are maintained in [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml).
-Each group has a corresponding [`group::<group>` label](https://docs.gitlab.com/development/labels/#group-labels) under the `gitlab-org` group.
+Each group has a corresponding [`group::<group>` label](https://docs.gitlab.com/development/labels/#group-labels) under the `gitlab-org` and `gitlab-com` group.
 1. **Categories**: A group has one or more categories. Categories are high-level
 capabilities that may be a standalone product at another company. e.g.
 Portfolio Management. To the extent possible we should map categories to
 vendor categories defined by [analysts](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/analyst-relations/).
-There are a maximum of 8 high-level categories per stage to ensure we can
-display this on our website and pitch deck.
-(Categories that do not show up on marketing pages
-show up here in _italics_ and do not count toward this limit.) There may need
-to be fewer categories, or shorter category names, if the aggregate number of
-lines when rendered would exceed 13 lines, when accounting for category names
-to word-wrap, which occurs at approximately 15 characters.
 Categories are maintained in [`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/categories.yml).
-Each category has a corresponding [`Category:<Category>` label](https://docs.gitlab.com/development/labels/#category-labels) under the `gitlab-org` group. Category maturity is managed in the product [Category Maturity Change](/handbook/product/categories/#changing-category-maturity) process
-1. **Features**: Small, discrete functionalities. e.g. Issue weights. Some
+Each category has a corresponding [`Category:<Category>` label](https://docs.gitlab.com/development/labels/#category-labels) under the `gitlab-org` group. Category maturity is managed in the product [Category Maturity Change](/handbook/product/categories/#changing-category-maturity) process.
+1. **Features**: Small, discrete functionalities, such as Issue weights. Some
 common features are listed within parentheses to facilitate finding
 responsible PMs by keyword.
 Features are maintained in [`data/features.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/features.yml).
-It's recommended to associate [feature labels](https://docs.gitlab.com/development/labels/#feature-labels) to a category or a group with `feature_labels` in [`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml?ref_type=heads) or [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/stages.yml?ref_type=heads).
+It's recommended to associate [feature labels](https://docs.gitlab.com/development/labels/#feature-labels) to a category or a group with `feature_labels` in [`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml?ref_type=heads).
 
 Notes:
 
@@ -70,17 +63,15 @@ Anytime one hierarchy level's scope is the same as the one above or below it, th
 
 For groups that have two or more categories, but not _all_ categories in a stage, the group name must be a [unique word](/handbook/communication/#mecefu-terms) or a summation of the categories they cover.
 
-If you want to refer to a group in context of their stage you can write that as "Stage:Group". This can be useful in email signatures, job titles, and other communications. E.g. "Monitor:Health" rather than "Monitor Health" or "Monitor, Health."
+If you want to refer to a group in context of their stage you can write that as "Stage:Group". This can be useful in email signatures, job titles, and other communications. For example, "Monitor:Health" rather than "Monitor Health" or "Monitor, Health."
 
 When naming a new stage, group, or category, you should search the handbook and main marketing website to look for other naming conflicts which could confuse customers or employees. Uniqueness is preferred if possible to help drive clarity and reduce confusion. See additional [product feature naming guidelines](/handbook/product/categories/gitlab-the-product/#factors-in-picking-a-name) as well.
 
 ### More Details
 
-Every category listed on this page must have a link to a direction page. Categories may also have documentation and marketing page links. When linking to a category using the category name as the anchor text (e.g. from the chart on the homepage) you should use the URLs in the following hierarchy:
+Every category listed on this page must have a link to a documentation page. Categories may also have direction and marketing page links. When linking to a category using the category name as the anchor text (such as, from the chart on the homepage), you should use the URLs in the following hierarchy:
 
-Marketing product page > docs page > direction page
-
-E.g Link the marketing page. If there's no marketing page, link to the docs. If there's no docs, link to the direction page.
+Link the marketing page. If there's no marketing page, link to the docs. If there's no docs, link to the direction page.
 
 ### Solutions
 
@@ -160,64 +151,149 @@ Typically, product direction pages will transparently state the investment statu
 
 ## Changes
 
-The impact of changes to sections, stages, groups, and categories is felt [across the company](/handbook/company/structure/#product-groups).
+As changes to product sections, stages, groups, categories, and features can have a wide ranging impact, various approvals and notifications (mentions) are required.
 
-For all additions, renames, and removals, use the [Group-Stage-Category-Change issue template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md) for a list of tasks, which includes:
-<!-- If updating these links, please update the template as well. -->
-1. [Workday changes](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
-1. [GitLab Bot auto-labeling](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#auto-labelling-of-issues-and-merge-requests)
-1. [Slack channel naming](/handbook/communication/chat/#channel-categories)
-1. [Updating handbook references](/handbook/about/editing-handbook/#moving-deleting-or-renaming-a-page)
+### Roles and responsibilities
 
-Additionally, all new category creation needs to be specifically approved through our [Opportunity Canvas](/handbook/product/product-processes/#opportunity-canvas) review process. This is to avoid scope creep and breadth at the expense of depth and user experience.
+The **MR author** is responsible for ensuring that the description includes a clear [low-context](/teamops/decision-velocity/#low-context-communication) explanation of the changes, and links to other relevant issues, docs, or resources, if applicable.
+Explicit approval from the relevant team members are encouraged, but not required if they have approved in a related work item.
+However, the author must list and link directly to any required approvals outside of the MR.
+When requesting approvals, the author should clearly state whether the approvers should also merge based on what's required.
 
-### Approvals and notifications
+The **approvers for sections, stages, and groups** should ensure that all relevant changes are made, and reflect the decisions of the section, stage, or group.
 
-The list of approvals and notifications is duplicated in the [Group-Stage-Category-Change MR template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md).
-**When updating this section**, ensure the template is updated as well.
+The **approvers for categories and features** should consist of a team within Product that has a general understanding of the product as a whole, the different sections, and how they're relevant to customers. The Pricing & Packaging team has taken on this responsibility as the "Required Approver". They are expected to flag any concerns, and ensure that any ["very significant" changes](#very-significant) have been discussed and approved by the relevant PLT member(s). For any additional requirements, the required approvers should review the description that tasks have been completed and/or a relevant issue is linked.
 
-Merge requests with changes to sections, stages and groups and significant changes to categories need to be created, approved, and/or merged by each of the below:
+Due to technical limitations, Strategy & Operations team members have been added as additional codeowners where approvals are [not required](#less-significant).
 
-1. Chief Product Officer
-1. PLT Leader relevant to the affected Section(s)
-1. The Director of Product relevant to the affected Section(s)
-1. The Director of Engineering relevant to the affected Section(s)
-1. Director of Product Design
+### Approvals
 
-_**Note:** The Chief Product Officer approval should be requested once all other approvals have been completed. To request approval, post the MR link in the #cpo channel tagging both the Chief Product Offcer and cc'ing [the EBA](/handbook/eba/#executive-business-administrator-team) to the Chief Product Officer.
+In addition to approvals, please see the list of [notifications](#notifications-of-changes).
 
-The following people need to be on the merge request so they stay informed:
+#### Category and Feature changes
 
-1. Chief Technology Officer
-1. Development Leader relevant to the affected Section(s)
-1. VP of Engineering, Infrastructure Platforms
-1. VP of UX
-1. Director, Technical Writing
-1. [Technical Writing counterpart(s)](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups)
+The PLT member of the appropriate department/section should approve, and one of the [required categories and features approvers](#roles-and-responsibilities) (see above section) should either approve or be made aware depending on the situation.
+
+```mermaid
+flowchart TD
+    Start([Author creates MR with detailed description]) --> Decision{Type of Change?}
+
+    Decision -->|Very Significant| VSType{Remove category?}
+    Decision -->|Significant| SType{Add category?}
+    Decision -->|Less Significant| LSApproval[No Approvals Required]
+
+    VSType -->|Yes| CodeReview[Code Review Required]
+    VSType -->|No| VSApproval[Required Approvals:<br/>✓ PLT<br/>✓ Approver]
+    CodeReview --> VSApproval
+
+    SType -->|Yes| CanvasReview[Opportunity Canvas Review Required]
+    SType -->|No| SApproval[Required Approvals:<br/>✓ PLT]
+    CanvasReview --> SApproval
+
+    VSApproval --> VSMention[Mention:<br/>• PMM]
+    VSMention --> End([MR Ready for Merge])
+
+    SApproval --> SMention[Mention:<br/>• PMM<br/>• Approver]
+    SMention --> End
+
+    LSApproval --> LSMention[Mentions Encouraged]
+    LSMention --> End
+```
+
+##### Very significant
+
+Requires **PLT + Required Approver approval**, mention PMM for awareness.
+
+Examples:
+
+1. Remove category or feature, where a code review must also be completed. See guidance on [data changes](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md#removing) and [code changes](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md#categories-changes).
+1. Tier-up (move from lower to higher tier)
+1. Tier-down (move from higher to lower tier)
+
+##### Significant
+
+Requires **PLT approval**, mention PMM and Required Approver for awareness.
+
+Examples:
+
+1. Add category (which should also go through an [opportunity canvas](/handbook/product/product-processes/#opportunity-canvas) review)
+1. Move feature to another category
+
+In these cases, you may ask a Strategy & Operations team member for approval.
+
+#### Less significant
+
+Does not require approvals, mentions are encouraged.
+
+Examples:
+
+1. Update description or link
+1. Update feature labels
+
+In these cases, you may ask a Strategy & Operations team member for approval.
+
+#### Section, Stage, and Group changes
+
+```mermaid
+flowchart TD
+    Type{Change Type?}
+
+    Type -->|Membership| Member[team assignments]
+    Member --> MemberApproval[Relevant Manager]
+
+    Type -->|Informational| Info[description, links]
+    Info --> InfoApproval[Product Lead OR<br/>Engineering Lead]
+
+    Type -->|Other| Level{Which Level?}
+
+    Level -->|Group| GroupApproval[Product Manager<br/>+ Stage Product lead]
+
+    Level -->|Stage| StageApproval[Stage Product lead<br/>+ Section Product lead]
+
+    Level -->|Section| SectionApproval[Section Product lead<br/>+ Section Engineering lead<br/>+ PLT member]
+```
+
+**Membership changes** (who is part of the section, stage, or group) should be approved by the relevant manager(s)
+that the affected team member(s) report to.
+
+**Informational changes** (such as description, updating links) require approval from either the relevant Product or Engineering lead.
+
+**Other changes** to sections, stages, and groups should be approved by the relevant Product lead and the level above:
+
+1. Group: Product Manager; plus Stage-level Product lead
+1. Stage: Stage-level Product lead; plus Section-level Product lead
+1. Section: Section-level Product lead, and Engineering lead; plus relevant Product Leadership Team (PLT) member
+
+For Engineering-led sections, stages, or groups, the same applies but with Engineering leads instead.
+
+### Notifications of changes
+
+The list of notifications is duplicated in the [Group-Stage-Category-Change MR template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md).
+
+{{% alert title="Note" color="primary" %}}
+When updating this section, ensure the template is updated as well.
+{{% /alert %}}
+
+Mention the following people on the MR for their awareness:
+
+1. Relevant Product lead(s) for affected Section(s), if not already an approver
+1. Relevant Product Leadership Team (PLT) member(s) for affected Section(s), if not already an approver
+1. Relevant Engineering lead(s), plus the Engineering lead(s) "above"
+   - For example, a Group-level change, mention the Engineering lead for the Group, and the Stage the Group is in.
+1. Engineering lead(s) for the affected Section(s)
 1. The relevant Product Marketing Manager(s)
+1. [Technical Writing counterpart(s)](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups)
+1. Lead (Director) of Technical Writing
+1. UX Research lead
+1. Lead (Director) of Product Design
+1. Chief Design Officer
+1. Chief Product and Marketing Officer
+1. Lead (VP) of (Infrastructure) Platforms Engineering
+1. Chief Technology Officer
 
-#### Examples
-
-Because it helps to be specific about what is a significant change and what should trigger the above
-approval process, below are non-exhaustive lists of examples that would and would not, respectively, require full approvals as outlined above.
-
-Changes that require the above approvers include:
-
-- Changes to a section, stage, group, or category name or `marketing` attribute
-- Removal or addition of a section, stage, group, or category
-
-Changes that require approval only from the relevant [Product Leadership Team](/handbook/product/product-leaders/product-leadership/#product-leadership-team-structure) member include:
-
-- Changing name or removing a non-marketing category, per the `marketing` attribute.
-
-Changes that require approval only from the relevant Product Director include:
-
-- Changing a category maturity date
-- Changes to a category vision page
-
-Changes that require approval only from the relevant manager include:
-
-- Changes to section, stage, or group member lists
+You are encouraged to mention all relevant Product _and_ Engineering leaders that are affected.
+For example, for Section changes, mention all Stage and Group level leaders.
+Alternatively, you may choose to make these people aware through other communication channels.
 
 ### Team tags
 
