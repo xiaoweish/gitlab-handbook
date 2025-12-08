@@ -44,54 +44,20 @@ For customer support requests please [open an issue](https://gitlab.com/gitlab-c
 
 For a comprehensive list of counterparts, look at the [runner product categories](/handbook/product/categories/#runner-group).
 
-## How we work
+## Our Vision
 
-### Iterations
+## Prioritization Framework
 
-We work in monthly iterations. Iteration planning dates for the upcoming milestone are aligned with GitLab's [product development timeline](/handbook/engineering/workflow/#product-development-timeline).
+Our team maintains a clear commitment to prioritizing and scheduling work based on several critical factors (in priority order):
 
-At a minimum, 30 days before the start of a milestone, the runner PM reviews and re-prioritizes as needed the features to be included in the [iteration planning issue](https://gitlab.com/gitlab-org/gitlab-runner/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=20). The planning issue is a tool for asynchoronous collaboration between the PM, EM and members of the team. We use [cross-functional prioritization](/handbook/product/product-processes/cross-functional-prioritization/) to guide the collaboration process.
+- **Forced prioritization issues** (infradev, security, availability) receive immediate resource allocation as our highest priority
+- **Critical Bug resolution** to maintain quality and reliability
+- **Strategic direction features** that advance our long-term vision
+- **Technical debt reduction** to ensure sustainable development velocity
+- **Maintenance activities** that keep our systems healthy
+- **Community contributions** that deliver value to our users and support contributor engagement
 
-The commitments for the iteration plan are directly related to the capacity of the team for the upcoming iteration. Therefore, to finalize the iteration plan (resource allocation) for a milestone, we evaluate and consider the following:
-
-- Forced prioritization issues (these issues will always be first in line for resource allocation.)
-- In flight development work that did not complete prior to the feature freeze.
-- Strategic direction features.
-- Community or customer requested features.
-- Bugs
-- Technical Debt
-- Maintenance
-- Community merge requests review assignments
-
-### Iteration Planning and Issue Refinement Process
-
-1. The PM creates iteration planning issues for at minimum the next three milestones.
-1. The PM adds candidate issues to the planning issues, applying the appropriate priority label for the iteration (e.g. `Runner::P1`)
-1. The PM adds the scoped label `~candidate::x.y` to each issue. For example `~candidate::16.0`
-1. The PM assigns the iteration planning issues to the runner EM, UX, QE and TW counterparts.
-1. The EM reviews all candidate tech debt, bugs, security and feature issues and applies the `deliverable` label to issues based on team capacity. The deliverable label signals a commitment for delivery and is tied directly to our team KPIs. Any issue not receiving the `deliverable` label will be treated as stretch and pulled in as team members have capacity.
-1. At minimum, three business days prior to GitLab's monthly release [kickoff](/handbook/engineering/workflow/#kickoff) livestream, the PM, EM, Quality and UX leads finalize the iteration plan for the upcoming milestone.
-
-As we have a lot of involvement with our stable counterparts and reliability team, we also add a section to our iteration plan to reflect any `blocking` or `relating` issues.
-
-1. The engineering team adds all `blocking` or `related` reliability issues to the iteration plan.
-1. The reliability team reviews these issues and checks feasibility and suggests changes.
-1. The reliability team commits to their issues in the iteration plan as long as:
-    1. They don't affect the current due dates for an ongoing KR.
-    2. They fit under one of the quarterly [OKRs of the Reliability::Practices team](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Reliability%3A%3APractices&first_page_size=20).
-    3. They take into account downtime related to the OnCall and OnCall follow up work.
-
-### Prioritization labeling
-
-To indicate priority of issues during an iteration we may use labels `~"Runner::P1" ~"Runner::P2" ~"Runner::P3"`.
-At a minimum we will always identify our top priorities using `~"Runner::P1"`.
-
-1. `~"Runner::P1"` means "elevated priority". We aim to deliver all or most of these issues.
-1. `~"Runner::P2"` means "normal priority".
-1. `~"Runner::P3"` means "reduced priority".
-1. `~"Runner::P*"` labels can and should differ from `~priority:*` labels.
-    [`~priority:*`](/handbook/product-development/how-we-work/issue-triage/#priority) labels imply the timeline for when issues will be addressed.
-    While `~"Runner::P*"` indicate priority for the scheduled iteration.
+This framework guides our resource allocation decisions and ensures we maintain focus on what matters most to GitLab Runner's reliability, security, and continued evolution.
 
 ### Release
 
