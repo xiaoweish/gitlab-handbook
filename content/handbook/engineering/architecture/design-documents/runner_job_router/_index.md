@@ -75,6 +75,8 @@ Central to the job router design is **capability fingerprinting** - a stable has
 - **Runner Type**: Instance, group, or project-specific runners
 - **Protected Status**: Whether runner can handle protected references
 - **Project Access**: Which projects/groups the runner can access
+- **Subscription plans**: Whether the runner handles jobs for namespaces
+    that match one of the selected subscription plans.
 
 Runners with identical fingerprints can handle the exact same set of jobs, enabling:
 
@@ -239,10 +241,12 @@ Based on GitLab's `Ci::Queue::BuildQueueService`, implements:
 
 1. Tag Matching: Exact match between job and runner tags
 2. Runner Type Filtering: instance/group/project type validation
-3. Protected Reference Handling: Protected jobs require protected runners
-4. Project Access Control: Verify runner permissions for job's project
-5. Resource Validation: Memory, CPU, Docker requirements
-6. Advanced Features: Cost optimization, performance history, affinity rules
+3. Subscription plan filtering: If defined - handle only namespaces that match
+   their subscripion plan with one of the plans on the runners list.
+4. Protected Reference Handling: Protected jobs require protected runners
+5. Project Access Control: Verify runner permissions for job's project
+6. Resource Validation: Memory, CPU, Docker requirements
+7. Advanced Features: Cost optimization, performance history, affinity rules
 
 #### Distributed Job Management
 
