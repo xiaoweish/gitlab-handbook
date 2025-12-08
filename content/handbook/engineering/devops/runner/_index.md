@@ -70,19 +70,25 @@ The Runner Core and CI Functions Platform groups operate autonomously but collab
 
 ### Releases
 
-At the end of the iteration we release Runner and associated projects. The release process is documented [here](https://gitlab.com/gitlab-org/ci-cd/runner-tools/releases/-/blob/main/README.md).
+At the end of each iteration, we release Runner and associated projects. The release process is documented in the [releases project README](https://gitlab.com/gitlab-org/ci-cd/runner-tools/releases/-/blob/main/README.md).
 
-We maintain a [list of the released Runner versions](https://gitlab.com/gitlab-org/gitlab-runner/-/wikis/Released-runner-versions) n the Runner project wiki.
+We maintain a [list of released Runner versions](https://gitlab.com/gitlab-org/gitlab-runner/-/wikis/Released-runner-versions) in the Runner project wiki.
+
+#### Release Manager Rotation
+
+Each milestone, an automated issue is created in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues?sort=created_date&state=opened&first_page_size=100) assigning one engineer as the release manager for that iteration. The automation is managed through the [team-tasks-release-rotation project](https://gitlab.com/gitlab-org/ci-cd/runner-tools/team-tasks-release-rotation).
+
+Each generated issue contains detailed instructions for completing the release process. If the assigned team member will be out of office during their assigned release period, they are responsible for finding a replacement.
 
 ### Maintenance Rotations
 
 While the Runner Core and CI Functions Platform groups operate autonomously, they share certain responsibilities to distribute maintenance overhead. Weekly rotating assignments ensure consistent coverage for support, triage, and community engagement activities.
 
-### How It Works
+#### How It Works
 
 Each week, an automated issue is created in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) with role assignments for the week. Team members are automatically rotated through different responsibilities to balance the workload and ensure everyone maintains familiarity with all aspects of team operations.
 
-### Responsibilities
+#### Responsibilities
 
 Detailed instructions for each section can be found in the team task generator [issue template](https://gitlab.com/gitlab-org/ci-cd/runner-tools/runner-team-task-issue-generator/-/blob/main/template.md?ref_type=heads).
 
@@ -93,7 +99,7 @@ Detailed instructions for each section can be found in the team task generator [
 |     **🥷 Merge Marauder 🏴‍☠️**    |    Responsible for ensuring community contributor merge requests receive timely attention.    |
 |     **💬 Community Contribution Triager 📌**    |    Responsible for initial triage of new community contributions.    |
 
-### Finding Your Assignment
+#### Finding Your Assignment
 
 Check the current week's issue in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) to see your assignment. Issues are automatically created each Monday with the week's rotation schedule and include checkboxes for tracking completion of duties throughout the week.
 
