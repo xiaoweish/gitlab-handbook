@@ -186,6 +186,10 @@ Consider using the `@spt_focus-dedicated` Slack handle to ping members of the Gi
 
 The [GitLab Dedicated US PubSec On-call runbook](https://gitlab.com/gitlab-com/gl-infra/us-public-sector/documentation/-/blob/main/runbooks/on-call.md) is the SSOT and the US Government Support team should bookmark and reference it.
 
+### Getting Access
+
+If you don't have access to [FedRAMP Okta](https://gitlabus.okta.com/) or [CompSecGov](https://compsecgov.gitlab-dedicated.us/) follow this [Training Module](https://gitlab.com/gitlab-com/support/support-training/-/blob/main/.gitlab/issue_templates/GitLab%20Dedicated%20for%20Government.md) to work through getting access
+
 ### Troubleshooting
 
 The FedRAMP Okta instance will lock accounts out after 90 days of inactivity.  To unlock your account, you need an [Access Request](https://compsecgov.gitlab-dedicated.us/corporate-security/access-management/-/issues) opened on CompSecGov, where you've been locked out.
