@@ -107,7 +107,7 @@ When a customer reaches out using Zendesk replies will be sent using Zendesk.
 | Security-related out-of-band maintenance | SIRT                   | SIRT                  |
 | Incident communication                   | SRE / Incident manager | Optional              |
 | Other urgent communication               | It depends             | Optional              |
- 
+
 ## Closing the Outreach Zendesk Ticket
 
 If two-way communication was required, the outreach ticket's scope is specifically for customer communication about a particular incident or maintenance. Once the communication about the incident/maintenance is complete (For example, maintenance is finished or the incident is resolved), you should:
@@ -117,6 +117,7 @@ If two-way communication was required, the outreach ticket's scope is specifical
 1. Add a brief internal note summarizing the communication timeline (optional).
 
 Note: If the customer responds with follow-up questions after closure, create a new ticket to handle those inquiries separately from the original outreach communication.
+
 ## Guidelines
 
 - You do not need to focus all of your attention on looking for updates. As a guideline, check the issues, slack threads, and customer ticket for any updates every 30 minutes if you are the GDCMOC in the same region as the customer.
