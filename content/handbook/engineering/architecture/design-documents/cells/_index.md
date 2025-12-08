@@ -295,6 +295,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
 - [ADR 021: Topology Service Claims In Database Transactions](decisions/021_claims_in_database_transaction.md)
 - [ADR 022: Ring definition for Protocells](decisions/022_ring_definition_for_protocells.md)
+- [ADR 023: Database Configuration for Cells](decisions/023_database_configuration.md)
 
 ## Links
 
