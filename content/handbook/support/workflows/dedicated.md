@@ -193,6 +193,40 @@ If the customer is reporting an availability or performance issue:
    - Assist the customer and the Dedicated SRE as necessary.
 1. If there isn't an open incident, [raise a Dedicated incident](#raise-a-dedicated-incident).
 
+#### Understanding Tenant Status in Switchboard
+
+When checking for incidents in Switchboard, you'll see one of these status indicators:
+
+**Normal**
+- The instance is operating as expected with no known issues
+- No active Severity 1 or Severity 2 incidents affecting the instance
+- Customer can continue normal operations
+
+**Degraded Performance**
+- GitLab services might be slow or unresponsive for some or all users
+- One or more active Severity 2 (S2) incidents affecting the instance
+- Core GitLab functionality is significantly impacted
+- GitLab Dedicated SREs are actively investigating and working to restore full performance
+
+**Service Disruption**
+- GitLab services might be unavailable for users
+- One or more active Severity 1 (S1) incidents affecting the instance
+- One or more services required to run GitLab are fully down
+- GitLab Dedicated SREs are actively investigating and working to restore full performance
+
+**Maintenance Indicators**
+
+During maintenance activities, Switchboard displays notices:
+
+- **Scheduled Maintenance**: Instance is in a planned maintenance window with possible brief disruptions
+- **Emergency Maintenance**: Instance is undergoing critical, time-sensitive updates
+
+**Important Notes for Support Engineers:**
+- Status indicators are informational only and not factored into SLA calculations
+- Status updates may take 1-2 minutes to appear after incident state changes
+- Severity 3 or 4 incidents aren't displayed as they have minimal customer impact
+- Incidents in non-impacting lifecycle stages (monitoring, review, documentation) won't appear
+
 #### Raise a Dedicated incident
 
 When raising a GitLab Dedicated incident, you must complete all three steps:
