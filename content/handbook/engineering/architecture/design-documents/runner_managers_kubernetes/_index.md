@@ -322,7 +322,7 @@ Note: [ci-project-cleaner](https://ops.gitlab.net/gitlab-com/gl-infra/ci-project
 
 ### Open Questions
 
-- Configure Renovate to track pre-release images for daily deployments. Nightly releases are currently pushed to [packagecloud](https://packages.gitlab.com/runner/unstable) (migrating to Pulp), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
+- Configure Renovate to track pre-release images for daily deployments. Nightly releases are currently pushed to [packagecloud](https://packages.gitlab.com/runner/unstable) ([migrating to Pulp](https://gitlab.com/groups/gitlab-org/-/epics/20018)), and nightly image tags per commit are available in the [container registry](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 - Runner manager pod sizing: Current VMs vary significantly — private and shared-gitlab-org shards use `n2d-standard-4`, while the bulk of the fleet uses `c2-standard-30`. Need to determine appropriate resource requests/limits per shard.
 - Validate Kubernetes deployment compatibility with the docker-machine executor.
 - Validate observability integration with current metrics.
