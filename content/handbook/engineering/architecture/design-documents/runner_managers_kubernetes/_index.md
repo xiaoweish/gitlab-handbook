@@ -41,7 +41,7 @@ Our current runner manager infrastructure is Chef-managed VMs in a blue/green de
 
 ### Non-Goals
 
-- **Changing executor architecture**: We keep Docker Machine; the separate Kata/Firecracker/gVisor evaluation is out of scope
+- **Changing executor architecture**: We keep Docker Machine for now; the separate Kata/Firecracker/gVisor evaluation is out of scope
 - **Modifying runner functionality**: No changes to how runners execute jobs or interact with GitLab
 - **Immediate Chef deprecation**: While this reduces our Chef footprint, it does not address Chef usage elsewhere in GitLab.com infrastructure
 - **Automating shard creation**: GCP projects, quotas, and runner tokens still require manual provisioning
@@ -67,6 +67,8 @@ This work is a subset of the broader [Unified Runners Platform v5](https://gitla
 - Deploy runner managers using ArgoCD + GitLab Runner Helm chart (with Docker Machine support)
 - Automated version updates with Renovate (merge MR → deploy)
 - No more manual blue/green coordination
+
+**Future executor migration:** [Docker Machine is deprecated](https://docs.gitlab.com/runner/executors/docker_machine/) and scheduled for removal in GitLab 20.0 (May 2027). This migration simplifies a future move away from Docker Machine, whether to [docker-autoscaler](https://docs.gitlab.com/runner/executors/docker_autoscaler/) or a [Kubernetes-based executor](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1611).
 
 ### Risks
 
