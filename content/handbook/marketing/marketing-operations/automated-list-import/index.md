@@ -579,4 +579,4 @@ A: Leads will be added with the requested program status to Marketo, then [score
 
 **Q: Tell me more about the `Follow up Requested` status.**
 
-A: With a record marked as `Follow Up Requested`, this will score the record with 100pts, as [noted here](/handbook/marketing/marketing-operations/marketo/#auto-mql), which will then in turn show up in the [Sales Dev's team S1 (Priority 1) view](/handbook/marketing/sales-development/#sdr-lead-views). The Sales Dev team is happy to have potential irrelevant records routed to them in an effort to speed up the records getting to them.
+A: With a record marked as `Follow Up Requested`, this will score the record with 100pts, as [noted here](/handbook/marketing/marketing-operations/marketo/#auto-mql), which will then in turn show up in the [Sales Dev's team S1 (Priority 1) view](/handbook/marketing/sales-development/#sdr-lead-views). Please only use this status if the lead has specifically requested follow up with sales post the event.
