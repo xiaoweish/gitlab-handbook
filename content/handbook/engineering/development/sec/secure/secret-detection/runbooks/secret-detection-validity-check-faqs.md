@@ -6,7 +6,7 @@ title: "Secret Detection Validity Checks: General FAQs"
 
 Use this runbook to understand Validity Checks feature, answer common questions, and
 troubleshoot basic configuration issues. For detailed troubleshooting, see the
-[troubleshooting guide](secret-detection-validity-check-troubleshooting.md).
+[troubleshooting guide](secret-detection-validity-check-troubleshooting).
 
 ### What is Validity Checks?
 
@@ -75,7 +75,7 @@ A: Once per scan automatically. Manually on-demand through button.
 **Q: Why is my token "Unknown"?**
 
 A: Partner API down, rate limited, invalid token format, or unexpected response. See
-[troubleshooting](secret-detection-validity-check-troubleshooting.md).
+[troubleshooting](secret-detection-validity-check-troubleshooting).
 
 ## Report issues
 

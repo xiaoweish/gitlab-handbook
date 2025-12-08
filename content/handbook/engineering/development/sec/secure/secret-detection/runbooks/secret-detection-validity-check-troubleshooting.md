@@ -1,5 +1,5 @@
 ---
-title: "Secret detection Validity Checks Troubleshooting"
+title: "Secret Detection Validity Checks Troubleshooting"
 ---
 
 ### When to use this runbook?
@@ -8,7 +8,7 @@ Use this runbook for troubleshooting Production issues related to Validity Check
 
 ## Monitoring
 
-[Validity Checks monitoring](secret-detection-validity-check-monitoring.md) is the preferred
+[Validity Checks monitoring](secret-detection-validity-check-monitoring) is the preferred
 dashboard for identifying reliability issues.
 [Sidekiq dashboard](https://dashboards.gitlab.net/d/sidekiq-workers) can supplement.
 

@@ -84,11 +84,11 @@ Measured with `validity_check_rate_limit_hits_total` (requests rejected due to l
 ### `SecretDetectionPartnerAPIRateLimitHit`
 
 **Severity**: S4 | **Threshold**: > 0.1 req/sec sustained
-
+[troubleshooting](secret-detection-validity-check-troubleshooting#partner-api-high-error-rate).
 **Check**: "Rate Limit Hits" stat, "Rate Limits by Partner" chart
 
 **Action**: See
-[troubleshooting](secret-detection-validity-check-troubleshooting.md#rate-limits-hit-frequently).
+[troubleshooting](secret-detection-validity-check-troubleshooting#rate-limits-hit-frequently).
 
 ### `SecretDetectionPartnerAPINetworkErrors`
 
@@ -97,7 +97,7 @@ Measured with `validity_check_rate_limit_hits_total` (requests rejected due to l
 **Check**: "Network Errors by Partner" chart
 
 **Action**: Identify error type (Timeout, ConnectionRefused, HTTPError). See
-[troubleshooting](secret-detection-validity-check-troubleshooting.md#network-errors-to-partner-apis).
+[troubleshooting](secret-detection-validity-check-troubleshooting#network-errors-to-partner-apis).
 
 ## Dashboards
 
