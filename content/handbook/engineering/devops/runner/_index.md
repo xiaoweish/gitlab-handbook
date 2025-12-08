@@ -92,6 +92,7 @@ Detailed instructions for each section can be found in the team task generator [
 |   **🛟 Support & Security Responder 🚒**     |    Responsible for monitoring, labeling and responding to incoming security vulnerabilities and support requests. You can find more details on our security review process on the team resources page.    |
 |     **🥷 Merge Marauder 🏴‍☠️**    |    Responsible for ensuring community contributor merge requests receive timely attention.    |
 |     **💬 Community Contribution Triager 📌**    |    Responsible for initial triage of new community contributions.    |
+
 ### Finding Your Assignment
 
 Check the current week's issue in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) to see your assignment. Issues are automatically created each Monday with the week's rotation schedule and include checkboxes for tracking completion of duties throughout the week.
