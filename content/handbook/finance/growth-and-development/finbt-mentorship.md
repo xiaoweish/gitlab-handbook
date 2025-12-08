@@ -196,7 +196,7 @@ These resources are meant to provide both mentors and mentees with additional pe
 
 {{< youtube "u4kTlK5mUHc" >}}
 
-1. The [Engineering department](/handbook/engineering/) outlines [strategies for mentors and mentees](/handbook/engineering/careers/mentoring/) with suggestions on how to host meetings and set and evaluate goals.
+1. The People Group outlines [strategies for mentors and mentees](/handbook/people-group/learning-and-development/mentor/) with suggestions on how to host meetings and set and evaluate goals.
 1. The [Support team](/handbook/support) has outlined expectations and examples on [Mentorship in Support Engineering](/handbook/support/engineering/mentorship).
 1. [Career growth resources at GitLab](/handbook/people-group/learning-and-development/career-development/)
 1. [Harvard Business Review: What efficient mentorship looks like](https://hbr.org/2020/08/what-efficient-mentorship-looks-like)

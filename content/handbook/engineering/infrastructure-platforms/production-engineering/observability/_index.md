@@ -201,7 +201,7 @@ A team-level retrospective issue is created every 6 weeks, allowing the team to 
 
 We are using [GeekBot](https://app.geekbot.com/dashboard/w/184476) for weekly updates, which go to the #g_observability channel.
 
-When posting updates, consider providing enough context (e.g. through links) so that interested team members are able to dive in on their own ([low context](/handbook/communication/#top-tips-and-best-practices)).
+When posting updates, consider providing enough context (e.g. through links) so that interested team members are able to dive in on their own ([low context](/handbook/communication/#low-context)).
 
 ### Team Happiness
 

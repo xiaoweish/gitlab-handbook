@@ -205,7 +205,6 @@ Our team members are critical to our success. We provide pathways for them to th
 
 - **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
 
-  - [Career Enablement](/handbook/company/culture/inclusion/tmdg-gitlab-early-career/)
   - Mental Health – Coming soon
 
 **Leadership in Action**

@@ -56,6 +56,48 @@ graph LR
     A --> E[E2E Pipeline triage. Shared responsibility among all DevX sub-department]
 ```
 
+## Roadmap and themes
+
+Test Governance Roadmap is based on commitments we do withing the current quarter and aligned with company goals. All Test Governance commitments are roughly divided into the following themes and sub-themes:
+
+* Test Resilience
+  * Stability. We ensure that quality processes are intuitive and test outcomes are predictable.
+  * Speed. We make sure that functional testing frameworks are performing at desired speed and new tooling don't add to execution time.
+* Test Observability
+  * Track test levels. We ensure that functional test levels are tracked and respected.
+  * Flakiness. We ensure that flaky tests detected and taken care of earlier.
+  * Quarantine. We ensure that our test suite is healthy and consists of a high-value tests.
+  * Coverage. We improve quality coverage by providing new and extending existing test automation frameworks to enable diverse testing types.
+* Testing Knowledge base
+  * We proved a comprehensive set of documentation, guidelines, how-tos and trainings to coach engineers on quality.
+* Test Governance
+  * We guarantee the quality of the end product by providing the right balance in test coverage; notify about feature changes to upstream teams; making sure that critical journeys are always tested thoroughly.
+  * Strategy and tools. We evolve quality strategy to support organisational growth.
+* Development Enablement
+  * We provide helper tools to engineers to empower engineers with quality ownership.
+
+Use [DevEx: Test Governance Issue](https://gitlab.com/groups/gitlab-org/quality/-/epics/116) to see the current Test Governance effort.
+
+### Short-term commitments
+
+Focus: Improve the quarantine process for flaky tests (FY26Q4 - FY27Q1)
+
+* Quarantine Process and documentation updates
+  * Provide clear guidance for engineering teams on how to work with quarantine and expected timelines
+  * Describe the current implementation of the process
+* Address Fast Quarantine Violations and Streamline process
+  * Clean up Fast Quarantine
+  * Support backports
+* Address ownerless, shared tests and existing quarantine
+
+### Mid-term commitments
+
+Focus: Self-Healing tests (FY27Q1 - FY27Q2)
+
+* This project will enable self-healing adaptive tests that can keep up with the latest code changes without manual routine work. We will introduce a system that will suggest fixes to existing tests on the MR level, flaky tests and quarantined tests.
+* Build system that adapts automated tests to changes in the code
+* Integrate self-healing tests with flaky tests and quarantine tests processes
+
 ### Working with us through request for help
 
 The Test Governance group aims to better enable teams to apply the principle that [quality is everyone's responsibility](/handbook/engineering/development/principles/#quality).
@@ -74,7 +116,6 @@ For more detailed guidance on E2E test coverage, consider these approaches:
 * Refer to our documentation on [Testing Best Practices](https://docs.gitlab.com/development/testing_guide/end_to_end/best_practices) before submitting your request
 
 <!--
-## Roadmap
 ## How we work
 ### Work related rituals
 ### Work management

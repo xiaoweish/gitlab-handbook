@@ -933,7 +933,7 @@ In this [GitLab Unfiltered video](https://youtu.be/tPTweQlBS54), GitLab co-found
 
 ##### Everything is in draft
 
-At GitLab, we rarely mark any content or proposals as drafts. Everything is always in draft and subject to change. When everything is in draft, contributions from team members as well as the wider community are welcomed. By having everything in draft and [assuming others have low context](/handbook/company/culture/all-remote/), confusion can be reduced as people have shared access to information.
+At GitLab, we rarely mark any content or proposals as drafts. Everything is always in draft and subject to change. When everything is in draft, contributions from team members as well as the wider community are welcomed. By having everything in draft and [assuming others have low context](/handbook/communication/#low-context), confusion can be reduced as people have shared access to information.
 
 ##### Under construction
 

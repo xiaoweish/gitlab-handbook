@@ -213,7 +213,7 @@ There are five departments within the Engineering Division:
 - [Frequently Used Projects](/handbook/engineering/projects/)
 - [GitLab Innovation Program](/handbook/legal/patent-program/), managed by the GitLab Legal Team
 - [Hiring](/handbook/engineering/hiring/)
-- [Mentorship](/handbook/engineering/mentorship/)
+- [Mentorship](/handbook/people-group/learning-and-development/mentor/)
 - [Pajamas Design System](/handbook/product/ux/pajamas-design-system/)
 - [R&D Tax Credit Applications](/handbook/engineering/tax-credits)
 

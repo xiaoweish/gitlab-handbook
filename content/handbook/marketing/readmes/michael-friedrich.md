@@ -49,7 +49,7 @@ I bring my authentic-self to work every day -- can you spot all easter eggs in [
 ## Working with me
 
 - **I prefer asynchronous written communication over synchronous calls.**
-  - I love [low-context communication](/handbook/communication/#top-tips-and-best-practices), providing all necessary context so that everyone can continue when I'm offline or focused on other tasks.
+  - I love [low-context communication](/handbook/communication/#low-context), providing all necessary context so that everyone can continue when I'm offline or focused on other tasks.
   - I encourage everyone to [be respectful of each others time](/handbook/communication/#be-respectful-of-others-time), and avoid `@here/@channel` mentions in Slack.
 - **Ask questions in [public Slack channels](/handbook/communication/#use-public-channels)**, so that everyone can contribute.
   - This helps loop in more team members, subject matter experts, and those responsible for specific areas (DRIs).

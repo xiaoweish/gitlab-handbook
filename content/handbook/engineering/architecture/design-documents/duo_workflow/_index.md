@@ -54,11 +54,13 @@ Service.
 
 Duo Workflow is built upon many different core components:
 
-1. The Workflow Web UI. This will be the web UI built into GitLab that manages the
-   creation and interaction of all workflows. There may be many interaction
-   points in the GitLab application but there should be a central workflow UI
-   with reusable components (e.g. Vue components) that could be embedded into
-   our editor extensions.
+1. The Workflow UI. We support both IDE and Web UI experiences for Duo Workflow.
+   To maximize code reuse across these platforms, most foundational UI components
+   are built inside the [duo-ui](https://gitlab.com/gitlab-org/duo-ui) package,
+   with active migration to the [duo-ui-next](https://gitlab.com/gitlab-org/duo-ui-next)
+   package. These shared packages contain presentational ("dumb") UI components
+   with no business logic. The LSP (for IDEs) and Web UI maintain separate wrapper
+   components that handle platform-specific business logic around these shared UI components.
 1. The Workflow service. This is a Python-based service we deploy with
    a gRPC API. The only interface to this is the gRPC interface, which is
    called from the Workflow executor. Internally, this will use LangGraph to
@@ -672,22 +674,35 @@ The fact that we'll need multiple UIs and also as described above we have
 multiple execution environments for Workflow executor have led to the
 following decisions.
 
-### How do we package and run the local web UI
+### How do we package our UI
 
-We will build the majority of data access related to our local IDE UI into the
+We support both IDE and Web UI experiences for Duo Workflow. To maximize code
+reuse while maintaining platform-specific flexibility, our UI architecture follows
+a separation of concerns:
+
+**Shared UI Components**: Most foundational UI components live in the
+[duo-ui](https://gitlab.com/gitlab-org/duo-ui) package (migrating to
+[duo-ui-next](https://gitlab.com/gitlab-org/duo-ui-next)). These are presentational
+("dumb") components that contain no business logic, making them easily reusable
+across both IDE and Web platforms.
+
+**Platform-Specific Wrappers**: The LSP (for IDEs) and Web UI each maintain their
+own wrapper components that handle platform-specific business logic, data fetching,
+and state management around the shared UI components.
+
+For IDE integration, we build the majority of data access into the
 [GitLab Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)
-to maximize re-use across all our editor extensions. We will also employ a mix
-of webviews rendered in the IDE and served by the LSP as well as native IDE UI
-elements. Where it doesn't considerably limit our user experience we'll opt to
-build the interface into a web page served from the LSP and then rendered in
-the IDE as a web view because this again maximises re-use across all our editor
-extensions.
+to maximize re-use across all our editor extensions. We employ a mix of webviews
+rendered in the IDE and served by the LSP as well as native IDE UI elements.
+Where it doesn't considerably limit our user experience, we opt to build the
+interface into a web page served from the LSP and then rendered in the IDE as
+a web view because this maximizes re-use across all our editor extensions.
 
 ### How does the web UI reflect the current state live
 
 The Workflow service regularly saves its state to GitLab
-Rails. The UI receives real-time updates through GraphQL
-subscriptions, automatically refreshing as new data arrives.
+Rails. The UI receives real-time updates through websockets,
+automatically refreshing as new data arrives.
 
 Given that the user may be running the Workflow executor locally which may
 be seeing some of the state as it happens it might be reasonable to want to
@@ -704,55 +719,37 @@ exceptions to this might be considered case by case, but we'll need clear API
 boundaries to allow the functionality to easily be changed to consume from
 GitLab for the reasons described.
 
+#### Message streaming architecture
+
+To reduce payload size, clients could ideally receive incremental message updates containing only the latest changes, which they concatenate locally. However, the system should preserves the ability to load full conversation history without client-side work (e.g., for the Sessions page which requires no real-time updates). This means maintaining two different ways of loading messages: one optimized for streaming and one as a set-and-forget operation.
+
 ### States
 
-UI states are going to be driven by the server to ensure consistency and no race condition between UI state changes and API responses. This will simplify keeping data and action in sync. All possible workflow states can be seen in the [WorflowStatusEnum](https://gitlab.com/gitlab-org/duo-workflow/duo-workflow-service/-/blob/main/duo_workflow_service/entities/state.py?ref_type=heads#L23).
+UI states are driven by the server to ensure consistency and avoid race conditions between UI state changes and API responses. This simplifies keeping data and actions in sync. All possible workflow states can be seen in the [WorflowStatusEnum](https://gitlab.com/gitlab-org/duo-workflow/duo-workflow-service/-/blob/main/duo_workflow_service/entities/state.py?ref_type=heads#L23).
 
-#### New
+A key architectural pattern is that any user interaction requiring input passes through the `INPUT_REQUIRED` status. This provides a consistent mechanism for the workflow to pause execution and wait for user response, whether for tool approvals, plan confirmations, or other interactive decisions.
 
-The first UI state is when the user needs to submit a goal. This is only a client-side concern and does not translate to any server-side state.
+For Flows running locally (IDE execution), the architecture expects a `DuoWorkflowEvent` to be queued before resuming the workflow. This event guides the decision-making process by providing the user's response or input, ensuring that the workflow service has the necessary context to continue execution appropriately.
 
-#### Not started / created
-
-After starting a workflow with a user-defined goal, a workflow is created which translates to LangGraph creating an empty checkpoint. On the API side, the workflow will be created with the `NOT_STARTED` state, which means that a goal has been sent, but no plan has been returned from LangGraph yet. This is the point where the client needs to start subscribing to `DuoWorkflowEvent`.
-
-#### Planning
-
-Once in planning, we need to start streaming Workflow responses back to the client. We are getting the `checkpoint` field from the `DuoWorkflowEvent` subscription which is a JsonString that represents LangGraph raw response. For the first iteration, the client will rely solely on this JSON string to get all new data and drive the UI, which means that we need to parse the JSON and account for possible parsing errors. It also means having a very tight coupling between the UI and LangGraph, so this parsing should be abstracted away in its own functionality so that it can be easily removed.
-
-**Important:** For the first iteration, there is no way to stop or pause a Workflow and this mean that once the goal has been submitted, we will not render any button or UI interactions. The UI will "move on its own" where for example, once the `PLANNING` phase is over, we will automatically open the `EXECUTING` panel and start rendering the right information. Users do not need to confirm or interact and the Workflow should reach its final state on its own.
-
-#### Executing
-
-What should drive the progress bar is the subscription to `workflowEventsUpdated` and getting checkpoints streamed back to the client so that we know what progress was made in the execution and what step is currently being executed. This is where the user watches steps and progress being made.
-
-#### Completed
-
-Once all of the events are done streaming, the API should return the `COMPLETED` state and we can show the finished screen.
-
-#### Future iterations
-
-As of writing this documentation, there are no `PENDING` state as this is currently not planned for the first version of the Workflow, but it's worth keeping in mind for future iterations. This mean that the user cannot pause execution and/or we cannot have users interact during execution. The Workflow will eventually be interactable and these interactions should be added to this documentation.
+In contrast, Duo Agentic Chat does not follow this pattern although it is most certainly the desired approach. In time, Flows should be migrated to use a similar pattern as Duo Chat.
 
 ### Checkpoints
 
-Checkpoints are built on the server-side and serve as a way to resume execution from certain points. There are some interactions between checkpoints and the UI that are foundational to the experience. Checkpoint should:
+Checkpoints are built on the server-side and serve as a way to resume execution from certain points. These
+are very much an internal detail of LangGraph and should not be used/exposed directly to clients. This has
+historically been ignored to allow quicker iterations, but we now
+[do support a GraphQL field, duo_messages](https://gitlab.com/gitlab-org/gitlab/-/work_items/535898) from the rails
+side that allow clients to consume the data from checkpoints with a proper contract between API and client.
+
+Duo messages can:
 
 - Be streamed to the client for real time update.
 - Contain the current state.
-- Contain the current step being executed.
+- Contain the current messages that were added to the `ui_chat_log`
 
-#### Ability to load workflow from checkpoints
+#### Using duo_messages
 
-If a Workflow cannot reach the `COMPLETED` state before it stops executing, then the user should have the ability to start again only from the latest checkpoint. From a UI perspective, this mean that we need to support multiple workflow because otherwise we cannot know which workflow currently exists. This should be doable by fetching `duoWorkflowWorkflows` and rendering all existing workflows. For the IDEs, this mean rendering existing workflows in the sidebar.
-
-Then when selecting a workflow, fetch information about the current workflow with **how to fetch an existing workflow**. Here is what should happen based on states:
-
-- `NONE`: The user will not have any state preserved, meaning that any goal typed out, but not submitted will not be kept.
-- `NOT STARTED`: resends the initial request to generate a plan and shows the loading state.
-- `PLANNING`: loading the workflow should show existing proposed plan.
-- `EXECUTING`: Resume from the right step. In future iterations. the Workflow should probably be "stopped/paused" and then the user could resume. For this added functionality, we need the `PENDING` state to exists.
-- `COMPLETED`: Show the result of the workflow after its completion.
+The `duo_messages` field provides a clean, structured API for accessing workflow chat history without parsing raw checkpoint data. It is available on both `duoWorkflowWorkflows` (for fetching complete history) and `duoWorkflowEvents` (for streaming updates). This field replaces the deprecated `checkpoint` field and significantly reduces payload sizes by exposing only UI-relevant data from the internal LangGraph state.
 
 ## Workflow agent's tools
 

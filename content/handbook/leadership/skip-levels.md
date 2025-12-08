@@ -64,4 +64,4 @@ skip level meetings:
 
 - [Skip Levels](https://www.manager-tools.com/2006/04/skip-levels) podcasts on Manager-Tools
 - [The Art of the Skip Level Meeting](https://www.linkedin.com/pulse/art-skip-level-meeting-scott-boulton%2C-chrp-5948801065834024960/)
-- [Skip Level Meetings](/handbook/engineering/devops/dev/create/engineers/skip-level/)
+- [Skip Level Meetings](/handbook/engineering/devops/create/engineers/skip-level/)

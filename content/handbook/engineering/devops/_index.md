@@ -83,8 +83,8 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 
 The DevOps department is comprised of:
 
-- [Dev](/handbook/engineering/devops/dev/)
-- [Ops](/handbook/engineering/devops/ops/)
+- [Dev](/handbook/engineering/devops/)
+- [Ops](/handbook/engineering/devops/)
 
 To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
 
@@ -211,12 +211,12 @@ The shared services and components below are extracted from the GitLab [product 
 | Email - Outbound | |  | |
 | Elasticsearch  | Centralized with Specific Team | @changzhengliu<br />Global Search | |
 | GitLab K8S Agent  | Centralized with Specific Team | @nicholasklick<br />Configure |  |
-| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/dev/plan/knowledge/) |  |
+| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/plan/knowledge/) |  |
 | GitLab Rails  | Decentralized |  | DRI for each controller is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
-| GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
+| GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
 | HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
 | Jaeger  | Centralized with Specific Team | @dawsmith<br />Infrastructure:Observability | Observability team made the [initial implementation/deployment](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/210). |
-| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 | Logrotate  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | Mattermost  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | MinIO  | Decentralized | | Some issues can be broken down into group-specific issues. Some issues may need more work identifying user or developer impact in order to find a DRI. |
@@ -232,7 +232,7 @@ The shared services and components below are extracted from the GitLab [product 
 | Redis  | Decentralized |   | DRI is similar to Sidekiq which is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
 | Sentry  | Decentralized |   | DRI is similar to GitLab Rails which is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
 | Sidekiq  | Decentralized |   | DRI for each worker is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
-| Workhorse  | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| Workhorse  | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 
 ## Supporting Customers
 

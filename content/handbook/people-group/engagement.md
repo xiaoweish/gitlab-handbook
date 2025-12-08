@@ -145,7 +145,7 @@ The pulse survey includes questions on:
 
 ### Resources
 
-- [FY26-Q4 Pulse Survey Manager FAQ Guide](https://theloop.gitlab.com/site86fb486b-2c79-43d7-85f0-edbb946866b4/page/0e140917-2308-449c-93b5-92826e5ec9d7)
+- [FY26-Q4 Pulse Survey Manager FAQ Guide](https://theloop.gitlab.com/site/86fb486b-2c79-43d7-85f0-edbb946866b4/page/0e140917-2308-449c-93b5-92826e5ec9d7)
 - Culture Amp Self-Service Reporting Documentation - LINK TO BE ADDED
 - For questions or support, contact your People Business Partner or submit a request via HelpLab
 

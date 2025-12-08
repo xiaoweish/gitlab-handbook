@@ -154,7 +154,7 @@ In keeping with our [core values](/handbook/values/) and the belief that [everyo
 
 #### Reporting vulnerabilities and security issues
 
-For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
+For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
 
 #### Reporting an Incident
 

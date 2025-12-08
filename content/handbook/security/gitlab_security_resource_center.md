@@ -9,7 +9,7 @@ description: "Provides an aggregated listing of popular and important links and 
 
 - [Reporting Abuse](/handbook/security/security-operations/trustandsafety/abuse-on-gitlab-com/)
 - [Coordinated Disclosure Process](https://about.gitlab.com/security/disclosure/)
-- [HackerOne Reporting Process](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+- [HackerOne Reporting Process](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
 ### GitLab's Customer Assurance Package (CAP)
 

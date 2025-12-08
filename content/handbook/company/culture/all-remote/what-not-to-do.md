@@ -75,7 +75,7 @@ Note that all of these suggestions are not exclusive to remote. Even for compani
 - Gathering executives in a shared physical space <> Model commitment to remote by [getting the executive team out of the office](/handbook/company/culture/all-remote/)
 - Grappling with a large project <> Breaking discussions down into their [smallest, most minimally viable parts](/handbook/values/#iteration)
 - Gathering consensus for a one-way door decision <> Break decisions down into a series of smaller, [two-way door decisions](/handbook/values/#make-two-way-door-decisions) which can be iterated upon and reverted
-- Sharing updates verbally <> Write things down with detail and precision, in a [low-context manner](/handbook/company/culture/all-remote/)
+- Sharing updates verbally <> Write things down with detail and precision, in a [low-context manner](/handbook/communication/#low-context)
 - Expecting an immediate response <> Approach your work as if [everyone else is asleep](asynchronous/#4-asynchronous-work-alleviates-stress-and-supports-mental-health), and work to create a [non-judgmental culture](mental-health/#create-a-non-judgemental-culture)
 
 ## Do not assume that remote happens overnight

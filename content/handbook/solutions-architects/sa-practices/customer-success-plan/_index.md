@@ -30,7 +30,7 @@ A Mutual Customer Success Plan aims:
 
 1. For the **Customer**: To be prescriptive on a phased successful adoption of GitLab, including architecture recommendations, deployment, migration, integration, onboarding users and applications at scale, along with recommendations for any automation processes as well as dashboards and monitoring.  As an SA you should always collaborate with the customer, to create the Mutual Success plan and help them understand, preliminary, what is involved in adopting GitLab as their AI powered DevSecOps Unified Platform,  from not only a technological or deployment point of view, but from a people and process point of view.
 
-1. For the **Customer Success Manager (CSM)**: Collaborate with CSMs for all deals over the appropriate threshold (currently 300k Net ARR),  as it transitions from pre to post sales.  It is important to provide the CSMs with all the relevant context as they take over the relationship.  As an SA, you collaborate with the CSM to help them understand the customer's objectives and milestones for the next 30, 60, 90 days as well as for the next 6 months.  The CSM can then formulate a cadence and enablement plan.  The CSM will be responsible to update and maintain the Mutual Customer Success Plan after the sale.  It will serve as a customer facing document, helping to facilitate the customer achieving their initiatives, and objectives.  A CSP should be created and reviewed w/ the customer even in cases where there are no CSMs assigned.
+1. For the **Customer Success Manager (CSM)**: Collaborate with CSMs for all deals over the appropriate threshold (currently 100k Net ARR),  as it transitions from pre to post sales.  It is important to provide the CSMs with all the relevant context as they take over the relationship.  As an SA, you collaborate with the CSM to help them understand the customer's objectives and milestones for the next 30, 60, 90 days as well as for the next 6 months.  The CSM can then formulate a cadence and enablement plan.  The CSM will be responsible to update and maintain the Mutual Customer Success Plan after the sale.  It will serve as a customer facing document, helping to facilitate the customer achieving their initiatives, and objectives.  A CSP should be created and reviewed w/ the customer even in cases where there are no CSMs assigned.
 
 1. For the **Professional Services Team**: Present the Customer Success Plan with the scope of initiatives that can be used to determine a Statement of Work.
 
@@ -44,7 +44,7 @@ The Mutual Customer Success Plan should be reviewed and accepted with a customer
 
 ### Opportunity Thresholds for Creating and Reviewing Mutual Customer Success Plans?
 
-1. All First Order or Growth Opportunities with $300k net ARR or more, in stage-2 (technical evaluation) and beyond. *(The SA is the DRI, which is handed over to the CSM)*
+1. All First Order or Growth Opportunities with $100k net ARR or more, in stage-2 (technical evaluation) and beyond. *(The SA is the DRI, which is handed over to the CSM)*
 1. All opportunities where the SA is involved in a [*SA Validated Tech Evaluation*](/handbook/solutions-architects/processes/activity-capture/sfdc-logging/#sa-validated-tech-evaluation).  This means that the Solutions Architect is working towards a true [technical win](/handbook/solutions-architects/processes/technical-win/).
 
 SA Managers have discretion for additional opportunities to be included.  Additionally, SA Directors can provide an [exception](#csp-exception-process) in specific cases where it is impossible or unreasonable for the SA to create a CSP for a customer.
@@ -179,11 +179,11 @@ The following is a recommendation on how to advance an oppotunity, meeting by me
        - **"Outcomes, Objectives & Activities - Bus/Technical Milestones (3/6/12 month)"**
        - **"Architecture Notes:Producer (Deployment, Configuration, Integration); Consumer (Onboarding, Management,Monitoring)"**
 
-1. **Mutual Customer Success Plan handoff to CSM for over 300k / Or AE and SA maintain after close**
+1. **Mutual Customer Success Plan handoff to CSM for over 100k / Or AE and SA maintain after close**
    - The CSM would take the Success Plan started by the SA and add or update the following:
      - **"Outcomes, Objectives & Activities - Bus/Technical Milestones (3/6/12 month)"**
      - **"Enablement Plan"**
-   - The CSM for Renewal opportunities with ARR basis over 300k may also start a Mutual CSP from **"13. Outcomes, Objectives & Activities - Bus/Technical Milestones (3/6/12 month)"**.
+   - The CSM for Renewal opportunities with ARR basis over 100k may also start a Mutual CSP from **"13. Outcomes, Objectives & Activities - Bus/Technical Milestones (3/6/12 month)"**.
    - In those cases, CSM is the one responsible to **update the Customer Success Plan URL in the Renewal opportunity in Sales Force.**
    - The SA may optionally create a Customer Success Plan after the fact to add all he remaining context, to understand why was GitLab bought previously and what was the customer's expectation of value from GitLab
    - In addition the CSM, when conducting cadences with the Customer, is expected record the following in the Mutual Customer Success Plan:

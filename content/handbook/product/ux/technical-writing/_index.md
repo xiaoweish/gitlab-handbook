@@ -188,6 +188,23 @@ When a Technical Writer [is on PTO](#technical-writer-pto), the whole team acts 
 
 <!-- vale handbook.Spelling = NO -->
 
+### Section leads
+
+Technical Writing Managers are assigned to key [sections](/handbook/product/categories/).
+The designated Manager is the go-to person for their assigned sections. They represent technical
+writing in the leadership group, and act as the point of contact for the team.
+
+{{% product/tech-writing-sections %}}
+
+These sections represent:
+
+| Area                      | Assigned Manager |
+|:--------------------------|:--------------------|
+| AI                        | {{< member-by-name "Sarah Watt" >}} |
+| Analytics & Monetization (incl. Growth and Fulfillment)  | {{< member-by-name "Diana Logan" >}} |
+| Core DevOps               | {{< member-by-name "Michael Belton" >}} |
+| Security & Platforms (incl. Dedicated)      | {{< member-by-name "Robert Landry" >}} |
+
 ### Stage leads
 
 {{< alert type="note" >}}

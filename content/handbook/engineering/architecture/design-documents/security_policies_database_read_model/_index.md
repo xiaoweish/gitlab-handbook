@@ -1,6 +1,6 @@
 ---
 title: "Database read model for Security policies"
-status: ongoing
+status: implemented
 creation-date: "2023-12-07"
 authors: [ "@mcavoj", "@sashi_kumar" ]
 coach: "@theoretick"

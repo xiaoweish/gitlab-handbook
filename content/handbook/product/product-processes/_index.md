@@ -91,7 +91,7 @@ You can promote your work in several ways:
 the different teams
 - schedule meetings, if you think it's important, with the teams listed above.
 
-When referencing issues in written communication using just the issue number `#123456` and a link is not [low-context communication](/handbook/company/culture/all-remote/). Instead use the title of the issue and the link or the issue number and description of the problem that issue will solve:
+When referencing issues in written communication using just the issue number `#123456` and a link is not [low-context communication](/handbook/communication/#low-context). Instead use the title of the issue and the link or the issue number and description of the problem that issue will solve:
 
 - Good: `We will next be working on [Detect and display code coverage reports on MR](https://gitlab.com/gitlab-org/gitlab/-/issues/21549)`. OR `We will next be working on [gitlab#21549](https://gitlab.com/gitlab-org/gitlab/-/issues/21549) which will help developers view code coverage reports directly in GitLab instead of losing context by looking in another tool while reviewing an MR`.
 - Avoid: `We will next be working on #21549.`.
@@ -115,7 +115,7 @@ Some **internal** methods for communication include:
 
 ### End-of-Line Testing Communication
 
-When conducting [End-of-Line testing](/handbook/engineering/devops/dev/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
+When conducting [End-of-Line testing](/handbook/engineering/devops/plan/#internal-testing) that may impact internal workflows or customer-facing demonstrations, product teams should coordinate internal announcements to avoid surprises for field team members who demo to customers.
 
 #### End-of-Line Communication Guidelines
 
@@ -1298,7 +1298,7 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 **Example email copy**:
 
 > Subject: Following up on your [Product/Feature Name] feedback
-> 
+>
 > Hello [Name],
 >
 > Thank you for taking the time to share your feedback in our recent survey about [specific feature/area]. I'm [Your Name], the [Product Manager/Designer] for [Product/Feature] at GitLab, and I read through your response with interest.
@@ -1331,24 +1331,24 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 **Example email copy**:
 
 > Subject: Would you be open to a 30-minute conversation about [Product/Feature]?
-> 
+>
 > Hello [Name],
-> 
+>
 > Thank you for sharing your thoughts in our recent survey about [specific feature/area]. I'm [Your Name], the [Product Manager/Designer] for [Product/Feature] at GitLab, and your feedback really stood out to me.
-> 
+>
 > You mentioned [1-2 specific points from their survey response], and I'd love to dig deeper into your experience. A conversation would help me understand the full context and ensure we're addressing what matters most to users like you.
-> 
+>
 > **What we'd cover in 30 minutes:**
 > Your current workflow with [feature/product]
 > The specific challenges or friction points you've encountered
 > What would make your experience better
-> 
+>
 > These conversations directly inform our roadmap, and I find them far more valuable than any amount of analytics data. If you're open to it, you can choose a time that works for you here:
-> 
+>
 > **Schedule a call:** https://calendly.com/yourname/30min
-> 
+>
 > No pressure if the timing doesn't work—I know you're busy. Either way, thank you for taking the time to give us feedback.
-> 
+>
 > Best,
 > [Your Name]
 > [Your Title] • GitLab

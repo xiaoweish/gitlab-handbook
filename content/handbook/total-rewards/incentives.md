@@ -280,6 +280,14 @@ Chances are that if you work at GitLab, you have great friends and peers who wou
 - In the past, we had a tiered system of referral bonuses, but we've simplified the structure to add a flat bonus amount.
 - [$1,500](/handbook/total-rewards/compensation/#exchange-rates) base referral bonus for a new hire.
 
+### Q4 Account Executive Referral Incentive (December 8, 2025 - February 23, 2026)
+
+During this limited period, referral bonuses for Account Executive positions will be increased to:
+
+- $7,000 for referrals hired to Commercial or New Business Account Executive roles
+- $10,000 for referrals hired to Strategic or Major Account Executive roles
+These enhanced bonuses apply to any Account Executive referral with a hire date between **December 8, 2025, and February 23, 2026**, and will follow all company referral and payout policies. 
+
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 
 Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
