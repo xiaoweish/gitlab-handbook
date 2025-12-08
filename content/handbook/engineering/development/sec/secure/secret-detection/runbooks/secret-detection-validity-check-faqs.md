@@ -86,4 +86,4 @@ File issues in #g_ast-secret-detection Slack or
 
 - [Monitoring guide](secret-detection-validity-check-monitoring.md)
 - [Troubleshooting](secret-detection-validity-check-troubleshooting.md)
-- [Architecture design](../../../../../architecture/design-documents/secret_detection_validity_checks/_index.md)
+- [Architecture design](/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/)
