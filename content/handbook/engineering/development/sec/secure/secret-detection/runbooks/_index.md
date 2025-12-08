@@ -17,5 +17,7 @@ This page lists runbooks used by the Secret Detection team for monitoring, mitig
   * [Monitoring](secret-detection-svc-monitoring)
   * _Troubleshooting (TBA, once we complete [#494910](https://gitlab.com/gitlab-org/gitlab/-/issues/494910) and [#499249](https://gitlab.com/gitlab-org/gitlab/-/issues/499249))_
 * Secret Validity Check
+  * [General FAQs](secret-detection-validity-check-faqs)
+  * [Monitoring](secret-detection-validity-check-monitoring)
   * External Token Verification
-    * [Troubleshooting](https://runbooks.gitlab.com/secret-detection/troubleshooting)
+    * [Troubleshooting](secret-detection-validity-check-troubleshooting)
