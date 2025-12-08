@@ -87,7 +87,7 @@ Reliable backup care and tutoring services designed to support your family when 
 
 **Benefit Options:**
 
-- Care Cash: Reimbursement for backup care
+- Care Cash: Reimbursement for backup care. Note: Reimbursements should be submitted within 5 business days after the month your care takes place. 
 - Virtual Tutoring: Weekly 1-hour sessions for ages 5-18
 - Center-based and in-home backup childcare (US, Canada, UK)
 - In-home backup adult and elder care (US, Canada, UK)
