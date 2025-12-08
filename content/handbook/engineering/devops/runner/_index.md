@@ -28,7 +28,7 @@ Verify:Runner is made up of two teams:
 
 ### Runner Leadership
 
-{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Manager)" >}}
 
 ## How To Contact Us
 
