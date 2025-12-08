@@ -118,7 +118,7 @@ Note that issues that reference `ubi-fips` flavors of `gitlab-runner` or `gitlab
 over other image flavors (like `alpine` or `ubuntu`) since the GitLab FedRAMP certification is contingent on `ubi-fips`
 images only.
 
-###  Addressing active vulnerability reports
+### Addressing active vulnerability reports
 
 Vulnerabilities usually appear in one of three flavors (ordered in most to least frequency of occurrence):
 

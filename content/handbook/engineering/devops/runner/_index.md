@@ -32,7 +32,8 @@ Verify:Runner is made up of two teams:
 
 ## How To Contact Us
 
-Slack: 
+Slack
+ 
 - [`#runner_help`](https://gitlab.slack.com/archives/CBQ76ND6W)
 - [`#g_runner_core`](https://gitlab.slack.com/archives/C09EDQXBMPH) 
 - [`#g_ci_functions_platform`](https://gitlab.slack.com/archives/C09HJ2UL9L4)
@@ -61,11 +62,47 @@ Our team maintains a clear commitment to prioritizing and scheduling work based 
 
 This framework guides our resource allocation decisions and ensures we maintain focus on what matters most to GitLab Runner's reliability, security, and continued evolution.
 
+## Shared Responsibilities
+
+The Runner Core and CI Functions Platform groups operate autonomously but collaborate on specific responsibilities to distribute maintenance overhead.
+
 ### Releases
 
 At the end of the iteration we release Runner and associated projects. The release process is documented [here](https://gitlab.com/gitlab-org/ci-cd/runner-tools/releases/-/blob/main/README.md).
 
 We maintain a [list of the released Runner versions](https://gitlab.com/gitlab-org/gitlab-runner/-/wikis/Released-runner-versions) n the Runner project wiki.
+
+### Maintenance Rotations
+
+While the Runner Core and CI Functions Platform groups operate autonomously, they share certain responsibilities to distribute maintenance overhead. Weekly rotating assignments ensure consistent coverage for support, triage, and community engagement activities.
+
+### How It Works
+
+Each week, an automated issue is created in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) with role assignments for the week. Team members are automatically rotated through different responsibilities to balance the workload and ensure everyone maintains familiarity with all aspects of team operations.
+
+### Responsibilities
+
+Detailed instructions for each section can be found in the team task generator [issue template](https://gitlab.com/gitlab-org/ci-cd/runner-tools/runner-team-task-issue-generator/-/blob/main/template.md?ref_type=heads).
+
+#### 🐛 Bug Wrangler 🤠
+
+Responsible for triaging incoming bugs to ensure they have appropriate severity and priority labels.
+
+#### 🛟 Support & Security Responder 🚒
+
+Responsible for monitoring, labeling and responding to incoming security vulnerabilities and support requests. You can find more details on our security review process on the team resources page.
+
+#### 🥷 Merge Marauder 🏴‍☠️
+
+Responsible for ensuring community contributor merge requests receive timely attention.
+
+#### 💬 Community Contribution Triager 📌
+
+Responsible for initial triage of new community contributions.
+
+### Finding Your Assignment
+
+Check the current week's issue in the [team-tasks project](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues) to see your assignment. Issues are automatically created each Monday with the week's rotation schedule and include checkboxes for tracking completion of duties throughout the week.
 
 ## Team Resources
 
