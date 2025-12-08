@@ -46,7 +46,9 @@ For a comprehensive list of counterparts, look at the [runner product categories
 
 ## Our Vision
 
-## Prioritization Framework
+## How We Work
+
+### Prioritization Framework
 
 Our team maintains a clear commitment to prioritizing and scheduling work based on several critical factors (in priority order):
 
@@ -62,27 +64,6 @@ This framework guides our resource allocation decisions and ensures we maintain 
 ### Release
 
 At the end of the iteration we release Runner and associated projects. The release process is documented [here](https://gitlab.com/gitlab-org/ci-cd/runner-tools/releases/-/blob/main/README.md).
-
-
-### Runner Group Specific Onboarding Needs
-
-- `editor` access to the `group-verify` project in GCP
-- Add as `maintainer` to the `gitlab-com/runner-group` group on GitLab.com
-- Make sure entry in `team.yml` has the new member as a reviewer of `gitlab-org/gitlab-runner` and `gitlab-org/ci-cd/custom-executor-drivers/autoscaler`
-- Add to `Verify` 1password vault (requires creating an access request).
-
-### Onboarding
-
-When a new developer joins Runner, their responsibility will include maintaining the runner project and all satelite repositories we own from their first day. This means that the developer will get Maintainer access to our repositories and will be added to the [`runner-maintainers`](https://gitlab.com/groups/gitlab-com/runner-maintainers/-/group_members?with_inherited_permissions=exclude) group so they appear in merge request approval group.
-
-This allows the onboarding developer to grow organically over time in their responsibilities, which might include (non-exhaustive) code reviews, incident response, operations and releases. We should still follow the [traditional two-stage review process](/handbook/engineering/workflow/code-review/) for merges in most cases (incident response and operations being exceptions if the situation warrants it).
-
-### Becoming a maintainer for one of our projects
-
-Although maintainer access is provided from day one for practical purposes,
-we follow the same process [outlined here](/handbook/engineering/workflow/code-review/#how-to-become-a-project-maintainer).
-Any engineeer inside of the organization is welcome to become a
-maintainer of a project owned by the Runner team.
 
 ### Retrospectives
 
