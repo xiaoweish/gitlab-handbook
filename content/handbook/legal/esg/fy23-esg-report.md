@@ -183,7 +183,7 @@ As we look toward FY24, we will continue to iterate on our programs, our metrics
 
 (UN SDG #8)
 
-From the beginning, GitLab has been an [open source project](/handbook/company/stewardship/#:~:text=GitLab%20is%20open%20core%20built,Source%20As%20Part%20Of%20GitLab.) made possible by contributions from the [community](/handbook/marketing/developer-relations/community-pathway/#how-community-fits-into-gitlabs-strategy). Our active worldwide community has been fundamental to the transparency of GitLab helping to build trust in the product, as decisions, changes, and the overall direction of the open source project are open for everyone to see.
+From the beginning, GitLab has been an [open source project](/handbook/company/stewardship/#:~:text=GitLab%20is%20open%20core%20built,Source%20As%20Part%20Of%20GitLab.) made possible by contributions from the [community](/handbook/marketing/developer-relations/). Our active worldwide community has been fundamental to the transparency of GitLab helping to build trust in the product, as decisions, changes, and the overall direction of the open source project are open for everyone to see.
 
 Contributors to GitLab, the platform and the company, make up the GitLab community and are a critical part of GitLab's strategy and mission to make it so that everyone can contribute.
 
@@ -285,7 +285,7 @@ Over the last few years, GitLab has continued to hold the [ISO/IEC 27001:2013](/
 
 GitLab's [product mission](/handbook/product-development/how-we-work/product-development-flow/) is to consistently create products and experiences that users love and value. Responsible product development is integral to this mission.
 
-We are committed to secure and ethical operations as an organization and, beyond that, strive to set an example by empowering our wider GitLab [community](/handbook/marketing/developer-relations/community-pathway/#how-community-fits-into-gitlabs-strategy) to build and work with the highest levels of security through our DevSecOps platform.
+We are committed to secure and ethical operations as an organization and, beyond that, strive to set an example by empowering our wider GitLab [community](/handbook/marketing/developer-relations/) to build and work with the highest levels of security through our DevSecOps platform.
 
 Artificial Intelligence (AI) marks a big industry shift that will make it easier to develop, secure and operate software. GitLab infuses AI throughout the software development lifecycle by incorporating it into our comprehensive enterprise DevSecOps platform. We lead with a customer-centric approach focused on privacy first, helping customers secure their intellectual property.
 
