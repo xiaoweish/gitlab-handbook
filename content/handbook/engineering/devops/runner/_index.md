@@ -32,7 +32,13 @@ Verify:Runner is made up of two teams:
 
 ## How To Contact Us
 
-Slack: [`#g_runner`](https://gitlab.slack.com/archives/CBQ76ND6W)
+Slack: 
+- [`#runner_help`](https://gitlab.slack.com/archives/CBQ76ND6W)
+- [`#g_runner_core`](https://gitlab.slack.com/archives/CBQ76ND6W) 
+- [`#g_ci_functions_platform`](https://gitlab.slack.com/archives/C09HJ2UL9L4)
+
+Requests for Help:
+For customer support requests please [open an issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Runner) in the Request for Help project.
 
 ## Stable Counterparts
 
