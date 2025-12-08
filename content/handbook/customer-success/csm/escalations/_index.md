@@ -216,21 +216,21 @@ The DRI owns the functions as outlined here:
 
 To ensure escalation management efforts are visible and measurable, CSMs should log all escalation-related activities in the CTA's timeline.
 
-**Workflow for tracking escalation work:**
+__Workflow for tracking escalation work:__
 
-1. Navigate to the **Cockpit view** in Gainsight
-2. Locate the **escalation CTA** (auto-created from the Salesforce case)
-3. Go to the **Timeline tab** within the CTA
+1. Navigate to the __Cockpit view__ in Gainsight
+2. Locate the __escalation CTA__ (auto-created from the Salesforce case)
+3. Go to the __Timeline tab__ within the CTA
 4. Log any escalation-related activity using the appropriate timeline entry type
 
-**Activities to track include:**
+__Activities to track include:__
 
 - Customer update calls and emails
 - Internal coordination meetings with Engineering, Support, or Product teams
 - Status updates and progress tracking
 - Resolution activities and follow-ups
 
-**Why this matters:**
+__Why this matters:__
 
 - Makes escalation management work visible to leadership
 - Enables reporting on CSM time investment and effort
