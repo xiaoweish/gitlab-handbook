@@ -12,7 +12,7 @@ Due to some privacy and security concerns with the previous organization sign in
 
 ## Decision
 
-Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell behind the scenes. In the future when organizations support verified domains, users with a verified domain will be redirect to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
+Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell behind the scenes. In the future when organizations support verified domains, users with a verified domain will be redirected to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
 
 ## Sign in flow
 
@@ -33,41 +33,31 @@ sequenceDiagram
   LegacyCell ->> Browser: Render sign-in page
   User ->> Browser: Enter email/username
   User ->> Browser: Click "Continue" button
-  Browser ->> Router: AJAX GET /users/sign_in?login=john@gmail.com
-  Router ->> Topology: Request cell using `login` param
-  Topology ->> Router: Return cell ID
+  Browser ->> LegacyCell: AJAX GET /users/sign_in_path?login=john@gmail.com
   alt If user is on Legacy Cell
-    Router ->> LegacyCell: Route to legacy cell
     LegacyCell->>Browser: JSON response { "sign_in_path": null }
     Browser ->> Browser: Show password field with JavaScript (no reload)
     User ->> Browser: Enter password
     User ->> Browser: Click "Sign in" button
-    Browser->>Router: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
-    Router ->> Topology: Request cell using `login` param
-    Topology ->> Router: Return cell ID
-    Router ->> LegacyCell: Route to legacy cell
+    Browser->>LegacyCell: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
     LegacyCell ->> Browser: Authenticate
   else If user is on Protocell
-    Router ->> Protocell: Route to protocell
-    Protocell->>Browser: JSON response { "sign_in_path": '/users/sign_in?login=john@gmail.com' }
-    Browser ->> Router: Navigate to sign_in_path from JSON response using JavaScript
+    LegacyCell->>Browser: JSON response { "sign_in_path": '/users/sign_in?login=john@gmail.com' }
+    Browser ->> Router: GET /users/sign_in?login=john@gmail.com
     Router ->> Topology: Request cell using `login` param
     Topology ->> Router: Return cell ID
     Router ->> Protocell: Route to protocell
     Protocell ->> Browser: Render sign-in page
     User ->> Browser: Enter password
     User ->> Browser: Click "Sign in" button
-    Browser->>Router: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
-    Router ->> Topology: Request cell using `login` param
-    Topology ->> Router: Return cell ID
-    Router ->> Protocell: Route to protocell
+    Browser->>Protocell: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
     Protocell ->> Browser: Authenticate
   end
 ```
 
 ### With verified domains
 
-In the future when organizations supports verified domains we will be able to redirect users with a verified domain to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
+In the future when organizations support verified domains we will redirect users with a verified domain to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
 
 ```mermaid
 sequenceDiagram
@@ -84,52 +74,48 @@ sequenceDiagram
   LegacyCell ->> Browser: Render sign-in page
   User ->> Browser: Enter email/username
   User ->> Browser: Click "Continue" button
-  Browser ->> Router: AJAX GET /users/sign_in?login=john@gmail.com
-  Router ->> Topology: Request cell using `login` param
-  Topology ->> Router: Return cell ID
-  alt If user is on Legacy Cell
+  Browser ->> LegacyCell: AJAX GET /users/sign_in_path?login=john@gmail.com
+
+  alt If verified domain exists on this cell
+    LegacyCell->>Browser: JSON response { "sign_in_path": '/o/<org-path>/users/sign_in?login=john@gmail.com' }
+    Browser ->> Router: GET /o/<org-path>/users/sign_in?login=john@gmail.com
+    Router ->> Topology: Request cell using login param
+    Topology ->> Router: Return cell ID
     Router ->> LegacyCell: Route to legacy cell
+    LegacyCell ->> Browser: Render sign-in page (/o/<org-path>/users/sign_in?login=john@gmail.com)
+    User ->> Browser: Enter password
+    User ->> Browser: Click "Sign in" button
+    Browser->>LegacyCell: POST /o/<org-path>/users/sign_in { "login": "john@gmail.com", "password": "foo" }
+  else Else If user exists on this cell
     LegacyCell->>Browser: JSON response { "sign_in_path": null }
     Browser ->> Browser: Show password field with JavaScript (no reload)
     User ->> Browser: Enter password
     User ->> Browser: Click "Sign in" button
-    Browser->>Router: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
-    Router ->> Topology: Request cell using `login` param
+    Browser->>LegacyCell: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
+  else Else
+    LegacyCell->>Browser: JSON response { "sign_in_path": '/users/sign_in?login=john@gmail.com' }
+    Browser ->> Router: GET /users/sign_in?login=john@gmail.com
+    Router ->> Topology: Request cell using login param
     Topology ->> Router: Return cell ID
-    Router ->> LegacyCell: Route to legacy cell
-    LegacyCell ->> Browser: Authenticate
-  else If user is on Protocell
     Router ->> Protocell: Route to protocell
-    alt If user has verified domain (e.g. john@apple.com)
-      Protocell->>Browser: JSON response { "sign_in_path": '/o/<org-path>/users/sign_in?login=john@apple.com' }
-    else If user does not have verified domain (e.g. john@gmail.com)
-      Protocell->>Browser: JSON response { "sign_in_path": '/users/sign_in?login=john@gmail.com' }
+    alt If verified domain exists on this cell
+      Protocell ->> Browser: Redirect to /o/<org-path>/users/sign_in?login=john@gmail.com
+    else Else
+      Protocell ->> Browser: Render sign-in page (/users/sign_in?login=john@gmail.com)
     end
-    Browser ->> Router: Navigate to sign_in_path from JSON response using JavaScript
-    Router ->> Topology: Request cell using `login` param
-    Topology ->> Router: Return cell ID
-    Router ->> Protocell: Route to protocell
-    Protocell ->> Browser: Render sign-in page
     User ->> Browser: Enter password
     User ->> Browser: Click "Sign in" button
-    alt If user has verified domain (e.g. john@apple.com)
-      Browser->>Router: POST /o/<org-path>/users/sign_in { "login": "john@apple.com", "password": "foo" }
-    else If user does not have verified domain (e.g. john@gmail.com)
-      Browser->>Router: POST /users/sign_in { "login": "john@gmail.com", "password": "foo" }
-    end
-    Router ->> Topology: Request cell using `login` param
-    Topology ->> Router: Return cell ID
-    Router ->> Protocell: Route to protocell
+    Browser->>Protocell: POST current URL { "login": "john@gmail.com", "password": "foo" }
     Protocell ->> Browser: Authenticate
   end
 ```
 
-### AJAX GET /users/sign_in
+### AJAX GET /users/sign_in_path
 
 #### Request
 
 ```http
-GET /users/sign_in
+GET /users/sign_in_path
 Host: gitlab.com
 Content-Type: application/json
 
@@ -140,7 +126,7 @@ Content-Type: application/json
 
 #### Response
 
-##### Request origin and current cell are the same
+##### User exists on current cell
 
 **Status:** `200 OK`
 
@@ -152,7 +138,7 @@ Content-Type: application/json
 }
 ```
 
-##### Request origin and current cell are different
+##### User does not exist on current cell
 
 **Status:** `200 OK`
 
@@ -161,18 +147,6 @@ Content-Type: application/json
 ```json
 {
   "sign_in_path": "/users/sign_in?login=john@gmail.com"
-}
-```
-
-##### User not found
-
-**Status:** `401 Unauthorized`
-
-**JSON body:**
-
-```json
-{
-  "sign_in_path": null
 }
 ```
 

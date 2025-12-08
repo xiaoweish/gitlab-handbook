@@ -6,6 +6,8 @@ creation-date: "2025-08-06"
 authors: [ "@ayufan" ]
 ---
 
+NOTE: This architecture design document has been superseded by [Organizations ADR 007: Organization sign in](007_organization_sign_in).
+
 ## Context
 
 GitLab currently uses a single-step authentication process where users enter both email/username and password on the same page. This approach has several limitations:
