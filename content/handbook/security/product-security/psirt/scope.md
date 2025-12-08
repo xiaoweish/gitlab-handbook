@@ -65,6 +65,7 @@ In some incidents, it may be appropriate to end the incident after the danger ha
 - critical vulnerabilities with active exploitation that can be mitigated by changing a setting in the software temporarily
 
 Before ending an incident and turning it over to PSIRT for fix validation and release communications, the following criteria must be met: 
+
 - a short term mitigation that prevents exploitation on .com has been rolled out
 - active exploitation is mitigated and there are no reports of active exploitation from customers
 - there is additional long tail engineering work to roll out a permanent fix 
