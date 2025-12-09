@@ -59,7 +59,7 @@ Not every decision requires company-wide input, but all decisions should maintai
 
 | Change Type | Information Only | Possible Discussion |
 |-----------|-------------|---------|
-| **Organisation Changes** | Announcement of Organisational changes | tbd |
+| **Organisation Changes** | Announcement of Organizational changes | AMA post announcement |
 | **People Policy Changes** | Final decision on policy change | Proposal of policy change (Explains the ‘why’ and ‘what) |
 | **IT Policy Changes** | New software approval (E.g. approval Raycast) | Request for new software approval. E.g. Raycast |
 
