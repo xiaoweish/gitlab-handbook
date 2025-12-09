@@ -177,7 +177,7 @@ By submitting a Zip Change Request, the applicable approvers will be added to th
    - Send invoice to ap@gitlab.com with PO number included on the invoice
    - Failure to follow these instructions will delay payment
    - Invoices uploaded to Coupa by a GitLab team member are not routed for payment.
-1. If your request was new software, update the [tech stack](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack) after the Zip Request is fully approved and the contract signed.
+1. If your request involved new software, submit the system details through the [Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) in HelpLab once the Zip Request is fully approved and the contract is signed.
 
 ## Procurement Office Hours
 
