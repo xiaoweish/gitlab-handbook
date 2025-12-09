@@ -173,7 +173,7 @@ RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif
 - **Specialty Pharmacy:** [Accredo Customer Information](https://drive.google.com/file/d/1qnRKNGj9a9L9j-7Of-ru32sNSEm__2FD/view?usp=sharing)
 - **Emotional Well-Being:** [Virtual Support Services](https://drive.google.com/file/d/12-4LPGTPPsw4rBH7l-BBz_dbr3nPwHRm/view?usp=sharing)
 - **Fertility Coverage:** Included Coverage, See SBC for details
-- **IdentityForce Benefit**: [Identity Protection Resources](https://drive.google.com/file/d/1kB1f6w-yCUvDb5j2c6nVd7GephDmwnZO/view?usp=sharing) 
+- **IdentityForce Coverage**: [Identity Protection Resources](https://drive.google.com/file/d/1kB1f6w-yCUvDb5j2c6nVd7GephDmwnZO/view?usp=sharing)
 - **Transgender Coverage:** [WPATH-compliant coverage policy](https://drive.google.com/file/d/1sdsiFcTFEWsIidOXwPBcNNOCqFVERSXg/view?usp=sharing)
 - **Employee Assistance Program:** Additional [EAP services](https://www.cigna.com/individuals-families/member-guide/employee-assistance-program) available to Cigna members
 
