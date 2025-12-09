@@ -182,7 +182,7 @@ With the project created, we need to manually verify all the settings. While the
     - None
 - CI/CD
   - General pipelines
-    - [ ] Public pipelines
+    - [x] Project-based pipeline visibility
     - [x] Auto-cancel redundant pipelines
     - [x] Prevent outdated deployment jobs
       - [x] Allow job retries even if the deployment job is outdated.
@@ -191,8 +191,8 @@ With the project created, we need to manually verify all the settings. While the
     - CI/CD configuration file: blank
     - Git strategy: git fetch
     - Git shallow clone: 20
-    - Timeout: 1h
-    - Automatic pipeline cleanup: blank
+    - Timeout: 15m (adjust as needed)
+    - Automatic pipeline cleanup: 5d
   - Auto DevOps
     - [ ] Default to Auto DevOps pipeline
   - Protected environments
