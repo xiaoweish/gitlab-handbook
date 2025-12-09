@@ -30,7 +30,6 @@ In addition to incident management responsibilities, the EOC also is responsible
 1. Collecting production information when requested
 1. Responding to `@sre-oncall` Slack mentions
 1. Assisting Release Managers with deployment problems
-1. Being the DRI for incident reviews
 
 ### GitLab Dedicated Platform
 
