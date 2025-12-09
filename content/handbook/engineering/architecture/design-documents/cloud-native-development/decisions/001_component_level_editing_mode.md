@@ -58,11 +58,13 @@ Secondly, as it stands, we are faced with a choice whenever a new service is int
 **Option 1:** Integrate as a source-based service. Following this approach, users will have to install more build tools.
 This reduces stability and performance, due to recompilation of services.
 
-**Option 2:** Add capabilities to run from precompiled binaries. This increases maintenance effort on our team, as we need to build MacOS native binaries.
+**Option 2:** Add capabilities to run from precompiled binaries. This increases the maintenance effort on our team, as we need to build MacOS native binaries.
 
 **Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images, ideally for every commit of their service.
 
-We conducted a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) and a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
+We conducted a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084),
+as well as a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) to identify a
+suitable approach for the hybrid development environment as well as ideal candidate components for the first iteration.
 
 ## Alternatives
 
