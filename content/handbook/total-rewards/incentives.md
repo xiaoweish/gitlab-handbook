@@ -290,7 +290,7 @@ These enhanced bonuses apply to any Account Executive referral with a hire date 
 
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 
-Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
+Please note if the team member has a hire date effective **before 2025-12-07**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
 
 ### How to make a referral
 
