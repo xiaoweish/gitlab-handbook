@@ -66,6 +66,7 @@ While we have spent effort to alleviate the problem in the past quarter, for exa
 - Isolate the monolith from the developers' bare metal
 - Manage Kubernetes clusters or any kind of physical or virtual infrastructure in GDK
 - Support remote Docker hosts to run containers
+- Create parity with production environments.
 
 ## Proposal
 
@@ -129,37 +130,41 @@ eventually resulting in a Runway-supporting Service Runtime.
 As production-parity is out of scope, viable container images can come from a variety of sources.
 
 > [!note]
-> Ultimately these images are not development-optimized images. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles) they are artifacts intended to be owned by the Component Owner.
+> These images are not development-optimized. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles), they are artifacts intended to be owned by the Component Owner.
 
-1. In an ideal world, CNG images would be great candidates for being used in a cloud-enabled GDK. However, due to current limitations, which are outlined below, this strategy has to be supplemented by alternative sources for container images.
+1. Ideally, CNG images would be great candidates for being used in a cloud-enabled GDK.
+   However, due to current limitations, outlined below, this strategy has to be supplemented by alternative sources for container images.
 2. A subset of satellite services, such as the GitLab Runner, are readily available in the form of a [container image](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 3. Third-party services, such as PostgreSQL or NGINX, have officially backed and maintained container images readily available for newer releases.
-4. As a fallback, container images can be built on the developers' hardware.
+4. As a fallback, container images can be built on the hardware of the developers.
 
 ##### CNG Container Images
 
-Using CNG images is a double-edged sword at the moment.
+Using CNG images has both advantages and disadvantages.
 
-On the one hand, CNG images are already built and are an endorsed way to deploy our services. This means they are tested to work.
+On the one hand, CNG images are already built and are an endorsed way to deploy our services.
+This means they are tested to work.
 
 On the other hand, the following drawbacks do still exist.
 
-1. Only a subset of services is actually supported by CNG.
-2. Furthermore, even for this subset, builds are triggered by the monolith's repository for specific versions.
-3. The only guaranteed version to be available is a daily nightly build of all services supported by CNG.
+1. Only a subset of services is supported by CNG.
+2. For the subset of supported services, builds are triggered by the monolith repository for specific versions.
+3. The only guaranteed version to be available is built daily by nightly build pipelines of all services supported by CNG.
 
-This means, that images are generally only available for the versions of a satellite service, which  have been part of an actual release, not for arbitrary commit references in a satellite service.
+This means that images are generally only available for the versions of a satellite service that have been part of a release, not for arbitrary commit references in a satellite service.
 
-Alternatively the images can be used from the [CNG Nightly Builds](https://gitlab.com/gitlab-org/build/CNG/-/pipeline_schedules), proving a sensible default for users which simply do not care what version of a service they use.
+Alternatively, the images from the [CNG Nightly Builds](https://gitlab.com/gitlab-org/build/CNG/-/pipeline_schedules) can be used,
+providing a sensible default for users to whom the version of a service they use is not important.
 
 ##### Images provided by Service Repository
 
-A minority of services, such as the [GitLab Runner](https://gitlab.com/gitlab-org/gitlab-runner/container_registry) do provide working container images with useful tags out of the box.  For these services, commit references or tags would just yield a relevant container image.
+A minority of services, such as the [GitLab Runner](https://gitlab.com/gitlab-org/gitlab-runner/container_registry), provide working container images with useful tags out of the box.
+For these services, commit references or tags would just yield a relevant container image.
 
 ##### Locally built images as fallback
 
-If neither the team owning a service, nor Release and Deploy (through [CNG](https://gitlab.com/gitlab-org/build/CNG)) can provide a specific image for what the user has configured, an image must be built locally.
-The goal is to minimize local builds and minimize the risk of Development Tooling owning the "recipes" for building the container images, as per the [Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles).
+If neither the team owning a service nor Release and Deploy (through [CNG](https://gitlab.com/gitlab-org/build/CNG)) can provide a specific image for what the user has configured, an image must be built locally.
+The goal is to minimize local builds and the risk of Development Tooling owning the "recipes" for building the container images, as per the [Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles).
 
 #### A note on Architecture-specific images
 
@@ -180,7 +185,10 @@ For a detailed discussion of alternative solutions, please refer to the [decisio
 > [!note]
 > There are [architectural proposals](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16581) underway which could change the variables on the long run. It is worth noting that this proposal enables us to implement a Service Runner deploying services on a local Kubernetes cluster, should the need therefor arise.
 
-We have also considered using MacOS' new container runtime briefly. However, as this is still a relatively new feature with likely instabilities and missing features, we discarded this option for the moment. As it does not provide a Docker API - compatible interface, it would require us to implement a separate Service Runner just for MacOS. At a future point we could revisit this option.
+We have also considered using the new container runtime of MacOS briefly.
+However, as this is still a relatively new feature with likely instabilities and missing features, we discarded this option for the moment.
+As it does not provide a Docker API-compatible interface, it would require us to implement a separate Service Runner just for MacOS.
+In the future, we could revisit this option.
 
 ## Rollout Plan
 
