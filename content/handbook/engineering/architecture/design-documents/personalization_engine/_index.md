@@ -94,7 +94,7 @@ records completion status for predefined metrics. This approach allows the Growt
 
 #### User Journey Flow
 
-![User Flow Diagram](static/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
+![User Flow Diagram](/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
 
 #### Advantages
 
@@ -135,7 +135,7 @@ For now, it's scoped to Growth's activation experiments.
 
 ## Design and implementation details
 
-![Data Model](static/images/engineering/architecture/design-documents/personalization_engine/data_model_diagram.png)
+![Data Model](/images/engineering/architecture/design-documents/personalization_engine/data_model_diagram.png)
 
 ### Database Schema
 
