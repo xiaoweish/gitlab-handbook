@@ -31,21 +31,24 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This design document proposes **containerizing GitLab Development Kit (GDK) components** to address current pain points with the GDK's tight coupling to developers' local systems by isolating running services from each other and the developer's bare-metal.
+This design document proposes **containerizing GitLab Development Kit (GDK) components** to address
+current pain points with the tight coupling of GDK to the local systems of developers
+by isolating running services from each other and the local systems of developers.
 
 ## Motivation
 
-The current architectural design of the GitLab Development Kit (GDK) is tightly coupled to the developers' local bare metal system.
-
+The current architectural design of the GitLab Development Kit (GDK) is tightly coupled to the local system of developers.
 This introduces certain caveats, such as:
 
-1. Compilation of core services like PostgreSQL for the developer's bare-metal system architecture is needed.
-2. Compilation of binaries for satellite services, such as Gitaly or Workhorse, for the developer's bare-metal system architecture is needed.
-3. Dependencies on MacOS-specific system libraries and globally globally installed build tools are introduced.
+1. Compilation of core services like PostgreSQL for the local system architecture of developers is needed.
+2. Compilation of binaries for satellite services, such as Gitaly or Workhorse, for the local system architecture of developers is needed.
+3. Dependencies on MacOS-specific system libraries and globally installed build tools are introduced.
 
 The disadvantages become clearer, when considering that updates to GDK or some of the services it supports can trigger such updates.
 
-While we have spent effort to alleviate the problem in the past quarter, for example by introducing custom CI/CD pipelines pre-building some binaries for satellite services, this solution does not adequately solve the problem for the following reasons.
+While we have spent effort to alleviate the problem in the past quarter, for example,
+by introducing custom CI/CD pipelines pre-building some binaries for satellite services,
+this solution does not adequately solve the problem for the following reasons.
 
 1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
 2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture.
