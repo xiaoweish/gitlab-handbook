@@ -68,8 +68,9 @@ suitable approach for the hybrid development environment as well as ideal candid
 
 ## Alternatives
 
-We considered several alternatives for the "editing-mode" of services, as described in [this issue](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084)
-One option considered was to continue deploying pre-compiled binaries, where feasible, as we are doing today.
+We considered several alternatives for running services where changes to the source code are reflected in the current instance.
+This is described in [this issue](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084).
+One option considered was to continue deploying pre-compiled binaries, where possible, as we are doing today.
 A drawback compared to the selected model is that we would have to continue being responsible for building these binaries, the same way we do now for Gitaly and other services.
 With the organization having decided to aim for CNG (Cloud-native GitLab) being the default way of deployment, it makes more sense to rely on containers.
 
@@ -81,7 +82,7 @@ a significant gap between the services supported by CNG and those supported by G
 Consequently, [containerizing edit-mode services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#2-dockerized-edit-mode-writing_hand) was rejected
 because it adds various complexities around hot-reloading and debugging, due to additional filesystem and networking layers involved with containerized development environments.
 
-Furthermore, while containerized workflows are supported by major IDEs, it would likely disrupt the workflows of users
+Furthermore, while major IDEs support containerized workflows, it would likely disrupt the workflows of users
 relying on shell extensions or other highly configurable local tooling, such as Emacs.
 
 Ultimately, without being able to effectively harness CNG for the edit-mode, the additional complexity of working around these challenges does not provide sufficient benefits compared to a local "edit mode",
@@ -89,7 +90,10 @@ configurable on a per-service level.
 
 ## Decision
 
-Follow a hybrid approach where **individual components** can be configured to start either in "development mode", using sources on the local disk, or in a containerized "production mode".
+Follow a hybrid approach where **individual components** can be configured to start in one of two modes:
+
+1. Run from a git working directory, compiling source code if necessary ("development mode")
+2. Run from a pre-built containerized application ("production mode")
 
 Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where
 
