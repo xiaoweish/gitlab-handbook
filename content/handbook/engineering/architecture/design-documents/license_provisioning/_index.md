@@ -116,8 +116,8 @@ GDK will then:
 
 ### Success Metrics
 
-To successfully measure the impact of this proposal, track the time of the steps performed by GDK.
-The total time to automatically provision GitLab subscriptions should be less than 5 minutes.
+- **End-to-End Provisioning Time:** Time from developer request initiation to license activation.
+- **Manual Intervention Rate:** Percentage of provisioning requests requiring manual intervention by the Fulfillment team.
 
 ## Design and implementation details
 
@@ -148,7 +148,7 @@ To authenticate team members to CustomersDot more securely, GDK will make a Grap
 to GitLab staging using the GitLab staging credentials of the team members.
 GitLab staging can then forward the request to staging CustomersDot.
 
-1. GDK will get the GitLab staging credentials of the team member.
+1. Team members will provide their GitLab staging credentials, for example personal access tokens, to GDK.
 1. GDK will use the GitLab staging credentials to make a GraphQL request to the `staging.gitlab.com/-/customers_dot/proxy/graphql` endpoint.
 1. The GitLab staging server (`staging.gitlab.com`) will forward the request to staging CustomersDot (`customers.staging.gitlab.com`).
 1. The request will be forwarded by using the [JWT signing key](https://gitlab.com/gitlab-org/gitlab/-/blob/68d9fb11446cbfe156a8ac437d99ea6ef9c2e510/ee/lib/gitlab/customers_dot/jwt.rb#L37)
@@ -289,7 +289,7 @@ graph TD
 ### Setting up the local AI development environment with staging AI gateway and cells infrastructure
 
 Running GDK with the cells infrastructure enabled requires licenses to be activated on each cell.
-This is because the license database table is not sharded yet.
+This is because the license database table specific to each cell.
 
 1. Check the current settings to determine if GDK is running with cells enabled: `GDK.config.cells.enabled`.
 1. Enable license provisioning with `gdk config set gdk.license_provisioning.enabled true`.
@@ -357,8 +357,7 @@ More details are described in this [related issue](https://gitlab.com/gitlab-org
 Some questions with their answers or for future clarification:
 
 - Q: Who will own the subscription?
-- A: We can start by owning the subscription within our team. In the long run, we will give the ownership
-to the respective AI teams.
+A: AI teams will own their subscriptions respectively.
 <br>
 
 - Q: How will the subscription be generated?
