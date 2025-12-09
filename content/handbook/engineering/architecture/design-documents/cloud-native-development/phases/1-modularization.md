@@ -29,7 +29,7 @@ For long pages, consider creating a table of contents.
 ## Summary
 
 The current architectural design of the GitLab Development Kit (GDK)
-poses significant scalability and ownership concerns that risk an
+poses significant scalability and ownership concerns with a risk in
 increasing maintenance cost for the GDK maintainers, stability concerns,
 and adopting modern, cloud-native technologies in development.
 
@@ -45,11 +45,11 @@ troubleshooting.
 
 ### Problem statement
 
-GDK's monolithic architecture creates significant pain points that
+The monolithic architecture of GDK creates significant pain points that
 impact development velocity and system stability.
 
 **Tight coupling between component integration and orchestration code**:
-Component definitions are scattered across GDK's codebase in at least six
+Component definitions are scattered across the GDK codebase in at least six
 different locations spanning three programming languages (Ruby, Shell,
 ERB templates). This includes component configuration in `config.rb`,
 repository definitions in Makefiles, installation instructions in Make
@@ -86,30 +86,30 @@ troubleshooting GDK issues that are difficult to diagnose due to the lack
 of component isolation.
 
 **Slow component integration**: Setting up and integrating new services
-takes 2-3 days for complex features such as AI services. This involves
-navigating GDK's codebase to find all the places that need modification,
+takes 2–3 days for complex features such as AI services. This involves
+navigating the GDK codebase to find all the places that need modification,
 understanding implicit dependencies, and manually testing integration
 points without automated verification.
 
 **Unmaintained component integrations**: Without clear ownership
 attribution, many component integrations deteriorate over time. Component
-owners lack visibility into their service's GDK integration health, and
+owners lack visibility into the GDK integration health of their services, and
 the Development Tooling team lacks the domain expertise and capacity to
 maintain all 40+ components effectively.
 
 ### Impact on business
 
-This monolithic architecture directly impacts GitLab's development
+This monolithic architecture directly impacts the GitLab development
 velocity:
 
 - **Engineering productivity**: The 2-3 day integration time for new
   services multiplied across teams significantly slows feature delivery,
   particularly for strategic initiatives like AI capabilities.
 - **Increased maintenance costs**: Around [77% of the internal support requests](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
-  relating to GDK, which are handled by the Development Tooling group,
+  relating to GDK, which are handled by the Development Tooling team,
   are about component-specific issues instead of improving core GDK
   functionality. This friction reduces the innovation velocity of this
-  group.
+  team.
 - **Quality and stability concerns**: Integration bugs escaping to
   production create customer-facing incidents and erode confidence in the
   development workflow.
