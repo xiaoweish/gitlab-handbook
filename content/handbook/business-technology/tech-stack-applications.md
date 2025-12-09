@@ -65,7 +65,7 @@ All Tech Stack changes must now be submitted using the **[Tech Stack Update Form
 
 3. Once the form loads, select the relevant option under **“What can we help you with?”**  
    The applicable follow-up questions will automatically appear.
-  ![Form](/images/business-technology/enterprise-applications/tech-stack/techstackapplication2.png "Form")
+  ![Form](/images/business-technology/enterprise-applications/tech-stack/form-details.jpeg "Form")
 
 4. Fill in all required details and submit the request.
 
