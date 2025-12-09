@@ -31,9 +31,9 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This design document proposes **containerizing GitLab Development Kit (GDK) components** to address
-current pain points with the tight coupling of GDK to the local systems of developers
-by isolating running services from each other and the local systems of developers.
+This design document proposes **containerizing GitLab components** running in GitLab Development Kit (GDK) to address
+current pain points stemming from GDK's tight coupling to developers' local systems
+by isolating running services from each other and the developer's bare-metal.
 
 ## Motivation
 
