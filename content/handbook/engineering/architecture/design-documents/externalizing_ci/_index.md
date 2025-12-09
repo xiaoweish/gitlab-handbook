@@ -16,201 +16,32 @@ toc_hide: true
 
 Externalizing CI transforms GitLab's pipeline execution from static, pre-materialized configurations to dynamic, programmatically-controlled workflows. By enabling CI jobs to create other jobs through a gRPC Job Service API, we provide an escape hatch from the limitations of YAML-based configuration while maintaining the simplicity of GitLab CI for straightforward use cases.
 
-## Motivation
-
-### The Problem
-
-**GitLab's Own Pipeline**: Our `.gitlab-ci.yml` has become nearly unmanageable, requiring specialized knowledge to modify safely. The DevEx team builds external systems for flaky test detection. The AppSec team creates separate compliance enforcement tools. Each team solves the same problem differently because the platform doesn't provide adequate escape hatches.
-
-**Static Materialization Limits**: All jobs must be defined upfront during pipeline creation. This leads to:
-
-- Thousands of jobs created "just in case" they might run
-- Complex conditional rules that are impossible to debug
-- No ability to adapt pipelines based on intermediate results
-- Wasted resources from materializing jobs that never execute
-
-**The Debugging Desert**: CI development follows a painful commit-push-wait-fail-repeat cycle. There's no way to test configurations locally, set breakpoints in pipeline logic, or understand why certain jobs do or don't run.
-
-### Use Cases
-
-#### The 10,000-Line YAML Problem
-
-Declarative CI has a scalability ceiling. What starts as simple configuration evolves into a programming language implemented in YAML—with control flow, abstraction layers, includes, and inheritance patterns.
-
-This proposal provides an incremental escape hatch: teams can start with simple YAML, extract complex sections to orchestrator jobs as needed, and eventually move to fully programmable pipelines. The path from "simple config" to "real code" becomes gradual, not cliff-like.
-
-#### Local Pipeline Development
-
-One of the most requested and missing features: the ability to develop and debug CI pipelines locally.
-
-With externalized orchestration, the same code runs locally and in CI. Developers can:
-
-- Run orchestration logic on their laptop with real job execution (via loopback)
-- Set breakpoints and step through pipeline decisions
-- Test with different variable combinations without pushing
-- Iterate in seconds, not minutes
-
-This transforms CI development from the debugging desert described above into a proper development experience with real tooling.
-
-#### AI-Powered CI
-
-As AI agents become more capable, they need programmatic interfaces to systems—not YAML templates. Externalized CI provides a natural API for agents to:
-
-- Generate pipelines based on code analysis
-- Adapt pipelines based on test results
-- Create optimized job graphs dynamically
-
-This positions GitLab CI for the agentic future where pipelines are generated, not authored.
-
-#### Third-Party Integration & Extensibility
-
-Large customers increasingly want to mix and match: bring their own CD system, integrate specialized CI tools, or connect to existing build infrastructure. GitLab CI needs to be a platform, not just a product.
-
-This proposal builds on two projects in active development: [Job Router](../runner_job_router/) (Runner Core team) for routing and admission control, and [Steps](../gitlab_steps/) (Functions Platform team) for modular execution. Together, they create a layered architecture with well-defined extension points:
-
-- **Job Router**: Hook into job routing, admission control, and now job creation
-- **Steps**: Modular, composable execution units
-- **External CI**: Programmable pipeline creation
-
-This is the Kubernetes model: provide an integrated solution as the default, but expose a layered architecture that enables customization, expansion, and connection. Customers who need it can go deep; those who don't never see the complexity.
-
 ## Proposal
-
-### The Core Idea
-
-Allow CI jobs to create other CI jobs through a gRPC Job Service API. Instead of building every orchestration pattern into GitLab CI syntax, provide the building block that lets users construct their own patterns.
 
 ### Three Responsibilities Model
 
 Today's `.gitlab-ci.yml` conflates three distinct responsibilities:
 
-| Responsibility | Description | This Proposal |
-|----------------|-------------|---------------|
-| **Pipeline Authoring** | Workflow rules, conditional logic, variables expansion | Externalizable via Job Service API |
-| **Pipeline Scheduling** | Stages, needs, dependencies, DAG ordering | Remains in GitLab Rails |
-| **Job Execution** | Image, environment, script, artifacts | Handled by Steps/CI Functions |
+| Responsibility          | Description                                            | This Proposal                          |
+|-------------------------|--------------------------------------------------------|----------------------------------------|
+| **Pipeline Authoring**  | Workflow rules, conditional logic, variables expansion | A job can create pipeline jobs         |
+| **Pipeline Scheduling** | Stages, needs, dependencies, DAG ordering              | A job can decide *when* to create jobs |
+| **Job Execution**       | Image, environment, script, artifacts                  | (no change)                            |
 
-This separation clarifies what we're externalizing: the *authoring* logic that decides which jobs exist and with what configuration. The scheduling (how jobs relate and when they run) and execution (what happens inside jobs) remain unchanged.
+This separation clarifies what can be externalized:
 
-### Layered Engagement
+- The *authoring* logic that decides which jobs exist and with what configuration.
+- The *scheduling* by adding to a pipeline dynamically.
 
-The design follows a "simple made easy" philosophy through progressive disclosure. Users engage with only the complexity they need:
+The execution (what happens inside jobs) remain unchanged except for the additional capability to create jobs.
 
-#### Layer 0: Traditional CI (No Change)
+### Key Concepts
 
-```yaml
-test:
-  script: npm test
+To externalize CI we need to expose additional capabilities to CI Jobs. This proposal adds a framework for capabilities called Platform Services, the first of which is the Job Creation API.
 
-deploy:
-  script: deploy.sh
-```
+#### Platform Services
 
-Simple pipelines remain simple. No changes required.
-
-#### Layer 1: Orchestration
-
-```yaml
-test:
-  stage: test
-  services:
-    - job_creation
-  run:
-    - name: create_test_jobs
-      step: gitlab.com/my-org/test-orchestrator@v1
-
-deploy:
-  stage: deploy
-  script: ./deploy.sh
-  needs: [test-*]  # Waits for dynamically created test jobs
-```
-
-The `test` job uses the `job_creation` platform service to create test jobs dynamically. The `deploy` job is plain YAML. Static and dynamic jobs coexist—extract the complex parts, keep the simple parts simple.
-
-#### Layer 2: Interactive Development
-
-Connect to a running orchestrator job via Debug API:
-
-```bash
-$ step-runner debug --job-id abc123
-Connected to orchestrator job
-
-> files = discover_test_files("./tests")
-> jobs = create_jobs([{"name": f"test-{f.name}", "steps": f.steps} for f in files])
-> print(f"Created {len(jobs)} test jobs")
-```
-
-REPL-driven CI development becomes possible.
-
-## Technical Design
-
-### System Evolution
-
-```text
-Current State:
-GitLab Rails → Pipeline Processor → Static Jobs → Runner → Execution
-             (all jobs materialized upfront)
-
-Target State:
-GitLab Rails → Orchestrator Job → Job Service → Dynamic Jobs → Execution
-             (minimal bootstrap)  (creates jobs)  (created as needed)
-```
-
-### Core Components
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                      GitLab Rails                            │
-│  - Accepts job creation requests from KAS                    │
-│  - Maintains pipeline and job state                          │
-│  - Handles both static and dynamic jobs uniformly            │
-└─────────────────────────────────────────────────────────────┘
-                        ▲
-                        │ Job Creation API (POST)
-                        │
-┌─────────────────────────────────────────────────────────────┐
-│                         KAS                                  │
-│  - Central control point for all job traffic                 │
-│  - Calls admission controllers before creating jobs          │
-│  - Only KAS can create jobs (enforced)                       │
-└─────────────────────────────────────────────────────────────┘
-                        ▲
-                        │ gRPC stream (bidirectional)
-                        │
-┌─────────────────────────────────────────────────────────────┐
-│                    GitLab Runner                             │
-│  - Receives jobs from KAS, sends job creation requests up    │
-│  - Calls AttachServices(job_id) to handle service requests   │
-│  - Forwards requests to KAS, relays responses to Step Runner │
-└─────────────────────────────────────────────────────────────┘
-                        ▲
-                        │ AttachServices (bidirectional stream)
-                        │
-┌─────────────────────────────────────────────────────────────┐
-│                     Step Runner                              │
-│  - Hosts platform services on local gRPC sockets             │
-│  - Job accesses via ${{ services.job_creation.path }}        │
-│  - Sends service requests up to Runner via AttachServices    │
-│                                                              │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │ Job Creation │  │   Signing    │  │ Upload URLs  │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-└─────────────────────────────────────────────────────────────┘
-                        ▲
-                        │ Local gRPC socket
-                        │
-┌─────────────────────────────────────────────────────────────┐
-│                   Orchestrator Job                           │
-│  - Calls CreateJobs on the Job Creation service              │
-│  - No auth needed (local socket, job context implied)        │
-└─────────────────────────────────────────────────────────────┘
-```
-
-Job creation requests flow **upward** from the orchestrator job through each layer to Rails. Each layer can validate and enforce policies.
-
-### Platform Services
-
-GitLab CI's existing `services:` keyword provides Docker containers to jobs (postgres, redis, etc.). **Platform services** extend this concept to include GitLab-provided gRPC services accessible via local socket.
+GitLab CI's existing `services:` keyword provides Docker containers to jobs (postgres, redis, etc.). Platform Services extend this concept to include GitLab-provided gRPC services accessible via local socket.
 
 ```yaml
 test:
@@ -222,13 +53,13 @@ test:
       step: gitlab.com/my-org/test-orchestrator@v1
 ```
 
-Step Runner executes all jobs via the [Script-to-Steps migration](https://gitlab.com/groups/gitlab-org/-/work_items/19901), so platform services are available regardless of whether jobs use `script:` or `run:`. This works uniformly across Linux, Windows, macOS, Docker, and shell environments.
+Platform Services will be provided by Step Runner as part of its core functionality. Step Runner is already being placed in *all* job environments (Linux, Windows, MacOS, Docker, shell, Kuberentes, ...) as part of the [Script-to-Steps migration](https://gitlab.com/groups/gitlab-org/-/work_items/19901). So Platform Services will be available regardless of whether jobs use the `script:` or `run:` keywords. They will work uniformly across all environments, in all CI configurations.
 
-The `job_creation` service is one platform service. Others (signing, upload URLs) follow the same pattern—declared in `services:`, provided by Step Runner, accessed via local socket.
+The `job_creation` service is one platform service. Others (signing, upload URLs, ...) follow the same pattern—declared in `services:`, provided by Step Runner, accessed via local socket or localhost.
 
-### The Job Service API
+#### The Job API
 
-The `job_creation` platform service exposes a gRPC API on a local socket. Jobs access it via `${{ services.job_creation.path }}`:
+The `job_creation` platform service exposes a gRPC API on a local socket. Jobs access it by connecting to `${{ services.job_creation.path }}`:
 
 ```protobuf
 service JobService {
@@ -243,129 +74,196 @@ service JobService {
 }
 
 message CreateJobsRequest {
-  repeated JobDefinition jobs = 1;
+  string request_id = 1;
+  repeated JobDefinition jobs = 2;
 }
 
 message JobDefinition {
   string name = 1;
-  repeated Step steps = 2;
-  map<string,string> variables = 3;
-  repeated string services = 4;  // Platform services (cannot include job_creation)
+  // Step Runner's proto representation of a Job
+  steprunner.SpecDefinition job = 2;
+  // Job inputs
+  map<string,google.protobuf.Value> inputs = 3;
+  // The rest (e.g. CI Variables) is inherited from the Pipeline
 }
 ```
 
-`CreateJobs` is idempotent—if a job with the same name already exists, it returns the existing job. This enables multiple execution models (long-running, replay) without API changes.
+`CreateJobs` is idempotent for a given `request_id` and Pipeline. If a job calls the API multiple times with the same `request_id` it will get the same response. This enables multiple execution models (long-running, replay) without API changes.
 
-### Execution Mechanics
+### Layered Engagement
 
-#### Execution Model: Layered Approach
+The design follows a "simple made easy" philosophy through progressive disclosure. The system is built in layers and users engage with only the complexity they need:
 
-The Job API and orchestrator execution model are separate concerns that should be addressed in layers:
+#### Layer 0: Traditional CI (No Change)
 
-**Layer 1: Idempotent Job API**
+```yaml
+test:
+  stage: test
+  script: npm test
 
-The Job Service API is designed with idempotent operations: `CreateJobs` returns existing jobs if already created, `GetJobStatus` is non-blocking. Higher-level primitives (`wait_for()`, `wait_all()`) build on these foundations. This idempotency is critical—it enables multiple execution models without the API needing to know which one is in use.
-
-**Layer 2: Orchestrator Execution Models**
-
-Different models trade off simplicity vs. efficiency:
-
-| Model | How It Works | Constraints | Efficiency |
-|-------|--------------|-------------|------------|
-| **Long-running** | Orchestrator runs continuously, polls/waits for jobs | None | Runner occupied while waiting |
-| **Replay** | Re-run from scratch on each event, cached results for existing jobs | Must be deterministic | Runner only used when active |
-| **Explicit state** | Serialize state on exit, deserialize on resume | Must design state schema | Runner only used when active |
-
-**Recommended Approach:**
-
-1. **Start with long-running model.** Simplest to implement and debug. No new infrastructure needed. Orchestrator jobs are lightweight (just making decisions), so the efficiency cost is acceptable for most pipelines.
-
-2. **Idempotent API enables future optimization.** Because `CreateJobs` returns existing jobs if already created, users can adopt the replay pattern voluntarily—accepting the determinism constraint and wiring up re-triggers via webhooks or manual jobs.
-
-3. **Productize replay if demand emerges.** If replay becomes common, add an "orchestrator job type" that automatically re-triggers when child jobs complete. But validate the pattern in practice first.
-
-This layered approach lets us ship value quickly (long-running orchestrators work immediately) while leaving the door open for efficiency optimizations (replay model) without requiring them.
-
-#### Static vs Dynamic Full Externalization
-
-Full externalization can operate in two modes:
-
-**Static Full Externalization**: The orchestrator job runs in `.pre` stage and creates the entire pipeline DAG at once. All jobs are materialized before any execute. This provides full visibility into the pipeline structure upfront and integrates cleanly with existing dependency management.
-
-**Dynamic Full Externalization**: The orchestrator creates an initial bootstrap of jobs, then continues running and appending jobs based on results. Jobs are created progressively as the pipeline executes. This enables truly adaptive pipelines but requires more sophisticated progress visualization.
-
-Both modes use the same Job Service API. The difference is in when and how often the orchestrator calls it.
-
-#### CI/CD Inputs and Dynamic Jobs
-
-[CI/CD Inputs](https://docs.gitlab.com/ci/inputs/) (`spec:inputs`) are evaluated at job execution time, not pipeline creation time. This is their defining characteristic—input expressions are resolved by Runner or Step Runner when the job is picked up, using the job's execution context.
-
-This works naturally with dynamic job creation:
-
-```python
-def orchestrate():
-    # Orchestrator creates jobs with unbound expressions
-    create_job("deploy",
-        inputs={
-            "environment": "${{ pipeline.variables.DEPLOY_ENV }}",
-            "version": "${{ needs.build.outputs.version }}"
-        }
-    )
+deploy:
+  stage: deploy
+  script: deploy.sh
 ```
 
-The orchestrator builds job *definitions*, not resolved values. When the created job is picked up by a runner:
+Simple pipelines remain simple. No changes required.
 
-1. Job definition + context are sent to Runner
-2. Runner/Step Runner evaluates input expressions
-3. Job executes with resolved values
+#### Layer 1: Partially Dynamic CI
 
-This means orchestrators can create jobs with expressions referencing:
+```yaml
+test:
+  stage: test
+  services:
+    - job_creation
+  run:
+    - name: create_test_jobs
+      step: gitlab.com/my-org/test-orchestrator@v1
 
-- Pipeline variables
-- Outputs from other jobs (including jobs not yet created)
-- Any context available at job execution time
+deploy:
+  stage: deploy
+  script: ./deploy.sh
+```
 
-No special input propagation is needed—the existing evaluation model handles it.
+The `test` job uses the `job_creation` platform service to create test jobs dynamically. The `deploy` job is plain YAML. Static and dynamic jobs coexist.
 
-### Integration Points
+#### Layer 2: Fully Dynamic Pipeline Creation
 
-#### With Step Runner
+```yaml
+.init:
+  services:
+    - job_creation
+  run:
+    - name: auto_devops
+      step: gitlab.com/steps/ai-auto-devops@v1
+```
 
-Step Runner exposes a gRPC API to GitLab Runner:
+The `.init` job runs the `ai-auto-devops` step (for example) which analyzes the project and generates the rest of the pipeline jobs, then finishes.
 
-| RPC | Purpose |
-|-----|---------|
-| `Run(job)` | Start a job |
-| `Status()` | List running jobs (for reconnection) |
-| `FollowLogs(job_id)` | Attach to job's log stream |
-| `AttachServices(job_id)` | Attach to job's service channel (bidirectional) |
+#### Layer 3: Fully Dynamic Pipeline Orchestration
 
-Platform services use `AttachServices`: Runner attaches to a job's service channel, Step Runner sends requests up (e.g., `CreateJobs`), Runner forwards to KAS and relays responses back down.
+```yaml
+.init:
+  services:
+    - job_creation:
+  run:
+    - name: python_pipeline
+      step: gitlab.com/my-org/python-pipeline@v1
+```
 
-This design supports Runner restart—Runner can call `Status()` to discover running jobs and reattach with `FollowLogs` and `AttachServices`.
+The `.init` job runs the `python-pipeline` step (for example) which runs a custom pipeline defined in Python code. The step creates initial jobs, waiting for their completion in order to decide which additional jobs to create.
 
-#### With GitLab Runner
+```python
+def pipeline(job_service):
+    test_result = create_and_wait("run-tests")
+    if test_result.failed:
+        create_job("diagnose-failures", runner_id=test_result.runner_id)
+    else:
+        create_job("deploy-production")
+```
 
-Runner changes are minimal:
+```yaml
+spec: {}
+---
+exec:
+  command: [
+    python3,
+    "${{ step_dir }}/pipeline.py",
+    "--job-service",
+    "${{ services.job_service.path }}"
+  ]
+```
 
-- Call `AttachServices(job_id)` after starting jobs with platform services
-- Handle service requests on that bidirectional stream
-- Forward requests to KAS over the existing gRPC connection
-- Relay responses back to Step Runner
+### Use Cases
 
-No new Runner configuration or job lifecycle changes required.
+#### The 10,000-Line YAML Problem
 
-#### With GitLab Rails
+Declarative CI has a scalability ceiling. What starts as simple configuration evolves into a programming language implemented in YAML—with control flow, abstraction layers, includes, and inheritance patterns.
 
-- KAS calls Rails API to create jobs (only KAS can create jobs)
-- Pipeline state management handles mixed static/dynamic jobs
-- Rails tracks which orchestrator created which jobs
+This proposal provides an incremental escape hatch: teams can start with simple YAML, extract complex sections to orchestrator jobs as needed, and eventually move to fully programmable pipelines. The path from "simple config" to "real code" becomes gradual, not cliff-like.
 
-#### With Job Router (Future)
+#### Local Pipeline Development
 
-- Dynamic jobs participate in intelligent routing decisions
-- Orchestrator jobs can request locality for data-intensive pipelines
-- Priority and cost optimization apply to both static and dynamic jobs
+One of the most requested and missing features: the ability to develop and debug CI pipelines locally.
+
+With externalized CI, the same pipeline generation code runs locally and in production. The only difference is the Job Service implementation. When developing a pipeline locally, Step Runner will provide a "loopback" service which runs all jobs as another `Run()` request. This bypasses GitLab entirely removing the need to run a local GitLab instance or stub out the GitLab APIs.
+
+#### AI-Powered CI
+
+As AI agents become more capable, they need programmatic interfaces to systems—not YAML templates. Externalized CI provides a natural API for agents to:
+
+- Generate pipelines based on code analysis
+- Adapt pipelines based on test results
+- Create optimized job graphs dynamically
+
+This positions GitLab CI for a future where agents can seamlessly plug into and create pipelines.
+
+#### Third-Party Integration & Extensibility
+
+Large customers increasingly want to mix and match: bring their own CD system, integrate specialized CI tools, or connect to existing build infrastructure. GitLab CI needs to be a platform, not just a product.
+
+This is the Kubernetes model: provide an integrated solution as the default, but expose a layered architecture that enables customization, expansion, and connection. Customers who need it can go deep; those who don't never see the complexity.
+
+### Relationship to Other Projects
+
+This proposal builds on two projects in active development: [Job Router](../runner_job_router/) (Runner Core team) for routing and admission control, and [Steps](../gitlab_steps/) (Functions Platform team) for modular job decomposition. Together, they create a layered architecture with well-defined extension points:
+
+- **Job Router**: Hook into job routing, admission control, and now job creation
+- **Steps**: Modular, composable execution units
+- **External CI**: Programmable pipeline creation and orchestration
+
+## Technical Design
+
+### Core Components
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                      GitLab Rails                            │
+│  - Accepts job creation requests from Job Router (KAS)       │
+│  - Maintains pipeline and job state                          │
+│  - Handles both static and dynamic jobs uniformly            │
+└──────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ Job Creation API (POST)
+                        │
+┌──────────────────────────────────────────────────────────────┐
+│                    Job Router (KAS)                          │
+│  - Central control point for all job traffic                 │
+│  - Calls admission controllers before creating jobs          │
+│  - Only Job Router (KAS) can create jobs (enforced)          │
+└──────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ Agent Connect (bidirectional)
+                        │
+┌─────────────────────────────────────────────────────────────────────┐
+│                    GitLab Runner                                    │
+│  - Receives jobs from Job Router, sends job creation requests up    │
+│  - Calls AttachServices(job_id) to handle service requests          │
+│  - Forwards requests to Job Router, relays responses to Step Runner │
+└─────────────────────────────────────────────────────────────────────┘
+                        │
+                        │ AttachServices (bidirectional)
+                        ▼
+┌──────────────────────────────────────────────────────────────┐
+│                     Step Runner                              │
+│  - Hosts platform services on local gRPC sockets             │
+│  - Job accesses via ${{ services.job_creation.path }}        │
+│  - Sends service requests up to Runner via AttachServices    │
+│                                                              │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐        │
+│  │ Job Creation │  │   Signing    │  │ Upload URLs  │        │
+│  └──────────────┘  └──────────────┘  └──────────────┘        │
+└──────────────────────────────────────────────────────────────┘
+                        ▲
+                        │ Local gRPC socket
+                        │
+┌──────────────────────────────────────────────────────────────┐
+│                   Orchestrator Job                           │
+│  - Calls CreateJobs on the Job Creation service              │
+│  - No auth needed (local socket, job context implied)        │
+└──────────────────────────────────────────────────────────────┘
+```
+
+Job creation requests flow *upward* from the orchestrator job through each layer to Rails. Each layer can validate and enforce policies.
 
 ## Design Rationale
 
@@ -379,7 +277,7 @@ No new Runner configuration or job lifecycle changes required.
 
 ### Why Route Through KAS, Not Direct to Rails?
 
-A simpler approach would be a Rails REST API that jobs call directly. However, routing through KAS provides critical capabilities:
+An easier approach would be a Rails REST API that jobs call directly. However, routing through KAS provides critical capabilities:
 
 **Central Control Point**: All job traffic flows through KAS—both jobs dispatched to runners and jobs created by runners. This makes KAS the natural location for:
 
@@ -455,10 +353,10 @@ The [Job Router](../runner_job_router/) mediates all job traffic, providing thre
                     ┌─────────────────────────────────────┐
                     │            Job Router (KAS)         │
                     │                                     │
-Jobs to Runner ────►│  ► Admission Controller            │────► Runner
+Jobs to Runner ────►│  ► Admission Controller             │────► Runner
                     │  ► OPA Policy Evaluation            │
                     │                                     │
-Job Creation    ◄───│  ► Policy on created jobs          │◄─── Runner
+Job Creation    ◄───│  ► Policy on created jobs           │◄─── Runner
 (from orchestrator) │  ► Variable validation              │
                     │  ► Structure-aware rules            │
                     └─────────────────────────────────────┘
@@ -505,77 +403,6 @@ Entitlement checking at the KAS layer can enforce:
 Jobs created via `job_creation` cannot themselves have the `job_creation` service. This prevents fork bombs and limits blast radius.
 
 Enforcement happens at Step Runner: the `job_creation` service rejects any `CreateJobs` request that includes `job_creation` in the services list. The constraint is enforced early, at the source of the request.
-
-## Patterns & Benefits
-
-### Patterns Enabled
-
-#### Conditional Execution
-
-```python
-def orchestrate():
-    test_result = create_and_wait("run-tests")
-    if test_result.failed:
-        create_jobs([{"name": "debug-failures", "runner_id": test_result.runner_id}])
-    else:
-        create_jobs([{"name": "deploy-production"}])
-```
-
-#### Dynamic Parallelization
-
-```python
-def orchestrate():
-    files = discover_files("tests/**/*.test.js")
-    create_jobs([{"name": f"test-{i}", "steps": [test_step(f)]} for i, f in enumerate(files)])
-    wait_all()
-    create_jobs([{"name": "aggregate-coverage"}])
-```
-
-#### Progressive Materialization
-
-```python
-def orchestrate():
-    while not should_stop():
-        next_job = determine_next_job(get_pipeline_state())
-        if next_job:
-            create_jobs([next_job])
-        wait_for_state_change()
-```
-
-### Benefits
-
-#### For Developers
-
-- **Faster iteration**: Debug CI logic locally before pushing
-- **Real programming**: Use actual languages, not YAML pseudo-code
-- **Testable pipelines**: Write unit tests for orchestration logic, mock Job Service responses, debug with standard tooling
-- **Interactive development**: REPL-driven pipeline development
-
-#### For Organizations
-
-- **Reduced complexity**: Move from 10,000-line YAMLs to modular code
-- **Better resource usage**: Create only the jobs actually needed
-- **Improved velocity**: Teams can solve their own CI problems
-- **Platform flexibility**: Adapt to new requirements without platform changes
-
-#### For GitLab
-
-- **Simplified platform**: Fewer built-in features, more emergent capabilities
-- **Competitive parity**: Match and exceed competitor flexibility
-- **Innovation enabler**: New CI patterns possible without platform changes
-- **Scalability**: Complexity moves from Rails monolith to distributed jobs
-
-## Tradeoffs & Mitigations
-
-### Declarative vs Imperative
-
-The declarative approach of `.gitlab-ci.yml` makes dependency management straightforward—you can see all jobs and their relationships in one file. Externalizing pipeline creation introduces imperative patterns with different tradeoffs:
-
-| Concern | Impact | Mitigation |
-|---------|--------|------------|
-| **Dependency management** | Jobs created dynamically may have dependencies on jobs not yet created | Use stage anchors; allow `needs:` to reference stages, not just job names |
-| **Distributed logic** | Pipeline structure spread across scripts makes optimization harder | Step Results capture full execution graph for analysis |
-| **Progress visibility** | Dynamic pipelines lack upfront structure for progress estimation | See Open Questions: UI/UX for dynamic pipelines |
 
 ## Conclusion
 
