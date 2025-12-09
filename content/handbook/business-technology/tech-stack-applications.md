@@ -144,7 +144,9 @@ To remove a system from the tech stack, use the [Tech Stack Update](https://help
 3. As part of this workflow, the **Business Owner** must coordinate with **Legal** and **IT Compliance** to ensure data deletion and contractual requirements are fully addressed.
 4. Once all steps are completed and verified, the **HelpLab Team / EntApps Team** will remove the system from the tech stack.
 
-Occasionally systems listed in our tech stack will be deprecated. If a system is being offboarded (no longer being used and/or being replaced), please create an MR in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) to remove the entry for the tool (DON'T MERGE IT), and then create [an issue following this template](https://gitlab.com/gitlab-com/business-technology/business-technology/-/issues/new?issuable_template=offboarding_tech_stack). Once the issue has been submitted, link the MR in the comments. The Business Owner will need to work with Legal and IT Compliance to ensure that the data deletion process is being completed as outlined in the vendor contract regarding their process and responsibilities.
+Occasionally, systems listed in our tech stack will be deprecated. If a system is being offboarded (no longer used or being replaced), please submit a Remove a System request through the [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) workflow in HelpLab.
+
+As part of this process, the Business Owner must collaborate with Legal and IT Compliance to ensure that all data deletion and contractual requirements are completed according to the vendor agreement. Once all steps are validated, the system will be removed from the Tech Stack through the HelpLab workflow.
 
 ## Other Related Processes
 
