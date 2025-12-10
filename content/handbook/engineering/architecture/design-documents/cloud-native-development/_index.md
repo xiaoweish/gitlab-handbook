@@ -73,8 +73,8 @@ dependencies that are managed globally on the systems of users.
 Furthermore, a lot of services are compiled from source and run without any form of
 isolation, causing resource sharing conflicts, which makes services less stable.
 
-Following [our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127),
-resulted in a reduction of affected GDK-using team members by 60%.
+[Our efforts to improve stability during FY26 Q2](https://gitlab.com/groups/gitlab-org/quality/tooling/-/epics/44#note_2887297127),
+resulted in a reduction of weekly GDK-using team members' affected by errors by 30 percentage points.
 Nevertheless, 20% of GDK-using team members still encounter an error on a weekly basis.
 
 Likewise, stability of development environments is still entirely owned by
