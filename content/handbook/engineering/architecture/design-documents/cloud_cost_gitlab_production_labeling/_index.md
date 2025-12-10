@@ -3,7 +3,7 @@ title: GitLab Production Labeling Strategy
 status: proposed
 creation-date: "2025-12-10"
 authors: [ "@irotman" ]
-coaches: [  ]
+coaches: [ "@tonyganga" ]
 dris: [  ]
 owning-stage: 
 participating-stages: []
@@ -92,6 +92,7 @@ The label `gl_product_category=shared` is important as some resources are shared
   - Assign appropriate service catalog entries
 
 **Implementation Steps:**
+
 1. Audit existing Terraform modules for Cloud Storage and Pub/Sub
 2. Update module definitions to include all required labels
 3. Create mapping documentation between resources and product categories
@@ -99,11 +100,13 @@ The label `gl_product_category=shared` is important as some resources are shared
 5. Create label coverage dashboard in Grafana
 
 **Deliverables:**
+
 - Updated Terraform modules with required labels
 - Backfill existing resources via Terraform
 - Label coverage dashboard showing progress
 
 **Success Criteria:**
+
 - >90% coverage on Cloud Storage
 - >90% coverage on Pub/Sub
 - All new resources automatically labeled
@@ -115,6 +118,7 @@ The label `gl_product_category=shared` is important as some resources are shared
 **Implementation:**
 
 **Label all resources with `gl_env_type`**
+
 - Values: `production`, `staging`, `development`, `sandbox`
 - Apply to all resource types (Compute Engine, Storage, Pub/Sub, etc.)
 - Can be a project level label, so all resources inside a project are labeled accordingly
@@ -128,12 +132,14 @@ Update `https://gitlab.com/gitlab-com/gl-infra/config-mgmt/-/blob/main/policies/
 4. All non-sandbox resources must have `gl_service_catalog_entry` label
 
 **Deliverables:**
+
 - All resources labeled with `gl_env_type`
 - OPA policies enforcing labels on non-sandbox resources
 - Updated handbook documentation
 - Compliance dashboard
 
 **Success Criteria:**
+
 - 100% of resources have `gl_env_type` label
 - OPA policies prevent creation of non-sandbox resources without required labels
 - New resources automatically receive correct labels
@@ -154,6 +160,7 @@ Update `https://gitlab.com/gitlab-com/gl-infra/config-mgmt/-/blob/main/policies/
 **Allocation Strategy:**
 
 #### Kubernetes Clusters
+
 Nodes already have a built-in label: `goog-k8s-cluster-name` which verifies it is a node for a cluster.
 
 1. **Generic Node-level labeling:** Set `gl_product_category=shared`, `gl_resource_type=node`
@@ -163,12 +170,14 @@ Nodes already have a built-in label: `goog-k8s-cluster-name` which verifies it i
 5. **Allocation:** Group costs by the labels
 
 #### HAProxy (Load Balancers)
+
 Currently HAProxy VMs are labeled with `gitlab_com_service=haproxy`
 
 - **Label:** `gl_product_category=shared`, `gl_service_catalog_entry=frontend`, `gl_resource_type=loadbalancer`
 - **Allocation Model:** Traffic-based distribution or declare as Cost of Doing Business (CODB)
 
 #### Postgres Infrastructure
+
 Currently postgres VMs are labeled with `gitlab_com_service=postgres`
 
 - **Label:** `gl_product_category=shared`, `gl_service_catalog_entry=patroni`, `gl_resource_type=database`
@@ -176,12 +185,14 @@ Currently postgres VMs are labeled with `gitlab_com_service=postgres`
 - **Process:** Aggregate all costs for postgres infrastructure, then split by table size metrics
 
 #### Redis Infrastructure
+
 Currently redis VMs are labeled with `gitlab_com_service=redis`
 
 - **Label:** `gl_product_category=shared`, `gl_service_catalog_entry=redis`, `gl_resource_type=cache`
 - **Allocation Model:** Usage-based distribution or declare as CODB
 
 **Deliverables:**
+
 - Allocation models documented for each shared resource type
 - Cost distribution logic implemented in BigQuery
 - Validation against actual bills
@@ -210,6 +221,7 @@ Currently redis VMs are labeled with `gitlab_com_service=redis`
    - Reduce wastage per `gl_product_category` or `gl_service_catalog_entry`
 
 **Deliverables:**
+
 - Coverage dashboard showing progress over time (Grafana)
 - Refinement recommendations
 - Updated allocation models based on feedback
@@ -250,21 +262,24 @@ Currently redis VMs are labeled with `gitlab_com_service=redis`
 
 - [GCP Cloud Tagging Best Practices](https://cloud.google.com/resource-manager/docs/best-practices-labels)
 - [GitLab Service Catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml)
-- [GitLab Infrastructure Standards](https://handbook.gitlab.com/handbook/company/infrastructure-standards/labels-tags/)
+- [GitLab Infrastructure Standards](../../../../company/infrastructure-standards/labels-tags.md)
 - [OPA Policy Configuration](https://gitlab.com/gitlab-com/gl-infra/config-mgmt/-/blob/main/policies/gitlab_labels.rego)
 - [FinOps Cloud Cost Allocation](https://www.finops.org/wg/cloud-cost-allocation/)
 
 ## Alternative Solutions
 
 ### Alternative 1: Project-based Separation
+
 **Description:** Instead of using labels, separate resources into dedicated GCP projects by product category.
 
 **Pros:**
+
 - Native GCP billing separation
 - Stronger isolation boundaries
 - Simpler cost tracking per project
 
 **Cons:**
+
 - Massive migration effort for existing resources
 - Increased operational complexity (multiple projects to manage)
 - Shared resources still require allocation models
@@ -274,14 +289,17 @@ Currently redis VMs are labeled with `gitlab_com_service=redis`
 **Why not chosen:** The migration cost and operational overhead outweigh the benefits, and it doesn't solve the fundamental shared resource allocation problem.
 
 ### Alternative 2: Service-based Cost Allocation Only
+
 **Description:** Allocate costs only at the service level using `gl_service_catalog_entry` without product category mapping.
 
 **Pros:**
+
 - Simpler labeling taxonomy
 - Faster initial implementation
 - Aligns with existing service catalog
 
 **Cons:**
+
 - Does not provide product-level visibility needed for business decisions
 - Cannot answer "what does feature X cost us?" questions
 - Limits ability to track product category cost trends
@@ -290,14 +308,17 @@ Currently redis VMs are labeled with `gitlab_com_service=redis`
 **Why not chosen:** Business stakeholders require product category visibility for strategic decisions, not just service-level costs.
 
 ### Alternative 3: Usage-based Allocation for Everything
+
 **Description:** Skip labeling and allocate all costs based on usage metrics (API calls, storage usage, etc.).
 
 **Pros:**
+
 - More "accurate" allocation based on actual usage
 - No labeling effort required
 - Dynamic allocation adjusts automatically
 
 **Cons:**
+
 - Requires extensive instrumentation and metric collection
 - Complex allocation logic for every resource type
 - High maintenance burden
