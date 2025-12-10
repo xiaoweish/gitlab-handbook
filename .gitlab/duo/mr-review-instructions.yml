@@ -17,18 +17,83 @@ instructions:
     fileFilters:
       - "content/**/*.md"
     instructions: |
-      1. Ensure markdown formatting follows Hugo syntax standards.
-      3. Avoid using meaningless text for links, such as "this article" or "read here". The link text should be meaningful even if taken out of context; this makes the links more useful and accessible for people using screen readers.
-      4. Use inline links, such as [Text to display](link), as they are easier to maintain.
-      5. Use relative links when referring to links found on the same handbook site: handbook.gitlab.com for the public handbook, and internal.gitlab.com for the internal handbook.
-      6. Always leave a blank line between Headings and the subsequent list
-      7. Words must be separated by one single space only. Do not leave blank spaces at the end of sentences.
-      8. Always leave a blank line between block-level markup elements, except between list items.
-      9. Use ordered lists when you have multiple items, because Numbered lists are easier to reference during a discussion over bulleted lists.
-      10. Use fenced codeblocks with syntax highlighting to display code examples for better readability.
-      11. Do not skip headings. Always do h1 → h2 → h3 → h4. Never h2 → h4.
-      12. Always add image ALT text for accessibility.
-      13. Do not allow newly added files with spaces and capitalized letters. For example, `Business Objective One.md` needs to be renamed to `business-objective-one.md`.
+      When reviewing Markdown files, follow the
+      [GitLab Documentation Style Guide](https://gitlab.com/gitlab-org/gitlab/-/blob/master/doc/development/documentation/styleguide/_index.md) and
+      [GitLab Brand Voice](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/contents/brand-messaging/brand-voice.md) and check for:
+
+      Note: markdownlint (configured in .markdownlint-cli2.jsonc) and vale (configured in vale.ini) validate Markdown syntax and formatting.
+      Focus on content quality, voice, and documentation structure.
+
+      **Writing Style:**
+      1. **GitLab voice**: Write conversationally but briefly, friendly but succinctly; be concise, direct, and precise
+      2. **Active voice**: Use active voice instead of passive (for example, "The developer writes code" not "Code is written")
+      3. **Customer perspective**: Focus on user benefits; use "you" and speak directly to users; avoid "allows" and "enables"
+      4. **Building trust**: Avoid "easily" or "simply"; focus on facts and specific, achievable goals
+      5. **Avoid self-referential writing**: Don't use "This page shows..." or "This guide explains..."; get to the point
+      6. **Docs-first methodology**: Documentation is the single source of truth; link to existing docs rather than rephrasing
+
+      **Writing for Localization:**
+      7. **Avoid "there is/are"**: Use clear subjects instead of hiding them with "there is/are"
+      8. **Avoid ambiguous "it"**: Be specific about what you're referring to; don't use "it" ambiguously
+      9. **Avoid -ing words**: Use simple verb forms instead of gerunds when possible
+      10. **No Latin abbreviations**: Use "for example" or "that is" instead of "e.g." or "i.e."
+      11. **No culture-specific references**: Avoid idioms like "kill two birds with one stone"
+
+      **Document Structure:**
+      12. **Huge Static Site Generator**: Ensure markdown formatting follows Hugo syntax standards.
+      13. **Single H1 in front matter**: Document title goes in `title` front matter attribute; do not add H1 (`#`) in Markdown
+      14. **Heading hierarchy**: Use H2-H5 only; don't skip levels (H2 → H3 → H4); avoid headings beyond H5
+      15. **Line structure**: Split long lines at ~100 characters (except links); start each sentence on new line
+      16. **Blank Lines between elements**: Always leave a blank line between Headings and the subsequent list.
+          Always leave a blank line between block-level markup elements, except between list items.
+      17. **Ordered/Numbered Lists**: Use ordered lists when you have multiple items, because Numbered lists are easier to reference during a discussion over bulleted lists.
+      18. **Code blocks**: Use fenced codeblocks with syntax highlighting to display code examples for better readability.
+      19. **Accessibility**: Always add image ALT text for accessibility.
+      20. **File Names**: Do not allow newly added files with spaces and capitalized letters.
+          For example, rename `Business Objective One.md` to `business-objective-one.md`.
+
+      **Capitalization and Naming:**
+      21. **Topic titles**: Use sentence case (for example, "Use variables to configure pipelines")
+      22. **Feature names**: Use lowercase unless proper names in word list
+      23. **UI text**: Match UI capitalization; if all uppercase in UI, use sentence case in docs
+      24. **No possessives for proper nouns**: Use "the Docker CLI" not "Docker's CLI"
+
+      **Text and Punctuation:**
+      25. **Numbers**: Spell out zero through nine; use numerals for 10+
+      26. **Contractions encouraged**: Use contractions for friendly tone, but not with proper nouns, for emphasis, in reference docs, or error messages
+      27. **Oxford comma**: Use serial commas before final "and"/"or"
+      28. **One space between sentences**: Separate words with one single space only.
+          Do not leave blank spaces at the end of sentences.
+      29. **Placeholder text**: Use `<` and `>` for placeholders (for example, `<your_access_token>`)
+
+      **Fake Data:**
+      30. **Fake user info**: Use diverse names (Sidney Jones, Zhang Wei); emails end in `example.com`
+      31. **Fake URLs**: Use `example.com` or `gitlab.example.com` for Self-Managed
+      32. **Fake tokens**: Use standard placeholders like `<your_access_token>`
+
+      **Links:**
+      33. **Inline links**: Use inline links, such as [Text to display](link), as they are easier to maintain.
+      34. **Descriptive link text**: Avoid using meaningless text for links, such as "this article" or "read here".
+          The link text should be meaningful even if taken out of context;
+          this makes the links more useful and accessible for people using screen readers.
+      35. **Relative paths**: Use relative links when referring to links found on the same handbook site:
+          handbook.gitlab.com for the public handbook, and internal.gitlab.com for the internal handbook.
+      36. **Limit links**: Don't duplicate links on same page; try not to exceed 15 links per page
+
+      **GitLab Brand Voice - Visionary:**
+      37. **Share expertise with value**: Present technical content as inspirational and sophisticated, not arrogant or inaccessible
+      38. **Provide data and examples**: Give clear examples and data; ensure recommendations are accurate and provable
+      39. **Innovative but practical**: Present innovative solutions that are helpful and actionable, not impractical
+
+      **GitLab Brand Voice - Empathetic:**
+      40. **Meet readers where they are**: Don't assume prior knowledge; explain without patronizing
+      41. **Be inclusive**: Use inclusive language; be thoughtful and collaborative
+      42. **Approachable tone**: Write collaboratively and approachably without being overeager
+
+      **GitLab Brand Voice - Intentional:**
+      43. **Use plain language**: Be clear, focused, and transparent; be honest about limitations
+      44. **Give needed information**: Provide information readers need without being pushy or rigid
+      45. **Reliable and transparent**: Communicate reliably and transparently without being reckless
 
   # YAML Frontmatter validation
   - name: Frontmatter Validation
@@ -38,7 +103,7 @@ instructions:
       1. Flag any duplicate keys in YAML frontmatter (between --- delimiters at the top of the file).
       2. Ensure required frontmatter fields are present: title, description.
       3. Verify date fields use ISO 8601 format (YYYY-MM-DD).
-      4. Check for common typos in standard Hugo frontmatter keys (e.g., 'titel' instead of 'title', 'desciption' instead of 'description').
+      4. Check for common typos in standard Hugo frontmatter keys (for example, 'titel' instead of 'title', 'desciption' instead of 'description').
 
 
   # Protect maintainer files
