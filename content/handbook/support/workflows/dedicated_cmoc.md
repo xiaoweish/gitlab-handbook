@@ -153,7 +153,7 @@ Note: If the customer responds with follow-up questions after closure, create a 
 - There is no expectation on the GDCMOC to be performing troubleshooting responsibilities.
 - GDCMOCs do not need to put all their focus to actively monitor the relevant threads or issues. As a guideline, check every 30 minutes on existing communication threads for updates that need to be shared with the customer.
 
-## Keeping the Customer Informed
+## Keep the Customer Informed
 
 - Work with the customer to set expectations about the frequency of updates, especially if you are the GDCMOC within the same region as the customer. They will likely expect more updates during their regional business hours.
   - If we proceed with lower frequency updates, the important thing is that we communicate our expected update frequency to them. For example, we can let the customer know that during their regional business hours, we will provide an update every 1-2 hours, and during their non-regional hours we will update them if there is anything substantial to share.
