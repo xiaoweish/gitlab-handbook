@@ -20,6 +20,7 @@ SA Enablement empowers Solutions Architects and leaders to deliver customer valu
 *Aligned to FY27 SA Org Objectives*
 
 **Maximize Customer Engagement Execution**
+
 - Enable SAs to drive presales excellence by providing clear rules of engagement, structured frameworks, and consultative skills that accelerate opportunity progression and maximize customer impact.
 
 **Lead in Agentic AI**
