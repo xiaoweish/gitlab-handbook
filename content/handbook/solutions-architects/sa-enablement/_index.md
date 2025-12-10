@@ -29,6 +29,7 @@ SA Enablement empowers Solutions Architects and leaders to deliver customer valu
 - Enable SAs to drive transformative AI modernization with measurable productivity gains.
 
 **Evergreen: World-Class SA Organization**
+
 - Deliver initiatives that improve SA efficiency, knowledge sharing, and foundational capabilities at scale.
 - Support pre-sales enablement, activity capture automation, and knowledge repositories.
 
