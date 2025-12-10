@@ -24,7 +24,7 @@ For long pages, consider creating a table of contents.
 -->
 
 > [!note]
-> This is a sub-blueprint for [Cloud-native development](1-modularization.md) (link pending until first MR is merged).
+> This is a sub-blueprint for [Cloud-native development](../) (link pending until first MR is merged).
 
 ## Summary
 
