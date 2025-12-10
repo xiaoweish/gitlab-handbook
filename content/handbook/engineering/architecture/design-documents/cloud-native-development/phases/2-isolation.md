@@ -37,26 +37,26 @@ by isolating running services from each other and the developer's bare-metal.
 
 ## Motivation
 
-The current architectural design of the GitLab Development Kit (GDK) is tightly coupled to the local system of developers.
-This introduces certain caveats, such as:
+### The Tight Coupling Problem
 
-1. Compilation of core services like PostgreSQL for the local system architecture of developers is needed.
-2. Compilation of binaries for satellite services, such as Gitaly or Workhorse, for the local system architecture of developers is needed.
-3. Dependencies on MacOS-specific system libraries and globally installed build tools are introduced.
+GDK's current architecture is tightly coupled to the developer's host system, meaning it assumes direct control over and access to system-level resources.
+GDK requires specific versions of system packages (PostgreSQL, Redis, Ruby) installed directly on the host, competes for shared resources like ports and file paths, and depends on OS-specific installation procedures. This tight coupling creates the "works on my machine" syndrome and makes GDK fragile in the face of OS updates, package manager changes, or other tools competing for the same resources, impacting developers' experience and velocity.
 
-The disadvantages become clearer, when considering that updates to GDK or some of the services it supports can trigger such updates.
+### Current Pain Points
 
-While we have spent effort to alleviate the problem in the past quarter, for example,
-by introducing custom CI/CD pipelines pre-building some binaries for satellite services,
-this solution does not adequately solve the problem for the following reasons.
+**Unpredictable Installation: ** Setup time varies from minutes to hours based on system conflicts, and same GDK version behaves differently across machines due to environmental differences.
 
-1. The current approach for pre-compiled binaries is [not fully reliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). The same goes for the [precompilation](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) itself.
-2. The current solution uses compute resources to precompile binaries for Mac-specific arm64 architecture.
-   These artifacts are not useful for production or they are already compiled somewhere else for production.
-3. Development Tooling became the owner of compiling and distributing binaries for services we don't own.
+**Runtime Instability:** OS updates break GDK by changing system libraries, while port conflicts and environment variable pollution interfere with other development tools.
 
-> [!note]
-> The [GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit) was an earlier effort to isolate services from the hardware, by containerization. But it does not support MacOS.
+**High Maintenance Cost:** System updates can break GDK leading to Development Tooling team spending 30-40% of capacity on environment-specific debugging, and developers losing hours to days resolving machine-specific installation issues.
+
+### Why Previous Solutions Fall Short
+
+Recent attempts to reduce installation friction—such as pre-building binaries for satellite services via CI/CD pipelines—have proven [insufficient](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). Pre-compilation remains [unreliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) with frequent pipeline failures, consumes significant compute resources for architecture-specific builds (Mac arm64) that aren't useful for production, and shifts binary compilation ownership to Development Tooling for services we don't maintain. An earlier containerization effort (GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit)) attempted isolation but lacked macOS support, limiting its adoption.
+
+### What We Need
+
+An isolation layer that decouples GDK from the host system by providing consistent runtime environments, eliminating conflicts with local tools, and removing the need for system-level package installation. This enables predictable setup across all platforms and eliminates system-specific bugs.
 
 ### Goals
 
