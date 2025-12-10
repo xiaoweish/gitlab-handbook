@@ -87,7 +87,7 @@ even though they are not experts in these components.
 
 Both the architectural constraints and this lack of ownership
 causes teams not to engage with the Development Tooling team to improve long-standing challenges,
-such as the difficult state of setting up the AI components in GDK.
+such as the challenging state of setting up the AI components in GDK.
 
 Furthermore, the "DX Surveys" held in 2025 [show the need](https://gitlab.com/gitlab-org/quality/tooling/team/-/issues/126) (internal)
 for more stable and easier to set up development environments.
