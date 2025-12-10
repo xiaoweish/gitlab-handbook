@@ -24,7 +24,7 @@ The GDCMOC role involves two types of customer communication, each serving a dif
 
 **Mode Two: Contact Request using Zendesk**
 
-- Used for information gathering, and when no appropriate Switchboard template exists
+- Used for two-way communication for information gathering, and when no appropriate Switchboard template exists
 - Requires creating a Zendesk ticket
 - → Follow [Initiating a Contact Request](#initiating-a-contact-request-on-zendesk)
 
@@ -43,7 +43,7 @@ There is additional information about engaging the GDCMOC in the [on-call runboo
 
 ### Acknowledge the PagerDuty Page
 
-Mark the page as [acknowledged](cmoc_workflows.md#pagerduty-status-definitions). This can be done through the mobile app, web interface or PagerDuty App in the `#support_gitlab-com` Slack channel.
+Mark the page as [acknowledged](cmoc_workflows.md#pagerduty-status-definitions). This can be done through the mobile app, web interface or PagerDuty App in the `#support_gitlab-dedicated` Slack channel.
 
 Dedicated SREs will reach out when customer communication is needed. The description in the PagerDuty alert should contain details about an issue, or a Slack thread you need to follow. Follow any communication threads, and let the Dedicated Incident team know you are available to assist. If you're unsure, check [the GitLab Dedicated incidents issue tracker](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/issues/?label_name%5B%5D=Incident%3A%3AActive) or ask in the `#g_dedicated-team` Slack channel.
 
@@ -55,7 +55,7 @@ Understand from the Dedicated SRE what type of communication is required:
 - [Create an Emergency Maintenance Notice](#creating-an-emergency-maintenance-notice-on-switchboard) or
 - [Initiate a Contact Request](#initiating-a-contact-request-on-zendesk)
 
-### Sending Notifications using Switchboard
+### Sending Notifications Using Switchboard
 
 #### Creating an Incident Status Notice Using Switchboard
 
@@ -76,19 +76,19 @@ Understand from the Dedicated SRE what type of communication is required:
 1. Preview the notification to ensure it is as expected
 1. Click `Send`
 1. After sending the initial Switchboard notification, mark the PagerDuty alert as **Resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
-1. Ensure to follow the [Frequency of Notification Updates](#frequency-of-notification-updates)
+1. Continue to [provide ongoing incident updates](#providing-ongoing-incident-updates-using-switchboard) to the customer
 
-#### Frequency of Notification Updates
+#### Providing Ongoing Incident Updates Using Switchboard
 
-Update the incident status by [creating a new incident status notice](#creating-an-incident-status-notice-using-switchboard). If the last update hasn't changed, use the same information.
+Update the customer on the incident status by [creating a new incident status notice](#creating-an-incident-status-notice-using-switchboard). If the last update hasn't changed, use the same information.
 
-Ensure to update whenever the incident progresses to a new stage (Investigation Start → Investigation Update → Mitigation in Progress → Resolved) or **every 60 minutes**, whichever comes first.
+Ensure to provide an update **every 60 minutes**, or whenever the incident progresses to a new stage (Investigation Start → Investigation Update → Mitigation in Progress → Resolved), whichever comes first.
 
-#### Handling Zendesk Tickets During Incidents
+#### Handling Customer-created Zendesk Tickets during Incidents
 
-After creating incident notifications on Switchboard, customers may open Zendesk tickets seeking information about the incident. Inform them that the incident is being actively investigated and updates will be provided through Switchboard notifications as progress is made, or at least every 60 minutes.
+After creating incident notifications on Switchboard, customers may open new Zendesk tickets seeking information about the incident. Inform them that the incident is being actively investigated and updates will be provided through Switchboard notifications as progress is made, or at least every 60 minutes.
 
-**Continue regular updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue sending updates based on the [frequency requirements](#frequency-of-notification-updates).
+**Continue regular notication updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue to [provide ongoing incident updates using Switchboard](#providing-ongoing-incident-updates-using-switchboard).
 
 #### Viewing Past Notifications on Switchboard
 
@@ -129,7 +129,7 @@ Locate the customer's contact email in Switchboard, then create a customer suppo
 
 1. Follow the instructions [here](/handbook/support/workflows/sending_notices/#manually-create-a-zendesk-ticket) to create a Zendesk ticket for the outbound request.
    1. For the **subject** of the ticket, use the following template: `GitLab Dedicated Notice: <description>`.
-   1. Apply the macro General::Outbound Contact Request
+   1. Apply the macro `General::Outbound Contact Request`
    1. For the ticket **requestor**, use the first operational email address listed.
    1. **CC** the other operational email addresses and the Customer CSM and ASE (if any).
    1. Set the **Preferred Region for Support** to the region similar to where the tenants' `Primary Region` is located.
@@ -153,7 +153,7 @@ Note: If the customer responds with follow-up questions after closure, create a 
 - There is no expectation on the GDCMOC to be performing troubleshooting responsibilities.
 - GDCMOCs do not need to put all their focus to actively monitor the relevant threads or issues. As a guideline, check every 30 minutes on existing communication threads for updates that need to be shared with the customer.
 
-## Keep the Customer Informed
+## Keeping the Customer Informed
 
 - Work with the customer to set expectations about the frequency of updates, especially if you are the GDCMOC within the same region as the customer. They will likely expect more updates during their regional business hours.
   - If we proceed with lower frequency updates, the important thing is that we communicate our expected update frequency to them. For example, we can let the customer know that during their regional business hours, we will provide an update every 1-2 hours, and during their non-regional hours we will update them if there is anything substantial to share.
@@ -170,7 +170,7 @@ Note: If the customer responds with follow-up questions after closure, create a 
 | Incident communication                   | SRE / Incident manager | Optional              |
 | Other urgent communication               | It depends             | Optional              |
 
-## Concurrent Incidents
+## Getting Paged for Concurrent Incidents
 
 Support Engineers are not expected to manage multiple incidents. If a concurrent GitLab.com incident or GitLab Dedicated contact request comes in, engage with the [Support Manager oncall](/handbook/support/workflows/support_manager-on-call/) to help find cover for the new incident.
 
