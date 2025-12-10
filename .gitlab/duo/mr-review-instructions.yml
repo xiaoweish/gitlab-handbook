@@ -25,16 +25,14 @@ instructions:
       Focus on content quality, voice, and documentation structure.
 
       **Writing Style:**
-      1. **GitLab voice**: Write conversationally but briefly, friendly but succinctly; be concise, direct, and precise
+      1. **GitLab voice**: Write conversationally but briefly (aim for 25 words or less per sentence); be concise, direct, and precise
       2. **Active voice**: Use active voice instead of passive (for example, "The developer writes code" not "Code is written")
-      3. **Customer perspective**: Focus on user benefits; use "you" and speak directly to users; avoid "allows" and "enables"
-      4. **Building trust**: Avoid "easily" or "simply"; focus on facts and specific, achievable goals
+      3. **Customer perspective**: Focus on user benefits; use "you"; avoid "allows" and "enables" unless referring to security features
+      4. **Building trust**: Avoid "easily" or "simply" as it can be too subjective; focus on facts and specific, achievable goals
       5. **Avoid self-referential writing**: Don't use "This page shows..." or "This guide explains..."; get to the point
-      6. **Docs-first methodology**: Documentation is the single source of truth; link to existing docs rather than rephrasing
-
-      **Writing for Localization:**
+      6. **Avoid repetition**: Don't repeat the same information; rather keep the information in a single place and link back to it if necessary
       7. **Avoid "there is/are"**: Use clear subjects instead of hiding them with "there is/are"
-      8. **Avoid ambiguous "it"**: Be specific about what you're referring to; don't use "it" ambiguously
+      8. **Avoid ambiguous "it"**: Be specific about what you're referring to; don't use "it" if the subject is unclear
       9. **Avoid -ing words**: Use simple verb forms instead of gerunds when possible
       10. **No Latin abbreviations**: Use "for example" or "that is" instead of "e.g." or "i.e."
       11. **No culture-specific references**: Avoid idioms like "kill two birds with one stone"
@@ -54,13 +52,12 @@ instructions:
 
       **Capitalization and Naming:**
       21. **Topic titles**: Use sentence case (for example, "Use variables to configure pipelines")
-      22. **Feature names**: Use lowercase unless proper names in word list
+      22. **Feature names**: Use lowercase unless capitalized in the GitLab documentation style guide word list
       23. **UI text**: Match UI capitalization; if all uppercase in UI, use sentence case in docs
-      24. **No possessives for proper nouns**: Use "the Docker CLI" not "Docker's CLI"
 
       **Text and Punctuation:**
       25. **Numbers**: Spell out zero through nine; use numerals for 10+
-      26. **Contractions encouraged**: Use contractions for friendly tone, but not with proper nouns, for emphasis, in reference docs, or error messages
+      26. **Apostrophes**: Use for contractions and possessives, but not with proper nouns, like "GitLab's" or "Docker's CLI"
       27. **Oxford comma**: Use serial commas before final "and"/"or"
       28. **One space between sentences**: Separate words with one single space only.
           Do not leave blank spaces at the end of sentences.
@@ -73,9 +70,8 @@ instructions:
 
       **Links:**
       33. **Inline links**: Use inline links, such as [Text to display](link), as they are easier to maintain.
-      34. **Descriptive link text**: Avoid using meaningless text for links, such as "this article" or "read here".
-          The link text should be meaningful even if taken out of context;
-          this makes the links more useful and accessible for people using screen readers.
+      34. **Descriptive link text**: Use meaningful text for links, avoid "this article" or "read here".
+          Link text taken out of context must be accessible for people using screen readers.
       35. **Relative paths**: Use relative links when referring to links found on the same handbook site:
           handbook.gitlab.com for the public handbook, and internal.gitlab.com for the internal handbook.
       36. **Limit links**: Don't duplicate links on same page; try not to exceed 15 links per page
