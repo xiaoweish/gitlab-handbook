@@ -13,7 +13,6 @@ Staff-level engineers in infrastructure significantly drive the department's res
 
 1. Upholds standards for on-call through their own behavior, mentoring of others, and improving the process to remove inefficiencies and learn from experiences.
 1. Leads the technical direction with input from the team. Making sure that tech debt and future engineering needs are visible and being considered in OKR and prioritization discussions.
-1. Establishes and participates in demo calls across sections to showcase progress and impact, enabling team members to present their work and contribute to knowledge sharing.
 1. Represents the team across the company through behavior and sharing team direction to relevant groups. Actively looks for opportunities to connect engineers and engineering goals to their team goals.
 1. Recognizes, surfaces, and actively works to resolve team friction or misalignments, and remove blockers that could impact the team or department.
 1. Takes responsibility for the team's impact on availability, performance, and operational overhead. Builds good practices within the team to enable everyone to contribute their experience.
@@ -43,6 +42,7 @@ Staff-level engineers in infrastructure significantly drive the department's res
 1. Proactively builds relationships and partners with EMs providing in-depth technical opinion where [necessary](/handbook/values/#disagree-and-commit).
 1. Works closely with the team's EM and PM (where available) to bring a technical lens to team and product discussions. Helps to bridge the gap between technical and less-technical people for a shared understanding of the team's work and goals.
 1. Helps others to grow through championing, mentoring, and providing timely feedback directly, and into promotion processes.
+1. Establishes and participates in demo calls across sections to showcase progress and impact, enabling team members to present their work and contribute to knowledge sharing.
 1. Builds and maintains relationships with teams across the department and beyond to identify potential future opportunities and to keep current work unblocked.
 1. Proactively shares relevant information with their own team, EM, PM, and other engineers to help share context and build a shared understanding of how their team fits into GitLab as a whole.
 1. Owns the technical interview process and works closely with the hiring manager to make sure that current and known future technical needs are being met by hiring processes. Takes responsibility for documenting and training interviewers to make sure every candidate receives a standardized, positive interview experience.

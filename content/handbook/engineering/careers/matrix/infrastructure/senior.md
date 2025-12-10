@@ -13,7 +13,6 @@ Senior-level engineers in infrastructure are significantly contributing to their
 
 1. Sets the standard for handling on-call rotations, and supports and enables others to learn from their example.
 1. Creates, follows, and improves processes and runbooks to enable themselves, and others to solve problems and make changes in production safely.
-1. Participates in demo calls to showcase team progress and impact, and enables team members to present their work and contribute to knowledge sharing.
 1. Bias for action when it comes to proposing and engaging improvements, discovery and addressing problems and inefficiencies, to document work, and provides sufficient information to help prioritize these according to the team's workload.
 1. Uses existing data, or looks to, create useful data to improve team decisions.
 1. Always considers how their work will impact availability, performance, and operational overhead for production systems including GitLab.com and GitLab Dedicated systems. Assists others in doing the same.
@@ -40,6 +39,7 @@ Senior-level engineers in infrastructure are significantly contributing to their
 
 1. Creates and maintains team culture by following the CREDIT values and helps other team members to do the same. Contributes to the overall GitLab culture.
 1. Mentors others to help them grow their technical skills.
+1. Participates in demo calls to showcase team progress and impact, and enables team members to present their work and contribute to knowledge sharing.
 1. Plays an integral role in team hiring through leading interviews, training others, and iterating on the hiring process to improve the candidate experience. Works closely with the hiring manager to understand the role requirements and support the hiring effort.
 1. Recognizes and actively works to track and reduce interruptions affecting team throughput.
 1. Acts as a multiplier for others through mentoring and pairing, as well as by leading effective projects that allow others to contribute.
