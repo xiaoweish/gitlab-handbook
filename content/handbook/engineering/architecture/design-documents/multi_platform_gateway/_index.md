@@ -111,6 +111,7 @@ graph TB
        end
 
        Internet1 --> CF_WAF1
+       Internet1 -.->|Pages & Registry<br/>Bypass Cloudflare| GCPLB1
        CF_WAF1 --> CF_Worker1
        CF_Worker1 -->|Legacy Cell| GCPLB1
        GCPLB1 --> HAP_Main1
@@ -231,6 +232,7 @@ graph TB
         end
 
         Internet1 --> CF_WAF1
+        Internet1 -.->|Pages & Registry<br/>Bypass Cloudflare| GCPLB1
         CF_WAF1 --> CF_Worker1
         CF_Worker1 -->|Legacy Cell| GCPLB1
         CF_Worker1 -.->|Protocell Traffic| CellsNLB
@@ -333,6 +335,7 @@ graph TB
         end
 
         Internet1 --> CF_WAF1
+        Internet1 -.->|Pages & Registry<br/>Bypass Cloudflare| GCPLB1
         CF_WAF1 --> CF_Worker1
         CF_Worker1 -->|Legacy Cell| GCPLB1
         CF_Worker1 -.->|Protocell Traffic| CellsNLB
@@ -419,6 +422,7 @@ graph TB
        end
 
        Internet1 --> CF_WAF1
+       Internet1 -.->|Pages & Registry<br/>Bypass Cloudflare| GCPLB1
        CF_WAF1 --> CF_Worker1
        CF_Worker1 -->|Legacy Cell| GCPLB1
        CF_Worker1 -.->|Protocell Traffic| CellsNLB
@@ -533,6 +537,7 @@ graph TB
        end
 
        Internet1 --> CF_WAF1
+       Internet1 -.->|Pages & Registry<br/>Bypass Cloudflare| L1_ENVOY
        CF_WAF1 --> CF_Worker1
        CF_Worker1 --> L1_ENVOY
        L1_ENVOY -->|Legacy Cell| GCPLB1
