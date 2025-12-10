@@ -44,7 +44,7 @@ GDK requires specific versions of system packages (PostgreSQL, Redis, Ruby) inst
 
 ### Current Pain Points
 
-**Unpredictable Installation: ** Setup time varies from minutes to hours based on system conflicts, and same GDK version behaves differently across machines due to environmental differences.
+**Unpredictable Installation:** Setup time varies from minutes to hours based on system conflicts, and same GDK version behaves differently across machines due to environmental differences.
 
 **Runtime Instability:** OS updates break GDK by changing system libraries, while port conflicts and environment variable pollution interfere with other development tools.
 
@@ -101,6 +101,7 @@ The configured `version` of a service generally refers to a git reference, which
 > While a subset of services is also still run by virtue of a Procfile for legacy reasons, we do intend to [fully deprecate](https://gitlab.com/gitlab-org/gitlab-development-kit/-/work_items/904) this in an effort to provide a golden path forward.
 
 ### A Runit Runtime
+
 As mentioned above, the GDK currently executes most services by using [runit](https://smarden.org/runit/runsv.8),
 orchestrating the creation of various templated files and starting one process per service on the local system of users.
 The configured `version` is used to either download a pre-built binary or checkout and build a specific git reference of the associated repository.
