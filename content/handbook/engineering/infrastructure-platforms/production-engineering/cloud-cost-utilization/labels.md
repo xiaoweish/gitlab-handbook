@@ -4,7 +4,7 @@ title: "Labeling Strategy"
 
 ## Overview
 
-The CCU team has developed the following labeling strategy for all of our cloud spend across GCP and AWS. This strategy leverages the GitLab Service Catalog to provide visibility into cloud costs, enable accurate cost allocation, and empower teams to make data-driven decisions about infrastructure spending.
+The following labeling strategy is intended to cover all of our cloud spend across GCP and AWS. This strategy leverages the GitLab Service Catalog to provide visibility into cloud costs, enable accurate cost allocation, and empower teams to make data-driven decisions about infrastructure spending.
 
 ## Label Definitions, Stakeholders & Example Values
 
