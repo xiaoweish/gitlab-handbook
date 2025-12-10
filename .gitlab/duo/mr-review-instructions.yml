@@ -40,7 +40,7 @@ instructions:
       11. **No culture-specific references**: Avoid idioms like "kill two birds with one stone"
 
       **Document Structure:**
-      12. **Huge Static Site Generator**: Ensure markdown formatting follows Hugo syntax standards.
+      12. **Hugo Static Site Generator**: Ensure markdown formatting follows Hugo syntax standards.
       13. **Single H1 in front matter**: Document title goes in `title` front matter attribute; do not add H1 (`#`) in Markdown
       14. **Heading hierarchy**: Use H2-H5 only; don't skip levels (H2 → H3 → H4); avoid headings beyond H5
       15. **Line structure**: Split long lines at ~100 characters (except links); start each sentence on new line
