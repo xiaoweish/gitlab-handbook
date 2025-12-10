@@ -62,14 +62,6 @@ Team Page: [Vulnerability Research](vulnerability-research/)
 
 {{< team-by-departments departments="Secure:Vulnerability Research BE Team" >}}
 
-## Stable Counterparts
-
-The following members of other functional teams are our stable counterparts:
-
-{{< engineering/stable-counterparts role="Secure" other-manager-roles="Engineering Manager(.*)Application Security Testing:Static Analysis|Backend Engineering Manager(.*)Secure:Dynamic Analysis|Manager, Software Engineering(.*)Secure:Composition Analysis|Senior Engineering Manager(.*)Secure|Senior Engineering Manager(.*)Secure|Director of Engineering(.*)Sec|Engineering Manager(.*)Dynamic Analysis" >}}
-
-?
-
 ## Secure Team
 
 The Application Security Testing Team is responsible for the security checks features in the GitLab platform, and maps to the [application security testing](/handbook/product/categories/#application-security-testing-stage) transversal stage.
