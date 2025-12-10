@@ -52,7 +52,7 @@ GDK requires specific versions of system packages (PostgreSQL, Redis, Ruby) inst
 
 ### Why Previous Solutions Fall Short
 
-Recent attempts to reduce installation friction—such as pre-building binaries for satellite services via CI/CD pipelines—have proven [insufficient](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). Pre-compilation remains [unreliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) with frequent pipeline failures, consumes significant compute resources for architecture-specific builds (Mac arm64) that aren't useful for production, and shifts binary compilation ownership to Development Tooling for services we don't maintain. An earlier containerization effort (GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit)) attempted isolation but lacked macOS support, limiting its adoption.
+Recent attempts to reduce installation friction - such as pre-building binaries for satellite services in CI/CD pipelines - have proven [insufficient](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3111). Pre-compilation remains [unreliable](https://gitlab.com/gitlab-org/gitlab-development-kit/-/jobs?statuses=FAILED&name=compile&kind=BUILD) with frequent pipeline failures, consumes significant compute resources for architecture-specific builds (Mac arm64) that aren't useful for production, and shifts binary compilation ownership to Development Tooling for services we don't maintain. An earlier containerization effort (GitLab Compose Kit](https://gitlab.com/gitlab-org/gitlab-compose-kit)) attempted isolation but lacked macOS support, limiting its adoption.
 
 ### What We Need
 
