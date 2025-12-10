@@ -8,6 +8,8 @@ Development Standards define how we work as engineers at GitLab. These standards
 
 Our development standards are informed by our [CREDIT Values](/handbook/values/), customer feedback, and data on what improves our productivity and the quality of our work.
 
+For resources on getting the most out of Duo, visit the [AI Engineering wiki](https://gitlab.com/gitlab-org/ai-engineering/ai-transformation/-/wikis).
+
 ## Standard Development Practices
 
 Going forward, all team members are expected to perform these use cases using Duo as part of our standard development practice:
