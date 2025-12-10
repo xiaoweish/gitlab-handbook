@@ -51,13 +51,13 @@ Dedicated SREs will reach out when customer communication is needed. The descrip
 
 Understand from the Dedicated SRE what type of communication is required:
 
-- [Create an Incident Status Notice](#creating-an-incident-status-notice-using-switchboard),
-- [Create an Emergency Maintenance Notice](#creating-an-emergency-maintenance-notice-on-switchboard) or
+- [Create an Incident Status Notification](#creating-an-incident-status-notification-using-switchboard),
+- [Create an Emergency Maintenance Notification](#creating-an-emergency-maintenance-notification-on-switchboard) or
 - [Initiate a Contact Request](#initiating-a-contact-request-on-zendesk)
 
 ### Sending Notifications Using Switchboard
 
-#### Creating an Incident Status Notice Using Switchboard
+#### Creating an Incident Status Notification Using Switchboard
 
 1. [Log in to Switchboard](dedicated_switchboard.md/#accessing-switchboard)
 1. Select `Customer notifications` from the top-right drop down menu where you see your email address displayed.
@@ -80,7 +80,7 @@ Understand from the Dedicated SRE what type of communication is required:
 
 #### Providing Ongoing Incident Updates Using Switchboard
 
-Update the customer on the incident status by [creating a new incident status notice](#creating-an-incident-status-notice-using-switchboard). If the last update hasn't changed, use the same information.
+Update the customer on the incident status by [creating a new incident status notification](#creating-an-incident-status-notification-using-switchboard). If the last update hasn't changed, use the same information.
 
 Ensure to provide an update **every 60 minutes**, or whenever the incident progresses to a new stage (Investigation Start → Investigation Update → Mitigation in Progress → Resolved), whichever comes first.
 
@@ -88,7 +88,7 @@ Ensure to provide an update **every 60 minutes**, or whenever the incident progr
 
 After creating incident notifications on Switchboard, customers may open new Zendesk tickets seeking information about the incident. Inform them that the incident is being actively investigated and updates will be provided through Switchboard notifications as progress is made, or at least every 60 minutes.
 
-**Continue regular notication updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue to [provide ongoing incident updates using Switchboard](#providing-ongoing-incident-updates-using-switchboard).
+**Continue regular notification updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue to [provide ongoing incident updates using Switchboard](#providing-ongoing-incident-updates-using-switchboard).
 
 #### Viewing Past Notifications on Switchboard
 
@@ -98,7 +98,7 @@ All customer notifications are logged in Switchboard. To view past notifications
 1. Select `Customer notifications`
 1. Click on the Title of the relevant notification to view the message and its recipients
 
-#### Creating an Emergency Maintenance Notice on Switchboard
+#### Creating an Emergency Maintenance Notification on Switchboard
 
 A security vulnerability fix might result in emergency maintenance for GitLab Dedicated environments.
 
@@ -107,7 +107,7 @@ NOTE:
 happens outside of the weekly scheduled maintenance window are referred to as "out-of-band
 maintenance", and this workflow does not apply.
 
-Follow the steps in [Creating an Incident Status Notice Using Switchboard](#creating-an-incident-status-notice-using-switchboard), and select the templates for maintenance:
+Follow the steps in [Creating an Incident Status Notification Using Switchboard](#creating-an-incident-status-notification-using-switchboard), and select the templates for maintenance:
 
    1. `Emergency maintenance planned` is used for advance notice for emergency maintenance due to critical vulnerability
    1. `Emergency maintenance completed` is used to confirm that the emergency maintenance finished successfully
