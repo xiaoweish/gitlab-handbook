@@ -2,9 +2,13 @@
 title: Modularized development components
 status: proposed
 creation-date: "2025-11-05"
-authors: [ "@gitlab.mschoenlaub", "@kkloss" ]
-coaches: [ "@username" ]
-dris: [ "@mgamea" ]
+authors:
+    - "@gitlab.mschoenlaub"
+    - "@kkloss"
+coaches:
+    - "@splattael"
+dris:
+    - "@mgamea"
 owning-stage: "~devops::developer experience"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
