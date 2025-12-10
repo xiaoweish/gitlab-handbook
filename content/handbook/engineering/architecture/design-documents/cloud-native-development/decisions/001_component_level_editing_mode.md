@@ -105,21 +105,20 @@ Ideally, because the highest change-rate is in the monolith, the default configu
 
 As detailed above, the current configuration has at least two different ways to select "non-editable" deployment strategies for services, one being containers, the other being arm64 binaries.
 
-Because support for containerization varies at the moment, we should abstract the containerization. As detailed in the blueprint itself, this will be tackled in Phase 2: Isolation.
+Because the support for containerization varies at the moment, we should abstract the containerization.
+As detailed in the blueprint itself, this will be tackled in Phase 2: Isolation.
 
-Instead the proposal is to allow users to make certain services "editable", for example like so:
+Instead, the proposal is to allow users to make certain services "editable".
+This can be done with settings, for example:
 
 ```yaml
 runner:
   editable: true
 ```
 
-Only when configured as being "editable" a component will be built on the user's machine from the source contained in the working directory.
-
-A component (and only this component) should know whether it is deployable through containers, binaries or neither of these approaches.
-
-As long as a component is not configured as being editable, the user should not have to care about whether the component is run from a container or a binary - at this stage.
-
+Only when configured as being "editable", a component will be built on the user's machine from the source contained in the working directory.
+Only the component itself should know whether it is deployable through containers, binaries or neither of these approaches.
+At this stage, as long as a component is not configured as being editable, the user should not have to care about whether the component is run from a container or a binary.
 A developer wishing to make changes to Gitaly should be able to do so simply by
 
 ```shell
@@ -135,9 +134,9 @@ gdk reconfigure
 ```
 
 Note that incompatibilities in the format of persisted data are explicitly out of scope.
-As it is the case currently, if making changes that invalidate existing data, the developer would have to clean up.
+As is the case currently, if made changes invalidate existing data, the developer would have to clean up.
 
-It's worth to note, though, that a clean separation between GDK's orchestration core and a service's functionality would make some form of service-specific migration feasible.
+It is worth noting that a clean separation between the GDK orchestration core and the functionality of a service would make some form of service-specific migration feasible.
 
 ### Separate GDK Core from Service Definition
 
@@ -151,15 +150,16 @@ We envision a documentation guide on how to integrate new services with GDK. Exi
 
 As explained in the [glossary](../#glossary), components such as Gitaly, can have multiple services (like `praefect-gitaly-1`, `praefect-gitaly-2`, ...).
 In this case, configuring `gitaly.editable` as being `true`, should result in all instances of this component's services to be run from source code.
-This is fine, because it will not increase the compilation cost, after all it's only several logical nodes of the same service.
-Should the need arise to run instances based on local source code together with already released versions of the same service, for example because one wants to test backwards-compatibility, we can follow up on this in future iterations by improving the service definition.
+This will not increase the compilation cost, because it's only several logical nodes of the same service.
+Should the need arise to run instances based on local source code together with already released versions of the same service,
+for example to test backwards compatibility, we can follow up on this in future iterations by improving the service definition.
 
 To reiterate: Only a component should know how it gets deployed and whether their configuration is valid.
 
 ## Consequences
 
-The hybrid model decided upon will make it much easier and faster to integrate new services into GDK by allowing to move ownership to the teams owning the service.
-They know best how to build their artifacts.
+The hybrid model decided upon will make it much easier and faster to integrate new services into GDK by allowing moving ownership to the respective teams,
+as they know best how to build the necessary artifacts.
 
 At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized.
 Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
