@@ -17,8 +17,6 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 In addition to incident management responsibilities, the EOC also is responsible for time sensitive interrupt work required to support the production environment that is not owned by another team. This includes:
 
-1. Fulfilling Security Incident Response Team (SIRT) requests
-1. Fulfilling Legal Preservation requests
 1. Reviewing and handling certain change requests (CRs). This includes:
     1. Reviewing CRs to ensure they do not conflict with any ongoing incidents or investigations
     1. Executing the CR directly if the author does not have the required permissions to make the change themselves (such as admin-level changes)
