@@ -105,12 +105,12 @@ velocity:
 - **Engineering productivity**: The 2-3 day integration time for new
   services multiplied across teams significantly slows feature delivery,
   particularly for strategic initiatives like AI capabilities.
-- **Increased maintenance costs**: Around [77% of the internal support requests](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
-  relating to GDK, which are handled by the Development Tooling team,
+- **Increased maintenance costs**: Around [77% of the internal support requests via Slack](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
+  and [33% of bug-reports](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3152) relating to GDK, which are handled by the Development Tooling team,
   are about component-specific issues instead of improving core GDK
   functionality. This friction reduces the innovation velocity of this
   team.
-- **Quality and stability concerns**: Integration bugs escaping to
+- **Quality and stability concerns**: [Integration bugs](https://gitlab.com/groups/gitlab-org/-/epics/20070#note_2942099171) escaping to
   production create customer-facing incidents and erode confidence in the
   development workflow.
 
