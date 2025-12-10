@@ -351,6 +351,7 @@ The following features were developed to enable Hugo to support multilingual con
 
 The localized sites will intially only show the Latest unreleased version. We will continue displaying the unreleased version until we are close to content parity with the English site. The decision to enable archived versions will be made on a language by language basis separately from the initial release.
 The following issues for more information:
+
 - [Design versioning and release process for localized product documentation](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/88)
 - [Disable Japanese translations for archived docs versions](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/744)
 
