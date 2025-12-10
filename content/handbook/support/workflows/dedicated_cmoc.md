@@ -112,7 +112,7 @@ Use this workflow when you need to gather additional information from customers 
 
 Locate the customer's contact email in Switchboard, then create a customer support ticket in Zendesk using the contact information.
 
-#### Locating customer email addresses in Switchboard
+#### Locating Ccustomer Email Addresses in Switchboard
 
 1. [Log in to Switchboard](dedicated_switchboard.md/#accessing-switchboard)
 1. You should see the `Tenants` page when logged in. Find the relevant tenant and click `Manage`.
@@ -132,7 +132,17 @@ Locate the customer's contact email in Switchboard, then create a customer suppo
 1. Assign the ticket to yourself.
 1. After sending the initial outreach message to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 
-## Guidelines for the role
+#### Closing the Contact Request on Zendesk
+
+Before closing the Zendesk ticket, you should:
+
+1. Send a final update to the customer confirming the completion.
+1. Close the outreach ticket.
+1. Add a brief internal note summarizing the communication timeline (optional).
+
+Note: If the customer responds with follow-up questions after closure, create a new ticket to handle those inquiries separately from the original outreach communication.
+
+## Guidelines for The Role
 
 - There is no expectation on the GDCMOC to be performing troubleshooting responsibilities. 
 - GDCMOCs do not need to put all their focus to actively monitor the relevant threads or issues. As a guideline, check every 30 minutes on existing communication threads for updates that need to be shared with the customer. 
