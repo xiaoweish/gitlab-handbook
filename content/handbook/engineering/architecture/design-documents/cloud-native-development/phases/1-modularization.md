@@ -126,6 +126,12 @@ velocity:
 - Improve stability of components.
 - Physically isolate component services.
 
+### Success Metrics
+
+- **Service Integration Velocity**: 50% reduction in effort needed to integrate new services with GDK,
+  including the first bug-fixing iterations.
+- **Reduced Reactive Work for Developer Experience Team**: 50% reduction in number of bug-reports and support requests related to integrated services.
+
 ## Proposal
 
 By modularizing GDK, we transform the current monolithic development
