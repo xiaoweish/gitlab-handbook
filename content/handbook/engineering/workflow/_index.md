@@ -6,7 +6,6 @@ description: "This document explains the workflow for anyone working with issues
 This document explains the workflow for anyone working with issues in GitLab Inc.
 For the workflow that applies to the wider community see the [contributing guide](https://docs.gitlab.com/ee/development/contributing/).
 
-
 ## Duo-First Development
 
 To improve productivity and consistency across our development process, GitLab team members are expected to incorporate Duo into standard workflows. Our development standards define specific use cases where Duo should be applied—from issue creation and merge request generation to code review, test case generation, and documentation. 
