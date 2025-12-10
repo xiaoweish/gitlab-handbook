@@ -195,7 +195,7 @@ In the future, we could revisit this option.
 
 ## Rollout Plan
 
-We intend to migrate a few components (e.g. leaf components for example) to the new Service Runner,
-as this would allow us to demonstrate value early on in the process and
-would also provide valuable examples to guide component owning teams in the integration of new services as migrations will follow self-service approach.
+We intend to migrate a few components to the new Service Runner.
+This would allow us to demonstrate value early on in the process and provide valuable examples to guide component-owning teams in the integration of new services, as migrations will follow a self-service approach.
 We also intend to use tasks to implement new features for existing services to nudge teams into migrating existing services to the new runner.
+Furthermore, once sufficient documentation is available, we intend to enforce integration of new services through the enw self-service approach, while offering support when needed.
