@@ -216,7 +216,27 @@ source of truth.
 
 This structure provides clear separation of concerns and makes component
 ownership explicit through directory boundaries. It also enables us to
-use the `CODEOWNERS` feature of GitLab to
+use the `CODEOWNERS` feature of GitLab to enforce component ownership boundaries.
+
+### Code Ownership Integration
+
+Each component directory is assigned to its owning team via `.gitlab/CODEOWNERS`:
+
+\```plaintext
+/components/gitaly/          @...
+/components/workhorse/       @...
+/components/redis/           @...
+/components/gitlab-rails/    @...
+\```
+
+This integration provides:
+- Automatic code review routing: Component changes require approval from the owning team, reducing bottlenecks on Development Tooling
+- Clear accountability: Ownership is visible in the GitLab UI and embedded in the repository structure
+- Stability attribution: Metrics dashboards can attribute GDK errors and performance issues to specific component teams
+- Self-service improvements: Teams can iterate on their component definitions without waiting for GDK maintainer availability
+
+For third-party components (PostgreSQL, Redis, Elasticsearch), ownership defaults to the Development Tooling team until component-specific owners are identified.
+
 
 ### Configuration type system
 
