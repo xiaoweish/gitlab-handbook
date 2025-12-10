@@ -61,12 +61,13 @@ An isolation layer that decouples GDK from the host system by providing consiste
 ### Goals
 
 - Improve the stability of GDK workflows
+- Isolate third-party and satellite services from the hardware architecture on which the GDK runs
 - Ease the integration of future components into GDK
 
 ### Non-Goals
 
 - Create a development-platform built for or on top of CNG
-- Isolate the monolith from the developers' bare metal
+- Isolate the monolith from the hardware architecture of developers' local system
 - Manage Kubernetes clusters or any kind of physical or virtual infrastructure in GDK
 - Support remote Docker hosts to run containers
 - Create parity with production environments.
@@ -85,48 +86,46 @@ This abstraction allows GDK to switch between execution modes without changing i
 A minimum viable component runtime exposes the functionality to:
 
 1. Start a (sub)set of services belonging to a component.
-2. Stop a (sub)set of services belonging to a component .
+2. Stop a (sub)set of services belonging to a component.
 3. Restart a (sub)set of services belonging to a component.
 4. Tail the service logs for a component.
-5. Get the status (last exit code, running, stopped,...) of a any or all services.
+5. Get the status (last exit code, running, stopped, ...) of any or all services.
 
 The service runtime **must** be decoupled from the services it runs,
-to ensure a high degree of testability by separation of concerns and would have to work largely from a service's configuration.
+to ensure a high degree of testability by separation of concerns, and would have to work from the configuration of a service.
 
-This interface should be a formalization of what GDK currently offers through its integration to [runit](https://smarden.org/runit/runsv.8)
+This interface should be a formalization of what GDK currently offers through its integration to [runit](https://smarden.org/runit/runsv.8).
 The configured `version` of a service generally refers to a git reference, which can either be a tag, branch or commit reference.
 
 > [!note]
 > While a subset of services is also still run by virtue of a Procfile for legacy reasons, we do intend to [fully deprecate](https://gitlab.com/gitlab-org/gitlab-development-kit/-/work_items/904) this in an effort to provide a golden path forward.
 
 ### A Runit Runtime
-
-As mentioned above, the GDK currently executes most services by using [runit](https://smarden.org/runit/runsv.8), orchestrating the creation of various templated files and starting one process per service on the user's bare metal system.
-
+As mentioned above, the GDK currently executes most services by using [runit](https://smarden.org/runit/runsv.8),
+orchestrating the creation of various templated files and starting one process per service on the local system of users.
 The configured `version` is used to either download a pre-built binary or checkout and build a specific git reference of the associated repository.
-
 This is intentionally modeled after the feature set we currently offer, and so rather constitutes a refactoring.
 
 ### Docker Service Runtime
 
-To facilitate a solution working on Linux and MacOS in a transparent and decoupled way, we propose an implementation of the Service Runtime, which can communicate through a socket-based Docker API.
-
-For the time being we propose to only support Docker hosts running on the same physical machine, to avoid an entire class of failure modes related to real-world networking.
-
-This will be a implemented using a to-be-selected Ruby library. While [docker-api](https://github.com/upserve/docker-api) is an unofficial client library it is at least mentioned in the [official documentation](https://docs.docker.com/reference/api/engine/sdk/) and such should be considered a candidate.
-
+To facilitate a solution working on Linux and MacOS in a transparent and decoupled way,
+we propose an implementation of the Service Runtime,
+which can communicate through a socket-based Docker API.
+For the time being we propose to only support Docker hosts running on the same physical machine
+to avoid an entire class of failure modes related to real-world networking.
+This will be a implemented using a to-be-selected Ruby library.
+While [docker-api](https://github.com/upserve/docker-api) is an unofficial client library it is at least mentioned in the [official documentation](https://docs.docker.com/reference/api/engine/sdk/) and such should be considered a candidate.
 This service runtime will expect the corresponding component to define full image references to services container images.
-
 In the context of this runtime, the user-configurable `version` can generally be any kind of git reference at the moment, as long as a container image exists for this git reference.
 
 ### Runway Support
 
 Runway is a Platform-as-a-Service [supporting the deployment of services](https://docs.runway.gitlab.com/runtimes/cloud-run/supported-features/) on Cloud-Run and Kubernetes.
-While it is currently somewhat [coupled to GCP](https://docs.runway.gitlab.com/team/guiding_principles/), eventually it is expected to mature and be widely adopted across the organization.
+While it is currently moderately [coupled to GCP](https://docs.runway.gitlab.com/team/guiding_principles/), it is expected to mature and be widely adopted across the organization.
 
 While the Docker Service Runtime is the defined goal of the first iteration, our design is meant to be open to extension.
-Future iterations of the GDK could support a subset of Runway's service configuration and map this to Docker or Kubernetes concepts
-eventually resulting in a Runway-supporting Service Runtime.
+Future iterations of GDK could support a subset of the service configuration of Runway and map this to Docker or Kubernetes concepts
+resulting in a Runway-supporting Service Runtime.
 
 #### Container Images
 
