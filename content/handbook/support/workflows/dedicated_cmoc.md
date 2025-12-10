@@ -15,6 +15,7 @@ The GDCMOC rotation currently uses the GitLab.com CMOC rotation to determine who
 The GDCMOC role involves two types of customer communication, each serving a different purpose and using different tools. When paged, the GitLab Dedicated SRE can advise which method is needed based on whether you need to inform customers or gather information from them.
 
 **Mode One: Switchboard Notifications**
+
 - One-way broadcast communication for notifying customers of incident status or emergency maintenances planned, impacting one or more customer environments
 - Requires creating a notification using pre-approved templates in [Switchboard](dedicated_switchboard.md)
 - Notifications are sent to the **Operational Email Addresses** list of the tenant and Switchboard Users with email notifications enabled
@@ -22,6 +23,7 @@ The GDCMOC role involves two types of customer communication, each serving a dif
 - → Follow [Sending Notifications using Switchboard](#sending-notifications-using-switchboard)
 
 **Mode Two: Contact Request using Zendesk**
+
 - Used for information gathering, and when no approriate Switchboard template exists 
 - Requires creating a Zendesk ticket
 - → Follow [Initiating a Contact Request](#initiating-a-contact-request-on-zendesk)
@@ -41,13 +43,14 @@ There is additional information about engaging the GDCMOC in the [on-call runboo
 
 ### Acknowledge the PagerDuty Page
 
-Mark the page as [acknowledged](https://handbook.gitlab.com/handbook/support/workflows/cmoc_workflows/#pagerduty-status-definitions). This can be done through the mobile app, web interface or PagerDuty App in the `#support_gitlab-com` Slack channel.
+Mark the page as [acknowledged](cmoc_workflows.md#pagerduty-status-definitions). This can be done through the mobile app, web interface or PagerDuty App in the `#support_gitlab-com` Slack channel.
 
 Dedicated SREs will reach out when customer communication is needed. The description in the PagerDuty alert should contain details about an issue, or a Slack thread you need to follow. Follow any communication threads, and let the Dedicated Incident team know you are available to assist. If you're unsure, check [the GitLab Dedicated incidents issue tracker](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/issues/?label_name%5B%5D=Incident%3A%3AActive) or ask in the `#g_dedicated-team` Slack channel.
 
 ### Understand What Action to Take
 
 Understand from the Dedicated SRE what type of communication is required:
+
 - [Create an Incident Status Notice](#creating-an-incident-status-notice-using-switchboard),
 - [Create an Emergency Maintenance Notice](#creating-an-emergency-maintenance-notice-on-switchboard) or 
 - [Initiate a Contact Request](#initiating-a-contact-request-on-zendesk)
@@ -85,10 +88,12 @@ Ensure to update whenever the incident progresses to a new stage (Investigation 
 
 After creating incident notifications on Switchboard, customers may open Zendesk tickets seeking information about the incident. Inform them that the incident is being actively investigated and updates will be provided through Switchboard notifications as progress is made, or at least every 60 minutes.
 
-**Continue regular updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue sending updates based on the [frequency requirements](#frequency-of-notification-updates-on-switchboard).
+**Continue regular updates using Switchboard:** Responding to Zendesk tickets does not replace updating Switchboard notifications. Continue sending updates based on the [frequency requirements](#frequency-of-notification-updates).
 
 #### Viewing Past Notifications on Switchboard
+
 All customer notifications are logged in Switchboard. To view past notifications:
+
 1. Click on your profile in the top left corner
 1. Select `Customer notifications` 
 1. Click on the Title of the relevant notification to view the message and its recipients
@@ -102,7 +107,8 @@ NOTE:
 happens outside of the weekly scheduled maintenance window are referred to as "out-of-band
 maintenance", and this workflow does not apply.
 
-Follow the steps in [Creating an Incident Status Using Switchboard](#creating-an-incident-status-using-switchboard), and select the templates for maintenance:
+Follow the steps in [Creating an Incident Status Notice Using Switchboard](#creating-an-incident-status-notice-using-switchboard), and select the templates for maintenance:
+
    1. `Emergency maintenance planned` is used for advance notice for emergency maintenance due to critical vulnerability
    1. `Emergency maintenance completed` is used to confirm that the emergency maintenance finished successfully
 
@@ -146,6 +152,8 @@ Note: If the customer responds with follow-up questions after closure, create a 
 
 - There is no expectation on the GDCMOC to be performing troubleshooting responsibilities. 
 - GDCMOCs do not need to put all their focus to actively monitor the relevant threads or issues. As a guideline, check every 30 minutes on existing communication threads for updates that need to be shared with the customer. 
+
+## Keep the customer informed
 - Work with the customer to set expectations about the frequency of updates, especially if you are the GDCMOC within the same region as the customer. They will likely expect more updates during their regional business hours.
   - If we proceed with lower frequency updates, the important thing is that we communicate our expected update frequency to them. For example, we can let the customer know that during their regional business hours, we will provide an update every 1-2 hours, and during their non-regional hours we will update them if there is anything substantial to share.
 - Keep in mind the [information that we **should not** share with the customer](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs)
