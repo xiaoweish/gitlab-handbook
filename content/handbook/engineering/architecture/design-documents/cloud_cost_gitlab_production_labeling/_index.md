@@ -1,7 +1,7 @@
 ---
 title: GitLab Production Labeling Strategy
 status: proposed
-creation-date: "2024-12-10"
+creation-date: "2025-12-10"
 authors: [ "@irotman" ]
 coaches: [  ]
 dris: [  ]
