@@ -161,7 +161,9 @@ To reiterate: Only a component should know how it gets deployed and whether thei
 The hybrid model decided upon will make it much easier and faster to integrate new services into GDK by allowing to move ownership to the teams owning the service.
 They know best how to build their artifacts.
 
-At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized. Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes. The rationale here is similar, teams know their services better than us.
+At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized.
+Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
+The rationale here is similar, teams know their services better than us.
 
 Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
 instead of simply relying on the default values of GDK.
