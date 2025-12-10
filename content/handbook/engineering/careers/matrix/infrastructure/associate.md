@@ -13,6 +13,7 @@ Associate-level engineers in Infrastructure are primarily focused on completing 
 
 1. Reliably follows established processes and runbooks, and submits updates to improve them for others.
 1. Pairs with teammates to plan and make changes in production safely by following runbooks and the Change Management process.
+1. Attends demo calls as opportunities for learning and staying informed about team and department progress.
 
 ## Credibility
 

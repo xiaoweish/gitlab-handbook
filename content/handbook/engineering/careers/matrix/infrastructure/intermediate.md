@@ -20,6 +20,7 @@ Intermediate-level engineers in Infrastructure are primarily focused on completi
 
 1. Consistently contributes to team goals by picking up issues and owning them through to completion.
 1. Keeps work visible, and clearly communicates how interrupt-driven tasks will affect timelines.
+1. Participates in demo calls to showcase team progress, demonstrate impact, and contribute to knowledge sharing.
 1. Demonstrates consistent growth in best practices and technologies required for their work.
 1. Openly shares information about recent tasks to allow for collaboration and support incident investigations.
 

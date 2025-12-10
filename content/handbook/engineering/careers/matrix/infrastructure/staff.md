@@ -13,6 +13,7 @@ Staff-level engineers in infrastructure significantly drive the department's res
 
 1. Upholds standards for on-call through their own behavior, mentoring of others, and improving the process to remove inefficiencies and learn from experiences.
 1. Leads the technical direction with input from the team. Making sure that tech debt and future engineering needs are visible and being considered in OKR and prioritization discussions.
+1. Establishes and participates in demo calls across sections to showcase progress and impact, enabling team members to present their work and contribute to knowledge sharing.
 1. Represents the team across the company through behavior and sharing team direction to relevant groups. Actively looks for opportunities to connect engineers and engineering goals to their team goals.
 1. Recognizes, surfaces, and actively works to resolve team friction or misalignments, and remove blockers that could impact the team or department.
 1. Takes responsibility for the team's impact on availability, performance, and operational overhead. Builds good practices within the team to enable everyone to contribute their experience.
