@@ -499,6 +499,45 @@ Accessibllity is a top-tier concern in GitLab's product development flow. Access
 
 GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
 
+## Experiment
+
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| HTML validation | Prevent errors in accessibility scans and promote good UX for assistive technologies | Yes: axe linter, axe plugin | Yes | n.a. |
+| Accessibility lint plugin for IDEs | Prevent errors in HTML, ARIA markup | Yes: VSCode only | No | [Linting for accessibility defects](link) |
+| Axe browser plugin | Scan frontend code for accessibility issues | Yes: browser plugin | No | [Browser extensions](link) |
+| ARIA authoring practices | Help screen readers to understand and interpret complex interfaces | Yes: axe linter, axe plugin | No | [Best practices quick summary](link) |
+| Keyboard navigation | Allow users to complete tasks by keyboard only. Is also a requirement for screen reader usability. | No | No | [Support keyboard-only use](link) |
+| Accessibility feature tests | Prevent accessibility regressions as the feature evolves | Yes: AI assistant Runs in CI | No | [Accessibility feature tests](link) |
+| Screen reader software testing | Validate interfaces are usable with all preferred pairings | No | No | [Screen reader and browser combinations](link) |
+| Voice command software testing | Validate UIs can work with voice command tools | No | Yes | n.a. |
+| Zoom tool software testing | Validate UIs can work with OS or aftermarket zooming tools | No | Yes | n.a. |
+
+## Beta
+
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| Internationalized text | Ensure text and accessible labels are translated to supported languages | Yes: ESLint plugin | No | [Internationalization](link) |
+| Color contrast usability | Ensure colors maintain correct contrast ratios for text, non-text | Partially: browser plugin, design system | No | n.a. |
+| Colorblindness usability | Ensure users with colorblindness have full use of interfaces | Partially: Storybook vision simulator | Yes | n.a. |
+| Plain language writing | Help users understand technical language and features | No | No | [Writing](link) |
+| Responsive designs and zoom to 400% | Ensure interfaces are usable on smaller devices and zoomed screens | No | No | [Responsive UI](link) |
+| Focus management | Help keyboard and screen reader users navigate interfaces | No | No | [tabindex](link) |
+| Screen reader software testing | Validate interfaces are usable with at least one preferred pairing¹ | No | No | [Screen reader and browser combinations](link) |
+
+## General Availability
+
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| Accessibility feature tests | Prevent accessibility regressions as the feature evolves | Yes: AI assistant Runs in CI | No | [Accessibility feature tests](link) |
+| Screen reader software testing | Validate interfaces are usable with all preferred pairings | No | No | [Screen reader and browser combinations](link) |
+| Voice command software testing | Validate UIs can work with voice command tools | No | Yes | n.a. |
+| Zoom tool software testing | Validate UIs can work with OS or aftermarket zooming tools | No | Yes | n.a. |
+
+---
+
+**Note:** Replace `(link)` placeholders with actual URLs when available.
+
 ### Tier I: experimental features
 
 All `Tier I` testing can be completed while developing a feature using the GitLab Development Kit (GDK) or Pajamas Design System. This testing is critical for ensuring features are accessible and can prevent costly delays as features move toward general availability. Features in `Tier I` must pass the following criteria:
@@ -549,4 +588,4 @@ All `Tier I` testing can be completed while developing a feature using the GitLa
 ## Contributing to this page
 
 All merge requests to this page require informing Product and Engineering Leadership (see page "maintainers" or codeowners).
-To make updates such as grammatical fixes and typos, you can have any approver review and merge.
+To make updates such as grammatical fixes and typos, you can have any approver review and merge..
