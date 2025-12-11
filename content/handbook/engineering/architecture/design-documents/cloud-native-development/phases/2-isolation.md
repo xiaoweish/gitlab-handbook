@@ -183,7 +183,7 @@ CNG seems to currently build multi-arch images successfully.
 
 ## Alternative Solutions
 
-For a detailed discussion of alternative solutions, please refer to the [decision record related to containerized production mode](../decisions/002_containerized_production_mode).
+For a detailed discussion of alternative solutions, please refer to the [decision record related to containerized components](../decisions/002_containerized_production_mode).
 
 > [!note]
 > There are [architectural proposals](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16581) underway which could change the variables on the long run. It is worth noting that this proposal enables us to implement a Service Runner deploying services on a local Kubernetes cluster, should the need therefor arise.

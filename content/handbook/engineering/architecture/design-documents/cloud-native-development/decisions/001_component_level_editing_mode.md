@@ -93,7 +93,7 @@ configurable on a per-service level.
 Follow a hybrid approach where **individual components** can be configured to start in one of two modes:
 
 1. Run from a git working directory, compiling source code if necessary ("development mode")
-2. Run from a pre-built containerized application ("production mode")
+2. Run from a pre-built containerized application ("container mode")
 
 Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where
 
