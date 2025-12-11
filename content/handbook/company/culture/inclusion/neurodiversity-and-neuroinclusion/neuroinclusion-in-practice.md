@@ -27,8 +27,8 @@ The programme combines lived experience, research, and practical guidance for ev
 | Module | Audience | Focus | Release Date |
 |---------|-----------|-------|-------|
 | **Intro Module – Why NeuroInclusion Matters at GitLab** | All team members | GitLab values, the business and human case, and why this matters | November 2025 |
-| **Course 1 – Work Well Together** | All team members | Understanding neurodiversity, building inclusive practices in everyday collaboration, supportive colleague behaviours, and creating psychologically safe async work environments | November 2025 |
-| **Course 2 – Lead NeuroInclusive Teams** | People managers and leaders | Communication skills, neuroinclusive management practices, creating inclusive team cultures, and building high-performing neuroinclusive teams | December 2025 |
+| **Course 1 – Working Inclusively** | All team members | Understanding neurodiversity, building inclusive practices in everyday collaboration, supportive colleague behaviours, and creating psychologically safe async work environments | November 2025 |
+| **Course 2 – Leading NeuroInclusive Teams** | People managers and leaders | Communication skills, neuroinclusive management practices, creating inclusive team cultures, and building high-performing neuroinclusive teams | December 2025 |
 | **Course 3 – Embedding NeuroInclusion** | HR, Talent & Senior Leaders | Designing neuroinclusive systems, processes, and policies across the employee lifecycle—from recruitment and onboarding to performance management and organizational strategy | January 2026 |
 
 Each course is practical and self-paced.  

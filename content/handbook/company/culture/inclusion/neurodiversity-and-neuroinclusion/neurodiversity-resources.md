@@ -11,6 +11,14 @@ canonical_path: "/company/culture/inclusion/neurodiversity-resources/"
 
 ## Resources for those who identify as neurodivergent
 
+### Access & Accommodations
+
+Team members can explore available adjustments, assistive tools, and country-specific processes through the following resources:  
+
+- [Accessibility & Accommodations Handbook](https://internal.gitlab.com/handbook/people-group/diversity-inclusion-belonging/accessibility-and-accommodations/)  
+- [Global Accessibility and Accommodations Policy](/handbook/people-policies/)  
+- Contact **Team Member Relations** via HelpLab
+
 - GitLab's Employee Assistance Program, [Modern Health](/handbook/total-rewards/benefits/modern-health/), offers resources to support team members that identify as neurodivergent:
   - **Digital Content**: Modern Health offers [digital resources](https://my.joinmodernhealth.com/resources) that may be helpful, such as meditations for sensory mindfulness and programs that offer strategies for focus.
   - **Coaching & Therapy**: GitLab Team Members have access to [coaching and therapy sessions](/handbook/total-rewards/benefits/modern-health/#understanding-your-options). Modern Health has counselors and therapist who specialize in working with people across the spectrum of neurodiversity. Any member can write into help@joinmodernhealth.com and ask for a provider with this kind of specialization (the more specific, the better).
