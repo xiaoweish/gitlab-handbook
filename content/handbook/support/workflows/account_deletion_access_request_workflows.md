@@ -214,106 +214,93 @@ The system will automatically send the user a message to inform them that their 
 
 ##### Marketing Deletion
 
-Support Enginers have no tasks in marketing deletion requests. 
+Support Enginers have no tasks in marketing deletion requests. No tasks should be assigned from the system to Support for this type of request.
 
 ##### **Portal Account Deletion**
 
-This workflow applies to deletion requests where the data subject identifies themself as the owner of a customers portal account (customers.gitlab.com). After submission the automated checks will return a risk score if a portal account is found. The risk score is used to determine whether additional verification is needed to delete the portal account.
+This workflow applies to deletion requests where the data subject identifies themself as the owner of a customers portal account (customers.gitlab.com).
 
-When a risk score of medium or high is generated, the user should be sent the `Medium Risk cDot Verification Question` message ONLY IF the customer portal account has an active subscription. If there is not an active subscription, then you do not send the additional verification question. Users have 7 calendar days to respond. The `Support Engineer (Deletion)` task should remain open during this time.
+- If a customers portal account is located, mark the `Support Engineer (Zendesk/cDot Deletion)` task as complete.
+- If a customers portal acount is not located, mark the `Support Engineer (Zendesk/cDot Deletion)` task as not found.
 
-If the automated checks do not find a portal account, the user will be notified via email message generated from the system. No action is required from Support. 
+Support Engineers do not perform the deletion of customers portal account. After the `Support Engineer (Zendesk/cDot Deletion)` task is resolved, a separate task will be triggered for a Console Engineer to delete the account.
+
+The system will automatically send the user a message to inform them that their request has been fulfilled once all related tasks are completed.
 
 #### Deceased Account Owner Deletion
 
-This workflow applies to deletion requests submitted by an authorized agent or a Designated Account Successor.
+This workflow applies to deletion requests submitted by an authorized agent or a [Designated Account Successor](https://docs.gitlab.com/user/profile/account/account_succession/) for an individual user. This workflow does not apply to a deletion request submitted by a Designated Account Manager, as that authority ceases upon the death of the account owner.
 
-NOTE: In 18.6 GitLab released a feature that allows GitLab.com users to designate an account successor and an account manager. In the event a deletion request is submitted by a designated Account Manager, this workflow does not apply; the account manager would be granted full access to the account and they should be instructed to self-serve for a deletion request.
+The following form entries are verified using built-in automated checks:
+* Email address (must exist)
+* Username (must exist)
+* Username and email must match for the same account
+* Account is not an Enterprise Account
 
+Please Note: On the form we ask for the email address in a specific order of preference:
 
+1) Primary or secondary email address on the account (used when the authorized agent has access to the account owner email)
+2) Account Success email address (used when the authorized agent was added as a Designated Account Successor)
+3) Email of the authorized agent (used when the authorized agent does not know what email was included when they were added as a Designated Account Successor, or if they do not know the email address connected to the account).
 
+After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the {need the support workflow} _(internal only)_, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
 
+If the automated checks do not find a user account, the requestor will be notified via email message generated from the system once all system tasks are completed.
 
+As additional automation is added to the system, a deletion request submitted by an authorized agent or Designated Account Successor will be placed on hold until the Privacy Team validates that the legal requirements hav been met. Once this validation is complete, the request will resume and should follow the [Individual User Deletion](#individual-user-deletion) workflow.
 
-
-
-
+The system will automatically send the requestor a message to inform them that their request has been fulfilled once all tasks are completed.
 
 #### **Data Access Requests**
 
-Users can request the following to obtain information about their data. Use this workflow for requests to access full details about what data we have on the user.
+An access request provides a data subjet with information about the personal data that GitLab processes about them. Only individual users may submit an access request. GitLab is not the Controller of personal data for enterprise users, therefore we are not able to fulfill an access request when the account is designated as an enterprise user. The following form entries are verified using built-in automated checks:
 
-- Data Access Request (provide all data from all systems GitLab has related to the user)
-- General Questions (any other inquiries related to the users data)
+* Email address (must exist)
+* Username (must exist)
+* Username and email must match for the same account
+* Account is not an enterprise user
 
-Use the following workflows based on the type of request submitted.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (_internal only_). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
-1. [ ] Support Engineer: Ensure the user has replied from the same email on the request issue. If the user fails to respond within 7 calendar days, close the issue using the following snippet, and apply the `Account Verification Failed` `data-access-request::denied` and `denied-reason::no_response` labels to the issue:
+There is 1 task assigned to Support Engineers for access requests, however it combines querying and pulling data from two separate systems.
 
-<details>
-  <summary markdown="span">Request Closed - No  Response to Verify Email</summary>
+When an account is identified in either system:
+- Download the cDot/Zendesk Google sheet template from the Personal Data Requests shared drive folder and input the field values located in the system(s).
+- Ensure you are downloading a blank sheet template and not saving a populated sheet in the shared drive.
+- Once populated, upload the sheet to the `Support Engineer (Access)` task and mark as complete.
 
-  <p>Greetings,</p>
+If an account is not identified in either system, mark the `Support Engineer (Access)` task as not found.
 
-  <p>We have not heard back from you, which is required in order to validate your email address before we process your request. We will now close this request. If you still wish to proceed please feel free to submit a new request via our [Personal Data Request Form](https://support.gitlab.io/personal-data-request/).</p>
+The system will automatically send the user a message to inform them that their request has been fulfilled once all tasks are completed.
 
-  <p>Regards,</p>
-</details>
-
-1. Review the requested data by the user. If the requested data is out of scope, apply the `data-access-request::denied` label to the issue:
-
-<details>
-  <summary markdown="span">Request Closed - Out of Scope</summary>
-
-  <p>Greetings,</p>
-
-  <p>You've opened a Data Access Request which is used specifically to obtain a copy of any personal data GitLab holds on you. In the course of filing this request, you've asked for data beyond the scope of what can be provided.</p>
-
-  <p>Usage and other out-of-scope account data can be obtained by logging into your GitLab.com account and cannot be provided through a Data Access Request. If you have specific questions about this kind of data, please review your options for support at https://about.gitlab.com/support.</p>
-
-  <p>Regarding this request, we can:</p>
-
-  <ul>
-  <li>continue the process and provide a report of all in-scope personal data.</li>
-  <li>close this request with no further action.</li>
-  </ul>
-
-  <p>Please let us know how you would like to proceed. </p>
-
-  <p>Regards,</p>
-
-</details>
-
-1. In the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new), create a new confidential issue using the [personal_data_access_request](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?issuable_template=personal_data_access_request) template, populating the title with the email address of the original request.
-1. **Follow the instructions in the top of the template**, then complete each step in the issue that begins with `Support Engineer:` in order.
 
 #### **Data Export Requests (Right to Portability)**
 
-Use this workflow for data export request submissions. Note that we can only action on this if the request is for personal namespace projects, or projects in groups where the user is the *only* member. This workflow cannot be completed if the request indicates the user's country is Cuba, Iran, North Korea, Syria, Russia, Belaru or the Crimea, Donetsk or Luhanks regions of Ukraine as these are embargoed countries and we are not permitted under Trade Compliance laws to engage with individuals in those locations. You can visit the [#privacy-team_help](https://gitlab.slack.com/archives/C04357HVCJD) Slack channel if you have any questions.
+This workflow applies only for data export requests and NOT for data portability requests. Please note that this data subject request type is not currently available in the [Privacy Center](https://privacy.gitlab.com). It will likely be offered in FY27Q1. However a Support Ticket for a data export or data portability request should utilize this workflow for an individual GitLab account owner (free and paid).
 
-1. The user will receive an auto-response directing them to [the project export steps for self-serve](https://docs.gitlab.com/user/project/settings/import_export/#export-a-project-and-its-data). Keep this issue opened for 7 days and close after that time if there are no further updates. Apply the `Export Request::self-serve` label.
-1. If the user is located in an embargoed country they will receive an auto-response informing them that GitLab is unable to fulfill their request and the Issue will be auto-closed
-1. If the user runs into any issues using the self-serve steps, they can reply to the auto-response with more details about the error they are receiving. If they reply *after* the issue has been closed, re-open the issue.
-1. Before we continue to assist, we must validate their identity. Manually send the customer the [Verification Challenge questions](https://internal.gitlab.com/handbook/support/#account-verification-challenge-questions) through the issue. Users have a total of **7 calendar days** to respond to the challenge questions.
-1. Follow the same steps we use for account deletion requests to validate their account:
-    - [Await challenges](/handbook/support/workflows/account_deletion_access_request_workflows#step-1-await-challenges)
-    - [Evaluate answers](/handbook/support/workflows/account_deletion_access_request_workflows#step-2-evaluate)
-1. Only if the user passes account validation, start the process to get them project exports.
-   1. If the user cannot sign in, export project using [the UI](https://docs.gitlab.com/user/project/settings/import_export/#export-a-project-and-its-data) or [the API](https://docs.gitlab.com/api/project_import_export/#schedule-an-export).
-   1. If there are errors, follow [the project exports workflow](/handbook/support/workflows/exporting_projects). You can also search ZenDesk for examples of past project export tickets from *paid* customers for additional troubleshooting help and ideas.
-1. Upload the project exports to a new folder in the "Personal Data Requests" shared drive. Share the request specific folder with the user and let them know they should download the files within 7 days.
-1. After 7 days, unshare the request related folder and ask them to confirm they have the files.
-1. Once their issue is resolved, close the issue and apply the `Export Request::complied` label.
+Data Portability applies when the individual wishes to migrate from GitLab to another platform. At this time, GitLab only provides instructions for self-service via the Project Import and Export functionality; the destination platform provides the migration documentation a user will need to migrate or port from one platform to another. GitLab is unable to provide instruction or support for this.
 
-**Important Note:** Because we can not deny free users from support to export their data if they run into a problem, we will need to assist them through the issue (not ZenDesk).
+A Data Export request follows a similar workflow as an Access Request, with a narrowed scope. We can only take action on export requests for personal projects, or projects in groups where the user is the *only* member. This workflow cannot be completed if the request indicates the user's country is Cuba, Iran, North Korea, Syria, Russia, Belaru or the Crimea, Donetsk or Luhanks regions of Ukraine as these are embargoed countries and we are not permitted under Trade Compliance laws to engage with individuals in those locations. Reach out in the [#privacy-team_help](https://gitlab.slack.com/archives/C04357HVCJD) Slack channel if you have any questions.
 
-#### **General Questions**
+###### **Step 1:** Verify User region
 
-Use this workflow for general question submissions.
+Verify that the user's region is not one of the embargoed countries listed above. If it is, send the `Embargoed Country` message and mark the task as an exception.
 
-1. If the question is something Support can answer, respond to the user's inquiry.
-1. If needed, engage a Support Manager or the Privacy team for guidance and messaging. You can visit the [#privacy-team_help](https://gitlab.slack.com/archives/C04357HVCJD) Slack channel to ask for help.
-1. Close the issue once the users question(s) have been answered.
+###### **Step 2:** Provide instruction for Self-Service
+
+Send the user the `Project Export Self-Serve` message. The user has 7 days to respond with any issues using the self-service steps. The `Support Engineer (Access)` task should remain open during this time.
+   - If the user does not respond after 7 days, add a note to the `Support Engineer (Access)` task that no response was received and mark as an exception.
+   - If the user does seek further assistance AND the request has a medium or high risk rating, send either the `Medium Risk GitLab Account Verification Question` message (ONLY if the user has any private projects) or the `High Risk GitLab Account Verification Question` message to the data subject. Users have 7 calendar days to respond to those questions. The `Support Engineer (Access)` task should remain open during this time. 
+
+Please Note:  We cannot deny free users from support to export their data if they encounter problems exporting their data; however, all assistance and communication should be done within the privacy request and not through a Zendesk Support Ticket.
+
+##### **Step 3:** Begin the Export
+
+Once the user passes additional verification, where required, proceed to start the process to get the project exports.
+
+- If the user cannot sign in, export only personal namespace projects or projects in groups where the user is the only member using the [UI](https://docs.gitlab.com/user/project/settings/import_export/#export-a-project-and-its-data) or the [API](https://docs.gitlab.com/api/project_import_export/#schedule-an-export).
+- If there are errors, follow the [project exports for customers](https://handbook.gitlab.com/handbook/support/workflows/exporting_projects/) workflow. If you need additional troubleshooting help or ideas you can search ZenDesk for examples of past project export tickets from paid customers.
+- Upload the project export to the `Support Engineer (Access)` task and send the `Project Export Complete` message and mark the task as complete.
 
 ## Exceptions
 
@@ -325,13 +312,10 @@ If you're ever unsure if a particular scenario requires escalating, reach out to
 
 ## Forum User Deletion
 
-A user can additionally request that their GitLab forum account be deleted if the request comes from the Personal Data Request form. We can only delete users from the GitLab forum and have no control over the Discourse platform. To delete a forum user:
+A data subject can additionally request that their GitLab forum account be deleted. We can only delete users from the GitLab forum and have no control over the Discourse platform. This request type is currently not available via the Privacy Center however a request may come in through a support ticket. To delete a forum user:
 
 1. Ask the user for their user profile link, their forum username, and email address. The email address they are submitting from must match that of the username and they must have responded at least once.
 1. Tag one of the [forum admins](https://forum.gitlab.com/about) in an internal comment on the issue and ask them to delete the user and relevant posts.
 1. Comment back that the user has been removed.
-1. Apply the label `~deletion request::complied` to the issue.
 
-## References
 
-- [Account Deletion & Data Access Requests - Introduction](/handbook/support/workflows/personal_data_access_account_deletion/)
