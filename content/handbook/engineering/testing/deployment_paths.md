@@ -21,11 +21,14 @@ graph TB
         F --> G[Deploy to Staging Canary<br/>gstg-cny]
         F -.Parallel.-> H[Deploy to Staging Ref<br/>gstg-ref<br/>Sandbox Testing]
         
-        G --> I[E2E Smoke Tests<br/>gstg-cny]
+        G --> I[Full Tests (non-blocking)<br/>gstg-cny]
+        G --> J[Smoke Tests target Main Stage (blocking)<br/>gstg-cny]
+        G --> K[Smoke Tests target Canary Stage (blocking)<br/>gstg-cny]
         I --> J[Deploy to Production Canary<br/>gprd-cny]
         
-        J --> K[E2E Smoke Tests<br/>gprd-cny]
-        K --> L[Baking Period<br/>30 minutes]
+        J --> K[Smoke Tests target Main Stage<br/>gstg-cny]
+        J --> L[Smoke Tests target Canary Stage<br/>gstg-cny]
+        K --> L[Wait Period<br/>30 minutes]
         
         L --> M[Manual Promotion]
         
@@ -33,8 +36,6 @@ graph TB
         M --> O[Baking Period<br/>30 minutes]
         
         N --> P[E2E Tests<br/>gstg]
-        P --> Q[Post-deployment Migrations<br/>gstg]
-        Q --> R[E2E Tests<br/>gstg]
         
         O --> S[Production Checks]
         S --> T[Deploy to Production<br/>gprd]
@@ -67,3 +68,11 @@ graph TB
     style AF fill:#2ca02c
     style H fill:#9467bd
 ```
+
+## Post-Deployment Migrations
+
+Post-deployment migrations have their own dedicated workflow and are not guaranteed to run within a specific timeframe. The deployment team reserves the right to run them when deemed necessary. However, they are always executed prior to release management tasks. For more details, see the [Post-Deploy Migration (PDM) Execution](https://handbook.gitlab.com/handbook/engineering/deployments-and-releases/deployments/#post-deploy-migration-pdm-execution) section in the deployments handbook.
+
+## Related Documentation
+
+For additional context on the deployment process, refer to the [Deploying Packages](https://handbook.gitlab.com/handbook/engineering/deployments-and-releases/deployments/#deploying-packages) section in the deployments and releases handbook.
