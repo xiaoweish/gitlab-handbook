@@ -250,4 +250,4 @@ Below is a full list of our UX Research team handbook content:
 - [Tracking gold, silver, and bronze UX research projects](/handbook/product/ux/ux-research/tracking-research-projects/)
 - [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/)
 - [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/)
-- [USAT+ Survey](/handbook/product/ux/ux-research/usat-plus/) 
+- [USAT+ Survey](/handbook/product/ux/ux-research/usat-plus/)
