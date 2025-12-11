@@ -138,10 +138,10 @@ Use the following searches to track completed style-related issues:
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
-To learn more about translation and internationalization at GitLab, visit the Import and Integrate direction page and Manage stage Category Direction page on [Internationalization](https://about.gitlab.com/direction/foundations/import_and_integrate/internationalization/).
+To learn more about translation and internationalization at GitLab, visit the page on [Internationalization](https://handbook.gitlab.com/handbook/marketing/localization/category_internationalization/).
 For a step-by-step guide to translation contributions, read [Translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
 
-The [docs.gitlab.com](https://docs.gitlab.com/) site is not included in the community efforts to internationalize GitLab. Discussion on translating documentation into other languages is included in [this issue](https://gitlab.com/gitlab-org/gitlab/-/issues/15471#note_214823504).
+The [docs.gitlab.com](https://docs.gitlab.com/) site is now available in both English and Japanese. To learn more about our localization process, visit the page on [GitLab Product Documentation Localization](https://handbook.gitlab.com/handbook/marketing/localization/tech_docs_localization/).
 
 ## Assignments
 
