@@ -37,7 +37,7 @@ In case the alertmanager failed to trigger a slack alert, we can always find the
 
 ### How to check the logs emitted by the service?
 
-Runway uses GCP Cloud Logs to manage logs emitted by the service. The logs for the service are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/logs?project=gitlab-runway-production).
+Runway uses GCP Cloud Logs to manage logs emitted by the service. The logs for the service are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/observability/logs?project=gitlab-runway-production).
 
 #### Additional References
 
