@@ -257,7 +257,10 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - IMOC typically not required
 - May engage for complex coordination
 
+
 ## Quick Reference
+
+
 
 ### S1 Incident Checklist
 ```plaintext
