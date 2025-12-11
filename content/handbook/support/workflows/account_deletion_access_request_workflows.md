@@ -10,15 +10,15 @@ controlled_document: true
 
 ## Purpose
 
-This document contains instructions on how to process each type of data subject request, including account deletion and data access. It is split into two stages; **Submission Handling** and **Request Processing**, to be followed in that order. Each request will go through the same flow from opening to completion that is outlined in the chart below. **All requests must be fulfilled within the legally permitted time frame according to the jurisdiction of the data subject.**
+This document contains instructions on how to process each type of data subject request, including account deletion and data access. It is split into two stages; **Submission Handling** and **Request Processing**, to be followed in that order. **All requests must be fulfilled within the legally permitted time frame according to the jurisdiction of the data subject.**
 
 ## Procedure
 
 ### **Stage 1:** Submission Handling
 
-We are only able to process Account Deletion and Data Access requests if they are submitted through the [Privacy Center](https://privacy.gitlab.com/). If a request is received via any other method, we will close it and direct the user to open a request through the Make a Privacy Request button on the Privacy Center. The Privacy Center is powered by Transcend and references to "the system" are references to the Transcend platform where privacy requests are ingested and processed.
+We are only able to process privacy requests if they are submitted through the [Privacy Center](https://privacy.gitlab.com/). If a request is received via any other method, we will close it and direct the user to open a request through the Make a Privacy Request button on the Privacy Center. The Privacy Center is powered by Transcend and references to "the system" are references to the Transcend platform where privacy requests are ingested and processed.
 
-When a user submits a request through the Privacy Center, the system automatically creates a new request, *even for invalid requests*. All communication with the user will take place within the privacy request.
+When a user submits a request through the Privacy Center, the system automatically creates a new request, *even when no GitLab account exists*. All communication with the user will take place within the privacy request.
 
 <details>
 <summary markdown="span">To send a message to the data subject within the privacy request</summary>
@@ -32,7 +32,7 @@ When a user submits a request through the Privacy Center, the system automatical
 </details>
 
 
-The purpose of this stage is to instruct you on how to close out invalid requests which are not submitted through the Privacy Center
+The purpose of this stage is to instruct you on how to close out requests which are not submitted through the Privacy Center
 
 #### Zendesk Submissions
 
@@ -70,7 +70,7 @@ Find the appropriate workflow below to process privacy requests, based on the re
 
 - [Deletion Requests](#deletion-requests)
 - [Data Access Requests](#data-access-requests)
-- [Data Export](#data-export-requests-right-to-portability)
+- [Data Portability Requests]_(coming soon)_
 
 As a reminder, before processing a request you should make sure that you have already [Streamlined Your Workflow](/handbook/support/workflows/personal_data_access_account_deletion#streamlining-your-workflow) to make requests easier to process.
 
@@ -78,24 +78,24 @@ As a reminder, before processing a request you should make sure that you have al
 
 The following are the types of requests that a user can submit. Click the link for each to jump to the associated workflow for processing that request.
 
-- Deletion by an individual user (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data)
-- Deletion by an enterprise user (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; subject to Enterprise Account Owner authorization)
-- Customer Portal Account Deletion (deletes personal data in customers.gitlab.com only)
-- Deletion for a Deceased User (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; must be submitted by an authorized agent)
-- Marketing Deletion (deletes marketing and sales-related personal data only)
+- [Deletion by an individual user](#individual-user-deletion) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data)
+- [Deletion by an enterprise user](#enterprise-user-deletion) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; subject to Enterprise Account Owner authorization)
+- [Customer Portal Account Deletion](#customer-portal-deletion) (deletes personal data in customers.gitlab.com only)
+- [Deletion for a Deceased User](#deletion-for-deceased-account-owner) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; must be submitted by an authorized agent)
+- [Marketing Deletion](#marketing-deletion) (deletes marketing and sales-related personal data only)
 
 Currently, only deletions by an individual user or an enterprise user are validated with automated checks upon submission. Marketing deletions will automatically be processed. A deletion request for a deceased user will undergo additional verification steps due to legal requirements related to proof of authority to act.
 
-##### **Individual User and Enterprise User Deletion**
+##### **Individual User Deletion**
 
-This workflow applies to deletion requests where the data subject identifies themself as an individual user or where the data subject identifies themself as an enterprise user. There is an extra section of the workflow that only applies to enterprise users. The following form field entries are verified using built-in automated checks:
+This workflow applies to deletion requests where the data subject identifies themself as an individual user. The following form field entries are verified using built-in automated checks:
 
 - Email address (must exist)
 - Username (must exist) 
 - Username and email must match for the same account
-- Account is verified as an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/) or not an enterprise user.
+- Account is not an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/).
 
-After submission, the automated checks will return a risk score if a GitLab.com account is found. The risk score is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk score is calculated in the Support Workflow pages (_internal only_). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (_internal only_). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
 ###### **Step 0:** Check for duplicate requests
 
@@ -103,54 +103,68 @@ Check for existing requests from the user by navigating to the Incoming Request 
 
 PLEASE NOTE: There are 2 separate tasks assigned to Support Engineers for deletion requests.
 
-`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account _can be deleted_ and if so to perform the deletion.
+`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account _can be deleted_ and if so to perform the deletion. _Currently the step-by-step actions are also visible in the email delivering the task._
 
-`Support Engineer (Deletion)` serves to determine whether a customer portal account and Zendesk account exist for the user. No deletion takes place within this task, however, it serves as a trigger for other subsequent tasks assined to a console engineer to perform the Zendsk and customer portal account deletion.
+`Support Engineer (Zendesk/cDot Deletion)` serves to determine whether a customer portal account and/or Zendesk account exist for the user. No deletion takes place within this task, however, it serves as a trigger for subsequent tasks to be assigned to console engineers to perform the Zendsk deletion and to Support Readiness to delete the customer portal account.
 
-###### **Step 1:** Review Risk Score and Send Additional Verification Questions
+###### **Step 1:** Review Risk Rating, Confirm Account Type and Send Additional Verification Questions
 
-When a risk score of medium or high is generated by the automated checks, the user should be sent either the `Medium Risk GitLab Account Verification Question` message or the `High Risk GitLab Account Verification Question` message ONLY IF the user has any private projects. If there are no private projects, you do not send the additional verification questions. Users hae 7 calendar days to respond to those questions. The `Support Engineer (GitLab Deletion)` task should remain open during this time.
+1.1. - Is the account an Enterprise User
+
+On the Details tab of the request, if the Data Subject type is `Enterprise User` **AND** the automated checks also indicate that the account is for an Enterprise User, STOP and follow the Enterprise User Deletion workflow below.
+
+1.2 - Review Risk Rating
+
+When a risk rating of medium or high is generated by the automated checks, the user should be sent either the `Medium Risk GitLab Account Verification Question` message or the `High Risk GitLab Account Verification Question` message ONLY IF the user has any private projects. If there are no private projects, you do not send the additional verification questions. Users hae 7 calendar days to respond to those questions. The `Support Engineer (GitLab Deletion)` task should remain open during this time.
 
 ###### No Response
 
-If the user fails to respond within 7 calendar days, mark the task as an `Exception`.
+If the user fails to respond within 7 calendar days, mark the task as an `Exception` and add a note that the user failed to respond to verification.
 
 
-###### **Step 1.5:** Blocked or Banned Accounts
+###### **Step 2:** Blocked or Banned Accounts
 
 If the user account is not blocked or banned, skip this section.
 
 If the user is blocked due to a user deleting their own account, send the `Blocked Account Deletion Request` message, then mark the `Support Engineer (GitLab Deletion)` task as Complete.
 
-If the account is blocked or banned and additional verification questions are needed, once passing responses are validated, proceed to follow the [reinstating a blocked account](https://handbook.gitlab.com/handbook/support/workflows/reinstating-blocked-accounts/#blocked-accounts) workflow. Generally a Trust and Safety issue will be required for evaluation. The `Support Engineer (GitLab Deletion)` task will need to remain open until a determination is made. You can add a note to the task to indicate that a security review has been requested. Send the `Security Review Requested` message to the data subject. 
+If the account is blocked or banned and additional verification questions are needed, once passing responses are validated, proceed to follow the [reinstating a blocked account](https://handbook.gitlab.com/handbook/support/workflows/reinstating-blocked-accounts/#blocked-accounts) workflow. Generally a Trust and Safety issue will be required for evaluation. The `Support Engineer (GitLab Deletion)` task will need to remain open until a determination is made. You should add a note to the task to indicate that a security review has been requested. Send the `Security Review Requested` message to the data subject. 
 
 If the account is unblocked or unbanned, send the `Security Review Complete` message to the data subject, then follow the rest of the process as normal.
 
-If the account remains blocked or banned, send the `Security Review Denied` message to the data subject, then mark the `Support Engineer (GitLab Deletion)` task as an Exception under Step 2.
+If the account remains blocked or banned, send the `Security Review Denied` message to the data subject, then mark the `Support Engineer (GitLab Deletion)` task as an Exception under Step 3.
 
-###### **Step 2:** Proceed with Deletion
+###### **Step 3:** Proceed with Deletion
 
-<details>
-<summary markdown="span">For Enterprise User - complete the following steps first before proceeding</summary>
+Unless the condition in Step 3.1 exists, perform the steps in 3.2 to delete the GitLab account.
 
-An Enterprise User account cannot be deleted without the permission of the enterprise account owner. Upon request submission, the automated checks will run and confirm if the account is an enterprise user. As with a deletion from an individual user, a risk score is also generated to be used for determining if additional verifiation is needed - this applies for enterprise user accounts as well. 
+3.1 - **Account Already Deleted**
 
-When an individual submits a deletion reuqest and indicates they are an enterprise user, send the `Enterprise User` message to the data subject. They have 7 calendar days to respond back if they want us to attempt to contact the organization system administrator. 
+It is possible that the user may have deleted their GitLab account after submitting the request. In such cases it will not be possible to perform further account verification or progress the request. Send the `Account Already Deleted` message to the data subject and mark the `Support Engineer (GitLab Deletion)` task completed.
 
-- If the data subject does not respond within 7 days AND the organization administrator has not provided written instructions to delete the account through a Support Ticket, send the `No Enterprise Admin Permission-Deletion` message to the data subject and mark the task as an Exception.
-- If the data subject asks for us to attempt to contact the organization administrator for permission to delete the account, this should be done utilizing the (INSERT SUPPORT WORKFLOW). Give the administrator 10 calendar days to respond.
-   - If permission is granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket, then proceed as below.
-   - If permission is not granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket to document no permission was received, then mark the task as an exception.
- </details>
+3.2 - **GitLab Account Deletion**
+- Delete any groups that are blocking deletion - such as groups where the user is the sole owner. There is a 30 day delay for [group deletion](https://docs.gitlab.com/user/gitlab_com/#delayed-group-deletion) on GitLab.com, so after deleting the group go to Advanced Settings and select `Delete group immediately` to complete the deletion.
+- Initiate user deletion with `Delete user and contributions`. Note that this will not delete projects that the user has joined and the user is not the sole owner of. However it will delete any personal projects the user created.
+- Verify the user has been fully deleted, as deletion can be delayed.
+- Add or edit an existing .csv to perform the deletion in the GitLab Data Platfrom, following only the [Deleting Data](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data) section of the [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data).
+- Upload the latest version of the .csv to the GDPR folder.
 
-In the `Support Engineer (GitLab Deletion)` task perform the account deletion steps.
+3.3 - In the `Support Engineer (GitLab Deletion)` task:
 
-- Mark as `Complete` when all of the user account deletion steps are completed
-- Mark as an `Exception` if the user fails additional verification questions or the account cannot be unblocked or unbanned in order to be deleted. Add a note to the taks to indicate why it is marked as an exception.
+- Mark as `Complete` when all of the user account deletion steps are completed.
+- Mark as an `Exception` if the user fails additional verification questions or the account cannot be unblocked or unbanned in order to be deleted. Add a note to the tasks to indicate why it is marked as an exception.
 
-**Account already deleted**
+###### **Step 4:** Check Zendesk and Customers Portal for account
 
-It is possible that the user may have deleted their GitLab.com account after submitting the request. In such cases it will not be possible to perform further account verification or progress the request. Send the `Account Already Deleted` message to the data subject and mark the `Support Engineer (GitLab Deletion)` task completed.
+- If an account is located in both systems, mark the `Support Engineer (Zendesk/cDot Deletion)` task as Complete.
+- If an account is not located in either system, mark the `Support Engineer (Zendesk/cDot Deletion)` task as Not Found.
+- If an account is found in only one of the systems, mark the `Support Engineer (Zendesk/cDot Deletion)` task as an Exception and add a note to indicate in which system an accoun was found.
+
+Support Engineers do not perform the deletion of Zendesk or Customers Portal accounts. After the `Support Engineer (Zendesk/cDot Deletion)` task is resolved, a separate task will be trigger for a Console Engineer to delete the customers portal account and/or a Support Readiness Specialist to delete the Zendesk account.
+
+The system will automatically send the user a message to inform them that their request has been fulfilled once all tasks are completed.
+
+
 
 ##### Marketing Deletion
 
