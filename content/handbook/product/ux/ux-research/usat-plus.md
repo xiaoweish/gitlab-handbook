@@ -180,10 +180,14 @@ For questions about USAT+ methodology, administration, or results, reach out to 
 
 ## Related Resources
 
+
 ### USAT+ Reports
+
 - [FY26 Q1 Report](https://docs.google.com/presentation/d/1fA1GSxKmEMu42CBr5cD47uKPFCq7vIfQrKj2Eks0pOU/edit?usp=drive_link) - First USAT+ data collection
 
+
 ### Historical Survey Reports
+
 - [FY25 Q3 USAT Report](https://docs.google.com/presentation/d/1zLtH5lc3GNx8dtzn8Q4y-fwXWyrccbdd0J263BEKkAE/edit?usp=drive_link)
 - [FY25 Q2 USAT Report](https://docs.google.com/presentation/d/1Oy8uM-1tD7wOfzrdieJrC9tHB2S6LuLijbDyE3zBmVE/edit?usp=drive_link)
 - [FY25 Q2 SUS Report](https://docs.google.com/presentation/d/1yrhtQFIAhfpDei1TZy3fr_KOtToezv2SayRVFkiXEYM/edit?usp=drive_link)
@@ -206,7 +210,9 @@ For questions about USAT+ methodology, administration, or results, reach out to 
 - [FY24Q2 Navigation Survey Report](https://docs.google.com/presentation/d/1bR5T0tPqrjef0P8iC6pjpiXGq-dgSlJnVMgAaGx9hK8/edit?usp=drive_link) 
 - [FY24Q1 Navigation Survey Report](https://docs.google.com/presentation/d/1xOrXJ6chrd3oTtQtBFnSjhxQJ3pl7O3WBujODV12jfc/edit?usp=drive_link)
 
+
 ### Related Handbook Pages
+
 - [USAT Metric](https://handbook.gitlab.com/handbook/product/ux/performance-indicators/usat/)
 - [System Usability Scale (SUS) Metric](https://handbook.gitlab.com/handbook/product/ux/performance-indicators/system-usability-scale/)
 - [UX Quality Metrics Framework](https://docs.google.com/document/d/14EUaiiJaYV27NtkugeTs48u_tqsQvs2EHjXXTJxBQf0/edit?usp=sharing)
