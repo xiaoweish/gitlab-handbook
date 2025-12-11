@@ -28,7 +28,7 @@ For long pages, consider creating a table of contents.
 -->
 
 > [!note]
-> This is a sub-blueprint for [Cloud-native development](../) (link pending until first MR is merged).
+> This is a sub-blueprint for [Cloud-native development](../)
 
 ## Summary
 
@@ -230,7 +230,7 @@ use the `CODEOWNERS` feature of GitLab to enforce component ownership boundaries
 
 ### Code Ownership Integration
 
-Each component directory is assigned to its owning team via `.gitlab/CODEOWNERS`:
+Each component directory is assigned to its **owning team** via `.gitlab/CODEOWNERS`:
 
 \```plaintext
 /components/gitaly/          @...
@@ -238,6 +238,9 @@ Each component directory is assigned to its owning team via `.gitlab/CODEOWNERS`
 /components/redis/           @...
 /components/gitlab-rails/    @...
 \```
+
+> [!note]
+> It should be enforced that code owners for components are always teams, never individuals.
 
 This integration provides:
 
