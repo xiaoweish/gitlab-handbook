@@ -243,7 +243,7 @@ Understanding neurodivergence can reframe challenges as differences in brain fun
 
 - [Neurodivergence and NeuroInclusion at GitLab](/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/_index.md) (parent page)
 - [NeuroInclusion in Practice – Learning Series](/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neuroinclusion-in-practice/)
-- [Support, Accommodations & Resources](/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neuroinclusion-support/)
+- [Support, Accommodations & Resources](/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neurodiversity-resources/)
 - [Disability, Neurodivergence & Accessibility (DNA)](https://about.gitlab.com/jobs/accessibility/)
 - [Being Inclusive](/handbook/company/culture/inclusion/being-inclusive/)
 - [Diversity, Inclusion & Belonging](/handbook/company/culture/inclusion/)
