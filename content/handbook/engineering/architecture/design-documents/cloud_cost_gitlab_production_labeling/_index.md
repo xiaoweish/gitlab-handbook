@@ -54,7 +54,7 @@ We propose a four-phase implementation approach:
 
 1. **Phase 1: Label High Cost Resources** - Focus on Cloud Storage, Pub/Sub, and Compute Engine resources, establishing baseline labeling for the highest cost areas
 2. **Phase 2: Establish Environment Type Governance** - Implement `gl_env_type` labeling and enforce it through OPA policies
-3. **Phase 3: Allocate Shared Infrastructure Costs** - Build allocation models for Kubernetes, HAProxy, Postgres, and Redis shared resources
+3. **Phase 3: Allocate Shared Infrastructure Costs** - Build allocation models for Kubernetes, HAProxy, Postgres, and Redis shared resources as they represent 93% of the compute engine cost
 4. **Phase 4: Coverage & Validation** - Validate labeling accuracy and refine allocation models
 
 This phased approach allows us to deliver value incrementally while learning from each phase to inform the next.
