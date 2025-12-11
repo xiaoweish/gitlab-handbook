@@ -342,9 +342,17 @@ Some examples of external dependency failures could include:
 
 #### Failure needs escalation
 
-If the failure is in a `smoke` test, it will block deployments. Please inform the release managers of the root cause and if a fix is in progress by Quality. On GitLab.com, you can use `@gitlab-org/release/managers`. In Slack, you can use `@release-managers`.
+Escalate when the following issues observed in any of the test suites:
+- There are failures in critical workflows and they don't resolve with 3 retries
+- The test execution time is increased by 20%
+- The failure could affect the performance and/or security of `GitLab.com`
+- The failure could make `GitLab.com` unavailable to a specific group of users/customers
 
-If the failure could affect the performance of `GitLab.com` production, or make it unavailable to a specific group of users, you can [declare an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
+Steps to follow:
+- Inform the release managers of the root cause and if a fix is in progress.
+  - On GitLab.com, you can use `@gitlab-org/release/managers`
+  - In Slack, you can use `@release-managers`
+- [Declare an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
 
 #### Notify group in all cases
 
