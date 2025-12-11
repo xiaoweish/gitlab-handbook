@@ -80,6 +80,7 @@ In addition to planned work, the Performance Enablement team will be responsible
 
 | Name | Description |
 | :---: | :--- |
+| [Sitespeed Online](https://gitlab.com/gitlab-org/quality/sitespeed-runway/)| Web-based tool for ad-hoc performance testing which is an implementation of [Sitespeed.io Online](https://github.com/sitespeedio/onlinetest). |
 | [GitLab Browser Performance Tool](https://gitlab.com/gitlab-org/quality/performance-sitespeed)| Tool that is a [SiteSpeed](https://www.sitespeed.io/) wrapper which measures frontend performance in browsers, providing insights into web page performance across GitLab environments. |
 | [GitLab Component Performance Tool](https://gitlab.com/gitlab-org/quality/component-performance-testing)| Tool which leverages containerization and automated testing to provide insights on individual component performance. |
 | [GitLab Performance Tool](https://gitlab.com/gitlab-org/quality/performance)| Tool to provide performance testing of any GitLab instance. |

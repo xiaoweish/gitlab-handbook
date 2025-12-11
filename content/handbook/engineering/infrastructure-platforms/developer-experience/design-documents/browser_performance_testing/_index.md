@@ -1,5 +1,5 @@
 ---
-title: "Browser Performance Testing"
+title: "Blueprint for Browser Performance Testing"
 status: accepted
 creation-date: "2025-04-23"
 authors: [ "@nprabakaran" ]
@@ -105,7 +105,7 @@ graph TD
 
 ### Track 2: Shift-Right (Production Monitoring)
 
-Deploy the Sitespeed.io Online setup via Runway on GCP VMs to enable regular performance testing against production environments (gitlab.com and staging.gitlab.com). This establishes performance baselines and monitors long-term trends, satisfying the Frontend team's requirements while providing valuable comparative data.
+Deploy the Sitespeed.io Online setup using Runway on GCP VMs to enable regular performance testing against production environments (gitlab.com and staging.gitlab.com). This establishes performance baselines and monitors long-term trends, satisfying the Frontend team's requirements while providing valuable comparative data.
 
 ### Data Flow Architecture for Production Monitoring
 
@@ -154,8 +154,8 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
    * Set up the following components as defined in the Runway architecture:
      * KeyDB for caching and job queuing
      * PostgreSQL for test metadata and configuration storage
-     * Minio (or equivalent S3 storage) for result storage
-     * Sitespeed.io test runners (version 36.4.1)
+     * S3 Buckets for result storage
+     * Sitespeed.io test runners
      * Online GUI and API components
    * Implement security best practices:
      * Change all default passwords
@@ -174,7 +174,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 3. **Set Up Monitoring and Visualization**
    * Configure Grafana dashboards for viewing performance metrics
    * Integrate with the Performance Results Datastore for centralized analytics
-   * Configure InfluxDB storage bucket for time-series performance data
+   * Configure Graphite storage for time-series performance data
    * Set up alert thresholds for critical performance degradations
 4. **Production Test Configuration**
    * Configure tests for gitlab.com environments
@@ -195,7 +195,6 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 
 1. **Leverage Existing CI/CD Resources**
    * Utilize existing CI/CD review apps or CNG instances rather than spinning up new environments
-   * Execute Sitespeed tests after E2E tests complete on the same environment
    * Consider building dedicated environments with CNG orchestrator if sharing with E2E tests introduces result variability
 2. **Baseline Establishment**
    * Create master branch baselines for each key page/workflow
@@ -215,7 +214,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 
 1. **User Journey Support**
    * Implement framework for defining custom user journeys
-   * Support feature flag testing via URL parameters
+   * Support feature flag testing through URL parameters
    * Allow teams to create specialized workflows
 2. **Documentation & Self-Service**
    * Create operational guides for teams
