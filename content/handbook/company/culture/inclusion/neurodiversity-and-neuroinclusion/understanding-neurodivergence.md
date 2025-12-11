@@ -256,4 +256,3 @@ Understanding neurodivergence can reframe challenges as differences in brain fun
 ---
 
 *This page follows GitLab's accessibility standards with clear headings, plain language, and logical structure.*
-
