@@ -176,7 +176,7 @@ For the full psychometric analysis and detailed question mappings, see the [USAT
 
 ## Questions?
 
-For questions about USAT+ methodology, administration, or results, reach out to the UX Research team in #ux-research. 
+For questions about USAT+ methodology, administration, or results, reach out to the UX Research team in #ux-research.
 
 ## Related Resources
 
