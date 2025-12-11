@@ -1,23 +1,35 @@
 ---
-title: "Neurodiversity Resources"
-description: "This page provides resources for team members, managers and those who identify as neurodivergent"
-canonical_path: "/company/culture/inclusion/neurodiversity-resources/"
+title: Support, Accommodations & Resources
+description: How to access support, request accommodations, and find resources for neuroinclusive work at GitLab.
+page_type: handbook
 ---
 
-## The purpose of Neurodiversity Resources
+## Support, Accommodations & Resources
 
-- Provide resources for those who identify as neurodivergent, to help them navigate remote work, management difficulties and other situations and challenges that they may face at work.
-- Provide team members and managers+ resources to help provide a better team member experience for their colleagues and direct reports who identify as neurodivergent.
+This page provides support pathways, accommodation processes, and resources for neurodivergent team members and anyone supporting neuroinclusive work at GitLab.
+
+---
+
+> **Quick Links:**  
+> - [Request accommodations via HelpLab](https://helplab.gitlab.systems/)  
+> - [Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy)
+> - [Join the Disability & Neurodivergence TMRG](#community-and-connection)  
+> - [Access Modern Health support](https://about.gitlab.com/benefits/)
+
+---
+
+## Workplace Accommodations
+
+We're creating environments where disabled and neurodivergent individuals don't just participate - they thrive, lead, and shape the future of work. Through our commitment to removing barriers and fostering belonging, we're establishing GitLab as a leader in inclusive workplaces where accessibility is embedded in everything we do.
+**For current team members:**  
+For information on how to request accommodations, types of accommodations available, and the interactive process, visit the [Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy).
+
+**For candidates and applicants:**  
+If you're interviewing with GitLab and need accommodations during the recruitment process, visit our [Disability, Neurodivergence & Accessibility page](https://about.gitlab.com/jobs/accessibility/).
+
+---
 
 ## Resources for those who identify as neurodivergent
-
-### Access & Accommodations
-
-Team members can explore available adjustments, assistive tools, and country-specific processes through the following resources:  
-
-- [Accessibility & Accommodations Handbook](https://internal.gitlab.com/handbook/people-group/diversity-inclusion-belonging/accessibility-and-accommodations/)  
-- [Global Accessibility and Accommodations Policy](/handbook/people-policies/)  
-- Contact **Team Member Relations** via HelpLab
 
 - GitLab's Employee Assistance Program, [Modern Health](/handbook/total-rewards/benefits/modern-health/), offers resources to support team members that identify as neurodivergent:
   - **Digital Content**: Modern Health offers [digital resources](https://my.joinmodernhealth.com/resources) that may be helpful, such as meditations for sensory mindfulness and programs that offer strategies for focus.
