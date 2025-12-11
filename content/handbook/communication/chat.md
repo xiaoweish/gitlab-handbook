@@ -117,6 +117,17 @@ Group channels (prefixed with a `g_`) correspond to a [DevOps Stage group](/hand
 - **[`#g_create_source-code`](https://gitlab.slack.com/archives/g_create_source-code)**: Channel for the [Source Code](/handbook/product/categories/#source-code-group) development group.
 - **[`#g_geo`](https://gitlab.slack.com/archives/g_geo)**: Dedicated to the [Geo group](/handbook/engineering/infrastructure-platforms/tenant-scale/geo/).
 
+#### Professional Services Channels (ps-)
+
+These channels are used for communication about specific Professional Services projects. Depending on many circumstances, they can be internal, external, public, or private. Similar to account channels, we recommend using ps-XYZ-internal and ps-XYZ-external naming conventions to be explicitly clear.
+
+Because GitLab can be delivering multiple professional services projects for a single customer, it can be relevant to include a few keywords in the channel's name.
+
+**Fictitious Examples**
+
+- *ps-acme-migration-internal*: An internal channel to discuss the migration project delivered for ACME Inc.
+- *ps-acme-cicd-transformation-external*: A external channel (customers can be invited here) to discuss the CI/CD Transformation project delivered for ACME Inc.
+
 #### Location Channels (loc_)
 
 These channels are used to help GitLab team-members who are in the same general region of the world to talk about get-togethers and other location-specific items. They are also instrumental if you're going to be visiting somewhere else in the world - there might be a GitLab team-member or two nearby! Feel free to join the channel temporarily to chat with GitLab team-members who live there, and see if there is an opportunity to connect during your trip.
