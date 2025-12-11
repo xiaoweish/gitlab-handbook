@@ -180,11 +180,9 @@ For questions about USAT+ methodology, administration, or results, reach out to 
 
 ## Related Resources
 
-
 ### USAT+ Reports
 
 - [FY26 Q1 Report](https://docs.google.com/presentation/d/1fA1GSxKmEMu42CBr5cD47uKPFCq7vIfQrKj2Eks0pOU/edit?usp=drive_link) - First USAT+ data collection
-
 
 ### Historical Survey Reports
 
@@ -209,7 +207,6 @@ For questions about USAT+ methodology, administration, or results, reach out to 
 - [FY24Q3 Navigation Survey Report](https://docs.google.com/presentation/d/1no5K09jvCpq6J-PavW3tRrfEVeznM0jz1kqmVxIPpTE/edit?usp=drive_link) 
 - [FY24Q2 Navigation Survey Report](https://docs.google.com/presentation/d/1bR5T0tPqrjef0P8iC6pjpiXGq-dgSlJnVMgAaGx9hK8/edit?usp=drive_link) 
 - [FY24Q1 Navigation Survey Report](https://docs.google.com/presentation/d/1xOrXJ6chrd3oTtQtBFnSjhxQJ3pl7O3WBujODV12jfc/edit?usp=drive_link)
-
 
 ### Related Handbook Pages
 
