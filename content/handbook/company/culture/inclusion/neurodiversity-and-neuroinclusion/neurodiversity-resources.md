@@ -23,7 +23,7 @@ This page provides support pathways, accommodation processes, and resources for 
 
 We're creating environments where disabled and neurodivergent individuals don't just participate - they thrive, lead, and shape the future of work. Through our commitment to removing barriers and fostering belonging, we're establishing GitLab as a leader in inclusive workplaces where accessibility is embedded in everything we do.
 **For current team members:**  
-For information on how to request accommodations, types of accommodations available, and the interactive process, visit the [Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy).
+For information on how to request accommodations, types of accommodations available, and the interactive process, visit the [Global Accessibility and Accommodations Policy](/handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy).
 
 **For candidates and applicants:**  
 If you're interviewing with GitLab and need accommodations during the recruitment process, visit our [Disability, Neurodivergence & Accessibility page](https://about.gitlab.com/jobs/accessibility/).
