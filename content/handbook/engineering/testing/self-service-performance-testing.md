@@ -29,20 +29,15 @@ This guide enables teams to run their own performance regression testing for upg
 - GitLab.com account with token creation permissions
 - GCP project within your sandbox account
 
-### Time & Budget
-
-- **Total time commitment**: 1-2 weeks
-- **Active work**: ~3-4 days spread across the period
-
 ## Quick Decision Tree
 
 **Which test configuration should I use?**
 
-→ Use `60s_200rps.json` - aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k)
+→ Use `60s_200rps.json` - aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 
 **When should I involve Performance Enablement?**
 
-→ See [Escalation Criteria](#escalation-criteria)
+→ See [Escalation Criteria](#escalation-criteria)s
 
 ## Step-by-Step Process
 
@@ -110,7 +105,7 @@ This guide enables teams to run their own performance regression testing for upg
 #### 4.1 Compare Results
 
 - Compare baseline vs post-upgrade metrics
-- Check against [published thresholds](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k)
+- Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 - Identify any performance regressions
 
 #### 4.2 Document Findings
@@ -132,7 +127,7 @@ This guide enables teams to run their own performance regression testing for upg
 1. **Establish baseline**: Run test against current/pre-change image
 2. **Apply change**: Upgrade framework/language/component
 3. **Compare metrics**: Run same test against upgraded environment
-4. **Evaluate against thresholds**: Check results against [published Reference Architecture thresholds](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k)
+4. **Evaluate against thresholds**: Check results against [published Reference Architecture thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 
 ### Interpreting Results
 
@@ -206,12 +201,13 @@ Contact Performance Enablement if:
 
 ## Related Resources
 
-- [Performance Tools Guide](https://handbook.gitlab.com/handbook/engineering/testing/performance-tools/)
-- [GitLab Environment Toolkit Documentation](https://docs.gitlab.com/administration/reference_architectures/)
+- [Performance Tools Selection Guide](https://handbook.gitlab.com/handbook/engineering/testing/performance-tools/)
+- [Reference Architectures Documentation](https://docs.gitlab.com/administration/reference_architectures/)
+- [GitLab Environment Toolkit (GET)](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
 - [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance)
-- [Reference Architecture Benchmarks](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k)
-- [Example: Rails 7.2 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)
-- [Example: Ruby 3.3 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)
+- [Reference Architecture Benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest)
+- [Upgrade Example: Rails 7.2 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)
+- [Upgrade Example: Ruby 3.3 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)
 
 ## Questions or Feedback?
 
