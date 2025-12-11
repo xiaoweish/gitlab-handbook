@@ -61,10 +61,12 @@ How we talk about neurodivergence shapes how people experience work. At GitLab, 
 Both approaches can be respectful.
 
 **Identity-first language** treats neurodivergence as an integral part of identity:
+
 - "Autistic person"
 - "Dyslexic person"
 
 **Person-first language** emphasizes the person:
+
 - "Person with autism"
 - "Person with dyslexia"
 
@@ -85,6 +87,7 @@ The term *condition* in this section refers to cognitive differences, not medica
 ADHD affects attention regulation, task initiation, working memory, motivation, and emotional regulation. People often describe having an "interest-based nervous system."
 
 **How it may show up at work:**
+
 - Deep focus on engaging projects; difficulty initiating less stimulating tasks
 - Time management challenges ("time blindness")
 - Rapid ideation and creative connections
@@ -92,6 +95,7 @@ ADHD affects attention regulation, task initiation, working memory, motivation, 
 - Thriving in dynamic environments
 
 **Common strengths:**
+
 - Creative problem-solving and innovation
 - Pattern recognition and lateral thinking
 - High energy and adaptability
@@ -105,6 +109,7 @@ ADHD affects attention regulation, task initiation, working memory, motivation, 
 Autism affects how people process information, communicate, and experience sensory input. It is best understood as a different cognitive style, not a linear spectrum.
 
 **How it may show up at work:**
+
 - Preference for written or async communication
 - Sensory sensitivity (noise, lighting, visual clutter)
 - Strong focus in areas of interest or expertise
@@ -113,6 +118,7 @@ Autism affects how people process information, communicate, and experience senso
 - Attention to detail and pattern recognition
 
 **Common strengths:**
+
 - Analytical and systems thinking
 - Reliability and high standards
 - Exceptional memory for detail
@@ -126,6 +132,7 @@ Autism affects how people process information, communicate, and experience senso
 Dyslexia affects how the brain processes written language, sequencing, and working memory. It has no link to capability or intelligence.
 
 **How it may show up at work:**
+
 - Spelling or grammar variations despite strong comprehension
 - Longer processing time for text-heavy content
 - Difficulty recalling verbal instructions without notes
@@ -133,6 +140,7 @@ Dyslexia affects how the brain processes written language, sequencing, and worki
 - Use of text-to-speech or writing support tools
 
 **Common strengths:**
+
 - Big-picture, conceptual thinking
 - Strong verbal communication and storytelling
 - Seeing patterns others may overlook
@@ -146,12 +154,14 @@ Dyslexia affects how the brain processes written language, sequencing, and worki
 Dyspraxia affects motor coordination, planning, spatial awareness, and organization.
 
 **How it may show up at work:**
+
 - Difficulty with rapid note-taking
 - Challenges switching between tools or managing digital workspace organization
 - Physical coordination differences that may affect typing speed or setup
 - Preference for structured workflows and checklists
 
 **Common strengths:**
+
 - Creative problem-solving and resourcefulness
 - Determination and resilience
 - Empathy and awareness of others' needs
@@ -164,6 +174,7 @@ Dyspraxia affects motor coordination, planning, spatial awareness, and organizat
 Some people identify as AuDHD — experiencing both autistic and ADHD traits.
 
 **How it may show up at work:**
+
 - Alternating between hyperfocus and fatigue
 - Heightened sensory or emotional sensitivity
 - Task-switching and prioritization challenges
@@ -171,6 +182,7 @@ Some people identify as AuDHD — experiencing both autistic and ADHD traits.
 - Strong system- and people-pattern recognition
 
 **Common strengths:**
+
 - Analytical precision + creative vision
 - Intense curiosity
 - Deep empathy and insight
@@ -194,6 +206,7 @@ Access to diagnosis, language, and support varies widely across countries and cu
 Most people — neurodivergent or not — have "spiky profiles": areas of exceptional skill alongside areas where support is helpful.
 
 Examples at work might include:
+
 - Strong analytical ability but difficulty prioritizing competing tasks
 - Excellent written communication but fatigue from frequent synchronous meetings
 - Exceptional pattern recognition but occasional forgetfulness with routine details
@@ -207,6 +220,7 @@ When we recognize spiky profiles, we can design systems that leverage diverse st
 Neurodivergent experiences are shaped by factors such as race, gender, culture, language, class, and other identities.
 
 Examples include:
+
 - Women, non-binary people, and people from underrepresented racial or ethnic groups are more likely to be diagnosed later
 - Cultural norms influence how behaviors are interpreted
 - Economic access affects who can obtain assessments or coaching
