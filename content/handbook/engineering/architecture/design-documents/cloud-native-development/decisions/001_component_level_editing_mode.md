@@ -142,7 +142,8 @@ It is worth noting that a clean separation between the GDK orchestration core an
 
 As mentioned in the overall blueprint, we want to refactor GDK to separate the core functionality of orchestrating services from the service's definition itself. This will not entail any new tools to be used, but will rather entail changes to folder structure and existing `make`/`rake` tasks with the goal to define owners for components.
 
-Component definitions will remain in the GDK repository but use `CODEOWNERS` to assign maintenance responsibility to component teams. In the future (Phase 3), we may evaluate moving component definitions to their respective service repositories as git submodules or using a package-based distribution model. For the time being, centralized definitions ensure atomic updates and simplified dependency management.
+For the time being, component definitions will remain in the GDK repository but use `CODEOWNERS` to assign maintenance responsibility to component teams.
+These centralized definitions ensure atomic updates and simplified dependency management.
 
 We envision a documentation guide on how to integrate new services with GDK. Existing services would likely be ported to the new model by our team initially, with component teams taking over maintenance after the migration.
 
