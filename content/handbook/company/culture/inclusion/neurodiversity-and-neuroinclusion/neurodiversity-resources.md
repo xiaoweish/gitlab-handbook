@@ -13,7 +13,7 @@ This page provides support pathways, accommodation processes, and resources for 
 > **Quick Links:** 
 
 > - [Request accommodations via HelpLab](https://helplab.gitlab.systems/)  
-> - [Global Accessibility and Accommodations Policy](/handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy)
+> - [Global Accessibility and Accommodations Policy](https://handbook.gitlab.com/handbook/people-policies/#global-accessibility-and-accommodations-policy)
 > - [Join the Disability & Neurodivergence TMRG](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/)  
 > - [Access Modern Health support](https://about.gitlab.com/benefits/)
 
