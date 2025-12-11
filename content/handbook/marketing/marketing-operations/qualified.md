@@ -72,6 +72,7 @@ Qualified also has an integration to view a program in Marketo, within Qualified
 #### Slack
 
 Qualified is integrated through Slack by adding the Qualified app in a user's Slack instance. The integration allows for notifications to be sent through Slack regarding conversations, meetings booked or meetings offered but not booked. We have enabled a feature for reps to recieve AI notifications when a meeting is booked on their calendar. These notifications have the following information:
+
 - Meeting details — type, duration, time, lead info
 - Lead summary — background, engagement signals, and intent indicators
 - Account summary — company details, tech stack, current stage, and activity history
