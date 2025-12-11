@@ -240,7 +240,7 @@ Below is a full list of our UX Research team handbook content:
 
 #### Measures and processes the UX Research team is responsible for
 
-- [User Satisfaction (USAT) Survey](/handbook/product/ux/performance-indicators/usat//)
+- [User Satisfaction (USAT) Survey](/handbook/product/ux/performance-indicators/usat//) 
 - [System Usability Scale](/handbook/product/ux/performance-indicators/system-usability-scale/)
   - [System Usability Scale responder outreach](/handbook/product/ux/performance-indicators/system-usability-scale/sus-outreach/)
 - [Assessing Category Maturity](/handbook/product/ux/category-maturity/)
@@ -250,3 +250,4 @@ Below is a full list of our UX Research team handbook content:
 - [Tracking gold, silver, and bronze UX research projects](/handbook/product/ux/ux-research/tracking-research-projects/)
 - [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/)
 - [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/)
+- [USAT+ Survey](/handbook/product/ux/ux-research/usat-plus/) 
