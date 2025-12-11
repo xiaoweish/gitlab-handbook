@@ -164,7 +164,53 @@ Support Engineers do not perform the deletion of Zendesk or Customers Portal acc
 
 The system will automatically send the user a message to inform them that their request has been fulfilled once all tasks are completed.
 
+##### Enterprise User Deletion
 
+This workflow applies to deletion requests where the data subject identifies themself as an enterprise user. The following form entries are verified using built-in automated checks:
+
+- Email address (must exist)
+- Username (must exist) 
+- Username and email must match for the same account
+- Account is an Enterprise User
+
+GitLab is not the Controller of enterprise users, therefore, an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/) account cannot be deleted without the permission of the enterprise account owner. However, upon submission, the automated checks will run and return a risk rating if an account is found and confirms the account is an enterprise user. There may be instances where the request is submitted as an `Enterprise User` data subject type, but the automated cheks verifiy the account is NOT an enterprise user; in which case the request should be treated as though it was submitted by an individual user. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating and risk score is calculdate in the Support Workflows _(internal only)_.
+
+If the automated checks do not find a user account, the user will be norified via email message generated from the system.
+
+###### **Step 1:** Obtain Permission
+
+When a deletion request is for an enterprise user, send the `Enterprise User` message to the data subject. The data subject has 7 days to respond back and indicate if they want us to attempt to contact the organization system administrator.
+
+* If the data subject does not respond within 7 days AND the organization administrator has not provided written instructions to delete the account through a Support Ticket, send the `No Enterprise Admin Permission-Deletion` message and mark the task as an Exception.
+* If the data subject asks for us to attempt to contact the organization administrator to obtain permission to delete the account, this should be done utilizing the {need the workflow}. Give the administrator 10 days to respond.
+   * If permission is granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket, then proceed to delete the enterprise user account as below.
+   * If permission is not granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket to document no permission was received, then mark the task as an Exception.
+
+###### **Step 2:** Proceed with Deletion
+
+Unless the condition in Step 2.1 exists, perform the steps in 2.2 to delete the Gitlab account:
+
+2.1 - **Account already deleted**
+
+It is possible that the user may have deleted the account after submitting the request, or the enterprise admin was able to delete it. In such cases, it will not be possible to perform further account verificiation. Send the `Account Already Deleted` message, and mark the `Support Engineer (GitLab Deletion)` task complete.
+
+2.2 - **GitLab Account Deletion
+
+- Delete any groups that are blocking deletion - such as groups where the user is the sole owner. There is a 30 day delay for [group deletion](https://docs.gitlab.com/user/gitlab_com/#delayed-group-deletion) on GitLab.com, so after deleting the group go to Advanced Settings and select `Delete group immediately` to complete the deletion.
+- Initiate user deletion with `Delete user and contributions`. Note that this will not delete projects that the user has joined and the user is not the sole owner of. However it will delete any personal projects the user created.
+- Verify the user has been fully deleted, as deletion can be delayed.
+- Add or edit an existing .csv to perform the deletion in the GitLab Data Platfrom, following only the [Deleting Data](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data) section of the [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data).
+- Upload the latest version of the .csv to the GDPR folder.
+
+###### **Step 3:** Check Zendesk and Customers Portal for account
+
+- If an account is located in both systems, mark the `Support Engineer (Zendesk/cDot Deletion)` task as Complete.
+- If an account is not located in either system, mark the `Support Engineer (Zendesk/cDot Deletion)` task as Not Found.
+- If an account is found in only one of the systems, mark the `Support Engineer (Zendesk/cDot Deletion)` task as an Exception and add a note to indicate in which system an accoun was found.
+
+Support Engineers do not perform the deletion of Zendesk or Customers Portal accounts. After the `Support Engineer (Zendesk/cDot Deletion)` task is resolved, a separate task will be trigger for a Console Engineer to delete the customers portal account and/or a Support Readiness Specialist to delete the Zendesk account.
+
+The system will automatically send the user a message to inform them that their request has been fulfilled once all tasks are completed.
 
 ##### Marketing Deletion
 
