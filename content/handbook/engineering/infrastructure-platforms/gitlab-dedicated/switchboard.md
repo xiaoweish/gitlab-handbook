@@ -341,7 +341,7 @@ Stale feature flags create technical debt and obscure the intended behaviour of 
 | [External - Tenant Admin](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 | [Internal - Read Only](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 
-## User Access Matrix
+### User Access Matrix
 
 <details>
 <summary>Access matrix table</summary>
