@@ -41,25 +41,88 @@ This guide enables teams to run their own performance regression testing for upg
 
 ## Step-by-Step Process
 
-### Phase 1: Preparation (1-2 days)
+### Phase 1: Preparation
 
-#### 1.1 Identify Your Test Image
+#### 1.1 Define What You're Testing
 
-- Determine which component/version you're testing
-- Locate the omnibus package (nightly builds, MR artifacts, etc.)
-- Document the image URL and any authentication requirements
+Before you start building environments, be clear about your testing scope. You should already know why you're running this test (e.g., validating a Rails upgrade, testing a new feature's performance impact).
 
-#### 1.2 Set Up GCP Project
+**Consider these dimensions:**
 
-- Create or identify your sandbox GCP project
-- Enable required APIs (Compute, Cloud Storage, etc.)
-- Set up billing alerts for cost monitoring
+- **Component level**: Are you testing a framework upgrade (Rails, Ruby), a library update, or a new feature?
+- **Feature level**: Are you testing a specific feature's performance (e.g., Duo Agents, Geo)?
+- **Infrastructure level**: Are you testing a database upgrade (PostgreSQL), caching layer changes, or other infrastructure?
 
-#### 1.3 Prepare GET Configuration
+**If you're unsure about scope:**
 
-- Clone or reference the [10k reference architecture configs](https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/tree/main/configs/reference_architectures/10k)
-- Customize for your test image and GCP project
-- Document any custom variables or configurations
+Your team should understand what components you're testing since you built them. If you need help defining what performance tests to run or how to test a new component, [escalate to Performance Enablement](#escalation-criteria).
+
+#### 1.2 Choose Your Reference Architecture
+
+Decide which Reference Architecture size to use for your test environment.
+
+**Default approach**: Use the [10k Reference Architecture](https://docs.gitlab.com/administration/reference_architectures/10k_users/) unless you have a specific reason not to. It provides a good balance and is well-documented.
+
+**Choose a different size if:**
+
+- **3k or smaller**: Testing components that don't require full HA setup (load balancers, multiple replicas)
+- **25k or larger**: Testing components heavily used at scale or when you need production-like load
+- **Geo or specialized features**: Use an architecture that includes those components (e.g., Geo setup for testing Geo performance)
+
+#### 1.3 Identify Your Test Image
+
+Determine where to get the image you want to test. The team responsible for the change should know where images are available.
+
+**Common image sources:**
+
+- **Nightly builds**: [packages.gitlab.com/gitlab](https://packages.gitlab.com/gitlab) - latest nightly builds
+- **MR artifacts**: Check the MR pipeline for job artifacts containing the omnibus package
+- **Master pipeline**: Latest successful builds from the master branch
+- **Release candidates**: Pre-release builds for upcoming versions
+- **Docker Hub**: [hub.docker.com/u/gitlab](https://hub.docker.com/u/gitlab) - published Docker images
+
+**Document:**
+
+- Image URL or location
+- Any authentication requirements (tokens, credentials)
+- Version/commit information for reference
+
+#### 1.4 Check for Existing Baselines
+
+A baseline is a performance test run against your environment *without* the change you're testing. You need a baseline to compare your results against.
+
+**Baseline sources (in order of preference):**
+
+1. **Reference Architecture benchmarks**: Check the [published benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest) for your chosen architecture
+2. **Previous test runs**: If someone tested a similar change recently, their baseline might be relevant
+3. **Run your own baseline**: If no existing baseline fits your needs, you'll run one as part of Phase 3
+
+**Note**: The baseline should be as close as possible to your test version (same framework versions, same infrastructure) to isolate the impact of your specific change.
+
+#### 1.5 Set Up Your GCP Project
+
+Prepare your GCP environment for building test infrastructure.
+
+**Steps:**
+
+- Create or identify your sandbox GCP project (available through [GitLab Sandbox](https://gitlabsandbox.cloud/login))
+- Enable required APIs (Compute Engine, Cloud Storage, etc.)
+- Verify you have permissions to create VMs and networks
+- Note your project ID for later configuration steps
+
+#### 1.6 Prepare GET Configuration
+
+Get your GitLab Environment Toolkit configuration ready.
+
+**Steps:**
+
+- Review the [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md)
+- Clone or reference the [Reference Architecture configs](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/tree/main/docs/reference_architectures) for your chosen size
+- Customize the configuration for:
+  - Your GCP project ID
+  - Your test image URL
+  - Any custom variables or settings
+- Document your configuration for reference
 
 ### Phase 2: Environment Setup (1-2 days)
 
