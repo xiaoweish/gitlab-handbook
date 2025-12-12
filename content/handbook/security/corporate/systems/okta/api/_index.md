@@ -15,6 +15,7 @@ The default method for programmatic access to Okta at GitLab is the [API Service
 - Programmatic token rotation
 
 ### API Service App Requirements
+
 - Unique API Service app created for each integration or service.
 - The app may not be used for any other purpose but the one specifically requested.
 - The app's scopes must be limited to necessary scopes only.
@@ -38,6 +39,7 @@ Access via API token and service account is explicitly denied. Exceptions will b
 [API token](https://developer.okta.com/docs/guides/create-an-api-token/main/) provides a http `Authorization` header method for accessing Okta. This method is less secure than the API Services app, and is generally prohibited.
 
 ### API Token Requirements
+
 - Token associated with a unique dedicated service account.
 - Token not associated with a human user.
 - The service account must have an individually assigned admin role.
@@ -54,4 +56,5 @@ Access via API token and service account is explicitly denied. Exceptions will b
 API tokens are automatically deactivated when the service acccount is deactivated. Tokens are automatically deactivated after 30 days of inactivity.
 
 ## Rate limiting
+
 By default, all API Services apps and tokens are rated limited ot 50% of each API's rate limit. Further rate limiting is strongly recommended for any service interacting with Okta that may regularly encroach on [Okta's API rate limits](https://developer.okta.com/docs/reference/rate-limits).
