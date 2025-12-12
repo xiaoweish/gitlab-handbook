@@ -243,7 +243,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 - Comms Lead sends customer updates **every 60 minutes maximum. Incident.io has a reminder for this. It may be through GDCMOC zendesk ticket, or Switchboard Incident Comms **
 - Include: Current status, actions, ETA if available
-- Avoid jargon: "Database issue preventing connections" not "InnoDB deadlock in mysql-primary-01"
+- Follow template comms style in Switchboard for updates. For manual updates to GDCMOC avoid internal details, give an impact directed statement.
 - Escalate to Director if: >4 hours, significant coordination needed, customer escalates to execs
 
 ### S2 Incidents
