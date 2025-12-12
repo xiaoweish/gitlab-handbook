@@ -206,7 +206,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 5. If yes: "Approve Geo failover. GDEOC, proceed. GDCMOC, notify customer."
 6. Monitor progress, ensure 60-min updates to GDCMOC, escalate to Director if >4 hours
 
-**Key Lesson:** Geo failover is YOUR decision, not GDEOC's.
+**Key Lesson:** Geo failover is a complex procedure. Evaluate pros and cons with GDEOC and make a balanced decision
 
 ### Scenario 2: Emergency Maintenance - Security Patch
 
