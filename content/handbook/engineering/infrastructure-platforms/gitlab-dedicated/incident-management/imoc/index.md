@@ -257,6 +257,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 ## Quick Reference
 
 ### S1 Incident Checklist
+
 ```plaintext
 ☐ Acknowledge PagerDuty within 30 min
 ☐ Engage GDCMOC immediately
