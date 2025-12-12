@@ -62,7 +62,7 @@ If a customer requires a Legacy License or an Offline License **post-sale**, the
 
 Full instructions for the account manager [can be found in Highspot](https://gitlab.highspot.com/items/629a82af9092e7ac989947ca?lfrm=srp.0) (visible to Sales team only).
 
-If the customer's subscription or trial/temp license has expired, and they require access during the approval process, the account manager must [open an Internal Request with Support](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Use either the **GitLab Support Internal Requests for Global customers** or **GitLab Support Internal Requests for Federal customers** request option and then select **Extend an (almost) expired subscription** in the **Self Managed** section. The support engineer should [provide the customer with a trial license](/handbook/support/license-and-renewals/workflows/self-managed/trials/) until post-sales opt-out approval is received and handled in the related Internal Request.
+If the customer's subscription or trial/temp license has expired, and they require access during the approval process, the account manager must open a separate Support Internal Request, following the same steps as described above **except** for the sub-menu selection, which should be **Extend an (almost) expired subscription**. The support engineer should [provide the customer with a trial license](/handbook/support/license-and-renewals/workflows/self-managed/trials/) until post-sales opt-out approval is received and handled in the related Internal Request.
 
 #### How to process a Cloud Licensing exemption internal request
 
@@ -72,7 +72,7 @@ If the customer's subscription or trial/temp license has expired, and they requi
         - The Opportunity is marked as `Closed-Won` (see [FAQ #5](#5-what-if-the-exemption-is-on-an-opportunity-that-is-not-closed-won) if it is not).
         - The chatter thread includes an **Approval** message.
         - The exemption approval is provided by a **VP**. Hover on the approver's name to see their title.
-    1. If any of the above requirements are not met, let the requester know what should be corrected and then close the Internal Request. Otherwise proceed to step 2.
+    1. If any of the above requirements is not met, let the requester know what should be corrected and then close the Internal Request. Otherwise proceed to step 2.
 1. While on the Opportunity page, [find the related subscription details](#find-the-related-subscription-details)
 1. Using the `Sold To Email`, search for the customer account in CustomersDot [Customers](https://customers.gitlab.com/admin/customer) page.
 1. Click on the bookmark icon to navigate to the account's `Zuora Subscriptions` tab.
