@@ -96,7 +96,7 @@ Comments: (C,I) - It will depend on the situation.
 
 #### **Journey Stage: Expand**
 
-| Activities | Tasks | CSE | AE | RM | SA | PS | Support | Executive Sponsor | Product and Engineering |
+| Activities | Tasks | CSE |  | Executive Sponsor | Product and Engineering |
 |--------------|------------|------|-----|----|----|----|------|----|-----|
 | Expansion Discovery | Identify and pursue upsell and cross-sell opportunities. | (C) |DRI|I|C|||(I)||
 | Account Health Checkups | Conduct regular assessments of account health to ensure ongoing customer success. | (C) |DRI|C,I|C|||||
@@ -105,7 +105,7 @@ Comments: (C),(I) - It will depend on the situation.
 
 #### **Journey Stage: Optimize & Renew**
 
-| Activities | Tasks | CSE | AE | RM | SA | PS | Support | Executive Sponsor | Product and Engineering |
+| Activities | Tasks | CSE |  | Product and Engineering |
 |--------------|------------|------|-----|----|----|----|------|----|-----|
 | Business Review (BR) | Conduct BRs to review successes, challenges, and future plans. |C|DRI|I|C|||C,I||
 | Renewal Discussions | Initiate early discussions about renewal, leveraging insights from the customer journey.|C,I|C|DRI|C|||I||
