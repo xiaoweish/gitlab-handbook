@@ -12,7 +12,7 @@ This page documents Dedicated-specific workflows, tools, and procedures for Engi
 **Key Context:**
 
 - **Role Staffed**: [Incident Lead](/handbook/engineering/infrastructure/incident-management/roles/incident-lead/)
-- **Platform**: AWS infrastructure with customer-specific single-tenant and multi-tenant configurations
+- **Platform**: AWS infrastructure with customer-specific single-tenant
 - **Customer Model**: Direct relationships with Customer Success Managers (CSMs) and Account Solution Engineers (ASEs)
 - **Rotation**: Management-level rotation (typically Engineering Managers) providing 24/7 coverage
 - **Tooling**: incident.io for incident management, Switchboard for customer communications
