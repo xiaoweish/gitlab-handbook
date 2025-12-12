@@ -270,7 +270,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 ☐ Make critical decisions (failover, emergency maintenance, costs)
 ☐ Ensure GDCMOC gets 60-min updates
 ☐ Approve emergency changes (EM+ authority)
-☐ If >4 hours: Escalate to Director
+☐ If >1 hour without mitigation: Escalate to Director
 ☐ Post-incident: RCA within 1 week + external RCA
 ```
 
