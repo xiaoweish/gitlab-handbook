@@ -193,7 +193,6 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - **Geo Failover Runbook:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/geo-failover.md
 - **Geo Failover Fire Drill Training:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/fire_drills/drill-failover-operator.md
 
-
 ### Scenario 1: S1 Complete Outage - Geo Failover
 
 **Situation:** Customer's GitLab instance completely unavailable.
