@@ -18,9 +18,12 @@ toc_hide: true
 
 Establish a standardized gateway layer for GitLab.com
 that aligns with architectural directions for Dedicated, Cells, and [Cloud-Native Self-Managed installations](../selfmanaged_segmentation/).
+
 This initiative provides production-scale dogfooding of the [Packaged Envoy Gateway solution](https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/decisions.md?ref_type=heads#bundling-envoy-gateway)
-proposed by Operate as a solution to handle the NGINX Ingress Retirement,
+proposed by Delivery::Operate as a solution to handle the [NGINX Ingress Retirement](#nginx-retirement),
 while delivering a platform to support the unified authentication and routing layer required for the [New Auth Stack](../new_auth_stack/).
+
+See [Gateway API and Self-Managed Considerations](#gateway-api-and-self-managed-considerations) for further detail on understood implications of using a bundled Gateway solution.
 
 > [!important] Key Value
 >
@@ -42,7 +45,7 @@ A standardized gateway simplifies our platform offerings by supporting a single 
 
 ### Reduced Operational Costs and Complexity
 
-Consolidating on a single gateway pattern for ingress eliminates the need for specialized expertise in HAProxy, NGINX and multiple load balancers. This reduces operational costs and complexity associated with managing these systems, and enabling faster incident response across supported platforms through unified runbooks and observability.
+Consolidating on a single gateway pattern for ingress eliminates the need for specialized expertise in HAProxy, NGINX and multiple load balancers. This reduces operational costs (see [internal issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/28064) for analysis) and complexity associated with managing these systems, and enabling faster incident response across supported platforms through unified runbooks and observability.
 
 ### Improved Reliability and Customer Experience
 
@@ -55,7 +58,7 @@ Dogfooding the gateway solution offered by the [Cloud Native GitLab Helm Chart](
 - **GitLab.com**: Traffic flows through Cloudflare (WAF/DDoS/CDN) and HTTP Router Worker, then to the GCP Load Balancer, through HAProxy VMs (Main, CI, Pages, Registry), and finally to NGINX Ingress in GKE (Google Kubernetes Engine).
 - **Cells**: Traffic flows through Cloudflare HTTP Router Worker to cloud-provisioned load balancers, then to NGINX Ingress in Kubernetes clusters.
 - **Dedicated**: Traffic flows through Cloudflare to cloud-provisioned load balancers, then to NGINX Ingress in Kubernetes clusters.
-- **Self-Managed**: The GitLab Helm Chart currently supports three proxy offerings (NGINX Ingress, Traefik, and HAProxy) in customer-managed Kubernetes clusters, though customers can also bring their own proxy configuration.
+- **Self-Managed**: The GitLab Helm Chart currently supports three proxy offerings (NGINX Ingress, Traefik, and HAProxy) in customer-managed Kubernetes clusters, though customers can always bring their own proxy configuration.
 
 **Key Challenges:**
 
@@ -179,7 +182,7 @@ graph TB
 
 ### Phase 2: GitLab.com Production Rollout (FY27 Q2)
 
-- **Objective**: Roll out Envoy Gateway to GitLab.com production, fully replacing NGINX Ingress.
+- **Objective**: Roll out Envoy Gateway to GitLab.com production, fully replacing NGINX Ingress [which is being retired in March 2026](#nginx-retirement).
 - **Key Activities**:
   - Migrate traffic segments progressively to the Envoy Gateway.
   - Work with the Auth team to integrate unified authentication/authorization flows into production.
@@ -462,7 +465,7 @@ graph TB
 
 ```
 
-## Future Iterations
+## Dependent Projects
 
 - **Simplified Rate Limiting**: Unblock and implement [simplified rate limiting configuration](../rate_limiting_simplification/) across all platforms through the unified gateway. With authentication handled at the gateway layer, we have the opportunity to implement more sophisticated rate limiting strategies that differentiate between authenticated and unauthenticated traffic, allowing us to protect the GitLab application by rate limiting authenticated traffic further up the stack. This enables fine-grained control over resource consumption and reduces the risk of platform abuse impacting availability.
 - **Opinionated Platform Approach**: Establish an opinionated platform approach that makes rolling out new components easy and consistent, reducing operational burden and accelerating feature delivery.
@@ -478,7 +481,7 @@ HAProxy is a critical piece of legacy infrastructure that presents several opera
 
 - **Chef-managed configuration**: [HAProxy](https://gitlab.com/gitlab-cookbooks/gitlab-haproxy) relies on [Chef](https://gitlab.com/gitlab-com/gl-infra/chef-repo) for configuration management, which is legacy infrastructure that is not well maintained. Removing HAProxy eliminates a critical dependency on Chef, reducing technical debt.
 - **Slow configuration rollouts**: HAProxy configuration changes can take between 2-6 hours to rollout across 89 nodes, depending on urgency. All changes require 2 MRs, with variable approval time on each review, and either manual Chef runs or relying on automatic Chef runs every 30-60 minutes to apply changes out across all nodes. This slow feedback loop limits our ability to respond quickly to operational needs.
-- **Manual scaling**: HAProxy does not autoscale, requiring manual MRs, reviews, and rollouts to adjust capacity. This often means we are over-provisioned and waste infrastructure resources, which ultimately build up costs overtime (in the order of magnitude of hundreds of thousands of dollars per year).
+- **Manual scaling**: HAProxy does not autoscale, requiring manual MRs, reviews, and rollouts to adjust capacity. This often means we are over-provisioned and waste infrastructure resources, which ultimately build up costs overtime in the order of magnitude of hundreds of thousands of dollars per year (for more detail [see this internal analysis](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/28064)).
 - **Gameday and Disaster Recovery**: HAProxy requires [quarterly SRE-led gamedays](https://runbooks.gitlab-static.net/disaster-recovery/recovery-measurements/#haproxytraffic-routing-zonal-outage-dr-process-time) to practice failover scenarios. Envoy Gateway's Kubernetes-native autoscaling and automatic traffic rerouting reduce the need for manual disaster recovery exercises.
 
 **Operational and Reliability Challenges:**
@@ -498,6 +501,8 @@ The New Auth Stack requires Envoy Proxy as the L7 Ingress Firewall at both L1 (C
 The Auth Architecture team formally adopted Envoy (via [ADR-005](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/decisions/005_adopt_envoy.md?ref_type=heads)) for its filter-based architecture, dynamic xDS configuration, and native external authorization support. [Early sandbox experience](https://gitlab.com/groups/gitlab-org/-/epics/19363#note_2905765147) confirms zero-downtime updates, strong observability, and is suitable for their requirements.
 
 Adopting Envoy as the unified gateway enables consistent auth enforcement across all platforms and unblocks the New Auth Stack initiative.
+
+The following diagram is intended to illustrate the goal state for regional and cell level Envoy deployments required for New Auth. More detail on this can be found in [CY/CP AuthN/Z Architecture Redesign](https://gitlab.com/groups/gitlab-org/-/epics/18488) (Internal only).
 
 ```mermaid
 graph TB
@@ -584,7 +589,7 @@ graph TB
 
 ### Premature Network Terminations
 
-The upgrade of GKE clusters to Google Dataplane V2 in August 2025 [introduced a significant problem](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/20469) where API and Git transfers are prematurely terminated due to readiness probe flapping. When readiness probes fail (caused by Puma workers being overloaded with slow requests), Cilium terminates in-flight connections before NGINX has a chance to send responses. This is particularly problematic for CI runners, where GitLab thinks a job is running but the runner never receives the HTTP response because the network connection was terminated.
+Some customer jobs have been stuck running indefinitely after the upgrade of GKE clusters to Google Dataplane V2 in August 2025 [introduced a significant problem](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/20469) due to API and Git transfers being prematurely terminated. When readiness probes fail (caused by Puma workers being overloaded with slow requests), Cilium terminates in-flight connections before NGINX has a chance to send responses. This is particularly problematic for CI runners, where GitLab thinks a job is running but the runner never receives the HTTP response because the network connection was terminated.
 
 While a partial solution was implemented by moving `/api/jobs/v4/requests` to a separate `ci-jobs-api` deployment, the root cause remains: readiness probes fail when Puma workers are overloaded. Envoy Gateway provides a more robust solution through:
 
@@ -603,16 +608,31 @@ The root cause requires addressing in multiple ways:
 - **Intelligent load balancing**: Direct traffic to free threads/workers rather than using simple round-robin
 - **Cilium improvements**: Verify that upstream patches resolve the connection termination issue
 
+### Gateway API and Self-Managed Considerations
+
+Bundling Envoy Gateway intentionally diverges from the [Gateway API](https://gateway-api.sigs.k8s.io/) intended persona separation, where infrastructure providers (not applications) would install controllers and cluster operators would provision Gateways separately from application deployments.
+
+For GitLab.com (and Dedicated), bundling Envoy Gateway is justified because:
+
+- Many cloud providers' Gateway implementations do not support TCPRoutes, which are required to expose GitLab for SSH traffic.
+- It provides FIPS-compliant customers (including Dedicated for Government) a path to migrate from the bundled NGINX Ingress.
+- It streamlines adoption across GitLab-managed infrastructure and simplifies the transition from existing bundled Ingress controllers.
+- It enables adoption of Envoy, which other GitLab functionalities (including Auth Architecture) depend on.
+
+For Self-Managed deployments, [the direction is to provide customers with the choice to select their own Gateway API controller](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/4666) provided it meets the requirements (primarily TCPRoute support). Customers with special or unusual configuration requirements for their Gateways should be able to manage and configure the Gateway themselves. This aligns with Gateway API's intended persona separation and respects the operational autonomy of Self-Managed customers.
+
 ### IPv6 Support
 
-GitLab.com currently lacks [comprehensive IPv6 support](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1656). Adopting Envoy Gateway would unblock this initiative by providing a modern, IPv6-capable gateway layer. Envoy Gateway has native IPv6 support, enabling GitLab.com to serve IPv6 traffic and improve accessibility for users and organizations operating in IPv6-first environments. This has been a highly requested feature for [registry.gitlab.com](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/18058).
+GitLab.com currently lacks [comprehensive IPv6 support](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1656). Adopting Envoy Gateway would essentially provide this functionality for free, as Envoy Gateway has native IPv6 support, enabling GitLab.com to serve IPv6 traffic and improve accessibility for users and organizations operating in IPv6-first environments. This has been a highly requested feature for [registry.gitlab.com](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/18058), providing additional incentive to proceed with this solution.
 
 ## Alternative Solutions
 
 ### Custom Rollout of Envoy Gateway for GitLab.com
 
-Deploying Envoy Gateway to GitLab.com as an isolated custom offering without aligning with the broader Cloud Native GitLab Helm Chart, might work initially. However, this approach risks creating divergence between platforms and introducing configuration, observability, and operational maintenance challenges as we attempt to align the gateway over time.
+Deploying Envoy Gateway to GitLab.com as an isolated custom offering without aligning with the broader Cloud Native GitLab Helm Chart, might work initially. However, this approach risks creating divergence between platforms and introducing configuration, observability, and operational maintenance challenges as we attempt to align the gateway over time. See [cost of divergence analysis](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/28064) (Internal only) for further detail.
 
 ### Alternative Proxy Options
 
 While other proxy solutions exist (Istio, Kong, etc.), we are not pursuing them at this time. The [Auth Architecture team has already standardized on Envoy Proxy](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/merge_requests/39) as the foundation for the unified authentication and authorization layer. Additionally, the Delivery::Operate team has committed to shipping [Envoy Gateway with the Cloud Native GitLab Helm Chart](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/4666). Given these strategic decisions and the alignment they provide, further investigation into alternative proxies would introduce unnecessary divergence and delay critical initiatives without providing additional value.
+
+Envoy does solve the problem at a reasonable level of inspection, but this approach trades speed of delivery over a more comprehensive analysis of all available proxy options. We are accepting this trade-off to unblock the Auth Architecture initiative and align with existing strategic commitments.
