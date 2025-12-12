@@ -293,7 +293,8 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 -Focus: Keep team focused on mitigation, not fixes or root causing
 - Decide: "Based on impact, proceed with Geo failover"
 - Coordinate: "I'll engage AWS Enterprise Support"
-- Ensure: "Has GDCMOC been updated?"
+- Ensure process: "Has GDCMOC been updated?"
+- Communicate: Ensure updates are ready and sent to customers
 - Remove blockers: "I'll approve the cost increase"
 
 **IMOC SHOULD NOT:**
