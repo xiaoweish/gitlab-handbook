@@ -232,7 +232,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 1. Acknowledge alert, check who's current GDEOC
 2. Slack DM: "Hi [name], you have a PagerDuty alert. Can you respond?"
 3. If no response (10 min): Reassign to next GDEOC or post in #gitlab-dedicated-team
-4. If still stuck: Page Dedicated Director (@fviegas, @o-lluch, @denhams)
+4. If still stuck: Page all Dedicated Management (@fviegas, @o-lluch, @denhams, @nitinduttsharma)
 5. Document, let GDEOC's manager follow up on missed page
 
 **Key Lesson:** Find coverage first, address missed page later.
