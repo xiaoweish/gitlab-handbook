@@ -53,13 +53,13 @@ Being the engineering DRI for an epic doesn't mean you have to implement every i
 | 5      | 10-12 days          | A more complex change that will impact multiple areas of the codebase, there may also be some refactoring involved. Requirements are understood but you feel there are likely to be some gaps along the way.                                                                                     |
 | 5+     | 2 weeks+            | A significant change that may have dependencies (other teams or third-parties) and we likely still don't understand all of the requirements. It's unlikely we would commit to this in a milestone, and the preference would be to further clarify requirements and/or break into smaller issues. |
 
--   LoE => Level of Effort represents the total number of business days spent across both `workflow::in dev` and `workflow::review` phases.
+- LoE => Level of Effort represents the total number of business days spent across both `workflow::in dev` and `workflow::review` phases.
 
 In planning and estimation, we value [velocity over predictability](/handbook/engineering/development/principles/#velocity). The main goal of our planning and estimation is to focus on the [MVC](/handbook/values/#minimal-valuable-change-mvc), uncover blind spots, and help us achieve a baseline level of predictability without over optimizing. We aim for 70% predictability instead of 90%. We believe that optimizing for velocity (merge request rate) enables our Growth teams to achieve a [weekly experimentation cadence](/handbook/product/groups/growth/#weekly-growth-meeting).
 
--   If an issue has many unknowns where it's unclear if it's a 1 or a 5, we will be cautious and estimate high (5).
--   If an issue has many unknowns, we can break it into two issues. The first issue is for research, also referred to as a [Spike](<https://en.wikipedia.org/wiki/Spike_(software_development)>), where we de-risk the unknowns and explore potential solutions. The second issue is for the implementation.
--   If an initial estimate is incorrect and needs to be adjusted, we revise the estimate immediately and inform the Product Manager. The Product Manager and team will decide if a milestone commitment needs to be adjusted.
+- If an issue has many unknowns where it's unclear if it's a 1 or a 5, we will be cautious and estimate high (5).
+- If an issue has many unknowns, we can break it into two issues. The first issue is for research, also referred to as a [Spike](https://en.wikipedia.org/wiki/Spike_(software_development)), where we de-risk the unknowns and explore potential solutions. The second issue is for the implementation.
+- If an initial estimate is incorrect and needs to be adjusted, we revise the estimate immediately and inform the Product Manager. The Product Manager and team will decide if a milestone commitment needs to be adjusted.
 
 ## Team Participation in Refinement
 
