@@ -149,7 +149,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - Geo failover: **30-45 min** (5K Reference Architecture)
 - Post-failover requires manual failback
 
-**US PubSec:**
+**US Dedicated for Gov (PubSec):**
 
 - FedRAMP-authorized, strict compliance
 - **Cannot use incident.io** - PagerDuty only
