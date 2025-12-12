@@ -188,7 +188,11 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 ## Critical Decision Scenarios
 
-**Note:** Geo failover is a complex procedure requiring specific training. Before making Geo failover decisions, complete the required training on the process, tools, and consequences. Training materials are available from @tania.
+**Note:** Geo failover decisions require prior training to understand the procedure, tooling, and operational impact. Review the following materials before initiating or approving a failover:
+
+- **Geo Failover Runbook:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/geo-failover.md
+- **Geo Failover Fire Drill Training:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/fire_drills/drill-failover-operator.md
+
 
 ### Scenario 1: S1 Complete Outage - Geo Failover
 
