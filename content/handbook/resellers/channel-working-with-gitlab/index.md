@@ -225,15 +225,7 @@ All orders require an executed [EULA](/handbook/legal/subscription-agreement/) f
 
 ---
 
-### Renewals and Special Situations
-
-#### Incumbency Renewals
-
-- Incumbent partners (those who transacted the most recent sale) qualify for program renewal discounts
-- Different partners can earn incumbency only through formal written customer communications
-- Partners must meet compliance requirements (good credit standing, customer engagement, proactive renewal pursuit)
-
-#### Tender Offers (Multiple Bids)
+### Tender Offers (Multiple Bids)
 
 - All bidding partners qualify for Partner Base discount
 - Early partners with approved Partner Sourced Deal Registration can receive sourced program margin
