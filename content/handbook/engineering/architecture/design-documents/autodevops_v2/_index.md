@@ -1,0 +1,335 @@
+---
+title: "AutoDevOps v2"
+status: proposed
+creation-date: "2025-12-12"
+authors: [ "@fabiopitino" ]
+coach: []
+approvers: [ "@hfyngvason", "@furkanayhan", "@jburnett" ]
+owning-stage: "~devops::verify"
+participating-stages: ["~devops::verify"]
+toc_hide: true
+no_list: true
+---
+
+{{< engineering/design-document-header >}}
+
+## Introduction
+
+AutoDevOps v2 represents a fundamental evolution of GitLab's automated CI/CD pipeline generation system.
+The current AutoDevOps implementation relies on outdated templates and anti-patterns, limiting its effectiveness
+and requiring extensive manual configuration from users.
+This design proposes transforming AutoDevOps from a static pipeline generator into an intelligent, AI-driven
+CI/CD improvement assistant that leverages modern GitLab CI/CD components and GitLab Duo to provide tailored pipeline
+recommendations and auto-generation capabilities.
+
+The vision is to make CI/CD pipeline setup and optimization accessible to all users, regardless of their experience level,
+while reducing the time spent on manual configuration and enabling continuous improvement of existing pipelines.
+
+## Business Objectives
+
+Primary objectives are:
+
+1. **Reduce Time-to-Value for new projects**: Enable users to get a working CI/CD pipeline tailored to the project needs,
+   reducing onboarding friction and time-to-first-pipeline.
+2. **Improve pipeline quality**: Provide intelligent recommendations to existing pipeline authors,
+   helping them adopt security best practices (e.g., secret detection, container scanning) and performance optimizations.
+3. **Increase AutoDevOps adoption**: Transform AutoDevOps from a niche feature into a continuous improvement assistant
+   that adds value to all projects, not just those without CI configuration.
+4. **Reduce CI/CD learning curve:** Lower the barrier to entry for users unfamiliar with CI/CD concepts by providing
+intelligent guidance, best practice recommendations, and auto-generated configurations that serve as educational templates.
+
+Expected business impact:
+
+- **User productivity**: Estimated hours saved in initial CI/CD setup time per new project.
+- **Security posture**: Increased adoption of security scanning components across the customer base.
+- **Feature adoption**: Higher engagement with GitLab CI/CD components and catalog features.
+- **Customer satisfaction**: Improved onboarding experience and reduced configuration complexity.
+
+## High-Level Overview
+
+AutoDevOps v2 will operate as a multi-faceted system with two primary capabilities:
+
+### 1. Pipeline auto-generation for new projects
+
+When a project lacks a `.gitlab-ci.yml` file, an AI-driven process will analyze the project structure and generate an initial pipeline configuration. This analysis will detect:
+
+- Project type (Node.js, Python, Go, Ruby, etc.)
+- Presence of Dockerfile or container-related files
+- Existing test frameworks and configurations
+- Security-sensitive files (secrets, credentials)
+- Deployment targets and infrastructure patterns
+
+The generated pipeline will be composed of reusable GitLab CI/CD components from the catalog, ensuring maintainability and consistency.
+Users can choose to commit the generated `.gitlab-ci.yml`.
+
+### 2. Intelligent recommendations for existing pipelines
+
+For projects with existing CI/CD configurations, AutoDevOps v2 will provide contextual recommendations:
+
+- Suggest missing security scanning components (SAST, DAST, secret detection, container scanning)
+- Recommend performance optimizations (caching strategies, parallel execution)
+- Identify outdated dependencies or deprecated CI/CD patterns
+- Propose component upgrades based on project analysis
+
+Recommendations will be surfaced through the GitLab UI.
+
+## Current State
+
+The current AutoDevOps implementation (see [AutoDevOps documentation](https://docs.gitlab.com/topics/autodevops/)):
+
+- Generates pipelines only when projects lack a `.gitlab-ci.yml` file
+- Uses outdated templates with anti-patterns (excessive top-level keywords, poor variable isolation)
+- Relies on CI variables for extensive customization, creating a poor user experience
+- Discards generated configurations, missing opportunities for reuse and iteration
+- Does not provide recommendations or improvements to existing pipelines
+- Has limited scope and cannot adapt to diverse project types and requirements
+
+- **All-or-nothing approach**: AutoDevOps operates as a monolithic template that includes all stages (build, test, deploy, security).
+  Users cannot easily opt into specific features without either including the entire template or manually copying and maintaining
+  individual job templates, creating a maintenance burden.
+- **Limited language and framework detection**: While AutoDevOps claims to "automatically detect your language and framework,"
+  the detection is relatively basic and relies on buildpacks. It struggles with polyglot projects, modern frameworks,
+  and non-standard project structures, requiring extensive variable configuration to work correctly.
+- **Configuration through environment variables**: Customization relies heavily on CI/CD variables rather than declarative configuration.
+  This creates a poor developer experience where users must discover and understand dozens of variables (like `HELM_UPGRADE_EXTRA_ARGS`, `AUTO_DEVOPS_BUILD_IMAGE_FORWARDED_CI_VARIABLES`, etc.) to achieve desired behavior.
+- **Static template inheritance model**: AutoDevOps uses template inclusion, which means users must either accept the entire template or fork it.
+  There's no composable, modular approach to selecting and combining specific capabilities, making it difficult to evolve pipelines as project needs change.
+- **Lack of intelligent recommendations**: AutoDevOps doesn't provide guidance on what features should be enabled for a given project type.
+  Users must manually decide which security scanners, testing tools, and deployment strategies to use, missing opportunities to improve pipeline
+  quality proactively.
+- **No support for existing pipelines**: AutoDevOps activates when a project lacks a `.gitlab-ci.yml` file. Projects with existing
+  pipelines receive no recommendations or improvements, leaving a large portion of the user base without access to AutoDevOps benefits.
+- **Outdated dependency management**: AutoDevOps uses some outdated dependencies (for example, PostgreSQL version) creating compatibility issues,
+  and potential security gaps.
+
+## Fundamental Design Areas
+
+The following areas require careful design decisions and will be documented in separate Architectural Decision Records (ADRs):
+
+### 1. Project Analysis & Detection
+
+**Problem**: How do we accurately detect project type, dependencies, and requirements to generate appropriate pipelines?
+
+**Considerations**:
+- Language and framework detection accuracy
+- Handling polyglot projects (multiple languages)
+- Performance impact of deep project analysis
+- Handling edge cases and unusual project structures
+
+### 2. AI/ML Component Selection
+
+**Problem**: How do we leverage AI to select and configure appropriate CI/CD components based on project context?
+
+**Considerations**:
+- Model training data and accuracy requirements
+- Real-time vs. batch processing for recommendations
+- Handling user preferences and organizational policies
+- Explainability of AI-driven recommendations
+
+### 3. Component Composition & Configuration
+
+**Problem**: How do we compose multiple CI/CD components into a cohesive pipeline while managing dependencies and conflicts?
+
+**Considerations**:
+- Component versioning and compatibility
+- Configuration parameter mapping and validation
+- Handling component-specific requirements and constraints
+- User customization and override mechanisms
+
+### 4. User Experience & Recommendation Delivery
+
+**Problem**: How do we surface recommendations and generated pipelines to users in an intuitive and actionable way?
+
+**Considerations**:
+- UI/UX for displaying recommendations
+- Guided configuration
+- Notification and alert strategies
+- Handling user rejection or customization of recommendations
+
+## Key Design Decisions
+
+### Decision 1: Leverage GitLab CI/CD Components as Foundation
+
+**Context**: AutoDevOps v2 needs to generate maintainable, reusable pipelines that align with GitLab's modern CI/CD architecture.
+
+**Decision**: Use GitLab CI/CD components from the catalog as the primary building blocks for generated pipelines, with support for the upcoming Steps/Functions feature in the catalog.
+
+**Rationale**:
+- Components provide modularity, reusability, and maintainability
+- Aligns with GitLab's strategic direction for CI/CD
+- Enables users to understand and customize generated pipelines
+- Facilitates component updates and improvements across all generated pipelines
+
+**Trade-offs**:
+- Requires component ecosystem maturity and coverage
+- May limit customization options compared to hand-written YAML
+- Depends on catalog stability and component quality
+
+**Alternatives Considered**:
+- Generate raw YAML pipelines: Less maintainable, harder to update, doesn't leverage component ecosystem
+- Use GitLab Runner templates: Less flexible, doesn't align with modern CI/CD patterns
+
+### Decision 2: Implement Dynamic Child Pipelines for MVP
+
+**Context**: Externalizing CI YAML configuration to `.gitlab-ci.yml` files requires significant UX work and may not be necessary for initial validation.
+
+**Decision**: Use dynamic child pipelines to validate the AutoDevOps v2 proposal in MVP phase, with a migration to externalized `.gitlab-ci.yml` files for GA.
+
+**Rationale**:
+- Enables faster MVP delivery and validation
+- Reduces complexity of initial implementation
+- Allows gathering user feedback before committing to file-based approach
+- Provides a clear migration path to GA
+
+**Trade-offs**:
+- Users cannot easily inspect or version control generated pipelines in MVP
+- May require refactoring during GA transition
+- Dynamic pipelines have different debugging and troubleshooting experience
+
+**Alternatives Considered**:
+- Externalize to `.gitlab-ci.yml` immediately: Higher implementation complexity, longer MVP timeline
+- Use GitLab CI/CD templates: Less flexible, doesn't leverage component ecosystem
+
+### Decision 3: AI-Driven Component Selection with Explainability
+
+**Context**: AutoDevOps v2 needs to intelligently select components based on project analysis, but users must understand and trust the recommendations.
+
+**Decision**: Implement AI-driven component selection with clear explanations of why each component is recommended, enabling users to accept, customize, or reject recommendations.
+
+**Rationale**:
+- Provides intelligent, context-aware recommendations
+- Maintains user agency and control
+- Builds trust through transparency
+- Enables continuous improvement through user feedback
+
+**Trade-offs**:
+- Requires explainable AI/ML models
+- May only recommend GitLab-maintained or partners components
+- Adds complexity to recommendation UI
+
+**Alternatives Considered**:
+- Rule-based component selection: Less flexible, harder to improve over time
+- Black-box AI recommendations: Users may not trust or understand recommendations
+
+
+## Threat Model
+
+### Security Considerations
+
+1. **Insecure pipelines**: Generated pipelines could inadvertently use insecure practices.
+   - **Mitigation**: Validate generated configurations, implement approval workflows
+2. **Supply chain attacks**: Compromised components could be recommended and used in generated pipelines
+   - **Mitigation**: Implement component verification, maintain component security standards, monitor for vulnerabilities
+3. **User manipulation**: AI recommendations could be manipulated to suggest insecure or malicious configurations
+   - **Mitigation**: Implement recommendation validation, maintain audit trails, enable user override
+
+## Implementation Details
+
+### Phase 1: MVP (Months 1-4)
+
+**Scope**:
+- Project analysis engine for common languages (Node.js, Python, Go, Ruby, Java)
+- AI-driven component selection for basic pipeline generation
+- Dynamic child pipeline generation for new projects
+- Basic UI for displaying generated pipelines
+
+**Deliverables**:
+- Project analysis service
+- Component selection model
+- Dynamic pipeline generation engine
+- MVP UI for pipeline preview and acceptance
+
+**Success Criteria**:
+- Generated pipelines execute successfully for 80% of test projects
+- Average generation time < 2 seconds
+- User satisfaction with MVP > 3.5/5.0
+
+### Phase 2: Recommendation Engine (Months 5-8)
+
+**Scope**:
+- Recommendation engine for existing pipelines based on static analysis
+- Enhanced UI for recommendation display
+- Support for additional languages and frameworks
+
+**Deliverables**:
+- Recommendation engine based on static analysis
+- Pipeline externalization service
+- Enhanced recommendation UI
+- Extended language/framework support
+
+**Success Criteria**:
+- 50% of projects receive at least one recommendation
+- 25% of recommendations are acted upon
+- User satisfaction with recommendations > 4.0/5.0
+
+### Phase 3: Continuous Improvement (Months 9-12)
+
+**Scope**:
+- Pipeline execution monitoring and optimization suggestions
+- Component update recommendations
+- Advanced security scanning recommendations
+- Integration with GitLab security features
+
+**Deliverables**:
+- Pipeline monitoring service
+- Optimization recommendation engine
+- Security scanning integration
+- Advanced analytics and insights
+
+**Success Criteria**:
+- 60% of projects receive security scanning recommendations
+- 40% of security recommendations are adopted
+- Average pipeline execution time reduced by 15% through recommendations
+
+### Technical Architecture
+
+**Core Components**:
+
+1. **Project Analysis Engine**: Analyzes project structure, dependencies, and configuration
+2. **AI/ML Component Selection Service**: Selects appropriate components based on project analysis
+3. **Pipeline Generation Engine**: Composes components into executable pipelines
+4. **Recommendation Engine**: Generates recommendations for existing pipelines
+5. **UI/UX Layer**: Displays generated pipelines and recommendations to users
+
+**Data Flow**:
+
+```
+Project Creation/Update
+    ↓
+Project Analysis Engine
+    ↓
+AI/ML Component Selection
+    ↓
+Pipeline Generation Engine
+    ↓
+Dynamic Child Pipeline (MVP) / Externalized YAML (GA)
+    ↓
+Pipeline Execution & Monitoring
+    ↓
+Recommendation Engine
+    ↓
+UI Display & User Action
+```
+
+**Integration Points**:
+
+- GitLab CI/CD Components Catalog
+- GitLab Security Features (SAST, DAST, Secret Detection, Container Scanning)
+- GitLab Analytics and Insights
+- GitLab AI/ML Platform
+
+## Closing Summary
+
+AutoDevOps v2 represents a significant evolution in how GitLab helps users set up and optimize their CI/CD pipelines. By leveraging modern CI/CD components, AI-driven intelligence, and a user-centric design, we can transform AutoDevOps from a static pipeline generator into a continuous improvement assistant that adds value to all projects.
+
+The phased implementation approach enables us to validate the concept with real users, gather feedback, and iterate on the design before committing to a full GA release. Key design decisions around component-based architecture, dynamic pipeline generation for MVP, and AI-driven recommendations with explainability provide a solid foundation for implementation.
+
+Success will be measured through adoption metrics, user satisfaction, and the impact on pipeline quality and security posture across the GitLab user base.
+
+## References
+
+- [AutoDevOps Documentation](https://docs.gitlab.com/topics/autodevops/)
+- [GitLab CI/CD Components](https://docs.gitlab.com/ee/ci/components/)
+- [GitLab Handbook - Architecture Design Workflow](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16893)
+- [Issue #627: AutoDevOps v2](https://gitlab.com/gitlab-org/verify-stage/-/issues/627)
+- [Epic #20172: Intelligent CI/CD](https://gitlab.com/gitlab-org/verify-stage/-/issues/20172)
