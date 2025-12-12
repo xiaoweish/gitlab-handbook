@@ -13,7 +13,7 @@ This page documents Dedicated-specific workflows, tools, and procedures for Engi
 
 - **Role Staffed**: [Incident Lead](/handbook/engineering/infrastructure/incident-management/roles/incident-lead/)
 - **Platform**: AWS infrastructure with customer-specific single-tenant
-- **Customer Relations**: Tenants in Dedicated have CSMs (Customer Success Managers) and ASE (Assigned Support Engineers) These roles add an extra communication venue. They are kept up to date in Switchboard.
+- **Customer Relations**: Tenants in Dedicated have CSMs (Customer Success Managers) and ASE (Assigned Support Engineers). These roles add an extra communication venue. They are kept up to date in Switchboard.
 - **Rotation**: Management-level rotation (typically Engineering Managers) providing 24/7 coverage
 - **Tooling**: incident.io for incident management, Switchboard for customer communications
 
@@ -60,7 +60,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 **Critical Timing:**
 
-- **S1**: GDCMOC sends customer updates **every 60 minutes minimum**
+- **S1**: Comms Lead sends customer updates **every 60 minutes maximum. Incident.io has a reminder for this. It may be through GDCMOC zendesk ticket, or Switchboard Incident Comms**
 - **S2**: Regular updates based on impact level
 - **Emergency maintenance**: Customer **informed** (not approval-gated) before changes
 
@@ -137,12 +137,6 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - Customer-specific maintenance windows
 - Isolated from other customers
 
-**Multi-Tenant:**
-
-- Shared infrastructure in GitLab-managed AWS account
-- Shared maintenance windows
-- Cost-optimized for smaller customers
-
 **Geo-Enabled:**
 
 - Secondary region for disaster recovery
@@ -172,26 +166,29 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - Customer notification tool
 - GDCMOC sends notifications (IMOC provides status updates)
 - Templates: Investigation start, Update, Escalated response, Mitigation in progress, Resolved
+- Contains: Customer contacts (ASE and CSM emails), Maintenance Window information, GitLab versions in Tenant information
 
 #### incident.io (same as .com)
 
-- All incidents except US PubSec
+- All incidents except Dedicated for Gov (PubSec)
 - Automatic Slack channel and GitLab issue creation
 
 ## Key Differences: Dedicated vs. .com IMOC
 
-| Aspect                 | GitLab.com                 | Dedicated                        |
-| ---------------------- | -------------------------- | -------------------------------- |
-| **Communication**      | StatusPage (public)        | Switchboard (direct to customer) |
-| **Comm Manager**       | CMOC (company-wide)        | GDCMOC (Dedicated-specific)      |
-| **Scope**              | Platform-wide outages      | Customer-specific incidents      |
-| **Infrastructure**     | GCP, continuous deployment | AWS, maintenance windows         |
-| **Emergency Approval** | [.com process]             | EM+ approval (IMOC)              |
-| **DR/Failover**        | [.com approach]            | Geo failover (30-45 min)         |
-| **Compliance**         | Standard                   | Dedicated for Gov (PubSec) FedRAMP restrictions   |
-| **Infra Escalation**   | [.com path]                | AWS Enterprise Support           |
+| Aspect                 | GitLab.com                 | Dedicated                                       |
+| ---------------------- | -------------------------- | ----------------------------------------------- |
+| **Communication**      | StatusPage (public)        | Switchboard (direct to customer)                |
+| **Comm Manager**       | CMOC (company-wide)        | GDCMOC (Dedicated-specific)                     |
+| **Scope**              | Platform-wide outages      | Customer-specific incidents                     |
+| **Infrastructure**     | GCP, continuous deployment | AWS, maintenance windows                        |
+| **Emergency Approval** | [.com process]             | EM+ approval (IMOC)                             |
+| **DR/Failover**        | [.com approach]            | Geo failover (30-45 min)                        |
+| **Compliance**         | Standard                   | Dedicated for Gov (PubSec) FedRAMP restrictions |
+| **Infra Escalation**   | [.com path]                | AWS Enterprise Support                          |
 
 ## Critical Decision Scenarios
+
+**Note:** Geo failover is a complex procedure requiring specific training. Before making Geo failover decisions, complete the required training on the process, tools, and consequences. Training materials are available from @tania.
 
 ### Scenario 1: S1 Complete Outage - Geo Failover
 
@@ -204,9 +201,9 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 3. Ask GDEOC: "Is tenant Geo-enabled? [Preconditions](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/README.md#dr-plan-eligibility) met?"
 4. **Decision:** Geo failover (30-45 min) vs. other recovery?
 5. If yes: "Approve Geo failover. GDEOC, proceed. GDCMOC, notify customer."
-6. Monitor progress, ensure 60-min updates to GDCMOC, escalate to Director if >4 hours
+6. Monitor progress, ensure 60-min updates to GDCMOC, escalate to Director if >1 hour without mitigation
 
-**Key Lesson:** Geo failover is a complex procedure. Evaluate pros and cons with GDEOC and make a balanced decision
+**Key Lesson:** Geo failover is a complex procedure. Evaluate pros and cons with GDEOC and make a balanced decision.
 
 ### Scenario 2: Emergency Maintenance - Security Patch
 
@@ -231,7 +228,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 1. Acknowledge alert, check who's current GDEOC
 2. Slack DM: "Hi [name], you have a PagerDuty alert. Can you respond?"
-3. If no response (10 min): Reassign to next GDEOC and in #gitlab-dedicated-team
+3. If no response (10 min): Reassign to next GDEOC and post in #gitlab-dedicated-team
 4. If still stuck: Page all Dedicated Management (@fviegas, @o-lluch, @denhams, @nitinduttsharma)
 5. Document, let GDEOC's manager follow up on missed page
 
@@ -241,10 +238,10 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 ### S1 Incidents
 
-- Comms Lead sends customer updates **every 60 minutes maximum. Incident.io has a reminder for this. It may be through GDCMOC zendesk ticket, or Switchboard Incident Comms **
+- Comms Lead sends customer updates **every 60 minutes maximum. Incident.io has a reminder for this. It may be through GDCMOC zendesk ticket, or Switchboard Incident Comms**
 - Include: Current status, actions, ETA if available
 - Follow template comms style in Switchboard for updates. For manual updates to GDCMOC avoid internal details, give an impact directed statement.
-- Escalate to Director if: >1 hour without a mitigation in sight, or  significant coordination neede or  customer escalation
+- Escalate to Director if: >1 hour without a mitigation in sight, or significant coordination needed, or customer escalation
 
 ### S2 Incidents
 
@@ -260,12 +257,12 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 ## Quick Reference
 
 ### S1 Incident Checklist
-
 ```plaintext
 ☐ Acknowledge PagerDuty within 30 min
 ☐ Engage GDCMOC immediately
+
 ☐ Confirm severity and impact with GDEOC
-☐ Ask: "Mitigation plan? What do you need?"
+☐ Ask: "What is the mitigation plan? What do you need?"
 ☐ For outage: "Geo-enabled? Consider failover?"
 ☐ Make critical decisions (failover, emergency maintenance, costs)
 ☐ Ensure GDCMOC gets 60-min updates
@@ -283,14 +280,14 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 | AWS infrastructure     | AWS Enterprise Support         | AWS Support Sheet                              |
 | GitLab app bug         | Tier 2 / Dev Escalation        | `/inc escalate` or `/devoncall`                |
 | Security vulnerability | SIRT                           | They engage you                                |
-| Management support     | Dedicated Director             | @fviegas, @o-lluch, @denhams                   |
+| Management support     | Dedicated Management           | @fviegas, @o-lluch, @denhams, @nitinduttsharma |
 
 ## Leading vs. Doing
 
 **IMOC SHOULD:**
 
-- Ask: "What's your mitigation plan?" "What is our next step?" \"What options do we have?" "Who do we need?"
--Focus: Keep team focused on mitigation, not fixes or root causing
+- Ask: "What's your mitigation plan?" "What is our next step?" "What options do we have?" "Who do we need?"
+- Focus: Keep team focused on mitigation, not fixes or root causing
 - Decide: "Based on impact, proceed with Geo failover"
 - Coordinate: "I'll engage AWS Enterprise Support"
 - Ensure process: "Has GDCMOC been updated?"
@@ -323,7 +320,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - **GDEOC**: GitLab Dedicated Engineer On Call
 - **GDCMOC**: GitLab Dedicated Communications Manager On Call
 - **CSM**: Customer Success Manager
-- **ASE**: Account Solution Engineer
+- **ASE**: Account Solution Engineer (also known as Assigned Support Engineers)
 - **Switchboard**: Customer notification tool (Dedicated)
 - **Geo-enabled tenant**: Instance with secondary region for DR
 - **EM+**: Engineering Manager or above
@@ -344,7 +341,11 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - [Geo Failover Runbook](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/geo-failover.html)
 - [DR Preconditions](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/README.md#dr-plan-eligibility)
 
-**Training (to be created)**
+**Training:**
+
+- Geo Failover training (contact @tania for materials)
+- LevelUp course: "GitLab Dedicated IMOC Training" (20-25 min) - to be created
+- Video walkthrough: "Switchboard Customer Notifications" (5 min) - to be created
 
 **Help:**
 
