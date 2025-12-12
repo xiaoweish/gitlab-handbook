@@ -456,8 +456,8 @@
 /content/job-families/product/ux-research-manager.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
 /content/job-families/product/ux-research-operations-specialist.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
 /content/job-families/product/ux-researcher.md @cbednarz @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper @amccrank
-/content/handbook/product/product-processes/planning-with-gitlab/ @johnhope @izzychu @gweaver
-/content/handbook/product/product-processes/dogfooding-for-r-d/ @johnhope @izzychu @gweaver
+/content/handbook/product/product-processes/planning-with-gitlab.md @johnhope @izzychu @gweaver
+/content/handbook/product/product-processes/dogfooding-for-r-d.md @johnhope @izzychu @gweaver
 
 [product-ai]
 /content/handbook/product/ai/continuity-plan.md @robin @ktesh @m_taylor @dfrhodes @tichen @tmccaslin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
