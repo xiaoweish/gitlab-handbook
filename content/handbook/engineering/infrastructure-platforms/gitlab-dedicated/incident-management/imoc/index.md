@@ -13,7 +13,7 @@ This page documents Dedicated-specific workflows, tools, and procedures for Engi
 
 - **Role Staffed**: [Incident Lead](/handbook/engineering/infrastructure/incident-management/roles/incident-lead/)
 - **Platform**: AWS infrastructure with customer-specific single-tenant
-- **Customer Model**: Direct relationships with Customer Success Managers (CSMs) and Account Solution Engineers (ASEs)
+- **Customer Relations**: Tenants in Dedicated have CSMs (Customer Success Managers) and ASE (Assigned Support Engineers) These roles add an extra communication venue. They are kept up to date in Switchboard.
 - **Rotation**: Management-level rotation (typically Engineering Managers) providing 24/7 coverage
 - **Tooling**: incident.io for incident management, Switchboard for customer communications
 
