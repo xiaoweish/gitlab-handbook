@@ -289,7 +289,8 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 **IMOC SHOULD:**
 
-- Ask: "What's your mitigation plan?"
+- Ask: "What's your mitigation plan?" "What is our next step?" \"What options do we have?" "Who do we need?"
+-Focus: Keep team focused on mitigation, not fixes or root causing
 - Decide: "Based on impact, proceed with Geo failover"
 - Coordinate: "I'll engage AWS Enterprise Support"
 - Ensure: "Has GDCMOC been updated?"
