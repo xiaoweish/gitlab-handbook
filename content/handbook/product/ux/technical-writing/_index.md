@@ -138,7 +138,7 @@ Use the following searches to track completed style-related issues:
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
-To learn more about translation GitLab, visit the [Localization page](../../../marketing/localization/).
+To learn more about translation at GitLab, visit the [Localization page](../../../marketing/localization/).
 For a step-by-step guide to translation contributions, read [Translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
 
 The [docs.gitlab.com](https://docs.gitlab.com/) site is not included in the community efforts to internationalize GitLab. For more information about how documentation is translated, visit 
