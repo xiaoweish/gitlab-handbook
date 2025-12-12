@@ -500,11 +500,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl
 
 [product-dev-flow required]
-<<<<<<< .gitlab/CODEOWNERS
 /content/handbook/product-development/how-we-work/product-development-flow/_index.md @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl @johnhope @izzychu @gweaver
-=======
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md  @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
->>>>>>> .gitlab/CODEOWNERS
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms
