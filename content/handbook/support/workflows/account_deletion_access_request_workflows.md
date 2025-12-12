@@ -29,6 +29,7 @@ When a user submits a request through the Privacy Center, the system automatical
 - Select the desired template from the Template dropdown box at the top
 - Make any adjustments to the text of the email as necessary
 - Click the Send button
+
 </details>
 
 The purpose of this stage is to instruct you on how to close out requests which are not submitted through the Privacy Center
@@ -68,7 +69,7 @@ Find the appropriate workflow below to process privacy requests, based on the re
 
 - [Deletion Requests]{#deletion-requests}
 - [Data Access Requests]{#data-access-requests}
-- [Data Portability Requests]_(coming soon)_
+- [Data Portability Requests]*(coming soon)*
 
 As a reminder, before processing a request you should make sure that you have already [Streamlined Your Workflow](/handbook/support/workflows/personal_data_access_account_deletion#streamlining-your-workflow) to make requests easier to process.
 
@@ -93,7 +94,7 @@ This workflow applies to deletion requests where the data subject identifies the
 - Username and email must match for the same account
 - Account is not an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/).
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (_internal only_). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages *(internal only)*. If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
 ###### **Step 0:** Check for duplicate requests
 
@@ -101,7 +102,7 @@ Check for existing requests from the user by navigating to the Incoming Request 
 
 PLEASE NOTE: There are 2 separate tasks assigned to Support Engineers for deletion requests.
 
-`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account _can be deleted_ and if so to perform the deletion. _Currently the step-by-step actions are also visible in the email delivering the task._
+`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account _can be deleted_ and if so to perform the deletion. *Currently the step-by-step actions are also visible in the email delivering the task.*
 
 `Support Engineer (Zendesk/cDot Deletion)` serves to determine whether a customer portal account and/or Zendesk account exist for the user. No deletion takes place within this task, however, it serves as a trigger for subsequent tasks to be assigned to console engineers to perform the Zendsk deletion and to Support Readiness to delete the customer portal account.
 
@@ -171,7 +172,7 @@ This workflow applies to deletion requests where the data subject identifies the
 - Username and email must match for the same account
 - Account is an Enterprise User
 
-GitLab is not the Controller of enterprise users, therefore, an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/) account cannot be deleted without the permission of the enterprise account owner. However, upon submission, the automated checks will run and return a risk rating if an account is found and confirms the account is an enterprise user. There may be instances where the request is submitted as an `Enterprise User` data subject type, but the automated cheks verifiy the account is NOT an enterprise user; in which case the request should be treated as though it was submitted by an individual user. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating and risk score is calculdate in the Support Workflows _(internal only)_.
+GitLab is not the Controller of enterprise users, therefore, an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/) account cannot be deleted without the permission of the enterprise account owner. However, upon submission, the automated checks will run and return a risk rating if an account is found and confirms the account is an enterprise user. There may be instances where the request is submitted as an `Enterprise User` data subject type, but the automated cheks verifiy the account is NOT an enterprise user; in which case the request should be treated as though it was submitted by an individual user. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating and risk score is calculdate in the Support Workflows *(internal only)*.
 
 If the automated checks do not find a user account, the user will be norified via email message generated from the system.
 
@@ -242,7 +243,7 @@ Please Note: On the form we ask for the email address in a specific order of pre
 2) Account Success email address (used when the authorized agent was added as a Designated Account Successor)
 3) Email of the authorized agent (used when the authorized agent does not know what email was included when they were added as a Designated Account Successor, or if they do not know the email address connected to the account).
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the {need the support workflow} _(internal only)_, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
+After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the {need the support workflow} *(internal only)*, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
 
 If the automated checks do not find a user account, the requestor will be notified via email message generated from the system once all system tasks are completed.
 
@@ -259,7 +260,7 @@ An access request provides a data subjet with information about the personal dat
 - Username and email must match for the same account
 - Account is not an enterprise user
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (_internal only_). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (*internal only*). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
 There is 1 task assigned to Support Engineers for access requests, however it combines querying and pulling data from two separate systems.
 
