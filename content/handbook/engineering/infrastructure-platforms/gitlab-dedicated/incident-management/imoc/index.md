@@ -221,7 +221,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 5. Monitor, provide updates to GDCMOC, verify success
 6. Ensure RCA within 1 week
 
-**Key Lesson:** Security requires immediate action. Communication is parallel, not blocking.
+**Key Lesson:** Emergency maintenance needs to be evaluated against risk. It requires resources and coordination against normal maintenance windows. Use the communication tools abundantly to inform customers and next oncallers in the week.
 
 ### Scenario 3: GDEOC Non-Responsive
 
