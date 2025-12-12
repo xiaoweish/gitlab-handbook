@@ -147,7 +147,7 @@ The Senior Director, Talent Acquisition is a [grade 11](/handbook/total-rewards/
 - Champion the diversity efforts within GitLab to drive a diverse talent pool for our open roles
 - Provide leadership to the Global Talent Acquisition team by creating a culture of accountability with a focus on delivering measurable results
 - Continuous partnership with the VP, Talent & Engagement on the structure and capabilities required of the Talent Acquisition team
-- Drive an engaging team culture based on GItLab's core values
+- Drive an engaging team culture based on GitLab's core values
 - Consistently evaluate and evolve team structure to support growing business needs
 - Responsible for accurate and transparent hiring plans that are accessible in real time
 

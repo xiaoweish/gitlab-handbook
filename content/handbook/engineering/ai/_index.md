@@ -24,7 +24,7 @@ GitLab's unique way of working asynchronously, handbook first method, utilizatio
 ** AI Framework
 ** Duo Chat
 ** Agent Foundations
-** Duo Workflow Catalogue
+** Workflow Catalog
 ** Global Search
 ** Analyze
 *** Product Analytics
@@ -51,6 +51,7 @@ These are the stakeholders:
 | [Editor Extensions: Multi-Platform](/handbook/engineering/ai/editor-extensions-multi-platform/) | <ul><li>[JetBrains](https://gitlab.com/gitlab-org/editor-extensions/gitlab-jetbrains-plugin), [Neovim](https://gitlab.com/gitlab-org/editor-extensions/gitlab.vim) & [Visual Studio](https://gitlab.com/gitlab-org/editor-extensions/gitlab-visual-studio-extension) editor extensions</li> <li>Co-owns [Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp) with [Editor Extensions: VS Code](/handbook/engineering/ai/editor-extensions-vscode/) </li><li>Duo CLI (Ideation/MVC phase)</li></ul>  |
 | [Global Search](/handbook/engineering/ai/search/) | Abstraction Layer / Vector Storage / Semantic |
 | [Infrastructure Platforms - Runway](/handbook/engineering/infrastructure/team/runway/) | AI Gateway Scalability / Runway infrastructure |
+| [Workflow Catalog](/handbook/engineering/ai/workflow-catalog) | AI Catalog / Custom Agents / Custom Flows |
 
 ## Counterparts
 

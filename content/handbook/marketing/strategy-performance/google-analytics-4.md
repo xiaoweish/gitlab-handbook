@@ -145,7 +145,7 @@ A [Sample Report](https://analytics.google.com/analytics/web/#/analysis/a3701992
 * Page Conversions: Page performance with session-scoped segments comparing all users vs. conversion events (`saas_trial`, `form_submit`, `purchase`)
 * Clicks: CTA click tracking showing page path, CTA location, CTA name, and total users (filtered to about.gitlab.com and `cta_click` events)
 
-To use the template, make a copy of the Sample Report and customize dimensions, metrics, and filters as needed. Note the green checkmark or exclamation icon in the top right corner, which indicates whether the report is using sampled or unsampled modeled data. 
+To use the template, make a copy of the Sample Report and customize dimensions, metrics, and filters as needed. Note the green checkmark or exclamation icon in the top right corner, which indicates whether the report is using sampled or unsampled modeled data.
 
 ## Data Availability for Advanced Visualization
 

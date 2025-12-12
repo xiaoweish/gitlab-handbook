@@ -73,7 +73,7 @@ Process:
 
 When a user is unable to complete credit card and/or phone number verification, an exemption can be requested from the [Trust and Safety team](../../security/security-operations/trustandsafety/). This is also sometimes referred to as "identity verification".
 
-Details of the process and instructions are available in the [Internal Handbook](https://internal.gitlab.com/handbook/security/security_operations/trust_and_safety/guides-and-documentation/account-reinstatements/identity-verification-exemption-requests/). 
+Details of the process and instructions are available in the [Internal Handbook](https://internal.gitlab.com/handbook/security/security_operations/trust_and_safety/guides-and-documentation/identity-verification-exemptions-requests/).
 
 ## Blocked Accounts
 
@@ -163,7 +163,7 @@ A request to cancel the deletion of an account may be made by a member of a *pai
 Process:
 
 1. The paid user or top-level owner must successfully pass [account verification](/handbook/support/workflows/account_verification).
-1. Unblock the user and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
+1. [Unblock the user](https://docs.gitlab.com/administration/moderate_users/#unblock-a-user) and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
 
 ---
 

@@ -13,7 +13,7 @@ In this lab we will analyze more complex merge processes, looking specifically a
 - Enable merge trains in a GitLab project
 - Create and run a merge train
 - Identify and resolve merge conflicts in GitLab
-- Practice handling conflicting merge requests
+- Practice handling conflicting Merge Requests
 
 ## Task A. Enabling Merge Trains
 
@@ -275,4 +275,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

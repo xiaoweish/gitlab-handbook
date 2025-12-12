@@ -373,7 +373,7 @@ You review code in Merge requests based on the guidelines given here https://doc
 The developer guidelines are here https://docs.gitlab.com/operator/developer/guide/
 The contributor guidelines are here https://docs.gitlab.com/development/contributing/
 
-Follow the links from all these pages and inform yourself of all the guidelines for contributing to Gitlab as a developer, tester and reviewer.
+Follow the links from all these pages and inform yourself of all the guidelines for contributing to GitLab as a developer, tester and reviewer.
 
 To each of your suggestions/comments please add the technical category of review, e,g, backend, frontend, database, security.
 

@@ -3,13 +3,13 @@ title: "Impartner"
 description: "PRM and Partner Portal"
 ---
 
-GitLab uses Impartner as our primary Partner Relationship Management (PRM) platform, partner portal and marketing center for Channel and Alliance Partners. 
- 
+GitLab uses Impartner as our primary Partner Relationship Management (PRM) platform, partner portal and marketing center for Channel and Alliance Partners.
+
 We use Impartner for MDF requests, lead sharing, deal registration to maximize the value of [GitLab partner program](/handbook/resellers/) for channel partners. Watch this video for step-by-step  instructions on where partners can view, accept, reject, assign and convert leads to deal registration.
 
 ## PRM MDF Approval/ Process
 
-The Channel Marketing team offers Market Development Funds to support the **Channel Partner**'s marketing campaigns and events. Channel Partners submit the MDF request and claim to the Partner Portal, and they must be approved before being reimbursed. 
+The Channel Marketing team offers Market Development Funds to support the **Channel Partner**'s marketing campaigns and events. Channel Partners submit the MDF request and claim to the Partner Portal, and they must be approved before being reimbursed.
 
 This process is reflected in Iteration 2, [see flowchart](https://www.figma.com/board/5JXv8yRHDyXttWt669A67E/MDF-Process-Iterations?node-id=0-1&p=f&t=PhdMoT9RvpJz9VKz-0).
 
@@ -112,7 +112,7 @@ Should you wish to have a customized view, following the instructions below.
 1. Update the Name to "My Pending Requests"
 1. Set Visibility: "Private - can only be seen by me"
 1. In Manage Filters, Click on `+Add`
-     
+
       1. Field: `Channel Marketing Manager - Name`
       1. Operator: `equals`
       1. Type: `Value`
@@ -154,12 +154,12 @@ The flow works as follows: leads are initially uploaded into Marketo from events
 ### Change Management: Vartopia to Impartner
 
 1. Lead upload process into Marketo remain completely unchanged. The Marketo to Salesforce synchronization continues as before with no modifications required to templates or daily workflows.
-2. The manual "Sync to Vartopia" checkbox is eliminated and replaced with automated sync based on [criteria](/handbook/marketing/marketing-operations/impartner/#partner-campaign-requirements). 
+2. The manual "Sync to Vartopia" checkbox is eliminated and replaced with automated sync based on [criteria](/handbook/marketing/marketing-operations/impartner/#partner-campaign-requirements).
 3. MDF campaign leads are automatically [accepted](/handbook/marketing/marketing-operations/impartner/#mdf-campaign-auto-acceptance) upon entry to Impartner, removing the manual acceptance step.
-4. Field names updated: 
-   1. Vartopia Partner Account → Impartner Partner Account 
+4. Field names updated:
+   1. Vartopia Partner Account → Impartner Partner Account
    2. Partner Prospect Status → Partner Lead Status
-   3. Prospect Admin → Impartner Partner Contact. 
+   3. Prospect Admin → Impartner Partner Contact.
 5. A new Partner Sync Date field is added for verification
 6. A new Prospects object in Salesforce serves as an intermediary for sync while teams continue using existing lead/contact records.
 7. Partners now require "[Opportunity Admin](/handbook/marketing/marketing-operations/impartner/#prospects-and-deals-view-access)" permission (found in Delegated Administrator Privileges) to view all organizational leads and deal registrations. Without this permission, partners only see records assigned specifically to them.
@@ -194,9 +194,9 @@ To update the user to an Opporrunity Administrator:
 
 This process tracks which marketing campaigns drive partner deal registrations and measures their effectiveness. We automatically link leads to their originating partner campaigns, so when partners submit deal registrations, the platform seamlessly pulls campaign attribution data from the Prospect record in Impartner without requiring additional partner effort.
 
-When automated attribution isn't available, partners maintain control by manually selecting the specific marketing initiative that influenced their deal registration. 
+When automated attribution isn't available, partners maintain control by manually selecting the specific marketing initiative that influenced their deal registration.
 
-### Partner Campaign Requirements 
+### Partner Campaign Requirements
 
 1. `Channel Partner Name` must be an exact match to the Partner Account in Salesforce
 2. Budget Holder = `chnl` or `ptnr`

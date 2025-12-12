@@ -6,6 +6,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ### Purpose
 
 GitLab has adopted the ISO/IEC 27001:2022 standard for our information security management system (ISMS) and ISO/IEC 42001:2023 for our artificial intelligence management system (AIMS) to provide GitLab team members, customers and community members with a high level of assurance on the robustness of our information security policies, standards and procedures, and the strength of our control environment. The purpose of this document is to define the boundaries and objectives of GitLab's information security and artificial intelligence management system.
@@ -185,7 +187,7 @@ GitLab monitors, measures, and improves security controls and AI systems through
 - [Ongoing third party scorecard monitoring (BitSight)](/handbook/security/security-assurance/field-security/independent_security_assurance/#third-party-security-ratings)
 - [Infrastructure Vulnerability scanning](product-security/vulnerability-management/)
 - [Application Vulnerability Scanning](product-security/application-security/vulnerability-management/)
-- [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+- [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 - [Audit log monitoring](/handbook/security/security-and-technology-policies/audit-logging-policy/)
 - ISMS & AIMS Council (annual management review)
 - Integrated risk management across security and AI domains

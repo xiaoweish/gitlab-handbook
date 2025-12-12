@@ -288,9 +288,6 @@ For more details on logistics of ending an interim or acting period please refer
   click qual:iset "/job-families/engineering/software-engineer-in-test#intermediate-software-engineer-in-test";
   click qual:sset "/job-families/engineering/software-engineer-in-test#senior-software-engineer-in-test";
   click qual:stset "/job-families/engineering/software-engineer-in-test#staff-software-engineer-in-test";
-  click qual:ibeep "/job-families/engineering/backend-engineer/#engineering-productivity";
-  click qual:sbeep "/job-families/engineering/backend-engineer/#engineering-productivity";
-  click qual:stbeep "/job-families/engineering/backend-engineer/#engineering-productivity";
   click qual:bemep "/job-families/engineering/backend-engineer/#backend-engineering-manager";
   click qual:qem "/job-families/engineering/engineering-management-quality/#quality-engineering-manager";
   click qual:dqe "/job-families/engineering/engineering-management-quality/#director-of-quality-engineering";

@@ -7,6 +7,8 @@ tags:
   - security_policy_caplscsi
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 ## Purpose
 
 This policy outlines how GitLab performs, monitors, and validates backups and restorations of GitLab.com.
@@ -77,21 +79,6 @@ GitLab defines:
 Data stored in Object Storage (GCS) benefits from Google's [99.999999999% annual durability](https://cloud.google.com/storage/docs/storage-classes#descriptions) and multi-region bucket redundancy. To enhance data protection, [Object Versioning](https://cloud.google.com/storage/docs/object-versioning) and [Soft Delete](https://cloud.google.com/storage/docs/soft-delete) are enabled.
 
 Automated restore validation is not required for Object Storage due to its inherent protections through versioning and soft delete.
-
-### Disaster Recovery
-
-For disaster recovery, backups are validated through periodic restoration exercises called "Game Days" to ensure compliance with recovery time objective (RTO) and recovery point objective (RPO) targets.
-GitLab.com is deployed in the `us-east1` region across multiple GCP availability zones.
-For short-term outages affecting a single zone within `us-east1`, unaffected zones will scale to restore service.
-For the Gitaly service, recovery from backups will be necessary if data loss occurs.
-
-Disaster recovery operations adhere to the [Disaster Recovery runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/disaster-recovery).
-These procedures target specific services to allow parallelized recovery efforts.
-
-Mock disaster recovery (DR) events are conducted quarterly to simulate incidents affecting one or more services.
-These exercises validate DR processes and readiness for real incidents.
-
-During these [Game Days](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md), RTO and RPO targets are validated by [recording measurements for each procedure](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/recovery-measurements.md).
 
 ## Exceptions
 

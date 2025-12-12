@@ -105,7 +105,7 @@ If the first-scope assumption proves problematic, several alternatives exist:
 
 1. **Current Implementation**: `/jwt/auth` with secret-based routing (as described above)
 
-2. **Option 1 (Preferred)**: `/jwt/auth?cell_id=X` 
+2. **Option 1 (Preferred)**: `/jwt/auth?cell_id=X`
    - Configure Registry to include `cell_id` parameter
    - Minimal changes required
    - Risk: Some clients might not support cell_id parameters and drop them

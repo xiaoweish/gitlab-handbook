@@ -91,7 +91,7 @@ We only provision 6sense access to BDRs. If AE or SDR request access, please den
 When BDRs request for access, we apply, then reply with:
 
 > You need to log into Okta and select the 6sense tile to activate your 6sense user seat which can take up to 24 hours.
-> 
+>
 > Once you've obtain access to 6sense to get start, following the instructions below.
 >
 > 1. Go to Salesforce

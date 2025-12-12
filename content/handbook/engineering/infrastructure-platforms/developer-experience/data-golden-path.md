@@ -29,6 +29,8 @@ This is our target state. When data is part of the product, it's automatically a
 
 Use this for custom data that isn't part of the product yet, or operational monitoring that needs real-time updates.
 
+**Shared Devex ClickHouse instance**: For most datasets (unless unusually large), Development Analytics maintains a ClickHouse instance that can be used across Developer Experience. Please reach out on #g_development_analytics to get more details.
+
 ### 🥉 Bronze Path (Legacy/Special Cases Only)
 
 **Data Storage:** Snowflake

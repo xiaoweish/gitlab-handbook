@@ -26,7 +26,7 @@ The Runway team is responsible for [CustomersDot](/handbook/support/license-and-
 
 ## Getting Assistance
 
-Should you require assistance from the Runway team, please reference [getting assistance in Infrastructure](/handbook/engineering/infrastructure/getting-assistance/#runway).
+Should you require assistance from the Runway team, please reference [getting assistance in Infrastructure](/handbook/engineering/infrastructure-platforms/getting-assistance/#runway).
 
 ## Team Members
 

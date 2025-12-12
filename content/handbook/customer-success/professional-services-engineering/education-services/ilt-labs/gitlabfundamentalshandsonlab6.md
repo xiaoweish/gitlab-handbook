@@ -76,7 +76,7 @@ Let’s add this to our CI/CD file.
 
 1. Ensure that your **Branch** is set to `initial-code`. Select **Commit changes**.
 
-1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**. 
+1. After committing your changes, in the left sidebar, navigate to the **Build > Pipelines**.
 
 1. Select the most recent pipeline.
 
@@ -126,4 +126,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the lab, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

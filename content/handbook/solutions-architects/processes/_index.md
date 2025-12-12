@@ -4,9 +4,9 @@ title: Solutions Architects Processes
 
 ## SA Opportunity Hygiene
 
-This Section of the handbood describes all the processes Solutions Architects are either responsible for or are involved in, several of which require an updates and tracking in Sales Force, GitLab's record of accounts and opportunities.
+This Section of the handbook describes all the processes Solutions Architects are either responsible for or are involved in, several of which require updates and tracking in Sales Force, GitLab's record of accounts and opportunities.
 
-To increase the SA's efficiency, a checklist of all [SA's Opportunity updates](/handbook/solutions-architects/processes/sa-opportunity-hygiene.md) has been created, to assist the SA, in keeping track their opportunity responsbiliies on a weekly basis.
+To increase the SA's efficiency, a checklist of all [SA's Opportunity updates](/handbook/solutions-architects/processes/sa-opportunity-hygiene.md) has been created, to assist the SA, in keeping track of their opportunity responsibilities on a weekly basis.
 
 ## SA Process Maps
 
@@ -23,7 +23,7 @@ The goals of SA process mapping are inclusive of the following:
 
 SA process mapping is not meant to restrict creativity, experimentation, or improvement.  As part of the SA Learning Organization, SAs are encouraged to challenge our mental models and focus on solving problems as a team. If something can be done better, please try it out and share your learnings.  Contribute to our process maps and to the supporting handbook pages.
 
-To following process maps are best viewed in full screen.  Please note that many of the map nodes are clickable, leading to other maps, handbook pages, or other supporting artifacts.
+The following process maps are best viewed in full screen.  Please note that many of the map nodes are clickable, leading to other maps, handbook pages, or other supporting artifacts.
 
 <iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/38e731ce-71cb-4e87-aaa5-d58bb78e1aad" id="z1uMS15~KGtS"></iframe>
 
@@ -37,7 +37,7 @@ We have a [standard meeting notes document](https://docs.google.com/document/d/1
 
 A Customer Success Plan is a customer-facing and mutually agreed roadmap for achieving value through GitLab adoption. This is an outcome of collaboration between GitLab Solution Architecture and the customer with the primary objective of ensuring customers are successful.  The process is designed to support shifting from product scoped conversations (focusing on specific features or functions and limited to a specific subset of DevSecOps stages) towards solution (addressing specific pain points) or strategic (shaping business outcomes through holistic organizational process innovation and transformation tied to top strategic initiatives ) scopes. This Success Plan starts in the [pre-sales process](/handbook/solutions-architects/sa-practices/customer-success-plan/) and is intended to carry through to the post-sales [Success Plan](/handbook/customer-success/csm/success-plans/).
 
-Note: While the Customer Success organization also has a [Customer Success Plan](/handbook/customer-success/csm/success-plans/) for post-sales, with the intent of it being used as a customer facing document, so that updates can be made on post-sales initiatives and milestones, the Solutions Architect's [Customer Success Plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/), intends to provide all the necessary context, and to capture the Customer's Voice, requirements and outcomes, in collaboration with the Customer during pre-sales, to ensure a smooth transition to Customer Success. 
+Note: While the Customer Success organization also has a [Customer Success Plan](/handbook/customer-success/csm/success-plans/) for post-sales, with the intent of it being used as a customer facing document, so that updates can be made on post-sales initiatives and milestones, the Solutions Architect's [Customer Success Plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/), intends to provide all the necessary context, and to capture the Customer's Voice, requirements and outcomes, in collaboration with the Customer during pre-sales, to ensure a smooth transition to Customer Success.
 
 Customer Success Planning core goal is to identify and state:
 
@@ -52,8 +52,8 @@ Customer Success Planning core goal is to identify and state:
 
 ## Positioning Professional Services
 
-Solutions Architects should be pitching professional services at every qualified customer opportunity due to long term customer sucess and growth. Please use this [deck](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) and [rubric](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) to familirize yourself with the catalog listed [here](https://about.gitlab.com/services/catalog/).
-Please add "Positioned PS" as SA activity type after you have positoned it for your opportunity.
+Solutions Architects should be pitching professional services at every qualified customer opportunity to achieve long-term customer success and growth. Please use this [deck](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) and [rubric](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) to familiarize yourself with the catalog listed [here](https://about.gitlab.com/services/catalog/).
+Please add "Positioned PS" as SA activity type after you have positioned it for your opportunity.
 
 ## Engaging Professional Services
 
@@ -87,11 +87,11 @@ handbook page.
 ## SA Initiatives and OKRs
 
 Solutions Architects record and track their OKRs (Objectives and Key Results) and Initiatives in the [SA Initiatives](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives) GitLab project.
-OKRs are directly realted to the fiscal year SA focus areas as well as [company OKRs](/handbook/company/okrs/). Initiatives are independent of focus areas and OKRs.
+OKRs are directly related to the fiscal year SA focus areas as well as [company OKRs](/handbook/company/okrs/). Initiatives are independent of focus areas and OKRs.
 Every Solution Architect can start a new Initiative and OKR as well as contribute to existing.
-Both are ideally broken down to quarterly achievable efforts with DRIs (Direct Responsible Individual) for each action item as well as measurble deliverables (Key Results).
+Both are ideally broken down to quarterly achievable efforts with DRIs (Direct Responsible Individual) for each action item as well as measurable deliverables (Key Results).
 For documentation and tracking use the OKR and Initiatives template provided in the [project](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives) and apply the corresponding labels.
-At the end of the quarter each Inititative and OKR should be successfully closed, archieved or moved to the next quarter if necessary. New planning starts at the beginning of the new quarter.
+At the end of the quarter each Initiative and OKR should be successfully closed, achieved, or moved to the next quarter, if necessary. New planning starts at the beginning of the new quarter.
 
 ## Cross-functional Sales Team Processes
 
@@ -100,13 +100,13 @@ At the end of the quarter each Inititative and OKR should be successfully closed
 Enterprise Solutions Architects typically support sales teams made up of Sales Development Representatives, Strategic Account Leaders and Customer Success Managers. High Velocity Sales Solutions Architects support Mid-Market Account Executives and SMB Customer Advocates in a pooled model. When joining a sales team, establishing working agreements is critical to providing optimal service to the customers as well as the GitLab team. A sample template of working agreements is found below to help facilitate conversation and establish these agreements:
 
 1. **Customer response time for emails and meeting followups** I will always do my best to provide same-day responses to customer inquiries and follow ups unless otherwise noted. I like to provide customers top-notch service, but interruptions can affect that target. I will use my out of office when traveling so customers can expect delayed responses during those times. Feel free to contact me if it's approaching the end of the day and you didn't see me address a customer request. Slack is the easiest way to find me most of the time.
-1. **Delivery Excellence** If the nature of my response requires a top-notch service needing me to contextualise my response in better and higher quality to our customers, I will collaborate with my GitLab sales team and set reasonable timelines for completions. Examples could be customized and tailored summaries of technical guidance as per our documentation (not just a url), suggested reference solutions architectures, and/or integrations with third-party technologies to GitLab.
+1. **Delivery Excellence** If the nature of my response requires a top-notch service needing me to contextualise my response in better and higher quality to our customers, I will collaborate with my GitLab sales team and set reasonable timelines for completions. Examples could be customized and tailored summaries of technical guidance as per our documentation (not just a URL), suggested reference solutions architectures, and/or integrations with third-party technologies to GitLab.
 1. **Calendar** Schedule things as necessary right on my calendar during working hours - I'll do my best to keep my calendar up to date. However, if you see only one empty slot for a day or if it looks like the meeting would be back to back with something else, please check with me before confirming dates and times with the customer. If you want me at my best for you, I will need time to prepare and followup. If we schedule back to back, I've found I'm often late to arrive due to the last meeting, flustered as I context shift, lacking answers for known questions, unprepared with demo environments that were altered in the last call, etc.
 1. **Regular communication** A weekly strategy hour-long call with the SA, SAE, SDR and CSM is preferred. If more frequent synchronous communication is desirable or required, we should work together as a team to identify a viable cadence, required attendees, convenient time and agenda for those calls. In either of those regular communication methods, documenting discussion points and agreements is essential.
 1. **Elevated conversations** The more we focus on value and stay away from very deep technical and troubleshooting conversations, the more I can help you achieve target sales. I'm happy to review and contribute to business plans and strategies so we remain in sync.
 1. **Professional Services** After careful assessment of the clients needs to drive faster adoption, I'm happy to recommend and propose required services for prospects and customers. I will write the initial SOW and get approvals from the Professional Services team.
 1. **Travel** While strategic enterprise sales absolutely require travel, each day on the road can increase the volume of work and calls on other days of the week as my dialogs with customers often require extensive time commitments to research and model specific customer solutions. Please plan strategically when looking at on-sites, considering that I support at least two sales teams in my region. Additionally, please work with the customer when arranging for an on-site (or F2F) visit with 1 week's notice. This will allow me to ensure my commitment to attend and take alternative arrangements for family and other matters if needed.
-1. **Notes** Unless otherwise directed, external call notes with customers will be linked to a Google document from Salesforce and stored in the Gdocs "GitLab Sales" directory. Email communication with customers will also be bcc'd to Salesforce. If you prefer to record notes and actions differently, please let me know what that collaborative method is and I will link it to the SA Activity process.
+1. **Notes** Unless otherwise directed, external call notes with customers will be linked to a Google document from Salesforce and stored in the Gdocs "GitLab Sales" directory. Email communication with customers will also be BCC'd to Salesforce. If you prefer to record notes and actions differently, please let me know what that collaborative method is and I will link it to the SA Activity process.
 1. **Continuous learning** Things at GitLab move really fast, and I need time to keep up. I'll block a few hours on my calendar coincident with releases to absorb the latest GitLab feature set, but new technologies and competitive products also appear regularly. Please expect that I will need to allocate additional time to learning about those on a regular basis to sufficiently support our customers.
 
 ### Tool Usage within Cross-functional Teams
@@ -120,7 +120,7 @@ Enterprise Solutions Architects typically support sales teams made up of Sales D
 
 ### Account Planning
 
-Account planning helps the SAE and the SA elevate opportunity-driven conversations into value-based conversations that focus on the customer's value drivers. It is a critical step in strategically supporting the customer at the account level, and facilitates more efficient opportunity planning. 
+Account planning helps the SAE and the SA elevate opportunity-driven conversations into value-based conversations that focus on the customer's value drivers. It is a critical step in strategically supporting the customer at the account level, and facilitates more efficient opportunity planning.
 
 ### Quarterly Exchange
 
@@ -156,13 +156,13 @@ Solutions Architect Managers prepare QBR content by utilizing SA specific Dashbo
 
 SAs should offer proactive assistance in matters related to articulation of technical win and success criteria details in the Notable Opportunities section.
 
-Slides are stored in the [Solutions Architects QBR folder](https://drive.google.com/drive/folders/1pO58rT1jO3jCPxM-_tqQzhnjnGM_E7mK?usp=drive_link) in the appropriate quaterly subfolder.
+Slides are stored in the [Solutions Architects QBR folder](https://drive.google.com/drive/folders/1pO58rT1jO3jCPxM-_tqQzhnjnGM_E7mK?usp=drive_link) in the appropriate quarterly subfolder.
 
 ### Engaging an SA During the Sales Cycle
 
 Solution Architects may participate in initial qualifying meetings (IQM's) or allow the SDR and SAE/AE to manage the initial call and utilize information gained during it for additional preparation. Teams can handle this on a case by case basis.
 
-Once objectives and expectations have been established following the  [command of the message discovery](https://internal.gitlab.com/handbook/sales/command-of-the-message/), we suggest a recommended review as an account team of information gathered. This will help us determine if qualification criterias have been met to proceed with further technical discovery or that the account requires further discovery of their outcomes. Solutions Architects oftentimes will have a unique perspective in a given opportunity and it is vital that this information is distilled and shared out, preferably through the command plan, to the rest of the account team.
+Once objectives and expectations have been established following the  [command of the message discovery](https://internal.gitlab.com/handbook/sales/command-of-the-message/), we suggest a recommended review as an account team of information gathered. This will help us determine if qualification criteria have been met to proceed with further technical discovery or that the account requires further discovery of their outcomes. Solutions Architects oftentimes will have a unique perspective in a given opportunity and it is vital that this information is distilled and shared out, preferably through the command plan, to the rest of the account team.
 
 The perceived size of a given opportunity is not always reflective of the amount of effort that an SA ought to put into a given customer.  The requirements listed below are aimed at:
 
@@ -176,11 +176,11 @@ When reaching out to engage SAs during opportunity qualification, discovery, and
 - Please provide active SFDC opportunity ID
 - Please provide link to the associated and completed Command Plan
   - Ensure the Why Now?, Identified Pain, and Champion have been captured
-- Any additional opportunity information (i.e. company overview and background, initiatives, desired outcomes, personas, etc.)
+- Any additional opportunity information (e.g. company overview and background, initiatives, desired outcomes, personas, etc.)
 - Ensure that any scheduled or planned customer meetings have been discussed with the SA before customer engagement
   - What are we attempting to accomplish within the scheduled meeting?
   - Are the objectives clear and understandable?
-  - Have expecatations been managed and cleary discussed?
+  - Have expectations been managed and clearly discussed?
 
 _Poorly positioned opportunities where the SAs has been engaged at the wrong time or without enough context will lead to SA burnout, stalled or prolonged sales cycles, and misalignment with the customers needs. It is critical that SAs are engaged when the Command Plan is leveraged, specifically the Why Now/Identify Pain are in sentence format._
 
@@ -232,7 +232,7 @@ The Solutions Architect, in order to tailor conversations and demos to demonstra
 
 [^footnote-01]: _Qualification criteria typically involve both Business requirements and Technical Functional/Non-Functional requirements (i.e, Functional requirements explain how the system must work, while non functional requirements explain how the system should perform.)_
 
-Once a technical discovery has been completed, SA will work within the account team to solidify a path forward (will the customer proceed with a purchase, trial, proof of value?) and idenitfy the corresponding metrics that will be used to determine the success of the evaluation.
+Once a technical discovery has been completed, SA will work within the account team to solidify a path forward (will the customer proceed with a purchase, trial, proof of value?) and identify the corresponding metrics that will be used to determine the success of the evaluation.
 
 ## Solution Architect Engagement Models
 
@@ -250,9 +250,9 @@ For Strategic Account Executives, SAs are aligned with the account executives ba
 
 For Strategic Account Executives, the below process can be used to request a SA.:
 
-- The Strategic Account Executives will click on the "SA Request" button in salesforce after creation of a qualified opportunity.
+- The Strategic Account Executives will click on the "SA Request" button in Salesforce after creation of a qualified opportunity.
 - This requires information regarding the customer's pain points, why now and any additional information needed to get SA help.
-- This information is pre filled from command plan and close plan if it exists. If this doesn't exist, then this will also be added back to the command plan and close plan
+- This information is prefilled from command plan and close plan if it exists. If this doesn't exist, then this will also be added back to the command plan and close plan
 - This request is triaged through a slack channel and will be accepted by a SA which will populate the Primary SA field.
 - The turn around time for a SA allocation is 24 hrs.
 - Enterprise SAs will be dedicated through out the lifetime of the opportunity.
@@ -272,7 +272,7 @@ These Slack channels are considered to be a safe harbor for all enterprise AE <-
 
 EMEA Enterprise Solutions Architects support the Major Account Executives (MAE) as well as the Strategic Account Executives (SAE) with an alignment model.
 
-SAs are regionaly aligned to AEs and aligned in their respective account activities. Each team collaborates according to standard [Working Agreements](#working-agreements), but they can be adjusted by teams individually.
+SAs are regionally aligned to AEs and aligned in their respective account activities. Each team collaborates according to standard [Working Agreements](#working-agreements), but they can be adjusted by teams individually.
 
 Default alignment is maintained in the [EMEA AE-SA Alignment page](https://gitlab.com/groups/gitlab-com/customer-success/solutions-architecture/-/wikis/EMEA-SAL-SA-Alignment).
 
@@ -288,9 +288,9 @@ APAC SAs are aligned regionally into regions such as ANZ, SEA (South-East Asia),
 
 ### Ecosystem SA Engagement Model
 
-The Ecosystem SA (ESA) team is global. The Ecosystem SA's are aligned variously with global and regional partners of all types based on the team member's experience and needs of the region.  Working alongside Ecosystem Sales Managers (ESM) in each region, Ecosystem SAs focus on developing Partner relationships as opposed to direct Customer relationships.  Ecosystems SAs do participate in direct customer engagments when the Partner needs support in the sales cycle and their account team is not ready to involve GitLab sales teams.  Ecosystem SAs will seek to document all customer interactions and as quickly as possible hand off to Field SAs to drive the opportunity with the partner and customer.  Ecosystem SAs can provide backup to the Field SA community in support of a Partner aligned opportunities.
+The Ecosystem SA (ESA) team is global. The Ecosystem SA's are aligned variously with global and regional partners of all types based on the team member's experience and needs of the region.  Working alongside Ecosystem Sales Managers (ESM) in each region, Ecosystem SAs focus on developing Partner relationships as opposed to direct Customer relationships.  Ecosystems SAs do participate in direct customer engagements when the Partner needs support in the sales cycle and their account team is not ready to involve GitLab sales teams.  Ecosystem SAs will seek to document all customer interactions and as quickly as possible hand off to Field SAs to drive the opportunity with the partner and customer.  Ecosystem SAs can provide backup to the Field SA community in support of a Partner aligned opportunities.
 
-Most Opportunity based enagement should start with the ESM and they should identify the appropriate Ecosystem SA to engage.  The ESM for every account is listed in the SFDC customer account record.  The ESA for a partner account is listed in the SFDC partner account record.  If no ESA is listed reach out to the Ecosystem Sales Manager for assistance.
+Most Opportunity-based engagements should start with the ESM and identify the appropriate Ecosystem SA to engage. The ESM for every account is listed in the SFDC customer account record.  The ESA for a partner account is listed in the SFDC partner account record.  If no ESA is listed reach out to the Ecosystem Sales Manager for assistance.
 
 See the details of how to engage an Ecosystem SA in the [Ecosystem Solutions Architect Engagement Model](/handbook/solutions-architects/processes/ecosystem) handbook page.
 
@@ -364,7 +364,7 @@ Solutions Architects are often needed to support events requiring their expertis
 
 To request an SA to support an event, it is required that you:
 
-1. Create a request using the SA_Request template [here](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/marketing-support-requests/-/issues/new?issuable_template=SA_Request).
+1. Create a request using the [SA_Request template](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/marketing-support-requests/-/issues/new?issuable_template=SA_Request).
 1. Provide all required information.
 
 SA Leaders will leverage the [SA request triage board](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/marketing-support-requests/-/boards) to track all requests and assign the most appropriate SA for each event. The following criteria will be considered:
@@ -402,8 +402,8 @@ The two main reasons you would need a Demo Architects assistence is either with 
 
 **Hands On Workshop/Lab**
 
-The best way to do this is by filling out [this](https://gitlab.com/gitlab-com/customer-success/demo-engineering/workshop-library/demo-engineering-workshop-issues/-/issues/8) issue. You dont have to know the answer to every column before adding something to the issue but by adding your info a Demo Architect will set up an inital planning/content handoff meeting with you. Please note that the general ask is to have at least a week of heads up before an event.
+The best way to do this is by filling out [this](https://gitlab.com/gitlab-com/customer-success/demo-engineering/workshop-library/demo-engineering-workshop-issues/-/issues/8) issue. You dont have to know the answer to every column before adding something to the issue but by adding your info a Demo Architect will set up an initial planning/content handoff meeting with you. Please note that the general ask is to have at least a week of heads up before an event.
 
-**Specifc Demos**
+**Specific Demos**
 
-First check out the [CS Shared Demo Space](https://gitlab.com/gitlab-learn-labs/webinars) and make sure that the demo you are looking for dosent already exist. You may need to request access to be able to see some of the content. If you still dont see content for what you are looking for or think one of the demos needs an update please open an issue by following the READEME [here](https://gitlab.com/gitlab-learn-labs/webinars/dev-issue-board)
+First check out the [CS Shared Demo Space](https://gitlab.com/gitlab-learn-labs/webinars) and make sure that the demo you are looking for doesn't already exist. You may need to request access to be able to view the content. If you still don't see the content you are looking for or think that one of the demos needs an update, please open an issue by following the README [here](https://gitlab.com/gitlab-learn-labs/webinars/dev-issue-board)

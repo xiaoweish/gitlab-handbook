@@ -27,7 +27,7 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ### Cells Infrastructure
 
-{{< team-by-manager-slug manager="dlogalbo" team="Cells Infrastructure" >}}
+{{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
 
 ## Resources
 
@@ -43,4 +43,4 @@ We have a process for Requesting For Help from the Tenant Scale Group, please se
 
 ## Operating System
 
-The Group Tenant Scale [Operating System](./operating-system) serves as our team's central framework for consistent, effective, low-friction engineering management practices. 
+The Group Tenant Scale [Operating System](./operating-system) serves as our team's central framework for consistent, effective, low-friction engineering management practices.

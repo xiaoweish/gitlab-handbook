@@ -21,9 +21,30 @@ If the user is a GitLab team member, have them [contact IT Ops](/handbook/securi
 
 ### Self Service 2FA removal
 
-In most cases, users can disable 2FA themselves and regain access to their accounts using [one of the documented methods](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#recovery-codes).
+In many cases, users can disable 2FA themselves and regain access to their accounts **without contacting support**. Before opening a support ticket, users should attempt all applicable recovery methods below.
 
-> As of August 2020, [Support will not intervene for free users](https://about.gitlab.com/blog/2020/08/04/gitlab-support-no-longer-processing-mfa-resets-for-free-users/) if self-service methods do not work for them.
+*Note that, as of August 2020, GitLab Support will [not assist with 2FA resets for free users](https://about.gitlab.com/blog/gitlab-support-no-longer-processing-mfa-resets-for-free-users/), if self-service methods do not work for them.*
+
+## Available Recovery Methods
+
+1. **GitLab Recovery Codes -** Users can use the [recovery codes](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#recovery-codes) they saved when they first enabled their Multi-Factor Authentication.
+1. **Regenerate codes via SSH keys -** If the user has added an SSH key to their GitLab account, they can regenerate their recovery codes with SSH, explained below.
+
+   1. In a console/terminal, run `ssh git@gitlab.com 2fa_recovery_codes`.
+   1. Answer 'yes' when asked whether you wish to generate new recovery codes.
+   1. Copy one of the recovery codes.
+   1. Sign in to [https://gitlab.com](https://gitlab.com) using your normal username and password. When asked for a two-factor authentication code, paste the recovery code you copied previously.
+   1. After successfully authenticating, go to **Profile -> Account**.
+   1. Disable two-factor authentication.
+   1. Re-enable two-factor authentication with a new device (Google Authenticator, Duo Security, etc.).
+
+1. **Authenticator App Cloud Backup -** Some authenticator apps offer [cloud backup features that allow users to restore their 2FA](https://docs.gitlab.com/user/profile/account/two_factor_authentication_troubleshooting/#restore-2fa-codes-from-authenticator-backup) codes on a new device. **This only works if backup was enabled before losing the device.**
+
+   1. Install the authenticator app on a new device.
+   1. Follow the specific authenticator's recovery process.
+   1. Sign in to [https://gitlab.com](https://gitlab.com) using username, password, and the restored 2FA code.
+
+   **Note:** GitLab Support does not assist with authenticator app-specific recovery issues. The user must refer to their authenticator's official documentation for detailed recovery instructions.
 
 ### Enterprise Owner 2FA removal for Enterprise users
 
@@ -33,6 +54,7 @@ A top-level group owner can [disable 2FA for any enterprise user](https://docs.g
 
 - **Account holder**: The person who uses the account day-to-day. The individual themselves may or may not be the account owner.
 - **Enterprise owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
+- **Owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are NOT [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
 
 **Note:** For the purposes of support, a user may still be considered an enterprise user when they meet [support's definition for an enterprise user](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 
@@ -195,6 +217,14 @@ This section is typically done by the peer reviewer. If needed, the peer reviewe
    1. Inform them that without verification we will not be able to remove 2FA, use the `Support::SaaS::Gitlab.com::2FA::2FA Removal Verification - GitLab.com - Failed - Final Response` [macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/2FA/2FA%20Removal%20Verification%20-%20GitLab.com%20-%20Failed%20-%20Final%20Response.md?ref_type=heads).
    1. Mark the ticket as "Solved".
 
+#### Request for 2FA removal initiated by an Owner (Non-Enterprise User)
+
+Requests initiated by an Owner (Non-Enterprise User) will be prompted by an autoreply to provide information to satisfy the security challenges.
+
+**Note:** The target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner must **NOT** answer the questions on behalf of the target user.
+
+The initial validation and subsequent steps are same as the [request for 2FA removal initiated by the account holder](#request-for-2fa-removal-initiated-by-the-account-holder). 
+
 ##### Backup methods for authenticating an owner
 
 If a group owner does not include the owner vouch, you may use another method to verify their identity. It must be an action that has been specifically instructed by Support and identifiably unique to the situation. Some examples include having the owner:
@@ -203,120 +233,57 @@ If a group owner does not include the owner vouch, you may use another method to
 - create an issue in a project they have access to with a specific piece of text that you provide.
 - create a new project at a path that you provide.
 
-## Large Customers
+## Large Customers (Deprecated)
 
 {{< alert type="note" >}}
-Note: This process is [being deprecated on April 30, 2025](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/462). All customers using this process have been notified.
+Note: This process was [deprecated on April 30, 2025](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/462). All customers using this process have been notified.
 {{< /alert >}}
 
-For customers who are large enough to have an account management project, a different workflow can be configured for them that will allow Support to more easily disable 2FA for any of their users that require it. Before this process can be used, a GitLab team member from either Customer Success or Sales must perform a few setup steps (described below). If a customer requests this workflow, please refer them to either of those individuals.
+## Flowchart
 
-### Setup (for CS & Sales)
+Below is a flowchart that can help you to visualize the steps described in the [2FA removal within GitLab](#2fa-removal-within-gitlab) section above.
 
-The steps to follow depend on whether or not the customer has a shared Slack channel with us. Either the customer's Customer Success Manager (CS) or Account Manager (Sales) is responsible for performing this setup. Please proceed to [Shared Slack Channel](#method-1-shared-slack-channel) if they do or [No Shared Slack Channel](#method-2-no-shared-slack-channel) if they don't.
+```mermaid
+flowchart TD
+    A[Customer opens ticket]
+    B{Is user a support contact?}
+    C[Autoresponse is sent]
+    D{🟡 Use Incorrect Form Macro}
+    E[🛑 Ticket is closed]
+    F[Follow Account Holder workflow]
+    G[Follow Enterprise Owner workflow]
+    H([Score challenges using Acct Verify App])
+    I{Challenges passed?}
+    J[Peer Review]
+    K{Peer Review passed?}
+    L{Check Appropriate workflow}
+    M[Account Holder workflow]
+    N[Enterprise Owner workflow]
+    O[🛑 Close ticket]
+    P([🟡 Send additional challenges - if none exist, 🛑 close ticket])
+    Q((🟢 Peer reviewer disables 2FA, </br> sends response, solves ticket))
+    A ---> B
+    B ---> |Yes| C
+    B ---> |No| D
+    D ---> |Associated?| C
+    D ---> | Not associated? | E
+    C ---> |Request initiated by the account holder| F
+    C ---> |Request initiated by an Enterprise owner| G
+    F ---> H
+    G ---> H
+    H ---> I
+    I ---> |Yes| J
+    I ---> |No| L
+    J ---> K
+    K ---> |Yes| Q
+    K ---> |No| P
+    L ---> M
+    L ---> N
+    M ---> O
+    N ---> P
+    P ---> I
 
-#### Method 1: Shared Slack Channel
-
-1. Find out which users within the customer's organization are the ones that will be authorizing GitLab Support to disable 2FA on their users accounts. Obtain **both** the Slack handle and GitLab username of these users.
-1. Create a file called `2FA Verification.md` inside of the `.gitlab/issue_templates` directory of the customer's [Account Management](https://gitlab.com/gitlab-com/account-management) project. If that directory does not exist, create it as well.
-1. Populate the `2FA Verification.md` file with the template below, taking care to replace the following variables from it with your specific customer's information:
-   - `CUSTOMER_SLACK_CHANNEL` - The name of the shared Slack channel that the customer's organization has with us.
-   - `SLACK_USERNAME` - The Slack handle of a user that is authorized to allow GitLab Support to disable 2FA for the customer's user accounts.
-   - `GITLAB_USERNAME` - The GitLab username of a user that is authorized to allow GitLab Support to disable 2FA for the customer's user accounts.
-
-     <details>
-      <summary markdown="span">2FA Verification Template</summary>
-
-       A user in your organization is requesting to have [GitLab two-factor authentication](https://docs.gitlab.com/ee/user/profile/account/two_factor_authentication.html) removed from their account. Please review and complete the highlighted sections below.
-
-      **Support Engineer Instructions**
-       - Ping the customer's organization owners in CUSTOMER_SLACK_CHANNEL using the [Notify Customer - Slack](#2-contact-through-slack-skip-if-no-shared-slack-channel) template. For this organization the owners are SLACK_USERNAME, SLACK_USERNAME, and SLACK_USERNAME.
-       - Fill out the `Request Details` section below.
-
-      **Request Details**
-       - User Requesting Reset: USERS_GITLAB_USERNAME
-       - Support Ticket: TICKET_NUMBER
-
-      **Customer Instructions**
-       - Review the request and get in contact with the user requesting the reset to verify its authenticity.
-       - Comment on this issue indicating your approval.
-       - Unassign yourself and any others from this issue.
-       - Assign to the Support Engineer who opened this issue.
-
-       /assign GITLAB_USERNAME GITLAB_USERNAME GITLAB_USERNAME, /label ~"2FA Reset" ~"Awaiting confirmation"
-
-1. Create a [Support Super form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) submission
-   - For "What is this request concerning?", select `Modifications to a Zendesk Global Organization`
-   - For "What kind of modification are you looking to make?", select `Add 2FA exemption for large customers`
-   - Fill out the other fields with the correct and relevant information it asks for
-
-#### Method 2: No Shared Slack Channel
-
-1. Find out which users within the customer's organization are the ones that will be authorizing GitLab Support to disable 2FA on their users accounts. Obtain the GitLab username of these users.
-1. Create a file called `2FA Verification.md` inside of the `.gitlab/issue_templates` directory of the customer's [Account Management](https://gitlab.com/gitlab-com/account-management) project. If that directory does not exist, create it as well.
-1. Populate the `2FA Verification.md` file with the template below, taking care to replace the following variables from it with your specific customer's information:
-   - `GITLAB_USERNAME` - The GitLab username of a user that is authorized to allow GitLab Support to disable 2FA for the customer's user accounts.
-
-     <details>
-      <summary markdown="span">2FA Verification Template</summary>
-
-       A user in your organization is requesting to have [GitLab two-factor authentication](https://docs.gitlab.com/ee/user/profile/account/two_factor_authentication.html) removed from their account. Please review and complete the highlighted sections below.
-
-       **Support Engineer Instructions**
-       - Fill out the `Request Details` section below.
-
-       **Request Details**
-       - User Requesting Reset: USERS_GITLAB_USERNAME
-       -Support Ticket: TICKET_NUMBER
-
-       **Customer Instructions***
-       - Review the request and get in contact with the user requesting the reset to verify its authenticity.
-       - Comment on this issue indicating your approval.
-       - Unassign yourself and any others from this issue.
-       - Assign to the Support Engineer who opened this issue.
-
-       /assign GITLAB_USERNAME GITLAB_USERNAME GITLAB_USERNAME, /label ~"2FA Reset" ~"Awaiting confirmation"
-
-1. Create a [Support Super form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) submission
-   - For "What is this request concerning?", select `Modifications to a Zendesk Global Organization`
-   - For "What kind of modification are you looking to make?", select `Add 2FA exemption for large customers`
-   - Fill out the other fields with the correct and relevant information it asks for
-
-### Usage (for GitLab Support)
-
-If a 2FA ticket is opened by an organization that has had this workflow configured for them, perform the following steps to process the request depending on whether or not the customer has a shared Slack channel with us.
-
->**Note:** 2FA removal for the user is approved by the Customer via the 2FA Verification template. This means the Customer will confirm with the User having 2FA removed and not support.
-
-#### 1. Create Issue
-
-1. Open a new issue in the issue tracker of the customer's account verification project using the `2FA Verification` template and follow all instructions within it. A link to this template should be in the notes for the organization in Zendesk.
-
-#### 2. Contact Through Slack (skip if no shared Slack channel)
-
-1. Within the customer's shared Slack channel with us, use the template below to alert them to the fact that a new 2FA disable request exists in their account management issue tracker. Be sure to replace the following variables:
-   - `SLACK_USERNAME` - The Slack handle of a user that is authorized to allow GitLab Support to disable 2FA for the customer's user accounts. If there are more than one, add them as well.
-   - `ISSUE_LINK` - The URL of the 2FA reset issue created on the shared project
-
-     <details>
-       <summary markdown="span">Notify Customer - Slack</summary>
-
-       <p>Hi `SLACK_USERNAME` - we've received a request from one of your users to disable 2FA on their account.
-
-       <p>Could you vouch for them by following the steps in this issue: `ISSUE_LINK`?
-
-       <p>Once you've done that, please let me know. If you don't get to this within 24 hours, we'll use our standard account verification procedures to determine if they're eligible for a 2FA reset.
-
->**Note:** If the customer has created an issue using the `2FA Verification` template themselves and sent us a Zendesk ticket with a link to it, skip this step.
-
-#### 3. Wait For Authorization
-
-Wait for the customer to comment on the issue and approve the request to disable 2FA.
-
-As stressed in the Slack notification template, we will wait for the customer's answer for 24 hours. If no response is received by then, regular 2FA verification will take place via the [challenges workflow](/handbook/support/workflows/account_verification/#step-1-sending-challenges).
-
-#### 4. Disable 2FA
-
-Once the customer has approved the request, disable 2FA on the user's account, add an [Admin Note](/handbook/support/workflows/admin_note/) on the user's account, and then close both the support ticket and issue.
-
-Peer review is **not** required. You may make the change yourself.
+click D href "#step-0-validation"
+click F href "#request-for-2fa-removal-initiated-by-the-account-holder"
+click G href "#request-for-2fa-removal-initiated-by-an-enterprise-owner"
+```

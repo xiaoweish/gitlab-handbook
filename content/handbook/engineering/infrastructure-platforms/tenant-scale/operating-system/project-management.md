@@ -9,7 +9,7 @@ Structured and consistent project management practices are important for ensurin
 
 - The status of in-progress and planned work.
 - Why the work we are doing is important and how it delivers value for our customers.
-- The scope of what we’re working on. 
+- The scope of what we’re working on.
 
 ## Expectations
 

@@ -12,7 +12,7 @@ twitter_creator: "@gitlab"
 ![GitLab all-remote laptop illustration](/images/all-remote/gitlab-all-remote-laptop-map-illustration.jpg)
 {style="max-width: 50%"}
 
-In an [all-remote](stages/#9-all-remote) organization, each individual is empowered to [work and live](people/) where they are most fulfilled.
+In an [all-remote](stages/#9-all-remote) organization, each individual is empowered to [work and live](/handbook/company/culture/all-remote/) where they are most fulfilled.
 
 For many people, the preferred workplace is a home office. Of course, not all remote workers make their offices at home - but the majority do.
 
@@ -42,7 +42,7 @@ When you're working remotely from home, it can be difficult to set boundaries be
 
 This is likely to be the most difficult hurdle to clear, particularly for new work-from-home employees who have family in your home during your work hours. You should have a dedicated conversation with family, helping them understand that just because you're home, doesn't mean you're available.
 
-On the other hand, when there's [no physical office to leave](how-to-work-remote-first/#offices-are-simply-venues-to-work-remotely-from), it's tempting to work longer than is expected (or healthy). Proactively planning what you'll do with your commute time is key to ramping into a workday as well as ramping off. You can set reminders to begin and end work or pre-plan activities during the void previously filled by a commute. A [daily schedule](getting-started/#develop-a-schedule-that-you-can-initially-follow) will look different for each individual, but leaving your home for a walk or a planned activity with friends/community may be a great way to create clear work/life separation.
+On the other hand, when there's [no physical office to leave](/handbook/company/culture/all-remote/), it's tempting to work longer than is expected (or healthy). Proactively planning what you'll do with your commute time is key to ramping into a workday as well as ramping off. You can set reminders to begin and end work or pre-plan activities during the void previously filled by a commute. A [daily schedule](getting-started/#develop-a-schedule-that-you-can-initially-follow) will look different for each individual, but leaving your home for a walk or a planned activity with friends/community may be a great way to create clear work/life separation.
 
 GitLab has created this extensive [guide to combating burnout, isolation, and anxiety in the remote workplace](mental-health/).
 
@@ -55,7 +55,7 @@ When there is no office to spark spontaneous [informal communication](informal-c
 - Create an always-on video conferencing room that your team can work from. (In a remote setting, [it's OK to look away](meetings/#9-its-ok-to-look-away)!)
 - Talk about what you normally would. If sports, vacation plans, and hilarious tales of insubordination by children are common water-cooler material, work with your team to establish a chat channel to discuss things outside of work. The medium may be different, but the connection is the same.
 - Drop any shame or embarrassment. Don't [worry about your background](meetings/#8-meetings-are-about-the-work-not-the-background), and feel welcome to let your pets and family find their way into calls on occasion. It humanizes the experience and reminds everyone that we're people first, and colleagues second.
-- Connect with family and community. Working from home allows you to spend time with a different set of people than just your coworkers. Look for opportunities to build bonds with family and [community](people/), which may have been impossible or limited when you had a commute.
+- Connect with family and community. Working from home allows you to spend time with a different set of people than just your coworkers. Look for opportunities to build bonds with family and [community](/handbook/company/culture/all-remote/), which may have been impossible or limited when you had a commute.
 
 ### 4. Respect the routine, but try new things (find structure)
 
@@ -92,7 +92,7 @@ For a deep dive, consider studying and implementing suggestions from GitLab's [c
 - [How to make your home a space that works with kids](https://about.gitlab.com/blog/2019/08/01/working-remotely-with-children-at-home/)
 - [5 Things to keep in mind while working remotely with kids](https://about.gitlab.com/blog/2019/08/08/remote-kids-part-four/)
 - [Combating burnout, isolation, and anxiety](mental-health/)
-- [Adopting a self-service mindset](self-service/)
+- [Adopting a self-service mindset](/handbook/company/culture/all-remote/)
 - [Remote Without Warning Webinar: How to adapt and thrive as a suddenly-remote company](https://youtu.be/n4ZZaE-XCVs?t=5)
 - [Preparing Your Team for Remote Work Webinar](https://youtu.be/9tYEKAFgQQw?t=5)
 

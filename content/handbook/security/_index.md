@@ -70,7 +70,6 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="product-security/security-platforms-architecture/">Security Platforms and Architecture</a></li>
             <li><a href="product-security/vulnerability-management/">Vulnerability Management</a></li>
             <li><a href="product-security/data-security/">Data Security</a></li>
-            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>
@@ -80,6 +79,7 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="security-operations/red-team/">Red Team</a></li>
             <li><a href="security-operations/threat-intelligence/">Threat Intelligence</a></li>
             <li><a href="security-operations/signals-engineering/">Signals Engineering</a></li>
+            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>
@@ -154,7 +154,7 @@ In keeping with our [core values](/handbook/values/) and the belief that [everyo
 
 #### Reporting vulnerabilities and security issues
 
-For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
+For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
 
 #### Reporting an Incident
 

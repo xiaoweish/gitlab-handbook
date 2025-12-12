@@ -18,7 +18,7 @@ The Data Architect is a grade 6 and reports to the Director, Data Platform.
 - Architect data pipeline patterns for different source systems (using technology like Stitch, Fivetran, custom Python pipelines, Snowpipe)
 - Create and maintain data flow architectures between source systems, the data platform and downstream systems
 - Define architectural standards for data extraction patterns (full refresh, incremental loads)
-- Design schema structures and warehouse organization following GitLab's multi-layer approach 
+- Design schema structures and warehouse organization following GitLab's multi-layer approach
 - Work with Data Engineers on implementing efficient ELT patterns
 - Support the development of data quality frameworks and testing strategies
 - Contribute to data warehouse compute resource optimization

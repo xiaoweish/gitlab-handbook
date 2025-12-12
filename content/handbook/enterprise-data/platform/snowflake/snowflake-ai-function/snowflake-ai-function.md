@@ -85,7 +85,7 @@ Credits are Snowflake's billing unit for AI services and compute resources
 | llama3.1-70b | 1.21 | $3.63 | $36.30 |
 | claude-4-sonnet | 2.55 | $7.65 | $76.50 |
 
-*Based on $3.00/credit (Enterprise Edition, US regions). 
+*Based on $3.00/credit (Enterprise Edition, US regions).
 
 ### Understanding Token-Based Billing
 
@@ -140,10 +140,10 @@ These functions have **fixed costs** - no model selection required, consistent p
 | `SNOWFLAKE.CORTEX.SUMMARIZE` | 0.10 | Text summarization |
 | `SNOWFLAKE.CORTEX.GUARD` | 0.25 | Content safety filtering |
 
- **Advanced Functions** 
+ **Advanced Functions**
 
 | Function | Cost (Credits/M Tokens) | Purpose |
-|----------|-------------------------|---------| 
+|----------|-------------------------|---------|
 | `SNOWFLAKE.CORTEX.AI_TRANSCRIBE` | 1.30 | Speech to text conversion |
 | `SNOWFLAKE.CORTEX.AI_CLASSIFY` | 1.39 | Advanced classification |
 | `SNOWFLAKE.CORTEX.AI_FILTER` | 1.39 | Intelligent data filtering |
@@ -248,12 +248,12 @@ When you exceed 250 credits in a single day:
 - **Current**: All enforcement and restoration steps are manual processes
 - **Future**: Access revocation can be automated, but restoration will remain manual for cost control
 
-| Zone | Credits Used | What This Means | 
+| Zone | Credits Used | What This Means |
 |------|--------------|-----------------|
-| 🟢 **Safe Zone** | 0-125 credits (0-50%) | Normal daily usage | 
-| 🟡 **Monitor Zone** | 126-200 credits (51-80%) | Moderate usage | 
-| 🟠 **Caution Zone** | 201-240 credits (81-96%) | High usage | 
-| 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit | 
+| 🟢 **Safe Zone** | 0-125 credits (0-50%) | Normal daily usage |
+| 🟡 **Monitor Zone** | 126-200 credits (51-80%) | Moderate usage |
+| 🟠 **Caution Zone** | 201-240 credits (81-96%) | High usage |
+| 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit |
 | 🚫 **Limit Exceeded** | 250+ credits (100%+) | Access revoked for AI function. Contact Data Platform Team |  
 
 💡 **Daily Limit Reminder**: Each team member has a 250 credit daily limit. Each day the limit resets. When overrun, AI function access is revoked until consultation with the Data Platform Team is completed. Plan your processing accordingly!
@@ -406,7 +406,7 @@ WHERE q.USER_NAME = CURRENT_USER()
 AND q.START_TIME >= CURRENT_DATE - 30
 ORDER BY h.TOKEN_CREDITS DESC
 LIMIT 10;
-``` 
+```
 
 ### Troubleshooting Common Issues
 
@@ -429,7 +429,7 @@ Solutions:
 
 #### Function Timeouts
 
-**Problem: AI function queries failing or timing out** 
+**Problem: AI function queries failing or timing out**
 
 Solutions:
 
@@ -440,7 +440,7 @@ Solutions:
 
 #### Inconsistent Results
 
-**Problem: AI functions returning variable or unexpected outputs** 
+**Problem: AI functions returning variable or unexpected outputs**
 
 Solutions:
 
@@ -449,7 +449,7 @@ Solutions:
 - Consider upgrading to higher-accuracy models
 - Implement result validation and retry logic
 
-## Emergency Access Control Procedures - Data Platform Team 
+## Emergency Access Control Procedures - Data Platform Team
 
 **Audience**: Data Platform Team administrators only.  
 **Purpose**: Emergency lockdown.
@@ -572,7 +572,7 @@ USE ROLE ACCOUNTADMIN;
 
 Next Steps
 
-**Document incident:** Record all actions taken and verification results. 
+**Document incident:** Record all actions taken and verification results.
 **Notify stakeholders:** Confirm lockdown completion.  
 **Plan restoration:** When incident is resolved, use "AI Functions Access Management" procedures.  
 **Business approval required:** All restoration requires appropriate business stakeholder approval.
@@ -628,7 +628,7 @@ GRANT DATABASE ROLE SNOWFLAKE.CORTEX_USER TO ROLE cortex_analyst;
 GRANT DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER TO ROLE cortex_analyst;
 ```
 
-### Configure Specific Model Access 
+### Configure Specific Model Access
 
 ```sql
 -- Initialize model RBAC system (required before granting application roles)
@@ -656,7 +656,7 @@ GRANT USAGE ON SCHEMA SNOWFLAKE.CORTEX TO ROLE cortex_analyst;
 GRANT USAGE ON SCHEMA SNOWFLAKE.MODELS TO ROLE cortex_analyst;
 ```
 
-### User role Assignment 
+### User role Assignment
 
 Grant the tiered roles to specific users based on their needs:
 
@@ -682,7 +682,7 @@ SELECT SNOWFLAKE.CORTEX.COMPLETE('deepseek-r1', 'Hello, world!');
 ### Getting Help
 
 1. **Data Team Support**: Create an issue in the [analytics project](https://gitlab.com/gitlab-data/analytics/-/issues)
-2. **Slack Channels**: 
+2. **Slack Channels**:
    - `#data-engineering` for technical issues
 3. **Cost Concerns**: Contact the Data Platform Team for cost optimization guidance
 

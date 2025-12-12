@@ -3,7 +3,7 @@ title: "List Imports"
 description: "Processes for importing records into Marketo"
 ---
 
-**For event or other lead generation campaign list uploads, please use the instructions for [self-service uploads](/handbook/marketing/marketing-operations/automated-list-import/)**. 
+**For event or other lead generation campaign list uploads, please use the instructions for [self-service uploads](/handbook/marketing/marketing-operations/automated-list-import/)**.
 
 The following information is for manual list uploads only. If you are unable to use the self-service import for an event/campaign upload, please [open an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?type=ISSUE&description_template=event-clean-upload-list) with Marketing Operations for assistance.
 
@@ -24,7 +24,7 @@ The SLA for each import method has been decided based on the perceived optimal r
 
 Please find detailed data cleaning, formatting, and required data instructions on the [self-service page, under Data Cleaning Instructions](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions). The process is the same for both types of imports.
 
-If your list load is being completed by MOps, please complete the additional following steps after cleaning your data file. 
+If your list load is being completed by MOps, please complete the additional following steps after cleaning your data file.
 
 1. Give `edit access` of the spreadsheet to the relevant MktgOps member
 1. Post a link to the spreadsheet in the list upload issue. Provide as Google Sheet in the upload issue. In order to protect data, **DO NOT** upload the file directly on the issue, always provide a link.
@@ -38,14 +38,14 @@ At time of upload, a campaign should already exist in `Marketo` . Campaigns are 
 
 #### Operational uploads
 
-In the event that a manual upload needs to occur for operational or transactional email needs. Note that this process can be variable depending on the purpose of the upload, so please use your discretion when selecting and building programs/smart campaigns. 
+In the event that a manual upload needs to occur for operational or transactional email needs. Note that this process can be variable depending on the purpose of the upload, so please use your discretion when selecting and building programs/smart campaigns.
 
 - Use a current or create a new program or smart list within the [Non-Event List Loads](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF4394A1) folder or the appropriate [email program](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF4267A1).
 - For transactional emails, clone the appropriate program template. For other operational list loads, you can clone [this program](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG4420A1) to get started.
 - Some notable `Operational` programs already in place are listed below with links. This section will be updated on a needed basis:
   - [Opt-Outs](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG6625A1)
 - For transactional email list processing for security or other related notifications, be sure to run a campaign that accomplishes the flow steps outlined in the [List Processing smart campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24593C3ZN19).
-- Preferred format for Marketo upload is .csv, but will accept an .xls, or .xlsx. 
+- Preferred format for Marketo upload is .csv, but will accept an .xls, or .xlsx.
 
 #### Campaign uploads
 

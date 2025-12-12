@@ -136,4 +136,4 @@ A threat model is never really done. The team should be familiar with the threat
 
 ### Do It Yourself
 
-Much of the language in this guide describes how Application Security Stable Counterparts should threat model with teams, but that doesn't have to be the case! Security is everyone's responsibility and **you** can threat model too! Reach out to `#sec-appsec` on Slack if you need help.
+Much of the language in this guide describes how Application Security Stable Counterparts should threat model with teams, but that doesn't have to be the case! Security is everyone's responsibility and **you** can threat model too! Reach out to `#security_help` on Slack if you need help.

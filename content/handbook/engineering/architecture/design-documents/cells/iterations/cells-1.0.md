@@ -106,70 +106,6 @@ The following statements describe a low-level development proposal to achieve th
     1. The routing service is implemented as a Cloudflare Worker and is run on edge. The routing service defines a set of rules, and uses Topology Service to classify how to route data.
     1. Cells are exposed over the public internet, but might be guarded with Zero Trust.
 
-### Architecture overview
-
-```plantuml
-@startuml
-
-cloud "Cloudflare" as CF {
-  [Routing Service Worker] as CF_RSW
-}
-
-node "GitLab Inc. Infrastructure" {
-  node "Cell Services" as Cell_Services {
-    [Topology Service] as TS
-    [Cloud Spanner] as TS_CS
-
-    TS --> TS_CS
-  }
-
-  node "A Cell" as Cell {
-    frame "GitLab Rails" as Cell_Rails {
-      [Puma + Workhorse + LB] as Cell_Puma
-      [Sidekiq] as Cell_Sidekiq
-    }
-
-    [Container Registry] as Cell_Registry
-
-    database DB as Cell_DB {
-      frame "PostgreSQL Cluster" as Cell_PSQL {
-        package "ci" as Cell_PSQL_ci {
-          [gitlab_ci] as Cell_PSQL_gitlab_ci
-        }
-
-        package "main" as Cell_PSQL_main {
-          [gitlab_main_cell_local] as Cell_PSQL_gitlab_main_cell_local
-          [gitlab_main_org] as Cell_PSQL_gitlab_main_org
-        }
-
-        PC_PSQL_main -[hidden]-> Cell_PSQL_ci
-      }
-
-      frame "Redis Cluster" as Cell_Redis {
-        [Redis (many)] as Cell_Redis_many
-      }
-
-      frame "Gitaly Cluster" as Cell_Gitaly {
-        [Gitaly Nodes (many)] as Cell_Gitaly_many
-      }
-    }
-
-    Cell_Rails -[hidden]-> Cell_DB
-  }
-
-}
-
-CF_RSW --> Cell_Puma
-CF_RSW --> Cell_Registry
-CF_RSW --> Cell_Puma
-CF_RSW --> Cell_Registry
-CF_RSW --> TS
-Cell_Puma --> TS
-Cell_Sidekiq --> TS
-
-@enduml
-```
-
 ### Problems
 
 The following technical problems have to be addressed:
@@ -241,7 +177,7 @@ The table below is a comparison between the existing GitLab.com features, and no
 | Global search | Each cell will have an isolated search cluster. With Cells 1.0, global search will only work within the cell. See the [Cells: Global Search design document](../impacted_features/global-search.md) for more details. |
 | Paid subscription flows | CustomersDot relies on [path based](https://gitlab.com/gitlab-org/gitlab/-/issues/466369) and [OAuth token](https://gitlab.com/gitlab-org/gitlab/-/issues/465811) routing for Single Sign-On and fetching/updating data on GitLab. Without these, all requests from CustomersDot will go to the legacy Cell. |
 | Legacy CI_JOB_TOKEN | The legacy CI_JOB_TOKEN cannot be routed because it does not contain routing information, and can be passed in the request body. Customers will need use the JWT format in order to be able to utilise CI_JOB_TOKEN outside of the legacy cell. |
-| [OAuth Provider](https://docs.gitlab.com/integration/oauth_provider/) [OIDC Provider](https://docs.gitlab.com/integration/openid_connect_provider/) | OAuth/OIDC application provide a mechanism for third party and first party services to integrate to Gitlab. Since cross cell communication is limited in cells 1.0, we can not reliably implement Oauth applications |
+| [OAuth Provider](https://docs.gitlab.com/integration/oauth_provider/) [OIDC Provider](https://docs.gitlab.com/integration/openid_connect_provider/) | OAuth/OIDC application provide a mechanism for third party and first party services to integrate to GitLab. Since cross cell communication is limited in cells 1.0, we can not reliably implement Oauth applications |
 | Group SAML | Group SAML will not be available outside legacy cell [open issue for cell 1.5](https://gitlab.com/gitlab-org/gitlab/-/issues/443478)|
 
 ## Phases

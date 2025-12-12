@@ -3,663 +3,713 @@ title: "Global Expansion"
 description: "Global Expansion"
 ---
 
-## Austria
+## **Global Expansion Benefits**
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+## **Clear benefits, real support**
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/austria)
+Our Global Expansion partnership ensures comprehensive coverage and transparent information for team members worldwide, so you can focus on your work and life with confidence.
 
-The Austrian Social Security Act General Social Insurance Act (Allgemeines Sozialversicherungsgesetz, ASVG) has employer and team member contributions to cover statutory requirements such as pension, health insurance, accident insurance and unemployment.
+## Austria 🇦🇹
 
-### Medical
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-Austria can access the public Austrian health insurance system. This health insurance scheme covers all the team members and their family members.
+All benefits listed below are administered and managed by Global Expansion. The Austrian Social Security Act General Social Insurance Act (Allgemeines Sozialversicherungsgesetz, ASVG) has employer and team member contributions to cover statutory requirements such as pension, health insurance, accident insurance and unemployment.
 
-Team members have the option to select GX’s global medical insurance plan through AXA at their own cost via **salary deduction**.
+<details markdown="1">
+<summary>Austria Medical Details</summary>
+
+Austria provides access to the public Austrian health insurance system, covering you and your family members. You also have the option to enhance your coverage with our global medical insurance plan through AXA at your own cost via salary deduction.
 
 Review the [AXA Benefit guide](https://drive.google.com/file/d/1EW0J9S3kEnNxOk9UpoHhNL4EKVUdfPIZ/view).
 
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a *new hire*, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform.
-- GX will then email the cost of the medical insurance plan directly to the team member to confirm whether they would like to opt in or not.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass via a secure link directly from AXA.
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+Interested in enrolling in the optional AXA plan? Global Expansion will connect with you during your onboarding process to help you get set up. Once you're enrolled, you'll receive your AXA materials and coverage details shortly after.
 
-### Pension
+**Questions?**
+Contact: [gx_employeeexperience@globalexpansion.com](mailto:gx_employeeexperience@globalexpansion.com)
 
-GitLab does not plan to offer pension benefits at this time as Austria has their uniform pension system through The Act on the Harmonisation of Austrian Pension Systems. The amount of a pension is calculated on the basis of the duration of the pension insurance and amount of the contributions paid. In order to receive the pension a team member must have paid contributions for at least 180 months (15 years).
+</details>
 
-### Life Insurance
+<details markdown="1">
+<summary>Austria Bike Leasing Benefit</summary>
 
-There is no plan to offer life insurance at this time as team members can access the benefits via the social security system which covers illness, injury & disability.
+Support your health and environmental goals with our bike leasing program through [BikeLeasing.AT](https://bikeleasing.at/arbeitnehmer#c2991), offering tax-efficient access to quality bicycles.
 
-### Bike Leasing Benefit
+**Key Features**
 
-Global Expansion, through partnership with the local provider, is able to offer a bike leasing option to team members via [BikeLeasing.AT](https://bikeleasing.at/arbeitnehmer#c2991).
+- Lower cost than purchasing thanks to tax advantages
+- Monthly salary deduction, usually over 36 months
+- Pre-tax deduction reduces your taxable income
+- Promotes healthy commuting and environmental responsibility
+- **Early Termination:** If you resign before the end of the leasing period, options include paying remaining balance, purchasing bike, or transferring to new employer
 
-#### Benefits of Bike Leasing
+**How to Access:** Contact [Global Expansion team](mailto:gx_employeeexperience@globalexpansion.com) for enrollment details
 
-- Team members can lease bikes at a lower cost than purchasing, thanks to tax advantages and bulk pricing offered by leasing companies.
-- Encourages team members to stay fit and healthy by cycling regularly, which can lead to better overall well-being and potentially reduce sick days.
-- Promotes eco-friendly commuting, helping reduce a company's carbon footprint.
-- The cost is deducted from the team member's salary, spread over a fixed period, making the bike more affordable.
+</details>
 
-#### Salary Deduction
+<details markdown="1">
+<summary>Statutory Pension & Life Insurance</summary>
 
-The exact salary deduction depends on the terms of the lease agreement, but typically, a portion of the gross salary is deducted monthly. This could be calculated based on the bike's value over the leasing period (usually 36 months).
+**Pension:** You're covered by Austria's unified pension system under The Act on the Harmonisation of Austrian Pension Systems. This comprehensive national program calculates your pension based on your contribution duration and amounts. With at least 180 months (15 years) of contributions, you'll qualify for pension benefits that support your retirement security.
 
-#### Tax Efficiency
+**Life Insurance:** Your protection is already built into Austria's social security framework, which provides coverage for illness, injury, and disability - ensuring you have comprehensive support through the national system.
 
-Bike leasing is considered a tax-efficient measure in Austria. Since the salary deduction occurs pre-tax, it reduces the employee’s taxable income, thus lowering their income tax liability.
+</details>
 
-#### Process if resignation is submitted
+<details markdown="1">
+<summary>Austria Leave Policies</summary>
 
-If you resign before the end of the leasing period, you will generally have a few options:
+**Annual Leave**
 
-- Pay the Remaining Balance: You may be required to settle the outstanding lease payments (remaining balance) in a lump sum or through continued payments after resignation.
-- Purchase the Bike: Buy the bike at the end of the lease or upon resignation by paying a predefined residual value.
-- Transfer to a New Employer/Leasing Company: It may be possible to transfer the leasing contract to a new employer, but this depends on the policies of both the current leasing provider and the new company. So this would need to be clarified with bikeleasing.at directly.
+- **Entitlement:** 25 days per year
+- **First Year:** Prorated for first 6 months, full entitlement from 7th month
+- **Ongoing:** Full entitlement from beginning of each work year
 
-If you would like to sign up for this benefit or have any questions regarding this, please reach out to the Global Expansion team via `gx_employeeexperience@globalexpansion.com`.
+**Parental Leave**
 
-### GX Leave policy
+- **Maternity:** 16 weeks (8 weeks before delivery, 8 weeks after; extendable to 12 weeks for high-risk births)
+- **Parental:** Up to 24 months for both parents, minimum 2 months. The parent should live in the same household as the child.
+- **Dismissal Protection:** Up to 4 weeks after the end of the parental leave.
+- **Childcare Allowance:** Available through social security during parental leave (Kinderbetreuungsgeld)
 
-### Annual leave (statutory)
+**How to Apply** Submit parental leave requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before starting leave. Review [GitLab's Parental Leave policy for complete details.](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
-Team members are entitled to 25 days in each year of work.
+**Sick Leave**
 
-In the first six months of the first year of employment, the leave entitlement is calculated in proportion to the time worked. From the start of the seventh month, employees receive the full leave entitlement; from the second year of employment, the full leave entitlement accrues from the beginning of the working year.
+- **Reporting Requirements:** Team members must notify their employer immediately if they are unable to work due to illness or injury. If the absence lasts longer than three consecutive calendar days, a medical certificate (Krankenstandsbestätigung) from a doctor must be provided.
+- **Pay:** Team members continue to receive full salary for a specified period, which is based on tenure. After the employer-paid period, team members can receive statutory sick pay benefits the Austrian Health Insurance Fund (ÖGK).
 
-#### Maternity leave
+</details>
 
-The statutory entitlement for maternity leave (Mutterschaftsurlaub) is 16 weeks. The leave must start 8 weeks prior to the scheduled delivery date.
+<details markdown="1">
+<summary>Time Tracking</summary>
 
-- For high-risk births, leave after the birth can be extended to 12 weeks.
+**Eligibility**
 
-#### Parental leave (statutory)
+- Required for team members Grade Level 7 and below
+- Managers (Grade 8+) are exempt
 
-Mothers and fathers are entitled to parental leave until the child reaches the age of 24 months (maximum), provided the parent in parental leave lives in the same household as the child. The minimum period of the parental leave is two months. The dismissal and termination protection ends four weeks after the end of the parental leave.
-During the time of parental leave, and provided the conditions are satisfied, parents are entitled to childcare allowance(Kinderbetreuungsgeld) under the Child Care Payment Act from social security.
+**Process**
 
-#### Applying for parental leave in Austria
+1. Complete monthly timesheet using [provided template](https://docs.google.com/spreadsheets/d/1xFoAfYdGSNNyaRD0dlfccngv86qcVu2m/edit?gid=1142620404#gid=1142620404)
+2. Submit by 8th of each month for prior month
+3. Email to: [andreas.vilits@coneo.eu](mailto:andreas.vilits@coneo.eu), and cc [irene.schinagl@coneo.eu](mailto:irene.schinagl@coneo.eu) and [gx_employeeexperience@globalexpansion.com](mailto:gx_employeeexperience@globalexpansion.com)
 
-Please familiarize yourself with [GitLab’s Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave). You will need to submit your parental leave via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before starting the leave.
+</details>
 
-#### Time-tracking
+## Chile 🇨🇱
 
-Time tracking is required in Austria with the exception of roles that are manager and above ([Grade Level 8 or higher](https://docs.google.com/spreadsheets/d/1FX4NBwF099uMBm7mGBtf1orIJZuHEjtiEa3jSbg9jJs/edit?gid=0#gid=0)). Please refer to the process below:
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-1. Team members who are required to fill out a monthly timesheet must do so on a monthly basis using the [timesheet template](https://docs.google.com/spreadsheets/d/1xFoAfYdGSNNyaRD0dlfccngv86qcVu2m/edit?gid=1142620404#gid=1142620404)
-2. Timesheets to be submitted to the local partner before the 8th of each month for the prior month
-    - To Andreas Vilits (andreas.vilits@coneo.eu) and in cc Irene Schinagl (irene.schinagl@coneo.eu) and Global Expansion Employee Experience Team (gx_employeeexperience@globalexpansion.com)
+All benefits listed below are administered and managed by Global Expansion, ensuring you have comprehensive support and coverage that meets your needs while working in Chile.
 
-## Chile
+<details markdown="1">
+<summary>Chile Medical Coverage</summary>
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+Global health insurance through AXA, designed to support your health and wellness needs that give you and your family access to quality healthcare when you need it.
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/chile)
+**Key Features**
 
-### Medical
+- Review the [AXA Medical guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view).
+- GitLab covers 100% of team member premiums
+- GitLab covers 66% of eligible dependent premiums
+- Direct administration through Global Expansion
 
-Review the [AXA Medical guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view).
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [Global Expansion](mailto:gx_employeeexperience@globalexpansion.com) team for any changes or modifications to your coverage.
 
-- Team members will be able to avail of GX’s global health insurance plan through AXA. GitLab will cover 100% of the team members' cost and 66%  of eligible dependent premiums.
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a new hire, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform. If dependants are added GX will need to ask team members to sign an authorisation form detailing the amount that will be deducted through Payroll.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass  via a secure link directly from AXA
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+</details>
 
-### Pension
+<details markdown="1">
+<summary>Chile Statutory Pension & Life Insurance</summary>
 
-GitLab does not plan to offer pension benefit at this time as Chile has their pension system known as [Chile pension system](https://www.ips.gob.cl/servlet/internet/inicio/beneficios-y-pensiones/pensiones)
+**Pension:** You're covered by Chile's comprehensive pension system, which provides retirement security through the national framework. This established system ensures your retirement planning is supported through Chile's statutory pension structure.
 
-### Life Insurance
+**Life Insurance:** Your protection is already built into Chile's social security system, which provides comprehensive coverage for illness, injury, and disability - ensuring you have the support you need through the national system.
 
-There is no plan to offer life insurance at this time as team members can access the benefits via the social security system which covers illness, injury & disability.
+</details>
 
-### GX Leave policy
+<details markdown="1">
+<summary>Chile Leave Policies</summary>
 
-### Annual leave (statutory)
+**Annual Leave**
 
-15 days
+- **Entitlement:** 15 days per year
 
-### Maternity leave
+**Parental Leave**
 
-Team members can take up to 30 weeks of Maternity Leave, made up of 6 weeks of prenatal leave (“Prenatal leave”) before the expected date of birth and 12 weeks of post-natal leave (“Post-natal leave”) after the birth, and are prohibited from working during this period. After Post-natal leave, they have parental leave (“Parental leave”) that can be used in two ways: 12 weeks full-time or 18 weeks working half-time.
+- **Maternity:** Up to 30 weeks (6 weeks prenatal, 12 weeks postnatal, plus 12 weeks full-time OR 18 weeks half-time parental leave)
+- **Paternity:** Up to 5 working days
+- [**GitLab Enhancement**:](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) 100% paid leave for up to 30 weeks (maternity) or 16 weeks (paternity) if eligible. Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
-### Paternity leave
+**Special Leave**
 
-Team members can take up to 5 working days of Paternity Leave.
+- **Bereavement:** 7 consecutive days (child/spouse/partner death), 3 days (parent/unborn child death)
+- **Marriage:** 5 continuous working days for marriage or civil union
 
-#### Maternity leave payment
+**How to Apply**
+Submit requests via Workday - Time Off at least 30 days before leave starts.
 
-- If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 100% paid Parental Leave from GitLab for up to 30 weeks.
+</details>
 
-##### Paternity leave payment
+## Costa Rica 🇨🇷
 
-- If you are [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 100% paid Parental Leave from GitLab for up to 16 weeks.
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-### Bereavement leave
+All benefits listed below are administered and managed by Global Expansion, providing comprehensive support designed to meet your health, financial, and family needs in Costa Rica.
 
-Team members are entitled to seven consecutive days of paid leave in the event of the death of a child, spouse or civil partner. Three working days of paid leave in the event of the death of a parent or an unborn child.
+<details markdown="1">
+<summary>Costa Rica Medical Coverage</summary>
 
-### Marriage leave
+Global health insurance through AXA provides comprehensive coverage for you and your family, ensuring access to quality healthcare when you need it most.
 
-In case of marriage or civil union, a team member is entitled to have five continuous working days of paid leave.
+**Key Features**
 
-#### Applying for parental leave in Chile
+- Review the [AXA Medical guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view)
+- GitLab covers 100% of team member premiums
+- GitLab covers 66% of eligible dependent premiums
+- Direct administration through Global Expansion
 
-category in Time Off by Deel at least 30 days before your leave starts. Please familiarize yourself with [GitLab’s Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [Global Expansion](mailto:gx_employeeexperience@globalexpansion.com) team for any changes or modifications to your coverage.
 
-## Costa Rica
+</details>
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+<details markdown="1">
+<summary>Costa Rica Life Insurance</summary>
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/costa-rica)
+Company-paid International [Group Life and Disability Plans through AXA](https://drive.google.com/file/d/1Nsdcwb3RGgbpA82nCWrFBz0wbf8vd6hW/view?usp=sharing) provide financial security for you and your loved ones.
 
-### Medical
+</details>
 
-Review the [AXA Medical guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view).
+<details markdown="1">
+<summary>Costa Rica Pension</summary>
 
-- Team members will be able to avail of GX’s global health insurance plan through AXA. GitLab will cover 100% of the team members' cost and 66%  of eligible dependent premiums.
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a new hire, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform. If dependants are added GX will need to ask team members to sign an authorisation form detailing the amount that will be deducted through Payroll.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass  via a secure link directly from AXA.
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+**Pension:** You're covered by Costa Rica's public pension scheme, which provides retirement security through the national system. This comprehensive framework ensures your retirement planning is supported through Costa Rica's established pension structure.
 
-### Pension
+</details>
 
-GitLab does not plan to offer pension benefits at this time as Costa Rica has a [Public pension scheme](https://www.oecd-ilibrary.org/).
+<details markdown="1">
+<summary>Costa Rica Anguinaldo (13th Salary)</summary>
 
-### Life Insurance
+Annual bonus payment equal to one month's salary, paid within the first 20 days of December each year.
 
-GitLab offers company paid [International Group Life and Disability Plans through AXA](https://drive.google.com/file/d/1Nsdcwb3RGgbpA82nCWrFBz0wbf8vd6hW/view?usp=sharing).
+</details>
 
-### Anguinaldo (13th salary)
+<details markdown="1">
+<summary>Costa Rica Leave Policies</summary>
 
-The 13th salary is equal to a month’s pay and must be paid within the first 20 days of December each year.
+**Annual Leave**
 
-### GX Leave policy
+- **Entitlement:** 14 days per year
 
-### Annual leave (statutory)
+**Parental Leave**
 
-14 days
+- **Maternity:** Up to 4 months (50% paid by GitLab, if eligible, 50% by Social Security)
+- **Paternity:** Up to 16 weeks (100% paid by GitLab if eligible)
+- **Adoption:** 3 months paid leave from child's birth date.
+- Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
-### Parental leave
+**How to Apply**
+Submit requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before leave starts.
 
-#### Maternity leave payment
+</details>
 
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 50% paid Parental Leave from GitLab for up to 4 months. The Social Security Administration pays the remaining 50%.
+## Kenya 🇰🇪
 
-#### Paternity leave payment
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive paid Parental Leave from GitLab for up to 16 weeks.
+All benefits listed below are administered and managed by Global Expansion, providing flexible healthcare support and protection designed to meet your needs in Kenya.
 
-### Adoption leave
+<details markdown="1">
+<summary>Kenya Healthcare Allowance</summary>
 
-Team members who adopt a child are entitled to 3 months’ paid leave starting from the date of child birth. To take adoption leave, team members need to submit a certificate from the National Foundation for Children or a family court confirming the adoption, to the employer.
+Monthly healthcare allowance to support your medical coverage needs, providing flexibility to choose the healthcare that works best for you and your family
 
-#### Applying for parental leave in Costa Rica
+**Key Features**
 
-Please familiarize yourself with [GitLab’s Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave). You will need to submit your parental leave via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before starting the leave.
+- Up to 40,000 KES per month for individual coverage
+- Up to 70,000 KES per month for family coverage
+- Monthly reimbursement through regular payroll
 
-## Kenya
+**How to Access**
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+- **Registration:** Upload proof of coverage to GX1 portal
+- **Reimbursement:** Receive monthly payment with regular payroll
+- **Changes:** Upload new proof of coverage to GX1 portal and email [gx_employeeexperience@globalexpansion.com](mailto:gx_employeeexperience@globalexpansion.com) and total-rewards@gitlab.com
+- Annual Audit: Once a year, Global Expansion may reach out to team members to complete an audit and request that team members upload proof of coverage and cost.
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/kenya)
+</details>
 
-### Medical
+<details markdown="1">
+<summary>Kenya Life Insurance</summary>
 
-(Health Care Allowance)
+Company-paid International [Group Life and Disability Plans through AXA](https://drive.google.com/file/d/1Nsdcwb3RGgbpA82nCWrFBz0wbf8vd6hW/view?usp=sharing) provide financial security for you and your loved ones.
 
-- Healthcare Monthly Allowance will be paid by GX as an allowance to the team members for their own Medical Coverage.
-- The allowance will be up to 40,000 KES per month for team members and up to 70,000 KES per month for team members plus Dependents.
-- This amount will be paid on a monthly basis with the regular payroll as a reimbursement.
-- Team Members are required to share proof of registration to the GX1 (Global Expansion) portal.
-- If a team member has a change in cost and coverage / renewal, please ensure to upload the new proof of cost and cover to the GX1 (Global Expansion) portal and send an email to `gx_employeeexperience@globalexpansion.com` cc'ing `total-rewards@gitlab.com` to advise the new proof has been uploaded so that this can be adjusted on the next available payroll.
+</details>
 
-Once a year, Global Expansion may reach out to team members to complete an audit and request that team members upload proof of coverage and cost.
+<details markdown="1">
+<summary>Kenya Pension</summary>
 
-### Pension
+**Pension:** You're covered by [Kenya's National Social Security Fund (NSSF)](https://www.nssf.or.ke/), which provides retirement security through the national pension system. This comprehensive framework ensures your retirement planning is supported through Kenya's established pension structure.
 
-GitLab does not plan to offer pension benefits at this time as Kenya has their Pension system called [National Social Security Fund (N.S.S.F).](https://www.nssf.or.ke/).
+</details>
 
-### Life Insurance
+<details markdown="1">
+<summary>Kenya Leave Policies</summary>
 
-GitLab offers company paid [International Group Life and Disability Plans through AXA](https://drive.google.com/file/d/1Nsdcwb3RGgbpA82nCWrFBz0wbf8vd6hW/view?usp=sharing).
+**Annual Leave**
 
-### GX Leave policy
+- **Statutory Entitlement:** 21 days per year
+- [Placeholder; GitLab policy; runs concurrently with Flexible Time Off]
 
-### Annual leave (statutory)
+**Parental Leave**
 
-21 Days
+- **Maternity:** Up to 3 months leave (100% paid by GitLab for up to 16 weeks if eligible)
+- **Paternity:** Up to 2 weeks leave (100% paid by GitLab for up to 16 weeks if eligible)
+- Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
-### Maternity leave
+**How to Apply**
+Submit requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before leave starts.
 
-Team members can take up to 3 months maternity leave.
+</details>
 
-**Maternity leave payment**
+## **Latvia 🇱🇻**
 
-If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 100% paid Parental Leave from GitLab for up to 16 weeks.
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-### Paternity leave
+All benefits listed below are administered and managed by Global Expansion, providing healthcare coverage and flexible parental leave support designed to meet your needs in Latvia.
 
-Team members can take up to 2 weeks of Paternity Leave.
+<details markdown="1">
+<summary>Latvia Medical Coverage</summary>
 
-**Paternity leave payment**
+Global health insurance through AXA provides comprehensive coverage designed to support your health and wellness needs.
 
-If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 100% paid Parental Leave from GitLab for up to 16 weeks.
+**Key Features**
 
-#### Applying for parental leave in Kenya
+- Review the [AXA Benefit guide](https://drive.google.com/file/d/1EW0J9S3kEnNxOk9UpoHhNL4EKVUdfPIZ/view).
+- GitLab covers 100% of team member premiums
+- GitLab covers 66% of eligible dependent premiums
+- Direct administration through Global Expansion
 
-To initiate your parental leave, submit your time off by selecting the Parental Leave category in Workday - Time Off at least 30 days before your leave starts. Please familiarize yourself with [GitLab’s Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [Global Expansion](mailto:gx_employeeexperience@globalexpansion.com) team for any changes or modifications to your coverage.
 
-## Latvia
+</details>
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+<details markdown="1">
+<summary>Latvia Statutory Pension & Life Insurance</summary>
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/latvia)
+**Pension:** You're covered by [Latvia's State Funded Pension Scheme,](https://latvija.gov.lv/Services/) which provides retirement security through the national pension system. This comprehensive framework ensures your retirement planning is supported through Latvia's established pension structure.
 
-### Medical
+**Life Insurance:** You have access to GitLab's company-wide life insurance policy.
 
-Review the [AXA Benefit guide](https://drive.google.com/file/d/1EW0J9S3kEnNxOk9UpoHhNL4EKVUdfPIZ/view).
+</details>
 
-- Team members will be able to avail of GX’s global health insurance plan through AXA. GitLab will cover 100% of the team members' cost and 66%  of eligible dependent premiums.
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a *new hire*, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass  via a secure link directly from AXA.
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+<details markdown="1">
+<summary>Latvia Leave Policies</summary>
 
-### Pension
+**Annual Leave**
 
-GitLab does not plan to offer pension benefits at this time as Latvia has their Pension system called as [State Funded Pension Scheme](https://latvija.gov.lv/Services/)
+- **Entitlement:** 20 days per year
 
-### Life Insurance
+**Parental Leave**
 
-GitLab does not plan to offer life insurance at this time.
+- **Comprehensive Support:** Up to 1½ years of parental leave until child reaches 8 years old
+- **Flexibility:** Can be taken in single period or parts
+- **Maternity:** Up to 112 days (56 prenatal, 56 postnatal), with potential 14-day extensions
+- **Paternity:** Up to 10 days within first 2 months of birth
+- **Extended Caregiver Leave:** Father or primary caregiver entitled to leave until child's 70th day if mother cannot care for child due to death, illness, or other reasons (up to 42nd day post-birth)
+- **Adoption:** 10 days for families adopting children up to 18 years old
+- **GitLab Parental Enhancement:** 100% pay supplement for up to 16 weeks if eligible. Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 
-### GX Leave policy
+**How to Apply**
 
-### Annual leave (statutory)
+- **Advance Notice:** 1 month for parental leave, 2 weeks for early return
+- **Contact:** leaves@gitlab.com for parental leave coordination
+- **System:** [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) for other leave requests
 
-20 days
+</details>
 
-### Parental Leave
+## Mexico 🇲🇽
 
-All team members are entitled to up to 1 ½ years of parental leave for the birth or adoption of a child until the child reaches eight years old.
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-- This leave may be taken in a single period or in parts. If taken in parts, the total leave must not exceed 1 ½ years.
-- Team members must notify the Absence Management team at leaves@gitlab.com one month in advance of beginning parental leave, and at least two weeks in advance if returning from leave early.
+All benefits listed below are administered and managed by Global Expansion, providing healthcare, remote work support, and enhanced parental leave designed to meet your evolving needs in Mexico.
 
-### Maternity Leave
+<details markdown="1">
+<summary>Mexico Medical Coverage</summary>
 
-Team members are entitled to up to 56 calendar days of prenatal leave and 56 calendar days of maternity leave for a total of 112 days.
+Comprehensive healthcare options designed to meet your changing needs, with enhanced coverage through our [global health plan, AXA.](https://drive.google.com/file/d/18FGalWU_Mg42Uv5d1vfu5-d67TLIIYnl/view?usp=sharing)
 
-- Supplementary *prenatal* leave of 14 days may be granted (for a total of 70 days of prenatal leave)if a woman who has initiated pregnancy-related medical care at a preventive medical institution by the 12th week of pregnancy has continued for the whole period of pregnancy.
-- Supplementary *maternity* leave of 14 days bay be granted (for a total of 70 days of maternity leave) if there are complications in pregnancy, childbirth, or the postnatal period or if two or more children are born.
+**Key Features**
 
-**Maternity Leave payment**
+- GitLab covers 100% of team member premiums (AXA plan)
+- GitLab covers 66% of eligible dependent premiums (AXA plan)
+- Direct administration through Global Expansion
 
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab will supplement your pay to ensure you receive 100% pay for up to 16 weeks of your leave.
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the Global team for any changes or modifications to your coverage.
 
-### Paternity Leave
+**Questions?** Contact: gx_employeeexperience@globalexpansion.com
 
-Team members are entitled to take up to 10 days of Paternity Leave which must be taken within the first two months of the child’s birth.
+</details>
 
-- In the event that the mother has died, refuses to care for the child, or cannot take care of the child due to illness, injury, or other health-related reason up to the 42nd day of the period following childbirth, the father (or another person who actually takes care of the child) will be entitled to leave for the period up to the 70th day of the child’s life.
+<details markdown="1">
+<summary>Mexico Life Insurance</summary>
 
-**Paternity leave payment**
+Life insurance coverage provided through our [AXA global plan](https://drive.google.com/file/d/1qNoMflg6khMi1Jhc6umLQOp9I2HAeHA3/view?usp=sharing) for financial security and peace of mind.
 
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab will supplement your pay to ensure you receive 100% pay for up to 16 weeks of your leave.
+</details>
 
-### Adoption Leave
+<details markdown="1">
+<summary>Mexico Remote Work Support</summary>
 
-For a family which has adopted a child up to 18 years of age, one of the adopters is entitled to 10 days of leave.
+**Allowances and Reimbursements**
 
-## Mexico
+- **Internet & Electricity:** 2,200 MXN monthly (tax-exempt), this will be reflected as a line item on your payslip.
+- **Ergonomic Chair:** One-time 3,000 MXN reimbursement. Follow the [Navan policy guidelines](/handbook/finance/expenses/#equipment) for reimbursement instructions.
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+</details>
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/mexico)
+<details markdown="1">
+<summary>Mexico Annual Bonuses</summary>
 
-### Social Security
+**Christmas Bonus (Aguinaldo)**
 
-All workers employed in Mexico must be registered with and contribute to the following institutions that deal with different social security insurance benefits:
+- **Amount:** 30 working days of total earnings + taxable allowances + commissions
+- **Payment:** By December 20th
+- **Proration:** Team members with less than one year of services will receive a pro-rated Christmas bonus.
 
-- Mexican Institute of Social Security (IMSS):
-Provides medical services, child day care, accident and sickness compensation, pregnancy benefits and disability pensions
-- National Workers’ Housing Fund Institute (INFONAVIT):
-rovides subsidized housing to employees as well as loans, and the Retirement Savings Program (SAR). SAR provides employees with retirement benefits when they reach 65 years of age.
-Employees in Mexico are covered by the Social Security Law, under IMSS who is responsible for administering social security insurance benefits and the collection of contributions.
-- Both the employer and employee are required to contribute to social security, although the employer has the responsibility of withholding the employee’s contribution.
-- These contributions fund retirement pensions, health and maternity insurance, occupational risk, day-care, disability and life insurance, and unemployment/old age insurance.
+**Vacation Bonus**
 
-### Medical
+Team members receive additional cash compensation to support their vacation expenses.
 
-**For team members hired before October 1, 2024**
-Healthcare Monthly Allowance will be paid by GX as an allowance to the team members until December 31, 2024.
-The allowance will 5000 USD per annum broken into monthly installments.
+- **Bonus Calculation** The vacation bonus equals a minimum of 25% of your daily salary multiplied by the number of vacation days taken.
+- **Eligibility Requirements** You become eligible for the vacation bonus after completing one full year of service.
+- Employees who have provided one year of service must be afforded a minimum of 6 paid vacation days in their first year of employment. Two working days will be added to that vacation time every following year through the fourth year. After five years, employers are required to add two days of vacation time every five years.
 
-### Health Insurance
+For complete details and requirements, please consult the [government website.](https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones?idiom=es#:~:text=Durante%20el%20periodo%20de%20vacaciones%20el%20patr%C3%B3n%20deber%C3%A1,que%20les%20correspondan%20durante%20el%20per%C3%ADodo%20de%20vacaciones)
 
-- New hires as of October 1, will be able to opt into the GX Global Health plan by AXA.
-- Team members who's allowance will be retired as of December 31, 2024 will be able to opt into the GX Global health plan by AXA.
-- GitLab will cover 100% of the team members' cost and 66% of eligible dependent premiums.
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a new hire, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass  via a secure link directly from AXA.
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+</details>
 
-### Life Insurance
+<details markdown="1">
+<summary>Social Security Benefits</summary>
 
-Life insurance cover provided via GX AXA plan
+All workers in Mexico must be registered with and contribute to social security institutions under the Social Security Law.
 
-### Monthly Remote Working Allowances
+**Key Institutions**
 
-- Team members in Mexico will receive a monthly allocation of 2200 MXN for internet and electricity to support their remote work. These reimbursements are tax-exempt and will be reflected as a separate line item on your payslips to cover remote working expenses such as internet and electricity.
-- **Erganomic Chair Allowance**
-Team members are entitled to a one-time claim of up to 3000MXN for the purchase of an ergonomic chair to support their comfort and health while working remotely.
+- **Mexican Institute of Social Security (IMSS):** Administers medical services, child day care, accident and sickness compensation, pregnancy benefits, and disability pensions
+- **National Workers' Housing Fund Institute (INFONAVIT):** Provides subsidized housing, loans, and the Retirement Savings Program (SAR), which offers retirement benefits at age 65
 
-**Instructions** for reimbursement is outlined in the [Navan policy](/handbook/finance/expenses/#equipment)
+**Contribution Requirements** Both employers and employees are required to contribute to social security, with employers responsible for withholding employee contributions. These contributions fund retirement pensions, health and maternity insurance, occupational risk coverage, day-care, disability and life insurance, and unemployment/old age insurance.
 
-### Christmas Bonus (Aguinaldo)
+</details>
 
-- GitLab offers 30 working days pay (which includes total earnings + taxable allowances + commissions).
-- Paid by December 20th
-- Team members with less than one year of services will recieve a pro-rated Christmas bonus.
+<details markdown="1">
+<summary>Mexico Leave Policies</summary>
 
-### Vacation Bonus
+**Annual Leave**
 
-The vacation premium is an additional cash benefit given to employees for use on their vacation. It is calculated as a minimum of 25% of daily salary multiplied by the number of days of vacation. Employees who have provided one year of service must be afforded a minimum of 6 paid vacation days in their first year of employment. Two working days will be added to that vacation time every following year through the fourth year. After five years, employers are required to add two days of vacation time every five years.
+- **Entitlement:** 21 days per year
 
-- [Please see the government website for more information](https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones?idiom=es#:~:text=Durante%20el%20periodo%20de%20vacaciones%20el%20patr%C3%B3n%20deber%C3%A1,que%20les%20correspondan%20durante%20el%20per%C3%ADodo%20de%20vacaciones)
+**Parental Leave**
 
-### GX Leave policy
+- **Maternity:** 12 weeks (6 weeks before birth, 6 weeks after), to run concurrently with GitLab's 16 week [Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+- **Paternity:** 16 weeks (100% paid by GitLab if eligible)
+- **Payment Support:** If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab supplements Mexican Social Security payments to reach 100% pay
+- Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+- **How to Apply:** Submit requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before leave starts.
 
-### Annual leave (statutory)
+**Sick Leave**
 
-Below is the information related to Mexico’s statutory leave policies. Please note that team members hired in Mexico are hired via GX (PEO) and you should always check with GX first for the most up to date information.
+Team members who cannot work due to nonwork-related injuries or illnesses may be eligible for paid sick leave through the Social Security Institute.
 
-Annual leave (statutory) 21 Days
+- **Eligibility Requirements** To qualify, you must have contributed to the social security system for at least four weeks prior to when your medical condition developed.
+- **Payment amount:** 60% of your regular wages
+- **Waiting period:** Benefits begin on the fourth day of illness
+- **Initial duration:** Up to 52 weeks of coverage
+- **Extension possibility:** Benefits may be extended for an additional 52 weeks
+- **Coverage Scope** This program covers injuries and illnesses that are not related to your work duties and are administered through the Social Security Institute.
 
-### Maternity leave
+</details>
 
-- Team members can take 12 weeks of Maternity Leave (6 weeks before the child is born and 6 weeks after birth) to run concurrently with GitLab’s 16 week [Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+## **Philippines 🇵🇭**
 
-**Maternity leave payment**
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Global Expansion Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-- 12 weeks of the team member’s Maternity Leave will be paid by the Mexican Social Security Institute (MSSI).
-- GitLab Parental leave calculations: If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), will be supplemented up to 100% minus any MSSI payments received for up to the 16 weeks of leave.
-*For example: If the team member receives 80% of their pay from MSSI payments, GX will provide the remaining 20% of their pay during the normal payroll calendar.
+All benefits listed below are administered and managed by Global Expansion, providing comprehensive healthcare coverage and enhanced parental leave support that works alongside the Philippine social security system.
 
-### Paternity leave
+<details markdown="1">
+<summary>Philippines Medical Coverage</summary>
 
-If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), the team member will receive 100% paid parental leave from GX for up to 16 weeks.
+Comprehensive global health insurance through AXA, complementing the Philippine social security system to provide enhanced healthcare coverage for you and your family.
 
-**Applying for Parental leave**
+**Key Features**
 
-To initiate parental leave, submit your time off by selecting parental leave category in [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before the leave starts. Please familiarize yourself with GitLabs [Parental leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+- Review the [AXA Medical Guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view)
+- GitLab covers 100% of team member premiums
+- GitLab covers 66% of eligible dependent premiums
+- Works alongside Philippine Social Security System, PhilHealth, and Pag-IBIG benefits
 
-**Paternity leave payment**
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the [Global Expansion](mailto:gx_employeeexperience@globalexpansion.com) team for any changes or modifications to your coverage.
 
-If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), team members will receive 100% paid Parental Leave from GitLab for up to 16 weeks.
+**Questions?** Contact: gx_employeeexperience@globalexpansion.com
 
-### Sick leave
+</details>
 
-Team members unable to work because of a nonwork-related injury or illness and who have made payments into the social security system for the four weeks before the condition developed are eligible for paid sick leave through the Social Security Institute. The benefit, which is 60% of an employee’s regular wage, is paid from the fourth day of the illness for up to 52 weeks and maybe extended for another 52 weeks.
+<details markdown="1">
+<summary>Philippines 13th Month Pay</summary>
 
-## Philippines
+Mandatory annual bonus equal to 1/12 of your total basic salary earned during the year.
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+**Key Details**
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/philippines)
+- **Eligibility:** All team members who worked at least one month during the calendar year
+- **Payment:** By December 24th or end of contract
+- **Calculation:** Based on total basic salary earned during the year
 
-### Social Security System
+</details>
 
-The Philippine Social Security System has employer and team member contributions to cover benefits such as pension, unemployment, maternity disability, sickness, death and funeral.
+<details markdown="1">
+<summary>Philippine Social Security Benefits</summary>
 
-### Home Development Mutual Fund (HDMF)
+Team members and employers in the Philippines contribute to three mandatory social security systems:
 
-The HDMF, also known as the Pag-IBIG Fund, is a provident savings system to provide affordable shelter financing to members employed by local / foreign-based employers as well as self-employed members.
+- **Social Security System (SSS)** Provides pension, unemployment, maternity, disability, sickness, death, and funeral benefits through joint employer and employee contributions.
+- **Home Development Mutual Fund (Pag-IBIG)** A provident savings system offering affordable housing financing to employed and self-employed members.
+- **Philippine Health Insurance Corporation (PhilHealth)** A government corporation under the Department of Health that provides health insurance coverage and ensures affordable, accessible healthcare services for all members.
 
-### Philippine Health Insurance Corporation (PhilHealth)
+</details>
 
-PhilHealth is a government corporation attached to the Department of Health. It provides health insurance coverage and ensures affordable & accessible health care services for all members.
+<details markdown="1">
+<summary>Philippines Leave Policies</summary>
 
-### Medical
+**Annual Leave**
 
-Review the [AXA Medical guide](https://drive.google.com/file/d/1PqIC6xjfthcX5PCkmsr1X6CLz8uEnkII/view).
+- **Entitlement:** 5 days paid vacation after 12 months of service (Service Incentive Leave)
 
-- Team members will be able to avail of GX’s global health insurance plan through AXA. GitLab will cover 100% of the team members' cost and 66%  of eligible dependent premiums.
-- The AXA plan will be administered directly through GX.
-- During the onboarding of a *new hire*, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform.
-- Once the plan is implemented, the team member will receive the documentation along with a digital pass via a secure link directly from AXA
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+**Parental Leave**
 
-### 13th Month Pay
+- **Maternity:** Up to 105 days, with option for 30 additional unpaid days (45 extra days for solo mothers)
+- **Paternity:** Up to 7 days, extendable to 14 days if spouse allocates additional days
+- **Payment:** Social Security System provides base payments; GitLab supplements to 100% for up to 16 weeks if eligible
+- Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
-The 13th month pay is mandatory in the Philippines under the labor code and by Presidential Decree 851. Every level of team member is entitled to 13th month pay as long as they have worked at least one month during the calendar year. It is calculated as 1/12 of the total basic salary earned during the year. It has to be paid out by December 24 or the end of the contract, whichever is sooner.
+**How to Apply**
+Submit requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before leave starts.
 
-### GX Leave policy
+</details>
 
-### Annual leave (statutory)
+## **South Africa 🇿🇦**
 
-Team members are entitled to five days of paid vacation leave after 12 months of service, referred to as “service incentive leave” by the Labour Code.
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-### Parental Leave
+All benefits listed below are administered and managed by Global Expansion, providing flexible healthcare support, retirement savings, and comprehensive leave policies designed to meet your needs in South Africa.
 
-### Maternity leave
+<details markdown="1">
+<summary>South Africa Medical Allowance</summary>
 
-Team members can take up to 105 days of Maternity Leave. Team members may request an additional 30 days of unpaid Maternity Leave. Solo mothers have the option to extend by 15 days.
+Monthly healthcare allowance to support your medical coverage needs, providing flexibility to choose appropriate healthcare for you and your family.
 
-**Maternity leave payment**
+**Allowance Amounts**
 
-- Team members may receive Maternity Leave payment from the SSS for up to 105 days.
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab will supplement your pay to ensure you receive 100% pay for up to 16 weeks of your leave.
+- **Individual:** Up to ZAR 5,000 per month
+- **Family:** Up to ZAR 8,500 per month for employee and dependents
 
-### Paternity Leave
+**How to Access**
 
-Team members can take up 7 days of Paternity Leave or up to 14 days if the team member’s wife allocates him 7 days of extra Paternity Leave.
+- **Registration:** Upload proof of coverage to GX1 portal
+- **Changes:** Upload new documentation and email [gx_employeeexperience@globalexpansion.com](mailto:gx_employeeexperience@globalexpansion.com) and cc' total-rewards@gitlab.com
+- **Annual Audit:** Once a year, Global Expansion may reach out to team members to complete an audit and request that team members upload proof of coverage and cost.
 
-**Paternity leave payment**
+</details>
 
-- Team members may receive Paternity Leave payment from the SSS for up to 7 days (if allocated from the wife’s Maternity Leave payment).
-- If [eligible](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave), GitLab will supplement your pay to ensure you receive 100% pay for up to 16 weeks of your leave.
+<details markdown="1">
+<summary>South Africa Provident Fund</summary>
 
-**Applying for Parental leave**
+Retirement savings plan with contributions from both you and GitLab to support your financial future.
 
-To initiate parental leave, submit your time off by selecting parental leave category in [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before the leave starts. Please familiarize yourself with GitLabs [Parental leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+**Key Features**
 
-## South Africa
+- 5% contribution from GitLab (Global Expansion)
+- 5% contribution from team member
+- Under applicable tax laws, employer contributions are treated as member contributions for tax purposes. All contributions qualify for annual tax deductions in each assessment year.
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+</details>
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/south-africa)
+<details markdown="1">
+<summary>South Africa Life Insurance</summary>
 
-### Medical Allowance
+[Risk cover plan](https://drive.google.com/file/d/1-cCb2RgoZWtxiUU_5OD5V5LUYy8l4OyY/view), including Death and Disability benefits, providing financial protection for you and your beneficiaries.
 
-Team members receive up to ZAR 5,000 /month for a single employee or up to ZAR 8,500/month for the employee and legal dependents (not a flat amount). Team Members are required to share proof of registration to the GX1 (Global Expansion) portal. If a team member has a change in cost, please ensure to upload the new proof of cost and cover to the GX1 (Global Expansion) portal and send an email to `gx_employeeexperience@globalexpansion.com` cc'ing `total-rewards@gitlab.com` to advise the new proof has been uploaded so that this can be adjusted on the next available payroll.
+</details>
 
-Once a year, Global Expansion may reach out to team members to complete an audit and request that team members upload proof of coverage and cost.
+<details markdown="1">
+<summary>South Africa Leave Policies</summary>
 
-### Provident fund
+**Annual Leave**
 
-The employer (Global Expansion) and team member both pay 5% each to the Provident fund as contributions. Applicable tax laws provide that any contribution the employer makes is treated as a contribution made by the member. The contributions will qualify for a tax deduction in each tax year of assessment.
+- **Entitlement:** 15 working days per year
 
-### Life Insurance
+**Parental Leave**
 
-[Risk cover plan](https://drive.google.com/file/d/1-cCb2RgoZWtxiUU_5OD5V5LUYy8l4OyY/view?usp=drive_link)
+Below is the information related to South Africa's statutory leave policies. Please note that team members hired in South Africa are hired via GX (PEO) and you should always check with GX first for the most up to date information.
 
-### GX Leave policy
+- **Maternity:** 4 months (may begin 4 weeks before birth)
+- **Paternity:** 10 consecutive days
+- **Payment:** UIF payments supplemented by GitLab to reach 100% if eligible
+- Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- **How to Apply:** Submit requests via [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before leave starts. The Absence Management Team will work with GX to explain the UIF claim payment process.
 
-### Annual leave (statutory)
+**Sick Leave**
 
-15 working days
+Under Section 22(1) to 22(4) of South Africa's Employment Act, employees are entitled to paid sick leave during each 36-month cycle beginning from their first day of employment.
 
-### Parental Leave
+- **Calculation Method:** Sick leave entitlement equals the number of days an employee typically works during a 6-week period:
+  - **5-day work week:** 30 days of paid sick leave
+  - **6-day work week:** 36 days of paid sick leave
+- **Distribution** When spread across the three-year cycle, this provides an average of 10-12 paid sick days annually, depending on your work schedule.
 
-Below is the information related to South Africa’s statutory leave policies. Please note that team members hired in South Africa are hired via GX (PEO) and you should always check with GX first for the most up to date information.
+</details>
 
-To initiate your parental leave, submit the dates via Workday under the Parental Leave category. This will prompt the Absence Management team to process your leave. You can find out more information about our Parental Leave policy on the [general benefits page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+## **United Arab Emirates 🇦🇪**
 
-If you are eligible for GitLab’s parental leave, your payments will be made up of payments from UIF and then supplemented up to 100%.
+**Contact:** gx_employeeexperience@globalexpansion.com
+**Platform:** [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
 
-Please submit the dates of your leave in Workday by selecting the Parental Leave option. The Absence Management team will contact you with more information. Once you send your parental leave notification in Workday, the Absence Management team will notify GX. GX will then get in touch with you to explain the UIF payment claim process.
+All benefits listed below are administered and managed by Global Expansion, providing comprehensive living allowances, travel benefits, and healthcare coverage designed to support your life and work in the UAE.
 
-### Maternity Leave
+A breakdown of the AED benefits and below can be found on the [GX Global UAE Benefits Spreadsheet](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0)
 
-Female employees have a right to four months’ maternity leave when they are pregnant.
-By law your employer is not obliged to give you paid maternity leave, but you are entitled to four consecutive months of maternity leave.
-The maternity leave may begin at any time from at least four weeks before the birth of the baby.
+<details markdown="1">
+<summary>UAE Living Allowances</summary>
 
-### Paternity Leave
+**Housing Allowance**
 
-An employee, who is a parent of a child is entitled to 10 consecutive days of parental leave.
+- Monthly payment outlined in your employment agreement
+- Option to request first 3 months upfront if circumstances require (subject to approval)
+- See the [GX Global UAE Benefits Spreadsheet](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0) for allowance details
 
-**Applying for Parental leave at GitLab**
+**Child Education Allowance**
 
-To initiate parental leave, submit your time off by selecting parental leave category in [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before the leave starts. Please familiarize yourself with GitLabs [Parental leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+- Available for up to 3 children aged 18 and under
+- Covers primary, preparatory, and secondary school in UAE
+- Submit school invoices to total-rewards@gitlab.com for verification
+- Team members must notify Total Rewards immediately when their child becomes ineligible for the allowance. Failure to provide this notification will result in the team member being responsible for repaying any overpaid allowance amounts.
+- See the [GX Global UAE Benefits Spreadsheet](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0) for allowance details
 
-### Sick Leave
+**Car Allowance**
 
-Section 22(1) to 22(4) of South Africa’s Employment Act stipulates that during each 36-month cycle starting from the first day at work, an employee is entitled to a paid sick leave. This should be equivalent to the exact number of days that they usually work in a typical 6-week period. Therefore, in case the employee works five days per week, then they are entitled to a 30-day sick leave on full pay. On the other hand, if the person works six days per week, then they will have a 36-day sick leave on full pay. When distributed across the three years, one may have a 10 to 12-days paid sick leave per year on average.
+- Monthly Car Allowance, see the [GX Global UAE Benefits Spreadsheet](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0) for allowance details
 
-## United Arab Emirates
+</details>
 
-- Contact: gx_employeeexperience@globalexpansion.com
-- [Platform Instruction Guide](https://drive.google.com/file/d/1l68UexMJxglZ1dkcqbeGRdjf9Ym8sxVl/view)
+<details markdown="1">
+<summary>UAE Annual Return Flights Home</summary>
 
-All benefits listed below are administered and managed by [Global Expansion](https://www.globalexpansion.com/countrypedia/united-arab-emirates)
+Annual return flights to your home country for you and your eligible dependents, supporting your connection to home.
 
-Team members can find a more detailed breakdown of the benefits below [here](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0), but please note some of the allowances are dependent on circumstance, so figures may vary.
+**Eligibility**
 
-### Allowances
+- Team member, spouse, and children
+- Flights to designated home country only
+- No rollover between years
+- More information on the policy can be found [GX Global UAE Benefits Spreadsheet](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0)
 
-- Housing Allowance
-- Car Allowance
-- Child Education Allowance
+**How to Access**
 
-### Housing Allowance
+- Team Members can book their trip via [Navan](https://app.navan.com/app/liquid/user/redirect)
+- The trip should be selected as 'UAE - Annual Flights'.
+- Please refer to the [GitLab Travel page](/handbook/finance/travel/) of the Handbook on how to book flights through Navan.
 
-Team members are eligible for a housing allowance which is paid monthly and the details will be outlined in the employment agreement. If circumstances arise in which a lump sum is required before the employment start date, there may be an option to request the first 3 months up front (with the monthly amount for the remainder of the year being reduced accordingly). If this is required, the request will need to be sent to both GX and Total Rewards, where it will be reviewed. If approved, the conditions of this variation will be outlined in a separate letter.
+</details>
 
-### Child Education Allowance
+<details markdown="1">
+<summary>UAE Medical Coverage</summary>
 
-The Team Member’s Child Education Allowance will be outlined in their agreement. The Child Education Allowance is provided for up to three children.
+Comprehensive health insurance through Daman Premium, providing quality healthcare coverage for you and your family.
 
-In order to be eligible for the allowance, the child(ren) must be the age of 18 or younger and be attending primary, preparatory or secondary school in the UAE. Higher education (i.e. college) is not covered under the child education allowance.
+**Key Features**
 
-Upon your start date, please send total-rewards@gitlab.com a copy of the invoice for your child’s schooling in order to verify attendance, and age.
+- Review the Medical Insurance [Daman Premium](https://drive.google.com/file/d/1JNjA1C9FF375uHsQOjtUvvBOm34cHjkl/view?usp=drive_link) Guide
+- GitLab covers 100% of team member and dependent premiums
+- Direct administration through Global Expansion
 
-It is the team member’s responsibility to notify Total-Rewards when their child is no longer eligible in order to remove the allowance. If the team member neglects to inform Total-rewards in a timely manner, the team member would be responsible for repayment of the allowance.
+**How to Access:** Global Expansion will collect your census information during onboarding via the GX1 platform. If adding dependents, you'll need to sign an authorization form for payroll deduction. Contact the Global Expansion team for any changes or modifications to your coverage.
 
-Should a Team Member’s dependent become eligible, the team member should notify Total-rewards@gitlab.com with a copy of the invoice for our child’s schooling, and Total-Rewards will work with GX to update your allowance.
+**Questions?** Contact: gx_employeeexperience@globalexpansion.com
 
-### Annual Return Flighs Home
+</details>
 
-UAE Team Members are eligible for Annual Return Flights Home for themselves and their dependents. Dependents are defined as the team member’s spouse and child(ren).
+<details markdown="1">
+<summary>UAE Leave Policies</summary>
 
-The flights must be booked back to the team member’s “home country”. With the exception of layovers no additional stops or travel may be added.
+**Annual Leave**
 
-The annual flights do not roll over year to year, in the event that the team member does not use their flight that year.
+- **After 1 Year:** 30 calendar days/22 working days
+- **First Year:** 2 days per month after 6 months of service
+- **Part-Time:** Prorated based on actual working hours
 
-### Process on requesting return flights home
+**Parental Leave**
 
-During onboarding the eligible team members will have a policy set up in Navan where the team member can book their flights home. More information on the policy can be found [here](https://docs.google.com/spreadsheets/d/1eXT_0-mP2bNQtTO6opLjYSjdbH_Yuj8JIqMPM7DT80g/edit?gid=0#gid=0). The trip purpose should be selected as ‘UAE - Annual Flights’.
+Private sector team members are entitled to 5 paid working days of parental leave, available to both mothers and fathers. This leave can be taken from the day of the child's birth up to six months after delivery.
 
-Please refer to the [GitLab Travel page](/handbook/finance/travel/) of the Handbook on how to book flights through Navan.
+**Maternity Leave**
 
-### Medical
+Female workers receive 60 days of maternity leave structured as follows:
 
-Review the Medical Insurance [Daman Premium](https://drive.google.com/file/d/1JNjA1C9FF375uHsQOjtUvvBOm34cHjkl/view?usp=drive_link) Guide
+- **45 days:** Fully paid leave
+- **15 days:** Half-paid leave (during probation period only)
 
-- Team members will be able to avail of GX’s global health insurance plan through Daman. GitLab will cover 100% of the team members' cost and of eligible dependent premiums.
-- The Daman plan will be administered directly through GX.
-- During the onboarding of a *new hire*, GX will collect the team member and eligible dependent’s census for enrollment via the GX1 platform.
-- For any addition or modification a team member can reach out to the GX team at: gx_employeeexperience@globalexpansion.com.
+**Application Timing:** To initiate parental leave, submit your time off by selecting parental leave category in [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before the leave starts. Please familiarize yourself with GitLabs [Parental leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
-### GX Leave policy
+**Additional Maternity Provisions:**
 
-### Annual Leave (Statutory)
+- **Pregnancy/childbirth complications:** Additional 45 days unpaid leave available if unable to return to work due to illness resulting from pregnancy or childbirth. Medical certificate from respective medical authority required. Days may be taken consecutively or intermittently.
+- **Sick or disabled child:** Additional 30 days fully paid leave, extendable for another 30 days unpaid. Medical certificate from respective medical authority required to prove child's illness or disability.
+- **Nursing breaks:** After returning to work, entitled to one or two daily breaks for nursing (maximum one hour total per day) for 6 months following delivery. These breaks are fully paid.
 
-Team members in UAE are entitled fully paid annual leave of
+**Sabbatical Leave (National Service)**
 
-- 30 days/22 working days after one year of service
-- 2 days per month after completing 6 months of service but have not worked a full year
+Under UAE Labour Law, Emirati citizens working in the private sector are entitled to paid sabbatical leave to perform national service.
 
-Part-time team members are entitled to annual leave according to the actual working hours they spent at work, as specified in the employment contract, and in accordance with the ‘Executive Regulations of the Labour Law’- Available in Arabic only- (PDF, 10.9 MB).
+**Sick Leave**
 
-### Sick Leave
+**Eligibility:** Available after completing the probationary period. Maximum 90 days per year (continuous or intermittent).
 
-Eligibility for a sick leave (paid and unpaid)
+**Payment Structure:**
 
-A UAE team member is entitled to a sick leave of not more than 90 days per year, only after the end of probationary period. The 90 days’ sick leave can be continuous or intermittent, and the salary is paid as follows:
+- **First 15 days:** Full pay
+- **Next 30 days:** Half pay
+- **Remaining 45 days:** No pay
 
-- ull pay for the first 15 days.
-- half pay for the next 30 days.
-- no pay for the rest 45 days.
+**Probationary Period:** Sick leave available without pay, subject to employer approval and medical report confirming necessity.
 
-However, during the probationary period, the employee may get a sick leave without pay, subject to the approval of the employer and based on a medical report issued by the medical entity that stipulates the necessity of the leave.
+**Notification Requirements:** Must notify employer within 3 days of illness and submit medical report from medical entity (per Article 31 of UAE Labour Law).
 
-*Note*: The above provisions are subject to conditions and do not apply to sick leave because of occupational illness.
+**Ineligibility Situations:**
 
-Notifying your employer of a sick leave
-According to Article 31 of the UAE Labour Law, the team member must notify the employer about their sickness within a maximum of three days and submit a medical report on their condition, issued by the medical entity.
+- During probation period (for paid leave)
+- Illness resulting from employee misconduct (alcohol/narcotics consumption)
+- Illness resulting from violation of safety instructions per UAE legislation and company regulations
 
-Ineligibility for a paid sick leave
-A team member is ineligible for a paid sick leave in the following situations:
+**Note:** Above provisions do not apply to occupational illness-related sick leave.
 
-- During probation period.
-- If the illness directly arises from the misconduct of the worker, such as the consumption of alcohol or narcotics.
-- If the worker violated the safety instructions in accordance with the effective legislations in the UAE, and the rules set out in the firm’s regulations, which the employee was informed of.
+**Special Leave**
 
-### Parental Leave
+- **Bereavement:** 5 days (spouse), 3 days (parent/child/sibling/grandparent/grandchild)
+- **Hajj:** Up to 30 days unpaid, once per employment period
+- **National Service:** Paid sabbatical for Emiratis
 
-Team members of the private sector are entitled to a parental leave of 5 working days from the day of the birth of their child to six months. The parental leave is a paid leave that can be applied for by both mother and father of the baby.
+**Application Process**
 
-To apply for leave, please enter the dates into Time Off by Deel and select the Parental Leave label. The Absence Management team will reach out to you with more information.
-Sabbatical Leave (National Service).
+**For Parental Leave:** Submit through Time Off by Deel, select Parental Leave label. Absence Management team will provide additional information.
 
-As per ‘UAE Labour Law’, Emiratis working in the private sector are entitled to a paid sabbatical leave (extended break from work) to perform national service.
+**For All Leave Types:** Submit requests via Workday - Time Off at least 30 days before leave starts. Please review GitLab's Parental Leave policy for complete details.
 
-### Maternity Leave
-
-A female worker is entitled to a maternity leave of 60 days, out of which:
-
-- 45 days will be fully-paid leave
-- 15 days will be half-paid leave during the probation period
-
-A female worker may apply for her maternity leave up to 30 days prior to the expected date of delivery.
-In addition to the basic maternity leave above, she may take additional 45 without pay, if she has an illness as a result of pregnancy or childbirth, and is unable to resume work. The illness must be proved via a medical certificate issued from the respective medical authority. These leave days can be consecutive or intermittent.
-
-If the baby is sick or suffers from a disability, the female worker may take additional leaves of 30 days fully-paid. This leave can be extended for additional 30 days without pay. The illness or the disability of the child must be proved via a medical certificate issued from the respective medical authority.
-
-After the female worker resumes work, she is entitled to one or two additional breaks each day for nursing her child. The duration of the two breaks must not exceed one hour. The woman is entitled to such breaks for 6 months following the date of delivery. Such breaks are fully paid for.
-
-**Applying for Parental leave at GitLab**
-
-To initiate parental leave, submit your time off by selecting parental leave category in [Workday - Time Off](https://docs.google.com/document/d/1ZatJdGp485lOS2QVrxYJByQK8dD_CMGiLVOykgd338w/edit) at least 30 days before the leave starts. Please familiarize yourself with GitLabs [Parental leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
-
-### Bereavement Leave
-
-A team member is entitled to:
-
-- A paid leave of five days in the event of the death of spouse and
-- A paid leave of three days in the event of the death of a parent, child, sibling, grandchild or grandparent.
-
-### Hajj Leave
-
-Team members may be granted a special leave for the performance of Hajj under the provisions that the leave:
-
-- Is given without pay
-- May not exceed 30 days
-- Is granted only once during the employment duration with the company.
+</details>

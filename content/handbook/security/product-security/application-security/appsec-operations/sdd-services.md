@@ -43,7 +43,7 @@ Projects without the expected configurations can be found in the [inventory viol
 - Find your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mention `@gitlab-com/gl-security/product-security/appsec` on GitLab
 - Submit an issue in the [AppSec Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues)
-- Ask in `#sec-appsec` or mentioning `@appsec-team` on Slack
+- Ask in `#security-help` or mentioning `@appsec-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## Content Review and Updates

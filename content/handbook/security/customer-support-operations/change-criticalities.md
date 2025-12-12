@@ -12,7 +12,7 @@ Criticalities are taken into effect when deciding on which deployment an issue/M
 
 ## Determining Criticality
 
-When you first begin working an issue or MR, you should determine the change criticality of the task at hand. 
+When you first begin working an issue or MR, you should determine the change criticality of the task at hand.
 
 For guidance on determining the change criticality, see [below](#criticality-level-definitions).
 

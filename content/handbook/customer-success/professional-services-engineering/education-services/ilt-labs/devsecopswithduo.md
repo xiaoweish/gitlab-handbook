@@ -19,4 +19,4 @@ description: "This Hands-On Guide walks you through the lab exercises in the Git
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Duo Principles*, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

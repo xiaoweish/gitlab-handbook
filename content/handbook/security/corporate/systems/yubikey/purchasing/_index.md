@@ -3,21 +3,15 @@ title: "Yubikey Self-Service Purchasing Guide"
 description: "You can self-service purchase a YubiKey through our centralized ordering portal. YubiKeys cannot be purchased and expensed separately unless pre-approved by IT for countries that we do not support shipping to."
 ---
 
+> In FY25-Q1, IT performed a mass distribution of the latest generation of YubiKey 5 FIPS keys to all team members in the Engineering, Product, and Security divisions. These divisions will be required to use a YubiKey for 2FA after IT completes our system configuration change management in FY25-Q2.
+
 ## Order Process
-
-### New Team Members
-
-> Upcoming Iteration in FY25-Q2
-
-IT will automatically ship a primary YubiKey to new hire team members in the Engineering, Product, and Security divisions when they fill out their laptop order form. No action or approvals are required.
-
-### Existing Team Members
-
-In FY25-Q1, IT performed a mass distribution of the latest generation of YubiKey 5 FIPS keys to all team members in the Engineering, Product, and Security divisions. These divisions will be required to use a YubiKey for 2FA after IT completes our system configuration change management in FY25-Q2.
 
 Any team member (any division) can request a YubiKey as an alternative to using Touch ID, no questions asked. Our policies are designed for mass distribution efficiency and do not prevent any user in other divisions from using a YubiKey.
 
 ### Self Service Order
+
+>**IMPORTANT**: As of 11/2025, we are experiencing procurement issues for YubiKeys across all regions. If you urgently require a Yubikey, please self-procure one via official resellers and expense it via Navan. If you have any questions or concerns, reach out via #it_help.
 
 You can self service order a primary YubiKey using the following process. We will be iterating on ordering backup keys in the near future.
 

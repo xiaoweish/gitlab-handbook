@@ -60,7 +60,7 @@ If the requester has an existing Customers Portal account, they can ask current 
 
 A customer receives an email with the message:
 
-> <Contact Name> has invited you to manage the GitLab subscription for <Company Name>. 
+> <Contact Name> has invited you to manage the GitLab subscription for <Company Name>.
 > However, your account is already linked to another billing account, and cannot be associated with two billing accounts at the same time. Please contact GitLab Support for assistance.
 
 This happens when a customer is a billing account manager of a separate billing account.

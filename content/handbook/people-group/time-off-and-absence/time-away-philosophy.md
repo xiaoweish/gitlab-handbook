@@ -179,7 +179,7 @@ For more information about manager’s responsibilities related to absence manag
 
 {{% /details %}}
 
-## Workday: Single Source of Truth for Absence 
+## Workday: Single Source of Truth for Absence
 
 ### Overview
 

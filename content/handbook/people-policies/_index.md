@@ -7,6 +7,8 @@ tags:
   - security_policy_ps
 ---
 
+{{< label name="Visibility: Audit" color="#E24329" >}}
+
 <!-- markdownlint-disable MD049 -->
 
 ## Purpose
@@ -374,7 +376,7 @@ To ensure the physical and mental health and safety of our team members in the U
 
 The handbook also has a wealth of information and recommendations for setting up your workspace and procuring the proper equipment:
 
-- [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
+- [How to Create an Ergonomic Workspace](/handbook/hiring/)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
 - [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
 - [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)
@@ -414,7 +416,7 @@ To ensure the physical and mental health and safety of our team members in Austr
 
 **Right to Disconnect**
 
-- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#gitlab-pty-australia-right-to-disconnect)
+- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#right-to-disconnect)
 {{% /details %}}
 
 {{% details summary="GitLab PTY (New Zealand)" %}}
@@ -434,7 +436,7 @@ To ensure the physical and mental health and safety of our team members in New Z
 
 **Health and Safety**
 
-- [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
+- [How to Create an Ergonomic Workspace](/handbook/hiring)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
 - [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
 - [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)

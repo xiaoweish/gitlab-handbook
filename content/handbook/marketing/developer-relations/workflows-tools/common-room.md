@@ -98,11 +98,11 @@ which runs via a scheduled pipeline to injest data.
 
 ### Identifying Opportunities for Open Source Program
 
-**DRI**: [Bryan Behrenshausen](https://gitlab.com/bbehr)
+**DRI**: [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
 
 **Description**:
 
-* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/community-programs/open-source-program/).
+* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/).
 * Review the activities, trending keywords, and sentiment of existing partners (via segment) to identify potential collaborations.
 
 **KPI**:
@@ -120,7 +120,7 @@ which runs via a scheduled pipeline to injest data.
 
 **Description**:
 
-* Monitor potential organizations for the [Startups program](/handbook/marketing/developer-relations/community-programs/startups-program/).
+* Monitor potential organizations for the [Startups program](/handbook/marketing/developer-relations/strategy-programs/startups-program/).
 * Review the activities, trending keywords, and sentiment of existing partners in Community Programs to identify potential collaborations.
 
 **KPI**:

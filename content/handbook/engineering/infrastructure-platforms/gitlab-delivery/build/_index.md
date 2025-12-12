@@ -35,7 +35,7 @@ The Build Team ensures GitLab components are seamlessly integrated, securely pac
 
 ## Vision
 
-Our vision and direction aligns with the [direction of the broader Delivery Group](https://about.gitlab.com/direction/gitlab_delivery/).
+[The Build Team's vision](vision/) aligns with and supports the broader [Delivery Group](https://about.gitlab.com/direction/gitlab_delivery/).
 
 ### For Internal Customers (Development Teams)
 
@@ -105,7 +105,7 @@ If a change is reported late in the release cycle or not reported at all, your f
 
 ## Communication Channels
 
-- **Urgent Issues:** Slack `#g_distribution` channel
+- **Urgent Issues:** Slack `#g_build` channel
 - **Feature Requests:** [Deliverables Request](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request) issue
 - **General Questions:** Ping `@gitlab-build` in relevant issues
 - **Merge Request Reviews:** Use our [merge request workflow](merge_requests.html#workflow) for Build team projects
@@ -330,7 +330,7 @@ For new team members, the following resources provide examples on how to focus t
 - [How team members approach their day](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/907)
 - Blog post: [A day in life of a remote worker](https://about.gitlab.com/blog/2019/06/18/day-in-the-life-remote-worker/)
 - The option of a [non-linear workday](/handbook/company/culture/all-remote/non-linear-workday/)
-- GitLab handbook: [Work/life Harmony](/handbook/company/culture/all-remote/people/#worklife-harmony)
+- GitLab handbook: [Work/life Harmony](/handbook/company/culture/all-remote/)
 
 The following GitLab Handbook areas are key in maintaining a healthy work/life balance.
 

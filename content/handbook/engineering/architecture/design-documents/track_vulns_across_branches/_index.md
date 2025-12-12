@@ -1,6 +1,6 @@
 ---
 title: "Track Vulnerabilities Across Multiple Branches"
-status: proposed
+status: ongoing
 creation-date: "2025-02-28"
 authors: [ "@ghavenga" ]
 approvers: [ ]
@@ -44,7 +44,7 @@ The key changes necessary to make this possible can be sumarised as:
 - The `vulnerability_occurrences` table will become a representation of a vulnerability, as it occurs on a specific branch. As such, it will get a reference to the the `security_project_refs` table.
 - The `vulnerabilities` table will become a higher level representation of the concept of a vulnerability, which may then exist in various forms across multiple branches.
 - Supporting information tables, such as `vulnerability_severity_overrides` and `vulnerability_state_transitions` will be related to the `vulnerability_occurrence`, not the `vulnerability`, as these details are specific to the context of where the vulnerabilty occurs.
-- Information that is/is not specific to vulnerabilities will be moved between `vulnerabilities` and `vulnerability_occurrences` will be moved between the tables to reflect this paradigm shift.
+- Information that is/is not specific to vulnerabilities will be moved between `vulnerabilities` and `vulnerability_occurrences` to reflect this paradigm shift.
 - `vulnerability_reads` will become a reflection of `vulnerability_occurrences`, with additional supporting information and indexes to optimise it specifically for the Vulnerability Report. This aligns with a new schema intent to create more normalized data as sources of truth, and then have tables that act as optimized denormalizations to support specific features.
 - Update the vulnerability ingestion process to consider if the pipeline was executed on a tracked ref, and if so, ingest vulnerabilities for the specified pipeline, associated with that branch.
 - Update all interaction services to account for the branch context of the vulnerability being interacted with so that the appropriate record is updated.

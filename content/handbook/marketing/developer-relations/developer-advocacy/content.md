@@ -77,9 +77,19 @@ This section provides examples from the many blog posts authored by the Develope
 
 Product tours are a self-guided journey emphasizing the 'What' of a feature, skipping the 'How-to' steps to directly showcase the value aspects.
 
+#### Centralized demo hub
+
+We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**.
+
+**[Explore the Demo Zone →](https://dap-demo-hub-dac14a.gitlab.io/)**
+
+[![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)](https://dap-demo-hub-dac14a.gitlab.io/)
+
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
+| [GitLab MCP Server with Cursor - Japanese](https://gitlab.navattic.com/gitlab-mcp-server-jp) | GitLab Duo Agent Platform | 2025-12-10 | @nakiyama-ext |
+| [GitLab Duo Agent Platform - MCP - Japanese](https://gitlab.navattic.com/mcp-ja) | GitLab Duo Agent Platform | 2025-10-15 | @nakiyama-ext |
 | [GitLab Duo Self-hosted - japanese](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
 | [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
 | [Custom Compliance Frameworks](https://gitlab.navattic.com/custom-compliance) | DevSecOps Platform | 2025-10-09 | @iganbaruch |
@@ -142,6 +152,7 @@ GitLab Unfiltered YouTube channel:
 - [Dev Advocacy: GitLab Duo Agent Platform use cases](https://www.youtube.com/playlist?list=PL05JrBw4t0Ko7aR6sM8e4uXGYtjs4-NqK)
 - [GitLab Duo Coffee Chat](/handbook/marketing/developer-relations/developer-advocacy/projects/#gitlab-duo-coffee-chat), learning sessions with GitLab Duo and AI. (status: inactive)
 - [DevOps with GitLab Duo](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5), learning sessions with GitLab Duo, DevOps and AI. (status: inactive)
+- [Contributor Success AI Catalog / Duo Agent Platform Demos](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq5vFCEQLrowmwGGi5YmCJK), user stories demonstrating the power of the AI catalog and encouraging everyone to contribute
 
 #### Upload Videos to GitLab Unfiltered channel
 
@@ -219,10 +230,17 @@ For your screen recording:
 1. Tools: We recommend Quicktime, [OBS](#recording-with-obs) or [Screen Studio](#recording-with-screen-studio).
    - Post-editing: Adobe Premiere Pro (video cuts, audio gain boost, etc)
    - Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
-1. Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
-   - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
-   - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
-   - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
+1. Video settings to follow:
+   - Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
+       - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
+       - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
+       - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
+   - If using Screen Studio for videos that will be used in videos edited by the Brand team, please follow this guidance:
+       - Remove all Zooms in Screen Studio, the brand team will add Zooms as needed.
+       - Set rounded corners and padding to 0% to maximize screen size.
+       - Turn on `Always use pointer cursor`.
+       - Set cursor size to 1.2x, use the left-most `Cursor style` option.
+       - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
 
 Demo environments setup:
 

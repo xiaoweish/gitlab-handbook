@@ -56,5 +56,4 @@ This Working Group has the following goals:
 | Member             | Lisa Falcone               | Senior Paralegal, Legal & Corporate Affairs  |
 | Member             | Scott de Jonge             | Senior Frontend Engineer, Manage:Foundations |
 | Member             | Rajan Mistry               | Frontend Engineer, Plan:Product Planning     |
-| Member             | Deepika Guliani            | Senior Frontend Engineer, Plan:Project Management   |
 | Member             | Trevor Pierce              | Senior Accessibility Engineer, Foundations:Accessibility   |

@@ -93,7 +93,7 @@ When you work with Kubernetes, many of your administration tasks will run throug
 
 1. Save the resulting file.
 
-1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab -f values.yml`.
+1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab --version 9.4.3 -f values.yml`.
 
     > This command may take several minutes to run.
 
@@ -121,6 +121,6 @@ GitLab Rails is a command line tool which allows you to interact with GitLab dir
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
-If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

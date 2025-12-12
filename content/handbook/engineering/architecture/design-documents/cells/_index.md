@@ -33,6 +33,70 @@ See [Goals, Glossary and Requirements](goals.md).
   replaces Cells 1.0, Cells 1.5, and Cells 2.0 with a new focus of permanently
   reducing load on the database.
 
+### Architecture overview
+
+```plantuml
+@startuml
+
+cloud "Cloudflare" as CF {
+  [Routing Service Worker] as CF_RSW
+}
+
+node "GitLab Inc. Infrastructure" {
+  node "Cell Services" as Cell_Services {
+    [Topology Service] as TS
+    [Cloud Spanner] as TS_CS
+
+    TS --> TS_CS
+  }
+
+  node "A Cell" as Cell {
+    frame "GitLab Rails" as Cell_Rails {
+      [Puma + Workhorse + LB] as Cell_Puma
+      [Sidekiq] as Cell_Sidekiq
+    }
+
+    [Container Registry] as Cell_Registry
+
+    database DB as Cell_DB {
+      frame "PostgreSQL Cluster" as Cell_PSQL {
+        package "ci" as Cell_PSQL_ci {
+          [gitlab_ci] as Cell_PSQL_gitlab_ci
+        }
+
+        package "main" as Cell_PSQL_main {
+          [gitlab_main_cell_local] as Cell_PSQL_gitlab_main_cell_local
+          [gitlab_main_org] as Cell_PSQL_gitlab_main_org
+        }
+
+        PC_PSQL_main -[hidden]-> Cell_PSQL_ci
+      }
+
+      frame "Redis Cluster" as Cell_Redis {
+        [Redis (many)] as Cell_Redis_many
+      }
+
+      frame "Gitaly Cluster" as Cell_Gitaly {
+        [Gitaly Nodes (many)] as Cell_Gitaly_many
+      }
+    }
+
+    Cell_Rails -[hidden]-> Cell_DB
+  }
+
+}
+
+CF_RSW --> Cell_Puma
+CF_RSW --> Cell_Registry
+CF_RSW --> Cell_Puma
+CF_RSW --> Cell_Registry
+CF_RSW --> TS
+Cell_Puma --> TS
+Cell_Sidekiq --> TS
+
+@enduml
+```
+
 ## Technical proposals
 
 The Cells architecture has long lasting implications to data processing, location, scalability and the GitLab architecture.
@@ -170,7 +234,16 @@ TBD
 
 TBD
 
-### How do I decide whether to move my feature to the cluster, Cell or Organization level?
+### How can I adapt a feature to be compatible with Cells?
+
+Review the [draft checklist](https://gitlab.com/gitlab-org/architecture/readiness/-/issues/57#note_2743953306).
+
+A more comprehensive guide is also available in this
+[merge request](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14596).
+
+Please do reach out to `#f_protocells`, or join a Protocells Office Hours session for any questions.
+
+### How can I decide if my feature can be cell-local, or clusterwide ?
 
 By default, features are required to be scoped to the Organization level. Any deviation from that rule should be validated and approved by Tenant Scale.
 
@@ -206,26 +279,29 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR-004: One VPC per Cell, with Private Service Connect for internal communication between Cells](decisions/004_vpc_subnet_design.md)
 - [ADR-005: Cells use Flexible Reference Architectures](decisions/005_flexible_reference_architectures.md)
 - [ADR-006: Use Geo for Disaster Recovery](decisions/006_disaster_recovery_geo.md)
-- [ADR-007: Cells 1.0 for internal customers only](decisions/007_internal_customers.md)
+- [ADR-007: Cells 1.0 for internal customers only (obsolete)](decisions/007_internal_customers.md)
 - [ADR-008: Cluster wide unique database sequences](decisions/008_database_sequences.md)
 - [ADR-009: Initial Cell Sizes](decisions/009_cell_initial_sizing.md)
 - [ADR-010: HTTP Router uses static rules and HTTP-based caching mechanism](decisions/010_http_router_rules_and_cache.md)
 - [ADR-011: Cell Specific Configuration](decisions/011_cell_specific_configuration.md)
 - [ADR-012: Cell Unique Identifier](decisions/012_cell_unique_identifier.md)
 - [ADR 013: Use the same Cell ID for restoring a Cell from backup](decisions/013_cell_restore_from_backup.md)
-- [ADR 014: No clusterwide syncing in Cells 1.0](decisions/014_clusterwide_syncing_in_cells_1_0.md)
+- [ADR 014: No clusterwide syncing for Protocells](decisions/014_clusterwide_syncing_in_cells_1_0.md)
 - [ADR 015: Cloud Spanner Region Configuration for Topology Service](decisions/015_spanner_multiregional.md)
 - [ADR 016: Cross Cloud Dependencies](decisions/016_cross_cloud_dependecies.md)
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
 - [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
 - [ADR 019: AWS Primary Region for Cell Services](decisions/019_aws_primary_region_selection_for_cells.md)
 - [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
+- [ADR 021: Topology Service Claims In Database Transactions](decisions/021_claims_in_database_transaction.md)
+- [ADR 022: Ring definition for Protocells](decisions/022_ring_definition_for_protocells.md)
+- [ADR 023: Database Configuration for Cells](decisions/023_database_configuration.md)
 
 ## Links
 
 - [Internal Pods presentation](https://docs.google.com/presentation/d/1x1uIiN8FR9fhL7pzFh9juHOVcSxEY7d2_q4uiKKGD44/edit#slide=id.ge7acbdc97a_0_155)
 - [Cells Epic](https://gitlab.com/groups/gitlab-org/-/epics/7582)
-- [Database group investigation](../../../data-engineering/data-frameworks/database-framework/doc/root-namespace-sharding/)
+- [Database group investigation](../../../data-engineering/database-excellence/database-frameworks/doc/root-namespace-sharding/)
 - [Shopify Pods architecture](https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale)
 - [Opstrace architecture](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/docs/architecture/overview.md)
 - [Adding Diagrams to this blueprint](diagrams/_index.md)

@@ -146,12 +146,11 @@ Performance factor worksheets can be utilized to help efficiently complete the y
 ## Meet some of our team members
 
 - [Valerie Karnes](https://gitlab.com/vkarnes/readme) - Director of Product Design
-- [Jacki Bauer](https://gitlab.com/jackib) - Product Design Manager
-- [Justin Mandell](https://gitlab.com/jmandell/readme) - Product Design Manager
-- [Taurie Davis](https://gitlab.com/tauriedavis/readme/blob/master/README.md) - Senior Product Design Manager
+- [Jacki Bauer](https://gitlab.com/jackib) - Senior Manager of Product Design
+- [Taurie Davis](https://gitlab.com/tauriedavis/readme/blob/master/README.md) - Senior Manager of Product Design
 - [Rayana Verissimo](https://gitlab.com/rayana/readme) - Product Design Manager
-- [Jeremy Elder](https://gitlab.com/jeldergl/view/blob/master/README.md) - Staff Product Designer, Foundations
-- [Austin Regnery](https://gitlab.com/aregnery/dear-journal/-/blob/master/README.md) - Senior Product Designer
-- [Anne Lasch](https://gitlab.com/alasch/about-anne/-/blob/master/README.md) - Senior UX Researcher
+- [Jeremy Elder](https://gitlab.com/jeldergl/view/blob/master/README.md) - Staff Product Designer
+- [Austin Regnery](https://gitlab.com/aregnery/dear-journal/-/blob/master/README.md) - Staff Product Designer
+- [Anne Lasch](https://gitlab.com/alasch/about-anne/-/blob/master/README.md) - Staff UX Researcher
 - [Emily Bauman](https://gitlab.com/emilybauman/about-me/-/blob/master/README.md) - Senior Product Designer
 - [Will Leidheiser](https://gitlab.com/wleidheiser/about-will/-/blob/main/README.md) - Staff UX Researcher

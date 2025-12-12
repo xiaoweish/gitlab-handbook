@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "ADR 002: Generate SLSA Provenance in GitLab Rails backend"
 description: "Architecture Decision Record for where to generate SLSA provenance statements"
 ---

@@ -557,17 +557,17 @@ For assistance with a Subscription Transfer Agreement please open a Legal Reques
 
 ### Open Source, Education, and Startup Application Opportunities
 
-GitLab provides free licenses to qualifying entities through the [Community Programs](/handbook/marketing/developer-relations/community-programs/): [GitLab for Education Program](https://about.gitlab.com/solutions/education/), [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/) and [GitLab for Startups Program](https://about.gitlab.com/solutions/startups/). All applications to these programs are routed through the [Community Programs applications automated workflows](/handbook/marketing/developer-relations/community-programs/automated-community-programs). **Only Developer Relations team members** should handle these applications and opportunities because the team verifies program requirements before issuing/renewing licenses and these opportunities are handled differently since the opportunities are free.
+GitLab provides free licenses to qualifying entities through the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/): [GitLab for Education Program](https://about.gitlab.com/solutions/education/) and [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/), as well as through the [GitLab for Startups Program](https://about.gitlab.com/solutions/startups/). All applications to these programs are routed through the [Strategy Programs applications automated workflows](/handbook/marketing/developer-relations/strategy-programs/program-resources/#automated-application-workflow). **Only Developer Relations team members** should handle these applications and opportunities because the team verifies program requirements before issuing/renewing licenses and these opportunities are handled differently since the opportunities are free.
 
 #### Inquiry and Application Process (Leads or Contacts)
 
-1. If an existing contact or new lead is interested in applying to one of the programs, use the [Community Programs lead routing matrix](/handbook/marketing/developer-relations/community-programs/#inbound-sales-requests-routing-workflows) to determine how best to assist. If the lead has specific questions, direct them to send an email to `education@gitlab.com`, `startups@gitlab.com`, or `opensource@gitlab.com`. Then reassign the lead to the appropriate program manager.
-1. In the situation that you need direct assistance with the lead/contact, chatter the program manager in Salesforce with a note about the requested action.
+1. If an existing contact or new lead is interested in applying to one of the programs, use the resources in the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/#active-programs) to guide them apropriately. If the lead has specific questions, direct them to send an email to `education@gitlab.com`, `startups@gitlab.com`, or `opensource@gitlab.com`. Then reassign the lead to the appropriate program manager (DRI).
+1. In the situation that you need direct assistance with the lead/contact, chatter the 'Community Program Owner' in Salesforce with a note about the requested action.
 
 #### Assigning Opportunities and Renewal Opportunities
 
-1. All Education opportunities should be owned by the Manager, Education Programs and all open source or startup opportunities should be owned by Sr. Open Source Program Manager.
-1. If you need to assign an opportunity or a renewal opportunity to the Manager, Education Programs or the Sr. Open Source Program Manager, please chatter the program manager in Salesforce.
+1. All opportunities related to a program should be owned by the Program Manager of the corresponding program as indicated in the [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/#active-programs) handbook.
+1. If you need to assign an opportunity or a renewal opportunity please reach out to the #strategy-programs Slack channel.
 
 ### **How to Submit a Quote for Discount and Payment Term Approval**
 
@@ -619,99 +619,6 @@ Under the [**GitLab Partner Program**](/handbook/resellers/#gitlab-partner-progr
 
 In the event that you require escalation for an approval request, please [reach out to Deal Desk](/handbook/sales/field-operations/sales-operations/#how-to-communicate-with-us). Deal Desk will override the approvals as applicable or help seek approvals from necessary parties.
 
-### Service Attach Quote Approval
-
-#### Required EDU Attach (All Segments/Geos)
-
-IF:
-
-1. **Opportunity Record Type** = `Standard`
-2. **Type** = `New Business` OR `Add-on`
-3. **Stamped Opp Owner User Geo** = `AMER`, `EMEA`, `PubSec`
-4. **Booked ARR** BETWEEN `50,000` AND `250,000`
-
-THEN:
-
-Require 1 AND 2 below
-
-1. Include at least qty 12 GitLab Certification Exam Voucher
-2. Include qty 1 Private Instructor Led Trainings.
-
-#### Required EDU Attach (Commercial Segment)
-
-IF:
-
-1. **User Segment** = `Mid-Market`
-2. **Stamped Opp Owner User Geo** = `AMER`, `EMEA`, `PubSec`
-3. **Booked ARR** BETWEEN `20,000` AND `50,000`
-
-THEN:
-
-Require 1 OR 2 below
-
-1. Include at least qty 12 GitLab Certification Exam Voucher
-2. Include qty 1 Private Instructor Led Trainings.
-
-#### Enterprise Service Attach Opportunity Criteria (All Products)
-
-IF:
-
-1. Order Type 2.0 = `1. New - First Order`
-2. Net ARR >= `$20,000`
-3. Stamped Sales Segment = `Large`, `PUBSEC`
-4. Stamped Opp Owner User Region = `AMER`, `EMEA`
-
-THEN:
-
-1. Minimum Professional Services Amount to Attach: $15,000
-
-#### Enterprise Service Attach Opportunity Criteria (Ultimate Only)
-
-Note: If the below criteria are met, this requirement will supersede the above "All Products" requirement.
-
-IF:
-
-1. Opportunity Type = New Business or Add-On Business
-2. Net ARR >= $100,000
-3. Stamped Sales Segment = Large
-4. Stamped Opp Owner User Region = AMER
-5. Product Sold = SaaS - Ultimate, Self-Managed - Ultimate, or Dedicated - Ultimate
-
-THEN:
-
-1. Minimum Professional Services Amount to Attach: $20,000
-
-#### Success Tiers Attach
-
-In FY26, we implemented a sales policy around the attachment of Success Tiers. For policy details, please read more on the dedicated Success Tiers HighSpot page [here](https://gitlab.highspot.com/items/661452f930a6998673c6d54b?lfrm=srp.0).
-
-Have questions? Please ping the [#success-tiers](https://gitlab.enterprise.slack.com/archives/C05US54ETB3) Slack channel.
-
-#### Service Attach Quoting Process
-
-If an opportunity meets the criteria listed above, the Minimum Professional Services Amount must be attached to the opportunity. Services can be attached using one of two methods:
-
-1. Add standard SKU professional services (i.e. Admin Training) totaling or exceeding the Minimum Professional Services Amount to the quote. Note: Custom services requiring a signed SOW must be quoted separately on a standalone opportunity - see below.
-2. Link a separate, standalone professional services opportunity with services totaling or exceeding the Minimum Professional Services Amount via the "PS Opportunity" field.
-
-#### Service Attach Exceptions/Approval Requirements
-
-If an opportunity meets the criteria listed above, but does not meet the Minimum Professional Services Amount, or does not have a linked opportunity that meets the Minimum Professional Services Amount, the quote will require approval to sell the subscription deal without the minimum Service Attach.
-
-#### Service Attach Quote Approval Process
-
-1. Populate the "ProServ Exception Approval Notes" field on the quote with the following information:
-
-   - What use cases are they adopting?
-   - What specific services were positioned?
-   - Was PS services engagement manager engaged (y/n)?
-   - What was the customer's reason why they didn't agree to services?
-   - Other supporting reasons?
-
-1. Submit the quote for approval by clicking "Submit for Approval" on the quote object.
-1. Approval is required per the [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y).
-1. If the approvals noted above are obtained, and no other approvals are required, the quote will be approved. If the approvals noted above are obtained, and other approvals are required (discount approvals, payment term approvals, etc.), the quote approval module will automatically enter the existing approval process.
-
 ### Other services quote approvals
 
 #### EM Approval on Consulting Block quotes
@@ -722,7 +629,7 @@ For quotes that contain the Professional Services SKU [consulting block](https:/
 
 **For Waived True-Ups that are less than 10 seats**
 
-Sales can bypass the True-Up approval process and directly submit a ticket to the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `L&R internal requests option` option followed by `reset max seats for QSR`. When specifying that the number of seats to be waived is less than 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+Sales can bypass the True-Up approval process and directly submit a ticket to the [Zendesk Form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) using the `L&R internal requests option` option followed by `Gitlab.com Subscription Related  > Reset max seats for QSR`. When specifying that the number of seats to be waived is less than or equal to 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
 
 **For Waived True-Ups that are 10 or greater seats, executive approval is required**
 
@@ -1334,7 +1241,7 @@ When your deal has met [all opportunity booking requirements](/handbook/sales/fi
 
 1. After the above steps have been completed, no further action is required from the Account Team. You will be notified by the Order Management team if further information is needed or if the opportunity is missing required information.
 
-**NOTE** - Orders will be processed as long as the Quote Start Date is within 15 calendar days from date of submission. If the Quote Start Date is more than 15 days in the future, Order Management will approve and update the close date to the earliest date that the opportunity can be booked. Only on or after that date will the Billing team review the opportunity for final booking. For more information, review the [Bookings Policy](/handbook/sales/field-operations/order-processing/#bookings-policy).
+**NOTE** - Orders will be processed as long as the Quote Start Date is within 30 calendar days from date of submission. If the Quote Start Date is more than 30 days in the future, Order Management will approve and update the close date to the earliest date that the opportunity can be booked. Only on or after that date will the Billing team review the opportunity for final booking. For more information, review the [Bookings Policy](/handbook/sales/field-operations/order-processing/#bookings-policy).
 
 #### What happens when you Submit an Opportunity for approval?
 
@@ -1393,7 +1300,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
 
 ##### New Business/Add-On Opportunities
 
-- <ins>New Business and Add-On opportunities</ins> will be Closed Won *no more than 15 days prior to the Quote Start Date* as reflected on the opportunity.
+- <ins>New Business and Add-On opportunities</ins> will be Closed Won *no more than 30 days prior to the Quote Start Date* as reflected on the opportunity.
   - New Business and Add-On opportunities submitted for approval after the Quote Start Date will be Closed Won on the date of approval submission.
     - *New Business Example: A customer would like to purchase a new subscription starting on May 1, 2021. The deal is worked out early, and all necessary booking documents are received on March 1, 2021. Sales submits the opportunity for approval on March 2, 2021. The deal is then reviewed by Deal Desk, but the close date is updated to April 16, 2021 upon Deal Desk approval. The opportunity is held in stage 7-Closing until April 16, 2021, when Billing approves the opportunity and sends an invoice to the customer.*
   - Ramp Deals: All future-year ramp opportunities will be Closed Won at the same time as the first-year ramp opportunity. Post-closure, any out-year ramp opportunity close dates will updated to match the start date of the ramp. See: [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/)
@@ -1401,7 +1308,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
 
 ##### Renewal Opportunities
 
-- <ins>Renewal opportunities</ins> will be Closed Won *no more than 15 days prior to the Quote Start Date* (i.e. the Renewal Date) as reflected on the opportunity.
+- <ins>Renewal opportunities</ins> will be Closed Won *no more than 30 days prior to the Quote Start Date* (i.e. the Renewal Date) as reflected on the opportunity.
   - Renewal opportunities submitted for approval after the Quote Start Date (i.e. Renewal Date) will be Closed Won on the date of approval submission.
     - *Renewal Example: A customer's subscription has a renewal date of May 1, 2021. The renewal is worked out early, and all necessary booking documents are received on March 1, 2021. Sales submits the opportunity for approval on March 2, 2021. The deal is then reviewed by Deal Desk, but the close date is updated to April 16, 2021 upon Deal Desk approval. The opportunity is held in stage 7-Closing until April 16, 2021, when Billing approves the opportunity and sends an invoice to the customer.*
   - Ramp Deals: All future-year ramp opportunities will be Closed Won on the same date as the first-year ramp opportunity, but the close date will be updated after closure to match the Quote Start Date. See: [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/)
@@ -1423,14 +1330,14 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
   - Relevant details about the account/opp seeking a late renewal extension / early booking
   - Why an exception is needed (justification)
   - Impact to the business (Net ARR or Renewal ARR loss)
-  - **Approval from both** Sales VP and Revenue Manager (Please tag Revenue in chatter)
+  - **Approval from** Sales VP per the [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0#bookmark=kix.ra5sw4kbvcct)
   - Anticipated (revised) Renewal Close Date
 
 - Once all of the above have been documented, request internal support to create a case for Deal Desk on the associated opportunity so that [Sales Operations can take the appropriate actions](https://internal.gitlab.com/handbook/sales/sales-operations/#late-renewal-exception-process) to exclude the opportunity from auto closure.
 
 - See the [Late Renewal Notification & Auto Close Processes](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#steps-to-request-an-exception) section of the handbook for details on how the system automatidally supports late renewal exceptions.
 
-- Any exceptions to the **15-day booking policy** must be **documented in SFDC Chatter and include the following details**:
+- Any exceptions to the **booking policy** must be **documented in SFDC Chatter and include the following details**:
   - Relevant details about the account/opp seeking early booking
   - Why an exception is needed (justification)
   - Impact to the business (Net ARR or Renewal ARR loss)
@@ -1438,7 +1345,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
   - Anticipated (revised) Renewal Close Date
   - Request internal support to create a case for Deal Desk and tag the Sr. Dir., Deal Desk for visibility
 
-- Note: Opportunities approved for invoicing outside of the 15-day booking policy will be booked and invoiced as approved, but the booking will then be moved so that the close date falls within the 15-day bookings policy. For clarity, quota credit and commission will align to the 15 day booking policy even if approvals are obtained to invoice the transaction earlier than 15 days prior to the Quote Start Date.
+- Note: Opportunities approved for invoicing outside of the booking policy will be booked and invoiced as approved, but the booking will then be moved so that the close date falls within the bookings policy. For clarity, quota credit and commission will align to the booking policy even if approvals are obtained to invoice the transaction earlier than 30 days prior to the Quote Start Date.
 
 **Do I have to wait to submit my opportunity for approval?**
 

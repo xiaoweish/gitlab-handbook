@@ -44,7 +44,7 @@ RFx's such as RFI and RFP are common steps in the public sector yet it may be re
 
 ### Stack Overflow for Teams
 
-[Stack Overflow for Teams](https://stackoverflowteams.com/c/gitlab-customer-success/questions) is a knowledge sharing and collaboration tool that helps many organizations at Gitlab, including the SA org, stay productive, onboard faster, and minimize distractions by unlocking information through collaborative knowledge management.
+[Stack Overflow for Teams](https://stackoverflowteams.com/c/gitlab-customer-success/questions) is a knowledge sharing and collaboration tool that helps many organizations at GitLab, including the SA org, stay productive, onboard faster, and minimize distractions by unlocking information through collaborative knowledge management.
 
 Please refer to the [Stack Overflow resource page](/handbook/solutions-architects/tools-and-resources/stackoverflow/) to understand how Stack Overflow is utilized by the SA, CS, and SMB orgs.
 

@@ -37,7 +37,7 @@ Engineers assigned to refine issues are encouraged to ask questions and push bac
 
 Engineering output:
 
-- Ensure issue is ready to be worked on; apply the `~workflow::ready for dev` label.
+- Ensure issue is ready to be worked on; apply the `~workflow::ready for development` label.
 - Confirm that the issue has the correct [labels](https://docs.gitlab.com/development/labels/), especially the [work type classification label](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification).
 - Remove assignee(s) from issue.
 
@@ -72,7 +72,7 @@ Engineering output:
     - Assign a [work type classification label](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification); e.g. `/label ~"feature::enhancement"`.
 1. If your team uses weights, assign one accordingly (except for [bugs](#bug-diagnosis) and [spikes](#refinement-for-spikes)).
 1. For complex issues, request a review from anoter engineer. Teams may have set a weight threshold to require reviews.
-1. Add the `~workflow::ready for dev` label and unassign yourself.
+1. Add the `~workflow::ready for development` label and unassign yourself.
 
 When you are done refining, anyone should be able to read the issue description and should know what the issue is solving, how it is solving the problem, and the technical plan for implementing the issue.
 

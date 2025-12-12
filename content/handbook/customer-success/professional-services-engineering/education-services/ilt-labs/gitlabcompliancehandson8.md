@@ -11,7 +11,7 @@ This lab will outline how to access the various compliance reports, including au
 
 ## Task A. Viewing Compliance Reports and Permissions
 
-1. Navigate to your project. 
+1. Navigate to your project.
 
 1. In the left sidebar, select **Secure > Compliance center**.
 
@@ -43,4 +43,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *Hands-On Guide for GitLab Compliance*, please submit them via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

@@ -127,7 +127,7 @@ At various times it's easy to over-optimize on one of the pillars to solve a pro
 
 ### About the Support Team
 
-The [Single Source of Truth](/handbook/company/culture/all-remote/remote-work-glossary/#single-source-of-truth-ssot)
+The [Single Source of Truth](/handbook/company/culture/all-remote/)
 for information about Support Team Members - everything from email address and
 personal interests to product skills and group memberships - is the
 [support-team project](https://gitlab.com/gitlab-support-readiness/support-team).

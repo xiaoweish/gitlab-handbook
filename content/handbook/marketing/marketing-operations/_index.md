@@ -29,6 +29,8 @@ Marketing Operations supports the marketing organization to streamline processes
 | [Salina Tran](https://gitlab.com/stran5) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/) |
 | [Jameson Burton](https://gitlab.com/jburton) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Evan Mathis](https://gitlab.com/emathis) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
+| [Abhilash Mohanty](https://gitlab.com/abhilash_mohanty) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
+| [Nish Sharma](https://gitlab.com/nishusha) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Bryce Weatherford](https://gitlab.com/bweatherford) | [Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#marketing-operations-manager-intermediate) |
 | [Esmira Khalilova](https://gitlab.com/ekhalilova) | [Associate Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#associate-marketing-operations-manager) |
 
@@ -92,16 +94,17 @@ If an emergency communication needs to be send out, Marketing Ops will need to a
 
 ### Issue Boards
 
-1. [Asana team Board](https://app.asana.com/0/1208702011967252/1208702155234648) - General and Ad-hoc requests
-2. [Asana team portfolio](https://app.asana.com/0/portfolio/1208916940053448/1208917081724360) - adhoc and projects
+1. [Asana team Board](https://app.asana.com/0/1208702011967252/1208702155234648) - General and Ad-hoc requests (soon to be deprecated)
+2. [Asana team portfolio](https://app.asana.com/0/portfolio/1208916940053448/1208917081724360) - adhoc and projects (soon to be deprecated)
 3. [MktgOps Team (issues by team member)](https://gitlab.com/groups/gitlab-com/-/boards/2629685)
+4. [MktgOps Open Milestone Issues](https://gitlab.com/groups/gitlab-com/-/boards/2629685?milestone_title=Started)
+5. [MktgOps Open Issues w/ Sales Systems](https://gitlab.com/groups/gitlab-com/-/boards/2626681)
 
 ### Issues
 
 The MktgOps team works from issues and issue boards. If you are needing our assistance, please do one of the following:
 
-1. If you are on the Marketing Team, please create a request utilizing this [request form](https://form.asana.com/?k=1i4lL5h0RLzfTqNWBTH84Q&d=306855239930259).
-2. If you do not have Asana access, [open an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) and use the `~MktgOps::00: Triage` label.
+Please create a request, by [opening an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) and use the `~MktgOps::00: Triage` label.
 
 Please do not re-open issues that have been closed in a previous milestone.
 
@@ -124,7 +127,7 @@ Categories
 
 - `MktgOps - FYI`: Issue is not directly related to operations, no action items for MktgOps but need to be aware of the issue
 - `MktgOps - List Import`: Used for list imports of any kind - event or general/ad hoc (do not also use To Be Triaged scoped label)
-- `Marketo`, `Bizible`, `6sensee`, `Qualified`, `LinkedIn Sales Navigator`, `PathFactory`, `ZoomInfo`, `Goldcast`, `Groove`: used to highlight one of our tech stack tools
+- `Marketo`, `Bizible`, `6sense`, `Qualified`, `LinkedIn Sales Navigator`, `PathFactory`, `ZoomInfo`, `Goldcast`, `Outreach-io`, `Iterable`: used to highlight one of our tech stack tools
 - `MktgOps - bug`: A bug issue to be addressed or identified by MktgOps
 - `MktgOps - changelog`: Used to track issues or epics that would need to be logged in the marketing changelog to track major changes across marketing
 - `SMOps/Systems - Changelog`: Used to track changelog issues that will impact Sales Operations or Systems
@@ -143,7 +146,7 @@ Proccess Steps with Sales Systems
 - `MktgOpsPrio::00: Requested`: New issues
 - `MktgOpsPrio::01: In Approved`: Issues that have received business process owner approval
 - `MktgOpsPrio::02: In Queue - Mops`: Issues that are ready for prioritization with Sales Systems
-- `MktgOpsPrio::03: In Queue - Systems`: Discussed in prioritization and added to a temporary milestone
+- `MktgOpsPrio::03: In Queue - Systems`: Being scoped and discussed with Systems team, but not yet assigned a milestone
 - `MtkgOpsPrio::04: Actioned`: Issue is in current or future milestone, not yet ready for UAT
 - `MktgOpsPrio::05: Business Owner UAT`: Issue is in UAT by the business owner, Systems cannot move forward without signoff
 - `MtkgOpsPrio::06: Pending Release`: Issue fully tested and approved in staging. Awaiting deploy by systems team
@@ -167,7 +170,6 @@ Business Impact Labels: What business impact or subject area is driving these ch
 - `MktgImpact - Product Launches` - Issues revolving around a prodct launch or release
 - `MktgImpact - Team Productivity and Efficiency` - General marketing team productivity improvements
 - `MktgImpact - Analytics and Data Quality` - Data updates or analytics needs
-- `MktgImpact - TBD` - New labels will be created for large-cross function projects, like FY25
 
 Type Labels: What type of SFDC work is required
 
@@ -199,10 +201,10 @@ Stage
 
 - `MktgOps::00: Triage`: General label for any issue that needs MktgOps attention, request for work and/or involvement
 - `MktgOps::01: Needs More Information`: Issues awaiting for information from the requester, needs more clarity in requirements, no milestone, and not assigned to MktgOps team member yet
-- `MktgOps::02: Ready for Assignment`: Issues that are acknowledged (in review), gathering requirements, no milestone, and not assigned to MktgOps team membe
-- `MktgOps::03: Assigned`: Issues that are ready to move forward, slotted to a milestone (not current), and assigned to MktgOps team member's queue
+- `MktgOps::02: Ready for Assignment`: Issues that are acknowledged (in review), gathering requirements, no milestone, and not assigned to MktgOps team member
+- `MktgOps::03: Assigned`: Issues that are ready to move forward, slotted to a milestone, and assigned to MktgOps team member
 - `MktgOps::04: In Progress`: Issues that are in the current milestone, assigned to MktgOps team member, and are actively being worked
-- `MktgOps::05: Business Owner Review`: Issues in current milestone that are near the finish line, needs to be reviewed and demoed to the business owner(s) to sign-off
+- `MktgOps::05: Business Owner Review`: Issues in current milestone that needs to be reviewed by the business owner(s) to sign-off
 - `MktgOps::06: Ready to Deploy`: Issues in current milestones, sign-off(s) given by business owner, ready to be deployed by MktgOps team member
 - `MktgOps::07: Blocked`: Issue is blocked and no other actions can be taken by MktgOps. Waiting for someone else/another team to complete an action item before being able to proceed. May also be blocked due to external party such as a vendor to complete an action before closing.
 - `MktgOps::08: Completed`: MktgOps has completed their task on this issue although the issue may not be closed.
@@ -345,7 +347,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Cognism](/handbook/marketing/marketing-operations/cognism/)
 - [Iterable](/handbook/marketing/marketing-operations/iterable/)
 - [Marketo](/handbook/marketing/marketing-operations/marketo)
-- [Groove](/handbook/marketing/marketing-operations/groove)
+- [Outreach](/handbook/marketing/marketing-operations/outreach/)
 - [Goldcast](/handbook/marketing/marketing-operations/goldcast/)
 - [PathFactory](/handbook/marketing/marketing-operations/pathfactory/)
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
@@ -358,7 +360,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
 - [Hightouch](/handbook/marketing/marketing-operations/hightouch/)
 - [LinkedIn Sales Navigator](/handbook/sales/training/social-selling/)
-- [OneTrust](/handbook/marketing/digital-experience/onetrust/) (DEX)
+- [OneTrust](/handbook/marketing/digital-experience/onetrust/)
 - [RingLead](/handbook/marketing/marketing-operations/ringlead/)
 - Integrate DAP (Digital Strategy - Campaigns)
 - [Mutiny](/handbook/marketing/marketing-operations/mutiny)
@@ -368,8 +370,9 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 - [Litmus](/handbook/marketing/marketing-operations/litmus)
 - [Brilliant Gifts](/handbook/marketing/marketing-operations/brilliant/)
-- Google Analytics (Search Discovery/Further) (DEX)
+- Google Analytics (Search Discovery/Further)
 - [Terminus Email Experiences](/handbook/marketing/marketing-operations/terminus-email-experiences)
+- [BeeFree](/handbook/marketing/marketing-operations/beefree/)
 
 #### Functional Technology - Tier 4
 
@@ -382,7 +385,6 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - Figma (UX)
 - [Launch Darkly](/handbook/marketing/digital-experience/engineering/engineering-ab-tests/)
 - [MeetUp](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- Quantum Metric (DEX)
 - [SEMRush](/handbook/marketing/inbound-marketing/search-marketing/seo-strategy/) (Search Marketing)
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
@@ -390,7 +392,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 ### Requesting access to an existing tool
 
-Most of our tools have been migrated to Lumos for provisioning, so follow that procedure first. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook. 
+Most of our tools have been migrated to Lumos for provisioning. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook.
 
 If you are working with a contractor or consultant that requires access to a tool in our stack, [please follow the professional services access request process](/handbook/finance/procurement/) as outlined in the procurement handbook.
 
@@ -419,7 +421,7 @@ Click to see dropdown list of available status page URLs.
 - [Litmus](https://status.litmus.com/)
 - [OneTrust](https://status.onetrust.com/)
 - [Hightouch](https://status.hightouch.io/)
-- [Groove](https://status.groovehq.com/)
+- [Outreach](https://status.outreach.io/)
 - [Goldcast](https://status.goldcast.io/)
 
 </details>

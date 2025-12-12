@@ -32,7 +32,7 @@ Sales engagement for all Commercial Sales with SAs is documented in the [Commerc
 
 For commercial accounts, we do not currently offer our customers Slack channels unless they meet specific criteria and it would be highly beneficial to both the customer and GitLab teams.
 
-Prior to creating the channel and provisioning access for an existing account, the CSM for the account must approve its creation and use.
+Prior to creating the channel and provisioning access for an existing account, the CSM for the account must approve its creation and use. You can provision a new slack channel via an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues?sort=created_date&state=opened&first_page_size=100)
 
 If the customer is evaluating GitLab or doing a POV for an upgrade, it may be worthwhile to create an ephemeral Slack channel, but the channel should be closed within 90 days and/or at project completion. The SA must approve the creation and use, with the expectation that it may be used only during the pre-sales process.
 

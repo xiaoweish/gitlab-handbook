@@ -26,7 +26,7 @@ Each year in the fall, the project lead recruits GitLab Team Member [volunteers]
 
 At the start of the spring semester (usually in January), the participating students vote on which proposal they would like to work on.
 
-The volunteer team begins meeting weekly with the students once they have decided on a proposal. Weekly meetings continue throughout the spring semester (In 2025, the students' spring semester is **January 15, 2025 through May 9, 2025**).
+The volunteer team begins meeting weekly with the students once they have decided on a proposal. Weekly meetings continue throughout the spring semester (In 2025, the students' spring semester was January 15, 2025 through May 9, 2025. Dates are expected to be similar in 2026).
 
 At the end of the semester, the students present their results to an internal audience at GitLab (which is open to the entire org). They also present their final project to their professor.
 
@@ -34,10 +34,10 @@ Following the end of the semester, the project lead solicits feedback from volun
 
 ## How to volunteer
 
-If you're interested in volunteering for the Spring 2025 semester:
+If you're interested in volunteering for the Spring 2026 semester:
 
 1. Reach out to your manager for awareness and to discuss how participation might impact your capacity.
-1. Add yourself to the [list of volunteers](https://gitlab.com/gitlab-com/Product/-/issues/13669#raised_back_of_hand-volunteers).
+1. Add yourself to the [list of volunteers](https://gitlab.com/gitlab-com/Product/-/issues/14421#raised_back_of_hand-volunteers).
 
 1. (Optional but highly encouraged!) [Brainstorm projects](#project-proposals) that would be a good fit for the students.
 
@@ -58,7 +58,7 @@ Each project proposal should include a summary with:
 - **A title:** A concise and catchy name for the project. This is one of the first things the students will see when choosing their project for the semester.
 - **Description:** A summary of the problem, including a problem statement and general background about the concepts that would make sense to beginner, non-GitLab users.
 
-You can propose project ideas for the Spring 2025 semester in the comments in our [volunteer recruitment issue](https://gitlab.com/gitlab-com/Product/-/issues/13669).
+You can propose project ideas for the Spring 2026 semester in the comments in our [volunteer recruitment issue](https://gitlab.com/gitlab-com/Product/-/issues/14421).
 
 ### Project ideas
 
@@ -69,7 +69,7 @@ You can use this list of previous projects considered for the Tufts University c
 {{% /details %}}
 
 {{% details summary="How are developers using runners and why are they important to them?" %}}
-Runners are at the core of [Continuous integration and deployment](https://docs.gitlab.com/ci/) (CI/CD), one of GitLab's primary offerings. Thousands of users use our [GitLab SaaS Runners](https://docs.gitlab.com/ci/runners/), managed by our own GitLab team members. For those companies who run their own instances of GitLab and cannot use gitlab.com, [bringing and managing their own runner](https://docs.gitlab.com/runner/fleet_scaling/) is required in order to use CI/CD features. We've done [extensive research](/handbook/engineering/devops/ops/verify/runner/jtbd) around the management and observability needs of platform engineers who are responsible for those runners, but what isn't clear is how developers (and others with lower permissions) make use of runners and what runner information is crucial for them to complete their jobs. You will focus on understanding the problem at hand by running research with real GitLab developers. You'll also create mockups [Pajamas UI kit in Figma](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Pajamas-UI-Kit) based on what you learn and then validate them with users.
+Runners are at the core of [Continuous integration and deployment](https://docs.gitlab.com/ci/) (CI/CD), one of GitLab's primary offerings. Thousands of users use our [GitLab SaaS Runners](https://docs.gitlab.com/ci/runners/), managed by our own GitLab team members. For those companies who run their own instances of GitLab and cannot use gitlab.com, [bringing and managing their own runner](https://docs.gitlab.com/runner/fleet_scaling/) is required in order to use CI/CD features. We've done [extensive research](/handbook/engineering/devops/runner/jtbd) around the management and observability needs of platform engineers who are responsible for those runners, but what isn't clear is how developers (and others with lower permissions) make use of runners and what runner information is crucial for them to complete their jobs. You will focus on understanding the problem at hand by running research with real GitLab developers. You'll also create mockups [Pajamas UI kit in Figma](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Pajamas-UI-Kit) based on what you learn and then validate them with users.
 Interview developers to understand how they are interacting with runners today and what type of information they need to know about runners (primary issue: [Problem validation: How do developers (and others with the same, or less, permissions) interact with runners?](https://gitlab.com/gitlab-org/ux-research/-/issues/225)). Create mockup proposals to present this data that will replace the Project>CI/CD>Runners view and validate them with real developers.
 {{% /details %}}
 
@@ -102,7 +102,8 @@ The project lead for the Tufts University Capstone Course project is a rotating 
 | 2023 | Gina Doyle |
 | 2024 | Gina Doyle |
 | 2025 | Chad Lavimoniere |
-| 2026 | TBD |
+| 2026 | Chad Lavimoniere |
+| 2027 | TBD |
 
 {{% /details %}}
 

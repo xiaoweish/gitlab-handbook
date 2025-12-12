@@ -4,68 +4,67 @@ title: "AppSec Engineer's Local Setup"
 
 When evaluating security issues or MRs, it can be useful to have a way to reproduce issues, dig in to root causes, look for further impacts. This can also be a great way to get familiar with GitLab during your first few weeks of onboarding. Here are some handy tips & tricks.
 
-## How to setup a local GDK environment 
+## How to setup a local GDK environment
 
 1. Request a license using [this form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to `Request a team member license` with Ultimate and at least 100 seats (this would avoid removing the ~50 users allready added to the gdk at install)
 1. If you plan to replace an existing local install of a GDK or do the setup for [geo](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/geo.md), first run in the existing gdk folder `gdk kill`. This will stop the processes and release the ports used by different services.
-1. General information about the gdk install steops can be found at [gitlab-development-kit](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md)
+1. General information about the gdk install steps can be found at [gitlab-development-kit](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md)
    - Start the [one line install](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md#one-line-installation ) with `curl "https://gitlab.com/gitlab-org/gitlab-development-kit/-/raw/main/support/install" | bash`
    - install in gdk, or choose the folder name
    - install with `mise`
-   - once the install finihed do a `gdk restart` to make sure all services started
+   - once the install finished do a `gdk restart` to make sure all services started
 1. Once the install is done login with `root` / `5iveL!fe` and change the default password
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
-1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
+1. Check if the licese was applied correctly in admin/subscription(<http://localhost:3000/admin/subscription>)
 
-## Enable Gitlab Duo in GDK
+## Enable GitLab Duo in GDK
 
-Prerequisites: 
+Prerequisites:
 
-- Working GDK intall 
+- Working GDK intall
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
-- gcloud CLI is installed. Run `glcoud init` to setup the default configuration
+- gcloud CLI is installed. Run `glcoud init` to setup the default configuration and choose the `ai-enablement-dev-69497ba7` as the cloud project to use. Instructions on how to install gcloud CLI can be found [here](https://docs.cloud.google.com/sdk/docs/install-sdk).
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
-- Search for Fireworks license key from 1password. 
+- Search for Fireworks license key from 1password.
 
-## Setting up the Gitlab AI Gateway
+## Setting up GitLab AI development environment
 
-Following is a summary from the how to configure the [Gitlab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
+Following is a summary of how to configure [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md) and [Duo Agent Platform](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/duo_agent_platform.md):
 
-- In the gdk folder run `gdk rake setup_ai_gateway`
+- In the GDK folder, run `gdk rake setup_ai_development`
 
 The prompts are:
 
-1. Enter your Anthropic API key: The key you enter will be used to authenticate requests to Anthropic's AI services. It's essential for accessing their API and using their AI models.
-1. Enter your Fireworks API key: The key you enter will be used to authenticate requests to Fireworks's API services. This key is currently available on 1Password, in the Engineering or the Security Folder, under the name (Fireworks development key)
-1. Set additional environment variables for debugging: It will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
-1. Enable AI Gateway in SaaS: Option to enable the AI Gateway in a SaaS configuration. Answer with (`Y`) it needs to run SASS mode. If you answer no (N), the GDK runs in self-managed mode.
-1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
+1. **Enter your Anthropic API key**: The key will be used to authenticate requests to Anthropic's AI services and is essential for accessing their API and AI models.
+1. **Enter your Fireworks API key**: The key will be used to authenticate requests to Fireworks's API services. The key is available in 1Password, in the Engineering or Security folder, under the name (Fireworks development key).
+1. **Set additional environment variables for debugging**: This will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
+1. **Enable hot reload**: This will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart.
 
-Once the install is done move to the `gdk/gitlab` and run the following commands:
+After setup completes, services will be automatically restarted.
 
-- `gdk config set duo_workflow.enabled true`
-- `gdk reconfigure`
-- `gdk restart duo-workflow-service rails`
+**Verification:**
 
-- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
-- Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
+- Login with the admin user and you should see a new group named `gitlab-duo` at `http://localhost:3000/gitlab-duo`.
+- Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
+
+**Note**: For testing with multiple users, after inviting a user to the GitLab Duo group, go to **Settings > GitLab Duo > Assign seats** and enable "GitLab Duo Enterprise" for that user
 
 ![seat_utilization](/images/security/product-security/appsec/1_seat_utilization.png)
 
-Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+Confirm it's working by navigating to `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and looking for `AI Gateway URL: http://127.0.0.1:5052`. For debugging, use `gdk tail gitlab-ai-gateway` to view debug messages and AI responses.
 
 ## Enable Duo with VS code
 
 1. With a user that has access to the AI features, create a PAT with API access
 1. Download and install [VS code](https://code.visualstudio.com/)
-1. From Extensions install Gitlab Workflow
+1. From Extensions install GitLab Workflow
 1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK go to Code > Settings > Profiles > New Profile
-1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
-1. Gitlab Agent should be added on left tool bar
+1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab: Validate GitLab Accounts" to switch to your GDK account. PAT should be added here.
+1. GitLab Agent should be added on left tool bar
 
 ## Link the VS Code Duo extension to Language Server
 
-The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Workflow Service.
+The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Agent Platform.
 
 ```mermaid
 sequenceDiagram
@@ -73,7 +72,7 @@ sequenceDiagram
     participant lsp as GitLab Language Server
     participant sm as GitLab
     participant aigw as AI Gateway (GitLab-hosted)
-    participant dws as Duo Workflow Service (GitLab-hosted)
+    participant dws as Duo Agent Platform (GitLab-hosted)
 
     ext-->>lsp: Send workspace configuration
     par Fetch Personal Access Token info
@@ -91,7 +90,7 @@ sequenceDiagram
         Note right of dws: duo_workflow_service/server.py generates a signed JWT through the Cloud Connector library code.
         dws->>-sm: ServiceResponse.success
         sm->>-lsp: 200 OK {...}
-        Note right of lsp:  Store direct access details for Duo Workflow Service for ~120 minutes
+        Note right of lsp:  Store direct access details for Duo Agent Platform for ~120 minutes
     end
 ```
 
@@ -149,6 +148,14 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 2025-08-20T11:13:46:503 [debug]: [DuoWorkflowNodeExecutor][3] Received new checkpoint: {"workflowStatus":"RUNNING"}
 ```
 
+## Run a different branch of AI Gateway and Duo Agent Platform Service
+
+When reviewing MRs in [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist), instead of following the setup steps in [README.md](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/README.md?ref_type=heads), AppSec engineers often times just need to follow these [instructions](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md#optional-run-a-different-branch-of-ai-gateway-and-duo-agent-platform-service) to test changes on a specific branch.
+
+## Setting up GDK for AI Catalog Development
+
+Follow the instructions in this [wiki page](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/wikis/Setting-up-GDK-for-Workflow-Catalog-Development) on detailed steps.
+
 ### Step through execution chains
 
 If you want to see the code executed as part of a web or API request, an interactive debugger may be a useful tool. Here's how to [configure Pry & Thin](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/pry.md#using-thin)
@@ -161,7 +168,7 @@ Watching logs can be helpful: `tail -f gitlab/log/development.log`.
 
 Your role might not require you to do "penetration testing", but having access to a testing proxy that lets you intercept and manipulate requests can help with reproducing HackerOne issues.
 
-The AppSec team have a multi-user license for [Burp Suite Professional](https://portswigger.net/burp/pro). Ask in #sec-appsec about getting a license, and ([download the latest stable version here](https://portswigger.net/burp/releases)). You can also use [OWASP ZAP](https://www.zaproxy.org/) which is free and open source.
+The AppSec team have a multi-user license for [Burp Suite Professional](https://portswigger.net/burp/pro). Ask the AppSec team in `#security_help` about getting a license, and ([download the latest stable version here](https://portswigger.net/burp/releases)). You can also use [OWASP ZAP](https://www.zaproxy.org/) which is free and open source.
 
 These tools can easily cause damage to websites or eat up your CPU with active scans. In OWASP Zap, use "Safe" mode to prevent any potentially malicious requests. In Burp Suite, disable any live "audit" scans.
 
@@ -179,5 +186,6 @@ Making your local machine accessible from the internet is [not permitted](/handb
 - `gdk tail` Tail logs for all services
 - `gdk tail gitlab-ai-gateway` Tail logs for AI services
 - `gdk doctor` Run diagnostics on GDK
+- in the gitlab folder run: `bundle exec rake gitlab:duo:verify_self_hosted_setup` [to verify the local setup](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/troubleshooting/#verify-gitlab-setup)
 - `gdk kill` Forcibly kills services - usefull when a service hangs a port or when to upgrade
 - [Feature flags](https://docs.gitlab.com/operations/feature_flags/) can be enabled via `http://127.0.0.1:3000/rails/features`

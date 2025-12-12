@@ -16,7 +16,7 @@ Our Slack bot [Woodhouse](https://gitlab.com/gitlab-com/gl-infra/woodhouse) prov
 
 To be added to the CMOC Rotation:
 
-1. First, complete the [GitLab-com CMOC training module](https://gitlab.com/gitlab-com/support/support-training/-/issues/new).
+1. First, complete the [GitLab-com CMOC training module](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=GitLab-com%20CMOC).
 1. After discussion and agreement with your manager, create a new [PagerDuty Issue](https://gitlab.com/gitlab-com/support/support-ops/other-software/pagerduty/-/issues) requesting that you are added to the appropriate regional CMOC rotation.
 
 ## Things to Know

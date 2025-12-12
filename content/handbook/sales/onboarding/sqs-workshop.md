@@ -18,52 +18,50 @@ This [SQS 2025 Agenda sheet](https://docs.google.com/spreadsheets/d/1f64fZCKbrz7
 
 ## Sales Quick Start Remote Agenda
 
-Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see all current and future SQS workshop sessions this month and beyond. Please feel free to drop in on any sessions this month, or in the future for a refresh or to ask questions, you are always welcome! 
+Follow the [Field Enablement Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see all current and future SQS workshop sessions this month and beyond. Please feel free to drop in on any sessions this month, or in the future for a refresh or to ask questions, you are always welcome!
 
-### SQS 50 - September 2025
+### SQS 53 - December 2025
 
-- Workshop times quoted are United States Eastern Standard Daylight Time (New York) (UTC -4)
-
-| DATE | START TIME | END TIME | ACTIVITY | SME ASSIGNED |
-|------|------------|----------|----------|--------------|
-| Sep 8, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to Gitlab Field Security | Field Security  |
-| Sep 8, 2025 | 11:00a ET | 11:50a ET | Solution Focus: Intro to GitLab Pitch & Market Overview | Marketing Enablement  |
-| Sep 9, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | Deal Desk Team  |
-| Sep 9, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Marketing Enablement  |
-| Sep 10, 2025 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystem Team  |
-| Sep 10, 2025 | 12:00p ET | 12:20p ET | Operational Excellence: Intro to GitLab Legal | Legal Team  |
-| Sep 11, 2025 | 10:00a ET | 10:50a ET | Solution Focus: Intro to Competition | Product Marketing  |
-| Sep 11, 2025 | 12:00p ET | 12:50p ET | Customer Focus: Customer Success Overview | Customer Success Team  |
-| Sep 12, 2025 | 10:30a ET | 10:55a ET | Renewals Manager Overview | Renewals Team  |
-| Sep 12, 2025 | 11:00a ET | 11:50a ET | Discussion: Professional Services | Professional Services Team  |
-| Sep 15, 2025 | 12:00p ET | 12:55p ET | Intro to Business Value Platform - ROI Calculator | BVS Team |
-| Sep 16, 2025 | 12:00p ET | 12:50p ET | Intro to Data Driven Account Planning | Marketing Enablement  |
-| Oct 2, 2025 | 10:00 AM  | 11:50 AM  | Command of the Message: Essential Questions | Field Enablement |
-| Oct 3, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Value Drivers / Cards | Field Enablement |
-| Oct 6, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Discover Questions | Field Enablement |
-| Oct 7, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Differentiators | Field Enablement |
-| Oct TBD, 2025 | 10:00a ET | 10:50a ET | Mock Discovery Calls | Mock Customers / Replicate Labs |
-
-### SQS 51 - October 2025
-
-- Workshop times quoted are United States Eastern Standard Daylight Time (New York) (UTC -4)
+- Workshop times quoted are United States Eastern Standard Time (New York) (UTC -5)
 
 | DATE | START TIME | END TIME | ACTIVITY | SME ASSIGNED |
 |------|------------|----------|----------|--------------|
-| Oct 2, 2025 | 10:00 AM  | 11:50 AM  | Command of the Message: Essential Questions | Field Enablement |
-| Oct 3, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Value Drivers / Cards | Field Enablement |
-| Oct 6, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Discover Questions | Field Enablement |
-| Oct 7, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Differentiators | Field Enablement |
-| Oct 8, 2025 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystems Team |
-| Oct 8 2025 | 12:00p ET | 12:20p ET | Operational Excellence: Intro to GitLab Legal | Legal Team |
-| Oct 9, 2025 | 10:00a ET | 10:50a ET | Solution Focus: Intro to Competition | Product Marketing |
-| Oct 9, 2025 | 12:00p ET | 12:50p ET | Customer Focus: Customer Success Overview | Customer Success Team |
-| Oct 13, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to Gitlab Field Security | Field Security Team|
-| Oct 13, 2025 | 11:00a ET | 11:50a ET | Solution Focus: Intro to GitLab Pitch & Market Overview | Product Marketing |
-| Oct 14, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | RevOps Team |
-| Oct 14, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
-| Oct 17, 2025 | 10:30a ET | 10:55a ET | Renewals Manager Overview | Renewals Team |
-| Oct 17, 2025 | 11:00a ET | 11:50a ET | Discussion: Professional Services | Professional Services Team |
-| Oct 15, 2025 | 12:00p ET | 12:55p ET | Intro to Business Value Platform - ROI Calculator | Business Value Team |
-| Oct 21, 2025 | 12:00p ET | 12:50p ET | Intro to Data Driven Account Planning | Field Enablement |
-| Oct TBD, 2025 | 10:00a ET | 10:50a ET | Mock Discovery Calls | Mock Customers / Replicate Labs |
+| Dec 2, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Essential Questions | Field Enablement |
+| Dec 3, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Value Drivers / Cards | Field Enablement |
+| Dec 4, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Discover Questions | Field Enablement |
+| Dec 5, 2025 | 10:00 AM | 11:50 AM | Command of the Message: Differentiators | Field Enablement |
+| Dec 8, 2025 | 10:00a ET | 10:25a ET | Operational Excellence: Into to GitLab Field Security | Field Security |
+| Dec 9, 2025 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | Deal Desk Team |
+| Dec 9, 2025 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
+| Dec 10, 2025 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystems Team |
+| Dec 10, 2025 | 12:00p ET | 12:20p ET | Operational Excellence: Intro to GitLab Legal | Legal Team |
+| Dec 11, 2025 | 10:00a ET | 10:50a ET | Solution Focus: Intro to Competition | Product Marketing |
+| Dec 11, 2025 | 12:00p ET | 12:50p ET | Customer Focus: Customer Success Overview | Customer Success Team |
+| Dec 12, 2025 | 10:30a ET | 10:55a ET | Renewals Manager Overview | Renewals Team |
+| Dec 12, 2025 | 11:00a ET | 11:50a ET | Discussion: Professional Services | Professional Services Team |
+| Dec 15, 2025 | 12:00p ET | 12:55p ET | Intro to Business Value Platform - ROI Calculator | Business Value Team |
+| Dec 16, 2025 | 12:00p ET | 12:50p ET | Intro to Data Driven Account Planning | Field Enablement |
+| Dec TBD, 2025 | 10:00a ET | 10:50a ET | Mock Discovery Calls | Mock Customers / Replicate Labs |
+
+### SQS 54 - January 2026
+
+- Workshop times quoted are United States Eastern Standard Time (New York) (UTC -5)
+
+| DATE | START TIME | END TIME | ACTIVITY | SME ASSIGNED |
+|------|------------|----------|----------|--------------|
+| Jan 12, 2026 | 10:00a ET | 10:25a ET | Operational Excellence: Intro to GitLab Field Security | Field Security |
+| Jan 13, 2026 | 11:30a ET | 11:50a ET | Intro to Sales Ops + Deal Desk | Deal Desk Team |
+| Jan 13, 2026 | 12:00p ET | 12:50p ET | Operational Excellence: Working with Marketing & Sales Development | Field Enablement |
+| Jan 14, 2026 | 10:00a ET | 11:20a ET | Intro to Ecosystem Sales | Ecosystems Team |
+| Jan 14, 2026 | 12:00p ET | 12:20p ET | Operational Excellence: Intro to GitLab Legal | Legal Team |
+| Jan 15, 2026 | 10:00a ET | 10:50a ET | Solution Focus: Intro to Competition | Product Marketing |
+| Jan 15, 2026 | 12:00p ET | 12:50p ET | Customer Focus: Customer Success Overview | Customer Success Team |
+| Jan 16, 2026 | 10:30a ET | 10:55a ET | Renewals Manager Overview | Renewals Team |
+| Jan 16, 2026 | 11:00a ET | 11:50a ET | Discussion: Professional Services | Professional Services Team |
+| Jan 19, 2026 | 12:00p ET | 12:55p ET | Intro to Business Value Platform - ROI Calculator | Business Value Team |
+| Jan 20, 2026 | 12:00p ET | 12:50p ET | Intro to Data Driven Account Planning | Field Enablement |
+| Jan 21, 2026 | 10:00a ET | 11:50a ET | Command of the Message: Essential Questions | Field Enablement |
+| Jan 22, 2026 | 10:00a ET | 11:50a ET | Command of the Message: Value Drivers / Cards | Field Enablement |
+| Jan 23, 2026 | 10:00a ET | 11:50a ET | Command of the Message: Discover Questions | Field Enablement |
+| Jan 26, 2026 | 10:00a ET | 11:50a ET | Command of the Message: Differentiators | Field Enablement |
+| Jan TBD, 2026 | 10:00a ET | 10:50a ET | Mock Discovery Calls | Mock Customers / Replicate Labs |

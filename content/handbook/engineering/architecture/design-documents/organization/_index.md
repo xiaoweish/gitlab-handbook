@@ -345,6 +345,7 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - [004: Organization path scope](decisions/004_path_scope.md)
 - [005: Organization login](decisions/005_organization_login.md)
 - [006: Administration and Settings](decisions/006_administration_and_settings.md)
+- [007: Self-managed and Dedicated Single Organization](decisions/007_self_managed_dedicated_single_organization.md)
 
 ## Links
 

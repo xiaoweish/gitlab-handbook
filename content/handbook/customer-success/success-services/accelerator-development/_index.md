@@ -23,7 +23,7 @@ Accelerator work encompasses two distinct dimensions, which are organized under 
 
 1. **Development of the Accelerator**:  
    Managed by the **Customer Success Architect (CSA)** team, this dimension focuses on creating structured frameworks, including content, processes, and supporting assets.
-   - The **Accelerator Repository** is maintained here to ensure all developed Accelerators are well-documented, scalable, and ready for deployment.
+   - The **Accelerator Repository** is maintained [here](https://gitlab.com/gitlab-com/customer-success/csmerm/cross-collaboration/customer-success-architect/csa/-/tree/main/Accelerators) to ensure all developed Accelerators are well-documented, scalable, and ready for deployment.
 
 2. **Delivery of the Accelerator**:  
    Managed by the **Customer Success Architect (CSA)** team, this dimension involves implementing the developed Accelerators for customers.
@@ -43,7 +43,7 @@ This guide and issue template refer strictly to the **development** of new Accel
 
 - [Accelerator Development](https://gitlab.com/gitlab-com/customer-success/success-services/csa/-/boards)
 
-### Value Stream Analytics 
+### Value Stream Analytics
 
 Value Stream Analytics (VSA) is the solution for managers and leadership to get actionable insights into the Accelerator development process. VSA allows them to balance out workloads, identify bottlenecks.
 
@@ -51,7 +51,7 @@ Value Stream Analytics (VSA) is the solution for managers and leadership to get 
 
 ### Accelerator Repository
 
-The Accelerator Repository is a centralized collection of well-documented, accelerator blueprints (like the AI-Assisted Code Review example), that CSAs can leverage in their own projects. 
+The Accelerator Repository is a centralized collection of well-documented, accelerator blueprints (like the AI-Assisted Code Review example), that CSAs can leverage in their own projects.
 
 The Accelerator blueprints contain information that include workshops guides, timelines, prerequisites, implementation steps, expected outcomes, and success metrics.
 

@@ -1,10 +1,8 @@
 ---
 title: Inside Sales Department
 description: >-
-  The Inside Sales department is part of the GitLab Sales function who partners with the sales and customer success teams to deliver maximum value to GitLab customers throughout their journey with GitLab.
+  The Inside Sales department is part of the [GitLab Sales](/handbook/sales/) function who partners with the sales and customer success teams to deliver maximum value to GitLab customers throughout their journey with GitLab.
 ---
-
-The Inside Sales department is part of the [GitLab Sales](/handbook/sales/) function who partners with the sales and customer success teams to deliver maximum value to GitLab customers throughout their journey with GitLab.
 
 The Enterprise Inside Sales team can be reached in [Slack channel](https://gitlab.slack.com/archives/C01P39947ND) (internal only).
 
@@ -234,7 +232,7 @@ As it relates to retirement of quota, we will refer to the Closed Won date as we
 | [Renewals Process Guide](/handbook/sales/sales-renewal-process/) | Field Operations | Handbook page outlining renewal process and policies |
 | [Customer Renewal Tracking](/handbook/customer-success/csm/renewals/) | Technical Account Management |  Resource that outlines process for managing renewals as a part of the larger account team (with SAEs, CSMs, Customer Success) |
 | [ISR Renewal Management](https://drive.google.com/drive/u/0/search?q=%22Renewal%20Oppty%20Management%22) | Shared doc | A shared document outlining the renewal management process for ISRs |
-| [Community Education / EDU Program](/handbook/marketing/developer-relations/community-programs/education-program/) | Developer Relations | Resource that outlines The GitLab for Education Program which provides GitLab for free to students and faculty at educational institutions around the globe |
+| [Community Education / EDU Program](/handbook/marketing/developer-relations/strategy-programs/education-program/) | Developer Relations | Resource that outlines The GitLab for Education Program which provides GitLab for free to students and faculty at educational institutions around the globe |
 
 #### ISR Manager Resources
 

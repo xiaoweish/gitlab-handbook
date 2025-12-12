@@ -10,3 +10,4 @@ The GitLab Professional Education Services team currently provides the following
 - [Live Instructor-led training (ILT)](https://about.gitlab.com/services/education/)
 - [GitLab Technical Certifications](/handbook/customer-success/professional-services-engineering/gitlab-technical-certifications/) as Professional Service offerings.
 - [Train-the-Trainer](https://university.gitlab.com/pages/train-the-trainer-training/)
+- [Seminar Training](/handbook/customer-success/gitlab-training-seminar/)

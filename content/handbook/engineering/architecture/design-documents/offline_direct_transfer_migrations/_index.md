@@ -28,7 +28,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them. 
+This blueprint describes changes to direct transfer to build a new tool, offline transfer, which will allow data to be exported from one GitLab instance and imported to another without a network connection between them.
 
 Currently, direct transfer requires a network connection between the source and destination GitLab instances throughout the migration process. This change would allow GitLab data to be exported on an isolated GitLab instance and manually moved and imported into a destination instance, regardless of the network policies on either end. This change also maintains the functionality and efficiency of direct transfer migrations for those who can take advantage of it.
 
@@ -91,6 +91,15 @@ This feature should enable customers with the following restrictions to do conve
 
 With an offline transfer, the export and import sides of direct transfer will be separated into two sequential steps: export entities to files, then import those files into another instance. The user can manually move the files to an external object storage provider if the source is unable to upload them directly on export. Offline transfers won't be able to benefit from the same efficiency as online migrations that concurrently import and export entities, but it will allow them to be possible.
 
+Building offline transfer based on direct transfer architecture will provide more value to users than relying on
+[migrations using file exports](https://docs.gitlab.com/user/project/settings/import_export/) because file-based group import and export:
+
+- Is deprecated and does not support migrating as many group items as direct transfer.
+- Does not support bulk migrations for multiple groups and projects at once and transferring large groups or projects does not scale well. Adapting
+  direct transfer architecture will provide improved scalability, reliability, and migrate more data for a smoother migration experience.
+- Does not support [user contribution mapping](https://docs.gitlab.com/development/user_contribution_mapping/) using placeholder users, which provides
+  enhanced security and requires no user management before migrating.
+
 **Note:** The model names, class names, file names, and bounded contexts specified in this document might be changed during implementation. However, the implementation should strive to use the `Import` bounded context and maintain consistency in naming conventions. Because offline transfer is quite similar to direct transfer, the implementation should also follow naming patterns already used in direct transfer when possible.
 
 ### Proposed user flow
@@ -102,7 +111,7 @@ With an offline transfer, the export and import sides of direct transfer will be
 1. On the destination, the user begins an offline transfer import via an API endpoint by providing the accessible object storage configuration and credentials. They also provide a list of paths to entities on the source and a destination name and namespace, exactly the same as starting a direct transfer via the API. All entity relation files for the entities passed in the API parameters must exist in the provided object storage bucket, and their full source paths must be mapped in the metadata file before the import begins. However, not all entities in the bucket need to be imported. Users using disk storage will need an alternative method of making the export data available locally to each Sidekiq node (likely network storage), which is still to be determined in the API call to refer to local disk for exported files.
 1. The bulk import will begin to process using the object storage bucket in place of a connection to the source instance. The the remaining user flow will be the same as an online direct transfer migration.
 
-**Note:** Details for how customers who cannot use external object storage providers have not been fully defined yet. Further design and limitations for those users will need to be detailed further. For the first iteration, the focus will be on implementing import into and out of an AWS S3-compatible object storage bucket.
+**Note:** We have not yet defined the flow for users who cannot use external object storage providers. For the first iteration, the focus will be on implementing import into and out of an AWS S3-compatible object storage bucket. See [Storage providers](#storage-providers) for more information.
 
 #### Current direct transfer process
 
@@ -238,8 +247,7 @@ sequenceDiagram
 
 Once data has been exported from the source instance, the user will be able to input the credentials of the object storage instance that contains their exported data.
 
-- Object storage providers must be one that's currently supported in [GitLab's configuration](https://docs.gitlab.com/administration/object_storage/) because GitLab already has the gems necessary to interface with those. In future iterations, additional [`Fog`](https://fog.github.io/) providers may be added if needed.
-- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves. 
+- Create a new file download service for bulk imports similar to `BulkImports::FileDownloadService` that downloads from S3 configuration. Validations such as file size, type, etc. on remote file can be done in this service. These services abstract the work to fetch relation files away from the pipelines themselves.
 - When the user begins an offline import on the destination, they query a new API endpoint to begin an offline export with the following params:
 
   ```ruby
@@ -274,8 +282,7 @@ Once data has been exported from the source instance, the user will be able to i
   end
   ```
 
-  The main difference between this new API is this endpoint accepts params for an object storage storage bucket instead of source instance configuration. It may also call a new service to handle creating the `BulkImport` record for offline imports if it's substantially different from `BulkImports::CreateService`.
-- `BulkImports::Configuration` is updated to store credentials for the object storage bucket and store a hash of mappings to tie `source_full_path` to `object_storage_file_prefix`. These mappings are stored in a metadata file
+The main difference between this new API is this endpoint accepts params for an object storage storage bucket instead of source instance configuration. It may also call a new service to handle creating the `BulkImport` record for offline imports if it's substantially different from `BulkImports::CreateService`.
 
 #### Import metadata file structure
 
@@ -287,7 +294,7 @@ The metadata file holds the following information:
 
 - `instance_version`: Version of the source instance.
 - `instance_enterprise`: Whether or not the source instance was enterprise edition.
-- `export_tag`: Prefix for all files included in the current export. This allows multiple exports of the same entities to exist in object storage at the same time.
+- `export_prefix`: Prefix for all files included in the current export. This allows multiple exports of the same entities to exist in object storage at the same time.
 - `source_hostname`: Source hostname specified by the user.
 - `batched`: Whether or not relations were exported in batches. In the current architecture, either all relations are exported in batches or none is exported. There is no way to batch some relations but not others.
 - `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported or on the hierarchy of the entities. Entity prefixes are the entity type and its ID (for example, `project_52` or `group_28`).
@@ -298,7 +305,7 @@ Example metadata file:
 {
   "instance_version":"17.0.0",
   "instance_enterprise":true,
-  "export_tag":"export_2025-09-18_1hrwkrv",
+  "export_prefix":"export_2025-09-18_1hrwkrv",
   "source_hostname":"https://offline-environment-gitlab.example.com",
   "batched":true,
   "entities_mapping":
@@ -312,7 +319,7 @@ Example metadata file:
 }
 ```
 
-File keys in object storage follow the format `#{export_tag}/#{entity_prefix}/#{relation_name}.ndjson`. Relation names are defined in each `group/import_export.yml` and `project/import_export.yml`. Archive file relations and batched relations include their `.tar.gz` files and batch files in a relation folder. For example:
+File keys in object storage follow the format `#{export_prefix}/#{entity_prefix}/#{relation_name}.ndjson`. Relation names are defined in each `group/import_export.yml` and `project/import_export.yml`. Archive file relations and batched relations include their `.tar.gz` files and batch files in a relation folder. For example:
 
 - `group_1-self.json` - `self` relations are exported as JSON files
 - `group_1-milestones.ndjson` - an example of a non-batched tree relation export
@@ -336,9 +343,16 @@ In direct transfer, the destination instance periodically queries the status of 
 
 #### New offline transfer models and relationships
 
-The only new model is `Import::Offline::Export` in order to connect all related `BulkImports::Export` records and determine an overall export status. `Import::Offline::Export` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
+We will introduce two new models:
 
-`BulkImports::Configuration` attributes needed for offline transfer imports will be reused for `Import::Offline::Export` to store object storage export credentials on the source. `BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `BulkImports::Configuration`.
+- `Import::Offline::Export`
+- `Import::Offline::Configuration`
+
+`Import::Offline::Export` connects all related `BulkImports::Export` records and determines an overall export status. `Import::Offline::Export` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
+
+`Import::Offline::Configuration` stores object storage credentials and a hash of mappings to tie `source_full_path` to `object_storage_file_prefix`. These mappings are stored in a metadata file.
+
+`BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `Import::Offline::Configuration`.
 
 ```mermaid
 ---
@@ -352,6 +366,7 @@ classDiagram
       +Enum status(created, started, finished, timed out, failed, canceled)
       +Boolean batched
       +Boolean has_failures
+      +String source_hostname
       +update_has_failures
     }
 
@@ -359,11 +374,10 @@ classDiagram
       +Enum status
     }
 
-    class BulkImportsConfiguration["BulkImports::Configuration"] {
-      +Boolean offline
+    class OfflineExportConfiguration["Import::Offline::Configuration"] {
       +String export_prefix
       +String bucket
-      +String source_hostname
+      +String provider
       +Hash offline_entities_mapping
       +AttrEncrypted<Hash> object_storage_credentials
     }
@@ -375,7 +389,7 @@ classDiagram
     %% Relationships
     OfflineExport "*" -- "1" User
     OfflineExport "0..1" -- "*" BulkImportsExport
-    OfflineExport "0..1" -- "1" BulkImportsConfiguration
+    OfflineExport "0..1" -- "1" OfflineExportConfiguration
 
     BulkImportsExport "1" -- "0..1" BulkImportsExportUpload
     BulkImportsExport "1" -- "*" BulkImportsExportBatch
@@ -392,7 +406,7 @@ The process for exporting relations will be nearly identical to the export proce
 1. When validations pass, `Import::Offline::Export::CreateService` creates a new `Import::Offline::Export`. It begins the export using a new async worker, `Import::Offline::ExportWorker`, and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
 1. `Import::Offline::ExportWorker` executes a new service, `Import::Offline::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
 1. `BulkImports::Export` is created and exported like in direct transfer. However, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
-1. When the exports are complete, `Import::Offline::Export::ProcessService` writes `metadata.json` based on `Import::Offline::Export` attributes, its `BulkImports::Export`, instance metadata, and `BulkImport::Configuration`. A new service might be the best approach for writing `metadata.json` files.
+1. When the exports are complete, `Import::Offline::Export::ProcessService` writes `metadata.json` based on `Import::Offline::Export` attributes, its `BulkImports::Export`, instance metadata, and `Import::Offline::Configuration`. A new service might be the best approach for writing `metadata.json` files.
 1. `Import::Offline::Export::ProcessService` sets the status of `Import::Offline::Export` to `complete` and sends a notification email to the exporting user.
 
 The offline export process supports canceling and stopping exports that have unexpectedly failed or timed out. Direct transfer has established patterns for these actions, which should be followed for consistency when possible:
@@ -400,6 +414,18 @@ The offline export process supports canceling and stopping exports that have une
 - When a user cancels an offline transfer export, no new relation exports should begin.
 - Similar to `BulkImport` records, `Import::Offline::Export` records that have not been updated in over 24 hours are considered stale and are cleaned up. It might be possible to reuse the existing `BulkImports::StaleImportWorker` to clean up these records.
 - A failing `BulkImport::Export` should not automatically fail the entire `Import::Offline::Export`. Instead, `has_failures` should be set to `true` on the `Import::Offline::Export` record. `Import::Offline::Export` is only considered `failed` when all exported relations fail.
+
+#### Storage providers
+
+Offline transfer will initially support AWS S3 as an upload target because:
+
+- AWS S3 is well documented and widely adopted.
+- Open-source self-hosted options like [MinIO](https://www.min.io/) are compatible with the same interface, enabling us to support them with minimal extra effort.
+- GitLab's [object storage](https://docs.gitlab.com/administration/object_storage/) already supports AWS S3, so no additional libraries are required.
+
+As we primarily use [Fog](https://github.com/fog/fog) to interact with object storage, which aims to provide a simple interface for multiple cloud providers, the overhead of supporting other providers like GCP or supporting local storage is reduced. Where Fog is not suitable, other clients can be used.
+
+Details on how local storage will be implemented are still undefined.
 
 ### User Contribution Mapping
 

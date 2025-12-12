@@ -3,7 +3,7 @@ title: Adopting StackOverflow
 description: Adopting StackOverflow
 ---
 
-The process to ask a question, provide an answer, write Knowledge Articles/ How to Guides, improving GitLab docs from Stack Overflow content is described here. 
+The process to ask a question, provide an answer, write Knowledge Articles/ How to Guides, improving GitLab docs from Stack Overflow content is described here.
 
 ## Asking a Question
 
@@ -87,7 +87,7 @@ There are two types of considerations for architectural blueprints and best prac
    - Conceptual Architecture/ Design/ Data Flows
    - Sizing and impact on Deployment Recommendations
    - Onboarding new Users, Business Units, Infra, App at Scale,
-   - Manage Adoption at Scale, 
+   - Manage Adoption at Scale,
    - Decommission Infra. App, Platform
    - Offboarding Users
    - Value Metrics

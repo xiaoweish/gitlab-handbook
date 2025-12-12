@@ -114,7 +114,7 @@ We measure success through a reduction of comments asking for updates regarding 
 
 ## Feedback and Iteration
 
-This process should evolve based on team feedback and results. 
+This process should evolve based on team feedback and results.
 
 - Prompt effectiveness and accuracy
 - Duo Agentic performance improvements

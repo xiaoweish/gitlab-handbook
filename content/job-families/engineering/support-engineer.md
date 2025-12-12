@@ -174,7 +174,7 @@ Responsibilities mirror that of a Support Engineer with the primary variance bei
 
 ### What it's like to work here at GitLab
 
-The [culture](/handbook/company/culture/) here at GitLab is something we're incredibly proud of. Because GitLab team members are currently located in over 60 different countries, you'll spend your time collaborating with kind, talented, and motivated colleagues from across the globe. Some of the [benefits](/handbook/total-rewards/benefits/) you'll be entitled to vary by the region or country you're in. However, all GitLab team members are fully remote and receive GitLab's [Flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/), where there is no set limit per year on the amount of paid time off a team member can take. You can work incredibly flexible hours, enabled by our [asynchronous approach](/handbook/communication/) to communication. We'll also help you set up your [home office environment](/handbook/finance/expenses/#equipment), pay for your membership to a co-working space, and contribute to the [travel costs](/handbook/total-rewards/incentives/#visiting-grant) associated with meeting other GitLab employees across the world.
+The [culture](/handbook/company/culture/) here at GitLab is something we're incredibly proud of. Because GitLab team members are currently located in over 60 different countries, you'll spend your time collaborating with kind, talented, and motivated colleagues from across the globe. Some of the [benefits](/handbook/total-rewards/benefits/) you'll be entitled to vary by the region or country you're in. However, all GitLab team members are fully remote and receive GitLab's [Flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/), where there is no set limit per year on the amount of paid time off a team member can take. You can work incredibly flexible hours, enabled by our [asynchronous approach](/handbook/communication/) to communication. We'll also help you set up your [home office environment](/handbook/finance/expenses/#equipment) and pay for your membership to a co-working space.
 
 Also, every year or so, we'll invite you to our [Contribute event](/handbook/company/culture/summit/).
 
@@ -250,7 +250,7 @@ Candidates for this position can expect the hiring process to follow the order b
 - 60-Minute Behavioral Panel Interview with a Support Engineering Manager & one other member of the team.
 - 60-Minute Interview with a Senior Manager or Director of Support.
 - Reference Checks.
-- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
+- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
 - Successful candidates will subsequently be made an offer.
 
 Additional details about our process can be found on our [hiring page](/handbook/hiring/).

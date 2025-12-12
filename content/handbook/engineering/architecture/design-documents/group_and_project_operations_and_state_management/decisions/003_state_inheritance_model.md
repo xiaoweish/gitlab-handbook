@@ -29,12 +29,85 @@ We will implement a **lookup-based state inheritance model** with the following 
 
 ### State Validation Guards
 
-- Cannot change state when current state is `*_in_progress`
-- Cannot schedule deletion when ancestor is archived
-- Cannot archive when ancestor or namespace itself (i.e. not through inheritance) is scheduled for deletion
-- Can schedule deletion when namespace itself (i.e. not through inheritance) is archived
+Validation guards prevent inconsistent state combinations that would create confusing user experiences.
+These validation rules govern state transitions across three layers: parent state, self state, and children states.
 
-These guards prevent inconsistent state combinations that would create confusing user experiences
+The following tables shows all possible state transitions and whether they are allowed or denied:
+
+#### All State Transitions
+
+| **New State**            | **Old state: active**    | **Old state: archived**   | **Old state: creation_in_progress** | **Old state: deletion_in_progress** | **Old state: deletion_scheduled** | **Old state: transfer_in_progress** |
+|--------------------------|--------------------------|---------------------------|-------------------------------------|-------------------------------------|-----------------------------------|-------------------------------------|
+| **active**               | -                        | :white_check_mark: Allow  | :white_check_mark: Allow            | :white_check_mark: Allow            | :white_check_mark: Allow          | :white_check_mark: Allow            |
+| **archived**             | :white_check_mark: Allow | -                         | :x: Deny                            | :white_check_mark: Allow            | :white_check_mark: Allow          | :white_check_mark: Allow            |
+| **creation_in_progress** | :x: Deny                 | :x: Deny                  | -                                   | :x: Deny                            | :x: Deny                          | :x: Deny                            |
+| **deletion_in_progress** | :x: Deny                 | :x: Deny                  | :white_check_mark: Allow            | -                                   | :white_check_mark: Allow          | :x: Deny                            |
+| **deletion_scheduled**   | :white_check_mark: Allow | :white_check_mark: Allow  | :x: Deny                            | :white_check_mark: Allow            | -                                 | :x: Deny                            |
+| **transfer_in_progress** | :white_check_mark: Allow | :white_check_mark: Allow  | :x: Deny                            | :x: Deny                            | :x: Deny                          | -                                   |
+
+#### Valid State Transitions
+
+| Allowed Transition                          | Note/Reason                                                                                        |
+|---------------------------------------------|----------------------------------------------------------------------------------------------------|
+| archived → active                           | Unarchive                                                                                          |
+| creation_in_progress → active               | Creation complete                                                                                  |
+| deletion_in_progress → active               | Deletion failure. Skip deletion_scheduled to avoid infinite retry loop.                            |
+| deletion_scheduled → active                 | Restore from delete                                                                                |
+| transfer_in_progress → active               | Transfer complete                                                                                  |
+| active → archived                           | Archive                                                                                            |
+| deletion_in_progress → archived             | Deletion triggered from archived namespace failed. Skip deletion_scheduled to prevent retry loop.  |
+| deletion_scheduled → archived               | Deletion triggered from archived namespace                                                         |
+| transfer_in_progress → archived             | Allow transfer to complete for archived item                                                       |
+| creation_in_progress → deletion_in_progress | Fatal creation failure                                                                             |
+| deletion_scheduled → deletion_in_progress   | Start deletion of the namespace                                                                    |
+| active → deletion_scheduled                 | Schedule deletion                                                                                  |
+| archived → deletion_scheduled               | Schedule deletion of archived namespace                                                            |
+| deletion_in_progress → deletion_scheduled   | Deletion failure. Requeue for retry                                                                |
+| active → transfer_in_progress               | Transfer a namespace                                                                               |
+| archived → transfer_in_progress             | Transfer archived namespace                                                                        |
+
+#### Invalid State Transitions
+
+| Denied Transition                           | Note/Reason                                                                               |
+|---------------------------------------------|-------------------------------------------------------------------------------------------|
+| creation_in_progress → archived             | Must transition to active before archived                                                 |
+| active → creation_in_progress               | Cannot revert to creation_in_progress once active. Use creation_in_progress for new only. |
+| archived → creation_in_progress             | Cannot revert to creation_in_progress                                                     |
+| deletion_in_progress → creation_in_progress | Cannot revert to creation_in_progress                                                     |
+| deletion_scheduled → creation_in_progress   | Cannot revert to creation_in_progress                                                     |
+| transfer_in_progress → creation_in_progress | Cannot revert to creation_in_progress                                                     |
+| active → deletion_in_progress               | Must go through deletion_scheduled first                                                  |
+| archived → deletion_in_progress             | Must go through deletion_scheduled first                                                  |
+| transfer_in_progress → deletion_in_progress | Transfer must complete before permanent deletion                                          |
+| creation_in_progress → deletion_scheduled   | Deletion schedule only allowed after successful creation                                  |
+| transfer_in_progress → deletion_scheduled   | Deletion schedule only allowed after successful transfer                                  |
+| creation_in_progress → transfer_in_progress | Transfer only allowed after successful creation                                           |
+| deletion_in_progress → transfer_in_progress | Cannot transfer while deletion is in progress                                             |
+| deletion_scheduled → transfer_in_progress   | Cannot transfer while deletion is scheduled                                               |
+
+#### State Transition Overview
+
+For each allowed transition, we examined dependencies across the state hierarchy.
+The following shows the permitted transitions along with the parent and children state requirements that must be satisfied:
+
+| Transition                                  | Parent Check                                                                             | Parent Check Note                                                                               | Children Check                                     | Children Check Note                                                                       |
+|---------------------------------------------|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------|-------------------------------------------------------------------------------------------|
+| archived → active                           | NOT deletion_in_progress, NOT deletion_scheduled                                         | For child unarchive, parent cannot be deletion_in_progress, or deletion_scheduled               | -                                                  | Children inherit unarchive or become active                                               |
+| creation_in_progress → active               | -                                                                                        | Parent state doesn't restrict creation completion                                               | N/A (no children exist yet)                        | No children exist during creation_in_progress                                             |
+| deletion_in_progress → active               | -                                                                                        | Allowed for fatal cases like deleting user loses access                                         | -                                                  | Allowed for recovery scenarios                                                            |
+| deletion_scheduled → active                 | -                                                                                        | Restore action - no parent restrictions                                                         | -                                                  | Children restored to previous state                                                       |
+| transfer_in_progress → active               | -                                                                                        | Successful transfer completion                                                                  | -                                                  | Transfer completion - children remain in their states                                     |
+| active → archived                           | NOT archived, NOT deletion_in_progress, NOT deletion_scheduled, NOT transfer_in_progress | Parent cannot be in archived, deletion_in_progress, deletion_scheduled, or transfer_in_progress | NOT creation_in_progress, NOT transfer_in_progress | Children in creation_in_progress or transfer_in_progress block parent archiving           |
+| deletion_in_progress → archived             | NOT archived                                                                             | Parent is already archived, instead use active (ancestor_inherited)                             | -                                                  | Allowed as restore to archived state                                                      |
+| deletion_scheduled → archived               | NOT archived                                                                             | Parent is already archived, instead use active (ancestor_inherited)                             | -                                                  | Allowed as restore to archived state                                                      |
+| transfer_in_progress → archived             | -                                                                                        | Successful transfer completion of archived namespace                                            | -                                                  | Transfer completion - children remain in their states                                     |
+| creation_in_progress → deletion_in_progress | -                                                                                        | Cleanup on fatal creation failure                                                               | -                                                  | No children exist during creation_in_progress                                             |
+| deletion_scheduled → deletion_in_progress   | -                                                                                        | Begin deletion process after grace period                                                       | -                                                  | All child states allowed                                                                  |
+| active → deletion_scheduled                 | NOT deletion_in_progress, NOT deletion_scheduled, NOT transfer_in_progress               | Parent cannot be in deletion_in_progress, deletion_scheduled, or transfer_in_progress           | NOT creation_in_progress, NOT transfer_in_progress | Children in creation_in_progress or transfer_in_progress block parent deletion scheduling |
+| archived → deletion_scheduled               | NOT deletion_in_progress, NOT deletion_scheduled, NOT transfer_in_progress               | Parent cannot be in deletion_in_progress or deletion_scheduled, or transfer_in_progress         | NOT creation_in_progress, NOT transfer_in_progress | Children in creation_in_progress or transfer_in_progress block parent deletion scheduling |
+| deletion_in_progress → deletion_scheduled   | -                                                                                        | Rollback on deletion failure for retry                                                          | -                                                  | Rollback scenario - all children states allowed                                           |
+| active → transfer_in_progress               | NOT deletion_in_progress, NOT deletion_scheduled, NOT transfer_in_progress               | Parent must be active or archived                                                               | All children must be active or archived only       | All children must be active or archived                                                   |
+| archived → transfer_in_progress             | NOT deletion_in_progress, NOT deletion_scheduled, NOT transfer_in_progress               | Parent must be active or archived                                                               | All children must be active or archived only       | All children must be active or archived                                                   |
 
 ### Implementation Approach
 

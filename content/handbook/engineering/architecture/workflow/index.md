@@ -108,8 +108,9 @@ benefit (guidance, coaching, visibility) ratio.
    multiple milestones, you may want to involve a [Coach Engineer](#the-coach-engineer):
    usually a Principal+ Engineer who will support you throughout process of
    describing a technical vision in your design document.
+1. For security-sensitive components, include a preliminary [threat model](/handbook/security/product-security/application-security/threat-modeling/) in your design document. This should identify key security boundaries, potential attack vectors, security assumptions, and mitigation strategies. Consult existing [threat models examples](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/tree/master) for guidance.
 1. Work with the stakeholders and [domain experts](#domain-experts) to get your
-   design reviewed and commented on. Design docs don't need to be comprehesive
+   design reviewed and commented on. Design docs don't need to be comprehensive
    nor complete on the first iteration. They can be refined and enriched with
    details in iterations, as we discover important design aspects, fundamental
    design areas, key decisions. We advise to get our initial design doc merged
@@ -187,6 +188,7 @@ Experts:
    quality of work done in their area of interest
 1. Help to plan and draft necessary architectural and conceptual changes that
    will become a leverage in their area of interest
+1. [Application Security](/handbook/security/product-security/application-security/#contacting-us) can provide guidance and review for threat models when security-sensitive components are involved.
 
 A Domain Expert is an engineer, usually an individual contributor, who knows
 most about specific aspects of the codebase and a domain in the area of
@@ -213,6 +215,7 @@ A design doc is usually divided into multiple sections:
 1. Current state pointer
 1. Fundamental design areas
 1. Key design decisions
+1. Threat model
 1. Implementation details
 1. Closing summary and references
 
@@ -270,7 +273,7 @@ protocol", while an example of decision could be: "Use Protocol Buffers as data
 serialization format".
 
 Team members often write **immutable ADRs**. If a decision has to be changed, we
-can note that it has been superseeded and create a new ADR with the new
+can note that it has been superseded and create a new ADR with the new
 decision. This helps to reduce the amount of work required to keep a design doc
 up-to-date. See an example in [GCP integration](https://gitlab.com/gitlab-org/architecture/gitlab-gcp-integration/design-doc)
 design doc.
@@ -330,7 +333,7 @@ purpose of this meeting is to:
 #### Iteration
 
 The Architecture Design Workflow does not dictate how much time you should spend
-on the design phase, before you start writing producition code. It is
+on the design phase, before you start writing production code. It is
 recommended to start writing a design doc and start writing code at around the
 same time, but in certain cases it might be beneficial to spend more time on the
 careful design upfront, followed by a set of feasibility studies before the
@@ -360,8 +363,8 @@ is [no right or wrong here](https://docs.google.com/document/d/1UKAK51eyy7dOA9pR
 
 ### Consultation vs. Blocking Authority
 
-- **Consultation**: Groups that should be consulted but cannot block (e.g., Domain Experts, Functional Experts).
-- **Blocking Authority**: Groups that can block proposals (e.g., App Sec for security-related changes).
+- **Consultation**: Groups that should be consulted but cannot block (for example, Domain Experts, Functional Experts).
+- **Blocking Authority**: Groups that can block proposals (for example, App Sec for security-related changes).
 - The distinction should be clear in the design document.
 
 ## Stakeholder Communication

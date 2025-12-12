@@ -2,10 +2,11 @@
 title: "GitLab Runner Job Router"
 status: proposed
 creation-date: "2025-09-19"
-authors: [ "@josephburnett" ]
+authors: [ "@josephburnett", "@ash2k" ]
 coach: []
+dris: [ "@ash2k" ]
 approvers: []
-owning-stage: "~devops::<stage>"
+owning-stage: "~devops::verify"
 participating-stages: []
 toc_hide: true
 ---
@@ -103,24 +104,42 @@ Job routing decisions can consider network topology when assigning jobs to runne
 
 #### Core Features
 
-- **Bidirectional KAS-Runner gRPC Streaming**: Persistent KAS-Runner connections replace HTTP polling
+- **Bidirectional KAS-Runner gRPC Streaming**: Long running Runner->KAS reverse tunnel connections replace HTTP polling
 - **Spillover Algorithm**: Higher priority runners get first choice within capability groups
 - **Admission Control**: gRPC-based access restrictions and resource quotas
-- **Direct Log Streaming**: Job logs stream directly to GitLab, not through KAS proxy
+- **Direct Log Streaming**: Job logs stream directly to GitLab, not through KAS
 
 #### gRPC Protocol
 
-- Bidirectional streaming service between runners and KAS
-- Runner messages: registration, job requests, status updates, capacity metrics
-- KAS messages: job assignments, wait responses for spillover control, autoscaling signals
-- Uses runner credentials plus machine_id for individual runner tracking
+Runner makes two RPCs to KAS:
+
+- Registration/heartbeat/status update RPC.
+  Carries all information about the Runner and lets KAS know there is still such a Runner with certain capabilities and capacity available
+- Reverse tunnel connections.
+  All communication from KAS to Runner happen via these tunnels.
+  KAS RPCs: job assignments, wait responses for spillover control, autoscaling signals
+
+All Runner->KAS RPCs use Runner credentials plus machine_id for individual runner tracking.
+
+#### Job Retrieval
+
+- When a KAS instance receives a runner registration RPC, the instance broadcasts via Redis that it is handling this runner from now on
+  and all other KAS instances stop polling for this runner id.
+  A Redis lock is used to ensure only a single KAS is polling.
+- KAS polls Rails using the runner credentials for jobs then schedules them on runners according to capabilities and capacity
 
 #### Routing Algorithm
 
+Routing happens based on runner ID.
+i.e. the runner whose credentials were used for polling gets the jobs.
+
 - Priority configuration per capability fingerprint stored in GitLab
 - KAS retrieves configuration through configuration streaming from GitLab
-- Concurrency limits continue to be configured in individual runner config.toml
-- Runner reports concurrency saturation to KAS through bidirectional stream
+- Concurrency limits continue to be configured in individual runner `config.toml`
+- Runner reports concurrency saturation to KAS through registration RPC
+- Runner rejects requests to schedule jobs with `ResourceExhausted` status code if at capacity.
+  This deals with any coordination races and allows KAS to schedule the job to a different runner.
+  Normally this shouldn't happen because KAS is aware of a runner's available capacity
 
 **Spillover Logic**:
 
@@ -132,7 +151,7 @@ Job routing decisions can consider network topology when assigning jobs to runne
 #### Admission Control
 
 - Multiple Controllers: Support multiple admission controllers configured in GitLab for each instance, group and project
-- gRPC Streaming: Controllers establish bidirectional gRPC streaming connections to KAS
+- gRPC Streaming: Controllers establish gRPC reverse tunnel connections to KAS
 - Sequential Processing: Jobs make their way through relevant controllers from instance, to group, to project. All must pass
 - Batch Processing: Controllers can receive batches of jobs for validation decisions
 - Availability-Based: Jobs requiring decisions look for appropriately connected controllers
@@ -164,6 +183,14 @@ Job routing decisions can consider network topology when assigning jobs to runne
 - Distributed runner tracking per capability fingerprint
 - Job tracking with Redis sets for deduplication across KAS instances
 - TTL strategy: longer for runners (config changes infrequently), shorter for jobs (queue changes frequently)
+
+#### Job Retrieval
+
+Same as in Phase 1.
+
+#### Routing Algorithm
+
+Similar to Phase 1, but routing happens based on the capability fingerprint rather than on runner id.
 
 #### Autoscaling Algorithm
 

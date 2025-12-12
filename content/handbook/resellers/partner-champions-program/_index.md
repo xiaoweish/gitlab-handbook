@@ -95,7 +95,7 @@ GitLab Champions enlists, supports, rewards, and recognizes members of the GitLa
 1. Invite the new Champion via email address to be a `Developer` member of the [https://gitlab.com/gitlab-partners-public/gitlab-champions](https://gitlab.com/gitlab-partners-public/gitlab-champions) group.
 1. Create an [onboarding issue](https://gitlab.com/gitlab-partners-public/gitlab-champions/champions/-/issues/new?description_template=New_Champion_Onboarding) in the Champions project for the new Champion with the `New_Champion_Onboarding` template.
 1. Complete the `GitLab Sponsoring SA Tasks` section of the issue
-1. Work with the new gitLab Champion to complete the `Partner Champion Tasks` section of the issue
+1. Work with the new GitLab Champion to complete the `Partner Champion Tasks` section of the issue
 
 ### Champion Offboarding
 

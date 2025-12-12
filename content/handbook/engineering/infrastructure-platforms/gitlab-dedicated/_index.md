@@ -121,15 +121,17 @@ but there are some differences worth noting.
 
 A PCL is manually enforced once the following requirements are met:
 
-1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/3946) describing the PCL period is created.
+1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/10237) describing the PCL period is created.
 2. An MR updating the scheduled PCLs table is approved by the Infrastructure Platforms Engineering Director
 3. Customer changes using Switchboard are prevented for the duration of the PCL.
 
 The following dates are currently scheduled PCLs.
 
-| Dates                                        | Type   | Reason                                            |
-|----------------------------------------------|--------|---------------------------------------------------|
-| 2024-12-23 03:00 UTC -> 2025-01-06 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Platform          | Dates                                        | Type   | Reason                                            |
+|-------------------|----------------------------------------------|--------|---------------------------------------------------|
+| Dedicated for Gov | 2025-11-26 14:00 UTC -> 2025-12-01 14:00 UTC | Hard   | USA Thanksgiving (Low team member availability)   |
+| Dedicated for Gov | 2025-12-22 14:00 UTC -> 2026-01-12 14:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Dedicated Commercial | 2025-12-22 03:00 UTC -> 2026-01-12 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
 
 Times for the dates without a time specified begin at 09:00 UTC and end the next day at 09:00 UTC.
 
@@ -560,7 +562,7 @@ Epics and child epics should contain the following labels:
 1. A label indicating the phase of the roadmap in which the epic is scheduled to be delivered epic, such as `FY25-Q2`
 1. A scoped `workflow-infra` label
 1. All relevant GitLab Dedicated team labels
-1. If the epic is labeled `workflow-infra::In Progress`, then a health status label should be applied. (`health::on track`, `health::needs attention`, `health:at risk` by the epic DRI. This label is regularly updated as part of status updates.)
+1. If the epic is labeled `workflow-infra::In Progress`, then a health status label should be applied. (`health::on track`, `health::needs attention`, `health::at risk` by the epic DRI. This label is regularly updated as part of status updates.)
 
 #### Workflow labels
 
@@ -663,9 +665,9 @@ as a high priority task that is second only to active incidents:
    - Check the tips below for suggestions on quickly assessing predictions as false positives;
      this is a good way to quickly reduce the number of issues requiring more work
    - If evaluation requires non-trivial investigation over more than a day calendar time,
-     label it `capacity-planning:investigate` and investigate when you have dealt with higher priority capacity planning issues
+     label it `capacity-planning::investigate` and investigate when you have dealt with higher priority capacity planning issues
    - If you assess that it warrants active action in the near future and is not already `capacity-planning::in-progress`:
-      1. Label it `~capacity-planning:in-progress`,
+      1. Label it `~capacity-planning::in-progress`,
       1. Add or update the due date to next week, and
       1. Create a remediation [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new?issuable_template=saturation_risk)
       - Take into consideration whether we have existing remediation options
@@ -673,6 +675,8 @@ as a high priority task that is second only to active incidents:
         or if we will need to add capabilities to handle the particular saturation problem.
         Err on the side of raising an issue for further discussion;
         we can always close it and return to monitoring status.
+      - Any permanent change to a Tenant's environment requires approval
+        from the PM. The remediation issue template has further details.
    - If it's in `capacity-planning::in-progress` check on the remediation issue and ensure it is making progress,
      and update the due-date to be 1 week in the future.
      If remediation has completed,

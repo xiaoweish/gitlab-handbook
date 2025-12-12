@@ -35,23 +35,37 @@ The Deal Desk team's mission is to streamline the opportunity management process
 
 ### What We Do
 
-- Sales Support
-- Troubleshooting Quote Configuration
-- Complex/Non-standard Deal Structure
-- Deal Structure Approval Guidance
-- Month End / Quarter End Reconciliation
+**Quoting**
 
-#### Out of Scope
+- Ensure deal structure aligns with booking policies and compliance requirements
+- Build and validate complex quotes within SFDC/Zuora
+- Review and process standard quotes for accuracy
+- Audit quote approvals and workflow routing
+- Support Private Offer creation in AWS and GCP
 
-- Standard Quote Creation
+**Bookings**
+
+- Review and approve opportunities in Stage 7 based on Quote data and Booking Requirements
+- Validate or override Opportunity Booking metrics (ARR, Amount/TCV, Recurring Amount, ProServ Amount)
+- Ensure booking information accurately reflects final deal terms and system updates
+- Month-end close duties
+
+**Field Sales Support**
+
+- Provide pre- and post-sales system support related to quotes, contracts, opportunities, and bookings
+- Collaborate with cross-functional teams (Billing & AR, Legal, Ecosystems, Fulfillment) to resolve quote or booking discrepancies
+
+**Out of Scope**
+
+- Standard Quote Creation: Sales is expected to be able to create standard Quotes in Zuora CPQ without Deal Desk assistance. Please refer to the [Field Quote Studio](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49?lfrm=srp.0) for more information on quoting in Zuora CPQ.
 - Opportunity Creation
 - Forecast Management
 - RFP/Vendor Form Responses
 - Customer / Partner facing communication
 
-### Who and Where We Are
+### Regional Availability
 
-#### Regional Support
+**Regional Deal Desk Support**
 
 The Deal Desk team is located around the world and will be available during standard business hours within most regions. We operate under a Regional Support Model, meaning, each region (EMEA/APAC/AMER) will receive support from a dedicated regional team of Deal Desk Specialists and Analysts.
 
@@ -67,7 +81,7 @@ Support will be provided based on the following business hours in the respective
 | EMEA          | 8:00AM to 5:00PM (GMT)   |
 | AMER / LATAM  | 7:00AM to 5:00PM (PT)    |
 
-##### Support Model - Public Holidays, Friends & Family Days
+**Support Model - Public Holidays, Friends & Family Days**
 
 Our regional teams do not operate on a 24/7 support model. If your request is submitted after 4:30PM local time, or outside of standard support hours, it may not be reviewed until the following business day. The only exceptions for this are End of Month/End of Quarter. Support hours and availability will be shared in advance of high volume periods through #field-fyi.
 
@@ -75,26 +89,26 @@ Regional Teams observe all local Public/Federal Holidays. There will be no cover
 
 The team also participates in Family & Friends day - there will be very limited coverage on these days.
 
-It is the responsiblity of the Sales team to plan ahead and submit requests prior to regional holidays.
+It is the responsibility of the Sales team to plan ahead and submit requests prior to regional holidays.
 
-#### Regional Structure
+### Regional Structure
 
-As of 2025-08-15, the Deal Desk team is structured as follows:
+As of 2025-10-31, the Deal Desk team is structured as follows:
 
-## Global Leadership
+#### Global Leadership
 
 - **Sr Director, Deal Desk:** Carli Nodari
 
 ---
 
-## Global Process Owners (GPO)
+#### Global Process Owners (GPO)
 
 - **Manager, Deal Desk GPO:** Chris Hannigan
 - **Manager, Deal Desk GPO:** Megan Sykes
 
 ---
 
-## AMER & Public Sector
+#### AMER & Public Sector
 
 - **Manager, Deal Desk:** Haley Nolan
 - **Deal Desk Strategist:** Prathyusha Lakshmipuram
@@ -102,11 +116,11 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 - **Deal Desk Strategist:** Shane Winnyk
 - **Deal Desk Analyst:** Casey Jordan
 - **Deal Desk Analyst:** Sam Tang
-- **Deal Desk Specialist:** A'Jah Watts
+- **Deal Desk Analyst:** A'Jah Watts
 
 ---
 
-## EMEA
+#### EMEA
 
 - **Manager, Deal Desk:** Alessandra Pianti
 - **Deal Desk Strategist:** Tomke Costello
@@ -115,11 +129,11 @@ As of 2025-08-15, the Deal Desk team is structured as follows:
 - **Deal Desk Analyst:** Ariele Scheffel
 - **Deal Desk Analyst:** Dominik Škofić
 - **Deal Desk Analyst:** Holly Yeomans
-- **Deal Desk Specialist:** Olga Kwiatek
+- **Deal Desk Analyst:** Olga Kwiatek
 
 ---
 
-## APAC & Japan
+#### APAC & Japan
 
 - **Senior Manager, Deal Desk:** Guru Kannan
 - **Deal Desk Strategist:** Kriti D'Souza
@@ -159,7 +173,7 @@ In case of a specific opportunity or quote related question please Request Suppo
 
 Deal Desk process updates and announcements will be communicated via #field-fyi, #sales and #sales-support Slack channels.
 
-## Deal Desk Office Hours
+### Deal Desk Office Hours
 
 **Weekly Deal Desk Office Hours are scheduled as follows:**
 
@@ -407,7 +421,7 @@ If you choose to add Annual Payments to a quote, please keep in mind the followi
 The payment capture link functionality is a tool by which Opportunity Owners can send a **credit card** capture link to customers for First Order deals. This ensures a successful payment for new subscriptions, while at the same storing their credit card information for future transactions. Before going into the step by step guide on how to use this tool, please see an outline of the tool below:
 
 - **Deal Type**: The payment capture link tool is only available for First Orders / new subscription deals. This tool is not available for Partner deals. As of April 4th 2024, the the payment capture link flow is **required** for all [SMB $19 Promo](https://about.gitlab.com/pricing/smb-promo/) deals.
-- **Quote Type**: The tool can only be used when **Credit Card** is selected as the payment method when creating **New Subscription** quotes in Quote Studio. 
+- **Quote Type**: The tool can only be used when **Credit Card** is selected as the payment method when creating **New Subscription** quotes in Quote Studio.
 - **Approvals**: Quote has to be submitted for approval & approved or approval not required before payment link can be sent to the customer.
 - **Distribution Method**: The Opportunity Owner sends the link through a **Send Payment Link** button in SFDC, which triggers an email out to the customer with a payment capture link.
 - **Link Expiration**: The payment capture link expires after 72 hours, after which you will need to send another link if the recipient has not entered their details yet. You will be notified on SFDC if this occurs.
@@ -425,7 +439,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 1. Select **Send Payment Link**.
 1. This will send a payment link email with the subject **Set Up Your Secure Automated Credit Card Payments** to the customer. Please see the above linked video for a customer POV.
 1. Once the customer has successfully entered the payment details in the capture link, the quote will be updated confirmation of the capture in the fields **Payment Method Captured** and **Payment Method Capture Date**. If the customer does not enter the enter their details within 72 hours, the link is expired and you will be notifed. You will have to send another link.
-1. The Opportunity cannot be closed until the payment details have been captured. 
+1. The Opportunity cannot be closed until the payment details have been captured.
 
 **FAQ:**
 
@@ -435,7 +449,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 1. **When should I explain to the customer how the payment capture link works?** We advise that you inform the customer ahead of time on how the payment capture link works and that they will not recieve a license until they provide the payment information.
 1. **At what point in the deal should I send the payment capture link?** Assuming you are also sending an order form, please consider the timing of sharing the order form alongside the payment capture link such that it is a smooth process for the customer.
 1. **Do customers using this tool get an invoice? How does it get paid?** All customers using this tool will receive an invoice within 24 hours of the opportunity status being updated to closed won. As the customer is on auto-pay, the payment will typically happen on midnight of the date the invoice is due via the captured credit card.
-1. **Can the payment terms for customers using this tool be Net 30?** Although we highly recommend Due Upon Receipt, it can be Net 30 if the customer is pushing for it. 
+1. **Can the payment terms for customers using this tool be Net 30?** Although we highly recommend Due Upon Receipt, it can be Net 30 if the customer is pushing for it.
 
 ### Quote Creation: Step by Step Guide by Quote Type
 
@@ -514,12 +528,11 @@ H.  **Order Form Generation**
 
 - If no discounts or special terms are requested, click "Generate PDF."
 - If the deal contains discounts that require approval, please submit the quote for approval using the button on the quote. The quote must be approved before the PDF can be generated.
-- **Order Form Manual Edits**
-  - Please note that Sales reps may only generate PDF versions of the Order Form. If you require special wording or other manual edits, please make the request by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.
+- Order Form Modifications: Please note that Sales reps may only generate PDF versions of the Order Form. If you require any changes to the standard Order Form language, please make the request by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
-H.  **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
+#### **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
 
 - Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
@@ -760,7 +773,7 @@ Customers and partners may wish to transact an add-on opportunity ahead of their
 
 When creating a reseller-direct (i.e., one-tier reseller) quote, the `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). There are a few additional requirements specific to reseller-direct quotes:
 
-- **Resale Partner** = Reseller's SFDC account
+- **Resale Partner** = Reseller's SFDC account (Note for AWS or GCP transactions, this Field should include AWS or GCP as the Marketplace hyperscaler. For CPPO or MCPO deals through AWS or GCP, the reseller is added to the MCPO,CPPO, or DSOR Partner Field)
 - **Distributor** = Blank (do not populate)
 - **Quote Template** = Authorized Reseller Quote Template
 - **Invoice Owner** = Reseller's billing account
@@ -776,7 +789,7 @@ Learn more by reviewing the [Ecosystems Program & Quoting Guide](https://gitlab.
 
 - AWS, GCP, and OEM Partner quotes are built similarly to reseller-direct quotes in that the Resale Partner must be populated with the Hyperscaler Cloud Partner's SFDC account and the Invoice Owner/Invoice Owner Contact reflect the Hyperscaler Cloud Partner's billing account/contact. However, these deals do NOT require use of the "(Ecosystem)" SKUs, and the quote template used should be the standard template.
 
-Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
+Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/67c8781694b3e7f4cf88794a?lfrm=srp.0#1) for further information.
 
 ##### Distributor Quotes
 
@@ -883,39 +896,46 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 
 ##### Creating a Professional Services Quote for Standard Services
 
-- Standard services are those for which a SKU exists in Zuora CPQ.
-- Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12 month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor led training offering(s).)
-- For Standard Services, a signed Order Form is sufficient to book the deal. (Note, some customers may also require issuance of a PO)
-- Effective 2025-08-06, if you are selling services through a Channel Partner, you must use the service SKU with "(Ecosystem)" in the SKU name (i.e. "GitLab CI/CD Training - Onsite (Ecosystem)").
-- More information on [Professional Services SKUs](https://about.gitlab.com/services/catalog/)
+- If you are selling a standard PS SKU, this is a templated package with a set scope and number of hours associated to the deliverables that informs off-the-shelf pricing. This does not require any custom scoping or additional SOW terms. The SKU should be added to the Quote in Zuora and included on the Order Form.
+- Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12-month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor-led training offering(s)).
+- For Standard Services, a signed Order Form is sufficient to book the deal. Note: Some customers may also require the issuance of a PO.
+- Effective August 06, 2025, if you are selling services through a Channel Partner, you must use the service SKU with “(Ecosystem)” in the SKU name (i.e., “GitLab CI/CD Training - Onsite (Ecosystem)”).
+- For more information on Professional Services SKUs please see the [GitLab Services Catalog](https://about.gitlab.com/services/catalog/)
 
 ##### Before submitting a Standard Services Opportunity for Closure
 
-- For standard professional services SKUs, only a signed order form is required.
+- For standard professional services SKUs, only a signed Order Form is required.
 
 ##### Creating a Professional Services Quote for Scoped/Custom Education or Services
 
 **General Quoting Instructions**
 
-- Scoped/Custom Education or Services are those that require consultation with the Professional Services team, and require a custom SOW to be drafted and signed by the customer. This includes any Professional Services or Education Services that are not fully prepaid, and any cases where a combination of standard SKU offerings and custom-scoped services are being sold together in a single opportunity.
+- Scoped/Custom Education or Professional Services are those that require consultation with the Professional Services team, and require a custom SOW to be drafted and signed by the customer. This includes any Professional Services or Education Services that are not fully prepaid, and any cases where a combination of standard SKU offerings and custom-scoped services are being sold together in a single opportunity.
 - Scoped/Custom Services must always be quoted on a standalone opportunity, separately from any subscription products SKUs. (i.e.; You may NOT sell a 12 month SaaS Ultimate SKU on the same quote/ opportunity as Scoped/Custom Services).
 - Create a New Business Opportunity and select "Professional Services Only" under "Opportunity Record Type."
 - Create a new subscription quote under the Professional Services opportunity by following the steps above under "new Subscription Quote."
-  - **If the SOW contains purely Professional Services**, select the "GitLab Service Package" SKU. Update the price to reflect the total price on the SOW. **DISREGARD DISCOUNT APPROVALS**.
+  - **If the SOW contains purely Professional Services**, select the applicable GitLab Custom Service SKU:
+    - **Custom Service Package - Fixed Fee ($330 per hour)**: This SKU is to be used when we plan to invoice a customer upfront for a Fixed Fee price that has been scoped with a Services Engagement Manager, based on a set $330/hour bill rate. As a best practice, any negotiated and approved discounts on this SKU should be structured in a way that supports discounting the full List Price of the SOW to a maximum of two (2) decimal places.
+    - **Custom Service Package - Hourly T&M**: This SKU is to be used when we plan to invoice a customer monthly for the hours consumed on a project that has been scoped with a Services Engagement Manager - Time & Materials. This is not the same as our Fixed Fee structure, which is when we invoice a customer for a fixed price up front based on predetermined scope & hours.
   - **If the SOW contains purely Education Services**, select the matching training and/or certification SKUs. Update the price to reflect the total price on the SOW. If you cannot find a match, use the `Custom PS Education Services` SKU.
   - **If the SOW contains a mixture of Professional Services and Education Services**, two separate quotes should be created under the same opportunity.
-    - Create one quote using the `GitLab Service Package` SKU and reflect the Time and Materials value from the SOW.
-    - Create a second quote using the matching training/certification SKU(s).
+    - Create one quote using the correct GitLab Custom Service SKU (Custom Service Package - Fixed Fee ($330 per hour) or Custom Service Package - Hourly T&M) and reflect the List Price and any approved Discounts for this portion of the Services in the SOW.
+    - Create a second quote using the matching Training/Certification/Education Services SKU(s).
     - The sum of the values from these two quotes should equal to the total price on the SOW. **Note: Once this second quote is added, it is likley to overwrite the "Professional Services Value" field against the opportunity. Please ensure that this field continues to reflect the sum of both quotes, in line with the overall SOW.**
   - To determine which portion of the SOW is for Professional Services vs. Education Services, note the following: Education and Services are split out on the SOW in separate sections. The Education portion would display standard SKU names such as "CI/CD Training" and "Admin Training" and will contain a total cost for the full Education portion. The Services portion would be custom, but would often denote "Time and Materials" or "PS Hours" and will contain a total cost for the full Services Portion.
 
-**Note: You do not need to submit the quote for Custom services for approval.** Approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y). The SAE/AE remains responsible for obtaining any approvals required. As well as discounts in price, this also includes increased payment terms. Once approved, the SOW will be sent to the customer for signature, not the quote/order form.
+**Note:**
+
+- Please set up any custom services SKUs on a Quote in SFDC **before** sending a Statement of Work for signature. This will help alleviate potential issues on the backend when incorrect SKUs are set up or discounts are negotiated in a manner that is difficult for us to include in Zuora CPQ. For example, Zuora CPQ discounts are limited to 2 decimal points at the Quote level. This means discounts should be included in the SOW that align with how our Quoting system operates.
+- Discount approvals will be handled by the Engagement Manager via the scoping issue, and any discounts in rate should be handled separately via quote, as per the [Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit#heading=h.dccvx02huo2y).
+- All Custom Service SKUs require approval from Revenue on the Quote to ensure alignment between the SKU & SOW requirements.
+- The SAE/AE remains responsible for obtaining all required approvals. As well as any SKU or discount approvals, this also includes non-standard payment terms. Once approved, the Custom SOW will be sent to the customer for signature.
 
 - To gain support from the Professional Services team with a Custom SOW, initiate a scoping issue using the [Services Calculator](https://services-calculator.gitlab.io/) and work with a Professional Services [Engagement Manager](/handbook/customer-success/professional-services-engineering/engagement-mgmt/).
 
 ##### Before submitting a Scoped/Custom Education or Professional Services Opportunity for Closure
 
-- Ensure that a supporting Quote object has been created with the amount matching the SOW amount (as per above)
+- Ensure that a supporting Quote object has been created with the correct SKU and the amount matching the SOW amount (as per above).
 - Please note that the following items must be attached to the opportunity before it can be Closed Won:
   - SOW signed by **both the customer and GitLab's VP, Revenue Accounting**
   - Cost Estimate (COGS) spreadsheet (Link provided by the PS team)
@@ -1264,7 +1284,7 @@ Deal Desk manages AWS and GCP Private Offer creation and acceptance.
 - **All Private Offer requests must be made by using the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk.** All Private Offer requests must include the following information:
   - Customer's AWS or GCP Billing ID
   - Customer Contact name and email address
-  - Alliance margin
+  - For MCPO/CPPO Add-On Opportunities on the Legacy Standard Product Catalog Only: Because these Quotes have yet to migrate to the new Ecosystem Product Catalog with a separate Partner Margin identified on the Quote, please confirm the Partner Margin in the Private Offer Case request. Failure to do so may delay processing.
   - For GCP deals Mode of payment(Prepay or Postpay) should be confirmed when making a private offer request
     - Note: This contact must have the necessary permissions to accept the Private Offer in the marketplace
 - After a Private Offer request is made, Deal Desk will review the request and confirm the quote is tagged appropriately for AWS/GCP and confirm the Order Form acceptance section also includes AWS or GCP marketplace language.

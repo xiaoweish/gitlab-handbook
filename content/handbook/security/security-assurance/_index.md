@@ -6,7 +6,7 @@ title: "Security Assurance"
 
 ## <i class="fas fa-rocket" id="biz-tech-icons"></i> Security Assurance Mission and Vision
 
-Our mission is to provide a high level of assurance that Gitlab (the platform and company) is secure.  
+Our mission is to provide a high level of assurance that GitLab (the platform and company) is secure.  
 
 Our vision is to be a trusted sales enablement partner that is recognized internally and externally for its collaborative and transparent security assurance program, powered by AI and automation. This will be achieved through 10 strategic objectives:
 

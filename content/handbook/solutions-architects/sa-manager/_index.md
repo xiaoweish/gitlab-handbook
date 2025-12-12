@@ -11,7 +11,7 @@ Please refer to [SA Manager Operating Rhythm Template](https://docs.google.com/s
 
 ### FY26 Solutions Architecture leading KPIs
 
-[To align with the company objectives](https://docs.google.com/document/d/1ZLQA5aj--2gxkcGRI-MakRwE2tpGtbZl0DEA7BDAd4I), SA is targeting POV and SA Validated Tech Evaluation with rates (e.g., technical wins and not necessarily opportunity wins). 
+[To align with the company objectives](https://docs.google.com/document/d/1ZLQA5aj--2gxkcGRI-MakRwE2tpGtbZl0DEA7BDAd4I), SA is targeting POV and SA Validated Tech Evaluation with rates (e.g., technical wins and not necessarily opportunity wins).
 
 1. **CSPs created and reviewed with customer on 100% of [qualifying opportunities](/handbook/solutions-architects/sa-practices/customer-success-plan/#opportunity-thresholds-for-creating-and-reviewing-mutual-customer-success-plans)**
 2. **90% technical win rate for [SA Validated Technical Evaluations](/handbook/solutions-architects/processes/activity-capture/sfdc-logging/#sa-validated-tech-evaluation)**
@@ -22,7 +22,7 @@ Please refer to [SA Manager Operating Rhythm Template](https://docs.google.com/s
 ### Available Reports and Dashboards
 
 - [CQ Hygiene metrics dashboard](https://10az.online.tableau.com/#/site/gitlab/views/CommandPlanCompletionReviewsRLSenabled/HygieneMetrics-CQ?:iid=1) - contains CSP and CSP review percentages for open opportunities in the CQ.
-- [CSP Rates Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/RolesResponsibilitesMetrics/CSPRates?:iid=1) - Provides CSP creation and reviews against our targets for all qualifying opportunities. 
+- [CSP Rates Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/RolesResponsibilitesMetrics/CSPRates?:iid=1) - Provides CSP creation and reviews against our targets for all qualifying opportunities.
 - [CSP Exceptions](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000EPfG62AL/view?queryScope=userFolders) - A list of opportunties with CSP exceptions and the associated reason for the current FY
 - [POV and SA Tech Eval Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/RolesResponsibilitesMetrics/POVsTechEvals?:iid=1) - Provides POV an tech eval win rates against targets, tracking hygiene, and other related information.
 - [Global Top Deal Review Sheet](https://docs.google.com/spreadsheets/d/1mcqOAJEvfUcA0pznusA-jiBV_3_suGqN9F_AKXAAUfs/edit?gid=695806319#gid=695806319) - Provides details for all opportunities over 100K Net ARR, including SA engagement information.  (AMER and EMEA also have their own versions of this sheet)
@@ -31,7 +31,7 @@ Please refer to [SA Manager Operating Rhythm Template](https://docs.google.com/s
 - [SA Activity Dashboards (Legacy)](https://10az.online.tableau.com/#/site/gitlab/workbooks/2105107/views) - Dynamic dashboards for exploring SA activity, opportunity, and individual performance trends.
 - [Rattle boards](https://board.gorattle.com/) are also availble to view and edit salesforce data in-grid.
 - [IC Facing Opportunity Hygiene Salesforce Dashboard](https://gitlab.lightning.force.com/one/one.app#eyJjb21wb25lbnREZWYiOiJkZXNrdG9wRGFzaGJvYXJkczpkYXNoYm9hcmQiLCJhdHRyaWJ1dGVzIjp7ImRhc2hib2FyZElkIjoiMDFaUEwwMDAwMDJWWkExMkFPIiwiZGlzcGxheU1vZGUiOiJlZGl0In0sInN0YXRlIjp7fX0%3D)  Provides visibility into CSPs, POVs, active opportunities, feasibility ratings, and SA "next steps."
-    
+
 ### Activity Review
 
 As part of the regular rhythm of business, it is important to review activities related to Prospect and Customer Engagements.  This ensure our data is adequate for driving our KPIs as well as deriving insights to improve our execution.
@@ -45,7 +45,7 @@ SA Managers can also add comments (e.g., recognition, pattern matching, assists,
 1. **Primary SA assignment**: For Strategic and Enterprise accounts, review list of Most likely opportunities for the quarter in Clari or SFDC, and ensure Primary Solution Architect Fields are not blank and are accurately assigned, especially as it enters Negotiation Stage.  Once it enters Closing Stage it is too late to change the Primay SA assignment for credit.
 1. **Technical Evaluations Review**: For Strategic and Enterprise accounts, review all opportunities in Stage 3 and ensure all Technical Evaluation fields are appropriately entered by team.
 1. **POV reviews**: Review all opportunities in Stage 3 that should have a POV record in SFDC. Ensure SA created one. Ensure that a POV Collaboration Project with Success Criteria is completed and URL is in the POV record in SFDC. If there is a need to fill out a special Google Sheet or otherwise for a POV opportunities, ensure those are completed.
-1. [**Customer Success Plans**](/handbook/solutions-architects/sa-practices/customer-success-plan/): Review all opportunities in Stage 4 and over 300k to ensure that the needed elements and content that make it a Customer Success Plan are in place. Enquire of SA during 1-1 if it was reviewed with the Customer, and with the CSM (as needed), and set checkbox as appropriate in SFDC.
+1. [**Customer Success Plans**](/handbook/solutions-architects/sa-practices/customer-success-plan/): Review all opportunities in Stage 4 and over 100k to ensure that the needed elements and content that make it a Customer Success Plan are in place. Enquire of SA during 1-1 if it was reviewed with the Customer, and with the CSM (as needed), and set checkbox as appropriate in SFDC.
 1. [**Marketing Event Issue Board**](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/marketing-support-requests/-/boards/5503764):  Review and ensure you have responded to the requests in a timely manner.
 1. **Review Gong Recordings**: Reviewing [Gong calls](https://us-81995.app.gong.io/home) regularly can allow for SA Managers to check in and give managers opportunities to provide timely feedback on technical discovery calls or demos. The additional use of [Gong scorecards](/handbook/solutions-architects/sa-manager/gong-scorecards/), with Gong AI analysis, can accelerate feedback cycles for efficiency and iterative improvement. Considering data sovereignity challenges in certain parts of the world and nations, it may not always be possible to review recorded Gong call, that is for regions such as APAC or EMEA. As a result, the SA Manager should collaborate with cross-functional teams and consider joining internal or external meetings instead. This will ensure adherence to sales plans and strategies as well as assistance in key business opportunities. Additionally, by providing leadership on initiatives and opportunities, the SA Manager can share best practises and approaches with the teams and clients.
 1. **Regular syncs with regional sales, CS, partner, and other CRO org leaders**: Meeting regularly with your Regional Sales Director (RD), CS, ecosystem sales, ESA counterparts provides time to discuss regional Team health, review strategic territory deals, and review opportunity close analysis and regional data. It is recommended to use a combination of SFDC Opportunity Records, Tableau Dashboard Data, and to take notes in Google Docs. Every meeting should have an agenda.

@@ -28,7 +28,7 @@ GitLab offers a Flexible PTO policy that empowers team members to take the time 
 
 ### How to Enter PTO in Workday
 
-1. You can enter PTO directly into the Workday app, or through the Workday Slack integration. 
+1. You can enter PTO directly into the Workday app, or through the Workday Slack integration.
 2. Select the day(s) you want to take > Click “Time-Off” > Click “Paid Time Off” > Optional: add a comment > Click “Submit”
 
 **Important**: All team members must log their time away in Workday. To read more about the Workday Module, please refer to: [Workday: Single Source of Truth for Absence](/handbook/people-group/time-off-and-absence/time-away-philosophy/#workday-single-source-of-truth-for-absence).
@@ -41,20 +41,20 @@ Please read the [Communicating (& Preparing for) Planned Time Away](/handbook/pe
 
 ### Global Statutory Requirements
 
-As a global company, GitLab is committed to complying with all statutory requirements in the countries where our team members reside. While our Flexible PTO policy often exceeds local requirements, specific entitlements and obligations vary by location. Please refer to your [location-specific policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) for details about statutory minimums, accruals, and carryover rules that may apply to you. Ensuring compliance with these requirements is a shared responsibility between team members and GitLab.
+As a global company, GitLab is committed to complying with all statutory requirements in the countries where our team members reside. While our Flexible PTO policy often exceeds local requirements, specific entitlements and obligations vary by location. Please refer to your [location-specific policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) for details about statutory minimums, accruals, and carryover rules that may apply to you. Ensuring compliance with these requirements is a shared responsibility between team members and GitLab.
 
 ## Public Holiday
 
-### Overview 
+### Overview
 
-As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will **not** be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday.
+As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will **not** be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday. This means **YOU CAN CHOOSE** the public holidays you want to take.
 
 - All team members will see a public holiday accrual balance in Workday.
 - The balance is country specific and was determined based on the local and/or contractual requirements.
 - Balances are reviewed and updated if appropriate annually, based on benchmarked data for “National Holidays”.*
 - The balance must be used within the calendar year, unused public holiday balances will **not** rollover to the following calendar year.
 
-***Note*** *: Contractors of GitLab IT BV are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a documented allocation of public holiday days annually as part of our commitment to supporting all team members. This allocation will remain at the current level and will not be increased, as it represents our consistent approach for contractors across the organization.
+***Note*** *: Contractors of GitLab GSI (previously IT BV) are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a standardized allocation of 12 public holidays as part of our commitment to supporting all team members. The 12-day allocation matches the weighted average of public holidays globally across countries where team members are employed by GitLab.
 
 {{% details summary="General List of Public Holidays" %}}
 
@@ -89,13 +89,13 @@ For a general list of public holidays by country, follow these steps:
 - All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s [Flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto).
 - Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.
 
-***I still have questions related to public holidays and/or how to categorize my time off, who can I ask?*** Please submit your question to the People Operations team via HelpLab. 
+***I still have questions related to public holidays and/or how to categorize my time off, who can I ask?*** Please submit your question to the People Operations team via HelpLab.
 
 {{% /details %}}
 
 ## Sick Time
 
-*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).*
+*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 ### Overview
 
@@ -104,7 +104,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 - Sick time refers to time away needed to recover from short-term illness or for preventative care.
 - This includes personal illness (such as COVID-19, cold/flu, menstrual pain, surgery).
 - ***But what if I need to care for an ill family member?*** Please follow the [Caregiver Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/#caregiver-sick-time).
-- Except where required by applicable local law, GitLab’s sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance. 
+- Except where required by applicable local law, GitLab’s sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance.
 
 ### Sick Time Eligibility and Coverage
 
@@ -114,7 +114,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 ### Reporting Procedures
 
-*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your [location](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).*
+*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your [location](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 {{% details summary="For Sick Absences 1-5 Consecutive Days" %}}
 
@@ -133,7 +133,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 Sick absences that are 6 days or longer are considered a **leave of absence**.
 
-1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review [statutory benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) you may be eligible for, and walk you through any other next steps.
+1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review [statutory benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Out Sick".
    - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf.
 1. Eligibility for GitLab’s Sick Time policy will require team members to provide evidence, in accordance with local requirements, supporting the need for Sick Leave. Please be aware that the exact documentation required may vary by location (i.e. medical certificate, doctor’s note, fit note, etc.). Please review your employment contract or your country’s Sick Time policy to determine what documentation may be needed.
@@ -160,7 +160,7 @@ Regardless of how much information is shared, managers must never disclose any i
 
 ## Caregiver Sick Time
 
-*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits).* 
+*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective [handbook sections](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits).*
 
 ### Overview
 
@@ -179,7 +179,7 @@ GitLab's caregiver sick time policy supports team members who need time away to 
 
 ### Reporting Procedures
 
-*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.* 
+*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.*
 
 {{% details summary="For Caregiver Sick Absences 1-5 Consecutive Days" %}}
 
@@ -291,7 +291,7 @@ GitLab provides several resources to support team members experiencing grief:
 
 ## Volunteer
 
-### Overview 
+### Overview
 
 GitLab encourages team members to volunteer within their community to take care of others. Volunteer time-off at GitLab falls under our Flexible PTO framework, allowing team members to take time off to support causes that matter to you and your personal commitment to GitLab’s values such as diversity, inclusion and belonging.
 
@@ -308,7 +308,7 @@ GitLab encourages team members to volunteer within their community to take care 
 
 ### Discover GitLab’s Volunteering Opportunities with GiveLab
 
-GiveLab is GitLab’s Team Member Volunteer Program! Read more about how to get involved [here](/handbook/people-group/givelab-volunteer-initiatives/). 
+GiveLab is GitLab’s Team Member Volunteer Program! Read more about how to get involved [here](/handbook/people-group/givelab-volunteer-initiatives/).
 
 ## GitLab Legal Civic Obligations Policy
 

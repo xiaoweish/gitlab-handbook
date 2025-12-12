@@ -5,13 +5,19 @@ description: "This Hands-On Guide demonstrates how to configure testing for a bi
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+With automated builds and controlled Merge Request pipelines in place, your team faced a critical realization: they were building and deploying code without any automated quality checks. The problems became apparent quickly:
+
+- **Bugs Reaching Production**: Code that compiles successfully still contains logical errors that break functionality
+- **No Test Automation**: Developers run tests manually on their local machines, leading to inconsistent coverage
+- **Blocking Pipeline Failures**: When experimental tests fail, they halt the entire pipeline, preventing releases even when core functionality works
+- **Zero Visibility on Code Quality**: Management has no metrics on test coverage or code health
+- **Late Bug Discovery**: Issues are discovered by users in production rather than caught early in development
+
 ## Objectives
 
-- Handling different test types (unit, integration, end to end)
-- Using the `allow_failure` keyword
-- Including a code coverage job
-
-In this lab, we will create a simple testing procedure for our Go application.
+In this lab, you'll implement automated testing in your CI/CD pipeline, including unit tests for your Go application. You'll learn to organize different test types, handle test failures gracefully using the `allow_failure` keyword, and establish the foundation for comprehensive quality gates that catch bugs before they reach production.
 
 ## Task A. Create code and tests
 
@@ -46,7 +52,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 1. In your `ArrayUtils` directory, select **+ > New file**.
 
@@ -78,7 +84,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
       To run these tests, you can use the command `go test array/ArrayUtils`. Let’s see how we can integrate these tests into our CI/CD pipeline.
 
@@ -169,10 +175,14 @@ Generally, tests will run inside of the test stage of a CI/CD process.
 
 1. Navigate to **Build > Jobs**. You will see that the test job is tagged as `Allowed to fail`. This allows you to easily see if a job is allowed to fail or not in a pipeline.
 
+## Postface
+
+With you implementing automated testing, your team shifted from "hope it works" to "know it works" deployments. Unit tests now run automatically on every code commit, catching logical errors and edge cases before code even reaches the build stage. The test stage executes first in the pipeline, ensuring that broken code never wastes resources on unnecessary builds or releases. When the team introduced the `allow_failure` attribute for experimental or non-critical tests, they gained flexibility—allowing pipelines to complete even when optional tests fail, while still maintaining visibility into potential issues through the warning indicators.
+
 ## Lab Guide Complete
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/gitlabcicdhandson).
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

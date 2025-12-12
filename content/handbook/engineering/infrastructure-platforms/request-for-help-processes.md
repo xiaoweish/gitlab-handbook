@@ -5,11 +5,11 @@ description: "Infrastructure Platforms standardized approach to manage RFH issue
 
 ## Background
 
-The Infrastructure Platforms department is restructuring how inbound support requests are handled to help us triage and respond to requests within in a reasonable amount of time. 
+The Infrastructure Platforms department is restructuring how inbound support requests are handled to help us triage and respond to requests within in a reasonable amount of time.
 
 We are trying to create a process that is broad enough that it can be accepted by as many teams as possible.  We are working on rolling it out starting with the Production-Engineering teams, so that we can iterate and improve as we move forward.
 
-Our current model of team members responding to Slack questions in generalized channels is no longer scaling. As an example, the #infrastructure-lounge Slack channel has 800 members and generates approximately 200 messages per month. Without a process we're creating constant interrupts for team members and missing urgent requests in the noise. 
+Our current model of team members responding to Slack questions in generalized channels is no longer scaling. As an example, the #infrastructure-lounge Slack channel has 800 members and generates approximately 200 messages per month. Without a process we're creating constant interrupts for team members and missing urgent requests in the noise.
 
 ## Current Challenges
 
@@ -22,7 +22,7 @@ Our current model of team members responding to Slack questions in generalized c
 
 ### Philosophy
 
-This process should be as generic as possible, leaving as much of the decision making in the individual teams and groups as possible, while still offering guidance on the best way to solve this common problem. 
+This process should be as generic as possible, leaving as much of the decision making in the individual teams and groups as possible, while still offering guidance on the best way to solve this common problem.
 
 It should enable teams with a process and tools that can help, but each team is different and should use the approach that works best for them.
 

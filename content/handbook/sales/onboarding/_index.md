@@ -16,7 +16,7 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 ## Key SQS Details
 
 - [Target Roles](/handbook/sales/onboarding/target-roles/)
-- [Learning Objectives](/handbook/sales/onboarding/sqs-learning-objectives/)
+- [SQS Learning Objectives](/handbook/sales/onboarding/sqs-learning-objectives/)
 - [Sales Onboarding Process](/handbook/sales/onboarding/sales-learning-path/onboarding-process/)
 - [SQS Workshop](/handbook/sales/onboarding/sqs-workshop/)
 - [Graduating from Sales Quick Start](/handbook/sales/onboarding/graduating-SQS/)
@@ -25,9 +25,9 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
-| October 2nd - October 26th, 2025  | AMER / EMEA | Virtual | [SQS 51 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3210) |
 | November 10th - December 5th, 2025  | AMER / EMEA | Virtual | [SQS 52 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3221) |
 | December 2nd - December 17th, 2025  | AMER / EMEA | Virtual | [SQS 53 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3222) |
+| January 12th - January 30th, 2026  | AMER / EMEA | Virtual | [SQS 54 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3251) |
 
 ## Past Sales Quick Start (SQS) Workshops
 
@@ -36,6 +36,7 @@ For a detailed list of SQS Learning Objectives, please visit [this page](/handbo
 
 | DATES | GEO | LOCATION | ISSUE |
 | ------ | ------ | ------ | ------ |
+| October 2nd - October 26th, 2025  | AMER / EMEA | Virtual | [SQS 51 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3210) |
 | September 8th - September 26th, 2025  | AMER / EMEA | Virtual | [SQS 50 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3181) |
 | August 11th - August 26th, 2025  | AMER / EMEA | Virtual | [SQS 49 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3128) |
 | July 7th - July 23rd, 2025  | AMER / EMEA | Virtual | [SQS 48 issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/3107) |
@@ -93,7 +94,8 @@ The onboarding program includes individual role-based learning journeys for AEs,
 - Renewals Managers: [RM Onboarding Handbook](/handbook/customer-success/renewals-managers/rm-onboarding/)
 - Customer Success: [CSM Onboarding Handbook](/handbook/customer-success/csm/csm-onboarding/)
 - Customer Success: [CSE Onboarding Handbook](/handbook/customer-success/csm/segment/cse/cse-tm-onboarding/)
-- Solutions Architects: [SA Onboarding Handbook](/handbook/solutions-architects/sa-onboarding/)
+- Solutions Architects: [SA Onboarding Handbook](/handbook/solutions-architects/sa-enablement/sa-onboarding/)
+- Professional Services: [Professional Services Handbook](/handbook/customer-success/professional-services-engineering/)
 - Sales and Business Development - [SDR & BDR Onboarding (Tanuki Tech) Handbook](/handbook/marketing/sales-development/tanuki-tech/)
 
 **Click on a link below to begin your role based e-learning journey.**
@@ -103,6 +105,7 @@ The onboarding program includes individual role-based learning journeys for AEs,
 - Solutions Architect - [Solutions Architect (SA) Onboarding Journey](https://university.gitlab.com/learn/learning-path/solutions-architect-sa-onboarding-journey)
 - Customer Success Management: [(CSM) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
 - Customer Success Management: [(CSE) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
+- Professional Services: [(EM) Engagement Manager Accreditation](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/engagement-manager-accreditation)
 - Sales Development - [Inbound (SDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Inbound%20(SDR)%22%5D) or [Outbound (BDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Outbound%20(BDR)%22%5D)
 - All Other Roles - [Sales Quick Start](https://university.gitlab.com/learn/course/sales-quick-start)
 

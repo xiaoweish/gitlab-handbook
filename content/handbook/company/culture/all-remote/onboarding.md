@@ -59,7 +59,7 @@ In an all-remote setting where team members are possibly working from a variety 
 
 1. [GitLab onboarding](/handbook/people-group/general-onboarding/)
 1. [Guide for starting a remote job](getting-started/)
-1. [Adopting a self-service and self-learning mentality](self-service/)
+1. [Adopting a self-service and self-learning mentality](/handbook/company/culture/all-remote/)
 
 ### Technical requirements for all-remote onboarding
 
@@ -79,8 +79,8 @@ Crucially, when there are issues with onboarding, new team members may not feel 
 
 **Additional resources:**
 
-1. [All-remote management](management/)
-1. [Tools that enable remote teams](resources/#tools-that-enable-remote-teams)
+1. [All-remote management](/handbook/company/culture/all-remote/)
+1. [Tools that enable remote teams](/handbook/company/culture/all-remote/)
 1. [3 things I learned in my first month at GitLab](https://about.gitlab.com/blog/2016/11/02/three-things-i-learned-in-my-first-month-at-gitlab/)
 
 ### Social requirements for all-remote onboarding
@@ -98,7 +98,7 @@ In an all-remote company, it's important to encourage [informal communication](i
 **Additional resources:**
 
 1. [Building and reinforcing a sustainable culture](building-culture/)
-1. [Considerations for in-person interactions in a remote company](in-person/)
+1. [Considerations for in-person interactions in a remote company](/handbook/company/culture/all-remote/)
 1. [Social slack channel ideas](/handbook/communication/chat#social-groups)
 
 ## The importance of the onboarding process
@@ -115,18 +115,18 @@ Onboarding is the official process of integrating new team members into an organ
 
 Onboarding is an investment in the long term success of new hires and in the company as well. Studies show that [87% of team members are less likely to leave a company](https://totalteambuilding.com.au/the-positive-impact-of-team-building/) when they feel engaged. Companies that invest in onboarding report [54% more productivity](https://www.myshortlister.com/insights/employee-onboarding-statistics) from new hires.
 
-When [hiring in an all-remote organization](hiring/), a cohesive onboarding process is especially important because not only do you have to give new hires the information they need to do their jobs, you have to empower them to think remotely as well. Remote onboarding relies heavily on [documentation](management/#scaling-by-documenting), anticipating the needs of new team members, and a dedication to continuously improving the process based on feedback.
+When [hiring in an all-remote organization](/handbook/company/culture/all-remote/), a cohesive onboarding process is especially important because not only do you have to give new hires the information they need to do their jobs, you have to empower them to think remotely as well. Remote onboarding relies heavily on [documentation](/handbook/company/culture/all-remote/), anticipating the needs of new team members, and a dedication to continuously improving the process based on feedback.
 
 ## Remote onboarding best practices
 
 - **Outline work logistics and expectations.**
-At GitLab, we believe the best way to operate is by [documenting](management/#scaling-by-documenting) processes, guides, solutions, how-tos, and policies. Be sure to empower remote workers to  adopt [remote-first communication and workflow practices](how-to-work-remote-first/).
+At GitLab, we believe the best way to operate is by [documenting](/handbook/company/culture/all-remote/) processes, guides, solutions, how-tos, and policies. Be sure to empower remote workers to  adopt [remote-first communication and workflow practices](/handbook/company/culture/all-remote/).
 
 - **Identify employee concerns and answer questions.**
 GitLab is committed to [transparency](/handbook/values/#transparency). This value gives team members access to a great deal of visibility to what is going on throughout the organization. However, it does not negate the need to invite employees to ask questions.
 
 - **Add some excitement.**
-In addition to the [incredible benefits of all-remote work](remote-benefits/), getting to network and interact with their team, whether remote or [in-person](in-person/) is part of what makes work fun and exciting - especially in an all-remote [culture](/handbook/company/culture/).
+In addition to the [incredible benefits of all-remote work](remote-benefits/), getting to network and interact with their team, whether remote or [in-person](/handbook/company/culture/all-remote/) is part of what makes work fun and exciting - especially in an all-remote [culture](/handbook/company/culture/).
 
 Here's our list of more than 20 ways to participate in a happy, healthy [informal work culture](informal-communication/).
 
@@ -179,7 +179,7 @@ Best practices for effective onboarding include clear **communication**. A few w
 
 ### Remote first company culture
 
-For many, building a [remote first culture](how-to-work-remote-first/) is challenging, but worthwhile. **Culture is the barometer of how well an organization is communicating and reinforcing its values**.
+For many, building a [remote first culture](/handbook/company/culture/all-remote/) is challenging, but worthwhile. **Culture is the barometer of how well an organization is communicating and reinforcing its values**.
 
 Culture is created when a company's values are prescriptively articulated and visibly [reinforced](/handbook/values/#how-do-we-reinforce-our-values) through elements such as [discretionary bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses) and linking promotions to values.
 
@@ -211,7 +211,7 @@ That flexibility is unique to the all-remote environment, as those who prefer a 
 
 The onboarding process should be empowering. At GitLab, if a new hire gets stuck during onboarding, they are encouraged to update the handbook, record a video to help others who may encounter the same obstacle, and contribute to learning and development from day one.
 
-Learn more about our approach to [All-Remote Learning and Development](learning-and-development/#how-do-you-onboard-new-team-members).
+Learn more about our approach to [All-Remote Learning and Development](/handbook/company/culture/all-remote/).
 
 ---
 

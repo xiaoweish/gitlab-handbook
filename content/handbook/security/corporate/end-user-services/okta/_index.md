@@ -42,7 +42,7 @@ Once you’ve signed in to Okta, access your work Gmail and look for a 1Password
 <div class="w3-panel w3-yellow">
   <h3>Important:</h3>
   <p>Follow our [IT Onboarding Guide](/handbook/security/corporate/end-user-services/onboarding101/) closely to ensure that your Okta account is configured correctly</p>
-</div> 
+</div>
 
 GitLab requires all team members to use either Biometrics or a YubiKey as your [Okta authentication](/handbook/security/corporate/end-user-services/onboarding101/onboarding-mobile-devices/#mobile-passkey-and-yubikey-setup)
 

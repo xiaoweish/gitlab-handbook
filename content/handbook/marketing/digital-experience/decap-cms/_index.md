@@ -45,9 +45,9 @@ flowchart TD
 1. Using the language of your choice, select a `Blog - Post` Collection.
 1. Fill in the fields under `Content`. Most fields are required unless otherwise noted. (You may also fill out the `SEO` fields - if you leave them blank, they will populate automatically with the Title and Description from the `Content` section.The last section, `Config`, can optionally be used to change the slug, and set the blog post to be Featured on the blog landing page.)
 1. Click `Save` in the upper right corner.
-1. Check the latest [Merge Requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) in the about.gitlab.com repository. A new merge request titled "Create Blog - Post {title}" will have automatically been created. 
+1. Check the latest [Merge Requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) in the about.gitlab.com repository. A new merge request titled "Create Blog - Post {title}" will have automatically been created.
 1. Within that MR, you will be able to view the review app of your blog post, and tag `@Sgittlen` for approval and merge.
-1. Deleting a non-published post in Decap will end up **closing the MR**. If you are looking for that content, it will remain in the GitLab UI. 
+1. Deleting a non-published post in Decap will end up **closing the MR**. If you are looking for that content, it will remain in the GitLab UI.
 
 Video Tutorials can be found at the following [playlist](https://www.youtube.com/watch?v=91Ul69LrSb4&list=PL05JrBw4t0KoIEZXWugERwHAsR2cEalKl). For assistance, please reach out to `#digital-experience-team` or `#blog` in slack.
 
@@ -127,7 +127,7 @@ Video Tutorials can be found at the following [playlist](https://www.youtube.com
     - Click the `Create MR` button that appears in the bottom corner
 1. Wait for the pipeline to run to view your review app
 
-For a video walkthrough, click [here](https://youtu.be/dN1XZjZmJP0). 
+For a video walkthrough, click [here](https://youtu.be/dN1XZjZmJP0).
 
 ## Events
 
@@ -149,19 +149,19 @@ To add an event to [about.gitlab.com/events/](https://about.gitlab.com/events/),
    - Region - Select the appropriate region for event
    - Industry - (optional) Select an industry, if relevant.
    - Event URL - Add registration URL
-1. Once you are happy with the content, click `Save` at the top of the screen. 
-1. This will automatically create a Merge Request with your changes, which you can use to view the Review App and make any changes. 
+1. Once you are happy with the content, click `Save` at the top of the screen.
+1. This will automatically create a Merge Request with your changes, which you can use to view the Review App and make any changes.
    - To find your merge request, check [this list of open merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests) for the MR titled `Create Event - {{ Your Event Name }}`
-1. Review, approve, and merge your MR to see it live on the website. 
+1. Review, approve, and merge your MR to see it live on the website.
 
 Video Tutorial [available here](https://youtu.be/j3z-smLIZbE)
 
 #### Web IDE
 
 1. Open the Web IDE for [about.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
-1. Create a new `.yml` file in [/content/shared/en-us/events/landing/cards](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content/shared/en-us/events/landing/cards?ref_type=heads) and title it the name event (with no spaces). 
+1. Create a new `.yml` file in [/content/shared/en-us/events/landing/cards](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content/shared/en-us/events/landing/cards?ref_type=heads) and title it the name event (with no spaces).
    - Ex: `connect-sydney-2025.yml`
-1. Fill in the following fields, maintaining the same format for the date: 
+1. Fill in the following fields, maintaining the same format for the date:
 
     ```plaintext
 
@@ -179,3 +179,146 @@ Video Tutorial [available here](https://youtu.be/j3z-smLIZbE)
     ```
 
 1. Create an MR, review, and merge your changes
+
+## Event Landing page
+
+To access a customer case study, visit Decap at about.gitlab.com/admin, and login with your GitLab credentials.
+
+### Creating a new Full Event Landing Page
+
+1. On the Main Dashboard :house:, select `Event - Full Event Pages` from the left hand sidebar. You should see the existing event pages listed.
+1. Click the `New Event - Full Event Pages` button at the top of the page.
+1. Fill in the fields:
+
+- **Config**: URL is the filename/slug of your event. So if you'd like your event to be at `about.gitlab.com/events/my-event-name`, this field should be `my-event-name`
+- **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field.
+- **Content**: These are customizable blocks, which you can click `Add content blocks` and select different types of content from the dropdown. You can delete content blocks, or drag and drop them to reorder. Details on each content block below.
+
+1. Save your changes by clicking Save at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
+1. Visit the list of merge requests and find the one with your Event title.
+1. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
+1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request.
+1. Merge your MR, and the changes will be live on the site after about 15 minutes.
+
+### Content Blocks
+
+#### Hero
+
+![Hero](/images/marketing/digital-experience/hero.png)
+
+- **Header**: The main large bold text. Required.
+- **Description**: Supports markdown. Optional.
+- **Primary & Secondary button**: both are Optional.
+- **Background image**: We only support background images, not images to the side of the content. Use the widget to upload your hero into Cloudinary or choose from an existing hero image in the Events folder.
+
+#### Agenda
+
+![Agenda](/images/marketing/digital-experience/agenda.png)
+
+- **Title**: The overall title (i.e. 'Agenda'). Optional.
+- **Subtitle**: Optional
+- **Agenda**: Select `Add agenda +` to add a session name/time/description and optional registration button. Can also add optional speaker info and headshots.
+- Can add as many agenda items and speakers as necessary.
+
+#### Two Column Block
+
+This contains any number of half-width items. You select what goes in the right column, then what goes in the left column.
+
+- **Config**: Can input an anchor ID to scroll to a section on the page (i.e. #register) or set sticky to true to keep the item at the top of the screen while scrolling.
+- **Nested components**: These are the individual components that you can customize. EventsAccordionWrapper, EventsFormWrapper, EventsImageCard, EventsLightningTalk, EventsScheduleColumns are available and are detailed below.
+
+#### Events Accordion Wrapper
+
+![AccordionWrapper](/images/marketing/digital-experience/accordionwrapper.png)
+
+- **Title**: Title above the accordion
+- **Subtitle**: Supports markdown. Optional
+- Accordion: These are the individual accordion items, containing a header and content that supports markdown.
+- Config: Theme support (i.e. `epic-conference` or `kubecon`
+
+#### Events Form Wrapper
+
+![FormWrapper](/images/marketing/digital-experience/formwrapper.png)
+
+- **Title**: Title above the form
+- **Description**: Supports markdown. Optional
+- Form ID: Marketo form ID. This comes from Marketing Operations - DEx does not build forms
+- Form Name: For tracking and analytics
+- MultiStep: Set to true if the form has been built as a multistep form
+
+#### Events Image Card
+
+![ImageCard](/images/marketing/digital-experience/imagecard.png)
+
+- **Title**: Title on the card (i.e. 'GitLab Booth 722')
+- **Description**: Supports markdown. Optional
+- Image: Select from Cloudinary or upload a new image
+- Button: Optional
+
+#### Events Lightning Talks
+
+![LightningTalks](/images/marketing/digital-experience/lightningtalks.png)
+
+- **Title**: Title above the events
+- **Description**: Supports markdown. Optional
+- **Date**: Regular String. Optional
+- **Items**: Can add the agenda items like name, description, and whether it has a 'Coming Soon' badge and a link (supports JiffleNow tokens)
+
+#### Events Schedule Columns
+
+![ScheduleColumns](/images/marketing/digital-experience/schedulecolumns.png)
+
+- **Header**: Title above the events
+- **Description**: Supports markdown. Optional
+- **Date**: Regular String. Optional
+- **Items**: Can add the agenda items like name, description, and whether it has a 'Coming Soon' badge and a link (supports JiffleNow tokens)
+
+#### Next Steps
+
+![NextSteps](/images/marketing/digital-experience/nextsteps.png)
+
+Default CTA at the bottom of the page. Not required, and not customizable.
+
+## Customer Case Studies
+
+To access a customer case study, visit Decap at [about.gitlab.com/admin](https://about.gitlab.com/admin/), and login with your GitLab credentials.
+
+### Creating a new Customer Case Study
+
+1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order.
+1. Click the `New Customers Case Studies` button at the top of the page.
+1. Fill in the fields:
+
+- **Config**: Size, Region, and Industry dropdowns are used for filtering on the [All Customers page](https://about.gitlab.com/customers/all/)
+- **SEO**: These values are the metadata on the page. Title and Description are required values, and character limits are listed under each field.
+- **Content**: This is what displays on the webpage.
+- **Name**: Company name. This will also create the url by taking the company name, converting it to lowercase, and adding hyphens where any spaces are. i.e. `/my-case-study/`
+- **Logo**: Select `Choose an Image`, and upload the logo to Cloudinary so that it can be used throughout the website
+- **Hero Heading**: The large text that appears above the hero image.
+- **Hero image**: Upload or select an existing image from Cloudinary
+- **Image Attribution**: If the hero image requires a source or credit from a photographer, you can place it here. [Example](https://about.gitlab.com/customers/deutsche-bahn-ag/)
+- **3 Benefits**: will appear above your hero image. Please note that the `icon` should be one of the icons listed [here](https://slippers.gitlab.com/?path=/story/foundations-icons--icons), with the exact spelling/capitalization.
+- **Industry/Location/Solution/Employee count**: Appear below the hero image
+- **3 Stats**: These appear on the left hand side of the page, and move as you scroll.
+- **Headline**: Appears in bold at the top of the article
+- **Summary**: Right below the headline
+- **Quote**: Will have a purple background
+- **Content**: Can have as many sections as you'd like.
+
+1. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
+1. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
+1. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
+1. To make any edits, go back to your Decap file, make your changes, and save them again. The changes will appear in your existing Merge Request.
+1. Merge your MR, and the changes will be live on the site after about 15 minutes.
+
+### Editing an existing Customer Case Study
+
+1. On the Main Dashboard :house:, select `Customers Case Studies` from the left hand sidebar. You should see the existing customer case studies listed in alphabetical order.
+2. Find the Customer Case Study you'd like to edit, and click into it.
+3. Make the edits (see above for which fields correspond to which sections on the page).
+4. Save your changes by clicking `Save` at the top. This will not publish your changes, it simply creates a Merge Request for you to review.
+5. Visit the list of [merge requests](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/merge_requests/?label_name%5B%5D=decap-cms%2Fdraft) and find the one with your Customer Case Study title.
+6. Once the pipeline runs in your MR, check the review app to make sure you're happy with your changes.
+7. Merge your MR, and the changes will be live on the site after about 15 minutes.
+
+Video Tutorial: https://youtu.be/TvUVW4X1Aco

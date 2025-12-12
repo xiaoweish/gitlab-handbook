@@ -1,6 +1,6 @@
 ---
 title: Exceptions and bypass in MR approval policies
-status: proposed
+status: implemented
 creation-date: "2025-05-13"
 authors: [ "@sashi_kumar" ]
 coaches: [ "@theoretick" ]

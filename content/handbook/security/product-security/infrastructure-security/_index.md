@@ -52,10 +52,6 @@ Further details can be found in the [job family description](/job-families/secur
 <td><a href="/job-families/security/infrastructure-security#senior-infrastructure-security-engineer">Senior Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
-<td>Uday Govindia</td>
-<td><a href="/job-families/security/infrastructure-security#senior-infrastructure-security-engineer">Senior Security Engineer, Infrastructure Security</a></td>
-</tr>
-<tr>
 <td>Lizzie Moratti</td>
 <td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
@@ -67,6 +63,10 @@ Further details can be found in the [job family description](/job-families/secur
 <td>Yang Lyu</td>
 <td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
+<tr>
+<td>Joey Wu</td>
+<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+</tr>
 </tbody>
 </table>
 
@@ -74,6 +74,7 @@ Further details can be found in the [job family description](/job-families/secur
 
 1. To request an **infrastructure security review**, please create an issue using [the security review template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=infrasec-security-review)
 1. To request a **production readiness review**, please create an issue using [the production readiness template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=infrasec-production-readiness)
+1. To report a bug or request a change related to **Teleport**, please create an issue using [the teleport issue template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=infrasec-teleport)
 1. For everything else please create an issue using [the generic issue template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=infrasec-other-request)
 
 - Please refrain from `@mention` individuals. Please use the `@gitlab-com/gl-security/product-security/infrastructure-security` handle on GitLab.com instead.

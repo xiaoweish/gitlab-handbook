@@ -7,11 +7,11 @@ description: General guide to resolve personal data removal requests
 
 ## Overview
 
-Personal Data (also known as personally identifiable information) is any data, individually or when combined with other data, that identifies, relates to, describes or is reasonably capable of being associated with or linked to an identifiable natural person, whether directly or indirectly. Personal Data can be sensitive or non-sensitive. 
+Personal Data (also known as personally identifiable information) is any data, individually or when combined with other data, that identifies, relates to, describes or is reasonably capable of being associated with or linked to an identifiable natural person, whether directly or indirectly. Personal Data can be sensitive or non-sensitive.
 
-**Non-sensitive Personal Data** is information such as a public avatar, name, email addresses, company/organization name, job title, country, social media handles and biographic information as well as public user profile information. 
+**Non-sensitive Personal Data** is information such as a public avatar, name, email addresses, company/organization name, job title, country, social media handles and biographic information as well as public user profile information.
 
-**Sensitive Personal Data** is information which, when disclosed, could result in harm to the individual whose privacy has been breached, such as government identification numbers, genetic data, health information, religious affiliation, political affiliation, or photos. Although GitLab does not request or intentionally collect any Sensitive Personal Data, if a user stores such data in a publicly accessible reposity, the data can be publicly accessible via a GitLab.com. 
+**Sensitive Personal Data** is information which, when disclosed, could result in harm to the individual whose privacy has been breached, such as government identification numbers, genetic data, health information, religious affiliation, political affiliation, or photos. Although GitLab does not request or intentionally collect any Sensitive Personal Data, if a user stores such data in a publicly accessible reposity, the data can be publicly accessible via a GitLab.com.
 
 While this list is not exhaustive, these are examples of the different types of Personal Data which could be made available intentionally or non-intentionally.
 

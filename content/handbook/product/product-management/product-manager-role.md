@@ -121,7 +121,7 @@ This includes the entire stack and all its facets. The product team needs to wei
 
 ## Learning and Development for Product Management
 
-We have a library dedicated to collecting and highlighting the best resources to support the growth and success of product managers in doing their job at GitLab as well as beyond, to achieve their long term career goals. We encourage product managers to work with their managers to identify areas for improvement, and leverage the [learning and development for product management](learning-and-development/) resources accordingly.
+We have a library dedicated to collecting and highlighting the best resources to support the growth and success of product managers in doing their job at GitLab as well as beyond, to achieve their long term career goals. We encourage product managers to work with their managers to identify areas for improvement, and leverage the [learning and development for product management](/handbook/company/culture/all-remote/) resources accordingly.
 
 ## Product Manager Onboarding
 

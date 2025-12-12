@@ -124,8 +124,13 @@ Once the vulnerability is remediated, apply the label `FedRAMP::DR Status::Vuln 
 Some types of DR naturally mean that a fix will not be made available (due to vendor analysis of impact) or due to a false positive detection.
 In specific situations, to reduce the burden on development groups of handling issues where no further action will be needed from them, the issue may be closed. These situations are:
 
-- Software vendor has assessed the vulnerability impact, and will not be releasing a security update. These issues have the label `Vulnerability::Vendor Package::Will Not Be Fixed`, and may be closed.
-- False positive detections. Once the DR has been opened providing evidence showing a detection is a false positive and does not impact the project, the issue can be closed.
+##### Software vendor will not release a fix
+
+Software vendor has assessed the vulnerability impact and will not be releasing a security update. These issues have the label `Vulnerability::Vendor Package::Will Not Be Fixed`, and may be closed. The **vulnerability status should be dismissed as "Acceptable risk"**.
+
+##### False positive detections
+
+Once the DR has been opened providing evidence showing a detection is a false positive and does not impact the project, the issue can be closed. The **vulnerability status should be dismissed as "False positive"**.
 
 ## Exceptions
 

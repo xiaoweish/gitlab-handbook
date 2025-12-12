@@ -5,7 +5,7 @@ description: On this page you will find GitLab's leave policies, including GitLa
 
 ## GitLab Parental Leave
 
-*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your [country/state](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
+*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your [country/state](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
 
 ### Eligibility, Entitlement and Planning Your Leave
 
@@ -13,12 +13,20 @@ GitLab's Parental Leave is available for any active team member (regardless of g
 
 GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the child's first birthday or the first anniversary of the adoption. Team members are encouraged to decide for themselves how much time they’d like to take, but there are some parameters to keep in mind when planning your leave:
 
-- We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request. 
-- You may take your Parental Leave all at once or split it into up to three segments.
+- We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request.
+- You may take your Parental Leave all at once or split it into up to three segments. Read more [here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating--preparing-for-planned-time-away) about how you should communicate and prepare for planned time away.
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
   - [GitLab’s Public Holiday](/handbook/people-group/time-off-and-absence/time-off-types/#public-holiday) policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
+
+*As you prepare for your parental leave, please note the following:*
+
+- **No Work Required During Your Leave:** You are not required to log into any GitLab systems, review or approve compensation documents, or respond to any work-related emails or deadlines.
+- **Automated System Emails:** You may receive automated emails from our systems during your leave. **Please disregard these emails** - they do not require any action from you.
+- **Approvals:** Any required approvals will be handled by the team or when you return from leave. You will not be disadvantaged for being unable to complete approvals during your protected leave period, and your compensation components will be preserved and addressed appropriately upon your return.
+
+If you have questions before your leave begins, please contact leaves@gitlab.com.
 
 ### Supplement with Paid Time Off
 
@@ -33,7 +41,7 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 ### How to Initiate Your Leave
 
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
-1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
+1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
 - This request will route to the Absence Management team who will gather information and next steps relevant to your location. You can expect to receive an email within 48 hours of your submission (please keep in mind that this may vary depending on your timezone).
 - **We understand that babies arrive on their own schedule!** If you need to change your leave dates, please contact the Absence Management team to make those edits, as team members cannot edit dates themselves once the request has been approved in Workday.
@@ -55,7 +63,7 @@ It’s important to acknowledge that returning to work after Parental Leave can 
 
 About a week before your expected return, the Absence Management team will send you a welcome back email which will share resources and ask you to confirm your return to work date. **Please respond by confirming the date you will return.**
 
-More Return-to-work Resources shared [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources).
+More Return-to-work Resources shared [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 ### Returning to Work at 50% Capacity
 
@@ -107,7 +115,7 @@ GitLab is committed to protecting the rights of team members absent from work du
 
 - If any team member believes that they have been subjected to discrimination or retaliation in violation of this policy, immediately contact Team Member Relations for assistance.
 
-Team Members may be eligible for statutory leave under their own country’s [Military Leave policies](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits). GitLab’s Military Leave policy is intended to supplement statutory military leave entitlements provided by the country where team members work.
+Team Members may be eligible for statutory leave under their own country’s [Military Leave policies](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits). GitLab’s Military Leave policy is intended to supplement statutory military leave entitlements provided by the country where team members work.
 
 ### For leaves 31 days or less
 
@@ -149,3 +157,9 @@ Sick absences that are 6 days or longer are considered a leave of absence. You c
 ## Caregiving Sick Leave
 
 Caregiver sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-caregiver-sick-absences-6-consecutive-days).
+
+## Equity Vesting During Leave
+
+Stock vesting is paused after six months of continuous leave and resumes on your first day back at work. Please note that this policy is applied in accordance with applicable local laws and statutory requirements, and may not apply in all locations or to all types of leave globally.
+
+For complete details, please refer to our [Equity policy page](/handbook/total-rewards/stock-options/#equity-policies). If you have questions or concerns about how this applies to your specific situation, please submit a [HelpLab ticket](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=103515bd97680e50a326158de053af6b) to the Stock Admin team directly.

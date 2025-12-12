@@ -3,11 +3,11 @@ title: Knowledge Article Review Process
 description: Reviewing knowledge articles
 ---
 
-This section is provided to help guide you through the Knowledge article review process 
+This section is provided to help guide you through the Knowledge article review process
 
 An Article Review is where we review knowledge articles for accuracy, relevancy and usage.  The Review process typically involves a workflow to make sure everyone stays involved.
 
-**Knowledge Champions** will be assisting with reviews, however, all knowledge authors and contributors can assist. We ALL own the knowledge baase, so its up to ALL of us to ensure content is up to date. If you author an article,  review it. (and that will be part of our review cycle). 
+**Knowledge Champions** will be assisting with reviews, however, all knowledge authors and contributors can assist. We ALL own the knowledge baase, so its up to ALL of us to ensure content is up to date. If you author an article,  review it. (and that will be part of our review cycle).
 
 ## How will it work?
 

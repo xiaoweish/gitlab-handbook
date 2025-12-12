@@ -7,7 +7,7 @@ Technical overview of GitLab's localization infrastructure and engineering proce
 
 ## Iteration Process
 
-We start our iteration on a Tuesday. We release throughout the iteration. Iterations are 2 weeks long. 
+We start our iteration on a Tuesday. We release throughout the iteration. Iterations are 2 weeks long.
 
 See our [Localization engineering iterations here](https://gitlab.com/groups/gitlab-com/localization/-/cadences/).
 
@@ -31,11 +31,11 @@ The Localization team uses the following scope labels to categorize documentatio
 | [Documentation engineering work required for launch](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/?sort=created_date&state=opened&label_name%5B%5D=L10n-docs-engineering%3A%3Alaunch-required&first_page_size=100)| `~"l10n-docs-engineering::launch-required"` |
 | [Documentation engineering work post launch](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/?sort=relative_position&state=opened&label_name%5B%5D=L10n-docs-engineering%3A%3Apost-launch&first_page_size=100)| `~"l10n-docs-engineering::post-launch"`  |
 
-#### Iteration Board #9140637 
+#### Iteration Board #9140637
 
 Board: https://gitlab.com/groups/gitlab-com/localization/-/boards/9140637
 
-Displays all issues with ~"L10n::engineering" label assigned to current [Localization engineering iterations](https://gitlab.com/groups/gitlab-com/localization/-/cadences/)  
+Displays all issues with ~"L10n::engineering" label assigned to current [Localization engineering iterations](https://gitlab.com/groups/gitlab-com/localization/-/cadences/)
 
 #### Docs Engineering (Stream) Boards #7828627
 
@@ -52,10 +52,10 @@ https://docs.gitlab.com/ja-jp/
 
 Translated content for https://docs.gitlab.com is pulled from separate `/doc-locale/` directories in the following repositories:
 
-* [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/) 
-* [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/) 
-* [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)  
-* Runner  
+* [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/)
+* [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/)
+* [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)
+* [Runner] (https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/docs-locale)
 * [Charts](https://gitlab.com/gitlab-org/charts/gitlab/-/tree/master/doc-locale/)
 
 ### Translation environments
@@ -71,23 +71,23 @@ Each project within these environments maintains the following branch structure:
 1. **main** Used exclusively for pulling upstream changes into our fork. Do not contribute to this branch.
 2. **main-translation** Used for delivering translations from our Translation Management System (TMS). Do not contribute to this branch.
 
-### Translation Preview 
+### Translation Preview
 
 Our [production fork](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs) of the [docs-gitlab-com](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project includes a dedicated branch for internationalization development:
 
 `main-development` – Our i18n feature development environment that:
 
-* Builds localized documentation routes  
-* Enables review apps using translations from production forks' `main-translation` branches  
+* Builds localized documentation routes
+* Enables review apps using translations from production forks' `main-translation` branches
 * Allows the team to review translations before upstream deployment
 
 The setup is documented in this merge request: [https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs/-/merge_requests/31](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod/gitlab-docs/-/merge_requests/31)
 
 The review app provides a comprehensive testing environment that:
 
-* Consolidates translated content from all five documentation repositories (GitLab, Operator, Omnibus, Runner, Charts)  
-* Maintains production-identical build pipelines  
-* Leverages Hugo's built-in i18n features  
+* Consolidates translated content from all five documentation repositories (GitLab, Operator, Omnibus, Runner, Charts)
+* Maintains production-identical build pipelines
+* Leverages Hugo's built-in i18n features
 * Enables pre-production review of internationalized documentation and feature development
 
 **Note**: The preview doesn't automatically sync with `main-translation` fork updates. To incorporate the latest translation changes, manually trigger a new pipeline.
@@ -96,7 +96,7 @@ The review app provides a comprehensive testing environment that:
 
 The i18n features are now deployed to production. To toggle the translated site:
 
-1. Edit `config/_default/hugo.yaml`  
+1. Edit `config/_default/hugo.yaml`
 2. Change the language setting:
 
 ```yaml
@@ -121,12 +121,12 @@ Localization Engineering helps review MRs that are authored in Decap CMS by the 
 
 We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
 
-* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/). 
+* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/).
 * At the top of each hour, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from master/main branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to its `main-translation` branch.
 
 #### `#Localization-alerts` Slack channel
 
-We've created a public [#localization-alerts](https://gitlab.enterprise.slack.com/archives/C095BS4NLE4) channel where users can subscribe to receive up-to-date information about failures for this [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines). Since this pipeline runs every hour, the channel is designed to only receive failure reports. 
+We've created a public [#localization-alerts](https://gitlab.enterprise.slack.com/archives/C095BS4NLE4) channel where users can subscribe to receive up-to-date information about failures for this [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines). Since this pipeline runs every hour, the channel is designed to only receive failure reports.
 
 ## Localization engineering by partnership with Spartan Software
 
@@ -149,14 +149,14 @@ We use the following scoped labels to track Argo engineering work performed by S
 
 Argo serves as GitLab's centralized localization technology and management infrastructure, encompassing:
 
-* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic via integrations
+* **Request Management System**: centralized intake and tracking of localization requests across all GitLab content types, both manual or automatic through integrations
 * **Translation Management System integrations**: automated connections between GitLab systems and commercial TMS platforms (Phrase, TranslationOS, Contentful, etc.)
-* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystenm for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
+* **[Argo GitLab Agent](https://gitlab.com/gitlab-com/localization/argo-gitlab-agent)**: a purpose-built microservice / component of the Argo ecosystem for specialized localization-related tasks, such as translatable file pre- / post-processing, etc.
 * **[Argo-GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) aka [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/)**: direct integrations with GitLab projects, merge request workflows, and CI/CD pipelines
 
 ### Argo engineering board
 
-The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) board displays all issues with `Argo-Engineering` labels and provides visibility into:
+The [Argo Development board](https://gitlab.com/groups/gitlab-com/localization/-/boards/9354744?label_name[]=Argo-Engineering) displays all issues with `Argo-Engineering` labels and provides visibility into:
 
 * Current development work in progress by Spartan Software
 * Completed enhancements ready for deployment by using relevant [milestones](https://gitlab.com/groups/gitlab-com/localization/-/milestones)
