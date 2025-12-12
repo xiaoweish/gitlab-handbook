@@ -18,54 +18,52 @@ graph TB
     subgraph "GitLab.com Deployment Path"
         E --> F[Deployer Pipeline Triggered]
         
-        F --> G[Deploy to Staging Canary<br/>gstg-cny]
-        F -.Parallel.-> H[Deploy to Staging Ref<br/>gstg-ref<br/>Sandbox Testing]
+        F --> G["Deploy to Staging Canary<br/>gstg-cny"]
+        F -.Parallel.-> H["Deploy to Staging Ref<br/>gstg-ref<br/>Sandbox Testing"]
         
-        G --> I[Full Tests (non-blocking)<br/>gstg-cny]
-        G --> J[Smoke Tests target Main Stage (blocking)<br/>gstg-cny]
-        G --> K[Smoke Tests target Canary Stage (blocking)<br/>gstg-cny]
-        I --> J[Deploy to Production Canary<br/>gprd-cny]
+        G --> I["E2E Smoke Tests<br/>targeting gstg-cny (blocking)"]
         
-        J --> K[Smoke Tests target Main Stage<br/>gstg-cny]
-        J --> L[Smoke Tests target Canary Stage<br/>gstg-cny]
-        K --> L[Wait Period<br/>30 minutes]
+        I --> J["Deploy to Production Canary<br/>gprd-cny"]
+        
+        J --> K["E2E Smoke Tests<br/>targeting gprd-cny (blocking)"]
+        
+        K --> L["Wait Period<br/>30 minutes"]
         
         L --> M[Manual Promotion]
         
-        M --> N[Deploy to Staging<br/>gstg]
-        M --> O[Baking Period<br/>30 minutes]
+        M --> N["Deploy to Staging<br/>gstg"]
+        M --> O["Deploy to Production<br/>gprd"]
         
-        N --> P[E2E Tests<br/>gstg]
+        N --> P["E2E Smoke Tests<br/>targeting gstg (blocking)"]
+        P --> Q[Production Checks]
+        Q --> O
         
-        O --> S[Production Checks]
-        S --> T[Deploy to Production<br/>gprd]
-        
-        T --> U[Live on GitLab.com]
+        O --> R[Live on GitLab.com]
     end
     
     subgraph "Self-Managed Release Path"
-        E --> V[Merged to main branch]
-        V --> W[Monthly release cycle<br/>3rd Thursday of month]
-        W --> X[Create stable branch<br/>e.g., 17-2-stable-ee]
-        X --> Y[Tag version<br/>e.g., v17.2.0]
-        Y --> Z[Build release packages<br/>Omnibus, Docker, etc.]
-        Z --> AA[Publish to packages.gitlab.com]
-        AA --> AB[Available for Self-Managed<br/>installations]
+        E --> S[Merged to main branch]
+        S --> T["Monthly release cycle<br/>3rd Thursday of month"]
+        T --> U["Create stable branch<br/>e.g., 17-2-stable-ee"]
+        U --> V["Tag version<br/>e.g., v17.2.0"]
+        V --> W["Build release packages<br/>Omnibus, Docker, etc."]
+        W --> X[Publish to packages.gitlab.com]
+        X --> Y["Available for Self-Managed<br/>installations"]
         
-        Y --> AC[Patch releases<br/>Twice monthly]
-        AC --> AD[Tag patch version<br/>e.g., v17.2.1]
-        AD --> Z
+        V --> Z["Patch releases<br/>Twice monthly"]
+        Z --> AA["Tag patch version<br/>e.g., v17.2.1"]
+        AA --> W
     end
     
     subgraph "Documentation Updates"
-        E --> AE[Docs updated on main]
-        AE --> AF[Deployed to docs.gitlab.com<br/>within 1 hour]
-        X --> AG[Stable branch docs<br/>e.g., docs.gitlab.com/17.2/]
+        E --> AB[Docs updated on main]
+        AB --> AC["Deployed to docs.gitlab.com<br/>within 1 hour"]
+        U --> AD["Stable branch docs<br/>e.g., docs.gitlab.com/17.2/"]
     end
 
-    style U fill:#1f77b4
-    style AB fill:#ff7f0e
-    style AF fill:#2ca02c
+    style R fill:#1f77b4
+    style Y fill:#ff7f0e
+    style AC fill:#2ca02c
     style H fill:#9467bd
 ```
 
