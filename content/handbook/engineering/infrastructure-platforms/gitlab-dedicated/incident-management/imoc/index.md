@@ -188,7 +188,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 | **Infrastructure**     | GCP, continuous deployment | AWS, maintenance windows         |
 | **Emergency Approval** | [.com process]             | EM+ approval (IMOC)              |
 | **DR/Failover**        | [.com approach]            | Geo failover (30-45 min)         |
-| **Compliance**         | Standard                   | US PubSec FedRAMP restrictions   |
+| **Compliance**         | Standard                   | Dedicated for Gov (PubSec) FedRAMP restrictions   |
 | **Infra Escalation**   | [.com path]                | AWS Enterprise Support           |
 
 ## Critical Decision Scenarios
