@@ -34,7 +34,7 @@ If a free user/group needs information for an investigation their options are:
 
 - Access audit events by either requesting an [Ultimate trial](https://gitlab.com/-/trials/new) or purchasing a subscription.
   Audit events are locked behind a valid subscription, so even GitLab admins are unable to view events of a free group. 
-  The user will need to perform their own investigation using the audit events regardless of if a new license is purchased.
+  The user will need to perform their own investigation using the audit events whether they use a trial or purchase a subscription.
 - Review events from the group activity overview (`https://gitlab.com/groups/<group-name>/-/activity`).
 
 Free users receiving 429 responses should review [GitLab.com rate limits documentation](https://docs.gitlab.com/user/gitlab_com/#rate-limits-on-gitlabcom). 
