@@ -19,10 +19,10 @@ Following these troubleshooting guides for other status codes may still be benef
 ## What layer is rate limiting the request?
 
 All traffic to GitLab.com is subject to rate limiting,
-there are different [limits](/handbook/engineering/infrastructure/rate-limiting/#limits) applied at Cloudflare and within the Application.
+there are different [limits](/handbook/engineering/infrastructure-platforms/rate-limiting/#limits) applied at Cloudflare and within the Application.
 
 **Note:** If you are troubleshooting rate limiting issues for GitLab Pages or Registry,
-see [other rate limits](/handbook/engineering/infrastructure/rate-limiting/#other-rate-limits) for details on how these are configured.
+see [other rate limits](/handbook/engineering/infrastructure-platforms/rate-limiting/#other-rate-limits) for details on how these are configured.
 
 The following diagram should aid you in determining where to look first,
 and for further detail scroll down to the related section.
@@ -77,7 +77,7 @@ flowchart TD
 Sometimes users will see `RateLimit-*` response headers when a request has been rate limited;
 this depends on the layer that has throttled the request.
 For example, Cloudflare does not return a `RateLimit-*` response header.
-This behaviour is better documented in the [Rate Limiting Headers](/handbook/engineering/infrastructure/rate-limiting/#headers) section of the handbook.
+This behaviour is better documented in the [Rate Limiting Headers](/handbook/engineering/infrastructure-platforms/rate-limiting/#headers) section of the handbook.
 
 The presence (or absence) of these headers can be used to signal where to start your investigation,
 as the `RackAttack` rate limits configured in the Application return these response headers on throttled requests.
@@ -227,8 +227,8 @@ then you can refer to the [HAProxy Logging runbook](https://gitlab.com/gitlab-co
 ## Application
 
 There are two main throttling mechanisms in the GitLab Application:
-[RackAttack](/handbook/engineering/infrastructure/rate-limiting/#rackattack) and the
-[ApplicationRateLimiter](/handbook/engineering/infrastructure/rate-limiting/#applicationratelimiter).
+[RackAttack](/handbook/engineering/infrastructure-platforms/rate-limiting/#rackattack) and the
+[ApplicationRateLimiter](/handbook/engineering/infrastructure-platforms/rate-limiting/#applicationratelimiter).
 
 You can observe trends for both using the [Rate Limiting Overview](https://dashboards.gitlab.net/d/rate-limiting-rate-limiting_overview/rate-limiting3a-rate-limiting3a-overview?orgId=1) Grafana dashboard.
 
@@ -241,7 +241,7 @@ You can observe trends for both using the [Rate Limiting Overview](https://dashb
 
 ### RackAttack
 
-If a request is throttled by [RackAttack](/handbook/engineering/infrastructure/rate-limiting/#rackattack) it will contain `RateLimit-*` response headers.
+If a request is throttled by [RackAttack](/handbook/engineering/infrastructure-platforms/rate-limiting/#rackattack) it will contain `RateLimit-*` response headers.
 
 You can filter the [RackAttack logs](https://log.gprd.gitlab.net/app/discover#/view/0026cc97-6b9a-445a-a364-7197e04053a2?_g=()) by:
 

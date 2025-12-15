@@ -71,7 +71,7 @@ In cases of incident remediation, see [Rate Limiting Runbooks](https://gitlab.co
 1. Determine if a rate limit already exists
    - Is there an Application limit for this already? What about Cloudflare?
    - Is it possible an existing limit could be adjusted (higher or lower)?
-   - See [Rate Limiting: Limits](/handbook/engineering/infrastructure/rate-limiting/#limits) for where these limits are configured.
+   - See [Rate Limiting: Limits](/handbook/engineering/infrastructure-platforms/rate-limiting/#limits) for where these limits are configured.
 1. Compare proposed limit with existing limits
    - Will customers be negatively impacted by introducing this limit?
    - Are there risks to our platform if we don't introduce these limits?

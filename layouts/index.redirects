@@ -274,6 +274,10 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
 /handbook/engineering/infrastructure/getting-assistance/ /handbook/engineering/infrastructure-platforms/getting-assistance/ 301
 
+# Rate limiting move to infrastructure-platforms - remove 2026-03-21
+/handbook/engineering/infrastructure/rate-limiting/ /handbook/engineering/infrastructure-platforms/rate-limiting/ 301
+/handbook/engineering/infrastructure/rate-limiting/* /handbook/engineering/infrastructure-platforms/rate-limiting/:splat 301
+
 # DevOps handbook structure reorganization - remove 2026-03-02
 /handbook/engineering/devops/dev/create/ /handbook/engineering/devops/create/ 301
 /handbook/engineering/devops/dev/create/* /handbook/engineering/devops/create/:splat 301
