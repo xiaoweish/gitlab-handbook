@@ -316,12 +316,14 @@ See the [Cross-Functional Prioritization page](/handbook/product/product-process
 
 {{% include "includes/engineering/engineering-allocations.md" %}}
 
-{{% include "includes/engineering/feature-change-locks.md" %}}
-
 Please also note the corresponding [Engineering handbook section](/handbook/engineering/development/principles/#prioritizing-technical-decisions) about the relative importance and prioritization of availability, security, and feature velocity. To ensure we're providing an appropriate focus on security, data loss, and availability, PMs should consider:
 
 - **tracking the appropriate labels for each prioritization category**: Use a standing item to discuss these issues with an engineering manager and ensure you understand the impact of related issues in your area before planning a release.
 - **optimizing for quality once a merge request is ready for review**: This means ensuring that Engineering has sufficient time to meet our [definition of done](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done) - including a [high-quality code review](/handbook/engineering/workflow/code-review/) - without cutting corners to get something into production.
+
+##### Feature Change Locks (FCLs)
+
+A feature change lock shifts a team's focus to reliability work for a timeboxed duration following high severity incidents. When an FCL is enacted, it has potential of impacting existing priorities. The FCL process is driven by engineering. See the detailed process in the [engineering page](/handbook/engineering/#feature-change-locks)
 
 #### Prioritization sessions
 
