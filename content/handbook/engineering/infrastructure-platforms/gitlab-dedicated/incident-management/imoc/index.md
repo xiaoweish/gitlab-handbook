@@ -348,7 +348,8 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 **Training:**
 
-- Geo Failover training (contact @tania for materials)
+- **Geo Failover Runbook:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/geo-failover.md
+- **Geo Failover Fire Drill Training:** https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/fire_drills/drill-failover-operator.md
 - LevelUp course: "GitLab Dedicated IMOC Training" (20-25 min) - to be created
 - Video walkthrough: "Switchboard Customer Notifications" (5 min) - to be created
 
