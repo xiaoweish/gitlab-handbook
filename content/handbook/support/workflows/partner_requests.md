@@ -14,7 +14,7 @@ Partners may create tickets for various reasons, including but not limited to:
 
 - **Testing and internal knowledge building**: Partners using their NFR (Not For Resale) licenses on GitLab.com for internal training, testing or knowledge building may encounter issues or have questions about specific features or functionality.
 
-- **Customer support assistance**: Partners may create tickets to address GitLab concerns raised by customers with GitLab licences, in order to resolve GitLab-related enquiries or issues.
+- **Customer support assistance**: Partners may create tickets to address GitLab concerns raised by customers with GitLab licenses, in order to resolve GitLab-related inquiries or issues.
 
 ## General Workflow
 
