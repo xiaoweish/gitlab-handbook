@@ -89,16 +89,17 @@ To do this, reply with the following:
 > - For non-GDK instances, please see
 >   [our documentation](https://docs.gitlab.com/omnibus/development/setup.html#use-customers-portal-staging-in-gitlab).
 > - For GDK instances:
->   - Ensure that you have a `env.runit` file created in the root directory of
+>   - Ensure that you have a `gdk.yml` file created in the root directory of
 >     your GDK repository.
 >   - It should contain the following contents:
 >
 >     ```bash
->     export GITLAB_LICENSE_MODE=test
->     export CUSTOMER_PORTAL_URL="https://customers.staging.gitlab.com"
+>     env:
+        GITLAB_LICENSE_MODE: test
+>       CUSTOMER_PORTAL_URL: "https://customers.staging.gitlab.com"
 >     ```
 >
->   - After the `env.runit` file is setup, please run `gdk restart`
+>   - After the `gdk.yml` file is setup, please run `gdk restart`
 >   - You should then be able to apply the license to your GDK instance
 >
 > If you get an error that your license key is invalid, this will indicate you
