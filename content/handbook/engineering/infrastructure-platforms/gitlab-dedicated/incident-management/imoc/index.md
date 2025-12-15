@@ -343,7 +343,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 **Dedicated-Specific:**
 
 - [Switchboard Guide](https://console.gitlab-dedicated.com/)
-- [Geo Failover Runbook](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/geo-failover.html)
+- [Geo Failover Runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/geo-failover.md)
 - [DR Preconditions](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/engineering/disaster_recovery/README.md#dr-plan-eligibility)
 
 **Training:**
