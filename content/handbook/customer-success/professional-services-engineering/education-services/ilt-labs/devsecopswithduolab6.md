@@ -47,7 +47,7 @@ Now that we have created our agent, it's time to put it to work.
 
 1. Select the *Duo Demo Custom Agent* from the list of possible agents in the bottom left of the menu.
 
-1.  In the chatbox, write something similar to "Create an issue documenting how our team can be able to deploy our application onto a web server, as well as a merge request to show a potential solution.", and press Enter.
+1. In the chatbox, write something similar to "Create an issue documenting how our team can be able to deploy our application onto a web server, as well as a merge request to show a potential solution.", and press Enter.
 
 1. While the pipeline runs, go to **Automate > Flows** to watch the pipeline in action.
 
