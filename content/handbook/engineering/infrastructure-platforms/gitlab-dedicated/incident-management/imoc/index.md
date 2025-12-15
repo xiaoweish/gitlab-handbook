@@ -60,7 +60,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 **Critical Timing:**
 
-- **S1**: Comms Lead sends customer updates **every 60 minutes maximum. Incident.io has a reminder for this. It may be through GDCMOC zendesk ticket, or Switchboard Incident Comms**
+- **S1**: Comms Lead sends customer updates **every 60 minutes maximum**. Incident.io has a reminder for this. Updates may be sent through GDCMOC zendesk ticket or Switchboard Incident Comms.
 - **S2**: Regular updates based on impact level
 - **Emergency maintenance**: Customer **informed** (not approval-gated) before changes
 
