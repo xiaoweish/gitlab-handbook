@@ -25,17 +25,21 @@ HTTP traffic that doesn't contain the routing key in the URL path is out of scop
 
 These endpoints will be handled under different projects.
 
-## Approach
+TODO: Exhaustive list of claims that are created when we create an organization, a group, a project, or a user.
 
-HTTP Router already implements logic for processing URL path matching logic for implementing the [`/-/http_router/version` routing rule](https://gitlab.com/gitlab-org/cells/http-router/-/blob/eaad1fa68e8fbf768a0a3d1a92a1ddb891fa36af/config/ruleset/session_token.json#L2-10). The remaining work is to:
+## Routes
 
-- Identify all paths we need to support. These can be in Rails, or other services such as Workhorse.
-- Define exhaustive rules that cover all routable paths.
-- Come up with a testing strategy.
+TODO: Add path coverage table.
 
-### Routes
+TODO: Come up with a testing strategy to make sure we covered all paths.
+- Extract a list of routes from rails, check rules for coverage?
+- Plug HTTP router in front of existing test suites?
 
-#### Rails
+### `/-/http_router/version`
+
+HTTP Router already implements logic for processing URL path matching logic for implementing the [`/-/http_router/version` routing rule](https://gitlab.com/gitlab-org/cells/http-router/-/blob/eaad1fa68e8fbf768a0a3d1a92a1ddb891fa36af/config/ruleset/session_token.json#L2-10).
+
+### Rails
 
 Rails defines a significant amount of routes. We'll programmatically extract the list of routes defined in Rails, and define rules that cover them.
 
@@ -78,7 +82,11 @@ GET /api/:version/swagger_doc(.:format) - Swagger compatible API description
 GET /api/:version/swagger_doc/:name(.:format) - Swagger compatible API description for specific API
 ```
 
-##### Workhorse
+### REST API
+
+TODO
+
+### Workhorse
 
 TODO:
 
@@ -86,27 +94,100 @@ TODO:
 - LFS?
 - Others?
 
-##### Others?
+### Others?
 
 TODO:
 
-### Rules
+## Assumptions
 
-Below is an example of a path-based routing rule:
+### We can move top-level groups between organizations
+
+### A user belongs to an organization
+
+### Assumptions about claiming behavior
+
+## Routing Rules
 
 ```json
+[
   {
-    "id": "01_group_path",
+    "id": "o_prefix",
+    "action": "classify",
+    "classify": {
+        "type": "PATH",
+        "value": "${organization_path}"
+    },
+    "match": {
+      "type": "path",
+      "regex_value": "^/o/(?<organization_path>[^/]+)"
+    }
+  },
+  {
+    "id": "groups_prefix",
+    "action": "classify",
+    "classify": {
+        "type": "PATH",
+        "value": "${group_path}"
+    },
     "match": {
       "type": "path",
       "regex_value": "^/groups/(?<group_path>[^/]+)"
-    },
-    "action": "classify",
-    "classify": {
-      "type": "GROUP_PATH",
-      "value": "${group_path}"
     }
   },
+  {
+    "id": "no_reserved_prefix",
+    "action": "classify",
+    "classify": {
+        "type": "PATH",
+        "value": "${top_level_path}"
+    },
+    "match": {
+      "type": "path",
+      "regex_value": "^/(?<top_level_path>[^/]+)",
+      "excluded_prefixes": [
+        "-",
+        ".well-known",
+        "404.html",
+        "422.html",
+        "500.html",
+        "502.html",
+        "503.html",
+        "admin",
+        "api",
+        "apple-touch-icon.png",
+        "assets",
+        "dashboard",
+        "deploy.html",
+        "explore",
+        "favicon.ico",
+        "favicon.png",
+        "groups",
+        "health_check",
+        "help",
+        "import",
+        "jwt",
+        "login",
+        "o",
+        "oauth",
+        "profile",
+        "projects",
+        "public",
+        "robots.txt",
+        "s",
+        "search",
+        "sitemap",
+        "sitemap.xml",
+        "sitemap.xml.gz",
+        "slash-command-logo.png",
+        "snippets",
+        "unsubscribes",
+        "uploads",
+        "users",
+        "v2"
+      ]
+    }
+  }
+]
 ```
 
 The rule above extracts the group path from the URL, looks up the destination cell from `GROUP_PATH` bucket, and proxies the request there. Notable characteristics of the rule processing:
@@ -117,16 +198,8 @@ The rule above extracts the group path from the URL, looks up the destination ce
 
 `*namespace` variable in some paths, such as `/*namespace_id/:project_id` deserves a special mention. The namespace can contain a forward slash if it does not refer to top-level group. For example, `gitlab.com/gitlab-org/cells`. Routing based on the first segment is fine as the child group would be within the same organization. This means we only need claims the paths of top-level namespaces.
 
-#### REST API
+## Topology Service
 
-The REST API can generally be routed using similar rules as described above. As a special case, it accepts both IDs and paths as resource identifiers. For example:
+TODO: For each "type" of classify request, explain the high-level algorithm in finding the cell-id.
 
-- https://gitlab.com/api/v4/projects/2009901
-- https://gitlab.com/api/v4/projects/gitlab-org%2Fgitaly
-
-The router must identify whether this routing key refers to a value in the `PROJECT_ID` or the `GROUP_PATH` bucket. If the value is only numbers, it can be inferred as a `PROJECT_ID`, and otherwise assumed to be a `GROUP_PATH`. If it is a group path, the value should be URL decoded, and the top-level resource `gitlab-org` extracted for classification.
-
-### Testing Strategy
-
-- TODO: Extract a list of routes from rails, check rules for coverage?
-- TODO: Plug HTTP router in front of existing test suites?
+## Example of workflows
