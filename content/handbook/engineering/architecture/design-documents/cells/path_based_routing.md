@@ -10,7 +10,7 @@ toc_hide: true
 
 ## Background Context
 
-The Cells architecture shards the single GitLab instance serving under `gitlab.com` into multiple independent GitLab instances serving under the same domain. [The HTTP Router](../http_routing_service.md) is responsible for routing incoming HTTP requests to the correct cells.
+The Cells architecture shards the single GitLab instance serving under `gitlab.com` into multiple independent GitLab instances serving under the same domain. We call an independent GitLab instance a cell. [The HTTP Router](../http_routing_service.md) is responsible for routing incoming HTTP requests to the correct cells.
 
 [Topology Service](../topology_service.md) contains the routing table storing the routing records. These routing records are also known as claims. The HTTP router needs to identify the target resource of the request in order look up the correct routing records from Topology Service to identify the correct destination cell. The target identifier, or the routing key, can live in different places depending on the request, including the request body, headers or the URL path.
 
@@ -21,7 +21,7 @@ Path-based routing focuses exclusively on routing requests based on information 
 HTTP traffic that doesn't contain the routing key in the URL path is out of scope. For example:
 - The [GitLab Agent for Kubernetes](https://docs.gitlab.com/user/clusters/agent) uses web sockets to communicate with the server side component in GitLab. This is out of scope as the routing key is not in the URL.
 - The [GraphQL API](https://docs.gitlab.com/api/graphql) has a global endpoint at `https://gitlab.com/api/graphql`. This is out of scope as the routing key would be a resource identifier within the query.
-  - TODO: Discuss global endpoints, possible breaking changes to some of them.
+  - TODO: Discuss global endpoints, possible breaking changes to some of them. For example, the endpoint can be changed to `https://gitlab.com/api/graphql/o/organization-name` or `https://gitlab.com/o/organization-name/api/graphql`
 
 These endpoints will be handled under different projects.
 
