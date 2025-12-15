@@ -6,6 +6,8 @@ controlled_document: true
 
 ## GitLab Service Level Agreement - Availability Definition
 
+The following service level agreement applies to SaaS Software purchased or renewed as Ultimate tier on or after 2026-01-01.
+
 ### Service Availability Commitment
 
 GitLab will use commercially reasonable efforts to make the [Covered Experiences](#covered-experiences)
@@ -94,6 +96,25 @@ Where:
 - **"Downtime Minutes"** = Total number of minutes in a calendar month when
   Covered Experiences met the Downtime Minute definition,
   excluding any Excluded Minutes
+
+### Service Credits
+
+If the Monthly Uptime Percentage falls below 99.9%, GitLab Ultimate tier Customers may request (defined below) Service Credits according to:
+
+| Monthly Uptime Percentage | Service Credit | 
+| ---- | ---- | 
+| 99.95% - <99.9% | 5% of monthly fees |
+| < 99.5% | 10% of monthly fees |
+
+### Credit Request Process 
+
+To receive a Service Credit, an eligible customer must:
+
+* Submit a Support request at [support.gitlab.com](https://support.gitlab.com) within thirty (30) days after the end of the affected month;
+* Include all relevant information about when the SaaS Service was unavailable; and
+* Provide in reasonable detail about the attempted access to Covered Experiences
+
+Once received, GitLab will then verify the claim against its own internal monitoring data and, if validated, issue Service Credits against Customer’s next issued invoice. In no event shall an issued Service Credit result in a refund of Fees to Customer.
 
 ### Credit eligibility
 
