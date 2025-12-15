@@ -1,7 +1,7 @@
 ---
-title: "Unified Artifact Registry ADR 003: Content-Addressable Storage with Organization-Scoped Deduplication"
+title: "Unified Artifact Registry ADR 003: Content-Addressable Storage"
 owning-stage: "~devops::package"
-description: "Decision to use SHA256-based content-addressable storage with organization-level deduplication"
+description: "Decision to use content-addressable storage"
 toc_hide: true
 ---
 
@@ -26,13 +26,13 @@ Artifact storage typically involves storing the same content multiple times:
 
 We evaluated three approaches for managing deduplication:
 
-1. **Content-addressable storage (CAS) with organization-scoped deduplication** (chosen)
+1. **Content-addressable storage (CAS)** (chosen)
 2. Instance-wide content-addressable storage
 3. No deduplication (simple storage)
 
 ## Decision
 
-**We will use content-addressable storage (CAS) with SHA256-based identification and organization-scoped deduplication.**
+**We will use content-addressable storage with SHA256-based identification and organization-scoped deduplication.**
 
 All artifacts are identified by their SHA256 content hash, enabling:
 
