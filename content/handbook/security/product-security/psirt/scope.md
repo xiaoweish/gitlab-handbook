@@ -7,7 +7,7 @@ description: PSIRT scope
 
 PSIRT manages and responds to security vulnerabilities identified in GitLab's in-market products and services, and in some cases in experimental and beta features. PSIRT's first priority is critical or high severity issues caused by code defects or design flaws in our products or services that we have confirmed POC exploitability of, followed by lower severity issues that have been reported to GitLab via our bug bounty program and may present brand risk should they be publicly disclosed prior to remediation.
 
-The term “GitLab products/services” in the table below should be understood to be inclusive of all three GitLab platform types, along with components necessary for operation of GitLab features including, but not limited to, LSP, AI Gateway, runners, etc.  PSIRT is also responsible for some non-product technology such as [customers.gitlab.com](http://customers.gitlab.com) as a secondary priority.
+The term “GitLab products/services” in the table below should be understood to be inclusive of all [GitLab platform offerings](https://docs.gitlab.com/subscriptions/choosing_subscription/#choose-an-offering), along with components necessary for operation of GitLab features including, but not limited to, LSP, AI Gateway, runners, etc.  PSIRT is also responsible for some non-product technology such as [customers.gitlab.com](http://customers.gitlab.com) as a secondary priority.
 
 “Report” in this context is limited to the domain of PSIRT (i.e., not Vuln Management output). These reports primarily come from the following sources:
 
@@ -31,7 +31,6 @@ While important to remediate promptly, critical and high severity vuln *reports*
 | :---- | :---- | :---- |
 |  | PSIRT (only):<br>- All Low and Medium vulnerability submissions received through H1; these are currently automatically filed for development<br>- High vulnerability submissions that align to the [Incident Severity table](/handbook/engineering/infrastructure/incident-management/#severities)<br>- Report of high or critical vulnerability in GitLab products/services with no IOC<br>- Report of vulnerability that \*could\* allow account takeover, if root cause is the software, with no indication of active account takeover<br>- Responsibly disclosed report of subdomain takeover<br>- Report of most vulnerabilities in **source code** or **GitLab products/services** with no KEV Report of vuln in an in-scope domain <br>- Any report that isn’t defined in this table | Refer to [PSIRT Case Lifecycle](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/) and [HackerOne Process](/handbook/security/product-security/psirt/runbooks/hackerone-process/) runbooks  |
 |  | PSIRT / SIRT Joint Investigation:<br>- Report of misconfiguration/flaw in production infrastructure<br>- Credentials exposed **by the operation of the software**<br>- Subdomain takeover by malicious or unknown actor | Process to be defined with SIRT when they have an investigation process  |
-| | | |
 | **Heightened Watch** | **Criteria**More urgency than Investigation, but not a full blown Incident. May be upgraded to **Incident** if threat landscape changes (public POC, or IOCs). | **Heightened watch process** |
 |  | - Private disclosure (H1, etc) of critical vulnerability with no public POC or SecOps confirmed IOC’s<br>- Internal identification of critical vulnerability with no public POC or SecOps confirmed IOC’s<br>- Tooling or public identification of a third party / supply chain critical vulnerability on KEV (log4j scenario) | Process to be defined with SIRT<br>PSIRT needs the SecOps Signals Intelligence team to have or build detections \-  if we have no detections we may need to go straight to incident due to lack of visibility.  Once Detections are established, if no IOCs are identified we may revert case to Heightened Watch. |
 | **Incident** | **Criteria** | **Incident process** |
@@ -41,7 +40,7 @@ While important to remediate promptly, critical and high severity vuln *reports*
 
 ### SIRT Scope
 
-PSIRT may receive reports of issues that fall wholly within SIRT scope and will hand these off to the SecOps organization. Any reports that are not caused by a code defect or design flaw for engineering teams to remediate do not require PSIRT involvement other than HackerOn finder management and will be handed off to SIRT to handle according to their internal processes. These include:
+PSIRT may receive reports of issues that fall wholly within SIRT scope and will hand these off to the SecOps organization. Any reports that are not caused by a code defect or design flaw for engineering teams to remediate do not require PSIRT involvement other than HackerOne finder management and will be handed off to SIRT to handle according to their internal processes. These include:
 
 - Leaked credentials/tokens or credentials/tokens exposed in a commit, repository, etc
 - Report of leak of user data NOT caused by product (e.g., credentials of employee stolen by phishing and used to access user data)
