@@ -267,7 +267,7 @@ There is a guide about [developing application limits](https://docs.gitlab.com/d
 
 ##### When implementing application limits
 
-See [Rate Limiting::Managing Limits](/handbook/engineering/infrastructure/rate-limiting/managing-limits/).
+See [Rate Limiting::Managing Limits](/handbook/engineering/infrastructure-platforms/rate-limiting/managing-limits/).
 
 #### Managing data lifecycle and growth
 
