@@ -30,7 +30,7 @@ When responding to partner requests about GitLab.com, follow these guidelines:
   - Issues with GitLab Runners used for the partner's groups or projects.
   - 2FA removal requests for GitLab.com accounts owned by people from partner organizations.
 
-**Note:** For 2FA removal requests, we follow the standard [2FA removal worfflows](/handbook/support/workflows/2fa-removal/).
+**Note:** For 2FA removal requests, we follow the standard [2FA removal workflows](/handbook/support/workflows/2fa-removal/).
 
 ### What we do not support
 
