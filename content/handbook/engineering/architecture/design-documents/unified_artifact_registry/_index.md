@@ -151,7 +151,6 @@ GitLab's current artifact management is fragmented and project-centric, with fun
 
 Enterprise organizations that currently use competing offers and want to:
 
-
 - **Consolidate tools** into GitLab to reduce costs and complexity
 - **Centralize management** of their artifact landscape
 - **Optimize costs** with visibility and AI-powered recommendations
