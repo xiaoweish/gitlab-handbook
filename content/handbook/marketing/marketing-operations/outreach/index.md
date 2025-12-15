@@ -481,6 +481,18 @@ The table below shows calls placed in the last 7 days, per Sales Development tea
 | SDR AMER | [View Positive Calls](https://web.outreach.io/calls?smart_view=25385) | [View Objections](https://web.outreach.io/calls?smart_view=25398) |
 | SDR EMEA | [View Positive Calls](https://web.outreach.io/calls?smart_view=25386) | [View Objections](https://web.outreach.io/calls?smart_view=25397) |
 
+### Sales Development Kaia Playlists
+
+The playlists below showcase calls that are showing great potential. We use our [Claude call rank prompt on our outbound prospecting project](https://handbook.gitlab.com/handbook/marketing/sales-development/#claude-sales-dev-bdrsdr-user-guide) to sort through all calls that have more than 2' duration on Outreach, and then manually screen as a second step. 
+
+Please find the full list on [Outreach Kaia here](https://web.outreach.io/kaia/playlists/101), and a quick description of their ranking below.
+
+| Category | Score | Description |
+|----------|-------|-------------|
+| **BENCHMARK PERFORMANCE** | 75-100 | Deep discovery, Purposeful use of our sales methodologies, differentiated AI positioning, consultative approach, and strong pipeline quality. Minor gaps only. |
+| **GROWTH OPPORTUNITIES** | 50-74 | Surface-level discovery, generic positioning, single-threaded. Solid foundation with specific refinement needs. |
+| **DEVELOPMENT FOCUS** | 0-49 | Skill-building opportunities. Elements like research, pattern interrupts, discovery or trap-setting questions and differentiatiors are present and can ben improved upon. | 
+
 ### Comment Quality Standards
 
 **All authorized commenters must follow these guidelines:**
