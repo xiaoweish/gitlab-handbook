@@ -80,9 +80,14 @@ GET /api/:version/swagger_doc(.:format) - Swagger compatible API description
 GET /api/:version/swagger_doc/:name(.:format) - Swagger compatible API description for specific API
 ```
 
-### REST API
+#### REST API
 
-TODO
+The REST API can generally be routed using similar rules as described above. As a special case, it accepts both IDs and paths as resource identifiers. For example:
+
+- https://gitlab.com/api/v4/projects/2009901
+- https://gitlab.com/api/v4/projects/gitlab-org%2Fgitaly
+
+The router must identify whether this routing key refers to a value in the `PROJECT_ID` or the `GROUP_PATH` bucket. If the value is only numbers, it can be inferred as a `PROJECT_ID`, and otherwise assumed to be a `GROUP_PATH`. If it is a group path, the value should be URL decoded, and the top-level resource `gitlab-org` extracted for classification.
 
 ### Workhorse
 
