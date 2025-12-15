@@ -157,6 +157,7 @@ When priority conflicts arise or Growth needs to move faster than Provision's cu
 **Rationale:** This is trial-specific logic that doesn't affect billing or provisioning. Growth can implement the change, add appropriate tracking, and notify Provision for awareness.
 
 **Process:**
+
 1. Create issue with experiment plan
 2. Implement trial duration logic change
 3. Add analytics tracking
@@ -173,6 +174,7 @@ When priority conflicts arise or Growth needs to move faster than Provision's cu
 **Rationale:** This touches subscription creation and billing integration, which are Provision-owned. The change could impact revenue recognition and requires Provision domain expertise.
 
 **Process:**
+
 1. Create issue in fulfillment-meta
 2. Schedule sync with Provision PM and engineers
 3. Collaborate on design and implementation approach
@@ -189,6 +191,7 @@ When priority conflicts arise or Growth needs to move faster than Provision's cu
 **Rationale:** While this is trial eligibility logic (Growth domain), it could impact sales workflows and may have implications for how leads are routed. Consultation ensures alignment.
 
 **Process:**
+
 1. Post in #s_fulfillment describing the proposed change
 2. Tag Provision PM for input
 3. Quick sync to discuss potential impacts
@@ -203,6 +206,7 @@ When priority conflicts arise or Growth needs to move faster than Provision's cu
 **Rationale:** This is purely additive analytics instrumentation that doesn't change business logic or affect other systems.
 
 **Process:**
+
 1. Implement analytics events following GitLab instrumentation guidelines
 2. Request standard code review from Provision maintainer
 3. Deploy and validate events are firing correctly
