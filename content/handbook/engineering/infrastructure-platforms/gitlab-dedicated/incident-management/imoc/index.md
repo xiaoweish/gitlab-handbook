@@ -69,7 +69,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - Ensure GDCMOC paged immediately for S1/S2 incidents
 - Provide clear status updates GDCMOC can relay to customers
 - Review external RCAs before customer delivery
-- Engage with customers as needed, as specified in [Communications Lead Role in Customer Calls](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/roles/communications-lead/#when-customer-calls-are-needed)
+- Engage with customers as needed, as specified in [Communications Lead Role in Customer Calls](/handbook/engineering/infrastructure/incident-management/roles/communications-lead/#communications-lead-role-in-customer-calls)
 
 ### 3. Technical Decision-Making
 
