@@ -93,9 +93,9 @@ To do this, reply with the following:
 >     your GDK repository.
 >   - It should contain the following contents:
 >
->     ```bash
+>     ```yaml
 >     env:
-        GITLAB_LICENSE_MODE: test
+>       GITLAB_LICENSE_MODE: test
 >       CUSTOMER_PORTAL_URL: "https://customers.staging.gitlab.com"
 >     ```
 >
