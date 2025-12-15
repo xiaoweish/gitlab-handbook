@@ -116,4 +116,4 @@ To be filled once a decision is made on the path and two-phase strategies descri
 - [ADR-002: Organization-Scoped Storage Deduplication](002_organization_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (organization vs instance-wide)
 - [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Shows ~95% of images are not shared across top-level namespaces
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
-- [Cells Design Document](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/)
+- [Cells Design Document](../../cells/)

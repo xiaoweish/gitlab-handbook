@@ -55,7 +55,7 @@ Organizations serve as the primary boundary for:
 
 4. **Organization-wide visibility**: Easily answer "What artifacts does our organization have?" and "What's our total storage cost?" with simple organization-scoped queries instead of expensive cross-group/project aggregations.
 
-5. **Cells architecture alignment**: Organizations are the natural sharding boundary in GitLab's [Cells architecture](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/), enabling clean isolation and independent scaling.
+5. **Cells architecture alignment**: Organizations are the natural sharding boundary in GitLab's [Cells architecture](../../cells/), enabling clean isolation and independent scaling.
 
 6. **Performance**: Organization-scoped operations (API requests, DB queries, GC, backups) have bounded scope and  performance characteristics.
 
@@ -106,5 +106,5 @@ While seeming less disruptive, this approach keeps us limited by hierarchy const
 ## References
 
 - [ADR-002: Organization-Scoped Storage Deduplication](002_organization_scoped_storage_deduplication.md) - Related decision on deduplication scope within organizations
-- [Cells Design Document](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/)
+- [Cells Design Document](../../cells/)
 - [Organizations Development Documentation](https://docs.gitlab.com/ee/development/organization/)

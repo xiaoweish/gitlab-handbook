@@ -56,7 +56,7 @@ This decision applies to all artifact types (Docker images, Maven packages, npm 
 3. **Security isolation**: Organizations cannot reference or access other organizations' storage objects. No information leakage through shared references.
 4. **Simplified garbage collection**: When an organization deletes content, GC only needs to check references within that organization. No cross-organization coordination.
 5. **Disaster recovery**: Organization backups and restores are self-contained. Restoring one organization doesn't depend on other organizations' content.
-6. **Cells alignment**: Alignment with [Cells architecture](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/) where organizations are the sharding boundary. No cross-cell dependencies.
+6. **Cells alignment**: Alignment with [Cells architecture](../../cells/) where organizations are the sharding boundary. No cross-cell dependencies.
 7. **Independent scaling**: Each organization can scale storage independently based on their growth patterns.
 8. **Significant storage savings**: Deduplication within organizations should still provides substantial savings.
 
@@ -103,6 +103,7 @@ Deduplicate artifacts across all organizations on an instance. Identical content
 Store each uploaded artifact independently without any deduplication, even within an organization.
 
 #### Pros
+
 - Simplest implementation with no deduplication logic
 - No reference tracking required
 - Simple cascade deletes
@@ -133,4 +134,4 @@ Store each uploaded artifact independently without any deduplication, even withi
 - [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
 - [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Data showing ~95% of images not shared across namespaces
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242) - Operational challenges with instance-wide approach
-- [Cells Design Document](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/)
+- [Cells Design Document](../../cells/)

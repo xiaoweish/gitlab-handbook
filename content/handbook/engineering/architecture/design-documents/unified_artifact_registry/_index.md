@@ -151,6 +151,7 @@ GitLab's current artifact management is fragmented and project-centric, with fun
 
 Enterprise organizations that currently use competing offers and want to:
 
+
 - **Consolidate tools** into GitLab to reduce costs and complexity
 - **Centralize management** of their artifact landscape
 - **Optimize costs** with visibility and AI-powered recommendations
@@ -169,7 +170,7 @@ This initiative aligns with GitLab's strategic objectives and represents an opti
 
 **Alignment:**
 
-- **[Cells Architecture](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/)**: Organizations serve as the natural sharding boundary, enabling clean isolation and independent scaling. Building at the Organization level ensures native compatibility with this architecture
+- **[Cells Architecture](../cells/)**: Organizations serve as the natural sharding boundary, enabling clean isolation and independent scaling. Building at the Organization level ensures native compatibility with this architecture
 - **AI Integration**: Event-rich foundation from day one enables AI-powered configuration assistance, cost optimization, and predictive capabilities outlined in the [AI-Enhanced Artifact Management vision](https://unified-artifact-management-965acd.gitlab.io/)
 - **Enterprise Positioning**: Directly competes with JFrog and Nexus in the enterprise artifact management market
 - **Platform Consolidation**: Eliminates the need for external artifact management tools
