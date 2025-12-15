@@ -6,7 +6,7 @@ category: GitLab.com
 
 ## Overview
 
-[Open partners](handbook/support/partnerships/open) and [Select partners](handbook/support/partnerships/select) may submit support tickets regarding GitLab.com. This page outlines the workflow and guidelines for handling these requests.
+[Open partners](/handbook/support/partnerships/open) and [Select partners](/handbook/support/partnerships/select) may submit support tickets regarding GitLab.com. This page outlines the workflow and guidelines for handling these requests.
 
 ## Common scenarios
 
@@ -37,6 +37,7 @@ When responding to partner requests about GitLab.com, follow these guidelines:
 We **do not** share any project or group-specific information about customer’s groups or projects.
 
 **Exceptions:**
+
 - We have explicit authorization from the owner of the customer's top-level group on GitLab.com, **OR**
 - The ticket requester (people from partner) is a member of the customer's paid group on GitLab.com
 
