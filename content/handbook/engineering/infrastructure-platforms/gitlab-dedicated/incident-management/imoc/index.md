@@ -102,6 +102,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 - **When**: AWS infrastructure issues
 - **How**: Follow [AWS Enterprise Support escalation process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#escalating-to-aws-enterprise-support)
+- **Reference**: [AWS Enterprise Support Sheet](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/img/GitLab-AWS_Enterprise_Support_Sheet.pdf)
 
 #### Tier 2 / Dev Escalation
 
