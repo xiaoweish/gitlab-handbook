@@ -25,8 +25,6 @@ HTTP traffic that doesn't contain the routing key in the URL path is out of scop
 
 These endpoints will be handled under different projects.
 
-TODO: Exhaustive list of claims that are created when we create an organization, a group, a project, or a user.
-
 ## Routes
 
 TODO: Add path coverage table.
@@ -94,10 +92,6 @@ TODO:
 - LFS?
 - Others?
 
-### Others?
-
-TODO:
-
 ## Assumptions
 
 ### We can move top-level groups between organizations
@@ -105,6 +99,38 @@ TODO:
 ### A user belongs to an organization
 
 ### Assumptions about claiming behavior
+
+When we create an organization, we create an ORGANIZATION_ID claim and a PATH claim.
+When we create a top-level group, we create a GROUP_ID claim and a PATH claim.
+When we create a user, we create a USER_ID claim and a PATH claim.
+When we create a non top-level group, we only create a GROUP_ID claim.
+When we create a project, we only create a PROJECT_ID claim.
+
+#### Example
+
+Let's say we created:
+- An organization o1 in cell-1
+- A group g1 under o1
+- A group g2 under g1
+- A project p1 under g1
+- An organization o2 in cell-2
+- An user u1 in o2
+
+Here's what the `claims` table should look like:
+| bucket_type     | bucket_value | subject_type | cell_id |
+|-----------------|--------------|--------------|---------|
+| ORGANIZATION_ID | <o1.id>      | ORGANIZATION | 1       |
+| PATH            | <o1.path>    | ORGANIZATION | 1       |
+| GROUP_ID        | <g1.id>      | GROUP        | 1       |
+| PATH            | <g1.path>    | GROUP        | 1       |
+| GROUP_ID        | <g2.id>      | GROUP        | 1       |
+| PROJECT_ID      | <p1.id>      | PROJECT      | 1       |
+| ORGANIZATION_ID | <o2.id>      | ORGANIZATION | 2       |
+| PATH            | <o2.path>    | ORGANIZATION | 2       |
+| USER_ID         | <u1.id>      | USER         | 2       |
+| PATH            | <u1.path>    | USER         | 2       |
+
+Notice how we didn't create a PATH claim for g2 and p1.
 
 ## Routing Rules
 
@@ -132,6 +158,42 @@ TODO:
     "match": {
       "type": "path",
       "regex_value": "^/groups/(?<group_path>[^/]+)"
+    }
+  },
+  {
+    "id": "api_groups",
+    "action": "classify",
+    "classify": {
+        "type": "GROUP",
+        "value": "${group_id}"
+    },
+    "match": {
+      "type": "path",
+      "regex_value": "^/api/v4/groups?/(?<group_id>\\d+)"
+    }
+  },
+  {
+    "id": "api_projects",
+    "action": "classify",
+    "classify": {
+        "type": "PROJECT",
+        "value": "${project_id}"
+    },
+    "match": {
+      "type": "path",
+      "regex_value": "^/api/v4/projects/(?<project_id>\\d+)"
+    }
+  },
+  {
+    "id": "api_users",
+    "action": "classify",
+    "classify": {
+        "type": "USER",
+        "value": "${user_id}"
+    },
+    "match": {
+      "type": "path",
+      "regex_value": "^/api/v4/users/(?<user_id>\\d+)"
     }
   },
   {
@@ -189,6 +251,7 @@ TODO:
   }
 ]
 ```
+TODO: Update the explanation of the above rules
 
 The rule above extracts the group path from the URL, looks up the destination cell from `GROUP_PATH` bucket, and proxies the request there. Notable characteristics of the rule processing:
 
@@ -200,6 +263,192 @@ The rule above extracts the group path from the URL, looks up the destination ce
 
 ## Topology Service
 
-TODO: For each "type" of classify request, explain the high-level algorithm in finding the cell-id.
+When Topology Service receives a classify request of type:
+- `PATH`, the value is the top level path. It will search for a `PATH` claim with the matching value.
+- `GROUP`, `PROJECT`, or `USER`, the value is the resource id. It will search for a resource claim with the matching value.
 
 ## Example of workflows
+
+Let's take the same [example](#example) from above.
+
+### Example 1
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/o/<o1.path>/<g1.path>/<p1.path>/-/tree/main
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `o_prefix`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"PATH","value":<o1.path>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=PATH and bucket_value=<o1.path>
+
+### Example 2
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/groups/<g1.path>/<g2.path>/-/work_items
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `groups_prefix`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"PATH","value":<g1.path>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=PATH and bucket_value=<g1.path>
+
+### Example 3
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/api/v4/groups/<g1.id>/-/debian_distributions
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `api_groups`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"GROUP","value":<g1.id>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=GROUP and bucket_value=<g1.id>
+
+### Example 4
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/api/v4/users/<u1.id>/-/starred_projects
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `api_projects`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"PROJECT","value":<p1.id>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=PROJECT and bucket_value=<p1.id>
+
+### Example 5
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/api/v4/users/<u1.id>/-/starred_projects
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `api_users`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"USER","value":<u1.id>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=USER and bucket_value=<u1.id>
+
+### Example 6
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/<g1.path>/<p1.path>/-/tree/main
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `no_reserved_prefix`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"PATH","value":<g1.path>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=PATH and bucket_value=<g1.path>
+
+### Example 7
+
+#### User sends this request to Router
+
+```shell
+curl -X GET \
+router.com/<u1.path>
+```
+
+#### Router matches the request with a rule
+
+The request gets matched with rule `no_reserved_prefix`.
+
+#### Router sends this request to Topology Service
+
+```shell
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"type":"PATH","value":<u1.path>}' \
+     topology.com/v1/classify
+```
+
+#### Topology Service queries `claims` table.
+
+Topology Service searches claim table for row with bucket_type=PATH and bucket_value=<u1.path>
