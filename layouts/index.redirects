@@ -287,3 +287,11 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 # Engineering mentoring pages consolidated - remove 2026-06-05
 /handbook/engineering/mentorship/ /handbook/people-group/learning-and-development/mentor/ 301
 /handbook/engineering/careers/mentoring/ /handbook/people-group/learning-and-development/mentor/ 301
+
+# AI Engineering new organization - remove 2026-03-31
+/handbook/engineering/ai/code-creation/ /handbook/engineering/ai/ai-coding 301
+/handbook/engineering/ai/code-creation/knowledge-graph /handbook/engineering/ai/context-systems/knowledge-graph 301
+/handbook/engineering/ai/code-creation/repository_xray /handbook/engineering/ai/context-systems/repository_xray 301
+/handbook/engineering/ai/code-creation/codebase_semantic_indexing /handbook/engineering/ai/context-systems/codebase_semantic_indexing 301
+/handbook/engineering/ai/code-creation/duo_context_exclusion /handbook/engineering/ai/context-systems/duo_context_exclusion 301
+/handbook/engineering/ai/code-creation/* /handbook/engineering/ai/ai-coding/:splat 301
