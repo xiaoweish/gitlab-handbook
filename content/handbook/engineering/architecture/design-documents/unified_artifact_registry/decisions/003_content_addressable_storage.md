@@ -37,7 +37,7 @@ We evaluated three approaches for managing deduplication:
 All artifacts are identified by their SHA256 content hash, enabling:
 
 - Automatic deduplication within organizations (identical content stored once per organization) - see [ADR-002](002_organization_scoped_storage_deduplication.md)
-- Immutable content paths (integrity verification via content hash)
+- Immutable content paths (integrity verification through content hash)
 - Efficient storage utilization within organizational boundaries
 - Clear integrity verification through hash comparison
 
@@ -61,13 +61,14 @@ artifact_registry/
 ```
 
 Where:
+
 - `org_hash`: SHA256 hash of the organization's ID (immutable identifier) for organization-level isolation
 - `obj_key`: The content identifier (implementation options detailed below)
 - `upload_id`: UUID for temporary upload sessions
 
 While artifacts are identified by their SHA256 content hash for deduplication and integrity verification purposes, the physical storage path implementation for `obj_key` is still being evaluated. Two approaches are under consideration:
 
-1. **Content hash-based paths**: Use the SHA256 hash directly as the object key (e.g., `{hash[0..1]}/{hash[2..3]}/{hash[4..-1]}`)
+1. **Content hash-based paths**: Use the SHA256 hash directly as the object key (for example, `{hash[0..1]}/{hash[2..3]}/{hash[4..-1]}`)
    - **Pros**: Direct mapping between content identity and storage location, simpler debugging
    - **Cons**: Potential information disclosure (hash enumeration), less flexibility for future storage optimizations
 

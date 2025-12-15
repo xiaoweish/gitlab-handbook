@@ -285,6 +285,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 **Goal**: Table stakes for customer adoption, covering ~30% of enterprise use cases with organization-level management.
 
 **Artifact Storage & Management:**
+
 - Multi-format support (Docker, Maven, npm)
 - Content-addressable storage with organization-level deduplication
 - Metadata management
@@ -293,12 +294,14 @@ The implementation follows a three-phase approach prioritized to enable customer
 - GitLab CI metadata embedding (key differentiator)
 
 **Repository Management:**
+
 - Repository types (local/virtual)
 - Typed repositories per format
 - Organization-level repositories (no workspaces)
 - Repository configuration
 
 **Virtual Repositories:**
+
 - Public upstream proxying (Maven Central, npmjs.com, Docker Hub)
 - Shareable upstream configurations
 - Connection testing and health monitoring
@@ -306,11 +309,13 @@ The implementation follows a three-phase approach prioritized to enable customer
 - Credential management for authenticated upstreams
 
 **Access Control:**
+
 - Organization-level RBAC
 - Authentication methods (personal access tokens, deploy tokens, CI/CD job tokens)
 - Visibility controls (public, internal, private)
 
 **Lifecycle Management:**
+
 - Automated retention policies (basic)
 - Expiration management
 - Soft deletion with restoration capability
@@ -318,18 +323,21 @@ The implementation follows a three-phase approach prioritized to enable customer
 - Quarantine management
 
 **Analytics & Observability:**
+
 - Organization dashboard with unified visibility
 - Download tracking
 - Storage usage and trends
 - Basic audit logging
 
 **Integration:**
+
 - RESTful API
 - GraphQL API
 - Native client support (Maven, npm, Docker)
 - CI/CD integration/metadata
 
 **Success Criteria for MVP:**
+
 - Customers can publish and retrieve Docker, Maven, and npm artifacts through organization-level repositories
 - Virtual repositories successfully proxy and cache artifacts from public upstream sources
 - Organization administrators can configure lifecycle policies that apply across all repositories
@@ -342,6 +350,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 **v1.0 Goal**: Expand format support and introduce advanced features to reach ~60% of enterprise use cases.
 
 Key capabilities planned for v1.0 include:
+
 - Additional artifact formats (PyPI, NuGet, RubyGems, Go modules)
 - Workspace support for organizational structure mapping
 - Enhanced virtual repository features (cloud provider integration, multi-upstream aggregation)
@@ -349,6 +358,7 @@ Key capabilities planned for v1.0 include:
 - Enhanced analytics and cost attribution
 
 **Success Criteria for v1.0:**
+
 - Support for 7+ artifact formats with consistent management experience
 - Workspace-based organization enables large enterprises to map their team structure
 - Customers successfully migrate from JFrog/Nexus using automated tooling
@@ -376,6 +386,7 @@ Users can manually publish artifacts to the new registry using native package ma
 After service stabilization, migration capabilities will be introduced to accelerate adoption:
 
 **From External Providers:**
+
 - Bulk import from specific competitors
 - Metadata extraction and preservation
 - Dry-run validation before actual migration
@@ -385,6 +396,7 @@ After service stabilization, migration capabilities will be introduced to accele
 - Dependency resolution validation and pre-flight compatibility checks
 
 **From GitLab Package and Container Registries:**
+
 - Migration tooling to move artifacts from existing GitLab project-level registries to the unified registry
 - Seamless transition path for GitLab customers
 

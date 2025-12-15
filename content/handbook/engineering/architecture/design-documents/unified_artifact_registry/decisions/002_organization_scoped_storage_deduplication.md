@@ -62,7 +62,7 @@ This decision applies to all artifact types (Docker images, Maven packages, npm 
 
 ### Negative
 
-1. **Cross-organization duplication**: Popular content (e.g., Docker base image layers, public npm packages) will be stored multiple times across organizations on the same instance.
+1. **Cross-organization duplication**: Popular content (for example, Docker base image layers, public npm packages) will be stored multiple times across organizations on the same instance.
 2. **Higher total instance storage**: For SaaS instances, total storage across all organizations will be higher than with instance-wide deduplication.
 
 ## Alternatives
@@ -81,9 +81,9 @@ Deduplicate artifacts across all organizations on an instance. Identical content
 
 #### Cons
 
-- **No clear cost attribution**: When multiple organizations share content, calculating each organization's storage usage requires expensive algorithms (reference counting across all orgs, etc.)
+- **No clear cost attribution**: When multiple organizations share content, calculating each organization's storage usage requires expensive algorithms (reference counting across all organizations, and others)
 - **Complex garbage collection**: Deleting content from one organization requires checking if any other organization still references it. This requires cross-organization queries and coordination.
-- **Performance unpredictability**: Storage operations may have unbounded scope, touching multiple organizations. Query performance becomes unpredictable (e.g., cross-partition cascades on deletes).
+- **Performance unpredictability**: Storage operations may have unbounded scope, touching multiple organizations. Query performance becomes unpredictable (for example, cross-partition cascades on deletes).
 - **Security concerns**: Shared storage references between organizations could leak information about what content other organizations are using. Timing attacks possible.
 - **Difficult Cells alignment**: Cross-organization references conflict with Cells sharding by organizations. Would require cross-cell coordination for storage operations.
 - **Complicated disaster recovery**: Restoring one organization may require restoring or coordinating with content from other organizations.
