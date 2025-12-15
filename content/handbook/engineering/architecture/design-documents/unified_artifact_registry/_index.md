@@ -109,11 +109,149 @@ This initiative aligns with GitLab's strategic objectives and represents an opti
 
 ## Proposal
 
-TODO: To be filled based on ADR decisions
+TODO: To be completed based on ADR decisions
 
-## Design and implementation details
+### Architecture Overview
 
-TODO: To be filled based on ADR decisions
+TODO: To be completed based on ADR decisions (architecture diagram, etc.)
+
+### Scalability Requirements
+
+TODO: Document expected usage patterns and performance targets based on current GitLab.com package and container registry metrics.
+
+#### Expected Workload
+
+- API requests per second (with read/write ratio)
+- Database queries per second (and read/write ratio)
+- Peak vs average load characteristics
+
+#### Expected Scale and Performance
+
+- API latency targets (p50, p95, p99)
+- Database query performance requirements
+- Concurrent upload/download capacity
+- Storage scaling projections (1 year, 3 year, 5 year)
+
+#### Expected Enterprise Scale
+
+- Repositories per organization
+- Artifacts per repository
+- Total storage per organization (typical and maximum)
+- Concurrent users per organization
+
+### Phased Implementation
+
+The implementation follows a three-phase approach prioritized to enable customer adoption while building toward GitLab's differentiation capabilities.
+
+#### MVP (Phase 1)
+
+**Goal**: Table stakes for customer adoption, covering ~30% of enterprise use cases with organization-level management.
+
+**Artifact Storage & Management:**
+- Multi-format support (Docker, Maven, npm)
+- Content-addressable storage with organization-level deduplication
+- Metadata management
+- Basic artifact operations (upload, download, delete, tag)
+- Version management
+- GitLab CI metadata embedding (key differentiator)
+
+**Repository Management:**
+- Repository types (local/virtual)
+- Typed repositories per format
+- Organization-level repositories (no workspaces)
+- Repository configuration
+
+**Virtual Repositories:**
+- Public upstream proxying (Maven Central, npmjs.com, Docker Hub)
+- Shareable upstream configurations
+- Connection testing and health monitoring
+- Basic cache management with TTL
+- Credential management for authenticated upstreams
+
+**Access Control:**
+- Organization-level RBAC
+- Authentication methods (personal access tokens, deploy tokens, CI/CD job tokens)
+- Visibility controls (public, internal, private)
+
+**Lifecycle Management:**
+- Automated retention policies (basic)
+- Expiration management
+- Soft deletion with restoration capability
+- Version cleanup
+- Quarantine management
+
+**Analytics & Observability:**
+- Organization dashboard with unified visibility
+- Download tracking
+- Storage usage and trends
+- Basic audit logging
+
+**Integration:**
+- RESTful API
+- GraphQL API
+- Native client support (Maven, npm, Docker)
+- CI/CD integration/metadata
+
+**Success Criteria for MVP:**
+- Customers can publish and retrieve Docker, Maven, and npm artifacts through organization-level repositories
+- Virtual repositories successfully proxy and cache artifacts from public upstream sources
+- Organization administrators can configure lifecycle policies that apply across all repositories
+- API performance meets or exceeds existing package/container registry benchmarks
+- GitLab CI/CD pipelines can seamlessly publish artifacts with embedded metadata
+- Early adopter customers validate the platform with production workloads
+
+#### v1.0 and Beyond
+
+**v1.0 Goal**: Expand format support and introduce advanced features to reach ~60% of enterprise use cases.
+
+Key capabilities planned for v1.0 include:
+- Additional artifact formats (PyPI, NuGet, RubyGems, Go modules)
+- Workspace support for organizational structure mapping
+- Enhanced virtual repository features (cloud provider integration, multi-upstream aggregation)
+- Advanced lifecycle policies with pattern matching and usage-based rules
+- Enhanced analytics and cost attribution
+
+**Success Criteria for v1.0:**
+- Support for 7+ artifact formats with consistent management experience
+- Workspace-based organization enables large enterprises to map their team structure
+- Customers successfully migrate from JFrog/Nexus using automated tooling
+- AI-powered recommendations reduce configuration time by measurable percentage
+
+For comprehensive capability prioritization including v1.0 (Phase 2) and Future (Phase 3+) features, see the [Capability Prioritization Matrix](https://gitlab.com/gitlab-org/ci-cd/package-stage/unified-artifact-management/-/blob/main/blueprint.md#capability-prioritization-matrix) in the extended blueprint (internal).
+
+### Migration Strategy
+
+The migration approach prioritizes service stability and user adoption before introducing migration capabilities.
+
+#### MVP Approach: Organic Migration
+
+The MVP **will not include migration tools**. Instead, the registry will stabilize and prove its value proposition, incentivizing users to adopt it organically for new workflows. This approach:
+
+- Allows the service to mature and establish reliability
+- Enables early adopters to validate the platform with new projects
+- Reduces risk by avoiding premature migration tooling complexity
+- Provides time to gather user feedback and refine migration requirements
+
+Users can manually publish artifacts to the new registry using native package manager clients (npm, Maven, Docker) during this phase.
+
+#### Post-MVP: Migration Tools
+
+After service stabilization, migration capabilities will be introduced to accelerate adoption:
+
+**From External Providers:**
+- Bulk import from specific competitors
+- Metadata extraction and preservation
+- Dry-run validation before actual migration
+- Progress tracking and error reporting
+- Rollback capabilities
+- Checksum verification and metadata completeness validation
+- Dependency resolution validation and pre-flight compatibility checks
+
+**From GitLab Package and Container Registries:**
+- Migration tooling to move artifacts from existing GitLab project-level registries to the unified registry
+- Seamless transition path for GitLab customers
+
+For detailed migration capability timeline and prioritization, see the [Capability Prioritization Matrix](https://gitlab.com/gitlab-org/ci-cd/package-stage/unified-artifact-management/-/blob/main/blueprint.md#capability-prioritization-matrix) in the extended blueprint.
 
 ## Alternative Solutions
 
