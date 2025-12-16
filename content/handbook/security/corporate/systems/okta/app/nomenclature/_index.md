@@ -38,6 +38,7 @@ Okta apps are a fundamental component of Okta. Standardized naming conventions a
 End-user facing apps are apps that are **visible** to an Okta user and **in the Okta Dashboard**.
 
 End-user facing apps include
+
 - Bookmark apps
 - SWA apps
 - IdP-initiated SAML apps
