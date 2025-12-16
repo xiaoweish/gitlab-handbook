@@ -553,7 +553,7 @@ rm /tmp/CODEOWNERS-files
 
 printf "%b" "${bold}Checking for Controlled Documents that don't identify as such...${normal}"
 CO_MISSING_FILES=""
-sed -n '/^.*\[Controlled-Documents\]/,$p' .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "s/[[:space:]].*//" | sed "s~^/~./~" > /tmp/CODEOWNERS
+sed -n '/^.*\[Controlled-Documents\]/,$p' .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "/^!/d" | sed "s/[[:space:]].*//" | sed "s~^/~./~" > /tmp/CODEOWNERS
 while read FILE; do
   for f in $(find $FILE* -type f -name "*.md"); do
     if ! grep -q "controlled_document: true" $f; then
