@@ -70,7 +70,7 @@ SSO apps are dedicated apps that handle **SSO** (OIDC, SAML, WS-Fed) and are **n
 
 `{app name} - Provisioning`
 
-Proivisioning apps are dedicated apps for **user provisioning only**. This can include SCIM, API, or other app integrations that handle user provisioning in the app.
+Provisioning apps are dedicated apps for **user provisioning only**. This can include SCIM, API, or other app integrations that handle user provisioning in the app.
 
 **Examples:**
 
