@@ -71,7 +71,7 @@ ownership attribution impossible.
 **Lack of component integration testability**: GDK has no test framework
 for validating that component services start correctly, respond to health
 checks, or integrate properly with their dependencies. This results in
-integration bugs regularly escaping to CI pipelines, the master branch,
+integration bugs regularly escaping to CI pipelines, the default branch,
 and even production deployments. Developers discover broken integrations
 only after time-consuming setup processes, often hours into their work.
 
@@ -109,7 +109,7 @@ velocity:
 - **Engineering productivity**: The 2-3 day integration time for new
   services multiplied across teams significantly slows feature delivery,
   particularly for strategic initiatives like AI capabilities.
-- **Increased maintenance costs**: Around [77% of the internal support requests via Slack](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
+- **Increased maintenance costs**: Around [77% of the internal support requests through Slack](https://gitlab.com/gitlab-org/quality/tooling/team/-/work_items/137)
   and [33% of bug-reports](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3152) relating to GDK, which are handled by the Development Tooling team,
   are about component-specific issues instead of improving core GDK
   functionality. This friction reduces the innovation velocity of this
@@ -149,7 +149,7 @@ framework.
 
 Each GDK component exposes a consistent contract that defines:
 
-- **Dependencies**: What other components this service requires (e.g., Rails requires PostgreSQL)
+- **Dependencies**: What other components this service requires (for example, Rails requires PostgreSQL)
 - **Configuration**: Environment variables, ports, and settings the component needs
 - **Health checks**: How to verify the component is running correctly
 - **Lifecycle hooks**: Service start commands, setup instructions, and initialization procedures
@@ -230,7 +230,8 @@ use the `CODEOWNERS` feature of GitLab to enforce component ownership boundaries
 
 ### Code Ownership Integration
 
-Each component directory is assigned to its **owning team** via `.gitlab/CODEOWNERS`:
+Each component directory is assigned to its **owning team** (never an
+individual) through an entry in `.gitlab/CODEOWNERS`:
 
 \```plaintext
 /components/gitaly/          @...
@@ -238,9 +239,6 @@ Each component directory is assigned to its **owning team** via `.gitlab/CODEOWN
 /components/redis/           @...
 /components/gitlab-rails/    @...
 \```
-
-> [!note]
-> It should be enforced that code owners for components are always teams, never individuals.
 
 This integration provides:
 
