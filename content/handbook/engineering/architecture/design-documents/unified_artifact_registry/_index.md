@@ -115,7 +115,7 @@ This initiative began with an [internal proposal](https://gitlab.com/gitlab-org/
 - **Artifact**: A versioned software package (Docker image, Maven package, npm module, etc.) stored in the registry. Artifacts consist of metadata and one or more blobs/files.
 - **Blob**: The raw content of an artifact (container layers, package files, etc.). Blobs are stored using content-addressable storage and deduplicated within an organization.
 - **Upstream Source**: An external artifact registry that a virtual repository proxies and caches from. Examples include Maven Central, npmjs.com, Docker Hub, AWS ECR, JFrog Artifactory, or other GitLab repositories.
-- **Deduplication**: The automatic elimination of duplicate artifact storage within an organization. When identical content (same SHA256 hash) is uploaded multiple times, only one copy is stored.
+- **Deduplication**: The automatic elimination of duplicate artifact storage within an organization. When identical content (same SHA256 hash) is uploaded multiple times, only one copy is stored optimizing object storage usage and cost.
 - **OCI (Open Container Initiative)**: An open governance structure for creating industry standards around container formats and runtimes. OCI defines specifications for container images and distribution that extend beyond Docker's original format.
 
 ## Motivation
@@ -139,13 +139,13 @@ problem is not well-defined or design details not yet established.
 GitLab's current artifact management is fragmented and project-centric, with fundamental architectural constraints:
 
 - **Project-level coupling**: All artifacts (container images, packages) are tightly bound to individual projects, creating a 1:N management burden where N can be hundreds or thousands of projects in large organizations
-- **No centralized visibility**: Organizations cannot see or manage their entire artifact landscape across hundreds or thousands of projects. Basic questions like "What artifacts does our organization have?" or "What's our total storage cost?" are difficult to answer efficiently
+- **No centralized visibility**: Organizations cannot see or manage their entire artifact landscape across hundreds or thousands of projects. Basic questions like "What artifacts does our organization have?", "What's our total storage cost?" or "In which project is this artifact used?" are difficult to answer efficiently
 - **Separate implementations**: Package registry (Rails) and container registry (Go, forked from Docker Distribution) are completely separate applications built incrementally over 6+ years with different architectures, preventing unified experiences
 - **Repetitive configuration overhead**: Security policies, lifecycle rules, and access controls must be configured per-project, creating enormous operational overhead with limited inheritance or centralization mechanisms
 - **Event data silos**: Critical usage and security events are scattered across services with no centralized harvesting mechanism, preventing intelligent insights or automation. Security features like container scanning are reactive (acting after changes) rather than proactive (acting during or before changes)
 - **Storage inefficiencies**: Package registry lacks deduplication (potentially redundant storage costs), while container registry's instance-wide deduplication creates operational complexity with expensive cross-partition operations
 - **Development velocity disparities**: Container registry's development velocity is constrained by limited access to Rails monolith tooling and automation (database migrations, feature flags, automated releases), making features slower to deliver despite comparable complexity
-- **Limited enterprise features**: No support for virtual repositories, upstream proxying, or migration from enterprise tools like JFrog/Nexus
+- **Limited enterprise features**: No support for virtual repositories, limited upstream proxying, or migration path from enterprise tools like JFrog/Nexus
 
 **Target Market:**
 
@@ -162,7 +162,7 @@ This initiative aligns with GitLab's strategic objectives and represents an opti
 
 **Why Now:**
 
-- **Team expertise**: The Package team has 6+ years of experience operating package and container registries, providing deep understanding of what works, what doesn't, and what customers actually need versus what we thought they needed
+- **Team expertise**: The Package stage has 6+ years of experience operating package and container registries, providing deep understanding of what works, what doesn't, and what customers actually need versus what we thought they needed
 - **Technology maturity**: Modern storage systems, event streaming platforms, and AI/ML capabilities now exist that weren't available when our current registries were designed
 - **Clean break advantage**: Starting fresh without automated migration right out of the gate gives us velocity and architectural freedom to build the right architecture for today's requirements rather than yesterday's constraints
 - **Market opportunity**: While most competitors focus on traditional artifact management, we can leapfrog with an AI-native, organization-scoped solution
@@ -302,10 +302,11 @@ The implementation follows a three-phase approach prioritized to enable customer
 **Virtual Repositories:**
 
 - Public upstream proxying (Maven Central, npmjs.com, Docker Hub)
+- Private upstream proxying with credentials management
+- Multiple upstreams support where public and private upstreams can be mixed in a priority based list
 - Shareable upstream configurations
 - Connection testing and health monitoring
 - Basic cache management with TTL
-- Credential management for authenticated upstreams
 
 **Access Control:**
 
@@ -393,6 +394,7 @@ After service stabilization, migration capabilities will be introduced to accele
 - Rollback capabilities
 - Checksum verification and metadata completeness validation
 - Dependency resolution validation and pre-flight compatibility checks
+- Transitive dependencies support
 
 **From GitLab Package and Container Registries:**
 
