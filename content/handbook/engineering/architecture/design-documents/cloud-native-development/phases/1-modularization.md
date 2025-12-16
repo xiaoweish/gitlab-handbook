@@ -300,8 +300,6 @@ workflows:
 1. **Runtime**: Services are started, stopped, and monitored according to their definitions
 1. **Verify**: In CI, components are set up based on the instructions and smoke-tested
 
-TODO: update steps
-
 ### Migration strategy
 
 The migration follows a phased approach to minimize risk:
@@ -346,20 +344,6 @@ During the migration period, GDK maintains backward compatibility by:
 - Validating that migrated components produce identical configuration output
 
 This allows for a gradual migration without disrupting existing GDK users.
-
-### Testing framework
-
-TODO: maybe remove this
-
-The new architecture enables comprehensive component testing:
-
-- **Definition validation**: Ensure component definitions are syntactically correct and complete
-- **Configuration generation**: Verify that templates render correctly with various configuration inputs
-- **Service startup**: Test that services start successfully and respond to health checks
-- **Dependency resolution**: Validate that component dependencies are correctly ordered
-- **Integration tests**: Ensure components work together as expected
-
-These tests run in CI for every component change, providing confidence in component stability.
 
 ## Example component definition
 
