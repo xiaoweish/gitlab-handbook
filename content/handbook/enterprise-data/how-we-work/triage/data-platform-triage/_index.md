@@ -83,7 +83,7 @@ flowchart TD
   - Timelines should be documented in the [timeline section](https://docs.gitlab.com/ee/operations/incident_management/incident_timeline_events.html) under the incident Subject/Header for use in retrospectives and other investigations.
   - When the incident is solved, an update is posted in Slack
 
-## Triage Handover Process
+### End of week wrap-up
 
 The Data Platform Team follows a weekly rotation schedule which means that by the end of the triage week the triager will hand over the triage responsibilities.
 
@@ -129,7 +129,7 @@ The following actions are performed by Data Team Triager:
     - According to the Merge of the GitLab.com MR, merge will be planned.
     - All stakeholders will be informed.
 
-#### Process Flow Diagram
+#### Graphical representation of the process
 
 <details><summary>Click to expand graphical representation of the process</summary>
 
@@ -183,6 +183,10 @@ Determination matrix: **
 *We are not loading all the tables and columns by default. Thus if new tables or columns are added, we only will load these tables if there is a specific business request. Any change to the current structure that causes a potential break of operation needs to be determined.
 
 ** Determination matrix is not extensive. Every MR should be checked carefully.
+
+## Triage common issues
+
+In this section we state down common issues and resolutions
 
 ### GitLab Postgres Database not accessible
 
