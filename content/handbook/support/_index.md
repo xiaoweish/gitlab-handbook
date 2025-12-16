@@ -558,7 +558,7 @@ Artifacts of approval can include:
   - [Internal Policies and Procedures Wiki](https://gitlab.com/gitlab-com/support/internal-requests/-/wikis/home)
   - [How to Work with Tickets](/handbook/support/workflows/working-on-tickets)
   - [How to Submit issues to Product/Development](/handbook/support/workflows/working-with-issues)
-  - [How to Submit Code to the GitLab Application](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/CONTRIBUTING.md)
+  - [How to Submit Code to the GitLab Application](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/CONTRIBUTING.md)
   - [How to Submit Docs when working on customer issues](https://docs.gitlab.com/development/documentation/styleguide/#docs-first-methodology)
 - [License & Renewals Workflows](/handbook/support/license-and-renewals/workflows)
 

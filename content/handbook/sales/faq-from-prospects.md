@@ -19,7 +19,7 @@ description: "See FAQs about GitLab's features, user management, statistics/logs
 
   A: There are no project templates in GitLab at the moment.
 
-  Open issue: https://gitlab.com/gitlab-org/gitlab-ce/issues/13210
+  Open issue: https://gitlab.com/gitlab-org/gitlab-foss/issues/13210
 
 - Q: Do you have syntax coloring? For which languages? Is it extensible?
 
@@ -31,7 +31,7 @@ description: "See FAQs about GitLab's features, user management, statistics/logs
 
   A: Projects have no limit in disk size. The size of each project is listed in the projects overview in the admin panel.
 
-  Merge request: https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/1366
+  Merge request: https://gitlab.com/gitlab-org/gitlab-foss/merge_requests/1366
 
 ### User management
 

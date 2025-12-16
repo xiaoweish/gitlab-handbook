@@ -620,7 +620,7 @@ Merge requests which have an author that is not a member of `gitlab-org` will ha
 * Frequency: daily
 * Automation actions:
   * The label `Community contribution` is applied, and optionally the `1st contribution` label if it's the first contribution from the author in this project
-* Example: <https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/30909/#note_0a1c0937d1b2851e9695fb89848d8425dcf28e00>
+* Example: <https://gitlab.com/gitlab-org/gitlab-foss/merge_requests/30909/#note_0a1c0937d1b2851e9695fb89848d8425dcf28e00>
 * Policy: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/label-community-contributions.yml>
 
 #### Add milestone to community merge requests
@@ -697,7 +697,7 @@ Open issues and merge requests that have missed the current release will be resc
   * The issues and merge requests are rescheduled to the next milestone
   * The label `~missed:x.y` is applied, where `x.y` is the current milestone
   * If the resource has the `~Deliverable` label, the `~missed-deliverable` label is applied
-* Example: [Rescheduled Issue](https://gitlab.com/gitlab-org/gitlab-ce/issues/63145)
+* Example: [Rescheduled Issue](https://gitlab.com/gitlab-org/gitlab-foss/issues/63145)
 * Policy: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/missed-resources.yml>
 
 #### Missed deliverable
@@ -734,7 +734,7 @@ Issues which have a severity label and missed the [SLO target](/handbook/product
 * We currently only detect missed SLOs for `~severity::1` and `~severity::2` bugs.
 * Automation actions:
   * The label `~missed-SLO` is applied.
-* Example: <https://gitlab.com/gitlab-org/gitlab-ce/issues/61662>
+* Example: <https://gitlab.com/gitlab-org/gitlab-foss/issues/61662>
 * Policy: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/label-missed-slo.yml>
 
 #### Bug priority label inference
@@ -768,8 +768,8 @@ This automation identifies potential and popular proposals using upvotes. This h
 * Automation actions:
   * The label `~"potential proposal"` or `~"popular proposal"` is applied depending on the condition.
 * Examples:
-  * Potential: <https://gitlab.com/gitlab-org/gitlab-ce/issues/62067#note_ca6949d26c3d121c421b4f8b20f7e5dc2028c0a6>
-  * Popular: <https://gitlab.com/gitlab-org/gitlab-ce/issues/55638#note_b15ea9cbc76b8dea82963d7f14a4a65da52c2b09>
+  * Potential: <https://gitlab.com/gitlab-org/gitlab-foss/issues/62067#note_ca6949d26c3d121c421b4f8b20f7e5dc2028c0a6>
+  * Popular: <https://gitlab.com/gitlab-org/gitlab-foss/issues/55638#note_b15ea9cbc76b8dea82963d7f14a4a65da52c2b09>
 * Policy: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/discover.yml>
 
 #### Auto-close inactive bugs

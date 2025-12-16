@@ -26,7 +26,7 @@ Areas:
 
 - 20% increase in development department throughput. => **Done** We touched on 9 MRs per author per month.
 - Defined KPIs for the development organization in a dashboard. => **Done** KPIs for this working group is done.
-- Ensure all customer facing bugs have a severity label. => **Done** severity/priority labels applied. [Triage existing customer bugs](https://gitlab.com/gitlab-org/gitlab-ce/issues/63136)
+- Ensure all customer facing bugs have a severity label. => **Done** severity/priority labels applied. [Triage existing customer bugs](https://gitlab.com/gitlab-org/gitlab-foss/issues/63136)
 - Gather time to resolve severity::1/severity::2 issues in an automated fashion with ability to filter only customer affecting defects. => **Done** [Create Visualization for mean time to resolve severity::1-severity::2 functional defects](https://gitlab.com/gitlab-org/gitlab-insights/issues/109)
 - Provide missed SLO visibility of priority::1/priority::2 bugs to Product and Engineering Managers to maintain SLO threshold of priority::1/priority::2 bugs. => **Done** [Remove SLO detection for priority::3](https://gitlab.com/gitlab-org/quality/triage-ops/issues/230) [Remove missed-slo from priority::3/priority::4 bugs](https://gitlab.com/gitlab-org/quality/triage-ops/issues/238)
 - Provide visibility into completed deliverables vs non-deliverables. => **Done** [Show completed deliverables per milestone](https://gitlab.com/gitlab-org/gitlab-insights/issues/119)

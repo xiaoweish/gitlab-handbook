@@ -548,7 +548,7 @@ The term "team" is reserved for the smallest group. A team is defined as a manag
 We refer to all the people working for the company as "team members". This is a bit confusing, given that "team" refers to a small group, but we believe "team member" is preferable over all the alternatives we considered:
 
 1. We don't use the term "employees" because we have many contractors working for GitLab Inc.
-1. "Staff" appears on [our user profile if we work for GitLab Inc.](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/29480/diffs), but this is confusing because it's also an [engineering level](/job-families/engineering/backend-engineer/#staff-backend-engineer).
+1. "Staff" appears on [our user profile if we work for GitLab Inc.](https://gitlab.com/gitlab-org/gitlab-foss/merge_requests/29480/diffs), but this is confusing because it's also an [engineering level](/job-families/engineering/backend-engineer/#staff-backend-engineer).
 1. "Gitlabbers" is no longer used, because it isn't inclusive of the wider community.
 1. We considered calling team members "Tanuki" (referring to our logo), but [it is confusing to refer to humans with an animal species](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/24447/).
 

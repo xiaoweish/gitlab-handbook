@@ -50,9 +50,9 @@ The expectation for the development engineers is to be a technical consultant an
 #### Examples of non-qualified issues
 
 1. Production issue examples:
-   1. GitLab.Com:[Errors when import from GitHub](https://gitlab.com/gitlab-org/gitlab-ce/issues/66166)
+   1. GitLab.Com:[Errors when import from GitHub](https://gitlab.com/gitlab-org/gitlab-foss/issues/66166)
    1. GitLab.com: [Last minute security patch to be included in an upcoming release](https://gitlab.com/gitlab-org/omnibus-gitlab/issues/4530)
-   1. Self-managed(ZD): [View switch causing browser freeze](https://gitlab.com/gitlab-org/gitlab-ce/issues/52479)
+   1. Self-managed(ZD): [View switch causing browser freeze](https://gitlab.com/gitlab-org/gitlab-foss/issues/52479)
    1. Self-managed(ZD): [Watch Everything Notification Level](https://gitlab.com/gitlab-org/gitlab-ee/issues/14214)
 1. Engineering issue examples:
    1. [A priority::1/severity::1 enhancement of CI](https://gitlab.com/gitlab-org/gitlab/issues/36154)

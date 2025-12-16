@@ -65,7 +65,7 @@ GitLab SaaS subscriptions are added to either a personal namespace or a group na
 
 ## History of CE and EE distributions
 
-Historically, GitLab was provided as two different software distributions, each with their own separate source code repository and documentation: [Community Edition (CE)](https://gitlab.com/gitlab-org/gitlab-ce/) and [Enterprise Edition (EE)](https://gitlab.com/gitlab-org/gitlab-ce/). As of GitLab version 12.3, released on 2020-09-22, [GitLab moved to a single code base](https://about.gitlab.com/blog/2019/08/23/a-single-codebase-for-gitlab-community-and-enterprise-edition/).
+Historically, GitLab was provided as two different software distributions, each with their own separate source code repository and documentation: [Community Edition (CE)](https://gitlab.com/gitlab-org/gitlab-foss/) and [Enterprise Edition (EE)](https://gitlab.com/gitlab-org/gitlab-foss/). As of GitLab version 12.3, released on 2020-09-22, [GitLab moved to a single code base](https://about.gitlab.com/blog/2019/08/23/a-single-codebase-for-gitlab-community-and-enterprise-edition/).
 
 The "CE" and "EE" names referred to the actual software packages that were [downloaded and installed](https://about.gitlab.com/install/). Today, the single distribution is referred to as the "Official Linux package".
 

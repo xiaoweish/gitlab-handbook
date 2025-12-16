@@ -15,7 +15,7 @@ description: "GitLab Webpack increases engineer productivity by fixing and impro
 
 ## Background
 
-GitLab has been using [webpack](https://webpack.js.org) to bundle its frontend assets for three years now, and it has enabled us to do some great things, but at the same time we are not taking full advantage of its strengths (e.g. [code splitting](https://webpack.js.org/guides/code-splitting/) and [performance improvements](https://twitter.com/TheLarkInn/status/1012429019063578624)) and we are letting it get in the way of developer productivity ([high resource consumption](https://gitlab.com/gitlab-org/gitlab-ce/issues/32893), [crashes](https://gitlab.com/gitlab-org/gitlab-development-kit/issues/458), [broken debug tooling](https://gitlab.com/gitlab-org/gitlab-ce/issues/46524), etc) by not adequately addressing issues as we scale. This working group aims to both fix the most glaring issues with our frontend build tooling and to re-align the frontend development guidelines to promote best practices for performance and maintainability using webpack's underutilized features.
+GitLab has been using [webpack](https://webpack.js.org) to bundle its frontend assets for three years now, and it has enabled us to do some great things, but at the same time we are not taking full advantage of its strengths (e.g. [code splitting](https://webpack.js.org/guides/code-splitting/) and [performance improvements](https://twitter.com/TheLarkInn/status/1012429019063578624)) and we are letting it get in the way of developer productivity ([high resource consumption](https://gitlab.com/gitlab-org/gitlab-foss/issues/32893), [crashes](https://gitlab.com/gitlab-org/gitlab-development-kit/issues/458), [broken debug tooling](https://gitlab.com/gitlab-org/gitlab-foss/issues/46524), etc) by not adequately addressing issues as we scale. This working group aims to both fix the most glaring issues with our frontend build tooling and to re-align the frontend development guidelines to promote best practices for performance and maintainability using webpack's underutilized features.
 
 ## Business Goal
 
@@ -30,7 +30,7 @@ Increase engineer productivity by fixing and improving our frontend build toolin
   - Document code-splitting policies and put together a training workshop for frontend engineers and upload to youtube.
   - Use webpack output stats to drive performance improvements
     - Determine which webpack output stats should be tracked and monitored (entrypoint bundle sizes, number of entrypoints, initial page load code coverage, duplicate modules across bundles)
-    - Implement measures to track webpack output stats. ([gitlab-ce!31537](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/31537))
+    - Implement measures to track webpack output stats. ([gitlab-ce!31537](https://gitlab.com/gitlab-org/gitlab-foss/merge_requests/31537))
     - Prescribe limits to these metrics, and goals for reducing them.
     - Put CI jobs in place to warn developers when these increase and enforce best practices.
 
