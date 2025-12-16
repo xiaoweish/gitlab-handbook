@@ -20,31 +20,44 @@ Issues are only on the project level and use the `issues` table. Epics, on the o
 Since issues are the foundation of work items, we migrated all epics to the `issues` table and served them through the work item API.
 This was accomplished with zero downtime for our users and no breaking changes to the existing APIs.
 
+## Context
+
+**What are work items?** Work items are a unified framework for all work-tracking entities in GitLab (issues, epics, incidents, requirements, test cases, etc.). Before this migration, epics were stored and managed separately from issues, requiring duplicate code and maintenance.
+
+**Why migrate epics?** Epics and issues shared similar functionality but had separate implementations, leading to:
+
+- Duplicate code for every new feature
+- Inconsistent user experience
+- Difficulty introducing new work item types
+- Increased maintenance burden
+
+**Current status:** The migration is complete and in production. We are currently in the cleanup phase, removing the bi-directional syncing and consolidating to write-only through work items.
+
 ## Motivation
 
 The work item framework aims to unify all work-tracking entities (issues, epics, incidents, requirements, test cases, etc.) into a single, flexible, and extensible system.
 
 While epics shared some abstractions with `Issuable`, their distinct storage and API endpoints meant that any new features or improvements to work items would require parallel development and maintenance for both issues and epics. This created:
 
-* **Increased Development Overhead:** Features had to be implemented twice, once for issues and once for epics, leading to duplicated effort and potential inconsistencies.
-* **Inconsistent User Experience:** Users encountered different behaviors and limitations depending on whether they were interacting with an issue or an epic, even for conceptually similar operations.
-* **Complex Data Model:** Maintaining two separate, yet related, data models for work-tracking entities added complexity to the database schema and application logic.
-* **Limited Flexibility:** The rigid separation hindered the ability to easily introduce new work item types or to allow for more fluid transitions between different types (e.g., promoting an issue to an epic).
+- **Increased Development Overhead:** Features had to be implemented twice, once for issues and once for epics, leading to duplicated effort and potential inconsistencies.
+- **Inconsistent User Experience:** Users encountered different behaviors and limitations depending on whether they were interacting with an issue or an epic, even for conceptually similar operations.
+- **Complex Data Model:** Maintaining two separate, yet related, data models for work-tracking entities added complexity to the database schema and application logic.
+- **Limited Flexibility:** The rigid separation hindered the ability to easily introduce new work item types or to allow for more fluid transitions between different types (e.g., promoting an issue to an epic).
 
 Migrating epics to the `issues` table and serving them through the work item API was a crucial step towards achieving the vision of a unified work item framework. This migration aimed to:
 
-* **Reduce Technical Debt:** Consolidate data models and application logic, simplifying future development and maintenance.
-* **Improve Feature Velocity:** Enable new work item features to be built once and apply to all relevant work item types, including epics.
-* **Enhance User Experience:** Provide a more consistent and unified experience for users interacting with different work item types.
-* **Lay Foundation for Future Expansion:** Pave the way for integrating other work-tracking entities and introducing new, custom work item types seamlessly.
+- **Reduce Technical Debt:** Consolidate data models and application logic, simplifying future development and maintenance.
+- **Improve Feature Velocity:** Enable new work item features to be built once and apply to all relevant work item types, including epics.
+- **Enhance User Experience:** Provide a more consistent and unified experience for users interacting with different work item types.
+- **Lay Foundation for Future Expansion:** Pave the way for integrating other work-tracking entities and introducing new, custom work item types seamlessly.
 
 ### Goals
 
-* Serve epics through the work item API
-* Safe rollout with option to revert to legacy behavior if issues arise
-* Zero downtime
-* Data consistency
-* No breaking changes to the APIs
+- Serve epics through the work item API
+- Safe rollout with option to revert to legacy behavior if issues arise
+- Zero downtime
+- Data consistency
+- No breaking changes to the APIs
 
 ## Design and implementation details
 
@@ -66,67 +79,72 @@ Epic: https://gitlab.com/groups/gitlab-org/-/epics/12738
 Before backfilling the `epics` to the `issues` table, we implemented a system that syncs epic data to work items.
 This was not a 1:1 mapping as some features were implemented differently.
 
-From the `epics` table:
+**Syncing strategy:** Every epic gets a corresponding work item in the `issues` table. We added an `issue_id` column to the `epics` table to maintain the relationship. This allows us to keep both tables in sync during the transition.
 
-| Epic |  Work Item Table | Comment |
-|--------|--------|--|
-| id | -  | We added an `issue_id` column to the `epics` table to find the legacy epic's work item. This means that every epic gets a work item ID. |
-| iid | `issues` | Since issues are not stored in groups, we kept the same `iid` on the `issues` table to be unique in combination with the `namespace_id`. |
-| cached_markdown_version | - | This is auto-generated when the new work item is created. |
-| assignee_id | -| We never enabled assignees for epics as a feature. |
-| parent_id | `work_item_parent_links` | We synced this together with `relative_position` on the `work_item_parent_links` table using the `work_item_parent_id` column. |
-| relative_position | - | We synced this together with `parent_id` on the `work_item_parent_links` table using the `relative_position` column. |
-| title_html | `issues` | Directly synced |
-| description_html | `issues` | Directly synced |
-| external_key | `issues` | Synced, but later removed as `external_key` was never used. |
-| color | `work_item_colors` | Migrated to the `work_item_colors` table  |
-| group_id | `issues` | Field is called `namespace_id` at issues table |
-| title | `issues` | Directly synced |
-| description | `issues` | Directly synced |
-| author_id | `issues` | Directly synced |
-| updated_by_id | `issues` | Directly synced |
-| last_edited_by_id | `issues` | Directly synced |
-| last_edited_at | `issues` | Directly synced |
-| created_at | `issues` | Directly synced |
-| updated_at | `issues` | Directly synced |
-| closed_by_id | `issues` | Directly synced |
-| closed_at | `issues` | Directly synced |
-| state_id | `issues` | Directly synced |
-| confidential | `issues` | Directly synced |
-| lock_version | - | Not necessary to sync. See [the issue](https://gitlab.com/gitlab-org/gitlab/-/issues/439716) for more information. |
-| total_opened_issue_weight | - | No need to sync - only used to store cached counts not yet implemented |
-| total_closed_issue_weight | - | No need to sync - only used to store cached counts not yet implemented |
-| total_opened_issue_count | - | No need to sync - only used to store cached counts not yet implemented |
-| total_closed_issue_count | - | No need to sync - only used to store cached counts not yet implemented |
-| start_date_sourcing_epic_id | `work_item_dates_sources`| Synced to `work_item_dates_sources.start_date_sourcing_work_item_id` |
-| due_date_sourcing_epic_id | `work_item_dates_sources`| Synced to `work_item_dates_sources.due_date_sourcing_work_item_id` |
-| start_date | `work_item_dates_sources`| Synced to `work_item_dates_sources.start_date` |
-| end_date | `work_item_dates_sources`| Synced to `work_item_dates_sources.due_date` |
-| start_date_sourcing_milestone_id | `work_item_dates_sources`| Synced to `work_item_dates_sources.start_date_sourcing_milestone_id` |
-| due_date_sourcing_milestone_id | `work_item_dates_sources`| Synced to `work_item_dates_sources.due_date_sourcing_milestone_id` |
-| start_date_fixed | `work_item_dates_sources`| Synced to `work_items.start_date_fixed` and `work_item_dates_sources.start_date_fixed` |
-| due_date_fixed | `work_item_dates_sources`| Synced to `work_items.due_date_fixed` and `work_item_dates_sources.due_date_fixed` |
-| start_date_is_fixed | `work_item_dates_sources`| Synced to `work_item_dates_sources.start_date_is_fixed` |
-| due_date_is_fixed | `work_item_dates_sources`| Synced to `work_item_dates_sources.due_date_is_fixed` |
+**Field mapping:** The following table shows how epic fields map to work item tables. Fields marked "Directly synced" are copied as-is. Fields marked "Migrated" are transformed to a new structure. Fields marked "Not synced" are either not needed or handled separately.
 
-In addition to the epics table, we also added foreign keys to sync the following tables:
+| Epic Field | Target Table | Mapping Type | Notes |
+|--------|--------|--|--|
+| id | - | Reference | Added `issue_id` column to `epics` table to link to work item |
+| iid | `issues` | Directly synced | Kept unique per namespace using `namespace_id` |
+| title | `issues` | Directly synced | - |
+| description | `issues` | Directly synced | - |
+| title_html | `issues` | Directly synced | - |
+| description_html | `issues` | Directly synced | - |
+| author_id | `issues` | Directly synced | - |
+| updated_by_id | `issues` | Directly synced | - |
+| last_edited_by_id | `issues` | Directly synced | - |
+| last_edited_at | `issues` | Directly synced | - |
+| created_at | `issues` | Directly synced | - |
+| updated_at | `issues` | Directly synced | - |
+| closed_by_id | `issues` | Directly synced | - |
+| closed_at | `issues` | Directly synced | - |
+| state_id | `issues` | Directly synced | - |
+| confidential | `issues` | Directly synced | - |
+| cached_markdown_version | `issues` | Auto-generated | Generated when work item is created |
+| color | `work_item_colors` | Migrated | Moved to dedicated table |
+| group_id | `issues` | Renamed | Called `namespace_id` in issues table |
+| parent_id | `work_item_parent_links` | Migrated | Synced with `relative_position` using `work_item_parent_id` |
+| relative_position | `work_item_parent_links` | Migrated | Synced with `parent_id` for ordering |
+| assignee_id | - | Not synced | Never enabled for epics |
+| external_key | `issues` | Removed | Was synced initially but never used |
+| lock_version | - | Not synced | See [issue #439716](https://gitlab.com/gitlab-org/gitlab/-/issues/439716) |
+| total_opened_issue_weight | - | Not synced | Cached count, not yet implemented |
+| total_closed_issue_weight | - | Not synced | Cached count, not yet implemented |
+| total_opened_issue_count | - | Not synced | Cached count, not yet implemented |
+| total_closed_issue_count | - | Not synced | Cached count, not yet implemented |
+| start_date_sourcing_epic_id | `work_item_dates_sources` | Migrated | Synced to `start_date_sourcing_work_item_id` |
+| due_date_sourcing_epic_id | `work_item_dates_sources` | Migrated | Synced to `due_date_sourcing_work_item_id` |
+| start_date | `work_item_dates_sources` | Migrated | - |
+| end_date | `work_item_dates_sources` | Migrated | Synced to `due_date` |
+| start_date_sourcing_milestone_id | `work_item_dates_sources` | Migrated | - |
+| due_date_sourcing_milestone_id | `work_item_dates_sources` | Migrated | - |
+| start_date_fixed | `work_items` + `work_item_dates_sources` | Migrated | Synced to both tables |
+| due_date_fixed | `work_items` + `work_item_dates_sources` | Migrated | Synced to both tables |
+| start_date_is_fixed | `work_item_dates_sources` | Migrated | - |
+| due_date_is_fixed | `work_item_dates_sources` | Migrated | - |
 
-* `related_epic_links` to `issue_links`
-  * `related_epic_link.issue_link_id` FK to ensure that every `related_epic_link` has an `issue_link` record
-* `epic_issues` to `work_item_parent_links`
-  * `epic_issues.work_item_parent_link_id` FK to ensure that every `epic_issue` record has a `work_item_parent_link` record.
+**Related tables:** In addition to the epics table, we also added foreign keys to sync the following tables:
+
+- `related_epic_links` → `issue_links`: Each epic link gets a corresponding issue link. The `related_epic_link.issue_link_id` FK ensures consistency.
+- `epic_issues` → `work_item_parent_links`: Each epic-issue relationship gets a corresponding parent-child work item link. The `epic_issues.work_item_parent_link_id` FK ensures consistency.
 
 #### Bi-directional syncing
 
-If we had synced (and backfilled) all data from epics to work items and had used the work item frontend, we would have run into the following downsides:
+**Why bi-directional?** Initially, we considered syncing only from epics to work items. However, this approach had critical downsides:
 
-1. All APIs (including the epic REST API) would need to be rewritten to use the new work item data instead of the epic data. This would be a large effort before users could benefit from the new frontend.
-2. With just syncing epic data to work item data, we would write only to the work item tables after the rollout. This would mean that a rollback in the case of a bug to the legacy experience would not be possible.
+1. **API rewrite burden:** All epic APIs (REST and GraphQL) would need to be rewritten to use work item data. This would delay user-facing benefits.
+2. **No rollback path:** If we only wrote to work items, we couldn't roll back to the legacy epic system in case of bugs.
 
-This was the reason why we decided to bi-directionally sync epics and work items.
-We synced all the attributes from the `issues` table where the `work_item_type` is `Epic` back to the correlating `epics` record. We also synced every `issue_links` and `work_item_parent_links` table back to the corresponding epic tables (`related_epic_links` and `epic_issues`/`epics.parent_id`).
+**Solution:** We implemented bi-directional syncing, where changes to either epics or work items are synchronized to the other. This allowed us to:
 
-This allowed us to roll out and roll back whenever needed without touching any existing epic APIs. The syncing was implemented in the epic and work item services within transactions to guarantee data consistency.
+- Keep existing epic APIs working without changes
+- Gradually migrate to work items at our own pace
+- Safely roll back if issues arose
+
+**Implementation:** We synced all attributes from the `issues` table (where `work_item_type = 'Epic'`) back to the `epics` record. We also synced `issue_links` and `work_item_parent_links` back to their epic counterparts (`related_epic_links` and `epic_issues`/`epics.parent_id`).
+
+The syncing was implemented in the epic and work item services within database transactions to guarantee data consistency. If either sync fails, the entire operation rolls back.
 
 ```mermaid
 flowchart BT
@@ -135,9 +153,9 @@ flowchart BT
     Internal["Internal<br/>API"]
 
     subgraph Data["Data Layer"]
-        Epic["Epic"]
-        WorkItem["Work item"]
-        Epic <-->|sync| WorkItem
+        Epic["Epic<br/>(legacy)"]
+        WorkItem["Work item<br/>(new)"]
+        Epic <-->|bi-directional<br/>sync| WorkItem
     end
 
     REST -->|read/write| Epic
@@ -149,34 +167,28 @@ flowchart BT
 
 #### Hybrid sync
 
-Some features were implemented for epics and issues under the Issuable abstraction. They also used the same tables underneath:
+**What is hybrid sync?** Some features were implemented for both epics and issues under the `Issuable` abstraction, and they already used the same database tables:
 
-* `resource_label_events`
-* `sent_notifications`
-* `resource_state_events`
-* `description_versions`
-* `award_emoji`
-* `events`
-* `subscriptions`
-* `notes`
-* `label_links`
+- `resource_label_events`
+- `sent_notifications`
+- `resource_state_events`
+- `description_versions`
+- `award_emoji`
+- `events`
+- `subscriptions`
+- `notes`
+- `label_links`
 
-Since the tables and logic were already shared, we avoided a backfill and syncing from epics to work items. Since we could relate every epic with its work item (and vice versa),
-we used UNION queries for these associations. For example:
+**Why hybrid?** Since these tables already supported both epics and issues (via `noteable_type` and `noteable_id` columns), we didn't need to backfill or sync data. Instead, we used UNION queries to read from both epic and work item records simultaneously.
 
-```sql
-CREATE TABLE notes (
-    note text,
-    noteable_type character varying, -- Either 'Epic', 'Issue', 'MergeRequest' ...
-    project_id bigint,
-    noteable_id bigint, -- Either the `epics.id`, `issues.id`, `merge_requests.id`
-    namespace_id bigint,
-    --- reduced the amount of columns for improved readability.
-);
-```
+**How it works:** When fetching notes for a work item that represents an epic, we query both:
 
-To read from both tables, we introduced `UnifiedAssociations` concerns to override the fetching of the associated models in Active Record.
-So the `has_many :notes` for a work item or epic would look something like this in an SQL query, assuming the `issues.id` is `12345` and the `epics.id` is `6789`:
+- Notes where `noteable_type = 'Issue'` and `noteable_id = <work_item_id>`
+- Notes where `noteable_type = 'Epic'` and `noteable_id = <epic_id>`
+
+We introduced `UnifiedAssociations` concerns to override Active Record's association fetching. This allows the `has_many :notes` relationship to transparently query both tables.
+
+**Example:** For a work item with `issues.id = 12345` and its corresponding epic with `epics.id = 6789`:
 
 ```sql
 SELECT "notes".* FROM (
@@ -186,16 +198,15 @@ SELECT "notes".* FROM (
 )
 ```
 
-This approach allowed us to roll out all the features from the tables above without syncing or a backfill (initially).
-Once we only write to these tables with the `type = 'Issue'`, we can backfill all the data (migrating the `_id` and `type` from 'Epic' to 'Issue'). Then we can start reading only data for a given work item and no longer need to perform the UNION query.
+**Future cleanup:** Once we stop writing to epic tables, we can backfill all data (changing `noteable_type` from 'Epic' to 'Issue' and `noteable_id` to the work item ID). Then we can remove the UNION queries and read only from work item records.
 
 ### Cleanup legacy epic code and remove bi-directional syncing
 
 After syncing and backfilling, we were able to use the work item API in the frontend. However, we still have the epic REST and GraphQL APIs to support. We can't remove the REST API, but we're able to deprecate and remove the GraphQL API with major releases.
 
-The goal is to remove the bi-directional sync and start reading and writing only from and to the work item tables. The `epics`, `related_epic_links`, and `epic_issues` tables should eventually only be a reference to their correlating work item table.
+**Current phase:** We are currently in the cleanup phase. The goal is to remove the bi-directional sync and start reading and writing only from and to the work item tables. The `epics`, `related_epic_links`, and `epic_issues` tables should eventually only be a reference to their correlating work item table.
 
-The plan is to:
+**Cleanup steps:**
 
 1. Build adapters to write through work items first (work items become the source of truth)
 2. Switch epic APIs over to read from work items
@@ -204,37 +215,36 @@ The plan is to:
 
 #### Adapters
 
-The syncing from work items to epics already works in the services. We can therefore start using only the work item services while still reading from the epic. To reduce the risk of breaking something, the approach was to keep all the internal epic service APIs but just transform the parameters and call the work item services underneath.
+**Problem:** If we immediately switched epic APIs to read from work items, we'd lose the ability to roll back. We also can't rewrite all epic APIs at once.
+
+**Solution:** We built adapter services that wrap the epic API but delegate to work item services underneath. This allows us to:
+
+- Feature-flag the migration per endpoint
+- Reuse existing epic tests to verify compatibility
+- Roll back individual endpoints if needed
+- Gradually migrate without a big-bang rewrite
+
+**Example:** The epic create endpoint now calls `WorkItems::LegacyEpics::CreateService` instead of `Epics::CreateService`. The adapter transforms epic parameters to work item parameters and calls the work item service.
 
 ```ruby
-# Epic API
+# Epic API endpoint
 post ':id/(-/)epics/:epic_iid/epics' do
-  # Before
-  ::Epics::CreateService.new(
-    group: user_group, current_user: current_user, params: create_params
-  ).execute
-
-  # After
-  ::WorkItems::LegacyEpics::CreateService.new(
-    group: user_group, current_user: current_user, params: create_params
-  ).execute
+  ::WorkItems::LegacyEpics::CreateService.new(...).execute
 end
 ```
 
 ```ruby
-# Epic to work item adapter
-
+# Adapter service
 module WorkItems
   module LegacyEpics
     class CreateService
-      # Keep all parameters the same
       def initialize(group:, perform_spam_check: true, current_user: nil, params: {})
-        @transformed_params = transform_params
+        @transformed_params = transform_params(params)
       end
 
       def execute
-        # We could feature-flag this and use the old service when the feature flag is disabled
-        result = ::WorkItems::CreateService.new(transformed_params).execute
+        # We can also use the legacy service via a feature-flag if needed
+        result = ::WorkItems::CreateService.new(@transformed_params).execute
         transform_result(result)
       end
     end
@@ -242,34 +252,37 @@ module WorkItems
 end
 ```
 
-This had two advantages:
+**Benefits:**
 
-1. We were able to feature-flag the rollout and can safely roll back to use the old service.
-2. We were able to reuse all legacy epic tests and check if they still pass with the work item service underneath.
+1. Feature-flagged rollout: Can safely roll back to the old service if issues arise
+2. Test reuse: All legacy epic tests still pass, verifying compatibility
+3. Gradual migration: Can migrate endpoints one at a time
 
 #### The final architecture
 
-Eventually, we can start reading only from the work item and present the data as an epic to the APIs.
-The `epics` table will only contain the `id` for reference purposes and only link to its correlating work item via the `issue_id`.
-We need to keep creating these `id`s on the `epics` table until we remove the REST API v4. After that, we can completely delete the `epics` table and all its references.
+**End state:** Eventually, we will read only from work items and present the data as epics to the APIs. The `epics` table will only contain the `id` for reference purposes and link to its correlating work item via the `issue_id`.
+
+**Timeline:** We need to keep creating `id`s on the `epics` table until we remove the REST API v4. After that, we can completely delete the `epics` table and all its references.
+
+**Data flow:** The diagram below shows the final architecture after cleanup is complete:
 
 ```mermaid
 flowchart BT
-    subgraph APIs["APIs"]
-        REST["Public<br/>REST API"]
-        GraphQL["Public<br/>GraphQL API"]
+    subgraph APIs["Public APIs"]
+        REST["REST API v4"]
+        GraphQL["GraphQL API"]
     end
 
-    subgraph Presenter["Legacy epic to work item"]
-        EpicPresenter["Work item as epic presenter"]
-        LegacyServices["LegacyEpics::[Service]<br/>(transforms params)"]
+    subgraph Adapters["Adapter Layer"]
+        EpicPresenter["Epic Presenter<br/>(transforms work item to epic)"]
+        LegacyServices["LegacyEpics Services<br/>(transforms params)"]
     end
 
-    WorkItemServices["Work item services"]
+    WorkItemServices["Work Item Services<br/>(source of truth)"]
 
     subgraph Data["Data Layer"]
-        Epic["Epic (id, issue_id)"]
-        WorkItem["Work item"]
+        Epic["Epic Table<br/>(id, issue_id only)"]
+        WorkItem["Work Item Table<br/>(all data)"]
     end
 
     WorkItemServices -->|sync| Epic
@@ -283,3 +296,11 @@ flowchart BT
     EpicPresenter -->|read| WorkItemFinder
     WorkItemFinder -->|read| WorkItem
 ```
+
+**Key points:**
+
+- Work items are the single source of truth
+- Epic APIs are thin adapters that transform data
+- The epic table is only a reference for API compatibility
+- All writes go through work item services
+- All reads are served from work items (presented as epics when needed)
