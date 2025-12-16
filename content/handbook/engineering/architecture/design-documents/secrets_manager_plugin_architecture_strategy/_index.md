@@ -274,9 +274,12 @@ Example plugin responsibilities:
 Built on top of the [OpenBao Profile language](#openbao-profiles), cross-plugin communication would open up two major avenues for extensibility of OpenBao:
 
 1. Internal-only API endpoints not typically exposed to direct (external API callers). These could only be called from within the cross-plugin communication subsystem and/or the profile system.
-  - Certain API endpoints in OpenBao are write-only (or, are write-only for subsets of fields) for safety. These could be updated to be read-write within the safety of the internal API.
+
+- Certain API endpoints in OpenBao are write-only (or, are write-only for subsets of fields) for safety. These could be updated to be read-write within the safety of the internal API.
+
 1. A hook/event based trigger system where cross-plugin communication profiles can be executed on certain events.
-  - This allows powerful downstream request flows; expiration notifications, pre/post-update hooks, &c.
+
+- This allows powerful downstream request flows; expiration notifications, pre/post-update hooks, &c.
 
 Safely limiting all of this would be a new extension to the [ACL Subsystem](https://openbao.org/docs/concepts/policies/) which to support three-fold authentication:
 
@@ -400,6 +403,3 @@ DRIs:
 | Co-Author           | Alex Scheel, Staff Engineer          |
 | Product Leadership  | Jocelyn Eillis , Product Manager     |
 | Engineering Leadership | Ken McDonald, Engineering Manager    |
-
-<!-- vale gitlab.Spelling = YES -->
-
