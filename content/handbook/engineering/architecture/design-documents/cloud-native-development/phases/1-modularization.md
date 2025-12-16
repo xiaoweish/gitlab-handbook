@@ -290,7 +290,7 @@ Components follow a standardized lifecycle:
 1. **Discovery**: GDK scans the `components/` directory and loads all `GDK.rb` files
 1. **Configuration**: Component configuration is merged with user-provided settings
 1. **Dependency resolution**: Component dependencies are resolved to determine initialization order
-1. **Service registration**: Services are registered with the [service runtime](../2-isolation/#service-runtime) based on the configuration
+1. **Service registration**: Services are registered with the service runtime based on the configuration
 
 After these steps, GDK can enter the components into the following
 workflows:
