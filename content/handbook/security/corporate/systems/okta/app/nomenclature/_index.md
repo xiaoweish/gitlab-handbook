@@ -21,7 +21,7 @@ Okta apps are a fundamental component of Okta. Standardized naming conventions a
 - Including sensitive info, such as tenant IDs, Client IDs, or secrets.
 - Replacing spaces with -,_,. or other characters
 - Identity technical jargon in end-user facing names (e.g. SAML, OIDC, WS-FED, SCIM)
-- Word contractions or acronyms unless they are widely recognized at GitLab or required due to system limitations (e.g. Salesforce instead of SFDC)
+- Word contractions or acronyms unless they are widely recognized at GitLab or required due to system limitations (e.g. Use Salesforce instead of SFDC, but AWS instead of Amazon Web Services is acceptable)
 
 ## App Types and Naming Conventions
 
