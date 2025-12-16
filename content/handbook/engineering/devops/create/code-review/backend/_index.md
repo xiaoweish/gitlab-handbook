@@ -186,6 +186,7 @@ We use the following dashboards to monitor and identify issues impacting our err
 
 - [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
 - [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
+- [(Sentry) MR Homepage - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/33) (internal only)
 
 For root cause analysis, we explore if site-wide / infrastructure instability may be causing issues, by:
 
