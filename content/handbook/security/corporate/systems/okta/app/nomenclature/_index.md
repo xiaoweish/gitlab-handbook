@@ -25,6 +25,8 @@ Okta apps are a fundamental component of Okta. Standardized naming conventions a
 
 ## App Types and Naming Conventions
 
+We use this naming format for all Okta apps, unless technical reasons prevent doing so. Please see below, for examples of each type of app.
+
 **Syntax:**
 
 `{app name} (environment) - {function}`
