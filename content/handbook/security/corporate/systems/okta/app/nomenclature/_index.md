@@ -87,6 +87,7 @@ Provisioning apps are dedicated apps for **user provisioning only**. This can in
 API Service apps allow third-party apps to access the Okta API. An API app name should be named the same as the service, automation, or integration leveraging it.
 
 **Examples:**
+
 - `CorpSec Read Only - API`
 
 ### Profile Source Apps
