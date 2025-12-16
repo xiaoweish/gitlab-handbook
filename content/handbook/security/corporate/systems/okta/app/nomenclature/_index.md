@@ -59,6 +59,7 @@ End-user facing apps include
 SSO apps are dedicated apps that handle **SSO** (OIDC, SAML, WS-Fed) and are **not visible to the end-user**. SSO apps include OIDC and SP-initiated SAML apps which do not provide a public facing url for users to login with.
 
 **Examples:**
+
 - `Slack - SSO`
 - `Google Workspace - SSO`
 - `GitLab - SSO`
