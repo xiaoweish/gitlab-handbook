@@ -31,7 +31,7 @@ The default method for programmatic access to Okta at GitLab is the [API Service
 ## API Tokens & Service Accounts
 
 {{% alert title="Warning" color="warning" %}}
-Access via API token and service account is explicitly denied. Exceptions will be made only for critical systems which require  access to Okta and cannot support API Service Apps (OAuth 2.0). Approval of exceptions is under the discretion of the Identity team.
+Access via API token and service account is explicitly denied. Exceptions will be made only for critical systems which require access to Okta and cannot support API Service Apps (OAuth 2.0). Approval of exceptions is under the discretion of the Identity team.
 {{% /alert %}}
 
 [API token](https://developer.okta.com/docs/guides/create-an-api-token/main/) provides a http `Authorization` header method for accessing Okta. This method is less secure than the API Services app, and is generally prohibited.
