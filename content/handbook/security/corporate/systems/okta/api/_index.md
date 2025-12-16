@@ -46,8 +46,7 @@ Access via API token and service account is explicitly denied. Exceptions will b
     - If a custom role is used, the role must be limited to necessary scopes only.
     - If a custom role is used, the resource set must be limited to necessary resources only.
 - A network zone with a restricted list of IP addresses must be configured and assigned to the token.
-- The service account may not be used for any other purpose but programmatic access to Okta.
-- The API token and service account may not be used for any other purpose but the one specifically requested.
+- The service account and API token may only be used for programmatic access to Okta as specifically requested.
 - Interactive login blocked on the service account.
 - And other additional security requirements.
 
