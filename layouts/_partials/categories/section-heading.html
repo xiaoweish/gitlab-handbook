@@ -188,6 +188,18 @@
 {{- $allEngineers = append $allEngineers ($team_data.Get . | default slice) }}
 {{- end }}
 
+{{- /* Deduplicate engineers */ -}}
+{{- $uniqueEngineers := slice }}
+{{- $seen := dict }}
+{{- range $allEngineers }}
+  {{- $id := .id | default .name | default (printf "%v" .) }}
+  {{- if not (index $seen $id) }}
+    {{- $uniqueEngineers = $uniqueEngineers | append . }}
+    {{- $seen = merge $seen (dict $id true) }}
+  {{- end }}
+{{- end }}
+{{- $allEngineers = $uniqueEngineers }}
+
 {{- with $section_data.support_team_tag }}
 {{- $supportTeam = append $supportTeam ($team_data.Get . | default slice) }}
 {{- end }}
