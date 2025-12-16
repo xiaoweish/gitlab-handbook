@@ -72,7 +72,9 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - **December 2025:** Get ready - [assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) template and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available to start drafting
 
-- **January 12-30, 2026:** Assessment and promotion nomination window
+- **January 12-23, 2026:** Team Member Self-Assessment and Promotion Nomination discussion with manager
+
+- **January 23-30, 2026:** Manager Talent Assessment Ratings and Promotion Nomination Submissions
 
 - **February 2-27, 2026:** Leadership calibration sessions
 
