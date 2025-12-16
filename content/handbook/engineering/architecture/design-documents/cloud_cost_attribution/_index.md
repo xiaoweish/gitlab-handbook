@@ -20,6 +20,7 @@ This design document proposes a flexible, rule-based attribution model for GitLa
 The challenge we face is that only 28% of our GCP costs have proper service catalog labels, and labeling consistency varies significantly across providers and environments. While labeling coverage and quality must improve, we don't have to wait for complete labeling coverage to work out attribution to stage groups. This proposal enables immediate progress through a **rule-based bucketing system** that can attribute >80% of costs into ~30 buckets, each with its own attribution strategy.
 
 The model supports two types of attribution:
+
 1. **Ownership attribution** - Direct cost assignment to the team that owns and operates the resource
 2. **Usage-based attribution** - Proportional cost distribution based on how teams use shared services and platform resources
 
@@ -32,12 +33,14 @@ This approach balances pragmatism with long-term improvement, allowing us to del
 Cloud costs across all providers and environments must be attributed to stage groups to enable cost accountability and informed decision-making. This includes spend from GCP, AWS, Anthropic, Cloudflare, and other cloud providers, spanning GitLab.com, GitLab Dedicated, Cells, and internal cloud infrastructure (e.g. sandbox environments). However, the current state of resource labeling makes this attribution challenging.
 
 **Scale:**
+
 - GCP alone: ~100M billing line items per month across ~1,300 GCP projects
 - Multiple cloud providers (GCP, AWS, Anthropic, Cloudflare, and others)
 - Multiple environments (GitLab.com, GitLab Dedicated, Cells, internal sandboxes)
 - Significant monthly cloud spend across all providers requiring breakdown by team ownership and usage
 
 **Labeling Challenges:**
+
 - In GCP, only 28% of line items have a `gitlab_com_type` label that exists in the service catalog; labeling coverage varies across providers
 - Labels are applied inconsistently and are not enforced across providers and environments
 - Many resources are tagged with generic values like "shared" which don't enable attribution
@@ -56,6 +59,7 @@ Cloud costs across all providers and environments must be attributed to stage gr
 ### User Experience Goal
 
 A stage group can:
+
 - View their total attributed cloud costs broken down by ownership and usage
 - Drill down into specific line items with full billing metadata (labels, projects, services)
 - Understand which shared services contribute most to their usage-based costs
@@ -93,13 +97,15 @@ The attribution model consists of three main components:
 ### Input & Output Requirements
 
 **Input:**
-* Line items from all cloud provider bills (FOCUS schema format) including metadata such as labels, tags, project IDs, service types, and other billing dimensions
-* Additional metadata from the service catalog, organisational structure (stages) and other metrics
+
+- Line items from all cloud provider bills (FOCUS schema format) including metadata such as labels, tags, project IDs, service types, and other billing dimensions
+- Additional metadata from the service catalog, organisational structure (stages) and other metrics
 
 **Output:**
-* For each stage (containing multiple stage groups/teams), provide all line items attributed to that stage with complete FOCUS schema information to support drill-down analysis (line item granularity).
-* Line items may be partially attributed to a stage when appropriate.
-* Each attributed line item must include attribution metadata explaining why the cost was assigned: which rule matched, which attribution model was applied, and the percentage allocated to the stage group.
+
+- For each stage (containing multiple stage groups/teams), provide all line items attributed to that stage with complete FOCUS schema information to support drill-down analysis (line item granularity).
+- Line items may be partially attributed to a stage when appropriate.
+- Each attributed line item must include attribution metadata explaining why the cost was assigned: which rule matched, which attribution model was applied, and the percentage allocated to the stage group.
 
 ### Attribution Types
 
@@ -110,12 +116,14 @@ The attribution model must support two distinct types of attribution:
 Identify who owns the cost for a given line item and its related cloud resource.
 
 For example, ownership can be established through:
+
 - A service in the service catalog is owned by a specific stage group
 - Direct labeling/tagging of resources with `stage_group` without service catalog association
 
 **2. Usage-Based Attribution**
 
 Attribute costs based on how stage groups use resources, including:
+
 - Direct resources owned, operated and used by the stage group itself (via ownership attribution) - we use this if we don't have a usage-based attribution model in place yet
 - Proportional usage of shared services owned by other teams (e.g., sidekiq, Redis, PostgreSQL). We can define proportional attribution models to distribute usage of a shared service across feature categories (and therefore stages)
 - Proportional allocation of non-service-specific line items (e.g., Networking fees, Support fees, Pub/Sub costs)
@@ -129,12 +137,14 @@ Knowing there are non-specific line items that can't be attributed directly usin
 Buckets are defined as rules matching the metadata available (labels, tags, cloud service, project name, etc.) in the FOCUS billing model.
 
 **Example Rules:**
+
 - Match on `labels[gl_resource_type] = 'ci_ephemeral'` → bucket owned directly by Runners stage
 - Match on `labels[gitlab_com_type]` → lookup service owner from service catalog
 - Match on `k8s-workload-name includes 'webservice'` → shared service requiring usage-based attribution
 - Match on project name patterns like `gitlab-r-saas*` → Runners infrastructure
 
 **Rule Precedence:**
+
 The set of rules has a precedence order to match on the desired and consistent labels available (e.g., `gitlab_com_type`) first and only then fall back into more specialized rules.
 
 **Supporting Data:**
@@ -164,7 +174,7 @@ Unattributed cost can be distributed across stage groups using a defined proport
 
 ### Data Processing Architecture
 
-```
+```text
 Cloud Provider Bills (FOCUS)
   → Normalization Layer (standardize across providers)
   → Rule Engine (bucket assignment)
@@ -176,6 +186,7 @@ Cloud Provider Bills (FOCUS)
 ### Rule Engine Design
 
 **Rule Definition Format:**
+
 ```yaml
 rule_name: gitlab_com_type_service_catalog
 priority: 100  # higher = evaluated first
@@ -192,6 +203,7 @@ attribution_type: ownership
 The format is conceptual only - this can be implemented with or transformed to SQL queries.
 
 **Fallback Strategy:**
+
 - Rules evaluated in priority order
 - First matching rule wins
 - Unmatched items go to "unattributed" bucket for analysis or can be attributed by other rules
@@ -199,6 +211,7 @@ The format is conceptual only - this can be implemented with or transformed to S
 ### Attribution Model Types
 
 **1. Direct Ownership (100% to one stage group)**
+
 ```yaml
 attribution:
   type: ownership
@@ -206,6 +219,7 @@ attribution:
 ```
 
 **2. Equal Weight Distribution**
+
 ```yaml
 attribution:
   type: usage_equal_weight
@@ -213,6 +227,7 @@ attribution:
 ```
 
 **3. Fixed Percentage Model**
+
 ```yaml
 attribution:
   type: usage_fixed_percentage
@@ -224,6 +239,7 @@ attribution:
 ```
 
 **4. Metric-Based Distribution**
+
 ```yaml
 attribution:
   type: traffic_share
@@ -235,6 +251,7 @@ attribution:
 ### Service Catalog Integration
 
 For services in the service catalog, we can use `labels[gitlab_com_type]` to:
+
 1. Lookup the service owner from the service catalog (for ownership attribution)
 2. Retrieve the designated usage-based attribution model (if defined)
 3. Access attribution model parameters (e.g., traffic share methodology, equal weight, etc.)
@@ -244,6 +261,7 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 **Challenge**: Different providers use different terminology and metadata structures.
 
 **Solution**: Normalize to FOCUS schema with provider-specific metadata preserved, for example:
+
 - GCP labels → `labels[]`
 - AWS tags → `tags[]`
 
@@ -258,12 +276,14 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 ### Reporting and Visualization
 
 **Initial Implementation:**
+
 - Grafana dashboards for stage-level cost views
 - Drill-down capability to view line items
 - Cost trends over time
 - Bucket coverage and unattributed cost tracking
 
 **Future Enhancements:**
+
 - Self-service query interface
 - API for programmatic access
 
@@ -274,11 +294,13 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 **Approach**: Complete a labeling campaign before implementing attribution.
 
 **Pros:**
+
 - Simpler implementation
 - More accurate attribution
 - Less maintenance of rules
 
 **Cons:**
+
 - A significant part of resources fundamentally **cannot** be labeled
 - Delays value delivery by months or years
 - No immediate visibility into costs
@@ -292,11 +314,13 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 **Approach**: Use cloud provider policies to enforce tags before resource creation.
 
 **Pros:**
+
 - Ensures all new resources are properly tagged
 - Reduces long-term rule complexity
 - Industry best practice
 
 **Cons:**
+
 - Doesn't solve existing resource attribution
 - Can't address resources that can't be labeled (networking, support fees)
 - Requires coordination across many teams
@@ -310,11 +334,13 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 **Approach**: Use machine learning to predict cost attribution based on patterns.
 
 **Pros:**
+
 - Could discover non-obvious patterns
 - Might handle edge cases better
 - Potentially self-improving over time
 
 **Cons:**
+
 - Black box approach reduces transparency
 - Requires significant training data
 - Model accuracy unclear
@@ -327,35 +353,41 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 ## Future Iterations
 
 ### Phase 1: GitLab.com (GCP)
+
 - Implement rule engine and attribution calculator
 - Support ownership and basic usage-based attribution
 - Cover ~88% of GCP costs with ~30 rules
 - Grafana dashboards for visualization
 
 ### Phase 2: GitLab Dedicated (AWS)
+
 - Extend to GitLab Dedicated environment in AWS
 - Normalize AWS billing data to FOCUS schema
 - Adapt rule engine for AWS-specific patterns and tagging
 - Handle multi-tenancy attribution for Dedicated customers
 
 ### Phase 3: Additional Provider Expansion
+
 - Add Anthropic, other AWS accounts, Cloudflare providers
 - Extend normalization layer for additional provider formats
 - Unified cross-provider reporting
 
 ### Phase 4: Advanced Usage Models
+
 - Implement metric-based attribution using application logs
 - Dynamic distribution based on feature_category traffic
 - Integration with observability systems
 - Real-time vs. batch processing evaluation
 
 ### Phase 5: Automation and Enforcement
+
 - Automated bucket recommendations based on cost patterns
 - Integration with infrastructure-as-code pipelines
 - Policy enforcement for new resources
 - Self-service rule management for stage groups
 
 ### Phase 6: Optimization Insights
+
 - Cost anomaly detection
 - Optimization recommendations
 - Budget forecasting
@@ -364,6 +396,7 @@ For services in the service catalog, we can use `labels[gitlab_com_type]` to:
 ## Success Criteria
 
 A successful attribution model:
+
 - Provides clear ownership accountability for cloud costs
 - Enables stage groups to understand both their direct and indirect (usage-based) cloud spending
 - Supports iterative improvement as labeling coverage increases
