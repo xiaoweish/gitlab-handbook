@@ -41,7 +41,7 @@ Access via API token and service account is explicitly denied. Exceptions will b
 - Token associated with a unique dedicated service account.
 - Token not associated with a human user.
 - The service account must have an individually assigned admin role.
-    - the role must be limited to necessary permissions only.
+    - The role must be limited to necessary permissions only.
     - If a custom role is used, the role must be unique.
     - If a custom role is used, the role must be limited to necessary scopes only.
     - If a custom role is used, the resource set must be limited to necessary resources only.
