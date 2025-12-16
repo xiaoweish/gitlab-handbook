@@ -28,8 +28,6 @@ The default method for programmatic access to Okta at GitLab is the [API Service
 - Non-interactive token-exchange disabled when possible.
 - A network zone with a restricted list of IP addresses must be configured and assigned to the app.
 
-
-
 ## API Tokens & Service Accounts
 
 {{% alert title="Warning" color="warning" %}}
