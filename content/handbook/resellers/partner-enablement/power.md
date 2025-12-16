@@ -49,6 +49,10 @@ Resources that every GitLab partner should be familiar with.
 
     Design documents of new features GitLab is working on or is planning to work on in the future.
 
+* **Finding what you need**
+
+  To search some of the websites above faster, you can potentially make use of these [LLM system prompts](/handbook/resellers/partner-enablement/llm-system-prompts).
+
 * [**Partner Portal**](https://partners.gitlab.com)
 
   A dedicated website for GitLab partners. In contrast to the other websites above (what are all publicly available to everybody), this is accessible only by partners and GitLab team members.
