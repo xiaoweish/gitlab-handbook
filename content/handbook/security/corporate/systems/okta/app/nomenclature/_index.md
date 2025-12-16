@@ -105,6 +105,7 @@ Profile Source apps are apps that serve as single source of truth for user ident
 ### App Environments
 
 **Syntax:**
+
 `{app name} (environment)`
 
 Some apps support multiple environments, tenants, and organizations. The environment name should be included when an app has more than one environment. Environment names can be used in combination with other apps naming conventions (SSO, SCIM, API, Profile Source).
