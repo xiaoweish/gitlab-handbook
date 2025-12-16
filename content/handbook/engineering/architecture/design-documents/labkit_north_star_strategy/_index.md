@@ -30,29 +30,36 @@ observability setup that ties into the underlying GitLab observability infrastru
 This is where I feel Developer Experience can step in and help raise the bar internally and provide
 a cohesive and expressive setup that caters for the vast majority of use-cases.
 
-With the recent developments around the Chocolate Cookie Architecture and discussions around how we're going
-to facilitate more services being built on top of our Runway offering, this higher level strategy
-doc feels fairly urgent and important.
-
-What I'd like to avoid is engineers driving forward with the creation of new services that have fragmented
-or non-existant observability setups and remove the need for duplicated efforts across all of these
-teams.
+What I'd like to avoid is engineers driving forward with the creation of new functionality or
+services that have fragmented or non-existant observability setups and remove the need for
+duplicated efforts across all of these teams.
 
 Defining a consistent set of standards can help us to build better solutions for our customers to also
 better observe how the platforms they are operating and performing.
 
+### DX Survey Results
+
+The [Aug 31, 2025 DX survey](https://app.getdx.com/snapshots/NDMzOA/drivers) provided a number of comments
+from our engineers that this proposal looks to address. Below are a series of quotes taken from the
+survey that I'd like folks to consider as they read through the rest of this proposal:
+
+- 'Our logging lacks any standard of conventions.'
+- 'consistency: Low consistency with logging.'
+- 'There are many things we just don't log. Having a true observability layer would help a lot.'
+- 'I find debugging production issues a bit challenging'
+- 'I'd like to see a better logging and tracing for the AI features on production.'
+
 ## Goals
 
-- Internal Engineers have a cohesive, cross-language set of APIs that are intuitive when it comes to instrumenting
-their code.
-- Concrete implementation details around our observability stack configuration is abstracted away from engineers to
-reduce the cognitive load.
-- We've distilled the components within Labkit down into a set of building blocks that can be pieced together in order
-to build more complex functionality for our engineers.
-- To reduce the need for custom observability implementations such as the ones present in Gitaly/internal/log.
+The overarching goal of this work is to provide a consistent set of packages, across all of our supported runtimes,
+that wrap critical platform functionality and reduce the cost for adoption.
 
-The overarching goal of this doc is to provide a long-term roadmap for the Labkit ecosystem and ensure
-we have key stakeholders are bought into said roadmap.
+Additionally, we'd like to solve the following:
+
+- The establishment of a pattern that teams, willing to expose platform-level functionality, can adhere to in order to
+expose said platform-level functionality to all engineers within the company.
+- To reduce the scattered, fragmented logic of interacting with these core platform functions.
+- To enable platform teams to iterate quicker, and roll out sweeping changes across the entirety of our system.
 
 ## What is LabKit?
 
@@ -106,9 +113,10 @@ we have little to no true understanding as to how our systems are behaving in pr
 
 ## Opportunity Cost
 
-Given that this is a fairly sweeping proposal that impacts the vast majority of engineers at GitLab, one of the key questions
-we need to ask ourselves before we roll this out is "what is the cost if we get this wrong?".
+I'd like to highlight that a number of the comments were focused upon the AI features being delivered.
 
 By adopting this proposal, we'll be setting up a system that will effectively act as a force multiplier for internal engineers
 looking to deliver critical business value.
 
+We'll be providing guardrails to ensure that these engineers who are under pressure to deliver quickly, will be
+delivering high-quality software that will automatically meet some of our baseline feature readiness standards.
