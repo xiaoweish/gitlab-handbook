@@ -3,9 +3,9 @@ status: proposed
 creation-date: "2025-12-05"
 authors: [ "@abrandl" ]
 coach: [ "@andrewn" ]
-approvers: [ ]
-owning-stage: ""
-participating-stages: [ ]
+approvers: [ @marin ]
+owning-stage: cloud_cost_utilization
+participating-stages: ["production_engineering"]]
 toc_hide: true
 ---
 
