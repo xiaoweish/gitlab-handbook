@@ -11,7 +11,7 @@ Okta apps are a fundamental component of Okta. Standardized naming conventions a
 **Do:**
 
 - Use hyphen (-) as logical separator between app name and function
-- Use parantheses () around environment names
+- Use parentheses () around environment names
 - Capitalize names
 - Okta supported character sets {https://developer.okta.com/docs/reference/core-okta-api/#character-sets}
 
