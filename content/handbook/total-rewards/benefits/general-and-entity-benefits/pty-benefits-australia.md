@@ -1,6 +1,6 @@
 ---
 title: "PTY LTD Benefits"
-description: "GitLab PTY Australia benefits specific to Australia and New Zealand based team members."
+description: "GitLab PTY Australia benefits specific to Australia based team members."
 ---
 
 ## **We've Got You Covered:**
