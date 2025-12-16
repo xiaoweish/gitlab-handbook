@@ -201,6 +201,7 @@ Alerts for events impacting our feature category are posted to the [#g_create_co
 
 - Prometheus SLO violation alerts ([configuration](https://gitlab.com/gitlab-com/runbooks/-/blob/aab93b33baa1da414f4d03454f887c78d7222463/services/teams.yml#L253-262))
 - Sentry alerts for users experiencing errors ([configuration](https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/details/9))
+- MR homepage tab availability alerts: Monitoring for situations where entire tabs (e.g., Merged, Closed) on the MR homepage fail to load for all users. See [#582553](https://gitlab.com/gitlab-org/gitlab/-/issues/582553) for investigation details on alerting mechanisms.
 
 Every Monday, the 7-day error budget for the past week is automatically posted in [#g_create_code-review](https://gitlab.enterprise.slack.com/archives/C01EMBKS5DW).
 
