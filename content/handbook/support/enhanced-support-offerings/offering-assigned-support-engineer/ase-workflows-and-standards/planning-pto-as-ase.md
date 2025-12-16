@@ -93,6 +93,17 @@ Post in `#support_assigned-support-eng` to request coverage from another pod. Ot
 volunteer to take 1-2 accounts. If there are no volunteers within 48 hours (for planned PTO) or 4
 hours (for emergency PTO), the ASE manager will assign coverage.
 
+### Customer Slack channels
+
+All pod members should be members of both internal and external (if applicable) Slack channels 
+for accounts within their pod. When not actively covering an account, pod members may mute the 
+channel but are encouraged to remain members for visibility and context.
+
+Covering ASEs are not expected to join customer-owned/managed channels (e.g. Slack, Teams).
+
+When going on PTO, the primary ASE should send a message and tag the covering ASE(s) to 
+facilitate the handoff.
+
 ### Current pod assignments
 
 #### Pod alpha
