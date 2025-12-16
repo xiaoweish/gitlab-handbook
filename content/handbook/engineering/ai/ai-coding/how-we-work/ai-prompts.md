@@ -1,5 +1,5 @@
 ---
-title: "Code Creation AI Prompts for Productivity"
+title: "AI Coding AI Prompts for Productivity"
 description: "Sharing some common prompts we can use with Duo Chat to be more efficient"
 ---
 

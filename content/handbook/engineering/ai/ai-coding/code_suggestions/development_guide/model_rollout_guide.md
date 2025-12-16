@@ -24,14 +24,14 @@ Rollout of a new model will be done through a [`beta` feature flag](./implementa
 
 Rollout of a new model is usually done in 3 phases:
 
-1. Rollout to Code Creation team members and other interested stakeholders.
+1. Rollout to AI Coding team members and other interested stakeholders.
 2. Rollout to all GitLab team members.
 3. [Optional] Opt out selected customers from the new model
 4. Rollout to all users.
 
-### Roll out to Code Creation team members and other interested stakeholders
+### Roll out to AI Coding team members and other interested stakeholders
 
-This is an optional but recommended step before rolling out to all GitLab team members. Code Creation team members and interested stakeholders will have more knowledge of the currently used models, and they can give valuable feedback around latency and correctness in comparison to current models.
+This is an optional but recommended step before rolling out to all GitLab team members. AI Coding team members and interested stakeholders will have more knowledge of the currently used models, and they can give valuable feedback around latency and correctness in comparison to current models.
 
 Before rollout, make sure that an [internal feedback issue](https://gitlab.com/gitlab-org/code-creation/code-suggestions-model-evaluation-hub/-/blob/main/.gitlab/issue_templates/internal_feedback_template.md) has been created. Make sure to direct all feedback to the internal feedback issue.
 

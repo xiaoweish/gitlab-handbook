@@ -5,9 +5,9 @@ description: "Working processes, communication practices, and operational proced
 
 ## Introduction
 
-Welcome to the Code Creation group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes.
+Welcome to the AI Coding group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes.
 
-We're a globally distributed team working on AI-powered code creation features, and we've developed these practices to ensure clear communication, transparency, and effective collaboration across time zones. These processes help us maintain alignment with our goals while providing the flexibility needed for innovation and problem-solving.
+We're a globally distributed team working on AI-powered coding features, and we've developed these practices to ensure clear communication, transparency, and effective collaboration across time zones. These processes help us maintain alignment with our goals while providing the flexibility needed for innovation and problem-solving.
 
 This page serves as both an onboarding resource for new team members and a reference for existing team members to ensure consistency in our workflows. If you have questions about any of these processes, please reach out in our Slack channel (#g_code_creation).
 
@@ -23,7 +23,7 @@ This page serves as both an onboarding resource for new team members and a refer
 
 ## Engineering Onboarding
 
-To help get started as a developer with the Code Creation team, we have created an
+To help get started as a developer with the AI COding team, we have created an
 [onboarding issue template](https://gitlab.com/gitlab-org/ai-engineering/code-creation/team-tasks/-/issues/new?issuable_template=developer_onboarding).
 
 ## Time Off
@@ -32,7 +32,7 @@ Team members should add any [planned time off](/handbook/people-group/time-off-a
 
 ## Milestone Planning
 
-See the [Code Creation Milestone Planning](/handbook/engineering/ai/ai-coding/how-we-work/milestone_planning/) for more information on the milestone planning process.
+See the [AI Coding Milestone Planning](/handbook/engineering/ai/ai-coding/how-we-work/milestone_planning/) for more information on the milestone planning process.
 
 ## YouTube Playlist
 

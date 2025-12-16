@@ -26,7 +26,7 @@ AI Coding is responsible for evaluations across all our features, which includes
 
 ## Team Handles
 
-Use this information to connect with the Code Creation group:
+Use this information to connect with the AI Coding group:
 
 | Category                 | Handle                                |
 |--------------------------|---------------------------------------|

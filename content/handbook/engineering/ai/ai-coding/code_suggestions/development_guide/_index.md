@@ -7,7 +7,7 @@ description: "Development guidelines for engineers working on Code Suggestions f
 
 This document contains Code Suggestions development guidelines for engineers.
 
-For an overview of Code Suggestions, please refer to [Code Creation Group engineering guide](../engineering_overview.md)
+For an overview of Code Suggestions, please refer to [AI Engineering Group engineering guide](/handbook/engineering/ai/ai-coding/code_suggestions/engineering_overview/)
 
 ## Supporting new AI models
 

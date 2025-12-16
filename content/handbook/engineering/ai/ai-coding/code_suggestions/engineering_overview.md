@@ -63,7 +63,7 @@ Each code suggestion request is catogrised into a single category. Request categ
 
 ## Code Completion
 
-Code completion interaction is one of two code creation requests that can be triggered by IDE. Its goal is to provide very fast responses (< 1 second)
+Code completion interaction is one of two code suggestion requests that can be triggered by IDE. Its goal is to provide very fast responses (< 1 second)
 at the cost of smaller suggestion size, and less context awareness of surrounding source code or repository files.
 
 By default, the code completion request is sent directly to the AI Gateway with direct connection details fetched from the GitLab Rails monolith,
@@ -105,8 +105,8 @@ The components pictured on the diagram are described in the [technical overview]
 
 ## Code Generation
 
-Code Generation interaction is another type of code creation request that can be triggered by IDE. Its goal is to provide long and extensive responses generating
-complete blocks of code like functions or classes. It has a much longer response time than code completions (up to 30 seconds). This type of code creation request
+Code Generation interaction is another type of code suggestion request that can be triggered by IDE. Its goal is to provide long and extensive responses generating
+complete blocks of code like functions or classes. It has a much longer response time than code completions (up to 30 seconds). This type of code suggestion request
 takes extended context into account when resolving the user task. This context comes from current files in IDE as well as [Repository X-Ray](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/repository_xray.html) report.
 
 ```mermaid
