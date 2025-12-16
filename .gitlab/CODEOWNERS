@@ -104,21 +104,14 @@
 
 ^[Eng-Development-department]
 /content/handbook/engineering/devops/ @m_gill
-/content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
 /content/handbook/engineering/data-engineering/ @nitinsinghal74 @dennis @alexives @jeromezng
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
-/content/handbook/engineering/ai/search/ @changzhengliu
-/content/handbook/engineering/ai/ai-coding/ @mnohr
-/content/handbook/engineering/ai/context-systems/ @mnohr
-/content/handbook/engineering/ai/editor-extensions-vscode/ @mcorren @dashaadu @donaldcook
-/content/handbook/engineering/ai/editor-extensions-multi-platform/ @mcorren @dashaadu @aelhusseiny
-/content/handbook/engineering/ai/ai-framework/ @timzallmann
-/content/handbook/engineering/ai/custom-models/ @timzallmann
-/content/handbook/engineering/ai/duo-chat/ @juan-silva @timzallmann
-/content/handbook/engineering/ai/agent-foundations/ @bastirehm @timzallmann
+
+^[Eng-AI-department]
+/content/handbook/engineering/ai/ @timzallmann @changzhengliu @mnohr @juan-silva @bastirehm @mcorren @dashaadu @donaldcook @aelhusseiny
 /content/handbook/engineering/development/database.md @alexives
 /content/handbook/engineering/devops/create/ @dsatcher
 /content/handbook/engineering/devops/create/remote-development/ @adebayo_a
