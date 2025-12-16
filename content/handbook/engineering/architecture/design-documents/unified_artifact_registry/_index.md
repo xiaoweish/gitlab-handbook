@@ -427,4 +427,4 @@ Key architectural decisions are documented as Architecture Decision Records (ADR
 1. [ADR-001: Organization-Level Scope](decisions/001_organization_level_scope.md) - The entire registry operates at the organization level
 2. [ADR-002: Organization-Scoped Storage Deduplication](decisions/002_organization_scoped_storage_deduplication.md) - Deduplication scoped to organizations rather than instance-wide
 3. [ADR-003: Content-Addressable Storage](decisions/003_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
-4. [ADR-004: High level database organization](decisions/004_high_level_database_organzation.md) - Data tables organization for the registry
+4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
