@@ -32,7 +32,7 @@ stateDiagram
     state "Duo Chat Features" as duo
 
     aicoding --> suggestions
-    creation --> duo
+    aicoding --> duo
     suggestions --> completion
     suggestions --> generation
 ```

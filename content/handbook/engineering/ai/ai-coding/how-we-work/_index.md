@@ -23,7 +23,7 @@ This page serves as both an onboarding resource for new team members and a refer
 
 ## Engineering Onboarding
 
-To help get started as a developer with the AI COding team, we have created an
+To help get started as a developer with the AI Coding team, we have created an
 [onboarding issue template](https://gitlab.com/gitlab-org/ai-engineering/code-creation/team-tasks/-/issues/new?issuable_template=developer_onboarding).
 
 ## Time Off
