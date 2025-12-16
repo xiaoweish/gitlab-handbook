@@ -25,7 +25,7 @@ Check the **#analytics-pipelines** channel each day for:
 
 When you encounter a failure:
 
-1. **Search existing issues** to confirm whether the failure is already tracked
+1. [**Search existing issues**](https://gitlab.com/gitlab-data/analytics/-/issues?sort=created_date&state=opened&label_name%5B%5D=Triage%3A%3AAnalytics&first_page_size=20) to confirm whether the failure is already tracked
 2. **Create or update issues**:
    - Group related failures under a single issue when they share a root cause
    - Add context to existing issues rather than duplicating them
