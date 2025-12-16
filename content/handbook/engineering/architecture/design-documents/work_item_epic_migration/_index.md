@@ -1,7 +1,7 @@
 ---
 title: WorkItem Epic Migration
 status: implemented
-creation-date: "2025-09-22"
+creation-date: "2025-12-16"
 authors: [ "@nicolasdular" ]
 coaches: [ ]
 dris: [ "@nicolasdular" ]
@@ -15,7 +15,7 @@ toc_hide: true
 
 ## Summary
 
-To unify issues and epics within one [work item framework](/development/work_items/), we migrated the existing epics into work items.
+To unify issues and epics within one [work item framework](https://docs.gitlab.com/development/work_items/), we migrated the existing epics into work items.
 Issues are only on the project level and use the `issues` table. Epics, on the other hand, are on the group level and have their own tables for most features.
 Since issues are the foundation of work items, we migrated all epics to the `issues` table and served them through the work item API.
 This was accomplished with zero downtime for our users and no breaking changes to the existing APIs.
@@ -42,7 +42,7 @@ While epics shared some abstractions with `Issuable`, their distinct storage and
 - **Increased Development Overhead:** Features had to be implemented twice, once for issues and once for epics, leading to duplicated effort and potential inconsistencies.
 - **Inconsistent User Experience:** Users encountered different behaviors and limitations depending on whether they were interacting with an issue or an epic, even for conceptually similar operations.
 - **Complex Data Model:** Maintaining two separate, yet related, data models for work-tracking entities added complexity to the database schema and application logic.
-- **Limited Flexibility:** The rigid separation hindered the ability to easily introduce new work item types or to allow for more fluid transitions between different types (e.g., promoting an issue to an epic).
+- **Limited Flexibility:** The rigid separation hindered the ability to easily introduce new work item types or to allow for more fluid transitions between different types (for example promoting an issue to an epic).
 
 Migrating epics to the `issues` table and serving them through the work item API was a crucial step towards achieving the vision of a unified work item framework. This migration aimed to:
 
@@ -179,7 +179,7 @@ flowchart BT
 - `notes`
 - `label_links`
 
-**Why hybrid?** Since these tables already supported both epics and issues (via `noteable_type` and `noteable_id` columns), we didn't need to backfill or sync data. Instead, we used UNION queries to read from both epic and work item records simultaneously.
+**Why hybrid?** Since these tables already supported both epics and issues (with `noteable_type` and `noteable_id` columns), we didn't need to backfill or sync data. Instead, we used UNION queries to read from both epic and work item records simultaneously.
 
 **How it works:** When fetching notes for a work item that represents an epic, we query both:
 
@@ -260,7 +260,7 @@ end
 
 #### The final architecture
 
-**End state:** Eventually, we will read only from work items and present the data as epics to the APIs. The `epics` table will only contain the `id` for reference purposes and link to its correlating work item via the `issue_id`.
+**End state:** Eventually, we will read only from work items and present the data as epics to the APIs. The `epics` table will only contain the `id` for reference purposes and link to its correlating work item by using the `issue_id`.
 
 **Timeline:** We need to keep creating `id`s on the `epics` table until we remove the REST API v4. After that, we can completely delete the `epics` table and all its references.
 
