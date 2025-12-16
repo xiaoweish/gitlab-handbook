@@ -44,8 +44,8 @@ End-user facing apps include
 - IdP-initiated SAML apps
 - OIDC apps that support "Either Okta or App" initiated login
 
-
 **Examples:**
+
 - `Slack`
 - `Google Workspace`
 - `GitLab`
