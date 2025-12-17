@@ -387,7 +387,8 @@ The following features were developed to enable Hugo to support multilingual con
 
 ### Localized tech docs version releases
 
-The localized sites will initially only show the Latest unreleased version. We will continue displaying only the unreleased version until we are close to content parity with the English site. The decision to enable archived versions will be made seprately and it is not a part of the initial language release scope.
+The localized GitLab Docs site displays only the latest unreleased version of product documentation. Archived versions are built in English only. This is implemented using a separate config/archive/hugo.yaml that disables Japanese during archive builds. See MR [Disable Japanese for archives with separate config](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/1557). Once localized content reaches parity with English and we have stable versions to archive, we will revisit whether to include localized content in archived versions.
+
 See the following issues for more information:
 
 - [Design versioning and release process for localized product documentation](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/88)
