@@ -77,7 +77,7 @@ When responding to customer-reported incidents:
 
 ### Checking for past Notifications in Switchboard
 
-Switchboard allows for the [Communications Lead](/handbook/engineering/infrastructure/incident-management/roles/communications-lead/) to create outbound communications (see [Sending Notifications Using Switchboard](dedicated_cmoc/#sending-notifications-using-switchboard)). When troubleshooting Dedicated support tickets, checking if any Notifications have been sent can be a helpful first step.
+Switchboard allows for the [Communications Lead](/handbook/engineering/infrastructure-platforms/incident-management/roles/communications-lead/) to create outbound communications (see [Sending Notifications Using Switchboard](dedicated_cmoc/#sending-notifications-using-switchboard)). When troubleshooting Dedicated support tickets, checking if any Notifications have been sent can be a helpful first step.
 
 All customer notifications are logged in Switchboard. To view past notifications:
 
