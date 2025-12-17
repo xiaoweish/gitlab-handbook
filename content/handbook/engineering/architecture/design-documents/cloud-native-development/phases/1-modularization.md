@@ -164,7 +164,7 @@ into GDK.
 The transition to modularized GDK happens incrementally.
 
 1. **Foundation**: Establish the base component interface standard
-1. **Health checks**: Introduce component ownership and smoke tests for each component
+1. **Smoke tests**: Introduce component ownership and smoke tests for each component
 1. **Immediate results**: Refactor 3-5 core services (Rails, PostgreSQL, Redis)
 1. **Default**: Make modular mode the default for new GDK installations
 1. **Expansion**: Convert remaining services to modular components
