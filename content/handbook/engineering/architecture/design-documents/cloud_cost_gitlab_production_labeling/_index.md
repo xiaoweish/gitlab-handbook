@@ -103,7 +103,7 @@ The label `gl_product_category=shared` is important as some resources are shared
 
 - Updated Terraform modules with required labels
 - Backfill existing resources via Terraform
-- Label coverage dashboard showing progress
+- Label coverage dashboard to track progress
 
 **Success Criteria:**
 
