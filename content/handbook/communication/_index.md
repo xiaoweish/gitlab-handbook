@@ -252,6 +252,7 @@ out to any of the other [C-level GitLab team members](https://comp-calculator.gi
 ### Confidentiality levels
 
 At GitLab, we are a public by default, but some information is classified as internal or limited access. Please see the [confidentiality levels handbook page](https://handbook.gitlab.com/handbook/communication/confidentiality-levels/) for details on this.
+
 ### Start with a Merge Request
 
 When possible, it's best practice to start a discussion with a [Merge Request (MR)](https://docs.gitlab.com/ee/user/project/merge_requests/) instead of an issue. An MR is associated with a specific change that is proposed and transparent for everyone to review and openly discuss. The nature of MRs facilitate discussions around a proposed solution to a problem that is actionable. An MR is actionable, while an issue will take longer to take action on.
