@@ -98,7 +98,7 @@ For individual questions, please mention team members directly on GitLab.com or 
 
 | Channel | Purpose |
 | :---: | :--- |
-| [#g_developer-experience_api-platform](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Platform Team |
+| [#g_api-platform](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Platform Team |
 | [#f_rest_api](https://gitlab.enterprise.slack.com/archives/C08LQBMLXPF) | Engage with domain experts on REST API |
 | [#f_graphql](https://gitlab.enterprise.slack.com/archives/C6MLS3XEU) | Engage with domain experts on GraphQL API |
 
