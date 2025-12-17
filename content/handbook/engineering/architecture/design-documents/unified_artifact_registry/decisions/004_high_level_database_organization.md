@@ -509,3 +509,8 @@ This would immensely help with the mixed artifact formats data access as it can 
 This approach has already been used in the [Package Registry feature](https://docs.gitlab.com/user/packages/package_registry/) and at the time of this writing, those common tables have a high amount of rows as expected but also a high number of specialized indexes. Each of these indexes will support an access pattern specific to an artifact format. The amount of indexes being quite high that today, adding a new index, for example if a new format support is added to Package Registry feature, will have more scrutiny and even pushbacks.
 
 Additionally, each artifact format has specific data that needs to be stored (for example, a normalized package name). This specific data can't be stored in common tables since it would create columns used by some rows only. This leads to the creation of several auxiliary tables. Those auxiliary tables will increase the amount of joins required for the access patterns of a given artifact type.
+
+## References
+
+- [ADR-002: Organization-Scoped Storage Deduplication](002_organization_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (organization vs instance-wide)
+- [Package Registry common tables decomposition](https://gitlab.com/groups/gitlab-org/-/work_items/16000) - Details the issues faced when storing common artifact related data in central tables.
