@@ -30,14 +30,14 @@ description: "Learn from production incidents to systematically identify and imp
 
 **Time budget**: 1-4 hours per incident. If investigation exceeds this significantly, escalate or narrow scope.
 
-**Investigation location**: Create an issue in the [DX incident investigations project](https://gitlab.com/gitlab-org/quality/dx-incident-investigations) using the [Investigation template](https://gitlab.com/gitlab-org/quality/dx-incident-investigations/-/blob/main/.gitlab/issue_templates/Investigation.md).
+**Investigation location**: Create an issue in [gitlab-org/quality/dx-incident-investigations](https://gitlab.com/gitlab-org/quality/dx-incident-investigations) using the [Investigation template](https://gitlab.com/gitlab-org/quality/dx-incident-investigations/-/blob/main/.gitlab/issue_templates/Investigation.md).
 
 ### 3. Completion (End of 2-week cycle)
 
 **Responsibility**: Same DRI
 
 **Outputs**:
-1. **Investigation issue** completed in DX project
+1. **Investigation issue** completed in [gitlab-org/quality/dx-incident-investigations](https://gitlab.com/gitlab-org/quality/dx-incident-investigations)
 2. **GitLab issues** created for actionable improvements  
 3. **@mentions** to relevant teams and original MR authors
 
