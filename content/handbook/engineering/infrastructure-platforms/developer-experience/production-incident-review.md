@@ -30,61 +30,7 @@ description: "Learn from production incidents to systematically identify and imp
 
 **Time budget**: 1-4 hours per incident. If investigation exceeds this significantly, escalate or narrow scope.
 
-**Investigation location**: Create an issue in the [DX incident investigations project](https://gitlab.com/gitlab-org/quality/dx-incident-investigations) using the "Investigation" template.
-
-**Investigation template**:
-
-```markdown
-## Links
-- **Incident**: [link to Incident.io]
-- **Root Cause MR**: [link]
-- **Fix MR**: [link]
-- **Corrective Action MRs**: [links to MRs that improve detection/prevention, if any]
-
-## Defect Escape Analysis
-
-### Why Did This Escape?
-
-**Testing gaps**: What tests would have caught this?
-- Unit tests? Integration? E2E? Load/performance? Security?
-
-**Coverage analysis**: Was coverage measured? What was missing?
-
-**Tooling gaps**: Could existing MR tooling have flagged this?
-- Code coverage checks, complexity analysis, security scanners, etc.
-
-**Process gaps**: Were there review/deployment process issues?
-- Feature flag usage, canary deployment, monitoring
-
-### Early Warning Signs
-
-Were there signals we missed? 
-- Logs, metrics, prior similar issues
-- Could monitoring/alerting have caught this sooner?
-
-## Shift-Left Opportunities
-
-### Primary Prevention
-What's the **minimum intervention** that could have prevented this?
-- [ ] Specific test type (with example)
-- [ ] Tooling improvement (with specific proposal)
-- [ ] Process change (with specific proposal)
-- [ ] Documentation/training need
-
-### Secondary Prevention  
-What could have reduced blast radius or detection time?
-- Feature flag strategy
-- Deployment improvements
-- Monitoring enhancements
-
-## Action Items
-- [ ] Issue: [Specific, actionable improvement with link]
-- [ ] Issue: [Another specific improvement]
-
-## Knowledge Sharing
-- Teams to notify: @mentions
-- Relevant to: [product groups, stages, or wider audience]
-```
+**Investigation location**: Create an issue in the [DX incident investigations project](https://gitlab.com/gitlab-org/quality/dx-incident-investigations) using the [Investigation template](https://gitlab.com/gitlab-org/quality/dx-incident-investigations/-/blob/main/.gitlab/issue_templates/Investigation.md).
 
 ### 3. Completion (End of 2-week cycle)
 
