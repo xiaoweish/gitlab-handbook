@@ -145,8 +145,8 @@ Notice how we didn't create a PATH claim for g2 and p1.
     "id": "o_prefix",
     "action": "classify",
     "classify": {
-        "type": "PATH",
-        "value": "${organization_path}"
+      "type": "PATH",
+      "value": "${organization_path}"
     },
     "match": {
       "type": "path",
@@ -157,8 +157,8 @@ Notice how we didn't create a PATH claim for g2 and p1.
     "id": "groups_prefix",
     "action": "classify",
     "classify": {
-        "type": "PATH",
-        "value": "${group_path}"
+      "type": "PATH",
+      "value": "${group_path}"
     },
     "match": {
       "type": "path",
@@ -169,89 +169,103 @@ Notice how we didn't create a PATH claim for g2 and p1.
     "id": "api_groups",
     "action": "classify",
     "classify": {
-        "type": "GROUP",
-        "value": "${group_id}"
+      "type": "GROUP",
+      "value": "${group_id}"
     },
     "match": {
       "type": "path",
-      "regex_value": "^/api/v4/groups?/(?<group_id>\\d+)"
+      "regex_value": "^/api/v4/groups?/(?<group_id>[^/]+)",
+      "excluded": {
+        "group_id": ["import"]
+      }
     }
   },
   {
     "id": "api_projects",
     "action": "classify",
     "classify": {
-        "type": "PROJECT",
-        "value": "${project_id}"
+      "type": "PROJECT",
+      "value": "${project_id}"
     },
     "match": {
       "type": "path",
-      "regex_value": "^/api/v4/projects/(?<project_id>\\d+)"
+      "regex_value": "^/api/v4/projects/(?<project_id>[^/]+)",
+      "excluded": {
+        "project_id": [
+          "import",
+          "import-relation",
+          "remote-import",
+          "remote-import-s3",
+          "user",
+        ]
+      }
     }
   },
   {
     "id": "api_users",
     "action": "classify",
     "classify": {
-        "type": "USER",
-        "value": "${user_id}"
+      "type": "USER",
+      "value": "${user_id}"
     },
     "match": {
       "type": "path",
-      "regex_value": "^/api/v4/users/(?<user_id>\\d+)"
+      "regex_value": "^/api/v4/users/(?<user_id>[^/]+)"
     }
   },
   {
     "id": "no_reserved_prefix",
     "action": "classify",
     "classify": {
-        "type": "PATH",
-        "value": "${top_level_path}"
+      "type": "PATH",
+      "value": "${top_level_path}"
     },
     "match": {
       "type": "path",
       "regex_value": "^/(?<top_level_path>[^/]+)",
-      "excluded_prefixes": [
-        "-",
-        ".well-known",
-        "404.html",
-        "422.html",
-        "500.html",
-        "502.html",
-        "503.html",
-        "admin",
-        "api",
-        "apple-touch-icon.png",
-        "assets",
-        "dashboard",
-        "deploy.html",
-        "explore",
-        "favicon.ico",
-        "favicon.png",
-        "groups",
-        "health_check",
-        "help",
-        "import",
-        "jwt",
-        "login",
-        "o",
-        "oauth",
-        "profile",
-        "projects",
-        "public",
-        "robots.txt",
-        "s",
-        "search",
-        "sitemap",
-        "sitemap.xml",
-        "sitemap.xml.gz",
-        "slash-command-logo.png",
-        "snippets",
-        "unsubscribes",
-        "uploads",
-        "users",
-        "v2"
-      ]
+      "excluded": {
+        "top_level_path": [
+          "-",
+          ".well-known",
+          "404.html",
+          "422.html",
+          "500.html",
+          "502.html",
+          "503.html",
+          "admin",
+          "api",
+          "apple-touch-icon.png",
+          "assets",
+          "dashboard",
+          "deploy.html",
+          "explore",
+          "favicon.ico",
+          "favicon.png",
+          "groups",
+          "health_check",
+          "help",
+          "import",
+          "jwt",
+          "login",
+          "o",
+          "oauth",
+          "profile",
+          "projects",
+          "public",
+          "robots.txt",
+          "s",
+          "search",
+          "sitemap",
+          "sitemap.xml",
+          "sitemap.xml.gz",
+          "slash-command-logo.png",
+          "snippets",
+          "unsubscribes",
+          "uploads",
+          "users",
+          "v2"
+        ]
+      }
     }
   }
 ]
