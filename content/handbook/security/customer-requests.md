@@ -25,7 +25,7 @@ GitLab's Security Incident Response Team handles complex, extensive requests acc
 ## Process outline
 
 1. Customer contacts GitLab Support or CSM with a request that meets the required [conditions and requirements](#conditions-and-requirements).
-1. GitLab Support or CSM triggers the workflow from Slack with the command `/security` to automatically create a confidential SIRT issue.
+1. GitLab Support or CSM triggers the workflow from the Slack `sec-section` channel with the command `/SIRT` and selects `/security` to automatically create a confidential SIRT issue.
 1. This newly created SIRT issue tags `@gitlab-com/gl-security/sirt` directly. The requesting customer **must not** be added to the issue.
 1. Approval from GitLab Legal `@lasayers` should only be requested if an exception is required.
 1. GitLab Support or CSM verifies that the requesting customer complies with our [conditions and requirements](#conditions-and-requirements) for the request.
