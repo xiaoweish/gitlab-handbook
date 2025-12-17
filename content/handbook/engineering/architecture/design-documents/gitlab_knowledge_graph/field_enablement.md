@@ -4,10 +4,7 @@ description: Comprehensive field guide for selling and positioning the GitLab Kn
 status: ongoing
 creation-date: "2025-12-16"
 authors: ["@mcorren", "@michaelangeloio"]
-coaches: []
 dris: ["@mcorren", "@michaelangeloio"]
-owning-stage: "~devops::create"
-participating-stages: []
 ---
 
 {{< alert color="primary" >}}
