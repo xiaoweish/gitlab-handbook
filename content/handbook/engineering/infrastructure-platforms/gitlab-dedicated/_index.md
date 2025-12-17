@@ -55,6 +55,9 @@ To engage with the GitLab Dedicated teams:
   - For feature requests, use the [feature requests issue template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/.gitlab/issue_templates/feature_request.md) and fill in the required information
 - When creating an issue, it is not necessary to `@`mention anyone
 - In case you want to get attention, use a specific team handle as defined in [group hierarchy below](#gitlab-group-hierarchy)
+- When you need help within hours or days:
+   - We follow the [Request For Help (RFH) ](https://handbook.gitlab.com/handbook/support/workflows/how-to-get-help/#the-request-for-help-landing-page) process. Look for our specific templates [here](https://gitlab.com/gitlab-com/request-for-help#infrastucture-section).
+   - For urgent, customer impacting issues follow below [section](/handbook/engineering/infrastructure-platforms/change-management/#urgent-availability-or-security-events)
 - Slack channels
   - For GitLab Dedicated specific questions, you can find us in [#f_gitlab_dedicated](https://gitlab.slack.com/archives/C01S0QNSYJ2)
   - The Dedicated Group internally leverages: [#g_dedicated-team](https://gitlab.slack.com/archives/C025LECQY0M)
