@@ -19,7 +19,7 @@ The Unified Artifact Registry needs a database organization that takes into acco
 - **Different access patterns**: Artifact management clients will use their own protocol which is highly different from a format to another.
 - **Scalability**: Artifacts storage can quickly go into thousands of rows stored.
 - **Performance**: Given the two previous points, we still want to maintain fast execution times on read queries which will be the vast majority of the operations.
-- **Previous pitfalls**: The current container and package registry data organization is showing some cracks that we will avoid here.
+- **Previous pitfalls**: The current container and package registry data organization is showing some cracks ([example](https://gitlab.com/groups/gitlab-org/-/work_items/16000)) that we will avoid here.
 
 Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
@@ -31,9 +31,9 @@ Before diving in the decisions, a few notes on the following schemas. These are 
 
 We have three areas of data:
 
-- organization levels. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
-- artifact format repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
-- [blob storage](#blob-storage). Handles the actual data storage.
+- organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
+- artifact format leveltablesrepositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
+- [blob storage level tables](#blob-storage). Handles the actual data storage.
 
 ### Lifecycle Policies and Access Rules
 
@@ -125,6 +125,58 @@ erDiagram
 
 These tables act in a way as [cascading settings](https://docs.gitlab.com/development/cascading_settings/). Their descriptions are exactly the same as the similarly named tables on the [organization level](#lifecycle-policies-and-access-rules).
 
+#### Query examples
+
+* Getting the policy of a given organization
+  ```sql
+    SELECT *
+    FROM OrganizationLifecyclePolicies
+    WHERE OrganizationLifecyclePolicies.organization_id = 123;
+  ```
+* Getting the policy of a given artifact repository
+  ```sql
+    SELECT *
+    FROM ContainerRepositoryLifecyclePolicies
+    WHERE ContainerRepositoryLifecyclePolicies.container_repository_id = 123;
+  ```
+* Updating a given policy
+  ```sql
+    UPDATE organization_lifecycle_policies
+    SET soft_delete = false
+    WHERE organization_id = 123;
+  ```
+* Creating a new lifecycle rule
+  ```sql
+    INSERT INTO organization_lifecycle_rules (organization_lifecycle_policies_id, rule_type,rule_configuration)
+    VALUES (123, 'keep_last_n', '{"count": 10}'::jsonb);
+  ```
+* Updating a lifecycle rule
+  ```sql
+    UPDATE organization_lifecycle_rules
+    SET rule_configuration = '{"count": 20}'::jsonb
+    WHERE id = 123;
+  ```
+* Destroying a lifecycle rule
+  ```sql
+    DELETE FROM organization_lifecycle_rules WHERE id = 123;
+  ```
+* Creating a new access rule
+  ```sql
+    INSERT INTO organization_container_access_rules (organization_id, action, minimum_access_level, pattern, target_field)
+    VALUES (123, 'download', 'developer', '^myapp-.*', 'image');
+  ```
+* Updating a new access rule
+  ```sql
+    UPDATE organization_container_access_rules
+    SET minimum_access_level = 'maintainer', pattern = '^myapp-prod-.*'
+    WHERE id = 123;
+  ```
+* Destroying a new access rule
+  ```sql
+    DELETE FROM organization_container_access_rules
+    WHERE id = 123;
+  ```
+
 ### Container Repositories
 
 The challenge in this part is to adhere to the [OCI Distribution Spec v1.1](https://github.com/opencontainers/distribution-spec/blob/main/spec.md).
@@ -196,6 +248,31 @@ erDiagram
 
 The `ContainerBlob` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled, well in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `ContainerX` level, we simply need to store a reference to a `BlobStorageAttachments` record and that's it.
 
+#### Query examples
+
+* Get image by path
+  ```sql
+  SELECT *
+  FROM container_images
+  WHERE container_repository_id = 123 AND path = 'myapp/backend';
+  ```
+
+* Get blob by digest for a repository id
+  ```sql
+  SELECT cb.*
+  FROM container_blobs cb
+  JOIN container_images ci ON cb.container_image_id = ci.id
+  WHERE ci.container_repository_id = 123 AND cb.digest = 'sha256:abcd1234...';
+  ```
+
+* Get manifest by digest for a repository id
+  ```sql
+  SELECT cm.*
+  FROM container_manifests cm
+  JOIN container_images ci ON cm.container_image_id = ci.id
+  WHERE ci.container_repository_id = 123 AND cm.digest = 'sha256:efgh5678...';
+  ```
+
 ### Maven Repositories
 
 Maven packages represent a collection of files (`.jar`, `.pom`, `maven-metadata.xml`). Downloading a single Maven package can thus represent between 4 and 15 API requests.
@@ -240,6 +317,23 @@ erDiagram
 In Maven clients world, digests (`sha1`, `md5`) [have an important role to play](https://maven.apache.org/resolver/about-checksums.html). We will need them for each file stored. It would be more efficient to store them at the [blob storage blobs table](#blob-storage) since they depend on the file content.
 
 We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`MavenPackages` and `MavenVersions`) to ease this access pattern.
+
+#### Query examples
+
+* Get package version for a given repository id and package name.
+  ```sql
+  SELECT mv.*
+  FROM maven_versions mv
+  JOIN maven_packages mp ON mv.maven_package_id = mp.id
+  WHERE mp.maven_repository_id = 123 AND mp.group_id = 'com.example' AND mp.artifact_id = 'myapp' AND mv.version = '1.0.0';
+  ```
+
+* Get a file given a version id and filename.
+  ```sql
+  SELECT mf.*
+  FROM maven_files mf
+  WHERE mf.maven_version_id = 456 AND mf.file_name = 'myapp-1.0.0.jar';
+  ```
 
 ### Node (NPM) Repositories
 
@@ -295,6 +389,23 @@ erDiagram
 
 Similar to [Maven](#maven-repositories), package names and version are stored in two different tables for the exact same reason.
 
+#### Query examples
+
+* Get all versions given a repository id and package name
+  ```sql
+  SELECT nv.*
+  FROM npm_versions nv
+  JOIN npm_packages np ON nv.npm_package_id = np.id
+  WHERE np.npm_repository_id = 123 AND np.name = '@myorg/mypackage';
+  ```
+
+* Get a file given a version id and a filename
+  ```sql
+  SELECT nf.*
+  FROM npm_files nf
+  WHERE nf.npm_version_id = 456 AND nf.file_name = 'mypackage-1.0.0.tgz';
+  ```
+
 ### Blob storage
 
 The blob storage data organization has been done under the following assumptions:
@@ -303,7 +414,7 @@ The blob storage data organization has been done under the following assumptions
 * we need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
 * additionaly, we might want to track the different origins of each usage for a single blob.
 
-With the above in mind, we can actually use a really simple approach based on two core tables:
+The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](003_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
 
 ```mermaid
 erDiagram
@@ -340,3 +451,61 @@ On the other side, we can't simply remove records from the blobs table as they r
 Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role. The cleanup task can simply ask of a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
 This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `BlobStorageAttachments` record.
+
+### Query examples
+
+* Getting a blob given an attachment id
+  ```sql
+  SELECT bsb.*
+  FROM blob_storage_blobs bsb
+  JOIN blob_storage_attachments bsa ON bsb.id = bsa.blob_storage_id
+  WHERE bsa.id = 789;
+  ```
+
+* Checking for a blob existence by sha256
+  ```sql
+  SELECT 1 AS one
+  FROM blob_storage_blobs
+  WHERE sha256 = 'abcd1234efgh5678...'
+  LIMIT 1;
+  ```
+
+* Checking for attachment existence given a blob id
+  ```sql
+  SELECT 1 AS one
+  FROM blob_storage_attachments
+  WHERE blob_storage_id = 789
+  LIMIT 1;
+  ```
+
+## Consequences
+
+### Positive
+
+1. **Data organization tailored to each artifact format**: Using dedicated tables for each artifact format allows us maximum flexibility on the tables organization. We can have any number of additional columns that the format protocol requires. Additional auxiliary tables are not required since we're already using dedicated tables.
+
+2. **Each format data tables will have the related usage pattern**: Each format dedicated tables will receive the usage pattern from the Rest and GraphQL APIs and the related artifact management clients. This provides isolation from the usage patterns of the other formats.
+
+3. **Format related data performance isolation**: A performance bottleneck on a specific artifact format table will not have immediate impact in other formats.
+
+4. **Transparent object storage cleanup**: Since the [object storage cleanup tasks](#cleanup-tasks) is centralized into the [blob storage](#blob-storage) domain, the parent domain (in this case, each format specific domain) doesn't need to handle this part. Additionally, this cleanup is not impacted by how the delete operation happened (single element destruction, bulk destruction, background cleanup policy executing a destruction on a selected set of elements).
+
+5. **Blob storage isolation provides re-usability**: Blob storage tables are not tied to the Unified Artifact Management feature that we describe here. As such, this part can be re-used for file uploads needs in other areas.
+
+### Negative
+
+1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given organization leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats.
+
+1. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
+
+## Alternatives
+
+### Centralize common data
+
+A different approach here could be to store all the common data of the artifact format areas in common and centralized tables.
+
+This would immensily help with the mixed artifact formats data access as it can answer those queries without joing multiple sources together.
+
+This approach has already been used in the [Package Registry feature](https://docs.gitlab.com/user/packages/package_registry/) and at the time of this writing, those common tables have a high amount of rows as expected but also a high number of specialized indexes. Each of these indexes will support an access pattern specific to an artifact format. The amount of indexes being quite high that today, adding a new index, for example if a new format support is added to Package Registry feature, will have more scrutiny and even pushbacks.
+
+Additionally, each artifact format has specific data that needs to be stored (for example, a normalized package name). This specific data can't be stored in common tables since it would create columns used by some rows only. This leads to the creation of several auxiliary tables. Those auxiliary tables will increase the amount of joins required for the access patterns of a given artifact type.
