@@ -16,15 +16,14 @@ The Context Systems team owns and is actively working on the following projects:
 - [Repository X-Ray](/handbook/engineering/ai/context-systems/repository_xray/) - Repository analysis and metadata extraction for enhanced code suggestions context.
 - [Duo Context Exclusion](/handbook/engineering/ai/context-systems/duo_context_exclusion/) - Filtering of sensitive or irrelevant code context.
 
-## Team Handles
+## Contact Us
 
 Use this information to connect with the Context Systems group:
 
-| Category                 | Handle                                |
+| Category                 | Name                                  |
 |--------------------------|---------------------------------------|
 | GitLab Team Handle       | @gitlab-org/code-creation/engineers   |
-| Slack Channel            | #g_code_creation                      |
-| Slack Handle (Engineers) | @code-creation-engs                   |
+| Slack Channel            | #g_context_systems                    |
 
 ## Team Members
 

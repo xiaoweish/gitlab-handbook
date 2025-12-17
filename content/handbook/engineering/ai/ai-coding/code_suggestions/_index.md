@@ -10,6 +10,14 @@ Code Suggestions is one of the main features developed by the AI Coding group. I
 - **Code Completion**: Short AI-generated suggestions intended to complete an existing line or block of code
 - **Code Generation**: Longer AI-generated suggestions intended to create entire functions, classes, code blocks, etc.
 
+## Contact Us
+
+| Category                 | Name                |
+|--------------------------|---------------------|
+| Group Slack Channel      | #g_ai_coding        |
+| Code Suggestions Channel | #f_code-suggestions |
+
+
 ## Key Concepts
 
 A lot of the terms we use in this area sound similar and can be confusing at first. Here are the basic terms we use:

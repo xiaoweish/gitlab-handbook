@@ -24,15 +24,14 @@ AI Coding is responsible for evaluations across all our features, which includes
 - Creating evaluators in [Centralized Evaluation Framework](https://gitlab.com/gitlab-org/modelops/ai-model-validation-and-research/ai-evaluation/prompt-library)
 - Running evaluations
 
-## Team Handles
+## Contact Us
 
 Use this information to connect with the AI Coding group:
 
-| Category                 | Handle                                |
+| Category                 | Name                                  |
 |--------------------------|---------------------------------------|
 | GitLab Team Handle       | @gitlab-org/code-creation/engineers   |
-| Slack Channel            | #g_code_creation                      |
-| Slack Handle (Engineers) | @code-creation-engs                   |
+| Slack Channel            | #g_ai_coding                          |
 
 ## Team Members
 

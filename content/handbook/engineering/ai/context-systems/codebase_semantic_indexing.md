@@ -14,6 +14,13 @@ This project is also known as:
 - Codebase Embeddings
 - Codebase Semantic Search
 
+## Contact Us
+
+| Category                | Name                               |
+|-------------------------|------------------------------------|
+| Group Slack Channel     | #g_context_systems                 |
+| Knowledge Graph Channel | ##subteam-codebase-as-chat-context |
+
 ## Objectives
 
 - Build semantic understanding of code content and purpose
