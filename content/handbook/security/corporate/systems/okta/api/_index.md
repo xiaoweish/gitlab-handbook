@@ -9,6 +9,7 @@ description: "API access to Okta services"
 ## API Services Apps
 
 The default method for programmatic access to Okta at GitLab is the [API Service App (OAuth 2.0)](https://developer.okta.com/docs/guides/implement-oauth-for-okta-serviceapp/main/). API Service apps provide access via the client credentials grant flow using scoped OAuth 2.0 access tokens. API Services app provide greater security than other Okta API access methods.
+
 - More access granularity with scopes
 - Shorter token lifetimes
 - Permissions are app specific instead of user-inherited
