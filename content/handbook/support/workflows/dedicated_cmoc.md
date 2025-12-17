@@ -25,6 +25,7 @@ The GDCMOC role involves two types of customer communication, each serving a dif
 - Requires creating a notification using pre-approved templates in [Switchboard](dedicated_switchboard.md)
 - Notifications are sent to the **[Operational Email Addresses](https://docs.gitlab.com/administration/dedicated/tenant_overview/#contact-information)** list of the tenant and Switchboard Users with email notifications enabled
 - This mode of communication replaces the previous manual process of creating individual support tickets for each tenant, to provide scalable and compliant customer communication during incidents. [See STM#6768](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6768)
+- Watch an [internal demo](https://www.youtube.com/watch?v=e2ZRD8csjow) of this feature using the GitLab Unfiltered YouTube account
 - → Follow [Sending Notifications using Switchboard](#sending-notifications-using-switchboard)
 
 **Mode Two: Contact Request using Zendesk**
