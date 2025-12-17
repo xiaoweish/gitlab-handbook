@@ -33,16 +33,10 @@ If you see something that concerns you in Slack, Issues, Merge Requests, Video, 
 
 If there is an issue to raise regarding someone's communication or conduct, team members should follow the process for [raising communication concerns](/handbook/people-group/team-member-relations/#raising-communication-concerns) by sharing their concern with their manager or, if preferred, email Team Member Relations (teammemberrelations@gitlab.com) directly.
 
-### Asynchronous communication
-
-In an [all-remote setting](/handbook/company/culture/all-remote/terminology/), where team members are empowered to live and work where they're most fulfilled, mastering asynchronous workflows is vital to avoiding [dysfunction](/handbook/values/#five-dysfunctions) and enjoying outsized efficiencies and lifestyle flexibility. Asynchronous communication is the art of communicating and moving projects forward *without* the need for additional stakeholders to be available at the same time your communique is sent.
-
-To learn more on when to use asynchronous and synchronous communication, examples of async workflows in practice at GitLab, core async behaviors, and to take an async knowledge assessment, visit [GitLab's guide to embracing asynchronous communication](/handbook/company/culture/all-remote/asynchronous/).
-
 ### Communicate directly
 
 When working on a problem or issue, communicate directly with the people you need support from rather than working through reporting lines. Direct communication with the people you need to collaborate with is more efficient than working through your manager, their manager, or another intermediary.
-Escalate to management if you are not getting the support you need. Remember that everyone is a [manager of one](/handbook/values/#managers-of-one) and they might have to complete their own assignments and inform the reporting lines.
+Escalate to management if you are not getting the support you need.
 
 ### Communicating When Using Generative AI Tools
 
@@ -93,7 +87,7 @@ The table below outlines an overview of different communication forums at GitLab
 
 | Communication Forum | When To Utilize |
 | ---------- | ---------- |
-| Use [the internal Handbook](/handbook/about/handbook-usage/#the-internal-handbook) aligned with the guidelines | When you want to document information for team members that is [internal-only](/handbook/communication/confidentiality-levels/#internal), including [not public](/handbook/communication/confidentiality-levels/#not-public) and not [limited access](/handbook/communication/confidentiality-levels/#limited-access) |
+| The Loop - our internal communications platform | When you want to share internal information with team members that is [internal-only](/handbook/communication/confidentiality-levels/#internal) |
 | External MR/issue (not confidential) | For discussion and collaboration when there is no risk suspected or identified (directly or later) and it doesn't fall into [not public](/handbook/communication/confidentiality-levels/#not-public) category |
 | Internal MR/ confidential issue | For discussion and collaboration when there is no risk suspected or identified but adhering to things that are [internal-only](/handbook/communication/confidentiality-levels/#internal), [not public](/handbook/communication/confidentiality-levels/#not-public), SAFE Framework/General Communication Guidelines |
 | Your Manager, DRI and/or Legal | For discussion and collaboration when in doubt about potential risk and you want to review if there's a potential risk |
@@ -102,10 +96,6 @@ The table below outlines an overview of different communication forums at GitLab
 | [GitLab's Whistleblower policy](https://drive.google.com/drive/folders/1kB3k5FRnR3OUBP0Eyo3SxxyPKeiRFfUk) | For flagging a situation that is a violation as set out in the policy |
 
 When in doubt, you can reach out to your People Business Partner and/or your leadership team  directly.
-
-### Organization code names
-
-Please see our [Project names section](/handbook/communication/confidentiality-levels/#project-names).
 
 ## Internal communication
 
@@ -151,43 +141,11 @@ In those cases, the DRIs may want to engage the [Internal Communications functio
 | **Not For** | 1.) Time-sensitive updates 2.) Internal communication 4.) Team-specific news 5.) Daily operational matters | 1.) Technical documentation 2.) Small audience communication 3.) Highly confidential information. Note: Private Sites is an option for safeguarding access | 1.) Detailed documentation 2.) Complex content sharing 3.) Evergreen or long-term Information sharing | 1.) Collaborative discussions 2.) Questions requiring quick responses 3.) Urgent issues requiring immediate attention | 1.) Simple updates 2.) Information sharing only 3.) Documentation of processes 4.) That which could be handled asynchronously |
 | **Key Features / Benefits** | 1.) Version control 2.) Public accessibility 3.) Single source of truth for processes | 1.) Customization and personalization 2.) Newsletter, feed, employee generated content 3.) AI powered search and content governance 4.) Fosters Communication, connection, and culture | 1.) Collaboration and connection 2.) Integrations 3.) Real-time communication 4.) Productivity and efficiency 5.) Supports projects, teams, and transparency | 1.) Improved awareness 2.) Streamlined communication 3.) Personalized content delivery | 1.) Face-to-face interaction 2.)Screen and presentation sharing 3.) Breakout rooms 4.) Recording capability |
 
-### Structure content instead of using FAQs
-
-We want to [avoid unstructured content](/handbook/about/handbook-usage/#avoid-unstructured-content) which includes FAQs (Frequently Asked Questions), especially for internal communication.
-
-FAQs tend to take on the voice and concerns of assumed personas. Instead of assuming questions, aim to articulate key facts as statements and use these to structure content under topical headers which aren't questions.
-
-Structured content around GitLab, the product, should be in [GitLab Docs](https://docs.gitlab.com/) and structured content around GitLab, the company, should be in the handbook; we should not use separate documents or locations to share this information.
-
-#### Restructuring the content
-
-As an example, let's say your FAQ would have a question like:
-
-> Q: I'm not seeing widget X, what should I do?
-> A: If you're not seeing widget X, you can verify if it's enabled or not by going to User Profile -> Settings and ensure the checkbox is enabled under Enable widget X
-
-You can reframe it to:
-
-How to enable widget X
-
-> You can enable widget X by going to User Profile -> Settings and ticking the checkbox next to Enable widget X then clicking on the Save button
-
-#### FAQs are discouraged elsewhere as well
-
-Content guidelines across the industry support avoiding FAQs:
-
-1. https://www.plainlanguage.gov/guidelines/web/avoid-faqs/
-1. https://digital.gov/2015/04/27/are-faqs-still-relevant/
-1. https://guides.18f.gov/content-guide/our-approach/structure-the-content/
-1. https://gds.blog.gov.uk/2013/07/25/faqs-why-we-dont-have-them/
-1. https://thegood.com/insights/faq-pages/
-1. https://alistapart.com/article/no-more-faqs-create-purposeful-information-for-a-more-effective-user-experi/
-
 ### Multimodal communication
 
 Employ multimodal communication to broadcast important decisions. To reach our distributed organization, announce important decisions in the company announcements Slack channel, email the appropriate team email lists, Slack the appropriate channels, and target 1:1s or other important meetings on the same day, with the same information.
 
-When doing this, create and link to a [single source of truth](/handbook/company/culture/all-remote/handbook-first/): ideally the [handbook](/handbook/about/handbook-usage/#why-handbook-first), otherwise an epic, issue, or Google Doc. The email or Slack message should not be the source of truth.
+When doing this, create and link to a [source of truth](/handbook/company/culture/all-remote/handbook-first/): ideally the [handbook](/handbook/about/handbook-usage/#why-handbook-first), otherwise an epic, issue, or Google Doc. The email or Slack message should not be the source of truth.
 
 When referring to email that recipients should have received, reference the sender and subject of the email so it's easy to find. For example, "You should have received an email from Jane Smith with the subject 'Training Seminar Details'".
 
@@ -231,30 +189,11 @@ In informal acknowledgement scenarios, such as on Slack or on issue comments, it
 - Heart ❤ ️= expression of gratitude or appreciation
 - cc @mentions => if someone needs to see a message
 
-##### Formal ACKs
-
-In order to effectively communicate an important change to hundreds of distributed employees, we occasionally use an ACK process.
-
-To prevent overuse, this should only be used by a member of the exec team. Anyone may ask an exec to sponsor one.
-
-As a guideline, we'd expect no more than one per quarter to be sent out. Too many ACKs lose power.
-
-To initiate an ACK process:
-
-1. Clone the form from the [ACK template](https://docs.google.com/forms/d/1BPllKiwhOpvgdRbV_SYTCWevJLWMCAQJyegbVvJ1L6Q) and fill it out.
-   1. Link to MRs and Handbook pages instead of duplicating your content in the form. [Why handbook first?](/handbook/about/handbook-usage/#why-handbook-first)
-1. Ask People Ops to pull a report from Workday with the column headers First Name, Last Name, Job Title, Department, Manager, and Work Email. Double check it and turn the emails into a comma-delimited string with an excel formula like this: `=TEXTJOIN(", ", true, Sheet1!E2:E432)`
-1. Send the form and expect to get 50% of the responses in the first 24 hours. To get the rest:
-   1. Post in common Slack channels.
-   1. Add to staff meeting agendas.
-   1. Suggest to team managers to post to their team Slack channels, ask for explicit `:ack:` and pin to the channel until everyone responds.
-   1. Lastly, reach out 1-on-1 to stragglers while being respectful of vacation time.
-
 #### Say thanks
 
 As we continue to build on [inclusion](/handbook/values/#diversity-inclusion), recognition is a key and transformative tactic. Thanking team members provides an opportunity for them to be recognized for their contributions, influences engagement behavior, and acknowledges to team members their work is seen. By saying thanks, you are contributing to and supporting the value of [DIB](/handbook/values/#diversity-inclusion).
 
-1. Thank people that did a great job in our `#thanks` Slack channel. Almost [everyone in the company is active in this channel](https://twitter.com/sytses/status/1100071442576633856) so please don't be shy.
+1. Thank people that did a great job in our `#thanks` Slack channel. Almost everyone in the company is active in this channel so please don't be shy.
 1. Consider other channels where recognition can be acknowledged: team meetings, issues, company calls, 1-1 meetings, etc.
 1. If someone is a team member just `@`-mention them, if multiple people were working on something try `@`-mentioning each person.
 1. When announcing a completed project, list the key contributors.
@@ -310,6 +249,9 @@ If there is something that you want to discuss, but you do not feel that it is
 a reasonable option to discuss with either your manager or CEO, then you can reach
 out to any of the other [C-level GitLab team members](https://comp-calculator.gitlab.net/org_chart).
 
+### Confidentiality levels
+
+At GitLab, we are a public by default, but some information is classified as internal or limited access. Please the [confidentialiy levels handbook page](https://handbook.gitlab.com/handbook/communication/confidentiality-levels/) for details on this.
 ### Start with a Merge Request
 
 When possible, it's best practice to start a discussion with a [Merge Request (MR)](https://docs.gitlab.com/ee/user/project/merge_requests/) instead of an issue. An MR is associated with a specific change that is proposed and transparent for everyone to review and openly discuss. The nature of MRs facilitate discussions around a proposed solution to a problem that is actionable. An MR is actionable, while an issue will take longer to take action on.
@@ -552,10 +494,6 @@ If you have any questions about what may or may not be a sensitive topic, please
 
 [Presenting](/handbook/communication/#common-meeting-problems) during meetings requires valuable synchronous time. Instead, recorded presentations make content accessible, prevent confusion, and increase participation for team members that prefer consuming content [asynchronously](/handbook/values/#bias-towards-asynchronous-communication). Remember it is not required to have a presentation or have a pre-recorded presentation.
 
-In the video below, GitLab co-founder, Sid Sijbrandij, explains why there are no presentations in most meetings.
-
-{{< youtube "32GJ2ehUBhs" >}}
-
 **Pre-recorded presentations enable:**
 
 - Allows time for Q&A, which enables attendees to have their questions answered without running out of time.
@@ -612,10 +550,6 @@ Make sure you're never screen sharing when people are introducing themselves.
    - If all meeting attendees are located in AMER timezones, the meeting should be scheduled outside of the [PST afternoon block](/handbook/communication/#apacamer).
    - The PST afternoon block should be reserved for [cross-regional collaboration](/handbook/communication/#cross-regional-working-hours-recommendations) with team members whose timezones make it harder for them to meet earlier in the day.
    - Due to the number of timezones covered in APAC, the [PST afternoon block](/handbook/communication/#apacamer) will only overlap with the Eastern most APAC countries
-1. If you want to ask GitLab team members if they are available for an event please send a calendar invite with Google Calendar using your Google GitLab account to their Google GitLab account. When you add a GitLab team member as a "Guest" in Google Calendar, you can click the See Guest Availability button to check availability and find a time on their calendar. These calendar invites will automatically show up on all parties calendars even when the email is not opened. It is an easier way to ensure everyone has visibility to the meeting and member's status. Please respond quickly to invites so people can make necessary plans.
-1. If you want to check if a team member is available for an outside meeting, create a calendar appointment and invite the team member only after they respond yes. Then invite outside people.
-1. When scheduling a call with multiple people, invite them using a Google Calendar that is your own, or one specific to the people joining, so the calendar item doesn't unnecessarily appear on other people's calendars.
-1. If you want to move a meeting just move the calendar appointment instead of reaching out via other channels. Note the change at the top of the description.
 1. Please click 'Guests can modify event' so people can update the time in the calendar instead of having to reach out via other channels. You can configure this to be checked by default under [Event Settings](https://calendar.google.com/calendar/r/settings).)
 1. When scheduling a meeting we value people's time and prefer the "speedy meetings" [setting in our Google Calendar](https://calendar.google.com/calendar/r/settings). This gives us meetings of, for example, 25 or 50 minutes leaving some time to:
    - Write notes and reflect
@@ -675,28 +609,6 @@ Note: Time zone offsets change throughout the year due to Daylight Savings Time,
 | Ho Chi Minh       | 02:00 PM | 04:00 PM |
 | Hong Kong         | 03:00 PM | 05:00 PM |
 | Sydney            | 05:00 PM | 07:00 PM |
-
-#### Multi-session meeting naming
-
-When scheduling meetings with two or more sessions (usually when trying ensure worldwide coverage for all team members),
-name them after the topic, appended with a session number based on the order they show up in the calendar.
-Team members will see the meeting invites in their email or calendar in relation to their local time zone and can decide for themselves which session to attend, based on their working hours.
-
-Avoid:
-
-- Terms like `friendly` or `early` / `late`, as these terms are overly subjective.
-  An early meeting for one team member might seem late for someone in a different time zone.
-  Or a west coast AMER meeting might seem "APAC friendly", but not to someone in western APAC who is still asleep when the meeting starts.
-- Using `AMER`, `EMEA`, `APAC`, or `only` unless the meeting is specifically targeting members of that time zone.
-  These terms give the impression that only team members from those timezones are welcome, when people from any timezone with any working style are welcome.
-
-For example:
-
-| Scheduled time | Preferred                         | Avoid |
-|----------------|-----------------------------------|-------|
-| `07:00:00 UTC` | "All members meeting - Session 1" | "All members meeting - EMEA/AMER" |
-| `15:00:00 UTC` | "All members meeting - Session 2" | "All members meeting - AMER/APAC friendly" |
-| `23:00:00 UTC` | "All members meeting - Session 3" | "All members meeting - APAC/EMEA only" |
 
 ### Video calls
 
@@ -772,47 +684,6 @@ Do not use your camera to signal you're not paying attention; [cameras should al
 
 There are too few hours in a week, so we expect each team member to [manage their attention](#you-are-the-manager-of-your-attention). If you're hosting a meeting, don't tell people to give you their attention or stop multi-tasking. Respect each team member's agency over their time. Instead of demanding attention, earn participants' attention by organizing and facilitating meetings so they are compelling to attendees.
 
-#### First post is a badge of honor
-
-You should take pride in being the first person to add a question to a
-meeting agenda, however unlike [the First post](https://knowyourmeme.com/memes/first)
-meme we do want the first post to be
-more than just "First!". The meeting DRI will be happy to see there is a
-question ready before to kick off the meeting. The Meeting DRI should remember
-to thank the person for asking the first question.
-
-#### Do not do a countdown before ending a call
-
-Never do a countdown or say something like. "I'll give it x seconds", people are very unlikely to ask a question if you do that. Either ask for a question, wait for a question, or end the call.
-
-#### Hybrid calls are annoying
-
-In calls that have remote participants everyone should use their own equipment (camera, headset, screen).
-
-When multiple people share equipment the following **problems arise for remote participants**:
-
-- Can't hear the sharing people well
-- Background noise since the microphone of the sharing people is on all the time
-- Can't clearly see facial expressions since each face takes up only a small part of the screen
-- Can't easily see who is talking since the screen shows multiple people
-- Hard getting a word in since their delay is longer than for the sharing people
-
-The **people sharing equipment also have problems** because they don't have their own equipment:
-
-- Can't easily screen share something themselves
-- Trouble seeing details in screen sharing since the screen is further away from them
-- Can't scroll through a slide deck at their own pace
-- Sharing people can't easily participate (view or type) in a shared document with the agenda and meeting notes.
-
-The disadvantages for remote people are much greater than for the sharing people and hard to notice for the sharing people.
-The disadvantages cause previously remote participants to travel to the meeting to be in person for a better experience.
-The extra travel is inefficient since it is time consuming, expensive, bad for the environment, and unhealthy.
-
-Theoretically you can have multiple people in a room with their own equipment but in practice it is much better to be in separate rooms:
-
-- It is annoying to first hear someone talk in the room and then hear it over audio with a delay.
-- It is hard to consistently mute yourself when not talking to prevent someone else's voice coming through your microphone as well.
-
 ### Types of meetings
 
 #### Ask Me Anything meetings
@@ -832,27 +703,6 @@ Format: In advance of the call, the host will prepare questions and share them w
 A Walk and Talk call is when team members step away from their computers and get outside for a meeting. The difference between a [coffee chat](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and a Walk and Talk call is that a Walk and Talk call be held with people that you interact with frequently at GitLab. It could be social in nature or focused on a specific problem/topic that needs to be discussed. If it's a problem-solving focused discussion, the outcome should be captured in a merge request. It should not be used if the problem being discussed requires screen sharing or detailed note taking. There are great physical and mental health benefits to a walk and talk call. There are also benefits with [increased focus and creativity](https://www.quora.com/What-are-the-advantages-of-a-walking-1-1-meeting). A Walk and Talk can also help prevent [Zoom fatigue](https://news.northeastern.edu/2020/05/11/zoom-fatigue-is-real-heres-why-youre-feeling-it-and-what-you-can-do-about-it/).
 
 The team members can use Zoom on their mobile device with the audio only function, or call one another from their preferred mobile device. A walk and talk call should be agreed to in advance to ensure that the local weather is compatible for a walk in both locations and that the walk and talk call fits into both team members' schedules. We've created a Slack channel #walk-and-talk-meetings where, if you'd like, you can share pictures from your walking meetings.
-
-#### Release retrospectives and kickoffs {#kickoffs}
-
-After GitLab releases a new version [every month](/handbook/engineering/releases/), we have a
-30-minute call a few days later reflecting on what could have been
-better:
-
-1. What went well this month?
-1. What went wrong this month?
-1. What could we have done better?
-
-We spend the first part of the retrospective meeting reviewing the action
-items from the previous month.
-
-On the 8th of each month (or the next business day), we have a kickoff meeting
-for the version that will be released in the following month. The product team and other leads will have already had
-discussions on what should be prioritized for that release. The purpose of this kickoff is
-to get everyone on the same page and to invite comments.
-
-Both the retrospectives and kickoffs are [live streamed to our GitLab Unfiltered YouTube channel](/handbook/marketing/marketing-operations/youtube/)
-and posted to our [Unfiltered YouTube channel](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A).
 
 #### Deep Dives
 
@@ -878,21 +728,6 @@ GitLab has a specific process to follow in crisis situations to ensure effective
 1. Do not use cumulative graphs internally. For example total ARR, total user, total contributors, or total Merge Requests. Instead use IACV per dollar spend, users added per month, contributions per month, or [MR rate](/handbook/engineering/development/performance-indicators/#development-department-member-mr-rate). Cumulative graphs can [hide trends](https://www.heap.io/blog/how-to-lie-with-data-visualization) and are [far more likely to be misinterpreted](https://measuringu.com/cumulative-graphs/). The only acceptable use of cumulative graphs is for external presentations where they are expected by the audience and commonly used.
 1. When your presentation includes graphs or other data, make sure your graphs have clear titles and dimensions. Make sure your data has significant figures and labels. For example, use 'January: 1.95M projects' instead of 'January: 1.95M'. Keep in mind that your audience may not have the full context, especially if they are reading the presentation asynchronously.
 1. When giving a presentation, your commentary should not be a regurgitation of the words in the slide. The audience can read the slide for themselves; your commentary should focus on the most important takeaways.
-
-### Video and presentation tips with Lorraine Lee
-
-On 2022-01-20, the L&D team hosted [Lorraine Lee](https://linkedin.com/in/lorraineklee) for a live speaker series on video and presentation techniques in an all-remote workspace.
-
-Key points addressed in the training include:
-
-- **Increase your confidence on video** using lighting, visuals, and curating your environment
-- **Keep your audience engaged** with movement, power words, and the think/do/feel matrix
-- **Stay connected with your audience** by smiling, making eye contact, and framing yourself in video
-- **Insert energy** by standing up, projecting, and using hand gestures
-
-Watch the replay below:
-
-{{< youtube "A5KtmrgVqr8" >}}
 
 ## Writing style guidelines
 
@@ -970,28 +805,6 @@ Make sure terms don't overlap without clearly defining how and why, for example 
 
 Keep terms to one or at most two words to prevent people from introducing ambiguity by shortening a term. When using two words make the first word unique because people tend to drop the second word more often.
 
-### MECEFU terms
-
-MECEFU is an acronym for Mutually Exclusive Collectively Exhaustive Few words Ubiquitous-language.
-
-You pronounce it: MessiFu. Think of the great soccer player Lionel Messi and his [kung fu](https://en.wikipedia.org/wiki/Chinese_martial_arts) or soccer fu skills.
-
-We want to use MECEFU terms to describe a domain to ensure efficient communication. MECEFU terms have 4 characteristics that help with efficiency:
-
-1. Mutually Exclusive: nothing is referenced by more than one term
-1. Collectively Exhaustive: everything is covered by one of the terms
-1. Few words: the longer terms are the more likely it is people will not use all of them and cause confusion, therefore consider two words as the upper limit for a single term. Avoid acronyms because they are hard to remember (we're open to a few words to replace MECEFU as an acronym :)
-1. Ubiquitous language: [defined above](#ubiquitous-language)
-
-An example of a MECEFU term is our [sales segmentation](/handbook/sales/field-operations/gtm-resources/):
-
-1. Mutually Exclusive: There is no overlap between the numbers and there is a single dimension.
-1. Collectively Exhaustive: Everything for 0 to infinite employees is covered.
-1. Few words: Mid-market is a natural combination and SMB is abbreviated.
-1. Ubiquitous language: We're not using the word 'Enterprise' which already can refer to our Enterprise Edition distribution.
-
-One nit-pick is that the Medium of SMB and Mid of Mid-Market sound very similar.
-
 ### Simple language
 
 <a id="simple-language">
@@ -1044,14 +857,6 @@ Corporate marketing maintains guidelines on [GitLab's tone of voice](https://des
 | Turtles all the way down            | Cascade through the organization              |
 | When someone has spare/extra cycles | When someone is available                     |
 
-#### Inefficient things shouldn't sound positive
-
-For example, do not suggest that you're "working in real-time" when a matter is in disarray. Convey that a lack of organization is hampering a result, and provide feedback and clear steps on resolving.
-
-Do not use a cool term such as "tiger team" when the [existing term of "working group"](/handbook/company/working-groups/) is more exact. While cool terms such as these may be useful for persuading colleagues to join you in working towards a solution, the right way isn't to use flowery language.
-
-The last example is when we used 'Prioritizing for Global Optimization' for what we renamed to headcount reset. When we [renamed it](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/31101/diffs) we saw a good reduction in the use of this disruptive practice of moving people around.
-
 ### Using additional languages
 
 Using American English as our standard language supports our values such as efficiency, results, and transparency.
@@ -1085,10 +890,6 @@ Note to table contributors:
 - Provide a template if the placement of a person's name is important, e.g. "Kia ora `NAME`".
 -->
 <!-- vale handbook.Spelling = YES -->
-### Avoid using Git in Project Names
-
-Avoid using *Git* in the naming of internal and external company related programs (BagGit, GitFit, Gitty, GitIt, etc.). Referencing Git creates an inaccurate perception that GitLab has a narrow focus. While GitLab started as a source control platform, it has become [The DevOps Platform](https://about.gitlab.com/solutions/devops-platform/).
-
 ## Email
 
 We have a low internal email culture, as we see greater efficiency in other forms of communication (e.g. Slack). If you are emailing, please use the following guidelines:
@@ -1149,7 +950,7 @@ There is a lot of information pertaining to Slack, as it is a critical part of G
    1. Post a link to the issue note in the Slack thread to let others know that discussion has moved to the issue.
 1. When selecting your Slack display name, please do not have your name in all capital letters as this is often [associated as shouting](https://en.wikipedia.org/wiki/All_caps#Association_with_shouting) in written communications.
 
-### Avoid direct messages
+### Avoid direct messages when possible
 
 **Note:** We don't use the term *private message*, because these *direct messages* are not inherently *private* like a phone call or private letter. The messages are potentially accessible by Workspace admins or via Backups. Slack refers to these types of messages as [direct messages themselves](https://slack.com/intl/en-de/help/articles/212281468-What-is-a-direct-message).
 
@@ -1371,20 +1172,6 @@ This allows you to only show available spots while keeping your other calls priv
 
 A member of our Customer Success team created a [demo video of how to use this feature](https://youtu.be/NqJu_tg4aLs).
 
-## External communication
-
-Key practices to consider during any meeting are listed below.
-
-1. Video Calls - If this is your first time meeting a customer/prospect/partner/etc., turn on your camera when you login to Zoom. This will help to make the customer/prospect feel more comfortable as they are certain your undivided attention is geared towards them.
-1. "No agenda, no attenda" - Always have an [agenda prepped and ready to go](/handbook/company/culture/all-remote/live-doc-meetings/), with the exception of [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats). Share this with your audience. Make sure that everything on the agenda is accurate and ask if there's anything missing that needs to be addressed during this call or for the future. When there is no agenda, it translates to you not caring. When sharing agendas with customers and partners it should be called "GitLab + Name Shared Collaboration & Agenda", not "External Agenda" as that implies there is something the parties are not seeing.
-1. 70/30 Rule - Ask open ended questions that leave the audience talking 70% of the time, while you are talking 30% of the time. Please note that this varies based on the type of meeting that you are conducting. Be conscious of what questions need to be asked and to capture those items.
-1. Take Notes - Effective note-taking is a valuable skill that will help you retain and recall any important details. Be the person who remembers all the details of your audience's needs.
-1. Adapt to Audience Tone - Before going into the business portion of your meeting, evaluate first the tone of the audience. Adapt your tone accordingly in order to appeal to various types of personalities.
-1. Mid-call - Half-way through the meeting, check in with your audience. Ask them what their thoughts are on the progression of this meeting and if what you're presenting is on the right track. This helps both you and the audience by re-aligning expectations and making sure the meeting is going the right direction.
-1. Pre-Close Summary - 10 Minutes (1-hour meetings) or 5 minutes (30 minute meetings) prior to ending the call, ask the audience to build out an agenda for the next step or meeting. This helps to secure next steps and to ensure there are no balls dropped.
-1. Post Meeting Action - Immediately write down notes and next steps and input into the proper directory (Google Drive, Salesforce, etc.).
-1. Two Block Rule - For in person meetings with external parties you should wait until you're more than two blocks from the meeting before discussing the results of the meeting. Nobody wants to hear themselves being discussed in the bathroom.
-
 ### Communicating with media and industry analysts
 
 GitLab team members are not authorized to speak with the media or analysts on behalf of our company unless authorized by our Marketing department. Unless authorized, do not give the impression that you are speaking on behalf of GitLab in any communication that may become public. This includes posts to online forums, social media sites, blogs, chat rooms, and bulletin boards. This policy also applies to comments to journalists about specific matters that relate to our businesses, as well as letters to the editor and endorsements of products or services.
@@ -1402,18 +1189,6 @@ Please see our [team member social media policy](/handbook/marketing/team-member
 ### Posting or streaming to YouTube
 
 See the [YouTube page](/handbook/marketing/marketing-operations/youtube/) for options and instructions for posting recordings and live streaming to our YouTube channels.
-
-### Guidelines for vendor meetings
-
-1. We request external vendor meetings to use our video conferencing tool so we can quickly join the call and record the session if we need to. Confirm with vendor that they agree we can record the call. The DRI for the vendor meeting will generate the zoom link and share with the vendor.
-1. Decide ahead of the meeting who should be invited, i.e. those likely to get the most out of it.
-1. Ahead of the meeting, we should agree internal agenda items/requirements/priorities and provide to the external provider.
-1. In order to make the best use of time, we wish to avoid team introductions on the call, particularly where there are a number of us attending. We can include a list of attendees with the agenda and give it to the vendor before or after the meeting. Introductions can be helpful in some external calls. In those meetings, use [these guidelines](#meeting-introduction-guidelines).
-1. When a question or issue is raised on the agenda, if the person who raised it is present they will verbalize it live on the call; or if they are not present, then someone will raise it for them. This is a common GitLab practice.
-1. Where possible, we request that the vendor provides their slides / presentation materials and any other related information after the meeting.
-1. Do not demo your tool live, create a pre-recorded walk-through of the tool and make it available to GitLab before the meeting so we can ask questions if needed.
-1. Be cognizant of using inclusive language.
-1. We respectfully request that everyone is mindful of the time available, to help manage the call objectives effectively.
 
 ### User communication guidelines
 
