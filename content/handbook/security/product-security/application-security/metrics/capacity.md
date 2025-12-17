@@ -28,7 +28,6 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 
 | Label    | Description |
 | -------- | ------- |
-| AppSecWorkType::stable counterpart  | Indicates the work was associated to the AppSec stable counterpart duties. MR security reviews are not concerned by this label, use AppSecWorkType::SecurityMRReview instead. |
 | AppSecWorkType::ThreatModel | Indicates the work was associated to the AppSec threat model duties |
 | AppSecWorkType::JihuMRreview | Indicates the work was associated to the AppSec JiHu merge request reviews duties |
 | AppSecWorkType::AppSecReview | Indicates the work was associated to the AppSec reviews duties |
@@ -39,16 +38,23 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::FieldSecurity | Indicates the work was associated to the request from Field Security (example: customer scan review requests) |
 | AppSecWorkType::VATRotation | Indicates the work was associated to the AppSec Federal AppSec VAT duties |
 | AppSecWorkType::FedAppSecRelCert | Indicates the work was associated to the AppSec Federal AppSec release certification and merge monitor review duties |
-| AppSecWorkType::SecurityMRReview | Indicates the work was associated to the AppSec merge request security reviews (including stable counterpart MR reviews) duties |
-| AppSecWorkType::TriageRotation | Indicates the work was associated to the AppSec Triage Rotation |
+| AppSecWorkType::SecurityMRReview | Indicates the work was associated to the AppSec merge request security reviews (including stable counterpart MR reviews) duties. **When to use this label?** On all MR reviews that Engineering teams have asked us to do a security review |
+| AppSecWorkType::TriageRotation | Indicates the work was associated to the AppSec Triage Rotation. **When to use this label?** On all issues that you are handling as part of the triage rotation (eg by team members, Depscore, SAST pings). For MRs that we are pinged to review during triage rotation, use *AppSecWorkType::SecurityMRReview* |
 | AppSecWorkType::CustomerEscalation | Indicates the work was associated to a customer escalating a security issue |
 | AppSecWorkType::SIRTandSecurityComms | Indicates the work was associated to a SIRT incidents and/or Security communications work |
-| AppSecWorkType::ToolingsAndMaintenance | Indicates the work was associated to our tools and automation |
+| AppSecWorkType::ToolingsAndMaintenance | Indicates the work was associated to our tools and automation. **When to use this label?** When you're working on improving **existing** automation like fixing bugs, adding new capabilities, etc |
 | AppSecWorkType::CrossTeamCollaboration | Indicates the work was associated to cross-team help/collaboration |
 | AppSecWorkType::TeamProjects | Indicates the work was associated to team projects.|
 | AppSecWorkType::CriticalProjects | Indicates the work was associated to [critical projects](/handbook/security/critical-projects/) |
 | AppSecWorkType::HackerAdmin | Indicates the work was associated to HackerOne administration |
 | AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above |
+
+**Deprecated labels**
+
+| Label    | Description |
+| -------- | ------- |
+| AppSecWorkType::stable counterpart  | Indicates the work was associated to the AppSec stable counterpart duties. MR security reviews are not concerned by this label, use AppSecWorkType::SecurityMRReview instead. |
+| AppSecWorkType::HackerOneRotation | Indicates the work was associated to the AppSec HackerOne duties |
 
 ### Work impacted by SIRT incidents
 
