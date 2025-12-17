@@ -6,7 +6,7 @@ The goal of our new Security Labs blog category is to showcase our security team
 
 This category will be distinct from topics in our existing Security category, which will continue to focus on the security of the GitLab Platform and GitLab’s security products and features. Your topic should live in the Security category if it is focused on benefits to the GitLab platform and product over third-party intelligence or general technical thought leadership.
 
-Some topics may be relevant for both the Security and Security Labs categories. If you are unsure where it fits or have general questions about a topic, please reach out via the #security_dicuss channel.
+Some topics may be relevant for both the Security and Security Labs categories. If you are unsure where it fits or have general questions about a topic, please reach out via the #security_discuss channel.
 
 ## Core Principles
 
