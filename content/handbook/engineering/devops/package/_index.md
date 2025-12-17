@@ -39,35 +39,176 @@ The following teams make up the Package stage:
 
 ### Milestone Planning Process
 
-Our milestone planning aligns closely with our product roadmap and engineering commitments. The process balances delivery of strategic initiatives with operational needs like security issues and customer bugs.
+Our milestone planning aligns closely with our product roadmap and engineering commitments. The process balances delivery of strategic initiatives with operational needs like security issues, customer bugs, and interlock commitments. Planning is led by the Engineering Manager with collaborative input from the Product Manager and Designer.
 
-Product Manager responsibilities:
+#### Planning Workflow
 
-- Creates milestone planning issue with clear goals based on roadmap
-- Defines key projects and expected outcomes
-- Ensures security issues and customer bugs are considered
-- Maintains alignment with product strategy and roadmap
+1. **Engineering Manager opens the planning issue**
+   - Reference the [Package Stage Milestone Planning epic](https://gitlab.com/groups/gitlab-org/-/epics/3591)
+   - Create a new planning issue for the milestone
+   - Assign to Engineering Manager, Product Manager, and Designer
+   - Define initial goals based on roadmap and team capacity
 
-Engineering Manager and DRI responsibilities:
+2. **Engineering Manager adds sustaining work**
+   - Review and prioritize security vulnerabilities with upcoming due dates
+   - Select approximately 8 bugs from the backlog to address in the milestone
+   - Identify interlock commitments (Geo, Protocells, or other dependencies)
+   - Ensure bug priorities align with team capacity
+   - Check [triage reports](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues?sort=created_date&state=opened&label_name%5B%5D=devops::package&label_name%5B%5D=triage%20report) for current priorities
 
-- Reviews carryover work from previous milestone
-- Selects next set of issues from their projects to meet roadmap timelines
-- Evaluates realistic delivery capacity
-- Surfaces risks and timeline impacts early
-- Updates roadmap dates if needed
+3. **Product Manager and Designer contribute priorities**
+   - Product Manager reviews goals for alignment with product direction
+   - Product Manager adds feature issues aligned with product strategy
+   - Designer adds UX improvement and design issues
+   - Both provide feedback on proposed goals and capacity
+
+4. **Engineering Manager finalizes capacity planning**
+   - Review issues in the current milestone for proper priority labels
+   - Ensure all issues are labeled with either `Deliverable`, `Stretch`, `Package:P1`, or `Package:P2`
+   - Use the [issues filter](https://gitlab.com/groups/gitlab-org/-/issues/?sort=created_date&state=opened&label_name%5B%5D=devops::package&not%5Blabel_name%5D%5B%5D=Deliverable&not%5Blabel_name%5D%5B%5D=Stretch&not%5Blabel_name%5D%5B%5D=Package:P2&not%5Blabel_name%5D%5B%5D=Package:P1) to identify gaps
+   - Confirm there is enough work for Go, Rails, and frontend engineers
+   - Verify capacity is not exceeded using the [functional breakdown board](https://gitlab.com/groups/gitlab-org/-/boards/1548554?label_name%5B%5D=group%3A%3Apackage%20registry)
+
+5. **Review next milestone and carryover**
+   - Check what's already scheduled for the next milestone
+   - Use the [workflow board](https://gitlab.com/groups/gitlab-org/-/boards/1284221?label_name%5B%5D=devops::package) to track issue status
+   - Identify what was completed and what carries over
+   - Update carryover issues with the new milestone
+
+6. **Coordinate with project DRIs**
+   - Message project owners to add feature issues for the milestone
+   - Ensure all planned work is properly documented and linked
+
+#### Issue Prioritization
 
 Issues are prioritized as:
 
 - `Package:P1`: Committed work for the milestone
 - `Package:P2` + `Stretch`: Stretch goals if capacity allows
+- `Deliverable`: Refined P1 issues ready for development
 
-Non-roadmap items that may be planned include:
+Non-roadmap items that are planned include:
 
-- Security issues (to meet SLAs)
-- Customer bugs
-- Minor reliability/performance fixes
+- Security vulnerabilities (to meet SLAs)
+- High-priority customer bugs
+- Interlock commitments (Geo, Protocells, etc.)
+- Minor reliability and performance fixes
+
+#### Planning Checklist
+
+Use this checklist to ensure comprehensive milestone planning:
+
+- [ ] Security vulnerabilities reviewed and prioritized
+- [ ] High-priority bugs identified and assigned
+- [ ] Interlock commitments documented
+- [ ] All P1 issues are weighted and refined
+- [ ] Carryover work from previous milestone updated
+- [ ] Next milestone preview completed
+- [ ] Project DRIs notified of planned work
+- [ ] Instrumentation requirements defined for new features
+- [ ] Capacity confirmed for Go, Rails, and frontend engineers
+
+#### Key Planning Resources
+
+- [Functional breakdown board](https://gitlab.com/groups/gitlab-org/-/boards/1548554?label_name%5B%5D=group%3A%3Apackage%20registry) - View issues by function across milestones
+- [Milestone board](https://gitlab.com/groups/gitlab-org/-/boards/1196366?label_name%5B%5D=group%3A%3Apackage%20registry) - See issues broken down by function
+- [Workflow board](https://gitlab.com/groups/gitlab-org/-/boards/1284221?label_name%5B%5D=devops::package) - Track issue status through the milestone
+- [Triage reports](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues?sort=created_date&state=opened&label_name%5B%5D=devops::package&label_name%5B%5D=triage%20report) - Current bug priorities
 
 Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
+
+### Style Guidelines and Architectural Standards
+
+To ensure efficient code reviews and maintainer approvals, all contributions must follow our established style guidelines and architectural standards.
+
+#### Frontend Development
+
+- Follow [GitLab frontend guidelines](https://docs.gitlab.com/ee/development/fe_guide/)
+- Adhere to [Vue.js best practices](https://docs.gitlab.com/ee/development/fe_guide/vue.html)
+- Use [GitLab UI components](https://gitlab-org.gitlab.io/gitlab-ui/) for consistency
+- Follow [accessibility standards](https://docs.gitlab.com/ee/development/fe_guide/accessibility.html)
+
+#### Backend Development
+
+- Follow [GitLab backend guidelines](https://docs.gitlab.com/ee/development/backend/)
+- Adhere to [Rails conventions](https://docs.gitlab.com/ee/development/backend/rails_conventions.html)
+- Use [database best practices](https://docs.gitlab.com/ee/development/database/)
+- Follow [API design guidelines](https://docs.gitlab.com/ee/development/api_design.html)
+
+#### Container Registry (Go)
+
+- Follow [Go code style guidelines](https://docs.gitlab.com/ee/development/go_guide/)
+- Maintain compatibility with [OCI standards](https://github.com/opencontainers/specs)
+- Review [multi-version compatibility guidelines](https://docs.gitlab.com/ee/development/multi_version_compatibility/)
+
+#### Security and Compliance
+
+- Review [breaking changes and deprecation guidelines](https://docs.gitlab.com/ee/development/deprecation_guidelines/) before implementing breaking changes
+- Follow [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html)
+- Ensure [AppSec review](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html#appsec-review) for security-sensitive changes
+
+### Developer Workflow and Contribution Process
+
+#### Issue Refinement
+
+Before starting development, ensure issues are properly refined:
+
+- **Weight assignment**: All issues must have a weight estimate (1-5 scale)
+- **Implementation plan**: Include technical approach and any dependencies
+- **Acceptance criteria**: Clearly define what "done" means
+- **Label requirements**: Apply appropriate labels for type, priority, and category
+- **Milestone assignment**: Ensure the issue is assigned to the correct milestone
+
+Use the [issues needing refinement filter](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=devops::package&label_name%5B%5D=workflow::refinement) to identify work that needs attention.
+
+#### Async Updates
+
+The purpose of async updates is to communicate progress and allow others to prepare for upcoming work. In an all-remote culture, we keep updates asynchronous and put them directly in issues.
+
+Add a comment in your issue with the title `Async Update` once per week, or when something notable happens. It's preferable to update the issue rather than related merge requests.
+
+The async update comment should include:
+
+- Percentage complete (how much work is done to put all required MRs in review)
+- Confidence level in your estimate
+- Notes on what was done and whether review has started
+- Frontend or backend context if multiple people are working on the issue
+- Any blockers or risks
+
+#### Labeling Requirements
+
+Ensure issues have the following labels before starting work:
+
+- **Type**: `type::feature`, `type::bug`, or `type::maintenance`
+- **Category**: `Category:Container Registry`, `Category:Package Registry`, or `Category:Virtual Registry`
+- **Priority**: `Package:P1`, `Package:P2`, or appropriate priority label
+- **Workflow**: `workflow::ready for development` before starting
+- **Milestone**: Assigned to the current or planned milestone
+
+#### Collaboration with Design and Product
+
+- **Design collaboration**: Work with the Designer early in the refinement phase
+- **UX reviews**: Request UX feedback before implementation when applicable
+- **Product alignment**: Confirm feature scope with Product Manager before starting
+- **Design handoff**: Ensure design specs are complete before development begins
+
+#### AppSec Review Process
+
+For security-sensitive changes:
+
+1. Identify if your change affects authentication, authorization, data handling, or external integrations
+2. Request an AppSec review early in the development process
+3. Include security considerations in your implementation plan
+4. Reference [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html) in your MR
+5. Address all AppSec feedback before merge
+
+#### Code Review and Merge Process
+
+- Ensure all style guidelines are followed before requesting review
+- Include clear MR description with context and testing approach
+- Address all review feedback promptly
+- Obtain approval from appropriate maintainers
+- Ensure CI/CD pipeline passes before merging
 
 ### Issue Management
 
