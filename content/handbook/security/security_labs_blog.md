@@ -18,7 +18,7 @@ Any content for this category must follow three core principles:
 
 ## Topic Examples
 
-#### ✅ What to submit
+### ✅ What to submit
 
 - [Third-party threat intelligence](https://about.gitlab.com/blog/gitlab-uncovers-bittensor-theft-campaign-via-pypi/)
 - [Experimental tools or techniques](https://about.gitlab.com/blog/gitlab-catches-mongodb-go-module-supply-chain-attack/)
