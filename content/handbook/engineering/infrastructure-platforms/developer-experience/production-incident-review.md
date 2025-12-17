@@ -11,6 +11,8 @@ description: "Learn from production incidents to systematically identify and imp
 
 **Cadence**: Twice per month (rotation every 2 weeks)
 
+**Investigation Project**: [gitlab-org/quality/dx-incident-investigations](https://gitlab.com/gitlab-org/quality/dx-incident-investigations)
+
 ## Process Flow
 
 ### 1. Incident Selection (Start of 2-week cycle)
@@ -28,7 +30,7 @@ description: "Learn from production incidents to systematically identify and imp
 
 **Time budget**: 1-4 hours per incident. If investigation exceeds this significantly, escalate or narrow scope.
 
-**Investigation location**: Issues in dedicated DX project under `gitlab-org/quality` group
+**Investigation location**: Create an issue in the [DX incident investigations project](https://gitlab.com/gitlab-org/quality/dx-incident-investigations) using the "Investigation" template.
 
 **Investigation template**:
 
@@ -104,13 +106,18 @@ What could have reduced blast radius or detection time?
 - Consider presenting interesting findings at SaaS Availability Standup (coordinate with Paul Phillips)
 - Explore integration with existing DX tech demo meetings for select high-impact reviews
 
-## Team Rotation Schedule
+## Rotation Schedule
 
-**Rotation**: Every 2 weeks across DX teams
+**Current rotation (Dec 18 - Dec 31)**: Development Analytics
+
+**Upcoming rotations**:
+- Jan 1-14: Developer Tooling
+- Jan 15-28: API
+- Jan 29-Feb 11: Performance Enablement
+- Feb 12-25: Test Governance
+- Feb 26-Mar 11: Development Analytics (cycle repeats)
 
 Teams manage internal DRI assignment according to their own processes.
-
-**Rotation tracking**: TBD (simple issue board or Slack reminder system)
 
 ## Success Metrics
 
