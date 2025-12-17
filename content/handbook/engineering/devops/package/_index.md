@@ -46,13 +46,13 @@ Our milestone planning aligns closely with our product roadmap and engineering c
 1. **Engineering Manager opens the planning issue**
    - Reference the [Package Stage Milestone Planning epic](https://gitlab.com/groups/gitlab-org/-/epics/3591)
    - Create a new planning issue for the milestone
-   - Assign to Engineering Manager, Product Manager, and Designer
+   - Assign to Engineering Managers, Product Manager, and Designer
    - Define initial goals based on roadmap and team capacity
 
 2. **Engineering Manager adds sustaining work**
    - Review and prioritize security vulnerabilities with upcoming due dates
    - Select approximately 8 bugs from the backlog to address in the milestone
-   - Identify interlock commitments (Geo, Protocells, or other dependencies)
+   - Identify interlock commitments with upcoming due dates
    - Ensure bug priorities align with team capacity
    - Check [triage reports](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues?sort=created_date&state=opened&label_name%5B%5D=devops::package&label_name%5B%5D=triage%20report) for current priorities
 
@@ -156,7 +156,7 @@ Before starting development, ensure issues are properly refined:
 - **Weight assignment**: All issues must have a weight estimate (1-5 scale)
 - **Implementation plan**: Include technical approach and any dependencies
 - **Acceptance criteria**: Clearly define what "done" means
-- **Label requirements**: Apply appropriate labels for type, priority, and category
+- **Label requirements**: Apply appropriate labels for type, category, workflow and Package:P1 or Package:P2.
 - **Milestone assignment**: Ensure the issue is assigned to the correct milestone
 
 Use the [issues needing refinement filter](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=devops::package&label_name%5B%5D=workflow::refinement) to identify work that needs attention.
@@ -197,7 +197,7 @@ Ensure issues have the following labels before starting work:
 For security-sensitive changes:
 
 1. Identify if your change affects authentication, authorization, data handling, or external integrations
-2. Request an AppSec review early in the development process
+2. Request an AppSec review early in the development process by opening an issue with the [AppSec review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_template=AppSec%20Review)
 3. Include security considerations in your implementation plan
 4. Reference [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html) in your MR
 5. Address all AppSec feedback before merge
