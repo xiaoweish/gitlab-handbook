@@ -25,14 +25,14 @@ Before diving in the decisions, a few notes on the following schemas. These are 
 
 * Table names have been shortened for readability. They will probably share a common prefix that is not shown here (`artifacts_registry_container_repositories` vs `artifacts_registry_maven_repositories`).
 * The presentation have been broken in 5 different areas. They are all connected together.
-* Several common columns, such as primary keys or timestamps are ommitted.
+* Several common columns, such as primary keys or timestamps are omitted.
 
 ## Decisions
 
 We have three areas of data:
 
 - organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
-- artifact format leveltablesrepositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
+- artifact format level tables repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
 - [blob storage level tables](#blob-storage). Handles the actual data storage.
 
 ### Lifecycle Policies and Access Rules
@@ -88,7 +88,7 @@ erDiagram
 - **Organizations**: Represents the top-level organizational entity that owns and manages all artifact repositories. Defined in GitLab's core schema.
 - **OrganizationLifecyclePolicies**: Defines lifecycle management configuration at the organization level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied organization-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
 - **OrganizationLifecycleRules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the organization level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
-- **OrganizationContainerAccessRules, OrganizationMavenAccessRules, OrganizationNPMAccessRules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the organization level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. . These dictate the backend behavior for the main registry operations done by dependencies management clients.
+- **OrganizationContainerAccessRules, OrganizationMavenAccessRules, OrganizationNPMAccessRules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the organization level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. These dictate the backend behavior for the main registry operations done by dependencies management clients.
 
 #### Repository level overrides
 
@@ -121,7 +121,7 @@ erDiagram
     }
 ```
 
-(`ArtifactType` needs to be replaced by `Container`, `Maven` and `Npm` since we have overiddes table in each artifact format.)
+(`ArtifactType` needs to be replaced by `Container`, `Maven` and `Npm` since we have overrides table in each artifact format.)
 
 These tables act in a way as [cascading settings](https://docs.gitlab.com/development/cascading_settings/). Their descriptions are exactly the same as the similarly named tables on the [organization level](#lifecycle-policies-and-access-rules).
 
@@ -246,7 +246,7 @@ erDiagram
 - **ContainerTags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
 - **BlobStorageAttachments**: See [Blob storage](#blob-storage) section for details.
 
-The `ContainerBlob` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled, well in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `ContainerX` level, we simply need to store a reference to a `BlobStorageAttachments` record and that's it.
+The `ContainerBlob` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `ContainerX` level, we simply need to store a reference to a `BlobStorageAttachments` record and that's it.
 
 #### Query examples
 
@@ -412,7 +412,7 @@ The blob storage data organization has been done under the following assumptions
 
 * we don't need to handle one-to-many associations to blobs. This is handled by the blob storage clients area. Thus, we only need one-to-one association.
 * we need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
-* additionaly, we might want to track the different origins of each usage for a single blob.
+* additionally, we might want to track the different origins of each usage for a single blob.
 
 The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](003_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
 
@@ -448,7 +448,7 @@ On one side, we can have one or many attachments that are deleted as part of par
 
 On the other side, we can't simply remove records from the blobs table as they reference a file on object storage. As such, we need a cleanup task that will take the blob record remove it and also remove the file on object storage. This can't be done by the database. We need a database callback that will be implemented as a background process.
 
-Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role. The cleanup task can simply ask of a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
+Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
 This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `BlobStorageAttachments` record.
 
@@ -504,7 +504,7 @@ This approach also unlocks a very clear situation for engineers working on each 
 
 A different approach here could be to store all the common data of the artifact format areas in common and centralized tables.
 
-This would immensily help with the mixed artifact formats data access as it can answer those queries without joing multiple sources together.
+This would immensely help with the mixed artifact formats data access as it can answer those queries without joining multiple sources together.
 
 This approach has already been used in the [Package Registry feature](https://docs.gitlab.com/user/packages/package_registry/) and at the time of this writing, those common tables have a high amount of rows as expected but also a high number of specialized indexes. Each of these indexes will support an access pattern specific to an artifact format. The amount of indexes being quite high that today, adding a new index, for example if a new format support is added to Package Registry feature, will have more scrutiny and even pushbacks.
 
