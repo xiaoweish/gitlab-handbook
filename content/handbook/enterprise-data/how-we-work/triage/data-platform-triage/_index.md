@@ -83,7 +83,6 @@ flowchart TD
   - Timelines should be documented in the [timeline section](https://docs.gitlab.com/ee/operations/incident_management/incident_timeline_events.html) under the incident Subject/Header for use in retrospectives and other investigations.
   - When the incident is solved, an update is posted in Slack
 
-
 ### End of week wrap-up
 
 The Data Platform Team follows a weekly rotation schedule which means that by the end of the triage week the triager will hand over the triage responsibilities.
