@@ -229,6 +229,7 @@ The GitLab [Code of Business Conduct and Ethics](https://ir.gitlab.com/governanc
 Our goals in communicating offboardings is transparency, and to provide an opportunity for team members to say goodbye. We understand that different individuals are comfortable with different levels of communication and that each offboarding situation has different situations and nuances. For this reason and out of respect for individuals, we have a couple of key guiding principles for communicating offboarding:
 
 ### Voluntary Terminations:
+
 1. We ask that all voluntary offboardings are announced in the `#team-member-updates` Slack channel for transparency and awareness. While we encourage all voluntary offboardings be posted in #team-member-updates, we recognize there may be select situations that we should consider a different approach. If a team member or their manager does not want to post in #team-member-updates, please discuss with your [People Business Partner](/handbook/people-group#people-business-partner-alignment-to-division) or [Team Member Relations](/handbook/people-group/team-member-relations).
 1. Team members and managers have the discretion to determine who shares the news of the team member's offboarding (I.E. team member or manager). Regardless of who shares, it is required that team members review offboarding messaging with their managers prior to sharing.
 
@@ -271,6 +272,7 @@ I want to share that [team member's name] ([group] [role]) will be leaving GitLa
 There will be situations in which team members prefer to share their offboarding message, and situations in which managers prefer to do so. Either is ok, **so long as team member and manager have reviewed the messaging together prior to posting**.
 
 ### Involuntary Terminations:
+
 Transparency is one of our values. In the case of offboarding, we opt to share the departure only with peers and direct reports as needed.  
 If someone is let go involuntarily, this generally cannot be shared since it affects the individual's privacy and job performance is intentionally kept [between an individual and their manager](/handbook/communication/confidentiality-levels/#not-public).
 
