@@ -38,7 +38,8 @@ Team members and their dependents are covered through GitLab’s Group Health In
 - 100% premium coverage for Dependents
   - Spouse/ Domestic Partner
   - 4 dependent children, up to 25 years of age
-  - 2 dependent parents / In-law up to the age of 80yrs
+  - 2 dependent parents / In-law up to the age of 80yrs (Cross combination not allowed for parents.)
+
 
 </details>
 
