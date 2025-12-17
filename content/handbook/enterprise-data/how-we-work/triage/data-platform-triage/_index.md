@@ -92,6 +92,45 @@ The Data Platform Team follows a weekly rotation schedule which means that by th
 
 Although running a weekly rotation, we expect the triager to post an EOD announcement in the applicable Slack channels.
 
+## Triage common issues
+
+In this section we state down common issues and resolutions
+
+### GitLab.com databases structure changes
+
+GitLab.com databases do regularly change. In order not to break the daily operation, changes to the database needs to be tracked and checked. Any change to the GitLab.com database and CustomerDot database is tracked by the Danger Bot. The Data Team gets notified, by applying labels to the MR, if a change to the db/structure\.sql is made.
+
+A label `Data Warehouse::Impact Check` is added by the Danger Bot as call to action for the data team.
+
+- On triage, the Triager will [check](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=opened&label_name[]=Data%20Warehouse%3A%3AImpact%20Check&draft=no&approved_by_usernames[]=Any) for MRs with label `Data Warehouse::Impact Check`.
+
+The following actions are performed by Data Team Triager:
+
+- Every merge request (`MR`) will be judged
+  - If `MR` contains the label `group::product intelligence` along with `Data Warehouse::Impact Check`, there are a couple of checks that need to do:
+    - Because a new metric is added or the existing one is altered, the `Data team` should ensure the change will not break the `Service ping` extraction process
+    - Check new metric `SQL` statement from the original `MR` *(a typical example is [gitlab-org/gitlab/merge_requests/75504](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/75504/diffs#78300240169ab9f44b4dc25f6b6dcb56b3b629c7))* and execute it on `Snowflake` - usually, it is just a `SELECT` `SQL` statement
+  - If the changes to the `SQL` file are not causing a break in the operation, the label will be changed to `Data Warehouse::Not Impacted`.
+  - If the changes to the `SQL` file causing a break in the operation:
+    - The Label will be changed to `Data Warehouse::Impacted`
+    - A new issue is opened in the `GitLab Data Team project`, assigned to the correct DRI and linked to the original MR.
+    - Impact will be determined in the issue.
+    - Any MRs will be created to overcome loading issues, downstream dbt processing and Tableau usage.
+      - If impact is beyond data loading, this means the data is used downstream, an Analytics Engineer **must** be included to also determine the business impact of the upstream change.
+    - According to the Merge of the GitLab.com MR, merge will be planned.
+  - If the `MR` does not contains the label `group::product intelligence` and it concerns changes to `SQL` structure:
+    - Check if it will break the operation / data pipeline, following the Determination matrix below.
+
+  - If any `MR` will cause a break in the operation, the label will be changed to `Data Warehouse::Not Impacted`.
+  - If any `MR` will cause a break in the operation:
+    - The Label will be changed to `Data Warehouse::Impacted`
+    - A new issue is opened in the `GitLab Data Team project`, assigned to the correct DRI and linked to the original MR.
+    - Impact will be determined in the issue.
+    - Any MRs will be created to overcome loading issues, downstream dbt processing and Tableau usage.
+      - If impact is beyond data loading, this means the data is used downstream, an Analytics Engineer **must** be included to also determine the business impact of the upstream change.
+    - According to the Merge of the GitLab.com MR, merge will be planned.
+    - All stakeholders will be informed.
+
 #### Graphical representation of the process
 
 <details><summary>Click to expand graphical representation of the process</summary>
@@ -146,45 +185,6 @@ Determination matrix: **
 *We are not loading all the tables and columns by default. Thus if new tables or columns are added, we only will load these tables if there is a specific business request. Any change to the current structure that causes a potential break of operation needs to be determined.
 
 ** Determination matrix is not extensive. Every MR should be checked carefully.
-
-## Triage common issues
-
-In this section we state down common issues and resolutions
-
-### GitLab.com databases structure changes
-
-GitLab.com databases do regularly change. In order not to break the daily operation, changes to the database needs to be tracked and checked. Any change to the GitLab.com database and CustomerDot database is tracked by the Danger Bot. The Data Team gets notified, by applying labels to the MR, if a change to the db/structure\.sql is made.
-
-A label `Data Warehouse::Impact Check` is added by the Danger Bot as call to action for the data team.
-
-- On triage, the Triager will [check](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=opened&label_name[]=Data%20Warehouse%3A%3AImpact%20Check&draft=no&approved_by_usernames[]=Any) for MRs with label `Data Warehouse::Impact Check`.
-
-The following actions are performed by Data Team Triager:
-
-- Every merge request (`MR`) will be judged
-  - If `MR` contains the label `group::product intelligence` along with `Data Warehouse::Impact Check`, there are a couple of checks that need to do:
-    - Because a new metric is added or the existing one is altered, the `Data team` should ensure the change will not break the `Service ping` extraction process
-    - Check new metric `SQL` statement from the original `MR` *(a typical example is [gitlab-org/gitlab/merge_requests/75504](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/75504/diffs#78300240169ab9f44b4dc25f6b6dcb56b3b629c7))* and execute it on `Snowflake` - usually, it is just a `SELECT` `SQL` statement
-  - If the changes to the `SQL` file are not causing a break in the operation, the label will be changed to `Data Warehouse::Not Impacted`.
-  - If the changes to the `SQL` file causing a break in the operation:
-    - The Label will be changed to `Data Warehouse::Impacted`
-    - A new issue is opened in the `GitLab Data Team project`, assigned to the correct DRI and linked to the original MR.
-    - Impact will be determined in the issue.
-    - Any MRs will be created to overcome loading issues, downstream dbt processing and Tableau usage.
-      - If impact is beyond data loading, this means the data is used downstream, an Analytics Engineer **must** be included to also determine the business impact of the upstream change.
-    - According to the Merge of the GitLab.com MR, merge will be planned.
-  - If the `MR` does not contains the label `group::product intelligence` and it concerns changes to `SQL` structure:
-    - Check if it will break the operation / data pipeline, following the Determination matrix below.
-
-  - If any `MR` will cause a break in the operation, the label will be changed to `Data Warehouse::Not Impacted`.
-  - If any `MR` will cause a break in the operation:
-    - The Label will be changed to `Data Warehouse::Impacted`
-    - A new issue is opened in the `GitLab Data Team project`, assigned to the correct DRI and linked to the original MR.
-    - Impact will be determined in the issue.
-    - Any MRs will be created to overcome loading issues, downstream dbt processing and Tableau usage.
-      - If impact is beyond data loading, this means the data is used downstream, an Analytics Engineer **must** be included to also determine the business impact of the upstream change.
-    - According to the Merge of the GitLab.com MR, merge will be planned.
-    - All stakeholders will be informed.
 
 ### GitLab Postgres Database not accessible
 
