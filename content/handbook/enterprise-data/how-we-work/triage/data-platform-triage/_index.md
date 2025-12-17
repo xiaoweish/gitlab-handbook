@@ -83,19 +83,6 @@ flowchart TD
   - Timelines should be documented in the [timeline section](https://docs.gitlab.com/ee/operations/incident_management/incident_timeline_events.html) under the incident Subject/Header for use in retrospectives and other investigations.
   - When the incident is solved, an update is posted in Slack
 
-### End of day wrap-up
-
-In order to get better and be more efficient in daily triage, we wrap-up the work by the end of the day. The following information is provided by the Data Analyst each day:
-
-- Time Tracking: Listing down the time spent that day on triage and which activities are performed. The general idea is to gain an understanding on where the workload is, in order to optimize those activities. Please list down the work so it is useful for analysis purposes. I.e:
-  - 2 hours solving data ingestion issue, for source x
-  - 1 hours solving data transformation issue
-  - 1 hour on solving a broken Tableau Dashboard
-  - 1 hour triaging and re-routing (new) issues
-  - 0.5 hour on answering Slack questions
-- Groundhog Issues. Issues that occur on a regular basis are annoying and costing us unnecessary time. List down any issue that is popping up time after time. This is in order to find any spots in the current landscape to address.
-
-A triage roundup will take place on a weekly or twice-weekly basis in order for the data leadership team to consolidate triage efforts. Please bear in mind the purpose of the information provided, to make it useful and improve Triage.
 
 ### End of week wrap-up
 
