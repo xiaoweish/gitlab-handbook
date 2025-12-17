@@ -1,5 +1,5 @@
 ---
-title: Issue Refinement and Estimation
+title: Work Refinement and Estimation
 description: "Continuous refinement process and estimation guidelines for Growth teams"
 ---
 
@@ -13,32 +13,73 @@ The refinement process is driven by [triage bot automations and policies](https:
 
 Note: The Growth team currently operates as a single, unified team following a kanban-style workflow. As a result, any process / automated workflows or nudges are designed to target the broader Growth Engineering stage rather than individual groups.
 
-## Refinement Steps
+## Epic-Level Workflow and Refinement
 
-### Epic-Level Workflow and Refinement
+**Problem Validation** (`~"workflow::problem validation"`)
 
-1. Epic is created and moved to `~"workflow::problem validation"` where we validate the problem is clear, worth solving, and has no blockers. Product Manager owns the Epic during this phase.
-2. If the Epic needs UX/UI changes, it's labeled `~"workflow::ready for design"` for design work (non UX/UI focused Epics skip this step). Product designers create a UX issue under the epic to refine the designs and solicit early, informal feedback. When the designs are near-final, they are documented in the parent epic.
-3. Epic moves to `~"workflow::refinement"` and triage-bot creates a refinement thread (titled "🚧 Epic Refinement") where the team discusses technical approach, risks, and dependencies. Engineers can volunteer to become the Engineering DRI at any point during refinement by self-assigning the Epic - this is encouraged as engineers naturally develop context and interest during refinement discussions. If refinement reveals significant complexity, technical constraints, or timeline concerns that conflict with other committed work, engineers should flag these immediately and negotiate scope adjustments, implementation approach, or timeline expectations with PM/Design before proceeding to breakdown. The Engineering and Product Management must acknowledge and address these concerns before the epic can move forward. When all discussions are resolved, the product designer closes the UX issue and documents the final designs in the epic.
-4. Refinement is completed indicated by at-least 3 ✅ reactions on the refinement thread. Once the reaction criteria is met, the epic automatically moves to `~"workflow::planning breakdown"`. If no engineer has volunteered during refinement, the epic awaits an Engineering DRI to volunteer and self-assign. If no volunteers after 3 business days from the time the epic entered `~"workflow::planning breakdown"` state, triage-bot tags EM to assign someone. Epic ownership transfers from PM to the volunteering Engineer, who becomes the [Engineering DRI](/handbook/engineering/development/growth/engineering_dri/) for the Epic.
-5. The assigned engineer (now Engineering DRI) breaks the Epic into issues using [Experiment Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) or [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) templates. Issues are labelled with `~"workflow::blocked"` with "blocking/blocked by" relationships to signal sequential execution.
-6. Issues with clear scope get labeled `~"workflow::ready for development"` with weight estimates (skips issue refinement), while unclear issues get labeled `~"workflow::refinement"` to go through [issue refinement process](#issue-level-refinement).
-7. Once all issues are created, labeled and refined, the Engineering DRI moves Epic to `~"workflow::ready for development"` to indicate breakdown is complete.
-8. Once the issues inside the Epic are being worked on, the Engineering DRI moves the Epic to `~"workflow::in dev"`. A due date should be attached to estimate the delivery timeframe.
-9. The Engineering DRI continues to own the Epic throughout the implementation phase, coordinating work across issues, managing dependencies, providing weekly status updates, and ensuring steady progress until all issues are completed.
-10. When implementation is completed, Epic is moved to `~"workflow::verification"` and the Engineering DRI determines the appropriate verification level-either mentioning the PM and closing for straightforward completions, or requesting formal PM verification for complex changes.
+- Product Manager validates that the problem is clearly defined, worth solving, and free of blockers
+- Product Manager maintains Epic ownership during this phase
+
+**Design** (`~"workflow::ready for design"`) - **Skip for Epics without UX/UI requirements**
+
+- Product Designer creates a UX issue under the Epic using [Growth UX issue template](tbd)
+- Designer iterates on designs and gathers early feedback
+- UX issue link is referenced in Epic description
+- Designer continues design refinement throughout technical discussions
+- Design finalization occurs before Epic advances to planning breakdown
+- Designer updates final design in UX issue description and closes the UX issue as soon as the Epic moves to `~"workflow::planning breakdown"` phase
+
+**Refinement** (`~"workflow::refinement"`)
+
+- PM moves the Epic to the refinement phase labelling the Epic with `~"workflow::refinement"`
+- Triage-bot automatically generates a refinement thread titled "🚧 Epic Refinement"
+- Team evaluates technical approach, identifies risks, and surfaces dependencies in the thread
+- Engineers may volunteer to become the Engineering DRI at any time during refinement by self-assigning the Epic
+- If refinement uncovers significant complexity, technical constraints, or timeline conflicts with existing commitments, engineers must surface these immediately and collaborate with PM/Design to adjust scope, approach, or timeline before proceeding. Product Management and Engineering must acknowledge and address these concerns before the Epic can advance
+- Refinement concludes when the thread receives at least 3 ✅ reactions in the refinement thread
+
+**Planning Breakdown** (`~"workflow::planning breakdown"`)
+
+- Epic transitions automatically to this phase by triage-bot after refinement completion
+- If no engineer volunteered as Engineering DRI during refinement, the Epic awaits for a volunteer for 3 business days
+- After 3 business days without an Engineering DRI volunteer, triage-bot notifies Engineering Manager for assignment
+- Engineering DRI decomposes Epic into implementation issues using [Experiment Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Experiment%20Implementation) or [Implementation](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Implementation) templates
+- Issues with well-defined scope does not need issue level refinement and will be labeled `~"workflow::scheduling"` with weight estimates
+- Issues requiring clarification labeled with `~"workflow::refinement"` for [issue refinement process](#issue-level-refinement)
+- Apply `~"workflow::blocked"` labels with "blocking/blocked by" relationships to indicate sequential dependencies
+
+**Ready for Development**
+
+- Once all issues are created, labeled, and refined, Engineering DRI advances Epic to `~"workflow::ready for development"`
+- This indicates breakdown completion and readiness to commence work
+
+**In Development** (`~"workflow::in dev"`)
+
+- Engineering DRI transitions Epic when implementation begins on constituent issues
+- Establish a due date to communicate expected delivery timeframe
+
+**Implementation Phase**
+
+- Engineering DRI maintains Epic ownership throughout implementation
+- DRI coordinates cross-issue work, manages dependencies, and provides weekly status updates
+- DRI ensures consistent progress until all issues reach completion
+
+**Verification** (`~"workflow::verification"`)
+
+- Engineering DRI transitions Epic to this phase upon implementation completion
+- the Engineering DRI determines the appropriate verification level-either mentioning the PM and closing for straightforward completions, or requesting formal PM verification for complex changes.
 
 {{% alert title="⚠️ Note" color="warning" %}}
-Being the engineering DRI for an epic doesn't mean you have to implement every issue in it. The DRI is a coordinator, not a sole implementer. Other engineers pick up issues from the kanban board and contribute to the epic - the DRI ensures the work fits together and the epic reaches completion.
+Being the engineering DRI for an Epic doesn't mean you have to implement every issue in it. The DRI is a coordinator, not a sole implementer. Other engineers pick up issues from the kanban board and contribute to the Epic - the DRI ensures the work fits together and the Epic reaches completion.
 {{% /alert %}}
 
-### Issue-Level Refinement
+## Issue-Level Refinement
 
 1. Issues are moved from `~"workflow::planning breakdown"` to `~"workflow::refinement"` automatically by the triage bot in order of priority (from top to bottom). The bot will only move issues to refinement if there is room in refinement column, meaning there is less issues than maximum limit for this column. This is first chance for PMs to prioritize issues by moving them higher in the `planning breakdown` column. After the issue is moved to refinement, a dedicated `refinement thread` is created, which acts as a place for discussion and weight estimation.
    - 💡 Hint: In rare case when an issue has to be expedited, it's possible to move it to refinement manually by adding the `~"workflow::refinement"` label. This will invoke a reaction from triage bot, which will add `refinement thread` for such issue instantly so the refinement can proceed the same way as with automated path.
 2. During refinement the team ensures that the issue is well described and requirements are clear. They can use the `refinement thread` to discuss but they should make sure that any changes and decisions made there are also reflected in issue's description. Once each engineer is comfortable with the way the issue is described, they can vote their estimation of weight based on our [guidelines](#estimation-guidelines). The voting happens by reacting to the thread with one of few possible weight estimates: 1️⃣ 2️⃣ 3️⃣ 5️⃣ or 🚀 (indicates 5+).
 3. Each day the triage bot checks all issues in `~"workflow::refinement"` column and if an issue has required minimum number of estimation votes (see `MIN_REACTIONS` constant [here](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/lib/growth_refine_automation_helper.rb?ref_type=heads#L16) for the current setting) it will be moved to `~"workflow::scheduling"`.
-   - 💡 Hint: If there is some problem with the issue and it shouldn't be moved forward even if enough engineers estimate it, ❌ reaction can be added to the thread which will stop the bot from transitioning the issue to `~"workflow::scheduling"` as long as this reaction sticks to the thread. This means that whoever put it is also responsible for removing it once the problem is gone.
+    - 💡 Hint: If there is some problem with the issue and it shouldn't be moved forward even if enough engineers estimate it, ❌ reaction can be added to the thread which will stop the bot from transitioning the issue to `~"workflow::scheduling"` as long as this reaction sticks to the thread. This means that whoever put it is also responsible for removing it once the problem is gone.
 4. Once the issue is in `~"workflow::scheduling"`, it is awaiting final prioritization by PMs - it has to be manually moved to `~"workflow::ready for development"` depending on the current priorities. This part of the process is PMs responsibility. This allows for additional fine-tuning of priorities and acts as a buffer for our ready for development column.
 
 ## Estimation Guidelines
