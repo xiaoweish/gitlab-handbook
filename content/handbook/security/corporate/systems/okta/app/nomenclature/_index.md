@@ -98,7 +98,7 @@ API Service apps allow third-party apps to access the Okta API. An API app name 
 
 `{app name} - Profile Source`
 
-Profile Source apps are apps that serve as single source of truth for user identities in Okta. Profile sources help manage a user's entire life cycle (creation, updates, and deactivation) by snycing user creation, updates, and termination events between the app and Okta.
+Profile Source apps are apps that serve as single source of truth for user identities in Okta. Profile sources help manage a user's entire life cycle (creation, updates, and deactivation) by syncing user creation, updates, and termination events between the app and Okta.
 
 **Examples:**
 
