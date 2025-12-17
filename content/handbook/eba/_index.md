@@ -33,7 +33,7 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
 | [Sales](/handbook/sales/) | **Janice Parker**<br> EBA | Craig Nielsen (VP of APJ Sales) |
 | [Sales](/handbook/sales/) | **Kiran Gill**<br>Sr EBA | Dave Hayward (VP Revenue, Strategy & Operations)<br>Alex Picker (VP, Global Ecosystems) |
-| [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP of AMER Sales) |
+| [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP, AMER Sales)<br> Michael Rooney (VP, Global New Business) |
 | [Sales](/handbook/sales/) | **Oana Migeon**<br>EBA | Duncan Greenwood (VP of Enterprise Sales) |
 | [Security](/handbook/security/) | **Marisa Carlson**<br>Staff EBA  | Josh Lemos (CISO) |
 | [Security](/handbook/security/) | **Destiny Jenkins**<br> EBA  | Julie Davila (VP of Product Security) <br> Jorge Lopez (VP of Security Operations)  |
