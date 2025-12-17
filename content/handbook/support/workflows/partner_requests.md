@@ -34,7 +34,7 @@ When responding to partner requests about GitLab.com, follow these guidelines:
 
 ### What we do not support
 
-We **do not** share any project or group-specific information about customer’s groups or projects.
+We do not share any project or group-specific information about customer’s groups or projects.
 
 **Exceptions:**
 
