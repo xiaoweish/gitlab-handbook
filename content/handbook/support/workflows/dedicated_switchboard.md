@@ -45,6 +45,8 @@ Click on **Manage** to view settings for that customer.
 
 The Switchboard Overview page displays real-time status information for each GitLab Dedicated instance. When troubleshooting customer-reported incidents, support engineers should refer to the [GitLab documentation](https://docs.gitlab.com/administration/dedicated/tenant_overview/#tenant-status) to understand these status indicators.
 
+Watch this [demo on YouTube](https://www.youtube.com/watch?v=RANeaAeitsU) to see how tenant status indicators appear to customers and internal users (Support and Dedicated SREs).
+
 #### Support Actions on Customer-reported Incidents
 
 When responding to customer-reported incidents:
