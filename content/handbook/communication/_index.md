@@ -164,7 +164,7 @@ When you ask:
 - Describe the behavior you are experiencing, this makes it searchable and easier to understand.
   Different people might look for different things in the same screenshots.
 - Asking in a single channel helps discoverability, duplicated efforts and reduces noise in other channels.
-  Please refrain from asking in general purpose channels like [#frontend](https://gitlab.slack.com/messages/C0GQHHPGW/), [#backend](https://gitlab.slack.com/messages/C8HG8D9MY/), [#development](https://gitlab.slack.com/messages/C02PF508L/) or [#questions](https://gitlab.slack.com/messages/C0AR2KW4B/).
+  Please refrain from asking in general purpose channels like #frontend, #backend, #development or #questions.
 
 #### Numbering is for reference, not as a signal
 
