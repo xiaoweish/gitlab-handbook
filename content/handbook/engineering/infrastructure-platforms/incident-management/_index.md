@@ -14,6 +14,10 @@ If you're a GitLab team member looking for who is currently the Engineer On Call
 If you're a GitLab team member looking for the status of a recent incident, please see the incident [board](https://gitlab.com/gitlab-com/gl-infra/production/-/boards/1717012?&label_name%5B%5D=incident). For detailed information about incident status changes, please see the [Incident Workflow](#incident-workflow) section.
 {{% /alert %}}
 
+{{% alert color="warning" %}}
+If incident.io is down or otherwise unavailable, please follow [what to do when incident.io is down](incident-io-down.md).
+{{% /alert %}}
+
 ## Incident Management
 
 Incidents are **anomalous conditions** that result in—or may lead
