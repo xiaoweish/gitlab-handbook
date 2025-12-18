@@ -34,7 +34,7 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::KR | Indicates the work was associated to the AppSec OKR/KR duties |
 | AppSecWorkType::SecurityReleaseRotation | Indicates the work was associated to the AppSec Security release task issue duties |
 | AppSecWorkType::VulnFixVerification | Indicates the work was associated to security fix validations during security releases (not the same as security release manager rotation AppSecWorkType::SecurityReleaseRotation label) |
-| AppSecWorkType::FieldSecurity | Indicates the work was associated to the request from Field Security (example: customer scan review requests). **When to use this label?** Whenever Field Security ask us to do some work related to customer requests. |
+| AppSecWorkType::FieldSecurity | Indicates the work was associated to the request from Field Security (example: customer scan review requests). _When to use this label?_ Whenever Field Security ask us to do some work related to customer requests. |
 | AppSecWorkType::VATRotation | Indicates the work was associated to the AppSec Federal AppSec VAT duties |
 | AppSecWorkType::FedAppSecRelCert | Indicates the work was associated to the AppSec Federal AppSec release certification and merge monitor review duties |
 | AppSecWorkType::SecurityMRReview | Indicates the work was associated to the AppSec merge request security reviews (including stable counterpart MR reviews) duties. **When to use this label?** On all MR reviews that Engineering teams have asked us to do a security review |
