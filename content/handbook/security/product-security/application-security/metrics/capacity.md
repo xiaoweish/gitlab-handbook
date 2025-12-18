@@ -46,7 +46,7 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::TeamProjects | Indicates the work was associated to team projects. **When to use this label?** On any team related improvement work. New automation must be using this label and not AppSecWorkType::ToolingsAndMaintenance |
 | AppSecWorkType::CriticalProjects | Indicates the work was associated to [critical projects](/handbook/security/critical-projects/) |
 | AppSecWorkType::HackerAdmin | Indicates the work was associated to HackerOne administration |
-| AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above. **When to use this label?** When you got pinged on an issue, or when none of the labels above do apply.  |
+| AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above. _When to use this label?_ When you got pinged on an issue, or when none of the labels above do apply.  |
 
 _Deprecated labels_
 
