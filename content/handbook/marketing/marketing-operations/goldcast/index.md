@@ -1255,9 +1255,11 @@ Goldcast report URLs are added to the `Last Event Notes` field in Salesforce, wh
 2. Choose the dashboard you want to share (summary, engagement, clips, pre event, session or emails)
 3. On the left side click on "Share" button > Share to web > Set up your password > Set > Copy your Report URL
 
-### How to add this info to your spreadsheet and uload to Marketo
+### How to add this info to your spreadsheet and upload to Marketo
 
 #### Format the Report Information
+
+Using a duplicated spreadsheet from the [List upload cleaning template](https://docs.google.com/spreadsheets/d/143REaMQLyIy7to-CFktL45TTTLZxBQRJUDIOMCA3CVo/edit?gid=1146262549#gid=1146262549), input the list of attendee emails and add the report URL as described below utilizing the `Event Notes Only Upload` tab in the speadsheet. The list can then be uploaded to Marketo using the [Self-Service List Import Bot](https://handbook.gitlab.com/handbook/marketing/marketing-operations/automated-list-import/) instructions
 
 - Event Name (formatted consistently)
 - Goldcast Report URL (same for all attendees)
