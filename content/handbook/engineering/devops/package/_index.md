@@ -286,7 +286,7 @@ Update the label to `retrospective::completed` or `retrospective::not needed` wh
 #### Key Resources
 
 - [RFH Repository](https://gitlab.com/gitlab-com/request-for-help)
-- [Support Handbook - How to Get Help](https://handbook.gitlab.com/handbook/support/workflows/how-to-get-help/)
+- [Support Handbook - How to Get Help](/handbook/support/workflows/how-to-get-help/)
 - [Package Registry RFH Template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-PackageRegistry)
 - [Container Registry RFH Template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ContainerRegistry)
 
