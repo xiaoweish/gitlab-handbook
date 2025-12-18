@@ -1393,8 +1393,8 @@ For entries that support Markdown, use regular [Markdown Kramdown](https://about
     feature is available. Minimize empty space in a screenshot. You may need to make
     your browser window smaller before taking the screenshot, to bring UI elements
     closer together.
-  - Crop screenshots so that they are wide, not square, so that when they fill
-    the column width and do not take up large amounts of vertical space.
+  - Because the release post is made up mostly of two narrow columns, images in
+    portrait format (taller than they are wide) will flow better with the text.
   - Avoid resizing images. Ideally include the screenshot at native High DPI
     (Retina Display) resolution so that it is sharp when viewed on these displays
   - Reduce the number of colors in your screenshot using a quantizer like
