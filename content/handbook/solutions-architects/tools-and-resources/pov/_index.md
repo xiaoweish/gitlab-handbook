@@ -13,7 +13,7 @@ A Proof of Value (POV) is a structured, collaborative engagement between GitLab 
 - Confidence Building - Customer technical stakeholders gain high confidence in GitLab as their preferred technical solution
 - Champion Development - Key technical stakeholders become internal advocates for GitLab
 
-A POV is the primary process for achieving a documented technical win, distinguished from other evaluations that lack a clear path to technical win validation. It also
+A POV is the primary process for achieving a documented technical win, distinguished from other evaluations that lack a clear path to technical win validation. Additionally, it:
 
 - Requires active GitLab SA guidance and customer technical team collaboration
 - Targets qualified opportunities with defined business outcomes and success criteria
