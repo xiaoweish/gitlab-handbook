@@ -55,4 +55,4 @@ API tokens are automatically deactivated when the service account is deactivated
 
 ## Rate limiting
 
-By default, all API Services apps and tokens are rate-limited ot 50% of each API's rate limit. Further rate limiting is strongly recommended for any service interacting with Okta that may regularly encroach on [Okta's API rate limits](https://developer.okta.com/docs/reference/rate-limits).
+By default, all API Services apps and tokens are rate-limited at 50% of each API's rate limit. Further rate limiting is strongly recommended for any service interacting with Okta that may regularly encroach on [Okta's API rate limits](https://developer.okta.com/docs/reference/rate-limits).
