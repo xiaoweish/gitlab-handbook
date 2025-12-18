@@ -177,22 +177,21 @@ Target projects:
 
 ### Translated Documentation Push MR Reviews
 
-Translated Documentation Push MRs move translated content from [production forks](#forked-localization-architecture) to upstream [production projects](https://docs.gitlab.com/development/documentation/site_architecture/#source-files). These merge requests are created by script after translations are merged to the main-translation branch on the fork by [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration). The translations have been checked with the [Tech Docs MR QA Checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) and [Phrase QA](https://support.phrase.com/hc/en-us/articles/5709703799324-Quality-Assurance-QA-TMS) in Phrase. Human linguists have reviewed and implemented the changes from both checks and the translations have been merged into the fork before the upstream MR push. 
+Translated Documentation Push MRs move translated content from [production forks](#forked-localization-architecture) to upstream [production projects](https://docs.gitlab.com/development/documentation/site_architecture/#source-files). These merge requests are created with [scripts](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/snippets/4889225) after translations are merged to the main-translation branch on the fork by [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration). The translations have been checked with the [Tech Docs MR QA Checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) and [Phrase QA](https://support.phrase.com/hc/en-us/articles/5709703799324-Quality-Assurance-QA-TMS) in Phrase. Human linguists have reviewed and implemented the changes from both checks and the translations have been merged into the fork before the upstream MR push. 
 Localization team members are assigned to review merge requests and GitLab maintainers are assigned to approve and merge the MRs.
 
 Localization team members:
 
 - Assign yourself as Assignee
 - Review the MR description and read all linked content in the MR
+- Review the translation history on forks by reading the comment threads in the corresponding fork Translation MR
+  - Note any unresolved concerns
+  - Verify any unresolved concerns by checking [Argo](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) requests and Phrase projects
 - Review the translated file structure and format by viewing the Changes tab
 - Run a new pipeline in the upstream Translation MR
   - Verify pipeline status. Pipelines typically pass as issues are resolved on forks.
   - If pipelines fail, investigate root cause and engage localization engineers for resolution
-- Deploy the review app
-  - Verify the page formatting and links in the Review app
-- Review the translation history on forks by reading the comment threads in the corresponding fork Translation MR
-  - Note any unresolved concerns
-  - Verify any unresolved concerns by checking [Argo](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) requests and Phrase projects
+- Verify the page formatting and links in the Review app
 
 - Always follow the communication best practices:
   - Be specific in your comments
