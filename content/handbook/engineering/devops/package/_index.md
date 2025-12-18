@@ -197,7 +197,7 @@ Ensure issues have the following labels before starting work:
 For security-sensitive changes:
 
 1. Identify if your change affects authentication, authorization, data handling, or external integrations
-2. Request an AppSec review early in the development process by opening an issue with the [AppSec review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_template=AppSec%20Review)
+2. Request an AppSec review early in the development process
 3. Include security considerations in your implementation plan
 4. Reference [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html) in your MR
 5. Address all AppSec feedback before merge
