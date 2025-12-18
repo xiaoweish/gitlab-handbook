@@ -1263,23 +1263,23 @@ Goldcast report URLs are added to the `Last Event Notes` field in Salesforce, wh
 - Goldcast Report URL (same for all attendees)
 - Password for accessing the report
 
-*Example*
+_Example_
 
 | Marketo program | Email | Last Event Notes |
 | ------ | ------ | ------ |
-| 20251118_DORA_AI_Amplifier | testest@gitlab.com | 20251118_DORA_AI_Amplifier https://reports.admin.goldcast.io/share/000-00000-0000-000000?requirePassword=true PW:123
+| 20251118_DORA_AI_Amplifier | testest@gitlab.com | 20251118_DORA_AI_Amplifier https://reports.admin.goldcast.io/share/000-00000-0000-000000?requirePassword=true PW:123 |
 
 Once the spreadhseet is ready for uploading, please upload your spreadsheet to [Import Data Here](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv) folder in the List Import Automation folder. 
 
 ### Troubleshooting
 
-*Notes Not Uploading*
+_Notes Not Uploading_
 
 - Verify email addresses match SFDC records exactly
 - Check that spreadsheet columns are correctly labeled
 - Ensure no extra spaces or formatting in the notes field
 
-*Report URLs Not Working*
+_Report URLs Not Working_
 
 - Confirm password is correct
 - Verify URL was copied completely
