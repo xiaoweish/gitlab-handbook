@@ -1232,3 +1232,54 @@ Goldcast supplies guidelines for creative assets on two different pages:
 
 - [Image and Video Specifications for Goldcast Events](https://help.goldcast.io/design/4406894301979-goldcast-design-specifications)
 - [Event Look & Feel: Branding your event](https://help.goldcast.io/design/16695909382427-event-look-feel-branding-your-event-#list-of-specs-and-assets-30)
+
+## Analytics and Reporting 
+
+### Overview
+
+Engagement data from Goldcast events (survey responses and questions asked) is shared in Salesforce through Goldcast report URLs. This approach allows to efficiently provide detailed engagement information without overloading lead profiles with excessive character data.
+
+### How It Works
+
+Goldcast report URLs are added to the `Last Event Notes` field in Salesforce, which automatically carries historical data into the Ongoing Qualifications field on all leads. This ensures engagement data is both immediately accessible and preserved in the lead's historical record.
+
+### How to create Goldcast Report URL
+
+#### Step-by-Step Instructions
+
+- Access Your Event in Goldcast
+- Navigate to your completed event in the Goldcast dashboard
+- Generate the Engagement Report
+
+1. Go to the event's Analytics tab 
+2. Choose the dashboard you want to share (summary, engagement, clips, pre event, session or emails)
+3. On the left side click on "Share" button > Share to web > Set up your password > Set > Copy your Report URL
+
+### How to add this info to your spreadsheet and uload to Marketo
+
+#### Format the Report Information
+
+- Event Name (formatted consistently)
+- Goldcast Report URL (same for all attendees)
+- Password for accessing the report
+
+*Example*
+
+| Marketo program | Email | Last Event Notes |
+| ------ | ------ | ------ |
+| 20251118_DORA_AI_Amplifier | testest@gitlab.com | 20251118_DORA_AI_Amplifier https://reports.admin.goldcast.io/share/000-00000-0000-000000?requirePassword=true PW:123
+
+Once the spreadhseet is ready for uploading, please upload your spreadsheet to [Import Data Here](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv) folder in the List Import Automation folder. 
+
+### Troubleshooting
+
+*Notes Not Uploading*
+
+- Verify email addresses match SFDC records exactly
+- Check that spreadsheet columns are correctly labeled
+- Ensure no extra spaces or formatting in the notes field
+
+*Report URLs Not Working*
+
+- Confirm password is correct
+- Verify URL was copied completely
