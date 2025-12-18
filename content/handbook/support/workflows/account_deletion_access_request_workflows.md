@@ -40,28 +40,11 @@ When a request is received through Zendesk as a support ticket, do one the follo
 
 - If the ticket is regarding an **Account Deletion** request, apply the [Support::SaaS::Gitlab.com::Account Deletion Instructions - GitLab.com](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Account%20Deletion%20Instructions-%20GitLab.com.md?ref_type=heads) macro, and mark the ticket as solved.
 
-- If the ticket is regarding a **Data Access** request, apply the [General::Personal Data Access Request Instructions](https://gitlab.com/search?search=6147154241180&nav_source=navbar&project_id=17008590&group_id=15990755&search_code=true&repository_ref=master) macro, and mark the ticket as solved.
+- If the ticket is regarding a **Data Access** request, redirect the user to submit their request on the GitLab [Privacy Center](https://privacy.gitlab.com), and mark the ticket as solved.
 
 - If the ticket is regarding a **Data Portability** request, further clarify with the user. A portability request applies only when the user wants to migrate from GitLab to another platform; in which case GitLab provides instructions for self-service via the Project Import and Export functionality; the destination platform will typically provide the migration documentation a user needs to migrate or port from one platform to another. 
 
-- If the ticket is regarding a **Data Export** request, this should be treated as an Access Request and you would apply the [General::Personal Data Access Request Instructions](https://gitlab.com/search?search=6147154241180&nav_source=navbar&project_id=17008590&group_id=15990755&search_code=true&repository_ref=master) macro and mark the ticket as solved.
-
-- If the ticket is regarding a combination of multiple request types, use a variation of the relevant macros above, and mark the ticket as solved.
-
-#### Direct Email Submissions
-
-If a request to the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/service_desk) is submitted directly via email, add the `account-deletion::invalid` label, add a comment to the issue with the snippet below, then close the issue.
-
-<details>
-  <summary markdown="span">Request Closed - Request Submitted Directly</summary>
-
-  <p>Greetings,</p>
-
-  <p>It looks like you've emailed this request in to us directly. In order for us to assist you please submit this request via the Make a Privacy Request button on the [GitLab Privacy Center](https://privacy.gitlab.com/). Doing so will allow us to process your request more quickly and efficiently. This request will now be closed. 
-  Thank you!</p>
-
-  <p>Regards,</p>
-</details>
+- If the ticket is regarding a **Data Export** request, this should be treated as an Access Request, redirect the user to submit their request on the GitLab [Privacy Center](https://privacy.gitlab.com), and mark the ticket as solved.
 
 ### **Stage 2:** Request Processing
 
