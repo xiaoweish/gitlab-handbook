@@ -125,15 +125,15 @@ To ensure efficient code reviews and maintainer approvals, all contributions mus
 
 - Follow [GitLab frontend guidelines](https://docs.gitlab.com/ee/development/fe_guide/)
 - Adhere to [Vue.js best practices](https://docs.gitlab.com/ee/development/fe_guide/vue.html)
-- Use [GitLab UI components](https://gitlab-org.gitlab.io/gitlab-ui/) for consistency
-- Follow [accessibility standards](https://docs.gitlab.com/ee/development/fe_guide/accessibility.html)
+- Use [Pajamas Design System](https://design.gitlab.com/) for consistency
+- Follow [accessibility standards](https://docs.gitlab.com/ee/development/fe_guide/accessibility/)
 
 #### Backend Development
 
-- Follow [GitLab backend guidelines](https://docs.gitlab.com/ee/development/backend/)
-- Adhere to [Rails conventions](https://docs.gitlab.com/ee/development/backend/rails_conventions.html)
+- Follow [GitLab backend guidelines](https://docs.gitlab.com/ee/development/)
+- Adhere to [Ruby style guide](https://docs.gitlab.com/ee/development/backend/ruby_style_guide.html)
 - Use [database best practices](https://docs.gitlab.com/ee/development/database/)
-- Follow [API design guidelines](https://docs.gitlab.com/ee/development/api_design.html)
+- Follow [API design guidelines](https://docs.gitlab.com/ee/development/api_styleguide.html)
 
 #### Container Registry (Go)
 
