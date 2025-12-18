@@ -221,7 +221,7 @@ When Support escalates a customer issue to the Package team, they create an RFH 
 - [Package Registry template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-PackageRegistry)
 - [Container Registry template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ContainerRegistry)
 
-The entire team is notified through a group mention (`@gitlab-com/devops-package` or similar), and the issue is labeled with the appropriate help group label.
+The entire team is notified through a group mention (`@gitlab-org/ci-cd/package-stage/container-registry-group` or `@gitlab-org/ci-cd/package-stage/package-registry-group`), and the issue is labeled with the appropriate help group label.
 
 #### Response Time SLOs
 
