@@ -10,29 +10,39 @@ We integrate research, design, frontend engineering, documentation, and brand in
 
 Upstream Studios brings together five core disciplines, each essential to delivering exceptional customer experiences:
 
-### [Product Design](/handbook/product/ux/product-design/)
+### Product Design
 
 Strategic partners in the product development process, Product Designers work in trios with Product Management and Engineering to shape user experiences from concept to delivery. We're upstream—involved in Interlock planning from the start, driving product decisions with user-centered thinking, and shipping experiences that are productive, minimal, and human.
 
-### [UX Research](/handbook/product/ux/ux-research/)
+[Learn more about Product Design →](/handbook/product/ux/product-design/)
+
+### UX Research
 
 UX Researchers validate hypotheses before teams commit to direction, not after they've started building. Through continuous discovery and strategic insight, research drives what we build and shapes how the entire company approaches decision-making. Our work expands across product and brand, ensuring every experience is grounded in user understanding.
 
-### [Technical Writing](/handbook/product/ux/technical-writing/)
+[Learn more about UX Research →](/handbook/product/ux/ux-research/)
+
+### Technical Writing
 
 Technical Writers focus their words where they create direct product impact—guiding users exactly where and when they need it most. Involved in product design early enough to influence how guidance is delivered, Technical Writing shapes the product experience, not just documents it after the fact.
 
-### [Design System](https://design.gitlab.com/)
+[Learn more about Technical Writing →](/handbook/product/ux/technical-writing/)
+
+### Design System
 
 **The Design System team delivers platform-wide patterns and production code for the GitLab product.** With expanding capability to ship cross-cutting experiences and strategic front-end work, Design System ensures consistency, quality, and velocity across the entire GitLab application.
 
 **Pajamas** is our product design system—providing reusable components, patterns, and guidelines that power the GitLab product experience. The team enables Product Designers, Engineers, and Technical Writers to move faster while maintaining the highest standards of craft and coherence.
 
-### [Brand](/handbook/marketing/brand-and-product-marketing/design/)
+[Learn more about Design System →](https://design.gitlab.com/)
+
+### Brand
 
 **Brand establishes one consistent visual language and narrative across web, collateral, support, education, and marketing.** Through strategic storytelling and proactive design, Brand creates customer love and trust—ensuring every touchpoint reflects GitLab's values and vision.
 
 **Slippers** is our brand design system—providing the visual foundations, components, and guidelines that ensure consistency across all brand touchpoints. Together with strategic creative work, Brand shapes how the world experiences GitLab beyond the product.
+
+[Learn more about Brand →](/handbook/marketing/brand-and-product-marketing/design/)
 
 ## How we work
 

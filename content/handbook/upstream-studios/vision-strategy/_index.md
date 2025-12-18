@@ -170,7 +170,7 @@ From research insights to production code, from brand narrative to technical doc
 
 ## Learn more
 
-[How We Work](/handbook/upstream-studios/) - Our principles, manifesto, and approach
+[How we work](/handbook/upstream-studios/) - Our principles, manifesto, and approach
 [Product Design](/handbook/product/ux/product-design/) - Workflows and practices
 [UX Research](/handbook/product/ux/ux-research/) - Research methodologies and impact
 [Technical Writing](/handbook/product/ux/technical-writing/) - Documentation philosophy
