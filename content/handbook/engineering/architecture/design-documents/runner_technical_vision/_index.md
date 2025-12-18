@@ -28,7 +28,7 @@ yet.
 The composition and abstractions of this architecture are designed to
 solve several long-standing difficulties in the GitLab Runner. They
 will allow faster feature development by allowing external teams to
-"solve their own problems" with plugins and steps independent of the
+"solve their own problems" with plugins and functions independent of the
 core runner team. Decomposition along orthogonal dimensions of
 responsibility instead of "executors" will allow for more simple
 components with higher test coverage and overall higher reliability.
@@ -53,76 +53,109 @@ that of the remote environment. GitLab Runner is capable of
 discovering and reconnecting to jobs running in remote environments,
 without losing job state. It provides observability of the remote
 environment capacity and asserts back-pressure in response to resource
-constraints (such as insufficient capacity).
+constraints (such as insufficient capacity). Autoscaling signals
+flow downward from the Job Router with global knowledge to the Runner
+for autoscaling. Resource consumption metrics flow upward from Runner
+to the autoscaling logic in Job Router.
 
 ### Job Composition ###
 
-Jobs are delivered as gRPC payloads. All jobs are composed of steps
+Jobs are delivered as gRPC payloads. All jobs are composed of functions
 which are executed by an agent (Step Runner) in the job
-environment. Steps may be local or remote. Local step versions are
-determined by the commit SHA. Remote step versions are determined by a
-secure lockfile stored in the repository. The results of a job are
+environment. Functions can be written in CI configuration (jobs) or downloaded
+as pre-compiled OCI images. The results of a job are
 returned over gRPC to GitLab (separately from the logs) and describe
-the exact parameters of every step executed. Steps can be written to
-be deterministic, allowing step results to be used to reproduce
-artifacts, byte-for-byte
+the exact parameters of every function executed. Functions can be written to
+be deterministic, allowing job results to be used to reproduce
+artifacts, byte-for-byte.
 
-Step policy is provided by GitLab and enforced by GitLab Runner and
-its agent in the job environment. Policy may constrain available steps
-and their versions, insert required steps, and constrain resources
-consumed (such as network and disk).
+Function and job policy is provided by GitLab and enforced by the
+Job Router upon job enqueue and dequeue, in GitLab Runner and
+Step Runner in the job environment. Policies may constrain available functions, resources consumed (such as network and disk), as well as Platform Services
+available.
+
+### Platform Services ###
+
+Platform Services are gRPC services provided transparently to the job
+environment via Step Runner. Alongside the Run() API on Step Runner lives
+the ConnectServices() API which GitLab Runner uses to tunner service requests
+back from the job environment. Step Runner doesn't enumerate of couple with
+services in any way. It merely provides the transport and endpoint, either a
+local socket or port on localhost. Functions can call Platform Services made
+available by the GitLab Runner.
+
+Services will include signing provenance metadata with a Runner identity,
+getting presigned upload URLs for multipart uploads, creating additional jobs
+in the pipeline which allows pipeline materialization and execution to be
+externalized as a job, and even accessing a nearby cache of Git pack files,
+artifacts and cache objects.
+
+The service abstraction allows for local loopback, redirection by functions,
+and redirection by GitLab Runner. This allows runner to provide an environment
+with everything it needs, according to configuration and policy, which works
+out-of-the-box.
 
 ### Delegation ###
 
-Steps which are capable of creating their own environment locally,
-such as a Docker step, can delegate steps into that environment with a
+Functions which are capable of creating their own environment locally,
+such as a Docker function, can delegate additiona functions execution
+into that environment with a
 regular run request. Having full control of the results, they
 can decide what to do with them and then incorporate the results in
-the overall tree. In this way the final job results capture step
-execution across environments.
+the overall tree. In this way the final job results capture function
+execution across environments and nested environments.
+
+One form of delegation is for a function to create jobs through a Platform
+Service. With job inputs and outputs, and with job results available,
+a complete pipeline result can be constructed by the orchestrating job,
+allowing for a complete view through a unified abstraction.
 
 ### Development ###
 
-Job payloads container steps and calling parameters can be downloaded
-from any environment and run locally for debugging. Or jobs can be
-debugged in-place by inserting breakpoints into steps and connecting
+Jobs can be
+debugged in-place by inserting breakpoints into functions and connecting
 via gRPC to see the execution context and interact with the job
-environment. Steps can be unit tested with a built-in testing
+environment. Functions can be unit tested with a built-in testing
 framework. They can be published and consumed through public and
-private catalogs, as well as within the local repository. Steps can be
+private catalogs, as well as within the local repository. Functions can be
 marked as deprecated or defective and consumers are automatically
-notified.
+notified through the catalog.
+
+Platform services can be implmented locally as a "loopback" allowing
+job creation and orchestration (which can run itself in a job) to run
+locally. This allows writing, running and debugging full pipelines locally.
 
 ### Federated Ownership ###
 
-Common aspects of jobs such as checkout, cache and artifacts are
-implemented as steps, outside GitLab Runner and its agent. Vertical
+Common aspects of jobs such as git clone, cache and artifacts are
+implemented as functions, outside GitLab Runner and Step Runner. Vertical
 integrations such as artifacts can be owned entirely by a single
 team. E.g. The team who owns the artifact APIs in GitLab can also own
-the steps that upload and download from them. GitLab Runner provides
+the functions that upload and download from them. GitLab Runner provides
 an environment and injects the job payload. But it doesn’t control
 exactly what runs in that payload. Ownership of various aspects of job
 execution is federated to specialized teams. E.g. Artifact signing and
-secret management are implemented as steps owned by other teams.
+secret management are implemented as functions owned by other teams.
 
 ### Unified Execution ###
 
 GitLab Runner has one way to execute jobs. All aspects of “executors”
-are implemented by means of encapsulation steps (such as Docker) or as
+are implemented by means of encapsulation functions (such as Docker) or as
 pre/post hooks in the environment plugin mechanism. Runner is
 responsible only for dispatching jobs to environments and connecting
 to those environments to deliver the job payload and return results.
 
-Executor responsibilities are pull out entirely to one or more
+Executor responsibilities are pulled out entirely to one or more
 plugins. E.g. "kubernetes" plugin(s) are capable of customizing pods
 according to job requirements. There are no more built-in services,
-just service steps which the runner prepends to the job payload.
+just service functions which the runner prepends to the job payload.
 
-Even pre-existing "scripts" are wrapped and delivered as step payloads
-so all CI configuration gain the benefits of a unified steps-based
+Even pre-existing "scripts" are wrapped and delivered as function payloads
+so all CI configuration gain the benefits of a unified functions-based
 execution model.
 
 ### Management ###
+
 
 GitLab Runner is supported by tools to setup, configure and maintain
 small, medium and large installations. Fleet management tools
@@ -131,6 +164,7 @@ deployments. These tools are used to operate all runners on GitLab.com
 as well as being available for self-hosted customers. Anyone can
 contribute to GitLab.com’s runner infrastructure.
 
+
 Default images for remote job environments are publicly
 available. Tools to build private images are also available and work
 out-of-the-box. Best practices for GitLab Runner efficiency and
@@ -138,7 +172,7 @@ reliability are implemented in the shared tool set.
 
 ### Observability ###
 
-Time spans for every job, step and sub-step are exported via
+Time spans for every job, function and sub-function are exported via
 OpenTelemetry and are available as observability data. Likewise
 real-world resource consumption (CPU, memory, etc..) is available for
 each job. Resource consumption is tracked over time and, when an
@@ -147,7 +181,7 @@ the job’s need.
 
 Resource metrics are fetched by GitLab Runner through the
 environment-specific plugin for each job. Time spans are returned to
-GitLab Runner with step results. Overall capacity and load is
+GitLab Runner with function results. Overall capacity and load is
 aggregated by the autoscaling component within GitLab Runner. This
 metric data is pushed from GitLab Runner to a gRPC endpoint on GitLab
 for observability purposes, so it can be proxied the the appropriate
@@ -169,11 +203,11 @@ a relative priority which will affect queuing behavior.
 
 ## Architecture ##
 
-Arrows are the flow of data
+Arrows are the flow of control
 
 ![Architecture Diagram](/images/handbook/engineering/architecture/design-documents/runner_technical_vision/tech-arch.drawio.png)
 
 ## Resources ##
 
 - [Vision Walkthrough](https://www.youtube.com/watch?v=CTw3edURsoE)
-- [RunUp and gRPC Steps](https://youtu.be/qkXcL1ulwtY)
+- [RunUp and gRPC Functions (Steps)](https://youtu.be/qkXcL1ulwtY)
