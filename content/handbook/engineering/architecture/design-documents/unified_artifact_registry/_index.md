@@ -202,7 +202,7 @@ optional.
 - What is out of scope for this document?
 -->
 
-1. **Enhancing existing registries**: This is a new registry SKU, not an evolution of current package/container registries. The existing package and container registries will continue to exist in parallel with no current plans for sunset. Building new avoids the risk of disrupting tier 0 tools (mission-critical production systems) that enterprise customers depend on daily, while also eliminating backward compatibility constraints that would slow development and prevent optimal design decisions
+1. **Enhancing existing registries**: This is a new registry SKU, not an evolution of current package/container registries. The existing package and container registries will continue to exist in parallel with no current plans for sunset. The Free tier will continue to use the current container registry and package registry tools, while the Unified Artifact Registry will be available as a premium feature for paid tiers. Building new avoids the risk of disrupting tier 0 tools (mission-critical production systems) that enterprise customers depend on daily, while also eliminating backward compatibility constraints that would slow development and prevent optimal design decisions
 2. **Supporting group-level artifact management**: Organizations are the isolation boundary, not groups
 3. **Providing instance-wide deduplication**: Deduplication is scoped to organizations for clear cost attribution
 4. **Supporting all artifact formats in MVP**: Starting with Docker, Maven, npm (additional formats in v1.0 and beyond)
