@@ -379,7 +379,7 @@ The MVP **will not include migration tools**. Instead, the registry will stabili
 - Reduces risk by avoiding premature migration tooling complexity
 - Provides time to gather user feedback and refine migration requirements
 
-Users can manually publish artifacts to the new registry using native package manager clients (npm, Maven, Docker) during this phase.
+Users can manually publish artifacts to the new registry using native package manager clients (npm, Maven, Docker) during this phase. Virtual repositories can also facilitate gradual adoption by proxying upstream sources while content is progressively migrated.
 
 #### Post-MVP: Migration Tools
 
