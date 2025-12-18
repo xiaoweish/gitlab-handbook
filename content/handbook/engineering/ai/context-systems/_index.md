@@ -29,7 +29,7 @@ Use this information to connect with the Context Systems group:
 
 The following people are permanent members of the Context Systems Team:
 
-{{< team-by-manager-slug "mnohr" >}}
+{{< team-by-manager-slug manager="mnohr" team="Context Systems">}}
 
 You can reach the whole team on GitLab issues/MRs by using the `@gitlab-org/code-creation/engineers` handle.
 

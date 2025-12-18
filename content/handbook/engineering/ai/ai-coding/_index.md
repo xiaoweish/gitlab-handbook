@@ -37,7 +37,7 @@ Use this information to connect with the AI Coding group:
 
 The following people are permanent members of the AI Coding Team:
 
-{{< team-by-manager-slug "mnohr" >}}
+{{< team-by-manager-slug manager="mnohr" team="AI Coding">}}
 
 You can reach the whole team on GitLab issues/MRs by using the `@gitlab-org/code-creation/engineers` handle.
 
