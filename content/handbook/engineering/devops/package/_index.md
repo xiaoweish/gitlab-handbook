@@ -210,6 +210,86 @@ For security-sensitive changes:
 - Obtain approval from appropriate maintainers
 - Ensure CI/CD pipeline passes before merging
 
+### Request for Help (RFH) Process
+
+The Package team participates in GitLab's Request for Help (RFH) process to support customer issues escalated by the Support team. RFH issues are tracked in the [gitlab-com/request-for-help](https://gitlab.com/gitlab-com/request-for-help) repository.
+
+#### How RFH Works
+
+When Support escalates a customer issue to the Package team, they create an RFH issue using one of our templates:
+
+- [Package Registry template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-PackageRegistry)
+- [Container Registry template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ContainerRegistry)
+
+The entire team is notified through a group mention (`@gitlab-com/devops-package` or similar), and the issue is labeled with the appropriate help group label.
+
+#### Response Time SLOs
+
+The Package team commits to the following First Response Time (FRT) SLOs based on severity:
+
+- **Severity 1**: 12 hours
+- **Severity 2**: 24 hours
+- **Severity 3**: 36 hours (default for dedicated RFH issues)
+- **Severity 4**: 48 hours
+
+These SLOs represent the time to provide an initial response, not necessarily a complete resolution.
+
+#### Integrating RFH into Team Workflow
+
+**Monitoring and Triage**
+
+- Check the RFH repository regularly for new issues assigned to the Package team
+- Respond to group mentions in Slack when new RFH issues are created
+- Triage issues to determine if they require immediate attention or can be scheduled
+
+**Prioritization**
+
+- RFH issues are typically prioritized above planned work when they meet SLA requirements
+- Severity 1 and 2 issues may require immediate context switching
+- Severity 3 and 4 issues should be addressed within the SLO window but can be scheduled into the current or next milestone
+- If an RFH cannot be addressed within the SLO, escalate to the Engineering Manager
+
+**Handling RFH Issues**
+
+1. **Initial Response**: Acknowledge the issue and provide initial investigation or workaround if available
+2. **Investigation**: Determine if the issue is a bug, missing documentation, or expected behavior
+3. **Resolution Path**: Choose one of the following:
+   - Provide a workaround
+   - Create a bug report in the main GitLab project if needed
+   - Provide documentation or configuration guidance
+   - Escalate if the issue requires significant engineering effort
+4. **Communication**: Keep the Support team updated with progress and next steps
+5. **Closure**: When resolved, apply the appropriate closure label and complete any retrospective feedback
+
+#### Closure Labels
+
+When closing an RFH issue, apply one of these labels to document the resolution:
+
+- `Closed::Workaround` - Issue resolved with a workaround
+- `Closed::Bug Fixed` - A bug was identified and fixed
+- `Closed::Other Request` - Related feature request or bug report created in public tracker
+- `Closed::Moved to Public Issue` - No workaround found, moved to public issue
+- `Closed::No Solution` - Could not be acted on due to missing details
+- `Closed::Insufficient Information` - Operational or non-product issue
+- `Closed::Documentation` - Resolved by following existing documentation
+
+#### Retrospectives
+
+When an RFH issue is marked with `retrospective::started`, provide feedback addressing:
+
+- What could have prevented this RFH? (missing documentation, unclear processes, tooling gaps)
+- What materials or resources would have helped the customer solve this independently?
+- Suggestions for improving self-service offerings
+
+Update the label to `retrospective::completed` or `retrospective::not needed` when done.
+
+#### Key Resources
+
+- [RFH Repository](https://gitlab.com/gitlab-com/request-for-help)
+- [Support Handbook - How to Get Help](https://handbook.gitlab.com/handbook/support/workflows/how-to-get-help/)
+- [Package Registry RFH Template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-PackageRegistry)
+- [Container Registry RFH Template](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-ContainerRegistry)
+
 ### Issue Management
 
 #### Backlog Labeling Process
