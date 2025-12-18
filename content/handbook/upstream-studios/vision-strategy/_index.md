@@ -12,7 +12,7 @@ Strategic positioning means different things for each discipline, but the core s
 
 ### Product Design
 
-Strategic Product Designers are involved in [Interlock planning](/handbook/product/development-flow/#planning-a-milestone) from the start, not after direction is set. We have a strong point of view on user workflows and use that perspective to drive product decisions.
+Strategic Product Designers are involved in [Interlock planning](/handbook/product-development/how-we-work/product-development-flow/#planning-a-milestone) from the start, not after direction is set. We have a strong point of view on user workflows and use that perspective to drive product decisions.
 
 This means:
 
