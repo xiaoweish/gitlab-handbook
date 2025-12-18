@@ -118,6 +118,8 @@ GitLab's success depends on customers loving the product and trusting the brand.
 
 Upstream Studios exists to ensure every customer touchpoint—from marketing site to product interface, from documentation to design system—reflects GitLab's values and serves our users' needs. We're the connective tissue between brand promise and product reality.
 
+Learn more about our [vision and strategy](/handbook/upstream-studios/vision-and-strategy/).
+
 **We're here to make GitLab:**
 
 - Not just powerful, but delightful
@@ -125,3 +127,16 @@ Upstream Studios exists to ensure every customer touchpoint—from marketing sit
 - Not just feature-rich, but coherent
 
 **We're here to ship experiences that matter.**
+
+## Leadership
+
+**Jonah Sterling, Chief Design Officer**
+
+**Discipline leaders:**
+
+- **Product Design & Design System:** Valerie Karnes, Senior Director of Product Design
+- **UX Research:** Jessica Kane, Senior Manager, UX Research & Karen Li, Senior Manager, UX Research
+- **Technical Writing:** Diana Logan, Senior Manager, Technical Writing
+- **Brand:** Adam Mittner, Director of Product Design
+
+*This handbook is maintained by Upstream Studios. Have feedback or suggestions? Open an issue or reach out in #upstream-studios.*
