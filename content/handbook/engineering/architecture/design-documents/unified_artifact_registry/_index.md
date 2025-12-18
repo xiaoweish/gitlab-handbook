@@ -290,7 +290,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 - Metadata management
 - Basic artifact operations (upload, download, delete, tag)
 - Version management
-- GitLab CI metadata embedding (key differentiator)
+- GitLab CI metadata capture (platform captures pipeline, commit, and job context in artifact metadata)
 
 **Repository Management:**
 
