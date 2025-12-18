@@ -23,17 +23,17 @@ The Unified Artifact Registry needs a database organization that takes into acco
 
 Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
-* Table names have been shortened for readability. They will probably share a common prefix that is not shown here (`artifacts_registry_container_repositories` vs `artifacts_registry_maven_repositories`).
-* The presentation have been broken in 5 different areas. They are all connected together.
-* Several common columns, such as primary keys or timestamps are omitted.
+- Table names have been shortened for readability. They will probably share a common prefix that is not shown here (`artifacts_registry_container_repositories` vs `artifacts_registry_maven_repositories`).
+- The presentation have been broken in 5 different areas. They are all connected together.
+- Several common columns, such as primary keys or timestamps are omitted.
 
 ## Decisions
 
 We have three areas of data:
 
-- organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
-- artifact format level tables repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
-- [blob storage level tables](#blob-storage). Handles the actual data storage.
+- Organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
+- Artifact format level tables repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
+- [Blob storage level tables](#blob-storage). Handles the actual data storage.
 
 ### Lifecycle Policies and Access Rules
 
@@ -127,54 +127,71 @@ These tables act in a way as [cascading settings](https://docs.gitlab.com/develo
 
 #### Query examples
 
-* Getting the policy of a given organization
+- Getting the policy of a given organization
+
   ```sql
-    SELECT *
-    FROM OrganizationLifecyclePolicies
-    WHERE OrganizationLifecyclePolicies.organization_id = 123;
+  SELECT *
+  FROM OrganizationLifecyclePolicies
+  WHERE OrganizationLifecyclePolicies.organization_id = 123;
   ```
-* Getting the policy of a given artifact repository
+
+- Getting the policy of a given artifact repository
+
   ```sql
-    SELECT *
-    FROM ContainerRepositoryLifecyclePolicies
-    WHERE ContainerRepositoryLifecyclePolicies.container_repository_id = 123;
+  SELECT *
+  FROM ContainerRepositoryLifecyclePolicies
+  WHERE ContainerRepositoryLifecyclePolicies.container_repository_id = 123;
   ```
-* Updating a given policy
+
+- Updating a given policy
+
   ```sql
-    UPDATE organization_lifecycle_policies
-    SET soft_delete = false
-    WHERE organization_id = 123;
+  UPDATE organization_lifecycle_policies
+  SET soft_delete = false
+  WHERE organization_id = 123;
   ```
-* Creating a new lifecycle rule
+
+- Creating a new lifecycle rule
+
   ```sql
-    INSERT INTO organization_lifecycle_rules (organization_lifecycle_policies_id, rule_type,rule_configuration)
-    VALUES (123, 'keep_last_n', '{"count": 10}'::jsonb);
+  INSERT INTO organization_lifecycle_rules (organization_lifecycle_policies_id, rule_type,rule_configuration)
+  VALUES (123, 'keep_last_n', '{"count": 10}'::jsonb);
   ```
-* Updating a lifecycle rule
+
+- Updating a lifecycle rule
+
   ```sql
-    UPDATE organization_lifecycle_rules
-    SET rule_configuration = '{"count": 20}'::jsonb
-    WHERE id = 123;
+  UPDATE organization_lifecycle_rules
+  SET rule_configuration = '{"count": 20}'::jsonb
+  WHERE id = 123;
   ```
-* Destroying a lifecycle rule
+
+- Destroying a lifecycle rule
+
   ```sql
-    DELETE FROM organization_lifecycle_rules WHERE id = 123;
+  DELETE FROM organization_lifecycle_rules WHERE id = 123;
   ```
-* Creating a new access rule
+
+- Creating a new access rule
+
   ```sql
-    INSERT INTO organization_container_access_rules (organization_id, action, minimum_access_level, pattern, target_field)
-    VALUES (123, 'download', 'developer', '^myapp-.*', 'image');
+  INSERT INTO organization_container_access_rules (organization_id, action, minimum_access_level, pattern, target_field)
+  VALUES (123, 'download', 'developer', '^myapp-.*', 'image');
   ```
-* Updating a new access rule
+
+- Updating a new access rule
+
   ```sql
-    UPDATE organization_container_access_rules
-    SET minimum_access_level = 'maintainer', pattern = '^myapp-prod-.*'
-    WHERE id = 123;
+  UPDATE organization_container_access_rules
+  SET minimum_access_level = 'maintainer', pattern = '^myapp-prod-.*'
+  WHERE id = 123;
   ```
-* Destroying a new access rule
+
+- Destroying a new access rule
+
   ```sql
-    DELETE FROM organization_container_access_rules
-    WHERE id = 123;
+  DELETE FROM organization_container_access_rules
+  WHERE id = 123;
   ```
 
 ### Container Repositories
@@ -250,14 +267,16 @@ The `ContainerBlob` table is not working the container registry physical blobs a
 
 #### Query examples
 
-* Get image by path
+- Get image by path
+
   ```sql
   SELECT *
   FROM container_images
   WHERE container_repository_id = 123 AND path = 'myapp/backend';
   ```
 
-* Get blob by digest for a repository id
+- Get blob by digest for a repository id
+
   ```sql
   SELECT cb.*
   FROM container_blobs cb
@@ -265,7 +284,8 @@ The `ContainerBlob` table is not working the container registry physical blobs a
   WHERE ci.container_repository_id = 123 AND cb.digest = 'sha256:abcd1234...';
   ```
 
-* Get manifest by digest for a repository id
+- Get manifest by digest for a repository id
+
   ```sql
   SELECT cm.*
   FROM container_manifests cm
@@ -320,7 +340,8 @@ We are not storing the package name, in this case, the group ID and artifact ID,
 
 #### Query examples
 
-* Get package version for a given repository id and package name.
+- Get package version for a given repository id and package name.
+
   ```sql
   SELECT mv.*
   FROM maven_versions mv
@@ -328,7 +349,8 @@ We are not storing the package name, in this case, the group ID and artifact ID,
   WHERE mp.maven_repository_id = 123 AND mp.group_id = 'com.example' AND mp.artifact_id = 'myapp' AND mv.version = '1.0.0';
   ```
 
-* Get a file given a version id and filename.
+- Get a file given a version id and filename.
+
   ```sql
   SELECT mf.*
   FROM maven_files mf
@@ -391,7 +413,8 @@ Similar to [Maven](#maven-repositories), package names and version are stored in
 
 #### Query examples
 
-* Get all versions given a repository id and package name
+- Get all versions given a repository id and package name
+
   ```sql
   SELECT nv.*
   FROM npm_versions nv
@@ -399,7 +422,8 @@ Similar to [Maven](#maven-repositories), package names and version are stored in
   WHERE np.npm_repository_id = 123 AND np.name = '@myorg/mypackage';
   ```
 
-* Get a file given a version id and a filename
+- Get a file given a version id and a filename
+
   ```sql
   SELECT nf.*
   FROM npm_files nf
@@ -410,9 +434,9 @@ Similar to [Maven](#maven-repositories), package names and version are stored in
 
 The blob storage data organization has been done under the following assumptions:
 
-* we don't need to handle one-to-many associations to blobs. This is handled by the blob storage clients area. Thus, we only need one-to-one association.
-* we need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
-* additionally, we might want to track the different origins of each usage for a single blob.
+- we don't need to handle one-to-many associations to blobs. This is handled by the blob storage clients area. Thus, we only need one-to-one association.
+- we need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
+- additionally, we might want to track the different origins of each usage for a single blob.
 
 The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](003_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
 
@@ -436,7 +460,6 @@ erDiagram
     }
 ```
 
-
 - **BlobStorageAttachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here everytime they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
 - **BlobStorageBlobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used.
 
@@ -454,7 +477,8 @@ This approach also unlocks a very clear situation for engineers working on each 
 
 ### Query examples
 
-* Getting a blob given an attachment id
+- Getting a blob given an attachment id
+
   ```sql
   SELECT bsb.*
   FROM blob_storage_blobs bsb
@@ -462,7 +486,8 @@ This approach also unlocks a very clear situation for engineers working on each 
   WHERE bsa.id = 789;
   ```
 
-* Checking for a blob existence by sha256
+- Checking for a blob existence by sha256
+
   ```sql
   SELECT 1 AS one
   FROM blob_storage_blobs
@@ -470,7 +495,8 @@ This approach also unlocks a very clear situation for engineers working on each 
   LIMIT 1;
   ```
 
-* Checking for attachment existence given a blob id
+- Checking for attachment existence given a blob id
+
   ```sql
   SELECT 1 AS one
   FROM blob_storage_attachments
@@ -496,7 +522,7 @@ This approach also unlocks a very clear situation for engineers working on each 
 
 1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given organization leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats.
 
-1. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
+2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
 
 ## Alternatives
 
