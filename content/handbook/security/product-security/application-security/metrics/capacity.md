@@ -34,8 +34,7 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::KR | Indicates the work was associated to the AppSec OKR/KR duties |
 | AppSecWorkType::SecurityReleaseRotation | Indicates the work was associated to the AppSec Security release task issue duties |
 | AppSecWorkType::VulnFixVerification | Indicates the work was associated to security fix validations during security releases (not the same as security release manager rotation AppSecWorkType::SecurityReleaseRotation label) |
-| AppSecWorkType::HackerOneRotation | Indicates the work was associated to the AppSec HackerOne duties |
-| AppSecWorkType::FieldSecurity | Indicates the work was associated to the request from Field Security (example: customer scan review requests) |
+| AppSecWorkType::FieldSecurity | Indicates the work was associated to the request from Field Security (example: customer scan review requests). **When to use this label?** Whenever Field Security ask us to do some work related to customer requests. |
 | AppSecWorkType::VATRotation | Indicates the work was associated to the AppSec Federal AppSec VAT duties |
 | AppSecWorkType::FedAppSecRelCert | Indicates the work was associated to the AppSec Federal AppSec release certification and merge monitor review duties |
 | AppSecWorkType::SecurityMRReview | Indicates the work was associated to the AppSec merge request security reviews (including stable counterpart MR reviews) duties. **When to use this label?** On all MR reviews that Engineering teams have asked us to do a security review |
@@ -43,11 +42,11 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::CustomerEscalation | Indicates the work was associated to a customer escalating a security issue |
 | AppSecWorkType::SIRTandSecurityComms | Indicates the work was associated to a SIRT incidents and/or Security communications work |
 | AppSecWorkType::ToolingsAndMaintenance | Indicates the work was associated to our tools and automation. **When to use this label?** When you're working on improving **existing** automation like fixing bugs, adding new capabilities, etc |
-| AppSecWorkType::CrossTeamCollaboration | Indicates the work was associated to cross-team help/collaboration |
-| AppSecWorkType::TeamProjects | Indicates the work was associated to team projects.|
+| AppSecWorkType::CrossTeamCollaboration | Indicates the work was associated to cross-team help/collaboration. **When to use this label?** Whenever it is involving work from AppSec and other teams. |
+| AppSecWorkType::TeamProjects | Indicates the work was associated to team projects. **When to use this label?** On any team related improvement work. New automation must be using this label and not AppSecWorkType::ToolingsAndMaintenance |
 | AppSecWorkType::CriticalProjects | Indicates the work was associated to [critical projects](/handbook/security/critical-projects/) |
 | AppSecWorkType::HackerAdmin | Indicates the work was associated to HackerOne administration |
-| AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above |
+| AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above. **When to use this label?** When you got pinged on an issue, or when none of the labels above do apply.  |
 
 **Deprecated labels**
 
