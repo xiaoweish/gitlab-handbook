@@ -1345,7 +1345,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
   - Anticipated (revised) Renewal Close Date
   - Request internal support to create a case for Deal Desk and tag the Sr. Dir., Deal Desk for visibility
 
-- Note: Opportunities approved for invoicing and booking outside of the booking policy will be booked and invoiced as approved. For clarity, quota credit and commission will align to the bookings Close Date date.
+- Note: Opportunities approved for invoicing and booking outside of the booking policy will be booked and invoiced as approved. For clarity, quota credit and commission will align to the bookings Close Date.
 
 **Do I have to wait to submit my opportunity for approval?**
 
