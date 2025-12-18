@@ -75,7 +75,7 @@ When responding to customer-reported incidents:
 - Incidents in non-impacting lifecycle stages won't appear
 - If incident occurs during maintenance, both incident and maintenance statuses will be displayed
 
-### Checking for past Notifications in Switchboard
+### Checking for Past Notifications in Switchboard
 
 Switchboard allows for the [Communications Lead](/handbook/engineering/infrastructure-platforms/incident-management/roles/communications-lead/) to create outbound communications (see [Sending Notifications Using Switchboard](dedicated_cmoc/#sending-notifications-using-switchboard)). When troubleshooting Dedicated support tickets, checking if any Notifications have been sent can be a helpful first step.
 
