@@ -48,7 +48,7 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::HackerAdmin | Indicates the work was associated to HackerOne administration |
 | AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above. **When to use this label?** When you got pinged on an issue, or when none of the labels above do apply.  |
 
-**Deprecated labels**
+_Deprecated labels_
 
 | Label    | Description |
 | -------- | ------- |
