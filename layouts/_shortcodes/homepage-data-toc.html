@@ -6,9 +6,9 @@
                 <p class="lead">As an all-remote company, GitLab takes a handbook-first approach. You can explore the handbook to learn more about how we run our company.</p>
             </div>
         </div>
-        <div class="row row-cols-3 row-card">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 row-card">
             {{- range .Site.Data.toc }}
-            <div class="col col-12 col-md-4 mb-4">
+            <div class="col mb-4">
                 <div class="lead--card">
                     {{ $svgIcon := safeHTML .svg }}
                     {{- if $svgIcon }}
