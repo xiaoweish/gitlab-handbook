@@ -54,6 +54,21 @@
     - name: Open Source
       url: /handbook/engineering/open-source/
 
+- name: Enterprise Technology & AI
+  url: /handbook/business-technology/
+  svg: '<svg fill="currentColor" height="32" fill-opacity="0" viewBox="0 0 32 33" class="slp-icon slp-icon slp-icon--size-lg slp-icon--color-color-text-300 slp-mb-16" style="" role="img" aria-hidden="true"><g clip-path="url(#clip0_tech_ai)"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M16 2.5L2 9.5V23.5L16 30.5L30 23.5V9.5L16 2.5Z"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M16 16.5V30.5"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M2 9.5L16 16.5L30 9.5"></path><circle cx="16" cy="16.5" r="3" stroke="currentColor" stroke-width="1.28" fill="none"></circle><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M11 12L6 9.5M21 12L26 9.5M11 21L6 23.5M21 21L26 23.5"></path></g><defs><clipPath id="clip0_tech_ai"><rect width="32" height="32" fill="white" transform="translate(0 0.5)"></rect></clipPath></defs></svg>'
+  links:
+    - name: Enterprise Data
+      url: /handbook/business-technology/
+    - name: Corporate IT
+      url: /handbook/business-technology/
+    - name: Business Systems
+      url: /handbook/business-technology/
+    - name: Strategy & Ops
+      url: /handbook/business-technology/
+    - name: AI
+      url: /handbook/business-technology/
+
 - name: Security
   url: /handbook/security/
   svg: '<svg fill="currentColor" height="32" fill-opacity="0" viewBox="0 0 24 24" class="slp-icon slp-icon slp-icon--size-lg slp-icon--color-color-text-300 slp-mb-16" style="" role="img" aria-hidden="true" data-icon-name="" data-v-c3411281="" data-v-feb12472=""><path stroke="currentColor" stroke-miterlimit="10" d="M2.5 6.99v4.5c0 3.35 1.44 6.84 4 9 1.35 1.14 3.08 2.02 5.5 2.87 2.42-.85 4.15-1.73 5.5-2.87 2.56-2.16 4-5.65 4-9v-7C14.99 4.6 12 .81 12 .81S9.01 4.6 2.5 4.49H2"></path><path stroke="currentColor" stroke-miterlimit="10" d="M8.41 12.4l2.15 2.16 5.27-5.27"></path></svg>'
