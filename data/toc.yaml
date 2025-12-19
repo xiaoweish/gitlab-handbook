@@ -54,7 +54,7 @@
     - name: Open Source
       url: /handbook/engineering/open-source/
 
-- name: Enterprise Technology and AI
+- name: Enterprise Technology & AI
   url: /handbook/business-technology/
   svg: '<svg fill="currentColor" height="32" fill-opacity="0" viewBox="0 0 32 33" class="slp-icon slp-icon slp-icon--size-lg slp-icon--color-color-text-300 slp-mb-16" style="" role="img" aria-hidden="true"><g clip-path="url(#clip0_tech_ai)"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M16 2.5L2 9.5V23.5L16 30.5L30 23.5V9.5L16 2.5Z"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M16 16.5V30.5"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M2 9.5L16 16.5L30 9.5"></path><circle cx="16" cy="16.5" r="3" stroke="currentColor" stroke-width="1.28" fill="none"></circle><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.28" d="M11 12L6 9.5M21 12L26 9.5M11 21L6 23.5M21 21L26 23.5"></path></g><defs><clipPath id="clip0_tech_ai"><rect width="32" height="32" fill="white" transform="translate(0 0.5)"></rect></clipPath></defs></svg>'
   links:
