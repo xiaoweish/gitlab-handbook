@@ -10,8 +10,7 @@
 {{- end }}
 
 {{- $foundMemberDict := dict }}
-{{- $beTeamDict := dict }}
-{{- $feTeamDict := dict }}
+{{- $engTeamDict := dict }}
 {{- $uxTeamDict := dict }}
 {{- $pmData := slice }}
 {{- $emData := slice }}
@@ -20,24 +19,19 @@
 {{- range site.Data.public.stages.stages }}
   {{- range .groups }}
     {{- if eq .name $section_group }}
-      {{- $be_team_tag := .be_team_tag }}
-      {{- $fe_team_tag := .fe_team_tag }}
+      {{- $eng_ic_team_tag := .eng_ic_team_tag }}
       {{- $pm := .pm }}
       {{- $ux := .ux }}
       {{- $em := .backend_engineering_manager }}
       {{- $fem := .frontend_engineering_manager }}
 
       {{- range $k, $v := site.Data.public.team }}
-        {{- if in .departments $be_team_tag }}
+        {{- if in .departments $eng_ic_team_tag }}
           {{- if not (eq (lower .name) (lower $em)) }}
-            {{- $beTeamDict = merge $beTeamDict (dict (lower .gitlab) . ) }}
-            {{- $foundMemberDict = merge $foundMemberDict (dict (lower .gitlab) . ) }}
-          {{- end }}
-        {{- end }}
-        {{- if in .departments $fe_team_tag }}
-          {{- if not (eq (lower .name) (lower $fem)) }}
-            {{- $feTeamDict = merge $feTeamDict (dict (lower .gitlab) . ) }}
-            {{- $foundMemberDict = merge $foundMemberDict (dict (lower .gitlab) . ) }}
+            {{- if not (eq (lower .name) (lower $fem)) }}
+              {{- $engTeamDict = merge $engTeamDict (dict (lower .gitlab) . ) }}
+              {{- $foundMemberDict = merge $foundMemberDict (dict (lower .gitlab) . ) }}
+            {{- end }}
           {{- end }}
         {{- end }}
         {{- if eq (lower .name) (lower $pm) }}
@@ -97,22 +91,13 @@
       <td>{{- len $femData }}</td>
     </tr>
     <tr>
-      <th><abbr title="Frontend">FE</abbr></th>
-      <td>{{- if gt (len $feTeamDict) 0}}
-            {{- range $feTeamDict }}
+      <th><abbr title="Engineering">Engineering</abbr></th>
+      <td>{{- if gt (len $engTeamDict) 0 }}
+            {{- range $engTeamDict }}
               {{ partial "member/with-team-link" . }}
             {{- end }}
           {{- end }}</td>
-      <td>{{- len $feTeamDict }}</td>
-    </tr>
-    <tr>
-      <th><abbr title="Backend">BE</abbr></th>
-      <td>{{- if gt (len $beTeamDict) 0 }}
-            {{- range $beTeamDict }}
-              {{ partial "member/with-team-link" . }}
-            {{- end }}
-          {{- end }}</td>
-      <td>{{- len $beTeamDict }}</td>
+      <td>{{- len $engTeamDict }}</td>
     </tr>
     <tr>
       <th>Total</th>

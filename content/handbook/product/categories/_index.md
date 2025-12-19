@@ -304,7 +304,7 @@ Every section, stage, and group can have one or more `team_tags` in order to dis
 
 The names of the `*_team_tag` lives in [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml), and [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml) (for stages and groups). Each team member's individual `data/team_members/person/` YAML should have the relevant `team_tags` entries.
 
-When deciding on the naming, ensure that each team tag is unique. For example, `sre_team_tag` should have a different value compared to `be_team_tag`. If they are the same, then all team members with the tag with be displayed, duplicating the list.
+When deciding on the naming, ensure that each team tag is unique. For example, `cs_team_tag` should have a different value compared to `sre_team_tag`. If they are the same, then all team members with the tag with be displayed, duplicating the list.
 
 Examples are shown in the [team members data README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#team-tags).
 
