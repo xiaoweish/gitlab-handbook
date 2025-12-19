@@ -94,6 +94,7 @@ These labels indicate the current status of the issue.
 
 | Label    | Description |
 | -------- | ----------- |
+| AppSecWorkflow::new | Indicates this is a new question, request for a MR review, AppSec review, or threat model. Mainly used by the AppSec SLO bot. |
 | AppSecWorkflow::planned | Indicates that work has been triaged, scoped, and is ready to be worked on in the assigned milestone. |
 | AppSecWorkflow::in-progress |Indicates the issue is actively being worked on, or the rotation is in progress. |
 | AppSecWorkflow::complete | Indicates the work is done, or the rotation has finished. |
