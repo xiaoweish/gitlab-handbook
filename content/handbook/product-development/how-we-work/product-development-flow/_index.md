@@ -493,96 +493,102 @@ to apply to their experimental and beta features:
 
 For the exit criteria of **AI features**, in addition to the above, see the [UX maturity requirements](/handbook/product/ai/ux-maturity/).
 
-## Accessibility criteria
+## Accessibility criteria for new features
 
 Accessibllity is a top-tier concern in GitLab's product development flow. Accessibility empowers users by removing barriers and improving usability. To achieve these goals, new features should be built to the [WCAG 2.2](https://www.w3.org/TR/WCAG22/) specification, Level AA.
 
-GitLab recognizes that not everyone has access to advanced testing tools. To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experimental` to `beta` and on to `general availability`.
+GitLab recognizes that not everyone has access to [advanced testing tools](https://docs.gitlab.com/development/fe_guide/accessibility/#when-to-use-which-tool). To address this situation, we have broken accessibility criteria into three tiers. The tiers include more advanced testing as features move from `experiment` to `beta` and on to `general availability`.
 
-## Experiment
+### Experiment feature accessibility
 
-| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
-|--------------|----------------------------|---------------------|-------------------|-------------------------------|
-| HTML validation | Prevent errors in accessibility scans and promote good UX for assistive technologies | Yes: axe linter, axe plugin | Yes | n.a. |
-| Accessibility lint plugin for IDEs | Prevent errors in HTML, ARIA markup | Yes: VSCode only | No | [Linting for accessibility defects](link) |
-| Axe browser plugin | Scan frontend code for accessibility issues | Yes: browser plugin | No | [Browser extensions](link) |
-| ARIA authoring practices | Help screen readers to understand and interpret complex interfaces | Yes: axe linter, axe plugin | No | [Best practices quick summary](link) |
-| Keyboard navigation | Allow users to complete tasks by keyboard only. Is also a requirement for screen reader usability. | No | No | [Support keyboard-only use](link) |
-| Accessibility feature tests | Prevent accessibility regressions as the feature evolves | Yes: AI assistant Runs in CI | No | [Accessibility feature tests](link) |
-| Screen reader software testing | Validate interfaces are usable with all preferred pairings | No | No | [Screen reader and browser combinations](link) |
-| Voice command software testing | Validate UIs can work with voice command tools | No | Yes | n.a. |
-| Zoom tool software testing | Validate UIs can work with OS or aftermarket zooming tools | No | Yes | n.a. |
+Our goal for accessibility at the Experiment stage is to avoid foundational errors while releasing proofs-of-concept quickly.
 
-## Beta
+#### Experiment engineering checklist
 
-| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
-|--------------|----------------------------|---------------------|-------------------|-------------------------------|
-| Internationalized text | Ensure text and accessible labels are translated to supported languages | Yes: ESLint plugin | No | [Internationalization](link) |
-| Color contrast usability | Ensure colors maintain correct contrast ratios for text, non-text | Partially: browser plugin, design system | No | n.a. |
-| Colorblindness usability | Ensure users with colorblindness have full use of interfaces | Partially: Storybook vision simulator | Yes | n.a. |
-| Plain language writing | Help users understand technical language and features | No | No | [Writing](link) |
-| Responsive designs and zoom to 400% | Ensure interfaces are usable on smaller devices and zoomed screens | No | No | [Responsive UI](link) |
-| Focus management | Help keyboard and screen reader users navigate interfaces | No | No | [tabindex](link) |
-| Screen reader software testing | Validate interfaces are usable with at least one preferred pairing¹ | No | No | [Screen reader and browser combinations](link) |
-
-## General Availability
-
-| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
-|--------------|----------------------------|---------------------|-------------------|-------------------------------|
-| Accessibility feature tests | Prevent accessibility regressions as the feature evolves | Yes: AI assistant Runs in CI | No | [Accessibility feature tests](link) |
-| Screen reader software testing | Validate interfaces are usable with all preferred pairings | No | No | [Screen reader and browser combinations](link) |
-| Voice command software testing | Validate UIs can work with voice command tools | No | Yes | n.a. |
-| Zoom tool software testing | Validate UIs can work with OS or aftermarket zooming tools | No | Yes | n.a. |
-
----
-
-**Note:** Replace `(link)` placeholders with actual URLs when available.
-
-### Tier I: experimental features
-
-All `Tier I` testing can be completed while developing a feature using the GitLab Development Kit (GDK) or Pajamas Design System. This testing is critical for ensuring features are accessible and can prevent costly delays as features move toward general availability. Features in `Tier I` must pass the following criteria:
-
-- Feature uses semantic HTML. The [W3C Validator](https://validator.w3.org/) is a great service for checking code snippets.
-- Feature follows best practices for accessible rich internet application (ARIA) markup:
+- Feature uses semantic HTML and follows best practices for accessible rich internet application (ARIA) markup:
   - [The rules of ARIA](https://www.w3.org/TR/using-aria/#notes2)
   - [ARIA Authoring Practices Guide (ARG)](https://www.w3.org/WAI/ARIA/apg/patterns/)
 - Feature has no [accessibility linting errors](https://docs.gitlab.com/development/fe_guide/accessibility/#linting-for-accessibility-defects)
 - Feature passes an [axe browser plugin](https://www.deque.com/get-started-axe-devtools-browser-extension/) scan
-- All interactions and tasks can be completed by [keyboard only](https://webaim.org/techniques/keyboard/)
-- Layout stays functional when feature is zoomed to 200% [^1]
-- Feature has been reviewed for [color contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
-[^1]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming feature. See [SC 1.4.4: Resize Text (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html).
+#### Experiment testing matrix
 
-### Tier II: beta features
+---
 
-`Tier II` testing is more involved and may include design, technical writing, and accessibility engineering. Features in `Tier II` must meet all `Tier I` accessibility criteria. Features must also pass the following:
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| HTML validation | Prevent errors in accessibility scans and promote good UX for assistive technologies | No: axe linter for VS Code, axe browser plugin | Yes | n.a. |
+| Accessibility lint plugin for IDEs | Prevent errors in HTML, ARIA markup | Yes: axe linter for VS Code | No | [Linting for accessibility defects](https://docs.gitlab.com/development/fe_guide/accessibility/#linting-for-accessibility-defects) |
+| Axe browser plugin | Scan frontend code for accessibility issues | Yes: automated feature tests | No | [Browser extensions](https://docs.gitlab.com/development/fe_guide/accessibility/#browser-extensions) |
+| ARIA authoring practices | Help screen readers to understand and interpret complex interfaces | No: axe linter for VS Code, axe browser plugin | No | [Best practices quick summary](https://docs.gitlab.com/development/fe_guide/accessibility/best_practices/#support-keyboard-only-use) |
 
-- Feature has been reviewed for [colorblind usability](https://www.smashingmagazine.com/2024/02/designing-for-colorblindness/) [^2]
+### Beta feature accessibility
+
+Our goal for accessibility at the Beta stage is to validate exeriments for the widest possible audience. Beta tests place more emphasis on color, usability, and assistive technology.
+
+#### Beta design checklist
+
+- Feature has been reviewed for [colorblind usability](https://www.smashingmagazine.com/2024/02/designing-for-colorblindness/) [^1]
 - Feature has been reviewed for [use of color to convey meaning](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
-- Layout stays functional when feature is progressively zoomed to 400% [^3]
+- Layout stays functional when feature is progressively zoomed to 400% [^2]
+
+#### Beta technical writing checklist
+
 - Instructions, errors, and invalid states are written in plain language
-- Interactive elements have unique, descriptive text [^4]
+- Interactive elements have unique, descriptive text [^3]
+
+#### Beta engineering checklist
+
+- Interactions and tasks can be completed by [keyboard only](https://webaim.org/techniques/keyboard/)
 - Feature manages and updates keyboard focus correctly for user interactions
-- Feature has been tested with at least one preferred browser and screen reader pairing [^5]
+- Feature has been tested with at least one preferred browser and screen reader pairing [^4]
 - Unique terms, labels, and instructions are [internationalized](/handbook/marketing/localization/category_internationalization/)
 
-[^2]: See [Emulate vision deficiencies in DevTools](https://addyosmani.com/blog/emulate-vision-deficiencies-devtools/) for manual colorblind and visual acuity testing.
-[^3]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming feature. See [SC 1.4.10: Reflow (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
-[^4]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with. See GitLab's guidance on [link text](https://design.gitlab.com/patterns/contextual-help/#link-text) and [providing clarity with extra words](https://design.gitlab.com/content/ui-text/#when-extra-words-provide-clarity).
-[^5]: Preferred desktop pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11). Preferred mobile pairings include Safari + VoiceOver (iOS). Learn how the Pajamas Design System team [uses screen readers](https://design.gitlab.com/accessibility/screen-readers#screen-reader-and-browser-combinations).
+#### Beta testing matrix
 
-### Tier III: general availability features
+---
 
-`Tier III` testing polishes the user experience and looks for minute regressions. It is primarily done by accessibility engineers and teammates familiar with assistive technologies. Features in `Tier III` must meet all `Tier I` and `Tier II` accessibility criteria. Features must also pass the following:
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| Internationalized text | Ensure text and accessible labels are translated to supported languages | Yes: ESLint plugin | No | [Internationalization](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/work_items_custom_status/#internationalization) |
+| Color contrast usability | Ensure colors maintain correct contrast ratios for text, non-text | Partially: browser plugin, design system tests | No | n.a. |
+| Colorblindness usability | Ensure users with colorblindness have full use of interfaces | Partially: Storybook vision simulator | Yes | n.a. |
+| Plain language writing | Help users understand technical language and features | No | No | [Writing](https://docs.gitlab.com/development/contributing/design/#writing) |
+| Responsive designs and zoom to 400% | Ensure interfaces are usable on smaller devices and zoomed screens | No | No | [Responsive UI](https://docs.gitlab.com/development/contributing/design/#responsive) |
+| Keyboard navigation | Allow users to complete tasks by keyboard only. Is also a requirement for screen reader usability. | No | No | [Support keyboard-only use](https://docs.gitlab.com/development/fe_guide/accessibility/best_practices/#support-keyboard-only-use) |
+| Focus management | Help keyboard and screen reader users navigate interfaces | No | No | [tabindex](https://docs.gitlab.com/development/contributing/design/#writing) |
+| Screen reader software testing | Validate interfaces are usable with at least one preferred pairing¹ | No | No | [Screen reader and browser combinations](https://docs.gitlab.com/development/contributing/design/#writing) |
+
+### General Availability feature
+
+Our goal for accessibility at the General Availability stage is to release products and features that follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/) compliance guidelines. Automated tests are added to prevent regressions. Releases are also tested with voice and screen zoom technologies.
+
+#### General Availability testing checklist
+
+General Availability testing will be done by accessibility engineers and employees with access to advanced testing tools.
 
 - Feature has been tested with preferred browser and screen reader pairings
-- Feature has been tested with voice command software [^6]
+- Feature has been tested with voice command software [^5]
 - Feature has been tested with OS-level zooming software [^7]
 - Errors, invalid states, and visual changes are announced to screen readers on time and in context
 - Users can easily correct errors or reset feature to a known-good state
 
-[^6]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
+#### General Availability testing matrix
+
+---
+
+| Type of test | What problem does it solve? | Can it be automated? | New test criteria? | Link to existing documentation |
+|--------------|----------------------------|---------------------|-------------------|-------------------------------|
+| Accessibility feature tests | Prevent accessibility regressions as the feature evolves | Yes: Tests run in CI | No | [Accessibility feature tests](https://docs.gitlab.com/development/fe_guide/accessibility/feature_tests/) |
+| Screen reader software testing | Validate interfaces are usable with all preferred pairings | No | No | [Screen reader and browser combinations](https://docs.gitlab.com/development/contributing/design/#writing) |
+| Voice command software testing | Validate UIs can work with voice command tools | No | Yes | n.a. |
+| Zoom tool software testing | Validate UIs can work with OS or aftermarket zooming tools | No | Yes | n.a. |
+
+[^1]: See [Emulate vision deficiencies in DevTools](https://addyosmani.com/blog/emulate-vision-deficiencies-devtools/) for manual colorblind and visual acuity testing.
+[^2]: Responsive layouts should be tested by setting browser width to 1280px and using the browser's native zooming feature. See [SC 1.4.10: Reflow (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
+[^3]: Avoid multiple uses of terms like "Click here" or "Edit". Answer "what" the user is interacting with. See GitLab's guidance on [link text](https://design.gitlab.com/patterns/contextual-help/#link-text) and [providing clarity with extra words](https://design.gitlab.com/content/ui-text/#when-extra-words-provide-clarity).
+[^4]: Preferred desktop pairings include Safari + VoiceOver (macOS), Chrome + NVDA, JAWS (Win11), and Firefox + NVDA (Win11). Preferred mobile pairings include Safari + VoiceOver (iOS). Learn how the Pajamas Design System team [uses screen readers](https://design.gitlab.com/accessibility/screen-readers#screen-reader-and-browser-combinations).
+[^5]: Dragon Speaking Naturally (preferred), Microsoft Voice Access, MacOS Voice Control
 [^7]: ZoomText (preferred), Microsoft Magnifier, macOS Zoom Magnifier
 
 ## Contributing to this page
