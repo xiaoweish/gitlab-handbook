@@ -1,4 +1,5 @@
 ---
+title: Cloud Cost Attribution Model
 status: proposed
 creation-date: "2025-12-05"
 authors: [ "@abrandl" ]
@@ -11,7 +12,7 @@ toc_hide: true
 
 # Cloud Cost Attribution Model
 
-![[header.png]]
+![Cloud Cost Attribution Header](/images/handbook/engineering/architecture/design-documents/cloud_cost_attribution/header.jpg)
 
 ## Summary
 
@@ -70,12 +71,12 @@ A stage group can:
 
 1. **Cost attribution**: Attribute cost to the level of a **stage group**.
 1. **Support multiple attribution types**: Both ownership and usage-based models
-2. **Enable immediate attribution**: Attribute cloud costs without waiting for complete labeling coverage
-3. **Handle multi-provider complexity**: Work across GCP, AWS, Anthropic, Cloudflare, and other providers
-4. **Scale efficiently**: Process >1b line items per month
-5. **Enable iteration**: Support incremental improvement of both rules and labeling coverage
-6. **Provide transparency**: Make attribution logic visible and auditable
-7. **Support drill-down**: Preserve full FOCUS schema metadata for detailed analysis
+1. **Enable immediate attribution**: Attribute cloud costs without waiting for complete labeling coverage
+1. **Handle multi-provider complexity**: Work across GCP, AWS, Anthropic, Cloudflare, and other providers
+1. **Scale efficiently**: Process >1b line items per month
+1. **Enable iteration**: Support incremental improvement of both rules and labeling coverage
+1. **Provide transparency**: Make attribution logic visible and auditable
+1. **Support drill-down**: Preserve full FOCUS schema metadata for detailed analysis
 
 ## Non-Goals
 
@@ -424,13 +425,13 @@ A successful attribution model:
 ## Questions
 
 1. **Attribution model governance**: Who decides which attribution model applies to each bucket? What's the approval process?
-	1. **Answer**: Attribution model selection evolves iteratively. The initial implementation uses a best-effort rule system that can be improved incrementally based on stakeholder feedback and emerging requirements. Mid-term, we'd like stage groups to own their cost attribution models and contribute changes directly to configuration.
-2. **Multi-tenancy handling**: How do we attribute Dedicated customer costs vs. platform costs?
-	1. **Answer**: The attributed cost data includes dimensions for platform type (GitLab.com, GitLab Dedicated, etc.) and tenant, enabling drill-down analysis across different environments and customer contexts.
-3. **Historical data**: Do we need to reprocess historical months as rules evolve, or only apply new rules prospectively?
-	1. **Answer**: Each month uses a single set of attribution rules. Rules can evolve over time, but changes apply prospectively only—historical months retain their original attribution logic.
-4. **Bucket ownership**: Who is responsible for maintaining and improving rules for each bucket?
-	1. **Answer**: The Cloud Cost Utilization team owns rule maintenance and improvement initially, with potential expansion of ownership as the model matures.
+   1. **Answer**: Attribution model selection evolves iteratively. The initial implementation uses a best-effort rule system that can be improved incrementally based on stakeholder feedback and emerging requirements. Mid-term, we'd like stage groups to own their cost attribution models and contribute changes directly to configuration.
+1. **Multi-tenancy handling**: How do we attribute Dedicated customer costs vs. platform costs?
+   1. **Answer**: The attributed cost data includes dimensions for platform type (GitLab.com, GitLab Dedicated, etc.) and tenant, enabling drill-down analysis across different environments and customer contexts.
+1. **Historical data**: Do we need to reprocess historical months as rules evolve, or only apply new rules prospectively?
+   1. **Answer**: Each month uses a single set of attribution rules. Rules can evolve over time, but changes apply prospectively only—historical months retain their original attribution logic.
+1. **Bucket ownership**: Who is responsible for maintaining and improving rules for each bucket?
+   1. **Answer**: The Cloud Cost Utilization team owns rule maintenance and improvement initially, with potential expansion of ownership as the model matures.
 
 ## References
 
