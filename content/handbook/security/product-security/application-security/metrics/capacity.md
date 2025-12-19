@@ -41,9 +41,8 @@ Classifying each type of work helps to distinguish where exactly more capacity o
 | AppSecWorkType::TriageRotation | Indicates the work was associated to the AppSec Triage Rotation. _When to use this label?_ On all issues that you are handling as part of the triage rotation (eg by team members, Depscore, SAST pings). For MRs that we are pinged to review during triage rotation, use _AppSecWorkType::SecurityMRReview_ |
 | AppSecWorkType::CustomerEscalation | Indicates the work was associated to a customer escalating a security issue |
 | AppSecWorkType::SIRTandSecurityComms | Indicates the work was associated to a SIRT incidents and/or Security communications work |
-| AppSecWorkType::ToolingsAndMaintenance | Indicates the work was associated to our tools and automation. _When to use this label?_ When you're working on improving _existing_ automation like fixing bugs, adding new capabilities, etc |
 | AppSecWorkType::CrossTeamCollaboration | Indicates the work was associated to cross-team help/collaboration. _When to use this label?_ Whenever it is involving work from AppSec and other teams. |
-| AppSecWorkType::TeamProjects | Indicates the work was associated to team projects. _When to use this label?_ On any team related improvement work. New automation must be using this label and not AppSecWorkType::ToolingsAndMaintenance |
+| AppSecWorkType::TeamProjects | Indicates the work was associated to team projects. _When to use this label?_ On any team related improvement work, new or improved automation (including bug fixes) |
 | AppSecWorkType::CriticalProjects | Indicates the work was associated to [critical projects](/handbook/security/critical-projects/) |
 | AppSecWorkType::HackerAdmin | Indicates the work was associated to HackerOne administration |
 | AppSecWorkType::Operational | Should be used for everything else that's not covered by a label above. _When to use this label?_ When you got pinged on an issue, or when none of the labels above do apply.  |
@@ -54,6 +53,7 @@ _Deprecated labels_
 | -------- | ------- |
 | AppSecWorkType::stable counterpart  | Indicates the work was associated to the AppSec stable counterpart duties. MR security reviews are not concerned by this label, use AppSecWorkType::SecurityMRReview instead. |
 | AppSecWorkType::HackerOneRotation | Indicates the work was associated to the AppSec HackerOne duties |
+| AppSecWorkType::ToolingsAndMaintenance | Indicates the work was associated to our tools and automation. _When to use this label?_ When you're working on improving _existing_ automation like fixing bugs, adding new capabilities, etc |
 
 ### Work impacted by SIRT incidents
 
