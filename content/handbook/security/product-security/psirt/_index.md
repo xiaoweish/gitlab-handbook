@@ -16,11 +16,11 @@ We provide vulnerability lifecycle management (triage, coordination, remediation
 
 ### Primary Areas of Ownership
 
-**GA features in production:** PSIRT is DRI for investigating and communicating the impact of vulnerabilities in GitLab software and services when customers could have production commitments affected by the vulnerability.
+**Features in production:** PSIRT is DRI for investigating and communicating the impact of vulnerabilities in GitLab software and services when customers could have production commitments affected by the vulnerability and works with AppSec when reports are received about experimental and beta features.
 
-- **Vulnerability Management / Tech Debt:** We handle (Coordinated Vulnerability Disclosure) external reports for vulnerabilities within the native code of GitLab software and services received via our bug bounty program as well as publicly known exploitable open source vulnerabilities that are reported via HackerOne or are in the press (Heartbleed, Log4J, etc.).
+- **Coordinated Vulnerability Disclosure:** We handle (Coordinated Vulnerability Disclosure) external reports for vulnerabilities within the native code of GitLab software and services received via our bug bounty program as well as publicly known exploitable open source vulnerabilities that are reported via HackerOne or are in the press (Heartbleed, Log4J, etc.).
 
-- **Security Response:** We triage and technically assess critical and exploitable vulnerabilities in GA features in production and in the supply chain (for example, Log4J), determine company and customer risk, communicate and work with Engineering during remediation.
+- **Security Response:** We triage and technically assess critical and exploitable vulnerabilities in features in production and in the supply chain (for example, Log4J), determine company and customer risk, communicate and work with Engineering during remediation.
 
 - **Security Release:** We coordinate external communications regarding vulnerabilities affecting GitLab features with defined release processes during regular patch releases.
 
@@ -46,7 +46,6 @@ Our accountability is to triage and technically assess critical and exploitable 
 - **Security Team Escalations:** We respond to requests for support in areas including: 
   - Support for vulnerability mitigation when a 3rd party vulnerability identified by Vulnerability Management is being actively exploited, is high profile, or requires a response to multiple customers [Requestor: Vulnerability Management]
   - Incident support by acting as  DRIs for coordinating engineering fixes, patch development, and customer communications around vulnerabilities and by providing POC/IOC development (supported when required by SPA) to use in threat detection \[Requestor: SecOps\]
-  - Researcher communication for reported vulnerabilities in pre-release software while AppSec manages analysis and fixes  
   - Knowledge sharing for pre-GA → post-GA transition \[AppSec\]
 
 - **Product/Engineering Collaboration:**
@@ -58,7 +57,7 @@ Our accountability is to triage and technically assess critical and exploitable 
 
 ### Out of Scope
 
-- Pre-GA feature security (owned by AppSec)
+- Pre-GA feature security reviews and coordination with Engineering (owned by AppSec)
 - Vulnerability Management tooling development or implementation (owned by Vulnerability Management)
 - Incident Command and Incident Communication (owned by SIRT)
 - Customer Escalations regarding product vulnerabilities (owned by Field Security)
@@ -131,8 +130,6 @@ Security Engineers are responsible for:
 - Development and enhancement of automation for security releases, vulnerability assessment workflows, and operational processes
 
 Security Analysts are responsible for:
-
-- Vulnerability intake including bug bounty initial risk assessment and monitoring of internal and external vulnerability requests  
 - PSIRT-owned vulnerability management including management of researchers, communication, release communications  
 - Incident management support including coordination with engineering and customer vulnerability communication
 - Support for security releases through checklist task preparation, communication, and process enhancements
