@@ -3,7 +3,7 @@ status: proposed
 creation-date: "2025-12-05"
 authors: [ "@abrandl" ]
 coach: [ "@andrewn" ]
-approvers: [ @marin ]
+approvers: [ "@marin" ]
 owning-stage: cloud_cost_utilization
 participating-stages: ["production_engineering"]
 toc_hide: true
@@ -321,31 +321,11 @@ As a fallback and if present, we use the `gl_product_category` label to look up 
 
 - A significant part of resources fundamentally **cannot** be labeled (e.g. project-level networking cost, support fees, etc.)
 - Delays value delivery by months or years
-- No immediate visibility into costs
+- Significant effort to establish consistent labeling use across everything
 - Labeling campaigns are difficult to enforce across teams
 - Doesn't solve the cross-provider challenge
 
 **Decision**: Rejected. The rule-based approach provides immediate value while labeling improves incrementally.
-
-### Complementary: Tag Enforcement with Cloud Policies
-
-**Approach**: Use cloud provider policies to enforce tags before resource creation.
-
-**Pros:**
-
-- Ensures all new resources are properly tagged
-- Reduces long-term rule complexity
-- Industry best practice
-
-**Cons:**
-
-- Doesn't solve existing resource attribution
-- Can't address resources that can't be labeled (networking, support fees)
-- Requires coordination across many teams
-- Different enforcement mechanisms per provider
-- May block legitimate use cases (sandboxes, experiments)
-
-**Recommendation**: This is a complementary workstream that should be started in parallel with the rule-based attribution model. Tag enforcement provides long-term improvements to labeling coverage and consistency, but doesn't replace the need for rule-based attribution to handle existing resources and non-specific cost categories without labels.
 
 ### Alternative 2: AI/ML-Based Attribution
 
@@ -367,6 +347,26 @@ As a fallback and if present, we use the `gl_product_category` label to look up 
 - Over-engineered for the problem
 
 **Decision**: Rejected. Explainability and transparency are critical for financial attribution.
+
+### Complementary: Tag Enforcement with Cloud Policies
+
+**Approach**: Use cloud provider policies to enforce tags before resource creation.
+
+**Pros:**
+
+- Ensures all new resources are properly tagged
+- Reduces long-term rule complexity
+- Industry best practice
+
+**Cons:**
+
+- Doesn't solve existing resource attribution
+- Can't address resources that can't be labeled (networking, support fees)
+- Requires coordination across many teams
+- Different enforcement mechanisms per provider
+- May block legitimate use cases (sandboxes, experiments)
+
+**Recommendation**: This is a complementary workstream that should be started in parallel with the rule-based attribution model. Tag enforcement provides long-term improvements to labeling coverage and consistency, but doesn't replace the need for rule-based attribution to handle existing resources and non-specific cost categories without labels.
 
 ## Future Iterations
 
@@ -424,7 +424,7 @@ A successful attribution model:
 ## Questions
 
 1. **Attribution model governance**: Who decides which attribution model applies to each bucket? What's the approval process?
-	1. **Answer**: Attribution model selection evolves iteratively. The initial implementation uses a best-effort rule system that can be improved incrementally based on stakeholder feedback and emerging requirements.
+	1. **Answer**: Attribution model selection evolves iteratively. The initial implementation uses a best-effort rule system that can be improved incrementally based on stakeholder feedback and emerging requirements. Mid-term, we'd like stage groups to own their cost attribution models and contribute changes directly to configuration.
 2. **Multi-tenancy handling**: How do we attribute Dedicated customer costs vs. platform costs?
 	1. **Answer**: The attributed cost data includes dimensions for platform type (GitLab.com, GitLab Dedicated, etc.) and tenant, enabling drill-down analysis across different environments and customer contexts.
 3. **Historical data**: Do we need to reprocess historical months as rules evolve, or only apply new rules prospectively?
