@@ -128,7 +128,7 @@ GitLab is a complex product in the highly competitive market of development tool
 
 * [**Proof of Value (POV)**](/handbook/solutions-architects/tools-and-resources/pov/)
 
-  A collection of resources for conducting POVs. These are the same our own Solution Architects are using in their day to day job. In case some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) for access.
+  A collection of resources for conducting POVs. These are the same ones GitLab's own Solution Architects use in their day-to-day jobs. If some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) for access.
 
 * [**The DevSecOps Story: Official Customer Deck**](https://partners.gitlab.com/px/-/gitlab-platform-overview)
 
