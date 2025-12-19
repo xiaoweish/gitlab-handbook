@@ -80,7 +80,7 @@ Ideally, `average_overlaps` would be below 1 and `average_depth` would be ~ 1. A
 
 ### Monitoring Clustering Costs
 
-To monitor the cost and activity of automatic clustering, query the `automatic_clustering_history` table, heres an example query:
+To monitor the cost and activity of automatic clustering, query the `automatic_clustering_history` table, here's an example query:
 
 ```sql
 SELECT 
