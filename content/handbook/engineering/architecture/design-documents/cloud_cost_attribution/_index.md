@@ -53,7 +53,7 @@ Cloud costs across all providers and environments must be attributed to stage gr
 
 - **Stage Group Leaders**: Understanding their team's cloud cost footprint for budgeting and optimization
 - **Engineering Leadership**: Making informed decisions about infrastructure investments and cost allocation
-- **Infrastructure Teams**: Identifying optimization opportunities and understanding usage patterns
+- **Engineering Teams**: Identifying optimization opportunities and understanding usage patterns
 - **Cloud Cost Utilization Team**: Operating and evolving the attribution framework
 
 ### User Experience Goal
