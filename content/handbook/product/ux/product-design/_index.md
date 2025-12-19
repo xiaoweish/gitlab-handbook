@@ -90,11 +90,12 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)
 - [UX Issue Triage](/handbook/product-development/how-we-work/issue-triage/#ux)
 - [UX Scorecard](/handbook/product/ux/ux-scorecards/)
-- [Pajamas Design System](/handbook/product/ux/pajamas/)
+- [Pajamas Design System](https://design.gitlab.com/)
 
 ### Team and career
 
-- [Team structure and career paths](/handbook/product/ux/product-design/team/) - Career development and team organization
+- [Product Designer career path](/job-families/product/product-designer/) - Career development and role responsibilities
+- [Product Design Management path](/job-families/product/product-design-management/) - Career development and role responsibilities
 - [Hiring Product Designers](/handbook/product/ux/product-design/hiring-product-designers/) - Our hiring process
 
 ## Leadership
