@@ -97,8 +97,9 @@ See the [Policy details](https://drive.google.com/file/d/1pMeC-mTfzuRhlwjQA2lvzo
 
 *If you've already paid for medical care during business travel:*
 
-1. Contact International SOS
-1. They will provide instructions for submitting claims to the insurer
+1. Follow this [claims guide](https://drive.google.com/file/d/1hFqrGJ4VxPgrnYMxO7O-9h5LTG9Mw0L8/view?usp=sharing) to submit your claim.
+
+International SOS can also help provide instructions for submitting claims to the insurer
 
 #### Visa Letter Documentation
 
