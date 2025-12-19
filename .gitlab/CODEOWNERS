@@ -200,7 +200,7 @@
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation.md @o-lluch @denhams @marin @fviegas
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md @marin @fviegas @mckgl
-/content/handbook/engineering/infrastructure/team/scalability/ @rnienaber @lmcandrew @marin
+
 /content/handbook/engineering/monitoring/ @marin @sabrinafarmer
 /content/handbook/engineering/releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
 /content/handbook/engineering/gitlab-com/ @marin @sabrinafarmer
