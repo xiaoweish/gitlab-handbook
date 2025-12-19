@@ -76,18 +76,17 @@ tbd
 
 [**Application Security Engineer Working With SIRT**](/handbook/security/product-security/psirt/runbooks/working-with-sirt/)
 
-[**CVSS Calculation**](/handbook/security/product-security/application-security/runbooks/cvss-calculation/)
+[**CVSS Calculation**](/handbook/security/product-security/psirt/runbooks/cvss-calculation/)
 
-[**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
+[**General process for PSIRT in patch releases**](/handbook/security/product-security/psirt/runbooks/security-engineer/)
 
-[**PSIRT Case Lifecycle**](/handbook/security/product-security/application-security/runbooks/psirt-case-lifecycle/)
+[**PSIRT Case Lifecycle**](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/)
 
-[**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+[**HackerOne Process**](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
-[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/)
+[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/psirt/runbooks/unintended-vuln-disclosure/)
 
-[**How to handle upstream security patches**](/handbook/security/product-security/application-security/runbooks/upstream-security-patches/)
-
+[**How to handle upstream security patches**](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/)
 ### Engagement Models
 
 The team meets every other week for a team sync. The [agenda is available](https://docs.google.com/document/d/1MzKzRDNJBm4P1Ww8ieZtr4vtXmbmqYI80NSD8x55WTM/edit?usp=drive_link) to Security Division members.  
@@ -130,8 +129,9 @@ Security Engineers are responsible for:
 - Development and enhancement of automation for security releases, vulnerability assessment workflows, and operational processes
 
 Security Analysts are responsible for:
+
 - PSIRT-owned vulnerability management including management of researchers, communication, release communications  
-- Incident management support including coordination with engineering and customer vulnerability communication
+- Support incident management by coordination with engineering and customer vulnerability communication
 - Support for security releases through checklist task preparation, communication, and process enhancements
 - Operations Management of runbooks, workflows and metrics
 - Metrics tracking and reporting on PSIRT operational health, vulnerability trends, and team performance
