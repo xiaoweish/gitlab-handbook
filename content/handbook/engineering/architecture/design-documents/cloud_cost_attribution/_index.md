@@ -5,7 +5,7 @@ authors: [ "@abrandl" ]
 coach: [ "@andrewn" ]
 approvers: [ @marin ]
 owning-stage: cloud_cost_utilization
-participating-stages: ["production_engineering"]]
+participating-stages: ["production_engineering"]
 toc_hide: true
 ---
 
