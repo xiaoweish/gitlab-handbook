@@ -126,7 +126,7 @@ GitLab is a complex product in the highly competitive market of development tool
   There’s also a shorter, more concise [summary version](https://partners.gitlab.com/prm/api/objects/v1/asset/696818/_view) too that you can use to quickly refresh your memory.
   Due to their sensitive nature, these documents are not downloadable and only available for viewing on the Partner Portal.
 
-* [**Proof of Value (POV)**](https://handbook.gitlab.com/handbook/solutions-architects/tools-and-resources/pov/)
+* [**Proof of Value (POV)**](/handbook/solutions-architects/tools-and-resources/pov/)
 
   A collection of resources for conducting POVs. These are the same our own Solution Architects are using in their day to day job. In case some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) for access.
 
