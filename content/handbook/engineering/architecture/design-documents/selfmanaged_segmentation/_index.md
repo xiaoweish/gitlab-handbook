@@ -128,7 +128,7 @@ We intend to keep those separate, as they are important but not directly impacte
 
 ## Related Initiatives
 
-- [Component Ownership Model](../../../infrastructure/production/component-ownership-model/)
+- [Component Ownership Model](../../../infrastructure-platforms/production/component-ownership-model/)
 - [Technical Strategy for Self-Managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/413)
 - [Cloud Native First Reference Architectures](https://gitlab.com/groups/gitlab-com/gl-infra/software-delivery/framework/-/epics/36)
 - [Navigating a path towards Cloud Native: Approach Evaluation](https://gitlab.com/groups/gitlab-org/-/epics/17606)
