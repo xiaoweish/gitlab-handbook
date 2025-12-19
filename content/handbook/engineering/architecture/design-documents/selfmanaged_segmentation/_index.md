@@ -113,7 +113,7 @@ We can not expect customers to be accepting of ever increasing resource demands,
 In no way are we advocating for, or intending to facilitate the product moving towards microservice based architecture.
 
 The same considerations for feature and component additions that have always been present, will still be present.
-See [Component Ownership Model](../../../infrastructure/production/component-ownership-model/) and Readiness Assessments.
+See [Component Ownership Model](../../../infrastructure-platforms/production/component-ownership-model/) and Readiness Assessments.
 
 #### Orthogonal Topics
 
