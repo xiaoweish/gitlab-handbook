@@ -190,8 +190,9 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 | Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
 | Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
 | Marketing Invited | Marketing geo-targeted email |  | No |
-| Declined Invitation | Event nvitation declined by recipient | | No |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Declined Invitation | Event invitation declined by recipient | | No |
+| Waitlisted | Holding state for limited attendance events, moved to `Registered` if space opens, `Declined` if not |  | No |
+| Declined | Status for space not available | | No |
 | Registered | Registered for event |  | No (ask MOps for special conditions) |
 | Cancelled | Registered, but cancelled ahead of the event |  | No |
 | No Show | Registered but did not attend event |  | Yes |
