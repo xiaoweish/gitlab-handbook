@@ -84,7 +84,7 @@ services as GitLab grows.
 
 ## High-Level Proposal
 
-A organization move can be broken down into five distinct high-level phases:
+A organization move can be broken down into six distinct high-level phases:
 
 1. **Continuously replicate an organization's non-PostgreSQL data from the source cell to the target cell.**
 
@@ -148,6 +148,12 @@ A organization move can be broken down into five distinct high-level phases:
     1. Delete organization's stale data from the targer cell:
 
         1. Remove all data from the Geo tracking database.
+
+1. **Rollback.**
+
+    1. If the switchover has not yet started, then rollback is simpler - we simply cancel the migration process.
+
+    1. If the switchover has occurred, we will need to rollback by starting the migration process in the reverse direction.  
 
 ## Implementation Roadmap
 
