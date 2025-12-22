@@ -7,7 +7,7 @@ description: Guide for teams to independently run performance regression testing
 
 This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support.
 
-**Who this is for**: Teams who understand what they're testing and why (you built the component). If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
+**Who this is for**: Teams who understand what they're testing and why. If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
 
 Based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) upgrade testing.
 
@@ -24,7 +24,7 @@ Before starting, ensure you have:
 
 - **GET experience**: You've deployed a reference architecture before (or can follow the [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md))
 - **GPT experience**: You've loaded data and run tests with the [GitLab Performance Tool](https://gitlab.com/gitlab-org/quality/performance) (or can follow the [GPT quick start guide](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md))
-- **Understanding of your change**: You know what component/feature you're testing and why
+- **Understanding of the change**: You know what component/feature is being tested and why
 
 ### Access & Accounts
 
@@ -43,7 +43,7 @@ Before starting, ensure you have:
 → Use `60s_200rps.json` - aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 
 **Where do I get the test image?**
-→ Ask the team responsible for the change (see [1.3 Identify Your Test Image](#13-identify-your-test-image))
+→ Coordinate with the team responsible for the change (see [1.3 Identify Your Test Image](#13-identify-your-test-image))
 
 **Do I need an existing baseline?**
 → No, you'll run your own in Phase 3 (see [1.4 Prepare for Baseline Testing](#14-prepare-for-baseline-testing))
@@ -57,7 +57,7 @@ Before starting, ensure you have:
 
 #### 1.1 Define What You're Testing
 
-Your team should already understand what you're testing and why (you built it). Document it in an issue:
+Your team should already understand what you're testing and why. Document it in an issue:
 
 - What component/feature is being tested
 - What change is being evaluated (e.g., Rails 7.2 upgrade, Ruby 3.3 upgrade)
@@ -86,7 +86,7 @@ The 10k architecture provides:
 
 #### 1.3 Identify Your Test Image
 
-**The team responsible for the change should provide the image URL.** This is their responsibility, not yours.
+**Coordinate with the team responsible for the change to obtain the image URL.** They'll have the most up-to-date version and can provide any authentication requirements or special considerations.
 
 **Common image sources** (for reference):
 
@@ -113,7 +113,7 @@ You'll run a baseline test in Phase 3 (before applying the upgrade). This establ
 - [Published Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest)
 - Previous test runs from your team
 
-**Important**: Your baseline must be as close as possible to your test version (same framework versions, same infrastructure) to isolate the impact of your specific change.
+**Important**: Your baseline must be as close as possible to your test version (same framework versions, same infrastructure) to isolate the impact of the change being tested.
 
 ### Phase 2: Environment Setup (1-2 days)
 
