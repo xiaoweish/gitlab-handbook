@@ -341,6 +341,8 @@ The current direction is the [Geo-leveraged migration process](#geo-leveraged-mi
 1. Ensure that the orgnization in question is isolated.
    We need an organization to be isolated so that we have certainty that
    migrating that org will not lead to data loss.
+1. There is a way to determine if the organization has any data in Unsupported Tables.
+   A table can be unsupported due to either sharding, or feature parity.
 
 ### Geo-leveraged migration process
 
@@ -366,7 +368,9 @@ sequenceDiagram
 
   Note right of SRE: Copy PG data
 
-  SRE ->> LPG: Select data for org 2
+  SRE ->> SRE: Cohort check. If Org has data in Unsupported Tables, STOP.
+
+  SRE ->> LPG: Select data for org 2 (all 3 DBs: main, ci, sec)
   LPG ->> SRE: Return data
   SRE ->> PPG: Insert data for org 2
   SRE ->> PPG: If session_replication_role is used, check all foreign keys for org 2
@@ -384,9 +388,11 @@ sequenceDiagram
   SRE ->> PDeploy: Block post-deployment migrations
   SRE ->> LDeploy: Block upgrades
   SRE ->> PDeploy: Block upgrades
+  SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
+  SRE ->> LRails: Block user
   SRE ->> TS: Add maintenance page for org 2 (block non-group user actions)
-  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+  SRE ->> SRE: Drain ALL background jobs.
   SRE ->> LPG: Capture unstarted and in-progress background migrations
 
   Note right of SRE: Copy PG data again
@@ -410,6 +416,9 @@ sequenceDiagram
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
+  SRE ->> PRails: Unblock user
+
+  SRE ->> SRE: Resume ALL background jobs.
 
   Note right of SRE: Post move hooks
 
@@ -436,12 +445,16 @@ sequenceDiagram
   participant PS3 as Protocell S3
   Note right of SRE: A fully manual process
 
+  SRE ->> SRE: Cohort check. If Org has data in Unsupported Tables, STOP.
+
+  SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
+  SRE ->> LRails: Block user
   SRE ->> TS: Add maintenance page for org 2
-  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+  SRE ->> SRE: Drain ALL background jobs.
 
   Note right of SRE: Copy PG data
-  SRE ->> LPG: Select data for org 2
+  SRE ->> LPG: Select data for org 2 (all 3 DBs: main, ci, sec)
   LPG ->> SRE: Return data
   SRE ->> PPG: Select existing data for org 2
   SRE ->> PPG: Delete org 2 data that should not exist
@@ -486,6 +499,10 @@ sequenceDiagram
 
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
+  SRE ->> PRails: Unarchive root group
+  SRE ->> PRails: Unblock user
+
+  SRE ->> SRE: Resume ALL background jobs.
 
   Note right of SRE: Post move hooks
 
