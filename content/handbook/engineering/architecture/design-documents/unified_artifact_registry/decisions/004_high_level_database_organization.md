@@ -99,6 +99,9 @@ erDiagram
     artifact_type_repository ||--|| artifact_type_repository_lifecycle_policies : "has one"
     artifact_type_repository ||--o{ artifact_type_repository_lifecycle_rules : "has many"
     artifact_type_repository ||--o{ artifact_type_repository_access_rules : "has many"
+    artifact_type_virtual_repository ||--|| artifact_type_virtual_repository_lifecycle_policies : "has one"
+    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_lifecycle_rules : "has many"
+    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_access_rules : "has many"
 
     artifact_type_repository_lifecycle_policies {
         bigint artifact_type_repository_id FK "NOT NULL"
@@ -113,6 +116,26 @@ erDiagram
     }
 
     artifact_type_repository_access_rules {
+        bigint artifact_type_repository_id FK "NOT NULL"
+        string action "NOT NULL, publish, download, destroy, overwrite"
+        string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
+        string pattern "NOT NULL, regex pattern"
+        string target_field "NOT NULL, image or tag"
+    }
+
+    artifact_type_virtual_repository_lifecycle_policies {
+        bigint artifact_type_repository_id FK "NOT NULL"
+        boolean enabled "NOT NULL"
+        boolean soft_delete "NOT NULL, DEFAULT false, true = items can be restored, false = permanent delete"
+    }
+
+    artifact_type_virtual_repository_lifecycle_rules {
+        bigint artifact_type_repository_lifecycle_policies_id FK "NOT NULL"
+        string rule_type "NOT NULL, keep_last_downloaded_at, keep_last_n, keep_regex"
+        jsonb rule_configuration "NOT NULL"
+    }
+
+    artifact_type_virtual_repository_access_rules {
         bigint artifact_type_repository_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
@@ -293,6 +316,96 @@ The `container_blobs` table is not working the container registry physical blobs
   WHERE ci.container_repository_id = 123 AND cm.digest = 'sha256:efgh5678...';
   ```
 
+### Virtual Container Repositories
+
+```mermaid
+erDiagram
+    container_virtual_repository_upstreams ||--|| container_virtual_repositories : "has one"
+    container_virtual_repository_upstreams ||--|| container_virtual_upstreams : "has one"
+    container_virtual_upstreams ||--o{ container_virtual_remote_cache_entries: "has many"
+    container_virtual_upstreams ||--o{ container_virtual_local_cache_entries: "has many"
+    container_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+
+    container_virtual_repositories {
+        bigint organization_id FK "NOT NULL"
+        string name "NOT NULL"
+        string visibility "NOT NULL, public, private, internal"
+    }
+
+    container_virtual_repository_upstreams {
+        bigint container_virtual_repository_id FK "NOT NULL"
+        bigint container_virtual_upstream_id FK "NOT NULL"
+        int position "NOT NULL"
+    }
+
+    container_virtual_upstreams {
+        string name "NOT NULL"
+        string url "NOT NULL"
+        string username
+        string password
+    }
+
+    container_virtual_remote_cache_entries {
+        bigint container_virtual_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+
+    container_virtual_local_cache_entries {
+        bigint container_virtual_upstream_id FK "NOT NULL"
+        bigint container_blob_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+```
+
+- **container_virtual_repositories**: The virtual repository for container images.
+- **container_virtual_upstreams**: The virtual upstream representing the upstream registry (can be local or remote). Includes credentials to access this upstream.
+- **container_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
+- **container_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
+- **container_virtual_local_cache_entries**: Represents a reference to an locally existing blob.
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
+
+#### Query examples
+
+- Create a virtual repository
+
+  ```sql
+  INSERT INTO container_virtual_repositories (organization_id, name, visibility)
+  VALUES (123, 'my-virtual-repo', 'private');
+  ```
+
+- Create a virtual upstream
+
+  ```sql
+  INSERT INTO container_virtual_upstreams (name, url, username, password)
+  VALUES ('docker-hub', 'https://registry.hub.docker.com', 'myuser', 'mypassword');
+  ```
+
+- Associate a virtual repository and a virtual upstream
+
+  ```sql
+  INSERT INTO container_virtual_repository_upstreams (container_virtual_repository_id, container_virtual_upstream_id, position)
+  VALUES (456, 789, 1);
+  ```
+
+- Check if a remote cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM container_virtual_remote_cache_entries
+  WHERE container_virtual_upstream_id = 789 AND relative_path = 'library/nginx/latest'
+  LIMIT 1;
+  ```
+
+- Check if a local cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM container_virtual_local_cache_entries
+  WHERE container_virtual_upstream_id = 789 AND relative_path = 'library/nginx/latest'
+  LIMIT 1;
+  ```
+
 ### Maven Repositories
 
 Maven packages represent a collection of files (`.jar`, `.pom`, `maven-metadata.xml`). Downloading a single Maven package can thus represent between 4 and 15 API requests.
@@ -337,6 +450,96 @@ erDiagram
 In Maven clients world, digests (`sha1`, `md5`) [have an important role to play](https://maven.apache.org/resolver/about-checksums.html). We will need them for each file stored. It would be more efficient to store them at the [blob storage blobs table](#blob-storage) since they depend on the file content.
 
 We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`maven_packages` and `maven_versions`) to ease this access pattern.
+
+### Maven virtual repositories
+
+```mermaid
+erDiagram
+    maven_virtual_repository_upstreams ||--|| maven_virtual_repositories : "has one"
+    maven_virtual_repository_upstreams ||--|| maven_virtual_upstreams : "has one"
+    maven_virtual_upstreams ||--o{ maven_virtual_remote_cache_entries: "has many"
+    maven_virtual_upstreams ||--o{ maven_virtual_local_cache_entries: "has many"
+    maven_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+
+    maven_virtual_repositories {
+        bigint organization_id FK "NOT NULL"
+        string name "NOT NULL"
+        string visibility "NOT NULL, public, private, internal"
+    }
+
+    maven_virtual_repository_upstreams {
+        bigint maven_virtual_repository_id FK "NOT NULL"
+        bigint maven_virtual_upstream_id FK "NOT NULL"
+        int position "NOT NULL"
+    }
+
+    maven_virtual_upstreams {
+        string name "NOT NULL"
+        string url "NOT NULL"
+        string username
+        string password
+    }
+
+    maven_virtual_remote_cache_entries {
+        bigint maven_virtual_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+
+    maven_virtual_local_cache_entries {
+        bigint maven_virtual_upstream_id FK "NOT NULL"
+        bigint maven_file_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+```
+
+- **maven_virtual_repositories**: The virtual repository for Maven packages.
+- **maven_virtual_upstreams**: The virtual upstream representing the upstream Maven repository (can be local or remote). Includes credentials to access this upstream.
+- **maven_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
+- **maven_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
+- **maven_virtual_local_cache_entries**: Represents a reference to a locally existing Maven file.
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
+
+#### Query examples
+
+- Create a virtual repository
+
+  ```sql
+  INSERT INTO maven_virtual_repositories (organization_id, name, visibility)
+  VALUES (123, 'my-virtual-repo', 'private');
+  ```
+
+- Create a virtual upstream
+
+  ```sql
+  INSERT INTO maven_virtual_upstreams (name, url, username, password)
+  VALUES ('central', 'https://repo.maven.apache.org/maven2', 'myuser', 'mypassword');
+  ```
+
+- Associate a virtual repository and a virtual upstream
+
+  ```sql
+  INSERT INTO maven_virtual_repository_upstreams (maven_virtual_repository_id, maven_virtual_upstream_id, position)
+  VALUES (456, 789, 1);
+  ```
+
+- Check if a remote cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM maven_virtual_remote_cache_entries
+  WHERE maven_virtual_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
+  LIMIT 1;
+  ```
+
+- Check if a local cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM maven_virtual_local_cache_entries
+  WHERE maven_virtual_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
+  LIMIT 1;
+  ```
 
 #### Query examples
 
@@ -428,6 +631,96 @@ Similar to [Maven](#maven-repositories), package names and version are stored in
   SELECT nf.*
   FROM npm_files nf
   WHERE nf.npm_version_id = 456 AND nf.file_name = 'mypackage-1.0.0.tgz';
+  ```
+
+### Node (NPM) Virtual Repositories
+
+```mermaid
+erDiagram
+    npm_virtual_repository_upstreams ||--|| npm_virtual_repositories : "has one"
+    npm_virtual_repository_upstreams ||--|| npm_virtual_upstreams : "has one"
+    npm_virtual_upstreams ||--o{ npm_virtual_remote_cache_entries: "has many"
+    npm_virtual_upstreams ||--o{ npm_virtual_local_cache_entries: "has many"
+    npm_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+
+    npm_virtual_repositories {
+        bigint organization_id FK "NOT NULL"
+        string name "NOT NULL"
+        string visibility "NOT NULL, public, private, internal"
+    }
+
+    npm_virtual_repository_upstreams {
+        bigint npm_virtual_repository_id FK "NOT NULL"
+        bigint npm_virtual_upstream_id FK "NOT NULL"
+        int position "NOT NULL"
+    }
+
+    npm_virtual_upstreams {
+        string name "NOT NULL"
+        string url "NOT NULL"
+        string username
+        string password
+    }
+
+    npm_virtual_remote_cache_entries {
+        bigint npm_virtual_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+
+    npm_virtual_local_cache_entries {
+        bigint npm_virtual_upstream_id FK "NOT NULL"
+        bigint npm_file_id FK "NOT NULL"
+        string relative_path "NOT NULL"
+    }
+```
+
+- **npm_virtual_repositories**: The virtual repository for npm packages.
+- **npm_virtual_upstreams**: The virtual upstream representing the upstream npm registry (can be local or remote). Includes credentials to access this upstream.
+- **npm_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
+- **npm_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
+- **npm_virtual_local_cache_entries**: Represents a reference to a locally existing npm file.
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
+
+#### Query examples
+
+- Create a virtual repository
+
+  ```sql
+  INSERT INTO npm_virtual_repositories (organization_id, name, visibility)
+  VALUES (123, 'my-virtual-repo', 'private');
+  ```
+
+- Create a virtual upstream
+
+  ```sql
+  INSERT INTO npm_virtual_upstreams (name, url, username, password)
+  VALUES ('npm-registry', 'https://registry.npmjs.org', 'myuser', 'mypassword');
+  ```
+
+- Associate a virtual repository and a virtual upstream
+
+  ```sql
+  INSERT INTO npm_virtual_repository_upstreams (npm_virtual_repository_id, npm_virtual_upstream_id, position)
+  VALUES (456, 789, 1);
+  ```
+
+- Check if a remote cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM npm_virtual_remote_cache_entries
+  WHERE npm_virtual_upstream_id = 789 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
+  LIMIT 1;
+  ```
+
+- Check if a local cache entry has a given relative path
+
+  ```sql
+  SELECT 1 AS one
+  FROM npm_virtual_local_cache_entries
+  WHERE npm_virtual_upstream_id = 789 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
+  LIMIT 1;
   ```
 
 ### Blob storage
