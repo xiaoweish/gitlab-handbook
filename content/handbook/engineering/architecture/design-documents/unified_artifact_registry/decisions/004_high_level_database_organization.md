@@ -39,28 +39,28 @@ We have three areas of data:
 
 ```mermaid
 erDiagram
-    Organizations ||--|| OrganizationLifecyclePolicies : "has one"
-    OrganizationLifecyclePolicies ||--o{ OrganizationLifecycleRules : "has many"
-    Organizations ||--o{ OrganizationContainerAccessRules : "has many"
-    Organizations ||--o{ OrganizationMavenAccessRules : "has many"
-    Organizations ||--o{ OrganizationNPMAccessRules : "has many"
+    organizations ||--|| organization_lifecycle_policies : "has one"
+    organization_lifecycle_policies ||--o{ organization_lifecycle_rules : "has many"
+    organizations ||--o{ organization_container_access_rules : "has many"
+    organizations ||--o{ organization_maven_access_rules : "has many"
+    organizations ||--o{ organization_npm_access_rules : "has many"
 
-    Organizations {
+    organizations {
     }
 
-    OrganizationLifecyclePolicies {
+    organization_lifecycle_policies {
         bigint organization_id FK "NOT NULL"
         boolean enabled "NOT NULL"
         boolean soft_delete "NOT NULL, DEFAULT false, true = items can be restored, false = permanent delete"
     }
 
-    OrganizationLifecycleRules {
+    organization_lifecycle_rules {
         bigint organization_lifecycle_policies_id FK "NOT NULL"
         string rule_type "NOT NULL, keep_last_downloaded_at, keep_last_n, keep_regex"
         jsonb rule_configuration "NOT NULL"
     }
 
-    OrganizationContainerAccessRules {
+    organization_container_access_rules {
         bigint organization_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
@@ -68,7 +68,7 @@ erDiagram
         string target_field "NOT NULL, image or tag"
     }
 
-    OrganizationMavenAccessRules {
+    organization_maven_access_rules {
         bigint organization_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
@@ -76,7 +76,7 @@ erDiagram
         string target_field "NOT NULL, group_id, artifact_id or version"
     }
 
-    OrganizationNPMAccessRules {
+    organization_npm_access_rules {
         bigint organization_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
@@ -85,10 +85,10 @@ erDiagram
     }
 ```
 
-- **Organizations**: Represents the top-level organizational entity that owns and manages all artifact repositories. Defined in GitLab's core schema.
-- **OrganizationLifecyclePolicies**: Defines lifecycle management configuration at the organization level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied organization-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
-- **OrganizationLifecycleRules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the organization level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
-- **OrganizationContainerAccessRules, OrganizationMavenAccessRules, OrganizationNPMAccessRules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the organization level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. These dictate the backend behavior for the main registry operations done by dependencies management clients.
+- **organizations**: Represents the top-level organizational entity that owns and manages all artifact repositories. Defined in GitLab's core schema.
+- **organization_lifecycle_policies**: Defines lifecycle management configuration at the organization level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied organization-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
+- **organization_lifecycle_rules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the organization level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
+- **organization_container_access_rules, organization_maven_access_rules, organization_npm_access_rules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the organization level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. These dictate the backend behavior for the main registry operations done by dependencies management clients.
 
 #### Repository level overrides
 
@@ -96,24 +96,24 @@ Each repository type ([container](#container-repositories), [maven](#maven-repos
 
 ```mermaid
 erDiagram
-    ArtifactTypeRepository ||--|| ArtifactTypeRepositoryLifecyclePolicies : "has one"
-    ArtifactTypeRepository ||--o{ ArtifactTypeRepositoryLifecycleRules : "has many"
-    ArtifactTypeRepository ||--o{ ArtifactTypeRepositoryAccessRules : "has many"
+    artifact_type_repository ||--|| artifact_type_repository_lifecycle_policies : "has one"
+    artifact_type_repository ||--o{ artifact_type_repository_lifecycle_rules : "has many"
+    artifact_type_repository ||--o{ artifact_type_repository_access_rules : "has many"
 
-    ArtifactTypeRepositoryLifecyclePolicies {
-        bigint ArtifactType_repository_id FK "NOT NULL"
+    artifact_type_repository_lifecycle_policies {
+        bigint artifact_type_repository_id FK "NOT NULL"
         boolean enabled "NOT NULL"
         boolean soft_delete "NOT NULL, DEFAULT false, true = items can be restored, false = permanent delete"
     }
 
-    ArtifactTypeRepositoryLifecycleRules {
-        bigint ArtifactType_repository_lifecycle_policies_id FK "NOT NULL"
+    artifact_type_repository_lifecycle_rules {
+        bigint artifact_type_repository_lifecycle_policies_id FK "NOT NULL"
         string rule_type "NOT NULL, keep_last_downloaded_at, keep_last_n, keep_regex"
         jsonb rule_configuration "NOT NULL"
     }
 
-    ArtifactTypeRepositoryAccessRules {
-        bigint ArtifactType_repository_id FK "NOT NULL"
+    artifact_type_repository_access_rules {
+        bigint artifact_type_repository_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
         string pattern "NOT NULL, regex pattern"
@@ -121,7 +121,7 @@ erDiagram
     }
 ```
 
-(`ArtifactType` needs to be replaced by `Container`, `Maven` and `Npm` since we have overrides table in each artifact format.)
+(`artifact_type` needs to be replaced by `container`, `maven` and `npm` since we have overrides table in each artifact format.)
 
 These tables act in a way as [cascading settings](https://docs.gitlab.com/development/cascading_settings/). Their descriptions are exactly the same as the similarly named tables on the [organization level](#lifecycle-policies-and-access-rules).
 
@@ -131,16 +131,16 @@ These tables act in a way as [cascading settings](https://docs.gitlab.com/develo
 
   ```sql
   SELECT *
-  FROM OrganizationLifecyclePolicies
-  WHERE OrganizationLifecyclePolicies.organization_id = 123;
+  FROM organization_lifecycle_policies
+  WHERE organization_lifecycle_policies.organization_id = 123;
   ```
 
 - Getting the policy of a given artifact repository
 
   ```sql
   SELECT *
-  FROM ContainerRepositoryLifecyclePolicies
-  WHERE ContainerRepositoryLifecyclePolicies.container_repository_id = 123;
+  FROM container_repository_lifecycle_policies
+  WHERE container_repository_lifecycle_policies.container_repository_id = 123;
   ```
 
 - Updating a given policy
@@ -203,30 +203,30 @@ The approach was heavily inspired by the [GitLab Container Registry schema](http
 
 ```mermaid
 erDiagram
-    ContainerRepositories ||--o{ ContainerImages : "has many"
-    ContainerImages ||--o{ ContainerBlobs : "has many"
-    ContainerImages ||--o{ ContainerManifests : "has many"
-    ContainerImages ||--o{ ContainerManifestChildren : "has many"
-    ContainerImages ||--o{ ContainerTags : "has many"
-    ContainerTags ||--|| ContainerManifests : "has one"
-    ContainerBlobs ||--|| BlobStorageAttachments : "has one"
-    ContainerManifests ||--o{ ContainerBlobs : "has many"
-    ContainerManifestRelationships ||--|| ContainerManifests : "has one (parent_id)"
-    ContainerManifestRelationships ||--|| ContainerManifests : "has one (child_id)"
+    container_repositories ||--o{ container_images : "has many"
+    container_images ||--o{ container_blobs : "has many"
+    container_images ||--o{ container_manifests : "has many"
+    container_images ||--o{ container_manifest_children : "has many"
+    container_images ||--o{ container_tags : "has many"
+    container_tags ||--|| container_manifests : "has one"
+    container_blobs ||--|| blob_storage_attachments : "has one"
+    container_manifests ||--o{ container_blobs : "has many"
+    container_manifest_relationships ||--|| container_manifests : "has one (parent_id)"
+    container_manifest_relationships ||--|| container_manifests : "has one (child_id)"
 
-    ContainerRepositories {
+    container_repositories {
         bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
 
-    ContainerImages {
+    container_images {
         bigint container_repository_id FK "NOT NULL"
         string name "NOT NULL"
         string path "NOT NULL"
     }
 
-    ContainerBlobs {
+    container_blobs {
         bigint container_image_id FK "NOT NULL"
         string digest "NOT NULL"
         string media_type "NOT NULL"
@@ -234,7 +234,7 @@ erDiagram
         timestamp soft_deleted_at "nullable"
     }
 
-    ContainerManifests {
+    container_manifests {
         bigint container_image_id FK "NOT NULL"
         string digest "NOT NULL"
         string media_type "NOT NULL"
@@ -242,28 +242,28 @@ erDiagram
         timestamp soft_deleted_at "nullable"
     }
 
-    ContainerManifestRelationships {
+    container_manifest_relationships {
         bigint container_image_id FK "NOT NULL"
         bigint parent_container_manifest_id FK "NOT NULL"
         bigint child_container_manifest_id FK "NOT NULL"
     }
 
-    ContainerTags {
+    container_tags {
         bigint container_image_id FK "NOT NULL"
         bigint container_manifest_id FK "NOT NULL"
         string name "NOT NULL"
     }
 ```
 
-- **ContainerRepositories**: The container of multiple images. Each repository can host multiple images with independent versioning.
-- **ContainerImages**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
-- **ContainerBlobs**: Stores individual content-addressable layers and configuration objects that comprise container images.
-- **ContainerManifests**: Represents the image manifest that describes the configuration and layers for a specific image version.
-- **ContainerManifestRelationships**: Handles Docker manifest lists and OCI indexes (such as for multi-architecture images) where a parent manifest can reference multiple other manifests.
-- **ContainerTags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
-- **BlobStorageAttachments**: See [Blob storage](#blob-storage) section for details.
+- **container_repositories**: The container of multiple images. Each repository can host multiple images with independent versioning.
+- **container_images**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
+- **container_blobs**: Stores individual content-addressable layers and configuration objects that comprise container images.
+- **container_manifests**: Represents the image manifest that describes the configuration and layers for a specific image version.
+- **container_manifest_relationships**: Handles Docker manifest lists and OCI indexes (such as for multi-architecture images) where a parent manifest can reference multiple other manifests.
+- **container_tags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
-The `ContainerBlob` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `ContainerX` level, we simply need to store a reference to a `BlobStorageAttachments` record and that's it.
+The `container_blobs` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `container_*` level, we simply need to store a reference to a `blob_storage_attachments` record and that's it.
 
 #### Query examples
 
@@ -299,44 +299,44 @@ Maven packages represent a collection of files (`.jar`, `.pom`, `maven-metadata.
 
 ```mermaid
 erDiagram
-    MavenRepositories ||--o{ MavenPackages : "has many"
-    MavenPackages ||--o{ MavenVersions : "has many"
-    MavenVersions ||--o{ MavenFiles : "has many"
-    MavenFiles ||--|| BlobStorageAttachments : "has one"
+    maven_repositories ||--o{ maven_packages : "has many"
+    maven_packages ||--o{ maven_versions : "has many"
+    maven_versions ||--o{ maven_files : "has many"
+    maven_files ||--|| blob_storage_attachments : "has one"
 
-    MavenRepositories {
+    maven_repositories {
         bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
 
-    MavenPackages {
+    maven_packages {
         bigint maven_repository_id FK "NOT NULL"
         string group_id "NOT NULL"
         string artifact_id "NOT NULL"
     }
 
-    MavenVersions {
+    maven_versions {
         bigint maven_package_id FK "NOT NULL"
         string version "NOT NULL"
     }
 
-    MavenFiles {
+    maven_files {
         bigint maven_version_id FK "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
         timestamp soft_deleted_at "nullable"
     }
 ```
 
-- **MavenRepositories**: The container of multiple packages. Each repository can host multiple packages identified by group ID and artifact ID.
-- **MavenPackages**: Represents a Maven package identified by [its group ID and artifact ID](https://maven.apache.org/pom.html#Maven_Coordinates) (e.g., `com.example:myapp`).
-- **MavenVersions**: Stores individual [versions](https://maven.apache.org/pom.html#Maven_Coordinates) of a Maven package (e.g., `1.0.0`, `2.1.3-SNAPSHOT`).
-- **MavenFiles**: Represents individual files within a Maven version. Usually JAR, POM, sources, javadoc and checksums files. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
-- **BlobStorageAttachments**: See [Blob storage](#blob-storage) section for details.
+- **maven_repositories**: The container of multiple packages. Each repository can host multiple packages identified by group ID and artifact ID.
+- **maven_packages**: Represents a Maven package identified by [its group ID and artifact ID](https://maven.apache.org/pom.html#Maven_Coordinates) (e.g., `com.example:myapp`).
+- **maven_versions**: Stores individual [versions](https://maven.apache.org/pom.html#Maven_Coordinates) of a Maven package (e.g., `1.0.0`, `2.1.3-SNAPSHOT`).
+- **maven_files**: Represents individual files within a Maven version. Usually JAR, POM, sources, javadoc and checksums files. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 In Maven clients world, digests (`sha1`, `md5`) [have an important role to play](https://maven.apache.org/resolver/about-checksums.html). We will need them for each file stored. It would be more efficient to store them at the [blob storage blobs table](#blob-storage) since they depend on the file content.
 
-We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`MavenPackages` and `MavenVersions`) to ease this access pattern.
+We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`maven_packages` and `maven_versions`) to ease this access pattern.
 
 #### Query examples
 
@@ -363,38 +363,38 @@ Node packages are basically `.tar.gz` files where each version is a single archi
 
 ```mermaid
 erDiagram
-    NpmRepositories ||--o{ NpmPackages : "has many"
-    NpmPackages ||--o{ NpmVersions : "has many"
-    NpmPackages ||--o{ NpmTags : "has many"
-    NpmVersions ||--o{ NpmFiles : "has many"
-    NpmTags ||--|| NpmVersions : "has one"
-    NpmFiles ||--|| BlobStorageAttachments : "has one"
+    npm_repositories ||--o{ npm_packages : "has many"
+    npm_packages ||--o{ npm_versions : "has many"
+    npm_packages ||--o{ npm_tags : "has many"
+    npm_versions ||--o{ npm_files : "has many"
+    npm_tags ||--|| npm_versions : "has one"
+    npm_files ||--|| blob_storage_attachments : "has one"
 
-    NpmRepositories {
+    npm_repositories {
         bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
 
-    NpmPackages {
+    npm_packages {
         bigint npm_repository_id FK "NOT NULL"
         string name "NOT NULL"
         string scope "nullable"
     }
 
-    NpmVersions {
+    npm_versions {
         bigint npm_package_id FK "NOT NULL"
         string version "NOT NULL"
         jsonb package_json "NOT NULL"
     }
 
-    NpmTags {
+    npm_tags {
         bigint npm_package_id FK "NOT NULL"
         bigint npm_version_id FK "NOT NULL"
         string name "NOT NULL"
     }
 
-    NpmFiles {
+    npm_files {
         bigint npm_version_id FK "NOT NULL"
         string file_name "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
@@ -402,12 +402,12 @@ erDiagram
     }
 ```
 
-- **NpmRepositories**: The container of multiple packages. Each repository can host multiple packages with optional scopes.
-- **NpmPackages**: Represents an npm package identified by its name and optional scope (e.g., `@myorg/mypackage`).
-- **NpmVersions**: Stores individual versions of an npm package with embedded package.json metadata.
-- **NpmTags**: Provides [NPM distribution tags](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag) (e.g., `latest`, `next`, `beta`) that point to specific package versions.
-- **NpmFiles**: Represents the files for an npm package version. It's mainly tarball archives. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
-- **BlobStorageAttachments**: See [Blob storage](#blob-storage) section for details.
+- **npm_repositories**: The container of multiple packages. Each repository can host multiple packages with optional scopes.
+- **npm_packages**: Represents an npm package identified by its name and optional scope (e.g., `@myorg/mypackage`).
+- **npm_versions**: Stores individual versions of an npm package with embedded package.json metadata.
+- **npm_tags**: Provides [NPM distribution tags](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag) (e.g., `latest`, `next`, `beta`) that point to specific package versions.
+- **npm_files**: Represents the files for an npm package version. It's mainly tarball archives. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
+- **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 Similar to [Maven](#maven-repositories), package names and version are stored in two different tables for the exact same reason.
 
@@ -442,14 +442,14 @@ The schema we're presenting here only takes into account the storage side of the
 
 ```mermaid
 erDiagram
-    BlobStorageAttachments ||--|| BlobStorageBlobs : "has one"
+    blob_storage_attachments ||--|| blob_storage_blobs : "has one"
 
-    BlobStorageAttachments {
+    blob_storage_attachments {
         bigint organization_id FK "NOT NULL"
         bigint blob_storage_id FK "NOT NULL"
     }
 
-    BlobStorageBlobs {
+    blob_storage_blobs {
       bigint organization_id FK "NOT NULL"
         string object_storage_key "NOT NULL"
         bigint attachment_counts
@@ -460,8 +460,8 @@ erDiagram
     }
 ```
 
-- **BlobStorageAttachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here everytime they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
-- **BlobStorageBlobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used.
+- **blob_storage_attachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here everytime they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
+- **blob_storage_blobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used.
 
 ### Cleanup tasks
 
@@ -473,19 +473,19 @@ On the other side, we can't simply remove records from the blobs table as they r
 
 Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role: it records the usage of a given blob. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
-Even though we have `attachment_counts` on the `BlobStorageBlobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where there value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is way we need accurate usage tracking and the `BlobStorageAttachments` table provides that.
+Even though we have `attachment_counts` on the `blob_storage_blobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where there value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is way we need accurate usage tracking and the `blob_storage_attachments` table provides that.
 
-This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `BlobStorageAttachments` record. From that point, everything else is taken care by the blob storage part.
+This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `blob_storage_attachments` record. From that point, everything else is taken care by the blob storage part.
 
 ### Storage usage calculation
 
 The blob storage schema is designed to make organization-level storage usage calculations and attribution both accurate and efficient:
 
 - Blobs (and attachments) are scoped by `organization_id`, and deduplication happens **within** an organization only (see [ADR-002](002_organization_scoped_storage_deduplication.md)).
-- `BlobStorageBlobs` has **one row per unique stored blob per organization**: for a given `organization_id`, each physical object in object storage is represented once.
-- Physical blobs and `BlobStorageBlobs` records are cleaned up asynchronously when they lose all attachments (via the [cleanup process](#cleanup-tasks)), so `BlobStorageBlobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
+- `blob_storage_blobs` has **one row per unique stored blob per organization**: for a given `organization_id`, each physical object in object storage is represented once.
+- Physical blobs and `blob_storage_blobs` records are cleaned up asynchronously when they lose all attachments (via the [cleanup process](#cleanup-tasks)), so `blob_storage_blobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
 
-Thus, calculating storage usage for a given organization is a matter of summing the size of its blobs listed in `BlobStorageBlobs`.
+Thus, calculating storage usage for a given organization is a matter of summing the size of its blobs listed in `blob_storage_blobs`.
 
 A separate ADR will describe storage usage calculation and attribution in more detail. This ADR focuses on the database primitives that facilitate those calculations and the rationale behind them.
 
@@ -541,7 +541,7 @@ A separate ADR will describe storage usage calculation and attribution in more d
 
 2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
 
-3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived via joins from format-specific tables through `BlobStorageAttachments` to `BlobStorageBlobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
+3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived via joins from format-specific tables through `blob_storage_attachments` to `blob_storage_blobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
 
 ## Alternatives
 
