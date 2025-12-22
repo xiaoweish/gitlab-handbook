@@ -101,5 +101,7 @@ For questions or support:
 
 ## Additional resources
 
+- [Detailed Quarantine Process](../test-governance/detailed-quarantine-process.md) - Overall process for quarantined tests at GitLab
+- [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical reference for debugging and reproducing flaky tests
 - [Flaky tests technical documentation](https://docs.gitlab.com/ee/development/testing_guide/flaky_tests.html)
 - [Flaky tests dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview)

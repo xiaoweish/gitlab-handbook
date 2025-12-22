@@ -43,10 +43,11 @@ For more information, see the [detailed quarantine process](test-governance/deta
 
 ## How tests become quarantined
 
-The test was identified as flaky from the associated [Test Failure Issue](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues),
-which tracked its repeated failure.
+Tests are identified for quarantine through two primary methods:
 
-This started a semi-automated process of raising a quarantine merge request, so teams can action the test.
+1. **Automated flaky test detection** - Our [ci-alerts system](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) analyzes ClickHouse data to identify the most impactful flaky test files. It creates quarantine merge requests automatically and assigns them to Engineering Managers based on `feature_category` metadata.
+
+2. **Manual identification** - Pipeline DRIs or other team members identify repeated failures and use the associated issue from the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues) project and quarantine the test.
 
 ## Dequarantine a test
 
@@ -70,6 +71,7 @@ Before dequarantining:
 ## Related topics
 
 - [Detailed quarantine process](test-governance/detailed-quarantine-process.md)
+- [Top Flaky Tests: Automated Reporting](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) - How the top flaky tests are automatically detected and reported
 - [Quarantine improvement initiative epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/259): Full context
 
 ## Get help
