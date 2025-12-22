@@ -119,10 +119,15 @@ Localization Engineering helps review MRs that are authored in Decap CMS by the 
 
 ### Syncing product documentation forks with upstream projects
 
-We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
+We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the complete process works:
 
-* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/).
-* At the top of each hour, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from master/main branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to its `main-translation` branch.
+* The `master`/`main` branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) is [mirrored](https://docs.gitlab.com/user/project/repository/mirror/) to the [upstream projects'](#translation-content-sources) `master`/`main` branch using GitLab's internal API. There's a minimum 5-minute interval between updates. Here's [how it works](https://docs.gitlab.com/user/project/repository/mirror/pull/):
+  - GitLab adds the mirrored repository to a queue,
+  - Once per minute, a Sidekiq cron job schedules mirrors for updates based on available capacity,
+  - If an update succeeds, it's re-queued with at least a 30-minute wait,
+  - If it fails, it retries later (after 14 consecutive failures, it stops automatically and needs manual intervention).
+
+* In parallel, we've another process that follows the sync inside each of the [downstream forks'](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) - which is completely independent of the [mirroring](https://docs.gitlab.com/user/project/repository/mirror/) process explained above. Everyday at 12-hour interval, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from `master`/`main` branch of each of this [downstream forks'](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to its `main-translation` branch. The Automate Tech Docs fork pipeline works within the fork repository itself and has no connection to the upstream. This design decision is to ensure we do not have any direct interdepnecy (e.g., adding a bot as a member) to any of the [upstream projects](#translation-content-sources).
 
 #### `#Localization-alerts` Slack channel
 
