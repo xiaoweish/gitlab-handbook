@@ -342,6 +342,8 @@ Unfortunately we must disable Geo configuration in Protocells. Then we can more 
 
 This approach is aligned with the [Long-term vision](#long-term-vision), unlike the [Fully manual migration process](#fully-manual-migration-process). Therefore if it can be achieved in time, it is more efficient overall.
 
+A significant drawback of this process is that rollback to the legacy cell is not possible without significant rework.
+
 ```mermaid
 sequenceDiagram
   actor SRE as SRE/Ansible playbook(s)
