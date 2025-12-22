@@ -423,6 +423,8 @@ sequenceDiagram
   Note right of SRE: Post move hooks
 
   SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+
+  Note right of SRE: Cleanup organization on Legacy Cell after 1 week.
 ```
 
 ### Fully manual migration process
@@ -507,6 +509,8 @@ sequenceDiagram
   Note right of SRE: Post move hooks
 
   SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+
+  Note right of SRE: Cleanup organization on Legacy Cell after 1 week.
 ```
 
 #### Manual options for copying Git data
