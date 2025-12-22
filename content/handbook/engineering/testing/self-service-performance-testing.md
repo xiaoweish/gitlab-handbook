@@ -5,7 +5,11 @@ description: Guide for teams to independently run performance regression testing
 
 ## Overview
 
-This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support. Based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) upgrade testing.
+This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support.
+
+**Who this is for**: Teams who understand what they're testing and why (you built the component). If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
+
+Based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) upgrade testing.
 
 ## When to Use This Guide
 
@@ -14,12 +18,13 @@ This guide enables teams to run their own performance regression testing for upg
 
 ## Prerequisites
 
-### Skills Required
+Before starting, ensure you have:
 
-- Experience deploying GitLab Environment Toolkit (GET) reference architectures
-- Familiarity with GPT (GitLab Performance Tool) data loading and running tests
-- Basic understanding of performance testing concepts
-- Comfort with GCP/AWS, Terraform, and Ansible
+### Skills & Experience
+
+- **GET experience**: You've deployed a reference architecture before (or can follow the [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md))
+- **GPT experience**: You've loaded data and run tests with the [GitLab Performance Tool](https://gitlab.com/gitlab-org/quality/performance) (or can follow the [GPT quick start guide](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md))
+- **Understanding of your change**: You know what component/feature you're testing and why
 
 ### Access & Accounts
 
@@ -27,15 +32,24 @@ This guide enables teams to run their own performance regression testing for upg
 - GitLab.com account with token creation permissions
 - GCP/AWS accounts within your sandbox account
 
+**Not sure if you're ready?** Review the GET and GPT quick start guides above. If you get stuck, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
+
 ## Quick Decision Tree
 
-**Which test configuration should I use?**
+**Which Reference Architecture should I use?**
+→ Use 10k unless you have a specific reason not to (see [1.2 Choose Your Reference Architecture](#12-choose-your-reference-architecture))
 
+**Which test configuration should I use?**
 → Use `60s_200rps.json` - aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 
-**When should I involve Performance Enablement?**
+**Where do I get the test image?**
+→ Ask the team responsible for the change (see [1.3 Identify Your Test Image](#13-identify-your-test-image))
 
-→ See [Escalation Criteria](#escalation-criteria)
+**Do I need an existing baseline?**
+→ No, you'll run your own in Phase 3 (see [1.4 Prepare for Baseline Testing](#14-prepare-for-baseline-testing))
+
+**When should I involve Performance Enablement?**
+→ See [When to Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement)
 
 ## Step-by-Step Process
 
@@ -43,61 +57,67 @@ This guide enables teams to run their own performance regression testing for upg
 
 #### 1.1 Define What You're Testing
 
-Before you start building environments, be clear about your testing scope. Are you looking for a full su
+Your team should already understand what you're testing and why (you built it). Document it in an issue:
 
-**Consider these dimensions:**
+- What component/feature is being tested
+- What change is being evaluated (e.g., Rails 7.2 upgrade, Ruby 3.3 upgrade)
+- Expected impact areas (API response times, throughput, memory usage)
 
-- **Component level**: Are you testing a framework upgrade (Rails, Ruby), a library update, or a new feature?
-- **Feature level**: Are you testing a specific feature's performance (e.g., Duo Agents, Geo)?
-- **Infrastructure level**: Are you testing a database upgrade (PostgreSQL), caching layer changes, or other infrastructure?
-
-**If you're unsure about scope:**
-
-Your team should understand what components you're testing since you built them. If you need help defining what performance tests to run or how to test a new component, [escalate to Performance Enablement](#escalation-criteria).
+**If you're unsure about scope**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement) before proceeding.
 
 #### 1.2 Choose Your Reference Architecture
 
-Decide which Reference Architecture size to use for your test environment.
+**Use the [10k Reference Architecture](https://docs.gitlab.com/administration/reference_architectures/10k_users/)** unless you have a specific reason not to.
 
-**Default approach**: Use the [10k Reference Architecture](https://docs.gitlab.com/administration/reference_architectures/10k_users/) unless you have a specific reason not to. It provides a good balance and is well-documented.
+The 10k architecture provides:
 
-**Choose a different size if:**
+- Good balance between complexity and resource usage
+- Well-documented and tested
+- Aligns with published performance benchmarks
+- Sufficient HA components for realistic testing
 
-- **3k or smaller**: Testing components that don't require full HA setup (load balancers, multiple replicas)
-- **25k or larger**: Testing components heavily used at scale or when you need production-like load
-- **Geo or specialized features**: Use an architecture that includes those components (e.g., Geo setup for testing Geo performance)
+**Use a different size only if:**
+
+- **Testing a component that doesn't need HA** → Use 3k
+- **Testing at production scale** → Use 25k or larger
+- **Testing Geo or specialized features** → Use appropriate architecture (e.g., Geo setup)
+
+**If unsure**: Default to 10k.
 
 #### 1.3 Identify Your Test Image
 
-Determine where to get the image you want to test. The team responsible for the change should know where images are available.
+**The team responsible for the change should provide the image URL.** This is their responsibility, not yours.
 
-**Common image sources:**
+**Common image sources** (for reference):
 
-- **Nightly builds**: [packages.gitlab.com/gitlab](https://packages.gitlab.com/gitlab) - latest nightly builds
-- **MR artifacts**: Check the MR pipeline for job artifacts containing the omnibus package
-- **Master pipeline**: Latest successful builds from the master branch
+- **MR artifacts**: Check the MR pipeline for job artifacts
+- **Nightly builds**: [packages.gitlab.com/gitlab](https://packages.gitlab.com/gitlab)
+- **Master pipeline**: Latest successful builds
 - **Release candidates**: Pre-release builds for upcoming versions
-- **Docker Hub**: [hub.docker.com/u/gitlab](https://hub.docker.com/u/gitlab) - published Docker images
+- **Docker Hub**: [hub.docker.com/u/gitlab](https://hub.docker.com/u/gitlab)
 
 **Document:**
 
 - Image URL or location
-- Any authentication requirements (tokens, credentials)
-- Version/commit information for reference
+- Version/commit information
+- Any authentication requirements
 
-#### 1.4 Check for Existing Baselines
+#### 1.4 Prepare for Baseline Testing
 
-A baseline is a performance test run against your environment *without* the change you're testing. You need a baseline to compare your results against.
+You'll run a baseline test in Phase 3 (before applying the upgrade). This establishes your comparison point.
 
-**Baseline sources (in order of preference):**
+**What is a baseline?** A baseline is a performance test run against your environment *without* the change you're testing. You compare your post-upgrade results against this baseline.
 
-1. **Reference Architecture benchmarks**: Check the [published benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest) for your chosen architecture
-2. **Previous test runs**: If someone tested a similar change recently, their baseline might be relevant
-3. **Run your own baseline**: If no existing baseline fits your needs, you'll run one as part of Phase 3
+**Optional**: If an existing baseline is available that matches your environment exactly, you can use it instead. Check:
 
-**Note**: The baseline should be as close as possible to your test version (same framework versions, same infrastructure) to isolate the impact of your specific change.
+- [Published Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest)
+- Previous test runs from your team
 
-#### 1.5 Set Up Your GCP Project
+**Important**: Your baseline must be as close as possible to your test version (same framework versions, same infrastructure) to isolate the impact of your specific change.
+
+### Phase 2: Environment Setup (1-2 days)
+
+#### 2.1 Set Up Your GCP Project
 
 Prepare your GCP environment for building test infrastructure.
 
@@ -108,7 +128,7 @@ Prepare your GCP environment for building test infrastructure.
 - Verify you have permissions to create VMs and networks
 - Note your project ID for later configuration steps
 
-#### 1.6 Prepare GET Configuration
+#### 2.2 Prepare GET Configuration
 
 Get your GitLab Environment Toolkit configuration ready.
 
@@ -122,21 +142,19 @@ Get your GitLab Environment Toolkit configuration ready.
   - Any custom variables or settings
 - Document your configuration for reference
 
-### Phase 2: Environment Setup (1-2 days)
-
-#### 2.1 Deploy Baseline Environment
+#### 2.3 Deploy Baseline Environment
 
 - Build 10k environment with current/baseline image
 - Verify Ruby/framework versions match expectations
 - Document environment details
 
-#### 2.2 Seed with Performance Data
+#### 2.4 Seed with Performance Data
 
 - Load horizontal data using GPT data loader
 - Verify data loaded successfully
 - Note any issues or customizations needed
 
-#### 2.3 Provision Test VM
+#### 2.5 Provision Test VM
 
 - Create test VM in same region/zone as 10k environment
 - Minimize latency between test VM and environment
@@ -195,19 +213,19 @@ Get your GitLab Environment Toolkit configuration ready.
 **Green (On Track)**
 
 - Metrics within published thresholds
-- No significant regressions vs baseline
+- No significant regressions vs baseline (< 5% difference)
 - Performance stable or improved
 
 **Yellow (Needs Attention)**
 
-- Metrics slightly above thresholds
-- Minor regressions vs baseline
+- Metrics slightly above thresholds (5-10% over)
+- Minor regressions vs baseline (5-10% slower)
 - Investigate root cause, may need optimization
 
 **Red (Escalate)**
 
-- Metrics significantly above thresholds
-- Major regressions vs baseline
+- Metrics significantly above thresholds (> 10% over)
+- Major regressions vs baseline (> 10% slower)
 - Escalate to Performance Enablement for deeper analysis
 
 ## Common Issues & Troubleshooting
@@ -243,14 +261,13 @@ Get your GitLab Environment Toolkit configuration ready.
 - Destroy environments immediately after testing
 - Consider running tests sequentially rather than parallel if budget is tight
 
-## Escalation Criteria
+## When to Escalate to Performance Enablement
 
 Contact Performance Enablement if:
 
-- **GET setup issues**: Environment won't deploy after troubleshooting
-- **Test framework changes**: Need to modify GPT for new components
-- **Results interpretation**: Unclear if results indicate real regression
-- **Unexpected metrics**: Results don't match expectations and you need expert analysis
+- **GET setup issues**: Environment won't deploy after checking [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md) and [troubleshooting section](#common-issues--troubleshooting)
+- **Test framework changes**: Need to modify GPT for new components or test scenarios
+- **Results interpretation**: Results don't match expectations and you need expert analysis
 - **Custom testing**: Need performance testing for components not in standard suite
 
 **How to escalate**: Create an issue in [quality-engineering/team-tasks](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks) with:
