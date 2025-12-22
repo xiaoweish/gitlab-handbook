@@ -305,6 +305,16 @@ that have caused us flakiness include:
 For more details, see the list with example issues in our
 [unhealthy tests](https://docs.gitlab.com/ee/development/testing_guide/unhealthy_tests.html) documentation.
 
+**Automated Flaky Test Detection**
+
+The most impactful flaky tests are automatically detected and reported directly to the Engineering Manager of the team which owns the `feature_category` of the test.
+
+See [Automated Reporting of Top Flaky Test Files](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files).
+
+To see which tests already have been identified as a top flaky test, view all [top flaky test file issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) in the `test-failure-issues` project.
+
+When you identify a flaky test during pipeline triage that hasn't already been auto-detected, follow the quarantine process below.
+
 See [Quarantine Process - Quick Reference](quarantine-process.md)
 
 For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
