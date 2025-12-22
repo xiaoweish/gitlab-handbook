@@ -451,6 +451,25 @@ In Maven clients world, digests (`sha1`, `md5`) [have an important role to play]
 
 We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`maven_packages` and `maven_versions`) to ease this access pattern.
 
+#### Query examples
+
+- Get package version for a given repository id and package name.
+
+  ```sql
+  SELECT mv.*
+  FROM maven_versions mv
+  JOIN maven_packages mp ON mv.maven_package_id = mp.id
+  WHERE mp.maven_repository_id = 123 AND mp.group_id = 'com.example' AND mp.artifact_id = 'myapp' AND mv.version = '1.0.0';
+  ```
+
+- Get a file given a version id and filename.
+
+  ```sql
+  SELECT mf.*
+  FROM maven_files mf
+  WHERE mf.maven_version_id = 456 AND mf.file_name = 'myapp-1.0.0.jar';
+  ```
+
 ### Maven virtual repositories
 
 ```mermaid
@@ -539,25 +558,6 @@ erDiagram
   FROM maven_virtual_local_cache_entries
   WHERE maven_virtual_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
   LIMIT 1;
-  ```
-
-#### Query examples
-
-- Get package version for a given repository id and package name.
-
-  ```sql
-  SELECT mv.*
-  FROM maven_versions mv
-  JOIN maven_packages mp ON mv.maven_package_id = mp.id
-  WHERE mp.maven_repository_id = 123 AND mp.group_id = 'com.example' AND mp.artifact_id = 'myapp' AND mv.version = '1.0.0';
-  ```
-
-- Get a file given a version id and filename.
-
-  ```sql
-  SELECT mf.*
-  FROM maven_files mf
-  WHERE mf.maven_version_id = 456 AND mf.file_name = 'myapp-1.0.0.jar';
   ```
 
 ### Node (NPM) Repositories
@@ -781,7 +781,6 @@ The blob storage schema is designed to make organization-level storage usage cal
 Thus, calculating storage usage for a given organization is a matter of summing the size of its blobs listed in `blob_storage_blobs`.
 
 A separate ADR will describe storage usage calculation and attribution in more detail. This ADR focuses on the database primitives that facilitate those calculations and the rationale behind them.
-
 
 ### Query examples
 
