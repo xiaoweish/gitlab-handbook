@@ -334,6 +334,14 @@ The following sections describe many possible paths to performing organization d
 
 The current direction is the [Geo-leveraged migration process](#geo-leveraged-migration-process).
 
+### Dependencies
+
+1. Ensure that Cells has the same secret keys as Legacy Cell. This is because
+   secrets rotation/re-encryption is not yet implemented.
+1. Ensure that the orgnization in question is isolated.
+   We need an organization to be isolated so that we have certainty that
+   migrating that org will not lead to data loss.
+
 ### Geo-leveraged migration process
 
 This approach repurposes existing Geo replication infrastructure to handle organization migration. By configuring the destination cell as a temporary Geo secondary site, we can leverage proven replication mechanisms while minimizing custom development.
