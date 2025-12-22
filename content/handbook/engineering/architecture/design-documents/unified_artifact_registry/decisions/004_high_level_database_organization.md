@@ -19,7 +19,7 @@ The Unified Artifact Registry needs a database organization that takes into acco
 - **Different access patterns**: Artifact management clients will use their own protocol which is highly different from a format to another.
 - **Scalability**: Artifacts storage can quickly go into thousands of rows stored.
 - **Performance**: Given the two previous points, we still want to maintain fast execution times on read queries which will be the vast majority of the operations.
-- **Previous pitfalls**: The current container and package registry data organization is showing some cracks ([example](https://gitlab.com/groups/gitlab-org/-/work_items/16000)) that we will avoid here.
+- **Previous pitfalls**: The current container and package registry data organization is showing some cracks ([example](https://gitlab.com/groups/gitlab-org/-/work_items/16000), [example](https://gitlab.com/groups/gitlab-org/-/epics/9415)) that we will avoid here.
 
 Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
@@ -33,7 +33,7 @@ We have three areas of data:
 
 - Organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
 - Artifact format level tables repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
-- [Blob storage level tables](#blob-storage). Handles the actual data storage.
+- [Blob storage level tables](#blob-storage). Handles the actual storage metadata.
 
 ### Lifecycle Policies and Access Rules
 
@@ -210,9 +210,9 @@ erDiagram
     ContainerImages ||--o{ ContainerTags : "has many"
     ContainerTags ||--|| ContainerManifests : "has one"
     ContainerBlobs ||--|| BlobStorageAttachments : "has one"
-    ContainerManifests ||--|| BlobStorageAttachments : "has one"
-    ContainerManifestChildren ||--|| ContainerManifests : "has one (parent_id)"
-    ContainerManifestChildren ||--|| ContainerManifests : "has one (child_id_id)"
+    ContainerManifests ||--o{ ContainerBlobs : "has many"
+    ContainerManifestRelationships ||--|| ContainerManifests : "has one (parent_id)"
+    ContainerManifestRelationships ||--|| ContainerManifests : "has one (child_id)"
 
     ContainerRepositories {
         bigint organization_id FK "NOT NULL"
@@ -242,7 +242,7 @@ erDiagram
         boolean soft_deleted "NOT NULL"
     }
 
-    ContainerManifestChildren {
+    ContainerManifestRelationships {
         bigint container_image_id FK "NOT NULL"
         bigint parent_container_manifest_id FK "NOT NULL"
         bigint child_container_manifest_id FK "NOT NULL"
@@ -259,7 +259,7 @@ erDiagram
 - **ContainerImages**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
 - **ContainerBlobs**: Stores individual content-addressable layers and configuration objects that comprise container images.
 - **ContainerManifests**: Represents the image manifest that describes the configuration and layers for a specific image version.
-- **ContainerManifestChildren**: Handles the multi arch manifests situation where a parent manifest can reference multiple children manifests.
+- **ContainerManifestRelationships**: Handles Docker manifest lists and OCI indexes (such as for multi-architecture images) where a parent manifest can reference multiple other manifests.
 - **ContainerTags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
 - **BlobStorageAttachments**: See [Blob storage](#blob-storage) section for details.
 
@@ -518,11 +518,15 @@ This approach also unlocks a very clear situation for engineers working on each 
 
 5. **Blob storage isolation provides re-usability**: Blob storage tables are not tied to the Unified Artifact Management feature that we describe here. As such, this part can be re-used for file uploads needs in other areas.
 
+6. **Efficient storage accounting**: Organization-scoped deduplication and a deduplicated blob records per organization make organization-level storage usage queries simple and efficient.
+
 ### Negative
 
-1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given organization leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats.
+1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given organization leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats. Specialized views may be need to efficiently support these workflows.
 
 2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
+
+3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived via joins from format-specific tables through `BlobStorageAttachments` to `BlobStorageBlobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
 
 ## Alternatives
 
