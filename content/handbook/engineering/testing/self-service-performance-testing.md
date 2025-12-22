@@ -5,29 +5,27 @@ description: Guide for teams to independently run performance regression testing
 
 ## Overview
 
-This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support. Based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) testing.
+This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support. Based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) upgrade testing.
 
 ## When to Use This Guide
 
-- Testing major framework or language upgrades for performance regressions
+- Testing major upgrades for performance regressions
 - Validating performance before infrastructure changes
-- When Performance Enablement bandwidth is limited
-- Teams with GET and GPT experience
 
 ## Prerequisites
 
 ### Skills Required
 
 - Experience deploying GitLab Environment Toolkit (GET) reference architectures
-- Familiarity with GPT (GitLab Performance Tool) data loading
+- Familiarity with GPT (GitLab Performance Tool) data loading and running tests
 - Basic understanding of performance testing concepts
-- Comfort with GCP, Terraform, and Ansible
+- Comfort with GCP/AWS, Terraform, and Ansible
 
 ### Access & Accounts
 
 - Access to [GitLab Sandbox](https://gitlabsandbox.cloud/login) (available to most GitLab employees)
 - GitLab.com account with token creation permissions
-- GCP project within your sandbox account
+- GCP/AWS accounts within your sandbox account
 
 ## Quick Decision Tree
 
@@ -37,7 +35,7 @@ This guide enables teams to run their own performance regression testing for upg
 
 **When should I involve Performance Enablement?**
 
-→ See [Escalation Criteria](#escalation-criteria)s
+→ See [Escalation Criteria](#escalation-criteria)
 
 ## Step-by-Step Process
 
@@ -45,7 +43,7 @@ This guide enables teams to run their own performance regression testing for upg
 
 #### 1.1 Define What You're Testing
 
-Before you start building environments, be clear about your testing scope. You should already know why you're running this test (e.g., validating a Rails upgrade, testing a new feature's performance impact).
+Before you start building environments, be clear about your testing scope. Are you looking for a full su
 
 **Consider these dimensions:**
 
