@@ -307,11 +307,11 @@ Users can send an Email OTP code to any [secondary email address](https://docs.g
 
 #### Lost Email Accounts
 
-If a user has lost access to their email address(es) and cannot complete Email OTP, follow the [Lost Email Account workflow](https://handbook.gitlab.com/handbook/support/workflows/lost_emails/).
+If a user has lost access to their email address(es) and cannot complete Email OTP, follow the [Lost Email Account workflow](/handbook/support/workflows/lost_emails/).
 
 #### Support Intervention for missing Email OTP code emails
 
-If a user has access to their email address(es) but is not receiving the Email OTP codes, follow the steps in [Checking Mailgun logs](https://handbook.gitlab.com/handbook/support/workflows/confirmation_emails/#checking-mailgun-logs) and [How to see or resend emails in Mailgun](https://handbook.gitlab.com/handbook/support/workflows/confirmation_emails/#how-to-see-or-resend-emails-in-mailgun).
+If a user has access to their email address(es) but is not receiving the Email OTP codes, follow the steps in [Checking Mailgun logs](/handbook/support/workflows/confirmation_emails/#checking-mailgun-logs) and [How to see or resend emails in Mailgun](/handbook/support/workflows/confirmation_emails/#how-to-see-or-resend-emails-in-mailgun).
 
 #### Investigating blocked API endpoints
 
@@ -348,8 +348,8 @@ Support can delay Email OTP enforcement for paid users who complete identity ver
 3. Determine delay duration - 1 to 90 days is acceptable.
 4. If multiple users require delay, collect all user IDs.
    1. Ensure these IDs all belong to the paid account.
-   2. Ensure all already had email_otp_required_after set.
+   2. Ensure all already had `email_otp_required_after` set.
 5. Request peer review in #support_gitlab-com
-6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set email_otp_required_after to the agreed future date for all applicable users.
+6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set `email_otp_required_after` to the agreed future date for all applicable users.
 
 <!--template sourced from https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Default.md-->
