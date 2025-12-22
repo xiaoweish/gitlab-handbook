@@ -69,6 +69,17 @@ UX is led by discipline leaders who report to Jonah Sterling, Chief Design Offic
 
 Learn more about [Upstream Studios leadership](/handbook/upstream-studios/#leadership).
 
+UX Week in Review
+
+The UX Week in Review is an asynchronous document that includes important updates for everyone in the UX department. This doc is editable by anyone at GitLab and everyone can contribute.
+Reminders are sent out weekly in the #ux Slack channel to add and read updates. UX Managers will receive a monthly reminder in the #ux_leadership Slack channel to add project updates from across their team.
+
+## UX Talent Assessment
+
+In UX, we utilize [performance factor worksheets](https://drive.google.com/drive/folders/1KgmIt7Umm0XH2-74jMBpOl67Yko1t2uK) (**🔒 internal only**) as a way to facilitate talent assessment and growth conversations between manager and their direct reports. These worksheets are available in Google Sheets format and the spreadsheets include tabs for a mid-year and year-end review, as well as a tab to list Achievement, Strengths, and Opportunities throughout the year.
+
+It is strongly encouraged for each team member to have their own worksheet created at the start of the fiscal year so that it can be used as a tool throughout the entire year.
+
 ## Meet some of our team members
 
 - [Jacki Bauer](https://gitlab.com/jackib) - Senior Manager of Product Design
