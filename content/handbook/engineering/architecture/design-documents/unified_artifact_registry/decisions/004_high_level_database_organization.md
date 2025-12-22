@@ -231,7 +231,7 @@ erDiagram
         string digest "NOT NULL"
         string media_type "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
-        boolean soft_deleted "NOT NULL"
+        timestamp soft_deleted_at "nullable"
     }
 
     ContainerManifests {
@@ -239,7 +239,7 @@ erDiagram
         string digest "NOT NULL"
         string media_type "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
-        boolean soft_deleted "NOT NULL"
+        timestamp soft_deleted_at "nullable"
     }
 
     ContainerManifestRelationships {
@@ -324,7 +324,7 @@ erDiagram
     MavenFiles {
         bigint maven_version_id FK "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
-        boolean soft_deleted "NOT NULL"
+        timestamp soft_deleted_at "nullable"
     }
 ```
 
@@ -398,7 +398,7 @@ erDiagram
         bigint npm_version_id FK "NOT NULL"
         string file_name "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
-        boolean soft_deleted "NOT NULL"
+        timestamp soft_deleted_at "nullable"
     }
 ```
 
@@ -469,11 +469,26 @@ To understand the above approach, it is important to understand the challenges o
 
 On one side, we can have one or many attachments that are deleted as part of parent objects being destroyed (a package being destroyed or a cleanup policy being executed and removing hundreds of files).
 
-On the other side, we can't simply remove records from the blobs table as they reference a file on object storage. As such, we need a cleanup task that will take the blob record remove it and also remove the file on object storage. This can't be done by the database. We need a database callback that will be implemented as a background process.
+On the other side, we can't simply remove records from the blobs table as they reference a file on object storage. As such, we need a cleanup task that will take the blob record remove it and also remove the file on object storage. This can't be done by the database. We need a callback that will be implemented as a background process.
 
-Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
+Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role: it records the usage of a given blob. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
-This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `BlobStorageAttachments` record.
+Even though we have `attachment_counts` on the `BlobStorageBlobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where there value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is way we need accurate usage tracking and the `BlobStorageAttachments` table provides that.
+
+This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `BlobStorageAttachments` record. From that point, everything else is taken care by the blob storage part.
+
+### Storage usage calculation
+
+The blob storage schema is designed to make organization-level storage usage calculations and attribution both accurate and efficient:
+
+- Blobs (and attachments) are scoped by `organization_id`, and deduplication happens **within** an organization only (see [ADR-002](002_organization_scoped_storage_deduplication.md)).
+- `BlobStorageBlobs` has **one row per unique stored blob per organization**: for a given `organization_id`, each physical object in object storage is represented once.
+- Physical blobs and `BlobStorageBlobs` records are cleaned up asynchronously when they lose all attachments (via the [cleanup process](#cleanup-tasks)), so `BlobStorageBlobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
+
+Thus, calculating storage usage for a given organization is a matter of summing the size of its blobs listed in `BlobStorageBlobs`.
+
+A separate ADR will describe storage usage calculation and attribution in more detail. This ADR focuses on the database primitives that facilitate those calculations and the rationale behind them.
+
 
 ### Query examples
 
