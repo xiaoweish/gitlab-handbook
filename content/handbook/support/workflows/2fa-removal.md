@@ -287,3 +287,68 @@ click D href "#step-0-validation"
 click F href "#request-for-2fa-removal-initiated-by-the-account-holder"
 click G href "#request-for-2fa-removal-initiated-by-an-enterprise-owner"
 ```
+## **Email One-Time Password (OTP) Enforcement**
+
+### Overview
+
+On GitLab.com, MFA is mandatory for users signing in with a password. Users can satisfy this requirement with App-based TOTP or WebAuthn devices. When neither is configured, users must enter a one-time password sent via email to complete sign-in.
+
+**Intended Side effect:** Password authentication for APIs (Git over HTTPS, Container Registry) will fail; a PAT or alternative authentication mechanism must be used instead.
+
+* https://docs.gitlab.com/topics/git/clone/#clone-using-a-token 
+* https://docs.gitlab.com/user/packages/container_registry/authenticate_with_container_registry/ 
+
+### Self-Service Options
+
+Users can send an Email OTP code to any [secondary email address](https://docs.gitlab.com/user/profile/#add-emails-to-your-user-profile) they have configured on their account.
+
+### Support Intervention for Paid accounts
+
+#### Lost Email Accounts
+
+If a user has lost access to their email address(es) and cannot complete Email OTP, follow the [Lost Email Account workflow](https://handbook.gitlab.com/handbook/support/workflows/lost_emails/).
+
+#### Support Intervention for missing Email OTP code emails
+
+If a user has access to their email address(es) but is not receiving the Email OTP codes, follow the steps in [Checking Mailgun logs](https://handbook.gitlab.com/handbook/support/workflows/confirmation_emails/#checking-mailgun-logs) and [How to see or resend emails in Mailgun](https://handbook.gitlab.com/handbook/support/workflows/confirmation_emails/#how-to-see-or-resend-emails-in-mailgun).
+
+#### Investigating blocked API endpoints
+
+Support can use ElasticSearch logs to find which endpoints and/or user(s) are attempting to use password authentication on now-blocked API endpoints. 
+
+##### Workflow
+
+1. Verify the user meets[ eligibility conditions](https://claude.ai/chat/5efd3ed1-6cc9-416d-b700-6c84776eb4cd#conditions-for-gitlabcom-users)
+2. Complete identity verification using the[ account verification matrix](https://claude.ai/workflows/account_verification.md#account-verification-matrix)
+3. Gather the customer’s top level path(s) and/or username(s)
+4. Visit https://log.gprd.gitlab.net/ and search the last 1-24 hours for
+
+```
+# For a customer:
+json.message : "Gitlab::Auth find_with_user_password succeeded" AND json.path: "acme-co"
+
+# For a user:
+json.message : "Gitlab::Auth find_with_user_password succeeded" AND json.username: "a-username"
+```
+
+1. Increase the search window’s lookback period if required.
+
+#### Support Intervention for Delaying Email OTP
+
+Support can delay Email OTP enforcement for paid users who complete identity verification. Potential scenarios requiring delay:
+
+* API endpoints are blocked by the Email OTP requirement (see above) and they need time to switch to alternative authentication.
+* A customer requests an organization-wide delay for migration planning.
+
+##### Workflow
+
+ 5. Verify the user meets[ eligibility conditions](https://claude.ai/chat/5efd3ed1-6cc9-416d-b700-6c84776eb4cd#conditions-for-gitlabcom-users)
+ 6. Complete identity verification using the[ account verification matrix](https://claude.ai/workflows/account_verification.md#account-verification-matrix)
+ 7. Determine delay duration - 1 to 90 days is acceptable. 
+ 8. If multiple users require delay, collect all user IDs. 
+    1. Ensure these IDs all belong to the paid account.
+    2. Ensure all already had email_otp_required_after set.
+ 9. Request peer review in #support_gitlab-com
+10. File a[ console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set email_otp_required_after to the agreed future date for all applicable users.
+
+<!--template sourced from https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Default.md-->
