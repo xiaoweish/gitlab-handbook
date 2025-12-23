@@ -114,7 +114,7 @@ Comprehensive parental leave to support you during one of life's most important 
 - Flexible scheduling - take all at once or split into up to three segments
 - Runs concurrently with statutory benefits where applicable
 
-**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com
+**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
 
 **Returning to Work:**
 
@@ -122,7 +122,7 @@ Comprehensive parental leave to support you during one of life's most important 
 - Access to Your 4th Trimester coaching program
 - Support through #intheparenthood Slack channel
 
-For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
 
 </details>
 
