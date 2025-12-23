@@ -711,12 +711,14 @@ If you need to change an event from registration to waitlist, or you want to sta
 - Deactivate the `01b Registration` Smart Campaign
 - Activate the `01a Waitlist` Smart Campaign
 - Activate the `01c Waitlist to Registered` Smart Campaign
-You have now activated the waiting list processing. If you need to reactivate Registration, you will deactivate the two Waitlist campaigns, and reactivate `01b Registration`.
+- If you would like to send notification to a registrant if they are unable to be accommodated at an event, activate the `01d Waitlist to Declined` Smart Campaign. If no notification is required, you can still use the `Declined` status and no notification will be sent. You must provide email copy to use this option.
+You have now activated the waiting list processing. If you need to reactivate Registration, you will deactivate the Waitlist campaigns, and reactivate `01b Registration`.
 
-### Moving from Waitlist to Registered - Owned Event, Workshop, Webcasts
+### Moving from Waitlist - Owned Event, Workshop, Webcasts
 
-Use these instructions to move people from the waiting list to Registered.
+Use these instructions to move people from the waiting list to Registered or Declined.
 
+Waitlist > Registered
 - Click on the Marketo program (the name of the campaign)
 - Click on `Members`
 - Change the filter to `Waitlisted`
@@ -725,6 +727,15 @@ Use these instructions to move people from the waiting list to Registered.
 - Select `Registered`
 Once you click `Registered`, the status will change and the `01c Waitlist to Registered` Smart Campaign will send the Registration Confirmation email.
 
+Waitlist > Declined
+- Click on the Marketo program (the name of the campaign)
+- Click on `Members`
+- Change the filter to `Waitlisted`
+- Click on the person/people you would like to move to Registered. They will highlight when they are selected.
+- Click on `Change Status`
+- Select `Declined`
+Once you click `Declined`, the status will change and if activated, the `01d Waitlist to Declined` Smart Campaign will send the notification email. Note that you must provide email copy if you would like a notification to be sent.
+
 ### Post Event Processing for Waitlisted Members - Owned Event, Workshop, Webcasts
 
 In the situations where you have an event that had the waitlist feature turned on and you had hit capacity, follow these steps to process waitlisted leads. After you've processed the No Show + Attended leads you will need to process the Waitlisted leads since they technically are neither `Attended` or `No Show`. The important thing here is that we don't want them receiving follow-up emails for No Show or Attended. Please follow these steps to ensure no emails are sent and interesting moments and behavior scores are updated.
@@ -732,12 +743,14 @@ In the situations where you have an event that had the waitlist feature turned o
 - Click on the Marketo program (the name of the campaign)
 - Navigate to the `Campaigns Folder`
 - Navigate to the `01c Waitlist to Registered` campaign.
-- Click into the Flow Steps and remove step 1 `Send Email` (Registration Confirmation email) to avoid sending communication.
+- Navigate to "Schedule" and click `Deactivate`
+- Navigate to the `01d Waitlist to Declined` campaign.
+- Navigate to "Schedule" and click `Deactivate`. Only do this if the campiagn is currently active. If the button says `Activate`, do nothing here.
 - Navigate back to the `Member list` for the event.
 - Filter Status to `waitlisted` or click on the person/people you would like to move to Registered. They will highlight when they are selected.
 - Click on `Change Status`
 - Select `Registered`
-Once you click `Registered`, the status will change and the `01c Waitlist to Registered` Smart Campaign will now update the `Interesting Moments` & `behavior score` and NOT send the Registration Confirmation email. After this is complete and they are moved to a registered stats, we can still send them a follow up email, based on the registered status. You will need to complete a no show, attended, and registered (all separate copy) email issues.
+Once you click `Registered`, the status will change and the `Interesting Moments` & `behavior score` will be updated and NO Registration Confirmation email will be sent. After this is complete and they are moved to a registered stats, we can still send them a follow up email, based on the registered status. You will need to complete a no show, attended, and registered (all separate copy) email issues.
 
 ### Setting up a controller Marketo program for a muti-day event
 
