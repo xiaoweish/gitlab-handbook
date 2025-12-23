@@ -26,7 +26,7 @@ If you see deactivated items older than 6 months, you are good to delete them. R
 
 #### Unused macros
 
-This is a bit more involved and takes more time. You will start by generating a list of macros that have no been used in 30 days ([Seeing macro usage information](../docs/zendesk/macros#seeing-macro-usage-information)).
+This is a bit more involved and takes more time. You will start by generating a list of macros that have no been used in 30 days ([Seeing macro usage information](../zendesk/macros#seeing-macro-usage-information)).
 
 With that list, you will create an issue in the correct tracker:
 
@@ -62,7 +62,7 @@ Make sure to replace the list with the list of actual macro names (and that the 
 
 After creation, make sure to create a SWIR item for this issue.
 
-After two weeks, take the list of checked boxes and go deactivate those macros ([see Macros workflow](./zendesk/macros/#deactivating-a-macro)).
+After two weeks, take the list of checked boxes and go deactivate those macros ([see Macros workflow](../zendesk/macros/#deactivating-a-macro)).
 
 ### Organization Fields
 

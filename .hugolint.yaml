@@ -30,4 +30,4 @@ exclude:
  - pattern: '^/handbook/engineering/?#'
 
 # jcolyer temp for https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/776
- - pattern: '^/handbook/security/customer-support-operations/zendesk/'
+ - pattern: '^/handbook/security/customer-support-operations/'
