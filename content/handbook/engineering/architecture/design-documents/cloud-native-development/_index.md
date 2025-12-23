@@ -113,7 +113,7 @@ these goals because collaboration with component owners is difficult.
 ### Decisions
 
 
-- [002: Implement Service Runtime based on Docker API](decisions/002_containerized_service_runtime.md)
+- [002: Containerized Service Runtime](decisions/002_containerized_service_runtime.md)
 
 We propose a three-phase approach to future-proof development of the
 GitLab application using GDK:

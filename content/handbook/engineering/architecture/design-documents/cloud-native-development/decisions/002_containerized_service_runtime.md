@@ -25,7 +25,7 @@ for several reasons, detailed in the referenced closing statement.
 
 ## Decision
 
-Services, which are not to receive code-changes can be started in a containerized mode using a [container runtime]([Service Runtimes](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cloud-native-development/phases/1-modularization/#service-runtime-types) .
+Services, which are not to receive code-changes can be started in a containerized mode using a [container runtime](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cloud-native-development/phases/1-modularization/#service-runtime-types).
 
 ## Consequences
 
