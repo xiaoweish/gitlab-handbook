@@ -194,7 +194,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 ### Phase 2: MR-Level Integration
 
 1. **Leverage Existing CI/CD Resources**
-   * Utilize existing CI/CD review apps or CNG instances rather than spinning up new environments
+   * Utilize existing CI/CD CNG instances rather than spinning up new environments
    * Execute Sitespeed tests after E2E tests complete on the same environment
    * Consider building dedicated environments with CNG orchestrator if sharing with E2E tests introduces result variability
 2. **Baseline Establishment**
@@ -234,7 +234,7 @@ Leverage and integrate with the existing GitLab Browser Performance Testing (GBP
 ### Environment Strategy
 
 1. **MR Testing**:
-   * Use existing review apps or CNG instances after E2E tests complete
+   * Use existing CNG instances after E2E tests complete
    * Test against a controlled, consistently seeded environment
    * Compare directly against master branch baseline on the same environment type
    * Leverage dynamic baselines from the Performance Results Datastore
