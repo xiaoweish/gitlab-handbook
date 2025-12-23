@@ -12,6 +12,7 @@ The SaaS Health Review is a set of regular meetings where the teams responsible 
 
 - **Meeting Owner**: Engineering Manager in Production Engineering or Dedicated
 - **Audience**: Development Teams
+- **Dashboard**: [SaaS Health Dashboard](https://saas-health-83948d.gitlab.io/)
 
 The purpose of the meeting is to review incidents from that week and discuss critical time-bound problems.
 
