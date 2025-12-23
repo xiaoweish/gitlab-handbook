@@ -118,29 +118,28 @@ Responses are visible only to the Engineering Leadership team (CTO direct report
 
 ### Twice Annual Process
 
-Below is the timeline for FY26:
+Below is the timeline for FY27:
 *Please note that the Calibration timeline for Senior Director+ promotions will differ slightly from the timelines indicated above, as Senior Director+ promotions are calibrated twice per year at the [E-group offsite](/handbook/company/offsite/#schedule).*
-
-### FY26-Q4 (Nov 1)
-
-Below are the dates for the FY26-Q4 promotion cycle:
-
-- Aug 1-15: Team members prepare & submit [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing)
-- Aug 18-29: Managers review team member promotion document & conducts discussion with team member
-- Sep 1: **DEADLINE** - All manager promotion nominations must be submitted in Workday
-- Sep 2-30: Promotion calibration sessions and promotion approvals
-- Oct 3: Compensation grid opens in Workday (promotion approval required prior to opening process in Workday)
-- Oct 3-10: Dir+ enters compensation amount in grid
-- Oct 13-20:  eGroup / PBP comp approvals
-- Oct 21-27:  Final approvals + statement generation in Workday
-- Oct 28-31: Team member communication window
-- Nov 1: Promotions go live! 🎉
-
-Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q2 (May 1)
 
-Status: Dates are to be determined and posted.  Check back!
+Below is the timeline for the FY26-Q2 promotion cycle:
+
+**PROMOTION NOMINATION PREPARATION & SUBMISSION**
+
+- **Jan 12-30**: Managers and team members meet to discuss promotion readiness; if aligned on business need and individual readiness, collaborate to prepare [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing) form for manager submission by Jan 30
+- **Jan 30**: DEADLINE - All manager promotion nominations must be submitted in Workday
+- **Feb 2-27**: Promotion calibration sessions and promotion approvals
+
+**COMPENSATION/ ACR PLANNING (tentative schedule)**
+- **Week of Mar 23**:  ACR opens to planners (promotion approval required prior to opening process in Workday)
+- **Mar 23 - April 3**: Planners enters compensation amount in grid
+- **April 9-13**: eGroup / PBP comp approvals
+- **April 21**: Statement generation in Workday
+- **April 21-30**: Team member communication window
+- **May 1**: Promotions go live!
+
+*Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q4 (Nov 1)
 
