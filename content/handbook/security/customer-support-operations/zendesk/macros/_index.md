@@ -1,7 +1,7 @@
 ---
 title: 'Macros'
 description: 'Documentation on Zendesk macros'
-date: 2025-12-10
+date: 2025-12-23
 aliases:
 - '/handbook/security/customer-support-operations/docs/zendesk/macros/'
 - '/handbook/security/customer-support-operations/workflows/zendesk/macros/'
@@ -171,7 +171,7 @@ To get a [simple macro](#simple-vs-advanced-macros) created, you would utilize t
 - [Zendesk Global](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22784239213084&tf_22783439650716=custsuppops_ir_category_create_macro)
 - [Zendesk US Government](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826926738708&tf_41825819758484=custsuppops_ir_category_create_macro)
 
-Once the form is filled out and the request submitted, the [ticket processor](/handbook/jason_temp/gitlab/ticket-processor) will use the information provided to create your simple macro.
+Once the form is filled out and the request submitted, the ticket processor will use the information provided to create your simple macro.
 
 If a managed content file is needed for the macro (i.e. the macro will makes a comment) and one does not already exist, a file will be created for you in the managed content repo.
 
@@ -185,7 +185,7 @@ For the creation of an [advanced macro](#simple-vs-advanced-macros), please crea
 
 To edit the comment wording in a macro, you will modify the corresponding file in the managed content repo. Once merged to the `master` branch, it will then sync to the Zendesk instance (via the sync repo).
 
-### Changing title, restrictions, non-comment wording actions, etc.
+### Changing title, restrictions, non-comment wording actions, and so on
 
 To change anything else in a macro, please create a [Feature Request issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) (as it will require manual intervention by the Customer Support Operations team).
 
@@ -273,15 +273,19 @@ To deactivate a macro, you will need to create a MR in the sync repo. In this MR
 1. Modify the value of the `active` attribute to `false`
 1. Change the value of `actions` to the following:
    - For Zendesk Global:
+
      ```yaml
      - field: 'brand_id'
        value: 'GitLab Support'
      ```
+
    - For Zendesk US Government:
+
      ```yaml
      - field: 'brand_id'
        value: 'GitLab'
      ```
+
 1. Change the value of the `contains_managed_content` attribute to `false`
 
 After a peer reviews and approves your MR, you can merge the MR (which will have the changes synced to the Zendesk instance).
