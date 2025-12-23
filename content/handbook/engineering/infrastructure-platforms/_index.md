@@ -305,6 +305,10 @@ The call is recorded to the [Infrastructure Platforms Leads Demo Unfiltered Play
 While the intention is for the call to be made public on GitLab Unfiltered, the default is for it to be published as private.
 At the end of the call, a quick vote is held between the attendees and if all agree that the content is #SAFE, it can be published as public.
 
+##### SaaS Health Review
+
+Engineering Managers from Infrastructure Platforms lead regular calls regarding SaaS Health. For more information, view the [SaaS Health Review page](./saas-health-review.md).
+
 ### Requests for Help
 
 On the [landing page for getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/), we ask team-members who need assistance to raise Requests for Help using standard templates.
