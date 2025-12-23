@@ -115,8 +115,6 @@ Use this checklist to ensure comprehensive milestone planning:
 - [Workflow board](https://gitlab.com/groups/gitlab-org/-/boards/1284221?label_name%5B%5D=devops::package) - Track issue status through the milestone
 - [Triage reports](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues?sort=created_date&state=opened&label_name%5B%5D=devops::package&label_name%5B%5D=triage%20report) - Current bug priorities
 
-Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
-
 ### Style Guidelines and Architectural Standards
 
 To ensure efficient code reviews and maintainer approvals, all contributions must follow our established style guidelines and architectural standards.
@@ -127,13 +125,16 @@ To ensure efficient code reviews and maintainer approvals, all contributions mus
 - Adhere to [Vue.js best practices](https://docs.gitlab.com/ee/development/fe_guide/vue.html)
 - Use [Pajamas Design System](https://design.gitlab.com/) for consistency
 - Follow [accessibility standards](https://docs.gitlab.com/ee/development/fe_guide/accessibility/)
+- Review [multi-version compatibility guidelines](https://docs.gitlab.com/ee/development/multi_version_compatibility/)
 
 #### Backend Development
 
-- Follow [GitLab backend guidelines](https://docs.gitlab.com/ee/development/)
+- Follow [GitLab development guidelines](https://docs.gitlab.com/ee/development/)
 - Adhere to [Ruby style guide](https://docs.gitlab.com/ee/development/backend/ruby_style_guide.html)
 - Use [database best practices](https://docs.gitlab.com/ee/development/database/)
+- Follow [GraphQL API guidelines](https://docs.gitlab.com/development/api_graphql_styleguide/)
 - Follow [API design guidelines](https://docs.gitlab.com/ee/development/api_styleguide.html)
+- Review [multi-version compatibility guidelines](https://docs.gitlab.com/ee/development/multi_version_compatibility/)
 
 #### Container Registry (Go)
 
@@ -145,7 +146,7 @@ To ensure efficient code reviews and maintainer approvals, all contributions mus
 
 - Review [breaking changes and deprecation guidelines](https://docs.gitlab.com/ee/development/deprecation_guidelines/) before implementing breaking changes
 - Follow [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html)
-- Ensure [AppSec review](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html#appsec-review) for security-sensitive changes
+- Ensure [AppSec review](handbook/engineering/devops/package/#AppSec-Review-Process) for security-sensitive changes
 
 ### Developer Workflow and Contribution Process
 
@@ -160,6 +161,8 @@ Before starting development, ensure issues are properly refined:
 - **Milestone assignment**: Ensure the issue is assigned to the correct milestone
 
 Use the [issues needing refinement filter](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=devops::package&label_name%5B%5D=workflow::refinement) to identify work that needs attention.
+
+Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
 
 #### Async Updates
 
