@@ -36,9 +36,9 @@ Before starting, ensure you have:
 
 ## Using This Guide in Your Work
 
-This handbook page provides comprehensive implementation guidance for running performance tests. For a streamlined checklist version, see the [Performance Testing Work Item Template](./performance-testing-work-item-template.md) that you can copy and customize for your specific upgrade testing.
+This handbook page provides comprehensive implementation guidance for running performance tests. For a streamlined checklist version, see the [Performance Testing Work Item Template](./templates/performance-testing-work-item-template.md) that you can copy and customize for your specific upgrade testing.
 
-**How to use these resources together:**
+### How to use these resources together:
 
 1. **Read this handbook page** to understand the full process and implementation details
 2. **Copy the work item template** to track your progress and results
@@ -49,19 +49,24 @@ The handbook page provides the "why" and "how" details, while the work item temp
 
 ## Quick Decision Tree
 
-**Which Reference Architecture should I use?**
+### Which Reference Architecture should I use?
+
 → Use 10k unless you have a specific reason not to (see [1.2 Choose Your Reference Architecture](#12-choose-your-reference-architecture))
 
-**Which test configuration should I use?**
+### Which test configuration should I use?
+
 → Use `60s_200rps.json` - aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 
-**Where do I get the test image?**
+### Where do I get the test image?
+
 → Coordinate with the team responsible for the change (see [1.3 Identify Your Test Image](#13-identify-your-test-image))
 
-**Do I need an existing baseline?**
+### Do I need an existing baseline?
+
 → No, you'll run your own in Phase 3 (see [1.4 Prepare for Baseline Testing](#14-prepare-for-baseline-testing))
 
-**When should I involve Performance Enablement?**
+### When should I involve Performance Enablement?
+
 → See [When to Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement)
 
 ## Step-by-Step Process
@@ -70,7 +75,7 @@ The handbook page provides the "why" and "how" details, while the work item temp
 
 #### 1.1 Define What You're Testing
 
-Your team should already understand what you're testing and why. Document it in an issue:
+Your team should already understand what you're testing and why.
 
 - What component/feature is being tested
 - What change is being evaluated (e.g., Rails 7.2 upgrade, Ruby 3.3 upgrade)
@@ -142,6 +147,7 @@ Prepare your GCP environment for building test infrastructure.
    - Note your project ID (format: `project-name-12345`)
 
 2. Enable required APIs
+
    ```bash
    gcloud services enable compute.googleapis.com
    gcloud services enable storage-api.googleapis.com
@@ -157,11 +163,13 @@ Prepare your GCP environment for building test infrastructure.
    - Create service account (if needed)
    - Download credentials JSON
    - Set GOOGLE_APPLICATION_CREDENTIALS environment variable:
-     ```bash
-     export GOOGLE_APPLICATION_CREDENTIALS=/path/to/credentials.json
-     ```
+
+    ```bash
+    export GOOGLE_APPLICATION_CREDENTIALS=/path/to/credentials.json
+    ```
 
 **Success Criteria:**
+
 - Can list existing VMs: `gcloud compute instances list --project=YOUR_PROJECT_ID`
 - Can create test VMs: `gcloud compute instances create test-vm --project=YOUR_PROJECT_ID`
 - All required APIs are enabled
@@ -173,18 +181,21 @@ Get your GitLab Environment Toolkit configuration ready.
 **Steps:**
 
 1. Clone or reference the Reference Architecture configs
+
    ```bash
    git clone https://gitlab.com/gitlab-org/gitlab-environment-toolkit.git
    cd docs/reference_architectures/10k
    ```
 
 2. Copy the 10k configuration to your working directory
+
    ```bash
    cp -r 10k ~/my-test-environment/
    cd ~/my-test-environment/
    ```
 
 3. Update environment.tf for your GCP project
+
    ```hcl
    variable "gcp_project_id" {
      default = "YOUR_PROJECT_ID"
@@ -201,6 +212,7 @@ Get your GitLab Environment Toolkit configuration ready.
    ```
 
 4. Configure custom image in vars.yaml
+
    ```yaml
    # For custom omnibus packages from MR artifacts
    gitlab_deb_download_url: "{{ lookup('env','GITLAB_UBUNTU_IMAGE') | default('https://gitlab.com/api/v4/projects/14588374/jobs/YOUR_JOB_ID/artifacts/pkg/ubuntu-jammy/gitlab.deb', true)}}"
@@ -212,7 +224,8 @@ Get your GitLab Environment Toolkit configuration ready.
    - Create token with `api` scope
    - Export as environment variable: `export PRIVATE_PROD_TOKEN=your_token`
 
-**Success Criteria:**
+##### Success Criteria
+
 - Configuration files are valid YAML/HCL
 - All required variables are set
 - Token is accessible via environment variable
@@ -227,19 +240,23 @@ Deploy your baseline environment with the current/pre-change image.
 **Steps:**
 
 1. Initialize Terraform
+
    ```bash
    terraform init
    ```
 
 2. Plan the deployment
+
    ```bash
    terraform plan -out=tfplan
    ```
 
 3. Apply the configuration
+
    ```bash
    terraform apply tfplan
    ```
+
    Expected output: Terraform will create VMs, networks, and load balancers. Deployment typically takes 30-45 minutes.
 
 4. Wait for deployment to complete
@@ -247,6 +264,7 @@ Deploy your baseline environment with the current/pre-change image.
    - Check GCP console for VM creation progress
 
 5. Verify deployment
+
    ```bash
    # Check all VMs are running
    gcloud compute instances list --project=YOUR_PROJECT_ID
@@ -260,7 +278,8 @@ Deploy your baseline environment with the current/pre-change image.
    sudo gitlab-ctl status
    ```
 
-**Success Criteria:**
+##### Success Criteria
+
 - All VMs are in RUNNING state
 - Ruby/Rails versions match expectations
 - Can SSH to all nodes
@@ -274,6 +293,7 @@ Load test data using GPT data loader.
 **Steps:**
 
 1. Provision test VM in same region/zone as 10k environment
+
    ```bash
    gcloud compute instances create perf-test-vm \
      --project=YOUR_PROJECT_ID \
@@ -284,6 +304,7 @@ Load test data using GPT data loader.
    ```
 
 2. SSH to test VM and install GPT
+
    ```bash
    gcloud compute ssh perf-test-vm --project=YOUR_PROJECT_ID --zone=us-central1-a
 
@@ -300,7 +321,8 @@ Load test data using GPT data loader.
    - Follow [GPT environment prep documentation](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/environment_prep.md)
    - This creates a large project with many issues, merge requests, and commits
 
-**Success Criteria:**
+##### Success Criteria
+
 - Data loading completes without errors
 - Can verify data in GitLab UI (users, projects, groups created)
 - No timeout or connection errors
@@ -318,10 +340,12 @@ Ensure environment is ready for baseline testing.
    - This task disables rate limits required for performance testing
 
 2. Verify test VM connectivity
+
    ```bash
    # From test VM, verify connectivity to environment
    curl -I https://YOUR_LOAD_BALANCER_IP
    ```
+
    Expected output: HTTP 200 response
 
 3. Document environment details
@@ -331,7 +355,8 @@ Ensure environment is ready for baseline testing.
    - Any custom configurations applied
    - Terraform state file location (for cleanup later)
 
-**Success Criteria:**
+##### Success Criteria
+
 - Rate limits are disabled
 - Test VM can reach environment (HTTP 200 response)
 - All environment details documented
@@ -346,16 +371,19 @@ Execute GPT against your baseline environment to establish comparison metrics.
 **Steps:**
 
 1. SSH to test VM
+
    ```bash
    gcloud compute ssh perf-test-vm --project=YOUR_PROJECT_ID --zone=us-central1-a
    ```
 
 2. Navigate to GPT directory
+
    ```bash
    cd ~/performance
    ```
 
 3. Run baseline test with 60s_200rps configuration
+
    ```bash
    # Use screen to prevent interruption from unstable connections
    screen -S baseline-test
@@ -371,6 +399,7 @@ Execute GPT against your baseline environment to establish comparison metrics.
    ```
 
 4. Monitor test execution
+
    ```bash
    # Reattach to screen
    screen -r baseline-test
@@ -394,7 +423,8 @@ Execute GPT against your baseline environment to establish comparison metrics.
 **Why 60s_200rps.json?**
 This configuration aligns with [Reference Architecture benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k) for the 10k environment, enabling direct comparison with published baselines.
 
-**Success Criteria:**
+##### Success Criteria
+
 - Test completes without fatal errors
 - Results file is generated
 - Metrics are collected in Grafana
@@ -414,6 +444,7 @@ Apply the upgrade to your environment.
    - Coordinate with team responsible for change
 
 2. Apply upgrade to environment
+
    ```bash
    # Example for custom image deployment
    # Update vars.yaml with new image URL
@@ -427,6 +458,7 @@ Apply the upgrade to your environment.
    ```
 
 3. Verify upgrade completion
+
    ```bash
    # SSH to Rails node
    gcloud compute ssh rails-1 --project=YOUR_PROJECT_ID --zone=us-central1-a
@@ -444,7 +476,8 @@ Apply the upgrade to your environment.
    - Monitor logs for errors
    - Verify all services are running
 
-**Success Criteria:**
+##### Success Criteria
+
 - New versions are confirmed running
 - All GitLab services are healthy
 - No errors in logs
@@ -458,11 +491,13 @@ Execute the same test configuration against your upgraded environment.
 **Steps:**
 
 1. SSH to test VM
+
    ```bash
    gcloud compute ssh perf-test-vm --project=YOUR_PROJECT_ID --zone=us-central1-a
    ```
 
 2. Run post-upgrade test
+
    ```bash
    screen -S post-upgrade-test
 
@@ -491,7 +526,8 @@ Execute the same test configuration against your upgraded environment.
    - Note any significant differences
    - Proceed to Phase 4 (Analysis & Results)
 
-**Success Criteria:**
+##### Success Criteria
+
 - Test completes without fatal errors
 - Results file is generated
 - Grafana metrics are exported
@@ -524,20 +560,23 @@ Execute the same test configuration against your upgraded environment.
 
 Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade:
 
-**For Rails/Ruby upgrades:**
+#### For Rails/Ruby upgrades
+
 - API response times (p50, p95, p99)
 - Throughput (requests per second)
 - Error rates
 - Memory usage
 - CPU utilization
 
-**For database upgrades:**
+#### For database upgrades
+
 - Query execution time
 - Database connection pool usage
 - Disk I/O metrics
 - Memory usage
 
-**For infrastructure changes:**
+#### For infrastructure changes
+
 - Network latency
 - Disk throughput
 - CPU utilization
@@ -552,21 +591,21 @@ Not all metrics are relevant to every change. Focus on metrics related to your s
 
 ### Interpreting Results
 
-**Green (On Track)**
+#### Green (On Track)
 
 - Metrics within published thresholds
 - No significant regressions vs baseline (< 5% difference)
 - Performance stable or improved
 - **Action**: Document results and close testing
 
-**Yellow (Needs Attention)**
+#### Yellow (Needs Attention)
 
 - Metrics slightly above thresholds (5-10% over)
 - Minor regressions vs baseline (5-10% slower)
 - Investigate root cause, may need optimization
 - **Action**: Investigate cause, consider optimization, may need deeper analysis
 
-**Red (Escalate)**
+#### Red (Escalate)
 
 - Metrics significantly above thresholds (> 10% over)
 - Major regressions vs baseline (> 10% slower)
@@ -593,29 +632,34 @@ In this example, memory usage shows a minor increase (Yellow), but other metrics
 The Rails 7.2 upgrade testing ([#579847](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)) demonstrates the complete workflow:
 
 **Setup**:
+
 - Deployed 10k environment with Rails 7.2 omnibus package
 - Used custom image from MR artifacts
 - Configured Jammy (Ubuntu 22.04) for package compatibility
 - Seeded with horizontal and vertical performance data
 
 **Baseline Testing**:
+
 - Ran 60s_200rps.json configuration against baseline environment
 - Exported Grafana metrics for comparison
 - Documented all results with timestamps
 
 **Upgrade & Testing**:
+
 - Applied Rails 7.2 upgrade to environment
 - Verified new version running
 - Ran same 60s_200rps.json configuration
 - Exported post-upgrade Grafana metrics
 
 **Results**:
+
 - Compared baseline vs post-upgrade metrics
 - Checked against Reference Architecture benchmarks
 - Identified any performance regressions
 - Documented findings in issue
 
 **Key Learnings**:
+
 - Use `screen` command to prevent test interruption from unstable connections
 - Ensure rate limits are disabled before testing
 - Test VM should be in same region/zone as environment to minimize latency
@@ -628,34 +672,40 @@ See the full issue for detailed results and analysis: [#579847](https://gitlab.c
 The Ruby 3.3 upgrade testing ([#516194](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)) demonstrates baseline comparison methodology:
 
 **Setup**:
+
 - Deployed 10k environment with Ruby 3.3 omnibus package
 - Created parallel environment with Ruby 3.2 for direct comparison
 - Seeded both environments with identical performance data
 
 **Baseline Testing**:
+
 - Ran 60s_200rps.json configuration against both environments
 - Exported Grafana metrics from each
 - Documented all results with timestamps
 
 **Results Comparison**:
+
 - Compared Ruby 3.3 vs Ruby 3.2 metrics directly
 - Checked against Reference Architecture benchmarks
 - Identified endpoints with performance differences
 - Documented findings in [comparison spreadsheet](https://docs.google.com/spreadsheets/d/1L9orxqEgvZv2AHO9EAIOVepr1K6UjV5EYP0eZKg8s80/edit?usp=sharing)
 
 **Key Findings**:
+
 - Overall test score slightly better for Ruby 3.3 (88.81% vs 88.75%)
 - Only a few endpoints showed degraded performance (api_v4_users, web_user, api_v4_groups_group, web_project_file_rendered)
 - Memory utilization slightly higher for Ruby 3.3 but showed similar patterns
 - Conclusion: Ruby 3.3 maintains acceptable performance levels
 
 **Key Learnings**:
+
 - Creating a parallel environment with the previous version enables direct comparison
 - Spreadsheet-based results tracking helps identify specific endpoints with issues
 - Memory usage patterns are as important as response times
 - Document findings in a way that helps future decision-making
 
 **Resources**:
+
 - Full issue with detailed results: [#516194](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)
 - Results comparison spreadsheet: [Ruby 3.3 vs 3.2 Comparison](https://docs.google.com/spreadsheets/d/1L9orxqEgvZv2AHO9EAIOVepr1K6UjV5EYP0eZKg8s80/edit?usp=sharing)
 - Runbook for future iterations: [Performance Environment Setup Runbook](https://gitlab.com/gitlab-org/quality/perf-toolkit/-/tree/main/docs/runbooks/performance_environment_setup)
