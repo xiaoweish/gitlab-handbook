@@ -70,7 +70,7 @@ Wellness support that fits your lifestyle and budget. Our [global wellness platf
 - Nutrition workshops and mental health resources
 - No cost to team members
 
-**How to Access:** Use the GitLab [self-registration link](https://www.health-kick.com/companies/1004/registration) and review the [HealthKick Welcome Packet](https://drive.google.com/file/d/1_vdASrSSzztvEwM7NOx_szEPYMkPBiiA/view?usp=sharing)
+**How to Access:** Use the GitLab [self-registration link](https://www.health-kick.com/companies/1004/registration) and review the [HealthKick Welcome Packet](https://drive.google.com/file/d/1_vdASrSSzztvEwF45wW-VmLz2a_Z7eNsk6XRQaAGtjZHQ/view?usp=sharing)
 
 **Questions?** Contact HealthKick support at [concierge@health-kick.com](mailto:concierge@health-kick.com)
 
@@ -114,15 +114,13 @@ Comprehensive parental leave to support you during one of life's most important 
 - Flexible scheduling - take all at once or split into up to three segments
 - Runs concurrently with statutory benefits where applicable
 
-**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com
+**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
 
 **Returning to Work:**
 
 - 50% capacity option available for 2-4 weeks (discuss with your manager)
 - Access to Your 4th Trimester coaching program
 - Support through #intheparenthood Slack channel
-
-For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 </details>
 
