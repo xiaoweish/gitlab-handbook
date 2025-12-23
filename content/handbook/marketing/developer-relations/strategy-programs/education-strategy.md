@@ -110,7 +110,7 @@ Remove institutional barriers by ensuring our platform meets educational standar
 
 #### Sponsored Activities
 
-Support and sponsor activities that elevate educational excellence, recognize outstanding achievements, and align our brand with institutional values. Sponsorships demonstrate commitment to the education community while creating visibility and goodwill.
+Support and sponsor activities that elevate educational excellence, recognize outstanding achievements, and align our brand with institutional values. Sponsorships demonstrate commitment to the education community, creating visibility and goodwill, and help attract new members to the program through increased awareness.
 
 ### Accelerate Enablement
 
