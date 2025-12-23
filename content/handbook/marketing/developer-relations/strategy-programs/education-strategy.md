@@ -52,11 +52,14 @@ flowchart LR
 
 We're prioritizing the Institutions segment and the following items across the key areas to maximize our impact within our current capacity. While all initiatives are valuable, this focused approach allows us to drive meaningful change more effectively.
 
+| Audience | Status |
+|----------|-----------|
+| Institutions | Expansion |
+| Educators | Roadmap |
+| Students | Roadmap |
+
 | Key Area | Initiative | Status |
 |----------|-----------|--------|
-| **Segment Nurturing** | Institutions | In development |
-| | Educators | Roadmap |
-| | Students | Roadmap |
 | **Expand Education Outreach** | Events | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
 | | Referenceable materials | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
 | | Organic Campaigns | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
@@ -83,13 +86,13 @@ Increase awareness and drive engagement with institutions, educators and student
 
 #### Events
 
-Build a sense of belonging, engage with the education audiences where they are, to connect with peers, share knowledge, and celebrate achievements. Events create memorable touchpoints that accelerate relationship building and trust.
+Create opportunities for connection and discovery through events. Host engaging gatherings to foster connections, share knowledge, and celebrate achievements creating memorable touchpoints that accelerate relationship building and trust. Participate in strategic events to build awareness, showcase the program's value, and attract new members.
 
 #### Referenceable materials
 
 Provide credible, shareable content that demonstrates value and reduces evaluation barriers. Quality materials enable educators and administrators to make informed decisions and advocate internally for adoption.
 
-#### Organic Campaigns
+#### Online Engagement
 
 Meet educators and students where they already spend time, build community in public spaces, and amplify success stories through creative campaigns and initiatives. This includes digital presence, community celebrations, promotional activities, and strategic touchpoints that enable organic discovery and peer-to-peer recommendations.
 
@@ -99,7 +102,7 @@ Position our platform as the preferred choice through strategic partnerships, cr
 
 #### Strategic Partnerships
 
-Build formal relationships with governments, educational advisers, leading EdTech companies, and other influential organizations in the educational ecosystem. Partnerships provide legitimacy, extend reach, and can help achieve scale through aligned initiatives and shared audiences.
+Build meaningful relationships with governments, educational advisers, leading EdTech companies, and other influential organizations in the educational ecosystem. Partnerships provide legitimacy, extend reach, and can help achieve scale through aligned initiatives and shared audiences.
 
 #### Compliance Support and Integrations
 
@@ -131,7 +134,7 @@ Create passionate student advocates who actively promote the platform to peers a
 
 #### Student Ambassador Program
 
-Empower student leaders to evangelize the platform on their campuses and build grassroots momentum. Student ambassadors provide authentic peer-to-peer recommendations that resonate more than institutional mandates.
+Empower student leaders giving them the means to help their peers develop the skills they need for the transition to industry, and to evangelize the platform on their campuses to build grassroots momentum. Student ambassadors provide authentic peer-to-peer recommendations that resonate more than institutional mandates.
 
 #### Student Engagement
 
