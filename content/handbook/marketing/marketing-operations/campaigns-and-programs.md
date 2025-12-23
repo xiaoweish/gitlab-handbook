@@ -719,21 +719,25 @@ You have now activated the waiting list processing. If you need to reactivate Re
 Use these instructions to move people from the waiting list to Registered or Declined.
 
 Waitlist > Registered
+
 - Click on the Marketo program (the name of the campaign)
 - Click on `Members`
 - Change the filter to `Waitlisted`
 - Click on the person/people you would like to move to Registered. They will highlight when they are selected.
 - Click on `Change Status`
 - Select `Registered`
+
 Once you click `Registered`, the status will change and the `01c Waitlist to Registered` Smart Campaign will send the Registration Confirmation email.
 
 Waitlist > Declined
+
 - Click on the Marketo program (the name of the campaign)
 - Click on `Members`
 - Change the filter to `Waitlisted`
 - Click on the person/people you would like to move to Registered. They will highlight when they are selected.
 - Click on `Change Status`
 - Select `Declined`
+
 Once you click `Declined`, the status will change and if activated, the `01d Waitlist to Declined` Smart Campaign will send the notification email. Note that you must provide email copy if you would like a notification to be sent.
 
 ### Post Event Processing for Waitlisted Members - Owned Event, Workshop, Webcasts
