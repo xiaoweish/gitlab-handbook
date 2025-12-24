@@ -5,7 +5,7 @@ description: Guide for teams to independently run performance regression testing
 
 ## Overview
 
-This guide enables teams to run their own performance regression testing for upgrades (Rails, Ruby, PostgreSQL, etc.) without requiring Performance Enablement support.
+This guide enables teams to run their own performance regression testing without requiring Performance Enablement support.
 
 **Who this is for**: Teams who understand what they're testing and why. If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
 
@@ -48,6 +48,90 @@ This handbook page provides comprehensive implementation guidance for running pe
 The handbook page provides the "why" and "how" details, while the work item template provides the "what" checklist for tracking progress.
 
 ## Quick Decision Tree
+
+```mermaid
+flowchart TD
+    %% nodes
+    define_testing(Define Testing)
+    choose_architecture(Choose Your Reference Architecture)
+    identify_image(Identify Your Test Image)
+    prepare_baseline(Prepare for Baseline Testing)
+    setup_gcp(Set Up Your GCP Project)
+    prepare_get(Prepare GET Configuration)
+    deploy_base_env(Deploy Baseline Environment)
+    seed_data(Seed with Performance Data)
+    verify_readiness(Verify Environment Readiness)
+    run_baseline(Run Baseline Test)
+    upgrade_environment(Upgrade Environment)
+    run_test(Run Post-Change Test)
+    compare_results(Compare Results)
+    document_findings(Document Findings)
+    cleanup(Cleanup)
+
+    capture_results_base(Capture Results)
+    capture_results_change(Capture Results)
+    %% links
+
+    %% subgraphs
+    subgraph Preperation
+        define_testing
+        choose_architecture
+        identify_image
+        prepare_baseline
+    end
+
+    subgraph Environment Setup
+        setup_gcp
+        prepare_get
+        deploy_base_env
+        seed_data
+        verify_readiness
+    end
+
+
+
+
+    subgraph Baseline Testing
+        run_baseline
+        capture_results_base
+     end
+
+    subgraph Change Testing
+        upgrade_environment
+        run_test
+        capture_results_change
+    end
+
+    subgraph Analysis and Results
+            capture_results_change --> compare_results
+        compare_results --> document_findings
+        document_findings --> cleanup
+    end
+    %% connections
+
+    %% Preperation
+        define_testing --> choose_architecture
+        choose_architecture --> identify_image
+        identify_image --> prepare_baseline
+        prepare_baseline --> setup_gcp
+    %% Setup environment
+        setup_gcp --> prepare_get
+        prepare_get --> deploy_base_env
+        deploy_base_env --> seed_data
+        seed_data --> verify_readiness
+        verify_readiness --> run_baseline
+        verify_readiness --> upgrade_environment
+    %% Change testing
+        upgrade_environment <--> deploy_base_env
+        upgrade_environment --> run_test
+        run_test --> capture_results_change
+    %% Baseline testing
+        run_baseline --> capture_results_base
+        capture_results_base --> upgrade_environment
+
+
+
+```
 
 ### Which Reference Architecture should I use?
 
