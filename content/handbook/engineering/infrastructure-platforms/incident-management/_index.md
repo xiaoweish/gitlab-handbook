@@ -75,6 +75,8 @@ At GitLab, our incident management framework distinguishes between two important
 
 Understanding this distinction helps clarify who does what during incidents and ensures proper coordination across our incident management processes.
 
+<i class="fa-brands fa-youtube"></i> [Watch more about Incident Response Roles vs. Teams](https://youtu.be/vmK9-7roDFM)
+
 ## Incident Response Roles
 
 Clear delineation of responsibilities is important during an incident. Quick resolution requires focus and a clear hierarchy for delegation of tasks. Preventing overlaps and ensuring a proper order of operations is vital to mitigation.
