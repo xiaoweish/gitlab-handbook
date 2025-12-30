@@ -88,20 +88,20 @@ All customer notifications are logged in Switchboard. To view past notifications
 Watch this [overview on YouTube](https://www.youtube.com/watch?v=e2ZRD8csjow) of how these notifications are created and how they can be viewed in Switchboard.
 
 - **Visibility of what the email looks like from a customer's perspective**
-    
-  The following is an example of a notification about an incident. It is from the test environment but fomratting will be the same.
 
-  ![Example email screenshot](/static/images/support/switchboard_comms_email_example.png)
+  The following is an example of a notification about an incident. It is from the test environment but formatting will be the same.
+
+  ![Example email screenshot](/images/support/switchboard_comms_email_example.png)
     
 - **Sender's email address**
-    
-  The sender's email address will depend on the Switchboard environment. Here are the two email addresses used for customer tentants:
-  
+
+  The sender's email address will depend on the Switchboard environment. Here are the two email addresses used for customer tenants:
+
   - Production: `switchboard@gitlab-dedicated.com`
   - Preprod: `switchboard@gitlab-dedicated.systems`
 
 - **Email subject(s) used**
-    
+
   - Investigating alerts on your GitLab Dedicated instance
   - Update: Investigating your GitLab Dedicated instance
   - Update: High-priority response for your GitLab Dedicated instance
@@ -109,11 +109,11 @@ Watch this [overview on YouTube](https://www.youtube.com/watch?v=e2ZRD8csjow) of
   - Resolved: Your GitLab Dedicated instance is operational
   - Emergency maintenance scheduled for your GitLab Dedicated instance
   - Emergency maintenance completed
-    
-  These can also be found in the [templates](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard/-/tree/main/lib/tenants/notification_templates) and new ones may be added over time. 
-    
+
+  These can also be found in the [templates](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard/-/tree/main/lib/tenants/notification_templates) and new ones may be added over time.
+
 - **Possible backend checks to confirm if an email has been delivered to the customer's mail servers**
-    
+
   This will not be available. Switchboard can confirm that an email was sent and you can access historical notifications using Switchboard but we cannot confirm whether an email was successfully delivered to the customer's mail server. We can only confirm that it was sent.
 
 ### Version information
