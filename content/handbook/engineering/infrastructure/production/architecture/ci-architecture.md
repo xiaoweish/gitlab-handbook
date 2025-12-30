@@ -116,7 +116,7 @@ The runners are connected as follows:
 ## Deployment and Configuration Updates {#ci-configuration}
 
 The Runner and it's configuration is handled with Chef and defined on
-chef.gitlab.com. The detailed upgrade process is described in the [associated runbook](https://gitlab.com/gitlab-com/runbooks/blob/master/howto/update-gitlab-runner-on-managers.md).
+chef.gitlab.com. The detailed upgrade process is described in the [associated runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/ci-runners/README.md).
 
 In summary:
 

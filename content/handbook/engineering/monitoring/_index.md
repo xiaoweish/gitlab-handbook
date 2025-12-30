@@ -170,7 +170,7 @@ Kibana dashboards are used to monitor application activity, spam events, transie
 events, security events, etc. Commonly used dashboards are the Abuse, SSH, and Rack Attack dashboards.
 
 One can view how we log our infrastructure as outlined by our
-[runbook](https://gitlab.com/gitlab-com/runbooks/blob/master/howto/logging.md).
+[runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/logging/README.md).
 
 The policy related to log management can be found in [the monitoring policy].
 
