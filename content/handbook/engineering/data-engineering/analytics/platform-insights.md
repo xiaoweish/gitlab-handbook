@@ -113,31 +113,3 @@ If you are ever looking for additional issues to work on:
 1. Verify the changes and comment on the issue which environment you used for verification, for example `Verified on production`.
 1. Close the issue! 🎉
 1. Repeat.
-
-### How to enable Observability Beta for a customer?
-
-To enable access to Logs, Tracing, and Metrics Beta for a certain customer, follow this process:
-
-For SaaS:
-
-* Before hand, make sure you have the right access and permissions to run ChatOps command as detailed in [this page](https://docs.gitlab.com/ee/development/chatops_on_gitlabcom.html#requesting-access).
-* Ask customer for their top-level group name (example: `gitlab-org` for https://gitlab.com/gitlab-org/)
-* In #production, run the following commands to enable the feature flags for this group (replace `gitlab-org` by the customer's group name):
-
-```text
-/chatops run feature set --group=gitlab-org observability_features true
-```
-
-To see the list of groups that have been already enabled, you can run the following command:
-
-```text
-/chatops run feature get observability_features
-```
-
-The list returns group IDs and not group names though. To know a group's ID, browse to the group's page ([example](https://gitlab.com/gitlab-org/)), open the "..." menu on the top-right of the page and select "Copy group ID". If you don't have access to the group, ask the customer to do it.
-
-Learn more: see related [feature flag issue](https://gitlab.com/gitlab-org/opstrace/opstrace/-/issues/2444).
-
-For Self-Managed:
-
-* not available for now
