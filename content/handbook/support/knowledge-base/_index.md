@@ -98,7 +98,7 @@ Some questions to consider:
 
 A list of available training can be found in [Knowledge Base Training Resources](../knowledge-base/knowledge-base-training).
 
-## Implementation & Process 
+## Implementation and Process 
 
 We use **ZenDesk** to create, modify, and  publish knowledge base articles.
 
@@ -108,7 +108,7 @@ You can follow [training to create a knowledge article](https://docs.google.com/
 
 If you are a **Support Engineer**, you will automatically have access to Knowledge Articles (in Zendesk). **You will not need to request access.**
 
-If you are **NOT** a Support Engineer, but have access to Zendesk as a **Light Agent**,  Follow the process here:
+If you are **NOT** a Support Engineer, but have access to Zendesk as a **Light Agent**, Follow the process here:
 
 - Fill out an [Access Request Form](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request)
 - Request Access to have your Light Agent Role elevated to "create knowledge"
