@@ -53,6 +53,7 @@ The handbook page provides the "why" and "how" details, while the work item temp
 ```mermaid
 flowchart TD
     %% nodes
+    start(Start)
     %% Preperation
     define_testing(Define Testing)
     choose_architecture(Choose Your Reference Architecture)
@@ -117,7 +118,7 @@ flowchart TD
         document_findings --> cleanup
     end
     %% connections
-
+        start --> define_testing
     %% Preperation
         define_testing --> choose_architecture
         choose_architecture --> identify_image
@@ -138,8 +139,8 @@ flowchart TD
     %% Baseline testing
         run_baseline --> capture_results_base
         capture_results_base --> upgrade_environment
-       iterate_test --no--> refine_test
-       %% refine_test --> Preperation
+        iterate_test --no--> refine_test
+        refine_test --> define_testing
 
 
 
