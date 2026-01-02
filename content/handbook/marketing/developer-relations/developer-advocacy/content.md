@@ -231,7 +231,7 @@ For your video recordings:
    - Microphone: [Logitech Blue Yeti](https://www.logitechg.com/en-us/shop/p/yeti-premium-usb-microphone)
    - Camera: [Logitech MX Brio Ultra HD 4k](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam) 
    - Lighting: [Elgato Key Light](https://www.elgato.com/us/en/p/key-light)
-2. Software: 
+1. Software: 
    - Screen recording software: We recommend Quicktime, [OBS](#recording-with-obs), or [Screen Studio](#recording-with-screen-studio).
    - Post-editing software: Adobe Premiere Pro (video cuts, audio gain boost, etc)
    - Access Requests: Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
