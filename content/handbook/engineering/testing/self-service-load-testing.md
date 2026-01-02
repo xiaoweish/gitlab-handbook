@@ -96,19 +96,15 @@ flowchart TD
         verify_readiness
     end
 
+    subgraph Baseline Testing
+        run_baseline
+        capture_results_base
+    end
 
-
-    subgraph testing
-        subgraph Baseline Testing
-            run_baseline
-            capture_results_base
-        end
-
-        subgraph Change Testing
-            upgrade_environment
-            run_test
-            capture_results_change
-        end
+    subgraph Change Testing
+        upgrade_environment
+        run_test
+        capture_results_change
     end
 
     subgraph Analysis and Results
