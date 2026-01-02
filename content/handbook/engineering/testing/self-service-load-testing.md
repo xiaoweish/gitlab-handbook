@@ -98,16 +98,17 @@ flowchart TD
 
 
 
+    subgraph testing
+        subgraph Baseline Testing
+            run_baseline
+            capture_results_base
+        end
 
-    subgraph Baseline Testing
-        run_baseline
-        capture_results_base
-     end
-
-    subgraph Change Testing
-        upgrade_environment
-        run_test
-        capture_results_change
+        subgraph Change Testing
+            upgrade_environment
+            run_test
+            capture_results_change
+        end
     end
 
     subgraph Analysis and Results
@@ -138,6 +139,7 @@ flowchart TD
         capture_results_base --> upgrade_environment
         %% iterate_test --no--> define_testing
 
+    %% Links
 
 
 ```
