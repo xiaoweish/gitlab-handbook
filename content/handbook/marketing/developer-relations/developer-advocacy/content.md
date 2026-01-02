@@ -248,7 +248,7 @@ For your video recordings:
        - Set cursor size to 1.2x, use the left-most `Cursor style` option.
        - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
    - For other content types (social, direct to YouTube, webinars, etc): 
-       - Use of Zooms should we discussed with the DRI for the content but their use should reviewed to ensure Screen Studio has correctly identified the right content to focus on. 
+       - Use of Zooms should be discussed with the DRI for the content but their use should be reviewed to ensure Screen Studio has correctly identified the right content to focus on.
        - Use of webcam is encouraged. Seeing actual users helps build trust and connection with the audience. 
        - Use of a border or frame can be helpful but please ensure that their use doesn't impact readability of the content. 
        - Turn on `Always use pointer cursor`.
