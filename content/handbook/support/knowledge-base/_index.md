@@ -118,7 +118,7 @@ If you are **NOT** a Support Engineer, but have access to Zendesk as a **Light A
 
 If you are **NOT** a ZenDesk User, and want to create a knowledge article, you can do so externally!  Choose one of the following Options:
 
-**Option 1*:**
+**Option 1:**
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
