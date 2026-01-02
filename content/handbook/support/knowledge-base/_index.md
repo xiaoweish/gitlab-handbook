@@ -11,7 +11,7 @@ The knowledge base turns the effort used to solve a single ticket for one custom
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
 - [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
 
-**Benefits**:.
+**Benefits**:
 
 - Deflects ticket creation.
 - Resolves user problems faster.
