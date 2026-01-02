@@ -343,7 +343,9 @@ Here are some tips to keep in mind:
    - OBS > Preferences > Output > Dropdown: Advanced.
       - OBS > Preferences > Advanced: Enable "Recording > Automatically remux to mp4" (this is important for Adobe Premiere Pro which cannot import mkv containers)
 
-Review the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public).
+Additional guidance can be found in:
+- the [OBS Recording Studio Guide](https://docs.google.com/presentation/d/16b58bVgJfM2nIKFyVRurNsNJoK2yqS_1QKHRp0F7CNo/edit?slide=id.g3357bbe63e5_0_183#slide=id.g3357bbe63e5_0_183)
+- the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public)
 
 #### Post-editing with Adobe Premiere Pro
 
