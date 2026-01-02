@@ -508,7 +508,7 @@ Please follow the steps below to understand how to research the data provided on
    1. Check their LAM Dev Count
 1. Search for relevant leads on SFDC:
    1. Check for past communication
-   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events
+   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events. (For Content Syndication leads, navigate to the Lead Campaign History and click into the campaign to see what asset was downloaded to determine topics of interest)
    1. Check for Web Activity on Marketo and PathFactory to gauge past interest
 1. Cross-reference with External sources
    1. Search LinkedIn Insights for company growth, financials and recent news
