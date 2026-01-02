@@ -194,7 +194,6 @@ A knowledge champion is someone who will advocate for knowledge, promote KCS and
 Questions can be asked in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
 
 For any issues with permissions, please use the knowledge dedicated Slack channel:  [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) - and  tag  or open an [Issue](https://gitlab.com/gitlab-com/support/support-team-meta) and tag {{< member-by-name "Kirsty Allen" >}}.
-
 ### Using AI to generate content
 
 - **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
