@@ -10,8 +10,6 @@ participating-stages: ["production_engineering"]
 toc_hide: true
 ---
 
-# Cloud Cost Attribution Model
-
 ![Cloud Cost Attribution Header](/images/handbook/engineering/architecture/design-documents/cloud_cost_attribution/header.jpg)
 
 ## Summary
