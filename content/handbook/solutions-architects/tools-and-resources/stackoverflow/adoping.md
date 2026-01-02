@@ -80,7 +80,7 @@ There are two types of considerations for architectural blueprints and best prac
    - Ongoing Management/ Administration at Scale
    - Monitoring, Alerts, Audit
 
-   Best Practices around Deployment at Scale: Configuration, Migration, Administration, Monitoring, Break Fix, would most likely be written by and for Support Engineers and would be found in the [Zendesk KB](/handbook/support/knowledge-base/#implementation).
+   Best Practices around Deployment at Scale: Configuration, Migration, Administration, Monitoring, Break Fix, would most likely be written by and for Support Engineers and would be found in the [Zendesk KB](/handbook/support/knowledge-base/#implementation--process).
 
 1. **Consumer Adoption/ Maturity Considerations**: This is usually the focus of Customer Success, Solutions Architects and Professional Services.  They encompass:
 
