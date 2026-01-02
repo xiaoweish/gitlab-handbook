@@ -126,6 +126,7 @@ If you are **NOT** a ZenDesk User, and want to create a knowledge article, you c
 4. Your Article will be created in ZenDesk and assigned to a Reviewer & then Published. You will be notified of Publication.
 
 **Option 2:**
+
 1. Use the template under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
 2. Your Article will be created in ZenDesk and assigned to a Reviewer & then Published. You will be notified of Publication.
 
