@@ -225,19 +225,32 @@ Source code, demo projects, workshops, tutorials, research, etc. are documented 
 
 ### Video Guidelines
 
-For your screen recording:
+For your video recordings:
 
-1. Tools: We recommend Quicktime, [OBS](#recording-with-obs) or [Screen Studio](#recording-with-screen-studio).
-   - Post-editing: Adobe Premiere Pro (video cuts, audio gain boost, etc)
-   - Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
+1. Video Equipment 
+   - Microphone: [Logitech Blue Yeti](https://www.logitechg.com/en-us/shop/p/yeti-premium-usb-microphone)
+   - Camera: [Logitech MX Brio Ultra HD 4k](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam) 
+   - Lighting: [Elgato Key Light](https://www.elgato.com/us/en/p/key-light)
+2. Software: 
+   - Screen recording software: We recommend Quicktime, [OBS](#recording-with-obs), or [Screen Studio](#recording-with-screen-studio).
+   - Post-editing software: Adobe Premiere Pro (video cuts, audio gain boost, etc)
+   - Access Requests: Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
 1. Video settings to follow:
-   - Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
+   - Aspect Ratio / Resolution: Set the recording window size to an aspect ratio of 16x9.
        - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
-       - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
        - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
-   - If using Screen Studio for videos that will be used in videos edited by the Brand team, please follow this guidance:
+       - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
+   - When using Screen Studio to record videos that will be used in videos edited by the Brand team, please follow this guidance:
        - Remove all Zooms in Screen Studio, the brand team will add Zooms as needed.
+       - Do not record webcam / user view. 
        - Set rounded corners and padding to 0% to maximize screen size.
+       - Turn on `Always use pointer cursor`.
+       - Set cursor size to 1.2x, use the left-most `Cursor style` option.
+       - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
+   - For other content types (social, direct to YouTube, webinars, etc): 
+       - Use of Zooms should we discussed with the DRI for the content but their use should reviewed to ensure Screen Studio has correctly identified the right content to focus on. 
+       - Use of webcam is encouraged. Seeing actual users helps build trust and connection with the audience. 
+       - Use of a border or frame can be helpful but please ensure that their use doesn't impact readability of the content. 
        - Turn on `Always use pointer cursor`.
        - Set cursor size to 1.2x, use the left-most `Cursor style` option.
        - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
@@ -262,7 +275,7 @@ Demo environments setup:
 
 Additional guidance can be found in the internal handbook: [dev environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments)
 
-#### Checklist for external content requests
+#### Checklist for content requests that will be published for external audiences
 
 1. Video should include audio voice-over, or text-only voice-over script.
 1. Which output artifact should be provided (default: mp4).
@@ -290,10 +303,7 @@ After finishing the recording, choose to [save the project first](https://screen
 ![Screen Studio editor](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-editor.png)
 
 1. In the editor, you can review all settings, video alignments, Zoom timeline, etc. before saving the final video.
-1. There you can set:
-    - Padding (left and right)
-    - Constant cursor size
-    - Zoom timeline with multiple automated, AI-based zooms
+1. Ensure you are following the specifications detailed in the [Video Guidelines section](handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.  
 1. After making these adjustments, save the project.
 1. Then `export` and `Export to file`.
 1. In the [export dialog](https://screen.studio/guide/exporting-the-video), choose `mp4` under `.mp4` dropdown
@@ -310,29 +320,11 @@ After finishing the content delivery, it is recommended to upload all video file
 
 ##### Screen Studio Recording specifications
 
-Recordings delivered to product marketing/brand video team need to follow these specs:
-
-1. Resolution: 1920x1080 (16:9 aspect ratio).
-   - Screen Studio can record any resolution that follows the 16:9 aspect ratio requirements, and then export 1920x1080 resolutions (e.g. a 4K monitor, or portion of a 49" monitor)
-1. [Exported recording artifact](https://screen.studio/guide/exporting-the-video): `mp4`
-1. Settings:
-    - No padding
-    - Always show Cursor
-    - Cursor size: 1.2x
-    - No additional Zooms/Edits
-1. No webcam / user view.
-
-Other demo recordings
-
-1. Follow the same settings as for brand video, but experiment with the best layout for the audience.
-   - Add [automated zooms](https://screen.studio/guide/auto-zoom) and review them before export.
-   - Social media: Square video or export as GIF.
-   - YouTube: 16:9, 1920x1080, more padding.
-1. Always add your webcam video to tutorials, walkthroughs and deep-dives to provide a human personal touch.
+Please follow the settings detailed in bullet 3 in the [Video Guidelines section](handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.
 
 #### Recording with OBS
 
-In many cases, OBS will allow greater control and flexibility for screen recordings.
+OBS will allow greater control and flexibility for screen recordings, the trade off being a more complicated setup and editing process.
 
 Here are some tips to keep in mind:
 
