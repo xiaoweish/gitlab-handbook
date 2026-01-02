@@ -77,7 +77,7 @@ flowchart TD
 
     capture_results_base(Capture Results)
     capture_results_change(Capture Results)
-    refine_test(Refine test design)
+    %% refine_test(Refine test design)
     %% links
 
     %% subgraphs
@@ -139,8 +139,7 @@ flowchart TD
     %% Baseline testing
         run_baseline --> capture_results_base
         capture_results_base --> upgrade_environment
-        iterate_test --no--> refine_test
-        refine_test --> define_testing
+        iterate_test --no--> define_testing
 
 
 
