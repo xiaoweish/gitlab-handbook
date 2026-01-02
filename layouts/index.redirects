@@ -303,3 +303,6 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/ai/code-creation/codebase_semantic_indexing /handbook/engineering/ai/context-systems/codebase_semantic_indexing 301
 /handbook/engineering/ai/code-creation/duo_context_exclusion /handbook/engineering/ai/context-systems/duo_context_exclusion 301
 /handbook/engineering/ai/code-creation/* /handbook/engineering/ai/ai-coding/:splat 301
+
+# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
+/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301

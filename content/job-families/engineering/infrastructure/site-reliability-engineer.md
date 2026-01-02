@@ -303,10 +303,10 @@ SREs in [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/git
 
 #### On-call Alignment
 
-SREs in Scalability are expected to be part of the on-call rotation.
+SREs in Production Engineering are expected to be part of the on-call rotation.
 
-Further details about Scalability SRE's involvement with incidents is available on
-the [team handbook page](/handbook/engineering/infrastructure/team/scalability/#engagement-with-incidents).
+Further details about Production Engineering SRE's involvement with incidents is available on
+the [team handbook page](/handbook/engineering/infrastructure-platforms/production-engineering/#engagement-with-incidents).
 
 ### Environment Automation
 

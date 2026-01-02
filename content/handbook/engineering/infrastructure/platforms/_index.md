@@ -188,5 +188,5 @@ All team members are encouraged to schedule time for personal development. The f
 |-------|-------|
 | Platforms | [Product direction](https://about.gitlab.com/direction/platforms/) |
 | [Delivery Group](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) | [Mission](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#mission), [Strategy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#strategy), [Team history](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#history) |
-| [Scalability Group](/handbook/engineering/infrastructure/team/scalability/) | [Mission](/handbook/engineering/infrastructure/team/scalability/#mission), [Strategy](/handbook/engineering/infrastructure/team/scalability/#strategy), [Team history](/handbook/engineering/infrastructure/team/scalability/#history) |
+| [Scalability Group](/handbook/engineering/infrastructure-platforms/team-history#scalability-group-history) | [Mission](/handbook/engineering/infrastructure-platforms/team-history#mission-and-vision) |
 | [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/) | [Mission](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#mission) |

@@ -100,7 +100,12 @@ If a broken `master` is blocking your team before auto-escalation (such as creat
 
 #### Escalation on weekends and holidays
 
-Master broken incidents must be manually escalated to `#development` on [weekends and holidays](/handbook/engineering/development/processes/infra-dev-escalation/process/#weekends-and-holidays-utc) if necessary. Without a manual escalation, the service level objective can extend to the next working day; that is, triage DRI is expected to triage the incident on the next working day. Regardless of when the label was applied, we always consider an incident to be in an `escalated` state as long as it has the ~"escalation::escalated" label, until the incident is resolved.
+Master broken incidents must be manually escalated to `#development` if
+necessary. Without a manual escalation, the service level objective can extend
+to the next working day; that is, triage DRI is expected to triage the incident
+on the next working day. Regardless of when the label was applied, we always
+consider an incident to be in an `escalated` state as long as it has the ~"
+escalation::escalated" label, until the incident is resolved.
 
 ### Triage broken master
 

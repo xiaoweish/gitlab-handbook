@@ -42,9 +42,9 @@ reducing false-positive quarantines. See below.
 
 ### 1. Test Failure Issues
 
-**Backend:** GitLab issues
-**Data pushed from:** CI jobs
-**Code lives in:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling
+- **Data:** GitLab issues
+- **Data pushed from:** CI test jobs
+- **Code lives in:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling
 
 **How it works:**
 
@@ -52,26 +52,25 @@ Takes an RSpec JSON report, parses it, and creates/updates a test failure issue 
 
 See [Flaky tests tracking for non-E2E tests issue](https://gitlab.com/gitlab-org/quality/engineering-productivity/team/-/issues/581) for more information.
 
-### 2. ci-alerts and ClickHouse
+### 2. Top Flaky tests using ci-alerts and ClickHouse
 
-🚧 **Under active development.** Mentioned for additional context.
-
-**Backend:** ClickHouse
-**Data pushed from:** CI jobs
-**Code lives in:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling (in an RSpec formatter)
+- **Data:** ClickHouse test execution metrics
+- **Data pushed from:** CI test jobs
+- **Data collection:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling (RSpec formatter)
+- **Issue automation:** https://gitlab.com/gitlab-org/quality/analytics/ci-alerts
 
 **How it works:**
 
-Test case failures are pushed to ClickHouse from CI jobs. ci-alerts fetches the test case failures data from ClickHouse, filters master-broken incidents from it, and creates issues for the top flaky tests it could find (see issues).
+Test case failures are pushed to ClickHouse from CI jobs via an RSpec formatter. The ci-alerts automation fetches test failure data from ClickHouse, classifies them (flaky vs master-broken), and creates issues for the top flaky test files.
 
-The "raw" data for test case failures can be viewed in the DevEx Grafana instance.
+**This powers the [Automated Flaky Test Reporting](../flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) system** that assigns [top flaky test issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) to Engineering Managers weekly.
 
-The "flaky tests data" (i.e., test case failures classified between flaky or master-broken) can also be viewed from Grafana:
+**Data visualizations:**
 
-- Flaky Tests Overview dashboard
-- Single Test File Failure Overview
+- [Flaky Tests Overview dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview) - Overall flaky test metrics
+- [Example Single Test File Failure Overview](https://dashboards.devex.gitlab.net/d/63bbf393-7426-403b-a4ec-1ej4280efb6b/single-test-file-failure-overview) - Deep dive into individual test files
 
-Both dashboards currently live in our Grafana sandbox folder (which is currently experimental 🧪).
+For more details on this process, see [Flaky Tests: Automated Reporting](../flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files)
 
 ## Quarantine types
 

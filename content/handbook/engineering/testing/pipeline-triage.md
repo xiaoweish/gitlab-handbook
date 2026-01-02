@@ -275,7 +275,14 @@ The failure was caused by a bug in the application code.
 - When the reason for quarantining a test is because of a low severity bug in the code which will not be fixed in the upcoming couple of releases, add the `~"quarantine"` , quarantine with type and `~"failure::bug"` labels to the test failure issue(s).
 - When the bug is fixed, the related quarantined tests should be unquarantined and verified as well. The bug issue and all related test failure issues should be closed out together.
 
-**Note**: GitLab maintains a [daily deployment cadence](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/880) so a breaking change in `master` reaches Canary and Production fast. Please communicate broadly to ensure that the corresponding [Product Group](/handbook/product/categories/#devops-stages) is aware of the regression and action is required. If the bug is [qualified for dev escalation](/handbook/engineering/development/processes/infra-dev-escalation/process/#scope-of-process) (example: `priority::1/severity::1` issue that blocks the deployment process), consider involving [On-call Engineers](/handbook/engineering/development/processes/infra-dev-escalation/process/) in the [`#dev-escalation`](https://gitlab.slack.com/archives/CLKLMSUR4) channel. To find out who's on-call follow the links in the channel subject line.
+**Note**: GitLab maintains
+a [daily deployment cadence](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/880)
+so a breaking change in `master` reaches Canary and Production fast. Please
+communicate broadly to ensure that the
+corresponding [Product Group](/handbook/product/categories/#devops-stages) is
+aware of the regression and action is required. For `priority::1/severity::1`
+issues that block the deployment process, consider escalating to the
+appropriate [Tier 2 On-Call team](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/).
 
 To find the appropriate team member to cc, please refer to the [Organizational Chart](https://comp-calculator.gitlab.net/org_chart).
 
@@ -304,6 +311,16 @@ that have caused us flakiness include:
 
 For more details, see the list with example issues in our
 [unhealthy tests](https://docs.gitlab.com/ee/development/testing_guide/unhealthy_tests.html) documentation.
+
+**Automated Flaky Test Detection**
+
+The most impactful flaky tests are automatically detected and reported directly to the Engineering Manager of the team which owns the `feature_category` of the test.
+
+See [Automated Reporting of Top Flaky Test Files](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files).
+
+To see which tests already have been identified as a top flaky test, view all [top flaky test file issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) in the `test-failure-issues` project.
+
+When you identify a flaky test during pipeline triage that hasn't already been auto-detected, follow the quarantine process below.
 
 See [Quarantine Process - Quick Reference](quarantine-process.md)
 
@@ -342,9 +359,32 @@ Some examples of external dependency failures could include:
 
 #### Failure needs escalation
 
-If the failure is in a `smoke` test, it will block deployments. Please inform the release managers of the root cause and if a fix is in progress by Quality. On GitLab.com, you can use `@gitlab-org/release/managers`. In Slack, you can use `@release-managers`.
+Escalate when the following issues are observed in any of the test suites:
 
-If the failure could affect the performance of `GitLab.com` production, or make it unavailable to a specific group of users, you can [declare an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
+- There are failures in critical workflows; they don't resolve with 3 retries; and the test execution time is increased by 20% compared to previous week's average. Use the [Test Suite Overview dashboard](https://dashboards.devex.gitlab.net/d/b0d9a2c8-57ca-4b20-bece-b938d0b552ce/test-suite-overview?orgId=1&from=now-7d&to=now&timezone=browser&var-project=gitlab-org%2Fgitlab&var-run_type=e2e-test-on-gdk&var-group=$__all&var-pipeline_type=$__all&refresh=15m) for it
+- The failure could affect the performance and/or security of `GitLab.com`
+- The failure could make `GitLab.com` unavailable to a specific group of users/customers
+
+Steps to follow based on the type of problem:
+
+1. **Failing tests that are difficult to debug**
+    - Ask for support in the [#g_developer_experience Slack channel](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H)
+    - Notify release managers about the issue (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+2. **Environment failures causing tests to fail**
+    - [Declare an incident](../infrastructure-platforms/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel. If you need to also block deployments to GitLab.com, set the incident to S2. Otherwise S3
+    - Notify release managers about the root cause and fix progress (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+3. **Code or feature flag changes causing tests to fail**
+    - If the failure is related to the feature flag it should be [disabled](https://docs.gitlab.com/operations/feature_flags/#disable-a-feature-flag-for-a-specific-environment)
+    - Escalate to the relevant stage groups responsible for the changes
+    - If coordination across multiple teams is needed, consider declaring an incident
+    - Notify release managers about the root cause and fix progress (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+##### Ways to notify release managers
+
+- On GitLab.com, use `@gitlab-org/release/managers`
+- In Slack, use `@release-managers`
 
 #### Notify group in all cases
 

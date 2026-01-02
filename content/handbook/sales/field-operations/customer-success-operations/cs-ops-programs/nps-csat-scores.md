@@ -11,7 +11,7 @@ Customer Satisfaction surveys are a qualitative metric to gain a deeper understa
 
 **Examples of customer satisfaction surveys in GitLab:**
 
-* [**User Satisfaction (USAT)**](/handbook/product/ux/performance-indicators/usat/)**:** Administered by the UX Research team via Rally UXR & Qualtrics to a representative sample of paid end users of GitLab, these surveys focus on measuring satisfaction with GitLab the product on a quarterly basis.
+* [**User Satisfaction Plus (USAT+)**](/handbook/product/ux/performance-indicators/usat-plus/)**:** Administered by the UX Research team via Rally UXR & Qualtrics to a representative sample of paid end users of GitLab.com, these surveys focus on measuring satisfaction with GitLab the product on a bi-yearly basis.
 * **Customer Satisfaction CSAT**: This biannual survey, owned by Customer Success, measures the satisfaction level in both the product and engagement with our teams.
 * **Service CSAT:** Administered by the Customer Success team via Gainsight to a larger audience, these surveys assess customer satisfaction with GitLab's overall support, service levels, and customer experience. These tend to be transactional, focused on the most immediate interaction with our team.
 
@@ -30,7 +30,7 @@ All teams are working collaboratively to streamline the survey process, improve 
 * [All-Customer CSAT Survey (Customer Success)](/handbook/sales/field-operations/customer-success-operations/cs-ops-programs/all-customer-csat-cs/)
 * Post-Scale Engagement CSAT Survey
 * HVS-FO [Case Closure Survey](/handbook/sales/commercial/high_velocity_sales_first_orders/#email-to-case) CSAT Survey
-* [USAT Survey (UX Research)](/handbook/product/ux/performance-indicators/usat/)
+* [USAT+ Survey (UX Research)](/handbook/product/ux/performance-indicators/usat-plus/)
 
 ### **What are the differences between the All-Customer CSAT and USAT surveys?**
 

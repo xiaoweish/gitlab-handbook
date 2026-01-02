@@ -5,9 +5,7 @@ description: "Compliance training processes, course info, and FAQ"
 
 ## Access
 
-We are transitioning GitLab's learning and compliance training to LevelUp, our central portal for talent enblement and on-demand learning. During this transition period, annual refresher training will be delivered through LevelUp with the exception of new hire training. New hire training will be delivered through NAVEX until we have completed our transition to LevelUp.
-
-All team members will receive automatic access to their assigned compliance training courses. New team members have a task in their onboarding issue to complete assigned compliance courses within 30 days of starting.
+GitLab's learning and compliance training is hosted in [LevelUp](https://levelup.edcast.com/), our central portal for talent enablement and on-demand learning. All team members will receive automatic access to their assigned compliance training courses. New team members have a task in their onboarding issue to complete assigned compliance courses within 30 days of starting.
 
 ## Courses
 
@@ -25,7 +23,7 @@ Each of these courses should take around 30 minutes or less to complete.
 
 Team members are also enrolled in the following anti-harassment-related course(s) based on their role and location.
 
-| **Role** | **Location** | **NAVEX Course** | **Approximate Duration** |
+| **Role** | **Location** | **Course** | **Approximate Duration** |
 |----------|--------------|------------|--------------------------|
 | Individual Contributor | Outside the US | Global Workplace Harassment | 30 minutes |
 | Individual Contributor | US | The Workplace Harassment 10 course that meets your specific jurisdictional requirements | 60 minutes (exact length will vary depending location) |
@@ -39,8 +37,6 @@ Team members are also enrolled in the following anti-harassment-related course(s
 
 Team members will be enrolled in refresher training on a regular basis and asked to complete a certification for certain courses (including Ethics and Code of Conduct).
 
-## Best Practices for Using NAVEX
+## LevelUp and Support
 
-For the best LevelUp user experience, be aware of any special browser plug-ins, add-ons, or settings that may interfere with pop-ups. If you see a 0% progress bar during a course, note that some courses only report completion status, not ongoing progress. Use "My Learning" and/or Transcript features to verify completion and monitor your assignments. We have a dedicated Slack channel for platform technical issues - #fy26-levelup-support. Include details about any errors or issues you're experiencing. For questions about course content (not technical issues), use #compliance-training.
-
-If you continue to experience difficulties or have questions, contact #compliance-training.
+For more information about the LevelUp platform, please see the [Talent Development handbook](/handbook/people-group/learning-and-development/level-up/). If you have questions about course content or requirements, reach out in the [#compliance-training](https://gitlab.enterprise.slack.com/archives/C01BUENE8MV) Slack channel.

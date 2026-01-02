@@ -240,9 +240,9 @@ Below is a full list of our UX Research team handbook content:
 
 #### Measures and processes the UX Research team is responsible for
 
-- [User Satisfaction (USAT) Survey](/handbook/product/ux/performance-indicators/usat//)
-- [System Usability Scale](/handbook/product/ux/performance-indicators/system-usability-scale/)
-  - [System Usability Scale responder outreach](/handbook/product/ux/performance-indicators/system-usability-scale/sus-outreach/)
+- [User Satisfaction Plus (USAT+) Survey](/handbook/product/ux/performance-indicators/usat-plus/) 
+  - [System Usability Scale](/handbook/product/ux/performance-indicators/system-usability-scale/)
+  - [USAT+ Responder Outreach](/handbook/product/product-processes/#usat-responder-outreach)
 - [Assessing Category Maturity](/handbook/product/ux/category-maturity/)
   - [Category Maturity Scorecards](/handbook/product/ux/category-maturity/category-maturity-scorecards/)
   - [Category Maturity - Competitor Comparison](/handbook/product/ux/category-maturity/competitor-comparison/)

@@ -1,5 +1,5 @@
 ---
-title: Personalization Engine
+title: Activation Engine
 status: proposed
 creation-date: "2025-11-18"
 authors: [ "@jmontal", "@dstull" ]
@@ -14,14 +14,19 @@ toc_hide: true
 
 ## Summary
 
-The Personalization Engine is a system designed to adapt the GitLab experience to individual users based on their
-behavior, role, and context. This design document outlines the initial implementation approach using a user metric
-completions tracking system that provides a foundation for personalization experiments while establishing patterns for
-future extensibility.
+The Activation Engine is a foundational system designed to drive user activation
+and engagement by tracking user progress through key milestones (Setup, Aha,
+Habit) and orchestrating personalized experiences based on that state. This
+design document outlines the initial implementation approach using a user metric
+completions tracking system that provides a foundation for activation
+experiments while establishing patterns for future extensibility.
 
-The initial implementation focuses on tracking specific user actions and milestones to enable targeted personalization
-experiments for new users, with a database-driven approach that allows the Growth team to iterate quickly without
-dependencies on external data sources.
+The initial implementation focuses on tracking specific user actions and
+milestones to enable targeted activation experiments for new users, with a
+database-driven approach that allows the Growth team to iterate quickly without
+dependencies on external data sources. The engine orchestrates multiple delivery
+mechanisms (banners, notifications, page routing, scheduled notifications) to present
+personalized experiences based on user activation state.
 
 ## Glossary
 
@@ -53,15 +58,19 @@ GitLab users face several challenges when navigating and utilizing the platform 
 
 ### Goals
 
-1. **Enable Rapid Experimentation**: Provide the Growth team with the ability to run personalization experiments quickly
+1. **Enable Rapid Experimentation**: Provide the Growth team with the ability to
+   run activation experiments quickly
    without waiting for complex data infrastructure.
-2. **Track User Milestones**: Capture key user actions and completions that indicate progress and engagement.
-3. **Support Targeted Experiences**: Enable personalized UI elements, recommendations, and guidance based on user
-   behavior.
-4. **Establish Extensible Patterns**: Create a foundation that can evolve to support more sophisticated personalization
-   in the future.
-5. **Maintain Performance**: Ensure the tracking system has minimal impact on application performance and user
-   experience.
+2. **Track User Activation Milestones**: Capture key user actions and
+   completions that indicate progress through Setup, Aha, and Habit stages.
+3. **Orchestrate Personalized Experiences**: Enable targeted UI elements,
+   notifications, page routing, and scheduled notifications based on user
+   activation state.
+4. **Establish Extensible Patterns**: Create a foundation that can evolve to
+   support more sophisticated activation and engagement strategies in the
+   future.
+5. **Maintain Performance**: Ensure the tracking and delivery system has minimal
+   impact on application performance and user experience.
 
 ### Non-Goals
 
@@ -79,15 +88,16 @@ GitLab users face several challenges when navigating and utilizing the platform 
 
 ### Path Forward: User Metric Completions
 
-We propose implementing a database table design for tracking user metric completion in the Personalization Engine.
+We propose implementing a database table design for tracking user metric completion in the Activation Engine.
 This provides a static solution for v1 with possible extensibility for future dynamic audit event filtering.
 
 #### Overview
 
-The Personalization Engine will track specific user actions and milestones through a dedicated database table that
-records completion status for predefined metrics. This approach allows the Growth team to:
+The Activation Engine will track specific user actions and milestones through a dedicated database table that
+records completion status for predefined metrics.
+This approach allows the Growth team to:
 
-- Start working on personalization experiments faster
+- Start working on activation experiments faster
 - Avoid dependencies on Snowflake or other external data sources
 - Maintain control over what metrics are tracked
 - Iterate quickly based on experiment results
@@ -95,6 +105,69 @@ records completion status for predefined metrics. This approach allows the Growt
 #### User Journey Flow
 
 ![User Flow Diagram](/images/engineering/architecture/design-documents/personalization_engine/user_flow_diagram.png)
+
+### Metrics-Driven Personalization Flow
+
+The Activation Engine operates through a continuous feedback loop that drives user activation and engagement:
+
+#### 1. User Activation State Tracking
+
+User activation state is stored as metrics in the database, capturing progress
+through key milestones:
+
+- **Setup Metric**: User has completed initial account and project setup
+- **Aha Metric**: User has experienced the core value of GitLab (e.g., first code push, successful pipeline, merged MR)
+- **Habit Metric**: User demonstrates regular engagement and adoption of platform features
+
+These metrics represent distinct activation stages that inform personalization decisions.
+
+#### 2. Activation Decision Logic
+
+The engine evaluates user metrics to determine readiness for personalization:
+
+- **Metric Evaluation**: Check if user has completed prerequisite metrics (e.g., has user reached Aha moment?)
+- **Readiness Assessment**: Determine if user is in the right activation stage for a specific experience
+- **Eligibility Filtering**: Apply experiment-specific rules to decide whether to present personalization
+
+This decision logic ensures personalized experiences are relevant and timely for
+each user.
+
+#### 3. Personalized UX Presentation
+
+Based on activation state, the engine orchestrates personalized experiences
+through multiple delivery mechanisms:
+
+- **Page Routing**: Direct users to relevant features or onboarding flows based on their activation stage
+- **Notifications**: Send targeted notifications encouraging next steps in the activation journey
+- **Banners/Alerts**: Display contextual UI elements highlighting features or actions relevant to user's current stage
+- **Scheduled Notifications**: Deliver targeted notifications to users at specific activation stages
+
+#### 4. Delivery Timing
+
+Personalized experiences are delivered through two complementary approaches:
+
+- **On-Demand**: Experiences triggered when users interact with the product (
+  e.g., banner shown when user visits a feature)
+- **Pre-Determined Schedule**: Experiences delivered on a schedule (e.g.,
+  re-activation email sent 7 days after signup if user hasn't reached Aha)
+
+#### 5. Engagement and Completion Tracking
+
+The engine tracks how users interact with personalized experiences:
+
+- **Completion Metrics**: Record when users complete actions encouraged by
+  personalization (e.g., "user merged first MR after seeing banner")
+- **Engagement Metrics**: Measure user reactions to nudges (e.g., banner
+  dismissed, email opened, notification clicked)
+- **State Updates**: Update user activation metrics based on completed actions,
+  feeding back into the decision loop
+
+#### 6. Continuous Improvement Loop
+
+Tracked metrics inform ongoing optimization:
+
+- **Engagement Analysis**: Understand which delivery mechanisms and messages resonate with users
+- **Iteration**: Refine personalization strategies based on measured results and engagement patterns
 
 #### Advantages
 
@@ -113,25 +186,27 @@ records completion status for predefined metrics. This approach allows the Growt
 
 ## Ownership and Scope
 
-**v1 Ownership:** The Personalization Engine is owned and operated by the Growth team for activation experiments on
+**v1 Ownership:** The Activation Engine is owned and operated by the Growth team for activation experiments on
 GitLab.com.
 
-**Decision-making:** The Growth team determines which metrics to track and which experiences to personalize based on the Personalization Engine goals (Setup → Aha → Habit moments).
+**Decision-making:** The Growth team determines which metrics to track and which experiences to present based on the Activation Engine goals (Setup → Aha → Habit moments).
 
 **Implementation:** Growth engineers implement both the metric tracking and the personalized UI elements.
 This is not a self-service platform for other teams in v1.
 
-**Future evolution:** If other product teams express interest in using the Personalization Engine for their own
-personalization needs,
-we'll evaluate expanding it into a shared platform with documented contribution processes.
+**Future evolution:** If other product teams express interest in using the Activation Engine for their own
+activation and engagement needs, we'll evaluate expanding it into a shared platform with documented contribution
+processes.
 For now, it's scoped to Growth's activation experiments.
 
-**Concrete examples of personalization (v1):**
+**Concrete examples of activation experiences (v1):**
 
-- Contextual prompts encouraging users to complete their first merge request
+- Contextual prompts encouraging users to complete their first merge request (Aha moment)
 - Onboarding tooltips that appear/disappear based on user progress milestones
 - Personalized guidance in empty states based on what the user has already accomplished
 - Targeted feature discovery based on activation stage (Setup vs. Aha vs. Habit)
+- Re-activation notifications for users who haven't reached Aha moment
+- Notifications encouraging users to take next steps in their activation journey
 
 ## Design and implementation details
 
@@ -429,12 +504,21 @@ A metric query service will provide:
 
 - Checking if a user has completed specific metrics
 - Retrieving user progress across all tracked metrics
-- Normalizing and aggregating user-level data for namespace-level personalization queries
-- Supporting queries for personalization experiments and UI customization
+- Normalizing and aggregating user-level data for namespace-level activation queries
+- Supporting queries for activation experiments and UI customization
 - Delegating read operations to the storage adapter
+- **Activation Decision Logic**: Evaluating user metrics to determine readiness
+  for specific personalized experiences
+
+The service will support queries like:
+
+- "Has this user reached their Aha moment?" (used to decide whether to show advanced feature discovery)
+- "What is the user's current activation stage?" (used to route to appropriate onboarding flow)
+- "How long has it been since user signup?" (used to trigger re-activation campaigns)
 
 The storage abstraction enables caching strategies and query optimizations to be implemented independently of the
-business logic. For namespace-level queries, the service will aggregate user-level metrics at read time, allowing
+business logic.
+For namespace-level queries, the service will aggregate user-level metrics at read time, allowing
 flexible interpretation of namespace progress and engagement patterns.
 
 ### Integration Points
@@ -445,16 +529,93 @@ requirements.
 
 ### Data Access
 
-The Personalization Engine will need to expose metric data to support:
+The Activation Engine will need to expose metric data to support:
 
 - **UI Personalization**: Frontend components need to query user metric completion status to customize the interface
+- **Activation Decision Logic**: Backend services need to evaluate user metrics to determine which experiences to present
 
 The specific access patterns and technologies will be determined during implementation based on performance requirements
 and existing GitLab patterns.
 
+### Personalization Delivery Mechanisms
+
+The Activation Engine orchestrates personalized experiences through multiple delivery channels:
+
+#### Page Routing
+
+Direct users to relevant features or onboarding flows based on their activation
+stage:
+
+- Route new users to Setup-focused onboarding
+- Route users who've completed Setup to Aha-focused feature discovery
+- Route activated users to advanced features and workflows
+
+#### Notifications
+
+Send targeted notifications encouraging progression through activation stages:
+
+- Notify users about features relevant to their current stage
+- Encourage completion of key activation milestones
+- Celebrate achievements (e.g., "Congratulations on your first merge request!")
+
+#### Banners and Alerts
+
+Display contextual UI elements highlighting features or actions relevant to user's current stage:
+
+- Show Setup guidance in empty states
+- Highlight Aha-moment features when user is ready
+- Promote advanced features to activated users
+
+#### Scheduled Notifications
+
+Deliver targeted notifications to users at specific activation stages:
+
+- Welcome series for new users
+- Re-activation notifications for users who haven't reached Aha moment
+- Engagement notifications for users at Habit stage
+
+#### Delivery Timing
+
+Experiences are delivered through two complementary approaches:
+
+- **On-Demand**: Triggered when users interact with the product (e.g., banner
+  shown when user visits a feature, notification sent when user takes an action)
+- **Pre-Determined Schedule**: Delivered on a schedule (e.g., re-activation
+  email sent 7 days after signup if user hasn't reached Aha, weekly engagement
+  digest for active users)
+
+### Engagement Tracking and Metrics
+
+The Activation Engine tracks how users interact with personalized experiences to measure effectiveness:
+
+#### Completion Metrics
+
+Record when users complete actions encouraged by personalization:
+
+- User merged first MR after seeing banner
+- User created first pipeline after receiving notification
+- User completed Setup milestone after receiving scheduled notification
+
+#### Engagement Metrics
+
+Measure user reactions to nudges and personalized experiences:
+
+- Banner impressions and dismissals
+- Notification open rates and click-through rates
+- Scheduled notification open rates, click rates, and conversion rates
+- Feature adoption rates among users who received personalization
+
+#### State Updates
+
+Update user activation metrics based on completed actions, feeding back into the decision loop:
+
+- When user completes an action, update their activation state
+- Trigger new personalization opportunities based on updated state
+- Enable continuous progression through activation stages
+
 ### Performance Considerations
 
-The Personalization Engine must maintain GitLab's performance standards:
+The Activation Engine must maintain GitLab's performance standards:
 
 - **Metric Recording**: Should not block or slow down user-facing operations
 - **Metric Querying**: Must support real-time UI personalization without introducing latency
@@ -495,9 +656,12 @@ decisions.
   - Feature flag adoption rates
 
 - **Business Impact:**
-  - Personalization experiment effectiveness
-  - User engagement with personalized features
+  - Activation experiment effectiveness (Setup, Aha, Habit completion rates)
+  - User engagement with personalized experiences (banner
+    impressions/dismissals, notification engagement, scheduled notification metrics)
   - A/B test results and conversion metrics
+  - Uplift in activation metrics for treatment vs. control groups
+  - Engagement patterns by delivery mechanism (on-demand vs. scheduled)
 
 Specific logging formats, alerting thresholds, and monitoring dashboards will be defined during implementation.
 
@@ -540,20 +704,23 @@ actual needs emerge while initial estimates ensure the schema is appropriately d
 
 ### Implementation Approach
 
-The Personalization Engine will be implemented in phases to enable rapid iteration and learning:
+The Activation Engine will be implemented in phases to enable rapid iteration and learning:
 
-#### Phase 1: Foundation
+#### Phase 1: Foundation and Initial Experiments
 
 1. Create database table and indexes with system for recording and querying metrics
-2. Extend internal events to include personalization efforts outlined
-   in [internal events integration section](#internal-events-integration)
+2. Extend internal events to include activation tracking outlined in [internal events integration section](#internal-events-integration)
 3. Implement activation metrics (Setup, Aha, and Habit)
+4. Build metric querying service with activation decision logic
+5. Implement delivery mechanisms (banners, page routing, scheduled notifications)
+6. Add engagement tracking for personalized experiences
+7. Run initial activation experiments
 
-#### Phase 2: Expansion
+#### Phase 2: Expansion and Modularity
 
-1. Add remaining metric integrations
-2. Expand data access capabilities
-3. Begin running personalization experiments
+1. Build reusable, modular components for common activation patterns
+2. Establish component library for future activation concepts
+3. Begin running activation experiments
 
 ## Alternative Solutions
 
@@ -571,7 +738,7 @@ The Personalization Engine will be implemented in phases to enable rapid iterati
 
 - Violates architectural principle that Snowflake is for analytics, not operational use (
   see [Data Insights Platform design](../data_insights_platform/) for the established data access patterns)
-- High latency for real-time personalization
+- High latency for real-time activation decisions
 - Requires complex data access patterns
 - Dependency on external system for core functionality
 - Does not use existing infrastructure (DIP)
@@ -593,7 +760,7 @@ The Personalization Engine will be implemented in phases to enable rapid iterati
 - DIP does not currently support Snowflake
 - Not on DIP roadmap for FY26
 - Timeline exceeds Growth team's needs
-- Blocks personalization experiments
+- Blocks activation experiments
 - **Rejected**: Timeline incompatible with business needs
 
 ### Alternative 3: DIP Extension - Snowplow Events Direct to ClickHouse
@@ -611,7 +778,7 @@ The Personalization Engine will be implemented in phases to enable rapid iterati
 - Requires infrastructure work with unclear ownership
 - Timeline uncertainty (likely FY27Q1)
 - Dependency on Analytics team roadmap
-- Blocks immediate experimentation needs
+- Blocks immediate activation experimentation needs
 - **Deferred**: May be considered for future iterations
 
 **Blockers**
@@ -643,8 +810,8 @@ The storage abstraction layer enables evolution toward a possible Command Query 
 - **Independent Scaling**: Write and read workloads could scale independently based on their specific performance
   characteristics
 
-This approach would allow the Personalization Engine to handle high-volume metric recording while providing fast,
-complex queries for personalization through GitLab's standard data access patterns.
+This approach would allow the Activation Engine to handle high-volume metric recording while providing fast,
+complex queries for activation decisions through GitLab's standard data access patterns.
 
 ### Migration to DIP
 
@@ -660,19 +827,20 @@ When DIP supports the required data sources, we can:
 Future iterations may include:
 
 1. Opt-in metric tracking for self-managed instances
+2. Activation engine capabilities for self-managed deployments
 
 ## References
 
 ### Related Epics and Issues
 
-- [Parent Epic: Personalization Engine](https://gitlab.com/groups/gitlab-org/-/epics/18239)
+- [Parent Epic: Activation Engine](https://gitlab.com/groups/gitlab-org/-/epics/18239)
 - [Implementation Epic](https://gitlab.com/groups/gitlab-org/-/epics/19831)
 - [Drive Activation: Setup metric](https://gitlab.com/groups/gitlab-org/-/epics/19917)
 - [Drive Activation: Aha metric](https://gitlab.com/groups/gitlab-org/-/epics/19918)
 - [Drive Activation: Habit metric](https://gitlab.com/groups/gitlab-org/-/epics/19919)
 - [Prompting users to merge their first MR](https://gitlab.com/groups/gitlab-org/-/epics/19912)
 - [Create a user-centric onboarding experience](https://gitlab.com/groups/gitlab-org/-/epics/18068)
-- [Spike Analysis: Personalization Data](https://gitlab.com/gitlab-org/gitlab/-/issues/568940)
+- [Spike Analysis: Activation Data](https://gitlab.com/gitlab-org/gitlab/-/issues/568940)
 - [DIP ClickHouse Support](https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/work_items/10)
 
 ### Implementation References

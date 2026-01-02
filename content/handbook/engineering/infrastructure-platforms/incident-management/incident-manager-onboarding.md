@@ -29,7 +29,7 @@ The Incident Manager role will be staffed by all team members within this scope:
 - Team members in the Engineering Group
 - All job families in the Engineering Group except for Customer Support
 - Not already engaged in another oncall assignment where participants are paged and have a response time of <15minutes, or other time-critical on-call rotations (e.g., DevEx Pipeline DRI)
-- Employed at the company for at least 3 months (same criteria for [eligibility to join the Dev Escalation rotation](/handbook/engineering/development/processes/infra-dev-escalation/process/#eligibility))
+- Employed at the company for at least 3 months
 
 As an Incident Manager, Team Members learn how we run GitLab.com and other GitLab SaaS environments. They help ensure the availability goals for GitLab.com by working with reliability engineers on call and development team members. The experience and awareness gained in this role leads to better understanding of building GitLab at scale and ultimately, a more reliable and scalable GitLab SaaS service and product.
 
@@ -122,9 +122,9 @@ If anyone does not feel ready to become an Incident Manager, [follow our process
 Note that we will consider exceptions on a case by case basis.  Please talk to your manager if you do not think you can participate or would need an alternative schedule.  Assignment and exemptions to participation will be coordinated by the VP of Infrastructure and the VP of Development
 or their designees, and the requests require approval from the participants' reporting managers. [This internal spreadsheet is being used to track exemptions from participating](https://docs.google.com/spreadsheets/d/1I_e3f4Xb3Z4RwEpmQGcIKA-59fjqJP9RS1sVGgS5VdM/edit#gid=0).
 
-### Development engineer: am I exempt from Dev On-call when I am on Incident Manager rotation?
+### Am I exempt from Tier 2 On-Call when I am on Incident Manager rotation?
 
-Yes. If you are an engineer and you are in the Incident Manager rotation, you are exempt from the [Dev On-call](/handbook/engineering/development/processes/infra-dev-escalation/process/#eligibility). You will not be expected to sign up for shifts in the monthly Dev On-call scheduling sheet. Please confirm that your email address is listed on the [Development-Team-BE Google Spreadsheet](https://docs.google.com/spreadsheets/d/1rCamrCMZPreBpYwbzFG9zpghtiH3KPiFYu46RbqWjXU/edit#gid=508978589), so that you are not auto-assigned a shift.
+Yes. People should be on one rotation only - the one that needs you most. If you are in the Incident Manager rotation, you should not also be in the Tier 2 On-Call rotation.
 
 ### How do I prioritize Incident Manager duties with my other role expectations?
 

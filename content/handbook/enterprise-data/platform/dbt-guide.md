@@ -161,7 +161,7 @@ Recommended workflow for anyone running a Mac system.
     ```
 
     Accept the host key when prompted
-  
+
     ```text
     The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
     Are you sure you want to continue connecting (yes/no/[fingerprint])?
@@ -1317,7 +1317,7 @@ Data extraction is loading data from the source system to Snowflake data warehou
 
 Data transformation is downstream transformation via dbt for Dimensions, Facts, Marts and reports models.
 
-### Snapshots {#snapshots}
+## Snapshots
 
 dbt snapshots are [SCD Type 2](https://en.wikipedia.org/wiki/Slowly_changing_dimension#Type_2:_add_new_row) tables, built on top of mutable (SCD Type 1) source tables that record changes to the source table over time.
 
@@ -1327,7 +1327,7 @@ For more on snapshots, including examples, go to [dbt docs](https://docs.getdbt.
 
 Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots).
 
-#### Create snapshot tables with `dbt snapshot`
+### Create snapshot tables with `dbt snapshot`
 
 Snapshot definitions are stored in the [snapshots folder](https://gitlab.com/gitlab-data/analytics/tree/master/transform/snowflake-dbt/snapshots) of our dbt project.
 
@@ -1352,7 +1352,7 @@ The following is an example of how we implement a snapshot:
 {% endsnapshot %}
 ```
 
-#### Snapshot best practices
+### Snapshot best practices
 
 - **Database and Schema Configuration**: Configure the database and schema in `dbt_project.yml`. Use an environmental variable for the database and set the schema to `snapshots`. This ensures consistency and simplifies deployment across environments.
 - **Follow Naming Conventions**: The table name in the data warehouse should follow the `{source_table_name}_snapshots` naming convention.
@@ -1360,7 +1360,7 @@ The following is an example of how we implement a snapshot:
 - **Prefer Timestamp Strategy**: Unless a reliable `updated_at` field is unavailable, prefer the `timestamp` strategy over `check`. However, note that in Salesforce, the `SystemModstamp` field does not capture changes to formula fields. For SFDC snapshots, it’s better to use the `check` strategy and validate all columns to ensure no updates are missed. Refer to the dbt documentation for more details on [snapshot strategies](https://docs.getdbt.com/reference/resource-configs/strategy).
 - **Enable `invalidate_hard_deletes`**: Use the `invalidate_hard_deletes` option for snapshots where it’s critical to track and exclude deleted records. With this setting enabled, records deleted from the source are assigned a valid end timestamp (`dbt_valid_to`) instead of leaving it NULL.
 
-#### Snapshot Model Types
+### Snapshot Model Types
 
 A dbt Snapshot model is designed to capture changes to records for a single table over time, providing a historical view of the data. The table being snapshotted can originate from a source table or an existing table already used for analysis. Snapshots are defined using the {% snapshot table_name %} configuration in a snapshot file, which specifies how changes are tracked and stored.
 
@@ -1401,11 +1401,11 @@ Snapshot models are categorized based on the features and techniques used when w
 |              | X             | X            | X               | [dim_subscription_snapshot_bottom_up](https://gitlab-data.gitlab.io/analytics/#!/model/model.gitlab_snowflake.dim_subscription_snapshot_bottom_up) |
 |              | X             | X            | X               | [dim_user_snapshot_bottom_up](https://gitlab-data.gitlab.io/analytics/#!/model/model.gitlab_snowflake.dim_user_snapshot_bottom_up)   |
 
-#### Testing Snapshots
+### Testing Snapshots
 
 Testing can be performed locally by setting `SNOWFLAKE_SNAPSHOT_DATABASE` to the name of your personal `<USERROLE>_PREP` database in your `zshrc` file during the testing period. This configuration allows you to test new snapshots, and when combined with cloning, enables testing changes to existing snapshots.
 
-#### Snapshots and GDPR
+### Snapshots and GDPR
 
 Sometimes the data team receives requests to delete personal data from the Snowflake Data Warehouse, because of GDPR. To address these deletions, we use `dbt` macros. A macro scans all applicable data that needs to be removed, this also applies to snapshot tables. These maros could be used manually following this [issue template](https://gitlab.com/gitlab-data/analytics/-/blob/master/.gitlab/issue_templates/Data:%20GDPR%20Deletion.md?ref_type=heads) and are also scheduled to be run in Airflow following this [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads) and [handbook page](/handbook/enterprise-data/platform/gdpr-deletions/).
 
@@ -1416,11 +1416,11 @@ There are 2 flavours:
 
 Specific to the second flavour, check when creating a new snapshot model or rename an existing snapshot model, if the `dbt` macro covers the models involved. Check if the filtering in the macro applies to the applicable snapshot tables in case of a GDPR deletions request for GitLab.com only related sources.
 
-#### Make snapshots table available in prod database
+### Make snapshots table available in prod database
 
 We create source models based on snapshots, and we recommend using `ref` instead of `source` for referencing them. Using `ref` ensures that dbt manages dependencies effectively, allowing the DAG to track relationships between models. This ensures the correct build order during dbt runs. By contrast, `source` is more static and bypasses dbt's dependency tracking.
 
-#### Building models on top of snapshots
+### Building models on top of snapshots
 
 Models built on top of snapshots are designed for historical analysis. These models incorporate snapshot data and can include logic to join multiple snapshots or derive new metrics. By combining snapshots and applying business rules, they provide a comprehensive historical view of data. A key feature of these models is **date spining**, which allows for easy analysis of record values for any day in history by generating rows for all dates between `dbt_valid_from` and `dbt_valid_to`. These models are often configured as `incremental` since the underlying dbt snapshots are append-only and not modified. If the structure or logic of a published snapshot model changes, a full refresh may be required.
 

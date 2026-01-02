@@ -11,6 +11,8 @@ For new partners, the intended usage is to go from top to bottom, following the 
 
 Resources that every GitLab partner should be familiar with.
 
+**Finding what you need**: to search some of the websites below faster, you can potentially make use of [LLM system prompts](/handbook/resellers/partner-enablement/llm-system-prompts).
+
 * [**Official website**](https://about.gitlab.com/)
 
   The public-facing website of GitLab. A lot of useful, non-technical information.
