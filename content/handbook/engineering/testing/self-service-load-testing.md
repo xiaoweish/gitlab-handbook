@@ -189,9 +189,9 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 **Common image sources** (for reference):
 
-- **MR artifacts**: Check the MR pipeline for job artifacts
+- **MR/Branch artifacts**: Job artifact on the [MR/Branch pipeline](#capturing-an-image-url-from-a-branch-pipeline)
 - **Nightly builds**: [packages.gitlab.com/gitlab](https://packages.gitlab.com/gitlab)
-- **Master pipeline**: Latest successful builds
+- **Master pipeline**: [Latest successful builds](#capturing-an-image-url-from-a-master-pipeline)
 - **Release candidates**: Pre-release builds for upcoming versions
 - **Docker Hub**: [hub.docker.com/u/gitlab](https://hub.docker.com/u/gitlab)
 
@@ -258,10 +258,12 @@ Choose the appropriate job in the `package` stage for your architecture (I used 
 
 In this case I needed to navigate a couple of folders, `pkg` > `ubuntu-noble`.
 
-Copy the URL for the  `*.deb` file and save it to be used in the GET config.
+Copy the URL for the  `*.deb` file and save it to be used as the `GITLAB_UBUNTU_IMAGE` environment variable for GET.
 
-In this case the URl was:
+In this case the URL was:
 
 ```text
 https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/artifacts/file/pkg/ubuntu-noble/gitlab-ee_18.7.0+rfbranch.2245624022.06bed6be-0_amd64.deb
 ```
+
+**Note:** ⚠️ Job artifacts expire and are deleted within a day or two, so you will probably need to re-capture the image URL if you need to rebuild your test environment.
