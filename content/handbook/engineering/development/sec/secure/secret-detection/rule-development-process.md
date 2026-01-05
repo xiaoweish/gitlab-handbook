@@ -251,3 +251,9 @@ Rules must pass all validation criteria before being merged:
 - Precision threshold (70%) must be met for Blackbird testing
 - Code review approval from team members
 - Documentation completeness verification
+
+## Reference
+
+This [Merge Request](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/merge_requests/155/) introduces multiple rules into the ruleset
+covering different methods (unique prefix, assignment-based, jwt-based) along with
+auto-generated remediation guides. You could use this for reference purposes.
