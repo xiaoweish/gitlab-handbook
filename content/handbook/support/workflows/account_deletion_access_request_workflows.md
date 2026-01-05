@@ -85,7 +85,7 @@ Check for existing requests from the user by navigating to the Incoming Request 
 
 PLEASE NOTE: There are 2 separate tasks assigned to Support Engineers for deletion requests.
 
-`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account _can be deleted_ and if so to perform the deletion. *Currently the step-by-step actions are also visible in the email delivering the task.*
+`Support Engineer (GitLab Deletion)` serves to determine whether a GitLab user account *can be deleted* and if so to perform the deletion. *Currently the step-by-step actions are also visible in the email delivering the task.*
 
 `Support Engineer (Zendesk/cDot Deletion)` serves to determine whether a customer portal account and/or Zendesk account exists for the user. No deletion takes place within this task. However, it serves as a trigger for subsequent tasks to be assigned to console engineers to perform the Zendsk deletion and to Support Readiness to delete the customer portal account.
 
