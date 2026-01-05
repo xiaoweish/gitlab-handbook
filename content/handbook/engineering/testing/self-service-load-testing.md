@@ -55,9 +55,9 @@ flowchart TD
     %% nodes
     %% Preperation
     define_testing(Define Testing)
-    choose_architecture(Choose Your Reference Architecture)
-    identify_image(Identify Your Test Image)
-    identify_success(Identify Your Success Criteria)
+    choose_architecture(Choose Reference Architecture)
+    identify_image(Identify Test Image)
+    identify_success(Identify Success Criteria)
     prepare_get(Prepare GET Configuration)
     setup_gcp(Set Up Your GCP Project)
 
@@ -136,6 +136,132 @@ flowchart TD
         %% iterate_test --no--> define_testing
 
     %% Links
+    click define_testing "#Define-Testing"
+    click choose_architecture "#Choose-Reference-Architecture"
+    click identify_image "#Identify-Test-Image"
+    click identify_success "#Identify-Success-Criteria"
 
+```
 
+## Preperation
+
+### Define Testing
+
+Your team should already understand what you're testing and why.
+
+- What component/feature is being tested
+- What change is being evaluated (e.g., Rails 7.2 upgrade, Ruby 3.3 upgrade)
+- Expected impact areas (API response times, throughput, memory usage)
+
+**If you're unsure about scope**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement) before proceeding.
+
+---
+
+### Choose Reference Architecture
+
+**Use the [X Large](https://docs.gitlab.com/administration/reference_architectures/10k_users/) Reference Architecture** unless you have a specific reason not to.
+
+The X Large architecture provides:
+
+- Good balance between complexity and resource usage
+- Well-documented and tested
+- Aligns with published performance benchmarks
+- Sufficient HA components for realistic testing
+
+**Use a different size only if:**
+
+- **Testing a component that doesn't need HA** → Use [Medium](https://docs.gitlab.com/administration/reference_architectures/3k_users/)
+- **Testing at production scale** → Use [2X Large](https://docs.gitlab.com/administration/reference_architectures/25k_users/) or larger
+- **Testing Geo or specialized features** → Use appropriate architecture (e.g., Geo setup)
+
+You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/administration/reference_architectures/#deciding-which-architecture-to-start-with) to help deciding on architecture. There are a couple of repos containing sample GET configs:
+
+- [Reference Architecture Test Environments](https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments)
+- [GitLab Environment Toolkit Test Configs](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs)
+
+**If unsure which to use**: Default to [X Large](https://docs.gitlab.com/administration/reference_architectures/10k_users/) Reference Architecture.
+
+---
+
+### Identify Test Image
+
+**Coordinate with the team responsible for the change to obtain the image URL.** They'll have the most up-to-date version and can provide any authentication requirements or special considerations.
+
+**Common image sources** (for reference):
+
+- **MR artifacts**: Check the MR pipeline for job artifacts
+- **Nightly builds**: [packages.gitlab.com/gitlab](https://packages.gitlab.com/gitlab)
+- **Master pipeline**: Latest successful builds
+- **Release candidates**: Pre-release builds for upcoming versions
+- **Docker Hub**: [hub.docker.com/u/gitlab](https://hub.docker.com/u/gitlab)
+
+**Document:**
+
+- Image URL or location
+- Version/commit information
+- Any authentication requirements
+
+---
+
+### Identify Success Criteria
+
+---
+
+## Stand up Environment
+
+## Baseline Testing
+
+## Change Testing
+
+## Analysis and Results
+
+---
+
+## Capturing an image URL from a Master pipeline
+
+In this example, I am grabbing from a test run in [e2e-run-master](https://gitlab.enterprise.slack.com/archives/CNV2N29DM)
+
+![e2e-run-master slack channel](./images/slack.png)
+
+Click on the `Pipeline` link.
+
+![Pipeline view](./images/pipeline.png)
+
+Expand the `GitLab` Upstream and find the `build-images` job:
+
+![build-images stage](./images/build-images.png)
+
+On the `build-gdk-image` job it shows the URL that was built:
+
+![image url](./images/master-url.png)
+
+the url is in:
+`Built image 'registry.gitlab.com/gitlab-org/gitlab/gitlab-qa-gdk:2fe86491afa3db4d9b48c06302e295f038863c11'`
+
+## Capturing an image URL from a branch pipeline
+
+This example pulls an image from the [rails-next](https://gitlab.com/gitlab-org/gitlab/-/pipelines?page=1&scope=all&status=success&ref=rails-next) pipeline
+
+![Rails Next Pipeline](./images/Rails-next-pipeline.png)
+
+Expand the downstream pipelines
+
+![Downstream pipelines](./images/downstream-job.png)
+
+Open the `trigger-omnibus` job, this will open another pipeline that builds the images
+
+![omnibus pipeline](./images/ubuntu-branch.png)
+
+Choose the appropriate job in the `package` stage for your architecture (I used `Ubuntu-24.04-branch`) and view it's artifacts
+
+![artifacts](./images/artifacts.png)
+
+In this case I needed to navigate a couple of folders, `pkg` > `ubuntu-noble`.
+
+Copy the URL for the  `*.deb` file and save it to be used in the GET config.
+
+In this case the URl was:
+
+```text
+https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/artifacts/file/pkg/ubuntu-noble/gitlab-ee_18.7.0+rfbranch.2245624022.06bed6be-0_amd64.deb
 ```
