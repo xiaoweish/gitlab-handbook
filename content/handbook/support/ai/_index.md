@@ -165,7 +165,7 @@ The following use cases demonstrate practical applications of AI tools in GitLab
 
 1. Ticket Summarization with ZenDuo
 
-   Support Engineers can use [ZenDuo](../../security/customer-support-operations/docs/zendesk/apps/#zenduo) (Duo integration in Zendesk) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
+   Support Engineers can use [ZenDuo](../../security/customer-support-operations/zendesk/apps/global/#zenduo) (Duo integration in Zendesk) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
 
 1. Knowledge Base Article Generation
 
