@@ -145,8 +145,6 @@ This allows to handle non-specific line items, which cannot be attributed direct
 - Match on `k8s-workload-name includes 'webservice'` → shared service requiring usage-based attribution
 - Match on project name patterns like `gitlab-r-saas*` → Runners infrastructure
 
-!! TODO: Copy over rules from other MR
-
 **Rule Precedence:**
 
 The set of rules has a precedence order to match on most consistent labels available (e.g., `gitlab_com_type`) first and only then fall back into more specialized rules.
