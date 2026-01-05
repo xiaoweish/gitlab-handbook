@@ -336,8 +336,8 @@ The current direction is the [Geo-leveraged migration process](#geo-leveraged-mi
 
 ### Dependencies
 
-1. Ensure that Cells has the same secret keys as Legacy Cell. This is because
-   secrets rotation/re-encryption is not yet implemented.
+1. Ensure that Cells has the same secret keys as Legacy Cell, e.g. `db_key_base`.
+   This is because secrets rotation/re-encryption is not yet implemented.
 1. Ensure that the organization in question is isolated.
    We need an organization to be isolated so that we have certainty that
    migrating that org will not lead to data loss.
