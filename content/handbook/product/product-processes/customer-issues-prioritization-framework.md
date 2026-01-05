@@ -20,38 +20,22 @@ The outcomes the framework is aimed at providing:
 
 ## Use cases this framework was designed to support
 
-### Product
+#### Product
 
 > "What problems should I prioritize solving that would have the greatest impact on ARR retention and growth?"
->
-> "How can I easily find all of the customers interested in a given issue or all of the issues a given customer cares about?"
->
-> "Where should we consider investing additional resources relative to customer needs?"
->
-> "Which groups are critical to retaining ARR and which are critical to growing ARR?"
->
-> "How can I most easily influence global prioritization of customer related needs across all of Product?"
 
-### Sales
+#### Sales
 
-> "What is the ratio of net new ARR to renewable ARR that is driving product feature requests?"
->
 > "How much existing account ARR is at stake vs. potential new opportunity net ARR?"
->
-> "How can I communicate my prospect's needs such that they are appropriately prioritized in a timely manner?"
 
-### Customer success
+#### Customer success
 
 > "How can I easily see and track a list of issues requested by my customers without having to manually compile and maintain a list that requires constantly check-in on when solutions are expectd to be shipped."
->
-> "How can I most efficiently and effectively communicate the relative priorities of my customer's needs to Product?"
->
-> "How can I raise the visibility of, and escalate appropriately, my customer's support tickets?"
 
 ## Quickstart
 
+1. To add an account or opportunity to a Work Item, follow the process outlined below in ["Customer Links"](/handbook/product/product-processes/customer-issues-prioritization-framework/#customer-links).
 1. To view a list of requested issues by customer, stage, CSM, or category, visit the [Customer Requested Issues (Product) dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views) and apply the relevant filters.
-1. To add a customer or opportunity to an open issue or epic, follow the process outlined below in ["Customer Links"](/handbook/product/product-processes/customer-issues-prioritization-framework/#customer-links).
 1. Optionally, watch the [walk-through (10m 20s)](https://www.youtube.com/watch?v=ZUxIxp_Pv5k&list=PL05JrBw4t0KrKoeXjf5Bdtapu9Cl3T7gI&index=17&pp=sAQB).
 
 ## Framework Inputs and Outputs
@@ -83,122 +67,23 @@ Supported link types:
 - **Salesforce Opportunity (Growth):** Use the link of a Salesforce opportunity when the opportunity represents net new ARR. Typically this would map to the following order types in Salesforce: `1. New - First Order`, `2. New - Connected`, and `3. Growth`. This will map the issue or epic to the Net ARR in the linked opportunity.
 - **Salesforce Account (Retention):** Use the link of a Salesforce account for all other use cases that don't directly correlate to net new ARR. This will map the issue or epic to the customer's `CARR (total)`
 
+#### Changelog
+
+- **2026-01-05**: `~customer priority::` no longer has any meaningful utilization
+- **2026-01-05**: `~customer priority::` no longer has any meaningful utilization
+- **2026-01-05**: Age of comment matters! 
+
 #### Edge cases worth highlighting
 
-1. If there is no `~customer priority::` label present, a default value of `1` is assigned.
-1. There can only be one `~customer priority::` label per description or comment. If there are multiple Salesforce or Zendesk links referenced in the same comment or description, we will attribute the first `~customer priority::` label to all of the links found in the comment or description.
+1. ~~If there is no `~customer priority::` label present, a default value of `1` is assigned.~~
+1. ~~There can only be one `~customer priority::` label per description or comment. If there are multiple Salesforce or Zendesk links referenced in the same comment or description, we will attribute the first `~customer priority::` label to all of the links found in the comment or description.~~
 1. If multiple comments or references on an issue link to the same account or opportunity, the most recently updated comment is used.
 1. If an issue is marked as a duplicate of another issue, the GitLab team member will need to add the comment with the link and `~customer priority::` label to the respective open issue.
-1. For completeness sake, `/gitlab-org/...` issues that are referenced in a customer's collaboration project creates an automated link between the account and the issue/epic, but the recommended path to take full advantage of the model is to add a comment directly to the `/gitlab-org/...` issue as `~customer priority::` can't be defined from a collaboration project.
+1. ~~For completeness sake, `/gitlab-org/...` issues that are referenced in a customer's collaboration project creates an automated link between the account and the issue/epic, but the recommended path to take full advantage of the model is to add a comment directly to the `/gitlab-org/...` issue as `~customer priority::` can't be defined from a collaboration project.~~
 
 ### Theme labels
 
 You can add any number of `~theme:...` labels to issues or epics to enable aggregating priority score grouped by theme labels within the dashboard. Using theme labels is a helpful for tool for segmenting different groups of related customer requested issues. **Note:** Aggregate values are not de-duplicated among all theme labels. For example, if the priority score of Issue A is 100 and it has two theme labels, the value aggregated for each theme label will be 100.
-
-### Priority points
-
-You can think about a priority point representing a "vote" on an issue or epic. Each customer or prospective customer starts with a retention priority point pool and growth priority pool of 0. When a Salesforce or Zendesk link is added to an issues or epic, we default to attributing 1 "vote" to the issue to either the retention or growth priority point pool depending on which type of link was referenced.
-
-Optionally using the `~customer priority::2` through `~customer priority::10` label in the same comment as the Salesforce or Zendesk link provides a mechanism to cast additional votes (up to 10) on a single issue. There is no upper bound on how many retention or growth priority points a customer can "vote" in total across all issues. The fewer points, the more value each point will represent. The converse is also true. The more points that are distributed across issues, the less value each point will carry.
-
-If you are adding a link to an issue or epic, here are some guidelines on how to think about which `customer priority::` label to use:
-
-1. Priority should be a function of the customer or prospect's ability to fully realize the value of GitLab to solve their business needs.
-1. The needs of customers evolve over time, so it's a good idea to regularly update comments with existing links to reflect the changes of the priority of the given issue or epic to a customer.
-1. When in doubt, ask the customer or prospect something along the lines of, "On a scale of 1-10, how important is a solution to your particular use case in terms of being able to effectively utilize GitLab to solve your immediate business needs"?
-
-| Label | Impact |
-| ----- | ------ |
-| `~customer priority::10` | **Blocker:** The account is likely to churn or we will not be able to win the opportunity because the customer or prospect is unable to address their business needs.  |
-| `~customer priority::9` | |
-| `~customer priority::8` | |
-| `~customer priority::7`  | **Critical:** Not having an adequate solution to the problem is causing a significant loss of productivity or inability to achieve the desired business outcomes.|
-| `~customer priority::6` | |
-| `~customer priority::5` | |
-| `~customer priority::4`  | **Major:** There is currently a workaround, but it's not ideal and should be addressed in the near future. |
-| `~customer priority::3` | |
-| `~customer priority::2` | |
-| `~customer priority::1`  | **Low:** Purely a quality of life improvement but does not prevent the customer or prospect from realizing the value of GitLab. |
-
-### Priority point value
-
-The value of one retention or growth priority point where the value is unique to each account as it represents a distribution of the account CARR for retention or total open opportunity net ARR for growth. It is calculated by counting the total number of retention and growth priority points an account has across all issues and epics to which they are linked.
-
-`retention priority point value = account CARR / SUM(retention priority points)`
-
-`growth priority point value = open opportunity net ARR / SUM(growth priority points)`
-
-### Retention score
-
-The score of an issue or epic taking into account all retention priority points and their respective values from all accounts that are linked to the issue. This effectively represents all account CARR evenly distributed across all linked issues in a non-duplicated manner.
-
-The value for each account is calculated on a per issue basis as follows:
-
-`account retention score = ~customer priority::1-10 x retention priority point value`
-
-Once we have the scores for each unique account that is linked to an issue or epic, we sum them to get the retention score for the issue:
-
-`retention score = SUM(account retention score, account retention score, ...)`
-
-### Growth score
-
-The score of an issue or epic taking into account all growth priority points and their respective values from all open opportunities that are linked to the issue. This effectively represents all open opportunity net ARR evenly distributed across all linked issues in a non-duplicated manner.
-
-The value for each opportunity is calculated on a per issue basis as follows:
-
-`account growth score = ~customer priority::1-10 x growth priority point value`
-
-Once we have the scores for each unique account's opportunities that are linked to an issue or epic, we sum them to get the growth score for the issue:
-
-`growth score = SUM(account growth score, account growth score, ...)`
-
-### Combined Score
-
-This represents the combined score for growth and retention:
-
-`combined score = SUM(retention score, growth score)`
-
-### Priority Score
-
-Urgency allows us to incorporate the dimension of time into the overall prioritization model. The value ranges can be updated at any point in time depending on how GitLab leadership would like to globally influence prioritization across all product teams.
-
-Retention urgency is a function of a customer's [overall health as defined in Gainsight](/handbook/customer-success/csm/health-score-triage/) and their renewal date.
-
-| Overall Health | Renewal > 18 mo. | Renewal > 12 mo. | Renewal > 6 mo. |
-|---------------|------------------|------------------|-----------------|
-| Unknown       | 1                | 1                | 1               |
-| Green         | 1                | 1                | 1               |
-| Yellow        | 1.5              | 2                | 2.5             |
-| Red           | 2                | 3                | 4               |
-
-Growth urgency is a function of an opportunity close date and win probability. The value ranges were determined based on the observed distribution of probabilities and close dates across all open opportunities.
-
-| Opportunity Probability (%) | Close Date > 6 mo. | Close Date = 3-6 mo. | Close Date = 0-3 mo. |
-|---------------|------------------|------------------|-----------------|
-| Unknown       | 1                | 1                | 1               |
-| 61-100%       | 1                | 1                | 1               |
-| 40-60%        | 1.25             | 1.5              | 2.0             |
-| 0-39%         | 1.5              | 2.0              | 2.5             |
-
-Priority score is calculated similar to how retention score, growth score, and combined score but layers in the dimension of retention and growth urgency to the model.
-
-1. Calculate account retention scores with urgency for an issue - `account retention score with urgency = account retention score x account urgency`
-1. Aggregate account retention scores with urgency - `retention score with urgency = SUM(account retention score with urgency, account retention score with urgency, ...)`
-1. Calculate account growth scores with urgency for an issue - `account growth score with urgency = account growth score x opportunity urgency`
-1. Aggregate account growth scores with urgency - `growth score with urgency = SUM(account growth score with urgency, account growth score with urgency, ...)`
-1. Lastly, calculate the priority score by summing retention and growth urgency scores - `priority score = SUM(account score with urgency, account score with urgency, ...)`
-
-### Weighted Priority Score
-
-The priority score of the issue or epic that is inclusive of effort where effort is the weight of the issue or the sum of all issues within an epic. If there is no weight defined, a `Input Weight` message will be shown which links to the issue or epic that needs to be estimated by the relevant product group.
-
-`weighted priority score = priority score / weight`
-
-The higher the value, the higher the return that will be realized relative to the investment required.
-
-### Practical Example
-
-Please refer to [this spreadsheet for a practical example](https://docs.google.com/spreadsheets/d/1XxmnF4FqFWpGxA-t4iifWwoTiWumxGD4jVw-EksArLU/edit#gid=0) of how the model calculates each of the computed fields. In the example, there is only a single customer, but the same methodology applies to how scores are aggregated for a given issue or epic across all customers and prospective customers.
 
 ## Dashboards
 
