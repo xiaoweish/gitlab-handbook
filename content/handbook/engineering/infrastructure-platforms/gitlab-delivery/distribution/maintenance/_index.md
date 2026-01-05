@@ -10,11 +10,6 @@ title: "Distribution Team Infrastructure and Maintenance"
 
 As part of the team tasks, team has responsibility towards the following nodes/tasks:
 
-* `dev.gitlab.org`: This internal GitLab instance runs nightly CE packages and
-  is used for building official packages as well as hosting security release
-  related MRs before publishing. Details of the node as well as the maintenance
-  tasks can be found in [the dev.gitlab.org specific docs](dev-gitlab-org/).
-
 * Build Machines: Runner manager machines that spins up machines that are used
   by various CI jobs for building and publishing packages. Details of the node
   as well as the maintenance tasks can be found in [the build machines specific docs](build-infrastructure.md)
