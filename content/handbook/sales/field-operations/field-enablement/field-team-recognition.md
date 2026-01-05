@@ -28,11 +28,11 @@ The program recognizes one MVP per team (10 total) each quarter.
 
 1. AMER/PubSec Sales MVP
 1. APJ Sales MVP
-1. Customer Success Manager / Renewal Manager MVP
+1. Customer Success Manager / Renewal Manager / Professional Services MVP
 1. EMEA Sales MVP
 1. Enablement MVP
    1. Eligible teams: Field Enablement AND enablement as a motion (GitLab team members who are enabling the Field and/or customers)
-1. Global Ecosystem & Professional Services MVP
+1. Global Ecosystem MVP
 1. High-Velocity Sales (SMB + FO) MVP
 1. Revenue Strategy and Operations (RSO) MVP
 1. Solution Architect MVP
