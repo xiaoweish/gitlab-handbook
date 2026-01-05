@@ -390,7 +390,7 @@ sequenceDiagram
   SRE ->> PDeploy: Block upgrades
   SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
-  SRE ->> LRails: Block user
+  SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2 (block non-group user actions)
   SRE ->> SRE: Drain ALL background jobs.
   SRE ->> LPG: Capture unstarted and in-progress background migrations
@@ -451,7 +451,7 @@ sequenceDiagram
 
   SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
-  SRE ->> LRails: Block user
+  SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2
   SRE ->> SRE: Drain ALL background jobs.
 
