@@ -89,3 +89,15 @@ GitLab Premium or Ultimate plans provide access to the [Audit Events](https://do
 
 - Help the customers get out of a tough situation.
 - Ensure that the product provides functionalities that are important to customers.
+
+### How does this process change if the customer requests an urgent response?
+
+1. GitLab Support verifies that this is not an active security incident and that
+   any potentially impacted tokens or passwords have been revoked or changed.
+1. The customer should provide the time window, scope, and resources of interest for
+   the request.
+1. Create the SIRT issue and perform account ownership verification.
+1. Advise the customer that the request will be treated as high priority, but as the
+   SIRT team has limited resources outside of normal business hours, the updates
+   are expected on a 12 hour/business day cadence.
+1. Consult with the [Support Manager on Call](https://handbook.gitlab.com/handbook/support/on-call/#engaging-the-on-call-manager) if this is not acceptable for the customer.
